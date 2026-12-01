@@ -4293,10 +4293,10 @@
     },
     "nanati-baduku": {
       "status": "screened",
-      "readerSha256": "c0a0366b97058697c9f153d0cec9b3e40907ea2c881264b421ef731d15e457de",
+      "readerSha256": "18201df8ff2d87218417b4bb6000b8c0f2d2b87d73a3dc45610e15e7247b921b",
       "definitionCount": 11,
       "screenedAt": "2026-12-01",
-      "reviewScope": "All 11 performed definitions read with Telugu, word maps and adjacent lines; 8 English definitions revised, including theatrical drama, certain birth/death, and the seeing paradox. Targeted source and dictionary comparison and separate self-review; no independent reviewer, fresh listening or exhaustive lexical reconstruction claimed.",
+      "reviewScope": "All 11 performed definitions read with Telugu, word maps and adjacent lines; English and glosses revised for the theatrical metaphor, certain birth/death, and the seeing paradox. Owner subsequently approved play throughout the English with an explicit theatrical gloss; other reviewed lines unchanged. Targeted source and dictionary comparison and separate self-review; no independent reviewer, fresh listening or exhaustive lexical reconstruction claimed.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "99702a3373c2c40bdd8c2c470848e8f7d216daac62beae93f8bb3e28f8d77546",
