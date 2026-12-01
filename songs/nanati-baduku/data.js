@@ -44,7 +44,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "నానాటి బదుకు నాటకము",
     "roman": "nānāṭi baduku nāṭakamu",
-    "english": "{1:Life}, {0:day after day}, {2:is a drama}.",
+    "english": "{1:Life}, {0:day after day}, {2:is a play}.",
     "words": [
       {
         "roman": "nānāṭi",
@@ -56,7 +56,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a theatrical play"
+        "gloss": "a theatrical play; a drama"
       }
     ],
     "sourceWords": [
@@ -124,11 +124,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "నాటకము",
     "roman": "nāṭakamu",
-    "english": "{0:A drama}.",
+    "english": "{0:A play}.",
     "words": [
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a theatrical play"
+        "gloss": "a theatrical play; a drama"
       }
     ],
     "sourceWords": [
@@ -194,7 +194,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "నట్టనడిమి పని నాటకము",
     "roman": "naṭṭanaḍimi pani nāṭakamu",
-    "english": "{1:What we do} {0:in between} {2:is a drama}.",
+    "english": "{1:What we do} {0:in between} {2:is a play}.",
     "words": [
       {
         "roman": "naṭṭanaḍimi",
@@ -206,7 +206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a theatrical play"
+        "gloss": "a theatrical play; a drama"
       }
     ],
     "sourceWords": [
@@ -374,7 +374,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "నగినగి కాలము నాటకము",
     "roman": "naginagi kālamu nāṭakamu",
-    "english": "{1:Time}, {0:laughing on and on}, {2:is a drama}.",
+    "english": "{1:Time}, {0:laughing on and on}, {2:is a play}.",
     "words": [
       {
         "roman": "naginagi",
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a theatrical play"
+        "gloss": "a theatrical play; a drama"
       }
     ],
     "sourceWords": [

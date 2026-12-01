@@ -276061,7 +276061,7 @@
         "l001": {
           "source": "నానాటి బదుకు నాటకము",
           "roman": "nānāṭi baduku nāṭakamu",
-          "english": "{1:Life}, {0:day after day}, {2:is a drama}.",
+          "english": "{1:Life}, {0:day after day}, {2:is a play}.",
           "words": [
             {
               "roman": "nānāṭi",
@@ -276073,7 +276073,7 @@
             },
             {
               "roman": "nāṭakamu",
-              "gloss": "a drama; a theatrical play"
+              "gloss": "a theatrical play; a drama"
             }
           ],
           "sourceWords": [
@@ -276141,11 +276141,11 @@
         "l003": {
           "source": "నాటకము",
           "roman": "nāṭakamu",
-          "english": "{0:A drama}.",
+          "english": "{0:A play}.",
           "words": [
             {
               "roman": "nāṭakamu",
-              "gloss": "a drama; a theatrical play"
+              "gloss": "a theatrical play; a drama"
             }
           ],
           "sourceWords": [
@@ -276211,7 +276211,7 @@
         "l005": {
           "source": "నట్టనడిమి పని నాటకము",
           "roman": "naṭṭanaḍimi pani nāṭakamu",
-          "english": "{1:What we do} {0:in between} {2:is a drama}.",
+          "english": "{1:What we do} {0:in between} {2:is a play}.",
           "words": [
             {
               "roman": "naṭṭanaḍimi",
@@ -276223,7 +276223,7 @@
             },
             {
               "roman": "nāṭakamu",
-              "gloss": "a drama; a theatrical play"
+              "gloss": "a theatrical play; a drama"
             }
           ],
           "sourceWords": [
@@ -276301,7 +276301,7 @@
         "l009": {
           "source": "నగినగి కాలము నాటకము",
           "roman": "naginagi kālamu nāṭakamu",
-          "english": "{1:Time}, {0:laughing on and on}, {2:is a drama}.",
+          "english": "{1:Time}, {0:laughing on and on}, {2:is a play}.",
           "words": [
             {
               "roman": "naginagi",
@@ -276313,7 +276313,7 @@
             },
             {
               "roman": "nāṭakamu",
-              "gloss": "a drama; a theatrical play"
+              "gloss": "a theatrical play; a drama"
             }
           ],
           "sourceWords": [
@@ -276390,13 +276390,13 @@
         }
       },
       "lineEvidence": {
-        "l001": "Nataka is theatrical drama (Telugu-English Dictionary p. 270); the direct metaphor and day-after-day repetition are retained. Drama avoids the English ambiguity of playful activity.",
+        "l001": "Natakamu is a theatrical play or drama (Telugu-English Dictionary p. 270). The owner chose play for the English poetry; the gloss explicitly identifies a theatrical play. Retain the direct metaphor and day-after-day repetition.",
         "l002": "Kanaka is without seeing; kannadi is what is seen. Preserve the paradox itself instead of replacing seeing with realization. Compare the Telugu text and Shivkumar teaching edition p. 1; no added claim about an inner eye or a particular metaphysical system.",
         "l003": "The isolated sung repetition keeps the same theatrical sense as l001.",
         "l004": "Brown, Telugu-English Dictionary (1903), p. 652, gives truth, reality, certainty and true, certain for nijamu. Birth and passing away frame the intervening drama in l005: certain is the contextual English, not a claim that real is an impossible lexical sense.",
         "l005": "Natakamu has the same theatrical sense; nattanaḍimi explicitly refers back to birth and death. The activity remains what we do, not an added claim that nothing matters.",
         "l007": "Reorder the same statement into natural English, retaining the emphatic very end and liberation. Do not promise that death alone automatically confers liberation.",
-        "l009": "Retain the existing laughing-time image and repeated laughter; change only play to drama. No added subject for the laughter or claim that time mocks humanity.",
+        "l009": "Retain the existing laughing-time image, repeated laughter and English play; the gloss explicitly identifies the theatrical sense. No added subject for the laughter or claim that time mocks humanity.",
         "l010": "Elika means ruler; reigns gives natural English for the same sovereignty. Preserve Sri, Venkatesvara and high above."
       },
       "sources": [
@@ -276455,7 +276455,11 @@
         }
       ],
       "reviewedAt": "2026-12-01",
-      "interpretiveLimits": "Kanaka kannadi remains a deliberate seeing/not-seeing paradox; the English does not settle competing metaphysical explanations. Retained laughing-time imagery is not a new claim to have resolved every poetic ambiguity. Audio and timings unchanged; browser and fresh listening checks omitted per owner scope."
+      "interpretiveLimits": "Kanaka kannadi remains a deliberate seeing/not-seeing paradox; the English does not settle competing metaphysical explanations. Retained laughing-time imagery is not a new claim to have resolved every poetic ambiguity. Audio and timings unchanged; browser and fresh listening checks omitted per owner scope.",
+      "ownerWordingRevision": {
+        "date": "2026-12-01",
+        "scope": "Owner approved play in the English and a theatrical play; a drama in the gloss. Applied consistently to l001, l003, l005 and l009; the other reviewed lines are unchanged."
+      }
     }
   }
 }
