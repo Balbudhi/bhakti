@@ -275719,6 +275719,743 @@
           "role": "worship_focus"
         }
       ]
+    },
+    "nanati-baduku": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Owner-requested review of all 11 performed definitions, their Telugu, word meanings and adjacent context; targeted dictionary and published-text comparison, followed by a separate self-review of final English and retained semantic features. No independent reviewer or fresh listening claimed."
+      },
+      "beforeLines": {
+        "l001": {
+          "source": "నానాటి బదుకు నాటకము",
+          "roman": "nānāṭi baduku nāṭakamu",
+          "english": "{0:Everyday} {1:life} {2:is a play}.",
+          "words": [
+            {
+              "roman": "nānāṭi",
+              "gloss": "day after day; everyday"
+            },
+            {
+              "roman": "baduku",
+              "gloss": "life"
+            },
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నానాటి",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "బదుకు",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l002": {
+          "source": "కానక కన్నది కైవల్యము",
+          "roman": "kānaka kannadi kaivalyamu",
+          "english": "{0:What is unseen}, {1:yet realized}, {2:is liberation}.",
+          "words": [
+            {
+              "roman": "kānaka",
+              "gloss": "without seeing; unseen"
+            },
+            {
+              "roman": "kannadi",
+              "gloss": "that which is seen or realized"
+            },
+            {
+              "roman": "kaivalyamu",
+              "gloss": "liberation; final release"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "కానక",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "కన్నది",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "కైవల్యము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l003": {
+          "source": "నాటకము",
+          "roman": "nāṭakamu",
+          "english": "{0:A play}.",
+          "words": [
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                0
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l004": {
+          "source": "పుట్టుటయు నిజము పోవుటయు నిజము",
+          "roman": "puṭṭuṭayu nijamu pōvuṭayu nijamu",
+          "english": "{0:Birth} {1:is real}; {2:death} {3:is real}.",
+          "words": [
+            {
+              "roman": "puṭṭuṭayu",
+              "gloss": "being born, too"
+            },
+            {
+              "roman": "nijamu",
+              "gloss": "real; certain"
+            },
+            {
+              "roman": "pōvuṭayu",
+              "gloss": "passing away, too"
+            },
+            {
+              "roman": "nijamu",
+              "gloss": "real; certain"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "పుట్టుటయు",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "నిజము",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "పోవుటయు",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "నిజము",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l005": {
+          "source": "నట్టనడిమి పని నాటకము",
+          "roman": "naṭṭanaḍimi pani nāṭakamu",
+          "english": "{1:What we do} {0:in between} {2:is a play}.",
+          "words": [
+            {
+              "roman": "naṭṭanaḍimi",
+              "gloss": "right in between"
+            },
+            {
+              "roman": "pani",
+              "gloss": "the activity; the business"
+            },
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నట్టనడిమి",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "పని",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l007": {
+          "source": "కట్టకడపటిది కైవల్యము",
+          "roman": "kaṭṭakaḍapaṭidi kaivalyamu",
+          "english": "{2:What lies} {1:at the} {0:very} {1:end} {3:is liberation}.",
+          "words": [
+            {
+              "roman": "kaṭṭa",
+              "gloss": "very; intensifies end"
+            },
+            {
+              "roman": "kaḍapaṭi",
+              "gloss": "at the end; final"
+            },
+            {
+              "roman": "di",
+              "gloss": "that which is"
+            },
+            {
+              "roman": "kaivalyamu",
+              "gloss": "liberation; final release"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "కట్ట",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "కడపటి",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ది",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "కైవల్యము",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l009": {
+          "source": "నగినగి కాలము నాటకము",
+          "roman": "naginagi kālamu nāṭakamu",
+          "english": "{1:Time}, {0:laughing on and on}, {2:is a play}.",
+          "words": [
+            {
+              "roman": "naginagi",
+              "gloss": "laughing again and again"
+            },
+            {
+              "roman": "kālamu",
+              "gloss": "time"
+            },
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నగినగి",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "కాలము",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l010": {
+          "source": "యెగువనే శ్రీవేంకటేశ్వరుడేలిక",
+          "roman": "yeguvanē śrīvēṅkaṭēśvaruḍēlika",
+          "english": "{0:High above}, {1:Śrī} {2:Veṅkaṭēśvara} {3:is the ruler}.",
+          "words": [
+            {
+              "roman": "yeguvanē",
+              "gloss": "high above indeed"
+            },
+            {
+              "roman": "śrī",
+              "gloss": "blessed; honorific"
+            },
+            {
+              "roman": "vēṅkaṭēśvaruḍ",
+              "gloss": "the Lord of Veṅkaṭa hill"
+            },
+            {
+              "roman": "ēlika",
+              "gloss": "ruler"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "యెగువనే",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "శ్రీ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "వేంకటేశ్వరు",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "డేలిక",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        }
+      },
+      "afterLines": {
+        "l001": {
+          "source": "నానాటి బదుకు నాటకము",
+          "roman": "nānāṭi baduku nāṭakamu",
+          "english": "{1:Life}, {0:day after day}, {2:is a drama}.",
+          "words": [
+            {
+              "roman": "nānāṭi",
+              "gloss": "day after day; everyday"
+            },
+            {
+              "roman": "baduku",
+              "gloss": "life"
+            },
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a theatrical play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నానాటి",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "బదుకు",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l002": {
+          "source": "కానక కన్నది కైవల్యము",
+          "roman": "kānaka kannadi kaivalyamu",
+          "english": "{1:What is seen} {0:without seeing} {2:is liberation}.",
+          "words": [
+            {
+              "roman": "kānaka",
+              "gloss": "without seeing; paired paradoxically with kannadi, “what is seen”"
+            },
+            {
+              "roman": "kannadi",
+              "gloss": "what is seen; here, perceived without ordinary sight"
+            },
+            {
+              "roman": "kaivalyamu",
+              "gloss": "liberation; final release"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "కానక",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "కన్నది",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "కైవల్యము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l003": {
+          "source": "నాటకము",
+          "roman": "nāṭakamu",
+          "english": "{0:A drama}.",
+          "words": [
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a theatrical play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                0
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l004": {
+          "source": "పుట్టుటయు నిజము పోవుటయు నిజము",
+          "roman": "puṭṭuṭayu nijamu pōvuṭayu nijamu",
+          "english": "{0:Birth} {1:is certain}; {2:death} {3:is certain}.",
+          "words": [
+            {
+              "roman": "puṭṭuṭayu",
+              "gloss": "being born, too"
+            },
+            {
+              "roman": "nijamu",
+              "gloss": "true; a certainty here: birth and death are the sure facts framing life’s drama"
+            },
+            {
+              "roman": "pōvuṭayu",
+              "gloss": "passing away, too"
+            },
+            {
+              "roman": "nijamu",
+              "gloss": "true; a certainty here: birth and death are the sure facts framing life’s drama"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "పుట్టుటయు",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "నిజము",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "పోవుటయు",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "నిజము",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l005": {
+          "source": "నట్టనడిమి పని నాటకము",
+          "roman": "naṭṭanaḍimi pani nāṭakamu",
+          "english": "{1:What we do} {0:in between} {2:is a drama}.",
+          "words": [
+            {
+              "roman": "naṭṭanaḍimi",
+              "gloss": "right in between: between birth and death"
+            },
+            {
+              "roman": "pani",
+              "gloss": "the activity; the business"
+            },
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a theatrical play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నట్టనడిమి",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "పని",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l007": {
+          "source": "కట్టకడపటిది కైవల్యము",
+          "roman": "kaṭṭakaḍapaṭidi kaivalyamu",
+          "english": "{3:Liberation} {2:is what lies} {1:at the} {0:very} {1:end}.",
+          "words": [
+            {
+              "roman": "kaṭṭa",
+              "gloss": "very; intensifies end"
+            },
+            {
+              "roman": "kaḍapaṭi",
+              "gloss": "at the end; final"
+            },
+            {
+              "roman": "di",
+              "gloss": "that which is"
+            },
+            {
+              "roman": "kaivalyamu",
+              "gloss": "liberation; final release"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "కట్ట",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "కడపటి",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ది",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "కైవల్యము",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l009": {
+          "source": "నగినగి కాలము నాటకము",
+          "roman": "naginagi kālamu nāṭakamu",
+          "english": "{1:Time}, {0:laughing on and on}, {2:is a drama}.",
+          "words": [
+            {
+              "roman": "naginagi",
+              "gloss": "laughing again and again"
+            },
+            {
+              "roman": "kālamu",
+              "gloss": "time"
+            },
+            {
+              "roman": "nāṭakamu",
+              "gloss": "a drama; a theatrical play"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "నగినగి",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "కాలము",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "నాటకము",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        },
+        "l010": {
+          "source": "యెగువనే శ్రీవేంకటేశ్వరుడేలిక",
+          "roman": "yeguvanē śrīvēṅkaṭēśvaruḍēlika",
+          "english": "{0:High above}, {1:Śrī} {2:Veṅkaṭēśvara} {3:reigns}.",
+          "words": [
+            {
+              "roman": "yeguvanē",
+              "gloss": "high above indeed"
+            },
+            {
+              "roman": "śrī",
+              "gloss": "blessed; honorific"
+            },
+            {
+              "roman": "vēṅkaṭēśvaruḍ",
+              "gloss": "the Lord of Veṅkaṭa hill"
+            },
+            {
+              "roman": "ēlika",
+              "gloss": "ruler"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "యెగువనే",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "శ్రీ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "వేంకటేశ్వరు",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "డేలిక",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "te"
+        }
+      },
+      "lineEvidence": {
+        "l001": "Nataka is theatrical drama (Telugu-English Dictionary p. 270); the direct metaphor and day-after-day repetition are retained. Drama avoids the English ambiguity of playful activity.",
+        "l002": "Kanaka is without seeing; kannadi is what is seen. Preserve the paradox itself instead of replacing seeing with realization. Compare the Telugu text and Shivkumar teaching edition p. 1; no added claim about an inner eye or a particular metaphysical system.",
+        "l003": "The isolated sung repetition keeps the same theatrical sense as l001.",
+        "l004": "Brown, Telugu-English Dictionary (1903), p. 652, gives truth, reality, certainty and true, certain for nijamu. Birth and passing away frame the intervening drama in l005: certain is the contextual English, not a claim that real is an impossible lexical sense.",
+        "l005": "Natakamu has the same theatrical sense; nattanaḍimi explicitly refers back to birth and death. The activity remains what we do, not an added claim that nothing matters.",
+        "l007": "Reorder the same statement into natural English, retaining the emphatic very end and liberation. Do not promise that death alone automatically confers liberation.",
+        "l009": "Retain the existing laughing-time image and repeated laughter; change only play to drama. No added subject for the laughter or claim that time mocks humanity.",
+        "l010": "Elika means ruler; reigns gives natural English for the same sovereignty. Preserve Sri, Venkatesvara and high above."
+      },
+      "sources": [
+        {
+          "url": "https://dsal.uchicago.edu/cgi-bin/app/brown_query.py?matchtype=exact&qs=నిజము&searchhws=yes",
+          "reference": "C. P. Brown, A Telugu-English Dictionary (1903), p. 652, nijamu"
+        },
+        {
+          "url": "https://en.wikisource.org/wiki/Page:Telugu-English_Dictionary.djvu/282",
+          "reference": "Telugu-English Dictionary, printed p. 270, natakamu"
+        },
+        {
+          "url": "https://te.wikisource.org/wiki/నానాటి_బతుకు_తాత్పర్యము",
+          "reference": "Complete Telugu lyric, compared with the performed subset"
+        },
+        {
+          "url": "https://www.shivkumar.org/music/nanatibaduku.pdf",
+          "reference": "Nanati Badhuku Natakamu teaching notation, p. 1 meanings; comparison, not sole authority"
+        }
+      ],
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.impermanence",
+          "factor": 1,
+          "disposition": "retain",
+          "reason": "Day-to-day life and intervening activity remain a drama framed by certain birth and death. The revised wording retains the existing impermanence reading.",
+          "sourceLineIds": [
+            "l001",
+            "l004",
+            "l005"
+          ]
+        },
+        {
+          "facet": "themes",
+          "id": "theme.liberation",
+          "factor": 1,
+          "disposition": "retain",
+          "reason": "Liberation remains explicitly named in the seeing paradox, at the very end, and beyond the sky.",
+          "sourceLineIds": [
+            "l002",
+            "l007",
+            "l011"
+          ]
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.venkatesha",
+          "role": "worship_focus",
+          "factor": 1,
+          "disposition": "retain",
+          "reason": "Sri Venkatesvara remains named and acknowledged as sovereign above. Reigns does not change the named deity or devotional role.",
+          "sourceLineIds": [
+            "l010"
+          ]
+        }
+      ],
+      "reviewedAt": "2026-12-01",
+      "interpretiveLimits": "Kanaka kannadi remains a deliberate seeing/not-seeing paradox; the English does not settle competing metaphysical explanations. Retained laughing-time imagery is not a new claim to have resolved every poetic ambiguity. Audio and timings unchanged; browser and fresh listening checks omitted per owner scope."
     }
   }
 }

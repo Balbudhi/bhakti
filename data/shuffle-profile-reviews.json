@@ -149771,6 +149771,345 @@
           "originalInputHash": "da60b8cfc5d6ed3636ae9aff2a47a55cfc99af2a347712d7fa0b568a83f46058",
           "inputHash": "593d19e252bb2604db8878c5ea3b1afa1d96c627470b85d74f270c673cc3a036",
           "evidenceHash": "1035d22e4eed212a22fe629c659130b347e755c29d804ee37c4296335c50d3d8"
+        },
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "l001": {
+              "source": "నానాటి బదుకు నాటకము",
+              "roman": "nānāṭi baduku nāṭakamu",
+              "english": "{0:Everyday} {1:life} {2:is a play}.",
+              "words": [
+                {
+                  "roman": "nānāṭi",
+                  "gloss": "day after day; everyday"
+                },
+                {
+                  "roman": "baduku",
+                  "gloss": "life"
+                },
+                {
+                  "roman": "nāṭakamu",
+                  "gloss": "a drama; a play"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "నానాటి",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "బదుకు",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "నాటకము",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l002": {
+              "source": "కానక కన్నది కైవల్యము",
+              "roman": "kānaka kannadi kaivalyamu",
+              "english": "{0:What is unseen}, {1:yet realized}, {2:is liberation}.",
+              "words": [
+                {
+                  "roman": "kānaka",
+                  "gloss": "without seeing; unseen"
+                },
+                {
+                  "roman": "kannadi",
+                  "gloss": "that which is seen or realized"
+                },
+                {
+                  "roman": "kaivalyamu",
+                  "gloss": "liberation; final release"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "కానక",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "కన్నది",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "కైవల్యము",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l003": {
+              "source": "నాటకము",
+              "roman": "nāṭakamu",
+              "english": "{0:A play}.",
+              "words": [
+                {
+                  "roman": "nāṭakamu",
+                  "gloss": "a drama; a play"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "నాటకము",
+                  "wordIndices": [
+                    0
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l004": {
+              "source": "పుట్టుటయు నిజము పోవుటయు నిజము",
+              "roman": "puṭṭuṭayu nijamu pōvuṭayu nijamu",
+              "english": "{0:Birth} {1:is real}; {2:death} {3:is real}.",
+              "words": [
+                {
+                  "roman": "puṭṭuṭayu",
+                  "gloss": "being born, too"
+                },
+                {
+                  "roman": "nijamu",
+                  "gloss": "real; certain"
+                },
+                {
+                  "roman": "pōvuṭayu",
+                  "gloss": "passing away, too"
+                },
+                {
+                  "roman": "nijamu",
+                  "gloss": "real; certain"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "పుట్టుటయు",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "నిజము",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "పోవుటయు",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "నిజము",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l005": {
+              "source": "నట్టనడిమి పని నాటకము",
+              "roman": "naṭṭanaḍimi pani nāṭakamu",
+              "english": "{1:What we do} {0:in between} {2:is a play}.",
+              "words": [
+                {
+                  "roman": "naṭṭanaḍimi",
+                  "gloss": "right in between"
+                },
+                {
+                  "roman": "pani",
+                  "gloss": "the activity; the business"
+                },
+                {
+                  "roman": "nāṭakamu",
+                  "gloss": "a drama; a play"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "నట్టనడిమి",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "పని",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "నాటకము",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l007": {
+              "source": "కట్టకడపటిది కైవల్యము",
+              "roman": "kaṭṭakaḍapaṭidi kaivalyamu",
+              "english": "{2:What lies} {1:at the} {0:very} {1:end} {3:is liberation}.",
+              "words": [
+                {
+                  "roman": "kaṭṭa",
+                  "gloss": "very; intensifies end"
+                },
+                {
+                  "roman": "kaḍapaṭi",
+                  "gloss": "at the end; final"
+                },
+                {
+                  "roman": "di",
+                  "gloss": "that which is"
+                },
+                {
+                  "roman": "kaivalyamu",
+                  "gloss": "liberation; final release"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "కట్ట",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "కడపటి",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ది",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "కైవల్యము",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l009": {
+              "source": "నగినగి కాలము నాటకము",
+              "roman": "naginagi kālamu nāṭakamu",
+              "english": "{1:Time}, {0:laughing on and on}, {2:is a play}.",
+              "words": [
+                {
+                  "roman": "naginagi",
+                  "gloss": "laughing again and again"
+                },
+                {
+                  "roman": "kālamu",
+                  "gloss": "time"
+                },
+                {
+                  "roman": "nāṭakamu",
+                  "gloss": "a drama; a play"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "నగినగి",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "కాలము",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "నాటకము",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            },
+            "l010": {
+              "source": "యెగువనే శ్రీవేంకటేశ్వరుడేలిక",
+              "roman": "yeguvanē śrīvēṅkaṭēśvaruḍēlika",
+              "english": "{0:High above}, {1:Śrī} {2:Veṅkaṭēśvara} {3:is the ruler}.",
+              "words": [
+                {
+                  "roman": "yeguvanē",
+                  "gloss": "high above indeed"
+                },
+                {
+                  "roman": "śrī",
+                  "gloss": "blessed; honorific"
+                },
+                {
+                  "roman": "vēṅkaṭēśvaruḍ",
+                  "gloss": "the Lord of Veṅkaṭa hill"
+                },
+                {
+                  "roman": "ēlika",
+                  "gloss": "ruler"
+                }
+              ],
+              "sourceWords": [
+                {
+                  "text": "యెగువనే",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "శ్రీ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "వేంకటేశ్వరు",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "డేలిక",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "sourceLanguage": "te"
+            }
+          },
+          "originalInputHash": "da60b8cfc5d6ed3636ae9aff2a47a55cfc99af2a347712d7fa0b568a83f46058",
+          "inputHash": "33842ea38919e1316a0171b19e577eee47c7360333aa4bb4193fffebb8bd43bf",
+          "baseFeaturesHash": "1bcb1331acd9064111dcf4bf27bbea124aae6c331a172724e4d345ae91f39f16",
+          "evidenceHash": "7cb7380e196a7bc8f49a19ad104a379b7bcde4daf036e7ceb07be9cdf03a4a6e"
         }
       }
     },

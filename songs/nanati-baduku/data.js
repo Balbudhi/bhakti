@@ -44,7 +44,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "నానాటి బదుకు నాటకము",
     "roman": "nānāṭi baduku nāṭakamu",
-    "english": "{0:Everyday} {1:life} {2:is a play}.",
+    "english": "{1:Life}, {0:day after day}, {2:is a drama}.",
     "words": [
       {
         "roman": "nānāṭi",
@@ -56,7 +56,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a play"
+        "gloss": "a drama; a theatrical play"
       }
     ],
     "sourceWords": [
@@ -84,15 +84,15 @@ window.SONG_LINES = {
   "l002": {
     "source": "కానక కన్నది కైవల్యము",
     "roman": "kānaka kannadi kaivalyamu",
-    "english": "{0:What is unseen}, {1:yet realized}, {2:is liberation}.",
+    "english": "{1:What is seen} {0:without seeing} {2:is liberation}.",
     "words": [
       {
         "roman": "kānaka",
-        "gloss": "without seeing; unseen"
+        "gloss": "without seeing; paired paradoxically with kannadi, “what is seen”"
       },
       {
         "roman": "kannadi",
-        "gloss": "that which is seen or realized"
+        "gloss": "what is seen; here, perceived without ordinary sight"
       },
       {
         "roman": "kaivalyamu",
@@ -124,11 +124,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "నాటకము",
     "roman": "nāṭakamu",
-    "english": "{0:A play}.",
+    "english": "{0:A drama}.",
     "words": [
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a play"
+        "gloss": "a drama; a theatrical play"
       }
     ],
     "sourceWords": [
@@ -144,7 +144,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "పుట్టుటయు నిజము పోవుటయు నిజము",
     "roman": "puṭṭuṭayu nijamu pōvuṭayu nijamu",
-    "english": "{0:Birth} {1:is real}; {2:death} {3:is real}.",
+    "english": "{0:Birth} {1:is certain}; {2:death} {3:is certain}.",
     "words": [
       {
         "roman": "puṭṭuṭayu",
@@ -152,7 +152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nijamu",
-        "gloss": "real; certain"
+        "gloss": "true; a certainty here: birth and death are the sure facts framing life’s drama"
       },
       {
         "roman": "pōvuṭayu",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nijamu",
-        "gloss": "real; certain"
+        "gloss": "true; a certainty here: birth and death are the sure facts framing life’s drama"
       }
     ],
     "sourceWords": [
@@ -194,11 +194,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "నట్టనడిమి పని నాటకము",
     "roman": "naṭṭanaḍimi pani nāṭakamu",
-    "english": "{1:What we do} {0:in between} {2:is a play}.",
+    "english": "{1:What we do} {0:in between} {2:is a drama}.",
     "words": [
       {
         "roman": "naṭṭanaḍimi",
-        "gloss": "right in between"
+        "gloss": "right in between: between birth and death"
       },
       {
         "roman": "pani",
@@ -206,7 +206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a play"
+        "gloss": "a drama; a theatrical play"
       }
     ],
     "sourceWords": [
@@ -274,7 +274,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "కట్టకడపటిది కైవల్యము",
     "roman": "kaṭṭakaḍapaṭidi kaivalyamu",
-    "english": "{2:What lies} {1:at the} {0:very} {1:end} {3:is liberation}.",
+    "english": "{3:Liberation} {2:is what lies} {1:at the} {0:very} {1:end}.",
     "words": [
       {
         "roman": "kaṭṭa",
@@ -374,7 +374,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "నగినగి కాలము నాటకము",
     "roman": "naginagi kālamu nāṭakamu",
-    "english": "{1:Time}, {0:laughing on and on}, {2:is a play}.",
+    "english": "{1:Time}, {0:laughing on and on}, {2:is a drama}.",
     "words": [
       {
         "roman": "naginagi",
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a drama; a play"
+        "gloss": "a drama; a theatrical play"
       }
     ],
     "sourceWords": [
@@ -414,7 +414,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "యెగువనే శ్రీవేంకటేశ్వరుడేలిక",
     "roman": "yeguvanē śrīvēṅkaṭēśvaruḍēlika",
-    "english": "{0:High above}, {1:Śrī} {2:Veṅkaṭēśvara} {3:is the ruler}.",
+    "english": "{0:High above}, {1:Śrī} {2:Veṅkaṭēśvara} {3:reigns}.",
     "words": [
       {
         "roman": "yeguvanē",

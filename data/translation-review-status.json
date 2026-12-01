@@ -4293,10 +4293,10 @@
     },
     "nanati-baduku": {
       "status": "screened",
-      "readerSha256": "dcbe5730f088a09c03c87101a0cbee1141b6e851fa557e007874047d7daf8e06",
+      "readerSha256": "c0a0366b97058697c9f153d0cec9b3e40907ea2c881264b421ef731d15e457de",
       "definitionCount": 11,
-      "screenedAt": "2026-11-25",
-      "reviewScope": "Complete contextual reading of all current English definitions with source, word maps and adjacent lines; independent lead review of every changed definition. Targeted source investigation; no claim of exhaustive independent lexical reconstruction or fresh listening. Protected English preserved.",
+      "screenedAt": "2026-12-01",
+      "reviewScope": "All 11 performed definitions read with Telugu, word maps and adjacent lines; 8 English definitions revised, including theatrical drama, certain birth/death, and the seeing paradox. Targeted source and dictionary comparison and separate self-review; no independent reviewer, fresh listening or exhaustive lexical reconstruction claimed.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "99702a3373c2c40bdd8c2c470848e8f7d216daac62beae93f8bb3e28f8d77546",
@@ -4309,6 +4309,12 @@
         "readerSha256": "dcbe5730f088a09c03c87101a0cbee1141b6e851fa557e007874047d7daf8e06",
         "report": "data/subject-tag-review-2026-11-25.json",
         "scope": "Only subjectTags changed; all source, Roman text, English, word maps, performance sequence, audio and timings byte-preserved. Existing translation review scope, date and unresolved questions are unchanged."
+      },
+      "sourceReview": {
+        "date": "2026-12-01",
+        "report": "data/translation-repair-reviews.json",
+        "song": "nanati-baduku",
+        "openInterpretation": "Kanaka kannadi remains a deliberate seeing/not-seeing paradox; the English does not settle competing metaphysical explanations. Retained laughing-time imagery is not a new claim to have resolved every poetic ambiguity. Audio and timings unchanged; browser and fresh listening checks omitted per owner scope."
       }
     },
     "jagadoddharana": {
