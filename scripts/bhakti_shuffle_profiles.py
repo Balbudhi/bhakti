@@ -745,6 +745,9 @@ def publish_catalogue(root, catalogue):
         text += 'window.BHAKTI_SHUFFLE_REVISION = ' + json.dumps(document['revision']) + ';\n'
         atomic_text(root / PUBLIC, public_javascript(document))
     atomic_text(root / 'data/songs.js', text)
+    if (root / 'assets/shuffle-edition.js').is_file():
+        from build_shuffle_editions import build
+        build(root)
     return document
 
 

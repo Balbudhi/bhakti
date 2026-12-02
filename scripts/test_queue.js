@@ -70,8 +70,8 @@ state = Queue.move(state, 3, 1);
 assert.deepEqual(slugs(state), ["alpha-song", "delta-song", "beta-song", "gamma-song"]);
 state = Queue.move(state, 1, 3);
 assert.deepEqual(slugs(state), ["alpha-song", "beta-song", "gamma-song", "delta-song"]);
-assert.throws(() => Queue.move(state, 0, 2), /upcoming/);
-assert.throws(() => Queue.move(state, 2, 0), /upcoming/);
+assert.throws(() => Queue.move(state, 0, 2), /current/);
+assert.equal(Queue.move(state, 2, 0).currentIndex, 1, "moving an upcoming song before current keeps the same playing occurrence");
 assert.throws(() => Queue.move(state, 9, 2), /index/);
 
 state = Queue.remove(make([a, b, c], 0), 1);
@@ -253,7 +253,11 @@ const numberedById = list => new Map(list.map(item => [item.queueId, item]));
 
 const chosen = [numbered[7], numbered[299], numbered[0], numbered[128], numbered[42]];
 const v4State = Queue.create({ mode: "custom", items: chosen, currentIndex: 3, sessionId: "v4" });
-const v4Payload = Queue.encode(v4State);
+const exactPayload = Queue.encode(v4State);
+assert.equal(Buffer.from(exactPayload, "base64url")[0], 6);
+const legacyBytes = Buffer.from(exactPayload, "base64url");
+legacyBytes[0] = 4;
+const v4Payload = legacyBytes.toString("base64url");
 // 300 songs needs 9 bits each: 5 songs = 45 bits = 6 bytes, after a 5-byte
 // header (version, mode, current index, width, count) = 11 bytes = 15 chars.
 assert.equal(v4Payload.length, 15, `5-song v4 payload should be 15 chars, got ${v4Payload.length}`);

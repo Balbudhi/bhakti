@@ -42,6 +42,13 @@
         finish(data.id, new Error(data.error));
         return;
       }
+      if (request.kind === 'replay') {
+        if (!data.plan || !Array.isArray(data.replayed?.numbers) || !data.replayed.numbers.length
+          || data.replayed.numbers.length > 4096) {
+          finish(data.id, new Error('invalid playlist replay'));
+        } else finish(data.id, null, {plan:data.plan, replayed:data.replayed});
+        return;
+      }
       const indices = data.indices;
       const seen = new Set();
       if (!Array.isArray(indices) || indices.length !== request.items.length || indices.some((index, position) => {
@@ -99,5 +106,32 @@
       if (!pending.size) release();
     }
   });
-  window.BHAKTI_SHUFFLE_CLIENT = Object.freeze({order, dispose:() => fail(new Error('Shuffle worker disposed'))});
+  // Reconstruct in the worker: the UI remains responsive during old-link replay.
+  const replay = (payload, {signal} = {}) => new Promise((resolve, reject) => {
+    if (signal?.aborted) { reject(abortError()); return; }
+    if (typeof payload !== 'string' || payload.length > 32768 || !/^[A-Za-z0-9_-]+$/.test(payload)) {
+      reject(new TypeError('invalid playlist recipe')); return;
+    }
+    const id = ++nextId;
+    const request = {kind:'replay', resolve, reject, signal, timer:null, abort:null};
+    request.abort = () => {
+      finish(id, abortError());
+      if (!pending.size) release();
+    };
+    try {
+      clearTimeout(idleTimer);
+      idleTimer = null;
+      const instance = getWorker();
+      pending.set(id, request);
+      request.timer = setTimeout(() => fail(new Error('Playlist loading timed out')), 15000);
+      signal?.addEventListener('abort', request.abort, {once:true});
+      instance.postMessage({id, kind:'replay', payload, queueUrl:asset('/assets/queue.js'),
+        editionBase:new URL('/assets/shuffle-editions/', window.location.href).href});
+    } catch (error) {
+      if (pending.has(id)) finish(id, error);
+      else reject(error);
+      if (!pending.size) release();
+    }
+  });
+  window.BHAKTI_SHUFFLE_CLIENT = Object.freeze({order, replay, dispose:() => fail(new Error('Shuffle worker disposed'))});
 })();

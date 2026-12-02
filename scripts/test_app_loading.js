@@ -18,7 +18,7 @@ function setup(){
   window.BHAKTI_LIBRARY={mount(){}};
   const context=vm.createContext({window,document,DOMParser:window.DOMParser,Promise,Map,console,URL,
     songDataCache:new Map(),pendingSongData:new Map(),dataLoadChain:Promise.resolve(),
-    visibleSongSlug:'a',readerScrollY:345,view:'song',viewRequest:0,
+    visibleSongSlug:'a',readerScrollY:345,view:'song',viewRequest:0,sharedReplayRequest:null,
     queueState:{items:[{slug:'a'}],currentIndex:0},currentSong:{slug:'a'},songRoot:document.querySelector('main'),libraryRoot:library,
     contentScrollY:()=>window.scrollY,scrollContentTo:top=>window.scrollTo({top}),
     appStage:document.querySelector('.app-stage'),bySlug:new Map(['a','b','c','d','e','f'].map(slug=>[slug,{slug}])),

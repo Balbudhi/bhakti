@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import tempfile
 import bhakti_shuffle_profiles as shuffle_profiles
+import build_shuffle_editions as shuffle_editions
 from build_search_index import build_search_index
 
 from bhakti_boundary_timebase import (boundary_transaction, boundary_snapshot,
@@ -80,6 +81,9 @@ def prepare_release(staged: Path) -> None:
         if '/assets/shuffle-client.js' in urls and not re.search(r'src=["\']/assets/shuffle-client\.js', html):
             html = re.sub(r'(?=<script\b[^>]*src=["\']/assets/app\.js)',
                           '<script src="/assets/shuffle-client.js"></script>\n', html, count=1)
+        if '/assets/shuffle-edition.js' in urls and not re.search(r'src=["\']/assets/shuffle-edition\.js', html):
+            html = re.sub(r'(?=<script\b[^>]*src=["\']/assets/app\.js)',
+                          '<script src="/assets/shuffle-edition.js"></script>\n', html, count=1)
         html = re.sub(r'(?=<script\b)', '<script src="/assets/release-map.js"></script>\n', html, count=1)
         relative = '/' + page.relative_to(staged).as_posix()
         def html_url(match):
@@ -146,6 +150,9 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
         shuffle_profiles.TAXONOMY, 'data/media.json', 'data/song_tag_overrides.json',
         shuffle_profiles.TEXT_REPAIRS) if (root / path).is_file()]
     profile_fingerprints = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in profile_paths}
+    edition_snapshot = None
+    if (root / shuffle_editions.MANIFEST).exists() or (root / shuffle_editions.REGISTRY).exists():
+        edition_snapshot = shuffle_editions.check(root)
     has_profiles = shuffle_profiles.enabled(root)
     files = [root / name for name in PUBLIC_ROOT_FILES]
     if has_profiles:
@@ -187,6 +194,13 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
             if (hashlib.sha256(path.read_bytes()).hexdigest() != fingerprint
                     or hashlib.sha256(copied.read_bytes()).hexdigest() != fingerprint):
                 raise RuntimeError('public assembly snapshot changed: ' + str(path.relative_to(root)))
+        # Bind the edition to the same catalogue/engine bytes as this copy. A
+        # completed publication before the fingerprint capture can otherwise
+        # pass every ordinary source/copy check with an obsolete manifest.
+        if (edition_snapshot is not None or (root / shuffle_editions.MANIFEST).exists()
+                or (root / shuffle_editions.REGISTRY).exists()):
+            if shuffle_editions.check(root) != edition_snapshot:
+                raise RuntimeError('shuffle edition changed during public assembly')
         build_search_index(staged)
         # Crawlers receive the public catalogue and performed text in the first
         # response; use the live renderers before binding document integrity.

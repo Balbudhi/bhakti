@@ -311,7 +311,7 @@ body.queue-open .app-stage { transform: none; }
   touch-action: pan-y;
   transition: transform 180ms cubic-bezier(.2,.8,.2,1), background-color 140ms ease, opacity 140ms ease;
 }
-.queue-row.is-upcoming { cursor: grab; user-select: none; -webkit-user-select: none; }
+.queue-row:not(.is-current) { cursor: grab; user-select: none; -webkit-user-select: none; }
 .queue-row.is-pressing { background: rgba(244, 234, 208, 0.07); transform: scale(0.992); }
 .queue-row.is-dragging {
   cursor: grabbing;

@@ -11,6 +11,8 @@ const Queue = require("../assets/queue.js");
 const source = fs.readFileSync(require.resolve("../assets/app.js"), "utf8");
 const dom = new JSDOM("<!doctype html><body><section id='queue'></section></body>");
 const { document } = dom.window;
+const eventErrors = [];
+dom.window.addEventListener("error", event => { eventErrors.push(event.error); event.preventDefault(); });
 const sheet = document.getElementById("queue");
 const context = vm.createContext({ document, queueSheet: sheet,
   queueState: null, draggedRow: null, resetDragGesture() {},
@@ -27,6 +29,8 @@ const rows = () => [...sheet.querySelectorAll(".queue-row")];
 const rowFor = entry => sheet.querySelector(`[data-queue-entry-id="${entry}"]`);
 const order = () => rows().map(row => row.dataset.queueEntryId);
 render(state);
+assert.ok(rows()[0].querySelector("[data-queue-drag]"), "Played songs expose the same reorder handle");
+assert.equal(rows()[1].querySelector("[data-queue-drag]"), null, "The playing occurrence has no reorder handle");
 const originalRows = rows();
 const list = sheet.querySelector(".queue-list");
 const play = sheet.querySelector('[data-queue-action="queue-play"]');
@@ -70,4 +74,127 @@ assert.deepEqual(order(), state.items.map(item => item.entryId));
 assert.equal(sheet.querySelector('[data-queue-action="next"]').disabled, true);
 render(Queue.cycleRepeat(Queue.cycleRepeat(state)));
 assert.equal(sheet.querySelector('[data-queue-action="next"]').disabled, false);
-console.log("Playlist retained DOM, order, controls, focus and boundaries passed");
+// Drive actual production keyboard and pointer handlers across the playback
+// boundary. Duplicate song slugs deliberately require occurrence identity.
+const frames = new Map(); let frameId = 0;
+const timers = new Map(); let timerId = 0;
+Object.assign(context, {
+  Queue, dragHoldTimer: 0, dragPressTimer: 0, dragMoveFrame: 0,
+  pendingDragPoint: null, dragPointerId: null, dragTouchId: null,
+  dragInputType: "", dragStartX: 0, dragStartY: 0, dragGrabOffsetY: 0,
+  dragVisualY: 0, dragActive: false, dragMoved: false, suppressQueueRowAction: false,
+  TOUCH_DRAG_HOLD_MS: 300, DRAG_SLOP_PX: 12,
+  requestAnimationFrame(fn) { frames.set(++frameId, fn); return frameId; },
+  cancelAnimationFrame(id) { frames.delete(id); },
+  setTimeout(fn, delay) { timers.set(++timerId, { fn, delay }); return timerId; },
+  clearTimeout(id) { timers.delete(id); }, pulseDragHaptic() {}, animateQueueReorder() {},
+  selectAudioSong() { assert.fail("Reordering must not select or reload audio"); },
+  attemptPlay() { assert.fail("Reordering must not restart playback"); },
+  setQueueState(next) { render(next); },
+});
+const keyboardStart = source.indexOf('  queueSheet.addEventListener("keydown", event => {');
+const dragEnd = source.indexOf('  document.addEventListener("keydown", event => {', keyboardStart);
+vm.runInContext(source.slice(keyboardStart, dragEnd), context);
+sheet.setPointerCapture = () => {};
+sheet.hasPointerCapture = () => false;
+const flushFrames = () => {
+  const callbacks = [...frames.values()]; frames.clear(); callbacks.forEach(callback => callback());
+};
+const initial = Queue.create({ mode: "custom", items: [song("a"), song("b"), song("a"), song("c")], currentIndex: 1, sessionId: "input-test" });
+const ids = initial.items.map(item => item.entryId);
+const currentEntryId = ids[1];
+const currentOrder = () => Array.from(context.queueState.items, item => item.entryId);
+const checkAnchor = () => {
+  assert.equal(context.queueState.items[context.queueState.currentIndex].entryId, currentEntryId);
+  assert.equal(sheet.querySelector('[aria-current="true"]').dataset.queueEntryId, currentEntryId);
+  assert.equal(sheet.querySelector('[aria-current="true"] [data-queue-drag]'), null);
+};
+render(initial);
+const press = (entryId, key) => {
+  const control = rowFor(entryId).querySelector("[data-queue-drag]");
+  control.focus();
+  control.dispatchEvent(new dom.window.KeyboardEvent("keydown", { key, bubbles: true, cancelable: true }));
+  flushFrames();
+};
+press(ids[0], "ArrowDown");
+assert.deepEqual(currentOrder(), [ids[1], ids[0], ids[2], ids[3]], "Played occurrence crosses current into upcoming");
+assert.equal(context.queueState.currentIndex, 0);
+assert.equal(document.activeElement.dataset.queueDrag, ids[0], "Crossing roles retains keyboard focus");
+checkAnchor();
+press(ids[0], "ArrowUp");
+assert.deepEqual(currentOrder(), ids, "Upcoming occurrence can cross current back into played");
+checkAnchor();
+press(ids[0], "ArrowUp");
+assert.deepEqual(currentOrder(), ids, "Beginning boundary is a no-op");
+press(ids[3], "ArrowDown");
+assert.deepEqual(currentOrder(), ids, "End boundary is a no-op");
+
+const pointer = (target, type, y) => {
+  const event = new dom.window.MouseEvent(type, { bubbles: true, cancelable: true, clientX: 30, clientY: y });
+  Object.defineProperties(event, { pointerId: { value: 7 }, pointerType: { value: "mouse" } });
+  target.dispatchEvent(event);
+};
+const geometry = () => {
+  sheet.querySelector(".queue-list").getBoundingClientRect = () => ({ top: 0, bottom: 500 });
+  rows().forEach(row => { row.getBoundingClientRect = () => {
+    const top = rows().indexOf(row) * 80;
+    return { top, bottom: top + 80, height: 80 };
+  }; });
+};
+render(initial); geometry();
+const playingNode = rowFor(currentEntryId);
+const duplicateNode = rowFor(ids[2]);
+document.elementFromPoint = () => rowFor(ids[2]);
+pointer(rowFor(ids[0]).querySelector("[data-queue-drag]"), "pointerdown", 20);
+pointer(sheet, "pointermove", 230);
+// Release before the animation frame must still commit the final destination.
+pointer(document, "pointerup", 230);
+assert.deepEqual(currentOrder(), [ids[1], ids[2], ids[0], ids[3]]);
+assert.equal(rowFor(ids[2]), duplicateNode, "Duplicate occurrence is retained separately");
+assert.equal(rowFor(currentEntryId), playingNode, "Moving history retains the playing DOM row");
+checkAnchor();
+// The current row is also a drop destination, allowing the first upcoming slot.
+render(initial); geometry();
+document.elementFromPoint = () => rowFor(currentEntryId);
+pointer(rowFor(ids[0]), "pointerdown", 20);
+pointer(sheet, "pointermove", 150);
+pointer(document, "pointerup", 150);
+assert.deepEqual(currentOrder(), [ids[1], ids[0], ids[2], ids[3]]);
+checkAnchor();
+// Cancellation restores transient DOM order and leaves queue state unchanged.
+render(initial); geometry();
+document.elementFromPoint = () => rowFor(ids[2]);
+pointer(rowFor(ids[0]), "pointerdown", 20);
+pointer(sheet, "pointermove", 230); flushFrames();
+pointer(document, "pointercancel", 230);
+assert.deepEqual(currentOrder(), ids);
+assert.deepEqual(order(), ids);
+checkAnchor();
+pointer(rowFor(currentEntryId), "pointerdown", 20);
+assert.equal(vm.runInContext("draggedRow", context), null, "Current row cannot initiate a drag");
+// Touch uses the same destination logic after the established long press. A
+// normal scrolling movement before that hold must continue to cancel dragging.
+const touch = (target, type, y) => {
+  const event = new dom.window.Event(type, { bubbles: true, cancelable: true });
+  const point = { identifier: 9, clientX: 30, clientY: y };
+  Object.defineProperties(event, {
+    touches: { value: type === "touchend" ? [] : [point] },
+    changedTouches: { value: [point] },
+  });
+  target.dispatchEvent(event);
+};
+render(initial); geometry();
+touch(rowFor(ids[0]), "touchstart", 20);
+touch(sheet, "touchmove", 60);
+assert.equal(vm.runInContext("draggedRow", context), null, "Ordinary touch scrolling cancels a pending hold");
+assert.deepEqual(currentOrder(), ids);
+touch(rowFor(ids[0]), "touchstart", 20);
+const hold = [...timers.values()].find(timer => timer.delay === 300);
+assert.ok(hold); hold.fn();
+document.elementFromPoint = () => rowFor(currentEntryId);
+touch(sheet, "touchmove", 150);
+touch(sheet, "touchend", 150);
+assert.deepEqual(currentOrder(), [ids[1], ids[0], ids[2], ids[3]], "Held played row can return to upcoming by touch");
+checkAnchor();
+assert.deepEqual(eventErrors, [], "Production input handlers must complete without suppressed DOM event errors");
+console.log("Playlist retained DOM, focus, cross-current keyboard/pointer/touch, duplicate identity, cancellation and boundaries passed");

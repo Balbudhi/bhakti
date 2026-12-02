@@ -117,11 +117,24 @@
   const newSessionId = () => globalThis.crypto?.randomUUID?.()
     || `queue-${Date.now()}-${Math.random().toString(36).slice(2)}`;
   let shuffleRequest = null;
+  let sharedReplayRequest = null;
+  let unresolvedPlaylist = null;
   const cancelShuffle = () => {
+    sharedReplayRequest?.abort();
+    sharedReplayRequest = null;
     shuffleRequest?.abort();
     shuffleRequest = null;
   };
   const runShuffle = (operation, ...args) => {
+    // Search/display sorting is not part of a new shuffle. Start in edition
+    // order so every full-library shuffle needs only its seed; filters retain
+    // their exact membership without encoding the display's locale ordering.
+    if (operation === Queue.shuffle && window.BHAKTI_SHUFFLE_EDITION) {
+      const positions = new Map(window.BHAKTI_SHUFFLE_EDITION.queueIds.map((id, i) => [id, i]));
+      if (args[0].every(item => positions.has(item.queueId))) {
+        args[0] = [...args[0]].sort((a, b) => positions.get(a.queueId) - positions.get(b.queueId));
+      }
+    }
     // Match the existing engine's seeded Fisher-Yates baseline exactly. Its
     // first occurrence is fixed, so playback can start in the original gesture.
     const seed = Math.floor(args[1]() * 0x100000000) >>> 0;
@@ -163,7 +176,11 @@
         }
         // Queue validates exact unique upcoming membership. Rebuild from its
         // existing items; never replace audio or adopt worker-cloned metadata.
-        const next = Queue.reorderUpcoming(baseline, ordered.slice(fixedCount).map(item => item.entryId));
+        let next = Queue.reorderUpcoming(baseline, ordered.slice(fixedCount).map(item => item.entryId));
+        if (window.BHAKTI_SHUFFLE_EDITION) next = Queue.recordShuffle(next, {
+          previous: operation === Queue.shuffleRemaining ? args[0] : null,
+          input: occurrences, seed, fixedPrefix: prefix, edition: window.BHAKTI_SHUFFLE_EDITION,
+        });
         shuffleRequest = null;
         setQueueState(next);
       } catch (error) {
@@ -382,7 +399,8 @@
 
   const playlistUrl = path => {
     const url = new URL(path, location.origin);
-    if (queueIsVisible(queueState)) url.searchParams.set("queue", Queue.encode(queueState));
+    if (unresolvedPlaylist) url.searchParams.set("queue", unresolvedPlaylist);
+    else if (queueIsVisible(queueState)) url.searchParams.set("queue", Queue.encode(queueState));
     return `${url.pathname}${url.search}`;
   };
 
@@ -396,6 +414,7 @@
 
   const setQueueState = state => {
     if (state !== queueState) cancelShuffle();
+    unresolvedPlaylist = null;
     queueState = state;
     currentSong = state?.items[state.currentIndex] || null;
     persistQueue();
@@ -601,7 +620,10 @@
   };
 
   const route = (nextView, slug, mode) => {
-    if (mode === "none") return;
+    if (mode === "none") {
+      replaceHistoryMarker();
+      return;
+    }
     const path = playlistUrl(nextView === "song" ? songPath(slug) : "/");
     const state = { bhaktiView: nextView };
     if (queueState) state.bhaktiSessionId = queueState.sessionId;
@@ -609,6 +631,10 @@
   };
 
   const showLibrary = async ({ historyMode = "push" } = {}) => {
+    if (sharedReplayRequest) {
+      cancelShuffle();
+      unresolvedPlaylist = null;
+    }
     if (view === "song") readerScrollY = contentScrollY();
     const request = ++viewRequest;
     try {
@@ -636,10 +662,18 @@
 
   const showSong = async (slug, { historyMode = "push" } = {}) => {
     if (!bySlug.has(slug)) return;
+    if (sharedReplayRequest) {
+      cancelShuffle();
+      unresolvedPlaylist = null;
+    }
     if (queueState && currentSong?.slug !== slug) {
       const wasPlaying = playback.isPlaying() || playback.isPending();
       const selectedEntry = queueState.items.slice(queueState.currentIndex + 1)
         .find(item => item.slug === slug) || bySlug.get(slug);
+      if (!selectedEntry.entryId && queueState.items.length >= Queue.MAX_SHARE_ENTRIES) {
+        showStatus("This playlist holds up to 4,096 songs. Remove one to add another.");
+        return;
+      }
       const next = Queue.playNow(queueState, selectedEntry);
       setQueueState(next);
       selectAudioSong(currentSong, { autoplay: wasPlaying, force: true });
@@ -676,6 +710,10 @@
   };
 
   const addSongToPlaylist = (song, position = "end") => {
+    if (queueState?.items.length >= Queue.MAX_SHARE_ENTRIES) {
+      showStatus("This playlist holds up to 4,096 songs. Remove one to add another.");
+      return;
+    }
     const sessionId = queueState?.sessionId || newSessionId();
     const hadSession = Boolean(queueState);
     const next = position === "next"
@@ -734,7 +772,7 @@
       const played = index < queueState.currentIndex;
       return `
       <div class="queue-row ${current ? "is-current" : played ? "is-played" : "is-upcoming"}" data-queue-index="${index}" data-queue-entry-id="${escapeHtml(item.entryId)}"${current ? ' aria-current="true"' : ""}>
-        ${current || played
+        ${current
           ? `<span class="queue-position" aria-hidden="true">${index + 1}</span>`
           : `<button class="queue-drag-handle" type="button" data-queue-drag="${escapeHtml(item.entryId)}" aria-label="Reorder ${escapeHtml(item.title)}; drag or use arrow keys" title="Drag or use arrow keys to reorder"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 7h.01M16 7h.01M8 12h.01M16 12h.01M8 17h.01M16 17h.01"/></svg></button>`}
         <div class="queue-copy"><div class="queue-song-title">${escapeHtml(item.title)}</div>${creditFor(item) ? `<div class="queue-credit">${escapeHtml(creditFor(item))}</div>` : ""}</div>
@@ -911,19 +949,46 @@
     if (view === "song") showSong(currentSong.slug, { historyMode: "replace" });
   };
 
-  const initializeState = () => {
+  const initializeState = async () => {
+    // The existing reader can receive Play while its shared queue is loading.
+    // Identify those sources before yielding so that action can own playback.
+    const initialAudioSlug = pathSlug();
+    if (audio.querySelector("source") && bySlug.has(initialAudioSlug)) audio.dataset.songSlug = initialAudioSlug;
     let restored = null;
     try { restored = Queue.restore(sessionStorage.getItem(SESSION_KEY), byQueueId); } catch (_) {}
     const shared = new URL(location.href).searchParams.get("queue");
+    let sharedLoaded = false;
     if (shared) {
-      const decoded = restored && Queue.encode(restored) === shared
-        ? restored
-        : Queue.decode(shared, byQueueId, newSessionId());
+      unresolvedPlaylist = shared;
+      let decoded = null;
+      const plan = Queue.parseRecipe(shared);
+      if (plan) {
+        const originalState = queueState;
+        const request = new AbortController();
+        sharedReplayRequest = request;
+        showStatus("Loading playlist…");
+        try {
+          const result = await window.BHAKTI_SHUFFLE_CLIENT.replay(shared, {signal:request.signal});
+          if (request.signal.aborted || sharedReplayRequest !== request || queueState !== originalState) return;
+          decoded = Queue.fromRecipe(result.plan, result.replayed, byQueueId, newSessionId());
+          if (!decoded) throw new Error("Playlist references unavailable songs");
+        } catch (error) {
+          if (request.signal.aborted || sharedReplayRequest !== request || queueState !== originalState) return;
+          showStatus("Could not load this playlist. Reload to try again.");
+        } finally {
+          if (sharedReplayRequest === request) sharedReplayRequest = null;
+        }
+      } else {
+        decoded = restored && Queue.encode(restored) === shared
+          ? restored : Queue.decode(shared, byQueueId, newSessionId());
+      }
       if (decoded) {
+        sharedLoaded = true;
+        unresolvedPlaylist = null;
         queueState = decoded;
         currentSong = decoded.items[decoded.currentIndex];
         persistQueue();
-      } else {
+      } else if (!plan) {
         showStatus("That playlist link is not valid");
       }
     } else if (restored) {
@@ -932,10 +997,14 @@
     }
 
     const initialSlug = pathSlug();
-    if (queueState && initialSlug && currentSong?.slug !== initialSlug && bySlug.has(initialSlug)) {
+    let alignCurrentSong = false;
+    if (!sharedLoaded && queueState && initialSlug && currentSong?.slug !== initialSlug && bySlug.has(initialSlug)) {
       const selectedEntry = queueState.items.slice(queueState.currentIndex + 1)
         .find(item => item.slug === initialSlug) || bySlug.get(initialSlug);
-      queueState = Queue.playNow(queueState, selectedEntry);
+      if (!selectedEntry.entryId && queueState.items.length >= Queue.MAX_SHARE_ENTRIES) {
+        showStatus("This playlist holds up to 4,096 songs. Remove one to add another.");
+        alignCurrentSong = true;
+      } else queueState = Queue.playNow(queueState, selectedEntry);
       currentSong = queueState.items[queueState.currentIndex];
       persistQueue();
     }
@@ -956,6 +1025,9 @@
     updateViewToggle();
     replaceHistoryMarker();
     requestAnimationFrame(setPlayerHeight);
+    if ((sharedLoaded || alignCurrentSong) && view === "song" && initialSlug !== currentSong.slug) {
+      void showSong(currentSong.slug, {historyMode:"replace"});
+    }
   };
 
   document.addEventListener("bhakti:add-to-queue", event => addSongToPlaylist(event.detail.song, event.detail.position));
@@ -1047,7 +1119,7 @@
     const row = handle.closest("[data-queue-index]");
     const index = Number(row.dataset.queueIndex);
     const target = index + (event.key === "ArrowUp" ? -1 : 1);
-    if (target <= queueState.currentIndex || target >= queueState.items.length) return;
+    if (target < 0 || target >= queueState.items.length) return;
     const entryId = row.dataset.queueEntryId;
     setQueueState(Queue.move(queueState, index, target));
     requestAnimationFrame(() => queueSheet.querySelector(`[data-queue-drag="${CSS.escape(entryId)}"]`)?.focus());
@@ -1122,7 +1194,7 @@
       list.scrollTop += Math.ceil(((clientY - (listRect.bottom - edge)) / edge) * 18);
     }
     positionDraggedRow(clientY);
-    const target = document.elementFromPoint(clientX, clientY)?.closest(".queue-row.is-upcoming");
+    const target = document.elementFromPoint(clientX, clientY)?.closest(".queue-row");
     if (!target || target === draggedRow || target.parentElement !== draggedRow.parentElement) return;
     const targetRect = target.getBoundingClientRect();
     const before = clientY < targetRect.top + targetRect.height / 2;
@@ -1166,7 +1238,7 @@
     dragMoved = false;
   };
   const dragTargetRow = target => {
-    const row = target.closest?.(".queue-row.is-upcoming");
+    const row = target.closest?.(".queue-row:not(.is-current)");
     if (!row || target.closest("[data-queue-action]")) return null;
     return row;
   };
@@ -1238,7 +1310,7 @@
     flushDragMove();
     const moved = dragMoved;
     const suppressAction = dragActive;
-    const orderedEntryIds = [...queueSheet.querySelectorAll(".queue-row.is-upcoming")]
+    const orderedEntryIds = [...queueSheet.querySelectorAll(".queue-row")]
       .map(row => row.dataset.queueEntryId);
     resetDragGesture();
     if (suppressAction) {
@@ -1246,7 +1318,7 @@
       setTimeout(() => { suppressQueueRowAction = false; }, 0);
     }
     if (moved) {
-      setQueueState(Queue.reorderUpcoming(queueState, orderedEntryIds));
+      setQueueState(Queue.reorder(queueState, orderedEntryIds));
     }
   };
   const cancelDragGesture = () => {
@@ -1291,6 +1363,11 @@
     event.preventDefault();
     showStatus(event.detail.message);
     if (event.detail.advance && audio.dataset.songSlug) advanceQueue({ reason: "failed" });
+  });
+  audio.addEventListener("play", () => {
+    if (sharedReplayRequest && !queueState && bySlug.has(audio.dataset.songSlug)) {
+      setQueueState(Queue.standalone(bySlug.get(audio.dataset.songSlug), newSessionId()));
+    }
   });
   audio.addEventListener("playing", () => {
     if (!queueState && audio.dataset.songSlug && bySlug.has(audio.dataset.songSlug)) {
