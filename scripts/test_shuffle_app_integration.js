@@ -8,12 +8,12 @@ const vm=require('node:vm');
 const Queue=require('../assets/queue.js');
 const engine=require('../assets/shuffle.js');
 const source=fs.readFileSync(require.resolve('../assets/app.js'),'utf8');
-const songs=['a','b','c','d'].map((slug,i)=>({slug,queueId:String(i+1),audioSources:[]}));
+const songs=['a','b','c','d'].map((slug,i)=>({slug,queueId:String(i+1),queueNumber:i,audioSources:[]}));
 const old=Queue.create({mode:'custom',items:[...songs,songs[1]],currentIndex:1,sessionId:'retained',repeat:'all'});
 const flush=async()=>{for(let i=0;i<8;i++)await Promise.resolve();};
 function setup({available=true,revision='r1'}={}) {
   const handlers={}, calls=[], selected=[], warnings=[];
-  const window={BHAKTI_SHUFFLE_REVISION:revision,BHAKTI_SHUFFLE_CLIENT:available?{order(items,options){
+  const window={BHAKTI_SHUFFLE_EDITION:{id:1,numbers:songs.map(x=>x.queueNumber),queueIds:songs.map(x=>x.queueId)},BHAKTI_SHUFFLE_REVISION:revision,BHAKTI_SHUFFLE_CLIENT:available?{order(items,options){
     let resolve,reject;const promise=new Promise((yes,no)=>{resolve=yes;reject=no;});
     calls.push({items,options,resolve,reject});return promise;
   }}:undefined};
@@ -36,21 +36,24 @@ function setup({available=true,revision='r1'}={}) {
   vm.runInContext(source.slice(queueStart,source.indexOf('  queueSheet.addEventListener("keydown"',queueStart)),context);
   return {context,calls,selected,warnings,
     set:state=>{context.nextState=state;vm.runInContext('setQueueState(nextState)',context);},
-    library:()=>handlers['bhakti:shuffle-request']({detail:{songs}}),
+    library:(visible=songs)=>handlers['bhakti:shuffle-request']({detail:{songs:visible}}),
     action:action=>handlers['queue:click']({target:{closest:()=>({disabled:false,dataset:{queueAction:action},closest:()=>null})}})};
 }
 (async()=>{
-  const fresh=setup();fresh.library();
+  const fresh=setup();fresh.library([...songs].reverse());
   assert.equal(fresh.selected.at(-1),'play','play must occur before song data/navigation resolves');
   const baseline=fresh.context.queueState;
   await flush();assert.equal(fresh.calls.length,1);
   const request=fresh.calls[0];
   assert.equal(request.options.fixedPrefix,0);
+  assert.deepEqual(Array.from(request.items,x=>x.queueId),songs.map(x=>x.queueId),'visible library sorting must not expand full-library seed inputs');
   const exact=engine.order(request.items,{seed:request.options.seed,profiles:{}}).items;
   assert.equal(baseline.items[0].entryId,exact[0].entryId,'immediate starter matches exact seeded engine');
   request.resolve(exact);await flush();
-  assert.deepEqual(fresh.context.queueState.items.map(x=>x.entryId),exact.map(x=>x.entryId));
+  assert.deepEqual(Array.from(fresh.context.queueState.items,x=>x.entryId),Array.from(exact,x=>x.entryId));
   assert.equal(fresh.context.queueState.sessionId,'new');
+  assert.equal(fresh.context.queueState.recipe.plan.seed,request.options.seed,'actual app must retain accepted Smart Shuffle seed');
+  assert.equal(baseline.recipe,null,'unaccepted baseline must not claim optimized order');
   assert.equal(fresh.selected.filter(x=>x==='play').length,1,'worker completion must not replay or replace media');
   for(const mode of ['pause','repeat','edit','new-shuffle','bad-starter','invalid','failure']) {
     const test=setup();test.action('shuffle');await flush();

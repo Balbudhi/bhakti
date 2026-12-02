@@ -36,6 +36,12 @@ jobs:
           node scripts/test_lyric_search.js
           node scripts/test_static_search_html.js
           node scripts/test_search_ranking.js
+          node scripts/test_queue.js
+          node scripts/test_playlist_recipes.js
+          node scripts/test_playlist_worker.js
+          node scripts/test_playlist_bootstrap.js
+          node scripts/test_shuffle_portability.js
+          python3 scripts/test_shuffle_editions.py
           node scripts/test_queue_render.js
           node scripts/test_queue_drag_performance.js
           node scripts/test_reader_performance.js

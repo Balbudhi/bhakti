@@ -54,10 +54,23 @@
     for (const [key, value] of right) if (!left.has(key)) union += value;
     return intersection / union;
   };
+  // Shared seeds must make identical decisions in every JavaScript engine.
+  // Math.log is implementation-dependent. Range reduction bounds z to 1/3;
+  // 24 fixed terms give more precision than these audio measurements require.
+  const logRatio = ratio => {
+    let exponent = 0;
+    while (ratio >= 2) { ratio /= 2; exponent++; }
+    const z = (ratio - 1) / (ratio + 1);
+    const square = z * z;
+    let term = z, sum = 0;
+    for (let n = 1; n < 48; n += 2) { sum += term / n; term *= square; }
+    return 2 * sum + exponent * 0.6931471805599453;
+  };
+  const centroidScale = logRatio(1000);
   const normalizePhysical = source => FIELDS.map(field => {
     const value = source?.[field];
     if (!Number.isFinite(value)) return null;
-    if (field === 'centroidHz') return value > 0 ? clamp(Math.log(value / 20) / Math.log(1000), 0, 1) : null;
+    if (field === 'centroidHz') return value > 0 ? logRatio(clamp(value / 20, 1, 1000)) / centroidScale : null;
     // Scales are clipping ranges, not claims that measurements outside them are invalid.
     return clamp((value + 60) / (field === 'truePeakDbfs' ? 63 : 60), 0, 1);
   });
