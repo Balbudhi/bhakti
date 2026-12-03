@@ -12889,7 +12889,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali-27606ec43bc829ec3d376f967eed3f3b9d0ec7863c3d3bbc92dfb728fc838c3a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali-5c972894a55770f31ab77ea2bd14cb740835a5f9a97c0b77c16458db79f27546.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -13834,4 +13838,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "1c91da34d0b5184c40fbec0a7bcefd85553abf4bad9ee2c0da956cc49a972ec2";
+window.BHAKTI_SHUFFLE_REVISION = "3547d7d8b3652dbb13c6574647a273249b498ccb9db360a248ff89b2f4fb7f3c";

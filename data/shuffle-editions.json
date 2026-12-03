@@ -5,6 +5,11 @@
       "id": 1,
       "inputDigest": "622aa13aa2e4110bebdb69a56d9108fbf2298c9fa2b5c1c1253dd26b049acc8f",
       "archiveSha256": "a9abd6ebd05e11e511564d2ebdab16c8a50b86ebb7587a55cf6bbe4d3624a51b"
+    },
+    {
+      "id": 2,
+      "inputDigest": "e0cdfb8b338563826573c6ec67208ccfcccbcb0f3f788d25dcadb4f1c634c1f2",
+      "archiveSha256": "da7138ef0edf759e7f923fe9e45125017e979ed38acd5bd80f3197d12151d58d"
     }
   ]
 }

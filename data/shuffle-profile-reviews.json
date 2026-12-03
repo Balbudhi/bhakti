@@ -134396,48 +134396,48 @@
     "efbd7ba7": {
       "slug": "jab-hi-raghupati-sang-siya-chali",
       "audio": {
-        "inputHash": "874e088903fd29f01bb06914b35ede83b7df813f54d55d0712ba7a322b060edc",
-        "mediaSha256": "a9adf545f124f930a122c0185e33fedfee5aa6a9210a2e07a133ae61ad3659ae",
+        "inputHash": "731a621cdff7bd469d1617c13ad3fdbd3d60d0a5e0a849404083ec1d90786aa0",
+        "mediaSha256": "27606ec43bc829ec3d376f967eed3f3b9d0ec7863c3d3bbc92dfb728fc838c3a",
         "assessment": "measured",
         "outcome": "known",
-        "methodFingerprint": "9358f7da79303d946722ae879fd3006e3950d3d2ecd1ebd4dffec4e8f5ba8c12",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
         "method": {
           "id": "physical",
           "version": "physical-2",
           "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
         },
         "domain": {
-          "codec": "aac",
-          "sampleRate": 44100,
+          "codec": "opus",
+          "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 294.521905
+          "durationSeconds": 294.481
         },
-        "receiptHash": "58240e397a6f77894bd76ee290e6d9f8335f6844341b93eb799b5fb035c5f003",
+        "receiptHash": "3ebee6a91450895cb3dc94e867a2a4e3dd382d74d9270cc1b409ad04ce766132",
         "physical": {
           "whole": {
             "integratedLufs": -20.3,
-            "truePeakDbfs": -0.3,
-            "rmsDbfs": -20.296912102931827,
-            "centroidHz": 1211.688736992491
+            "truePeakDbfs": -0.2,
+            "rmsDbfs": -20.278126038166384,
+            "centroidHz": 1221.0314708913588
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -26.28771496519437,
-              "centroidHz": 993.175587250762
+              "rmsDbfs": -26.278308717755266,
+              "centroidHz": 1006.8632357390984
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 294.474,
-              "rmsDbfs": -20.296912102931827,
-              "centroidHz": 1211.688736992491
+              "endSeconds": 294.4666875,
+              "rmsDbfs": -20.278126038166384,
+              "centroidHz": 1221.0314708913588
             },
             "end": {
-              "startSeconds": 264.474,
-              "endSeconds": 294.474,
-              "rmsDbfs": -23.027679884084588,
-              "centroidHz": 1221.3289604508923
+              "startSeconds": 264.4666875,
+              "endSeconds": 294.4666875,
+              "rmsDbfs": -22.862812190955793,
+              "centroidHz": 1199.4778571426891
             }
           }
         },

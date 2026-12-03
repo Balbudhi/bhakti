@@ -25,7 +25,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali-27606ec43bc829ec3d376f967eed3f3b9d0ec7863c3d3bbc92dfb728fc838c3a.webm",
+      "type": "audio/webm; codecs=opus"
+    },
+    {
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali-5c972894a55770f31ab77ea2bd14cb740835a5f9a97c0b77c16458db79f27546.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1024,87 +1028,87 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 7.825,
-    "end": 74.295
+    "start": 7.778,
+    "end": 74.248
   },
   {
-    "start": 74.295,
-    "end": 98.3
+    "start": 74.248,
+    "end": 98.253
   },
   {
-    "start": 98.3,
-    "end": 116.62
+    "start": 98.253,
+    "end": 116.573
   },
   {
-    "start": 116.62,
-    "end": 120.1
+    "start": 116.573,
+    "end": 120.053
   },
   {
-    "start": 120.1,
-    "end": 130.7
+    "start": 120.053,
+    "end": 130.653
   },
   {
-    "start": 130.7,
-    "end": 135.8
+    "start": 130.653,
+    "end": 135.753
   },
   {
-    "start": 135.8,
-    "end": 156.2
+    "start": 135.753,
+    "end": 156.153
   },
   {
-    "start": 156.2,
-    "end": 161
+    "start": 156.153,
+    "end": 160.953
   },
   {
-    "start": 161,
-    "end": 171.3
+    "start": 160.953,
+    "end": 171.253
   },
   {
-    "start": 171.3,
-    "end": 176.2
+    "start": 171.253,
+    "end": 176.153
   },
   {
-    "start": 176.2,
-    "end": 195.1
+    "start": 176.153,
+    "end": 195.053
   },
   {
-    "start": 195.1,
-    "end": 200.3
+    "start": 195.053,
+    "end": 200.253
   },
   {
-    "start": 200.3,
-    "end": 210.3
+    "start": 200.253,
+    "end": 210.253
   },
   {
-    "start": 210.3,
-    "end": 214.9
+    "start": 210.253,
+    "end": 214.853
   },
   {
-    "start": 214.9,
-    "end": 232.8
+    "start": 214.853,
+    "end": 232.753
   },
   {
-    "start": 232.8,
-    "end": 238.815
+    "start": 232.753,
+    "end": 238.768
   },
   {
-    "start": 238.815,
-    "end": 248.425
+    "start": 238.768,
+    "end": 248.378
   },
   {
-    "start": 248.425,
-    "end": 263.9
+    "start": 248.378,
+    "end": 263.853
   },
   {
-    "start": 263.9,
-    "end": 267.825
+    "start": 263.853,
+    "end": 267.778
   },
   {
-    "start": 267.825,
-    "end": 278.625
+    "start": 267.778,
+    "end": 278.578
   },
   {
-    "start": 278.625,
-    "end": 294.522
+    "start": 278.578,
+    "end": 294.475
   }
 ];
