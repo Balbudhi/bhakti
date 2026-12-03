@@ -1234,9 +1234,14 @@
     ],
     "jab-hi-raghupati-sang-siya-chali": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali-27606ec43bc829ec3d376f967eed3f3b9d0ec7863c3d3bbc92dfb728fc838c3a.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "27606ec43bc829ec3d376f967eed3f3b9d0ec7863c3d3bbc92dfb728fc838c3a"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jab-hi-raghupati-sang-siya-chali-5c972894a55770f31ab77ea2bd14cb740835a5f9a97c0b77c16458db79f27546.m4a",
         "type": "audio/mp4",
-        "sha256": "a9adf545f124f930a122c0185e33fedfee5aa6a9210a2e07a133ae61ad3659ae"
+        "sha256": "5c972894a55770f31ab77ea2bd14cb740835a5f9a97c0b77c16458db79f27546"
       }
     ],
     "jab-karm-ka-khata-kholegi-maa": [
