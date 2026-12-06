@@ -190,6 +190,35 @@ def review_controls_match(candidate, options):
     return candidate.get('review_text_controls', {}) == text_generation_policy(options, stage='review')
 
 
+def review_focus_text(options, stage):
+    """A bounded disputed point, never an instruction to fabricate a correction."""
+    focus = getattr(options, 'review_focus', {})
+    if not isinstance(focus, dict):
+        return ''
+    text = focus.get(stage, '')
+    if not isinstance(text, str) or len(text) > 4000 or any(ord(c) < 32 and c not in '\n\t' for c in text):
+        raise ValueError('review focus must be at most 4000 plain-text characters')
+    return text.strip()
+
+
+def review_focus_prompt(options, stage):
+    text = review_focus_text(options, stage)
+    if not text:
+        return ''
+    return ('\n\nDISPUTED POINT FOR INDEPENDENT REVIEW (not authoritative evidence):\n'
+            + text + '\nCheck this question against the recording and established source. '
+            'It may be mistaken. Do not force a suggested reading, meaning, or timestamp; '
+            'retain uncertainty when the evidence does not settle it.\n')
+
+
+def focused_request(request, options, stage):
+    text = review_focus_text(options, stage)
+    if not text or request.get('review_focus') == {'stage':stage, 'text':text}:
+        return request
+    return {**request, 'prompt':request['prompt'] + review_focus_prompt(options, stage),
+            'review_focus':{'stage':stage, 'text':text}}
+
+
 def semantic_stage_policy(options, *, stage=None):
     policy = {**translation_policy_payload(), **text_generation_policy(options, stage=stage)}
     naming_conventions = getattr(options, 'semantic_naming_conventions', None)
@@ -227,6 +256,8 @@ def semantic_stage_policy(options, *, stage=None):
     adjudication = getattr(options, 'source_gloss_adjudication', None)
     if stage == 'gloss' and adjudication:
         policy = {**policy, 'source_gloss_adjudication': adjudication}
+    if stage == 'gloss' and review_focus_text(options, stage):
+        policy['review_focus'] = review_focus_text(options, stage)
     return policy
 
 
@@ -359,16 +390,75 @@ def is_youtube_or_query(value: str) -> bool:
     return ytmusic.looks_like_youtube_reference(value) or (not is_url(value) and not Path(value).expanduser().exists())
 
 
-def media_metadata(reference: str) -> dict[str, Any]:
-    result = subprocess.run(
-        ["yt-dlp", "-4", "--no-playlist", "--dump-single-json", "--skip-download", reference],
-        capture_output=True,
-        text=True,
-    )
+def stage_worker_limit(options, default):
+    value = getattr(options, "stage_workers", default)
+    return value if type(value) is int and 1 <= value <= 5 else default
+
+
+def acquisition_command(arguments: list[str], *, deadline_at: float | None = None) -> subprocess.CompletedProcess:
+    """One finite downloader request; retain rate-limit/sign-in diagnostics."""
+    executable = os.environ.get("BHAKTI_YTDLP")
+    if executable:
+        command = [executable]
+    elif shutil.which("uv"):
+        command = ["uv", "tool", "run", "--from", "yt-dlp==2026.12.06", "yt-dlp"]
+    else:
+        raise RuntimeError("install uv for the pinned downloader, or configure BHAKTI_YTDLP")
+    remaining = deadline_at - time.time() if deadline_at is not None else 300.0
+    if remaining <= 0:
+        raise RuntimeError("acquisition deadline exhausted")
+    result = subprocess.run([*command, "-4", "--no-playlist", "--retries", "1",
+        "--fragment-retries", "1", "--socket-timeout", "30", *arguments],
+        capture_output=True, text=True, timeout=min(600.0, remaining))
     if result.returncode:
-        detail = result.stderr.strip()[-2000:] or "yt-dlp returned no diagnostic"
-        raise RuntimeError(f"media metadata extraction failed for {reference}: {detail}")
-    return json.loads(result.stdout)
+        detail = result.stderr.strip()[-2000:] or "downloader returned no diagnostic"
+        raise RuntimeError("media acquisition failed: " + detail)
+    return result
+
+
+def media_metadata(reference: str, *, deadline_at: float | None = None) -> dict[str, Any]:
+    return json.loads(acquisition_command(["--dump-single-json", "--skip-download", reference],
+                                         deadline_at=deadline_at).stdout)
+
+
+def resume_native_acquisition(song_dir: Path, source: dict[str, Any], source_value: str,
+                              *, deadline_at: float | None = None) -> tuple[Path, dict[str, Any]]:
+    """Finish a pending exact-source receipt without replacing verified streams."""
+    receipt = source.get("native_audio", {})
+    source_id = ytmusic.extract_video_id(source_value)
+    if (receipt.get("version") != 1 or receipt.get("status") != "pending" or not source_id
+            or source.get("id") != source_id or receipt.get("source_id") != source_id
+            or ytmusic.extract_video_id(source.get("source_url", "")) != source_id
+            or receipt.get("source_url") != source.get("source_url")):
+        raise ValueError("pending native acquisition source identity changed")
+    rows = receipt.get("sources")
+    if not isinstance(rows, list) or len(rows) > 2:
+        raise ValueError("invalid pending native stream receipt")
+    for index, row in enumerate(rows):
+        if not isinstance(row, dict) or row.get("src") not in NATIVE_AUDIO_TYPES:
+            raise ValueError("invalid pending native stream")
+        role = "primary" if index == 0 else "compatibility"
+        if row != native_audio_receipt_entry(song_dir/row["src"], role):
+            raise ValueError("pending native stream bytes changed")
+    if rows and ([r['src'] for r in rows] not in (["audio.webm"], ["audio.m4a"], ["audio.webm", "audio.m4a"])):
+        raise ValueError("invalid pending native stream order")
+    source_path = song_dir/".transcription/source.json"
+    if not rows:
+        acquisition_command(["-f", "bestaudio", "-o", str(song_dir/"audio.%(ext)s"), source_value], deadline_at=deadline_at)
+        originals = [p for p in song_dir.glob("audio.*") if p.suffix not in {".part", ".ytdl"}]
+        if len(originals) != 1:
+            raise RuntimeError("pending acquisition requires exactly one primary native stream")
+        rows.append(native_audio_receipt_entry(originals[0], "primary"))
+        write_json(source_path, source)
+    if rows[0]['src'] == 'audio.webm' and len(rows) == 1:
+        acquisition_command(["-f", "bestaudio[ext=m4a]", "-o", str(song_dir/"audio.m4a"), source_value], deadline_at=deadline_at)
+        rows.append(native_audio_receipt_entry(song_dir/"audio.m4a", "compatibility"))
+        write_json(source_path, source)
+    ready = copy.deepcopy(source)
+    ready['native_audio']['status'] = 'ready'
+    native_audio_sources(song_dir, ready, required=True)
+    write_json(source_path, ready)
+    return song_dir, ready
 
 
 def embedded_audio_metadata(path: Path) -> dict[str, Any]:
@@ -474,21 +564,40 @@ def normalise_jobs(options: argparse.Namespace) -> list[dict[str, Any]]:
     return jobs
 
 
-def intake(job: dict[str, Any], *, force: bool) -> tuple[Path, dict[str, Any]]:
-    song_dir = ROOT / "songs" / job["slug"]
+def intake(job: dict[str, Any], *, force: bool, song_dir: Path | None = None, acquisition_deadline_at: float | None = None) -> tuple[Path, dict[str, Any]]:
+    song_dir = song_dir if song_dir is not None else ROOT / "songs" / job["slug"]
     audio = song_dir / "audio.m4a"
+    recover_local = False
     if song_dir.exists() and any(song_dir.iterdir()):
         existing_source = read_packet(song_dir / ".transcription" / "source.json") or {}
+        owned = read_packet(song_dir / ".transcription/acquisition-job.json")
+        if not existing_source and owned == job and Path(job["source"]).expanduser().is_file():
+            if any((song_dir/name).exists() for name in ("data.js", "index.html")):
+                raise ValueError("cannot recover local acquisition over a published reader")
+            frozen = job.get("source_sha256")
+            supplied = Path(job["source"]).expanduser()
+            original = song_dir / ("audio" + supplied.suffix.casefold())
+            if (not isinstance(frozen,str) or not re.fullmatch(r"[0-9a-f]{64}",frozen)
+                    or hashlib.sha256(supplied.read_bytes()).hexdigest() != frozen
+                    or (original.exists() and hashlib.sha256(original.read_bytes()).hexdigest() != frozen)):
+                raise ValueError("owned local acquisition original differs from frozen input identity")
+            recover_local = True
+        if existing_source.get("native_audio", {}).get("status") == "pending":
+            if any((song_dir/name).exists() for name in ("data.js", "index.html")):
+                raise ValueError("cannot reacquire a published reader's pending audio")
+            return resume_native_acquisition(song_dir, existing_source, job['source'], deadline_at=acquisition_deadline_at)
         if "native_audio" in existing_source:
             native_audio_sources(song_dir, existing_source, required=True)
-        if audio.is_file():
+        if "supplied_audio" in existing_source:
+            supplied_audio_sources(song_dir, existing_source)
+        if audio.is_file() and not recover_local:
             return song_dir, existing_source
         # A cancelled/failed URL fetch may have created only the private review
         # directory. That empty scaffold contains no media or public data and
         # is safe to resume; never overwrite an actual partial reader instead.
         entries = list(song_dir.iterdir())
-        resumable_empty_scaffold = all(
-            (entry.name == ".transcription" and entry.is_dir() and not any(entry.iterdir()))
+        resumable_empty_scaffold = recover_local or all(
+            (entry.name == ".transcription" and entry.is_dir() and all(child.name == "acquisition-job.json" for child in entry.iterdir()))
             or (entry.name.startswith("audio.") and entry.suffix in {".part", ".webm", ".ogg", ".mp3", ".wav", ".flac"})
             for entry in entries
         )
@@ -508,7 +617,7 @@ def intake(job: dict[str, Any], *, force: bool) -> tuple[Path, dict[str, Any]]:
     else:
         resolution = None
     if is_url(source_value):
-        metadata = job.get("_source_metadata") or media_metadata(source_value)
+        metadata = job.get("_source_metadata") or media_metadata(source_value, deadline_at=acquisition_deadline_at)
         source = {
             "source_url": metadata.get("webpage_url") or source_value,
             "title": metadata.get("title"), "uploader": metadata.get("uploader"),
@@ -529,7 +638,8 @@ def intake(job: dict[str, Any], *, force: bool) -> tuple[Path, dict[str, Any]]:
             source["native_audio"] = {"version": 1, "status": "pending",
                 "source_id": source["id"], "source_url": source["source_url"], "sources": []}
             write_json(review_dir / "source.json", source)
-        subprocess.run(["yt-dlp", "-4", "--no-playlist", "-f", "bestaudio", "-o", str(song_dir / "audio.%(ext)s"), source_value], check=True)
+            return resume_native_acquisition(song_dir, source, source_value, deadline_at=acquisition_deadline_at)
+        acquisition_command(["-f", "bestaudio", "-o", str(song_dir / "audio.%(ext)s"), source_value], deadline_at=acquisition_deadline_at)
         originals = [path for path in song_dir.glob("audio.*") if path.suffix not in {".part", ".ytdl"}]
         if len(originals) != 1:
             raise RuntimeError(f"expected one best-audio download from {source_value}, found {len(originals)}")
@@ -539,8 +649,8 @@ def intake(job: dict[str, Any], *, force: bool) -> tuple[Path, dict[str, Any]]:
             write_json(review_dir / "source.json", source)
         if primary.suffix.casefold() != ".m4a":
             try:
-                subprocess.run(["yt-dlp", "-4", "--no-playlist", "-f", "bestaudio[ext=m4a]", "-o", str(audio), source_value], check=True)
-            except subprocess.CalledProcessError:
+                acquisition_command(["-f", "bestaudio[ext=m4a]", "-o", str(audio), source_value], deadline_at=acquisition_deadline_at)
+            except RuntimeError:
                 if native_youtube:
                     # Retain the pending native receipt/files. Never disguise a
                     # transcoded compatibility copy as the platform's AAC stream.
@@ -561,6 +671,14 @@ def intake(job: dict[str, Any], *, force: bool) -> tuple[Path, dict[str, Any]]:
         else:
             preserved = song_dir / f"audio{supplied.suffix.casefold()}"
             shutil.copy2(supplied, preserved)
+            if recover_local and audio.exists():
+                # A killed conversion is owned scratch output, never an original.
+                # Keep those bytes privately before regenerating compatibility audio.
+                incomplete = review_dir / "incomplete-audio" / (hashlib.sha256(audio.read_bytes()).hexdigest()+".m4a")
+                incomplete.parent.mkdir(parents=True, exist_ok=True)
+                if not incomplete.exists():
+                    shutil.copy2(audio, incomplete)
+                audio.unlink()
             subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(supplied),
                             "-vn", "-c:a", "aac", "-b:a", "192k", str(audio)], check=True)
         tags = embedded_audio_metadata(supplied)
@@ -570,6 +688,17 @@ def intake(job: dict[str, Any], *, force: bool) -> tuple[Path, dict[str, Any]]:
                   "source_url": job.get("sourceUrl"),
                   "source_resolution": job.get("sourceResolution"),
                   "review_note": "Local file metadata is evidence to verify, never automatic public credit."}
+        original = song_dir / f"audio{supplied.suffix.casefold()}"
+        original_row = supplied_audio_receipt_entry(original, "original")
+        if job.get("source_sha256", original_row["sha256"]) != original_row["sha256"]:
+            raise ValueError("supplied original differs from the frozen input identity")
+        rows = [original_row]
+        if original != audio:
+            rows.append({**supplied_audio_receipt_entry(audio, "compatibility"),
+                         "derived_from_sha256": original_row["sha256"]})
+        source["supplied_audio"] = {"version": 1, "status": "ready", "source_file": supplied.name,
+                                    "source_sha256": original_row["sha256"], "sources": rows}
+        supplied_audio_sources(song_dir, source)
     write_json(review_dir / "source.json", source)
     return song_dir, source
 
@@ -669,14 +798,94 @@ def native_audio_sources(song_dir: Path, source: dict[str, Any] | None = None,
     return [{"src": row["src"], "type": row["type"]} for row in rows]
 
 
+SUPPLIED_AUDIO_TYPES = {".webm":"audio/webm", ".ogg":"audio/ogg", ".opus":"audio/ogg; codecs=opus",
+                        ".m4a":"audio/mp4", ".mp3":"audio/mpeg", ".wav":"audio/wav",
+                        ".flac":"audio/flac", ".aac":"audio/aac", ".aif":"audio/aiff", ".aiff":"audio/aiff"}
+
+
+def supplied_audio_receipt_entry(path: Path, role: str) -> dict[str, str]:
+    """Identify supplied bytes without claiming platform-native acquisition."""
+    suffix = path.suffix.casefold()
+    if path.name != 'audio' + suffix or suffix not in SUPPLIED_AUDIO_TYPES:
+        raise ValueError('unsupported supplied audio filename')
+    result = subprocess.run(['ffprobe','-v','error','-show_entries',
+        'stream=codec_type,codec_name:stream_disposition=attached_pic','-of','json',str(path)],
+        check=True,capture_output=True,text=True)
+    streams = json.loads(result.stdout).get('streams', [])
+    audio = [row for row in streams if row.get('codec_type') == 'audio']
+    if len(audio) != 1 or any(row.get('codec_type') != 'audio' and not row.get('disposition',{}).get('attached_pic') for row in streams):
+        raise ValueError('supplied source must contain one audio stream, with optional cover art')
+    if suffix == '.opus' and audio[0].get('codec_name') != 'opus':
+        raise ValueError('supplied Opus container/codec mismatch')
+    mime = SUPPLIED_AUDIO_TYPES[suffix]
+    if suffix in {'.ogg','.webm'} and audio[0].get('codec_name') == 'opus':
+        mime += '; codecs=opus'
+    return {'src':path.name,'type':mime,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'role':role}
+
+
+def supplied_audio_sources(song_dir: Path, source: dict[str, Any] | None = None,
+                           *, allow_pending_trim: bool = False) -> list[dict[str, str]] | None:
+    source = source if source is not None else read_packet(song_dir/'.transcription/source.json') or {}
+    if 'supplied_audio' not in source:
+        return None
+    if 'native_audio' in source:
+        raise ValueError('conflicting supplied and platform-native audio receipts')
+    receipt = source['supplied_audio']
+    if (not isinstance(receipt,dict) or type(receipt.get('version')) is not int or receipt['version'] != 1
+            or receipt.get('status') != 'ready' or not source.get('source_file')
+            or receipt.get('source_file') != source['source_file']):
+        raise ValueError('invalid supplied audio source identity')
+    rows = receipt.get('sources')
+    if not isinstance(rows,list) or len(rows) not in (1,2) or any(not isinstance(row,dict) for row in rows):
+        raise ValueError('invalid supplied audio source population')
+    original_name = 'audio' + Path(source['source_file']).suffix.casefold()
+    names = [row.get('src') for row in rows]
+    expected = [original_name] if original_name == 'audio.m4a' else [original_name,'audio.m4a']
+    if (names != expected or original_name == 'audio' or Path(original_name).suffix not in SUPPLIED_AUDIO_TYPES
+            or [row.get('role') for row in rows] != (['original'] if len(rows)==1 else ['original','compatibility'])
+            or receipt.get('source_sha256') != rows[0].get('sha256')
+            or 'derived_from_sha256' in rows[0]
+            or (len(rows)==2 and rows[1].get('derived_from_sha256') != rows[0].get('sha256'))):
+        raise ValueError('invalid supplied audio original/derivative identity')
+    manifest = read_packet(song_dir/'.transcription/trim-originals.json') or {}
+    marker = read_packet(song_dir/'.transcription/trim-applied.json') or {}
+    if marker.get('status') == 'pending' and not allow_pending_trim:
+        raise ValueError('supplied audio trim transaction is pending')
+    for row in rows:
+        name = row['src']
+        if not isinstance(row.get('sha256'),str) or not re.fullmatch(r'[0-9a-f]{64}',row['sha256']):
+            raise ValueError('invalid supplied audio hash')
+        current = supplied_audio_receipt_entry(song_dir/name,row['role'])
+        if current['type'] != row.get('type'):
+            raise ValueError('supplied audio MIME/codec identity changed')
+        if current['sha256'] != row['sha256']:
+            original = song_dir/'.transcription/original-audio'/name
+            custody = [item for item in manifest.get('sources',[]) if isinstance(item,dict) and item.get('src')==name]
+            if (manifest.get('version') != 2 or len(custody) != 1 or custody[0].get('sha256') != row['sha256']
+                    or not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != row['sha256']
+                    or marker.get('application_version') != 2 or marker.get('source_sha256') != receipt['source_sha256']
+                    or marker.get('status') not in ({'applied','no-trim','pending'} if allow_pending_trim else {'applied','no-trim'})
+                    or marker.get('outputs',{}).get(name,{}).get('sha256') != current['sha256']):
+                raise ValueError('supplied audio identity differs from original/trim custody')
+    actual = {path.name for path in song_dir.glob('audio.*') if path.suffix in SUPPLIED_AUDIO_TYPES}
+    if actual != set(names):
+        raise ValueError('supplied audio population changed outside intake')
+    return [{'src':row['src'],'type':row['type']} for row in rows]
+
+
 def listener_audio_sources(song_dir: Path) -> list[dict[str, str]]:
-    native = native_audio_sources(song_dir)
+    source = read_packet(song_dir/'.transcription/source.json') or {}
+    supplied = supplied_audio_sources(song_dir, source)
+    if supplied is not None:
+        return supplied
+    native = native_audio_sources(song_dir, source)
     if native is not None:
         return native
     types = {".webm": "audio/webm; codecs=opus", ".ogg": "audio/ogg; codecs=opus",
-             ".mp3": "audio/mpeg", ".wav": "audio/wav", ".flac": "audio/flac", ".m4a": "audio/mp4"}
+             ".opus": "audio/ogg; codecs=opus", ".mp3": "audio/mpeg", ".wav": "audio/wav",
+             ".flac": "audio/flac", ".m4a": "audio/mp4"}
     fallback_rate = {".flac": 2_000_000, ".wav": 1_500_000, ".webm": 160_000,
-                     ".ogg": 160_000, ".m4a": 128_000, ".mp3": 96_000}
+                     ".ogg": 160_000, ".opus": 160_000, ".m4a": 128_000, ".mp3": 96_000}
     candidates = []
     for suffix, mime_type in types.items():
         path = song_dir / f"audio{suffix}"
@@ -811,9 +1020,10 @@ def detect_youtube_trim(song_dir: Path, source: dict[str, Any], options: argpars
 
         return routes.run_unit(review_dir / "boundary-routes", f"edge:{edge}", fingerprint, execute, validate,
             deadline_at=deadline, base_model=base_model, pro_model=identity["pro_model"],
-            policy=routes.EscalationPolicy(call_timeout_seconds=min(600., float(options.timeout))))
+            policy=routes.EscalationPolicy(call_timeout_seconds=min(600., float(options.timeout))),
+            revalidate_completed=True)
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=stage_worker_limit(options, 2)) as pool:
         rows = list(pool.map(run, ("start", "end")))
     artifact = normalize_trim_artifact({**base, **{row["edge"]: row for row in rows}})
     write_json(target, artifact)
@@ -871,6 +1081,12 @@ def normalize_trim_artifact(artifact: dict[str, Any]) -> dict[str, Any]:
                 return None
             if not 0 <= clip_start < clip_end <= duration:
                 errors.append(f"{label} observed clip is outside the original recording")
+            # Prompts print the keep endpoint to milliseconds, while ffprobe
+            # retains finer precision. Snap only an explicit keep endpoint
+            # within the existing 1 ms keep tolerance; never relax a trim cut.
+            endpoint = 0. if edge == 'start' else clip_end - clip_start
+            if packet.get('decision') == 'keep' and abs(boundary - endpoint) <= .001:
+                boundary = endpoint
             if not 0 <= boundary <= clip_end - clip_start:
                 errors.append(f"{label} boundary is outside the observed clip")
             if str(packet.get("confidence", "")).casefold() != "high":
@@ -994,6 +1210,8 @@ def apply_lossless_trim(song_dir: Path, artifact: dict[str, Any]) -> None:
         if not sources or manifest.get("version") != 2:
             raise RuntimeError("invalid original audio identity manifest")
         listener_sources = native_audio_sources(song_dir, allow_pending_trim=True)
+        if listener_sources is None:
+            listener_sources = supplied_audio_sources(song_dir, allow_pending_trim=True)
         if listener_sources is None:
             listener_sources = listener_audio_sources(song_dir)
         if {row.get("src") for row in sources} != {row["src"] for row in listener_sources}:
@@ -1349,7 +1567,7 @@ Return strict JSON:
                 responses.append(item)
                 anchor = max(item["source_first_indices"]) + 1
         else:
-            with concurrent.futures.ThreadPoolExecutor(max_workers=min(4, len(jobs))) as pool:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=min(stage_worker_limit(options, 4), len(jobs))) as pool:
                 responses = list(pool.map(run, jobs))
     packet = {"segmented": True, "source_first_witness": source_first,
               "segments": [{"segment": item["segment"], "transcript": item["response"]["packet"]}
@@ -1365,6 +1583,7 @@ def transcript(song_dir: Path, source: dict[str, Any], audio: Path, options: arg
 
 def source_request_call(request, audio, options):
     """Dispatch the exact request used to identify the source route."""
+    request = focused_request(request, options, 'source')
     return gemini.call(options.model, gemini.key(), request['prompt'], audio=audio,
         timeout=stage_call_timeout(options),
         **{key:value for key,value in request.items()
@@ -1907,7 +2126,7 @@ def audit_long_transcript(
                     time.sleep(2 ** attempt)
             raise last_error or RuntimeError("segment audit failed")
 
-        with concurrent.futures.ThreadPoolExecutor(max_workers=min(4, len(jobs))) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(stage_worker_limit(options, 4), len(jobs))) as pool:
             audited_segments = list(pool.map(run, jobs))
     if observation_context is not None:
         # Observation validation belongs to its routed caller. Do not pass raw
@@ -2436,6 +2655,8 @@ def refine_timing_chunk(
         "preceding_context": chunk["preceding_context"],
         "following_context": chunk["following_context"],
     }
+    if review_focus_text(options, 'timing'):
+        cache_key['review_focus'] = review_focus_text(options, 'timing')
     if cache_path and not options.force:
         cached = read_packet(cache_path)
         if cached and cached.get("cache_key") == cache_key:
@@ -2465,6 +2686,7 @@ Your only task is to return the exact relative second at the FIRST AUDIBLE SYLLA
 
 Return strict JSON only:
 {{"starts":[{{"occurrence_id":"{targets[0]['occurrence_id']}","start":0.0}}],"uncertain_occurrence_ids":[]}}"""
+    prompt += review_focus_prompt(options, 'timing')
     response = None
     last_error: RuntimeError | None = None
     for attempt in range(3):
@@ -3008,6 +3230,7 @@ Return every timing_id exactly once in order, with start, uncertainty, and onset
                 schema['properties']['starts']['items']['properties']['start'] = {
                     'type': 'object', 'properties': {'minutes': {'type': 'integer'}, 'seconds': {'type': 'number'}},
                     'required': ['minutes', 'seconds'], 'additionalProperties': False}
+            prompt += review_focus_prompt(options, 'timing')
             kwargs = {'audio':clip,'timeout':ctx.call_timeout_seconds,'response_schema':schema,
                       'schema_name':'bhakti_joint_starts','reasoning_effort':reasoning_effort,'max_completion_tokens':completion_cap}
             if ctx.transport_context is not None:
@@ -3343,6 +3566,7 @@ FOLLOWING CONTEXT: {json.dumps(following, ensure_ascii=False) if following else 
 Return only the exact first audible syllable start of TARGET's first repetition. Do not choose another identical occurrence. Mark uncertainty rather than guessing. Set onset_at_clip_start=true only if the COMPLETE initial syllable audibly begins at the clip boundary; an already ongoing or cut-off syllable is uncertain, never a clear zero start. Otherwise set it false.
 
 Return strict JSON only: {{"occurrence_id":"{target['occurrence_id']}","start":0.0,"uncertainty":"","onset_at_clip_start":false}}"""
+    prompt += review_focus_prompt(options, 'timing')
     attempts: list[dict[str, Any]] = []
     for attempt in range(2):
         try:
@@ -3419,7 +3643,7 @@ def refine_all_starts(
         destination = Path(temporary)
         # Two timing requests at once stay below OpenRouter's shared Gemini
         # burst limit while still overlapping network latency.
-        with concurrent.futures.ThreadPoolExecutor(max_workers=min(2, len(chunks))) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(stage_worker_limit(options, 2), len(chunks))) as pool:
             reports = list(pool.map(
                 lambda chunk: refine_timing_chunk(
                     audio, occurrences, chunk, options, destination,
@@ -3480,7 +3704,7 @@ def refine_all_starts(
             })
         with tempfile.TemporaryDirectory(prefix="bhakti-dispute-windows-") as temporary:
             destination = Path(temporary)
-            with concurrent.futures.ThreadPoolExecutor(max_workers=min(2, len(dispute_chunks))) as pool:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=min(stage_worker_limit(options, 2), len(dispute_chunks))) as pool:
                 dispute_reports = list(pool.map(
                     lambda chunk: refine_timing_chunk(
                         audio, occurrences, chunk, options, destination,
@@ -3508,7 +3732,7 @@ def refine_all_starts(
     if unresolved:
         with tempfile.TemporaryDirectory(prefix="bhakti-single-starts-") as temporary:
             destination = Path(temporary)
-            with concurrent.futures.ThreadPoolExecutor(max_workers=min(4, len(unresolved))) as pool:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=min(stage_worker_limit(options, 4), len(unresolved))) as pool:
                 recoveries = list(pool.map(
                     lambda index: refine_single_start(
                                                       audio, occurrences, index,
@@ -3785,6 +4009,8 @@ def align(song_dir: Path, audited: dict[str, Any], audio: Path, options: argpars
         raise RuntimeError("audited transcript lacks canonical lines or performance order")
     duration = gemini.duration_seconds(audio)
     source_identity = {'trim':read_packet(song_dir / '.transcription' / 'trim-applied.json') or {}}
+    if review_focus_text(options, 'timing'):
+        source_identity['review_focus'] = review_focus_text(options, 'timing')
     identity = timing_input_identity(audio,occurrences,source_identity)
     fingerprint = hashlib.sha256(json.dumps(identity,ensure_ascii=False,sort_keys=True,allow_nan=False).encode()).hexdigest()
     options = copy.copy(options)
@@ -3856,7 +4082,7 @@ def align(song_dir: Path, audited: dict[str, Any], audio: Path, options: argpars
             response = {'packet':{'source':'deterministic-routing'},'usage':{},'resolved_model':'deterministic-routing'}
             errors, uncertain = [], []
         else:
-            prompt = start_only_timing_prompt(occurrences, duration)
+            prompt = start_only_timing_prompt(occurrences, duration) + review_focus_prompt(options, 'timing')
             # Google rejects a very large JSON Schema for long/repetitive
             # recordings before it considers the audio. The prompt still
             # requires the identical ordered JSON object; local validation
@@ -4071,7 +4297,7 @@ NEARBY CONTEXT (do not return these IDs unless also targets):
 {json.dumps(context, ensure_ascii=False)}
 
 Return strict JSON:
-{{"glosses":[{{"id":"canonical-id","word_glosses":[{{"roman":"exact token","gloss":"short contextual meaning","concept_key":"","preserve_in_english":false}}],"semantic_frame":{{"agent":"","action_or_state":"","patient_or_complement":"","modifiers":"","negation_or_modality":"","literal_image_and_agency":"","idiom_or_phrase":"","cross_line_relation":""}},"grammar_note":"","uncertainty":"","sense_decisions":[{{"word_index":0,"roman":"exact token","evidence_status":"contextual_inference","chosen":[],"rejected":[],"contextual_reason":"source/context reason","grammatical_role":"role in clause"}}]}}]}}"""
+{{"glosses":[{{"id":"canonical-id","word_glosses":[{{"roman":"exact token","gloss":"short contextual meaning","concept_key":"","preserve_in_english":false}}],"semantic_frame":{{"agent":"","action_or_state":"","patient_or_complement":"","modifiers":"","negation_or_modality":"","literal_image_and_agency":"","idiom_or_phrase":"","cross_line_relation":""}},"grammar_note":"","uncertainty":"","sense_decisions":[{{"word_index":0,"roman":"exact token","evidence_status":"contextual_inference","chosen":[],"rejected":[],"contextual_reason":"source/context reason","grammatical_role":"role in clause"}}]}}]}}{review_focus_prompt(options, 'gloss')}"""
     schema = {"type": "object", "properties": {"glosses": {"type": "array", "items": {
         "type": "object", "properties": {
             "id": {"type": "string"}, "word_glosses": {"type": "array", "items": {"type": "object", "properties": {

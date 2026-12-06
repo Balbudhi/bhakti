@@ -1,5 +1,28 @@
 # Gemini model qualification
 
+## Current intake transport (6 December 2026)
+
+The supported [song tool](BHAKTI_INTAKE.md) accepts Gemini 4 Hydrogen, Neon and
+Carbon, with Neon as its explicit candidate default. Model-specific reservation
+and provider caps are implemented and tested. This is transport support, not a
+claim of universal transcription or first-syllable accuracy. The historical
+comparison below does not evaluate these models; legacy pipeline/shuffle defaults
+remain separate. Fluent English in the new tool is authored and reviewed through
+the owner's local Codex subscription.
+
+| OpenRouter model | Input/audio per million tokens | Output per million tokens |
+| --- | ---: | ---: |
+| `google/gemini-4-hydrogen` | $1.50 | $7.50 |
+| `google/gemini-4-neon` | $3.00 | $15.00 |
+| `google/gemini-4-carbon` | $4.00 | $20.00 |
+
+Prices were checked against the [OpenRouter model catalogue](https://openrouter.ai/api/v1/models).
+[Google's model catalogue](https://aistudio.google.com/docs/models) identifies
+the current families; Argon is deprecated and is not an allowed new intake model.
+Reservations include output allowances; the ledger retains unknown charges.
+
+## Historical October comparison
+
 Status: **retain `google/gemini-3.7-flash` through OpenRouter as the production baseline.** This bounded comparison did not establish a consistently better replacement. Do not adopt its draft lyrics, glosses, or English automatically.
 
 The calls ran on 22 October 2026 UTC. The private evidence directory is named `/tmp/bhakti-model-comparison20261023`; its date label is not the execution date. It contains the frozen oracle, prompts, requests, raw responses, parsed packets, usage journal, and final summary. No public reader was changed by this comparison.

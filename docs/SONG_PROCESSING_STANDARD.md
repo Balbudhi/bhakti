@@ -3,6 +3,10 @@
 Reference only. The procedure for adding or revising a song is `docs/ADD_A_SONG.md`; do not
 read this file to add a song.
 
+URL/batch automation now uses `docs/BHAKTI_INTAKE.md`: Gemini audio evidence and
+subscription-backed Codex research, authoring and review. The baseline below is
+the older hosted pipeline's default, not the new tool's explicit Gemini 4 choice.
+
 Every song uses the same source-to-song page contract. A YouTube link, MP3, or
 M4A begins the same process regardless of language, deity, musical form, or
 whether the user supplied a translation.

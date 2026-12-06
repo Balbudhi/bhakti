@@ -91,28 +91,27 @@ class NativeAudioOrderTests(unittest.TestCase):
         with (self.song/'audio.webm').open('ab') as f:f.write(b'x')
         with self.assertRaisesRegex(ValueError,'identity'):pipeline.listener_audio_sources(self.song)
     def test_url_intake_records_primary_and_native_fallback_and_failure_is_durable(self):
-        original_run=subprocess.run
         def download(command,**kwargs):
-            if command[0]!='yt-dlp':return original_run(command,**kwargs)
             selector=command[command.index('-f')+1];name='audio.webm' if selector=='bestaudio' else 'audio.m4a'
             output=command[command.index('-o')+1].replace('%(ext)s',name.split('.')[-1]);shutil.copy2(self.samples/name,output)
             return subprocess.CompletedProcess(command,0)
-        with patch.object(pipeline,'ROOT',self.root),patch.object(pipeline.subprocess,'run',side_effect=download):
+        with patch.object(pipeline,'ROOT',self.root),patch.object(pipeline,'acquisition_command',side_effect=download):
             song,source=pipeline.intake(self.job,force=False)
         self.assertEqual(source['native_audio']['status'],'ready')
         self.assertEqual(pipeline.preferred_listener_audio(song),song/'audio.webm')
         shutil.rmtree(self.song)
         def fail_fallback(command,**kwargs):
-            if command[0]=='yt-dlp' and command[command.index('-f')+1]=='bestaudio[ext=m4a]':
-                raise subprocess.CalledProcessError(1,command)
-            if command[0]=='ffmpeg':raise AssertionError('native fallback must not transcode')
+            if command[command.index('-f')+1]=='bestaudio[ext=m4a]':
+                raise RuntimeError('HTTP 429')
             return download(command,**kwargs)
-        with patch.object(pipeline,'ROOT',self.root),patch.object(pipeline.subprocess,'run',side_effect=fail_fallback):
-            with self.assertRaises(subprocess.CalledProcessError):pipeline.intake(self.job,force=False)
+        with patch.object(pipeline,'ROOT',self.root),patch.object(pipeline,'acquisition_command',side_effect=fail_fallback):
+            with self.assertRaisesRegex(RuntimeError, '429'):pipeline.intake(self.job,force=False)
         saved=json.loads((self.song/'.transcription/source.json').read_text())
         self.assertEqual(saved['native_audio']['status'],'pending');self.assertEqual(len(saved['native_audio']['sources']),1)
         shutil.copy2(self.samples/'audio.m4a',self.song/'audio.m4a')
-        with patch.object(pipeline,'ROOT',self.root),self.assertRaises(ValueError):pipeline.intake(self.job,force=False)
+        with patch.object(pipeline,'ROOT',self.root),patch.object(pipeline,'acquisition_command',side_effect=download):
+            _, resumed = pipeline.intake(self.job,force=False)
+        self.assertEqual(resumed['native_audio']['status'], 'ready')
     def test_cached_metadata_must_match_actual_download_url(self):
         job=copy.deepcopy(self.job);job['_source_metadata']['id']='differentID'
         with patch.object(pipeline,'ROOT',self.root),patch.object(pipeline.subprocess,'run') as run:

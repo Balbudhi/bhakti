@@ -29,6 +29,14 @@ its report and open questions govern. Historical `finished` entries retained und
 
 ## Adding or revising songs
 
+For recording intake, use the supported commands in `docs/BHAKTI_INTAKE.md`.
+As with `research-acquisition.acquire_book`, ordinary callers use the tool contract
+and returned files; do not inspect implementation code or API/provider internals
+as a prerequisite. Open internals only for an explicit tool maintenance/debugging
+task. Retain returned receipts and source identity. The owner states they have the
+rights or permissions needed for songs they request; reuse that declaration and
+do not start routine investigations or repeatedly ask them to restate it.
+
 Follow `docs/ADD_A_SONG.md`: one page, with `scripts/song.py` for every mechanical step.
 The agent writes the text, the word meanings and the English itself and looks things up
 when needed. Do not read the rest of `docs/` first, and do not start the older paid

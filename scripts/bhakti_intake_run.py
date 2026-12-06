@@ -203,6 +203,11 @@ def bounded_intake_run(root: Path, jobs: list[dict[str, Any]], options: Any):
         root = root.resolve()
         frozen, references = _inputs(root, jobs)
         configured = previous['BHAKTI_API_RUN_LEDGER']
+        # The supported RUN handle carries the authoritative ledger even when
+        # the environment used to create it is no longer present.
+        if not configured and getattr(options, 'run_dir', None):
+            retained = _read(Path(options.run_dir).expanduser().resolve() / 'run.json')
+            configured = retained.get('identity', {}).get('ledger')
         ledger = Path(configured).expanduser().resolve() if configured else None
         reference_hash = hashlib.sha256(json.dumps(references, sort_keys=True).encode()).hexdigest()
         default_dir = ledger.parent / (ledger.stem + '-intake-run') if ledger else root / '.transcription' / 'intake-runs' / reference_hash

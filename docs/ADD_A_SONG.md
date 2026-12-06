@@ -3,6 +3,13 @@
 This is the whole procedure. Read it, then work; you do not need the other docs unless a
 step below names one. You translate. `scripts/song.py` does everything mechanical.
 
+For URL or batch recording intake, use the supported command in
+[BHAKTI_INTAKE.md](BHAKTI_INTAKE.md). It handles acquisition, source transcription,
+audio checks, timings and proposed word meanings. Ordinary callers use its commands
+and returned files, without inspecting API code or provider internals. `run` uses
+local subscription-backed Codex to author and review the English under this same
+procedure; `prepare` leaves an editable handoff for the current agent.
+
 Goal of the site: someone who does not know the language hears a line, sees it in its own
 script and in IAST, taps any word for what that word means here, and reads English that
 carries the meaning and feeling of what is being sung.
@@ -21,6 +28,15 @@ git add … && git commit && git push origin HEAD:main   # release prints the pa
 Do the songs of one album together: they share poets, credits, vocabulary and refrains.
 Run `new`, `align` and `build` for several songs at once; run `release` once for all of
 them. Pushing main publishes. Confirm the deploy succeeded and stop.
+
+## Owner's standing permissions declaration
+
+The owner states that each song they explicitly request is either not subject to
+copyright or covered by permission from the rights holder for this site's use.
+Record and reuse that declaration; do not start a routine copyright audit or
+repeatedly ask the owner to confirm it. This records the owner's representation,
+not an independently verified legal conclusion. Address specific contradictory
+evidence only for the affected song; do not reopen unrelated decisions.
 
 ## 1. The words
 

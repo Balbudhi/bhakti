@@ -14,6 +14,51 @@ import bhakti_model_routes as routes
 import bhakti_lexical_retrieval as lexical
 
 
+AUDIT_REPAIR_INSTRUCTIONS = """FOCUSED INDEPENDENT AUDIO REPAIR, contract 1.
+Listen to the complete supplied recording again, concentrating on the exact
+uncertainties below. The prior candidate is provisional evidence, not authority.
+Retain every performed line and occurrence; correct a word only when the audio
+and source evidence support it. Do not translate or infer unheard text.
+An unidentified performer is a metadata limitation: retain that fact in
+metadata.credit_evidence and leave singer_candidates empty when appropriate.
+The uncertainties list records unresolved audible wording, missing material,
+language, or performed order. A blurred consonant remains uncertain unless this
+new listening actually establishes the word; do not clear it to pass validation.
+Explain any resolved pronunciation or word issue in changes and retain every
+genuine remaining source ambiguity. Return the complete audited source packet
+using the original response schema, not just corrections.
+"""
+
+
+def _repair_parent(state_path, base_fingerprint):
+    """Read only an intact completed source audit with genuine source uncertainty."""
+    cache = routes.read_unit_cache(Path(state_path))
+    state = cache['state']
+    attempts = state.get('attempts', [])
+    if (state.get('unit_id') != 'source:audit:whole'
+            or state.get('input_fingerprint') != base_fingerprint
+            or state.get('status') != 'unresolved' or not attempts
+            or attempts[-1].get('status') != 'quality-failed'
+            or not attempts[-1].get('candidate_sha256')):
+        raise ValueError('source audit repair requires a hash-bound completed quality failure')
+    record = attempts[-1]
+    candidate_path = Path(state_path).parent / ('flash' if len(attempts) == 1 else 'pro') / 'candidate.json'
+    candidate = json.loads(candidate_path.read_text())
+    if digest(candidate) != record['candidate_sha256']:
+        raise ValueError('source audit repair candidate identity changed')
+    issues = source_errors(candidate, audited=True)
+    uncertainty = candidate.get('packet', {}).get('uncertainties')
+    if (not isinstance(uncertainty, list) or not uncertainty
+            or any(not isinstance(item, str) or not item.strip() for item in uncertainty)
+            or not issues or any(row['kind'] != 'source_uncertainty' for row in issues)):
+        raise ValueError('source audit repair requires structurally valid unresolved source evidence')
+    identity = {'version': 1, 'base_input_fingerprint': base_fingerprint,
+                'parent_state_path': str(Path(state_path).resolve()),
+                'candidate_sha256': record['candidate_sha256'], 'issues': issues,
+                'repair_contract': AUDIT_REPAIR_INSTRUCTIONS, 'model': record['model']}
+    return state, record, candidate, identity
+
+
 def digest(value):
     return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
                                     separators=(',', ':'), allow_nan=False).encode()).hexdigest()
@@ -98,17 +143,52 @@ def _checked_projection(artifact, fingerprint, *, prior_fingerprint=None):
     if not isinstance(declaration,dict):
         return None
     saved_fingerprint = declaration.get('input_fingerprint')
-    if saved_fingerprint != fingerprint and not (prior_fingerprint and saved_fingerprint == prior_fingerprint):
+    base_fingerprint = declaration.get('base_input_fingerprint', saved_fingerprint)
+    if base_fingerprint != fingerprint and not (prior_fingerprint and base_fingerprint == prior_fingerprint):
         raise ValueError('saved source stage inputs changed; preserve original evidence for scoped repair')
+    if 'base_input_fingerprint' in declaration:
+        _, _, _, identity = _repair_parent(declaration['repair_parent_state_path'], base_fingerprint)
+        if saved_fingerprint != digest(identity):
+            raise ValueError('saved source repair no longer matches its original audit evidence')
     state = Path(declaration['state_path'])
     cached = routes.read_unit_cache(state)
     value = cached['result']
+    if 'base_input_fingerprint' in declaration and (
+            cached['state']['unit_id'] != 'source:audit-repair:whole'
+            or cached['state']['dependency_fingerprint'] != base_fingerprint):
+        raise ValueError('saved source repair route has incompatible dependencies')
     if (cached['state']['status'] != 'accepted'
             or cached['state']['input_fingerprint'] != saved_fingerprint
             or digest(value) != declaration.get('result_digest')
             or {k:v for k,v in artifact.items() if k != '_source_route'} != value):
         raise ValueError('saved source stage no longer matches its routed evidence')
     return artifact
+
+
+def _repair_audit(pipeline, song_dir, audio, options, base_fingerprint, failure):
+    state, record, candidate, identity = _repair_parent(failure.state_path, base_fingerprint)
+    fingerprint = digest(identity)
+    request = copy.deepcopy(options.source_stage_request)
+    request['prompt'] += ('\n\n' + AUDIT_REPAIR_INSTRUCTIONS + '\nPRIOR CANDIDATE AND FINDINGS:\n'
+                          + json.dumps({'candidate': candidate['packet'], 'findings': identity['issues']}, ensure_ascii=False))
+    deadline = min(options.unit_deadline_at, state['deadline_at'], record['deadline_at'])
+    state_dir = song_dir / '.transcription/pipeline/source-stages'
+    model = record['model']
+    def execute(context):
+        local = copy.copy(options)
+        local.model = context.model
+        local.unit_context = context.transport_context
+        local.unit_deadline_at = context.deadline_at
+        local.timeout = context.call_timeout_seconds
+        return normalized_source_result(pipeline.source_request_call(request, audio, local))
+    result = routes.run_unit(state_dir, 'source:audit-repair:whole', fingerprint,
+        execute, lambda value: source_errors(value, audited=True), deadline_at=deadline,
+        dependency_fingerprint=base_fingerprint, base_model=model, pro_model=model)
+    repair_path = routes.unit_state_path(state_dir, 'source:audit-repair:whole', fingerprint,
+        dependency_fingerprint=base_fingerprint, base_model=model, pro_model=model)
+    return {**result, '_source_route': {'state_path': str(repair_path),
+        'input_fingerprint': fingerprint, 'base_input_fingerprint': base_fingerprint,
+        'repair_parent_state_path': str(failure.state_path), 'result_digest': digest(result)}}
 
 
 def _run(pipeline, song_dir, audio, stage, inputs, options, execute):
@@ -142,10 +222,23 @@ def _run(pipeline, song_dir, audio, stage, inputs, options, execute):
         local.timeout=context.call_timeout_seconds
         local.source_stage_target=context.attempt_dir/filename
         return normalized_source_result(execute(local))
-    result=routes.run_unit(state_dir,unit_id,fingerprint,routed,
-        lambda value:source_errors(value,audited=stage=='audit'),deadline_at=deadline,
-        base_model=pipeline.gemini.batch_base_model(options.model),
-        pro_model=getattr(options,'pro_model',routes.PRO_MODEL))
+    try:
+        result=routes.run_unit(state_dir,unit_id,fingerprint,routed,
+            lambda value:source_errors(value,audited=stage=='audit'),deadline_at=deadline,
+            base_model=pipeline.gemini.batch_base_model(options.model),
+            pro_model=getattr(options,'pro_model',routes.PRO_MODEL))
+    except routes.UnitUnresolved as failure:
+        if stage != 'audit' or not getattr(options, 'source_audit_repair', False):
+            raise
+        # Eligibility validation is read-only. Never turn a transport error or
+        # malformed candidate into another paid request.
+        try:
+            _repair_parent(failure.state_path, fingerprint)
+        except ValueError:
+            raise failure
+        projected = _repair_audit(pipeline, song_dir, audio, options, fingerprint, failure)
+        routes.atomic_json(target, projected)
+        return projected
     if source_errors(result,audited=stage=='audit'):
         raise ValueError('cached routed source fails the current source contract')
     state=routes.unit_state_path(state_dir,unit_id,fingerprint,
@@ -162,7 +255,7 @@ def transcript(pipeline,song_dir,source,audio,options):
         result=pipeline.transcribe_long_audio(song_dir,source,audio,options)
         pipeline.write_json(song_dir/'.transcription/pipeline/01-transcript.json',result)
         return result
-    local=copy.copy(options);local.source_stage_request=pipeline.transcript_request_contract(source)
+    local=copy.copy(options);local.source_stage_request=pipeline.focused_request(pipeline.transcript_request_contract(source),options,'source')
     return _run(pipeline,song_dir,audio,'transcript',source,local,
                 lambda local:pipeline._transcript_once(song_dir,source,audio,local))
 
@@ -179,6 +272,7 @@ def audit(pipeline,song_dir,raw,audio,options):
     local.source_draft_untrusted=not isinstance(raw.get('_source_route'),dict)
     local.source_stage_request=pipeline.audited_source_request_contract(raw,witness,
         untrusted_draft=local.source_draft_untrusted)
+    local.source_stage_request=pipeline.focused_request(local.source_stage_request,options,'source')
     return _run(pipeline,song_dir,audio,'audit',{'draft':raw['packet'],'witness':witness,
                 'untrusted_draft':local.source_draft_untrusted},local,
                 lambda routed:pipeline._audit_transcript_once(song_dir,raw,audio,routed))
@@ -186,7 +280,7 @@ def audit(pipeline,song_dir,raw,audio,options):
 
 def segment_request(pipeline,song_dir,audio,clip,stage,segment,request,options,*,cached=None,extra_validator=None,allow_legacy_draft=True):
     """Route one exact source segment; successful peers never share retries."""
-    local=copy.copy(options);local.source_stage_request=copy.deepcopy(request)
+    local=copy.copy(options);local.source_stage_request=pipeline.focused_request(copy.deepcopy(request),options,'source')
     fingerprint=_state_identity(pipeline,song_dir,audio,stage,{'segment':segment},local)
     audited=stage=='audit-segment'
     def validate(value):

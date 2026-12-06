@@ -88,6 +88,12 @@ def model_pricing(model: str, input_token_upper_bound: int) -> dict[str, Any]:
     # Explicit comparison only; default stays 3.7. USD per million tokens,
     # verified against https://openrouter.ai/api/v1/models on 2026-11-21.
     if model=='google/gemini-3.8-flash':return {'prompt':.825,'completion':4.125,'tier':'standard'}
+    # Opt-in Gemini 4 evaluation; baseline/fallback remain unchanged. Prompt
+    # and audio input have the same USD/million-token rate. Verified against
+    # https://openrouter.ai/api/v1/models on 2026-12-06.
+    if model=='google/gemini-4-hydrogen':return {'prompt':1.5,'completion':7.5,'tier':'standard'}
+    if model=='google/gemini-4-neon':return {'prompt':3.,'completion':15.,'tier':'standard'}
+    if model=='google/gemini-4-carbon':return {'prompt':4.,'completion':20.,'tier':'standard'}
     if model==PRO_MODEL:
         return ({'prompt':4.,'completion':18.,'tier':'long-context'} if input_token_upper_bound>=200000
                 else {'prompt':2.,'completion':12.,'tier':'standard'})
@@ -227,7 +233,16 @@ def run_unit(state_dir: Path, unit_id: str, input_fingerprint: str,
              execute: Callable[[AttemptContext],dict], validate: Callable[[dict],list[dict]], *,
              deadline_at: float, dependency_fingerprint: str | None = None,
              base_model: str = FLASH_MODEL, pro_model: str = PRO_MODEL,
-             policy: EscalationPolicy = EscalationPolicy()) -> dict:
+             policy: EscalationPolicy = EscalationPolicy(),
+             revalidate_completed: bool = False) -> dict:
+    """Run/cache a bounded unit; optionally recheck retained quality failures.
+
+    Revalidation spends nothing and preserves the original attempt, issues and
+    allowance. It never retries a transport failure or changes saved evidence.
+    Fresh units still execute normally when this option is enabled.
+    """
+    if type(revalidate_completed) is not bool:
+        raise RunFatal('revalidate_completed must be boolean')
     identity = _unit_identity(unit_id, input_fingerprint, dependency_fingerprint,
                               base_model, pro_model, policy)
     dependency_fingerprint = identity['dependency_fingerprint']
@@ -245,7 +260,29 @@ def run_unit(state_dir: Path, unit_id: str, input_fingerprint: str,
             if _digest(result)!=state.get('accepted_sha256'):raise RunFatal('accepted result digest mismatch',state_path=state_path)
             return result
         if state.get('status')=='run-fatal':raise RunFatal(state.get('reason','previous run-fatal'),state_path=state_path)
-        if state.get('status')=='unresolved':raise UnitUnresolved(unit_id,state.get('reason','unresolved'),state.get('issues',[]),state_path)
+        if state.get('status')=='unresolved':
+            attempts = state.get('attempts', [])
+            if revalidate_completed and attempts and attempts[-1].get('status') == 'quality-failed':
+                record = attempts[-1]
+                if not record.get('candidate_sha256'):
+                    raise RunFatal('revalidation requires a hash-bound completed candidate', state_path=state_path)
+                candidate = _read(directory / ('flash' if len(attempts) == 1 else 'pro') / 'candidate.json')
+                if _digest(candidate) != record['candidate_sha256']:
+                    raise RunFatal('revalidation candidate digest mismatch', state_path=state_path)
+                issues = _issues(validate(copy.deepcopy(candidate)))
+                state.setdefault('revalidations', []).append({
+                    'attempt_id': record['attempt_id'], 'candidate_sha256': record['candidate_sha256'],
+                    'validated_at': time.time(), 'status': 'quality-failed' if issues else 'accepted',
+                    'issues': issues})
+                if not issues:
+                    atomic_json(directory / 'accepted-result.json', candidate)
+                    state.update(status='accepted', accepted_sha256=record['candidate_sha256'],
+                                 accepted_model=record['model'])
+                    atomic_json(state_path, state)
+                    return candidate
+                atomic_json(state_path, state)
+                raise UnitUnresolved(unit_id, 'retained candidate still fails validation', issues, state_path)
+            raise UnitUnresolved(unit_id,state.get('reason','unresolved'),state.get('issues',[]),state_path)
         if any(row.get('status')=='running' for row in state.get('attempts',[])):
             raise UnitUnresolved(unit_id,'interrupted attempt requires evidence/liveness reconciliation',[],state_path)
         state['deadline_at']=min(state['deadline_at'],deadline_at)
