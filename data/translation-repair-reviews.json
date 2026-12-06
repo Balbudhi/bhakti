@@ -197402,6 +197402,77 @@
             }
           ],
           "grammarNote": "Nominal predicate sentence with elided copula; feminine noun dhvani takes the feminine adjective piyārī."
+        },
+        "verse-1a": {
+          "source": "चन्द्र बिम्ब सम वदन विराजे",
+          "sourceLanguage": "bra",
+          "sourceWords": [
+            {
+              "text": "चन्द्र",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "बिम्ब",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "सम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वदन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "विराजे",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "Candra bimba sama vadana virāje",
+          "english": "{2:Like }{1:the disc }{0:of the moon, }{3:Your face }{4:shines resplendent;}",
+          "words": [
+            {
+              "roman": "Candra",
+              "gloss": "moon",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bimba",
+              "gloss": "disc / orb / reflection",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sama",
+              "gloss": "like / resembling / equal to",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vadana",
+              "gloss": "face / countenance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "virāje",
+              "gloss": "shines / looks resplendent / is radiant",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "grammarNote": "Intransitive verb virāje (Braj/Hindi present 3rd person singular) agreeing with vadana, qualified by the adjectival simile candra bimba sama."
         }
       },
       "afterLines": {
@@ -197475,10 +197546,82 @@
             }
           ],
           "grammarNote": "Nominal predicate sentence with elided copula; feminine noun dhvani takes the feminine adjective piyārī."
+        },
+        "verse-1a": {
+          "source": "चन्द्र बिम्ब सम वदन विराजे",
+          "sourceLanguage": "bra",
+          "sourceWords": [
+            {
+              "text": "चन्द्र",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "बिम्ब",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "सम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वदन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "विराजे",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "Candra bimba sama vadana virāje",
+          "english": "{2:Like }{1:the orb }{0:of the moon, }{3:Your face }{4:shines resplendent;}",
+          "words": [
+            {
+              "roman": "Candra",
+              "gloss": "moon",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bimba",
+              "gloss": "orb; the round form of the moon here",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sama",
+              "gloss": "like / resembling / equal to",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vadana",
+              "gloss": "face / countenance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "virāje",
+              "gloss": "shines / looks resplendent / is radiant",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "grammarNote": "Intransitive verb virāje (Braj/Hindi present 3rd person singular) agreeing with vadana, qualified by the adjectival simile candra bimba sama."
         }
       },
       "lineEvidence": {
-        "verse-2b": "Current whole-song reading: Replace dearly pleasing calque."
+        "verse-2b": "Current whole-song reading: Replace dearly pleasing calque.",
+        "verse-1a": "Owner-requested wording correction, 2026-12-05: candra bimba compares the face to the lunar orb. Apte 1890, bimba (ap90.json#21737), gives the round visible form of the sun or moon; reflection is a separate sense without a reflecting surface specified here. Use orb in English and the linked gloss. Adjacent crown and garland line continues the description of the Goddess. The beauty feature remains supported; all other cited semantic features are unchanged."
       },
       "featureDispositions": [
         {
