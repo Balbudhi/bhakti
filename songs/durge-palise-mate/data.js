@@ -17,14 +17,13 @@ window.SONG_META = {
   "subjectTags": [
     "Durgā",
     "Lakṣmī",
-    "Narasimha",
     "Śakti",
-    "Guru",
     "Kṛṣṇa",
     "Viṣṇu",
     "Śiva",
     "Viṭṭhala",
-    "Brahmā"
+    "Brahmā",
+    "Nṛsiṃha"
   ],
   "searchAliases": [
     "Durga",
@@ -72,7 +71,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "durge",
-        "gloss": "O inaccessible goddess, a name of the Mother"
+        "gloss": "O inaccessible one; Mother Goddess; Durgā"
       },
       {
         "roman": "pālise",
@@ -134,7 +133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhargādi",
-        "gloss": "Śiva and the others; bharga is an epithet of Śiva; Bharga means “radiance” or “splendour”"
+        "gloss": "radiant Śiva and the other gods"
       },
       {
         "roman": "sura",
@@ -238,7 +237,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhārgavi",
-        "gloss": "daughter of Bhṛgu, an epithet of Lakṣmī"
+        "gloss": "daughter of Bhṛgu; Lakṣmī"
       },
       {
         "roman": "svargāpavarga",
@@ -677,7 +676,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "indire",
-        "gloss": "an epithet of Lakṣmī, the radiant goddess"
+        "gloss": "splendour; Lakṣmī"
       },
       {
         "roman": "ennaya",
@@ -729,7 +728,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mukundana",
-        "gloss": "of the giver of liberation, an epithet of Viṣṇu"
+        "gloss": "of the giver of liberation; Viṣṇu"
       },
       {
         "roman": "padadalli",
@@ -999,11 +998,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gōpāla",
-        "gloss": "protector of cows, a name of Kṛṣṇa"
+        "gloss": "protector of cows; Kṛṣṇa"
       },
       {
         "roman": "viṭṭhalana",
-        "gloss": "of the deity Viṭṭhala"
+        "gloss": "of the standing deity of Paṇḍharpur; Viṭṭhala"
       },
       {
         "roman": "caraṇa",

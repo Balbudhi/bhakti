@@ -428,7 +428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmarāu",
-        "gloss": "King Rāma, the delightful lord",
+        "gloss": "delightful king; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -493,7 +493,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sasiya",
-        "gloss": "with Sītā, Rāma’s furrow-born wife",
+        "gloss": "with the furrow-born one; Rāma’s wife, Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -581,7 +581,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāmarāu",
-        "gloss": "King Rāma, the delightful lord",
+        "gloss": "delightful king; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -872,7 +872,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "Vibhishana",
+        "gloss": "fearsome; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1084,7 +1084,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1510,7 +1510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },

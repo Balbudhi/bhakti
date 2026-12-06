@@ -10,7 +10,10 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Jagannātha",
-    "Viṣṇu"
+    "Viṣṇu",
+    "Kṛṣṇa",
+    "Draupadī",
+    "Gajendra"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=K_zLigS4OKk",
   "searchAliases": [
@@ -672,7 +675,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīraṅgā",
-        "gloss": "Śrīraṅga, Viṣṇu invoked here as Jagannātha; the name also evokes the reclining Lord of Śrīraṅgam"
+        "gloss": "Lord of Śrīraṅgam; Jagannātha; Viṣṇu"
       },
       {
         "roman": "caraṇa",

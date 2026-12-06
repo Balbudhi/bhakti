@@ -79,7 +79,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -150,7 +150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -162,7 +162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -174,7 +174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -269,7 +269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭarājana",
-        "gloss": "king of dancers (Nataraja)",
+        "gloss": "King of dancers; Naṭarāja, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭarājana",
-        "gloss": "king of dancers (Nataraja)",
+        "gloss": "King of dancers; Naṭarāja, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -672,7 +672,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -755,7 +755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavanta",
-        "gloss": "the supreme sovereign divine / Bhagavān; The title means “possessing good fortune or glory”; hence, the blessed Lord.",
+        "gloss": "possessor of glory and good fortune; Supreme Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -779,7 +779,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijā",
-        "gloss": "of Girijā (the daughter of the mountain, Pārvatī)",
+        "gloss": "of the mountain’s daughter; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -993,7 +993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "of Śiva; Śiva means “auspicious” or “beneficent”.",
+        "gloss": "of the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1100,7 +1100,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation and yogic asceticism",
+        "gloss": "auspicious one; Lord of transformation and yogic asceticism; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1118,7 +1118,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation and yogic asceticism",
+        "gloss": "auspicious one; Lord of transformation and yogic asceticism; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1136,7 +1136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation and yogic asceticism",
+        "gloss": "auspicious one; Lord of transformation and yogic asceticism; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1243,7 +1243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1255,7 +1255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1279,7 +1279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva (the auspicious one)",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1451,7 +1451,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambhavāya",
-        "gloss": "to the one who is the source of peace / auspiciousness",
+        "gloss": "to the source of peace and well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1522,7 +1522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkarāya",
-        "gloss": "to the creator of auspiciousness / peace",
+        "gloss": "to the maker of peace and well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1593,7 +1593,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1605,7 +1605,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivatarāya",
-        "gloss": "to the supremely / more exceedingly auspicious one",
+        "gloss": "to the supremely auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

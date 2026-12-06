@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rām, the delightful Lord who knows the Beloved’s heart; the name is also that of Rāma of Ayodhyā",
+        "gloss": "delightful one; knower of the Beloved’s heart; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2386,7 +2386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāṅvariyā",
-        "gloss": "dark-complexioned beloved; Krishna",
+        "gloss": "dark-complexioned one; Divine Beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3244,7 +3244,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the indwelling divine Beloved who removes evil and suffering",
+        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3310,7 +3310,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the indwelling divine Beloved who removes evil and suffering",
+        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3370,7 +3370,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the indwelling divine Beloved who removes evil and suffering",
+        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3448,7 +3448,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the indwelling divine Beloved who removes evil and suffering",
+        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4162,7 +4162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rām, the delightful Lord who knows the Beloved’s heart; the name is also that of Rāma of Ayodhyā",
+        "gloss": "delightful one; knower of the Beloved’s heart; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4510,7 +4510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "shyām",
-        "gloss": "the dark-hued one, Kṛṣṇa as the beloved with whom the speaker identifies in love",
+        "gloss": "dark-hued one; Divine Beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4642,7 +4642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "shyām",
-        "gloss": "the dark-hued one, Kṛṣṇa as the beloved with whom the speaker identifies in love",
+        "gloss": "dark-hued one; Divine Beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -22,7 +22,8 @@ window.SONG_META = {
     "Brahmā",
     "Indra",
     "Kārtikeya",
-    "Sūrya"
+    "Sūrya",
+    "Durgā"
   ],
   "searchAliases": [
     "Shribhagavatistotram",
@@ -398,7 +399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "divākara",
-        "gloss": "sun, “day-maker”",
+        "gloss": "day-maker; sun",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -536,7 +537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhairava",
-        "gloss": "Bhairava, the formidable form of Śiva",
+        "gloss": "formidable one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -608,7 +609,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "andhaka",
-        "gloss": "Andhaka, “the blind one”",
+        "gloss": "blind one; demon Andhaka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -680,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahiṣa",
-        "gloss": "Mahiṣa, the buffalo demon",
+        "gloss": "buffalo demon; Mahiṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -830,13 +831,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitāmaha",
-        "gloss": "Pitāmaha, “Forefather”, here Brahmā",
+        "gloss": "Forefather; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣṇu",
-        "gloss": "Viṣṇu, the pervading deity",
+        "gloss": "all-pervading one; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -896,13 +897,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāskara",
-        "gloss": "Bhāskara, “Light-maker”, the sun",
+        "gloss": "light-maker; sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakra",
-        "gloss": "Śakra, “Mighty One”, Indra",
+        "gloss": "Mighty One; Indra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -968,7 +969,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṣaṇmukha",
-        "gloss": "six-faced Skanda; ṣaṭ + mukha",
+        "gloss": "six-faced one; Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -980,7 +981,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "the Lord, here Śiva",
+        "gloss": "Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1034,7 +1035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambhunute",
-        "gloss": "O you praised by Śambhu (source of well-being), a name of Śiva",
+        "gloss": "O you praised by the source of well-being; Śambhu, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

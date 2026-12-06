@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Guru",
     "Kṛṣṇa"
   ],
   "searchAliases": [
@@ -79,7 +78,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -91,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyām",
-        "gloss": "the dark-hued one; epithet of Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

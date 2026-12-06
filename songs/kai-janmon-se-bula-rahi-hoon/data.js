@@ -1980,7 +1980,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvatī",
-        "gloss": "Goddess; Divine Mother",
+        "gloss": "blessed one; Divine Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2569,7 +2569,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "lion-riding Goddess; one who rides lions",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2640,7 +2640,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "lion-riding Goddess; one who rides lions",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }

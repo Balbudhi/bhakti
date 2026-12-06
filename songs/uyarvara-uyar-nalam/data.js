@@ -11,7 +11,8 @@ window.SONG_META = {
   "subjectTags": [
     "Viṣṇu",
     "Śiva",
-    "Brahmā"
+    "Brahmā",
+    "Nammāḻvār"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=9LdvFUOSTQ8",
   "searchAliases": [
@@ -2244,7 +2245,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "araṉ",
-        "gloss": "Śiva in his destroying role"
+        "gloss": "destroyer; Śiva"
       },
       {
         "roman": "ayaṉ",
@@ -3454,7 +3455,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "āḻvār",
-        "gloss": "the poet-saint Nammāḻvār, honoured as immersed in devotion"
+        "gloss": "immersed in devotion; poet-saint Nammāḻvār"
       },
       {
         "roman": "tiruvaṭikaḷē",

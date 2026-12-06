@@ -80,7 +80,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Goddess; literally she associated with the lion",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -218,7 +218,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -230,7 +230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -302,7 +302,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -434,7 +434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -578,7 +578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -638,7 +638,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -650,7 +650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -722,7 +722,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -734,7 +734,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -806,7 +806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -902,7 +902,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -914,7 +914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1010,7 +1010,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1022,7 +1022,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1106,7 +1106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1118,7 +1118,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1562,7 +1562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother, the Goddess addressed here",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1658,7 +1658,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother, the Goddess addressed here",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1718,13 +1718,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother, the Goddess addressed here",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavatī",
-        "gloss": "possessing divine excellence; Bhagavatī, the revered Goddess",
+        "gloss": "possessing divine excellence; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1898,13 +1898,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Goddess; literally she associated with the lion",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagajananī",
-        "gloss": "Mother of the world; jagat world + jananī mother",
+        "gloss": "Mother of the World",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1994,13 +1994,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Goddess; literally she associated with the lion",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagajananī",
-        "gloss": "Mother of the world; jagat world + jananī mother",
+        "gloss": "Mother of the World",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2342,13 +2342,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Goddess; literally she associated with the lion",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagajananī",
-        "gloss": "Mother of the world; jagat world + jananī mother",
+        "gloss": "Mother of the World",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2450,7 +2450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2462,7 +2462,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2558,7 +2558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2570,7 +2570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2648,7 +2648,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇo",
-        "gloss": "of Viṣṇu; regional Vaiṣṇavī form, the Goddess of the Vaiṣṇo Devī shrine",
+        "gloss": "belonging to Viṣṇu; Goddess of the Vaiṣṇo Devī shrine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2666,7 +2666,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambe",
-        "gloss": "O Mother; Ambā, the Goddess addressed here",
+        "gloss": "O Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2768,7 +2768,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇo",
-        "gloss": "of Viṣṇu; regional Vaiṣṇavī form, the Goddess of the Vaiṣṇo Devī shrine",
+        "gloss": "belonging to Viṣṇu; Goddess of the Vaiṣṇo Devī shrine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2786,7 +2786,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambe",
-        "gloss": "O Mother; Ambā, the Goddess addressed here",
+        "gloss": "O Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3122,7 +3122,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3134,7 +3134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3230,7 +3230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3242,7 +3242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3878,7 +3878,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3890,7 +3890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3986,7 +3986,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3998,7 +3998,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4094,7 +4094,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "the all-pervading deity; Viṣṇu, here attending the Goddess",
+        "gloss": "all-pervading one; attendant of the Goddess; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4214,7 +4214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "the all-pervading deity; Viṣṇu, here attending the Goddess",
+        "gloss": "all-pervading one; attendant of the Goddess; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4322,7 +4322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmā",
-        "gloss": "the creator deity; Brahmā, here reciting the Vedas",
+        "gloss": "Creator; reciter of the Vedas; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4442,7 +4442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmā",
-        "gloss": "the creator deity; Brahmā, here reciting the Vedas",
+        "gloss": "Creator; reciter of the Vedas; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4538,7 +4538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4550,7 +4550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4646,7 +4646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4658,7 +4658,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5474,7 +5474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5486,7 +5486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5594,7 +5594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5606,7 +5606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5678,7 +5678,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5690,7 +5690,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5762,7 +5762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5774,7 +5774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5834,7 +5834,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess addressed here",
+        "gloss": "O inaccessible one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5846,7 +5846,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, a name of the Goddess",
+        "gloss": "consort of Bhava (Śiva); Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }

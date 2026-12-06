@@ -119,7 +119,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nandalālā",
-        "gloss": "son of Nanda / Nandalala"
+        "gloss": "Nanda’s beloved son; Kṛṣṇa"
       },
       {
         "roman": "mere",
@@ -395,7 +395,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "manomohana",
-        "gloss": "Mind-Enchanter / Manmohana"
+        "gloss": "enchanter of the mind; Kṛṣṇa"
       },
       {
         "roman": "mana",

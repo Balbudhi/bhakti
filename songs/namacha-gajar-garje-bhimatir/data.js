@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harī",
-        "gloss": "Viṣṇu/Kṛṣṇa, here identified with Viṭṭhal; Hari is the remover of evil and sin."
+        "gloss": "remover of evil and sin; Viṭṭhala; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "viṭṭhal",
@@ -1001,7 +1001,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the great god who here venerates the dust of Viṭṭhal’s feet; Śiva means “auspicious” or “beneficent”."
+        "gloss": "auspicious one; devotee of Viṭṭhala’s feet; Śiva"
       },
       {
         "roman": "vandī",
@@ -1033,7 +1033,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiv",
-        "gloss": "the great god who here venerates the dust of Viṭṭhal’s feet; Śiva means “auspicious” or “beneficent”."
+        "gloss": "auspicious one; devotee of Viṭṭhala’s feet; Śiva"
       },
       {
         "roman": "vandī",

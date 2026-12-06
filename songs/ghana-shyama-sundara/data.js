@@ -55,7 +55,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O dark one like a raincloud",
+        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -120,7 +120,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O cloud-dark one",
+        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīdharā",
-        "gloss": "O bearer of Shri",
+        "gloss": "O bearer of Śrī (Lakṣmī); Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -215,7 +215,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Kṛṣṇa, the dark-hued one, invoked here as mountain-lifter and flute-bearer",
+        "gloss": "dark-hued one; mountain-lifter and flute-bearer; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhārī",
-        "gloss": "uplifter of the mountain",
+        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Kṛṣṇa, the dark-hued one, invoked here as mountain-lifter and flute-bearer",
+        "gloss": "dark-hued one; mountain-lifter and flute-bearer; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -363,7 +363,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O cloud-dark one",
+        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1271,7 +1271,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhara",
-        "gloss": "uplifter of the mountain",
+        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1401,7 +1401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaṁśīdhara",
-        "gloss": "flute-bearer / Krishna",
+        "gloss": "flute-bearer; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1430,7 +1430,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O cloud-dark one",
+        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

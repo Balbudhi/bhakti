@@ -410,7 +410,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "siyārām",
-        "gloss": "Sita and Rama; Sītā means “furrow”; Rāma means “delightful”",
+        "gloss": "furrow-born one and delightful one; Divine Couple; Sītā and Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -611,7 +611,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avadh",
-        "gloss": "Ayodhya",
+        "gloss": "Rāma’s royal city; Ayodhyā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -930,7 +930,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -13,7 +13,15 @@ window.SONG_META = {
     "Śiva",
     "Hanumān",
     "Viṣṇu",
-    "Brahmā"
+    "Brahmā",
+    "Candra",
+    "Sūrya",
+    "Sanaka",
+    "Sanandana",
+    "Prahlāda",
+    "Nārada",
+    "Tumburu",
+    "Śuka"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=hIQPVd9HeiM",
   "searchAliases": [
@@ -875,7 +883,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Hari, the sustaining Lord Viṣṇu, remover of evil and sin"
+        "gloss": "remover of evil and sin; Sustaining Lord; Viṣṇu"
       },
       {
         "roman": "guṇa",
@@ -1393,7 +1401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghuvara",
-        "gloss": "best of Raghu’s descendants; address to Rāma"
+        "gloss": "best of Raghu’s descendants; Rāma"
       },
       {
         "roman": "nīyeḍa",
@@ -1779,11 +1787,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhara",
-        "gloss": "bearer; the whole is an epithet of Śiva"
+        "gloss": "bearer; the whole compound describes Śiva"
       },
       {
         "roman": "śuka",
-        "gloss": "the sage who narrates the Bhāgavata"
+        "gloss": "parrot; sage who narrates the Bhāgavata; Śuka"
       },
       {
         "roman": "sarōja",
@@ -2125,7 +2133,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiv",
-        "gloss": "worship of Śiva, the auspicious one; śiva, joined a + ā"
+        "gloss": "worship of the auspicious one; Śiva; joined a + ā"
       },
       {
         "roman": "ādi",
@@ -2327,7 +2335,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tyāgarāj",
-        "gloss": "Tyāgarāja, the poet; joined a + ā"
+        "gloss": "king of renunciation; poet Tyāgarāja"
       },
       {
         "roman": "āptulaina",
@@ -2455,7 +2463,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful lord"
+        "gloss": "delightful Lord; Rāma"
       },
       {
         "roman": "bhaktuḍaina",
@@ -2463,7 +2471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tyāgarāja",
-        "gloss": "Tyāgarāja, the poet"
+        "gloss": "king of renunciation; poet Tyāgarāja"
       },
       {
         "roman": "nutuni",

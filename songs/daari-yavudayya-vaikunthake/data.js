@@ -344,7 +344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "O Nārāyaṇa, Lord Viṣṇu, refuge of living beings, who rests upon the primordial waters"
+        "gloss": "O refuge of living beings; resting upon the primordial waters; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -504,7 +504,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "O Nārāyaṇa, Lord Viṣṇu, refuge of living beings, who rests upon the primordial waters"
+        "gloss": "O refuge of living beings; resting upon the primordial waters; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -630,11 +630,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandara",
-        "gloss": "Purandara, destroyer of strongholds; part of the deity-name Purandara Viṭṭhala used in the poet’s signature"
+        "gloss": "destroyer of strongholds; poet’s signature Purandara Viṭṭhala"
       },
       {
         "roman": "viṭhṭhala",
-        "gloss": "the deity Viṭṭhala, a form of Viṣṇu"
+        "gloss": "Divine Lord; Viṭṭhala; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -684,7 +684,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "O Nārāyaṇa, Lord Viṣṇu, refuge of living beings, who rests upon the primordial waters"
+        "gloss": "O refuge of living beings; resting upon the primordial waters; Viṣṇu"
       }
     ],
     "sourceWords": [

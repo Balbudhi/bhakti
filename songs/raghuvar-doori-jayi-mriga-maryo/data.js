@@ -11,8 +11,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Viṣṇu",
     "Sītā",
+    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -280,7 +280,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana (called out), Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "O one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -292,7 +292,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +457,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "prānanātha",
-        "gloss": "lord of my life; my beloved husband, Rāma (Sītā is speaking)",
+        "gloss": "Lord of My Life; Sītā’s beloved husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -546,7 +546,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -570,7 +570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sīya",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -777,7 +777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānakī",
-        "gloss": "Sita, daughter of Janaka",
+        "gloss": "Janaka’s daughter; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },

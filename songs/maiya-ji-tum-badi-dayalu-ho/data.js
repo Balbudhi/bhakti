@@ -324,7 +324,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ambe",
-        "gloss": "Ambā (Mother), a name of Durgā; here addressed as Mother",
+        "gloss": "O Mother; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1872,7 +1872,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambe",
-        "gloss": "Ambā (Mother), a name of Durgā; here addressed as Mother",
+        "gloss": "O Mother; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },

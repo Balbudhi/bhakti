@@ -39,7 +39,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       }
     ],
     "sourceWords": [
@@ -59,7 +59,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "ko",
@@ -71,7 +71,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "ko",
@@ -129,7 +129,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "nām",
@@ -179,7 +179,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "se",
@@ -191,7 +191,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "se",
@@ -249,7 +249,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "dharāye",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "nām",
@@ -409,7 +409,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "ke",
@@ -649,7 +649,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "bhajan",
@@ -909,7 +909,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "the king of Raghu’s lineage praised here; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; King of Raghu’s lineage; Rāma"
       },
       {
         "roman": "milan",

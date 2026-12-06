@@ -15,8 +15,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "translationStatus": "reviewed",
   "sourceStatus": "reviewed",
@@ -92,7 +91,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṅ",
-        "gloss": "Sāī, the revered master whose name is invoked here"
+        "gloss": "revered Master; Sāī"
       },
       {
         "roman": "kā",

@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Viṣṇu"
   ],
   "searchAliases": [
@@ -375,7 +374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the indwelling Lord who removes evil and suffering"
+        "gloss": "remover of evil and suffering; Divine Presence within and everywhere; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "base",
@@ -749,7 +748,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Vāhigurū",
-        "gloss": "the wondrous divine guide; a Sikh invocation of the divine"
+        "gloss": "wondrous enlightener; Divine Guide"
       }
     ],
     "nameTable": false,

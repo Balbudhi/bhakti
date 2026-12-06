@@ -47,7 +47,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess addressed with familial devotion"
+        "gloss": "Mother; Goddess"
       }
     ],
     "sourceWords": [
@@ -77,11 +77,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess addressed with familial devotion"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the repeated call to the goddess"
+        "gloss": "Mother; Goddess"
       }
     ],
     "sourceWords": [
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess addressed with familial devotion"
+        "gloss": "Mother; Goddess"
       }
     ],
     "sourceWords": [
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess worshipped here"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "kī",
@@ -695,7 +695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess addressed devotionally"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "ke",
@@ -825,7 +825,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess worshipped"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "ke",
@@ -1005,11 +1005,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; devotional familial title"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "bhagvatī",
-        "gloss": "the blessed Goddess; title of the deity"
+        "gloss": "blessed one; Goddess"
       },
       {
         "roman": "āp",
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Goddess; devotional title of the Mother"
+        "gloss": "lion-rider; Mother Goddess"
       },
       {
         "roman": "kā",
@@ -1453,7 +1453,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess as a loving parent"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "kā",
@@ -1533,7 +1533,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; affectionate term for the goddess"
+        "gloss": "dear Mother; Goddess"
       },
       {
         "roman": "se",
@@ -1755,7 +1755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; the compassionate goddess"
+        "gloss": "dear Mother; Goddess"
       },
       {
         "roman": "ne",
@@ -1831,7 +1831,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; the compassionate goddess"
+        "gloss": "dear Mother; Goddess"
       },
       {
         "roman": "ne",
@@ -2035,7 +2035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; the goddess"
+        "gloss": "dear Mother; Goddess"
       },
       {
         "roman": "ke",
@@ -2131,7 +2131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; the goddess"
+        "gloss": "dear Mother; Goddess"
       },
       {
         "roman": "ke",
@@ -2853,7 +2853,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess trusted with grief"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "se",
@@ -2937,7 +2937,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; the goddess trusted with grief"
+        "gloss": "Mother; Goddess"
       },
       {
         "roman": "se",

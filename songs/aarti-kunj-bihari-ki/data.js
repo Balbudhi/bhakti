@@ -12,8 +12,8 @@ window.SONG_META = {
   "subjectTags": [
     "Kṛṣṇa",
     "Śakti",
-    "Guru",
-    "Rādhā"
+    "Rādhā",
+    "Gaṅgā"
   ],
   "searchAliases": [
     "Krshna",
@@ -170,7 +170,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "devakī",
-        "gloss": "Devakī, Kṛṣṇa’s mother",
+        "gloss": "daughter of Devaka; Kṛṣṇa’s mother; Devakī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -188,7 +188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇaṁ",
-        "gloss": "to Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "to the dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -301,13 +301,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of the demon Mura",
+        "gloss": "slayer of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -585,7 +585,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nanda",
-        "gloss": "Kṛṣṇa's foster-father",
+        "gloss": "joy; Kṛṣṇa’s foster father; Nanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -692,7 +692,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rādhikā",
-        "gloss": "Kṛṣṇa's beloved and devotee; Rādhā means “success” or “prosperity”",
+        "gloss": "prosperity; Kṛṣṇa’s Beloved; Rādhikā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bihārī",
-        "gloss": "playful dweller (Bihari)",
+        "gloss": "playful dweller; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -728,13 +728,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura",
+        "gloss": "slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -870,7 +870,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rādhikā",
-        "gloss": "Kṛṣṇa's beloved and devotee; Rādhā means “success” or “prosperity”",
+        "gloss": "prosperity; Kṛṣṇa’s Beloved; Rādhikā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -959,13 +959,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "banamālī,",
-        "gloss": "wearer of a forest-flower garland; epithet of Kṛṣṇa",
+        "gloss": "wearer of a forest-flower garland; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banamālī",
-        "gloss": "wearer of a forest-flower garland; epithet of Kṛṣṇa",
+        "gloss": "wearer of a forest-flower garland; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1161,7 +1161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāmā",
-        "gloss": "Radha; Śyāmā means “the dark-hued one”, here a name of Rādhā",
+        "gloss": "dark-hued one; Kṛṣṇa’s Beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1191,13 +1191,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura",
+        "gloss": "slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1529,7 +1529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1666,7 +1666,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banavārī",
-        "gloss": "Banawari; dweller of the forest",
+        "gloss": "forest-dweller; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1690,13 +1690,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura",
+        "gloss": "slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -39,15 +39,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "har",
-        "gloss": "the remover; a name of Śiva"
+        "gloss": "remover; Śiva"
       },
       {
         "roman": "har",
-        "gloss": "the remover; a name of Śiva"
+        "gloss": "remover; Śiva"
       },
       {
         "roman": "mahādev",
-        "gloss": "the great god, Śiva"
+        "gloss": "Great God; Śiva"
       }
     ],
     "sourceWords": [
@@ -79,35 +79,35 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiv",
-        "gloss": "the auspicious deity, addressed here as Mahādev"
+        "gloss": "auspicious one; Mahādeva; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       }
     ],
     "sourceWords": [
@@ -169,27 +169,27 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiv",
-        "gloss": "the auspicious deity, addressed here as Mahādev"
+        "gloss": "auspicious one; Mahādeva; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "śambhū",
-        "gloss": "bringer of well-being; a name of Śiva"
+        "gloss": "bringer of well-being; Śiva"
       }
     ],
     "sourceWords": [
@@ -311,7 +311,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "the great god, Śiva"
+        "gloss": "Great God; Śiva"
       }
     ],
     "sourceWords": [
@@ -415,7 +415,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "affectionate fatherly address to Śiva"
+        "gloss": "Father; affectionate address to Śiva"
       }
     ],
     "sourceWords": [
@@ -493,7 +493,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "affectionate fatherly address to Śiva"
+        "gloss": "Father; affectionate address to Śiva"
       }
     ],
     "sourceWords": [
@@ -535,11 +535,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhole",
-        "gloss": "guileless one; affectionate epithet of Śiva"
+        "gloss": "guileless one; Śiva"
       },
       {
         "roman": "śaṅkarā",
-        "gloss": "the beneficent deity, Śiva"
+        "gloss": "beneficent one; Śiva"
       }
     ],
     "sourceWords": [
@@ -647,7 +647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābājī",
-        "gloss": "respectful fatherly address to Śiva"
+        "gloss": "revered Father; Śiva"
       }
     ],
     "sourceWords": [
@@ -751,7 +751,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābājī",
-        "gloss": "respectful fatherly address to Śiva"
+        "gloss": "revered Father; Śiva"
       }
     ],
     "sourceWords": [
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābājī",
-        "gloss": "respectful fatherly address to Śiva"
+        "gloss": "revered Father; Śiva"
       }
     ],
     "sourceWords": [
@@ -961,7 +961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "the great god, Śiva"
+        "gloss": "Great God; Śiva"
       }
     ],
     "sourceWords": [

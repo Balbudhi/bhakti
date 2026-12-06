@@ -10,8 +10,7 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -242,7 +241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

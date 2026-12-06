@@ -82,7 +82,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śailasutā",
-        "gloss": "daughter of the mountain (Goddess Parvati)",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śailasutā",
-        "gloss": "daughter of the mountain (Goddess Parvati)",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -625,7 +625,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śastradhāriṇī",
-        "gloss": "wielder of weapons (feminine); armed goddess",
+        "gloss": "wielder of weapons; armed Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -678,7 +678,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇapati",
-        "gloss": "Gaṇeśa; leader and guardian of the celestial hosts",
+        "gloss": "leader of the celestial hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -737,7 +737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1074,7 +1074,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śailasutā",
-        "gloss": "daughter of the mountain (Goddess Parvati)",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

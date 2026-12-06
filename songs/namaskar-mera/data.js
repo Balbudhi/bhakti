@@ -17,7 +17,6 @@ window.SONG_META = {
     "Śakti",
     "Kālī",
     "Vaiṣṇo Devī",
-    "Guru",
     "Kṛṣṇa",
     "Śiva",
     "Hanumān",
@@ -30,7 +29,29 @@ window.SONG_META = {
     "Brahmā",
     "Sūrya",
     "Candra",
-    "Navagraha"
+    "Navagraha",
+    "Śrīpāda Vallabha",
+    "Matsyendranātha",
+    "Gorakṣanātha",
+    "Gaṅgā",
+    "Yamunā",
+    "Jñāneśvar",
+    "Nivṛttinātha",
+    "Sopānadeva",
+    "Gurū Nānak",
+    "Gajānana Mahārāja",
+    "Rāmadāsa",
+    "Jalārāma",
+    "Tukārām",
+    "Dhūnīvāle Dādājī",
+    "Mīrā",
+    "Kabīr",
+    "Tulsīdās",
+    "Ekanātha",
+    "Nityānanda",
+    "Puṇḍalīka",
+    "Oṃ",
+    "Nānā Mahārāja"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -176,7 +197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "Lord Sai (vocative)",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -282,7 +303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "Lord Sai (vocative)",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -335,7 +356,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -347,13 +368,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśā",
-        "gloss": "O Gaṇeśa, lord of Śiva’s attendant hosts and remover of obstacles",
+        "gloss": "O Lord of the attendant hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -365,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -495,7 +516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "Lord Sai (vocative/dative target of salutation)",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -548,7 +569,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -566,7 +587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -578,7 +599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "deity who preserves cosmic order",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -631,25 +652,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "Sītā, Rāma’s consort; furrow, recalling her emergence from the ploughed earth",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāla",
-        "gloss": "protector of cows; epithet of Kṛṣṇa",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇā",
-        "gloss": "O Kṛṣṇa, the dark-hued lord",
+        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -690,7 +711,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hanumāna",
-        "gloss": "Lord Hanumān, the one with prominent jaws and devoted helper of Rāma",
+        "gloss": "having prominent jaws; devoted helper of Rāma; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -749,7 +770,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dattā",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -761,7 +782,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīpāda",
-        "gloss": "Śrīpāda Vallabha, revered as an incarnation of Dattātreya",
+        "gloss": "auspicious feet; Śrīpāda Vallabha, Dattātreya’s incarnation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -808,13 +829,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "machindara",
-        "gloss": "Matsyendranath (Machhindranath)",
+        "gloss": "Lord of Fishes; Nātha teacher Matsyendranātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gorakṣanāthā",
-        "gloss": "Lord Gorakshanatha (Gorakhnath)",
+        "gloss": "O cow-protecting Lord; Nātha teacher Gorakṣanātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -867,7 +888,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tryambakeśvara",
-        "gloss": "Trimbakeshwar (the three-eyed Lord Shiva jyotirlinga)",
+        "gloss": "three-eyed Lord; Śiva of Tryambakeśvara",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -885,7 +906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahākāla",
-        "gloss": "the Great Time / Lord Shiva at Ujjain",
+        "gloss": "Great Time; Śiva of Ujjayinī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1163,7 +1184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇo",
-        "gloss": "mountain goddess worshipped at Katra",
+        "gloss": "Goddess of the Vaiṣṇo Devī shrine at Katra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1181,7 +1202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhadrakālī",
-        "gloss": "auspicious, protective Kali",
+        "gloss": "auspicious dark one; protective Goddess; Bhadrakālī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1234,7 +1255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1317,7 +1338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1329,7 +1350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1388,7 +1409,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "Durga (the unassailable mother, vocative)",
+        "gloss": "O inaccessible one; protective Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1437,7 +1458,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jñānarājā nivṛttināthā",
-    "english": "{0:Glory to }{1:Jnānarāja }{2:and Nivruttinatha,}",
+    "english": "{0:Glory to }{1:Jñānarāja }{2:and Nivṛttinātha,}",
     "words": [
       {
         "roman": "jaya",
@@ -1447,13 +1468,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jñānarājā",
-        "gloss": "King of Knowledge (Sant Dnyaneshwar)",
+        "gloss": "King of Knowledge; saint Jñāneśvara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivṛttināthā",
-        "gloss": "Sant Nivruttinath (Jnaneshwar's elder brother and guru)",
+        "gloss": "O Master of Renunciation; Jñāneśvara’s elder brother and guru; Nivṛttinātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1571,7 +1592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajānana",
-        "gloss": "the saint of Shegaon",
+        "gloss": "elephant-faced; saint Gajānana of Śegā̃v",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1618,7 +1639,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmadāsā",
-        "gloss": "Sant Ramdasa (Samarth Ramdas)",
+        "gloss": "O servant of Rāma; saint Samartha Rāmadāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1760,7 +1781,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhūnīvāle",
-        "gloss": "Dhuniwale (Dhuniwale Dadaji / keeper of the sacred fire)",
+        "gloss": "keeper of the sacred fire; Dhūnīvāle Dādājī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1902,7 +1923,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasīdāsā",
-        "gloss": "Sant Tulsidas (author of the Ramcharitmanas)",
+        "gloss": "O servant of Tulasī, the holy basil; saint Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1914,7 +1935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ekanāthā",
-        "gloss": "Sant Eknath (or Lord of Oneness)",
+        "gloss": "having one master; saint Ekanātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1961,7 +1982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nityānandā",
-        "gloss": "Bhagavan Nityananda (of Ganeshpuri)",
+        "gloss": "O eternal bliss; teacher Nityānanda of Gaṇeśpurī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2020,7 +2041,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puṇḍalīkā",
-        "gloss": "Bhakta Pundalika (the foremost devotee of Lord Vithoba)",
+        "gloss": "devotee of Viṭṭhala; Puṇḍalīka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2103,7 +2124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṇḍharīnāthā",
-        "gloss": "Lord of Pandharpur (Lord Vitthala / Vithoba)",
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2227,7 +2248,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

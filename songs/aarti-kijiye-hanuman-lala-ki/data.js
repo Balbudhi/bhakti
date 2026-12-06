@@ -13,7 +13,9 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Sītā",
-    "Śakti"
+    "Śakti",
+    "Lakṣmaṇa",
+    "Añjanā"
   ],
   "searchAliases": [
     "Hanuman",
@@ -118,7 +120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "Hanumān, the one with prominent jaws; monkey-god, son of the Wind and devoted helper of Rāma",
+        "gloss": "having prominent jaws; son of the Wind, devoted helper of Rāma; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,7 +150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of the Raghus (Rama)",
+        "gloss": "Lord of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -219,7 +221,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "Hanumān, the one with prominent jaws; monkey-god, son of the Wind and devoted helper of Rāma",
+        "gloss": "having prominent jaws; son of the Wind, devoted helper of Rāma; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -450,7 +452,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "añjanī",
-        "gloss": "Anjana (mother of Hanuman)",
+        "gloss": "mother of Hanumān; Añjanā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -545,7 +547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of the Raghus (Rama)",
+        "gloss": "Lord of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -610,7 +612,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sīya",
-        "gloss": "of Sītā, Rāma’s wife; her name means furrow, recalling her emergence from the ploughed earth",
+        "gloss": "furrow; of Rāma’s wife, Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -747,7 +749,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pavanasuta",
-        "gloss": "son of the Wind (Hanuman)",
+        "gloss": "son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -865,7 +867,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sītārāmajī",
-        "gloss": "honoured Sītā and Rāma: the furrow-born goddess and the delightful lord",
+        "gloss": "furrow-born and delightful; honoured Divine Couple; Sītā and Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -948,7 +950,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lakṣmaṇa",
-        "gloss": "Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1363,7 +1365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "Hanumān, the one with prominent jaws; monkey-god, son of the Wind and devoted helper of Rāma",
+        "gloss": "having prominent jaws; son of the Wind, devoted helper of Rāma; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1541,7 +1543,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumānajī",
-        "gloss": "honoured Hanumān, the one with prominent jaws and devoted helper of Rāma",
+        "gloss": "having prominent jaws; honoured helper of Rāma; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1612,7 +1614,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baikuṇṭha",
-        "gloss": "Vaikuntha (celestial realm of Vishnu)",
+        "gloss": "celestial abode of Viṣṇu; Vaikuṇṭha",
         "concept_key": "",
         "preserve_in_english": false
       },

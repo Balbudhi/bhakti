@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Guru"
+    "Rāma"
   ],
   "searchAliases": [
     "Sadho Rama Anupama Bani",
@@ -69,7 +68,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

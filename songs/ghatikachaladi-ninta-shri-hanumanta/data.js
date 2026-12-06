@@ -16,10 +16,10 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Hanumān",
-    "Narasimha",
     "Viṣṇu",
     "Viṭṭhala",
-    "Brahmā"
+    "Brahmā",
+    "Nṛsiṃha"
   ],
   "searchAliases": [
     "Ghatikacaladi Ninta Shri Hanumanta",
@@ -82,11 +82,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīhanumaṃta",
-        "gloss": "the revered Hanumān, son of the wind god; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "śrīhanumaṃta",
-        "gloss": "the revered Hanumān, repeated address; Rāma’s monkey devotee; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān"
       }
     ],
     "nameTable": false,
@@ -138,7 +138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumaṃtanu",
-        "gloss": "Hanumān, son of the wind god; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān"
       }
     ],
     "nameTable": false,
@@ -240,11 +240,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīhanumaṃta",
-        "gloss": "the revered Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "śrīhanumaṃta",
-        "gloss": "the revered Hanumān, repeated; Rāma’s monkey devotee; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "ā",
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīhanumaṃta",
-        "gloss": "the revered Hanumān, repeated; Rāma’s monkey devotee; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān"
       }
     ],
     "nameTable": false,
@@ -292,11 +292,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hanumaṃta",
-        "gloss": "Hanumān, son of the wind god; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "hanumaṃta",
-        "gloss": "Hanumān, repeated address; Rāma’s monkey devotee; Hanumān means “having prominent jaws”"
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "ghaṭikācaladi",
@@ -650,7 +650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naraharig",
-        "gloss": "to Narahari, Viṣṇu as the man-lion; dative -ge, joined e + e"
+        "gloss": "to the man-lion; Nṛsiṃha, Viṣṇu’s avatāra"
       },
       {
         "roman": "edurāgi",
@@ -838,7 +838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nābha",
-        "gloss": "naveled; the whole is an epithet of Viṣṇu"
+        "gloss": "navelled; lotus-navelled Viṣṇu"
       },
       {
         "roman": "śrī",
@@ -846,11 +846,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "puraṃdara",
-        "gloss": "Purandara, “destroyer of strongholds”; part of the poet’s signature"
+        "gloss": "destroyer of strongholds; Purandara Viṭṭhala"
       },
       {
         "roman": "viṭhalana",
-        "gloss": "of Viṭṭhala, Viṣṇu worshipped under the poet’s signature"
+        "gloss": "of Viṭṭhala; Paṇḍharpur’s form of Viṣṇu"
       }
     ],
     "nameTable": false,

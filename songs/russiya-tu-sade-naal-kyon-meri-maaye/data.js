@@ -74,7 +74,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerā̃vālī",
-        "gloss": "the lion-riding Mother; epithet of Durgā",
+        "gloss": "lion-riding Mother; Vaiṣṇo Devī",
         "sourceTokenIndex": 1
       },
       {

@@ -78,7 +78,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Durga (remover of distress)",
+        "gloss": "O remover of distress; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -320,13 +320,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -592,7 +592,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "brahmānanda",
-        "gloss": "the poet-devotee",
+        "gloss": "joy in Brahman; poet-devotee; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmānanda",
-        "gloss": "poet's signature-name",
+        "gloss": "joy in Brahman; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -710,7 +710,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "brahmānanda...",
-        "gloss": "devotee's name sung in yearning",
+        "gloss": "joy in Brahman; poet’s signature sung in yearning; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -763,13 +763,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmānanda...",
-        "gloss": "poet's signature-name",
+        "gloss": "joy in Brahman; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmānanda...",
-        "gloss": "poet's signature-name",
+        "gloss": "joy in Brahman; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -822,13 +822,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "brahmānanda...",
-        "gloss": "sung invocation",
+        "gloss": "joy in Brahman; poet’s signature sung in yearning; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmānanda",
-        "gloss": "poet's signature-name",
+        "gloss": "joy in Brahman; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },

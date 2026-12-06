@@ -13,6 +13,10 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Sītā",
+    "Lakṣmaṇa",
+    "Sugrīva",
+    "Garuḍa",
+    "Suṣeṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -719,7 +723,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "supreme Lord (Rama)",
+        "gloss": "supreme Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -808,7 +812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāmuni",
-        "gloss": "great sage (Matanga)",
+        "gloss": "great sage; Mataṅga",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -957,7 +961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "supreme Lord (Rama)",
+        "gloss": "supreme Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1076,7 +1080,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aṃgada",
-        "gloss": "Angada",
+        "gloss": "armlet; Vānara prince and Rāma’s ally; Aṅgada",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1106,7 +1110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siya",
-        "gloss": "Sita's; Rāma’s wife; Sītā means “furrow”",
+        "gloss": "of the furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1410,7 +1414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā-sudhi",
-        "gloss": "news of Sita; Sita's tidings; Rāma’s wife; Sītā means “furrow”",
+        "gloss": "news of furrow-born Sītā; Rāma’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1523,7 +1527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siya",
-        "gloss": "Sita; Rāma’s wife; Sītā means “furrow”",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1642,7 +1646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1761,7 +1765,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sīya",
-        "gloss": "Sita; Rāma’s wife; Sītā means “furrow”",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1916,7 +1920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "Lakshmana; Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2208,7 +2212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "Lakshmana; Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2446,7 +2450,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīraghunātha",
-        "gloss": "Lord Rama; master of the Raghu lineage",
+        "gloss": "revered Lord of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2571,7 +2575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khagesa",
-        "gloss": "king of birds (Garuda)",
+        "gloss": "king of birds; Garuḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2583,7 +2587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2708,7 +2712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of the Raghus (Rama)",
+        "gloss": "Lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2803,7 +2807,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "debihi",
-        "gloss": "to the Goddess (Devi)",
+        "gloss": "to the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3351,7 +3355,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },

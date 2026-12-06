@@ -14,7 +14,11 @@ window.SONG_META = {
     "Viṣṇu",
     "Śakti",
     "Kṛṣṇa",
-    "Nṛsiṃha"
+    "Nṛsiṃha",
+    "Balarāma",
+    "Subhadrā",
+    "Vimalā",
+    "Navagraha"
   ],
   "searchAliases": [
     "Jagannatha",
@@ -133,13 +137,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagannātha",
-        "gloss": "Lord of the Universe, Jagannath",
+        "gloss": "Lord of the universe; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīḷācaḷabāsī",
-        "gloss": "dweller of Nilachala (the Blue Mountain)",
+        "gloss": "dweller of the Blue Mountain; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -478,13 +482,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagābaḷiā",
-        "gloss": "Jagā and Baḷiā (Lord Jagannath and Lord Balabhadra); Jagā is Jagannātha, “lord of the world”; Baḷiā is Balabhadra, “the strong one”.",
+        "gloss": "Lord of the world and Strong One; Jagannātha and Balabhadra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subhadrāṅku",
-        "gloss": "to Goddess Subhadra; Subhadrā means “very auspicious” or “very fortunate”.",
+        "gloss": "to the very auspicious one; Subhadrā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -520,7 +524,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "O Hari, the divine Lord who removes evil and sin, invoked here as Jagannātha",
+        "gloss": "O remover of evil and sin; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -627,7 +631,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrībiṣṇuṅku",
-        "gloss": "Lord Sri Vishnu; Viṣṇu is “the all-pervading one”, present throughout creation.",
+        "gloss": "all-pervading one; blessed Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1056,7 +1060,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahābāhuṅkara",
-        "gloss": "of the Great-Armed Lord (Jagannath)",
+        "gloss": "of the Great-Armed Lord; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1639,7 +1643,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādinṛsiṁhaṅku",
-        "gloss": "Lord Adi Narasimha; Ādi means “first” or “original”; Nṛsiṃha means “man-lion”.",
+        "gloss": "Original Man-Lion; Nṛsiṃha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1663,7 +1667,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bimaḷāṅku",
-        "gloss": "to Goddess Bimala; Bimaḷā is the Odia form of Vimalā, “spotless” or “pure”.",
+        "gloss": "to the spotless one; Bimaḷā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2014,7 +2018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dārubrahmaṅku",
-        "gloss": "Darubrahma (the Supreme Reality embodied in sacred wood)",
+        "gloss": "Supreme Reality embodied in sacred wood; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2163,7 +2167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nṛsiṁhābatāra",
-        "gloss": "Narasimha incarnation (the man-lion descent)",
+        "gloss": "Man-Lion incarnation; Nṛsiṃha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2526,7 +2530,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīḷamādhabāṅku",
-        "gloss": "Lord Nilamadhaba (primordial blue form of Vishnu); Nīḷa means “blue”; Mādhava is Kṛṣṇa’s lineage-name, “descendant of Madhu”.",
+        "gloss": "blue descendant of Madhu; Nīḷamādhava; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3264,7 +3268,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāẏaṇa",
-        "gloss": "Nārāyaṇa, Lord Viṣṇu, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings; resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3276,7 +3280,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāprabhuṅku",
-        "gloss": "the Supreme Lord (Mahaprabhu)",
+        "gloss": "Supreme Lord; Mahāprabhu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3383,7 +3387,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāẏaṇa",
-        "gloss": "Nārāyaṇa, Lord Viṣṇu, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings; resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3395,7 +3399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāprabhuṅku",
-        "gloss": "the Supreme Lord (Mahaprabhu)",
+        "gloss": "Supreme Lord; Mahāprabhu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3514,7 +3518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagannātha",
-        "gloss": "Lord of the Universe, Jagannath",
+        "gloss": "Lord of the universe; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3728,7 +3732,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagannātha",
-        "gloss": "Lord of the Universe, Jagannath",
+        "gloss": "Lord of the universe; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },

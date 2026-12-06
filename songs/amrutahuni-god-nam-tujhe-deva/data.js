@@ -196,7 +196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keśavā",
-        "gloss": "O Keśava, the fine-haired one; Viṣṇu/Kṛṣṇa"
+        "gloss": "O fine-haired one; Viṣṇu/Kṛṣṇa"
       }
     ],
     "nameTable": false,

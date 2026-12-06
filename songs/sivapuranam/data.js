@@ -10,7 +10,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śiva",
-    "Guru",
     "Oṃ"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=B33RVckEmvQ",
@@ -48,7 +47,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaccivāya",
-        "gloss": "obeisance to Śiva, the auspicious one; the five-syllable salutation"
+        "gloss": "obeisance to the auspicious one; Śiva; five-syllable salutation"
       }
     ],
     "sourceWords": [
@@ -74,7 +73,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "namaccivāya",
-        "gloss": "the five-syllable salutation: obeisance to Śiva, the auspicious one"
+        "gloss": "obeisance to the auspicious one; Śiva; five-syllable salutation"
       },
       {
         "roman": "vāḻka",
@@ -224,7 +223,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "namaccivāya",
-        "gloss": "the five-syllable salutation: obeisance to Śiva, the auspicious one"
+        "gloss": "obeisance to the auspicious one; Śiva; five-syllable salutation"
       },
       {
         "roman": "vāḻka",
@@ -362,7 +361,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kurumaṇitaṉ",
-        "gloss": "the teacher who is a jewel; Śiva as the spiritual teacher"
+        "gloss": "jewel among teachers; Śiva as spiritual Teacher"
       },
       {
         "roman": "tāḷvāḻka",
@@ -599,7 +598,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piññakaṉṟaṉ",
-        "gloss": "of the one adorned with a crest of braided hair (Śiva)"
+        "gloss": "of the one crested with braided hair; Śiva"
       },
       {
         "roman": "peykaḻalkaḷ",
@@ -795,7 +794,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "īcaṉaṭi",
-        "gloss": "the sovereign Lord, here Śiva; sacred foot; feet"
+        "gloss": "sacred feet of the Sovereign Lord; Śiva"
       },
       {
         "roman": "pōṟṟi",
@@ -803,7 +802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "entaiyaṭi",
-        "gloss": "my father; affectionate address to Śiva; sacred foot; feet"
+        "gloss": "sacred feet of my Father; Śiva"
       },
       {
         "roman": "pōṟṟi",
@@ -853,7 +852,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civaṉcēvaṭi",
-        "gloss": "Śiva; the Auspicious One; auspicious red sacred feet"
+        "gloss": "auspicious red sacred feet of the Auspicious One; Śiva"
       },
       {
         "roman": "pōṟṟi",
@@ -903,7 +902,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nimalaṉaṭi",
-        "gloss": "the stainless one; Nirmala; sacred foot; feet"
+        "gloss": "sacred feet of the stainless one; Śiva"
       },
       {
         "roman": "pōṟṟi",
@@ -1095,7 +1094,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "civaṉavaṉeṉ",
-        "gloss": "he, Śiva, the auspicious one; that very Śiva; my"
+        "gloss": "he, the auspicious one; that very Śiva; my"
       },
       {
         "roman": "cintaiyuḷ",
@@ -1193,7 +1192,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civapurāṇan",
-        "gloss": "Civapurāṇam, this sacred lore of Śiva, the auspicious one"
+        "gloss": "sacred lore of the auspicious one; Śiva; Civapurāṇam"
       },
       {
         "roman": "taṉṉai",
@@ -1292,7 +1291,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kaṇṇutalāṉ",
-        "gloss": "the one with an eye on His forehead; Śiva"
+        "gloss": "one with an eye on his forehead; Śiva"
       },
       {
         "roman": "taṉkaruṇaik",
@@ -3801,7 +3800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civapuraṉē",
-        "gloss": "Lord of Civapuram, the divine realm of Śiva, the auspicious one"
+        "gloss": "Lord of Civapuram, the Divine Realm; auspicious Śiva"
       }
     ],
     "sourceWords": [
@@ -4927,7 +4926,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "araṉēyō",
-        "gloss": "O Araṉ, Śiva the destroyer; the Tamil form of Hara"
+        "gloss": "O destroyer; Araṉ, Śiva"
       },
       {
         "roman": "eṉṟeṉṟu",
@@ -5413,7 +5412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civapurattiṉ",
-        "gloss": "in Civapuram, the divine realm of Śiva, the auspicious one"
+        "gloss": "in Civapuram, the Divine Realm of the auspicious Śiva"
       },
       {
         "roman": "uḷḷār",
@@ -5421,7 +5420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civaṉaṭikkīḻ",
-        "gloss": "beneath the sacred feet of Śiva, the auspicious one"
+        "gloss": "beneath the sacred feet of the auspicious one; Śiva"
       }
     ],
     "sourceWords": [

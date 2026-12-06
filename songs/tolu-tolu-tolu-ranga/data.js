@@ -16,7 +16,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Kṛṣṇa",
-    "Viṭṭhala"
+    "Viṭṭhala",
+    "Nṛsiṃha"
   ],
   "searchAliases": [
     "Tōlu Tōlu Tōlu Ranga",
@@ -83,7 +84,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "the beloved deity Kṛṣṇa, addressed as Raṅga"
+        "gloss": "Beloved Lord; Raṅga, Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -141,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "the beloved deity Kṛṣṇa"
+        "gloss": "Beloved Lord; Raṅga, Kṛṣṇa"
       },
       {
         "roman": "tōḷannāḍe",
@@ -183,7 +184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bālakṛṣṇane",
-        "gloss": "O child Kṛṣṇa, the dark-hued one"
+        "gloss": "O dark-hued child; Kṛṣṇa"
       },
       {
         "roman": "tōḷannāḍe",
@@ -756,7 +757,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiśupālana",
-        "gloss": "of the king slain by Kṛṣṇa after his insults"
+        "gloss": "of the child-protector; king slain by Kṛṣṇa after his insults; Śiśupāla"
       },
       {
         "roman": "śira",
@@ -968,7 +969,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "arjuna",
-        "gloss": "the Pāṇḍava archer, whose chariot is meant"
+        "gloss": "fair one; Pāṇḍava archer whose chariot Kṛṣṇa drives; Arjuna"
       },
       {
         "roman": "rathake",
@@ -1228,7 +1229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prahlādana",
-        "gloss": "the child devotee, son of Hiraṇyakaśipu"
+        "gloss": "of the joyful one; child devotee and Hiraṇyakaśipu’s son; Prahlāda"
       },
       {
         "roman": "kāyda",
@@ -1368,7 +1369,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukhatīrthara",
-        "gloss": "of the teacher Sukhatīrtha, an epithet associated with Ānandatīrtha/Madhva"
+        "gloss": "of the teacher Sukhatīrtha; Ānandatīrtha, Madhva"
       },
       {
         "roman": "pati",
@@ -1376,7 +1377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandaraviṭhala",
-        "gloss": "Purandara Viṭṭhala, the deity addressed in Purandaradāsa’s signature; Purandara is destroyer of strongholds"
+        "gloss": "destroyer of strongholds; Purandaradāsa’s signature deity; Purandara Viṭṭhala"
       },
       {
         "roman": "tōḷann",

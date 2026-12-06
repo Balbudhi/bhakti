@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -205,7 +204,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -382,7 +381,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -582,7 +581,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -759,7 +758,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -936,7 +935,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1125,7 +1124,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1237,7 +1236,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord / spiritual master (Sai)",
+        "gloss": "Lord and spiritual Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -239,7 +239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piyā",
-        "gloss": "beloved; the divine beloved addressed in the language of love",
+        "gloss": "Beloved; Divine Beloved addressed in the language of love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piyā",
-        "gloss": "beloved; the divine beloved addressed in the language of love",
+        "gloss": "Beloved; Divine Beloved addressed in the language of love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2561,7 +2561,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhib",
-        "gloss": "Master; the divine beloved whose bed awaits in the boundless plain",
+        "gloss": "Master; Divine Beloved whose bed awaits in the boundless plain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2716,7 +2716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhib",
-        "gloss": "Master; the divine beloved whose bed awaits in the boundless plain",
+        "gloss": "Master; Divine Beloved whose bed awaits in the boundless plain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2811,7 +2811,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dharmadās",
-        "gloss": "disciple of Kabīr",
+        "gloss": "servant of righteousness; Kabīr’s disciple; Dharmadās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2978,7 +2978,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dharmadās",
-        "gloss": "one whose service is to dharma; Kabīr’s disciple and named addressee",
+        "gloss": "servant of righteousness; Kabīr’s disciple and addressee; Dharmadās",
         "concept_key": "",
         "preserve_in_english": false
       },

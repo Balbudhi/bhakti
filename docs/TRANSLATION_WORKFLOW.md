@@ -1,25 +1,22 @@
 # Translation and library review workflow
 
-Reference for the older model pipeline. The procedure for adding or revising a song is
-`docs/ADD_A_SONG.md`; do not read this file to add a song.
+Reference for the older model pipeline. [ADD_A_SONG.md](ADD_A_SONG.md) is the
+maintained editorial authority and ordinary song procedure. Its current translation,
+popup, language-evidence and subject-tag rules govern this pipeline too. The dated
+experiments below retain their original scope; do not treat them as current editorial
+instructions or read this file as a prerequisite to adding a song.
 
 ## Contextual names and completed poetic English
 
-Shared translation policy 11 preserves a divine name's evidenced meaning,
-relevant cultural identity and contextual devotional force. Sikh, Sant or Sufi
-classification does not erase an invoked form or image; all-pervasion does not
-exclude a named divine form. The whole passage determines the explanation,
-without inventing an unexpressed incarnation narrative. Public popups speak
-directly from within the tradition; derivation disputes and research labels
-belong in private evidence.
-
-Read the completed English as poetry as well as checking its word map. An
-accurate lexical paraphrase can still weaken a direct identity, lose an image or
-obscure agency. The 25 October contextual-name instructions supersede the earlier
-generic-Lord substitutions. See the current
-[poetic repair task](LIBRARY_REPAIR_TASKS.md) for the reopened sarūp reading,
-library coverage, independently adjudicated changes and remaining work. Passing
-prompt, cache or mapping tests does not establish linguistic accuracy.
+Shared translation policy 12 implements the current
+[name-popup rules](ADD_A_SONG.md#names-and-popups) and
+[translation rules](ADD_A_SONG.md#2-the-translation). Keep that prompt aligned
+with the editorial authority: evidenced meaning, contextual referent, concise
+semicolon ordering, preserved proper names and readable source-faithful English.
+The [translation review section](ADD_A_SONG.md#translation-review-and-records)
+defines what review states establish; the [repair record](LIBRARY_REPAIR_TASKS.md)
+documents actual findings and remaining work. Passing prompt, cache or mapping
+tests does not establish linguistic accuracy.
 
 ## Recording selection and listener preference
 
@@ -461,8 +458,9 @@ and independent review. This is distinct from unresolved source meaning, and
 missing dictionary coverage alone is insufficient. Genuine
 names may remain, with their evidenced literal/traditional meaning and referent
 explained on click. Unknown etymology is not invented. Existing owner English is
-still protected. Shared prompt policy version 9 states these rules and explicitly
-checks inflection, adjectival relationships and connotations, and compound meaning.
+still protected. These rules were introduced in policy version 9 and remain in
+current policy version 12. The maintained editorial rule is in
+[Language and source evidence](ADD_A_SONG.md#language-and-source-evidence).
 
 Retention is a wording decision after source meaning has been established.
 The glossary still explains the source in English; its legacy

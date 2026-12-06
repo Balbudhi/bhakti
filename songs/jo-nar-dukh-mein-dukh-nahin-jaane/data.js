@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Kṛṣṇa",
     "Nirguṇa",
     "Viṣṇu"
@@ -934,7 +933,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "braham",
-        "gloss": "Brahman: the vast or great; the supreme divine reality.",
+        "gloss": "the vast or great; supreme Divine Reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1390,7 +1389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gobind",
-        "gloss": "Gobind (Govinda), a name of Kṛṣṇa/Viṣṇu, used here for the divine Lord: finder and sustainer of the earth, keeper of cattle, known through sacred speech",
+        "gloss": "finder and sustainer of the earth, keeper of cattle; Divine Lord; Govinda, Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -54,7 +54,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Śiva; the auspicious one"
+        "gloss": "to the auspicious one; Śiva"
       }
     ],
     "sourceWords": [
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manobhūta",
-        "gloss": "Kāma, the god of desire; “mind-born”"
+        "gloss": "mind-born one; God of Desire; Kāma"
       },
       {
         "roman": "koṭi",
@@ -1111,7 +1111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "Bhavānī, the goddess, consort of Bhava (Śiva)"
+        "gloss": "consort of Bhava (Śiva); Goddess; Pārvatī"
       },
       {
         "roman": "patiṃ",
@@ -1247,7 +1247,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārī",
-        "gloss": "enemy; ari, a name of Śiva"
+        "gloss": "enemy; Śiva; compound member"
       }
     ],
     "sourceWords": [
@@ -1451,7 +1451,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umā",
-        "gloss": "the goddess Umā, Śiva’s consort"
+        "gloss": "consort of Śiva; Goddess; Umā"
       },
       {
         "roman": "nātha",
@@ -1729,7 +1729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambhu",
-        "gloss": "the beneficent Lord"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "tubhyam",
@@ -1853,7 +1853,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambho",
-        "gloss": "O Śambhu, Śiva; Śambhu means “bringing happiness or well-being”"
+        "gloss": "O bringer of well-being; Śiva"
       }
     ],
     "sourceWords": [
@@ -1933,7 +1933,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rudr",
-        "gloss": "Rudra, a name of Śiva; joined a + a"
+        "gloss": "roaring one; Śiva"
       },
       {
         "roman": "āṣṭakam",
@@ -1953,7 +1953,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "Hara, Śiva; Hara means “the remover” or “destroyer”"
+        "gloss": "remover; destroyer; Śiva"
       },
       {
         "roman": "toṣaye",
@@ -2033,7 +2033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambhuḥ",
-        "gloss": "Śambhu, the beneficent Lord"
+        "gloss": "bringer of well-being; Śiva"
       },
       {
         "roman": "prasīdati",

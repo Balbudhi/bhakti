@@ -54,7 +54,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rām...",
-        "gloss": "Rāma, the delightful Lord; a name of the Divine",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -83,7 +83,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rām...",
-        "gloss": "Rāma, the delightful Lord; a name of the Divine",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -112,7 +112,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rām...",
-        "gloss": "Rāma, the delightful Lord; a name of the Divine",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -17,7 +17,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Kṛṣṇa",
     "Viṣṇu",
     "Śiva",
@@ -171,15 +170,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭh",
-        "gloss": "throat; the blue-throated divine epithet associated with Śiva"
+        "gloss": "throat; with nīl, blue-throated; Śiva"
       },
       {
         "roman": "Narhari",
-        "gloss": "the man-lion form of Viṣṇu, invoked as a divine name"
+        "gloss": "man-lion; Divine Protector; Nṛsiṃha, Viṣṇu"
       },
       {
         "roman": "Nārāyaṇ",
-        "gloss": "Nārāyaṇa, a name of Viṣṇu, invoked here as the divine protector: refuge of living beings, who rests upon the primordial waters"
+        "gloss": "refuge of living beings; resting upon primordial waters; Nārāyaṇa/Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -221,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Banvārī",
-        "gloss": "the forest-garlanded one, an epithet of Kṛṣṇa"
+        "gloss": "forest-garlanded one; Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -361,7 +360,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mādhav",
-        "gloss": "the Lord of Lakṣmī, an epithet of Viṣṇu"
+        "gloss": "Lord of Mā, Lakṣmī; Viṣṇu"
       },
       {
         "roman": "mahā",
@@ -373,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Madhu",
-        "gloss": "the demon Madhu"
+        "gloss": "sweetness, honey; demon slain by Viṣṇu; Madhu"
       },
       {
         "roman": "mardan",
@@ -415,11 +414,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mukand",
-        "gloss": "the giver of liberation; Mukunda, an epithet of Viṣṇu and Kṛṣṇa"
+        "gloss": "giver of liberation; Mukunda, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "Murārī",
-        "gloss": "Murāri, the enemy of the demon Mura; an epithet of Kṛṣṇa"
+        "gloss": "enemy of Mura; Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -787,7 +786,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Vāhigurū",
-        "gloss": "the wondrous divine guide; a Sikh invocation of the divine"
+        "gloss": "wondrous enlightener; Divine Guide"
       }
     ],
     "nameTable": false,

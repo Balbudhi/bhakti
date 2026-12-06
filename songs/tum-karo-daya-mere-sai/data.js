@@ -324,7 +324,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Govid",
-        "gloss": "Govind, the divine Lord, finder and sustainer of the earth; also Kṛṣṇa, the cowherd Lord"
+        "gloss": "finder and sustainer of the earth, keeper of cattle; Divine Lord; Govinda, Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "jas",
@@ -1386,7 +1386,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "the shared poetic signature used here by Gurū Arjan"
+        "gloss": "shared poetic signature; Gurū Arjan"
       },
       {
         "roman": "tripat",

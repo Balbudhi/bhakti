@@ -104,7 +104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -116,7 +116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -187,7 +187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -199,7 +199,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -299,7 +299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -340,7 +340,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -352,7 +352,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -411,7 +411,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -441,7 +441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -524,7 +524,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -536,13 +536,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -578,7 +578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -667,7 +667,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhi",
-        "gloss": "of spiritual attainment (or Siddhi, his consort)",
+        "gloss": "of spiritual attainment; Siddhi, Gaṇeśa’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -832,7 +832,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijā",
-        "gloss": "“mountain-born”; epithet of Pārvatī",
+        "gloss": "mountain-born; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1098,7 +1098,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1134,7 +1134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1146,7 +1146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1169,7 +1169,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gaṇeśa",
-        "gloss": "elephant-headed remover of obstacles; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups.",
+        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }

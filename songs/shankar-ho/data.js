@@ -356,7 +356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Lord / Blessed One",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -673,7 +673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkar",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -868,7 +868,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkar",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -939,7 +939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkar",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -992,7 +992,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bholenāth",
-        "gloss": "Lord of the simple/innocent",
+        "gloss": "simple-hearted Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1306,7 +1306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkar",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1365,7 +1365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkar",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

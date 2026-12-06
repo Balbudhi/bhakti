@@ -19,10 +19,8 @@ window.SONG_META = {
     "Śakti",
     "Vaiṣṇo Devī",
     "Kālī",
-    "Viṣṇu",
-    "Śiva",
     "Brahmā",
-    "Indra"
+    "Pārvatī"
   ],
   "searchAliases": [
     "Meri Dati Daya Har Ik Te Kardi E",
@@ -84,7 +82,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śerā̃vālī",
-        "gloss": "the lion-riding Goddess; literally she of the lions",
+        "gloss": "she of the lions; Lion-riding Mother",
         "sourceTokenIndex": 1
       },
       {
@@ -424,7 +422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, the Mother Goddess",
+        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
         "sourceTokenIndex": 3
       },
       {
@@ -613,7 +611,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, the Mother Goddess",
+        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
         "sourceTokenIndex": 3
       },
       {
@@ -802,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, the Mother Goddess",
+        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
         "sourceTokenIndex": 3
       },
       {
@@ -1070,7 +1068,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumārī,",
-        "gloss": "maiden; unmarried girl, here the Goddess’s epithet",
+        "gloss": "maiden; Mother Goddess",
         "sourceTokenIndex": 3
       },
       {
@@ -1085,12 +1083,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "javālā",
-        "gloss": "flame; here the Goddess in her flame form",
+        "gloss": "flame; Mother Goddess",
         "sourceTokenIndex": 6
       },
       {
         "roman": "Mahākālī",
-        "gloss": "the Great Dark One; Mahākālī, the Goddess",
+        "gloss": "great dark one; Mahākālī",
         "sourceTokenIndex": 7
       }
     ],
@@ -1170,7 +1168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumārī,",
-        "gloss": "maiden; unmarried girl, here the Goddess’s epithet",
+        "gloss": "maiden; Mother Goddess",
         "sourceTokenIndex": 3
       },
       {
@@ -1185,12 +1183,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "javālā",
-        "gloss": "flame; here the Goddess in her flame form",
+        "gloss": "flame; Mother Goddess",
         "sourceTokenIndex": 6
       },
       {
         "roman": "Mahākālī",
-        "gloss": "the Great Dark One; Mahākālī, the Goddess",
+        "gloss": "great dark one; Mahākālī",
         "sourceTokenIndex": 7
       }
     ],
@@ -1804,7 +1802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śaṅkar",
-        "gloss": "bringer of well-being; Śaṅkara, a name of Śiva",
+        "gloss": "giver of well-being; Śiva",
         "sourceTokenIndex": 1
       },
       {
@@ -1915,7 +1913,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śaṅkar",
-        "gloss": "bringer of well-being; Śaṅkara, a name of Śiva",
+        "gloss": "giver of well-being; Śiva",
         "sourceTokenIndex": 2
       },
       {
@@ -4363,7 +4361,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Caman",
-        "gloss": "a name used in address here; the name literally means garden",
+        "gloss": "garden; Caman, the name addressed",
         "sourceTokenIndex": 0
       },
       {
@@ -4383,7 +4381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Caman",
-        "gloss": "a name used in address here; the name literally means garden",
+        "gloss": "garden; Caman, the name addressed",
         "sourceTokenIndex": 0
       },
       {
@@ -4403,7 +4401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Caman",
-        "gloss": "a name used in address here; the name literally means garden",
+        "gloss": "garden; Caman, the name addressed",
         "sourceTokenIndex": 0
       },
       {
@@ -4486,7 +4484,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, the Mother Goddess",
+        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
         "sourceTokenIndex": 3
       },
       {
@@ -4575,7 +4573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Bhavānī, the Mother Goddess",
+        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
         "sourceTokenIndex": 4
       },
       {

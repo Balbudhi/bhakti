@@ -236,7 +236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kārtikeyo",
-        "gloss": "Kārttikeya, child of the Kṛttikās, his starry foster-mothers",
+        "gloss": "child of the Kṛttikā foster-mothers; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,7 +408,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīskanda",
-        "gloss": "glorious Skanda, the attacker and divine commander",
+        "gloss": "glorious attacker; Divine Commander; Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -497,13 +497,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kārtikeyo",
-        "gloss": "Kārttikeya, child of the Kṛttikā foster-mothers; kārtikeyaḥ before a",
+        "gloss": "child of the Kṛttikā foster-mothers; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'gni",
-        "gloss": "Agni, the fire-god; initial a elided",
+        "gloss": "fire; Agni; initial a elided",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śaṅkara, Śiva the beneficent one",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -645,7 +645,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gāṅgeyas",
-        "gloss": "son of Gaṅgā; gāṅgeyaḥ before t",
+        "gloss": "son of Gaṅgā; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmacārī",
-        "gloss": "Kārtikeya as a practitioner of sacred discipline; brahmacārī commonly denotes a celibate student of sacred learning.",
+        "gloss": "practitioner of sacred discipline; celibate student; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -758,7 +758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umā",
-        "gloss": "the goddess Umā, Śiva’s consort",
+        "gloss": "Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -877,7 +877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guhaḥ",
-        "gloss": "Guha (the hidden one / cave dweller)",
+        "gloss": "hidden one; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1613,7 +1613,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kārtikeya",
-        "gloss": "Kārttikeya, child of the Kṛttikā foster-mothers",
+        "gloss": "child of the Kṛttikā foster-mothers; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },

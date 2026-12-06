@@ -18,7 +18,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Vaiṣṇo Devī"
+    "Vaiṣṇo Devī",
+    "Cāmuṇḍā"
   ],
   "searchAliases": [
     "Ye Mantra Hai Mã Camunda Ka",
@@ -73,7 +74,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Goddess; epithet of Durgā",
+        "gloss": "lion-rider; Mother Goddess",
         "sourceTokenIndex": 1
       },
       {
@@ -237,12 +238,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; affectionate address for the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 3
       },
       {
         "roman": "cāmuṇḍā",
-        "gloss": "the Goddess named for slaying Caṇḍa and Muṇḍa",
+        "gloss": "slayer of Caṇḍa and Muṇḍa; Goddess; Cāmuṇḍā",
         "sourceTokenIndex": 4
       },
       {
@@ -686,7 +687,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "Oṃ, the sacred syllable opening the mantra; preserve its sound",
+        "gloss": "sacred syllable Oṃ; invocation opening the mantra",
         "sourceTokenIndex": 0
       },
       {
@@ -706,7 +707,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāmuṇḍāyai",
-        "gloss": "to Cāmuṇḍā, the Goddess named for slaying Caṇḍa and Muṇḍa [dative]",
+        "gloss": "to the slayer of Caṇḍa and Muṇḍa; Goddess; Cāmuṇḍā",
         "sourceTokenIndex": 4
       },
       {

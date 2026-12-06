@@ -331,7 +331,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord revealed by the Gurū; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord revealed by the Gurū; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -481,7 +481,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord revealed by the Gurū; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -607,7 +607,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord revealed by the Gurū; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -745,7 +745,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord revealed by the Gurū; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -883,7 +883,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vāhigurū",
-        "gloss": "Vāhigurū, the wondrous divine teacher and enlightener, invoked in praise",
+        "gloss": "wondrous teacher and enlightener; Divine Guide",
         "concept_key": "",
         "preserve_in_english": false
       }

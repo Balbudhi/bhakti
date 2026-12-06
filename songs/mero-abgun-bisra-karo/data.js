@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Mero Avagun Bisra Karo",
@@ -238,7 +237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "Lord; spiritual master (Sai)",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -747,7 +746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "Lord; divine master (Sai)",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

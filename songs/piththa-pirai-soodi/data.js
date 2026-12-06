@@ -183,7 +183,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pittāp",
-        "gloss": "mad one; Śiva addressed by Sundarar’s striking epithet"
+        "gloss": "mad one; Śiva"
       },
       {
         "roman": "piṟaicūṭi",
@@ -343,7 +343,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pittāp",
-        "gloss": "mad one; Śiva addressed by Sundarar’s striking epithet"
+        "gloss": "mad one; Śiva"
       },
       {
         "roman": "piṟai",
@@ -583,7 +583,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "attā",
-        "gloss": "father; affectionate address to Śiva"
+        "gloss": "Father; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
@@ -623,7 +623,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "attā",
-        "gloss": "father; affectionate address to Śiva"
+        "gloss": "Father; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aṉṉē",
-        "gloss": "mother; maternal address to Śiva"
+        "gloss": "Mother; Śiva"
       }
     ],
     "sourceWords": [
@@ -1133,7 +1133,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aṉṉē",
-        "gloss": "mother; maternal address to Śiva"
+        "gloss": "Mother; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
@@ -2625,7 +2625,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅkai",
-        "gloss": "the Lady, Umā, Śiva’s consort"
+        "gloss": "Lady; consort of Śiva; Umā"
       },
       {
         "roman": "paṅkā",
@@ -3175,7 +3175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "attā",
-        "gloss": "father; affectionate address to Śiva"
+        "gloss": "Father; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
@@ -3355,7 +3355,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṉṉē",
-        "gloss": "mother; maternal address to Śiva"
+        "gloss": "Mother; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",

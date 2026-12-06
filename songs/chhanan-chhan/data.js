@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Kṛṣṇa",
-    "Guru"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -679,7 +678,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1028,7 +1027,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1099,7 +1098,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1756,7 +1755,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1833,7 +1832,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sai",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1851,13 +1850,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna (the dark, all-attractive divine Lord)",
+        "gloss": "dark-hued; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanhaiyā",
-        "gloss": "beloved Krishna; An affectionate name of Kṛṣṇa, whose name means “dark” or “black”.",
+        "gloss": "dark-hued; Beloved Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2259,7 +2258,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ananta",
-        "gloss": "Anant, the poet’s own name as signature; also “the Infinite”",
+        "gloss": "infinite; Anant, the poet’s signature",
         "concept_key": "",
         "preserve_in_english": false
       },

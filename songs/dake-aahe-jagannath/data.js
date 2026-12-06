@@ -126,7 +126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jagannātha",
-        "gloss": "Lord of the Universe (Jagannath)",
+        "gloss": "Lord of the Universe; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -274,7 +274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jagannātha",
-        "gloss": "Lord of the Universe (Jagannath)",
+        "gloss": "Lord of the Universe; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -475,7 +475,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mahābāhu",
-        "gloss": "Mighty-armed One (epithet of Lord Jagannath)",
+        "gloss": "mighty-armed one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },

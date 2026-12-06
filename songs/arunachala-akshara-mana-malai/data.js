@@ -17,7 +17,6 @@ window.SONG_META = {
   "subjectTags": [
     "Aruṇācala",
     "Śiva",
-    "Guru",
     "Gaṇeśa"
   ],
   "searchAliases": [
@@ -257,7 +256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇapatiyē",
-        "gloss": "leader of the gaṇas, Śiva’s attendant beings; the elephant-headed Gaṇeśa",
+        "gloss": "O leader of Śiva’s attendant hosts; elephant-headed Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -335,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civa",
-        "gloss": "the auspicious one; the deity worshipped here as the sacred hill",
+        "gloss": "auspicious one; sacred hill; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -347,7 +346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civa",
-        "gloss": "the auspicious one; the deity worshipped here as the sacred hill",
+        "gloss": "auspicious one; sacred hill; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -359,7 +358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "civa",
-        "gloss": "the auspicious one; the deity worshipped here as the sacred hill",
+        "gloss": "auspicious one; sacred hill; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3495,7 +3494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ruṇācalā",
-        "gloss": "O Aruṇācala, the red mountain, revered as Śiva",
+        "gloss": "O red mountain; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3945,7 +3944,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Civa",
-        "gloss": "the auspicious one; the deity worshipped here as the sacred hill",
+        "gloss": "auspicious one; sacred hill; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3957,7 +3956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Civa",
-        "gloss": "the auspicious one; the deity worshipped here as the sacred hill",
+        "gloss": "auspicious one; sacred hill; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3969,7 +3968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Civa",
-        "gloss": "the auspicious one; the deity worshipped here as the sacred hill",
+        "gloss": "auspicious one; sacred hill; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6488,7 +6487,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antakaṉ",
-        "gloss": "Death; Antaka, the ender of life, a name of Yama",
+        "gloss": "ender of life; Death; Yama",
         "concept_key": "",
         "preserve_in_english": false
       },

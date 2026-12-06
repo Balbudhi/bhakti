@@ -12,6 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Sītā",
+    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -63,7 +64,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -128,13 +129,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakṣmaṇa, Rāma's younger brother; Lakṣmaṇa means “endowed with auspicious marks”",
+        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -146,7 +147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1091,7 +1092,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }

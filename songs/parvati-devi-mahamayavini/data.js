@@ -58,7 +58,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -93,7 +93,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -169,7 +169,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hara",
-        "gloss": "Shiva; the destroyer of distress",
+        "gloss": "remover of distress; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -305,7 +305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nārāyaṇī",
-        "gloss": "embodied power of Narayana",
+        "gloss": "embodied power of Nārāyaṇa; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -340,7 +340,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },

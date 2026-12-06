@@ -89,7 +89,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "dark goddess Kali",
+        "gloss": "dark one; Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -195,7 +195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "dark goddess Kali",
+        "gloss": "dark one; Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -242,7 +242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "dark goddess Kali",
+        "gloss": "dark one; Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -454,7 +454,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "dark goddess Kali",
+        "gloss": "dark one; Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },

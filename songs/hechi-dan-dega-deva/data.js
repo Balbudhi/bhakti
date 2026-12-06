@@ -18,7 +18,8 @@ window.SONG_META = {
     "Viṣṇu",
     "Śakti",
     "Viṭṭhala",
-    "Lakṣmī"
+    "Lakṣmī",
+    "Rukmiṇī"
   ],
   "searchAliases": [
     "Heci Dan De Ga Deva",
@@ -94,7 +95,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pāṇḍuraṅg",
-        "gloss": "the Lord worshipped at Paṇḍharpur, Viṭṭhal"
+        "gloss": "Lord of Paṇḍharpur; Pāṇḍuraṅga, Viṭṭhala"
       },
       {
         "roman": "dhyānī",
@@ -102,7 +103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇḍuraṅg",
-        "gloss": "the Lord worshipped at Paṇḍharpur, Viṭṭhal"
+        "gloss": "Lord of Paṇḍharpur; Pāṇḍuraṅga, Viṭṭhala"
       },
       {
         "roman": "manī",
@@ -110,11 +111,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭhū",
-        "gloss": "an affectionate name of Viṭṭhal, the Lord of Paṇḍharpur"
+        "gloss": "Beloved Lord of Paṇḍharpur; Viṭṭhala"
       },
       {
         "roman": "rakhumāī",
-        "gloss": "Rakhumāī, “Mother Rukmiṇī”, Viṭṭhal’s consort; Rukmiṇī means “adorned with gold”"
+        "gloss": "gold-adorned Mother; Viṭṭhala’s consort; Rukmiṇī"
       }
     ],
     "nameTable": false,
@@ -448,7 +449,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pāṇḍuraṅg",
-        "gloss": "the Lord worshipped at Paṇḍharpur, Viṭṭhal"
+        "gloss": "Lord of Paṇḍharpur; Pāṇḍuraṅga, Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -482,7 +483,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tukā",
-        "gloss": "the poet Tukārām, using his signature name"
+        "gloss": "poet’s signature; Tukārām"
       },
       {
         "roman": "mhaṇe",

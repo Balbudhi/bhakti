@@ -136,11 +136,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       },
       {
         "roman": "rāmeti",
-        "gloss": "the quoted call “Rāma,” the delightful lord; rāma + iti, “Rāma, thus”"
+        "gloss": "“Rāma,” thus; delightful one"
       },
       {
         "roman": "garjanam",
@@ -176,7 +176,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       }
     ],
     "sourceWords": [
@@ -196,7 +196,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       },
       {
         "roman": "nām",
@@ -344,7 +344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       }
     ],
     "sourceWords": [
@@ -376,7 +376,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sītārām",
-        "gloss": "the divine couple Sītā and Rāma: the furrow-born goddess and the delightful lord"
+        "gloss": "furrow-born Sītā and delightful Rāma; Divine Couple"
       },
       {
         "roman": "jay",
@@ -388,7 +388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       },
       {
         "roman": "jay",
@@ -400,11 +400,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       },
       {
         "roman": "sītārām",
-        "gloss": "the divine couple Sītā and Rāma: the furrow-born goddess and the delightful lord"
+        "gloss": "furrow-born Sītā and delightful Rāma; Divine Couple"
       }
     ],
     "sourceWords": [
@@ -474,7 +474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bajraṅg",
-        "gloss": "Hanumān, the thunderbolt-limbed one"
+        "gloss": "thunderbolt-limbed one; Hanumān"
       },
       {
         "roman": "bāṃkā",
@@ -898,7 +898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       }
     ],
     "sourceWords": [
@@ -1006,7 +1006,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; the divine prince of Ayodhyā"
+        "gloss": "delightful one; prince of Ayodhyā; Rāma"
       },
       {
         "roman": "nām",

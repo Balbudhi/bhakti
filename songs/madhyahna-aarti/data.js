@@ -14,13 +14,14 @@ window.SONG_META = {
     "Śirḍī Sāī",
     "Rāma",
     "Viṣṇu",
-    "Guru",
     "Kṛṣṇa",
     "Lakṣmī",
     "Viṭṭhala",
     "Śakti",
     "Dattātreya",
-    "Kubera"
+    "Kubera",
+    "Śeṣa",
+    "Puṇḍalīka"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -180,7 +181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai; master Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -263,7 +264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābāñcī",
-        "gloss": "Baba's; of Baba; Bābā means “father”, a respectful address to the spiritual elder Śirḍī Sāī Bābā",
+        "gloss": "of the revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -328,7 +329,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīñcī",
-        "gloss": "of Sai; Sai's; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "of the holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -346,7 +347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābāñcī",
-        "gloss": "of Baba; Baba's; Bābā means “father”, a respectful address to the spiritual elder Śirḍī Sāī Bābā",
+        "gloss": "of the revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -447,7 +448,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramādhava",
-        "gloss": "consort of Lakshmi; Rama/Vishnu",
+        "gloss": "husband of Ramā (Lakṣmī); Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -494,13 +495,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramādhava",
-        "gloss": "consort of Lakshmi; Vishnu",
+        "gloss": "husband of Ramā (Lakṣmī); Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -518,7 +519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramādhava",
-        "gloss": "consort of Lakshmi; Vishnu",
+        "gloss": "husband of Ramā (Lakṣmī); Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -672,7 +673,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīñce",
-        "gloss": "of Sai; Sai's; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "of the holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -767,19 +768,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Kṛṣṇanātha",
-        "gloss": "Lord Krishna; Master Krishna; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -868,7 +869,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba; Bābā means “father”, a respectful address to the spiritual elder Śirḍī Sāī Bābā",
+        "gloss": "O revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -945,7 +946,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāībābā",
-        "gloss": "revered saint of Śirḍī; Sāī means “master” or “lord”; Bābā means “father”, used respectfully for a spiritual elder",
+        "gloss": "master and revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1099,7 +1100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāībābā",
-        "gloss": "revered saint of Śirḍī; Sāī means “master” or “lord”; Bābā means “father”, used respectfully for a spiritual elder",
+        "gloss": "master and revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1253,7 +1254,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraṅga,",
-        "gloss": "Śrīraṅga, Viṣṇu; at Śrīraṅgam he is worshipped as the reclining Raṅganātha",
+        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,7 +1266,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraṅga",
-        "gloss": "Śrīraṅga, Viṣṇu; at Śrīraṅgam he is worshipped as the reclining Raṅganātha",
+        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1805,7 +1806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1817,7 +1818,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2446,7 +2447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dattāvadhūtā",
-        "gloss": "O Datta Avadhuta (the liberated master)",
+        "gloss": "O given one; liberated master; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2458,7 +2459,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3411,7 +3412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3488,7 +3489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dattā",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3535,7 +3536,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3712,7 +3713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O Lord Sai; O Master Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4020,13 +4021,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāībābā",
-        "gloss": "revered saint of Śirḍī; Sāī means “master” or “lord”; Bābā means “father”, used respectfully for a spiritual elder",
+        "gloss": "master and revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramāvara",
-        "gloss": "consort of Ramā (Lakṣmī); here Viṭṭhala/Viṣṇu",
+        "gloss": "consort of Ramā (Lakṣmī); Viṭṭhala/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4073,19 +4074,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramāvara",
-        "gloss": "consort of Ramā (Lakṣmī)",
+        "gloss": "consort of Ramā (Lakṣmī); Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāībābā",
-        "gloss": "revered saint of Śirḍī; Sāī means “master” or “lord”; Bābā means “father”, used respectfully for a spiritual elder",
+        "gloss": "master and revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramāvara",
-        "gloss": "consort of Ramā (Lakṣmī)",
+        "gloss": "consort of Ramā (Lakṣmī); Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4328,7 +4329,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābāṃśī",
-        "gloss": "unto Baba; Bābā means “father”, a respectful address to the spiritual elder Śirḍī Sāī Bābā",
+        "gloss": "to the revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4381,7 +4382,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṃśī",
-        "gloss": "unto Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "to the holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4399,7 +4400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābāṃśī",
-        "gloss": "unto Baba; Bābā means “father”, a respectful address to the spiritual elder Śirḍī Sāī Bābā",
+        "gloss": "to the revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4488,7 +4489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5334,7 +5335,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇāyeti",
-        "gloss": "saying 'unto Narayana'; as unto Narayana; Nārāyaṇa is the refuge of living beings and rests upon the primordial waters",
+        "gloss": "unto the refuge of living beings, thus saying; Nārāyaṇa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5375,19 +5376,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "acyutaṃ",
-        "gloss": "the Infallible Lord (Acyuta)",
+        "gloss": "infallible one; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "keśavaṃ",
-        "gloss": "the Fine-haired Lord / Slayer of Keshi (Keshava)",
+        "gloss": "fine-haired one; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmanārāyaṇaṃ",
-        "gloss": "Viṣṇu in the form of Rāma; Rāma means “delightful”; Nārāyaṇa is the refuge of living beings and rests upon the primordial waters",
+        "gloss": "delightful; refuge of living beings; Rāma-Nārāyaṇa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5428,25 +5429,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna, the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāmodaraṃ",
-        "gloss": "Damodara, having a rope tied around his waist",
+        "gloss": "having a rope around the belly; child bound by Yaśodā; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāsudevaṃ",
-        "gloss": "son of Vasudeva; all-pervading",
+        "gloss": "son of Vasudeva; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harim",
-        "gloss": "Lord Hari; Hari is “the remover” of evil and suffering",
+        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5487,13 +5488,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīdharaṃ",
-        "gloss": "Bearer of Shri / Consort of Lakshmi (Sridhara)",
+        "gloss": "bearer of Śrī (Lakṣmī); Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mādhavaṃ",
-        "gloss": "Lord of Lakshmi (Madhava)",
+        "gloss": "consort of Śrī (Lakṣmī); Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5540,13 +5541,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jānakīnāyakaṃ",
-        "gloss": "Lord of Janaki (Sita)",
+        "gloss": "husband of Janaka’s daughter Sītā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmacandraṃ",
-        "gloss": "Ramachandra (the moon-like Rama)",
+        "gloss": "moon-like, delightful one; Rāmacandra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5617,49 +5618,49 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5724,49 +5725,49 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "O Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "O Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Hari, the divine Lord who removes evil and suffering",
+        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5813,7 +5814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5890,7 +5891,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hariḥ",
-        "gloss": "Lord Hari; Hari is “the remover” of evil and suffering",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6199,7 +6200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiśravaṇāya",
-        "gloss": "unto Vaishravana (Lord Kubera, son of Vishravas)",
+        "gloss": "to the son of Viśravas; Lord of wealth; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6329,7 +6330,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiśravaṇo",
-        "gloss": "the son of Viśravas (Kubera)",
+        "gloss": "son of Viśravas; Lord of wealth; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6364,13 +6365,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kuberāya",
-        "gloss": "to Kubera, the god of wealth and treasure",
+        "gloss": "to the God of wealth; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaiśravaṇāya",
-        "gloss": "unto the son of Viśravas",
+        "gloss": "to the son of Viśravas; Lord of wealth; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6964,13 +6965,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "Nārāyaṇa, Viṣṇu, the refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings, resting upon primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāsudevāya",
-        "gloss": "unto Vasudeva; Vāsudeva is Kṛṣṇa, the son of Vasudeva",
+        "gloss": "to the son of Vasudeva; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6988,7 +6989,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai / Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7237,7 +7238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeṣa",
-        "gloss": "the thousand-headed serpent; Śeṣa means “that which remains”",
+        "gloss": "that which remains; cosmic serpent; Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7302,7 +7303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O Lord Sai / Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7887,7 +7888,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīpremā",
-        "gloss": "unto love for Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "to love for the holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8508,7 +8509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇanāthā",
-        "gloss": "Lord Krishna; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8786,7 +8787,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8958,7 +8959,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba; Bābā means “father”, a respectful address to the spiritual elder Śirḍī Sāī Bābā",
+        "gloss": "O revered father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9763,7 +9764,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10101,7 +10102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harī",
-        "gloss": "of Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and suffering",
+        "gloss": "of the remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10403,7 +10404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātham",
-        "gloss": "Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11758,7 +11759,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmam",
-        "gloss": "Rama, accusative; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Rāma; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11912,7 +11913,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīsāīśa",
-        "gloss": "O Holy Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O revered master and Lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12263,7 +12264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saī",
-        "gloss": "Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12382,7 +12383,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāī",
-        "gloss": "of Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "of the holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12400,7 +12401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāghav",
-        "gloss": "scion of Raghu (rāghava)",
+        "gloss": "scion of Raghu; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12662,7 +12663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "O Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12846,7 +12847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "O Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13257,7 +13258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīśa",
-        "gloss": "O Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O revered master and Lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13382,7 +13383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "of Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "of the master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13746,7 +13747,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthasya",
-        "gloss": "of Lord Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "of the master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14126,7 +14127,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "O Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14203,7 +14204,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14286,7 +14287,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

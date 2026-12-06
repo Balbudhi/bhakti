@@ -9,9 +9,7 @@ window.SONG_META = {
   "languages": [
     "Hindi"
   ],
-  "subjectTags": [
-    "Rāma"
-  ],
+  "subjectTags": [],
   "searchAliases": [
     "Rama"
   ],
@@ -663,7 +661,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "brahmānanda",
-        "gloss": "the poet’s signature-name here",
+        "gloss": "bliss of Brahman; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },

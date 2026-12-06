@@ -12,7 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Guru"
+    "Allāh"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁnātha",
-        "gloss": "Lord Sai; Master Sai",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -321,19 +321,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma,",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -345,13 +345,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -463,7 +463,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁnātha",
-        "gloss": "Lord Sai",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1183,7 +1183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ,",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1207,7 +1207,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ,",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1623,7 +1623,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "allāha",
-        "gloss": "Arabic name for God",
+        "gloss": "God; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1653,7 +1653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "allāha",
-        "gloss": "Arabic name for God",
+        "gloss": "God; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1683,7 +1683,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīma",
-        "gloss": "the Merciful",
+        "gloss": "Merciful One; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1695,7 +1695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1724,13 +1724,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -65,7 +65,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "malhārī",
-        "gloss": "the slayer of Malla; a name of Khaṇḍobā"
+        "gloss": "slayer of Malla; Khaṇḍobā, Śiva"
       }
     ],
     "nameTable": false,
@@ -99,7 +99,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mhāḷasāpatī",
-        "gloss": "the husband of Mhāḷasā; a name of Khaṇḍobā"
+        "gloss": "husband of Mhāḷasā; Khaṇḍobā, Śiva"
       },
       {
         "roman": "re",
@@ -107,7 +107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "malhārī",
-        "gloss": "the slayer of Malla; a name of Khaṇḍobā"
+        "gloss": "slayer of Malla; Khaṇḍobā, Śiva"
       }
     ],
     "nameTable": false,
@@ -129,7 +129,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mhāḷasāpatī",
-        "gloss": "the husband of Mhāḷasā; a name of Khaṇḍobā"
+        "gloss": "husband of Mhāḷasā; Khaṇḍobā, Śiva"
       }
     ],
     "nameTable": false,

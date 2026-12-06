@@ -336,7 +336,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siya",
-        "gloss": "Sītā, Rāma’s wife; furrow, recalling her emergence from the ploughed earth",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -478,7 +478,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "siya",
-        "gloss": "Sītā, Rāma’s wife; furrow, recalling her emergence from the ploughed earth",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },

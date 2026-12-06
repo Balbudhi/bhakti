@@ -838,7 +838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyām",
-        "gloss": "the dark-hued one; epithet of Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -885,7 +885,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ghanaśyām",
-        "gloss": "Ghanshyam; Krishna dark as a monsoon cloud",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

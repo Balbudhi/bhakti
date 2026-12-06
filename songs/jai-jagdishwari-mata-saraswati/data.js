@@ -69,7 +69,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jagadīśvarī",
-        "gloss": "Sovereign Goddess of the universe (jagat + īśvarī)",
+        "gloss": "Sovereign of the universe; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -81,7 +81,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sarasvatī",
-        "gloss": "she who possesses flowing waters; Vedic goddess of speech, learning, and inspired expression",
+        "gloss": "possessing flowing waters; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -116,7 +116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sarasvatī",
-        "gloss": "she who possesses flowing waters; Vedic goddess of speech, learning, and inspired expression",
+        "gloss": "possessing flowing waters; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

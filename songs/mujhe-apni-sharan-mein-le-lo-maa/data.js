@@ -16,7 +16,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Vaiṣṇo Devī",
-    "Śakti"
+    "Śakti",
+    "Pārvatī"
   ],
   "searchAliases": [
     "Vaishno Devi",
@@ -4091,7 +4092,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "Bhavānī, the Goddess as the consort of Bhava (Śiva)",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

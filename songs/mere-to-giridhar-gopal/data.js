@@ -88,13 +88,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhara",
-        "gloss": "uplifter of the mountain (epithet of Krishna)",
+        "gloss": "lifter of the mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāla",
-        "gloss": "protector of cows; cowherd (epithet of Krishna)",
+        "gloss": "protector of cows; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -830,13 +830,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla",
-        "gloss": "beloved; darling boy (epithet of Krishna)",
+        "gloss": "beloved boy; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "uplifter of the mountain (epithet of Krishna)",
+        "gloss": "lifter of the mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

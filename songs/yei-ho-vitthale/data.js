@@ -131,7 +131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhale",
-        "gloss": "the deity of Paṇḍharpur, addressed as mother"
+        "gloss": "Mother; Lord of Paṇḍharpur; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -175,7 +175,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pāṇḍuraṅge",
-        "gloss": "the deity Viṭṭhal addressed maternally here"
+        "gloss": "Mother; Pāṇḍuraṅga, Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -283,7 +283,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "keśīrāje",
-        "gloss": "the deity Viṣṇu/Kṛṣṇa addressed as Keśirāja in this poem"
+        "gloss": "Divine Lord; Keśirāja; Viṣṇu/Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -483,7 +483,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, addressed as mother"
+        "gloss": "Mother; Lord of Paṇḍharpur; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -505,7 +505,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhalā",
-        "gloss": "the deity of Paṇḍharpur, addressed as mother"
+        "gloss": "Mother; Lord of Paṇḍharpur; Viṭṭhala"
       }
     ],
     "nameTable": false,

@@ -257,6 +257,69 @@ class EditorialTextRevisionTests(unittest.TestCase):
             profiles.reviewed_retag_semantic(self.root, 'example', current, revised,
                                              prior_tags=['Guru'])
 
+    def test_second_retag_adds_before_derived_umbrella_without_reordering_original(self):
+        self.registry['songs']['example'] = {'addTags': ['Sītā'], 'evidence': [
+            {'tag': 'Sītā', 'source': 'मन', 'reason': 'Reviewed fixture identity'}]}
+        self.save('data/song_tag_overrides.json', self.registry)
+        song = subject_tests.SubjectMetadataRefreshTests.retag_fixture(self)
+        path = self.root / 'songs/example/data.js'
+        song.retag(['example'])
+        first = profiles.parse_javascript_sources({'example': path.read_text()})['example']
+        self.assertEqual(first['SONG_META']['subjectTags'], ['Guru', 'Sītā', 'Śakti'])
+
+        row = self.registry['songs']['example']
+        row['addTags'].append('Lakṣmaṇa')
+        row['evidence'].append({'tag': 'Lakṣmaṇa', 'source': 'मन',
+                                'reason': 'Additional source-reviewed fixture participant'})
+        self.save('data/song_tag_overrides.json', self.registry)
+        song.retag(['example'])
+        current = profiles.parse_javascript_sources({'example': path.read_text()})['example']
+        self.assertEqual(current['SONG_META']['subjectTags'], ['Guru', 'Sītā', 'Lakṣmaṇa', 'Śakti'])
+        self.assertEqual(current['SONG_LINES'], self.reader['SONG_LINES'])
+        stored = profiles.read_json(self.root / profiles.REVIEWS)['profiles'][self.queue_id]
+        self.assertEqual(stored['semantic'].pop('subjectTagRevision')['priorTags'], ['Guru'])
+        self.assertEqual(stored, self.record)
+        profiles.validate_public_profiles(self.root)
+
+    def test_retag_restores_original_tag_order_after_text_amendment(self):
+        self.reader['SONG_META']['subjectTags'] = ['Guru', 'Rāma']
+        self.record['semantic']['inputHash'] = profiles.semantic_input_hash(self.reader, self.taxonomy)
+        self.store(self.record)
+        original = copy.deepcopy(self.record)
+        self.registry['songs']['example'] = {'addTags': ['Kṛṣṇa'], 'removeTags': ['Rāma'],
+            'evidence': [{'operation': operation, 'tag': tag, 'source': 'मन',
+                          'reason': 'Reviewed fixture classification'}
+                         for operation, tag in [('add', 'Kṛṣṇa'), ('remove', 'Rāma')]]}
+        self.save('data/song_tag_overrides.json', self.registry)
+        self.changed = copy.deepcopy(self.reader)
+        self.changed['SONG_META']['subjectTags'] = ['Guru', 'Kṛṣṇa']
+        self.record['semantic']['subjectTagRevision'] = profiles.reviewed_subject_tag_revision(
+            self.root, 'example', self.changed, self.record, prior_tags=['Guru', 'Rāma'])
+        self.store(self.record)
+        self.changed['SONG_LINES']['a']['english'] = 'the mind'
+        self.evidence = self.receipt()
+        self.save_receipt()
+        self.record = self.revise()
+        self.reader = copy.deepcopy(self.changed)
+        song = subject_tests.SubjectMetadataRefreshTests.retag_fixture(self)
+        path = self.root / 'songs/example/data.js'
+        receipt = (self.root / profiles.TEXT_REPAIRS).read_bytes()
+        self.registry['songs']['example'] = {'addTags': ['Kṛṣṇa', 'Rāma'], 'evidence': [
+            {'tag': tag, 'source': 'मन', 'reason': 'Revised source review restores the named participant'}
+            for tag in ['Kṛṣṇa', 'Rāma']]}
+        self.save('data/song_tag_overrides.json', self.registry)
+
+        song.retag(['example'])
+        current = profiles.parse_javascript_sources({'example': path.read_text()})['example']
+        self.assertEqual(current['SONG_META']['subjectTags'], ['Guru', 'Rāma', 'Kṛṣṇa'])
+        self.assertEqual(current['SONG_LINES'], self.changed['SONG_LINES'])
+        self.assertEqual((self.root / profiles.TEXT_REPAIRS).read_bytes(), receipt)
+        stored = profiles.read_json(self.root / profiles.REVIEWS)['profiles'][self.queue_id]
+        self.assertEqual(stored['semantic'].pop('subjectTagRevision')['priorTags'], ['Guru', 'Rāma'])
+        stored['semantic'].pop('editorialTextRevision')
+        self.assertEqual(stored, original)
+        profiles.validate_public_profiles(self.root)
+
     def test_retag_witness_uses_reviewed_corrected_source(self):
         self.prepare()
         self.changed['SONG_LINES']['a']['source'] = 'चित्त'

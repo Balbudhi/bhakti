@@ -18,7 +18,7 @@ window.SONG_META = {
     "Śakti",
     "Vaiṣṇo Devī",
     "Durgā",
-    "Indra"
+    "Kālarātri"
   ],
   "searchAliases": [
     "Durga Apaduddharastakam",
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durg",
-        "gloss": "to Durgā; durgā, joined ā + ā",
+        "gloss": "to the inaccessible Goddess; Durgā; joined ā + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess invoked for deliverance from danger",
+        "gloss": "O inaccessible one; deliverer from danger; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1077,7 +1077,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṇḍike",
-        "gloss": "O Caṇḍikā (Fierce One), a name of Durgā",
+        "gloss": "O fierce one; Caṇḍikā; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1425,7 +1425,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piṅgalā",
-        "gloss": "the tawny or golden one; Piṅgalā, a named subtle channel",
+        "gloss": "tawny or golden one; subtle channel Piṅgalā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1437,7 +1437,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suṣumnā",
-        "gloss": "the gracious or favorable one; Suṣumnā, a named subtle channel",
+        "gloss": "gracious or favorable one; subtle channel Suṣumnā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1509,7 +1509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess invoked for deliverance from danger",
+        "gloss": "O inaccessible one; deliverer from danger; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1647,7 +1647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālarātriḥ",
-        "gloss": "Night of Time or Death; Kālarātri, a fierce form of the Goddess",
+        "gloss": "Night of Time or Death; fierce Goddess; Kālarātri",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1935,7 +1935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Inaccessible One; Durgā, the Goddess invoked for deliverance from danger",
+        "gloss": "O inaccessible one; deliverer from danger; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -183,7 +183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -523,7 +523,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇēś",
-        "gloss": "Gaṇeśa, lord of Śiva’s attendant hosts and remover of obstacles, invoked at beginnings",
+        "gloss": "Lord of the divine attendants; remover of obstacles invoked at beginnings; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -744,7 +744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -803,19 +803,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naṭarājā",
-        "gloss": "King of Dancers / Cosmic Dancer",
+        "gloss": "King of Dancers; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1040,25 +1040,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1585,7 +1585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

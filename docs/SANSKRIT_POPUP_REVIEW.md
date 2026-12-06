@@ -1,5 +1,13 @@
 # Sanskrit / Vedic popup review
 
+**Historical bounded review; not current instructions or a replacement table.**
+Use [Names and popups](ADD_A_SONG.md#names-and-popups) and
+[Language and source evidence](ADD_A_SONG.md#language-and-source-evidence) for
+current work. The table below preserves earlier proposals, including wording now
+superseded by the concise popup policy. Its retention suggestions do not override
+contextual English for ordinary concepts. Recheck each actual occurrence and its
+evidence; neither these examples nor Sanskrit spelling authorize global replacements.
+
 This is a deliberately bounded hand-reviewed supplement to the generic-popup
 queue.  It follows the Vedanta project's
 `docs/SANSKRIT_TRANSLATION_STANDARD.md`: a hover gloss must account for the

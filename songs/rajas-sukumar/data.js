@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "madanācā",
-        "gloss": "of Madana, the enrapturing one, the god of love"
+        "gloss": "of the enrapturing one; god of love; Madana"
       },
       {
         "roman": "putaḷā",
@@ -242,7 +242,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vaijayantī",
-        "gloss": "the victorious garland worn by Viṣṇu, named Vaijayantī"
+        "gloss": "victorious; Viṣṇu’s garland, Vaijayantī"
       }
     ],
     "nameTable": false,

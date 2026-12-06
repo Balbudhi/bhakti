@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Kṛṣṇa",
-    "Guru"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -107,7 +106,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "O Sai (saint/master)",
+        "gloss": "O holy Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -178,7 +177,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "O Baba (father/saintly master)",
+        "gloss": "O revered Father; Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1656,13 +1655,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kṛṣṇa",
-        "gloss": "Kṛṣṇa, the dark-hued one",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kanhaiyā",
-        "gloss": "Kanhaiyā, an affectionate name for Kṛṣṇa, the dark-hued one",
+        "gloss": "Beloved Dark-Hued One; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

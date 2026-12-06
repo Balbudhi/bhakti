@@ -296,7 +296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇe",
-        "gloss": "Nārāyaṇa, the divine Lord who should respond here; refuge of living beings, who rests upon the primordial waters"
+        "gloss": "O refuge of living beings; resting upon the primordial waters; Nārāyaṇa"
       }
     ],
     "nameTable": false,

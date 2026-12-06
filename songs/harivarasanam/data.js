@@ -9,8 +9,7 @@ window.SONG_META = {
     "Sanskrit"
   ],
   "subjectTags": [
-    "Ayyappa",
-    "Guru"
+    "Ayyappa"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=Xk3zTq4TI90",
   "searchAliases": [
@@ -46,7 +45,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ayyappā",
-        "gloss": "son of Hari and Hara, addressed directly"
+        "gloss": "O son of Hari (Viṣṇu) and Hara (Śiva); Ayyappā"
       },
       {
         "roman": "svāmi",
@@ -58,7 +57,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ayyappā",
-        "gloss": "son of Hari and Hara, addressed directly"
+        "gloss": "O son of Hari (Viṣṇu) and Hara (Śiva); Ayyappā"
       }
     ],
     "sourceWords": [
@@ -222,11 +221,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Hari (Viṣṇu, remover of evil and sin)"
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "har",
-        "gloss": "Hara (Śiva, the destroyer); hara, joined a + ā"
+        "gloss": "remover, destroyer; Śiva; hara joined a + ā"
       },
       {
         "roman": "ātmajaṃ",
@@ -1520,7 +1519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ayyappā",
-        "gloss": "son of Hari and Hara, addressed directly"
+        "gloss": "O son of Hari (Viṣṇu) and Hara (Śiva); Ayyappā"
       }
     ],
     "sourceWords": [

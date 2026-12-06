@@ -12,7 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Guru"
+    "Allāh"
   ],
   "searchAliases": [
     "Jahan Dharti Chunti Hai",
@@ -238,7 +238,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O Sai; spiritual master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -498,7 +498,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O Sai; spiritual master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -758,7 +758,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O Sai; spiritual master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, “the delightful one”; the divine Lord invoked here, also known as Sītā’s husband in the Rāmāyaṇa",
+        "gloss": "delightful one; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -882,7 +882,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rahīm",
-        "gloss": "the Merciful; a name of God in Islam",
+        "gloss": "Merciful One; God in Islam",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O Sai; spiritual master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1255,7 +1255,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O Sai; spiritual master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

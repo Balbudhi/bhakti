@@ -97,13 +97,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -115,7 +115,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaṅgādhara",
-        "gloss": "bearer of the Ganga river",
+        "gloss": "bearer of the Gaṅgā; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -162,7 +162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O remover of distress; O Lord",
+        "gloss": "O remover of distress; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -209,7 +209,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kailāśī",
-        "gloss": "dweller of Mount Kailash",
+        "gloss": "dweller of Mount Kailāsa; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -268,7 +268,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O Lord; O remover of sorrow",
+        "gloss": "O remover of sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -315,7 +315,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śaśiśēkhara",
-        "gloss": "moon-crested one; having the crescent moon on the crest",
+        "gloss": "moon-crested one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O Lord; O remover of sorrow",
+        "gloss": "O remover of sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tripurārī",
-        "gloss": "foe of Tripura; destroyer of the three demon cities",
+        "gloss": "foe of the three demon cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -504,7 +504,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O Lord; O remover of distress",
+        "gloss": "O remover of distress; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -551,7 +551,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmēśvara",
-        "gloss": "Lord of Rama; the Jyotirlinga Rameshwaram",
+        "gloss": "Lord of Rāma; Rāmeśvaram Jyotirliṅga; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -563,7 +563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nāgēśvara",
-        "gloss": "Lord of serpents; the Jyotirlinga Nageshwar",
+        "gloss": "Lord of serpents; Nāgeśvara Jyotirliṅga; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -598,19 +598,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Vaidyanātha",
-        "gloss": "Lord of physicians; the Jyotirlinga Baidyanath",
+        "gloss": "Lord of physicians; Vaidyanātha Jyotirliṅga; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kēdāra",
-        "gloss": "Śiva's Himalayan shrine-name",
+        "gloss": "Himalayan shrine; Kedāra; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O Lord; O remover of affliction",
+        "gloss": "O remover of affliction; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -651,7 +651,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Kāśīpati",
-        "gloss": "guardian-ruler of Kashi / Varanasi",
+        "gloss": "guardian of Kāśī, Varanasi; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Viśvanātha",
-        "gloss": "Lord of the universe",
+        "gloss": "Lord of the universe; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -716,7 +716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O Lord; O remover of death/sorrow",
+        "gloss": "O remover of death and sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -859,13 +859,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -877,13 +877,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -895,13 +895,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -913,13 +913,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -931,13 +931,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -949,13 +949,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -996,13 +996,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

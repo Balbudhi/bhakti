@@ -12,7 +12,10 @@ window.SONG_META = {
     "Lakṣmī",
     "Śakti",
     "Kṛṣṇa",
-    "Viṣṇu"
+    "Viṣṇu",
+    "Sarasvatī",
+    "Śākambharī",
+    "Pārvatī"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=jLkDrPcfwY4",
   "searchAliases": [
@@ -49,7 +52,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hareḥ",
-        "gloss": "of Hari, Viṣṇu as the remover of evil and sin"
+        "gloss": "of the remover of evil and sin; Viṣṇu"
       },
       {
         "roman": "pulaka",
@@ -322,7 +325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murāreḥ",
-        "gloss": "of Murāri, the foe of Mura (Viṣṇu)"
+        "gloss": "of the foe of Mura; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -592,7 +595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukundam",
-        "gloss": "Mukunda, Viṣṇu as giver of liberation"
+        "gloss": "giver of liberation; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -648,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anaṅga",
-        "gloss": "by Anaṅga, the bodiless god of love"
+        "gloss": "by the bodiless one; God of Love; Kāma"
       },
       {
         "roman": "tantram",
@@ -1350,11 +1353,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhumāthini",
-        "gloss": "in the destroyer of Madhu (Viṣṇu)"
+        "gloss": "in the destroyer of Madhu; Viṣṇu"
       },
       {
         "roman": "manmathena",
-        "gloss": "by Manmatha, the mind-churner, the god of love"
+        "gloss": "by the mind-churner; God of Love; Kāma"
       }
     ],
     "sourceWords": [
@@ -1769,7 +1772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "indirāyāḥ",
-        "gloss": "of Indirā, splendour personified as Lakṣmī (genitive)"
+        "gloss": "of splendour personified; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -2238,7 +2241,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇa",
-        "gloss": "of Nārāyaṇa, Viṣṇu, refuge of living beings, who rests upon the primordial waters"
+        "gloss": "of the refuge of living beings, resting upon the primordial waters; Viṣṇu"
       },
       {
         "roman": "praṇayinī",
@@ -2368,7 +2371,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śākambharī",
-        "gloss": "Śākambharī, the plant-bearing goddess"
+        "gloss": "plant-bearing one; Goddess"
       },
       {
         "roman": "ti",
@@ -2801,7 +2804,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣottama",
-        "gloss": "of Puruṣottama, the supreme person (Viṣṇu)"
+        "gloss": "of the Supreme Person; Viṣṇu"
       },
       {
         "roman": "vallabhāyai",
@@ -3037,7 +3040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "of Nārāyaṇa, Viṣṇu, refuge of living beings, who rests upon the primordial waters"
+        "gloss": "of the refuge of living beings, resting upon the primordial waters; Viṣṇu"
       },
       {
         "roman": "vallabhāyai",
@@ -3393,7 +3396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇorurasi",
-        "gloss": "on the chest of Viṣṇu, the all-pervading one"
+        "gloss": "on the chest of the all-pervading one; Viṣṇu"
       },
       {
         "roman": "sthitāyai",
@@ -3433,7 +3436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmyai",
-        "gloss": "to Lakṣmī, fortune and prosperity personified"
+        "gloss": "to fortune and prosperity personified; Lakṣmī"
       },
       {
         "roman": "kamalālayāyai",
@@ -3477,7 +3480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāmodara",
-        "gloss": "of Dāmodara, Kṛṣṇa with a rope round his waist, bound by Yaśodā"
+        "gloss": "of the one with a rope round his waist, bound by Yaśodā; Kṛṣṇa"
       },
       {
         "roman": "vallabhāyai",
@@ -4143,7 +4146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murāri",
-        "gloss": "of Murāri, Kṛṣṇa/Viṣṇu as Mura’s enemy"
+        "gloss": "of Mura’s enemy; Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "hṛday",
@@ -4670,7 +4673,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kamale",
-        "gloss": "O Kamalā, the lotus goddess"
+        "gloss": "O lotus; Goddess; Lakṣmī"
       },
       {
         "roman": "kamal",
@@ -4946,7 +4949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramām",
-        "gloss": "Ramā, the delightful goddess, fortune and splendour personified as Lakṣmī"
+        "gloss": "fortune and splendour personified; Lakṣmī"
       }
     ],
     "sourceWords": [

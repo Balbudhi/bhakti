@@ -1140,7 +1140,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1158,7 +1158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },

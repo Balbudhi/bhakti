@@ -437,7 +437,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -497,7 +497,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -533,7 +533,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -545,7 +545,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādeva",
-        "gloss": "great god (Mahadeva / Shiva)",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -815,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -905,7 +905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1115,13 +1115,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1151,13 +1151,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1169,7 +1169,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1325,13 +1325,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1343,7 +1343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1385,7 +1385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1529,13 +1529,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1547,19 +1547,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1583,13 +1583,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1601,13 +1601,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1631,13 +1631,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1649,7 +1649,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one / Lambodara",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1823,7 +1823,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "remover of obstacles, leader of Shiva's attendants",
+        "gloss": "leader of Śiva’s attendants; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

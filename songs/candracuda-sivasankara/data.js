@@ -19,7 +19,8 @@ window.SONG_META = {
     "Kṛṣṇa",
     "Viṣṇu",
     "Rāma",
-    "Yama"
+    "Yama",
+    "Mārkaṇḍeya"
   ],
   "searchAliases": [
     "Candracuda Shivashangkara",
@@ -98,11 +99,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śivaśaṅkara",
-        "gloss": "the auspicious, beneficent Lord Śiva"
+        "gloss": "auspicious; giver of well-being; Śiva"
       },
       {
         "roman": "pārvatīramaṇa",
-        "gloss": "beloved of Pārvatī"
+        "gloss": "beloved of Pārvatī; Śiva"
       },
       {
         "roman": "ninage",
@@ -184,11 +185,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śivaśaṅkara",
-        "gloss": "the auspicious, beneficent Lord Śiva"
+        "gloss": "auspicious; giver of well-being; Śiva"
       },
       {
         "roman": "pārvatīramaṇa",
-        "gloss": "beloved of Pārvatī"
+        "gloss": "beloved of Pārvatī; Śiva"
       },
       {
         "roman": "ninage",
@@ -266,11 +267,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaṅkara",
-        "gloss": "the auspicious, beneficent Lord Śiva"
+        "gloss": "auspicious; giver of well-being; Śiva"
       },
       {
         "roman": "pārvatīramaṇa",
-        "gloss": "beloved of Pārvatī"
+        "gloss": "beloved of Pārvatī; Śiva"
       },
       {
         "roman": "ninage",
@@ -330,7 +331,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pināka",
-        "gloss": "the name of Śiva’s bow"
+        "gloss": "Śiva’s bow; Pināka"
       },
       {
         "roman": "dhanukara",
@@ -462,11 +463,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaṅkara",
-        "gloss": "the auspicious, beneficent Lord Śiva"
+        "gloss": "auspicious; giver of well-being; Śiva"
       },
       {
         "roman": "pārvatīramaṇa",
-        "gloss": "beloved of Pārvatī"
+        "gloss": "beloved of Pārvatī; Śiva"
       },
       {
         "roman": "ninage",
@@ -512,7 +513,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nandivāhana",
-        "gloss": "one whose mount is Nandi, the bull"
+        "gloss": "Nandi’s rider; Śiva"
       },
       {
         "roman": "ānandadinda",
@@ -598,7 +599,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nandivāhana",
-        "gloss": "one whose mount is Nandi, the bull"
+        "gloss": "Nandi’s rider; Śiva"
       },
       {
         "roman": "ānandadinda",
@@ -1000,11 +1001,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "indirēśa",
-        "gloss": "Lord of Indirā, the goddess Lakṣmī; describes Rāma"
+        "gloss": "Lord of Indirā (Lakṣmī); Rāma"
       },
       {
         "roman": "śrīrāmana",
-        "gloss": "of the revered Rāma, the Rāmāyaṇa’s hero; Rāma means “pleasing” or “delightful”."
+        "gloss": "of the revered, delightful one; Rāma"
       },
       {
         "roman": "nāmava",
@@ -1102,11 +1103,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "indirēśa",
-        "gloss": "Lord of Indirā, the goddess Lakṣmī; describes Rāma"
+        "gloss": "Lord of Indirā (Lakṣmī); Rāma"
       },
       {
         "roman": "śrīrāmana",
-        "gloss": "of the revered Rāma, the Rāmāyaṇa’s hero; Rāma means “pleasing” or “delightful”."
+        "gloss": "of the revered, delightful one; Rāma"
       },
       {
         "roman": "nāmava",
@@ -1166,7 +1167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛkaṇḍana",
-        "gloss": "the child Mārkaṇḍeya, here named through Mṛkaṇḍa in the performed form"
+        "gloss": "Mṛkaṇḍa’s child; Mārkaṇḍeya"
       },
       {
         "roman": "kālanu",
@@ -1262,7 +1263,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛkaṇḍana",
-        "gloss": "the child Mārkaṇḍeya, here named through Mṛkaṇḍa in the performed form"
+        "gloss": "Mṛkaṇḍa’s child; Mārkaṇḍeya"
       },
       {
         "roman": "kālanu",
@@ -1606,7 +1607,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gōpālanemba",
-        "gloss": "called Gopāla"
+        "gloss": "called the protector of cows; Gopāla, Viṣṇu in his female form"
       },
       {
         "roman": "heṇṇige",
@@ -1702,7 +1703,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gōpālanemba",
-        "gloss": "called Gopāla"
+        "gloss": "called the protector of cows; Gopāla, Viṣṇu in his female form"
       },
       {
         "roman": "heṇṇige",
@@ -2156,7 +2157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandaraviṭhalage",
-        "gloss": "to Purandara Viṭṭhala, the poet’s signature deity-name; Purandara means “destroyer of strongholds”; here it belongs to the name Purandara Viṭṭhala."
+        "gloss": "to the destroyer of strongholds; Purandara Viṭṭhala"
       },
       {
         "roman": "prāṇa",
@@ -2268,7 +2269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pināka",
-        "gloss": "the name of Śiva’s bow"
+        "gloss": "Śiva’s bow; Pināka"
       },
       {
         "roman": "dhanu",

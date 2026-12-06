@@ -9,9 +9,7 @@ window.SONG_META = {
   "languages": [
     "Odia"
   ],
-  "subjectTags": [
-    "Guru"
-  ],
+  "subjectTags": [],
   "searchAliases": [
     "Balada Bekare Lagila Ghanti",
     "Satpathy Baba",

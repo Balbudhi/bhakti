@@ -10,7 +10,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Kṛṣṇa",
-    "Viṭṭhala"
+    "Viṭṭhala",
+    "Yaśodā"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=7oF-8QED6vk",
   "searchAliases": [
@@ -289,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsudēvana",
-        "gloss": "Vāsudēva, Kṛṣṇa as the son of Vasudeva: object"
+        "gloss": "son of Vasudeva; Kṛṣṇa; object"
       }
     ],
     "sourceWords": [
@@ -327,7 +328,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "purandara",
-        "gloss": "Purandara, destroyer of strongholds; part of the poet’s signature name for Viṭṭhala"
+        "gloss": "destroyer of strongholds"
       },
       {
         "roman": "viṭhṭhalana",

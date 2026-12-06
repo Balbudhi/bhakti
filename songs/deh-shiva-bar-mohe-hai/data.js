@@ -52,7 +52,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śivā",
-        "gloss": "auspicious goddess invoked in the Caṇḍī narrative"
+        "gloss": "auspicious one; Goddess of the Caṇḍī hymn; Śivā/Durgā"
       },
       {
         "roman": "bar",
@@ -102,7 +102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śivā",
-        "gloss": "auspicious goddess invoked in the Caṇḍī narrative"
+        "gloss": "auspicious one; Goddess of the Caṇḍī hymn; Śivā/Durgā"
       },
       {
         "roman": "bar",
@@ -648,7 +648,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akāl",
-        "gloss": "the Timeless One; divine epithet, beyond time and death"
+        "gloss": "beyond time and death; Timeless One"
       }
     ],
     "sourceWords": [

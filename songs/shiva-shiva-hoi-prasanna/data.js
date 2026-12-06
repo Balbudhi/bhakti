@@ -102,13 +102,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -315,7 +315,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mayana-ripu",
-        "gloss": "enemy of Madana (the god of desire/Cupid)",
+        "gloss": "enemy of Madana, the god of desire; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -634,19 +634,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tripurārī",
-        "gloss": "destroyer of the three demon fortresses (Tripura)",
+        "gloss": "destroyer of the three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tripurārī",
-        "gloss": "destroyer of Tripura (repetition for devotional intensity)",
+        "gloss": "destroyer of the three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tripurārī",
-        "gloss": "destroyer of Tripura (repetition for musical cadence)",
+        "gloss": "destroyer of the three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -763,7 +763,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "girijāmana",
-        "gloss": "mind of Girija (Parvati, daughter of the mountain)",
+        "gloss": "mind of the mountain-born one; Girijā, Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -869,13 +869,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "Lord Hari (Vishnu / Rama); Hari is “the remover” of evil and suffering",
+        "gloss": "remover of evil and suffering; Rāma, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

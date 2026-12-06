@@ -12,7 +12,9 @@ window.SONG_META = {
   "subjectTags": [
     "Śiva",
     "Śakti",
-    "Pārvatī"
+    "Pārvatī",
+    "Nandī",
+    "Bhṛṅgī"
   ],
   "searchAliases": [
     "Shiva",
@@ -207,13 +209,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhavaṁ",
-        "gloss": "to Shiva (the source of existence)",
+        "gloss": "to the source of existence; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "Goddess Bhavānī, “Bhava’s consort”; Bhava is Śiva",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -302,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -320,7 +322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kailāsī",
-        "gloss": "the dweller of Kailash (Lord Shiva)",
+        "gloss": "dweller of Kailāsa; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -439,7 +441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukharāsī",
-        "gloss": "upon the treasury of bliss (Shiva)",
+        "gloss": "upon the treasury of bliss; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -563,7 +565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1291,7 +1293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

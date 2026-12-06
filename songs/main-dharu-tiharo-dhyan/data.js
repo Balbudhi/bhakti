@@ -179,7 +179,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśam",
-        "gloss": "the Great Lord Śiva",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -385,13 +385,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhairavī",
-        "gloss": "fierce feminine form or consort of Bhairava",
+        "gloss": "fierce feminine form or consort of Bhairava; Bhairavī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhairava-strī",
-        "gloss": "the consort of Bhairava",
+        "gloss": "consort of the formidable Bhairava",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }

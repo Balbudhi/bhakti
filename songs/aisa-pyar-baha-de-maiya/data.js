@@ -997,11 +997,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambe",
-        "gloss": "Mother of the world"
+        "gloss": "O Mother of the world; Goddess"
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī"
+        "gloss": "consort of Bhava (Śiva); Pārvatī"
       },
       {
         "roman": "main",

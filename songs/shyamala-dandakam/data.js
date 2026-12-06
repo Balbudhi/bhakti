@@ -24,7 +24,14 @@ window.SONG_META = {
     "Yama",
     "Varuṇa",
     "Kubera",
-    "Agni"
+    "Agni",
+    "Kālī",
+    "Sarasvatī",
+    "Kāmadeva",
+    "Rati",
+    "Vasanta",
+    "Bhairava",
+    "Kṣetrapāla"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=qN3ALz_7vKg",
   "searchAliases": [
@@ -844,7 +851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛttivāsaḥ",
-        "gloss": "the skin-clad Śiva"
+        "gloss": "skin-clad one; Śiva"
       },
       {
         "roman": "priye",
@@ -1399,7 +1406,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kāma",
-        "gloss": "Love, the god Kāma"
+        "gloss": "love; God of Desire; Kāma"
       },
       {
         "roman": "līlā",
@@ -1654,7 +1661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rame",
-        "gloss": "O Ramā, the delightful goddess, fortune and splendour; Lakṣmī, goddess of beauty and prosperity"
+        "gloss": "O fortune and splendour; Goddess of Prosperity; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -2584,7 +2591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālike",
-        "gloss": "O Kālī, the dark goddess"
+        "gloss": "O dark one; Goddess; Kālī"
       }
     ],
     "sourceWords": [
@@ -6050,23 +6057,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "deveśa",
-        "gloss": "lord of the gods, Indra"
+        "gloss": "Lord of the Gods; Indra"
       },
       {
         "roman": "lakṣmīśa",
-        "gloss": "lord of Lakṣmī, Viṣṇu"
+        "gloss": "consort of Lakṣmī; Viṣṇu"
       },
       {
         "roman": "bhūteśa",
-        "gloss": "lord of beings, Śiva"
+        "gloss": "Lord of Beings; Śiva"
       },
       {
         "roman": "toyeśa",
-        "gloss": "lord of waters, Varuṇa"
+        "gloss": "Lord of Waters; Varuṇa"
       },
       {
         "roman": "vāṇīśa",
-        "gloss": "lord of Speech, Brahmā"
+        "gloss": "consort of Speech; Brahmā"
       },
       {
         "roman": "kīnāśa",
@@ -6078,7 +6085,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yakṣeśa",
-        "gloss": "lord of Yakṣas, Kubera"
+        "gloss": "Lord of Yakṣas; Kubera"
       },
       {
         "roman": "vāyv",
@@ -6341,11 +6348,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "supadme",
-        "gloss": "O lovely lotus; a metaphorical epithet of the goddess"
+        "gloss": "O lovely lotus; Goddess"
       },
       {
         "roman": "ume",
-        "gloss": "O Umā, the goddess and Śiva’s consort"
+        "gloss": "O consort of Śiva; Goddess; Umā"
       }
     ],
     "sourceWords": [
@@ -6579,15 +6586,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "vighneśa",
-        "gloss": "Vighneśa, lord of obstacles"
+        "gloss": "Lord of Obstacles; Gaṇeśa"
       },
       {
         "roman": "durgā",
-        "gloss": "Durgā, the unassailable goddess"
+        "gloss": "unassailable one; Goddess; Durgā"
       },
       {
         "roman": "vaṭu",
-        "gloss": "Vaṭu, Śiva in youthful form"
+        "gloss": "youth; youthful Śiva"
       },
       {
         "roman": "kṣetrapālaiḥ",
@@ -6872,7 +6879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmy",
-        "gloss": "Lakṣmī, fortune and prosperity personified"
+        "gloss": "fortune and prosperity personified; Lakṣmī"
       },
       {
         "roman": "ādi",
@@ -6952,7 +6959,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mātṛkā",
-        "gloss": "the Mother goddesses (Mātṛkās)"
+        "gloss": "Mothers; Mother Goddesses"
       },
       {
         "roman": "maṇḍalaiḥ",
@@ -7134,7 +7141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratyā",
-        "gloss": "by Rati, love’s pleasure personified, consort of the god of love"
+        "gloss": "by love’s pleasure personified; consort of Kāma; Rati"
       },
       {
         "roman": "ca",
@@ -7382,7 +7389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇena",
-        "gloss": "by Kṛṣṇa, the dark-hued one"
+        "gloss": "by the dark-hued one; Kṛṣṇa"
       },
       {
         "roman": "sampūjyase",
@@ -7457,7 +7464,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vedhasā",
-        "gloss": "by Brahmā, the creator"
+        "gloss": "by the Creator; Brahmā"
       },
       {
         "roman": "stūyase",
@@ -8765,7 +8772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "Lakṣmīs, personified forms of prosperity"
+        "gloss": "prosperities personified; Lakṣmīs; plural"
       },
       {
         "roman": "sahasraiḥ",
@@ -9119,7 +9126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīḥ",
-        "gloss": "Prosperity personified, the goddess Śrī"
+        "gloss": "prosperity personified; Goddess; Śrī"
       },
       {
         "roman": "svayaṃ",

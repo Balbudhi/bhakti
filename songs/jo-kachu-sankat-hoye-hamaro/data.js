@@ -13,6 +13,7 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Sītā",
+    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -113,7 +114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -387,7 +388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -708,7 +709,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -803,7 +804,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mahāvīra",
-        "gloss": "great hero",
+        "gloss": "Great Hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -904,7 +905,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -934,7 +935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -999,19 +1000,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana; Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”",
+        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaidēhī",
-        "gloss": "daughter of Videha; epithet of Sītā",
+        "gloss": "daughter of Videha; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1166,13 +1167,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siyā",
-        "gloss": "Sita; Rāma’s wife; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1202,13 +1203,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siyā",
-        "gloss": "Sita; Rāma’s wife; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1273,7 +1274,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1386,7 +1387,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumaṁtā",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1398,7 +1399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master [Rama]",
+        "gloss": "Lord and Master; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1463,7 +1464,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1475,7 +1476,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master [Rama]",
+        "gloss": "Lord and Master; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1493,7 +1494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "Hanuman; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1558,7 +1559,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },

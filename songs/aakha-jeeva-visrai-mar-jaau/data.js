@@ -15,8 +15,7 @@ window.SONG_META = {
     "Punjabi"
   ],
   "subjectTags": [
-    "Gurbāṇī",
-    "Guru"
+    "Gurbāṇī"
   ],
   "searchAliases": [
     "Akha Jiva Visarai Mari Jau",
@@ -1194,7 +1193,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Vāhigurū",
-        "gloss": "the wondrous spiritual Lord"
+        "gloss": "wondrous teacher and enlightener; Divine Guide"
       }
     ],
     "nameTable": false,

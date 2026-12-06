@@ -93,7 +93,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girirāja",
-        "gloss": "king of mountains (Himavan)",
+        "gloss": "king of mountains; Himavān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -152,7 +152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahesa",
-        "gloss": "of the Great Lord (Mahesha / Shiva)",
+        "gloss": "of the Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -240,13 +240,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajabadana",
-        "gloss": "elephant-faced one (Ganesha)",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṣaḍānana",
-        "gloss": "six-faced one (Kartikeya)",
+        "gloss": "six-faced one; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -898,7 +898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahesa",
-        "gloss": "of the Great Lord (Mahesha / Shiva)",
+        "gloss": "of the Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

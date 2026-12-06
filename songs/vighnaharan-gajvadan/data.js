@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajānana",
-        "gloss": "elephant-faced one; Ganesha",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -212,7 +212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajānana",
-        "gloss": "elephant-faced one; Ganesha",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -956,7 +956,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1790,7 +1790,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajānana",
-        "gloss": "elephant-faced one; Ganesha",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

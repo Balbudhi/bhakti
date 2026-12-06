@@ -399,7 +399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śerā̃vālī",
-        "gloss": "Lion-Riding",
+        "gloss": "lion-riding Mother; Vaiṣṇo Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8433,7 +8433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śerā̃vālī",
-        "gloss": "Lion-Riding",
+        "gloss": "lion-riding Mother; Vaiṣṇo Devī",
         "concept_key": "",
         "preserve_in_english": false
       },

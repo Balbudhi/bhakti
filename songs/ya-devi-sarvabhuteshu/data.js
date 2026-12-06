@@ -20,7 +20,8 @@ window.SONG_META = {
     "Vaiṣṇo Devī",
     "Lakṣmī",
     "Sarasvatī",
-    "Kālī"
+    "Kālī",
+    "Oṃ"
   ],
   "searchAliases": [
     "Ya Devi Sarvabhutesu",
@@ -353,7 +354,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lakṣmī",
-        "gloss": "prosperity; good fortune, personified by the Goddess Lakṣmī",
+        "gloss": "prosperity, good fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -479,7 +480,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhadrakālī",
-        "gloss": "the auspicious Black One; Bhadrakālī, a form of the Mother Goddess",
+        "gloss": "auspicious dark one; Mother Goddess; Bhadrakālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -539,7 +540,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vaiṣṇo",
-        "gloss": "the Goddess of the Vaiṣṇo Devī shrine, addressed here as Mother",
+        "gloss": "Mother of the Vaiṣṇo Devī shrine at Katra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -599,7 +600,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lakṣmī",
-        "gloss": "good fortune; here Lakṣmī, the Goddess of prosperity",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -659,7 +660,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sarasvatī",
-        "gloss": "the Goddess of speech and learning, Sarasvatī",
+        "gloss": "possessing flowing waters; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

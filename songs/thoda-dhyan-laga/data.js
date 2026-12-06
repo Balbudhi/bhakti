@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Guru",
     "Kṛṣṇa"
   ],
   "searchAliases": [
@@ -471,13 +470,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramayyā",
-        "gloss": "the all-pervading Rama; the delightful one",
+        "gloss": "delightful one; all-pervading Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -495,13 +494,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Kṛṣṇa, the dark-hued one",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanhaiyā",
-        "gloss": "Kanhaiyā, an affectionate name for Kṛṣṇa, the dark-hued one",
+        "gloss": "Beloved Dark-Hued One; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

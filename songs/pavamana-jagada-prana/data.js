@@ -78,15 +78,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pavamāna",
-        "gloss": "the purifying wind-deity"
+        "gloss": "purifying wind; Vāyu"
       },
       {
         "roman": "pavamāna",
-        "gloss": "the purifying wind-deity"
+        "gloss": "purifying wind; Vāyu"
       },
       {
         "roman": "pavamāna",
-        "gloss": "the purifying wind-deity"
+        "gloss": "purifying wind; Vāyu"
       },
       {
         "roman": "jagada",
@@ -146,7 +146,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "saṃkaruṣaṇa",
-        "gloss": "an epithet in this address to the wind-deity"
+        "gloss": "Wind God; Vāyu"
       },
       {
         "roman": "bhava",
@@ -332,7 +332,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māruta",
-        "gloss": "the wind-deity addressed in his Hanumān form"
+        "gloss": "wind-deity in Hanumān’s form; Vāyu"
       }
     ],
     "nameTable": false,
@@ -460,7 +460,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāmacandrana",
-        "gloss": "of Rāmacandra, “moon-like Rāma”, the hero of the Rāmāyaṇa; Rāma means “delightful”"
+        "gloss": "of the moon-like, delightful one; Rāmacandra"
       },
       {
         "roman": "nija",
@@ -1224,7 +1224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāratīramaṇa",
-        "gloss": "beloved of Bhāratī, consort of Vāyu in this devotional tradition"
+        "gloss": "beloved of Bhāratī; Vāyu"
       }
     ],
     "nameTable": false,
@@ -1280,7 +1280,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śarv",
-        "gloss": "Śarva, who is Śiva"
+        "gloss": "archer who slays; Śiva"
       },
       {
         "roman": "ādi",
@@ -1502,7 +1502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vijayaviṭhṭhalana",
-        "gloss": "the Lord Viṣṇu/Viṭhṭhala named in Vijayadāsa’s signature, object of show; Vijaya means “victory”; Viṭṭhala is Kṛṣṇa’s form worshipped at Paṇḍharpur"
+        "gloss": "victorious; Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa; object of showing"
       }
     ],
     "nameTable": false,
@@ -1566,7 +1566,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pavamāna",
-        "gloss": "the purifying wind-deity"
+        "gloss": "purifying wind; Vāyu"
       }
     ],
     "nameTable": false,

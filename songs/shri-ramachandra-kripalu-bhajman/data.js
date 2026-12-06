@@ -20,6 +20,7 @@ window.SONG_META = {
     "Rāma",
     "Sītā",
     "Śiva",
+    "Śeṣa",
     "Śakti"
   ],
   "searchAliases": [
@@ -122,7 +123,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sītā",
-        "gloss": "Rāma’s wife; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -266,7 +267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmaṁ",
-        "gloss": "hero of the Rāmāyaṇa and Viṣṇu’s avatāra; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -536,7 +537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "hero of the Rāmāyaṇa and Viṣṇu’s avatāra; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1226,19 +1227,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "Tulsidas [the poet-devotee composer]",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeṣa",
-        "gloss": "the thousand-headed cosmic serpent; Śeṣa means “that which remains”",
+        "gloss": "that which remains; cosmic serpent; Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1442,7 +1443,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma,",
-        "gloss": "hero of the Rāmāyaṇa and Viṣṇu’s avatāra; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1454,7 +1455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma,",
-        "gloss": "hero of the Rāmāyaṇa and Viṣṇu’s avatāra; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1472,7 +1473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "hero of the Rāmāyaṇa and Viṣṇu’s avatāra; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }

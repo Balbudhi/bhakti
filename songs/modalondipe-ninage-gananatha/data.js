@@ -17,8 +17,8 @@ window.SONG_META = {
   "subjectTags": [
     "Gaṇeśa",
     "Viṣṇu",
-    "Guru",
-    "Viṭṭhala"
+    "Viṭṭhala",
+    "Yudhiṣṭhira"
   ],
   "searchAliases": [
     "Ganesha",
@@ -78,7 +78,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -126,11 +126,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -172,7 +172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -236,7 +236,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -286,7 +286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāvaṇanu",
-        "gloss": "the king of Laṅkā; grammatical subject"
+        "gloss": "one who makes others cry; king of Laṅkā; Rāvaṇa"
       },
       {
         "roman": "madadinda",
@@ -340,7 +340,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -388,11 +388,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -440,11 +440,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmarāja",
-        "gloss": "the righteous king Yudhiṣṭhira"
+        "gloss": "king of righteousness; Yudhiṣṭhira"
       },
       {
         "roman": "pūjisida",
@@ -548,7 +548,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -596,11 +596,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -654,11 +654,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "teacher; epithet of Raṅgaviṭṭhala"
+        "gloss": "spiritual teacher; Raṅgaviṭṭhala"
       },
       {
         "roman": "raṅgaviṭṭhalana",
-        "gloss": "of the Lord Viṭṭhala, the poet’s signature-name"
+        "gloss": "of the Lord of Paṇḍharpur; Raṅgaviṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "pāda",
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -752,11 +752,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -798,7 +798,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanātha",
-        "gloss": "Lord of the hosts, the deity Gaṇeśa"
+        "gloss": "Lord of the attendant hosts; Gaṇeśa"
       }
     ],
     "nameTable": false,

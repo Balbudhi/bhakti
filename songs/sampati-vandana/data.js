@@ -219,13 +219,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pavanaputra",
-        "gloss": "son of the wind",
+        "gloss": "son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -426,7 +426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "añjanī",
-        "gloss": "Hanuman's mother",
+        "gloss": "Hanumān’s mother; Añjanā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -533,7 +533,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -633,7 +633,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -698,13 +698,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pavanasuta",
-        "gloss": "son of the wind",
+        "gloss": "son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },

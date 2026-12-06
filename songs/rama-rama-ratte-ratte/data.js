@@ -402,13 +402,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "Rāma, the Rāmāyaṇa’s hero, whose name is chanted here; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Rāmāyaṇa’s hero; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "Rāma, the Rāmāyaṇa’s hero, whose name is chanted here; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Rāmāyaṇa’s hero; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Raghurāī",
-        "gloss": "King/Lord of the Raghu lineage (Rama)",
+        "gloss": "King of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

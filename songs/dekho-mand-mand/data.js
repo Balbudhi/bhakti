@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -129,7 +128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -271,7 +270,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -485,7 +484,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,7 +662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -841,7 +840,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -912,7 +911,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāth",
-        "gloss": "Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

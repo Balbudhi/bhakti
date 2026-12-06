@@ -53,11 +53,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sītā",
-        "gloss": "Sītā, Rāma's consort"
+        "gloss": "furrow; Rāma’s wife; Sītā"
       },
       {
         "roman": "rām",
-        "gloss": "Rāma; Sītā-Rām, the divine couple"
+        "gloss": "delightful; Sītā’s husband; Rāma"
       }
     ],
     "sourceWords": [
@@ -101,7 +101,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sītārām",
-        "gloss": "Sītā and Rāma, the divine couple: the furrow-born goddess and the delightful lord"
+        "gloss": "furrow-born and delightful; Divine Couple; Sītā and Rāma"
       },
       {
         "roman": "jai",
@@ -109,7 +109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sītārām",
-        "gloss": "Sītā and Rāma, the divine couple: the furrow-born goddess and the delightful lord"
+        "gloss": "furrow-born and delightful; Divine Couple; Sītā and Rāma"
       }
     ],
     "sourceWords": [

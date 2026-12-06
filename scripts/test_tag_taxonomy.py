@@ -16,28 +16,32 @@ class TagTaxonomyTests(unittest.TestCase):
 
     def test_declared_goddess_identities_keep_specific_tags_and_add_parent(self) -> None:
         identities = ["Durgā", "Kālī", "Lakṣmī", "Sarasvatī", "Pārvatī", "Sītā",
-                      "Vaiṣṇo Devī", "Madhumatī Śyāmalā", "Śyāmalā", "Rādhā"]
+                      "Vaiṣṇo Devī", "Madhumatī Śyāmalā", "Śyāmalā", "Rādhā",
+                      "Cāmuṇḍā", "Gaṅgā", "Rukmiṇī", "Bhuvaneśvarī", "Ṛddhi",
+                      "Alakṣmī", "Subhadrā", "Rāī", "Śatākṣī"]
         for identity in identities:
             with self.subTest(identity=identity):
                 self.assertEqual(tags.normalize_subject_tags([identity]), [identity, "Śakti"])
         self.assertEqual(tags.normalize_subject_tags(identities), [*identities, "Śakti"])
 
-    def test_sharada_devi_has_two_ordered_parents(self) -> None:
-        expected = ["Śāradā Devī", "Śakti", "Guru"]
+    def test_sharada_devi_has_shakti_parent_without_guru(self) -> None:
+        expected = ["Śāradā Devī", "Śakti"]
         self.assertEqual(tags.normalize_subject_tags(["Śrī Śāradā Devī"]), expected)
         self.assertEqual(tags.normalize_subject_tags(expected), expected)
         self.assertEqual(tags.normalize_subject_tags(["Guru", "Śāradā Devī"]),
                          ["Guru", "Śāradā Devī", "Śakti"])
 
 
-    def test_declared_teacher_identities_add_guru_without_merging_people(self) -> None:
-        for identity in ["Śirḍī Sāī", "Dattātreya", "Rāmakṛṣṇa Paramahaṃsa"]:
+    def test_named_teacher_identities_do_not_acquire_abstract_guru_tag(self) -> None:
+        for identity in ["Śirḍī Sāī", "Dattātreya", "Rāmakṛṣṇa Paramahaṃsa", "Gurū Nānak", "Rāghavendra"]:
             with self.subTest(identity=identity):
-                self.assertEqual(tags.normalize_subject_tags([identity]), [identity, "Guru"])
+                self.assertEqual(tags.normalize_subject_tags([identity]), [identity])
+                # Normalization is not a contextual migration of existing tags.
+                self.assertEqual(tags.normalize_subject_tags([identity, "Guru"]), [identity, "Guru"])
 
     def test_ramakrishna_title_aliases_share_one_reviewed_identity(self) -> None:
         values = ["Śrī Rāmakṛṣṇa", "Rāmakṛṣṇa", "Rāmakṛṣṇa Paramahaṃsa"]
-        expected = ["Rāmakṛṣṇa Paramahaṃsa", "Guru"]
+        expected = ["Rāmakṛṣṇa Paramahaṃsa"]
         self.assertEqual(tags.normalize_subject_tags(values), expected)
         self.assertEqual(tags.normalize_subject_tags(expected), expected)
         self.assertEqual(tags.merge_subject_tags([], [{"roman": "Rāmakṛṣṇa Paramahaṃsa"}]), [])
@@ -46,7 +50,7 @@ class TagTaxonomyTests(unittest.TestCase):
         self.assertEqual(tags.merge_subject_tags(["Sarasvatī"], [{"roman": "sarasvatī"}]),
                          ["Sarasvatī", "Śakti"])
         self.assertEqual(tags.merge_subject_tags(["Śirḍī Sāī"], [{"roman": "Śirḍī Sāī"}]),
-                         ["Śirḍī Sāī", "Guru"])
+                         ["Śirḍī Sāī"])
         self.assertEqual(tags.merge_subject_tags([], [{"roman": "sarasvatī Śirḍī Sāī"}]), [])
 
     def test_no_general_mother_teacher_or_author_classification(self) -> None:
@@ -116,7 +120,7 @@ class TagTaxonomyTests(unittest.TestCase):
             ["Śrī Śāradā Devī", "Śakti"],
             [{"roman": "Śāradā Mā tum hṛdaya nivāsinī"}],
         )
-        self.assertEqual(merged, ["Śāradā Devī", "Śakti", "Guru"])
+        self.assertEqual(merged, ["Śāradā Devī", "Śakti"])
 
     def test_hanuman_names_are_recognized(self) -> None:
         inferred = tags.infer_named_subject_tags([{"roman": "pavanaputra hanumāna saṅkaṭa harana"}])

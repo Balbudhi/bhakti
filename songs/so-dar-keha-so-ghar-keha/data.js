@@ -21,7 +21,9 @@ window.SONG_META = {
     "Śakti",
     "Brahmā",
     "Indra",
-    "Yama"
+    "Yama",
+    "Citra",
+    "Gupta"
   ],
   "searchAliases": [
     "So Dar Keha",
@@ -817,7 +819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharamu",
-        "gloss": "Dharma, the personified judge of deeds",
+        "gloss": "righteousness and justice; judge of deeds; Dharma/Yama",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -901,13 +903,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "citu",
-        "gloss": "Citra, a recorder of deeds",
+        "gloss": "bright; recorder of deeds; Citra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gupatu",
-        "gloss": "Gupta, a recorder of deeds",
+        "gloss": "hidden; recorder of deeds; Gupta",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -937,7 +939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharamu",
-        "gloss": "Dharma, the personified judge of deeds",
+        "gloss": "righteousness and justice; judge of deeds; Dharma/Yama",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -997,7 +999,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharamu",
-        "gloss": "Dharma, the personified judge of deeds",
+        "gloss": "righteousness and justice; judge of deeds; Dharma/Yama",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1069,13 +1071,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "īsaru",
-        "gloss": "Śiva (Īśvara); Īśa or Īśvara means “lord”",
+        "gloss": "lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baramā",
-        "gloss": "Brahmā",
+        "gloss": "Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1213,7 +1215,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ind",
-        "gloss": "the divine kings called Indra",
+        "gloss": "divine kings; Indras",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2395,7 +2397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānaku",
-        "gloss": "Nānak (the author-speaker)",
+        "gloss": "Nānak; poet and first Sikh Gurū",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2443,7 +2445,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nānaku",
-        "gloss": "Nānak (the author-speaker)",
+        "gloss": "Nānak; poet and first Sikh Gurū",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3127,7 +3129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānak",
-        "gloss": "O Nānak",
+        "gloss": "O Nānak; poet and first Sikh Gurū",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3175,7 +3177,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nānak",
-        "gloss": "O Nānak",
+        "gloss": "O Nānak; poet and first Sikh Gurū",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3283,7 +3285,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nānak",
-        "gloss": "O Nānak",
+        "gloss": "O Nānak; poet and first Sikh Gurū",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3331,7 +3333,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nānak",
-        "gloss": "O Nānak",
+        "gloss": "O Nānak; poet and first Sikh Gurū",
         "concept_key": "",
         "preserve_in_english": false
       },

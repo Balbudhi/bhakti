@@ -660,7 +660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōnēṭipati",
-        "gloss": "the Lord of the temple pond, a name of Veṅkaṭeśa"
+        "gloss": "Lord of the Temple Pond; Veṅkaṭeśa"
       },
       {
         "roman": "vanaga",
@@ -730,7 +730,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōnēṭipati",
-        "gloss": "the Lord of the temple pond, a name of Veṅkaṭeśa"
+        "gloss": "Lord of the Temple Pond; Veṅkaṭeśa"
       },
       {
         "roman": "vanaga",

@@ -67,7 +67,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mhāḷasāpatī",
-        "gloss": "the husband of Mhāḷasā; a name of Khaṇḍobā"
+        "gloss": "husband of Mhāḷasā; Khaṇḍobā"
       },
       {
         "roman": "re",

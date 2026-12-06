@@ -105,7 +105,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kōdaṇḍapāṇi",
-        "gloss": "one who holds the bow Kodaṇḍa in hand",
+        "gloss": "holder of the bow Kodaṇḍa; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -177,7 +177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōdaṇḍapāṇi",
-        "gloss": "one who holds the bow Kodaṇḍa in hand",
+        "gloss": "holder of the bow Kodaṇḍa; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,7 +819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmadāsa",
-        "gloss": "of Rāmadāsa",
+        "gloss": "of the servant of Rāma; devotee Bhadrachala Rāmadāsa",
         "concept_key": "",
         "preserve_in_english": false
       },

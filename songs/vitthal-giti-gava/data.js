@@ -96,7 +96,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "gītīṃ",
@@ -108,7 +108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "cittīṃ",
@@ -156,7 +156,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "ubhā",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "kṛpāsindhu",
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yamapāś",
-        "gloss": "the noose of Yama, the lord of death"
+        "gloss": "noose of Yama, the restrainer and lord of death"
       }
     ],
     "nameTable": false,
@@ -320,7 +320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "muktidātā",
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "muktidātā",
@@ -474,7 +474,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "guṇanidhī",
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "sarva",
@@ -518,7 +518,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "guṇanidhī",
@@ -562,15 +562,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "guṇanidhī",
@@ -608,7 +608,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "guṇanidhī",
@@ -658,7 +658,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhalnāme",
-        "gloss": "through the name of Viṭṭhal"
+        "gloss": "through the name of Viṭṭhala, Paṇḍharpur’s form of Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -704,7 +704,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhalāce",
-        "gloss": "of the Lord of Paṇḍharpur, Viṭṭhal"
+        "gloss": "of the Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "nām",

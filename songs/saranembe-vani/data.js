@@ -64,7 +64,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāṇi",
-        "gloss": "O goddess Sarasvatī, whose name means speech"
+        "gloss": "O speech; Goddess of learning; Sarasvatī"
       }
     ],
     "nameTable": false,
@@ -106,7 +106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāṇi",
-        "gloss": "O goddess Sarasvatī, whose name means speech"
+        "gloss": "O speech; Goddess of learning; Sarasvatī"
       }
     ],
     "nameTable": false,
@@ -252,7 +252,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hariya",
-        "gloss": "Hari, the remover of evil and sin; Viṣṇu, as the object of showing"
+        "gloss": "remover of evil and sin; Viṣṇu; object of showing"
       },
       {
         "roman": "tōrisendu",
@@ -350,7 +350,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "purandaraviṭṭhalana",
-        "gloss": "of Purandara Viṭṭhala, the Lord invoked in Purandara Dāsa’s signature; Purandara is destroyer of strongholds"
+        "gloss": "of the destroyer of strongholds; Purandara Dāsa’s signature deity; Purandara Viṭṭhala"
       },
       {
         "roman": "hiriya",

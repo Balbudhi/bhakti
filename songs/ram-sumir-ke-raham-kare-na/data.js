@@ -100,7 +100,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -237,7 +237,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Kṛṣṇa",
-        "gloss": "Krishna (the divine Lord); Kṛṣṇa literally means “dark” or “black”.",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -380,7 +380,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhagavāna",
-        "gloss": "God / the Supreme Lord; The title means “possessing good fortune or glory”; hence, the blessed Lord.",
+        "gloss": "possessing fortune and glory; Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhagavāna",
-        "gloss": "God / the Supreme Lord; The title means “possessing good fortune or glory”; hence, the blessed Lord.",
+        "gloss": "possessing fortune and glory; Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },

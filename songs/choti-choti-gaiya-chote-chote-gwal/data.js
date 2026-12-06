@@ -175,13 +175,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -329,13 +329,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -483,13 +483,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -602,13 +602,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -756,13 +756,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -875,13 +875,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1029,13 +1029,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1171,13 +1171,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1325,13 +1325,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1408,13 +1408,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1491,13 +1491,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; epithet of young Krishna",
+        "gloss": "enchanter; young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāl",
-        "gloss": "cowherd/protector of cows; Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

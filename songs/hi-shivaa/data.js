@@ -19,7 +19,12 @@ window.SONG_META = {
     "Madhumatī Śyāmalā",
     "Śiva",
     "Kālī",
-    "Guru"
+    "Dhūmāvatī",
+    "Lalitā",
+    "Kāmeśvarī",
+    "Chinnamastā",
+    "Bagalāmukhī",
+    "Bālā"
   ],
   "searchAliases": [
     "Hi Shiva",
@@ -142,7 +147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivā",
-        "gloss": "the auspicious goddess, the feminine divine power"
+        "gloss": "auspicious Goddess; Śivā"
       },
       {
         "roman": "hī",
@@ -150,7 +155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivā",
-        "gloss": "the auspicious goddess, the feminine divine power"
+        "gloss": "auspicious Goddess; Śivā"
       },
       {
         "roman": "pralaya",
@@ -174,19 +179,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṃḍikā",
-        "gloss": "the fierce goddess who destroys evil"
+        "gloss": "fierce Goddess who destroys evil; Caṇḍikā"
       },
       {
         "roman": "dhūmā",
-        "gloss": "the smoky goddess, associated here with Dhūmāvatī"
+        "gloss": "smoky Goddess; Dhūmāvatī"
       },
       {
         "roman": "caṃḍikā",
-        "gloss": "the fierce goddess who destroys evil"
+        "gloss": "fierce Goddess who destroys evil; Caṇḍikā"
       },
       {
         "roman": "dhūmā",
-        "gloss": "the smoky goddess, associated here with Dhūmāvatī"
+        "gloss": "smoky Goddess; Dhūmāvatī"
       }
     ],
     "nameTable": false,
@@ -250,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaktī",
-        "gloss": "Śiva and his divine power, Śakti"
+        "gloss": "auspicious one and his Divine Power; Śiva and Śakti"
       },
       {
         "roman": "parākram",
@@ -494,7 +499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivasāṃbā",
-        "gloss": "Sāmba Śiva, the god accompanied by Ambā"
+        "gloss": "God accompanied by Mother Ambā; Sāmba Śiva"
       }
     ],
     "nameTable": false,
@@ -606,7 +611,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrāṇī",
-        "gloss": "the consort and power of Rudra"
+        "gloss": "consort and power of Rudra; Rudrāṇī"
       }
     ],
     "nameTable": false,
@@ -638,7 +643,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrāṇī",
-        "gloss": "the consort and power of Rudra"
+        "gloss": "consort and power of Rudra; Rudrāṇī"
       }
     ],
     "nameTable": false,
@@ -964,7 +969,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhūmāvatī",
-        "gloss": "the smoky widow goddess among the great forms of Śakti"
+        "gloss": "smoky one; widow Goddess; Dhūmāvatī"
       },
       {
         "roman": "sadguṇaśīlā",
@@ -1044,15 +1049,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmeśvarī",
-        "gloss": "the sovereign goddess of desire"
+        "gloss": "Sovereign Goddess of desire; Kāmeśvarī"
       },
       {
         "roman": "lalitā",
-        "gloss": "the playful, graceful goddess of Śrīvidyā"
+        "gloss": "playful and graceful one; Goddess of Śrīvidyā; Lalitā"
       },
       {
         "roman": "śāmalā",
-        "gloss": "the dark goddess Śyāmalā"
+        "gloss": "dark Goddess; Śyāmalā"
       }
     ],
     "nameTable": false,
@@ -1074,7 +1079,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śāmalā",
-        "gloss": "the dark goddess Śyāmalā"
+        "gloss": "dark Goddess; Śyāmalā"
       }
     ],
     "nameTable": false,
@@ -1124,19 +1129,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "chinnamastā",
-        "gloss": "the goddess who severs her own head"
+        "gloss": "self-beheaded Goddess; Chinnamastā"
       },
       {
         "roman": "navacaṃḍī",
-        "gloss": "the nine forms of the fierce goddess Caṇḍī"
+        "gloss": "nine forms of the Fierce Goddess; Caṇḍī"
       },
       {
         "roman": "bagaḷā",
-        "gloss": "the goddess Bagaḷā, who stills hostile speech and action"
+        "gloss": "Goddess who stills hostile speech and action; Bagaḷā"
       },
       {
         "roman": "śrībālā",
-        "gloss": "the revered youthful goddess Bālā"
+        "gloss": "revered youthful Goddess; Bālā"
       }
     ],
     "nameTable": false,
@@ -1158,7 +1163,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrībālā",
-        "gloss": "the revered youthful goddess Bālā"
+        "gloss": "revered youthful Goddess; Bālā"
       }
     ],
     "nameTable": false,
@@ -1546,7 +1551,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāṃbhavī",
-        "gloss": "of Śambhu, Śiva; here the named contemplative practice"
+        "gloss": "of Śambhu, the source of well-being; contemplative practice associated with Śiva"
       },
       {
         "roman": "mudrā",
@@ -1920,7 +1925,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the god Śiva; Śiva means “auspicious”"
+        "gloss": "auspicious one; Śiva"
       },
       {
         "roman": "pretāsanī",
@@ -1990,15 +1995,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mahākālī",
-        "gloss": "the great dark goddess, the power of time"
+        "gloss": "Great Dark Goddess; power of time; Mahākālī"
       },
       {
         "roman": "mahākālī",
-        "gloss": "the great dark goddess, the power of time"
+        "gloss": "Great Dark Goddess; power of time; Mahākālī"
       },
       {
         "roman": "trikuṭa",
-        "gloss": "Trikuṭa, “three-peaked,” the mountain's name"
+        "gloss": "three-peaked mountain; Trikuṭa"
       },
       {
         "roman": "giri",
@@ -2014,7 +2019,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivā",
-        "gloss": "the auspicious goddess, the feminine divine power"
+        "gloss": "auspicious Goddess; Śivā"
       }
     ],
     "nameTable": false,
@@ -2046,7 +2051,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivā",
-        "gloss": "the auspicious goddess, the feminine divine power"
+        "gloss": "auspicious Goddess; Śivā"
       }
     ],
     "nameTable": false,
@@ -2118,7 +2123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivā",
-        "gloss": "the auspicious goddess, the feminine divine power"
+        "gloss": "auspicious Goddess; Śivā"
       }
     ],
     "nameTable": false,
@@ -2170,7 +2175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivā",
-        "gloss": "the auspicious goddess, the feminine divine power"
+        "gloss": "auspicious Goddess; Śivā"
       }
     ],
     "nameTable": false,
@@ -2404,11 +2409,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṃkar",
-        "gloss": "Śaṅkara, the auspicious form of Śiva; Śaṅkara means “bringing well-being” or “beneficent”"
+        "gloss": "bringer of well-being; Śaṅkara, Śiva"
       },
       {
         "roman": "cinmārtāṃḍa",
-        "gloss": "the sun of consciousness; also the poet’s signature Mārtaṇḍa"
+        "gloss": "sun of consciousness; poet’s signature Mārtaṇḍa"
       },
       {
         "roman": "vīrya",

@@ -135,7 +135,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pāṇḍuraṅgī",
-        "gloss": "in Pāṇḍuraṅga, the deity Viṭṭhal"
+        "gloss": "in the pale-white-hued one; Viṭṭhala"
       },
       {
         "roman": "dṛḍh",
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keśavarājā",
-        "gloss": "O king Keśava, a name of Viṣṇu/Kṛṣṇa; Keśava means “having fine hair”"
+        "gloss": "O fine-haired King; Viṣṇu/Kṛṣṇa"
       }
     ],
     "nameTable": false,

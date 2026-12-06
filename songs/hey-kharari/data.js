@@ -520,7 +520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tripurāri",
-        "gloss": "Śiva, foe of the three cities"
+        "gloss": "foe of the three cities; Śiva"
       }
     ],
     "sourceWords": [
@@ -574,19 +574,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kharārī",
-        "gloss": "Rāma, foe of Khara"
+        "gloss": "foe of Khara; Rāma"
       },
       {
         "roman": "dūṣaṇārī",
-        "gloss": "Rāma, foe of Dūṣaṇa"
+        "gloss": "foe of Dūṣaṇa; Rāma"
       },
       {
         "roman": "rāvaṇārī",
-        "gloss": "Rāma, foe of Rāvaṇa"
+        "gloss": "foe of Rāvaṇa; Rāma"
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one, the king of Raghu’s lineage praised here"
+        "gloss": "delightful; king of Raghu’s lineage; Rāma"
       }
     ],
     "sourceWords": [
@@ -824,7 +824,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghuvar",
-        "gloss": "Rāma, foremost of Raghu’s lineage"
+        "gloss": "foremost of Raghu’s lineage; Rāma"
       }
     ],
     "sourceWords": [

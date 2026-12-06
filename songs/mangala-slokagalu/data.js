@@ -19,11 +19,21 @@ window.SONG_META = {
     "Viṭṭhala",
     "Lakṣmī",
     "Hanumān",
-    "Narasimha",
     "Hayagrīva",
     "Kṛṣṇa",
     "Śakti",
-    "Guru"
+    "Jayatīrtha",
+    "Śrīpādarāja",
+    "Vyāsatīrtha",
+    "Vādirāja",
+    "Raghūttama Tīrtha",
+    "Rāghavendra",
+    "Satyabodha",
+    "Purandaradāsa",
+    "Vijayadāsa",
+    "Gopāladāsa",
+    "Jagannāthadāsa",
+    "Nṛsiṃha"
   ],
   "searchAliases": [
     "Mangala Shlōkagalu",
@@ -157,7 +167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇuṃ",
-        "gloss": "the all-pervading Lord Viṣṇu; object of meditation"
+        "gloss": "all-pervading one; Viṣṇu"
       },
       {
         "roman": "śaśi",
@@ -349,7 +359,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harim",
-        "gloss": "the Lord Viṣṇu, remover of distress"
+        "gloss": "remover of distress; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -391,7 +401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harim",
-        "gloss": "the Lord Viṣṇu, remover of distress"
+        "gloss": "remover of distress; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -653,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhalaṃ",
-        "gloss": "the standing form of Kṛṣṇa worshipped at Paṇḍharpur"
+        "gloss": "standing deity of Paṇḍharpur; Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "cintayāmi",
@@ -685,7 +695,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhalaṃ",
-        "gloss": "the standing form of Kṛṣṇa worshipped at Paṇḍharpur"
+        "gloss": "standing deity of Paṇḍharpur; Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "cintayāmi",
@@ -805,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmīṃ",
-        "gloss": "the goddess of prosperity, consort of Viṣṇu"
+        "gloss": "prosperity; Viṣṇu’s consort; Lakṣmī"
       },
       {
         "roman": "sanātanīm",
@@ -965,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanūmat",
-        "gloss": "Hanūmat, the monkey hero with prominent jaws, devoted to Rāma; qualifies recollection"
+        "gloss": "having prominent jaws; monkey hero devoted to Rāma; Hanumān"
       },
       {
         "roman": "smaraṇād",
@@ -1007,7 +1017,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hanūmat",
-        "gloss": "Hanūmat, the monkey hero with prominent jaws, devoted to Rāma; qualifies recollection"
+        "gloss": "having prominent jaws; monkey hero devoted to Rāma; Hanumān"
       },
       {
         "roman": "smaraṇād",
@@ -1297,7 +1307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nṛsiṃha",
-        "gloss": "of the man-lion form of Viṣṇu"
+        "gloss": "of the man-lion; Nṛsiṃha, Viṣṇu’s avatāra"
       },
       {
         "roman": "caraṇaṃ",
@@ -1625,7 +1635,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vādirāja",
-        "gloss": "the saint Vādirāja"
+        "gloss": "king among disputants; teacher Vādirāja"
       },
       {
         "roman": "gurūn",
@@ -1637,7 +1647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hayagrīva",
-        "gloss": "of Hayagrīva, the horse-headed Lord"
+        "gloss": "of the horse-necked one; Hayagrīva, Viṣṇu"
       },
       {
         "roman": "day",
@@ -1679,7 +1689,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hayagrīva",
-        "gloss": "of Hayagrīva, the horse-headed Lord"
+        "gloss": "of the horse-necked one; Hayagrīva, Viṣṇu"
       },
       {
         "roman": "day",
@@ -1899,7 +1909,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāghavendrāya",
-        "gloss": "to the teacher Rāghavendra"
+        "gloss": "to the foremost of Raghu’s line; teacher Rāghavendra"
       },
       {
         "roman": "satya",
@@ -2163,7 +2173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gururāja",
-        "gloss": "of Gururāja"
+        "gloss": "of the king among teachers; Gururāja"
       },
       {
         "roman": "sūnuḥ",
@@ -2199,7 +2209,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gururājasūnuḥ",
-        "gloss": "son of Gururāja"
+        "gloss": "son of the king among teachers; Gururāja’s son"
       }
     ],
     "nameTable": false,
@@ -2347,7 +2357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandara",
-        "gloss": "the saint Purandaradāsa"
+        "gloss": "destroyer of strongholds; saint Purandaradāsa"
       },
       {
         "roman": "guruṃ",
@@ -2501,7 +2511,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vijay",
-        "gloss": "Vijayadāsa; vijaya, joined a + ā"
+        "gloss": "victory; teacher Vijayadāsa"
       },
       {
         "roman": "ākhya",
@@ -2553,7 +2563,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vijay",
-        "gloss": "Vijayadāsa; vijaya, joined a + ā"
+        "gloss": "victory; teacher Vijayadāsa"
       },
       {
         "roman": "ākhya",
@@ -2677,7 +2687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gopāl",
-        "gloss": "the cowherd Lord Kṛṣṇa; gopāla, joined a + a"
+        "gloss": "protector of cows; Kṛṣṇa; gopāla joined a + a"
       },
       {
         "roman": "ārcana",
@@ -2705,7 +2715,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gopāl",
-        "gloss": "Gopāladāsa; gopāla, joined a + ā"
+        "gloss": "protector of cows; teacher Gopāladāsa"
       },
       {
         "roman": "ākhya",
@@ -2851,7 +2861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagannātha",
-        "gloss": "the saint Jagannāthadāsa"
+        "gloss": "Lord of the universe; teacher Jagannāthadāsa"
       },
       {
         "roman": "guruṃ",
@@ -2893,7 +2903,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jagannātha",
-        "gloss": "the saint Jagannāthadāsa"
+        "gloss": "Lord of the universe; teacher Jagannāthadāsa"
       },
       {
         "roman": "guruṃ",

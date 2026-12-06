@@ -134,7 +134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -193,7 +193,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },

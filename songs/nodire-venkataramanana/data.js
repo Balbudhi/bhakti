@@ -70,7 +70,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "veṅkaṭaramaṇana",
-        "gloss": "the Lord Veṅkaṭaramaṇa, the beloved Lord of Veṅkaṭa"
+        "gloss": "beloved Lord of Veṅkaṭa; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -716,15 +716,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śyāmasundara",
-        "gloss": "the dark and beautiful Lord; the poet’s signature element"
+        "gloss": "dark and beautiful; Śyāmasundara Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "viṭṭhala",
-        "gloss": "the divine Lord Viṭṭhala"
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "mukundana",
-        "gloss": "the Lord who grants liberation"
+        "gloss": "giver of liberation; Viṣṇu/Kṛṣṇa"
       }
     ],
     "nameTable": false,

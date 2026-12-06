@@ -101,15 +101,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hēmagarbha",
-        "gloss": "the golden-wombed creator, Brahmā"
+        "gloss": "golden-wombed Creator; Brahmā"
       },
       {
         "roman": "kāmāri",
-        "gloss": "the enemy of Kāma, Śiva"
+        "gloss": "enemy of Kāma; Śiva"
       },
       {
         "roman": "śakra",
-        "gloss": "the lord of the gods, Indra; Śakra means “mighty” or “powerful”"
+        "gloss": "Mighty One; Lord of the gods; Indra"
       },
       {
         "roman": "sura",
@@ -204,7 +204,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahālakumi",
-        "gloss": "the great goddess of prosperity, the Kannada form of Mahālakṣmī"
+        "gloss": "Great Goddess of prosperity; Mahālakṣmī"
       },
       {
         "roman": "dēviyē",
@@ -1108,7 +1108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "indire",
-        "gloss": "the radiant goddess, a name of Lakṣmī"
+        "gloss": "radiant Goddess; Lakṣmī"
       },
       {
         "roman": "enna",
@@ -1293,7 +1293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sirivijayaviṭṭhalarēya",
-        "gloss": "the glorious king Viṭṭhala, the poet’s signature form of Viṣṇu; Vijaya means “victory”; Viṭṭhala is Kṛṣṇa’s form worshipped at Paṇḍharpur"
+        "gloss": "glorious King of victory; poet’s signature Vijaya Viṭṭhala; Kṛṣṇa of Paṇḍharpur"
       },
       {
         "roman": "endendige",
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahālakumi",
-        "gloss": "the great goddess of prosperity, the Kannada form of Mahālakṣmī"
+        "gloss": "Great Goddess of prosperity; Mahālakṣmī"
       },
       {
         "roman": "dēviyē",

@@ -15,7 +15,8 @@ window.SONG_META = {
     "Tamil"
   ],
   "subjectTags": [
-    "Śiva"
+    "Śiva",
+    "Brahmā"
   ],
   "searchAliases": [
     "Totutaiya Seviyan",

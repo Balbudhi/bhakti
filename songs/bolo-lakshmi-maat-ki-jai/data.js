@@ -16,7 +16,10 @@ window.SONG_META = {
     "Pārvatī",
     "Durgā",
     "Śiva",
-    "Brahmā"
+    "Brahmā",
+    "Sūrya",
+    "Candra",
+    "Nārada"
   ],
   "searchAliases": [
     "Bolo Lakshmi Mat Ki Jay!",
@@ -150,7 +153,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mahālakṣmī",
-        "gloss": "the Great Goddess Lakshmi; Lakṣmī means “fortune” or “prosperity”; mahā means “great”",
+        "gloss": "great fortune and prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -339,19 +342,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Har",
-        "gloss": "Lord Shiva; Hara means “the remover” or “destroyer”",
+        "gloss": "remover; destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Viṣṇu",
-        "gloss": "deity who preserves cosmic order; Viṣṇu is “the all-pervading one”",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "the Creator (Lord Brahma / dispenser of destiny)",
+        "gloss": "dispenser of destiny; Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -481,19 +484,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Umā",
-        "gloss": "Umā, Pārvatī, the consort of Śiva",
+        "gloss": "consort of Śiva; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ramā",
-        "gloss": "Ramā, Lakṣmī, the consort of Viṣṇu",
+        "gloss": "fortune and splendour; consort of Viṣṇu; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Brahmāṇī,",
-        "gloss": "Brahmāṇī, the feminine manifestation of Brahmā’s creative power",
+        "gloss": "feminine creative power of Brahmā; Brahmāṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -659,13 +662,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sūrya",
-        "gloss": "Sun (the Sun god, Surya)",
+        "gloss": "sun; Solar Deity; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Candramā",
-        "gloss": "Moon (the Moon god, Chandra)",
+        "gloss": "moon; Lunar Deity; Candra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1202,7 +1205,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Jaganidhi",
-        "gloss": "the cosmic treasure, the treasure of the universe / the Lord of the world",
+        "gloss": "treasure of the universe",
         "concept_key": "",
         "preserve_in_english": false
       },

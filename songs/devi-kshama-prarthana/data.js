@@ -699,7 +699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmādayaḥ",
-        "gloss": "the creator deity Brahmā and the others",
+        "gloss": "Brahmā the Creator and the others",
         "concept_key": "",
         "preserve_in_english": false
       },
