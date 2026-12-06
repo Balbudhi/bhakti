@@ -291,8 +291,6 @@ export async function mountOwner(env) {
     matrixSelection = null;
     matrixButtons = [];
     element('library-matrix').replaceChildren();
-    element('matrix-all').replaceChildren();
-    element('matrix-all-labels').open = false;
     element('matrix-songs').replaceChildren();
     element('matrix-selection').hidden = true;
   }
@@ -314,13 +312,13 @@ export async function mountOwner(env) {
     element('matrix-songs').replaceChildren(...links);
     for (const entry of matrixButtons) entry.button.setAttribute('aria-pressed', String(entry.language === language && entry.subject === subject));
   }
-  function renderMatrix(full = false) {
-    const languages = full ? matrixModel.languages : matrixModel.languages.slice(0, 6);
-    const subjects = full ? matrixModel.subjects : matrixModel.subjects.slice(0, 10);
+  function renderMatrix() {
+    const languages = matrixModel.languages;
+    const subjects = matrixModel.subjects;
     const table = doc.createElement('table'); table.className = 'library-matrix-table';
     table.setAttribute('aria-label', 'Songs by subject and language');
     table.setAttribute('aria-describedby', 'matrix-help');
-    if (!full) matrixButtons = [];
+    matrixButtons = [];
     const buttons = [];
     function button(label, accessible, language, subject, className = '') {
       const result = doc.createElement('button'); result.type = 'button';
@@ -382,10 +380,8 @@ export async function mountOwner(env) {
       });
       body.append(row);
     });
-    table.append(body); element(full ? 'matrix-all' : 'library-matrix').replaceChildren(table);
-    if (full) return;
-    element('matrix-all-summary').textContent = `All ${matrixModel.languages.length} languages and ${matrixModel.subjects.length} subjects`;
-    element('matrix-summary').textContent = `${subjects.length} of ${matrixModel.subjects.length} subjects · ${languages.length} of ${matrixModel.languages.length} languages · ordered by song count`;
+    table.append(body); element('library-matrix').replaceChildren(table);
+    element('matrix-summary').textContent = `${subjects.length} subjects · ${languages.length} languages · ordered by song count`;
 
   }
   async function refreshCatalogue() {
@@ -401,7 +397,7 @@ export async function mountOwner(env) {
       if (!csrfToken) return;
       clearCatalogue();
       catalogue = data.songs; matrixModel = catalogueMatrix(catalogue);
-      renderMatrix(); renderMatrix(true);
+      renderMatrix();
       element('analytics-detail').hidden = data.songs.length === 0;
       const count = data.songs.length ? plural(data.songs.length, 'song') : 'No songs in the public library yet';
       element('analytics-status').textContent = `${count} · Checked ${formattedDate(data.fetchedAt)}`;

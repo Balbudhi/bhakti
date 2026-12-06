@@ -23,14 +23,12 @@ not exercised. The owner service was activated with hash verification and passed
 HTTPS/access checks. Contract, subject and shuffle checks pass; six existing
 audio-trim evidence failures remain outside this owner-only change.
 
-The library overview is a permanent subject-by-language matrix: the 10 most
-frequent subjects × 6 most frequent languages. The owner rejected both the long
-ranked lists and the overview/expanded mode switch. Scope is explicitly labelled.
-A separate “All languages and subjects” disclosure exposes every catalogue label
-in a scrollable matrix with sticky headings; opening it leaves the overview intact.
-All songs remain accessible through the All songs heading. No internal scrollbar
-or clipped fixed height is allowed in the overview or song results; both use
-normal page flow.
+The library breakdown is one complete subject-by-language matrix. Every label
+appears from the start, ordered by song count. It scrolls across and down with
+sticky row and column headings, retaining the approved large-cell typography.
+There is no top-label overview, second matrix, disclosure, or mode switch.
+All songs remain accessible through the All songs heading. Song results use
+normal page flow without an internal scrollbar or pagination.
 
 Axis totals count the entire catalogue. Each cell counts distinct songs carrying
 both labels; missing labels are Unspecified. Counts overlap and must not be summed
@@ -41,10 +39,10 @@ visible. Separate label and total elements provide a clear typographic hierarchy
 Selecting a cell, row total, or column total reveals every matching song and a
 percentage of the whole library. There is no Show more control or pagination.
 Refresh resets selection; failure/sign-out clear the matrix and details. Native
-headers, one tab stop per matrix, and arrow/Home/End navigation remain. The
-390px layout fits six 44px-wide cells plus row labels without horizontal scroll.
-Narrower phones compress cells, retaining 44px height. Larger layouts show song
-results in two columns; phones use one. No new dependencies.
+headers, one matrix tab stop, and arrow/Home/End navigation remain. Cells are
+114px wide on desktop and 100px on mobile, with at least 44px height and the same
+13px labels. The matrix occupies up to 75% of the viewport height. Larger layouts
+show song results in two columns; phones use one. No new dependencies.
 
 Design sources: the owner's 15.279 reading, Michael Alley's *Rethinking the Design
 of Presentation Slides: The Assertion-Evidence Structure*, pp. 2–4, argues for
@@ -63,15 +61,14 @@ responsive scrolling, keyboard selection and retry; then deploy the owner servic
 
 Pending means server status queued. Completed requests are retained in a collapsed history. Counters count requests, never inferred songs. A pending request has an explicit Mark completed action. POST /api/requests/complete sends its existing ID with the session CSRF token. Only an exact matching receipt (id/text/createdAt, completed status and valid completedAt) changes local state. Transport or malformed response leaves it pending and retryable. A confirmed completion remains completed if a later refresh fails. The removed control moves focus to the pending heading. Dynamic actions respect the existing busy guard. Session expiry clears private request DOM. Existing add-request retry may return completed; accept it without reopening, preserving a newer draft.
 
-Verification of matrix replacement (2026-12-06): intersection/deduplication,
-Unspecified, zero cells, exact subset links, safe labels, loading, retry, sign-out
-and unpaginated results pass in the owner UI tests. In-app Browser verified the
-permanent overview at 320px, 390px and desktop without horizontal document
-overflow or internal overview/song-list scrollbars, all 47 songs for Rāma/Hindi,
-and all 384 songs via All songs. The full disclosure exposes all 18 languages and
-46 subjects; Kannada selects 23 songs, and keyboard navigation reaches the final
-Varuṇa/Sahaskritī cell. Numeric totals and names render separately. Backend and deployment
-tests pass. Physical phone input and the owner's passkey session were not exercised.
+Verification of the single complete matrix (2026-12-06): owner UI tests cover
+all labels in the main table, current-catalogue dimensions, intersections,
+deduplication, Unspecified, zero cells, exact subset links, safe labels, loading,
+retry, sign-out and unpaginated results. In-app Browser verified one 46-row,
+18-language matrix at desktop and 390px mobile, with readable cells and no
+horizontal document overflow. Rāma/Hindi selects 47 songs; Kannada selects 23.
+Keyboard navigation reaches the final Varuṇa/Sahaskritī cell and scrolls both
+axes. Physical phone input and the owner's passkey session were not exercised.
 
 
 

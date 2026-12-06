@@ -25,7 +25,7 @@ class Element {
 }
 const ids = ['heading', 'auth', 'sign-in', 'setup', 'setup-form', 'setup-code', 'create-passkey', 'inbox', 'request-form', 'request-text', 'request-file', 'import-file', 'submit-request', 'byte-count', 'requests', 'load-more', 'refresh-requests', 'sign-out', 'status', 'pending-heading', 'completed-heading', 'completed-history', 'completed-requests', 'load-completed', 'analytics', 'analytics-status', 'queue-section',
   'visitors', 'visitors-heading', 'visitors-status', 'visitor-detail', 'visitor-glance', 'visitor-points', 'figure-visitors', 'figure-first', 'figure-today', 'figure-countries', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
-ids.push('refresh-catalogue', 'analytics-detail', 'library-matrix', 'matrix-summary', 'matrix-all', 'matrix-all-labels', 'matrix-all-summary', 'matrix-selection', 'matrix-selection-title', 'matrix-selection-count', 'matrix-songs');
+ids.push('refresh-catalogue', 'analytics-detail', 'library-matrix', 'matrix-summary', 'matrix-selection', 'matrix-selection-title', 'matrix-selection-count', 'matrix-songs');
 const response = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 const bytes = (...values) => Uint8Array.from(values).buffer;
 const assertion = () => ({ id: 'AQI', rawId: bytes(1, 2), type: 'public-key', authenticatorAttachment: 'cross-platform', response: { clientDataJSON: bytes(3, 4), authenticatorData: bytes(5, 6), signature: bytes(7, 8), userHandle: null }, getClientExtensionResults: () => ({}) });
@@ -228,10 +228,8 @@ function collect(element) { return [element.textContent, ...element.children.map
     const songs=Array.from({length:9},(_,i)=>({slug:'s'+i,languageTags:['Label '+i],subjectTags:[]}));
     const f=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs,fetchedAt:'2026-11-15T00:00:00Z'}):undefined});
     assert.doesNotMatch(collect(f.elements['library-matrix']),/Other/);
-    assert.ok(!collect(f.elements['library-matrix']).includes('Label 8'));
-    for(let i=0;i<6;i++) assert.ok(collect(f.elements['library-matrix']).includes('Label '+i));
-    assert.match(f.elements['matrix-summary'].textContent,/6 of 9 languages/);
-    for(let i=0;i<9;i++) assert.ok(collect(f.elements['matrix-all']).includes('Label '+i));
+    for(let i=0;i<9;i++) assert.ok(collect(f.elements['library-matrix']).includes('Label '+i));
+    assert.match(f.elements['matrix-summary'].textContent,/9 languages/);
   }
   {
     let resolveCatalogue;
@@ -324,13 +322,14 @@ function collect(element) { return [element.textContent, ...element.children.map
     const real=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs:catalogue.window.BHAKTI_SONGS,fetchedAt:'2026-12-06T20:00:00Z'}):undefined});
     const languageCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.languageTags.length?song.languageTags:['Unspecified'])).size;
     const subjectCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.subjectTags.length?song.subjectTags:['Unspecified'])).size;
-    assert.equal(real.elements['matrix-all-summary'].textContent,`All ${languageCount} languages and ${subjectCount} subjects`);
-    assert.equal(real.elements['matrix-all'].children[0].children[1].children.length,subjectCount);
-    const allTable=real.elements['matrix-all'].children[0];
+    assert.equal(real.elements['matrix-summary'].textContent,`${subjectCount} subjects · ${languageCount} languages · ordered by song count`);
+    assert.equal(real.elements['library-matrix'].children[0].children[1].children.length,subjectCount);
+    const allTable=real.elements['library-matrix'].children[0];
     const headButtons=allTable.children[0].children[0].children.map(x=>x.children[0]);
+    assert.equal(headButtons.length,languageCount+1,'all language headings appear in the single matrix');
     const kannada=headButtons.find(x=>x.attributes['aria-label'].startsWith('Kannada:'));
     await kannada.emit('click');
-    assert.equal(real.elements['matrix-songs'].children.length,catalogue.window.BHAKTI_SONGS.filter(song=>song.languageTags.includes('Kannada')).length,'languages beyond the overview are selectable');
+    assert.equal(real.elements['matrix-songs'].children.length,catalogue.window.BHAKTI_SONGS.filter(song=>song.languageTags.includes('Kannada')).length,'every language is selectable in the main matrix');
   }
   const queued = {id:'request-id', text:'two songs\nhttps://example.test', status:'queued', createdAt:'2026-01-01T00:00:00Z'};
   const completed = {...queued, status:'completed', completedAt:'2026-11-15T00:00:00Z'};
