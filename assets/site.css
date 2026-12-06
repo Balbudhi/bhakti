@@ -235,6 +235,18 @@ main {
 
 .song-search input::placeholder { color: var(--muted); }
 .song-search input:focus { border-color: rgba(244, 234, 208, 0.65); }
+.song-search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  cursor: pointer;
+  background-color: var(--ink);
+  --clear-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 6 12 12M18 6 6 18' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  -webkit-mask: var(--clear-icon) center / 24px 24px no-repeat;
+  mask: var(--clear-icon) center / 24px 24px no-repeat;
+}
 
 /* iOS Safari magnifies a page when a focused form control is below 16px.
    Keep the library search at that threshold on touch-sized viewports while
