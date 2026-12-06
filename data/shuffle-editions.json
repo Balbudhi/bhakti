@@ -20,6 +20,11 @@
       "id": 4,
       "inputDigest": "591dc3792dcd59b95bc67ad1c19717db78ecf46ece4c22f56836afb34fb42c53",
       "archiveSha256": "11d3ca9fd9f1ea5dcef54b4d4b1626e4d54540d85c4a1206b6048c30be2c8c2a"
+    },
+    {
+      "id": 5,
+      "inputDigest": "b3e6a8e1db5532184913df386dd74e8b87f74112f0f2eb35e85caa8535b4bcd0",
+      "archiveSha256": "28bb9f2d4ee939a5eee4a2096f2c7ea6da0d27c1f8668e13464e468c757eaf65"
     }
   ]
 }

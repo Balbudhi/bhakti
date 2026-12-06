@@ -10110,43 +10110,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 287
   },
   {
-    "slug": "maiya-odh-chunariya-laal",
-    "queueId": "0e39454b",
-    "title": "Maiyā Oṛh Cunariyā Lāl Hamāre Ghar Ā Jānā",
-    "credit": "Sheela Kalson · Pardeep Panchal",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śakti"
-    ],
-    "searchAliases": [
-      "Maiya Orh Cunariya Lal Hamare Ghar A Jana",
-      "Shakti",
-      "Sakti",
-      "Maiya Odh Chunariya Laal Humare Ghar Aa Jana",
-      "Maiya Odh Chunariya Lal",
-      "Maiya Odh Chunariya Laal Hamare Ghar Aajana",
-      "Sheela Kalson",
-      "Pardeep Panchal"
-    ],
-    "writer": "",
-    "singer": "Sheela Kalson",
-    "composer": "Pardeep Panchal",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/maiya-odh-chunariya-laal-2b28e1f7748fc210f63619f89ec4250f3419b1817d937671deeff745821eb282.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/maiya-odh-chunariya-laal-ab8349ee3b26f570480fa6ee324544ae317bc61721b195070900115f6d76560b.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śakti",
-    "queueNumber": 375
-  },
-  {
     "slug": "geet-jaisa-main-hun-nirashrit",
     "queueId": "cc52b89e",
     "title": "Geet Jaisa Main Hun Nirashrit",
@@ -13799,4 +13762,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "035c04160151060c907ebb631ea58c312884757288b9f9ec789be23cd8e31b8e";
+window.BHAKTI_SHUFFLE_REVISION = "66068c7430c30541edc1f03eddd1fbea7e296eccc5c27d231cb16e8596fadebb";
