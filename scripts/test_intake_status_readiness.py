@@ -1,6 +1,7 @@
 """CLI readiness follows verified editorial/staging state, not old audio status."""
 import contextlib
 import io
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
@@ -10,6 +11,23 @@ import test_bhakti_intake_candidate as fixtures
 
 
 class StatusReadiness(unittest.TestCase):
+    def test_review_candidate_cli_forwards_explicit_allowance_and_reports_hold(self):
+        with patch('bhakti_song_workflow.review_candidate', return_value={
+                'songs': [{'slug': 'test-song', 'status': 'held'}]}) as review, \
+                contextlib.redirect_stdout(io.StringIO()):
+            code = intake.main(['review-candidate', '/tmp/run', 'test-song',
+                '--candidate', '/tmp/run/editorial/test-song/attempt-002/song.txt',
+                '--reason', 'repaired validator', '--timeout-seconds', '600'])
+        self.assertEqual(code, 1)
+        review.assert_called_once_with(intake.ROOT, Path('/tmp/run'), 'test-song',
+            Path('/tmp/run/editorial/test-song/attempt-002/song.txt'),
+            reason='repaired validator', timeout_seconds=600.0, max_revision_rounds=0)
+        with patch('bhakti_song_workflow.review_candidate', return_value={'songs': []}) as correction, \
+                contextlib.redirect_stdout(io.StringIO()):
+            intake.main(['review-candidate', '/tmp/run', 'test-song', '--candidate', '/tmp/song.txt',
+                         '--reason', 'fix saved review findings', '--repair-findings'])
+        self.assertEqual(correction.call_args.kwargs['max_revision_rounds'], 1)
+
     def test_status_exit_tracks_staging_and_tampering_without_mutation(self):
         f = fixtures.CandidateTests(methodName='runTest')
         f.setUp()

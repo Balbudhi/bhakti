@@ -125,10 +125,39 @@ def finish(root, run_dir):
         return _finish(root, run_dir, settings)
 
 
+def review_candidate(root, run_dir, slug, candidate_path, *, reason, timeout_seconds=600,
+                     max_revision_rounds=0):
+    """Explicit bounded review of a saved author proposal; never restarts audio.
+
+    The editor owns the separate allowance and retains the original author state.
+    Both coordinator locks exclude refresh/staging while current evidence is read.
+    """
+    from bhakti_song_editor import review_candidate as review
+    root, run_dir = Path(root).resolve(), Path(run_dir).resolve()
+    with _lock(run_dir / '.workflow.lock'), _lock(run_dir / '.execution.lock'):
+        _, jobs, _ = intake._load(root, run_dir)
+        if slug not in {job['slug'] for job in jobs}:
+            raise ValueError('song is not in this run')
+        if (run_dir / 'staging' / slug / 'state.json').exists():
+            raise ValueError('song has a staging transaction; resume stage or inspect its status')
+        settings = intake.read(run_dir / 'workflow.json').get('editor')
+        if not settings:
+            raise ValueError('candidate review requires an existing autonomous workflow')
+        result = review(intake._require_prepared(run_dir, slug), run_dir / 'editorial' / slug,
+                        Path(candidate_path).resolve(), reason=reason, model=settings['model'],
+                        timeout_seconds=timeout_seconds, max_revision_rounds=max_revision_rounds)
+        return {'run': str(run_dir), 'status': result['status'], 'songs': [result]}
+
+
 def resume(root, run_dir):
     root, run_dir = Path(root).resolve(), Path(run_dir).resolve()
     intake._load(root, run_dir)
     with _lock(run_dir/'.workflow.lock'):
         settings = _configure(run_dir, intake.read(run_dir/'workflow.json').get('editor', editor_settings()))
+        _, jobs, _ = intake._load(root, run_dir)
+        if jobs and all((run_dir / 'staging' / job['slug'] / 'state.json').is_file() for job in jobs):
+            # _finish verifies each staging transaction under the execution lock.
+            # Consumed work needs no live audio allowance, even after its deadline.
+            return _finish(root, run_dir, settings)
         intake.resume(root, run_dir)
         return _finish(root, run_dir, settings)

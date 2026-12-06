@@ -40,6 +40,11 @@ def _costs(requests):
     known, reserved, unknown, calls, missing_reservations = 0., 0., 0, 0, 0
     elapsed, measured = 0., 0
     states = Counter()
+    token_paths = {'prompt_tokens': ('prompt_tokens',), 'completion_tokens': ('completion_tokens',),
+                   'total_tokens': ('total_tokens',),
+                   'reasoning_tokens': ('completion_tokens_details', 'reasoning_tokens'),
+                   'cached_tokens': ('prompt_tokens_details', 'cached_tokens')}
+    tokens = {name: {'reported': None, 'observations': 0} for name in token_paths}
     for row in requests:
         states[str(row.get('status', 'unknown'))] += 1
         # Reservation alone does not prove that a request reached the provider.
@@ -58,13 +63,20 @@ def _costs(requests):
         if 'elapsed_seconds' in row:
             elapsed += _number(row['elapsed_seconds'], 'elapsed_seconds')
             measured += 1
+        for name, path in token_paths.items():
+            value = row.get('usage')
+            for part in path:
+                value = value.get(part) if isinstance(value, dict) else None
+            if value is not None:
+                tokens[name]['reported'] = (tokens[name]['reported'] or 0) + _number(value, name)
+                tokens[name]['observations'] += 1
     return {'request_records': len(requests), 'calls': calls,
             'known_cost_usd': round(known, 9), 'unknown_cost_requests': unknown,
             'unknown_cost_usd': None if unknown else 0,
             'unknown_reserved_usd': None if missing_reservations else round(reserved, 9),
             'missing_reservations': missing_reservations, 'request_states': dict(sorted(states.items())),
             'reported_elapsed_seconds': round(elapsed, 6) if measured else None,
-            'elapsed_observations': measured}
+            'elapsed_observations': measured, 'tokens': tokens}
 
 
 def metrics(run_dir: Path, *, root: Path | None = None) -> dict:
@@ -172,12 +184,18 @@ def metrics(run_dir: Path, *, root: Path | None = None) -> dict:
         verified_staging = staging.get('status') == 'staged' and staging.get('current') is True
         if editor:
             reviews = []
-            for path in sorted(author_dir.glob('attempt-*/review.json')):
+            review_paths = sorted(author_dir.glob('attempt-*/review.json'))
+            review_paths += sorted(author_dir.glob('review-phases/*/review.json'))
+            phases = _list(editor.get('review_phases', []), 'editorial review phases')
+            for path in review_paths:
                 packet = _read(path).get('packet', {})
                 reviews.append({'path': str(path), 'status': packet.get('status'),
                                 'findings': packet.get('findings', []), 'unresolved': packet.get('unresolved', [])})
             editor_rows.append({'slug': slug, 'rounds_used': editor.get('rounds_used'),
                                 'max_rounds': editor.get('max_rounds'),
+                                'continuation_phases': phases,
+                                'continuation_reviewer_calls': sum(_number(p.get('reviewer_calls', 0), 'reviewer_calls') for p in phases),
+                                'continuation_author_calls': sum(_number(p.get('author_calls', 0), 'author_calls') for p in phases),
                                 'status': 'staged' if verified_staging else current.get('status'),
                                 'editorial_fingerprint_status': current.get('status'),
                                 'attempt_states': dict(Counter(a.get('status', 'unknown') for a in editor.get('attempts', []))),
@@ -216,6 +234,7 @@ def metrics(run_dir: Path, *, root: Path | None = None) -> dict:
             'editorial': editor_rows, 'codex': {'receipts': codex_receipts,
                 'confirmed_turns': sum(bool(row['turn_id']) for row in codex_receipts),
                 'states': dict(Counter(row['status'] for row in codex_receipts)),
+                'token_usage': None,
                 'paid_api_cost_usd': None},
             'songs': song_rows,
             'ready_for_release': bool(song_rows) and all(row['readiness'] in {'staged', 'ready-for-release'} for row in song_rows),

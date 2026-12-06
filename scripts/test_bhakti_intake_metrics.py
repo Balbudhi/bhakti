@@ -73,6 +73,18 @@ class MetricsTests(unittest.TestCase):
         self.assertIsNone(report['api']['unknown_reserved_usd'])
         self.assertEqual(report['api']['missing_reservations'], 1)
 
+    def test_provider_token_usage_is_measured_without_inventing_missing_usage(self):
+        self.requests[0]['usage'] = {'prompt_tokens': 100, 'completion_tokens': 20,
+            'total_tokens': 120, 'completion_tokens_details': {'reasoning_tokens': 15},
+            'prompt_tokens_details': {'cached_tokens': 25}}
+        self.write('api-ledger.json', {'requests': self.requests})
+        report = metrics.metrics(self.root)
+        self.assertEqual(report['api']['tokens']['prompt_tokens'], {'reported': 100, 'observations': 1})
+        self.assertEqual(report['api']['tokens']['reasoning_tokens'], {'reported': 15, 'observations': 1})
+        audit = next(row for row in report['stages'] if row['unit_id'] == 'source:audit:whole')
+        self.assertEqual(audit['tokens']['prompt_tokens'], {'reported': None, 'observations': 0})
+        self.assertIsNone(report['codex']['token_usage'])
+
     def test_retained_states_do_not_certify_candidates_or_current_holds(self):
         self.write('songs/song/.transcription/routes/r/flash/candidate.json', {'tampered': True})
         self.write('songs/song/.transcription/routes/old/route-state.json', {
@@ -107,6 +119,21 @@ class MetricsTests(unittest.TestCase):
         after = {str(path.relative_to(self.root)): path.read_bytes()
                  for path in self.root.rglob('*') if path.is_file()}
         self.assertEqual(before, after)
+
+    def test_review_only_phase_counts_separately_from_author_rounds(self):
+        phase = {'phase_key': 'saved-proposal', 'status': 'reviewer-completed',
+                 'reviewer_calls': 1, 'author_calls': 1, 'deadline_at': 1234, 'reason': 'fixed validator'}
+        self.write('editorial/song/state.json', {'rounds_used': 2, 'max_rounds': 3,
+            'attempts': [{'status': 'author-completed'}], 'review_phases': [phase]})
+        self.write('editorial/song/review-phases/saved-proposal/review.json', {'packet': {
+            'status': 'needs_revision', 'findings': ['wrong link'], 'unresolved': []}})
+        report = metrics.metrics(self.root)
+        row = report['editorial'][0]
+        self.assertEqual(row['rounds_used'], 2)
+        self.assertEqual(row['continuation_phases'], [phase])
+        self.assertEqual(row['continuation_reviewer_calls'], 1)
+        self.assertEqual(row['continuation_author_calls'], 1)
+        self.assertEqual(row['reviewer_findings'], 1)
 
     def test_malformed_ledger_or_invalid_cost_fails_loudly(self):
         self.requests[0]['reported_cost_usd'] = -1
