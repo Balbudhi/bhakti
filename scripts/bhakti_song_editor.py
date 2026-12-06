@@ -280,6 +280,12 @@ def _prompt(role, inputs, payload):
         'An audio-evidence defect must identify source/timing/gloss and a specific refresh reason; do not claim you listened.'
     )
     research = ('Use tools for focused read-only research only when a word is uncertain, rare, regional, or doctrinally loaded. '
+                'Resolve ordinary lexical or imagery ambiguity through that research and contextual editing. '
+                'If a needed local tool, file, or research source is unavailable, report unresolved stage editorial. '
+                'An unsettled word sense or derivation also remains editorial when the supplied words and per-word evidence are intact. '
+                'Use unresolved stage gloss only for an identifiable defect in the upstream per-word evidence that requires '
+                'a new gloss-stage request, not as a substitute for your own lexical research; explain why editorial repair is insufficient. '
+                'Use source or timing only when the performed words, order, or onsets need new recording evidence. '
                 'For Sanskrit only, consult local Prakriya using python3 /Users/eeshan/Dev/prakriya/scripts/lookup/lookup.py kosha WORD --dict ap90. '
                 'When a Sanskrit derivation or traditional meaning needs primary support, use the focused sources/README and clean_witnesses manifest '
                 'under Prakriya to locate the paired primary/raw passage. Dictionary output or the unfinished interpreter is not authority. '
