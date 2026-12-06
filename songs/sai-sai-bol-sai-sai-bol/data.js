@@ -18,11 +18,13 @@ window.SONG_META = {
     "Śirḍī Sāī",
     "Rāma",
     "Śiva",
-    "Guru",
     "Kṛṣṇa",
     "Viṭṭhala",
     "Viṣṇu",
-    "Dattātreya"
+    "Dattātreya",
+    "Allāh",
+    "Jesus",
+    "Gurū Nānak"
   ],
   "searchAliases": [
     "Sai Sai Bol",
@@ -90,13 +92,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -108,7 +110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -156,13 +158,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -222,13 +224,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "allāh",
-        "gloss": "God, invoked by the Islamic name",
+        "gloss": "God; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -246,7 +248,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,13 +308,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "govind",
-        "gloss": "Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord, invoked here with Sāī",
+        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -324,13 +326,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -390,13 +392,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,13 +410,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "the deity also invoked here as the dark-hued Śyām",
+        "gloss": "dark-hued; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -480,7 +482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -492,13 +494,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -558,13 +560,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yeśu",
-        "gloss": "Jesus, invoked here together with Sai",
+        "gloss": "Jesus; Christian teacher and saviour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -582,7 +584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,7 +650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -660,13 +662,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -726,13 +728,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Viṣṇu, invoked here together with Sai; Hari is the remover of evil and sin.",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -744,13 +746,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "Śiva, the great ascetic god; Śiva means “auspicious” or “beneficent”.",
+        "gloss": "auspicious; Great Ascetic; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -810,13 +812,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "datta",
-        "gloss": "Dattātreya, the divine teacher venerated in the Datta tradition; Datta means “given” or “granted”.",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -828,13 +830,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -918,7 +920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -930,13 +932,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -948,13 +950,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1038,7 +1040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1050,13 +1052,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1068,13 +1070,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1152,13 +1154,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "datta",
-        "gloss": "Dattātreya, the divine teacher venerated in the Datta tradition; Datta means “given” or “granted”.",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1170,13 +1172,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1188,13 +1190,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1272,13 +1274,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "govind",
-        "gloss": "Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord, invoked here with Sāī",
+        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1290,13 +1292,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1308,13 +1310,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1392,13 +1394,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "govind",
-        "gloss": "Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord, invoked here with Sāī",
+        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1410,13 +1412,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, prince of Ayodhyā and hero of the Rāmāyaṇa; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1428,13 +1430,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

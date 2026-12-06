@@ -270,7 +270,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇā",
-        "gloss": "O Nārāyaṇa, refuge of living beings, who rests upon the primordial waters; the protector of devotees addressed here"
+        "gloss": "O refuge of living beings, resting upon the primordial waters; Protector of Devotees; Nārāyaṇa"
       }
     ],
     "nameTable": false,
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keśavā",
-        "gloss": "O Keśava, the fine-haired one; Viṣṇu/Kṛṣṇa"
+        "gloss": "O fine-haired one; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "mhaṇe",

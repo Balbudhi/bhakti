@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Viṣṇu"
   ],
   "searchAliases": [
@@ -189,7 +188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "Har (Hari), the remover of evil and sin; a name of Viṣṇu/Kṛṣṇa, used here for the divine Lord who is with the mind"
+        "gloss": "remover of evil and sin; Divine Companion within; Hari, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "jī",
@@ -279,7 +278,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "Har (Hari), the remover of evil and sin; a name of Viṣṇu/Kṛṣṇa, used here for the divine Lord who is with the mind"
+        "gloss": "remover of evil and sin; Divine Companion within; Hari, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "jī",
@@ -747,7 +746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nānak",
-        "gloss": "the shared poetic signature used here by Gurū Amar Dās"
+        "gloss": "shared poetic signature; Gurū Amar Dās"
       },
       {
         "roman": "man",
@@ -857,7 +856,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nānak",
-        "gloss": "the shared poetic signature used here by Gurū Amar Dās"
+        "gloss": "shared poetic signature; Gurū Amar Dās"
       },
       {
         "roman": "man",

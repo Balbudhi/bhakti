@@ -444,7 +444,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṅkaṭarāya",
-        "gloss": "Lord of Veṅkaṭa; addressed directly"
+        "gloss": "O Lord of Veṅkaṭa; Veṅkaṭarāya"
       }
     ],
     "nameTable": false,
@@ -500,7 +500,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṅkaṭarāya",
-        "gloss": "Lord of Veṅkaṭa; addressed directly"
+        "gloss": "O Lord of Veṅkaṭa; Veṅkaṭarāya"
       },
       {
         "roman": "nī",

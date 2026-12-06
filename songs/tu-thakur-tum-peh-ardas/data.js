@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Nirguṇa"
   ],
   "searchAliases": [
@@ -484,7 +483,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvantu",
-        "gloss": "Possessor of divine excellences or glory; a reverent title for God.",
+        "gloss": "possessor of divine excellences; Supreme Lord; Bhagavān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -796,7 +795,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vāhigurū",
-        "gloss": "a Sikh name for God, invoked in praise and remembrance; Vāhigurū means “wondrous teacher” or “wondrous enlightener”, the divine guide.",
+        "gloss": "wondrous teacher and enlightener; Divine Guide",
         "concept_key": "",
         "preserve_in_english": false
       }

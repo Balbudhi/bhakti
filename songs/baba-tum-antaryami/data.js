@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Guru",
     "Kṛṣṇa"
   ],
   "translationStatus": "reviewed",
@@ -38,7 +37,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master"
+        "gloss": "revered spiritual master; Sāī Bābā"
       },
       {
         "roman": "tum",
@@ -756,7 +755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭanāgar",
-        "gloss": "consummate dancer or actor; an epithet of Krishna"
+        "gloss": "consummate dancer; Kṛṣṇa"
       }
     ],
     "sourceWords": [

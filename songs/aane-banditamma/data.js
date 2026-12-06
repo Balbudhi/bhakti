@@ -540,7 +540,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "celuva",
-        "gloss": "the beautiful one; describes dancing Kṛṣṇa"
+        "gloss": "beautiful one; dancing Kṛṣṇa"
       },
       {
         "roman": "kāḷiṅgana",
@@ -660,11 +660,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhīm",
-        "gloss": "Bhīma, the mighty Pāṇḍava; bhīma, vowel joined to arjuna"
+        "gloss": "formidable one; Pāṇḍava warrior; Bhīma, joined to Arjuna"
       },
       {
         "roman": "ārjunaranu",
-        "gloss": "and Arjuna; arjunaranu, objects of making victorious"
+        "gloss": "and the fair one; Arjuna, Pāṇḍava archer; object of making victorious"
       },
       {
         "roman": "gelisyāne",
@@ -847,11 +847,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "purandara",
-        "gloss": "first member of the poet’s signature deity-name; Purandara means “destroyer of strongholds”"
+        "gloss": "destroyer of strongholds; poet’s signature Purandara Viṭṭhala"
       },
       {
         "roman": "viṭhalan",
-        "gloss": "Viṭṭhala, the Lord; second member of the signature name"
+        "gloss": "Divine Lord; poet’s signature Purandara Viṭṭhala; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "emb",

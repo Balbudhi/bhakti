@@ -97,7 +97,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaṇapati",
-        "gloss": "Gaṇeśa; leader and guardian of the celestial attendants",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -138,7 +138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaṇapati...",
-        "gloss": "Gaṇeśa; leader and guardian of the celestial attendants",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -185,7 +185,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -197,7 +197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -268,7 +268,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināyaka",
-        "gloss": "guide/remover of obstacles; epithet of Gaṇeśa",
+        "gloss": "guide and remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -492,7 +492,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -563,7 +563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -628,13 +628,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Siya",
-        "gloss": "Sītā (goddess Sītā); Rāma’s wife; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaṇapati",
-        "gloss": "Gaṇeśa; leader and guardian of the celestial attendants",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -716,7 +716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇa",
-        "gloss": "the celestial host / Gaṇapati (truncated response)",
+        "gloss": "attendant hosts; opening of Gaṇapati, their Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -757,7 +757,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaṇapati",
-        "gloss": "Gaṇeśa; leader and guardian of the celestial attendants",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

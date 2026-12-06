@@ -11,7 +11,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Guru",
     "Kṛṣṇa",
     "Viṣṇu",
     "Rāma",
@@ -96,7 +95,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāināthāya",
-        "gloss": "to Lord Sai; to Sai, the master/protector",
+        "gloss": "to the Lord and protective Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -149,13 +148,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "the goddess Lakṣmī, Vishnu’s consort; “fortune” or “prosperity”",
+        "gloss": "fortune and prosperity; Viṣṇu’s consort; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇāya",
-        "gloss": "to Nārāyaṇa, Vishnu; “he whose resting place is the waters”, dative",
+        "gloss": "to the one resting upon the waters; Viṣṇu; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,25 +231,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Krishna, the dark one",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Rama, the delightful one",
+        "gloss": "delightful one; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "Shiva, the auspicious one",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māruty",
-        "gloss": "Maruti, son of the Wind; māruti before a vowel",
+        "gloss": "son of the Wind; Māruti, Hanumān; māruti before a vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -309,7 +308,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeṣaśāyine",
-        "gloss": "to the one who reclines upon the serpent Shesha",
+        "gloss": "to the one reclining upon the serpent Śeṣa; Viṣṇu invoked as Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5012,7 +5011,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsudevāya",
-        "gloss": "to Vāsudeva, a name of Kṛṣṇa invoked here for Sāī; Vāsudeva means “son or descendant of Vasudeva”.",
+        "gloss": "to the son of Vasudeva; Kṛṣṇa invoked as Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5300,7 +5299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāskara",
-        "gloss": "sun; “light-maker”",
+        "gloss": "light-maker; sun",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6192,7 +6191,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dakṣiṇāmūrtaye",
-        "gloss": "to Dakshinamurti (Lord Shiva manifest as the primordial silent Guru); Dakṣiṇāmūrti is Śiva in his benign form as the teacher.",
+        "gloss": "to the benign Teacher; Śiva as the primordial silent Guru; Dakṣiṇāmūrti",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6257,7 +6256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "veṅkaṭeśā",
-        "gloss": "Lord Venkatesha, Lord of Venkata",
+        "gloss": "Lord of Veṅkaṭa; Veṅkaṭeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6962,7 +6961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāināthāya",
-        "gloss": "to Lord Sai; Sai, the protective master; sāinātha + dative -āya",
+        "gloss": "to the Lord and protective Master; Sāī; dative",
         "concept_key": "",
         "preserve_in_english": false
       },

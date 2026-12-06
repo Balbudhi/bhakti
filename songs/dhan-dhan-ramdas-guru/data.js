@@ -16,7 +16,10 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru"
+    "Gurū Rām Dās",
+    "Gurū Nānak",
+    "Gurū Aṅgad",
+    "Gurū Amar Dās"
   ],
   "searchAliases": [
     "Dhannu Dhannu Ramadasa Guru",
@@ -105,7 +108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmdās",
-        "gloss": "Guru Rām Dās, fourth Sikh Guru",
+        "gloss": "servant of Rāma; fourth Sikh Gurū; Rām Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1647,7 +1650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "amaru",
-        "gloss": "Guru Amar Dās, third Sikh Guru",
+        "gloss": "immortal; third Sikh Gurū; Amar Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1707,7 +1710,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "amaru",
-        "gloss": "Guru Amar Dās, third Sikh Guru",
+        "gloss": "immortal; third Sikh Gurū; Amar Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1815,7 +1818,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Vāhigurū",
-        "gloss": "a Sikh name for God; an invocation of wonder and praise; Vāhigurū means “wondrous teacher” or “wondrous enlightener”, the divine guide.",
+        "gloss": "wondrous teacher and enlightener; Divine Guide",
         "concept_key": "",
         "preserve_in_english": false
       }

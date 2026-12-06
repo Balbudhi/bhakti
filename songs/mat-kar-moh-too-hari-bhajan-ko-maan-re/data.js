@@ -96,7 +96,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering"
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "bhajana",
@@ -157,7 +157,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering"
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "bhajana",
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering"
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "guṇa",

@@ -167,7 +167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraṅgaśāyi",
-        "gloss": "the Lord reclining at Śrīraṅgam; a form of Viṣṇu"
+        "gloss": "Lord reclining at Śrīraṅgam; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -311,7 +311,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅgaśāyi",
-        "gloss": "the Lord reclining at Raṅga; a form of Viṣṇu"
+        "gloss": "Lord reclining at Raṅga; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -481,7 +481,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraṅgaśāyi",
-        "gloss": "the Lord reclining at Śrīraṅgam; a form of Viṣṇu"
+        "gloss": "Lord reclining at Śrīraṅgam; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -607,7 +607,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrara",
-        "gloss": "the fierce Lord, a name of Śiva; object of seeing"
+        "gloss": "the fierce Lord; Śiva; object of seeing"
       },
       {
         "roman": "kaṇḍe",
@@ -643,7 +643,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śambarāri",
-        "gloss": "the enemy/slayer of Śambara; Pradyumna"
+        "gloss": "slayer of Śambara; Pradyumna"
       },
       {
         "roman": "pitane",
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅgaśāyi",
-        "gloss": "the Lord reclining at Raṅga; a form of Viṣṇu"
+        "gloss": "Lord reclining at Raṅga; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -699,7 +699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivananu",
-        "gloss": "the auspicious Lord, here adorned with serpents; object of seeing"
+        "gloss": "auspicious Lord adorned with serpents; Śiva; object of seeing"
       },
       {
         "roman": "kaṇḍe",
@@ -797,7 +797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kēśavana",
-        "gloss": "a name of Viṣṇu; object of seeing; Keśava means “having fine hair”"
+        "gloss": "fine-haired one; Viṣṇu; object of seeing"
       },
       {
         "roman": "nā",

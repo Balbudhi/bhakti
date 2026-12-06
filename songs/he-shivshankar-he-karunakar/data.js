@@ -50,7 +50,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "auspicious one and giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -133,7 +133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "auspicious one and giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -671,7 +671,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rudra",
-        "gloss": "Rudra, a name of Śiva, here in the instrument-name Rudra-vīṇā; “the roaring one”.",
+        "gloss": "roaring one; deity of the Rudra-vīṇā’s name; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1722,7 +1722,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭeśvara",
-        "gloss": "Lord of Dancers (Shiva)",
+        "gloss": "Lord of Dancers; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1906,7 +1906,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śivaśaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "auspicious one and giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1941,7 +1941,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śivaśaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "auspicious one and giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

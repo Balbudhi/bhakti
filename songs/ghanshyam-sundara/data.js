@@ -56,7 +56,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ghanaśyāma",
-        "gloss": "dark as a raincloud / Krishna",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -97,7 +97,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ghanaśyāma",
-        "gloss": "dark as a raincloud / Krishna",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -109,7 +109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīdharā",
-        "gloss": "bearer of Śrī (Lakṣmī); an epithet of Viṣṇu/Kṛṣṇa",
+        "gloss": "bearer of Śrī, Lakṣmī; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,19 +227,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Kṛṣṇa, the divine cowherd addressed here; Kṛṣṇa literally means “dark” or “black”.",
+        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī,",
-        "gloss": "slayer of Mura / Krishna,",
+        "gloss": "slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhārī",
-        "gloss": "lifter of the mountain / Krishna",
+        "gloss": "lifter of the mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -316,13 +316,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Kṛṣṇa, the divine cowherd addressed here; Kṛṣṇa literally means “dark” or “black”.",
+        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī,",
-        "gloss": "slayer of Mura / Krishna,",
+        "gloss": "slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1281,7 +1281,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain / Krishna",
+        "gloss": "lifter of the mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1411,7 +1411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṁsīdhara",
-        "gloss": "flute-holder / Krishna",
+        "gloss": "flute-holder; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

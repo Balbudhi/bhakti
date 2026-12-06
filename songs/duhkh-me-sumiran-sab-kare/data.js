@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "of Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "of the remover of evil and sin; Divine Lord; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "of Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "of the remover of evil and sin; Divine Lord; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

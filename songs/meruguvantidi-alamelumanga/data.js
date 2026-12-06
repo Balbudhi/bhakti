@@ -73,7 +73,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅga",
-        "gloss": "Alamēlumaṅga, the goddess on the lotus; Lakṣmī as Vēṅkaṭeśa’s consort"
+        "gloss": "Goddess on the lotus; Veṅkaṭeśa’s consort; Lakṣmī"
       }
     ],
     "nameTable": false,
@@ -115,7 +115,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅga",
-        "gloss": "Alamēlumaṅga, the goddess on the lotus; Lakṣmī as Vēṅkaṭeśa’s consort"
+        "gloss": "Goddess on the lotus; Veṅkaṭeśa’s consort; Lakṣmī"
       }
     ],
     "nameTable": false,
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅga",
-        "gloss": "Alamēlumaṅga, the goddess on the lotus; Lakṣmī as Vēṅkaṭeśa’s consort"
+        "gloss": "Goddess on the lotus; Veṅkaṭeśa’s consort; Lakṣmī"
       }
     ],
     "nameTable": false,
@@ -349,7 +349,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅga",
-        "gloss": "Alamēlumaṅga, the goddess on the lotus; Lakṣmī as Vēṅkaṭeśa’s consort"
+        "gloss": "Goddess on the lotus; Veṅkaṭeśa’s consort; Lakṣmī"
       }
     ],
     "nameTable": false,
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅga",
-        "gloss": "Alamēlumaṅga, the goddess on the lotus; Lakṣmī as Vēṅkaṭeśa’s consort"
+        "gloss": "Goddess on the lotus; Veṅkaṭeśa’s consort; Lakṣmī"
       }
     ],
     "nameTable": false,
@@ -561,7 +561,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅga",
-        "gloss": "Alamēlumaṅga, the goddess on the lotus; Lakṣmī as Vēṅkaṭeśa’s consort"
+        "gloss": "Goddess on the lotus; Veṅkaṭeśa’s consort; Lakṣmī"
       }
     ],
     "nameTable": false,

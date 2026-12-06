@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -212,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord Sai; Master",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -360,7 +359,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnāth",
-        "gloss": "Lord Sai (divine title)",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1376,7 +1375,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord Sai; Master",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

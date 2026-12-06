@@ -79,7 +79,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -162,7 +162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -304,7 +304,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śūlapānī",
-        "gloss": "the trident-bearer (Shiva, trident in hand)",
+        "gloss": "trident-bearer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

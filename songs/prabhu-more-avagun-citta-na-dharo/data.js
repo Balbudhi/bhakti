@@ -499,7 +499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāma",
-        "gloss": "Krishna, the dark Lord",
+        "gloss": "dark-hued Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

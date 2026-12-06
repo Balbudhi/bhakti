@@ -15,7 +15,8 @@ window.SONG_META = {
     "Śiva",
     "Gaṇeśa",
     "Brahmā",
-    "Kārtikeya"
+    "Kārtikeya",
+    "Nārada"
   ],
   "searchAliases": [
     "Shakti",
@@ -104,25 +105,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -322,13 +323,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṅga",
-        "gloss": "river Ganga",
+        "gloss": "sacred river; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "Lord Shiva; Hara means “the remover” or “destroyer”",
+        "gloss": "remover, destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -405,31 +406,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "heramba",
-        "gloss": "Ganesha (Heramba)",
+        "gloss": "remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -581,7 +582,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Viṣṇu",
-        "gloss": "deity who preserves cosmic order; Viṣṇu is “the all-pervading one”",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -764,13 +765,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }

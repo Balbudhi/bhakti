@@ -74,13 +74,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadīśa",
-        "gloss": "Lord of the universe; ruler of the cosmos",
+        "gloss": "Lord of the universe; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harē",
-        "gloss": "O Hari; O remover of affliction",
+        "gloss": "O remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -133,13 +133,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadīśa",
-        "gloss": "Lord of the universe",
+        "gloss": "Lord of the universe; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harē",
-        "gloss": "O Hari; O remover of affliction",
+        "gloss": "O remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }

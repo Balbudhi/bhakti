@@ -13,10 +13,10 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Viṣṇu",
-    "Guru",
     "Sītā",
     "Śiva",
-    "Śakti"
+    "Śakti",
+    "Lakṣmaṇa"
   ],
   "searchAliases": [
     "Hanuman",
@@ -542,7 +542,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghubara",
-        "gloss": "of the chief of the Raghus (Rama)",
+        "gloss": "of the chief of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pavana-kumāra",
-        "gloss": "Son of the Wind (Hanuman)",
+        "gloss": "Son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -839,7 +839,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -952,7 +952,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -982,7 +982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "añjani-putra",
-        "gloss": "son of Anjana",
+        "gloss": "son of Añjanā; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1059,7 +1059,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mahābīra",
-        "gloss": "great hero; mighty warrior",
+        "gloss": "Great Hero and mighty warrior; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1392,7 +1392,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "saṅkara",
-        "gloss": "of Shankara (Shiva); Śaṅkara means “causing welfare” or “beneficent”.",
+        "gloss": "of the beneficent one; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1404,7 +1404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kesarīnandana",
-        "gloss": "delight of Kesari",
+        "gloss": "delight of Kesarī; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1529,7 +1529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1660,19 +1660,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1779,7 +1779,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyahiṁ",
-        "gloss": "to Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "to the furrow-born one; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1916,7 +1916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmacandra",
-        "gloss": "of Ramachandra; Rāmacandra means “Rāma-moon”, comparing Rāma to the moon.",
+        "gloss": "of moonlike Rāma; Rāmacandra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2011,7 +2011,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2023,7 +2023,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraghubīra",
-        "gloss": "the hero of the Raghus (Rama)",
+        "gloss": "revered hero of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2386,7 +2386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sārada",
-        "gloss": "Śāradā, Sarasvatī, the goddess of speech and learning",
+        "gloss": "Goddess of speech and learning; Śāradā, Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2398,7 +2398,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ahīsā",
-        "gloss": "King of Serpents (Shesha)",
+        "gloss": "King of Serpents; Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2481,7 +2481,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jama",
-        "gloss": "Yama (lord of death)",
+        "gloss": "restrainer; lord and judge of the dead; Yama",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2624,7 +2624,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugrīvahiṁ",
-        "gloss": "to Sugriva",
+        "gloss": "to the handsome-necked one; monkey-king allied with Rāma; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2636,7 +2636,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2743,7 +2743,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "Vibhishana",
+        "gloss": "formidable one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3231,7 +3231,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3642,7 +3642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahābīra",
-        "gloss": "of Mahavira (Hanuman); Mahāvīra means “great hero”.",
+        "gloss": "of the Great Hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3773,7 +3773,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "on Hanumat, Rāma’s devoted servant; Hanumān means “having prominent jaws”.",
+        "gloss": "on the prominent-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3868,7 +3868,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4005,7 +4005,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4404,7 +4404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4547,7 +4547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānakī",
-        "gloss": "Sita; Jānakī means “daughter of Janaka”, a name of Sītā.",
+        "gloss": "daughter of Janaka; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4624,7 +4624,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4660,7 +4660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghupati",
-        "gloss": "of Rāma, guardian of the Raghus",
+        "gloss": "of the guardian of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4761,7 +4761,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4886,7 +4886,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghubara",
-        "gloss": "of Rama (the best of Raghus)",
+        "gloss": "of the best of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4916,7 +4916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari-bhakta",
-        "gloss": "devotee of Hari",
+        "gloss": "devotee of the remover of evil and suffering; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5029,7 +5029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "Hanuman, Rāma’s devoted servant; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5166,7 +5166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "Hanuman, Rāma’s devoted servant; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5267,7 +5267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5535,7 +5535,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5565,7 +5565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaurīsā",
-        "gloss": "Lord of Gauri (Shiva)",
+        "gloss": "Lord of Gaurī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5636,7 +5636,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5648,7 +5648,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "of Hari (Vishnu/Rama); Hari is the remover of evil and sin.",
+        "gloss": "of the remover of evil and sin; Rāma; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5903,19 +5903,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -2108,7 +2108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lambodara",
-        "gloss": "of Lambodara, Gaṇeśa of the hanging belly",
+        "gloss": "of the hanging-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2408,7 +2408,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āparṇe",
-        "gloss": "O Aparṇā, who in her austerity took not even a leaf",
+        "gloss": "O leafless one; Goddess who took not even a leaf in austerity; Aparṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2924,7 +2924,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhavāni",
-        "gloss": "O Bhavānī, wife of Bhava (Śiva)",
+        "gloss": "O wife of Bhava; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3392,31 +3392,31 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mṛḍānī",
-        "gloss": "Mṛḍānī, wife of Mṛḍa, the gracious Śiva",
+        "gloss": "wife of the gracious Mṛḍa; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rudrāṇī",
-        "gloss": "Rudrāṇī, wife of Rudra",
+        "gloss": "wife of Rudra; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "O Śiva, the auspicious one, husband of the Goddess",
+        "gloss": "O auspicious one; husband of the Goddess; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "O Śiva, the auspicious one, the name repeated",
+        "gloss": "O auspicious one; Śiva; repeated address",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "Bhavānī, wife of Bhava, Śiva",
+        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3914,7 +3914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O Durgā, hard to reach, invoked for deliverance",
+        "gloss": "O hard-to-reach one; rescuer; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },

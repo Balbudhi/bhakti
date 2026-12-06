@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Śāradā Devī",
     "Śakti",
-    "Guru",
     "Pārvatī"
   ],
   "searchAliases": [
@@ -669,7 +668,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Holy Mother; spiritual teacher Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -895,7 +894,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "wife of Bhava; Divine Mother invoked as Śāradā Devī; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

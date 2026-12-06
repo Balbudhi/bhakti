@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -1581,7 +1580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "O Lord / O Master",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

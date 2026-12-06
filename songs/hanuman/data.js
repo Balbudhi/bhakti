@@ -13,6 +13,7 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Sītā",
+    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -78,7 +79,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -202,7 +203,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -249,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāvīra",
-        "gloss": "great heroic one",
+        "gloss": "Great Hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -798,7 +799,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "O Hanuman, Rāma’s devoted servant; Hanumān means “having prominent jaws”.",
+        "gloss": "O prominent-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -922,19 +923,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },

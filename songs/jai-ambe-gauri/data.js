@@ -16,7 +16,9 @@ window.SONG_META = {
     "Pārvatī",
     "Durgā",
     "Lakṣmī",
-    "Brahmā"
+    "Brahmā",
+    "Bhairava",
+    "Brahmāṇī"
   ],
   "searchAliases": [
     "Shakti",
@@ -155,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Durge",
-        "gloss": "O Mother Durga; Durgā means “the inaccessible one”",
+        "gloss": "O inaccessible one; protective Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,7 +246,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaurī,",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -262,13 +264,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyāmā",
-        "gloss": "O Shyama (the dark/cosmic Goddess)",
+        "gloss": "O dark Goddess; Śyāmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -381,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hari",
-        "gloss": "Vishnu (Hari); Hari is “the remover” of evil and suffering",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -393,7 +395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -458,7 +460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1951,13 +1953,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Brahmāṇī,",
-        "gloss": "Brahmā’s śakti; feminine manifestation of creative power",
+        "gloss": "feminine creative power of Brahmā; Brahmāṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rudrāṇī,",
-        "gloss": "Rudra’s śakti; epithet of Pārvatī",
+        "gloss": "feminine power of Rudra (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1969,7 +1971,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kamalā",
-        "gloss": "Lakshmi; Kamalā means “the lotus goddess”, a name of Lakṣmī",
+        "gloss": "lotus; Goddess of fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2028,7 +2030,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kamalā",
-        "gloss": "Lakshmi; Kamalā means “the lotus goddess”, a name of Lakṣmī",
+        "gloss": "lotus; Goddess of fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2147,7 +2149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2248,7 +2250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhairūm̐",
-        "gloss": "Bhairava (the fierce guardian deity)",
+        "gloss": "fierce one; Guardian Deity; Bhairava",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2307,7 +2309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhairūm̐",
-        "gloss": "Bhairava (the fierce guardian deity)",
+        "gloss": "fierce one; Guardian Deity; Bhairava",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3727,13 +3729,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyāmā",
-        "gloss": "O Shyama (the dark/cosmic Goddess)",
+        "gloss": "O dark Goddess; Śyāmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

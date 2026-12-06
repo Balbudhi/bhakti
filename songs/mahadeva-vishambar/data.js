@@ -72,7 +72,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mahādeva",
-        "gloss": "Great God (Śiva)",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholānātha",
-        "gloss": "innocent protector (Śiva)",
+        "gloss": "innocent Protector; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

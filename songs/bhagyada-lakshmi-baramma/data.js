@@ -409,7 +409,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahālakṣmiya",
-        "gloss": "of Mahālakṣmī; Lakṣmī means “fortune” or “prosperity”; mahā means “great”",
+        "gloss": "of great prosperity; Mahālakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -510,7 +510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -540,7 +540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -813,7 +813,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1389,7 +1389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "veṅkaṭaramaṇana",
-        "gloss": "of Lord Venkataramana",
+        "gloss": "of the beloved Lord of Veṅkaṭa; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1567,7 +1567,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅgana",
-        "gloss": "of Raṅga, Viṣṇu/Kṛṣṇa, Lakṣmī’s divine consort",
+        "gloss": "of Lakṣmī’s consort; Raṅga, Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1579,13 +1579,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandara",
-        "gloss": "part of the divine name Purandara Viṭṭhala; Purandara means “destroyer of strongholds”",
+        "gloss": "destroyer of strongholds; Purandara Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṭhalana",
-        "gloss": "of Lord Viṭhala",
+        "gloss": "of the Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -666,7 +666,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "govinda",
-        "gloss": "Govinda, Kṛṣṇa the cowherd Lord who finds and tends the cattle",
+        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -974,7 +974,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mohana",
-        "gloss": "the enchanting Krishna",
+        "gloss": "enchanting one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1229,7 +1229,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sā̃variyā",
-        "gloss": "the dark-complexioned beloved (Krishna)",
+        "gloss": "dark-complexioned one; Divine Beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1543,7 +1543,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "harī",
-        "gloss": "Lord Viṣṇu; Hari is “the remover” of evil and suffering",
+        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

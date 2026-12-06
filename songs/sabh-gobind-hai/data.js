@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Kṛṣṇa",
     "Viṣṇu"
   ],
@@ -100,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gobindu",
-        "gloss": "Gobind, the divine Lord who sustains the earth; Kṛṣṇa’s name as finder and keeper of cattle",
+        "gloss": "finder and keeper of cattle, sustainer of the earth; all-pervading Divine Lord; Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,7 +147,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gobind",
-        "gloss": "Gobind, the divine Lord who sustains the earth; Kṛṣṇa’s name as finder and keeper of cattle",
+        "gloss": "finder and keeper of cattle, sustainer of the earth; all-pervading Divine Lord; Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -742,7 +741,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārbrahm",
-        "gloss": "Supreme Brahman, the highest divine reality; para means supreme, and Brahman the great",
+        "gloss": "supreme, boundless reality; Pārbrahm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1108,13 +1107,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmdeu",
-        "gloss": "Nāmdev, the devotee-poet",
+        "gloss": "devotee-poet; Nāmdev",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa, the beloved Lord who removes evil and suffering",
+        "gloss": "remover of evil and suffering; all-pervading Divine Creator; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1294,7 +1293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murārī",
-        "gloss": "Enemy of Mura; a name of Kṛṣṇa/Viṣṇu.",
+        "gloss": "enemy of Mura; all-pervading Divine One; Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1318,7 +1317,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vāhigurū",
-        "gloss": "a Sikh name for God; an invocation of wonder and praise; Vāhigurū means “wondrous teacher”, the divine guide",
+        "gloss": "wondrous teacher; Divine Guide",
         "concept_key": "",
         "preserve_in_english": false
       }

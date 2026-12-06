@@ -76,7 +76,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagatanātha",
-        "gloss": "Lord of the universe (Jagannatha)",
+        "gloss": "Lord of the universe; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -264,7 +264,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nīḷādrikeśarī",
-        "gloss": "Lion of the Blue Mountain (Niladri)",
+        "gloss": "Lion of the Blue Mountain; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -317,13 +317,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhrātā",
-        "gloss": "brother (Balabhadra)",
+        "gloss": "brother; Balabhadra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaginī",
-        "gloss": "sister (Subhadra)",
+        "gloss": "sister; Subhadrā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -400,7 +400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Lakṣmī",
-        "gloss": "the Goddess of fortune, Viṣṇu’s consort",
+        "gloss": "fortune; Viṣṇu’s consort; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -791,7 +791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jagabandhu",
-        "gloss": "Friend of the World",
+        "gloss": "Friend of the world; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1050,7 +1050,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nīḷapuruṣa",
-        "gloss": "Blue Supreme Person",
+        "gloss": "Blue Supreme Person; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1273,7 +1273,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nīḷamādhaba",
-        "gloss": "Nilamadhava (primordial blue form of Jagannatha); Nīḷa means “blue”; Mādhava is Kṛṣṇa’s lineage-name, “descendant of Madhu”.",
+        "gloss": "blue descendant of Madhu; primordial form of Jagannātha; Nīḷamādhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1285,7 +1285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śrībāsudeba",
-        "gloss": "Lord Vasudeva (Krishna); Vāsudeva means “son or descendant of Vasudeva”; it is Kṛṣṇa’s patronymic.",
+        "gloss": "blessed son of Vasudeva; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1344,7 +1344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mādhaba",
-        "gloss": "Madhava (Krishna/Vishnu); Mādhava means “descendant of Madhu”, a lineage-name of Kṛṣṇa.",
+        "gloss": "descendant of Madhu; Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1385,7 +1385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāḷiā",
-        "gloss": "dark-complexioned one (beloved Jagannatha)",
+        "gloss": "dark-complexioned one; Beloved Lord; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1426,7 +1426,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nīḷācaḷiā",
-        "gloss": "dweller of Nilachala (Blue Mountain)",
+        "gloss": "dweller of the Blue Mountain; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2877,7 +2877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śāraṅgadhara",
-        "gloss": "wielder of the bow Saranga (Vishnu/Krishna)",
+        "gloss": "wielder of the bow Śārṅga; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3007,7 +3007,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagabāna",
-        "gloss": "Supreme Lord (Bhagavan); The title means “possessing good fortune or glory”; hence, the blessed Lord.",
+        "gloss": "possessor of glory and good fortune; Supreme Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }

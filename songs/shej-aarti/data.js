@@ -12,10 +12,14 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Guru",
+    "Rāma",
     "Kṛṣṇa",
     "Viṭṭhala",
-    "Dattātreya"
+    "Dattātreya",
+    "Jñāneśvar",
+    "Tukārām",
+    "Nārada",
+    "Tumburu"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -171,7 +175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord Sai",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -272,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "unto Lord Sai",
+        "gloss": "to the Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -438,7 +442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -527,7 +531,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,7 +644,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -818,7 +822,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -996,7 +1000,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1245,7 +1249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jñānī",
-        "gloss": "the wise one; Jnanadev",
+        "gloss": "the wise one; saint Jñāneśvara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1270,7 +1274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī Jñānarājā",
-    "english": "{0:An offering of light }{1:to King Jñānarāja,}",
+    "english": "{0:An offering of light }{1:to Jñānarāja,}",
     "words": [
       {
         "roman": "Āratī",
@@ -1280,7 +1284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jñānarājā",
-        "gloss": "unto King Jnanadev",
+        "gloss": "to the King of Knowledge; saint Jñāneśvara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1546,7 +1550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tumbara",
-        "gloss": "Tumburu",
+        "gloss": "celestial musician; Tumburu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2027,7 +2031,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāghavē",
-        "gloss": "by Rāghava, Rāma as a descendant of Raghu",
+        "gloss": "by Raghu’s descendant; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2373,7 +2377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "O Lord Sai",
+        "gloss": "O Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3466,7 +3470,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīñcyā",
-        "gloss": "of Sāī, the revered master",
+        "gloss": "of the revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3834,7 +3838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4060,7 +4064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4072,7 +4076,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O Lord Sai",
+        "gloss": "O Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4250,7 +4254,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4416,7 +4420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4748,7 +4752,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4926,7 +4930,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5116,7 +5120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5252,7 +5256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Sāīnātha, Lord Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5317,7 +5321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; revered teacher-deity; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5732,7 +5736,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5928,19 +5932,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gopāḷā",
-        "gloss": "protector of cows; epithet of Kṛṣṇa",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6112,7 +6116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6426,7 +6430,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai; Master Sai",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

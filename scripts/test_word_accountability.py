@@ -175,7 +175,7 @@ class WordAccountabilityTests(unittest.TestCase):
 
     def test_name_policy_version_invalidates_all_three_actual_stage_caches(self):
         # Keep source/provider fixtures fixed; only the real policy identity changes.
-        self.assertEqual(translation_policy.POLICY_VERSION,11)
+        self.assertEqual(translation_policy.POLICY_VERSION,12)
         with patch.object(translation_policy,'POLICY_VERSION',10):
             self.complete();before=len(self.calls)
             self.complete();self.assertEqual(len(self.calls),before)

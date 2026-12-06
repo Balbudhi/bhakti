@@ -16,7 +16,9 @@ window.SONG_META = {
     "Śiva",
     "Pārvatī",
     "Durgā",
-    "Brahmā"
+    "Brahmā",
+    "Cāmuṇḍā",
+    "Kuṣmāṇḍā"
   ],
   "searchAliases": [
     "Shakti",
@@ -128,7 +130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -140,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mahākālī",
-        "gloss": "the great dark goddess",
+        "gloss": "great dark Goddess; Mahākālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -271,7 +273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -521,7 +523,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Girijā",
-        "gloss": "“mountain-born”; epithet of Pārvatī",
+        "gloss": "mountain-born; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -539,7 +541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,7 +964,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1307,7 +1309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Viṣṇu",
-        "gloss": "deity who preserves cosmic order; Viṣṇu is “the all-pervading one”, present throughout creation.",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1319,7 +1321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Maheśā",
-        "gloss": "Śiva, the great Lord",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

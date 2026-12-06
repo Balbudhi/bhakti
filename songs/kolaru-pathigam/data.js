@@ -21,7 +21,9 @@ window.SONG_META = {
     "Śakti",
     "Pārvatī",
     "Durgā",
-    "Brahmā"
+    "Brahmā",
+    "Navagraha",
+    "Yama"
   ],
   "searchAliases": [
     "Kōlaṟu Patikam",
@@ -1663,7 +1665,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaṉōṭu",
-        "gloss": "along with Yama [Namaṉ]",
+        "gloss": "along with the restrainer; lord of death; Yama",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3854,7 +3856,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālum",
-        "gloss": "Māl, the Great One, Viṣṇu, also",
+        "gloss": "great one; Viṣṇu, also",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4256,7 +4258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vicayaṟku",
-        "gloss": "to Arjuna (Vijaya)",
+        "gloss": "to the victorious one; Arjuna",
         "concept_key": "",
         "preserve_in_english": false
       },

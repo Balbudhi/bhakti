@@ -12,7 +12,6 @@ window.SONG_META = {
     "Punjabi"
   ],
   "subjectTags": [
-    "Guru",
     "Nirguṇa",
     "Gurbāṇī",
     "Viṣṇu",
@@ -1513,7 +1512,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "asidhuj",
-        "gloss": "One having the sword on His banner (the Divine Sovereign Protector)",
+        "gloss": "sword-bannered one; Divine Protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1927,7 +1926,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sivjū",
-        "gloss": "revered Śiva; the deity also called Mahādeva; jū is an honorific; Śiva means “auspicious” or “beneficent”.",
+        "gloss": "revered auspicious one; Śiva/Mahādeva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1998,7 +1997,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bisan",
-        "gloss": "Viṣṇu; the preserver deity; Viṣṇu is “the all-pervading one”, present throughout creation.",
+        "gloss": "all-pervading one; Preserver; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2140,7 +2139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siv",
-        "gloss": "the ascetic deity also called Mahādeva; Śiva means “auspicious” or “beneficent”.",
+        "gloss": "auspicious one; great ascetic; Śiva/Mahādeva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4512,7 +4511,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mahādēv",
-        "gloss": "Great God; a name of Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4536,7 +4535,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siv.",
-        "gloss": "auspicious; Śiva (with sadā: Sadāśiva, the ever-auspicious Śiva)",
+        "gloss": "auspicious; with sadā, ever-auspicious; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5287,7 +5286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sankariṭhā.",
-        "gloss": "Śaṅkara, gathered together; Śaṅkara means beneficent and is a name of Śiva",
+        "gloss": "giver of well-being, gathered inward; Śaṅkara/Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

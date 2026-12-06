@@ -13,9 +13,11 @@ window.SONG_META = {
     "Gurbāṇī",
     "Nirguṇa",
     "Rāma",
-    "Guru",
     "Kṛṣṇa",
-    "Viṣṇu"
+    "Viṣṇu",
+    "Gurū Nānak",
+    "Gurū Gobind Siṅgh",
+    "Gurū Granth Sāhib"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=KeppPoEjU9c",
   "searchAliases": [
@@ -316,7 +318,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dev",
-        "gloss": "part of Guru Nanak Dev’s name"
+        "gloss": "divine; honorific in Gurū Nānak Dev’s name"
       },
       {
         "roman": "jīo",
@@ -402,11 +404,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gobind",
-        "gloss": "part of the tenth Sikh Guru’s name"
+        "gloss": "finder and keeper of cattle; personal name of the tenth Sikh Gurū, Gobind Siṅgh"
       },
       {
         "roman": "Siṅgh",
-        "gloss": "part of Guru Gobind Singh’s name"
+        "gloss": "lion; personal name of the tenth Sikh Gurū, Gobind Siṅgh"
       },
       {
         "roman": "sāhib",
@@ -1078,7 +1080,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gobindah",
-        "gloss": "Gobind, the divine Lord and sustainer of the earth and its beings, addressed here"
+        "gloss": "finder and sustainer of the earth and its beings; Divine Lord; Govinda, Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "kripā",
@@ -1564,15 +1566,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rām, the delightful Lord, invoked here with Kṛṣṇa’s names Dāmodar and Mādhav; the name is also that of Rāma of Ayodhyā"
+        "gloss": "delightful one; Divine Lord praised with Dāmodar and Mādhav; Rāma"
       },
       {
         "roman": "dāmodar",
-        "gloss": "Dāmodar, Kṛṣṇa with a cord around his belly, bound by his mother Yaśodā; the divine Lord remembered here"
+        "gloss": "cord-bound at the belly by mother Yaśodā; Divine Lord; Kṛṣṇa"
       },
       {
         "roman": "mādhavah",
-        "gloss": "Madhav; divine name associated with Vishnu and Krishna; Mādhava means “descendant of Madhu”, a lineage-name of Kṛṣṇa."
+        "gloss": "descendant of Madhu; Divine Lord; Mādhava, Kṛṣṇa/Viṣṇu"
       }
     ],
     "sourceWords": [

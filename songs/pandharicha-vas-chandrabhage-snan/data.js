@@ -160,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭhobāce",
-        "gloss": "of the deity of Paṇḍharpur"
+        "gloss": "of the Lord of Paṇḍharpur; Viṭhobā, Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -278,7 +278,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīharī",
-        "gloss": "O revered Lord Viṣṇu; Hari is “the remover” of evil and suffering"
+        "gloss": "O revered remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "māgaṇe",
@@ -286,7 +286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīharī",
-        "gloss": "O revered Lord Viṣṇu; Hari is “the remover” of evil and suffering"
+        "gloss": "O revered remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "nāhī",
@@ -516,7 +516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janārdan",
-        "gloss": "Janārdana, the Lord to whom people pray; Viṣṇu/Kṛṣṇa, whose presence is recognized here in all people"
+        "gloss": "one to whom people pray; present in all people; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "janī",
@@ -524,7 +524,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janārdan",
-        "gloss": "Janārdana, the Lord to whom people pray; Viṣṇu/Kṛṣṇa, whose presence is recognized here in all people"
+        "gloss": "one to whom people pray; present in all people; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "aisā",

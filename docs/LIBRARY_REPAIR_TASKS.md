@@ -1903,3 +1903,102 @@ not guessed. The in-app browser is unavailable, so no fresh mobile/desktop
 visual or listening verification is claimed. The isolated checkout lacks local
 audio and trim receipts; audio audit reports missing files, trim audit checks
 zero receipts. Existing media references and audio profiles are preserved.
+
+## Name popups: meaning, context and identity — 6 December 2026
+
+Owner request: review names throughout every song, correct misattributions and
+missing explanations, and make the popups concise. The maintained order is
+**meaning; contextual role or relationship; divine identity**, omitting redundant
+parts. Capitalize devotional titles such as **Divine Beloved**; ordinary lexical
+definitions remain lowercase. Avoid editorial sentences such as “also a name
+of”, “an epithet of”, or “the name means”. The rule is in `AGENTS.md`,
+`ADD_A_SONG.md`, `TRANSLATION_WORKFLOW.md`, and translation policy version 12.
+
+The closed population is 384 readers and 59,886 word records. The review reads
+name candidates and compounds in their passages, reuses prior lexical evidence,
+and preserves ordinary homophones. Exact edits, coverage, source witnesses and
+unresolved readings are recorded in `data/name-popup-review-2026-12-06.json`.
+This is a name-popup review, not a renewed whole-translation or listening certificate.
+
+The integrated changes comprise 3,478 popup edits in 316 readers and subject-tag
+changes in 169 readers: 235 additions and 125 removals, including three
+`Narasimha` → `Nṛsiṃha` label normalizations. The final tag coverage and exact
+decisions are in `data/subject-tag-review-2026-12-06.json`; rejected proposals are
+retained there as exclusions, not applied changes.
+
+The owner's revised Guru rule removes 111 former umbrella/incidental tags and
+leaves 20 abstract-guru-focused songs. Named teachers retain their specific
+identities. Śakti remains on every reviewed Goddess form. The consolidated
+editorial authority is `docs/ADD_A_SONG.md`, including the So Dar divine-assembly
+example and Biḍuvenēnayya Hanuma's prayer to Hanumān to reveal Viṭṭhala.
+All 384 songs received a complete performed-passage/tag review. Five inherited
+identity questions received a final source-context check: retain Vaiṣṇo Devī in
+Kai Janmon and Viṣṇu in Tere Dvār; retain Viṣṇu and add Viṭṭhala in Mājhā Bhāv;
+remove unsupported Jagannātha from Bela Gadi and Rāma from Prabhu Kar. Exact
+witnesses and bounded-check limits appear in the tag review’s finalIdentityResolutions.
+
+The requested Har hymn has Gurmukhi **ਹਰਿ**, Hari, in Gurū Rām Dās’s hymn at
+Guru Granth Sahib Ang 861–862. Its addressee is the Divine Beloved; the passage
+does not identify Śiva. The concise popup is “remover of evil and suffering;
+Divine Beloved; Viṣṇu/Kṛṣṇa”. The last phrase identifies the inherited divine
+name without imposing an incarnation narrative on the Gurbāṇī passage.
+The existing popup opened during the initial live browser check; its wording
+needed the concise ordering and contextual explanation requested by the owner.
+Sources: [hymn](https://www.searchgurbani.com/guru-granth-sahib/shabad/3228/line/3),
+[Sahib Singh commentary](https://gurugranthdarpan.net/0861.html).
+
+Confirmed contextual corrections include:
+
+- Sundarakāṇḍa `line-061`: Narahari is “Hari in human form; Rāma”, not Narasiṃha.
+  The [Gita Press translation reproduced with the text](https://ramayana.com/sunderkand)
+  identifies Rāma in the verse before Doha 4.
+- `ma-tumko-kaise-batalau`: Śāradā is the Holy Mother Śāradā Devī identified by
+  the song’s existing attribution and address, not Sarasvatī. Exact external
+  album-track corroboration remains unlocated in the bounded official-source check.
+- Names such as Śiva, Rudra, Brahmā and Varuṇa inside Viṣṇu’s thousand-name list
+  retain their meanings and explicitly identify Viṣṇu as the hymn’s referent.
+- General Mother and lion-rider titles no longer assign a narrower Durgā identity
+  where the passage supports Vaiṣṇo Devī or only a broader Goddess address.
+- Source-bound subject review retains directly invoked Bhavānī as Pārvatī in two
+  songs, Viṭṭhala in Hanumān’s care for his devotees, and Rāma in Shej Āratī’s
+  narrated stone-floating miracle. Relatives mentioned only to explain another
+  deity’s name remain excluded as separate subjects.
+
+Uncertain historical-name formations retain supported identity or significance;
+no invented derivations fill the gap. Concrete source questions remain recorded:
+Bhairava/Bhairavī in Durgā Cālīsā, Māruti-nandana in Hanumān Bāhuk, sāraṅga in
+Jagadamb, and several regional/mantric name formations. No guessed spelling,
+gender, lineage or deity substitution is made. Source script, IAST, performance order, timings and audio are preserved.
+English changes are limited to three recorded follow-up corrections. A stale private song draft
+was synchronized to the already-reviewed reader before rebuilding, so release
+cannot undo previous translation repairs.
+
+The owner’s follow-up reopened dharamu/Jñānarāja and similar compound names.
+The existing revised So Dar gloss is source-supported: “righteousness and justice;
+judge of deeds; Dharma/Yama”; its old screenshot lacked the meaning. A further
+44 popup refinements across 25 songs explain compounds and saint names, including
+Jñānarāja, Nivṛttinātha, Tulasīdāsa and Tyāgarāja, and correct Bholenāth to
+“simple-hearted Lord; Śiva”. Three precise English corrections remove the
+duplicated King in King Jñānarāja, restore Jñānarāja/Nivṛttinātha spellings, and
+render vijñānī as the Wise One without an added embodiment. Earlier review missed
+these occurrences; this follow-up and its remaining lexical questions are recorded
+in ownerReportedCompoundFollowup in the name review.
+
+Validation: exact preservation checks passed for all 384 readers. All 15,260
+line occurrences passed 30,520 ready/deferred seek checks; these verify stored
+seek wiring, not a new acoustic onset review. Desktop/390px checks confirmed
+the Har popup opens and fits, and Hanumān/Viṭṭhala both appear on their song.
+Policy, contextual-tag and repeated-retag regression tests passed. The isolated
+scoped release checkout passed all 53 workflow/release checks.
+
+The full local checkout’s trim audit still reports six pre-existing private-record
+failures among 112 records, reproduced with unchanged committed code: Akashi Zep,
+Anuraniya, Arunachala, Benti Chaupai, He Sadaguru and Shri Guru Prarthana. Retained
+records include stale boundaries/categories or explicitly unbound old review claims.
+No later retained evidence establishes a verified currently untrimmed unrelated
+intro in those six; this is not listening clearance. Records and audio remain intact.
+The clean checkout has no private trim history, so its passing check does not certify
+those 112 local records. These historical audio-review issues remain separate from
+this text/tag release.
+
+Current step: publish the scoped files and verify the served readers after deployment.

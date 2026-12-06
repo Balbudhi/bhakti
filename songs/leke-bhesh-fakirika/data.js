@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Guru",
     "Kṛṣṇa"
   ],
   "searchAliases": [
@@ -191,7 +190,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -285,7 +284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -368,7 +367,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,7 +639,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1060,7 +1059,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1160,7 +1159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1243,13 +1242,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā; his name forms the greeting “Rāma Rāma”",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā; his name forms the greeting “Rāma Rāma”",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1391,7 +1390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Ghanaśyāma",
-        "gloss": "Ghanshyam (the dark-cloud-complexioned Lord)",
+        "gloss": "dark as a rain-cloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

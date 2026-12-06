@@ -518,7 +518,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "citrakūṭa",
-        "gloss": "Chitrakoot (holy mountain/forest)",
+        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -672,7 +672,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paya",
-        "gloss": "waters; here, with sarita, the Payasvinī (Mandākinī) River",
+        "gloss": "waters; Payasvinī or Mandākinī River with sarita",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -696,7 +696,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paya",
-        "gloss": "waters; here, with sarita, the Payasvinī (Mandākinī) River",
+        "gloss": "waters; Payasvinī or Mandākinī River with sarita",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -761,7 +761,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "citrakūṭa",
-        "gloss": "Chitrakoot",
+        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -779,7 +779,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "citrakūṭa",
-        "gloss": "Chitrakoot",
+        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -856,7 +856,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sānuja",
-        "gloss": "with [his] younger brother (Lakshmana)",
+        "gloss": "with his younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -874,13 +874,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sānuja",
-        "gloss": "with [his] younger brother (Lakshmana)",
+        "gloss": "with his younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -898,7 +898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -963,7 +963,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāmāvara",
-        "gloss": "foremost among women (Sita) [bhāmā + vara]",
+        "gloss": "foremost among women; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāmāvara",
-        "gloss": "foremost among women (Sita)",
+        "gloss": "foremost among women; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1264,7 +1264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1353,7 +1353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunandana",
-        "gloss": "delight of Raghu's dynasty (Rama)",
+        "gloss": "delight of Raghu’s dynasty; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1377,7 +1377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunandana",
-        "gloss": "delight of Raghu's dynasty (Rama)",
+        "gloss": "delight of Raghu’s dynasty; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1389,7 +1389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janaka",
-        "gloss": "King of Mithila",
+        "gloss": "father; King of Mithilā and Sītā’s father; Janaka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1454,7 +1454,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paya",
-        "gloss": "waters; here, with sarita, the Payasvinī (Mandākinī) River",
+        "gloss": "waters; Payasvinī or Mandākinī River with sarita",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1519,7 +1519,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "citrakūṭa",
-        "gloss": "Chitrakoot",
+        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1537,7 +1537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "citrakūṭa",
-        "gloss": "Chitrakoot",
+        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       }

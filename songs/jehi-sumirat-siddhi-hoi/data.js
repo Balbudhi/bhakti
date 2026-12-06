@@ -121,7 +121,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Gaṇanāyaka",
-        "gloss": "leader of the divine attendants (Ganesha)",
+        "gloss": "leader of the divine attendants; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -156,7 +156,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Gaṇanāyaka",
-        "gloss": "leader of the divine attendants (Ganesha)",
+        "gloss": "leader of the divine attendants; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }

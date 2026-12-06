@@ -12,7 +12,10 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Nirguṇa"
+    "Nirguṇa",
+    "Dhruva",
+    "Prahlāda",
+    "Ravidās"
   ],
   "searchAliases": [
     "Rama",
@@ -336,7 +339,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful Lord invoked here as the supreme divine reality; the name is also that of Rāma of Ayodhyā",
+        "gloss": "delightful one; Supreme Divine Reality; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1109,7 +1112,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dhruva",
-        "gloss": "the steadfast child-devotee",
+        "gloss": "steadfast one; child devotee; Dhruva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1121,7 +1124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prahlāda",
-        "gloss": "the exemplary devotee",
+        "gloss": "joyful one; exemplary devotee; Prahlāda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1359,7 +1362,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful Lord invoked here as the supreme divine reality; the name is also that of Rāma of Ayodhyā",
+        "gloss": "delightful one; Supreme Divine Reality; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

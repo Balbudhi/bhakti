@@ -13,11 +13,13 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Viṣṇu",
     "Kṛṣṇa",
     "Hanumān",
     "Sītā",
     "Rādhā",
+    "Lakṣmaṇa",
+    "Sūrdās",
+    "Tulsīdās",
     "Śakti"
   ],
   "searchAliases": [
@@ -176,7 +178,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -235,7 +237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -276,7 +278,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kausalesa",
-        "gloss": "lord of Koshala (King Dasharatha)",
+        "gloss": "Lord of Kosala; Daśaratha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -430,13 +432,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lachimana",
-        "gloss": "Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”.",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -678,7 +680,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”.",
+        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -761,13 +763,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -785,13 +787,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -856,13 +858,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -880,13 +882,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1152,13 +1154,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rādhe",
-        "gloss": "Radha, Kṛṣṇa’s beloved; Rādhā means “prosperity” or “success”.",
+        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "the dark-complexioned Krishna",
+        "gloss": "dark-complexioned one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1211,13 +1213,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rādhe",
-        "gloss": "Radha, Kṛṣṇa’s beloved; Rādhā means “prosperity” or “success”.",
+        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "the dark-complexioned Krishna",
+        "gloss": "dark-complexioned one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1365,7 +1367,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1436,7 +1438,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1513,7 +1515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1525,19 +1527,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1596,7 +1598,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1608,19 +1610,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1780,13 +1782,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "giradhara",
-        "gloss": "lifter of Govardhan mountain (Krishna)",
+        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāla",
-        "gloss": "protector of cows; epithet of Kṛṣṇa",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1963,7 +1965,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāma",
-        "gloss": "the dark-complexioned Krishna",
+        "gloss": "dark-complexioned one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2022,7 +2024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāma",
-        "gloss": "the dark-complexioned Krishna",
+        "gloss": "dark-complexioned one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

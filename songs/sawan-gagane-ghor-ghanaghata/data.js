@@ -774,7 +774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāna",
-        "gloss": "Kanha; Krishna; the divine cowherd; Kṛṣṇa means “dark” or “dark-hued”",
+        "gloss": "dark-hued; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -868,7 +868,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rādhānāma",
-        "gloss": "the name of Radha; Rādhā means “success” or “prosperity”",
+        "gloss": "name of Rādhā, prosperity and success; Kṛṣṇa’s beloved",
         "concept_key": "",
         "preserve_in_english": false
       }

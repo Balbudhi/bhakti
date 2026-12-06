@@ -492,13 +492,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ekadanta",
-        "gloss": "one-tusked one [epithet of Gaṇeśa]",
+        "gloss": "one-tusked one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one [epithet of Gaṇeśa]",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -594,7 +594,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ekadanta",
-        "gloss": "one-tusked one [epithet of Gaṇeśa]",
+        "gloss": "one-tusked one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -624,13 +624,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "laṁbodara",
-        "gloss": "pot-bellied one; large-bellied one [epithet of Gaṇeśa]",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajānana",
-        "gloss": "elephant-faced one [epithet of Gaṇeśa]",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -708,7 +708,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivasuta",
-        "gloss": "son of Śiva [Gaṇeśa]",
+        "gloss": "son of Śiva; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +780,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gaurī",
-        "gloss": "the golden goddess, Pārvatī",
+        "gloss": "golden one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -894,7 +894,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva; the beneficent deity",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

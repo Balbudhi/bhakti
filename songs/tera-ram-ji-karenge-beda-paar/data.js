@@ -65,7 +65,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -266,7 +266,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -367,7 +367,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -486,7 +486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -889,7 +889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -913,7 +913,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa; here the all-pervading Rām who removes evil and sin and carries his devotee across",
+        "gloss": "remover of evil and suffering; all-pervading Rāma; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, also the name of the Rāmāyaṇa’s hero, invoked here as the divine presence; the name means “pleasing” or “delightful”.",
+        "gloss": "delightful; Divine Presence; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1056,7 +1056,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa; here the all-pervading Rām who removes evil and sin and carries his devotee across",
+        "gloss": "remover of evil and suffering; all-pervading Rāma; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1121,7 +1121,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Hari, a name of Viṣṇu/Kṛṣṇa; here the all-pervading Rām who removes evil and sin and carries his devotee across",
+        "gloss": "remover of evil and suffering; all-pervading Rāma; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

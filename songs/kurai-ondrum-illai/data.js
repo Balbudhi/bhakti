@@ -18,7 +18,8 @@ window.SONG_META = {
     "Kṛṣṇa",
     "Viṣṇu",
     "Śakti",
-    "Veṅkaṭeśa"
+    "Veṅkaṭeśa",
+    "Lakṣmī"
   ],
   "searchAliases": [
     "Kurai Onrum Illai",
@@ -97,13 +98,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṟaimūrtti",
-        "gloss": "embodiment of the Vedas",
+        "gloss": "embodiment of the Vedas; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -163,7 +164,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -223,7 +224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord",
+        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -283,7 +284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -397,7 +398,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṅkaṭēcan",
-        "gloss": "lord of Veṅkaṭa Hill (Viṣṇu)",
+        "gloss": "Lord of Veṅkaṭa Hill; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,13 +458,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṟaimūrtti",
-        "gloss": "embodiment of the Vedas",
+        "gloss": "embodiment of the Vedas; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -505,25 +506,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "maṇivaṇṇā",
-        "gloss": "O jewel-hued one",
+        "gloss": "O jewel-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill",
+        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord",
+        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord",
+        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -589,13 +590,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -655,7 +656,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -799,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -871,7 +872,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varadā",
-        "gloss": "O granter of boons",
+        "gloss": "O giver of boons; Veṅkaṭeśa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1004,7 +1005,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kēśavā",
-        "gloss": "O Keśava, the fine-haired Kṛṣṇa",
+        "gloss": "O fine-haired one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1052,7 +1053,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill",
+        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1112,7 +1113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill",
+        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1334,13 +1335,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṟaimūrtti",
-        "gloss": "embodiment of the Vedas",
+        "gloss": "embodiment of the Vedas; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O Kaṇṇā, Kṛṣṇa the dark-hued one",
+        "gloss": "O dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1370,13 +1371,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "maṇivaṇṇā",
-        "gloss": "O jewel-hued one",
+        "gloss": "O jewel-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill",
+        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1406,13 +1407,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord",
+        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa as the cowherd Lord",
+        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

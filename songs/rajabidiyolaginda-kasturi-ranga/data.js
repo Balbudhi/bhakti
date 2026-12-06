@@ -120,7 +120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "Raṅga, Viṣṇu as Raṅganātha, celebrated here in procession"
+        "gloss": "Lord of Raṅga; celebrated in procession; Raṅganātha, Viṣṇu"
       },
       {
         "roman": "tejan",
@@ -186,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "Raṅga, Viṣṇu as Raṅganātha, celebrated here in procession"
+        "gloss": "Lord of Raṅga; celebrated in procession; Raṅganātha, Viṣṇu"
       },
       {
         "roman": "tejanēri",
@@ -854,7 +854,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śambhumukha",
-        "gloss": "with Śiva at their head"
+        "gloss": "with the source of well-being at their head; Śambhu, Śiva"
       },
       {
         "roman": "nirjararella",
@@ -912,7 +912,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ambujabhav",
-        "gloss": "Brahmā, the lotus-born; ambuja + bhava"
+        "gloss": "lotus-born one; Brahmā"
       },
       {
         "roman": "ādigaḷa",
@@ -928,7 +928,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅganātha",
-        "gloss": "Lord of Raṅga, Viṣṇu worshipped as the reclining Raṅganātha; celebrated here in procession"
+        "gloss": "Lord of Raṅga; reclining Lord celebrated in procession; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -1408,11 +1408,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hayavadana",
-        "gloss": "the horse-faced Lord Viṣṇu, the poet Vādirāja’s signature name"
+        "gloss": "horse-faced Lord; poet Vādirāja’s signature; Viṣṇu"
       },
       {
         "roman": "raṅga",
-        "gloss": "Raṅga, Viṣṇu as Raṅganātha, celebrated here in procession"
+        "gloss": "Lord of Raṅga; celebrated in procession; Raṅganātha, Viṣṇu"
       },
       {
         "roman": "ellarige",

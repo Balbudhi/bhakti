@@ -81,7 +81,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "cittaja",
-        "gloss": "of the mind-born god of love; Cittaja or Manmatha"
+        "gloss": "of the mind-born one; god of love; Cittaja/Manmatha"
       },
       {
         "roman": "guruḍā",
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "the divine Lord Viṣṇu; Hari is the remover of evil and sin."
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "nīku",
@@ -355,7 +355,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "the divine Lord Viṣṇu; Hari is the remover of evil and sin."
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "nīku",
@@ -527,7 +527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṃkaṭēśa",
-        "gloss": "the Lord of Veṅkaṭa; vēṃkaṭa + īśa"
+        "gloss": "Lord of Veṅkaṭa; Viṣṇu"
       },
       {
         "roman": "ghana",
@@ -579,7 +579,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sirivarā",
-        "gloss": "O consort of Śrī, the goddess Lakṣmī"
+        "gloss": "O consort of Śrī (Lakṣmī); Viṣṇu"
       },
       {
         "roman": "nīku",

@@ -109,7 +109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇuṁ",
-        "gloss": "the all-pervading one; Viṣṇu as a divine epithet in this invocation",
+        "gloss": "all-pervading one; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

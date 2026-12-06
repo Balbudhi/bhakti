@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Śiva",
-    "Guru"
+    "Śiva"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -108,13 +107,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -161,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Maheśvara",
-        "gloss": "Great Sovereign Lord (Maheshwara / Shiva)",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,7 +355,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rudra",
-        "gloss": "Rudra, Śiva the roarer, in the instrument name Rudra-vīṇā",
+        "gloss": "roarer; Śiva; in the instrument name Rudra-vīṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -415,7 +414,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rudra",
-        "gloss": "Rudra, Śiva the roarer, in the instrument name Rudra-vīṇā",
+        "gloss": "roarer; Śiva; in the instrument name Rudra-vīṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1173,13 +1172,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

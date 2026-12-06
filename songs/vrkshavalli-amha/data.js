@@ -593,7 +593,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Harikathā",
-        "gloss": "discourse on the praises of God; Hari is “the remover” of evil and suffering",
+        "gloss": "discourse on Hari, remover of evil and suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -634,7 +634,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Harikathā",
-        "gloss": "discourse on the praises of God; Hari is “the remover” of evil and suffering",
+        "gloss": "discourse on Hari, remover of evil and suffering",
         "concept_key": "",
         "preserve_in_english": false
       }

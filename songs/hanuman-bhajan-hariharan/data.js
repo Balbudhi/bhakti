@@ -18,7 +18,13 @@ window.SONG_META = {
     "Śiva",
     "Sītā",
     "Pārvatī",
-    "Brahmā"
+    "Brahmā",
+    "Lakṣmaṇa",
+    "Vibhīṣaṇa",
+    "Śuka (Rāvaṇa’s envoy)",
+    "Samudra",
+    "Nala",
+    "Nīla"
   ],
   "searchAliases": [
     "Hanuman",
@@ -186,19 +192,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhusuṇḍi",
-        "gloss": "Kakabhushundi (the sage in crow form)",
+        "gloss": "crow-sage; Kākabhuśuṇḍi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhu",
-        "gloss": "Shiva / Shambhu (the auspicious Lord)",
+        "gloss": "bringer of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girijāū.",
-        "gloss": "Girija / Parvati (daughter of the mountain)",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1507,7 +1513,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "laṅkēsa",
-        "gloss": "O Lord of Lanka! (Vibhishana)",
+        "gloss": "O Lord of Laṅkā; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1643,7 +1649,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "of Rāma, the delightful Lord of Ayodhyā, Sītā’s husband",
+        "gloss": "of the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1791,7 +1797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣanu",
-        "gloss": "Vibhīṣaṇa",
+        "gloss": "terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2400,7 +2406,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siva",
-        "gloss": "of Śiva, the auspicious one",
+        "gloss": "of the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2749,7 +2755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2897,7 +2903,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāvana",
-        "gloss": "of Rāvaṇa",
+        "gloss": "of the one who makes others cry; king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2992,7 +2998,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "Vibhīṣaṇa",
+        "gloss": "terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3099,7 +3105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāvanahi",
-        "gloss": "to Ravana",
+        "gloss": "to the one who makes others cry; king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3188,7 +3194,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣanahi",
-        "gloss": "to Vibhīṣaṇa",
+        "gloss": "to the terrifying one; Rāvaṇa’s brother; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3206,7 +3212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "Raghunātha, lord of the Raghu lineage; Rāma",
+        "gloss": "Lord of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3833,7 +3839,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapīsa",
-        "gloss": "O lord of monkeys (Sugriva)",
+        "gloss": "O King of Monkeys; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4105,7 +4111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "laṁkesa",
-        "gloss": "the lord of Lanka (Vibhishana)",
+        "gloss": "Lord of Laṅkā; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4117,7 +4123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunāyaka",
-        "gloss": "O Lord of the Raghus (Rama)",
+        "gloss": "O Leader of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4757,7 +4763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "of Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "of the one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4822,7 +4828,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5183,7 +5189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghubīrā",
-        "gloss": "hero of Raghu's line (Rama)",
+        "gloss": "hero of Raghu's line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5384,7 +5390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghurāī",
-        "gloss": "king of Raghu's line (Rama)",
+        "gloss": "king of Raghu's line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5579,7 +5585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "Vibhishana",
+        "gloss": "terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5911,7 +5917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6130,7 +6136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapīsa",
-        "gloss": "the lord of monkeys (Sugrīva)",
+        "gloss": "King of Monkeys; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6195,7 +6201,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugrīva",
-        "gloss": "su, “good” + grīva, “neck”; monkey king and Rāma’s ally",
+        "gloss": "beautiful-necked one; monkey king and Rāma’s ally; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6337,7 +6343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugrīva",
-        "gloss": "su, “good” + grīva, “neck”; monkey king and Rāma’s ally",
+        "gloss": "beautiful-necked one; monkey king and Rāma’s ally; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6686,7 +6692,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kosalādhīsa",
-        "gloss": "the Sovereign of Kosala (Rāma)",
+        "gloss": "Sovereign of Kosala; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6751,7 +6757,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6952,7 +6958,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lachimana",
-        "gloss": "of Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "of the one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7130,7 +7136,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sītā",
-        "gloss": "Sītā, Rāma’s consort; furrow, recalling her emergence from the ploughed earth",
+        "gloss": "furrow-born one; Rāma’s consort; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7231,7 +7237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "of Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "of the one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7367,7 +7373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7651,7 +7657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "of Vibhishana",
+        "gloss": "of the terrifying one; Rāvaṇa’s brother; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8792,7 +8798,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8941,7 +8947,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāvana",
-        "gloss": "of Ravana",
+        "gloss": "of the one who makes others cry; king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9025,7 +9031,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "of Rāma, the delightful Lord of Ayodhyā, Sītā’s husband",
+        "gloss": "of the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9186,7 +9192,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9646,13 +9652,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dvibida",
-        "gloss": "Dvivida",
+        "gloss": "monkey warrior in Rāma’s army; Dvivida",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mayaṃda",
-        "gloss": "Mainda",
+        "gloss": "monkey warrior in Rāma’s army; Mainda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9670,7 +9676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṃgada",
-        "gloss": "Angada",
+        "gloss": "armlet; Vānara prince and Rāma’s ally; Aṅgada",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9682,7 +9688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bikaṭāsi",
-        "gloss": "Vikatasi",
+        "gloss": "monkey warrior in Rāma’s army; Vikaṭāsi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9712,7 +9718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāmavaṃta",
-        "gloss": "Jambavan",
+        "gloss": "elder bear king; Jāmbavān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9921,7 +9927,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "of Rāma, the delightful Lord of Ayodhyā, Sītā’s husband",
+        "gloss": "of the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10136,7 +10142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dasakaṃdhara",
-        "gloss": "O ten-necked one (Ravana)",
+        "gloss": "O ten-necked one; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10429,7 +10435,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunāthā",
-        "gloss": "the Lord of the Raghus (Rama)",
+        "gloss": "Lord of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10853,7 +10859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10912,7 +10918,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāvana",
-        "gloss": "O Ravana",
+        "gloss": "O one who makes others cry; king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10995,7 +11001,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11072,7 +11078,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "seṣa",
-        "gloss": "Śeṣa, the remainder; the thousand-headed cosmic serpent on whom Viṣṇu rests",
+        "gloss": "remainder; cosmic serpent on whom Viṣṇu rests; Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11877,7 +11883,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "Vibhishana",
+        "gloss": "terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12137,7 +12143,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāmānuja",
-        "gloss": "Rāma's younger brother (Lakṣmaṇa)",
+        "gloss": "Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12528,7 +12534,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12558,19 +12564,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "biṣṇu",
-        "gloss": "Viṣṇu, the all-pervading one",
+        "gloss": "all-pervading one; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aja",
-        "gloss": "the Unborn (Brahmā)",
+        "gloss": "unborn one; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "īsa",
-        "gloss": "the Lord (Śiva)",
+        "gloss": "Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12766,7 +12772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12903,7 +12909,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dasānana",
-        "gloss": "the ten-headed one (Rāvaṇa)",
+        "gloss": "ten-headed one; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13290,7 +13296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13391,7 +13397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghubīra",
-        "gloss": "of the hero of Raghu's line (Rāma)",
+        "gloss": "of the hero of Raghu’s line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13534,7 +13540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "the Lord (Rāma)",
+        "gloss": "the Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13635,13 +13641,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "janakasutā",
-        "gloss": "Janaka's daughter (Sītā)",
+        "gloss": "Janaka’s daughter; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunāthahi",
-        "gloss": "to the Lord of the Raghus (Rāma)",
+        "gloss": "to the Lord of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13778,7 +13784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baidēhī.",
-        "gloss": "Vaidehī, princess of Videha; Sītā",
+        "gloss": "princess of Videha; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13921,7 +13927,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunāyaka",
-        "gloss": "the Lord of the Raghus (Rāma)",
+        "gloss": "Leader of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14034,7 +14040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14159,7 +14165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī.",
-        "gloss": "O Bhavānī, Pārvatī as the consort of Bhava (Śiva)",
+        "gloss": "O consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14278,7 +14284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14528,7 +14534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14635,7 +14641,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lachimana",
-        "gloss": "Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15046,7 +15052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Hari, Viṣṇu as Rāma, the Lord who removes evil and sin",
+        "gloss": "remover of evil and sin; Viṣṇu as Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15207,7 +15213,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "Lakṣmaṇa, one bearing auspicious marks; Rāma’s younger brother",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15814,7 +15820,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khagēsa",
-        "gloss": "O king of birds (Garuḍa)!",
+        "gloss": "O King of Birds; Garuḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17105,7 +17111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpāla",
-        "gloss": "the compassionate Lord [Rama]",
+        "gloss": "the compassionate Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18029,7 +18035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpāla",
-        "gloss": "the compassionate Lord [Rama]",
+        "gloss": "the compassionate Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18100,7 +18106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18159,7 +18165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "of Rāma, the delightful Lord of Ayodhyā, Sītā’s husband",
+        "gloss": "of the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18479,7 +18485,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patihi",
-        "gloss": "to the lord, guardian, i.e., Rāma: dative -hi",
+        "gloss": "to the Lord and Protector; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18699,7 +18705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghupati",
-        "gloss": "of Rāma, guardian of the Raghus",
+        "gloss": "of the guardian of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18901,7 +18907,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunāyaka",
-        "gloss": "of the leader of the Raghus [Rama]",
+        "gloss": "of the leader of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19073,7 +19079,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "Hanumān, the one with prominent jaws; monkey-god, son of the Wind and devoted helper of Rāma",
+        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devoted helper; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19155,7 +19161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmacandra",
-        "gloss": "Rāmacandra, Rāma the moon; the delightful lord",
+        "gloss": "moon-like delightful one; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19603,13 +19609,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "Viṣṇu, the all-pervading deity who preserves cosmic order",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśa",
-        "gloss": "mahā, “great” + īśa, “lord”; epithet of Śiva",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19644,7 +19650,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19821,7 +19827,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "Hanumān, the one with prominent jaws; monkey-god, son of the Wind and devoted helper of Rāma",
+        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devoted helper; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19951,7 +19957,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of the Raghu lineage; Rama",
+        "gloss": "Lord of Raghu’s Lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

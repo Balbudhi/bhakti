@@ -205,7 +205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord remembered with every breath; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -415,13 +415,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord remembered with every breath; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord remembered with every breath; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord remembered with every breath; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -751,13 +751,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord remembered with every breath; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord remembered with every breath; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -62,7 +62,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hanuma",
-        "gloss": "the monkey devotee of Rāma, addressed by his Kannada name; Hanumān means “having prominent jaws”."
+        "gloss": "having prominent jaws; Rāma’s monkey devotee; Hanumān"
       },
       {
         "roman": "biḍuvenēnayya",
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanuma",
-        "gloss": "the monkey devotee of Rāma, addressed by his Kannada name; Hanumān means “having prominent jaws”."
+        "gloss": "having prominent jaws; Rāma’s monkey devotee; Hanumān"
       },
       {
         "roman": "ninna",
@@ -402,7 +402,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hastivaradana",
-        "gloss": "the boon-giver to the elephant; Viṣṇu who rescued Gajendra"
+        "gloss": "boon-giver to the elephant Gajendra; Viṣṇu"
       },
       {
         "roman": "tōruva",
@@ -732,11 +732,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "purandara",
-        "gloss": "first member of the poet’s signature deity-name; Purandara means “destroyer of strongholds”; here it belongs to the name Purandara Viṭṭhala."
+        "gloss": "destroyer of strongholds; Purandara Viṭṭhala"
       },
       {
         "roman": "viṭhalana",
-        "gloss": "Viṭṭhala, a form of Viṣṇu; object of showing"
+        "gloss": "Viṭṭhala, Paṇḍharpur’s form of Viṣṇu; object of showing"
       },
       {
         "roman": "tōruva",

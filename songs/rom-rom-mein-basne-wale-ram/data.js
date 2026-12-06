@@ -71,7 +71,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām,",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -166,7 +166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }

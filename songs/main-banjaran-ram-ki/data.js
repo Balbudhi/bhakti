@@ -11,8 +11,7 @@ window.SONG_META = {
   "subjectTags": [
     "Gurbāṇī",
     "Nirguṇa",
-    "Rāma",
-    "Guru"
+    "Rāma"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=Mst75f1k9MI",
   "searchAliases": [
@@ -57,7 +56,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rām, the delightful Lord, invoked here as the divine beloved; the name is also that of Rāma of Ayodhyā"
+        "gloss": "delightful one; Divine Beloved; Rāma"
       },
       {
         "roman": "kī",
@@ -999,7 +998,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rām",
-        "gloss": "Rām, the delightful Lord, invoked here as the divine beloved; the name is also that of Rāma of Ayodhyā"
+        "gloss": "delightful one; Divine Beloved; Rāma"
       },
       {
         "roman": "kī",

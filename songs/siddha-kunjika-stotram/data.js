@@ -20,7 +20,9 @@ window.SONG_META = {
     "Śiva",
     "Kālī",
     "Pārvatī",
-    "Durgā"
+    "Durgā",
+    "Cāmuṇḍā",
+    "Bhairavī"
   ],
   "searchAliases": [
     "Siddhakunyjika Stotram",
@@ -130,7 +132,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; Śiva, the deity speaking this teaching",
+        "gloss": "auspicious one; teacher of this hymn; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -305,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṇḍī",
-        "gloss": "Caṇḍī, the fierce Goddess",
+        "gloss": "fierce one; Goddess Caṇḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +782,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvati",
-        "gloss": "O daughter of the mountain, Pārvatī",
+        "gloss": "O daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1047,7 +1049,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāmuṇḍāyai",
-        "gloss": "to the Goddess named for Caṇḍa and Muṇḍa, Cāmuṇḍā",
+        "gloss": "to the slayer of Caṇḍa and Muṇḍa; Goddess Cāmuṇḍā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1311,7 +1313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāmuṇḍāyai",
-        "gloss": "to the Goddess named for Caṇḍa and Muṇḍa, Cāmuṇḍā",
+        "gloss": "to the slayer of Caṇḍa and Muṇḍa; Goddess Cāmuṇḍā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1461,7 +1463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrarūpiṇyai",
-        "gloss": "to her whose form is Rudra; Rudra is the fierce/howling form of Śiva",
+        "gloss": "to her in the form of the roaring Rudra; Goddess in Śiva’s form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1969,7 +1971,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "cāmuṇḍā",
-        "gloss": "the Goddess named for Caṇḍa and Muṇḍa, Cāmuṇḍā",
+        "gloss": "slayer of Caṇḍa and Muṇḍa; Goddess Cāmuṇḍā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2131,7 +2133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhūrjaṭeḥ",
-        "gloss": "of the matted-haired one, Dhūrjaṭi, Śiva",
+        "gloss": "of the matted-haired one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2263,7 +2265,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālikā",
-        "gloss": "the dark Goddess, Kālikā",
+        "gloss": "dark one; Goddess Kālikā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2473,7 +2475,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jambhanādinī",
-        "gloss": "mantric epithet of the Goddess accompanying jaṃ; Jambhanādinī",
+        "gloss": "Goddess invoked with the syllable jaṃ; Jambhanādinī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2539,7 +2541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhairavī",
-        "gloss": "the fearsome Goddess, Bhairavī",
+        "gloss": "fearsome one; Goddess Bhairavī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2587,7 +2589,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhavānyai",
-        "gloss": "to the Goddess associated with Bhava/Śiva, Bhavānī",
+        "gloss": "to the consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3127,7 +3129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saptaśatī",
-        "gloss": "the Seven Hundred; here Goddess Saptaśatī, also the name of her seven-hundred-verse scripture",
+        "gloss": "Seven Hundred; Goddess and her seven-hundred-verse scripture, Saptaśatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3361,7 +3363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvati",
-        "gloss": "O daughter of the mountain, Pārvatī",
+        "gloss": "O daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -92,7 +92,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān,",
-        "gloss": "God; the Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -187,7 +187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "God; the Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },

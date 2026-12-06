@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Sītā",
-    "Kṛṣṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -94,13 +93,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vaidehī",
-        "gloss": "Sita; Vaidehī means “princess of Videha”, a name of Sītā.",
+        "gloss": "princess of Videha; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -277,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bibhīṣana",
-        "gloss": "Vibhishana",
+        "gloss": "terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -513,7 +512,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

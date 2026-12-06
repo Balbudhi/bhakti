@@ -174,7 +174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Sītā’s husband; Rāma means “pleasing” or “delightful”."
+        "gloss": "delightful one; Sītā’s husband; Rāma"
       },
       {
         "roman": "kā",
@@ -382,7 +382,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rām",
-        "gloss": "Sītā’s husband; Rāma means “pleasing” or “delightful”."
+        "gloss": "delightful one; Sītā’s husband; Rāma"
       },
       {
         "roman": "ke",
@@ -442,7 +442,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śiv",
-        "gloss": "the deity whose embodied form Hanumān is called here; Śiva means “auspicious” or “beneficent”."
+        "gloss": "auspicious one; embodied in Hanumān; Śiva"
       },
       {
         "roman": "ke",
@@ -510,7 +510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhagavan",
-        "gloss": "O Lord; direct address; The title means “possessing good fortune or glory”; hence, the blessed Lord."
+        "gloss": "O possessor of glory and good fortune; Blessed Lord"
       }
     ],
     "sourceWords": [
@@ -662,7 +662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhagavān",
-        "gloss": "Lord; addressed directly; The title means “possessing good fortune or glory”; hence, the blessed Lord."
+        "gloss": "O possessor of glory and good fortune; Blessed Lord"
       }
     ],
     "sourceWords": [
@@ -772,7 +772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "the devotee of Rāma addressed here; Hanumān means “having prominent jaws”."
+        "gloss": "prominent-jawed one; Rāma’s devotee; Hanumān"
       }
     ],
     "sourceWords": [
@@ -826,7 +826,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "Rāma’s devotee; Hanumān means “having prominent jaws”."
+        "gloss": "prominent-jawed one; Rāma’s devotee; Hanumān"
       },
       {
         "roman": "jai",
@@ -834,7 +834,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "Rāma’s devotee; Hanumān means “having prominent jaws”."
+        "gloss": "prominent-jawed one; Rāma’s devotee; Hanumān"
       },
       {
         "roman": "Kaṣṭoṃ",
@@ -916,7 +916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "Rāma’s devotee; Hanumān means “having prominent jaws”."
+        "gloss": "prominent-jawed one; Rāma’s devotee; Hanumān"
       },
       {
         "roman": "jai",
@@ -924,7 +924,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "Rāma’s devotee; Hanumān means “having prominent jaws”."
+        "gloss": "prominent-jawed one; Rāma’s devotee; Hanumān"
       },
       {
         "roman": "Svīkāro",
@@ -1320,7 +1320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhagavān",
-        "gloss": "Lord; direct address; The title means “possessing good fortune or glory”; hence, the blessed Lord."
+        "gloss": "O possessor of glory and good fortune; Blessed Lord"
       }
     ],
     "sourceWords": [
@@ -1356,7 +1356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mahārudrā",
-        "gloss": "O great Rudra; vocative title linking Hanumān to Śiva; Rudra is “the roaring one”."
+        "gloss": "O Great Roaring One; Hanumān identified with Rudra, Śiva"
       },
       {
         "roman": "vajra",
@@ -1364,11 +1364,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "Rāma’s devotee; son of the Wind; Hanumān means “having prominent jaws”."
+        "gloss": "prominent-jawed one; Rāma’s devotee and son of the Wind; Hanumān"
       },
       {
         "roman": "Mārutī",
-        "gloss": "son of the Wind; name of Hanumān in its Marathi form"
+        "gloss": "son of the Wind; Hanumān"
       }
     ],
     "sourceWords": [
@@ -1412,19 +1412,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Vanārī",
-        "gloss": "foe of the forest; Hanumān as destroyer of the grove"
+        "gloss": "foe of the forest; destroyer of the grove; Hanumān"
       },
       {
         "roman": "Añjanīsutā",
-        "gloss": "O son of Añjanī; vocative compound"
+        "gloss": "O son of Añjanī; Hanumān"
       },
       {
         "roman": "Rāmadūtā",
-        "gloss": "O messenger of Rāma; vocative compound"
+        "gloss": "O messenger of Rāma; Hanumān"
       },
       {
         "roman": "Prabhañjanā",
-        "gloss": "O storm-wind; wind epithet addressed to Hanumān"
+        "gloss": "O storm-wind; Hanumān"
       }
     ],
     "sourceWords": [

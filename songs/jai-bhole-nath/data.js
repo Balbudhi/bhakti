@@ -318,7 +318,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "mountain-born one; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -366,7 +366,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Lord; blessed one",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -474,7 +474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -801,7 +801,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "the great god; epithet of Śiva",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1086,7 +1086,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "the great god; epithet of Śiva",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1961,7 +1961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "unto Śiva, the auspicious one; dative singular",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

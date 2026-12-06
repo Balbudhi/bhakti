@@ -73,7 +73,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "the lion-riding Mother; epithet of Durgā",
+        "gloss": "lion-rider; Mother Goddess",
         "sourceTokenIndex": 1
       },
       {
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇo",
-        "gloss": "Vaiṣṇo Devī, the Mother Goddess worshipped at the Katra cave shrine; name connected with Viṣṇu",
+        "gloss": "belonging to Viṣṇu; Mother Goddess of the Katra shrine; Vaiṣṇo Devī",
         "sourceTokenIndex": 2
       },
       {
@@ -314,7 +314,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃,",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 5
       },
       {
@@ -425,7 +425,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 4
       },
       {
@@ -934,7 +934,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 8
       },
       {
@@ -1078,7 +1078,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 9
       },
       {
@@ -2180,7 +2180,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 0
       },
       {
@@ -2215,7 +2215,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 0
       },
       {
@@ -2558,7 +2558,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; here the Goddess",
+        "gloss": "Mother; Goddess",
         "sourceTokenIndex": 0
       },
       {

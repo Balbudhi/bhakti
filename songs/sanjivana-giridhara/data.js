@@ -16,7 +16,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Hanumān",
-    "Viṣṇu"
+    "Viṣṇu",
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Sanyjivana Giridhara",
@@ -257,7 +258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakr",
-        "gloss": "Śakra, the god Indra; joined a + ā"
+        "gloss": "mighty one; Indra; śakra joined a + ā"
       },
       {
         "roman": "ādy",
@@ -281,7 +282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māruti",
-        "gloss": "son of the wind god, a name of Hanumān"
+        "gloss": "son of the Wind; Hanumān"
       },
       {
         "roman": "pāhi",
@@ -449,11 +450,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mōhana",
-        "gloss": "the enchanting Lord; part of the divine name Mōhana Viṭhala"
+        "gloss": "enchanting; Mohana Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "viṭhaladāsa",
-        "gloss": "servants of Viṭhala, the deity invoked in the poet’s signature"
+        "gloss": "servants of Viṭṭhala, Paṇḍharpur’s form of Kṛṣṇa"
       },
       {
         "roman": "pōṣaka",
@@ -507,11 +508,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mōhana",
-        "gloss": "the enchanting Lord; part of the divine name Mōhana Viṭhala"
+        "gloss": "enchanting; Mohana Viṭṭhala, Kṛṣṇa"
       },
       {
         "roman": "viṭhaladāsa",
-        "gloss": "servants of Viṭhala, the deity invoked in the poet’s signature"
+        "gloss": "servants of Viṭṭhala, Paṇḍharpur’s form of Kṛṣṇa"
       },
       {
         "roman": "pōṣaka",

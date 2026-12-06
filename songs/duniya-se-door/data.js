@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -535,7 +534,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīm̐",
-        "gloss": "Sai (the spiritual master / Lord)",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1088,7 +1087,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīm̐",
-        "gloss": "Sāī, the revered master and lord",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,7 +1325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīm̐",
-        "gloss": "Sāī, the revered master and lord",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1641,7 +1640,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁnāth",
-        "gloss": "Sainath (Lord Sai)",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

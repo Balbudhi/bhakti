@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -19,7 +18,7 @@ window.SONG_META = {
     "Sudhanshu–Samir",
     "Shubhram Bahal",
     "Pramod Medhi",
-    "Sudhanshu\u2013Samir"
+    "Sudhanshu–Samir"
   ],
   "audioSources": [
     {
@@ -1507,7 +1506,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁnāth",
-        "gloss": "Sainath / Lord Sai",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

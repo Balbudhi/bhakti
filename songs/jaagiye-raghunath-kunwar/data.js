@@ -233,7 +233,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "protector of Raghu's lineage",
+        "gloss": "Lord of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -923,7 +923,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "Tulsidas (the poet-devotee)",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1091,7 +1091,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raghunātha",
-        "gloss": "protector of Raghu's lineage",
+        "gloss": "Lord of Raghu’s lineage; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

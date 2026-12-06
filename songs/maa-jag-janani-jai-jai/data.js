@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavabhāmini",
-        "gloss": "O radiant consort of Shiva / luminous queen of existence",
+        "gloss": "O radiant consort of Śiva; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paraśiva",
-        "gloss": "Supreme Shiva; the transcendent auspicious absolute",
+        "gloss": "supremely auspicious; transcendent Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhi",
-        "gloss": "Brahma [the Ordainer]",
+        "gloss": "ordainer; Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1044,7 +1044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1056,7 +1056,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhi",
-        "gloss": "Brahma [the Ordainer]",
+        "gloss": "ordainer; Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1068,13 +1068,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "Hara, Śiva the remover or destroyer",
+        "gloss": "remover, destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhi",
-        "gloss": "of Brahma [the Creator]",
+        "gloss": "of the ordainer; Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1157,7 +1157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramā",
-        "gloss": "Ramā, the delightful goddess, fortune and splendour personified; Lakṣmī, consort of Viṣṇu",
+        "gloss": "delight, fortune and splendour; Viṣṇu’s consort; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1169,7 +1169,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umā",
-        "gloss": "Parvati, consort of Shiva",
+        "gloss": "Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1216,7 +1216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umā",
-        "gloss": "Parvati",
+        "gloss": "Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1424,13 +1424,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "Kṛṣṇa, the dark-hued one, the beloved avatāra",
+        "gloss": "dark-hued; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1442,7 +1442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sītā",
-        "gloss": "Sītā, Rāma’s consort; furrow, recalling her emergence from the ploughed earth",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1460,7 +1460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rādhā",
-        "gloss": "Rādhā, prosperity or success; Kṛṣṇa’s beloved and devotee",
+        "gloss": "prosperity, success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1519,7 +1519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rādhā",
-        "gloss": "Rādhā, prosperity or success; Kṛṣṇa’s beloved and devotee",
+        "gloss": "prosperity, success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2997,7 +2997,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3009,13 +3009,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālī",
-        "gloss": "the dark one; fierce form of the Goddess",
+        "gloss": "dark one; fierce Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamalā",
-        "gloss": "Lakshmi, seated upon the lotus",
+        "gloss": "lotus; Goddess of fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3086,7 +3086,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaktidhara",
-        "gloss": "bearer/possessor of power; Shiva",
+        "gloss": "bearer of power; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3234,7 +3234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāṇī",
-        "gloss": "speech; sacred voice; Saraswati",
+        "gloss": "speech; Goddess of learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3252,7 +3252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāṇī",
-        "gloss": "speech; sacred voice; Saraswati",
+        "gloss": "speech; Goddess of learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

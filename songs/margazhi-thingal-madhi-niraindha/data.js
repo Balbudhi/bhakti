@@ -340,13 +340,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nantakōpaṉ",
-        "gloss": "of Nandagopa (Kṛṣṇa's foster father and chieftain)",
+        "gloss": "of the cowherd Nanda; Kṛṣṇa’s foster father and chieftain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumaraṉ",
-        "gloss": "the young son (Kṛṣṇa)",
+        "gloss": "young son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -568,7 +568,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇaṉē",
-        "gloss": "Nārāyaṇa (the supreme Lord Viṣṇu) alone; Nārāyaṇa is the refuge of living beings and rests upon the primordial waters",
+        "gloss": "refuge of living beings alone; Lord resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -628,7 +628,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇaṉē",
-        "gloss": "Nārāyaṇa (the supreme Lord Viṣṇu) alone; Nārāyaṇa is the refuge of living beings and rests upon the primordial waters",
+        "gloss": "refuge of living beings alone; Lord resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

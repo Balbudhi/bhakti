@@ -12,7 +12,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Guru",
     "Rāma",
     "Viṣṇu",
     "Dattātreya"
@@ -131,7 +130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -208,7 +207,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -392,7 +391,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -624,7 +623,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga,",
-        "gloss": "Raṅga, Viṣṇu in the name Śrīraṅga; at Śrīraṅgam he is worshipped as the reclining Raṅganātha",
+        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,7 +647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "Raṅga, Viṣṇu in the name Śrīraṅga; at Śrīraṅgam he is worshipped as the reclining Raṅganātha",
+        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,7 +1235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dattā",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1248,7 +1247,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dattā",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; Divine Teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2148,7 +2147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīśa",
-        "gloss": "O Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O revered master and Lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2310,7 +2309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāyi",
-        "gloss": "Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2490,7 +2489,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāī",
-        "gloss": "Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2508,7 +2507,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāghav",
-        "gloss": "scion of Raghu; rāghava joined a + u",
+        "gloss": "scion of Raghu; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2781,7 +2780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāyinātha",
-        "gloss": "O Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here; nātha means “lord” or “protector”",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2994,7 +2993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāyinātha",
-        "gloss": "O Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here; nātha means “lord” or “protector”",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3345,7 +3344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3553,7 +3552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāyinātha",
-        "gloss": "Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3786,7 +3785,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāyināthasya",
-        "gloss": "of Lord Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "of the master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4185,7 +4184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāyinātha",
-        "gloss": "O Sai Nath; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here; nātha means “lord” or “protector”",
+        "gloss": "O master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4250,7 +4249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

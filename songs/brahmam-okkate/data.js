@@ -449,7 +449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīhariyē",
-        "gloss": "blessed Hari alone: Viṣṇu, the remover of evil and sin"
+        "gloss": "blessed remover of evil and sin alone; Viṣṇu"
       },
       {
         "roman": "antarātma",
@@ -485,7 +485,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hariyē",
-        "gloss": "Hari alone: Viṣṇu, the remover of evil and sin; ē gives emphasis"
+        "gloss": "remover of evil and sin alone; Viṣṇu; ē marks emphasis"
       },
       {
         "roman": "antarātma",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīhariyē",
-        "gloss": "blessed Hari alone: Viṣṇu, the remover of evil and sin"
+        "gloss": "blessed remover of evil and sin alone; Viṣṇu"
       },
       {
         "roman": "antarātma",

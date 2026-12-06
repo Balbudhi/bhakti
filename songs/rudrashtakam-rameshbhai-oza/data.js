@@ -48,7 +48,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudr",
-        "gloss": "Rudra, a name of Śiva, “the roaring one”; joined a + a"
+        "gloss": "roaring one; Śiva; rudra joined a + a"
       },
       {
         "roman": "āṣṭakam",
@@ -571,7 +571,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manobhūta",
-        "gloss": "Kāma, the god of desire; “mind-born”"
+        "gloss": "mind-born; god of desire; Kāma"
       },
       {
         "roman": "koṭi",
@@ -879,7 +879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkaraṃ",
-        "gloss": "the bringer of well-being"
+        "gloss": "giver of well-being; Śiva"
       },
       {
         "roman": "sarva",
@@ -1109,7 +1109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "Bhavānī, the goddess, consort of Bhava (Śiva)"
+        "gloss": "consort of Bhava (Śiva); Pārvatī"
       },
       {
         "roman": "patiṃ",
@@ -1245,7 +1245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārī",
-        "gloss": "enemy; ari, a name of Śiva"
+        "gloss": "enemy of the three cities; Śiva"
       }
     ],
     "sourceWords": [
@@ -1363,7 +1363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manmath",
-        "gloss": "Manmatha, god of desire; joined a + a"
+        "gloss": "agitator of the mind; god of desire; Manmatha"
       },
       {
         "roman": "ārī",
@@ -1449,7 +1449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umā",
-        "gloss": "the goddess Umā, Śiva’s consort"
+        "gloss": "Śiva’s consort; Pārvatī"
       },
       {
         "roman": "nātha",
@@ -1727,7 +1727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambhu",
-        "gloss": "the beneficent Lord"
+        "gloss": "benevolent one; Śiva"
       },
       {
         "roman": "tubhyam",
@@ -1851,7 +1851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambho",
-        "gloss": "O Śambhu, Śiva; vocative"
+        "gloss": "O benevolent one; Śiva"
       }
     ],
     "sourceWords": [
@@ -1991,7 +1991,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rudr",
-        "gloss": "Rudra, a name of Śiva; joined a + a"
+        "gloss": "roaring one; Śiva; rudra joined a + a"
       },
       {
         "roman": "āṣṭakam",
@@ -2011,7 +2011,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "Hara, Śiva; Hara means “remover” or “destroyer”"
+        "gloss": "remover, destroyer; Śiva"
       },
       {
         "roman": "toṣaye",
@@ -2091,7 +2091,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śambhuḥ",
-        "gloss": "Śambhu, the beneficent Lord"
+        "gloss": "benevolent one; Śiva"
       },
       {
         "roman": "prasīdati",
@@ -2159,11 +2159,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gosvāmī",
-        "gloss": "Gosvāmī, “master of the senses”; honorific title for Tulasīdāsa"
+        "gloss": "master of the senses; honorific for Tulasīdāsa"
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "by Tulasīdāsa, the poet"
+        "gloss": "by the servant of Tulasī, the holy basil; poet Tulasīdāsa"
       },
       {
         "roman": "kṛtaṃ",
@@ -2175,7 +2175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudr",
-        "gloss": "Rudra, a name of Śiva, “the roaring one”; joined a + a"
+        "gloss": "roaring one; Śiva; rudra joined a + a"
       },
       {
         "roman": "āṣṭakaṃ",

@@ -133,7 +133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkar",
-        "gloss": "Śaṅkara, Śiva as the beneficent one, bringer of welfare",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -546,7 +546,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāmadeva",
-        "gloss": "Shiva",
+        "gloss": "generous giver; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -100,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān,",
-        "gloss": "Lord / God",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -112,7 +111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān,",
-        "gloss": "Lord / God",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -142,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Lord / God",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -255,7 +254,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -368,7 +367,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -415,7 +414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "God / Supreme Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -540,7 +539,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -665,7 +664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -837,7 +836,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,7 +961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1116,7 +1115,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Lord / God",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -43,11 +43,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sītārām",
-        "gloss": "paired invocation of Sītā and Rāma; The paired names mean “furrow” (Sītā) and “delightful” (Rāma)."
+        "gloss": "furrow-born and delightful; Divine Couple; Sītā and Rāma"
       },
       {
         "roman": "sītārām",
-        "gloss": "paired invocation of Sītā and Rāma; The paired names mean “furrow” (Sītā) and “delightful” (Rāma)."
+        "gloss": "furrow-born and delightful; Divine Couple; Sītā and Rāma"
       }
     ],
     "sourceWords": [
@@ -357,11 +357,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyāvar",
-        "gloss": "husband of Sītā; an epithet of Rāma"
+        "gloss": "husband of Sītā; Rāma"
       },
       {
         "roman": "rām",
-        "gloss": "king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”."
+        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
       }
     ],
     "sourceWords": [
@@ -513,7 +513,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hanumān",
-        "gloss": "devotee of Rāma and son of the Wind; Hanumān means “having prominent jaws”."
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "so",
@@ -625,11 +625,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”."
+        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
       },
       {
         "roman": "siyāvar",
-        "gloss": "husband of Sītā; an epithet of Rāma"
+        "gloss": "husband of Sītā; Rāma"
       },
       {
         "roman": "more",
@@ -713,11 +713,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "siyāvar",
-        "gloss": "husband of Sītā; an epithet of Rāma"
+        "gloss": "husband of Sītā; Rāma"
       },
       {
         "roman": "rāmcandra",
-        "gloss": "revered king of Ayodhyā, husband of Sītā; Rāmacandra means “Rāma-moon”, comparing Rāma to the moon."
+        "gloss": "moon-like, delightful one; king of Ayodhyā, Sītā’s husband; Rāmacandra"
       },
       {
         "roman": "kī",
@@ -763,11 +763,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pavansut",
-        "gloss": "son of the Wind, an epithet of Hanumān"
+        "gloss": "son of the Wind; Hanumān"
       },
       {
         "roman": "hanumān",
-        "gloss": "devotee of Rāma and son of the Wind; Hanumān means “having prominent jaws”."
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān"
       },
       {
         "roman": "kī",
@@ -813,11 +813,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "umāpati",
-        "gloss": "husband of Umā; an epithet of Śiva"
+        "gloss": "husband of Umā (Pārvatī); Śiva"
       },
       {
         "roman": "mahādev",
-        "gloss": "great god; an epithet of Śiva"
+        "gloss": "Great God; Śiva"
       },
       {
         "roman": "kī",
@@ -945,7 +945,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”."
+        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
       }
     ],
     "sourceWords": [

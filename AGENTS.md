@@ -87,31 +87,23 @@ when no native-script form has been verified; never manufacture diacritics from
 English metadata. Internal search must also match ordinary spellings through
 automatic folding plus optional `searchAliases`; those aliases are not visible.
 
-Translate ordinary words and philosophical concepts into contextually precise
-English, including short phrases where necessary. Keep genuine proper names
-and explain their evidenced meaning or relationship in the linked gloss.
-`data/preserved_terms.json` retains legacy metadata, not a mandate to leave new
-English opaque. Existing owner-approved English remains locked. Do not flatten
-`māyā` to bare “illusion” everywhere or replace any term globally by spelling.
-`data/bhakti_lexicon.json` supplies cited, language-scoped candidate senses;
-choose by grammar and the whole passage. The chosen primary gloss and English
-must agree. Dictionary alternatives are not interchangeable popup definitions.
-Do not import Vedanta's full indexing engine, grammar cards or expositions.
+Apply the maintained [translation, popup and language rules](docs/ADD_A_SONG.md#2-the-translation).
+Translate ordinary concepts contextually; preserve proper names, including in
+Gurbāṇī. Name popups use **meaning; contextual role or relationship; identity**:
+concise phrases, devotional-title capitalization, no editorial filler or invented
+etymology. The passage determines the referent and sense. Dictionaries and legacy
+term registries do not authorize global replacements. Existing owner-approved
+English remains locked. Do not import Vedanta's full indexing engine or grammar cards.
 
 ## Subject-tag review
 
-Use the subject procedure in `docs/ADD_A_SONG.md`. Search performed source, IAST,
-English and glosses; resolve names, compounds, regional forms, symbols and narrative
-relationships in context. Tags identify devotional names, addressees, and meaningful
-participants in the performed devotion. A name used only to identify another deity
-as its child, parent or spouse does not justify a separate tag for that relative.
-Retain an independently invoked or substantively portrayed relative. A relational
-epithet can identify the central deity without tagging every name inside it.
-Gurbāṇī devotional names and meaningful liturgical participants remain eligible;
-apply the same contextual rule across traditions. Record exact-source additions/removals in
-`data/song_tag_overrides.json` and source-bound dismissed candidates in
-`data/subject-tag-review.json`. Tradition tags do not exclude deity-reference tags.
-Never infer a form from a generic symbol or a credit alone.
+Use the maintained [subject-tag procedure](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review),
+including its contextual examples and evidence registries. Tags identify devotional
+addressees, prayer targets and meaningful devotional portrayals or invocations;
+passing mentions, plot participation, credits and parent/spouse identifiers alone
+do not qualify. `Guru` means abstract or unspecified guru devotion; named gurus
+receive their own tags without a `Guru` umbrella. Every reviewed Goddess form
+retains `Śakti`. Apply the same contextual standard across traditions.
 
 ## Release checks
 

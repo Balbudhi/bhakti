@@ -187,13 +187,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "girijā",
-        "gloss": "“mountain-born”; epithet of Pārvatī",
+        "gloss": "mountain-born one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -234,7 +234,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gajavadanā",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -553,7 +553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināyaka",
-        "gloss": "guide/remover of obstacles; epithet of Gaṇeśa",
+        "gloss": "guide and remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

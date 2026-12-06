@@ -42,7 +42,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śambho",
-        "gloss": "benevolent one; an address to Śiva"
+        "gloss": "O benevolent one; Śiva"
       }
     ],
     "sourceWords": [
@@ -62,11 +62,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "auspicious one; the deity addressed here"
+        "gloss": "auspicious one; Śiva"
       },
       {
         "roman": "śambho",
-        "gloss": "benevolent one; an address to Śiva"
+        "gloss": "O benevolent one; Śiva"
       }
     ],
     "sourceWords": [
@@ -92,7 +92,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bholenāth",
-        "gloss": "guileless Lord; an epithet of Śiva"
+        "gloss": "guileless Lord; Śiva"
       }
     ],
     "sourceWords": [
@@ -652,11 +652,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "guileless Lord; an epithet of Śiva"
+        "gloss": "guileless Lord; Śiva"
       },
       {
         "roman": "bholenāth",
-        "gloss": "guileless Lord; an epithet of Śiva"
+        "gloss": "guileless Lord; Śiva"
       }
     ],
     "sourceWords": [
@@ -1384,7 +1384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkar",
-        "gloss": "beneficent one; an epithet of Śiva"
+        "gloss": "giver of well-being; Śiva"
       }
     ],
     "sourceWords": [
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
       },
       {
         "roman": "nām",
@@ -1882,7 +1882,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhole",
-        "gloss": "guileless one; an address to Śiva"
+        "gloss": "O guileless one; Śiva"
       },
       {
         "roman": "bam",
@@ -1890,7 +1890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhole",
-        "gloss": "guileless one; an address to Śiva"
+        "gloss": "O guileless one; Śiva"
       }
     ],
     "sourceWords": [
@@ -1930,11 +1930,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; the deity addressed here"
+        "gloss": "auspicious one; Śiva"
       },
       {
         "roman": "śambho",
-        "gloss": "benevolent one; an address to Śiva"
+        "gloss": "O benevolent one; Śiva"
       }
     ],
     "sourceWords": [

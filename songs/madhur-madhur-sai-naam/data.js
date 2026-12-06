@@ -12,8 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Viṣṇu",
-    "Guru"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -98,7 +97,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -175,7 +174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -246,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”.",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -281,13 +280,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ramāramaṇa",
-        "gloss": "delighter of Lakshmi (Ramaa)",
+        "gloss": "delighter of Ramā, Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

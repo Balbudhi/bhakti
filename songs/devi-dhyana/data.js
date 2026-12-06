@@ -413,7 +413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahākālikāṁ",
-        "gloss": "the Great Dark Goddess; Mahākālikā",
+        "gloss": "great dark Goddess; Mahākālikā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -437,7 +437,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harau",
-        "gloss": "Hari, here Viṣṇu, the remover of distress",
+        "gloss": "remover of distress; Viṣṇu; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -803,7 +803,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudarśane",
-        "gloss": "Sudarśana, the discus whose name means beautiful vision; dual accusative",
+        "gloss": "beautiful vision; Viṣṇu’s discus, Sudarśana; dual accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -863,7 +863,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahālakṣmīṁ",
-        "gloss": "the Great Goddess of prosperity; Mahālakṣmī",
+        "gloss": "great prosperity; Mahālakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1217,7 +1217,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gaurī",
-        "gloss": "Gaurī, the fair Goddess Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

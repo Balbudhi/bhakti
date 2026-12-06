@@ -162,19 +162,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gōpāl",
-        "gloss": "go, “cow” + pāla, “protector”; epithet of Kṛṣṇa",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gōvind",
-        "gloss": "Govind, “finder of cattle”; Kṛṣṇa, the cowherd Lord and protector",
+        "gloss": "finder of cattle; Cowherd Protector; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "Mura + ari, “enemy”; slayer of Mura, epithet of Kṛṣṇa",
+        "gloss": "enemy and slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

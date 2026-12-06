@@ -19,7 +19,9 @@ window.SONG_META = {
     "Kṛṣṇa",
     "Viṭṭhala",
     "Veṅkaṭeśa",
-    "Brahmā"
+    "Brahmā",
+    "Nārada",
+    "Tumburu"
   ],
   "searchAliases": [
     "Vengkatacala Nilayam",
@@ -63,7 +65,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Viṣṇu (the remover of afflictions and sins)",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -267,7 +269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakradhara",
-        "gloss": "bearer of the discus",
+        "gloss": "bearer of the discus; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -309,7 +311,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ambujōdbhava",
-        "gloss": "the lotus-born one (Brahmā)",
+        "gloss": "lotus-born; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -357,7 +359,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ambujōdbhava",
-        "gloss": "the lotus-born one (Brahmā)",
+        "gloss": "lotus-born; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -477,13 +479,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "enchanting; charming, in the epithet Madana Gopāla",
+        "gloss": "enchanting; Madana Gopāla, Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gōpālaṁ",
-        "gloss": "protector of cows (Gopāla / Kṛṣṇa)",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -537,7 +539,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandara",
-        "gloss": "Purandara, destroyer of strongholds; part of the composer’s signature deity-name Purandara Viṭṭhala",
+        "gloss": "destroyer of strongholds; Purandara Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,7 +641,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Viṣṇu (the remover of afflictions and sins)",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -17,10 +17,11 @@ window.SONG_META = {
   "subjectTags": [
     "Gurbāṇī",
     "Rāma",
-    "Guru",
     "Viṭṭhala",
     "Kṛṣṇa",
-    "Viṣṇu"
+    "Viṣṇu",
+    "Dhruva",
+    "Nārada"
   ],
   "searchAliases": [
     "Mo Kau Tari Le Rama",
@@ -159,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nāmadeu",
-        "gloss": "the author of the following hymn, Nāmadev"
+        "gloss": "devotee-poet; Nāmadev"
       },
       {
         "roman": "jīu",
@@ -237,7 +238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       },
       {
         "roman": "tār",
@@ -331,7 +332,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       },
       {
         "roman": "tār",
@@ -401,7 +402,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       }
     ],
     "nameTable": false,
@@ -549,7 +550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "the divine father being addressed, Viṭṭhala"
+        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "bāh",
@@ -579,7 +580,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       }
     ],
     "nameTable": false,
@@ -755,7 +756,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       },
       {
         "roman": "tār",
@@ -971,7 +972,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "the divine father being addressed, Viṭṭhala"
+        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -1273,7 +1274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       },
       {
         "roman": "tār",
@@ -1415,7 +1416,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       },
       {
         "roman": "tār",
@@ -1455,7 +1456,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "the divine father being addressed, Viṭṭhala"
+        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "bāh",
@@ -1799,7 +1800,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       },
       {
         "roman": "Mo",
@@ -1847,7 +1848,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "the divine father being addressed, Viṭṭhala"
+        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "bāh",
@@ -1859,7 +1860,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       }
     ],
     "nameTable": false,
@@ -1911,7 +1912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the divine Lord invoked as the rescuer; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Divine Rescuer; Rāma"
       }
     ],
     "nameTable": false,
@@ -1965,11 +1966,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "ṭeke",
@@ -2099,11 +2100,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "Jahā",
@@ -2115,11 +2116,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "Jahā",
@@ -2131,11 +2132,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "Jahā",
@@ -2147,11 +2148,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "ṭeke",
@@ -2227,11 +2228,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "ṭeke",
@@ -2325,27 +2326,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "ṭeke",
@@ -2541,7 +2542,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nāme",
-        "gloss": "the author signing his prayer, Nāmadev"
+        "gloss": "poet’s signature; Nāmadev"
       },
       {
         "roman": "kī",
@@ -2695,11 +2696,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dhūa",
-        "gloss": "the steadfast child-devotee, Dhruva"
+        "gloss": "steadfast one; child devotee; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "the divine sage, Nārada"
+        "gloss": "Divine Sage; Nārada"
       },
       {
         "roman": "ṭeke",
@@ -2743,7 +2744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nāme",
-        "gloss": "the author signing his prayer, Nāmadev"
+        "gloss": "poet’s signature; Nāmadev"
       },
       {
         "roman": "kī",

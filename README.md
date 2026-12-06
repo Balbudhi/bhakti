@@ -23,8 +23,8 @@ framework, no tracking.
   where the distinction is actually established by a source. Unknown roles are omitted
   rather than guessed at or padded.
 - **Restrained IAST.** Reviewed devotional terms, honorifics, and titles are shown in
-  IAST. Terms with no adequate English equivalent (`māyā`, for example) stay in IAST
-  with a contextual gloss instead of being flattened.
+  IAST. Ordinary words and concepts receive contextual English; proper names and
+  any justified retained term have an understandable English gloss.
 
 ## Library features
 
@@ -58,20 +58,33 @@ from there.
 
 ## How the song pages are produced
 
-Song pages are generated, not hand-written. The pipeline in `scripts/` transcribes a
-recording, times it, glosses it, and translates it using a large language model, then
-emits deterministic `data.js` and HTML. This is stated plainly on the site itself, in
-the library's "About these songs" panel.
+Start with [Adding or revising a song](docs/ADD_A_SONG.md). The author establishes
+source words, writes contextual word meanings, then derives the English from
+those meanings. `scripts/song.py` handles the mechanical build and release.
+For recording or batch intake, use the current [supported intake commands](docs/BHAKTI_INTAKE.md);
+their authoring and review obey the same editorial rules.
+The [translation workflow](docs/TRANSLATION_WORKFLOW.md) documents the older
+hosted model pipeline and its additional generation/review gates.
 
-OpenRouter/Gemini is the configured audio and text route. Translation uses
-contextual word meanings before composing English, with language-scoped
-candidate dictionary evidence, context embeddings and independent review.
-The [translation workflow](docs/TRANSLATION_WORKFLOW.md) records sense selection,
-Flash-to-Pro escalation, bounded whole-library commands and resume behavior. See
-[the processing standard](docs/SONG_PROCESSING_STANDARD.md) and the
-[whole-library repair task](docs/LIBRARY_REPAIR_TASKS.md).
+The current editorial rules live together in **[ADD_A_SONG.md](docs/ADD_A_SONG.md)**:
 
-The stages are deliberately separated so that each one can be checked:
+- [Translation](docs/ADD_A_SONG.md#2-the-translation): source → IAST → contextual
+  literal word map → readable English, preserving voice, agency and imagery.
+- [Names and popups](docs/ADD_A_SONG.md#names-and-popups): meaning; contextual role;
+  identity, in concise phrases such as “Divine Beloved”.
+- [Sanskrit and source evidence](docs/ADD_A_SONG.md#language-and-source-evidence):
+  actual cited witnesses, language-specific grammar and contextual sense selection.
+- [Translation quality](docs/ADD_A_SONG.md#translation-review-and-records): protected
+  English, reviewed file versions, bounded screening and unresolved source questions.
+- [Tags](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review): devotional subjects,
+  source-bound decisions, specific named gurus and the Goddess umbrella `Śakti`.
+
+The [library repair record](docs/LIBRARY_REPAIR_TASKS.md) records current scope,
+confirmed corrections, unresolved readings and validation. The dated
+[name-popup review](data/name-popup-review-2026-12-06.json) holds exact changes
+and coverage. Historical review documents retain their original scope.
+
+The hosted pipeline stages are deliberately separated so that each can be checked:
 
 1. Transcription of the complete recording.
 2. An independent transcription and running-order audit.
@@ -88,8 +101,10 @@ translation that changes agency, loses imagery, or adds unsupported material all
 the release rather than being smoothed over. A supplied human translation is treated as
 the editorial baseline and copied exactly.
 
-`docs/SONG_PROCESSING_STANDARD.md` is the full content contract, and
-`docs/DESIGN_STANDARD.md` is the visual and interaction contract for the site.
+[AGENTS.md](AGENTS.md) sets repository invariants and release checks.
+[DESIGN_STANDARD.md](docs/DESIGN_STANDARD.md) governs visual and interaction design.
+[SONG_PROCESSING_STANDARD.md](docs/SONG_PROCESSING_STANDARD.md) is implementation
+reference; it does not replace the current editorial procedure.
 
 ## Running the site locally
 

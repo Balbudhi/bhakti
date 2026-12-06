@@ -74,7 +74,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna,",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,7 +227,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pavanatanaya",
-        "gloss": "son of the wind god",
+        "gloss": "son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -298,7 +298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bihārī",
-        "gloss": "the one who delights / sports (Rāma)",
+        "gloss": "one who delights; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bajaraṅga",
-        "gloss": "one with adamantine limbs",
+        "gloss": "having adamantine limbs; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -528,7 +528,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -599,7 +599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -646,7 +646,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws”",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -912,7 +912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1036,7 +1036,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "monkey-god; son of the Wind; Hanumān means “having prominent jaws”",
+        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1142,7 +1142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sītā",
-        "gloss": "Rāma's consort; Sītā means “furrow”",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1195,7 +1195,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

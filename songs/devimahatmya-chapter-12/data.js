@@ -20,7 +20,8 @@ window.SONG_META = {
     "Lakṣmī",
     "Durgā",
     "Kālī",
-    "Brahmā"
+    "Brahmā",
+    "Alakṣmī"
   ],
   "searchAliases": [
     "Devimahatmyam — Adhyaya 12",
@@ -775,7 +776,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahiṣāsura",
-        "gloss": "Mahiṣāsura, the buffalo-demon",
+        "gloss": "buffalo demon; Mahiṣāsura",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4579,7 +4580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmaṇā",
-        "gloss": "by the creator deity Brahmā",
+        "gloss": "by the Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6578,7 +6579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāmārī",
-        "gloss": "Mahāmārī, the Great Destroyer",
+        "gloss": "Great Destroyer; Mahāmārī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6885,7 +6886,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmīr",
-        "gloss": "Lakṣmī, prosperity; lakṣmīḥ",
+        "gloss": "prosperity; Lakṣmī; lakṣmīḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6927,7 +6928,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'lakṣmīr",
-        "gloss": "Alakṣmī, misfortune; alakṣmīḥ, its a elided",
+        "gloss": "misfortune; Alakṣmī; initial a elided",
         "concept_key": "",
         "preserve_in_english": false
       },

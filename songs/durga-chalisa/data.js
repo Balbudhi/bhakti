@@ -15,13 +15,19 @@ window.SONG_META = {
     "Viṣṇu",
     "Śiva",
     "Sarasvatī",
-    "Guru",
     "Pārvatī",
     "Lakṣmī",
     "Durgā",
     "Hanumān",
     "Brahmā",
-    "Nṛsiṃha"
+    "Nṛsiṃha",
+    "Annapūrṇā",
+    "Śaṅkarācārya",
+    "Mātaṅgī",
+    "Dhūmāvatī",
+    "Bhuvaneśvarī",
+    "Bagalāmukhī",
+    "Tārā"
   ],
   "searchAliases": [
     "Shakti",
@@ -127,7 +133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durgē",
-        "gloss": "O Durgā (the invincible Goddess)",
+        "gloss": "O inaccessible one; protective Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,7 +946,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "annapūrṇā",
-        "gloss": "the Goddess as bountiful provider of food",
+        "gloss": "full of food; nourishing Goddess; Annapūrṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1024,19 +1030,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1048,7 +1054,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1084,7 +1090,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "deity who preserves cosmic order; Viṣṇu is “the all-pervading one”, present throughout creation.",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1341,7 +1347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarasvatī",
-        "gloss": "she who possesses flowing waters; Vedic goddess of speech, learning, and inspired expression",
+        "gloss": "possessing flowing waters; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1407,7 +1413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narasiṅgha",
-        "gloss": "Narasimha (the man-lion incarnation)",
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1461,7 +1467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prahlāda",
-        "gloss": "devotee saved by Narasiṃha",
+        "gloss": "joy, delight; devotee rescued by Nṛsiṃha; Prahlāda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1497,7 +1503,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1533,7 +1539,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "Nārāyaṇa, Lord Viṣṇu, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings, resting upon primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1826,7 +1832,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1862,13 +1868,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātaṅgī",
-        "gloss": "Mahavidya Goddess of wisdom and arts; Mātaṅgī means “daughter of the sage Mataṅga”.",
+        "gloss": "daughter of sage Mataṅga; Goddess of wisdom and arts; Mātaṅgī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhūmāvati",
-        "gloss": "Mahavidya Goddess of cosmic dissolution; Dhūmāvatī means “smoke-coloured”, the goddess whose complexion resembles smoke.",
+        "gloss": "smoke-coloured; Goddess of dissolution; Dhūmāvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1880,7 +1886,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhuvanēśvarī",
-        "gloss": "Bhuvaneshwari (Mahavidya Sovereign of the realms)",
+        "gloss": "Sovereign of the worlds; Goddess Bhuvaneśvarī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2203,7 +2209,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2754,7 +2760,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālikā",
-        "gloss": "of Kalika / Kali; Kālikā, a form of Kālī, evokes blackness or dark colour.",
+        "gloss": "of the dark Goddess; Kālikā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3137,7 +3143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāsava",
-        "gloss": "of Indra (Vasava); Vāsava means “of the Vasus”; Indra bears the name as their chief.",
+        "gloss": "of the Vasus’ chief; Indra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3700,7 +3706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śaṅkara, the teacher Śaṅkarācārya in this passage",
+        "gloss": "giver of well-being; Śaṅkarācārya, the teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3778,7 +3784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4167,7 +4173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4676,7 +4682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4910,7 +4916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

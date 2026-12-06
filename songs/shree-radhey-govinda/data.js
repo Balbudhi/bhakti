@@ -15,7 +15,9 @@ window.SONG_META = {
     "Gaṇeśa",
     "Śakti",
     "Rādhā",
-    "Viṭṭhala"
+    "Viṭṭhala",
+    "Tukārām",
+    "Nāmdev"
   ],
   "searchAliases": [
     "Krshna",
@@ -79,7 +81,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of the divine attendants; elephant-headed remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -351,7 +353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nandalālā",
-        "gloss": "darling son of Nanda, Krishna",
+        "gloss": "darling son of Nanda; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -363,7 +365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gōpālā",
-        "gloss": "protector of cows, Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -410,7 +412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nandalālā",
-        "gloss": "son of Nanda, Krishna",
+        "gloss": "son of Nanda; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -511,13 +513,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rādhē",
-        "gloss": "O Rādhā, Kṛṣṇa’s beloved; Rādhā means “prosperity” or “success”.",
+        "gloss": "O prosperity; Divine Beloved of Kṛṣṇa; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa, the cowherd Lord",
+        "gloss": "O finder of cattle; Divine Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -541,7 +543,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -618,13 +620,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Gōpālā",
-        "gloss": "protector of cows",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -707,7 +709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hari",
-        "gloss": "Lord Viṣṇu; remover of suffering",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1134,19 +1136,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mādhava",
-        "gloss": "Kṛṣṇa; the name also means “descendant of Madhu”, referring to his lineage.",
+        "gloss": "descendant of Madhu; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Madana",
-        "gloss": "the enchanter / Krishna",
+        "gloss": "enchanter; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Murārī",
-        "gloss": "slayer of Mura / Krishna",
+        "gloss": "slayer of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1181,7 +1183,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mādhava",
-        "gloss": "Kṛṣṇa; the name also means “descendant of Madhu”, referring to his lineage.",
+        "gloss": "descendant of Madhu; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1193,7 +1195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Murārī",
-        "gloss": "enemy/slayer of the demon Mura",
+        "gloss": "slayer of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1436,7 +1438,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Giradhara",
-        "gloss": "Girdhar (lifter of the Govardhan mountain, Krishna)",
+        "gloss": "lifter of Govardhana mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1472,7 +1474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyāmala",
-        "gloss": "the dark-complexioned one (Krishna)",
+        "gloss": "dark-complexioned one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1531,7 +1533,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyāmala",
-        "gloss": "the dark one (Krishna)",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1614,7 +1616,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Viṭṭhala-Viṭṭhala",
-        "gloss": "Viṭṭhala, Kṛṣṇa worshipped at Pandharpur; the name is repeated",
+        "gloss": "Lord of Paṇḍharpur; Kṛṣṇa; repeated Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1661,7 +1663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Viṭṭhala-Viṭṭhala",
-        "gloss": "Viṭṭhala, Kṛṣṇa worshipped at Pandharpur; the name is repeated",
+        "gloss": "Lord of Paṇḍharpur; Kṛṣṇa; repeated Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1732,7 +1734,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rādhā",
-        "gloss": "Kṛṣṇa's beloved and devotee; Rādhā means “prosperity” or “success”.",
+        "gloss": "prosperity; Kṛṣṇa’s Beloved and devotee; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1762,7 +1764,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyāmala",
-        "gloss": "the dark Lord (Krishna)",
+        "gloss": "dark-hued Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1809,7 +1811,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śyāmala",
-        "gloss": "the dark Lord (Krishna)",
+        "gloss": "dark-hued Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1886,13 +1888,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rādhē-Rādhē",
-        "gloss": "chanting the name of Rādhā, Kṛṣṇa’s beloved; Rādhā means “prosperity” or “success”.",
+        "gloss": "prosperity; Kṛṣṇa’s Beloved; repeated invocation of Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kānhā",
-        "gloss": "Krishna; An affectionate name of Kṛṣṇa, whose name means “dark” or “black”.",
+        "gloss": "Beloved Dark-Hued One; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1951,7 +1953,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kānhā",
-        "gloss": "Krishna; An affectionate name of Kṛṣṇa, whose name means “dark” or “black”.",
+        "gloss": "Beloved Dark-Hued One; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

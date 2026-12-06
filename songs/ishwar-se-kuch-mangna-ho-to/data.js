@@ -16,8 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Viṣṇu",
-    "Guru"
+    "Viṣṇu"
   ],
   "translationStatus": "reviewed",
   "sourceStatus": "reviewed",
@@ -38,7 +37,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Īśvar",
-        "gloss": "God; Īśvara means “master”, “lord”, or “sovereign”."
+        "gloss": "Sovereign Lord; God"
       },
       {
         "roman": "se",
@@ -143,7 +142,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Īśvar",
-        "gloss": "God; Īśvara means “master”, “lord”, or “sovereign”."
+        "gloss": "Sovereign Lord; God"
       },
       {
         "roman": "se",
@@ -610,7 +609,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hari",
-        "gloss": "Lord Viṣṇu; remover of suffering"
+        "gloss": "remover of suffering; Viṣṇu"
       },
       {
         "roman": "pūjā",
@@ -798,7 +797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnāth",
-        "gloss": "Lord Sai"
+        "gloss": "Lord and spiritual master; Sāī Bābā"
       },
       {
         "roman": "śrī",

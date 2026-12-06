@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Guru",
     "Viṭṭhala"
   ],
   "searchAliases": [
@@ -91,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "devapūjā",
@@ -99,7 +98,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -143,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "kṣetra",
@@ -151,7 +150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -183,7 +182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -227,7 +226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "pitā",
@@ -235,7 +234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -263,7 +262,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "mātā",
@@ -295,7 +294,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "pitā",
@@ -343,7 +342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "gotra",
@@ -351,7 +350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -395,7 +394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "gurudevatā",
@@ -403,7 +402,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -435,7 +434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -479,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "nirantar",
@@ -487,7 +486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -545,7 +544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       },
       {
         "roman": "sāpaḍlā",
@@ -697,7 +696,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, praised here as the whole sacred and familial world"
+        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
       }
     ],
     "nameTable": false,

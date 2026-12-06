@@ -269,7 +269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇḍuraṅgā",
-        "gloss": "O the Lord worshipped at Paṇḍharpur, a form of Viṣṇu and Kṛṣṇa"
+        "gloss": "O Lord of Paṇḍharpur; Viṭṭhala; Viṣṇu/Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -461,7 +461,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tukā",
-        "gloss": "the poet Tukārām, using his signature name"
+        "gloss": "poet’s signature; Tukārām"
       },
       {
         "roman": "mhaṇe",
@@ -505,7 +505,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tukā",
-        "gloss": "the poet Tukārām, using his signature name"
+        "gloss": "poet’s signature; Tukārām"
       },
       {
         "roman": "mhaṇe",

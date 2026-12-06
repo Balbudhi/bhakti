@@ -27,7 +27,21 @@ window.SONG_META = {
     "Kālī",
     "Indra",
     "Nṛsiṃha",
-    "Agni"
+    "Agni",
+    "Brahmāṇī",
+    "Māheśvarī",
+    "Kaumārī",
+    "Vaiṣṇavī",
+    "Vārāhī",
+    "Aindrī",
+    "Cāmuṇḍā",
+    "Kātyāyanī",
+    "Raktadantikā",
+    "Śatākṣī",
+    "Śākambharī",
+    "Bhīmā Devī",
+    "Bhrāmarī",
+    "Śivadūtī"
   ],
   "searchAliases": [
     "Shakti",
@@ -104,7 +118,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśāya",
-        "gloss": "to the lord of the hosts, Gaṇeśa",
+        "gloss": "to the Lord of the attendant hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -368,7 +382,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durgāyai",
-        "gloss": "to the hard-to-approach Goddess, Durgā",
+        "gloss": "to the inaccessible one; protective Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -878,7 +892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kātyāyanīṃ",
-        "gloss": "the Goddess associated with sage Kātyāyana, Kātyāyanī",
+        "gloss": "associated with sage Kātyāyana; Goddess Kātyāyanī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1526,7 +1540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇavī",
-        "gloss": "belonging to Viṣṇu; Vaiṣṇavī",
+        "gloss": "belonging to Viṣṇu; his feminine power, Vaiṣṇavī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2246,7 +2260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2378,7 +2392,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2504,7 +2518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śive",
-        "gloss": "O auspicious Goddess Śivā",
+        "gloss": "O auspicious one; Goddess Śivā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2540,13 +2554,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gauri",
-        "gloss": "O radiant or fair Goddess, Gaurī",
+        "gloss": "O fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2702,7 +2716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2858,7 +2872,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2996,7 +3010,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmāṇī",
-        "gloss": "of Brahmāṇī, the Goddess corresponding to Brahmā",
+        "gloss": "of Brahmā’s feminine power; Brahmāṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3038,7 +3052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3182,7 +3196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māheśvarī",
-        "gloss": "of Māheśvarī, feminine power of Maheśvara/Śiva, the Great Lord",
+        "gloss": "of the Great Lord Śiva’s feminine power; Māheśvarī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3194,7 +3208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3344,7 +3358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaumārī",
-        "gloss": "of Kaumārī, corresponding to Kumāra/Skanda",
+        "gloss": "of Kumāra’s feminine power; Kaumārī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3362,7 +3376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3518,7 +3532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇavī",
-        "gloss": "Vaiṣṇavī, feminine manifestation related to Viṣṇu",
+        "gloss": "Viṣṇu’s feminine power; Vaiṣṇavī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3530,7 +3544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3680,7 +3694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varāha",
-        "gloss": "Varāha, the Boar",
+        "gloss": "Boar; Viṣṇu’s form assumed by the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3698,7 +3712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3800,7 +3814,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nṛsiṃha",
-        "gloss": "of the Man-Lion",
+        "gloss": "of the man-lion; Viṣṇu’s form assumed by the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3854,7 +3868,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4016,13 +4030,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caindri",
-        "gloss": "and O Aindrī, feminine form associated with Indra: ca + aindri",
+        "gloss": "and O feminine power of Indra; Aindrī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4136,7 +4150,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "the god Śiva, here the one sent",
+        "gloss": "auspicious one; the Goddess’s messenger; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4202,7 +4216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4340,7 +4354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāmuṇḍe",
-        "gloss": "O Goddess named for the slaying of Caṇḍa and Muṇḍa; Cāmuṇḍā",
+        "gloss": "O slayer of Caṇḍa and Muṇḍa; Goddess Cāmuṇḍā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4358,7 +4372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4454,7 +4468,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "lakṣmi",
-        "gloss": "O prosperity embodied, Lakṣmī",
+        "gloss": "O prosperity; Goddess Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4502,7 +4516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4610,7 +4624,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarasvati",
-        "gloss": "O flowing one, Sarasvatī, goddess of speech and knowledge",
+        "gloss": "O flowing one; Goddess of speech and knowledge; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4628,13 +4642,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābhravi",
-        "gloss": "O Goddess related in name to babhru, tawny or brown; Bābhravī, a name of Durgā",
+        "gloss": "O tawny one; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāmasi",
-        "gloss": "O Goddess associated with darkness, Tāmasī, a name of Durgā",
+        "gloss": "O dark one; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4658,7 +4672,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇi",
-        "gloss": "O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4844,7 +4858,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O hard-to-approach Goddess, Durgā, appealed to as refuge",
+        "gloss": "O inaccessible one; Refuge; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5030,7 +5044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kātyāyani",
-        "gloss": "O Goddess associated with sage Kātyāyana, Kātyāyanī",
+        "gloss": "O one associated with sage Kātyāyana; Goddess Kātyāyanī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5198,7 +5212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhadrakāli",
-        "gloss": "O Bhadrakālī, auspicious fierce Goddess",
+        "gloss": "O auspicious dark one; fierce Goddess; Bhadrakālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5540,7 +5554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṇḍike",
-        "gloss": "O fierce Goddess, Caṇḍikā",
+        "gloss": "O fierce one; Goddess Caṇḍikā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7946,7 +7960,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nanda",
-        "gloss": "of the named cowherd chief Nanda",
+        "gloss": "joy, delight; of the cowherd chief Nanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9086,7 +9100,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "durgādevīti",
-        "gloss": "as the hard-to-approach Goddess, Durgā Devī: durgā-devī + iti",
+        "gloss": "inaccessible Goddess; Durgā Devī, thus named",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9392,7 +9406,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhīmā",
-        "gloss": "fearsome; the name Bhīmā",
+        "gloss": "fearsome one; Goddess Bhīmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9764,7 +9778,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhrāmarī",
-        "gloss": "the bee-Goddess, Bhrāmarī",
+        "gloss": "bee-formed Goddess; Bhrāmarī",
         "concept_key": "",
         "preserve_in_english": false
       },

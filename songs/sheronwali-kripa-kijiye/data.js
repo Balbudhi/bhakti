@@ -309,7 +309,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhagavatī",
-        "gloss": "the blessed/powerful one; title of the Goddess",
+        "gloss": "blessed, powerful one; Mother Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -381,7 +381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavatī",
-        "gloss": "the blessed/powerful one; title of the Goddess",
+        "gloss": "blessed, powerful one; Mother Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1732,7 +1732,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śērōṁvālī",
-        "gloss": "O One who rides the lion (title of the Goddess)",
+        "gloss": "O lion-riding Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

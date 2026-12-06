@@ -64,7 +64,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumān",
-        "gloss": "Rāma’s devotee, addressed directly; Hanumān means “having prominent jaws”"
+        "gloss": "O prominent-jawed one; Rāma’s devotee; Hanumān"
       }
     ],
     "sourceWords": [
@@ -374,7 +374,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O Rāma; devotional address; Rāma means “pleasing” or “delightful”"
+        "gloss": "O delightful one; Rāma"
       },
       {
         "roman": "kāhe",
@@ -448,7 +448,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Sītā’s husband, invoked by name; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Sītā’s husband; Rāma"
       },
       {
         "roman": "nām",
@@ -548,7 +548,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Sītā’s husband, invoked by name; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; Sītā’s husband; Rāma"
       },
       {
         "roman": "nām",
@@ -644,7 +644,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O Rāma; devotional address; Rāma means “pleasing” or “delightful”"
+        "gloss": "O delightful one; Rāma"
       },
       {
         "roman": "jñān",
@@ -914,7 +914,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O Rāma; devotional address; Rāma means “pleasing” or “delightful”"
+        "gloss": "O delightful one; Rāma"
       },
       {
         "roman": "ko",
@@ -968,7 +968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sītā",
-        "gloss": "Rāma’s wife, named as the passenger; Sītā means “furrow”"
+        "gloss": "furrow; passenger in the boat and Rāma’s wife; Sītā"
       },
       {
         "roman": "sakhī",
@@ -988,7 +988,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the one who brings the boat across here; Sītā’s husband; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; ferryman and Sītā’s husband; Rāma"
       },
       {
         "roman": "pār",
@@ -1068,7 +1068,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sītā",
-        "gloss": "Rāma’s wife, named as the passenger; Sītā means “furrow”"
+        "gloss": "furrow; passenger in the boat and Rāma’s wife; Sītā"
       },
       {
         "roman": "sakhī",
@@ -1088,7 +1088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāmā",
-        "gloss": "the one who brings the boat across here; Sītā’s husband; Rāma means “pleasing” or “delightful”"
+        "gloss": "delightful one; ferryman and Sītā’s husband; Rāma"
       },
       {
         "roman": "pār",
@@ -1164,11 +1164,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O Rāma; devotional address; Rāma means “pleasing” or “delightful”"
+        "gloss": "O delightful one; Rāma"
       },
       {
         "roman": "Hanumat",
-        "gloss": "Rāma’s devotee and the boatman here; a form of the name Hanumān; Hanumān means “having prominent jaws”"
+        "gloss": "prominent-jawed one; Rāma’s devotee and boatman; Hanumān"
       },
       {
         "roman": "khevanhāre",

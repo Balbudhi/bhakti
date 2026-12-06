@@ -17,12 +17,18 @@ window.SONG_META = {
   "subjectTags": [
     "Viṣṇu",
     "Kṛṣṇa",
-    "Guru",
     "Lakṣmī",
     "Rāma",
     "Śakti",
     "Oṃ",
-    "Brahmā"
+    "Brahmā",
+    "Nṛsiṃha",
+    "Vāmana",
+    "Varāha",
+    "Paraśurāma",
+    "Vyāsa",
+    "Rukmiṇī",
+    "Satyabhāmā"
   ],
   "searchAliases": [
     "Visnu Sahasranama",
@@ -258,7 +264,7 @@ window.SONG_LINES = {
         "roman": "viṣṇuṃ",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "the all-pervading divine reality",
+        "gloss": "all-pervading Divine Reality; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -373,7 +379,7 @@ window.SONG_LINES = {
         "roman": "vyāsaṃ",
         "citationRoman": "vyāsam",
         "deva": "व्यासम्",
-        "gloss": "poet of the Mahābhārata",
+        "gloss": "arranger of the Vedas; poet of the Mahābhārata; Vyāsa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -382,7 +388,7 @@ window.SONG_LINES = {
         "roman": "vasiṣṭhanaptāraṃ",
         "citationRoman": "vasiṣṭha-naptāram",
         "deva": "वसिष्ठनप्तारम्",
-        "gloss": "the great-grandson of Vasiṣṭha",
+        "gloss": "great-grandson of Vasiṣṭha, the most excellent sage",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -391,7 +397,7 @@ window.SONG_LINES = {
         "roman": "śakteḥ",
         "citationRoman": "śakteḥ",
         "deva": "शक्तेः",
-        "gloss": "of Śakti",
+        "gloss": "of Śakti, “power”; sage and Vyāsa’s grandfather",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -436,7 +442,7 @@ window.SONG_LINES = {
         "roman": "śukatātaṃ",
         "citationRoman": "śuka-tātam",
         "deva": "शुकतातम्",
-        "gloss": "the father of Śuka",
+        "gloss": "father of Śuka, “parrot”",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -526,7 +532,7 @@ window.SONG_LINES = {
         "roman": "vyāsāya",
         "citationRoman": "vyāsāya",
         "deva": "व्यासाय",
-        "gloss": "to Vyāsa",
+        "gloss": "to the arranger of the Vedas; Vyāsa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -535,7 +541,7 @@ window.SONG_LINES = {
         "roman": "viṣṇurūpāya",
         "citationRoman": "viṣṇu-rūpāya",
         "deva": "विष्णुरूपाय",
-        "gloss": "whose form is Viṣṇu, the all-pervading one",
+        "gloss": "whose form is the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -544,7 +550,7 @@ window.SONG_LINES = {
         "roman": "vyāsarūpāya",
         "citationRoman": "vyāsa-rūpāya",
         "deva": "व्यासरूपाय",
-        "gloss": "whose form is Vyāsa",
+        "gloss": "whose form is the arranger of the Vedas; Vyāsa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -553,7 +559,7 @@ window.SONG_LINES = {
         "roman": "viṣṇave",
         "citationRoman": "viṣṇave",
         "deva": "विष्णवे",
-        "gloss": "to Viṣṇu, the all-pervading one",
+        "gloss": "to the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -715,7 +721,7 @@ window.SONG_LINES = {
         "roman": "viṣṇave",
         "citationRoman": "viṣṇave",
         "deva": "विष्णवे",
-        "gloss": "to Viṣṇu, the all-pervading one",
+        "gloss": "to the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -842,7 +848,7 @@ window.SONG_LINES = {
         "roman": "viṣṇave",
         "citationRoman": "viṣṇave",
         "deva": "विष्णवे",
-        "gloss": "to Viṣṇu, the all-pervading one",
+        "gloss": "to the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -896,7 +902,7 @@ window.SONG_LINES = {
         "roman": "oṃ",
         "citationRoman": "oṃ",
         "deva": "ॐ",
-        "gloss": "Oṃ",
+        "gloss": "sacred syllable Oṃ; invocation of the Divine",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -914,7 +920,7 @@ window.SONG_LINES = {
         "roman": "viṣṇave",
         "citationRoman": "viṣṇave",
         "deva": "विष्णवे",
-        "gloss": "to Viṣṇu, the all-pervading one",
+        "gloss": "to the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -1049,7 +1055,7 @@ window.SONG_LINES = {
         "roman": "yudhiṣṭhiraḥ",
         "citationRoman": "yudhiṣṭhiraḥ",
         "deva": "युधिष्ठिरः",
-        "gloss": "Yudhiṣṭhira",
+        "gloss": "steadfast in battle; eldest Pāṇḍava king; Yudhiṣṭhira",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -1896,7 +1902,7 @@ window.SONG_LINES = {
         "roman": "viṣṇuṃ",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "the all-pervading divine reality",
+        "gloss": "all-pervading Divine Reality; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -2014,7 +2020,7 @@ window.SONG_LINES = {
         "roman": "brahmaṇyaṃ",
         "citationRoman": "brahmaṇyam",
         "deva": "ब्रह्मण्यम्",
-        "gloss": "beneficial to sacred wisdom and its keepers; the commentary includes Brahmā, the Vedas, Brahmins, and contemplative discipline in the scope of brahman here",
+        "gloss": "beneficent to Brahmā, the Vedas, Brāhmaṇas and contemplative discipline; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -2971,7 +2977,7 @@ window.SONG_LINES = {
         "roman": "viṣṇor",
         "citationRoman": "viṣṇoḥ",
         "deva": "विष्णोः",
-        "gloss": "of Viṣṇu, the all-pervading one",
+        "gloss": "of the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3273,7 +3279,7 @@ window.SONG_LINES = {
         "roman": "vedavyāso",
         "citationRoman": "veda-vyāsaḥ",
         "deva": "वेदव्यासः",
-        "gloss": "Vedavyāsa",
+        "gloss": "arranger of the Vedas; sage Vedavyāsa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3548,7 +3554,7 @@ window.SONG_LINES = {
         "roman": "viṣṇuṃ",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "the all-pervading divine reality",
+        "gloss": "all-pervading Divine Reality; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3566,7 +3572,7 @@ window.SONG_LINES = {
         "roman": "mahāviṣṇuṃ",
         "citationRoman": "mahā-viṣṇum",
         "deva": "महाविष्णुम्",
-        "gloss": "great Viṣṇu, the all-pervading one",
+        "gloss": "great all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3660,7 +3666,7 @@ window.SONG_LINES = {
         "roman": "oṃ",
         "citationRoman": "oṃ",
         "deva": "ॐ",
-        "gloss": "Oṃ",
+        "gloss": "sacred syllable Oṃ; invocation of the Divine",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3678,7 +3684,7 @@ window.SONG_LINES = {
         "roman": "śrīviṣṇor",
         "citationRoman": "śrī-viṣṇoḥ",
         "deva": "श्रीविष्णोः",
-        "gloss": "of blessed Viṣṇu, the all-pervading one",
+        "gloss": "of the blessed all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3726,7 +3732,7 @@ window.SONG_LINES = {
         "roman": "śrīvedavyāso",
         "citationRoman": "śrī-veda-vyāsaḥ",
         "deva": "श्रीवेदव्यासः",
-        "gloss": "blessed Vedavyāsa",
+        "gloss": "revered arranger of the Vedas; Vedavyāsa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3831,7 +3837,7 @@ window.SONG_LINES = {
         "roman": "śrīmahāviṣṇuḥ",
         "citationRoman": "śrī-mahā-viṣṇuḥ",
         "deva": "श्रीमहाविष्णुः",
-        "gloss": "blessed great Viṣṇu, the all-pervading one",
+        "gloss": "blessed great all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3849,7 +3855,7 @@ window.SONG_LINES = {
         "roman": "śrīmannārāyaṇo",
         "citationRoman": "śrīmat-nārāyaṇaḥ",
         "deva": "श्रीमत्नारायणः",
-        "gloss": "glorious Nārāyaṇa, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "glorious refuge of living beings; resting upon primordial waters; Nārāyaṇa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4514,7 +4520,7 @@ window.SONG_LINES = {
         "roman": "sudarśanaḥ",
         "citationRoman": "su-darśanaḥ",
         "deva": "सुदर्शनः",
-        "gloss": "Sudarśana",
+        "gloss": "beautiful to behold; Sudarśana",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4637,7 +4643,7 @@ window.SONG_LINES = {
         "roman": "śrīmahāviṣṇuprītyarthe",
         "citationRoman": "śrī-mahā-viṣṇu-prīti-arthe",
         "deva": "श्रीमहाविष्णुप्रीतिअर्थे",
-        "gloss": "for the pleasure of blessed great Viṣṇu, the all-pervading one",
+        "gloss": "for the pleasure of the blessed great all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4877,7 +4883,7 @@ window.SONG_LINES = {
         "roman": "mukundaḥ",
         "citationRoman": "mukundaḥ",
         "deva": "मुकुन्दः",
-        "gloss": "Mukunda, Viṣṇu as giver of liberation",
+        "gloss": "giver of liberation; Viṣṇu; Mukunda",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5291,7 +5297,7 @@ window.SONG_LINES = {
         "roman": "viṣṇum",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "Viṣṇu, the all-pervading one",
+        "gloss": "the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5354,7 +5360,7 @@ window.SONG_LINES = {
         "roman": "oṃ",
         "citationRoman": "oṃ",
         "deva": "ॐ",
-        "gloss": "Oṃ",
+        "gloss": "sacred syllable Oṃ; invocation of the Divine",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5381,7 +5387,7 @@ window.SONG_LINES = {
         "roman": "vāsudevāya",
         "citationRoman": "vāsudevāya",
         "deva": "वासुदेवाय",
-        "gloss": "to Vāsudeva, Kṛṣṇa as the son of Vasudeva",
+        "gloss": "to the son of Vasudeva; Kṛṣṇa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5498,7 +5504,7 @@ window.SONG_LINES = {
         "roman": "oṃ",
         "citationRoman": "oṃ",
         "deva": "ॐ",
-        "gloss": "Oṃ",
+        "gloss": "sacred syllable Oṃ; invocation of the Divine",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5615,7 +5621,7 @@ window.SONG_LINES = {
         "roman": "viṣṇuṃ",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "the all-pervading divine reality",
+        "gloss": "all-pervading Divine Reality; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5762,7 +5768,7 @@ window.SONG_LINES = {
         "roman": "viṣṇuṃ",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "the all-pervading divine reality",
+        "gloss": "all-pervading Divine Reality; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5883,7 +5889,7 @@ window.SONG_LINES = {
         "roman": "viṣṇave",
         "citationRoman": "viṣṇave",
         "deva": "विष्णवे",
-        "gloss": "to Viṣṇu, the all-pervading one",
+        "gloss": "to the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -6021,7 +6027,7 @@ window.SONG_LINES = {
         "roman": "viṣṇuṃ",
         "citationRoman": "viṣṇum",
         "deva": "विष्णुम्",
-        "gloss": "the all-pervading divine reality",
+        "gloss": "all-pervading Divine Reality; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -6232,7 +6238,7 @@ window.SONG_LINES = {
         "roman": "kṛṣṇam",
         "citationRoman": "kṛṣṇam",
         "deva": "कृष्णम्",
-        "gloss": "Kṛṣṇa, the dark-hued one",
+        "gloss": "the dark-hued one; Kṛṣṇa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -6316,7 +6322,7 @@ window.SONG_LINES = {
         "roman": "viṣṇur",
         "citationRoman": "viṣṇuḥ",
         "deva": "विष्णुः",
-        "gloss": "Viṣṇu, the all-pervading one",
+        "gloss": "the all-pervading one; Viṣṇu",
         "analysis": "√viś — to enter; pervade · ṇu — traditional uṇādi derivative suffix · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -6652,7 +6658,7 @@ window.SONG_LINES = {
         "roman": "keśavaḥ",
         "citationRoman": "keśavaḥ",
         "deva": "केशवः",
-        "gloss": "Keśava, with beautiful hair",
+        "gloss": "with beautiful hair; Keśava",
         "analysis": "keśa — hair · va — possessing · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -6748,7 +6754,7 @@ window.SONG_LINES = {
         "roman": "śarvaḥ",
         "citationRoman": "śarvaḥ",
         "deva": "शर्वः",
-        "gloss": "Śarva, the destroyer",
+        "gloss": "the destroyer; Śarva; Viṣṇu",
         "analysis": "śarva — destroyer · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -6757,7 +6763,7 @@ window.SONG_LINES = {
         "roman": "śivaḥ",
         "citationRoman": "śivaḥ",
         "deva": "शिवः",
-        "gloss": "Śiva, the auspicious and pure one",
+        "gloss": "the auspicious and pure one; Śiva; Viṣṇu",
         "analysis": "śiva — auspicious; gracious; beneficent · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -6917,7 +6923,7 @@ window.SONG_LINES = {
         "roman": "śambhur",
         "citationRoman": "śambhuḥ",
         "deva": "शम्भुः",
-        "gloss": "Śambhu, the giver of happiness",
+        "gloss": "the giver of happiness; Śambhu; Viṣṇu",
         "analysis": "śam — welfare; auspiciousness · bhu — being; becoming · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -6926,7 +6932,7 @@ window.SONG_LINES = {
         "roman": "ādityaḥ",
         "citationRoman": "ādityaḥ",
         "deva": "आदित्यः",
-        "gloss": "Āditya, Viṣṇu manifest as the divine presence within the sun",
+        "gloss": "Divine Presence within the sun; Āditya/Viṣṇu",
         "analysis": "āditya — Āditya; the sun · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7060,7 +7066,7 @@ window.SONG_LINES = {
         "roman": "hṛṣīkeśaḥ",
         "citationRoman": "hṛṣīkeśaḥ",
         "deva": "हृषीकेशः",
-        "gloss": "Hṛṣīkeśa, Lord of the senses",
+        "gloss": "Lord of the senses; Hṛṣīkeśa",
         "analysis": "hṛṣīkeśa — lord of the senses · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7069,7 +7075,7 @@ window.SONG_LINES = {
         "roman": "padmanābho",
         "citationRoman": "padmanābhaḥ",
         "deva": "पद्मनाभः",
-        "gloss": "Padmanābha, from whose navel the lotus springs",
+        "gloss": "from whose navel the lotus springs; Padmanābha",
         "analysis": "padma — lotus · nābha — navel · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7096,7 +7102,7 @@ window.SONG_LINES = {
         "roman": "manus",
         "citationRoman": "manuḥ",
         "deva": "मनुः",
-        "gloss": "Manu, the thinker",
+        "gloss": "the thinker; Manu",
         "analysis": "manu — The term means One who has the ability to reflect upon the Higher (Mananaseelah manuḥ) · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7105,7 +7111,7 @@ window.SONG_LINES = {
         "roman": "tvaṣṭā",
         "citationRoman": "tvaṣṭā",
         "deva": "त्वष्टा",
-        "gloss": "Tvaṣṭṛ, who reduces forms at dissolution",
+        "gloss": "who reduces forms at dissolution; Tvaṣṭṛ",
         "analysis": "tvaṣṭā — Tvaṣṭṛ, who reduces forms at dissolution",
         "concept_key": "",
         "preserve_in_english": false
@@ -7216,7 +7222,7 @@ window.SONG_LINES = {
         "roman": "kṛṣṇo",
         "citationRoman": "kṛṣṇaḥ",
         "deva": "कृष्णः",
-        "gloss": "Kṛṣṇa, the dark-hued one",
+        "gloss": "the dark-hued one; Kṛṣṇa",
         "analysis": "kṛṣṇa — dark; black · √kṛṣ — farm; to plow; to cultivate · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7396,7 +7402,7 @@ window.SONG_LINES = {
         "roman": "prajāpatiḥ",
         "citationRoman": "prajāpatiḥ",
         "deva": "प्रजापतिः",
-        "gloss": "Prajāpati, Lord of creatures",
+        "gloss": "Lord of creatures; Prajāpati",
         "analysis": "prajā — offspring; creatures; living beings · pati — lord; master · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7405,7 +7411,7 @@ window.SONG_LINES = {
         "roman": "hiraṇyagarbho",
         "citationRoman": "hiraṇyagarbhaḥ",
         "deva": "हिरण्यगर्भः",
-        "gloss": "Hiraṇyagarbha, the golden womb or cosmic creator, the divine presence in the primordial golden egg",
+        "gloss": "golden womb; Divine Creator in the primordial egg; Hiraṇyagarbha",
         "analysis": "hiraṇya — golden; radiant · garbha — womb; interior · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7423,7 +7429,7 @@ window.SONG_LINES = {
         "roman": "mādhavo",
         "citationRoman": "mādhavaḥ",
         "deva": "माधवः",
-        "gloss": "Mādhava, husband of Mā (Lakṣmī), the goddess of fortune",
+        "gloss": "husband of Mā, Lakṣmī; Mādhava",
         "analysis": "mādhava — The Lord of māyā, Spouse of Mahaalakshmee · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7432,7 +7438,7 @@ window.SONG_LINES = {
         "roman": "madhusūdanaḥ",
         "citationRoman": "madhusūdanaḥ",
         "deva": "मधुसूदनः",
-        "gloss": "Madhusūdana, slayer of Madhu",
+        "gloss": "slayer of Madhu; Madhusūdana",
         "analysis": "madhu — Madhu; sweetness; honey · sūdana — destroyer; slayer · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7876,7 +7882,7 @@ window.SONG_LINES = {
         "roman": "acyutaḥ",
         "citationRoman": "acyutaḥ",
         "deva": "अच्युतः",
-        "gloss": "Acyuta, the unfailing one",
+        "gloss": "the unfailing one; Acyuta",
         "analysis": "acyutaḥ — Acyuta, the unfailing one",
         "concept_key": "",
         "preserve_in_english": false
@@ -7885,7 +7891,7 @@ window.SONG_LINES = {
         "roman": "vṛṣākapir",
         "citationRoman": "vṛṣākapiḥ",
         "deva": "वृषाकपिः",
-        "gloss": "Vṛṣākapi, Viṣṇu as the Boar who rescues the earth and upholds righteousness",
+        "gloss": "upholder of righteousness; earth-rescuing Boar; Viṣṇu",
         "analysis": "vṛṣa — dharma; righteousness · kapi — the Boar; one who raises from the waters · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8120,7 +8126,7 @@ window.SONG_LINES = {
         "roman": "rudro",
         "citationRoman": "rudraḥ",
         "deva": "रुद्रः",
-        "gloss": "Rudra, the roarer who dispels suffering and makes beings weep at dissolution",
+        "gloss": "the roarer who dispels suffering and makes beings weep at dissolution; Rudra; Viṣṇu",
         "analysis": "rudra — howler; roarer · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8281,7 +8287,7 @@ window.SONG_LINES = {
         "roman": "viṣvakseno",
         "citationRoman": "viṣvaksenaḥ",
         "deva": "विष्वक्सेनः",
-        "gloss": "Viṣvaksena, before whom hostile armies scatter",
+        "gloss": "before whom hostile armies scatter; Viṣvaksena",
         "analysis": "viṣvak — throughout; on every side · senā — army; host · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8290,7 +8296,7 @@ window.SONG_LINES = {
         "roman": "janārdanaḥ",
         "citationRoman": "janārdanaḥ",
         "deva": "जनार्दनः",
-        "gloss": "Janārdana, chastiser of the wicked and refuge of seekers",
+        "gloss": "chastiser of the wicked and refuge of seekers; Janārdana",
         "analysis": "janārdanaḥ — Janārdana, chastiser of the wicked and refuge of seekers",
         "concept_key": "",
         "preserve_in_english": false
@@ -8701,7 +8707,7 @@ window.SONG_LINES = {
         "roman": "upendro",
         "citationRoman": "upendraḥ",
         "deva": "उपेन्द्रः",
-        "gloss": "Upendra, Indra's younger brother",
+        "gloss": "Indra’s younger brother; Upendra",
         "analysis": "upendra — The younger brother of Indra · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8710,7 +8716,7 @@ window.SONG_LINES = {
         "roman": "vāmanaḥ",
         "citationRoman": "vāmanaḥ",
         "deva": "वामनः",
-        "gloss": "Vāmana, Viṣṇu’s dwarf incarnation who asked Bali for three steps of land",
+        "gloss": "dwarf; requester of three steps of land from Bali; Viṣṇu’s Vāmana form",
         "analysis": "vāmana — Of the ten great incarnations, the fifth one is Vāmana · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8917,7 +8923,7 @@ window.SONG_LINES = {
         "roman": "mādhavo",
         "citationRoman": "mādhavaḥ",
         "deva": "माधवः",
-        "gloss": "Mādhava, Lord of Mā, sacred knowledge; also the name of Viṣṇu as Lakṣmī’s husband",
+        "gloss": "Lord of Mā, sacred knowledge; husband of Lakṣmī; Mādhava/Viṣṇu",
         "analysis": "mādhavaḥ — Mādhava, Lord of sacred knowledge",
         "concept_key": "",
         "preserve_in_english": false
@@ -9178,7 +9184,7 @@ window.SONG_LINES = {
         "roman": "śrīnivāsaḥ",
         "citationRoman": "śrīnivāsaḥ",
         "deva": "श्रीनिवासः",
-        "gloss": "Śrīnivāsa, abode of Lakṣmī",
+        "gloss": "abode of Lakṣmī; Śrīnivāsa",
         "analysis": "śrī — splendour; prosperity · nivāsa — dwelling-place; abode · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9196,7 +9202,7 @@ window.SONG_LINES = {
         "roman": "aniruddhaḥ",
         "citationRoman": "aniruddhaḥ",
         "deva": "अनिरुद्धः",
-        "gloss": "Aniruddha, the unobstructed one",
+        "gloss": "the unobstructed one; Aniruddha",
         "analysis": "an-iruddha — unobstructed; unchecked · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9214,7 +9220,7 @@ window.SONG_LINES = {
         "roman": "govindo",
         "citationRoman": "govindaḥ",
         "deva": "गोविन्दः",
-        "gloss": "Govinda, finder of the earth and Lord of cattle; Kṛṣṇa, the cowherd Lord",
+        "gloss": "finder of the earth and keeper of cattle; Cowherd Lord; Govinda/Kṛṣṇa",
         "analysis": "go — earth; cow; speech; Veda · vinda — finder; knower · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9311,7 +9317,7 @@ window.SONG_LINES = {
         "roman": "haṃsaḥ",
         "citationRoman": "haṃsaḥ",
         "deva": "हंसः",
-        "gloss": "Haṃsa, the swan; the indwelling Self known in the recognition “I am He”",
+        "gloss": "swan; indwelling Self recognized as “I am He”; Haṃsa",
         "analysis": "haṃsaḥ — Haṃsa, the swan, the indwelling Self",
         "concept_key": "",
         "preserve_in_english": false
@@ -9329,7 +9335,7 @@ window.SONG_LINES = {
         "roman": "bhujagottamaḥ",
         "citationRoman": "bhujagottamaḥ",
         "deva": "भुजगोत्तमः",
-        "gloss": "Ananta, the foremost serpent, on whom Viṣṇu reclines",
+        "gloss": "the foremost serpent, on whom Viṣṇu reclines; Ananta",
         "analysis": "bhujagottama — The sacred serpent named in the puranas as Ananta · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9356,7 +9362,7 @@ window.SONG_LINES = {
         "roman": "padmanābhaḥ",
         "citationRoman": "padmanābhaḥ",
         "deva": "पद्मनाभः",
-        "gloss": "Padmanābha, the lotus-navelled one",
+        "gloss": "the lotus-navelled one; Padmanābha",
         "analysis": "padma — lotus · nābha — navel · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9365,7 +9371,7 @@ window.SONG_LINES = {
         "roman": "prajāpatiḥ",
         "citationRoman": "prajāpatiḥ",
         "deva": "प्रजापतिः",
-        "gloss": "Prajāpati, father of creatures",
+        "gloss": "father of creatures; Prajāpati",
         "analysis": "prajā — procreation, propagation, birth · pati — lord; master · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10108,7 +10114,7 @@ window.SONG_LINES = {
         "roman": "jahnur",
         "citationRoman": "jahnuḥ",
         "deva": "जह्नुः",
-        "gloss": "Jahnu, who gathers beings in at dissolution",
+        "gloss": "who gathers beings in at dissolution; Jahnu",
         "analysis": "jahnuḥ — Jahnu, who gathers beings in at dissolution",
         "concept_key": "",
         "preserve_in_english": false
@@ -10117,7 +10123,7 @@ window.SONG_LINES = {
         "roman": "nārāyaṇo",
         "citationRoman": "nārāyaṇaḥ",
         "deva": "नारायणः",
-        "gloss": "Nārāyaṇa, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings; resting upon primordial waters; Nārāyaṇa",
         "analysis": "nārāyaṇa — the refuge and resting place of beings · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10126,7 +10132,7 @@ window.SONG_LINES = {
         "roman": "naraḥ",
         "citationRoman": "naraḥ",
         "deva": "नरः",
-        "gloss": "Nara, the eternal guide",
+        "gloss": "the eternal guide; Nara",
         "analysis": "nara — The Guide · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10351,7 +10357,7 @@ window.SONG_LINES = {
         "roman": "viṣṇur",
         "citationRoman": "viṣṇuḥ",
         "deva": "विष्णुः",
-        "gloss": "Viṣṇu, the all-pervading one",
+        "gloss": "the all-pervading one; Viṣṇu",
         "analysis": "viṣṇu — All — Pervading: Long — Strident · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10513,7 +10519,7 @@ window.SONG_LINES = {
         "roman": "mahendro",
         "citationRoman": "mahendraḥ",
         "deva": "महेन्द्रः",
-        "gloss": "Mahendra, Lord above all lords",
+        "gloss": "Lord above all lords; Mahendra; Viṣṇu",
         "analysis": "mahā — great · indra — Indra; lord · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10558,7 +10564,7 @@ window.SONG_LINES = {
         "roman": "śipiviṣṭaḥ",
         "citationRoman": "śipiviṣṭaḥ",
         "deva": "शिपिविष्टः",
-        "gloss": "Śipiviṣṭa, Viṣṇu present in sacrificial creatures and in rays of light",
+        "gloss": "present in sacrificial creatures and rays of light; Śipiviṣṭa/Viṣṇu",
         "analysis": "śipi — sacrificial animal; alternatively, ray of light; viṣṭa — entered, from viś (विशँ प्रवेशने), with -ta · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11193,7 +11199,7 @@ window.SONG_LINES = {
         "roman": "nahuṣo",
         "citationRoman": "nahuṣaḥ",
         "deva": "नहुषः",
-        "gloss": "Nahuṣa, who binds beings through his power of appearance",
+        "gloss": "who binds beings through his power of appearance; Nahuṣa",
         "analysis": "nahuṣa — The term Nahanam means bondage · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11303,7 +11309,7 @@ window.SONG_LINES = {
         "roman": "acyutaḥ",
         "citationRoman": "acyutaḥ",
         "deva": "अच्युतः",
-        "gloss": "Acyuta, the unchanging one",
+        "gloss": "the unchanging one; Acyuta",
         "analysis": "acyuta — unfallen; unfailing · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11445,7 +11451,7 @@ window.SONG_LINES = {
         "roman": "skandaḥ",
         "citationRoman": "skandaḥ",
         "deva": "स्कन्दः",
-        "gloss": "Skanda, Viṣṇu who pours forth nectar",
+        "gloss": "pourer of nectar; Skanda/Viṣṇu",
         "analysis": "Skanda — he who flows forth as nectar · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11490,7 +11496,7 @@ window.SONG_LINES = {
         "roman": "vāsudevo",
         "citationRoman": "vāsudevaḥ",
         "deva": "वासुदेवः",
-        "gloss": "Vāsudeva, the radiant Lord who dwells in all beings and in whom all beings dwell",
+        "gloss": "dwelling in all beings, their dwelling place; Radiant Lord; Vāsudeva",
         "analysis": "vāsu — the indwelling one · deva — deity; shining one · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11517,7 +11523,7 @@ window.SONG_LINES = {
         "roman": "purandaraḥ",
         "citationRoman": "purandaraḥ",
         "deva": "पुरन्दरः",
-        "gloss": "Purandara, destroyer of hostile cities",
+        "gloss": "destroyer of hostile cities; Purandara; Viṣṇu",
         "analysis": "puraṃ — city, stronghold · dara — destroyer, cleaver · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11619,7 +11625,7 @@ window.SONG_LINES = {
         "roman": "śaurir",
         "citationRoman": "śauriḥ",
         "deva": "शौरिः",
-        "gloss": "Śauri, Kṛṣṇa of Śūra's lineage",
+        "gloss": "of Śūra’s lineage; Kṛṣṇa",
         "analysis": "śūra — Śūra · iñ — patronymic taddhita suffix · nominative singular masculine patronymic noun",
         "concept_key": "",
         "preserve_in_english": false
@@ -11729,7 +11735,7 @@ window.SONG_LINES = {
         "roman": "padmanābho",
         "citationRoman": "padma-nābhaḥ",
         "deva": "पद्म-नाभः",
-        "gloss": "Padmanābha, the lotus-navelled one; also he contemplated at the centre of the heart-lotus",
+        "gloss": "lotus-navelled; contemplated in the heart-lotus; Padmanābha",
         "analysis": "padma — lotus; nābha — navel; he whose navel bears the lotus · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11879,7 +11885,7 @@ window.SONG_LINES = {
         "roman": "śarabho",
         "citationRoman": "śarabhaḥ",
         "deva": "शरभः",
-        "gloss": "Śarabha, shining within all bodies",
+        "gloss": "shining within all bodies; Śarabha",
         "analysis": "śarabha — śarabha; mighty beast · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11906,7 +11912,7 @@ window.SONG_LINES = {
         "roman": "havirhariḥ",
         "citationRoman": "havir-hariḥ",
         "deva": "हविर्-हरिः",
-        "gloss": "Hari, receiver of sacrificial offerings",
+        "gloss": "receiver of sacrificial offerings; Hari",
         "analysis": "havis — sacrificial oblation · hari — Hari; the receiver and remover · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12013,7 +12019,7 @@ window.SONG_LINES = {
         "roman": "rohito",
         "citationRoman": "rohitaḥ",
         "deva": "रोहितः",
-        "gloss": "Rohita, the fish incarnation",
+        "gloss": "the fish incarnation; Rohita",
         "analysis": "rohita — red one; fish · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12040,7 +12046,7 @@ window.SONG_LINES = {
         "roman": "dāmodaraḥ",
         "citationRoman": "dāmodaraḥ",
         "deva": "दामोदरः",
-        "gloss": "Dāmodara, Kṛṣṇa whose belly Yaśodā bound with a cord; also he reached through self-restraint and clear understanding",
+        "gloss": "cord-bound at the belly by Yaśodā; reached through self-restraint and insight; Dāmodara/Kṛṣṇa",
         "analysis": "dāmodara — known through self-control and a purified mind · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12507,7 +12513,7 @@ window.SONG_LINES = {
         "roman": "rāmo",
         "citationRoman": "rāmaḥ",
         "deva": "रामः",
-        "gloss": "Rāma, the delightful one in whom yogis rejoice in eternal bliss; also Rāma, son of Daśaratha",
+        "gloss": "delightful one; joy of yogis, son of Daśaratha; Rāma",
         "analysis": "rāma — delightful one · √ram — delight; to rejoice; to play · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12679,7 +12685,7 @@ window.SONG_LINES = {
         "roman": "vaikuṇṭhaḥ",
         "citationRoman": "vaikuṇṭhaḥ",
         "deva": "वैकुण्ठः",
-        "gloss": "Vaikuṇṭha, Viṣṇu who joins and orders the elements at creation",
+        "gloss": "uniter and orderer of the elements; Vaikuṇṭha/Viṣṇu",
         "analysis": "vaikuṇṭha — unobstructed; remover of crookedness · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12715,7 +12721,7 @@ window.SONG_LINES = {
         "roman": "praṇavaḥ",
         "citationRoman": "praṇavaḥ",
         "deva": "प्रणवः",
-        "gloss": "Praṇava, the sacred Oṃ",
+        "gloss": "the sacred Oṃ; Praṇava",
         "analysis": "praṇava — That which is praised or adored by even the gods · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12733,7 +12739,7 @@ window.SONG_LINES = {
         "roman": "hiraṇyagarbhaḥ",
         "citationRoman": "hiraṇyagarbhaḥ",
         "deva": "हिरण्यगर्भः",
-        "gloss": "Hiraṇyagarbha, the golden womb of creation",
+        "gloss": "the golden womb of creation; Hiraṇyagarbha",
         "analysis": "hiraṇya — golden · garbha — womb; embryo; interior · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12769,7 +12775,7 @@ window.SONG_LINES = {
         "roman": "adhokṣajaḥ",
         "citationRoman": "adhokṣajaḥ",
         "deva": "अधोक्षजः",
-        "gloss": "Adhokṣaja, beyond the reach of the senses",
+        "gloss": "beyond the reach of the senses; Adhokṣaja",
         "analysis": "adhokṣaja — beyond sensory reach · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12859,7 +12865,7 @@ window.SONG_LINES = {
         "roman": "sudarśanaḥ",
         "citationRoman": "sudarśanaḥ",
         "deva": "सुदर्शनः",
-        "gloss": "Sudarśana, whose sight brings blessing",
+        "gloss": "whose sight brings blessing; Sudarśana",
         "analysis": "su — good; well · darśana — seeing; vision · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -13968,7 +13974,7 @@ window.SONG_LINES = {
         "roman": "mahādevo",
         "citationRoman": "mahādevaḥ",
         "deva": "महादेवः",
-        "gloss": "Mahādeva, the great God",
+        "gloss": "the great God; Mahādeva; Viṣṇu",
         "analysis": "mahā — great · deva — deity; shining one · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14114,7 +14120,7 @@ window.SONG_LINES = {
         "roman": "kapīndro",
         "citationRoman": "kapīndraḥ",
         "deva": "कपीन्द्रः",
-        "gloss": "Rāma, Lord of the monkeys; also Viṣṇu as the mighty Boar",
+        "gloss": "Lord of the monkeys; Rāma; mighty Boar, Viṣṇu",
         "analysis": "kapīndra — ‘lord of monkeys’, N · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14212,7 +14218,7 @@ window.SONG_LINES = {
         "roman": "somaḥ",
         "citationRoman": "somaḥ",
         "deva": "सोमः",
-        "gloss": "Soma, the nourishing moon",
+        "gloss": "the nourishing moon; Soma",
         "analysis": "soma — the nourishing moon; also the sacred Soma draught · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14353,7 +14359,7 @@ window.SONG_LINES = {
         "roman": "mukundo",
         "citationRoman": "mukundaḥ",
         "deva": "मुकुन्दः",
-        "gloss": "Mukunda, giver of liberation",
+        "gloss": "giver of liberation; Mukunda",
         "analysis": "mukunda — giver of liberation · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14560,7 +14566,7 @@ window.SONG_LINES = {
         "roman": "trivikramaḥ",
         "citationRoman": "trivikramaḥ",
         "deva": "त्रिविक्रमः",
-        "gloss": "Trivikrama, who strides across the three worlds",
+        "gloss": "who strides across the three worlds; Trivikrama",
         "analysis": "tri — three · vikrama — a step, stride, pace, ŚBr · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14624,7 +14630,7 @@ window.SONG_LINES = {
         "roman": "maharṣiḥ kapilācāryaḥ",
         "citationRoman": "maharṣiḥ kapilācāryaḥ",
         "deva": "महर्षिः कपिलाचार्यः",
-        "gloss": "the Lord manifested as the great sage and teacher Kapila, the tawny one",
+        "gloss": "tawny one; great sage and teacher; Kapila, manifestation of Viṣṇu",
         "analysis": "mahā-ṛṣi — great sage · kapila-ācārya — the teacher Kapila · two nominative singular masculine expressions in apposition",
         "concept_key": "",
         "preserve_in_english": false
@@ -14757,7 +14763,7 @@ window.SONG_LINES = {
         "roman": "govindaḥ",
         "citationRoman": "govindaḥ",
         "deva": "गोविन्दः",
-        "gloss": "Govinda, known through sacred speech",
+        "gloss": "known through sacred speech; Govinda",
         "analysis": "govinda — here, known through sacred speech · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14929,7 +14935,7 @@ window.SONG_LINES = {
         "roman": "kṛṣṇo",
         "citationRoman": "kṛṣṇaḥ",
         "deva": "कृष्णः",
-        "gloss": "Kṛṣṇa Dvaipāyana, the dark sage Vyāsa, through whom Viṣṇu arranged and taught the Vedas",
+        "gloss": "dark-hued one; arranger and teacher of the Vedas; Kṛṣṇa Dvaipāyana/Vyāsa",
         "analysis": "kṛṣṇa — Kṛṣṇa; dark one · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14947,7 +14953,7 @@ window.SONG_LINES = {
         "roman": "saṅkarṣaṇo'cyutaḥ",
         "citationRoman": "saṅkarṣaṇaḥ acyutaḥ",
         "deva": "सङ्कर्षणः अच्युतः",
-        "gloss": "Saṅkarṣaṇa, who draws all beings into himself at dissolution, and Acyuta, who never falls from his own nature",
+        "gloss": "gatherer of beings at dissolution, unfailing in nature; Saṅkarṣaṇa/Acyuta",
         "analysis": "saṅkarṣaṇa — Saṅkarṣaṇa; drawing together · a-cyuta — unfallen, unfailing · two nominative singular masculine epithets",
         "concept_key": "",
         "preserve_in_english": false
@@ -14956,7 +14962,7 @@ window.SONG_LINES = {
         "roman": "varuṇo",
         "citationRoman": "varuṇaḥ",
         "deva": "वरुणः",
-        "gloss": "Varuṇa, the encompassing Lord, present in the sun as it sets",
+        "gloss": "encompassing Lord; Divine Presence in the setting sun; Varuṇa; Viṣṇu",
         "analysis": "varuṇa — the encompassing Lord, present in the setting sun · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14965,7 +14971,7 @@ window.SONG_LINES = {
         "roman": "vāruṇo",
         "citationRoman": "vāruṇaḥ",
         "deva": "वारुणः",
-        "gloss": "Vāruṇa, son of Varuṇa, manifest as the sages Vasiṣṭha or Agastya",
+        "gloss": "son of Varuṇa; sages Vasiṣṭha or Agastya; Vāruṇa",
         "analysis": "vāruṇa — The son of Varunah is called vāruṇaḥ · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15057,7 +15063,7 @@ window.SONG_LINES = {
         "roman": "bhagavān",
         "citationRoman": "bhagavān",
         "deva": "भगवान्",
-        "gloss": "Bhagavān, possessor of divine excellences",
+        "gloss": "possessor of divine excellences; Bhagavān",
         "analysis": "bhagavat — possessing divine excellences · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15093,7 +15099,7 @@ window.SONG_LINES = {
         "roman": "halāyudhaḥ",
         "citationRoman": "halāyudhaḥ",
         "deva": "हलायुधः",
-        "gloss": "Halāyudha, Balarāma, whose weapon is the plough",
+        "gloss": "plough-armed; Balarāma",
         "analysis": "halāyudha — bearing a plough as weapon · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15102,7 +15108,7 @@ window.SONG_LINES = {
         "roman": "ādityo",
         "citationRoman": "ādityaḥ",
         "deva": "आदित्यः",
-        "gloss": "Āditya, son of Aditi",
+        "gloss": "son of Aditi; Āditya",
         "analysis": "āditya — Āditya; the sun · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15196,7 +15202,7 @@ window.SONG_LINES = {
         "roman": "khaṇḍaparaśur",
         "citationRoman": "khaṇḍaparaśuḥ",
         "deva": "खण्डपरशुः",
-        "gloss": "Paraśurāma, wielder of the cleaving axe",
+        "gloss": "wielder of the cleaving axe; Paraśurāma",
         "analysis": "khaṇḍaparaśu — wielder of the cleaving axe · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15691,7 +15697,7 @@ window.SONG_LINES = {
         "roman": "chivaḥ",
         "citationRoman": "śivaḥ",
         "deva": "शिवः",
-        "gloss": "Śiva, the auspicious purifier",
+        "gloss": "the auspicious purifier; Śiva; Viṣṇu",
         "analysis": "śiva — auspicious; here, the purifier · nominative singular masculine; chivaḥ is the sandhied surface after kṣemakṛt",
         "concept_key": "",
         "preserve_in_english": false
@@ -15700,7 +15706,7 @@ window.SONG_LINES = {
         "roman": "śrīvatsavakṣāḥ",
         "citationRoman": "śrīvatsavakṣāḥ",
         "deva": "श्रीवत्सवक्षाः",
-        "gloss": "Śrīvatsavakṣas, he whose chest bears the auspicious Śrīvatsa mark",
+        "gloss": "bearing the auspicious Śrīvatsa mark on the chest; Śrīvatsavakṣas",
         "analysis": "śrīvatsavakṣā — having the Śrīvatsa on the chest · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15709,7 +15715,7 @@ window.SONG_LINES = {
         "roman": "śrīvāsaḥ",
         "citationRoman": "śrīvāsaḥ",
         "deva": "श्रीवासः",
-        "gloss": "Śrīvāsa, the dwelling place of Śrī, the goddess Lakṣmī",
+        "gloss": "dwelling place of Śrī, Lakṣmī; Śrīvāsa",
         "analysis": "śrī — splendour; prosperity · vāsa — abode, dwelling place · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16117,7 +16123,7 @@ window.SONG_LINES = {
         "roman": "bhūśayo",
         "citationRoman": "bhūśayaḥ",
         "deva": "भूशयः",
-        "gloss": "Rāma, reclining on the earth",
+        "gloss": "reclining on the earth; Rāma",
         "analysis": "bhū — earth · śaya — lying; resting · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16258,7 +16264,7 @@ window.SONG_LINES = {
         "roman": "aniruddho",
         "citationRoman": "aniruddhaḥ",
         "deva": "अनिरुद्धः",
-        "gloss": "Aniruddha, the unobstructed one; the Aniruddha manifestation of Viṣṇu",
+        "gloss": "unobstructed one; Viṣṇu’s Aniruddha manifestation",
         "analysis": "aniruddha — Of the four manifestations (vyūhas) of Viṣṇu, the Aniruddha manifestation is indicated here · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16276,7 +16282,7 @@ window.SONG_LINES = {
         "roman": "pradyumno",
         "citationRoman": "pradyumnaḥ",
         "deva": "प्रद्युम्नः",
-        "gloss": "Pradyumna, he of surpassing splendour and wealth, a manifestation of Viṣṇu",
+        "gloss": "surpassing splendour and wealth; Viṣṇu’s Pradyumna manifestation",
         "analysis": "pradyumna — Very Rich · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16378,7 +16384,7 @@ window.SONG_LINES = {
         "roman": "śauriḥ",
         "citationRoman": "śauriḥ",
         "deva": "शौरिः",
-        "gloss": "Śauri, Kṛṣṇa of Śūra's lineage",
+        "gloss": "of Śūra’s lineage; Kṛṣṇa",
         "analysis": "śauri — Kṛṣṇa, born in the lineage of Śūra · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16414,7 +16420,7 @@ window.SONG_LINES = {
         "roman": "keśavaḥ",
         "citationRoman": "keśavaḥ",
         "deva": "केशवः",
-        "gloss": "Keśava, Kṛṣṇa of beautiful hair; his locks are also the rays that shine through sun, moon and fire",
+        "gloss": "beautiful-haired; locks shining as rays of sun, moon and fire; Keśava/Kṛṣṇa",
         "analysis": "keśava — Generally it is meant to describe Lord Kṛṣṇa as \"One Who has long hairs · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16423,7 +16429,7 @@ window.SONG_LINES = {
         "roman": "keśihā",
         "citationRoman": "keśihā",
         "deva": "केशिहा",
-        "gloss": "Keśihā, Kṛṣṇa who slew the horse-demon Keśī",
+        "gloss": "slayer of the horse-demon Keśī; Kṛṣṇa",
         "analysis": "keśi — Keśī demon · han — slayer · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16432,7 +16438,7 @@ window.SONG_LINES = {
         "roman": "hariḥ",
         "citationRoman": "hariḥ",
         "deva": "हरिः",
-        "gloss": "Hari, the Lord who removes worldly bondage, sorrow and sin",
+        "gloss": "remover of worldly bondage, sorrow and sin; Hari",
         "analysis": "hari — Hari; the receiver and remover · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16498,7 +16504,7 @@ window.SONG_LINES = {
         "roman": "kāmadevaḥ",
         "citationRoman": "kāmadevaḥ",
         "deva": "कामदेवः",
-        "gloss": "Kāmadeva, the beloved Lord",
+        "gloss": "Divine Beloved; Kāmadeva; Viṣṇu",
         "analysis": "kāma — desire · deva — deity; shining one · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16552,7 +16558,7 @@ window.SONG_LINES = {
         "roman": "viṣṇur",
         "citationRoman": "viṣṇuḥ",
         "deva": "विष्णुः",
-        "gloss": "Viṣṇu, the all-pervading one",
+        "gloss": "the all-pervading one; Viṣṇu",
         "analysis": "viṣṇu — All — Pervading · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16579,7 +16585,7 @@ window.SONG_LINES = {
         "roman": "dhanañjayaḥ",
         "citationRoman": "dhanañjayaḥ",
         "deva": "धनञ्जयः",
-        "gloss": "Dhanañjaya, Arjuna, who won great wealth by his conquests; Viṣṇu manifest in the victorious Pāṇḍava",
+        "gloss": "winner of wealth; victorious Pāṇḍava Arjuna; Viṣṇu",
         "analysis": "dhana — wealth · jaya — conquest; victory · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16678,7 +16684,7 @@ window.SONG_LINES = {
         "roman": "brahmā",
         "citationRoman": "brahmā",
         "deva": "ब्रह्मा",
-        "gloss": "Brahmā, the creator who brings the world into being",
+        "gloss": "the creator who brings the world into being; Brahmā; Viṣṇu",
         "analysis": "brahman — Brahmā, the creator · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16687,7 +16693,7 @@ window.SONG_LINES = {
         "roman": "brahma",
         "citationRoman": "brahma",
         "deva": "ब्रह्म",
-        "gloss": "Brahman, the boundless reality",
+        "gloss": "the boundless reality; Brahman",
         "analysis": "brahman — The Biggest, the Vastest, the All- Pervading · nominative singular neuter",
         "concept_key": "",
         "preserve_in_english": false
@@ -17150,7 +17156,7 @@ window.SONG_LINES = {
         "roman": "vāsudevo",
         "citationRoman": "vāsudevaḥ",
         "deva": "वासुदेवः",
-        "gloss": "Vāsudeva, son of Vasudeva",
+        "gloss": "son of Vasudeva; Vāsudeva",
         "analysis": "vāsudeva — son of Vasudeva · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -17398,7 +17404,7 @@ window.SONG_LINES = {
         "roman": "vāsudevaḥ",
         "citationRoman": "vāsudevaḥ",
         "deva": "वासुदेवः",
-        "gloss": "Vāsudeva, who veils the world in his wondrous power",
+        "gloss": "who veils the world in his wondrous power; Vāsudeva",
         "analysis": "vāsudeva — here, the Lord who veils the world in his divine power · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -17746,7 +17752,7 @@ window.SONG_LINES = {
         "roman": "mādhavo",
         "citationRoman": "mādhavaḥ",
         "deva": "माधवः",
-        "gloss": "Mādhava, Kṛṣṇa born in the lineage of Madhu",
+        "gloss": "descendant of Madhu; Kṛṣṇa",
         "analysis": "mādhava — Mādhava · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -18202,7 +18208,7 @@ window.SONG_LINES = {
         "roman": "gadāgrajaḥ",
         "citationRoman": "gadāgrajaḥ",
         "deva": "गदाग्रजः",
-        "gloss": "Kṛṣṇa, elder brother of Gada",
+        "gloss": "elder brother of Gada; Kṛṣṇa",
         "analysis": "gadāgraja — ‘elder brother of Gada’, N · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19673,7 +19679,7 @@ window.SONG_LINES = {
         "roman": "dhanurdharo",
         "citationRoman": "dhanurdharaḥ",
         "deva": "धनुर्धरः",
-        "gloss": "Rāma, bearer of the bow",
+        "gloss": "bearer of the bow; Rāma",
         "analysis": "dhanur — bow · dhara — bearing; supporting · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19682,7 +19688,7 @@ window.SONG_LINES = {
         "roman": "dhanurvedo",
         "citationRoman": "dhanurvedaḥ",
         "deva": "धनुर्वेदः",
-        "gloss": "Rāma, master of the knowledge and use of the bow",
+        "gloss": "master of the knowledge and use of the bow; Rāma",
         "analysis": "dhanur — bow · veda — knowledge; lore; science · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20002,7 +20008,7 @@ window.SONG_LINES = {
         "roman": "ravir",
         "citationRoman": "raviḥ",
         "deva": "रविः",
-        "gloss": "Ravi, the sun who draws up water",
+        "gloss": "the sun who draws up water; Ravi",
         "analysis": "ravi — sun; vapour-absorber · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20020,7 +20026,7 @@ window.SONG_LINES = {
         "roman": "sūryaḥ",
         "citationRoman": "sūryaḥ",
         "deva": "सूर्यः",
-        "gloss": "Sūrya, the nourishing sun",
+        "gloss": "the nourishing sun; Sūrya",
         "analysis": "sūrya — the sun that nurtures living creatures · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20029,7 +20035,7 @@ window.SONG_LINES = {
         "roman": "savitā",
         "citationRoman": "savitā",
         "deva": "सविता",
-        "gloss": "Savitṛ, the begetter",
+        "gloss": "the begetter; Savitṛ",
         "analysis": "savitā — begetter; producer · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20264,7 +20270,7 @@ window.SONG_LINES = {
         "roman": "kapilaḥ",
         "citationRoman": "kapilaḥ",
         "deva": "कपिलः",
-        "gloss": "Kapila, the tawny submarine fire that burns beneath the ocean",
+        "gloss": "the tawny submarine fire that burns beneath the ocean; Kapila",
         "analysis": "kapila — tawny; here, the fire beneath the ocean · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20273,7 +20279,7 @@ window.SONG_LINES = {
         "roman": "kapir",
         "citationRoman": "kapiḥ",
         "deva": "कपिः",
-        "gloss": "Kapi, the sun that drinks up the waters with its rays; also Viṣṇu as the Boar",
+        "gloss": "drinker of waters through the sun’s rays; Divine Sun and Boar; Kapi/Viṣṇu",
         "analysis": "kapi — water-drinker · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21150,7 +21156,7 @@ window.SONG_LINES = {
         "roman": "praṇavaḥ",
         "citationRoman": "praṇavaḥ",
         "deva": "प्रणवः",
-        "gloss": "Praṇava, the sacred Oṃ",
+        "gloss": "the sacred Oṃ; Praṇava",
         "analysis": "praṇava — Om-kaara is Pranava · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21652,7 +21658,7 @@ window.SONG_LINES = {
         "roman": "vaikhānaḥ",
         "citationRoman": "vaikhānaḥ",
         "deva": "वैखानः",
-        "gloss": "Varāha, the Boar who dug through the earth to destroy Hiraṇyākṣa",
+        "gloss": "the Boar who dug through the earth to destroy Hiraṇyākṣa; Varāha",
         "analysis": "vaikhāna — earth-boring · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21670,7 +21676,7 @@ window.SONG_LINES = {
         "roman": "devakīnandanaḥ",
         "citationRoman": "devakī-nandanaḥ",
         "deva": "देवकी-नन्दनः",
-        "gloss": "Kṛṣṇa, son and delight of Devakī",
+        "gloss": "son and delight of Devakī; Kṛṣṇa",
         "analysis": "devakī — Devakī, Kṛṣṇa's mother · nandana — a son, Yājñ · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21688,7 +21694,7 @@ window.SONG_LINES = {
         "roman": "kṣitīśaḥ",
         "citationRoman": "kṣitīśaḥ",
         "deva": "क्षितीशः",
-        "gloss": "Rāma, Lord of the earth, who protects his people",
+        "gloss": "Lord of the earth; protector of his people; Rāma",
         "analysis": "kṣitīśa — ruler of the earth; king · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21873,7 +21879,7 @@ window.SONG_LINES = {
         "roman": "oṃ",
         "citationRoman": "oṃ",
         "deva": "ॐ",
-        "gloss": "Oṃ",
+        "gloss": "sacred syllable Oṃ; invocation of the Divine",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -22046,7 +22052,7 @@ window.SONG_LINES = {
         "roman": "nārāyaṇo",
         "citationRoman": "nārāyaṇaḥ",
         "deva": "नारायणः",
-        "gloss": "Nārāyaṇa, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings; resting upon primordial waters; Nārāyaṇa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -22055,7 +22061,7 @@ window.SONG_LINES = {
         "roman": "viṣṇur",
         "citationRoman": "viṣṇuḥ",
         "deva": "विष्णुः",
-        "gloss": "Viṣṇu, the all-pervading one",
+        "gloss": "the all-pervading one; Viṣṇu",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -22064,7 +22070,7 @@ window.SONG_LINES = {
         "roman": "vāsudevo",
         "citationRoman": "vāsudevaḥ",
         "deva": "वासुदेवः",
-        "gloss": "Vāsudeva, Kṛṣṇa as the son of Vasudeva",
+        "gloss": "son of Vasudeva; Kṛṣṇa",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false

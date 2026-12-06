@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Viṣṇu",
-    "Guru"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Kete Lagaichu Tu Nata Re",
@@ -541,7 +540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "Lord Nārāyaṇa, Viṣṇu, refuge of living beings, who rests upon the primordial waters",
+        "gloss": "refuge of living beings, resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1263,7 +1262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāiṁ",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

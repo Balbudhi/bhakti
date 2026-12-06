@@ -372,7 +372,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhagavāna",
-        "gloss": "Lord / the Blessed One",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -588,7 +588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavāna",
-        "gloss": "Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -600,7 +600,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -666,13 +666,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīlakaṇṭha",
-        "gloss": "the Blue-throated One",
+        "gloss": "blue-throated one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavān",
-        "gloss": "Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -737,7 +737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -903,7 +903,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -921,7 +921,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -933,7 +933,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1141,7 +1141,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mahādeva",
-        "gloss": "the great god; epithet of Śiva",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1374,7 +1374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīlakaṇṭha",
-        "gloss": "Blue-throated One",
+        "gloss": "blue-throated one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1422,13 +1422,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1553,7 +1553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba (Father / Holy Ascetic)",
+        "gloss": "O revered Father; Holy Ascetic; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1828,13 +1828,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2270,13 +2270,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2329,13 +2329,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "Bam",
+        "gloss": "sacred sound invoking Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2862,13 +2862,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādeva,",
-        "gloss": "the great god; epithet of Śiva",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavāna",
-        "gloss": "Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2880,7 +2880,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara.",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

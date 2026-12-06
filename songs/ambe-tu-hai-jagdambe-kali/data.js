@@ -110,7 +110,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ambe",
-        "gloss": "O Mother; Ambā, the Mother Goddess addressed here",
+        "gloss": "O Mother; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -128,13 +128,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambe",
-        "gloss": "O Mother of the world; Jagadambā, the universal Mother Goddess",
+        "gloss": "O Mother of the world; Jagadambā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī,",
-        "gloss": "the Black One; Kālī, the dark form of the Mother Goddess",
+        "gloss": "black one; Divine Mother; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -146,7 +146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O difficult-to-approach one; Durgā, the protective Mother Goddess",
+        "gloss": "O difficult-to-approach one; protective Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -230,7 +230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāratī",
-        "gloss": "Speech; Bhāratī, a name of Sarasvatī, goddess of speech and learning, who sings the Mother’s praises here",
+        "gloss": "speech; singer of the Mother’s praises; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

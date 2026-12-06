@@ -114,7 +114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukundā",
-        "gloss": "O Mukunda (giver of liberation, Kṛṣṇa)",
+        "gloss": "O giver of liberation; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -168,13 +168,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "O delightful one (Rāma / Balarāma / Kṛṣṇa)",
+        "gloss": "O delightful one; Divine Child; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gōvindā",
-        "gloss": "O Govinda, finder of cattle; Kṛṣṇa, the cowherd Lord and protector",
+        "gloss": "O finder of cattle; Cowherd Protector; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -258,7 +258,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aṅgajuni",
-        "gloss": "of the body-born one (Kāmadeva, the god of love)",
+        "gloss": "of the body-born one; God of Love; Kāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -684,7 +684,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēvakī",
-        "gloss": "of Devakī (Kṛṣṇa's biological mother)",
+        "gloss": "of Kṛṣṇa’s birth mother; Devakī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -930,7 +930,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "madanagōpālā",
-        "gloss": "O Madanagopāla (Kṛṣṇa as the enchanting cowherd)",
+        "gloss": "O enchanting Cowherd; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

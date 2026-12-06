@@ -10,8 +10,7 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -179,7 +178,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāi",
-        "gloss": "O Sai (vocative); Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here",
+        "gloss": "O revered spiritual master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1612,7 +1611,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāi",
-        "gloss": "O Sai (vocative)",
+        "gloss": "O revered spiritual master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

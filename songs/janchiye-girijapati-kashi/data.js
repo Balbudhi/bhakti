@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Shiva; to the auspicious one",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -99,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivāya",
-        "gloss": "to Shiva; to the auspicious one",
+        "gloss": "to the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -140,13 +140,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Gaurīśvarā",
-        "gloss": "O Lord of Gauri",
+        "gloss": "O consort of Gaurī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādevā",
-        "gloss": "O Great God",
+        "gloss": "O Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīśaṅkarāya",
-        "gloss": "to auspicious Shankara",
+        "gloss": "to the revered giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkara",
-        "gloss": "of Shankara (Lord Shiva); Śaṅkara means “bringing well-being” or “beneficent”",
+        "gloss": "of the giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -683,7 +683,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Tulasīdāsa",
-        "gloss": "poet of the Rāmcaritmānas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },

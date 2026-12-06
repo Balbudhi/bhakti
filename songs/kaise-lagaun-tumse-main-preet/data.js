@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāmakṛṣṇa Paramahaṃsa",
-    "Guru"
+    "Rāmakṛṣṇa Paramahaṃsa"
   ],
   "searchAliases": [
     "Kaise Lagaũ Tumse Maĩ Prit",
@@ -191,7 +190,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmakṛṣṇa",
-        "gloss": "Rāmakṛṣṇa Paramahaṃsa, the spiritual teacher and son of Candramaṇi; his name joins Rāma and Kṛṣṇa.",
+        "gloss": "Rāma and Kṛṣṇa; spiritual teacher and son of Candramaṇi; Rāmakṛṣṇa Paramahaṃsa",
         "concept_key": "",
         "preserve_in_english": false
       },

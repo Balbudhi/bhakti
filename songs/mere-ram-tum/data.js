@@ -13,7 +13,6 @@ window.SONG_META = {
     "Śirḍī Sāī",
     "Rāma",
     "Śiva",
-    "Guru",
     "Kṛṣṇa"
   ],
   "searchAliases": [
@@ -88,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, “the delightful one”; the divine Lord invoked here, also known as Sītā’s husband in the Rāmāyaṇa",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -106,7 +105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyām",
-        "gloss": "the dark-hued one; epithet of Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -177,7 +176,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, “the delightful one”; the divine Lord invoked here, also known as Sītā’s husband in the Rāmāyaṇa",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -224,7 +223,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, “the delightful one”; the divine Lord invoked here, also known as Sītā’s husband in the Rāmāyaṇa",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -455,7 +454,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -473,7 +472,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Ghanaśyām",
-        "gloss": "Ghanshyam (Krishna, dark as a raincloud)",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -710,7 +709,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -728,7 +727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -959,7 +958,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, “the delightful one”; the divine Lord invoked here, also known as Sītā’s husband in the Rāmāyaṇa",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -971,7 +970,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rahmān",
-        "gloss": "the Merciful; Raḥmān, a divine epithet in Arabic",
+        "gloss": "Merciful One; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1036,7 +1035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām...",
-        "gloss": "Rāma, “the delightful one”; the divine Lord invoked here, also known as Sītā’s husband in the Rāmāyaṇa",
+        "gloss": "delightful; Divine Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

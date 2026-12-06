@@ -9,7 +9,9 @@ window.SONG_META = {
   "languages": [
     "Odia"
   ],
-  "subjectTags": [],
+  "subjectTags": [
+    "Alekha Nirañjana"
+  ],
   "searchAliases": [
     "Satpathy Baba",
     "Chandra Bhanu Satpathy"
@@ -206,13 +208,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "alekha",
-        "gloss": "Alekha, the unwritten, formless Divine",
+        "gloss": "unwritten; Formless Divine; Alekha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirañjana",
-        "gloss": "Nirañjana, the stainless, pure Divine",
+        "gloss": "stainless; Pure Divine; Nirañjana",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -549,7 +551,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alekha",
-        "gloss": "Alekha, the unwritten, formless Divine",
+        "gloss": "unwritten; Formless Divine; Alekha",
         "concept_key": "",
         "preserve_in_english": false
       },

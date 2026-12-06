@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Viṣṇu",
     "Nirguṇa"
   ],
@@ -538,7 +537,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Light worshipped in the cosmic offering; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

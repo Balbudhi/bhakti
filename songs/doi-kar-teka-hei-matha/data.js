@@ -11,16 +11,23 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Guru",
     "Kṛṣṇa",
     "Hanumān",
     "Śiva",
     "Lakṣmī",
     "Viṣṇu",
-    "Rādhā",
     "Viṭṭhala",
     "Śakti",
-    "Dattātreya"
+    "Dattātreya",
+    "Rukmiṇī",
+    "Rāī",
+    "Garuḍa",
+    "Nārada",
+    "Tumburu",
+    "Śuka",
+    "Sanaka",
+    "Nāmdev",
+    "Janābāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -179,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -375,7 +382,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Paṇḍharīnāthā",
-        "gloss": "O Lord of Paṇḍharī (Vithoba / Sāī)",
+        "gloss": "O Lord of Paṇḍharī; Viṭṭhala/Sāī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1348,7 +1355,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śuka",
-        "gloss": "the enlightened sage son of Vyasa",
+        "gloss": "parrot; sage and son of Vyāsa; Śuka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1366,7 +1373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tumbara",
-        "gloss": "Tumburu (the celestial musician)",
+        "gloss": "celestial musician; Tumburu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1467,7 +1474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Girijā",
-        "gloss": "“mountain-born”; epithet of Pārvatī",
+        "gloss": "mountain-born one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1740,7 +1747,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2394,7 +2401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "Sāī, the revered spiritual teacher",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3214,7 +3221,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Ramākāntā",
-        "gloss": "beloved of Ramā, the delightful Lakṣmī, as fortune and splendour; Lord Viṣṇu",
+        "gloss": "beloved of Ramā, goddess of fortune and splendour; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3392,7 +3399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnāthā",
-        "gloss": "O Lord Sāī",
+        "gloss": "O Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3588,7 +3595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kṛṣṇa",
-        "gloss": "Lord Kṛṣṇa, the dark-hued one",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4211,13 +4218,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāī",
-        "gloss": "Rahi; Radha (consort of Vithoba)",
+        "gloss": "consort of Viṭṭhala; Rāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rakhumābaī",
-        "gloss": "Rakhumābāī, Rukmiṇī the gold-adorned goddess; consort of Viṭṭhala",
+        "gloss": "gold-adorned one; consort of Viṭṭhala; Rukmiṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4407,7 +4414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hanumanta",
-        "gloss": "Hanumān, the one with prominent jaws; Rāma’s divine attendant and devotee",
+        "gloss": "one with prominent jaws; Rāma’s devoted attendant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4638,7 +4645,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Viṣṇudāsa",
-        "gloss": "servant of Vishnu (traditional epithet)",
+        "gloss": "servant of Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4840,7 +4847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Ramādhava",
-        "gloss": "Ramādhava, husband of Ramā, the delightful Lakṣmī who embodies fortune and splendour; Viṣṇu",
+        "gloss": "husband of Ramā, goddess of fortune and splendour; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5018,13 +5025,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; revered teacher-deity; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5054,7 +5061,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5119,7 +5126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5481,7 +5488,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5879,7 +5886,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Datta",
-        "gloss": "“the given one”; Dattātreya, revered teacher-deity",
+        "gloss": "given one; revered teacher-deity; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7026,7 +7033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Paṇḍharīnāthā",
-        "gloss": "Lord of Paṇḍharpur (Lord Vithoba / Vitthala)",
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7061,7 +7068,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīnāthā",
-        "gloss": "Lord Sāī; Master Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7411,13 +7418,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāī",
-        "gloss": "Radha / Satyabhama, consort of Vitthala",
+        "gloss": "consort of Viṭṭhala; Rāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rakhumābaī",
-        "gloss": "Rakhumābāī, Rukmiṇī the gold-adorned goddess; chief consort of Viṭṭhala",
+        "gloss": "gold-adorned one; chief consort of Viṭṭhala; Rukmiṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7916,7 +7923,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavanta",
-        "gloss": "the Lord; God",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8890,7 +8897,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Keśavarāja",
-        "gloss": "King Keśava, the fine-haired lord, here Viṭṭhala",
+        "gloss": "fine-haired King; Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9003,7 +9010,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord Sāī; Master Sāī",
+        "gloss": "Lord and spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9057,7 +9064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9134,7 +9141,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Dattarāja",
-        "gloss": "King Datta, the given one; Lord Dattātreya",
+        "gloss": "given one; Divine King; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9188,7 +9195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī",
-        "gloss": "holy master",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

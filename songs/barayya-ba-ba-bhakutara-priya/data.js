@@ -24,7 +24,10 @@ window.SONG_META = {
     "Brahmā",
     "Indra",
     "Nṛsiṃha",
-    "Veṅkaṭeśa"
+    "Veṅkaṭeśa",
+    "Bhūdevī",
+    "Candra",
+    "Sūrya"
   ],
   "searchAliases": [
     "Vishnu",
@@ -204,7 +207,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vārijamitra",
-        "gloss": "friend of the lotus; the sun as a divine epithet"
+        "gloss": "friend of the lotus; Sun"
       },
       {
         "roman": "apāra",
@@ -336,7 +339,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīnivāsarāya",
-        "gloss": "Lord Śrīnivāsa, abode of Lakṣmī"
+        "gloss": "abode of Lakṣmī; Lord Śrīnivāsa"
       }
     ],
     "nameTable": false,
@@ -378,7 +381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīnivāsarāya",
-        "gloss": "Lord Śrīnivāsa, abode of Lakṣmī"
+        "gloss": "abode of Lakṣmī; Lord Śrīnivāsa"
       }
     ],
     "nameTable": false,
@@ -506,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "Raṅga, Kṛṣṇa, the divine Lord and son of Nanda"
+        "gloss": "son of Nanda; Kṛṣṇa"
       },
       {
         "roman": "dēvōttuṅga",
@@ -676,11 +679,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "viriṃciyu",
-        "gloss": "the creator Brahmā, also called Viriñci"
+        "gloss": "Creator; Brahmā"
       },
       {
         "roman": "naṃdivāhana",
-        "gloss": "Śiva, whose mount is Nandi, the gladdening bull"
+        "gloss": "whose mount is Nandi, the gladdening bull; Śiva"
       },
       {
         "roman": "amarēṃdra",
@@ -850,7 +853,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gōviṃda",
-        "gloss": "Govinda, finder of cattle; Kṛṣṇa/Viṣṇu as the divine cowherd Lord"
+        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa/Viṣṇu"
       },
       {
         "roman": "udaradi",
@@ -1318,7 +1321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gōpālaviṭhṭhala",
-        "gloss": "the cowherd Lord Viṭṭhala; the divine name used as Gopāladāsa’s signature"
+        "gloss": "Cowherd Lord; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -1586,7 +1589,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rame",
-        "gloss": "Ramā, the delightful goddess, fortune and splendour personified; Lakṣmī, the Lord’s consort"
+        "gloss": "fortune and splendour; Divine Consort; Lakṣmī"
       },
       {
         "roman": "poḍaviyoḍane",
@@ -1726,7 +1729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīnivāsarāya",
-        "gloss": "Lord Śrīnivāsa, abode of Lakṣmī"
+        "gloss": "abode of Lakṣmī; Lord Śrīnivāsa"
       }
     ],
     "nameTable": false,
@@ -1780,7 +1783,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīnivāsarāya",
-        "gloss": "Lord Śrīnivāsa, the abode of Lakṣmī"
+        "gloss": "abode of Lakṣmī; Lord Śrīnivāsa"
       }
     ],
     "nameTable": false,
@@ -1808,7 +1811,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīnivāsa",
-        "gloss": "the abode of Lakṣmī; a name of Viṣṇu"
+        "gloss": "abode of Lakṣmī; Viṣṇu"
       },
       {
         "roman": "rāya",

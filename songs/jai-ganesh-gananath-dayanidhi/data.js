@@ -11,7 +11,10 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gaṇeśa",
-    "Brahmā"
+    "Brahmā",
+    "Ṛddhi",
+    "Siddhi",
+    "Śakti"
   ],
   "searchAliases": [
     "Ganesha",
@@ -75,13 +78,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanā...tha",
-        "gloss": "master of the celestial attendants (melodically extended)",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -128,13 +131,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanāthā",
-        "gloss": "O master of the celestial attendants",
+        "gloss": "O Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -382,13 +385,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanā...tha",
-        "gloss": "master of the celestial attendants (melodically extended)",
+        "gloss": "Lord of the attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -423,7 +426,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Lambōdara",
-        "gloss": "one with a large belly (Ganesha)",
+        "gloss": "large-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -576,13 +579,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ṛddhi",
-        "gloss": "Riddhi (goddess of prosperity and growth)",
+        "gloss": "prosperity and growth; Ṛddhi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "goddess of spiritual attainment and perfection",
+        "gloss": "spiritual attainment and perfection; Siddhi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -801,7 +804,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmādika",
-        "gloss": "Brahma and others / celestials headed by Brahma",
+        "gloss": "Brahmā, the Creator, and the other gods",
         "concept_key": "",
         "preserve_in_english": false
       },

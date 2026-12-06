@@ -16,9 +16,9 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Guru",
     "Kṛṣṇa",
-    "Viṭṭhala"
+    "Viṭṭhala",
+    "Vijayadāsa"
   ],
   "searchAliases": [
     "Vishnu",
@@ -125,7 +125,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jayadēvi",
-        "gloss": "Jayādevī, the goddess of victory, a name of Lakṣmī"
+        "gloss": "Goddess of Victory; Lakṣmī"
       },
       {
         "roman": "ramaṇa",
@@ -177,7 +177,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jayadēvi",
-        "gloss": "Jayādevī, the goddess of victory, a name of Lakṣmī"
+        "gloss": "Goddess of Victory; Lakṣmī"
       },
       {
         "roman": "ramaṇa",
@@ -229,7 +229,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vijayarāyara",
-        "gloss": "of the revered teacher Vijayadāsa"
+        "gloss": "of the victorious master; teacher Vijayadāsa"
       },
       {
         "roman": "kīrti",
@@ -281,7 +281,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hariyē",
-        "gloss": "the Lord Viṣṇu alone; emphatic; Hari is “the remover” of evil and suffering"
+        "gloss": "remover of evil and suffering; Viṣṇu alone"
       },
       {
         "roman": "sarvōttama",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hariyē",
-        "gloss": "the Lord Viṣṇu alone; emphatic; Hari is “the remover” of evil and suffering"
+        "gloss": "remover of evil and suffering; Viṣṇu alone"
       },
       {
         "roman": "paradēvate",
@@ -327,7 +327,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "haridāsarembō",
-        "gloss": "called servants of Hari; hari-dāsaru plus the quotative emba; Hari is “the remover” of evil and suffering"
+        "gloss": "called servants of Hari, remover of evil and suffering"
       },
       {
         "roman": "birudina",
@@ -369,7 +369,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "haridāsarembō",
-        "gloss": "called servants of Hari; quotative title; Hari is “the remover” of evil and suffering"
+        "gloss": "called servants of Hari, remover of evil and suffering"
       },
       {
         "roman": "birudina",
@@ -477,7 +477,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suparṇa",
-        "gloss": "Garuḍa, the great-winged bird; qualifies the mountain"
+        "gloss": "great-winged one; Garuḍa"
       },
       {
         "roman": "girīśa",
@@ -521,7 +521,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "suparṇa",
-        "gloss": "Garuḍa, the great-winged bird"
+        "gloss": "great-winged one; Garuḍa"
       },
       {
         "roman": "vāhana",
@@ -573,7 +573,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "suparṇa",
-        "gloss": "Garuḍa, the great-winged bird"
+        "gloss": "great-winged one; Garuḍa"
       },
       {
         "roman": "vāhana",
@@ -619,7 +619,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mōhanaviṭhala",
-        "gloss": "the enchanting Viṭṭhala; the poet’s signature-name for the Lord"
+        "gloss": "enchanting one; Viṭṭhala"
       },
       {
         "roman": "karuṇisu",
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "Raṅga, Kṛṣṇa, the divine Lord called upon in this dance refrain"
+        "gloss": "Divine Lord; Kṛṣṇa"
       },
       {
         "roman": "kōlu",

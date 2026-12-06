@@ -170,7 +170,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāḷiā",
-        "gloss": "the dark-complexioned Lord (Jagannatha)",
+        "gloss": "dark-complexioned Lord; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -359,7 +359,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "haribola",
-        "gloss": "the chant “Haribol”: call out Hari, the remover of evil and sin",
+        "gloss": "call out to the remover of evil and sin; Hari; devotional chant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -567,7 +567,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamaḷāra",
-        "gloss": "of Kamalā, the lotus-bearing goddess Lakṣmī, who embodies prosperity",
+        "gloss": "of the lotus-bearing Goddess of prosperity; Kamalā, Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Nirguṇa",
-    "Guru",
     "Viṣṇu"
   ],
   "searchAliases": [
@@ -1600,7 +1599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harī",
-        "gloss": "of Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin",
+        "gloss": "of the remover of evil and sin; Divine Lord; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

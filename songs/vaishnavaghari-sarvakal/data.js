@@ -214,7 +214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmanām",
-        "gloss": "Rāma’s name; Rāma means “pleasing” or “delightful”"
+        "gloss": "name of the delightful one; Rāma"
       },
       {
         "roman": "nāṇeṃ",
@@ -822,7 +822,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       }
     ],
     "nameTable": false,
@@ -844,7 +844,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "harī",
-        "gloss": "Viṣṇu, invoked here amid praise of Viṭṭhal; Hari is “the remover” of evil and suffering"
+        "gloss": "remover of evil and suffering; Viṭṭhala; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -920,11 +920,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       },
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -956,7 +956,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       },
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -1000,15 +1000,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, whose feet absorb the mind here"
+        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
       },
       {
         "roman": "viṭṭhalapāyīṃ",

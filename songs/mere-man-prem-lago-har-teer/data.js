@@ -16,7 +16,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Guru",
     "Viṣṇu"
   ],
   "searchAliases": [
@@ -120,7 +119,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the divine beloved who removes evil and sin"
+        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "tīr",
@@ -182,7 +181,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the divine beloved who removes evil and sin"
+        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "darasan",
@@ -312,7 +311,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the divine beloved who removes evil and sin"
+        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "prabh",
@@ -444,7 +443,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the divine beloved who removes evil and sin"
+        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "prītam",
@@ -736,7 +735,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nānak",
-        "gloss": "the shared poetic signature used here by Gurū Rām Dās"
+        "gloss": "shared poetic signature; Gurū Rām Dās"
       },
       {
         "roman": "kī",
@@ -744,7 +743,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "O Har (Hari), a name of Viṣṇu/Kṛṣṇa, the beloved Lord who removes evil and sin"
+        "gloss": "O remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "ās",
@@ -798,7 +797,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "the shared poetic signature used here by Gurū Rām Dās"
+        "gloss": "shared poetic signature; Gurū Rām Dās"
       },
       {
         "roman": "kī",
@@ -806,7 +805,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "O Har (Hari), a name of Viṣṇu/Kṛṣṇa, the beloved Lord who removes evil and sin"
+        "gloss": "O remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "ās",
@@ -854,7 +853,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "har",
-        "gloss": "Har (Hari), a name of Viṣṇu/Kṛṣṇa, the beloved Lord addressed here; the remover of evil and sin"
+        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "darasan",

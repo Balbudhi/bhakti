@@ -1079,7 +1079,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṃkaṭēśvarā",
-        "gloss": "Lord of Veṅkaṭa; vocative divine name"
+        "gloss": "O Lord of Veṅkaṭa; Veṅkaṭeśvara"
       }
     ],
     "nameTable": false,
@@ -1308,7 +1308,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīnivāse",
-        "gloss": "in the abode of Lakṣmī, the Lord named Śrīnivāsa; masculine locative singular"
+        "gloss": "in the abode of Lakṣmī; Śrīnivāsa; masculine locative"
       }
     ],
     "nameTable": false,

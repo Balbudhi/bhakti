@@ -17,9 +17,9 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Rāma",
-    "Guru",
     "Kṛṣṇa",
     "Rādhā",
+    "Allāh",
     "Śakti"
   ],
   "searchAliases": [
@@ -351,7 +351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -369,13 +369,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -441,25 +441,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O Rādhā, prosperity or success; Kṛṣṇa’s beloved",
+        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "the dark-hued Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -549,7 +549,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "allāh",
-        "gloss": "God, invoked by the Islamic name",
+        "gloss": "God; Islamic tradition",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -561,13 +561,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -591,7 +591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvān",
-        "gloss": "Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -705,13 +705,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -771,13 +771,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -789,13 +789,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -861,25 +861,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kṛṣṇa",
-        "gloss": "the deity also invoked here as the dark-hued Śyām",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O Rādhā, prosperity or success; Kṛṣṇa’s beloved",
+        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "the dark-hued Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -897,13 +897,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -963,7 +963,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -981,13 +981,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1047,7 +1047,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvān",
-        "gloss": "Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1173,13 +1173,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1221,25 +1221,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O Rādhā, prosperity or success; Kṛṣṇa’s beloved",
+        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "the dark-hued Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1389,13 +1389,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1449,13 +1449,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1497,13 +1497,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1545,25 +1545,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kṛṣṇa",
-        "gloss": "the deity also invoked here as the dark-hued Śyām",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O Rādhā, prosperity or success; Kṛṣṇa’s beloved",
+        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "the dark-hued Kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1617,13 +1617,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1665,7 +1665,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "allāh",
-        "gloss": "God, invoked by the Islamic name",
+        "gloss": "God; Islamic tradition",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1677,13 +1677,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "the revered master invoked here as Sai Baba",
+        "gloss": "revered spiritual master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma, the delightful Lord of Ayodhyā, invoked together with Sāī",
+        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

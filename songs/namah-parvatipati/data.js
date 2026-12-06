@@ -97,7 +97,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "virūpākṣa",
-        "gloss": "uneven-eyed Lord; Śiva, whose third eye differs from his other two"
+        "gloss": "uneven-eyed Lord with the distinctive third eye; Śiva"
       }
     ],
     "nameTable": false,
@@ -179,7 +179,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśālākṣa",
-        "gloss": "wide-eyed Lord; an epithet of Śiva"
+        "gloss": "wide-eyed Lord; Śiva"
       }
     ],
     "nameTable": false,
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśālākṣa",
-        "gloss": "wide-eyed Lord; an epithet of Śiva"
+        "gloss": "wide-eyed Lord; Śiva"
       }
     ],
     "nameTable": false,
@@ -521,7 +521,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "virūpākṣa",
-        "gloss": "uneven-eyed Lord; Śiva with the distinctive third eye"
+        "gloss": "uneven-eyed Lord with the distinctive third eye; Śiva"
       }
     ],
     "nameTable": false,
@@ -563,7 +563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśālākṣa",
-        "gloss": "wide-eyed Lord; an epithet of Śiva"
+        "gloss": "wide-eyed Lord; Śiva"
       }
     ],
     "nameTable": false,
@@ -613,7 +613,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haridāsa",
-        "gloss": "servant of Hari, Viṣṇu; Hari is “the remover” of evil and suffering"
+        "gloss": "servant of the remover of evil and suffering; Hari, Viṣṇu"
       },
       {
         "roman": "īśa",
@@ -671,7 +671,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dāśarathiya",
-        "gloss": "of Daśaratha’s son, Rāma"
+        "gloss": "of Daśaratha’s son; Rāma"
       },
       {
         "roman": "upāsaka",
@@ -1061,7 +1061,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇana",
-        "gloss": "of Kṛṣṇa, the divine Lord; Kṛṣṇa means “dark” or “dark-hued”"
+        "gloss": "of the dark-hued one; Divine Lord; Kṛṣṇa"
       },
       {
         "roman": "pautra",

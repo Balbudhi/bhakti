@@ -391,7 +391,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarasvatī",
-        "gloss": "she who possesses flowing waters; Vedic goddess of speech, learning, and inspired expression",
+        "gloss": "possessor of flowing waters; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -794,7 +794,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇī",
-        "gloss": "divine feminine power; Nārāyaṇī means “belonging to Nārāyaṇa”; the goddess is his divine power.",
+        "gloss": "belonging to Nārāyaṇa; his Divine Power; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -929,13 +929,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "Shiva; Hara means “remover” or “destroyer”.",
+        "gloss": "remover or destroyer; Hara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pārvatī",
-        "gloss": "Śiva's consort; mountain-born goddess",
+        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

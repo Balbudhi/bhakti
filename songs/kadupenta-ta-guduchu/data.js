@@ -623,7 +623,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṃkaṭēśvaruni",
-        "gloss": "of Veṅkaṭeśvara, Lord of Veṅkaṭa"
+        "gloss": "of the Lord of Veṅkaṭa; Veṅkaṭeśvara"
       },
       {
         "roman": "sēvā",

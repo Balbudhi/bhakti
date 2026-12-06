@@ -48,7 +48,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhivināyaka",
-        "gloss": "the accomplishment-bestowing form of Gaṇeśa"
+        "gloss": "guide bestowing accomplishment; Gaṇeśa"
       }
     ],
     "sourceWords": [
@@ -118,7 +118,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvati",
-        "gloss": "the goddess Pārvatī; beginning of the phrase Pārvatī’s son, interrupted here; Pārvatī is “the mountain’s daughter”, referring to her father Himavat."
+        "gloss": "daughter of the mountain; Pārvatī; first part of “Pārvatī’s son”"
       }
     ],
     "sourceWords": [
@@ -294,11 +294,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pakṣivāhana",
-        "gloss": "one whose mount is a bird; describes the following Purandara Viṭṭhala"
+        "gloss": "rider of the bird Garuḍa; Purandara Viṭṭhala, Viṣṇu"
       },
       {
         "roman": "śrīpurandara",
-        "gloss": "revered Purandara; interrupted beginning of the deity-name Purandara Viṭṭhala; Purandara means “destroyer of strongholds”; here it belongs to the name Purandara Viṭṭhala."
+        "gloss": "revered destroyer of strongholds; Purandara Viṭṭhala"
       }
     ],
     "sourceWords": [
@@ -324,15 +324,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pakṣivāhana",
-        "gloss": "one whose mount is a bird; describes Purandara Viṭṭhala"
+        "gloss": "rider of the bird Garuḍa; Purandara Viṭṭhala, Viṣṇu"
       },
       {
         "roman": "śrīpurandara",
-        "gloss": "revered Purandara; first part of the poet’s signature deity-name; Purandara means “destroyer of strongholds”; here it belongs to the name Purandara Viṭṭhala."
+        "gloss": "revered destroyer of strongholds; Purandara Viṭṭhala"
       },
       {
         "roman": "viṭhalana",
-        "gloss": "of Viṭṭhala, the form of Viṣṇu/Kṛṣṇa worshipped at Paṇḍharpur; the deity in Purandaradāsa’s signature"
+        "gloss": "of the Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "nijadāsana",

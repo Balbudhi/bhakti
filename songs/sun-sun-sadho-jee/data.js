@@ -289,7 +289,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rājārāma",
-        "gloss": "King Rāma; raja means king or sovereign"
+        "gloss": "delightful sovereign; Rāma"
       },
       {
         "roman": "kaho",
@@ -350,7 +350,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rājārāma",
-        "gloss": "King Rāma; raja means king or sovereign"
+        "gloss": "delightful sovereign; Rāma"
       },
       {
         "roman": "kaho",
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful divine beloved; this hymn also evokes Kṛṣṇa through Kubjā and Sudāmā"
+        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
       },
       {
         "roman": "divāne",
@@ -746,7 +746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kubje",
-        "gloss": "of Kubjā / the hunchbacked woman (oblique proper noun, Skt. kubjā)"
+        "gloss": "of the hunchbacked woman; Kubjā"
       },
       {
         "roman": "kī",
@@ -801,7 +801,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful divine beloved; this hymn also evokes Kṛṣṇa through Kubjā and Sudāmā"
+        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
       },
       {
         "roman": "milata",
@@ -862,7 +862,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful divine beloved; this hymn also evokes Kṛṣṇa through Kubjā and Sudāmā"
+        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
       },
       {
         "roman": "milata",
@@ -1022,7 +1022,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful divine beloved; this hymn also evokes Kṛṣṇa through Kubjā and Sudāmā"
+        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
       },
       {
         "roman": "milata",
@@ -1124,7 +1124,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāma",
-        "gloss": "Rāma, the delightful divine beloved; this hymn also evokes Kṛṣṇa through Kubjā and Sudāmā"
+        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
       },
       {
         "roman": "bhajana",

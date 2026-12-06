@@ -164,17 +164,25 @@ class ReviewedSubjectTagTests(unittest.TestCase):
             self.apply(meta)
         self.assertEqual(meta, before)
 
-    def test_second_required_parent_cannot_be_removed(self) -> None:
+    def test_reviewed_guru_removal_preserves_named_teacher_and_shakti(self) -> None:
+        source = "शारदा देवी"
+        self.lines["named-teacher"] = {"source": source}
+        self.sequence.append({"ref": "named-teacher"})
         self.registry = {"version": 1, "songs": {"reviewed": {
             "addTags": [], "removeTags": ["Guru"], "evidence": [
-                {"operation": "remove", "tag": "Guru", "source": "गुरु का शब्द",
-                 "reason": "Conflicts with retained teacher identity"}]}}}
+                {"operation": "remove", "tag": "Guru", "source": source,
+                 "reason": "Named Śāradā Devī devotion, not an unspecified guru."}]}}}
         self.save()
-        meta = {"subjectTags": ["Śrī Śāradā Devī", "Śakti"]}
+        meta = {"subjectTags": ["Śrī Śāradā Devī", "Śakti", "Guru"]}
         before = copy.deepcopy(meta)
-        with self.assertRaisesRegex(ValueError, "retained.*removed"):
+        self.lines["named-teacher"]["source"] = "Changed source"
+        with self.assertRaisesRegex(ValueError, "evidence changed"):
             self.apply(meta)
         self.assertEqual(meta, before)
+        self.lines["named-teacher"]["source"] = source
+        self.apply(meta)
+        self.apply(meta)
+        self.assertEqual(meta["subjectTags"], ["Śāradā Devī", "Śakti"])
 
 
     def test_whitespace_alias_removal_does_not_reintroduce_tag(self) -> None:

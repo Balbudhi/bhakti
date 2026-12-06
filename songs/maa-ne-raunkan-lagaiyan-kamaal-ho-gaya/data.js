@@ -249,7 +249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -345,7 +345,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -633,7 +633,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -717,7 +717,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1131,7 +1131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1239,7 +1239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1383,7 +1383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1455,7 +1455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1713,7 +1713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1761,7 +1761,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1833,7 +1833,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1941,7 +1941,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2091,7 +2091,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2223,7 +2223,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2355,7 +2355,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2415,7 +2415,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2481,7 +2481,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2565,7 +2565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2721,7 +2721,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2841,7 +2841,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2943,7 +2943,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3111,7 +3111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerā̃vālī",
-        "gloss": "the lion-riding Goddess; literally she of the lions",
+        "gloss": "lion-rider; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3171,7 +3171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3273,7 +3273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3387,7 +3387,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3489,7 +3489,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3591,7 +3591,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "Mother; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

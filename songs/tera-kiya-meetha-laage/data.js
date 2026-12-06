@@ -158,7 +158,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord whose will is sweet; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānaku",
-        "gloss": "the poetic signature used here by Gurū Arjan",
+        "gloss": "shared poetic signature; Gurū Arjan",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -212,7 +212,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nānaku",
-        "gloss": "the poetic signature used here by Gurū Arjan",
+        "gloss": "shared poetic signature; Gurū Arjan",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -272,7 +272,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Lord whose will is sweet; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -548,7 +548,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nānaku",
-        "gloss": "the poetic signature used here by Gurū Arjan",
+        "gloss": "shared poetic signature; Gurū Arjan",
         "concept_key": "",
         "preserve_in_english": false
       },

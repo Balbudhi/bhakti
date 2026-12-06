@@ -145,7 +145,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "veṅkaṭaramaṇa",
-        "gloss": "the beloved Lord of Veṅkaṭa hill"
+        "gloss": "Beloved of Veṅkaṭa Hill; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandaraviṭhṭhala",
-        "gloss": "the poet’s signature name for the Lord worshipped as Viṭṭhala; Purandara means “destroyer of strongholds”"
+        "gloss": "destroyer of strongholds; Viṭṭhala"
       },
       {
         "roman": "ennanu",

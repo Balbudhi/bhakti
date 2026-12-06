@@ -94,13 +94,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūdharasutā",
-        "gloss": "daughter of the mountain (Parvati)",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devāpagā",
-        "gloss": "river of the gods (Ganga)",
+        "gloss": "river of the gods; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -415,7 +415,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śarvaḥ",
-        "gloss": "Sharva (the destroyer of affliction / Shiva)",
+        "gloss": "destroyer of affliction; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīśaṅkaraḥ",
-        "gloss": "the revered bringer of peace / Shri Shankara",
+        "gloss": "revered bringer of peace; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -486,7 +486,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīśaṅkaraḥ",
-        "gloss": "the revered bringer of peace / Shri Shankara",
+        "gloss": "revered bringer of peace; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -545,7 +545,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "of Hara, Śiva the remover or destroyer",
+        "gloss": "of the remover or destroyer; Hara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1026,7 +1026,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pañcavadana",
-        "gloss": "five-faced one (Panchanana)",
+        "gloss": "five-faced one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1203,13 +1203,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "Hara, Śiva the remover or destroyer",
+        "gloss": "remover or destroyer; Hara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "Hara, Śiva the remover or destroyer; repeated praise",
+        "gloss": "remover or destroyer; Hara, Śiva; repeated praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1579,7 +1579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "of Hara, Śiva the remover or destroyer",
+        "gloss": "of the remover or destroyer; Hara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1597,7 +1597,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "of Hara, Śiva the remover or destroyer",
+        "gloss": "of the remover or destroyer; Hara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1615,7 +1615,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "of Hara, Śiva the remover or destroyer",
+        "gloss": "of the remover or destroyer; Hara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

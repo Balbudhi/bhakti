@@ -489,7 +489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagabāna",
-        "gloss": "the Supreme Lord; The title means “possessing good fortune or glory”; hence, the blessed Lord.",
+        "gloss": "possessing fortune and glory; Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },

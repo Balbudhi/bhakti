@@ -15,8 +15,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "translationStatus": "reviewed",
   "sourceStatus": "reviewed",
@@ -468,7 +467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṅ",
-        "gloss": "Sāī, the revered master addressed in the song"
+        "gloss": "revered spiritual master; Sāī Bābā"
       },
       {
         "roman": "hai",
@@ -1142,7 +1141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṅ",
-        "gloss": "Sāī, the revered master addressed in the song"
+        "gloss": "revered spiritual master; Sāī Bābā"
       }
     ],
     "source": "सांसों में घुल जाओ साईं",

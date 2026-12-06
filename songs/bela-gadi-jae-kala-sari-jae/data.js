@@ -9,9 +9,7 @@ window.SONG_META = {
   "languages": [
     "Odia"
   ],
-  "subjectTags": [
-    "Jagannātha"
-  ],
+  "subjectTags": [],
   "searchAliases": [
     "Jagannatha",
     "Satpathy Baba",

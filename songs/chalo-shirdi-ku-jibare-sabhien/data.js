@@ -10,8 +10,7 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -141,7 +140,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāiṅka",
-        "gloss": "of Sāī, the revered master",
+        "gloss": "of the revered Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -224,7 +223,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāinātha",
-        "gloss": "Lord Sai",
+        "gloss": "Lord and Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -390,7 +389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāināthaṅkara",
-        "gloss": "of Lord Sai",
+        "gloss": "of the Lord and Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1555,7 +1554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāinātha",
-        "gloss": "Lord Sai",
+        "gloss": "Lord and Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1626,7 +1625,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāinātha",
-        "gloss": "Lord Sai",
+        "gloss": "Lord and Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },

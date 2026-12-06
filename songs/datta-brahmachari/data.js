@@ -15,8 +15,7 @@ window.SONG_META = {
     "Marathi"
   ],
   "subjectTags": [
-    "Dattātreya",
-    "Guru"
+    "Dattātreya"
   ],
   "searchAliases": [
     "Datta Brahmacari Re Brahmacari",
@@ -74,7 +73,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dattā",
-        "gloss": "O Datta, the divine son of Atri; Datta means “given” or “granted”."
+        "gloss": "O given one; son of Atri; Dattātreya"
       },
       {
         "roman": "brahmacārī",
@@ -138,7 +137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dattā",
-        "gloss": "O Datta, the divine son of Atri; Datta means “given” or “granted”."
+        "gloss": "O given one; son of Atri; Dattātreya"
       }
     ],
     "nameTable": false,
@@ -190,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṇikā",
-        "gloss": "O Māṇik, the guru addressed here as Datta"
+        "gloss": "O Māṇik, the Guru; Datta"
       }
     ],
     "nameTable": false,
@@ -272,7 +271,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dattā",
-        "gloss": "O Datta, the divine son of Atri; Datta means “given” or “granted”."
+        "gloss": "O given one; son of Atri; Dattātreya"
       },
       {
         "roman": "tribhuvanāt",
@@ -684,7 +683,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "atrisutā",
-        "gloss": "O son of the sage Atri"
+        "gloss": "O son of Atri; Dattātreya"
       }
     ],
     "nameTable": false,

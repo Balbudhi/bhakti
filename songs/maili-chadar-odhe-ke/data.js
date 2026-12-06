@@ -1305,7 +1305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harihar",
-        "gloss": "Harihara, uniting Hari (Viṣṇu, remover of evil and sin) and Hara (Śiva, the destroyer)",
+        "gloss": "remover of evil and destroyer; united Viṣṇu and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

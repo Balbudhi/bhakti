@@ -204,7 +204,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Nīḷācaḷa",
-        "gloss": "Nilachala / the Blue Mountain (the sacred abode of Jagannatha at Puri)",
+        "gloss": "Blue Mountain; Jagannātha’s sacred abode at Purī; Nīḷācala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -630,7 +630,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bāsudeba",
-        "gloss": "Vasudeva (Lord Krishna / Vishnu); Vāsudeva means “son or descendant of Vasudeva”; it is Kṛṣṇa’s patronymic.",
+        "gloss": "son of Vasudeva; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

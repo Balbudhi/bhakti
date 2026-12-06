@@ -10,7 +10,6 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Guru",
     "Kṛṣṇa"
   ],
   "searchAliases": [
@@ -1104,7 +1103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gōbinda",
-        "gloss": "finder of cattle; Kṛṣṇa, the cowherd Lord and protector",
+        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

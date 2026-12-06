@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Guru"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Vyartha Gavaya Ho...",
@@ -232,7 +231,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sai (revered master)",
+        "gloss": "O revered Master; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,7 +243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O Baba (revered father/saint)",
+        "gloss": "O revered Father; Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -327,7 +326,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -452,7 +451,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -725,7 +724,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -921,7 +920,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1462,7 +1461,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1515,7 +1514,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1895,7 +1894,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2020,7 +2019,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2097,7 +2096,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O Sāī, revered master and lord",
+        "gloss": "O revered Master and Lord; Sāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2376,7 +2375,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bābā",
-        "gloss": "O Baba",
+        "gloss": "O revered Father; Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

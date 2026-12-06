@@ -12,6 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Sītā",
+    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -661,7 +662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -785,7 +786,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Siyā",
-        "gloss": "Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough.",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -915,7 +916,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Tulasīdās",
-        "gloss": "Tulsidas",
+        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1039,7 +1040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānakī",
-        "gloss": "Sita's; Jānakī means “daughter of Janaka”, a name of Sītā.",
+        "gloss": "of Janaka’s daughter; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -101,7 +101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -165,7 +165,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha; direct address"
+        "gloss": "O Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu"
+        "gloss": "Man-Lion; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -279,7 +279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -331,7 +331,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kamalā",
-        "gloss": "with the goddess Lakṣmī; Kamalā, “the lotus goddess”"
+        "gloss": "with the lotus Goddess; Kamalā, Lakṣmī"
       },
       {
         "roman": "gra",
@@ -351,7 +351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -403,7 +403,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -507,7 +507,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -553,7 +553,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "Viṣṇu, addressed as Hari; Hari is “the remover” of evil and suffering"
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "namō",
@@ -569,7 +569,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -609,7 +609,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "narasiṃha",
-        "gloss": "Viṣṇu’s man-lion form"
+        "gloss": "Man-Lion; Viṣṇu"
       },
       {
         "roman": "jaya",
@@ -621,7 +621,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "the man-lion form of Viṣṇu, Nṛsiṃha"
+        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
       }
     ],
     "nameTable": false,

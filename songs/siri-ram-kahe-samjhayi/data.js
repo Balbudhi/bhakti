@@ -12,6 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Sītā",
+    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [
@@ -69,7 +70,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”",
+        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -128,7 +129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachamana",
-        "gloss": "Lakshmana; Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”",
+        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -323,7 +324,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janakasutā",
-        "gloss": "daughter of Janaka (Sita)",
+        "gloss": "Janaka’s daughter; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1044,7 +1045,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "brahmānanda",
-        "gloss": "the poet's signature; a name meaning 'bliss of Brahman'",
+        "gloss": "bliss of Brahman; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -139,7 +139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīhari",
-        "gloss": "the auspicious Lord Hari, Viṣṇu; Hari is “the remover” of evil and suffering"
+        "gloss": "auspicious remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "nīvē",
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haridāsuḍu",
-        "gloss": "a servant of Hari; a devotee of Viṣṇu; Hari is “the remover” of evil and suffering"
+        "gloss": "servant of Hari, remover of evil and suffering; devotee of Viṣṇu"
       },
       {
         "roman": "kāvacchunā",

@@ -143,7 +143,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭhobā",
-        "gloss": "the deity of Paṇḍharpur"
+        "gloss": "deity of Paṇḍharpur; Viṭṭhala"
       },
       {
         "roman": "nijācā",
@@ -529,7 +529,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "harī",
-        "gloss": "the deity Viṣṇu/Kṛṣṇa, the refuge just named; Hari is the remover of evil and sin."
+        "gloss": "remover of evil and sin; Divine Refuge; Viṣṇu/Kṛṣṇa"
       },
       {
         "roman": "nirantar",

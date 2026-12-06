@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "innocent protector (epithet of Śiva)",
+        "gloss": "innocent Protector; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -429,13 +429,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvān",
-        "gloss": "blessed lord; divine one",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar,",
-        "gloss": "auspicious benefactor (Śiva)",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -465,13 +465,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvān",
-        "gloss": "blessed lord; divine one",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar,",
-        "gloss": "auspicious benefactor (Śiva)",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -513,25 +513,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīlkaṇṭh",
-        "gloss": "blue-throated one (Śiva)",
+        "gloss": "blue-throated one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādev",
-        "gloss": "great god; supreme deity (Śiva)",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "blessed lord; divine one",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar.",
-        "gloss": "auspicious benefactor (Śiva)",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -567,13 +567,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nīlkaṇṭh",
-        "gloss": "blue-throated one (Śiva)",
+        "gloss": "blue-throated one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādev",
-        "gloss": "great god; supreme deity (Śiva)",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "innocent protector (epithet of Śiva)",
+        "gloss": "innocent Protector; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -795,7 +795,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "great god; supreme deity (Śiva)",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -849,13 +849,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "auspicious one (Śiva)",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar",
-        "gloss": "benefactor; giver of peace (Śiva)",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1815,7 +1815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "innocent protector (epithet of Śiva)",
+        "gloss": "innocent Protector; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1851,7 +1851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "great god; supreme deity (Śiva)",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

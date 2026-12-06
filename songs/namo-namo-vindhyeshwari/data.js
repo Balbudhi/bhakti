@@ -18,7 +18,15 @@ window.SONG_META = {
     "Lakṣmī",
     "Durgā",
     "Rādhā",
-    "Pārvatī"
+    "Pārvatī",
+    "Vindhyeśvarī",
+    "Gaṅgā",
+    "Vārāhī",
+    "Śītalā",
+    "Hiṅglāj",
+    "Jvālā",
+    "Mumbā",
+    "Śeṣa"
   ],
   "searchAliases": [
     "Shakti",
@@ -355,7 +363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -807,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1188,7 +1196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇavī",
-        "gloss": "the power of Vishnu",
+        "gloss": "power of Viṣṇu; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1206,7 +1214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrāṇī",
-        "gloss": "Rudra’s śakti; epithet of Pārvatī",
+        "gloss": "power of Rudra (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1307,13 +1315,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ramā",
-        "gloss": "Lakshmi; goddess of wealth; Ramā means “fortune” or “splendour”; it is a name of Lakṣmī.",
+        "gloss": "fortune and splendour; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhikā",
-        "gloss": "Kṛṣṇa's beloved and devotee; Rādhikā is an affectionate form of Rādhā, whose name means “prosperity” or “success”.",
+        "gloss": "prosperity and success; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1438,13 +1446,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṇḍī",
-        "gloss": "Chandi (the fierce passionate warrior goddess)",
+        "gloss": "fierce one; Warrior Goddess; Caṇḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jvālā",
-        "gloss": "Jwala (the radiant flame goddess of Jwalamukhi)",
+        "gloss": "flame; Goddess of Jvālāmukhī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1541,7 +1549,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma hī hiṅgalāja maharānī | tuma hī śītalā aru vijñānī ||",
-    "english": "{0,1,2:You alone are Hinglaj, }{3:the Great Queen; }{4,5,6:you alone are Shitala }{7,8:and the embodiment of wisdom.}",
+    "english": "{0,1,2:You alone are Hinglaj, }{3:the Great Queen; }{4,5,6:you alone are Shitala }{7,8:and the Wise One.}",
     "words": [
       {
         "roman": "tuma",
@@ -1557,7 +1565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hiṅgalāja",
-        "gloss": "Hinglaj (the supreme goddess of the Hinglaj Shaktipeeth)",
+        "gloss": "Goddess of the Hiṅgalāja shrine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1593,7 +1601,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vijñānī",
-        "gloss": "embodiment of supreme discerning knowledge",
+        "gloss": "possessing discerning knowledge; Vindhyeśvarī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1789,7 +1797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāhnavī",
-        "gloss": "the sacred river Ganga; Jāhnavī means “daughter of Jahnu”, a name of Gaṅgā.",
+        "gloss": "daughter of Jahnu; sacred river; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1801,7 +1809,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrāṇī",
-        "gloss": "Rudrāṇī, the feminine power and consort of Rudra (Śiva)",
+        "gloss": "power and consort of Rudra (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1914,7 +1922,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "deity who preserves cosmic order; Viṣṇu is “the all-pervading one”, present throughout creation.",
+        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2021,7 +2029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair and radiant one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2128,7 +2136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumārī",
-        "gloss": "the Maiden Goddess (Kanya Kumari)",
+        "gloss": "maiden; Kanyākumārī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2300,7 +2308,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jayā",
-        "gloss": "goddess of victory / attendant of Durga",
+        "gloss": "victory; Goddess and Durgā’s attendant; Jayā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2425,7 +2433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4325,7 +4333,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4926,7 +4934,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

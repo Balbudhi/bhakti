@@ -1936,7 +1936,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānak",
-        "gloss": "the shared poetic signature of the Sikh Gurūs; here Gurū Amar Dās",
+        "gloss": "shared poetic signature; Gurū Amar Dās",
         "concept_key": "",
         "preserve_in_english": false
       },

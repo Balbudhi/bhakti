@@ -10,7 +10,9 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śiva"
+    "Śiva",
+    "Gaṅgā",
+    "Śakti"
   ],
   "searchAliases": [
     "Shiva Ka Nama Japo Samsari",
@@ -73,7 +75,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -476,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -517,7 +519,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nīlakaṇṭha",
-        "gloss": "the Blue-throated One (Neelakantha)",
+        "gloss": "blue-throated one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -535,7 +537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tripurārī",
-        "gloss": "the Foe of the Three Cities (Shiva",
+        "gloss": "foe of the three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -641,7 +643,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "Śiva as the auspicious maker of good",
+        "gloss": "maker of well-being; Śaṅkara, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -742,7 +744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -801,7 +803,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "madana",
-        "gloss": "Kamadeva",
+        "gloss": "love; God of desire; Madana, Kāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1103,7 +1105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

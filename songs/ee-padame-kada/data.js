@@ -178,7 +178,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "indirā",
-        "gloss": "Indirā, the goddess Lakṣmī"
+        "gloss": "beauty, splendour; Viṣṇu’s consort; Lakṣmī"
       },
       {
         "roman": "hastamula",

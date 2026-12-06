@@ -129,7 +129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandlāl",
-        "gloss": "darling son of Nanda (epithet of Krishna)",
+        "gloss": "darling son of Nanda; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gopāl",
-        "gloss": "protector of cows / Krishna",
+        "gloss": "protector of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

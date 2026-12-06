@@ -25,6 +25,16 @@
       "id": 5,
       "inputDigest": "b3e6a8e1db5532184913df386dd74e8b87f74112f0f2eb35e85caa8535b4bcd0",
       "archiveSha256": "28bb9f2d4ee939a5eee4a2096f2c7ea6da0d27c1f8668e13464e468c757eaf65"
+    },
+    {
+      "id": 6,
+      "inputDigest": "463d70c1bbb30c4e14c4c128fed38b0a8a0d2e42b83cd2e4d19b59c254dfd846",
+      "archiveSha256": "48e58b6de33c8b5915ba77f38897196ace097a819cb854ada5f0610eef862831"
+    },
+    {
+      "id": 7,
+      "inputDigest": "06e0f3829d20002508055f27574a94367206e5120ce7270c89d17fcd120775a2",
+      "archiveSha256": "6df441485aea600869daaf47c41bdf1825a0e7ceda147a0665c1cc31cce2cffa"
     }
   ]
 }

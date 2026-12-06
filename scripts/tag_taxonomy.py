@@ -62,12 +62,22 @@ SUBJECT_TAG_ALIASES = {
 }
 
 # These are declared relationships between reviewed identities, not keywords
-# for finding a goddess or teacher in arbitrary lyric/author text.
+# for finding a goddess or teacher in arbitrary lyric/author text. Śakti covers
+# every reviewed goddess form. Guru instead means devotion to an abstract or
+# unspecified guru; named teachers never acquire it through parent closure.
 SUBJECT_TAG_PARENTS = {
-    **dict.fromkeys(("Durgā", "Kālī", "Lakṣmī", "Sarasvatī", "Pārvatī", "Sītā",
-                     "Vaiṣṇo Devī", "Madhumatī Śyāmalā", "Śyāmalā", "Rādhā"), ("Śakti",)),
-    **dict.fromkeys(("Śirḍī Sāī", "Dattātreya", "Rāmakṛṣṇa Paramahaṃsa"), ("Guru",)),
-    "Śāradā Devī": ("Śakti", "Guru"),
+    **dict.fromkeys((
+        "Durgā", "Kālī", "Lakṣmī", "Sarasvatī", "Pārvatī", "Sītā",
+        "Vaiṣṇo Devī", "Madhumatī Śyāmalā", "Śyāmalā", "Rādhā", "Śāradā Devī",
+        "Aindrī", "Alakṣmī", "Annapūrṇā", "Bagalāmukhī", "Bhairavī", "Bhrāmarī",
+        "Bhuvaneśvarī", "Bhīmā Devī", "Bhūdevī", "Brahmāṇī", "Bālā", "Chinnamastā",
+        "Cāmuṇḍā", "Dhūmāvatī", "Gaṅgā", "Hiṅglāj", "Jhaṇḍevālī", "Jvālā",
+        "Kaumārī", "Kuṣmāṇḍā", "Kālarātri", "Kāmadhenu", "Kāmeśvarī", "Kātyāyanī",
+        "Lalitā", "Mumbā", "Māheśvarī", "Mātaṅgī", "Raktadantikā", "Rati", "Rukmiṇī",
+        "Rāī", "Satyabhāmā", "Siddhi", "Subhadrā", "Tārā", "Vaiṣṇavī", "Vimalā",
+        "Vindhyeśvarī", "Vārāhī", "Yamunā", "Śatākṣī", "Śivadūtī", "Śākambharī",
+        "Śītalā", "Ṛddhi",
+    ), ("Śakti",)),
 }
 
 
@@ -81,6 +91,7 @@ def normalize_subject_tags(explicit: Iterable[object]) -> list[str]:
 
     Specific identities remain distinct. This pure closure never reads lyrics,
     roles or author metadata; applying it twice has the same result as once.
+    Explicit Guru tags survive here; contextual removals require reviewed evidence.
     """
     values: list[str] = []
     for value in explicit:

@@ -92,13 +92,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṅgādhara",
-        "gloss": "bearer of the Gaṅgā [Śiva]",
+        "gloss": "bearer of the Gaṅgā; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "destroyer of affliction [Śiva]",
+        "gloss": "destroyer of affliction; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -110,7 +110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijādhīśā",
-        "gloss": "O Lord of Girijā, Pārvatī as daughter of the mountain Himālaya",
+        "gloss": "O consort of mountain-born Pārvatī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijādhīśā",
-        "gloss": "O Lord of Girijā, Pārvatī as daughter of the mountain Himālaya",
+        "gloss": "O consort of mountain-born Pārvatī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -304,25 +304,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "O Hara; O destroyer of sin",
+        "gloss": "O destroyer of sin; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "O Hara; O destroyer of sin",
+        "gloss": "O destroyer of sin; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "O Hara; O destroyer of sin",
+        "gloss": "O destroyer of sin; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādeva",
-        "gloss": "the great god; epithet of Śiva",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -923,7 +923,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haranikaṭe",
-        "gloss": "beside Hara, Śiva the destroyer",
+        "gloss": "beside the destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -952,7 +952,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "gaurī",
-        "gloss": "the radiant/fair one; epithet of Pārvatī",
+        "gloss": "fair and radiant one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1041,7 +1041,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśam",
-        "gloss": "Lord [Śiva]; accusative",
+        "gloss": "Lord; Śiva; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1100,7 +1100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśam",
-        "gloss": "Lord [Śiva]; accusative",
+        "gloss": "Lord; Śiva; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2231,7 +2231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijā",
-        "gloss": "“mountain-born”; epithet of Pārvatī",
+        "gloss": "mountain-born one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2879,7 +2879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśam",
-        "gloss": "Maheśa [the Great Lord Śiva]",
+        "gloss": "Great Lord; Śiva; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3334,13 +3334,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavaṃ",
-        "gloss": "Lord Bhava [Śiva, the origin of existence]",
+        "gloss": "source of existence; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "Pārvatī, consort of Bhava (Śiva)",
+        "gloss": "consort of Bhava (Śiva); Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

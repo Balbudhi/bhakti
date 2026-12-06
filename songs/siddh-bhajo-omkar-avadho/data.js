@@ -10,7 +10,8 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Oṃ"
+    "Oṃ",
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Ganesha",

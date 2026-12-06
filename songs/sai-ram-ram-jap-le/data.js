@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Rāma",
-    "Guru"
+    "Rāma"
   ],
   "searchAliases": [
     "Shirdi Sai",
@@ -77,13 +76,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband, invoked with Sāī; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband, invoked with Sāī; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -237,7 +236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband, invoked with Sāī; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -267,13 +266,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband, invoked with Sāī; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband, invoked with Sāī; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -504,7 +503,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rām",
-        "gloss": "Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā",
+        "gloss": "delightful one; Sītā’s husband, invoked with Sāī; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

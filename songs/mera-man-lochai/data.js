@@ -750,7 +750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāriṅgapāṇī",
-        "gloss": "He who holds the Śārṅga bow in his hand; a name of Viṣṇu.",
+        "gloss": "bearer of the Śārṅga bow; Divine Beloved; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -900,7 +900,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murāre",
-        "gloss": "Enemy of Mura; a name of Kṛṣṇa/Viṣṇu.",
+        "gloss": "enemy of Mura; Divine Friend; Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1044,7 +1044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murāre",
-        "gloss": "Enemy of Mura; a name of Kṛṣṇa/Viṣṇu.",
+        "gloss": "enemy of Mura; Divine Friend; Kṛṣṇa/Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1386,7 +1386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavantā",
-        "gloss": "Possessor of divine excellences or glory; a reverent title for God.",
+        "gloss": "possessor of divine excellences; Divine Beloved; Bhagavān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1908,7 +1908,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānak",
-        "gloss": "the Gurūs’ authorial signature; here, Gurū Arjan",
+        "gloss": "shared poetic signature; Gurū Arjan",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3408,7 +3408,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Friend and Beloved; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3642,7 +3642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "The one who takes away—the remover; a divine name of Viṣṇu/Kṛṣṇa.",
+        "gloss": "remover of evil and suffering; Divine Friend and Beloved; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

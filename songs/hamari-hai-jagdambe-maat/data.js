@@ -99,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerõvālī",
-        "gloss": "the lion-riding Goddess; literally she associated with lions",
+        "gloss": "lion-rider; Mother Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -273,7 +273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambe",
-        "gloss": "Mother of the world; Jagadambā, the Mother Goddess",
+        "gloss": "Mother of the World; Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

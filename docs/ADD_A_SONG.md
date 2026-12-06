@@ -2,6 +2,9 @@
 
 This is the whole procedure. Read it, then work; you do not need the other docs unless a
 step below names one. You translate. `scripts/song.py` does everything mechanical.
+This is the maintained editorial authority for translation, name popups, language
+evidence and subject tags. Other guides document implementations or dated reviews;
+keep current editorial decisions here rather than creating competing rules.
 
 For URL or batch recording intake, use the supported command in
 [BHAKTI_INTAKE.md](BHAKTI_INTAKE.md). It handles acquisition, source transcription,
@@ -42,7 +45,9 @@ evidence only for the affected song; do not reopen unrelated decisions.
 
 - Find the text first, by its opening words, then fix it to this recording. A stotra,
   abhaṅga, Gurbāṇī or well-known bhajan has a good text online or in another song here
-  (`new` says so): reuse reviewed words and meanings. Two agreeing sources are enough.
+  (`new` says so): reuse reviewed words and meanings, checking the actual recording.
+  Agreement between independent textual witnesses supports a reading; copies of the
+  same text are not independent, and a source count does not establish correctness.
 - The recording decides what is sung: omitted verses, changed words, repeats, refrains.
   `song.py draft SLUG` gives free local speech-to-text as a hint; it is never the text.
 - Write every performed line, in order, in its own script. Give a recurring line one id
@@ -55,26 +60,73 @@ evidence only for the affected song; do not reopen unrelated decisions.
 ## 2. The translation
 
 Translate it yourself, well, in one careful pass; then read it as a listener.
+The order is **performed source → IAST → contextual literal word map → English**.
+The page displays source, IAST and English in that order; each IAST token and linked
+English phrase must open the meaning of the corresponding source word or unit.
 
 1. For each verse settle who speaks to whom, what is asked, the image, and the turn.
 2. Give each word its meaning *in this line*, short and plain, with grammar only where it
-   helps. Split a compound or sandhi into the parts the English renders.
+   helps. Account for every compound member and supported sandhi division.
 3. Write English that says all of it and reads beautifully: the image, wordplay, argument,
    tenderness or complaint. Lossless, natural, rhythmic. No word-order calques, no filler
-   piety, no added explanations. Say what a name or epithet means in its popup.
+   piety, no added explanations. Preserve the speaker's voice, who does what to whom,
+   negation, direct address, repetition, concrete images and purposeful strangeness.
+   Natural English must carry those features, not replace them with a smooth paraphrase.
 4. Read the English alone, top to bottom. If a line is stiff, flat, or could be said about
    anything, rewrite it. Grammatical correctness is not approval.
 5. Compare with any published translation or captions you find. Yours must be at least as
    good on every line. Take a better reading; do not copy wording.
 
-Look things up when a word is uncertain, rare, regional or doctrinally loaded, not for
-every word: Sanskrit with `cd ~/Dev/prakriya && python3 scripts/lookup/lookup.py kosha WORD
---dict ap90` (standard: `~/Dev/vedanta-timeline/docs/gita_briefs/ENGLISH_CRAFT.md`); others
-in a dictionary of that language. A commentary is comparison, not authority.
+### Names and popups
 
-Keep divine names (Hari, Rāma, Śyāma), not “Lord” for all of them. Roman is IAST: plain e
-and o outside Dravidian languages. Never change the owner's English (`koi-hor-nahi`,
-`arunachala-akshara-mana-malai`).
+Keep genuine divine names (Hari, Rāma, Śyāma) in English, including Hindu names in
+Gurbāṇī, Sant and Sufi poetry. A tradition label does not erase the named form;
+neither does a shared name force a sectarian or incarnation identity absent from
+the passage. Distinguish proper names, poet signatures and ordinary homophones.
+
+Name popups use **meaning; contextual role or relationship; identity**, in concise
+semicolon-separated phrases. Har in the love-arrow hymn: “remover of evil and
+suffering; Divine Beloved; Viṣṇu/Kṛṣṇa”. Śaṅkara: “giver of well-being; Śiva”.
+Omit redundant parts; preserve case, address and relationships needed for the line.
+No “also a name of”, “an epithet of”, “used here for”, or editorial commentary.
+Capitalize devotional titles such as “Divine Beloved”; ordinary definitions such
+as “remover of suffering” remain lowercase. Apply this to every song's names,
+including regional forms and compounds. An unknown or disputed formation permits
+the supported identity and significance, never an invented etymology.
+Explain the meaningful components of a compound name as well as its identity.
+Jñānarāja means “king of knowledge”; retain “Jñānarāja” in English without adding
+a second “King”. Check the rendered English and popup together against the source:
+a correct identity alone can still leave the name unexplained.
+
+In *Mere Man Prem Lago Har Teer*, Gurmukhi ਹਰਿ is Hari, the Divine Beloved;
+this occurrence does not identify Śiva's Hara. Resolve other Har/Hari/Hara forms
+from their language and passage, not their English spelling. Likewise, Narhari
+can name Nṛsiṃha, while Sundarakāṇḍa's naraharī names Rāma as Hari in human form.
+
+### Language and source evidence
+
+Roman is IAST: plain e and o outside Dravidian languages. Translate ordinary words
+and philosophical concepts into precise contextual English, including short phrases.
+The primary popup and English must use the same sense. Keep a non-name untranslated
+only when the best English wording would lose essential meaning; explain that
+decision in the review record and give an understandable English popup.
+
+Look things up when a word is uncertain, rare, regional or doctrinally loaded:
+Sanskrit with `cd ~/Dev/prakriya && python3 scripts/lookup/lookup.py kosha WORD --dict ap90`;
+other languages in their own dictionaries. Follow `/Users/eeshan/Dev/RESEARCH-SOURCES.md`
+for local holdings, research tools and source acquisition. Read the actual cited
+entry or textual witness; generated definitions, lookup rankings and parser output
+are not source evidence. Dictionary senses are candidates chosen by grammar and
+the whole passage. A commentary supplies comparison or a witnessed traditional
+explanation; it cannot substitute for checking the sung language and syntax.
+Sanskrit derivation alone does not establish a Hindi, Punjabi or other-language sense.
+
+[`data/bhakti_lexicon.json`](../data/bhakti_lexicon.json) contains cited,
+language-scoped candidates. [`data/preserved_terms.json`](../data/preserved_terms.json)
+is legacy metadata, not a mandate for opaque English or global substitutions.
+Record exact sources and consequential alternatives privately; public popups stay
+short. The [English craft reference](../../vedanta-timeline/docs/gita_briefs/ENGLISH_CRAFT.md)
+supports this work without importing grammar cards or a full Sanskrit analysis interface.
 
 Do not narrow a layered term to its most familiar social meaning. In the Datta
 address retain **Brahmacārī**: its popup explains life in Brahman (the absolute
@@ -84,6 +136,35 @@ For *moh*, preserve the delusion or infatuation where the passage activates it;
 “worldly attachment” can explain the binding effect in the popup but must not
 silently erase that meaning from the English. Neither is a global substitution:
 choose each occurrence from its language and whole passage.
+
+### Translation review and records
+
+Preserve supplied human English exactly. The designated protected readers are
+`koi-hor-nahi` and `arunachala-akshara-mana-malai`, bound in
+[`data/editorial_baselines.json`](../data/editorial_baselines.json). Report a genuine
+source/gloss conflict separately; do not reshape grammar to justify that English.
+
+Before repeating review, consult [`data/translation-review-status.json`](../data/translation-review-status.json)
+and its linked report. Reuse its recorded scope when the file hash matches; inspect
+actual changes otherwise. `screened` means a bounded contextual reading,
+`needs_source_review` records unresolved passages, and `owner_protected` records
+preservation of approved English. Historical `finished` entries are not a new
+certification. A concrete defect can reopen a passage regardless of its old status.
+
+For corrections, read the complete passage with adjacent lines, source and word map.
+Check agency, negation, imperative versus description, compounds, names and concrete
+objects before revising English. Record unresolved alternatives explicitly. A clean
+structural audit or dictionary match cannot establish the interpretation's accuracy.
+Translation, subject tags, audio/timing and shuffle are separate reviews. `release`
+does not create a translation completion mark or move its reviewed hash. Metadata-only
+changes can retain the prior review after diff inspection, without claiming a new review.
+
+The [library repair record](LIBRARY_REPAIR_TASKS.md) links dated findings, scope and
+validation; the [name-popup review](../data/name-popup-review-2026-12-06.json) records
+this name review's exact changes and coverage, and the
+[subject-tag review](../data/subject-tag-review-2026-12-06.json) records the separate
+contextual tag decisions. These are evidence records, not guarantees
+that every source, word analysis or recording has been independently verified.
 
 ## 3. The credits
 
@@ -110,11 +191,20 @@ move on: five minutes of searching per song, no more. Tags are subjects, not alb
 
 Read the whole performed text for names, inflections, compounds, regional spellings,
 kinship, attributes and narratives: Murāri/Banvārī, Nanda’s son, the mountain-lifter,
-Girijā’s husband with trident and drum. Tags identify the devotion: invoked or praised
-names, addressees, and meaningful participants in its narrative or liturgical scene.
-Keep specific forms alongside their umbrella tags. Gurbāṇī/Nirguṇa may coexist with
-Kṛṣṇa, Viṣṇu or Śiva when those names participate in the devotion; this does not assert
-a different theology. The same contextual standard applies across traditions.
+Girijā’s husband with trident and drum. Tags identify the devotion: actual addressees,
+prayer targets, invoked or praised names, and figures meaningfully portrayed in devotion.
+`Guru` is reserved for devotion to an abstract or unspecified spiritual teacher.
+A named guru receives that person's tag; being a teacher does not add `Guru`.
+An incidental teacher reference or a deity praised as a teacher is insufficient.
+Author signatures do not identify the guru being addressed.
+`Śakti` remains the umbrella for every reviewed Goddess form, alongside its
+specific name. Keep other specific forms alongside their established umbrella tags.
+A source-reviewed Viṭṭhala, Veṅkaṭeśa or Nṛsiṃha identity may retain Viṣṇu without a second literal
+Viṣṇu token; check that evidence before removal. This does not automatically add
+Viṣṇu to every Rāma/Kṛṣṇa passage or tag a relative named only in a gloss.
+Gurbāṇī/Nirguṇa may coexist with Kṛṣṇa, Viṣṇu or Śiva when those names participate
+in the devotion; this does not assert a different theology. The same contextual
+standard applies across traditions.
 
 A name used only to identify another deity's parent, child or spouse is incidental:
 “son of Śiva/Pārvatī” in a Gaṇeśa hymn does not add Śiva or Pārvatī; “Pārvatī's
@@ -125,16 +215,28 @@ excluded merely because they involve relatives. Actual joint divine depictions
 (for example, the Goddess on the deity’s lap or the shared half-body form) qualify;
 a metaphor about being in a spouse’s heart alone does not. Oṃ qualifies when itself
 chanted, praised or meditated upon, not merely prefixed to another deity’s mantra.
-Passing comparisons, shared symbols,
-generic “Lord”, credits and glossary background do not independently justify tags.
+Passing comparisons, shared symbols, generic “Lord”, credits and glossary background
+do not independently justify tags.
+Nor does merely taking part in the plot: an antagonist, passing beneficiary or
+named relative is not automatically a devotional subject. A substantial devotional
+portrayal matters, such as Indra and the other figures singing in the divine assembly
+in Gurū Nānak's So Dar. The poet's authorship alone does not make him a subject tag.
+In Biḍuvenēnayya Hanuma, both Hanumān and Viṭṭhala qualify: the singer addresses
+Hanumān and refuses to let go until he reveals Purandara Viṭṭhala. The destination
+of a prayer can be a subject even when another figure is directly addressed.
 An established central form may be identified by its specific performed narrative
 or iconography without a literal name; uncertainty is not proof that its tag is wrong.
+Exact performance identification by its publisher, or a reliable witness to the
+composition’s devotional context, can also establish an unnamed addressee. Record
+the binding to this song and distinguish contextual identity from a sung name.
+An album category or the poet’s usual affiliation alone is insufficient.
 
 The examples and detector aliases are not a closed list. Brahmā or Indra as meaningful
 participants (for example, the singing assembly in So Dar) merit tags; merely naming
-them is not enough. Narhari as a devotional name needs the specific Nṛsiṃha
-reference alongside Viṣṇu. Reuse an established canonical label where available;
-otherwise record the evidenced name in IAST. For a group review, record each
+them is not enough. When Narhari names the man-lion form, retain Nṛsiṃha
+alongside Viṣṇu. In the Sundarakāṇḍa, naraharī instead names Rāma as Hari in
+human form. Resolve the passage before assigning an identity. Reuse an established
+canonical label where available; otherwise record the evidenced name in IAST. For a group review, record each
 song's named references and contextual exclusions, including songs needing no
 changes. A clean keyword scan cannot replace that reading.
 
@@ -149,9 +251,9 @@ It searches source script, IAST, English and word meanings across performed line
 It is a lead generator, not a rule that every detected name must become a tag.
 Read each candidate with its neighbors and the whole poem. Record accepted contextual
 changes with an exact performed source witness and reason in
-`data/song_tag_overrides.json`; `build` applies the same registry as the older pipeline.
+[`data/song_tag_overrides.json`](../data/song_tag_overrides.json); `build` applies the same registry as the older pipeline.
 Record rejected candidate groups with their full-text hash and concrete reason in
-`data/subject-tag-review.json`. `--check` blocks new or stale unresolved candidates;
+[`data/subject-tag-review.json`](../data/subject-tag-review.json). `--check` blocks new or stale unresolved candidates;
 a clean scan is coverage of its listed signals, not proof of exhaustive interpretation.
 A text edit invalidates a dismissal. Check actual catalogue filters after release.
 Keyword matches are suggestions, never automatic assignments. Both writers retain
@@ -164,20 +266,6 @@ catalogue together, preserving lyrics, timings, audio and the original shuffle
 assessment. It records the tag correction separately from that assessment.
 Do not rebuild an existing reader from an older intake file just to change tags.
 
-Translation, subject tags, audio/timing and shuffle assessments are distinct reviews.
-`release` does not create a translation `finished` mark or move its reviewed hash.
-Only a substantive translation review may update that record; metadata-only changes
-can retain the prior review after inspecting the diff, without calling it a new review.
-The current `screened` status records a bounded contextual reading; it is not a
-claim that every source, word analysis and recording has been independently verified.
-Keep concrete open passages under `needs_source_review`.
-
-For translation corrections, read the complete passage, compare source and linked
-word meanings, and check the resulting English again with its adjacent lines.
-Check who does what to whom, negation, imperative versus description, compounds,
-proper-name identity, and concrete objects. A dictionary gloss or a clean
-structural audit cannot settle these. Record unresolved alternatives explicitly;
-do not silently choose a familiar theological reading to make the sentence smooth.
 The public search index is generated from the released performed lyrics and word
 meanings during assembly; it is loaded only when someone starts searching.
 

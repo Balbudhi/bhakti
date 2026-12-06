@@ -108,7 +108,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sumukha",
-        "gloss": "beautiful-faced one; Gaṇeśa addressed by his pleasing face"
+        "gloss": "beautiful-faced one; Gaṇeśa"
       },
       {
         "roman": "prathama",
@@ -214,7 +214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināyaka",
-        "gloss": "Gaṇeśa’s name; here explained by the hymn as having no leader above him"
+        "gloss": "one with no leader above him; Gaṇeśa"
       },
       {
         "roman": "bhāvikatāraka",
@@ -599,7 +599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināyaka",
-        "gloss": "Gaṇeśa’s name; the deity with no leader above him in this hymn’s explanation"
+        "gloss": "one with no leader above him; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -935,7 +935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśasya",
-        "gloss": "of Gaṇeśa; the deity whose superior is denied; Gaṇeśa means “lord of the hosts”, especially Śiva’s attendant groups."
+        "gloss": "of the Lord of Śiva’s Attendant Hosts; Gaṇeśa"
       },
       {
         "roman": "ko’pi",
@@ -947,7 +947,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināyakaḥ",
-        "gloss": "the one with no leader above him; the hymn’s wordplay on Gaṇeśa’s name"
+        "gloss": "one with no leader above him; Gaṇeśa"
       }
     ],
     "nameTable": false,
@@ -1041,7 +1041,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇapati",
-        "gloss": "Gaṇapati, the lord of the divine hosts"
+        "gloss": "Lord of the Divine Hosts; Gaṇeśa"
       },
       {
         "roman": "stotraṃ",

@@ -13,12 +13,19 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-POLICY_VERSION = 11
+POLICY_VERSION = 12
 NAME_MEANING_GUIDANCE = """When a name has an evidenced literal or traditional meaning, include that meaning
 in its clickable gloss as well as its contextual referent; identity alone is not
 a substitute for explaining a known meaning. The public popup gives a coherent,
-direct description from within the tradition: meaning, identity and relevant
-devotional significance, without “traditionally explained/interpreted” labels.
+direct description from within the tradition, ordered as meaning; contextual
+role or relationship; divine identity. Use concise semicolon-separated phrases;
+omit redundant parts. Example: Har in the love-arrow hymn: “remover of evil and
+suffering; Divine Beloved; Viṣṇu/Kṛṣṇa”. Śaṅkara: “giver of well-being; Śiva”.
+Capitalize devotional titles such as “Divine Beloved”; ordinary definitions
+such as “remover of suffering” remain lowercase.
+No editorial framing such as “also a name of”, “an epithet of”, “used here for”
+or “traditionally explained/interpreted”. Apply this to names throughout the
+library, including compounds and regional forms. Preserve case and address.
 Keep lexical versus traditional explanations, alternatives and derivation caveats
 in private evidence. Do not invent historical etymologies or select an unrelated
 dictionary sense. When formation is unknown or disputed, give the supported

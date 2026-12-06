@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Nirguṇa",
-    "Guru"
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Patta Bola Vrksa Se",
