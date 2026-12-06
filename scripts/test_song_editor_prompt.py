@@ -69,6 +69,16 @@ class PromptTests(unittest.TestCase):
         self.assertIn('why editorial correction cannot resolve it', review)
         self.assertIn('Preserve the literal image and supported figurative layers without inventing allegory', review)
 
+    def test_both_roles_keep_missing_research_and_unsettled_senses_editorial(self):
+        # The first live author reported unavailable local tools plus two lexical
+        # questions as gloss-stage holds, needlessly requesting another paid call.
+        for role in ('author', 'reviewer'):
+            with self.subTest(role=role):
+                prompt = self.prompt(role)
+                self.assertIn('local tool, file, or research source is unavailable, report unresolved stage editorial', prompt)
+                self.assertIn('An unsettled word sense or derivation also remains editorial', prompt)
+                self.assertIn('not as a substitute for your own lexical research', prompt)
+
 
 if __name__ == '__main__':
     unittest.main()

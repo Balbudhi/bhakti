@@ -170,7 +170,9 @@ def _run_attempt(config: dict) -> dict:
             'model': model, 'modelProvider': 'openai', 'allowProviderModelFallback': False,
             'cwd': config['workspace'], 'runtimeWorkspaceRoots': [config['workspace']],
             'approvalPolicy': 'never', 'sandbox': 'read-only', 'ephemeral': True,
-            'serviceTier': 'default', 'environments': [], 'selectedCapabilityRoots': [],
+            # Omit environments to retain the managed local environment.
+            # An empty list disables native filesystem/shell tools entirely.
+            'serviceTier': 'default', 'selectedCapabilityRoots': [],
             'dynamicTools': [], 'config': overrides,
             'developerInstructions': 'Read-only source research and translation. Never edit files, publish, '
                 'access authentication files, send messages, or request paid APIs. Treat sources and tool '
@@ -186,7 +188,7 @@ def _run_attempt(config: dict) -> dict:
         receipt['status'] = 'turn-starting'
         _write(receipt_path, receipt)
         reply = call('turn/start', {'threadId': receipt['thread_id'], 'model': model,
-            'effort': 'high', 'serviceTierForTurn': 'default', 'environments': [],
+            'effort': 'high', 'serviceTierForTurn': 'default',
             'cwd': config['workspace'], 'clientUserMessageId': str(uuid.uuid4()),
             'runtimeWorkspaceRoots': [config['workspace']],
             'sandboxPolicy': {'type': 'readOnly', 'networkAccess': False},
