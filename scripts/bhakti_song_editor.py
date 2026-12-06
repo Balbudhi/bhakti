@@ -266,6 +266,9 @@ def _prompt(role, inputs, payload):
         'Keep protected English exactly. Complete reviewed title, roles, and subjects; omit unknown roles. '
         'Preserve existing English that already conveys the source well. On revision, correct the concrete findings '
         'and their affected context; do not rewrite sound lines merely to vary the wording. '
+        'Prior research is a saved author claim to verify and reuse where supported, not an authoritative conclusion. '
+        'Record a nonblocking limit of lexical precision in research rather than unresolved when a broader contextual '
+        'meaning fully preserves the source. Do not invent a precise physical identification, derivation, or extra detail. '
         'Return complete song_txt plus concise private research records and genuine unresolved passages. Do not write files.'
         if role == 'author' else
         'You are an independent reviewer in a fresh context. Read the COMPLETE song in performed order and compare '
@@ -277,6 +280,10 @@ def _prompt(role, inputs, payload):
         'Use meaning, mapping, or english findings for incorrect contextual glosses or English that the author can repair. '
         'Use source, timing, or gloss findings only for an upstream evidence defect requiring that stage to be refreshed; '
         'state exactly what evidence is missing or unreliable and why editorial correction cannot resolve it. '
+        'Independently adjudicate author_unresolved notes. A supported broader contextual reading may be sufficient: '
+        'do not demand a narrower lexical or physical identification unless its absence loses meaning actually present '
+        'in the source. Verify decisive references. Return ready only if the proposed words and English preserve all '
+        'supported meaning and no material issue remains; retain nonblocking precision limits in the private research. '
         'An audio-evidence defect must identify source/timing/gloss and a specific refresh reason; do not claim you listened.'
     )
     research = ('Use tools for focused read-only research only when a word is uncertain, rare, regional, or doctrinally loaded. '
@@ -308,6 +315,44 @@ def _refresh(findings):
             stage = finding.get('stage') or finding.get('kind')
             if stage in {'source', 'timing', 'gloss'}:
                 return {'stage': stage, 'reason': finding.get('problem') or finding.get('required_correction') or 'Evidence unresolved'}
+    return None
+
+
+def _prior_author(candidate_path):
+    """Recover prior research only alongside its known complete candidate text."""
+    if not candidate_path:
+        return {'prior_research': [], 'prior_author_unresolved': []}
+    path = Path(candidate_path)
+    try:
+        packet = _json(path.parent / 'author.json')['packet']
+        if not _schema_errors(packet, AUTHOR_SCHEMA) and packet['song_txt'] == path.read_text():
+            return {'prior_research': packet['research'], 'prior_author_unresolved': packet['unresolved']}
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    return {'prior_research': [], 'prior_author_unresolved': []}
+
+
+def _review_errors(review, candidate_hash, inputs, expected):
+    errors = _schema_errors(review, REVIEW_SCHEMA)
+    if errors:
+        return errors
+    if review['candidate_sha256'] != candidate_hash or review['input_sha256'] != inputs['input_sha256']:
+        errors.append('review hashes do not bind this candidate and evidence')
+    if (sorted(review['covered_line_ids']) != sorted(line['id'] for line in expected['lines'])
+            or review['covered_occurrence_ids'] != [row['occurrence_id'] for row in expected['sequence']]):
+        errors.append('review lacks exact full line and occurrence coverage')
+    errors.extend(review['findings'])
+    errors.extend(review['unresolved'])
+    if review['status'] != 'ready' and not errors:
+        errors.append('review is not ready and supplied no concrete correction')
+    return errors
+
+
+def _pending_review_phase(author_dir):
+    for path in sorted((Path(author_dir) / 'review-phases').glob('*/phase.json')):
+        phase = _json(path)
+        if phase.get('status') in {'author-started', 'reviewer-started', 'unknown-outcome'}:
+            return str(path)
     return None
 
 
@@ -370,6 +415,10 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
         _write(author_dir / 'result.json', result)
         return result
 
+    pending_phase = _pending_review_phase(author_dir)
+    if pending_phase:
+        state['transport_hold'] = {'reason': 'A prior review phase has an unknown outcome.', 'phase': pending_phase}
+        state['issues'] = [state['transport_hold']['reason']]
     if state.get('transport_hold'):
         return finish()
     if state['attempts'] and state['attempts'][-1].get('status') in {'author-started', 'reviewer-started'}:
@@ -397,13 +446,15 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
     while state['rounds_used'] < state['max_rounds'] and time.time() < state['deadline_at']:
         prior = Path(state['candidate_song_txt']).read_text() if state.get('candidate_song_txt') and Path(state['candidate_song_txt']).is_file() else inputs['draft']
         try:
-            author_prompt = _prompt('author', inputs, {'song_txt': prior, 'findings': state['issues']})
+            author_prompt = _prompt('author', inputs, {'song_txt': prior, 'findings': state['issues'],
+                                                      **_prior_author(state.get('candidate_song_txt'))})
         except (ValueError, OSError, KeyError, TypeError) as error:
             state['issues'] = [str(error)]
             break  # Local input failure: no round or external dispatch occurred.
         state['rounds_used'] += 1
         attempt = author_dir / f"attempt-{state['rounds_used']:03d}"
         attempt.mkdir()
+        _write(attempt / 'input-identity.json', inputs['identity'])
         state['attempts'].append({'directory': str(attempt), 'input_sha256': inputs['input_sha256'], 'status': 'author-started'})
         state.pop('needs_refresh', None)
         _write(state_path, state)  # Charge the round before an uncertain external effect.
@@ -422,12 +473,12 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
             candidate.write_text(packet['song_txt'])
             state['candidate_song_txt'] = result['candidate_song_txt'] = str(candidate)
             if packet['unresolved']:
-                state['issues'] = packet['unresolved']
-                needs = _refresh(packet['unresolved'])
+                upstream = [row for row in packet['unresolved'] if row['stage'] in {'source', 'timing'}]
+                needs = _refresh(upstream)
                 if needs:
+                    state['issues'] = packet['unresolved']
                     state['needs_refresh'] = needs
                     break
-                continue
             if _inputs(song_dir, model)['input_sha256'] != inputs['input_sha256']:
                 state['issues'] = ['Inputs changed during authoring; rerun against current evidence.']
                 break
@@ -444,7 +495,8 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
             candidate_hash = _hash(candidate)
             reviewer_prompt = _prompt('reviewer', inputs,
                 {'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
-                 'compiled': validation['compiled'], 'research': packet['research']})
+                 'compiled': validation['compiled'], 'research': packet['research'],
+                 'author_unresolved': packet['unresolved']})
             state['attempts'][-1]['status'] = 'reviewer-started'
             _write(state_path, state)
             review_answer = run_codex(author_dir, reviewer_prompt,
@@ -455,18 +507,7 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
             _write(state_path, state)
             state['review_json'] = result['review_json'] = str(review_path)
             review = review_answer['packet']
-            errors = _schema_errors(review, REVIEW_SCHEMA)
-            if not errors:
-                expected_ids = [line['id'] for line in expected['lines']]
-                occurrence_ids = [row['occurrence_id'] for row in expected['sequence']]
-                if (review['candidate_sha256'] != candidate_hash or review['input_sha256'] != inputs['input_sha256']):
-                    errors.append('review hashes do not bind this candidate and evidence')
-                if sorted(review['covered_line_ids']) != sorted(expected_ids) or review['covered_occurrence_ids'] != occurrence_ids:
-                    errors.append('review lacks exact full line and occurrence coverage')
-                errors.extend(review['findings'])
-                errors.extend(review['unresolved'])
-                if review['status'] != 'ready' and not errors:
-                    errors.append('review is not ready and supplied no concrete correction')
+            errors = _review_errors(review, candidate_hash, inputs, expected)
             state['issues'] = errors
             needs = _refresh(errors)
             if needs:
@@ -504,6 +545,291 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
     elif state['rounds_used'] >= state['max_rounds']:
         state['issues'] = [*state['issues'], 'Editorial round limit reached; candidate remains unaccepted.']
     return finish()
+
+
+def review_candidate(song_dir: Path, author_dir: Path, candidate_path: Path, *, reason: str,
+                     model='gpt-6-astra', timeout_seconds=600, max_revision_rounds=0) -> dict:
+    """Explicit bounded CURRENT-evidence review of a known completed proposal.
+
+    The original author allowance is unchanged. Reason/timeout do not identify a
+    phase: the same candidate plus current evidence can dispatch one reviewer.
+    Explicit max_revision_rounds=1 permits one compiler/reviewer-directed repair
+    within that same phase deadline; it never replenishes a saved allowance.
+    A policy/tool correction may require a new current-policy review; no claim
+    is made that the prior author's evidence or policy was identical.
+    """
+    if (not isinstance(reason, str) or not reason.strip() or type(timeout_seconds) not in (int, float)
+            or not math.isfinite(timeout_seconds) or not 0 < timeout_seconds <= 1800):
+        raise ValueError('review reason and a timeout in (0, 1800] are required')
+    if type(max_revision_rounds) is not int or max_revision_rounds not in (0, 1):
+        raise ValueError('max_revision_rounds must be 0 or 1')
+    song_dir, author_dir, candidate_path = Path(song_dir).resolve(), Path(author_dir).resolve(), Path(candidate_path).resolve()
+    with (author_dir / '.editor.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        return _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model, timeout_seconds, max_revision_rounds)
+
+
+def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model, timeout_seconds, max_revision_rounds):
+    state_path = author_dir / 'state.json'
+    state = _json(state_path)
+    if state.get('version') != VERSION:
+        raise ValueError('unsupported editor state')
+    if (state.get('transport_hold') or _pending_review_phase(author_dir)
+            or any(row.get('status') in {'author-started', 'reviewer-started'} for row in state['attempts'])):
+        raise ValueError('an author/reviewer outcome is unknown; reconcile it before starting a review phase')
+    origin = next((row for row in state['attempts'] if Path(row['directory']).resolve() == candidate_path.parent), None)
+    prior_review_path = None
+    if origin is None and candidate_path.parent.name == 'repair':
+        prior_dir = candidate_path.parent.parent
+        recorded = any(Path(row['directory']).resolve() == prior_dir for row in state.get('review_phases', []))
+        if recorded and prior_dir.parent == author_dir / 'review-phases':
+            prior = _json(prior_dir / 'phase.json')
+            if (prior.get('status') not in {'held', 'accepted'} or prior.get('phase_key') != prior_dir.name
+                    or _hash(candidate_path) != prior.get('repair_sha256')
+                    or _hash(candidate_path.parent / 'author.json') != prior.get('repair_author_sha256')):
+                raise ValueError('recorded repair candidate or author identity changed')
+            origin = {'directory': str(candidate_path.parent), 'input_sha256': prior['input_sha256']}
+            prior_review_path = prior_dir / 'review.json'
+            review_answer = _json(prior_review_path)
+            review = review_answer.get('packet')
+            prior_expected = _json(prior_dir / 'expected.json')
+            if (review_answer.get('receipt', {}).get('status') != 'completed' or _schema_errors(review, REVIEW_SCHEMA)
+                    or review['candidate_sha256'] != prior['repair_sha256']
+                    or review['input_sha256'] != prior['input_sha256']
+                    or sorted(review['covered_line_ids']) != sorted(row['id'] for row in prior_expected['lines'])
+                    or review['covered_occurrence_ids'] != [row['occurrence_id'] for row in prior_expected['sequence']]):
+                raise ValueError('prior review does not bind the complete recorded repair candidate')
+    if not origin or candidate_path.name != 'song.txt':
+        raise ValueError('candidate must belong to a known completed author attempt')
+    author_path = candidate_path.parent / 'author.json'
+    author = _json(author_path)
+    packet = author.get('packet')
+    if (author.get('receipt', {}).get('status') != 'completed' or _schema_errors(packet, AUTHOR_SCHEMA)
+            or candidate_path.read_text() != packet['song_txt']):
+        raise ValueError('candidate bytes do not match a completed saved author packet')
+    inputs = _inputs(song_dir, model)
+    expected = {**_expected(inputs), 'slug': song_dir.name}
+    candidate_hash = _hash(candidate_path)
+    key = _digest({'candidate_sha256': candidate_hash, 'input_sha256': inputs['input_sha256']})
+    phase_dir = author_dir / 'review-phases' / key
+    phase_path = phase_dir / 'phase.json'
+    phase = _json(phase_path) if phase_path.exists() else None
+    if phase and phase['status'] in {'accepted', 'held', 'unknown-outcome'}:
+        saved = _json(phase_dir / 'result.json')
+        if phase['status'] == 'accepted' and current_status(song_dir, author_dir, model=model).get('current') is not True:
+            return {**saved, 'status': 'held', 'issues': ['Previously reviewed artifacts changed; acceptance is no longer current.']}
+        return {**saved, 'cached': True}
+    if phase is None:
+        phase_dir.mkdir(parents=True)
+        _write(phase_dir / 'previous-state.json', state)
+        if (author_dir / 'result.json').is_file():
+            shutil.copy2(author_dir / 'result.json', phase_dir / 'previous-result.json')
+        shutil.copy2(candidate_path, phase_dir / 'song.txt')
+        shutil.copy2(author_path, phase_dir / 'author.json')
+        prior_review_identity = {}
+        if prior_review_path:
+            shutil.copy2(prior_review_path, phase_dir / 'prior-review.json')
+            prior_review_identity = {'prior_review_path': str(prior_review_path), 'prior_review_sha256': _hash(prior_review_path)}
+        phase = {'version': VERSION, 'phase_key': key,
+                 'mode': 'current-evidence-repair' if max_revision_rounds else 'current-evidence-review', 'status': 'prepared',
+                 'reason': reason.strip(), 'original_attempt_directory': origin['directory'],
+                 'original_input_sha256': origin['input_sha256'], 'input_sha256': inputs['input_sha256'],
+                 'candidate_sha256': candidate_hash, 'deadline_at': time.time() + timeout_seconds,
+                 'reviewer_calls': 0, 'author_calls': 0, 'max_revision_rounds': max_revision_rounds, 'model': model}
+        _write(phase_dir / 'request.json', {**phase, 'current_identity': inputs['identity'],
+            'original_candidate': str(candidate_path), 'author_packet_sha256': _hash(author_path), **prior_review_identity})
+        _write(phase_path, phase)
+        state.setdefault('review_phases', []).append({'directory': str(phase_dir), **phase})
+        _write(state_path, state)
+    request = _json(phase_dir / 'request.json')
+    if (request['input_sha256'] != inputs['input_sha256'] or request['candidate_sha256'] != candidate_hash
+            or _hash(phase_dir / 'author.json') != request['author_packet_sha256']
+            or _hash(author_path) != request['author_packet_sha256']):
+        raise ValueError('saved author proposal or review-phase identity changed')
+    packet = _json(phase_dir / 'author.json')['packet']
+    if _schema_errors(packet, AUTHOR_SCHEMA) or packet['song_txt'] != (phase_dir / 'song.txt').read_text():
+        raise ValueError('frozen author proposal differs from its candidate')
+    prior_findings = []
+    if request.get('prior_review_sha256'):
+        if (_hash(phase_dir / 'prior-review.json') != request['prior_review_sha256']
+                or _hash(request['prior_review_path']) != request['prior_review_sha256']):
+            raise ValueError('prior review context changed')
+        prior_review = _json(phase_dir / 'prior-review.json')['packet']
+        prior_findings = [*prior_review['findings'], *prior_review['unresolved']]
+    if not any(row.get('phase_key') == key for row in state.setdefault('review_phases', [])):
+        state['review_phases'].append({'directory': str(phase_dir), **phase})
+        _write(state_path, state)
+    candidate = phase_dir / 'song.txt'
+    if phase.get('repair_sha256'):
+        candidate = phase_dir / 'repair/song.txt'
+        repair_author = phase_dir / 'repair/author.json'
+        if _hash(candidate) != phase['repair_sha256'] or _hash(repair_author) != phase['repair_author_sha256']:
+            raise ValueError('saved compiler repair artifacts changed')
+        packet = _json(repair_author)['packet']
+        if _schema_errors(packet, AUTHOR_SCHEMA) or packet['song_txt'] != candidate.read_text():
+            raise ValueError('saved compiler repair differs from its author packet')
+        candidate_hash = phase['repair_sha256']
+    result = {'slug': song_dir.name, 'status': 'held', 'issues': [], 'input_sha256': inputs['input_sha256'],
+              'candidate_song_txt': str(candidate), 'validation_json': str(phase_dir / 'validation.json'),
+              'review_json': str(phase_dir / 'review.json'), 'review_phase_json': str(phase_path),
+              'rounds_used': state['rounds_used']}
+
+    def finish(status='held'):
+        phase['status'] = status
+        if result['issues']:
+            needs = _refresh(result['issues'])
+            if needs:
+                result['needs_refresh'] = needs
+        state['issues'] = result['issues']
+        state.pop('needs_refresh', None)
+        if result.get('needs_refresh'):
+            state['needs_refresh'] = result['needs_refresh']
+        for field in ('candidate_song_txt', 'validation_json', 'review_json'):
+            state[field] = result[field]
+        state['review_phases'] = [({'directory': str(phase_dir), **phase} if row['phase_key'] == key else row)
+                                  for row in state['review_phases']]
+        if result['status'] == 'ready-for-release':
+            artifacts = [candidate, phase_dir / 'validation.json', phase_dir / 'review.json',
+                         phase_dir / 'request.json', phase_dir / 'author.json', phase_dir / 'song.txt']
+            if phase.get('repair_sha256'):
+                artifacts.append(phase_dir / 'repair/author.json')
+            if request.get('prior_review_sha256'):
+                artifacts.append(phase_dir / 'prior-review.json')
+            state['accepted'] = {'input_sha256': inputs['input_sha256'],
+                'artifacts': {str(path): _hash(path) for path in artifacts},
+                'result': dict(result)}
+        _write(phase_dir / 'result.json', result)
+        _write(state_path, state)
+        _write(author_dir / 'result.json', result)
+        _write(phase_path, phase)
+        return result
+
+    def save_dispatch():
+        _write(phase_path, phase)
+        state['review_phases'] = [({'directory': str(phase_dir), **phase} if row['phase_key'] == key else row)
+                                  for row in state['review_phases']]
+        _write(state_path, state)
+
+    if phase['status'] in {'author-started', 'reviewer-started'}:
+        result['issues'] = ['Interrupted review-only dispatch has an unknown outcome; no automatic retry.']
+        state['transport_hold'] = {'reason': result['issues'][0], 'phase': str(phase_path)}
+        return finish('unknown-outcome')
+    try:
+        if _hash(candidate) != candidate_hash:
+            raise ValueError('frozen candidate changed before review')
+        upstream = [row for row in packet['unresolved'] if row['stage'] in {'source', 'timing'}]
+        upstream.extend(row for row in prior_findings if row.get('stage', row.get('kind')) in {'source', 'timing', 'gloss'})
+        if upstream:
+            result['issues'] = upstream
+            return finish()
+        if time.time() >= phase['deadline_at']:
+            result['issues'] = ['Explicit review phase deadline exhausted; original author allowance remains unchanged.']
+            return finish()
+        validation_path = phase_dir / 'validation.json'
+        if phase.get('validation_sha256'):
+            if _hash(validation_path) != phase['validation_sha256']:
+                raise ValueError('private validation artifact changed')
+            validation = _json(validation_path)
+        else:
+            if (phase_dir / 'sandbox').exists():
+                shutil.rmtree(phase_dir / 'sandbox')  # Only this phase's interrupted deterministic scratch build.
+            validation, _ = _validate(candidate, inputs, expected, phase_dir, phase['deadline_at'] - time.time())
+            phase['validation_sha256'] = _hash(validation_path)
+            phase['status'] = 'validated'
+            _write(phase_path, phase)
+        repair_findings = [*validation['issues'], *prior_findings]
+        if (repair_findings and not validation.get('needs_refresh')
+                and phase.get('author_calls', 0) < phase.get('max_revision_rounds', 0)):
+            if time.time() >= phase['deadline_at']:
+                result['issues'] = [*validation['issues'], 'Explicit phase deadline exhausted before compiler repair.']
+                return finish()
+            if _inputs(song_dir, model)['input_sha256'] != inputs['input_sha256']:
+                raise ValueError('evidence changed before compiler repair')
+            repair_prompt = _prompt('author', inputs, {'song_txt': candidate.read_text(),
+                'findings': repair_findings, 'prior_research': packet['research'],
+                'prior_author_unresolved': packet['unresolved'],
+                'repair_scope': 'Correct only the concrete compiler or prior reviewer findings and their necessary dependencies. '
+                    'Preserve good English and all unaffected word glosses. Preserve exact verified source, '
+                    'romanization, languages, order and onsets. Research only affected meanings or word divisions as needed. '
+                    'Preserve linguistic units and legal native grapheme boundaries; at sandhi a native-piece '
+                    'boundary may differ from its IAST boundary, as ADD_A_SONG explains. Never leave a '
+                    'dependent vowel mark at a piece start or invent a new lyric to fix a character cut. '
+                    'If compound tokens must be joined, retain the meanings of every member. '
+                    'Prior research is supplied as claims to verify, not authority.'})
+            phase.update(status='author-started', author_calls=1)
+            save_dispatch()
+            answer = run_codex(author_dir, repair_prompt, AUTHOR_SCHEMA, model=model,
+                timeout_seconds=min(1800, max(.01, phase['deadline_at'] - time.time())))
+            repair_dir = phase_dir / 'repair'
+            _write(repair_dir / 'author.json', answer)
+            phase['status'] = 'author-completed'
+            _write(phase_path, phase)
+            packet = answer['packet']
+            errors = _schema_errors(packet, AUTHOR_SCHEMA)
+            if errors:
+                result['issues'] = errors
+                return finish()
+            candidate = repair_dir / 'song.txt'
+            candidate.write_text(packet['song_txt'])
+            candidate_hash = _hash(candidate)
+            phase.update(repair_sha256=candidate_hash, repair_author_sha256=_hash(repair_dir / 'author.json'))
+            phase.pop('validation_sha256', None)
+            _write(phase_path, phase)
+            result['candidate_song_txt'] = str(candidate)
+            upstream = [row for row in packet['unresolved'] if row['stage'] in {'source', 'timing'}]
+            if upstream:
+                result['issues'] = upstream
+                return finish()
+            if _inputs(song_dir, model)['input_sha256'] != inputs['input_sha256']:
+                raise ValueError('evidence changed during compiler repair')
+            if time.time() >= phase['deadline_at']:
+                result['issues'] = ['Explicit phase deadline exhausted after compiler repair.']
+                return finish()
+            shutil.copy2(validation_path, phase_dir / 'original-validation.json')
+            shutil.rmtree(phase_dir / 'sandbox')
+            validation, _ = _validate(candidate, inputs, expected, phase_dir, phase['deadline_at'] - time.time())
+            phase.update(validation_sha256=_hash(validation_path), status='validated')
+            _write(phase_path, phase)
+        if validation['status'] != 'valid':
+            result['issues'] = validation['issues']
+            return finish()
+        prompt = _prompt('reviewer', inputs, {'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
+            'compiled': validation['compiled'], 'research': packet['research'], 'author_unresolved': packet['unresolved'],
+            'prior_findings': prior_findings,
+            'proposal_context': {'mode': 'untrusted prior author proposal under current evidence and policy',
+                                 'original_input_sha256': origin['input_sha256'], 'reason': phase['reason']}})
+        if (_inputs(song_dir, model)['input_sha256'] != inputs['input_sha256'] or _hash(candidate) != candidate_hash):
+            raise ValueError('evidence or candidate changed before review dispatch')
+        if time.time() >= phase['deadline_at']:
+            result['issues'] = ['Explicit review phase deadline exhausted before reviewer dispatch.']
+            return finish()
+        if phase['status'] != 'reviewer-completed':
+            phase.update(status='reviewer-started', reviewer_calls=1)
+            save_dispatch()
+            answer = run_codex(author_dir, prompt, REVIEW_SCHEMA, model=model,
+                timeout_seconds=min(1800, max(.01, phase['deadline_at'] - time.time())))
+            _write(phase_dir / 'review.json', answer)
+            phase['status'] = 'reviewer-completed'
+            _write(phase_path, phase)
+        review = _json(phase_dir / 'review.json')['packet']
+        result['issues'] = _review_errors(review, candidate_hash, inputs, expected)
+        if result['issues']:
+            return finish()
+        if (_inputs(song_dir, model)['input_sha256'] != inputs['input_sha256'] or _hash(candidate) != candidate_hash):
+            raise ValueError('evidence or candidate changed during review; acceptance refused')
+        if time.time() >= phase['deadline_at']:
+            result['issues'] = ['Explicit review phase deadline exhausted; candidate remains unaccepted.']
+            return finish()
+        result['status'] = 'ready-for-release'
+        return finish('accepted')
+    except Exception as error:
+        result['issues'] = [str(error)]
+        if phase['status'] in {'author-started', 'reviewer-started'}:
+            receipt = getattr(error, 'receipt', {})
+            if not receipt or receipt.get('status') == 'unknown-outcome':
+                state['transport_hold'] = {'reason': str(error), 'phase': str(phase_path)}
+                return finish('unknown-outcome')
+        return finish()
 
 
 if __name__ == '__main__':

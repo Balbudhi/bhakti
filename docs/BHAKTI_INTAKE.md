@@ -125,6 +125,31 @@ song is held. `finish` runs the editorial stage on existing prepared evidence.
 Verified staged songs are reused when continuing a batch, including after a
 subsequent reader build. Changed staging evidence is held for attention.
 
+After fixing a demonstrated tool or policy defect, explicitly review a saved,
+completed author draft against the current evidence without repeating authoring
+or audio calls:
+
+```sh
+python3 scripts/bhakti_intake.py review-candidate RUN song-name --candidate /absolute/path/attempt-002/song.txt --reason 'Corrected the local review procedure' --timeout-seconds 600
+```
+
+This starts a separately recorded, bounded review allowance. It preserves the
+original rounds, deadline and spending, and reuses the same candidate/evidence
+review phase on repetition. Unknown model outcomes remain holds. The saved draft
+and research are proposals: current source checks, compilation and a fresh
+independent review must still pass. A supported broad word meaning can be
+adequate when its more precise physical referent is unknown; the reviewer checks
+whether that limit actually changes the passage's meaning.
+
+If the saved draft has compiler findings or a matching saved review, add
+`--repair-findings` to permit one targeted author pass followed by recompilation
+and independent review, all within that same phase deadline. Pass the returned
+corrected candidate to a subsequent explicit phase when a new review identifies
+a remaining defect. The tool verifies its saved author packet and prior review;
+the prior finding is a claim to check against current evidence. Original and
+corrected proposals are retained. Adding the flag later does not reopen a finished
+phase or renew its allowance. `--repair-compile-errors` remains an alias.
+
 For audio preparation with manual authoring afterward, use `prepare` in place of
 `run`. Its `manual-translation-required` result means `song.txt` and `align.json` are
 available under `.transcription/songs/SLUG/`. English fields are deliberately
@@ -144,8 +169,12 @@ assessments, source/timing checks and the browser checks in `ADD_A_SONG.md`.
 
 ## Evaluate and improve a stage
 
-`metrics RUN` reads recorded calls, known versus unknown cost, model/stage
-outcomes, explicit reuse and editorial rounds. Retained failures include history,
+`metrics RUN` reads recorded calls, known versus unknown cost, reported input,
+output, reasoning and cached tokens, model/stage outcomes, explicit reuse and
+editorial rounds. Each token sum includes its observation count; missing usage
+is unknown, not zero. Reasoning tokens are included within completion tokens,
+not added to them. Subscription token usage is currently unavailable in these
+receipts. Retained failures include history,
 not just active blockers; the report checks final readiness separately. It makes
 no model calls and does not treat acceptance counts as translation quality.
 

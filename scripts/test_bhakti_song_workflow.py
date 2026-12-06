@@ -83,6 +83,37 @@ class WorkflowTest(unittest.TestCase):
                 flow.finish(self.root, self.run)
         edit.assert_not_called()
 
+    def test_explicit_candidate_review_uses_frozen_model_and_both_run_locks(self):
+        candidate = self.run / 'editorial/first/attempt-002/song.txt'
+        def review(source, destination, proposal, **settings):
+            self.assertEqual(proposal, candidate.resolve())
+            self.assertEqual(settings, {'model': self.settings['model'], 'timeout_seconds': 600,
+                                        'reason': 'fixed local validator', 'max_revision_rounds': 0})
+            for name in ('.workflow.lock', '.execution.lock'):
+                with (self.run / name).open('a') as handle:
+                    with self.assertRaises(BlockingIOError):
+                        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return {'slug': 'first', 'status': 'held', 'issues': ['specific correction']}
+        with patch.object(song_editor, 'review_candidate', side_effect=review, create=True), \
+                patch.object(flow.intake, 'refresh', side_effect=AssertionError('review cannot refresh audio')):
+            result = flow.review_candidate(self.root, self.run, 'first', candidate,
+                                           reason='fixed local validator', timeout_seconds=600)
+        self.assertEqual(result['songs'][0]['status'], 'held')
+        self.assertEqual(flow.intake.read(self.run / 'workflow.json')['editor'], self.settings)
+
+    def test_candidate_review_rejects_nonmember_and_staged_song_before_dispatch(self):
+        with patch.object(song_editor, 'review_candidate', create=True) as review:
+            with self.assertRaisesRegex(ValueError, 'not in this run'):
+                flow.review_candidate(self.root, self.run, 'unknown', self.run / 'song.txt',
+                                      reason='fixed local validator', timeout_seconds=600)
+            stage = self.run / 'staging/first/state.json'
+            stage.parent.mkdir(parents=True)
+            stage.write_text('{}')
+            with self.assertRaisesRegex(ValueError, 'staging'):
+                flow.review_candidate(self.root, self.run, 'first', self.run / 'song.txt',
+                                      reason='fixed local validator', timeout_seconds=600)
+            review.assert_not_called()
+
 
 class StagedWorkflowTest(unittest.TestCase):
     def setUp(self):
@@ -119,6 +150,15 @@ class StagedWorkflowTest(unittest.TestCase):
         self.assertEqual(result['songs'][0]['status'], 'held')
         self.assertTrue(result['songs'][0]['issues'])
         self.assertEqual(path.read_text(), 'OWNER EDIT AFTER STAGING')
+
+    def test_staged_resume_does_not_enter_expired_audio_allowance(self):
+        f = self.fixture
+        with patch.object(flow.intake, 'ROOT', f.root), patch.object(song_editor, 'ROOT', f.root), \
+                patch.object(flow.intake, 'resume', side_effect=AssertionError('expired audio allowance')), \
+                patch.object(flow, '_edit', side_effect=AssertionError('accepted work cannot reauthor')):
+            result = flow.resume(f.root, f.run)
+        self.assertEqual(result['status'], 'ready-for-release')
+        self.assertEqual(result['songs'][0]['status'], 'staged')
 
 
 if __name__ == '__main__': unittest.main()

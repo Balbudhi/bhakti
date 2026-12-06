@@ -466,13 +466,20 @@ def main(argv=None):
             p.add_argument('--codex-workers', type=int, default=4, choices=range(1,6))
             p.add_argument('--codex-timeout-seconds', type=float, default=1800)
             p.add_argument('--max-revision-rounds', type=int, default=3)
-    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish'):
+    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate'):
         p = commands.add_parser(command)
         p.add_argument('run', type=Path)
         if command == 'refresh':
             p.add_argument('slug'); p.add_argument('--stage', choices=('source','timing','gloss'), required=True)
         if command == 'export': p.add_argument('slug', nargs='?')
         if command in ('adopt', 'stage'): p.add_argument('slug')
+        if command == 'review-candidate':
+            p.add_argument('slug')
+            p.add_argument('--candidate', type=Path, required=True)
+            p.add_argument('--reason', required=True)
+            p.add_argument('--timeout-seconds', type=float, default=600)
+            p.add_argument('--repair-findings', '--repair-compile-errors', dest='repair_compile_errors',
+                           action='store_true', help='Allow one correction of saved review or compiler findings within the same deadline')
     args = parser.parse_args(argv)
     try:
         if args.command in ('prepare', 'run'):
@@ -506,6 +513,11 @@ def main(argv=None):
         elif args.command == 'finish':
             import bhakti_song_workflow as workflow
             result = workflow.finish(ROOT, args.run)
+        elif args.command == 'review-candidate':
+            import bhakti_song_workflow as workflow
+            result = workflow.review_candidate(ROOT, args.run, args.slug, args.candidate,
+                reason=args.reason, timeout_seconds=args.timeout_seconds,
+                max_revision_rounds=int(args.repair_compile_errors))
         elif args.command == 'resume':
             if (args.run/'workflow.json').is_file():
                 import bhakti_song_workflow as workflow

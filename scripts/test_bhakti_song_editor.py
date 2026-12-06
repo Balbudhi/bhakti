@@ -103,6 +103,39 @@ class EditorTests(unittest.TestCase):
         self.assertEqual(len(self.calls[1]['compiled']['sequence']), 3)
         self.assertEqual(len(self.calls[1]['compiled']['lines']['a']['words']), 2)
 
+    def test_supported_broad_gloss_precision_limit_reaches_independent_review(self):
+        note = {'stage': 'gloss', 'line_id': 'a', 'problem': 'Exact physical weapon type unestablished; broader missile weapon sense supported.'}
+        research = [{'issue': 'weapon identity', 'claim': 'broad weapon class supported',
+                     'reference': 'private primary passage', 'reason': 'No narrower physical form established'}]
+        self.author_answers = [{'song_txt': self.complete, 'research': research, 'unresolved': [note]}]
+        result = self.run_editor()
+        self.assertEqual(result['status'], 'ready-for-release', result)
+        self.assertEqual([row['role'] for row in self.calls], ['author', 'reviewer'])
+        self.assertEqual(self.calls[1]['author_unresolved'], [note])
+        self.assertEqual(self.calls[1]['research'], research)
+        self.assertNotIn('needs_refresh', result)
+
+    def test_material_gloss_defect_is_held_when_independent_reviewer_confirms_it(self):
+        note = {'stage': 'gloss', 'line_id': 'a', 'problem': 'Word evidence omits the object'}
+        self.author_answers = [{'song_txt': self.complete, 'research': [], 'unresolved': [note]}]
+        self.reviews = [{'status': 'source_hold', 'unresolved': [note]}]
+        result = self.run_editor()
+        self.assertEqual(result['status'], 'held')
+        self.assertEqual(result['needs_refresh'], {'stage': 'gloss', 'reason': note['problem']})
+        self.assertEqual([row['role'] for row in self.calls], ['author', 'reviewer'])
+
+    def test_revision_receives_saved_research_but_must_verify_its_claims(self):
+        research = [{'issue': 'regional form', 'claim': 'supported name sense',
+                     'reference': 'private dictionary witness', 'reason': 'whole passage'}]
+        self.author_answers = [{'song_txt': self.complete, 'research': research,
+            'unresolved': [{'stage': 'editorial', 'line_id': 'a', 'problem': 'Check precise wording'}]}]
+        self.reviews = [{'status': 'needs_revision', 'findings': [{'line_id': 'a', 'word_indices': [0], 'kind': 'english',
+            'problem': 'Keep invocation', 'required_correction': 'Review wording', 'evidence': []}]}]
+        result = self.run_editor()
+        self.assertEqual(result['status'], 'ready-for-release', result)
+        self.assertEqual(self.calls[2]['prior_research'], research)
+        self.assertEqual(self.calls[2]['prior_author_unresolved'][0]['stage'], 'editorial')
+
     def test_missing_review_coverage_and_stale_candidate_hash_never_pass(self):
         for bad in ({'covered_occurrence_ids': ['occ-000', 'occ-001']}, {'candidate_sha256': 'stale'}, {'covered_line_ids': ['a']}):
             with self.subTest(bad=bad):
