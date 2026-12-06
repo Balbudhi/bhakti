@@ -3,25 +3,27 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const RealQueue=require('../assets/queue.js');
 const source=fs.readFileSync(require.resolve('../assets/app.js'),'utf8');
-const songs=['a','b','c'].map((slug,i)=>({slug,queueId:String(i),queueNumber:i,audioSources:[]}));
+const songs=['a','b','c'].map((slug,i)=>({slug,queueId:String(i),queueNumber:i,audioSources:[{src:`https://media.example/${slug}.m4a`,type:"audio/mp4"}]}));
 const sharedState=RealQueue.create({mode:'shuffle',items:[songs[2],songs[0],songs[1]],currentIndex:1,sessionId:'shared'});
-function setup({sourceAudio=false}={}) {
+function setup({sourceAudio=false,staleAudio=false}={}) {
  let resolve,reject;
  const pending=new Promise((a,b)=>{resolve=a;reject=b;});
  const urls=[],messages=[],selected=[],shown=[];
+ let sources=sourceAudio?[{src:staleAudio?"https://example.org/songs/c/audio.m4a":songs[2].audioSources[0].src,type:"audio/mp4"}]:[];
  const context=vm.createContext({URL,AbortController,console,
   Queue:{...RealQueue,parseRecipe:()=>({editionId:1}),fromRecipe:()=>sharedState},
-  window:{BHAKTI_SHUFFLE_CLIENT:{replay:()=>pending}},location:{href:'https://example.org/songs/c/?queue=BQABB1vNFQ'},
+  window:{BHAKTI_SHUFFLE_CLIENT:{replay:()=>pending}},location:{href:'https://example.org/songs/c/?queue=BQABB1vNFQ',origin:'https://example.org'},songPath:slug=>`/songs/${slug}/`,
   sessionStorage:{getItem:()=>null},SESSION_KEY:'x',byQueueId:new Map(songs.map(x=>[x.queueId,x])),bySlug:new Map(songs.map(x=>[x.slug,x])),
   queueState:null,currentSong:null,view:'song',pathSlug:()=> 'c',newSessionId:()=> 'new',
   sharedReplayRequest:null,unresolvedPlaylist:null,shuffleRequest:null,systemMedia:null,queueSheet:{hidden:true},
-  persistQueue(){},showStatus:x=>messages.push(x),audio:{querySelector:()=>sourceAudio?{}:null,dataset:{}},
-  selectAudioSong:x=>selected.push(x),player:{hidden:true},document:{body:{classList:{add(){}}}},
+  persistQueue(){},hideStatus(){},showStatus:x=>messages.push(x),audio:{querySelector:()=>sources[0]||null,querySelectorAll:()=>sources,dataset:{}},
+  selectAudioSong:x=>{selected.push(x);sources=x.audioSources;},player:{hidden:true},document:{body:{classList:{add(){}}}},
   renderQueuePill(){},updateViewToggle(){},replaceHistoryMarker:()=>urls.push(context.queueState),
   requestAnimationFrame(){},setPlayerHeight(){},hidePlayer(){},showSong:slug=>shown.push(slug),
  });
  vm.runInContext(source.slice(source.indexOf('  const cancelShuffle ='),source.indexOf('  const runShuffle =')),context);
  vm.runInContext(source.slice(source.indexOf('  const setQueueState ='),source.indexOf('  const resolvedSources =')),context);
+ vm.runInContext(source.slice(source.indexOf('  const resolvedSources ='),source.indexOf('  const attemptPlay =')),context);
  vm.runInContext(source.slice(source.indexOf('  const initializeState ='),source.indexOf('  document.addEventListener("bhakti:add-to-queue"')),context);
  return {context,urls,messages,selected,shown,resolve,reject,start:()=>vm.runInContext('initializeState()',context)};
 }
@@ -84,6 +86,17 @@ function installNavigation(test) {
  playing.resolve({plan:{},replayed:{}});await playBoot;
  assert.equal(playing.context.queueState,userPlayback);
  assert.deepEqual(playing.selected,[],'late replay must not select/reset already playing media');
+ // A fresh direct entry with stale HTML sources must use the reviewed
+ // catalogue before asynchronous playlist work yields to a user Play gesture.
+ const outdated=setup({sourceAudio:true,staleAudio:true});
+ outdated.context.location.href='https://example.org/songs/c/';
+ await outdated.start();
+ assert.equal(outdated.selected.length,1,'Stale initial HTML sources are replaced exactly once');
+ assert.equal(outdated.selected[0].audioSources[0].src,'https://media.example/c.m4a');
+ const valid=setup({sourceAudio:true});
+ valid.context.location.href='https://example.org/songs/c/';
+ await valid.start();
+ assert.deepEqual(valid.selected,[],'Matching initial sources preserve native preload/playback');
  // Back/Forward retains the listening session, so its old URL must be updated
  // to that session's actual queue without adding another history entry.
  const historyWrites=[];

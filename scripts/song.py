@@ -636,7 +636,7 @@ def release(slugs):
     for slug in slugs:
         if (WORK / slug / "song.txt").is_file():
             build(slug)
-        else:  # edited by hand: refresh only the credits and descriptions on its page
+        else:  # edited by hand: refresh generated metadata and listener sources
             folder = ROOT / "songs" / slug
             page, fresh_page = (folder / "index.html").read_text(), pipeline.page_html(pipeline.load_song_meta(folder), slug)
             for pattern in (r'^      <div class="song-meta">.*$', r'^  <meta name="description".*$',
@@ -644,6 +644,20 @@ def release(slugs):
                 old, now = (re.search(pattern, text, re.M) for text in (page, fresh_page))
                 if old and now:
                     page = page[:old.start()] + now[0] + page[old.end():]
+            audio_pattern = r'<audio\b(?=[^>]*\bid=[\"\']songAudio[\"\'])[^>]*>(.*?)</audio\s*>'
+            old, now = (re.search(audio_pattern, text, re.S | re.I) for text in (page, fresh_page))
+            if old and now:
+                source_pattern = r'<source\b[^>]*>'
+                sources = ''.join(re.findall(source_pattern, now[1], re.I))
+                children = old[1]
+                previous = list(re.finditer(source_pattern, children, re.I))
+                # Preserve audio attributes, fallback content and other children.
+                # Only source elements follow the current generated URL/type order.
+                for index, element in reversed(list(enumerate(previous))):
+                    children = children[:element.start()] + (sources if index == 0 else '') + children[element.end():]
+                if not previous:
+                    children = sources + children
+                page = page[:old.start(1)] + children + page[old.end(1):]
             (folder / "index.html").write_text(page)
         assess(slug)
     pipeline.write_catalogue()

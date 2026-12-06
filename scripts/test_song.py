@@ -104,6 +104,56 @@ order: a
 
 
 class ReleaseReviewStatus(unittest.TestCase):
+    def test_release_refreshes_audio_sources_and_preserves_other_page_and_reader_bytes(self):
+        import bhakti_pipeline
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'data').mkdir()
+            target = root / 'songs/existing'
+            target.mkdir(parents=True)
+            sources = [
+                {'src': 'https://media.example/current.webm?a=1&b=2', 'type': 'audio/webm; codecs=opus'},
+                {'src': 'https://media.example/current.m4a', 'type': 'audio/mp4'},
+            ]
+            meta = {'title': 'Existing reader', 'audioSources': sources}
+            (root / 'data/media.json').write_text(json.dumps({'songs': {'existing': sources}}))
+            reader = target / 'data.js'
+            reader.write_text('window.SONG_META = ' + json.dumps(meta) + ';\n// Preserve reader.\n')
+            audio = target / 'audio.m4a'
+            audio.write_bytes(b'preserve original media bytes')
+            reader_before, audio_before = reader.read_bytes(), audio.read_bytes()
+            current_sources = ('<source src="https://media.example/current.webm?a=1&amp;b=2" '
+                               'type="audio/webm; codecs=opus">'
+                               '<source src="https://media.example/current.m4a" type="audio/mp4">')
+            with patch.object(song, 'ROOT', root), patch.object(song, 'WORK', root / 'work'), \
+                 patch.object(bhakti_pipeline, 'ROOT', root), \
+                 patch.object(song, 'assess'), patch.object(song, 'check'), \
+                 patch.object(bhakti_pipeline, 'write_catalogue'):
+                generated = bhakti_pipeline.page_html(meta, 'existing')
+                standard_audio = '<audio id="songAudio" preload="metadata">' + current_sources + '</audio>'
+                preserved_open = '<audio class="owner-player" id=\'songAudio\' preload="none" data-owner="keep">'
+                track = '<track kind="captions" src="captions.vtt">'
+                for old_sources in [
+                    '<source src="audio.m4a" type="audio/mp4">',
+                    '<source src="audio.webm" type="audio/webm">' + track +
+                    '<source src="audio.m4a" type="audio/mp4">',
+                ]:
+                    with self.subTest(old_sources=old_sources):
+                        old_audio = preserved_open + 'fallback before' + old_sources + 'fallback after</audio>'
+                        page = generated.replace(standard_audio, old_audio)
+                        self.assertIn(old_audio, page)
+                        (target / 'index.html').write_text(page)
+                        expected_audio = (preserved_open + 'fallback before' + current_sources +
+                                          (track if track in old_sources else '') + 'fallback after</audio>')
+                        song.release(['existing'])
+                        self.assertEqual((target / 'index.html').read_text(),
+                                         page.replace(old_audio, expected_audio))
+                        self.assertEqual(reader.read_bytes(), reader_before)
+                        self.assertEqual(audio.read_bytes(), audio_before)
+                        song.release(['existing'])
+                        self.assertEqual((target / 'index.html').read_text(),
+                                         page.replace(old_audio, expected_audio))
+
     def test_release_does_not_certify_or_rebind_translation_review(self):
         # Release mechanics cannot establish that changed English was reviewed.
         import bhakti_pipeline
