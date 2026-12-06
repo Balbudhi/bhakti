@@ -28,6 +28,21 @@ def witnessed_artifact():
 
 
 class BoundaryEvidenceContract(unittest.TestCase):
+    def test_keep_endpoint_accepts_prompt_millisecond_rounding_only(self):
+        packet = witnessed_artifact()
+        packet['duration'] = 72.121995
+        for edge in ('start', 'end'):
+            row = packet[edge]
+            row.update(clip_start=0., clip_end=72.121995)
+            row.pop('verification', None)
+            row['response']['packet'].update(decision='keep', relationship='attached_to_work',
+                boundary=0. if edge == 'start' else 72.122)
+        self.assertEqual(pipeline.normalize_trim_artifact(packet)['validation_errors'], [])
+        packet['end']['response']['packet']['boundary'] = 72.13
+        self.assertTrue(pipeline.normalize_trim_artifact(packet)['validation_errors'])
+        packet['end']['response']['packet'].update(decision='trim', relationship='unrelated', boundary=72.122)
+        self.assertIn('end boundary is outside the observed clip', pipeline.normalize_trim_artifact(packet)['validation_errors'])
+
     def test_evidenced_independent_cut_is_accepted(self):
         result = pipeline.normalize_trim_artifact(witnessed_artifact())
         self.assertEqual(result['trim_end'], 990.)

@@ -20,6 +20,7 @@ import tempfile
 from urllib.parse import quote, unquote
 
 from bhakti_model_routes import atomic_json
+from bhakti_pipeline import listener_audio_sources, read_packet
 
 from bhakti_boundary_timebase import (boundary_transaction, boundary_snapshot,
     require_boundary_snapshot, require_completed_boundary_transaction)
@@ -27,15 +28,13 @@ from bhakti_boundary_timebase import (boundary_transaction, boundary_snapshot,
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "media.json"
-PREFERRED = (".webm", ".ogg", ".flac", ".wav", ".mp3", ".m4a")
-MIME_TYPES = {
-    ".webm": "audio/webm; codecs=opus",
-    ".ogg": "audio/ogg; codecs=opus",
-    ".flac": "audio/flac",
-    ".wav": "audio/wav",
-    ".mp3": "audio/mpeg",
-    ".m4a": "audio/mp4",
-}
+
+
+# Legacy releases retain their established source order. New acquisition
+# receipts, when present, supply stronger byte-bound original/derivative order.
+LEGACY_AUDIO_TYPES = {'.webm':'audio/webm; codecs=opus', '.ogg':'audio/ogg; codecs=opus',
+                      '.opus':'audio/ogg; codecs=opus', '.flac':'audio/flac', '.wav':'audio/wav',
+                      '.mp3':'audio/mpeg', '.m4a':'audio/mp4'}
 
 
 def command(*parts: str, capture: bool = False) -> str:
@@ -67,11 +66,14 @@ def local_audio(selected_slugs: set[str] | None = None) -> dict[str, list[tuple[
             continue
         if selected_slugs is not None and directory.name not in selected_slugs:
             continue
-        sources = []
-        for suffix in PREFERRED:
-            path = directory / f"audio{suffix}"
-            if path.is_file():
-                sources.append((path, f"{directory.name}{suffix}", MIME_TYPES[suffix]))
+        receipt = read_packet(directory/'.transcription/source.json') or {}
+        if 'native_audio' in receipt or 'supplied_audio' in receipt:
+            rows = listener_audio_sources(directory)
+        else:
+            rows = [{'src':'audio'+suffix, 'type':mime} for suffix,mime in LEGACY_AUDIO_TYPES.items()
+                    if (directory/('audio'+suffix)).is_file()]
+        sources = [(directory/row['src'], f"{directory.name}{Path(row['src']).suffix}", row['type'])
+                   for row in rows]
         if sources:
             songs[directory.name] = sources
     return songs
@@ -120,7 +122,8 @@ def publish_locked(args, selected, directories) -> int:
         if missing:
             raise SystemExit(f"selected songs lack listener audio: {', '.join(missing)}")
     snapshots = {directory: boundary_snapshot(directory,
-        [directory / name for name in ('data.js', 'index.html')]
+        [directory / name for name in ('data.js', 'index.html', '.transcription/source.json', '.transcription/trim-originals.json')]
+        + list((directory/'.transcription/original-audio').glob('*'))
         + [path for path, _, _ in local.get(directory.name, [])]) for directory in directories}
     def check_inputs():
         current = sorted(directory.resolve() for directory in (ROOT / 'songs').iterdir()

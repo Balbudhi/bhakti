@@ -321,6 +321,11 @@ def compile_song(slug):
 # -- draft and align ---------------------------------------------------------------------------
 
 def listener(slug):
+    import bhakti_pipeline as pipeline
+    for folder in dict.fromkeys((ROOT / "songs" / slug, MAIN / "songs" / slug)):
+        source = pipeline.read_packet(folder / ".transcription/source.json") or {}
+        if "native_audio" in source or "supplied_audio" in source:
+            return folder / pipeline.listener_audio_sources(folder)[0]["src"]
     found = [p for ext in (".webm", ".opus", ".ogg", ".flac", ".wav", ".mp3", ".m4a")
              for p in [ROOT / "songs" / slug / f"audio{ext}", MAIN / "songs" / slug / f"audio{ext}"] if p.is_file()]
     if found:
@@ -431,8 +436,8 @@ def build(slug):
     end = round(probe(listener(slug))[0], 3)
     times = [{"start": a, "end": b} for a, b in zip(starts, starts[1:] + [end])]
     media = json.loads((ROOT / "data" / "media.json").read_text())["songs"].get(slug)
-    meta["audioSources"] = [{"src": m["src"], "type": m["type"]} for m in media] if media else [
-        {"src": listener(slug).name, "type": "audio/mp4"}]
+    meta["audioSources"] = ([{"src": m["src"], "type": m["type"]} for m in media] if media
+                            else pipeline.listener_audio_sources(listener(slug).parent))
     meta.update({"timingStatus": "start-only-reviewed", "translationStatus": "gloss-derived literal", "sourceStatus": "reviewed"})
     folder = ROOT / "songs" / slug
     folder.mkdir(parents=True, exist_ok=True)
@@ -518,17 +523,21 @@ def retag(slugs):
         source, page = source_bytes.decode('utf-8'), page_bytes.decode('utf-8')
         reader = profiles.parse_javascript_sources({slug: source})[slug]
         prior_meta = copy.deepcopy(reader['SONG_META'])
-        reviewed_meta = copy.deepcopy(prior_meta)
-        apply_reviewed_subject_tags(reviewed_meta, slug, reader['SONG_LINES'], reader['SONG_SEQUENCE'], root=ROOT)
-        # This operation changes public tags only, not a reviewed subtitle or text.
-        reader['SONG_META']['subjectTags'] = reviewed_meta.get('subjectTags', [])
         queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
         stored = reviews['profiles'].get(queue_id, {})
         record = copy.deepcopy(stored)
         semantic = record.get('semantic', {})
+        prior_tags = semantic.get('subjectTagRevision', {}).get('priorTags', prior_meta.get('subjectTags', []))
+        reviewed_meta = copy.deepcopy(prior_meta)
+        # Reapply the complete current registry to the assessed tag order.
+        # Starting with an earlier amendment would retain its derived umbrellas
+        # before new additions or append a restored original tag in the wrong place.
+        reviewed_meta['subjectTags'] = copy.deepcopy(prior_tags)
+        apply_reviewed_subject_tags(reviewed_meta, slug, reader['SONG_LINES'], reader['SONG_SEQUENCE'], root=ROOT)
+        # This operation changes public tags only, not a reviewed subtitle or text.
+        reader['SONG_META']['subjectTags'] = reviewed_meta.get('subjectTags', [])
         if (prior_meta.get('subjectTags', []) != reader['SONG_META']['subjectTags']
                 or 'subjectTagRevision' in semantic):
-            prior_tags = semantic.get('subjectTagRevision', {}).get('priorTags', prior_meta.get('subjectTags', []))
             record['semantic'] = profiles.reviewed_retag_semantic(
                 ROOT, slug, reader, stored, prior_tags=prior_tags)
         media_hash = profiles.recording_sha256(ROOT, slug, reader)
