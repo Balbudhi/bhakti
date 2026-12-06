@@ -105,12 +105,17 @@
         <p class="hint">Approximate. Each device counts once a day, and once in the totals above. Cleared or private browsing looks new. Days follow New York time. Places are estimated from the network and can be off by a city or more. The counter keeps no addresses. <a href="https://db-ip.com" rel="noreferrer">IP Geolocation by DB-IP</a>.</p>
       </section>
       <section id="analytics" class="analytics" aria-labelledby="analytics-heading">
-        <h2 id="analytics-heading">Library breakdown</h2>
+        <div class="section-heading">
+          <h2 id="analytics-heading">Library breakdown</h2>
+          <button id="refresh-catalogue" type="button" class="text-action" aria-label="Refresh library breakdown">Refresh</button>
+        </div>
         <p id="analytics-status" class="hint" role="status" aria-live="polite"></p>
-        <p class="hint">Each bar shows the percentage of songs with that label. Songs may have several languages or subjects, so percentages can add up to more than 100%. Every bar uses the same 0–100% scale.</p>
-        <div class="breakdown-columns">
-          <section aria-labelledby="language-heading"><h3 id="language-heading">Languages</h3><div id="language-chart"></div></section>
-          <section aria-labelledby="subject-heading"><h3 id="subject-heading">Subjects</h3><div id="subject-chart"></div></section>
+        <div id="analytics-detail" hidden>
+          <p class="hint">Share of all songs, on a 0–100% scale. Songs can have several languages or subjects, so percentages may add up to more than 100%.</p>
+          <div class="breakdown-columns">
+            <section aria-labelledby="language-heading"><h3 id="language-heading">Languages</h3><div id="language-chart"></div></section>
+            <section aria-labelledby="subject-heading"><h3 id="subject-heading">Subjects</h3><div id="subject-chart"></div></section>
+          </div>
         </div>
       </section>
       <footer>

@@ -25,6 +25,7 @@ class Element {
 }
 const ids = ['heading', 'auth', 'sign-in', 'setup', 'setup-form', 'setup-code', 'create-passkey', 'inbox', 'request-form', 'request-text', 'request-file', 'import-file', 'submit-request', 'byte-count', 'requests', 'load-more', 'refresh-requests', 'sign-out', 'status', 'pending-heading', 'completed-heading', 'completed-history', 'completed-requests', 'load-completed', 'analytics', 'analytics-status', 'language-chart', 'subject-chart', 'queue-section',
   'visitors', 'visitors-heading', 'visitors-status', 'visitor-detail', 'visitor-glance', 'visitor-points', 'figure-visitors', 'figure-first', 'figure-today', 'figure-countries', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
+ids.push('refresh-catalogue', 'analytics-detail');
 const response = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 const bytes = (...values) => Uint8Array.from(values).buffer;
 const assertion = () => ({ id: 'AQI', rawId: bytes(1, 2), type: 'public-key', authenticatorAttachment: 'cross-platform', response: { clientDataJSON: bytes(3, 4), authenticatorData: bytes(5, 6), signature: bytes(7, 8), userHandle: null }, getClientExtensionResults: () => ({}) });
@@ -229,6 +230,49 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.doesNotMatch(collect(f.elements['language-chart']),/Other/);
     assert.equal(f.elements['language-chart'].children[0].children.length,9);
     for(let i=0;i<9;i++) assert.ok(collect(f.elements['language-chart']).includes('Label '+i));
+  }
+  {
+    let resolveCatalogue;
+    let phase = 'failed';
+    const f = await fixture({authenticated:true, handler:call => {
+      if (call.url !== '/api/catalogue') return;
+      if (phase === 'failed') return response({},503);
+      if (phase === 'empty') return response({songs:[],fetchedAt:'2026-12-06T20:00:00Z'});
+      return new Promise(resolve => { resolveCatalogue = resolve; });
+    }});
+    assert.equal(f.elements['analytics-detail'].hidden,true);
+    phase = 'loading';
+    const button = f.elements['refresh-catalogue'];
+    f.env.document.body = new Element('body');
+    f.env.document.activeElement = button;
+    Object.defineProperty(button, 'disabled', {
+      get() { return this._disabled; },
+      set(value) {
+        this._disabled = value;
+        if (value && f.env.document.activeElement === this) f.env.document.activeElement = f.env.document.body;
+      },
+    });
+    const before = f.requests.length;
+    const refresh = f.elements['refresh-catalogue'].emit('click');
+    assert.equal(f.elements['refresh-catalogue'].disabled,true);
+    assert.equal(f.elements['analytics-detail'].hidden,true);
+    assert.match(f.elements['analytics-status'].textContent,/Loading/);
+    await f.elements['refresh-catalogue'].emit('click');
+    assert.deepEqual(f.requests.slice(before).map(r=>r.url),['/api/catalogue']);
+    resolveCatalogue(response({songs:[{slug:'one',languageTags:['Hindi'],subjectTags:['Rāma']}],fetchedAt:'2026-12-06T20:00:00Z'}));
+    await refresh;
+    assert.equal(f.elements['analytics-detail'].hidden,false);
+    assert.match(collect(f.elements['language-chart']),/1 song · 100.0%/);
+    assert.equal(f.elements['refresh-catalogue'].disabled,false);
+    assert.equal(button.focused,true,'keyboard focus returns after disabling Refresh');
+    phase = 'failed';
+    await f.elements['refresh-catalogue'].emit('click');
+    assert.equal(f.elements['analytics-detail'].hidden,true);
+    assert.equal(f.elements['language-chart'].children.length,0);
+    phase = 'empty';
+    await f.elements['refresh-catalogue'].emit('click');
+    assert.equal(f.elements['analytics-detail'].hidden,true);
+    assert.match(f.elements['analytics-status'].textContent,/No songs/);
   }
   const queued = {id:'request-id', text:'two songs\nhttps://example.test', status:'queued', createdAt:'2026-01-01T00:00:00Z'};
   const completed = {...queued, status:'completed', completedAt:'2026-11-15T00:00:00Z'};

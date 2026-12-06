@@ -103,7 +103,7 @@ export async function mountOwner(env) {
   const doc = env.document;
   const element = id => doc.getElementById(id);
   let setupView = /^\/setup\/?$/.test(env.location.pathname);
-  const controls = ['sign-in', 'setup-code', 'create-passkey', 'request-text', 'request-file', 'import-file', 'submit-request', 'refresh-requests', 'load-more', 'load-completed', 'sign-out'];
+  const controls = ['sign-in', 'setup-code', 'create-passkey', 'request-text', 'request-file', 'import-file', 'submit-request', 'refresh-requests', 'refresh-catalogue', 'load-more', 'load-completed', 'sign-out'];
   let csrfToken = '';
   let busy = false;
   // Draft is the exact original file text until an input event edits it. Textarea
@@ -136,6 +136,7 @@ export async function mountOwner(env) {
     element('language-chart').replaceChildren();
     element('subject-chart').replaceChildren();
     element('analytics-status').textContent = '';
+    element('analytics-detail').hidden = true;
     visitorLoad++;
     clearVisitors();
     element('visitors-status').textContent = '';
@@ -264,6 +265,7 @@ export async function mountOwner(env) {
     element(target).replaceChildren(list);
   }
   async function refreshCatalogue() {
+    element('analytics-detail').hidden = true;
     element('analytics-status').textContent = 'Loading the public library…';
     try {
       const data = await api('/api/catalogue', undefined, true);
@@ -275,7 +277,9 @@ export async function mountOwner(env) {
       if (!csrfToken) return;
       renderBreakdown('language-chart', catalogueBreakdown(data.songs, 'languageTags'));
       renderBreakdown('subject-chart', catalogueBreakdown(data.songs, 'subjectTags'));
-      element('analytics-status').textContent = `${data.songs.length} song${data.songs.length === 1 ? '' : 's'} · Checked ${formattedDate(data.fetchedAt)}`;
+      element('analytics-detail').hidden = data.songs.length === 0;
+      const count = data.songs.length ? plural(data.songs.length, 'song') : 'No songs in the public library yet';
+      element('analytics-status').textContent = `${count} · Checked ${formattedDate(data.fetchedAt)}`;
     } catch (error) {
       element('language-chart').replaceChildren(); element('subject-chart').replaceChildren();
       if (csrfToken) element('analytics-status').textContent = 'Catalogue unavailable. Use Refresh to try again.';
@@ -493,6 +497,19 @@ export async function mountOwner(env) {
     setBusy(true);
     try { status(''); await refreshDashboard(); } catch (error) { status(errorMessage(error)); }
     finally { setBusy(false); }
+  });
+  element('refresh-catalogue').addEventListener('click', async () => {
+    if (busy || !csrfToken) return;
+    const button = element('refresh-catalogue');
+    const hadFocus = doc.activeElement === button;
+    setBusy(true);
+    try { await refreshCatalogue(); }
+    finally {
+      setBusy(false);
+      // Disabling a focused button drops focus in WebKit. Restore it unless
+      // the user has moved elsewhere or the session expired during the fetch.
+      if (hadFocus && csrfToken && doc.activeElement === doc.body) button.focus({ preventScroll: true });
+    }
   });
   element('sign-out').addEventListener('click', async () => {
     if (busy) return;
