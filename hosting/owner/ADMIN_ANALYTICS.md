@@ -12,7 +12,7 @@ Loading hides previous figures; failure and an empty catalogue hide both chart
 headings and the chart explanation. Failure never reports zero songs. The action
 shares the page's busy guard, remains keyboard accessible, and preserves focus.
 
-Verification (2026-12-06): the old parser fails the current-producer and revision
+Earlier loader repair (2026-12-06): the old parser fails the current-producer and revision
 regressions; the repaired Go race suite, owner UI tests and 13 deployment tests
 pass. An isolated authenticated handler test on the hosting server fetched all
 384 live songs without touching owner state. In-app Browser checks used the
@@ -23,15 +23,56 @@ not exercised. The owner service was activated with hash verification and passed
 HTTPS/access checks. Contract, subject and shuffle checks pass; six existing
 audio-trim evidence failures remain outside this owner-only change.
 
-The authenticated owner page shows the current public catalogue as two sorted horizontal bar lists and a pending request list. Each distinct languageTags or subjectTags label is counted once per song; missing labels count as Unspecified. Each bar shows its actual song count and percentage of all songs. Multilingual and multi-tag songs count in every applicable category, so percentages can sum above 100%. All categories stay visible, including small categories; no Other grouping or fractional allocation. Bars use the same zero-to-100% scale, cream ink on the existing red ground, visible category labels/counts/percentages, and accessible text independent of the bar. Fetch date/count are explicit; catalogue loading failure must not affect requests or imply zero songs. No new dependencies.
+The library overview is a permanent subject-by-language matrix: the 10 most
+frequent subjects × 6 most frequent languages. The owner rejected both the long
+ranked lists and the overview/expanded mode switch. Scope is explicitly labelled.
+A separate “All languages and subjects” disclosure exposes every catalogue label
+in a scrollable matrix with sticky headings; opening it leaves the overview intact.
+All songs remain accessible through the All songs heading. No internal scrollbar
+or clipped fixed height is allowed in the overview or song results; both use
+normal page flow.
+
+Axis totals count the entire catalogue. Each cell counts distinct songs carrying
+both labels; missing labels are Unspecified. Counts overlap and must not be summed
+to the catalogue total. Fixed count bands (0, 1–5, 6–20, 21–50, 51+) communicate
+absolute coverage, not each language's relative preference. Exact counts remain
+visible. Separate label and total elements provide a clear typographic hierarchy.
+
+Selecting a cell, row total, or column total reveals every matching song and a
+percentage of the whole library. There is no Show more control or pagination.
+Refresh resets selection; failure/sign-out clear the matrix and details. Native
+headers, one tab stop per matrix, and arrow/Home/End navigation remain. The
+390px layout fits six 44px-wide cells plus row labels without horizontal scroll.
+Narrower phones compress cells, retaining 44px height. Larger layouts show song
+results in two columns; phones use one. No new dependencies.
+
+Design sources: the owner's 15.279 reading, Michael Alley's *Rethinking the Design
+of Presentation Slides: The Assertion-Evidence Structure*, pp. 2–4, argues for
+message-led visual evidence and making relationships visible. This is a slide
+reading, not proof of a particular dashboard chart. MIT 6.894's interactive
+visualization assignment recommends a focused question, dynamic queries and
+details on demand: https://vis.csail.mit.edu/classes/6.894/A4.html.
+The matrix is our application to overlapping catalogue labels. A pie/treemap
+would falsely partition overlapping memberships; linked bars retain the long-list
+form the owner rejected. The matrix trades precision of shading for compact
+simultaneous comparison; printed counts supply precision.
+
+Implementation order: independently test intersections/deduplication/empty labels
+and selection; implement the matrix and detail rendering; verify real catalogue,
+responsive scrolling, keyboard selection and retry; then deploy the owner service.
 
 Pending means server status queued. Completed requests are retained in a collapsed history. Counters count requests, never inferred songs. A pending request has an explicit Mark completed action. POST /api/requests/complete sends its existing ID with the session CSRF token. Only an exact matching receipt (id/text/createdAt, completed status and valid completedAt) changes local state. Transport or malformed response leaves it pending and retryable. A confirmed completion remains completed if a later refresh fails. The removed control moves focus to the pending heading. Dynamic actions respect the existing busy guard. Session expiry clears private request DOM. Existing add-request retry may return completed; accept it without reopening, preserving a newer draft.
 
-Backend owner R supplies completion endpoint/schema and authenticated fixed-public-URL catalogue endpoint; frontend B owns web files and scripts/test_owner_ui.js. G reviews spec/tests before implementation, then final code. First establish independently derived denominator and request transitions in the existing DOM harness; next pure breakdown + safe bar/text rendering; then completion/history UI and integrated backend tests. Root alone deploys and performs browser/live checks. No queue entries are auto-completed from titles, catalogue counts or this UI change.
+Verification of matrix replacement (2026-12-06): intersection/deduplication,
+Unspecified, zero cells, exact subset links, safe labels, loading, retry, sign-out
+and unpaginated results pass in the owner UI tests. In-app Browser verified the
+permanent overview at 320px, 390px and desktop without horizontal document
+overflow or internal overview/song-list scrollbars, all 47 songs for Rāma/Hindi,
+and all 384 songs via All songs. The full disclosure exposes all 18 languages and
+46 subjects; Kannada selects 23 songs, and keyboard navigation reaches the final
+Varuṇa/Sahaskritī cell. Numeric totals and names render separately. Backend and deployment
+tests pass. Physical phone input and the owner's passkey session were not exercised.
 
-Tests: five-song overlapping/deduplicated/empty-label fixture; empty catalogue; every category retained; malicious labels as text; unauthenticated no catalogue read; pending/completed partition; completed add replay; complete CSRF + exact receipt; ambiguous failure/same-ID retry; malformed receipt; confirmed completion then failed refresh; busy double click; expired-session clearing. Existing auth/import/exact-draft tests remain in force. Real HTTP storage/auth tests are backend-owned; this harness only certifies shipped client behavior.
-
-Research rationale: Heer and Bostock, CHI 2010, experiment 1A (pp. 3–4) found common-scale position judgments more accurate than length, angle, or area judgments. Aligned horizontal bars make the endpoints comparable on a shared baseline and retain readable category text on mobile. This supports the chosen display without claiming that their experiment proved length superior to angle. https://hci.stanford.edu/publications/2010/crowd-perception/heer-chi2010.pdf
 
 
 # Visitors

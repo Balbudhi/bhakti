@@ -170,3 +170,73 @@ h3 { font-size: 14px; font-weight: 400; margin: 14px 0 20px; }
 .breakdown-value { color: var(--muted); font-size: 11px; flex-shrink: 0; font-variant-numeric: tabular-nums; }
 .breakdown-list svg { display: block; width: 100%; height: 6px; margin-top: 7px; border-left: 1px solid var(--line); background: rgba(244, 234, 208, .08); }
 @media (max-width: 700px) { .breakdown-columns { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+
+/* Permanent overview: ordinary page flow, no nested scroll region. */
+.matrix-intro { font-size: 18px; margin: 24px 0 4px; }
+#matrix-help { margin-bottom: 18px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.matrix-legend { display: flex; align-items: center; gap: 3px; margin: 0 0 18px; font-size: 10px; font-variant-numeric: tabular-nums; }
+.matrix-legend > span { min-width: 38px; padding: 4px 7px; text-align: center; }
+.matrix-legend > span:first-child { min-width: 0; padding-left: 0; padding-right: 10px; color: var(--muted); }
+.heat-0 { background: transparent; color: var(--muted); }
+.heat-1 { background: rgba(244, 234, 208, .08); color: var(--ink); }
+.heat-2 { background: rgba(244, 234, 208, .22); color: var(--ink); }
+.heat-3 { background: rgba(244, 234, 208, .65); color: var(--paper); }
+.heat-4 { background: var(--ink); color: var(--paper); }
+.library-matrix-table { border-collapse: separate; border-spacing: 2px; width: 100%; table-layout: fixed; font-variant-numeric: tabular-nums; }
+.library-matrix-table th, .library-matrix-table td { padding: 0; font-weight: 400; }
+.library-matrix-table th:first-child { width: 160px; text-align: left; }
+.library-matrix-table button { display: block; width: 100%; min-width: 44px; min-height: 44px; padding: 8px 4px; border: 1px solid transparent; border-radius: 2px; font-size: 13px; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.library-matrix-table th button { background: transparent; color: var(--ink); }
+.library-matrix-table thead th { vertical-align: bottom; padding-bottom: 10px; }
+.library-matrix-table thead button { padding: 8px 0; }
+.matrix-label { display: block; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+.matrix-total { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.library-matrix-table tbody th button { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 16px 10px 0; text-align: left; }
+.library-matrix-table tbody .matrix-total { margin: 0; }
+.library-matrix-table thead th:first-child button { text-align: left; }
+.library-matrix-table thead th:first-child .matrix-total { font-size: 22px; color: var(--ink); margin-top: 0; }
+.library-matrix-table button[aria-pressed="true"] { border-color: var(--ink); }
+.library-matrix-table .heat-3[aria-pressed="true"], .library-matrix-table .heat-4[aria-pressed="true"] { border-color: var(--paper); }
+.library-matrix-table button:focus-visible { outline: 2px solid var(--ink); outline-offset: -3px; }
+.library-matrix-table .heat-3:focus-visible, .library-matrix-table .heat-4:focus-visible { outline-color: var(--paper); }
+.library-matrix-table button.heat-3, .library-matrix-table button.heat-4 { color: var(--paper); }
+.matrix-summary { margin: 14px 0 4px; }
+.matrix-note { margin-bottom: 0; }
+.matrix-selection { border-top: 1px solid var(--line); margin-top: 26px; padding-top: 20px; }
+.matrix-result-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: 20px; row-gap: 4px; margin-bottom: 12px; }
+.matrix-selection h3 { margin: 0; font: 400 26px/1.25 "Cormorant Garamond", Georgia, serif; }
+#matrix-selection-count { margin: 0; }
+.matrix-selection ul { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+.matrix-selection li { border-bottom: 1px solid rgba(244, 234, 208, .12); }
+.matrix-selection li a { display: flex; align-items: center; min-height: 44px; padding: 11px 0; font-size: 13px; overflow-wrap: anywhere; text-decoration: none; }
+@media (max-width: 700px) {
+  .library-matrix-table th:first-child { width: 70px; }
+  .library-matrix-table tbody th button { display: block; padding: 7px 3px 7px 0; }
+  .library-matrix-table .matrix-label { font-size: 11px; }
+  .library-matrix-table tbody .matrix-total { margin-top: 2px; font-size: 10px; }
+  .library-matrix-table button { padding: 6px 1px; font-size: 12px; }
+  .library-matrix-table thead button { padding: 8px 0; }
+  .library-matrix-table thead .matrix-label { font-size: 10px; letter-spacing: -.015em; white-space: nowrap; overflow-wrap: normal; }
+  .library-matrix-table thead .matrix-total { font-size: 10px; }
+  .library-matrix-table thead th:first-child .matrix-total { font-size: 22px; }
+  .matrix-selection ul { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 380px) {
+  .library-matrix-table button { min-width: 0; }
+  .library-matrix-table th:first-child { width: 60px; }
+  .library-matrix-table thead .matrix-label { font-size: 9px; letter-spacing: -.025em; }
+}
+
+.matrix-all-labels { margin-top: 14px; }
+.matrix-all-labels > summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-size: 12px; text-decoration: underline; text-underline-offset: 5px; }
+.matrix-all-labels > p { margin: 4px 0 12px; }
+.matrix-full { max-height: 65vh; overflow: auto; overscroll-behavior: contain; scrollbar-color: var(--line) var(--paper); }
+.matrix-full .library-matrix-table { width: max-content; min-width: 100%; table-layout: auto; }
+.matrix-full .library-matrix-table th:not(:first-child) { min-width: 80px; }
+.matrix-full .library-matrix-table th:first-child { position: sticky; left: 0; z-index: 2; min-width: 170px; background: var(--paper); }
+.matrix-full .library-matrix-table thead th { position: sticky; top: 0; z-index: 3; background: var(--paper); }
+.matrix-full .library-matrix-table thead th:first-child { z-index: 4; }
+.matrix-full .library-matrix-table .matrix-label { font-size: 12px; white-space: normal; }
+.matrix-full .library-matrix-table tbody th button { display: flex; padding: 10px 16px 10px 0; }

@@ -14,7 +14,7 @@ class Element {
   set value(value) { this._value = String(value).replace(/\r\n?/g, '\n'); }
   set innerHTML(_) { throw new Error('Untrusted HTML rendering is forbidden'); }
   addEventListener(type, callback) { (this.listeners[type] ||= []).push(callback); }
-  async emit(type) { for (const callback of this.listeners[type] || []) await callback({ preventDefault() {} }); }
+  async emit(type, event = {}) { for (const callback of this.listeners[type] || []) await callback({ preventDefault() {}, ...event }); }
   append(...children) { this.children.push(...children); }
   after(element) { this.following = element; }
   replaceChildren(...children) { this.children = children; }
@@ -23,13 +23,13 @@ class Element {
   focus() { this.focused = true; }
   click() { return this.emit('click'); }
 }
-const ids = ['heading', 'auth', 'sign-in', 'setup', 'setup-form', 'setup-code', 'create-passkey', 'inbox', 'request-form', 'request-text', 'request-file', 'import-file', 'submit-request', 'byte-count', 'requests', 'load-more', 'refresh-requests', 'sign-out', 'status', 'pending-heading', 'completed-heading', 'completed-history', 'completed-requests', 'load-completed', 'analytics', 'analytics-status', 'language-chart', 'subject-chart', 'queue-section',
+const ids = ['heading', 'auth', 'sign-in', 'setup', 'setup-form', 'setup-code', 'create-passkey', 'inbox', 'request-form', 'request-text', 'request-file', 'import-file', 'submit-request', 'byte-count', 'requests', 'load-more', 'refresh-requests', 'sign-out', 'status', 'pending-heading', 'completed-heading', 'completed-history', 'completed-requests', 'load-completed', 'analytics', 'analytics-status', 'queue-section',
   'visitors', 'visitors-heading', 'visitors-status', 'visitor-detail', 'visitor-glance', 'visitor-points', 'figure-visitors', 'figure-first', 'figure-today', 'figure-countries', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
-ids.push('refresh-catalogue', 'analytics-detail');
+ids.push('refresh-catalogue', 'analytics-detail', 'library-matrix', 'matrix-summary', 'matrix-all', 'matrix-all-labels', 'matrix-all-summary', 'matrix-selection', 'matrix-selection-title', 'matrix-selection-count', 'matrix-songs');
 const response = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 const bytes = (...values) => Uint8Array.from(values).buffer;
 const assertion = () => ({ id: 'AQI', rawId: bytes(1, 2), type: 'public-key', authenticatorAttachment: 'cross-platform', response: { clientDataJSON: bytes(3, 4), authenticatorData: bytes(5, 6), signature: bytes(7, 8), userHandle: null }, getClientExtensionResults: () => ({}) });
-let mountOwner, catalogueBreakdown, projectPlace, validVisitors;
+let mountOwner, catalogueBreakdown, catalogueMatrix, catalogueSubset, projectPlace, validVisitors;
 async function fixture({ setup = false, authenticated = false, getCredential = async () => assertion(), createCredential, handler } = {}) {
   const elements = Object.fromEntries(ids.map(id => [id, new Element()]));
   const requests = [];
@@ -61,7 +61,7 @@ function collect(element) { return [element.textContent, ...element.children.map
 
 (async () => {
   const source = fs.readFileSync(path.join(__dirname, '../hosting/owner/web/owner.js'), 'utf8');
-  ({ mountOwner, catalogueBreakdown, projectPlace, validVisitors } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`));
+  ({ mountOwner, catalogueBreakdown, catalogueMatrix, catalogueSubset, projectPlace, validVisitors } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`));
   {
     const rows = catalogueBreakdown([
       {languageTags:['Hindi','Sanskrit','Hindi']}, {languageTags:['Hindi']},
@@ -213,8 +213,8 @@ function collect(element) { return [element.textContent, ...element.children.map
   }
   {
     const f = await fixture({authenticated:true, handler:call => call.url === '/api/catalogue' ? response({songs:[{slug:'one',languageTags:['<img onerror=bad()>'],subjectTags:[]}],fetchedAt:'2026-11-15T00:00:00Z'}) : undefined});
-    assert.ok(collect(f.elements['language-chart']).includes('<img onerror=bad()>'));
-    assert.ok(collect(f.elements['subject-chart']).includes('Unspecified'));
+    assert.ok(collect(f.elements['library-matrix']).includes('<img onerror=bad()>'));
+    assert.ok(collect(f.elements['library-matrix']).includes('Unspecified'));
     assert.match(f.elements['analytics-status'].textContent,/1 song/);
   }
   {
@@ -227,9 +227,11 @@ function collect(element) { return [element.textContent, ...element.children.map
   {
     const songs=Array.from({length:9},(_,i)=>({slug:'s'+i,languageTags:['Label '+i],subjectTags:[]}));
     const f=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs,fetchedAt:'2026-11-15T00:00:00Z'}):undefined});
-    assert.doesNotMatch(collect(f.elements['language-chart']),/Other/);
-    assert.equal(f.elements['language-chart'].children[0].children.length,9);
-    for(let i=0;i<9;i++) assert.ok(collect(f.elements['language-chart']).includes('Label '+i));
+    assert.doesNotMatch(collect(f.elements['library-matrix']),/Other/);
+    assert.ok(!collect(f.elements['library-matrix']).includes('Label 8'));
+    for(let i=0;i<6;i++) assert.ok(collect(f.elements['library-matrix']).includes('Label '+i));
+    assert.match(f.elements['matrix-summary'].textContent,/6 of 9 languages/);
+    for(let i=0;i<9;i++) assert.ok(collect(f.elements['matrix-all']).includes('Label '+i));
   }
   {
     let resolveCatalogue;
@@ -262,17 +264,73 @@ function collect(element) { return [element.textContent, ...element.children.map
     resolveCatalogue(response({songs:[{slug:'one',languageTags:['Hindi'],subjectTags:['Rāma']}],fetchedAt:'2026-12-06T20:00:00Z'}));
     await refresh;
     assert.equal(f.elements['analytics-detail'].hidden,false);
-    assert.match(collect(f.elements['language-chart']),/1 song · 100.0%/);
+    assert.match(collect(f.elements['library-matrix']),/Hindi/);
     assert.equal(f.elements['refresh-catalogue'].disabled,false);
     assert.equal(button.focused,true,'keyboard focus returns after disabling Refresh');
     phase = 'failed';
     await f.elements['refresh-catalogue'].emit('click');
     assert.equal(f.elements['analytics-detail'].hidden,true);
-    assert.equal(f.elements['language-chart'].children.length,0);
+    assert.equal(f.elements['library-matrix'].children.length,0);
     phase = 'empty';
     await f.elements['refresh-catalogue'].emit('click');
     assert.equal(f.elements['analytics-detail'].hidden,true);
     assert.match(f.elements['analytics-status'].textContent,/No songs/);
+  }
+  {
+    const songs = [
+      {slug:'one',title:'One',languageTags:['Hindi','Hindi'],subjectTags:['Rāma','Śiva']},
+      {slug:'two',title:'Two',languageTags:['Hindi','Tamil'],subjectTags:['Rāma']},
+      {slug:'three',title:'Three',languageTags:['Tamil'],subjectTags:['Śiva']},
+      {slug:'four',title:'Four',languageTags:[],subjectTags:[]},
+    ];
+    const model = catalogueMatrix(songs);
+    const cell = (subject, language) => model.counts[model.subjects.findIndex(x=>x.label===subject)][model.languages.findIndex(x=>x.label===language)];
+    assert.equal(cell('Rāma','Hindi'),2);
+    assert.equal(cell('Śiva','Tamil'),1);
+    assert.equal(cell('Unspecified','Unspecified'),1);
+    assert.equal(cell('Rāma','Unspecified'),0);
+    assert.deepEqual(catalogueSubset(songs,'Hindi','Śiva').map(x=>x.slug),['one']);
+    assert.deepEqual(catalogueSubset(songs,null,'Rāma').map(x=>x.slug),['one','two']);
+    assert.deepEqual(catalogueSubset(songs,'Unspecified',null).map(x=>x.slug),['four']);
+    assert.deepEqual(catalogueMatrix([]),{languages:[],subjects:[],counts:[]});
+    const f=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs,fetchedAt:'2026-12-06T20:00:00Z'}):undefined});
+    const descendants = e => [e,...e.children.flatMap(descendants)];
+    const buttons=descendants(f.elements['library-matrix']).filter(x=>x.tagName==='button');
+    const match=buttons.find(x=>x.attributes['aria-label']==='Rāma · Hindi: 2 songs');
+    await match.emit('click');
+    assert.equal(f.elements['matrix-selection'].hidden,false);
+    assert.match(f.elements['matrix-selection-count'].textContent,/2 of 4 songs · 50.0% of the library/);
+    const links=descendants(f.elements['matrix-songs']).filter(x=>x.tagName==='a');
+    assert.deepEqual(links.map(x=>x.textContent),['One','Two']);
+    assert.equal(links[0].href,'https://bhakti.eeshan.xyz/songs/one/');
+    assert.equal(match.attributes['aria-pressed'],'true');
+    await match.emit('keydown',{key:'ArrowRight'});
+    assert.ok(buttons.some(x=>x!==match && x.focused));
+    await buttons.find(x=>x.attributes['aria-label']==='Rāma · Unspecified: 0 songs').emit('click');
+    assert.match(f.elements['matrix-selection-count'].textContent,/No songs/);
+    assert.equal(f.elements['matrix-songs'].children.length,0);
+    await f.elements['sign-out'].emit('click');
+    assert.equal(f.elements['matrix-selection'].hidden,true);
+    assert.equal(f.elements['library-matrix'].children.length,0);
+  }
+  {
+    const songs=Array.from({length:21},(_,i)=>({slug:'song-'+i,title:'Song '+i,languageTags:['Hindi'],subjectTags:['Rāma']}));
+    const f=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs,fetchedAt:'2026-12-06T20:00:00Z'}):undefined});
+    const all=f.elements['library-matrix'].children[0].children[0].children[0].children[0].children[0];
+    await all.emit('click');
+    assert.equal(f.elements['matrix-songs'].children.length,21,'all matching songs appear without pagination');
+    const source=fs.readFileSync(path.join(__dirname,'../data/songs.js'),'utf8');
+    const catalogue={window:{}}; require('node:vm').runInNewContext(source,catalogue);
+    const real=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs:catalogue.window.BHAKTI_SONGS,fetchedAt:'2026-12-06T20:00:00Z'}):undefined});
+    const languageCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.languageTags.length?song.languageTags:['Unspecified'])).size;
+    const subjectCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.subjectTags.length?song.subjectTags:['Unspecified'])).size;
+    assert.equal(real.elements['matrix-all-summary'].textContent,`All ${languageCount} languages and ${subjectCount} subjects`);
+    assert.equal(real.elements['matrix-all'].children[0].children[1].children.length,subjectCount);
+    const allTable=real.elements['matrix-all'].children[0];
+    const headButtons=allTable.children[0].children[0].children.map(x=>x.children[0]);
+    const kannada=headButtons.find(x=>x.attributes['aria-label'].startsWith('Kannada:'));
+    await kannada.emit('click');
+    assert.equal(real.elements['matrix-songs'].children.length,catalogue.window.BHAKTI_SONGS.filter(song=>song.languageTags.includes('Kannada')).length,'languages beyond the overview are selectable');
   }
   const queued = {id:'request-id', text:'two songs\nhttps://example.test', status:'queued', createdAt:'2026-01-01T00:00:00Z'};
   const completed = {...queued, status:'completed', completedAt:'2026-11-15T00:00:00Z'};
