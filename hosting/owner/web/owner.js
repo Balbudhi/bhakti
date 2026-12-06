@@ -13,6 +13,26 @@ export function catalogueBreakdown(songs, field) {
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
+function songLabels(song, field) {
+  const labels = [...new Set((song[field] || []).filter(label => typeof label === 'string' && label.trim()))];
+  return labels.length ? labels : ['Unspecified'];
+}
+export function catalogueSubset(songs, language, subject) {
+  return songs.filter(song => (!language || songLabels(song, 'languageTags').includes(language)) &&
+    (!subject || songLabels(song, 'subjectTags').includes(subject)));
+}
+export function catalogueMatrix(songs) {
+  const languages = catalogueBreakdown(songs, 'languageTags');
+  const subjects = catalogueBreakdown(songs, 'subjectTags');
+  const columns = new Map(languages.map((row, i) => [row.label, i]));
+  const rows = new Map(subjects.map((row, i) => [row.label, i]));
+  const counts = subjects.map(() => languages.map(() => 0));
+  for (const song of songs) for (const subject of songLabels(song, 'subjectTags')) {
+    for (const language of songLabels(song, 'languageTags')) counts[rows.get(subject)][columns.get(language)]++;
+  }
+  return { languages, subjects, counts };
+}
+
 // Equal Earth, with the constants and viewBox of web/world.svg (build_world.py).
 const EARTH = { scale: 184.73156767339816, top: 1.2882111962202532, a1: 1.340264, a2: -0.081106, a3: 0.000893, a4: 0.003796, m: Math.sqrt(3) / 2 };
 export function projectPlace(latitude, longitude) {
@@ -115,6 +135,8 @@ export async function mountOwner(env) {
   let visibleCount = 25;
   let completedVisibleCount = 25;
   let requestButtons = [];
+  let catalogue = [], matrixModel = null, matrixButtons = [];
+  let matrixSelection = null;
   const RANGES = [7, 30, 90, 400];
   const LISTED_PLACES = 8;
   let visitorRange = 30;
@@ -133,8 +155,7 @@ export async function mountOwner(env) {
     requests = [];
     element('requests').replaceChildren();
     element('completed-requests').replaceChildren();
-    element('language-chart').replaceChildren();
-    element('subject-chart').replaceChildren();
+    clearCatalogue();
     element('analytics-status').textContent = '';
     element('analytics-detail').hidden = true;
     visitorLoad++;
@@ -264,6 +285,109 @@ export async function mountOwner(env) {
     }
     element(target).replaceChildren(list);
   }
+  function clearCatalogue() {
+    catalogue = [];
+    matrixModel = null;
+    matrixSelection = null;
+    matrixButtons = [];
+    element('library-matrix').replaceChildren();
+    element('matrix-all').replaceChildren();
+    element('matrix-all-labels').open = false;
+    element('matrix-songs').replaceChildren();
+    element('matrix-selection').hidden = true;
+  }
+  function renderSelectedSongs() {
+    const { language, subject } = matrixSelection;
+    const songs = catalogueSubset(catalogue, language, subject);
+    element('matrix-selection').hidden = false;
+    element('matrix-selection-title').textContent = [subject, language].filter(Boolean).join(' · ') || 'All songs';
+    element('matrix-selection-count').textContent = songs.length
+      ? `${songs.length} of ${plural(catalogue.length, 'song')} · ${(100 * songs.length / catalogue.length).toFixed(1)}% of the library`
+      : 'No songs with both labels in the current catalogue.';
+    const links = songs.map(song => {
+      const item = doc.createElement('li');
+      const link = doc.createElement('a');
+      link.textContent = song.title || song.slug;
+      link.href = `https://bhakti.eeshan.xyz/songs/${encodeURIComponent(song.slug)}/`;
+      item.append(link); return item;
+    });
+    element('matrix-songs').replaceChildren(...links);
+    for (const entry of matrixButtons) entry.button.setAttribute('aria-pressed', String(entry.language === language && entry.subject === subject));
+  }
+  function renderMatrix(full = false) {
+    const languages = full ? matrixModel.languages : matrixModel.languages.slice(0, 6);
+    const subjects = full ? matrixModel.subjects : matrixModel.subjects.slice(0, 10);
+    const table = doc.createElement('table'); table.className = 'library-matrix-table';
+    table.setAttribute('aria-label', 'Songs by subject and language');
+    table.setAttribute('aria-describedby', 'matrix-help');
+    if (!full) matrixButtons = [];
+    const buttons = [];
+    function button(label, accessible, language, subject, className = '') {
+      const result = doc.createElement('button'); result.type = 'button';
+      result.className = className;
+      if (className) result.textContent = label;
+      else {
+        const split = label.lastIndexOf('\n');
+        const name = label.slice(0, split), count = label.slice(split + 1);
+        const title = doc.createElement('span'); title.className = 'matrix-label'; title.textContent = name;
+        const total = doc.createElement('span'); total.className = 'matrix-total'; total.textContent = count;
+        result.append(title, total);
+      }
+      result.setAttribute('aria-label', accessible);
+      result.setAttribute('aria-pressed', String(Boolean(matrixSelection && matrixSelection.language === language && matrixSelection.subject === subject)));
+      result.setAttribute('tabindex', buttons.length ? '-1' : '0');
+      const index = buttons.length;
+      buttons.push({ button: result, language, subject });
+      matrixButtons.push({ button: result, language, subject });
+      result.addEventListener('focus', () => {
+        for (const entry of buttons) entry.button.setAttribute('tabindex', entry.button === result ? '0' : '-1');
+      });
+      result.addEventListener('keydown', event => {
+        const width = languages.length + 1;
+        const row = Math.floor(index / width), column = index % width;
+        let next = index;
+        if (event.key === 'ArrowRight') next = row * width + Math.min(column + 1, width - 1);
+        else if (event.key === 'ArrowLeft') next = row * width + Math.max(column - 1, 0);
+        else if (event.key === 'ArrowDown') next = Math.min(row + 1, subjects.length) * width + column;
+        else if (event.key === 'ArrowUp') next = Math.max(row - 1, 0) * width + column;
+        else if (event.key === 'Home') next = event.ctrlKey ? 0 : row * width;
+        else if (event.key === 'End') next = event.ctrlKey ? buttons.length - 1 : row * width + width - 1;
+        else return;
+        event.preventDefault(); buttons[next].button.focus();
+      });
+      result.addEventListener('click', () => {
+        if (busy || !csrfToken) return;
+        matrixSelection = { language, subject };
+        renderSelectedSongs();
+      });
+      return result;
+    }
+    const head = doc.createElement('thead'); const header = doc.createElement('tr');
+    const corner = doc.createElement('th'); corner.setAttribute('scope', 'col');
+    corner.append(button(`All songs\n${catalogue.length}`, `All ${plural(catalogue.length, 'song')}`, null, null)); header.append(corner);
+    for (const language of languages) {
+      const cell = doc.createElement('th'); cell.setAttribute('scope', 'col');
+      cell.append(button(`${language.label}\n${language.count}`, `${language.label}: ${plural(language.count, 'song')} in all subjects`, language.label, null)); header.append(cell);
+    }
+    head.append(header); table.append(head);
+    const body = doc.createElement('tbody');
+    subjects.forEach((subject, r) => {
+      const row = doc.createElement('tr'); const heading = doc.createElement('th'); heading.setAttribute('scope', 'row');
+      heading.append(button(`${subject.label}\n${subject.count}`, `${subject.label}: ${plural(subject.count, 'song')} in all languages`, null, subject.label)); row.append(heading);
+      languages.forEach((language, c) => {
+        const count = matrixModel.counts[r][c];
+        const band = count === 0 ? 0 : count <= 5 ? 1 : count <= 20 ? 2 : count <= 50 ? 3 : 4;
+        const cell = doc.createElement('td');
+        cell.append(button(String(count), `${subject.label} · ${language.label}: ${plural(count, 'song')}`, language.label, subject.label, `heat-${band}`)); row.append(cell);
+      });
+      body.append(row);
+    });
+    table.append(body); element(full ? 'matrix-all' : 'library-matrix').replaceChildren(table);
+    if (full) return;
+    element('matrix-all-summary').textContent = `All ${matrixModel.languages.length} languages and ${matrixModel.subjects.length} subjects`;
+    element('matrix-summary').textContent = `${subjects.length} of ${matrixModel.subjects.length} subjects · ${languages.length} of ${matrixModel.languages.length} languages · ordered by song count`;
+
+  }
   async function refreshCatalogue() {
     element('analytics-detail').hidden = true;
     element('analytics-status').textContent = 'Loading the public library…';
@@ -275,13 +399,14 @@ export async function mountOwner(env) {
         throw new Error('Catalogue unavailable. Refresh to try again.');
       }
       if (!csrfToken) return;
-      renderBreakdown('language-chart', catalogueBreakdown(data.songs, 'languageTags'));
-      renderBreakdown('subject-chart', catalogueBreakdown(data.songs, 'subjectTags'));
+      clearCatalogue();
+      catalogue = data.songs; matrixModel = catalogueMatrix(catalogue);
+      renderMatrix(); renderMatrix(true);
       element('analytics-detail').hidden = data.songs.length === 0;
       const count = data.songs.length ? plural(data.songs.length, 'song') : 'No songs in the public library yet';
       element('analytics-status').textContent = `${count} · Checked ${formattedDate(data.fetchedAt)}`;
     } catch (error) {
-      element('language-chart').replaceChildren(); element('subject-chart').replaceChildren();
+      clearCatalogue();
       if (csrfToken) element('analytics-status').textContent = 'Catalogue unavailable. Use Refresh to try again.';
       else status(errorMessage(error));
     }

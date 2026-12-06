@@ -111,11 +111,26 @@
         </div>
         <p id="analytics-status" class="hint" role="status" aria-live="polite"></p>
         <div id="analytics-detail" hidden>
-          <p class="hint">Share of all songs, on a 0–100% scale. Songs can have several languages or subjects, so percentages may add up to more than 100%.</p>
-          <div class="breakdown-columns">
-            <section aria-labelledby="language-heading"><h3 id="language-heading">Languages</h3><div id="language-chart"></div></section>
-            <section aria-labelledby="subject-heading"><h3 id="subject-heading">Subjects</h3><div id="subject-chart"></div></section>
+          <p class="matrix-intro">Subjects across languages</p>
+          <p id="matrix-help" class="hint">Select a count or heading to see the songs. <span class="visually-hidden">Use arrow keys to move within the table.</span></p>
+          <div class="matrix-legend" aria-label="Cell shading by song count">
+            <span>Songs</span><span class="heat-0">0</span><span class="heat-1">1–5</span><span class="heat-2">6–20</span><span class="heat-3">21–50</span><span class="heat-4">51+</span>
           </div>
+          <div id="library-matrix" class="matrix-overview"></div>
+          <p id="matrix-summary" class="hint matrix-summary"></p>
+          <p class="hint matrix-note">Totals include all labels. Songs may have several labels, so counts overlap.</p>
+          <details id="matrix-all-labels" class="matrix-all-labels">
+            <summary id="matrix-all-summary">All languages and subjects</summary>
+            <p class="hint">Scroll across and down to explore every label. Select a count to see its songs below.</p>
+            <div id="matrix-all" class="matrix-full"></div>
+          </details>
+          <section id="matrix-selection" class="matrix-selection" aria-labelledby="matrix-selection-title" hidden>
+            <div class="matrix-result-heading">
+              <h3 id="matrix-selection-title"></h3>
+              <p id="matrix-selection-count" class="hint" role="status" aria-live="polite"></p>
+            </div>
+            <ul id="matrix-songs"></ul>
+          </section>
         </div>
       </section>
       <footer>
