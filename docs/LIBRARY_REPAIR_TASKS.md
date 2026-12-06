@@ -2001,4 +2001,40 @@ The clean checkout has no private trim history, so its passing check does not ce
 those 112 local records. These historical audio-review issues remain separate from
 this text/tag release.
 
-Current step: publish the scoped files and verify the served readers after deployment.
+The scoped content repair is complete. Publication uses the Pages workflow on the
+committed revision; verify the served reader and asset identities after deployment.
+
+### Song loading check — 6 December 2026
+
+The owner's report of intermittent loading was checked separately from translation.
+All 384 served pages and 384 reader files loaded and matched their source bytes;
+403 declared local dependency URLs resolved. A bounded sample of 19 remote audio
+URLs across 12 songs and four font URLs returned HTTP 200. These are availability
+checks, not a claim that intermittent network failures cannot occur.
+
+Six pages contained seven obsolete local audio URLs, all returning 404 even though
+their reviewed remote recordings were available: `hamari-hai-jagdambe-maat`,
+`jab-karm-ka-khata-kholegi-maa`, `jai-jai-durge-aad-bhavani`,
+`maa-ne-raunkan-lagaiyan-kamaal-ho-gaya`, `maiya-ji-tum-badi-dayalu-ho`, and
+`russiya-tu-sade-naal-kyon-meri-maaye`. `song.py release` now reconciles source
+children against the generated page while preserving other HTML and reader/media
+bytes. Startup also compares the actual ordered source URLs and types with the
+reviewed catalogue before retaining preloaded audio. The six pages were repaired
+through the release command, with no media upload or recording replacement.
+
+A separate cold-song failure was reproduced with the actual service worker and
+native CacheStorage: an older open release can request an uncached old reader hash
+after deployment. Its integrity rejection is correct. Failed navigation now offers
+an explicit native **Reload song** link carrying the playlist; it does not inject
+new reader bytes into an old release or force an audio-interrupting reload. Obsolete
+navigation errors cannot replace a newer result. This also provides recovery for
+ordinary transient fetch failures; it does not guarantee network availability.
+
+Both regressions failed before repair. Loading, playlist bootstrap, playback,
+PWA lifecycle, repeat, shuffle and player-shell checks passed; the release command's
+source-refresh regression uses the real page generator. In-app Browser verification
+at 390px showed the recovery action; selecting it loaded the reader and retained
+the two-song playlist. Direct playback of Hamārī Hai Jagdambe Māt advanced to 0:03
+with a 7:16 duration, then was paused. Existing historical trim-review issues above
+remain separate and unresolved. The final committed tree is validated by the Pages
+workflow before deployment; no private review records enter the public site.

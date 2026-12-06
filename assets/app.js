@@ -316,11 +316,21 @@
   status.setAttribute("aria-live", "polite");
   document.body.append(status);
 
-  const showStatus = message => {
+  const hideStatus = () => {
+    clearTimeout(statusTimer);
+    status.hidden = true;
+  };
+
+  const showStatus = (message, action = null) => {
     clearTimeout(statusTimer);
     status.textContent = message;
     status.hidden = false;
-    statusTimer = setTimeout(() => { status.hidden = true; }, 2200);
+    if (action) {
+      const link = document.createElement("a");
+      link.href = action.href;
+      link.textContent = action.label;
+      status.append(link);
+    } else statusTimer = setTimeout(hideStatus, 2200);
   };
 
   const setPlayerHeight = () => {
@@ -429,6 +439,14 @@
     src: new URL(source.src, new URL(songPath(item.slug), location.origin)).href,
     type: source.type || "",
   }));
+
+  const audioMatchesSong = item => {
+    const expected = resolvedSources(item);
+    const actual = [...audio.querySelectorAll("source")];
+    return expected.length > 0 && actual.length === expected.length
+      && expected.every((source, index) => actual[index].src === source.src
+        && actual[index].type === source.type);
+  };
 
   const attemptPlay = () => playback.play(null, { retry: true });
 
@@ -631,6 +649,7 @@
   };
 
   const showLibrary = async ({ historyMode = "push" } = {}) => {
+    hideStatus();
     if (sharedReplayRequest) {
       cancelShuffle();
       unresolvedPlaylist = null;
@@ -655,6 +674,7 @@
       updateViewToggle();
       scrollContentTo(0);
     } catch (error) {
+      if (request !== viewRequest) return;
       console.error("Bhakti library view failed", error);
       showStatus("The song library could not be loaded");
     }
@@ -662,6 +682,7 @@
 
   const showSong = async (slug, { historyMode = "push" } = {}) => {
     if (!bySlug.has(slug)) return;
+    hideStatus();
     if (sharedReplayRequest) {
       cancelShuffle();
       unresolvedPlaylist = null;
@@ -704,8 +725,14 @@
         selectAudioSong(state.items[0]);
       }
     } catch (error) {
+      if (request !== viewRequest) return;
       console.error(`Bhakti song view failed for ${slug}`, error);
-      showStatus("This song could not be loaded");
+      // A still-open release can lack an old song revision after deployment.
+      // Native navigation adopts one complete document/release on request;
+      // never bypass integrity or interrupt listening with an automatic reload.
+      showStatus("This song could not load.", {
+        label: "Reload song", href: playlistUrl(songPath(slug)),
+      });
     }
   };
 
@@ -953,7 +980,11 @@
     // The existing reader can receive Play while its shared queue is loading.
     // Identify those sources before yielding so that action can own playback.
     const initialAudioSlug = pathSlug();
-    if (audio.querySelector("source") && bySlug.has(initialAudioSlug)) audio.dataset.songSlug = initialAudioSlug;
+    if (bySlug.has(initialAudioSlug)) {
+      const initialSong = bySlug.get(initialAudioSlug);
+      if (audioMatchesSong(initialSong)) audio.dataset.songSlug = initialAudioSlug;
+      else selectAudioSong(initialSong, { force: true });
+    }
     let restored = null;
     try { restored = Queue.restore(sessionStorage.getItem(SESSION_KEY), byQueueId); } catch (_) {}
     const shared = new URL(location.href).searchParams.get("queue");
@@ -1014,7 +1045,7 @@
     }
     if (queueState) {
       persistQueue();
-      if (audio.querySelector("source") && initialSlug === currentSong.slug) audio.dataset.songSlug = currentSong.slug;
+      if (initialSlug === currentSong.slug && audioMatchesSong(currentSong)) audio.dataset.songSlug = currentSong.slug;
       else selectAudioSong(currentSong);
       player.hidden = false;
       document.body.classList.add("session-player-visible");

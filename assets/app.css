@@ -396,6 +396,17 @@ body.queue-open .app-stage { transform: none; }
   font: 500 10px/1.3 Inter, sans-serif;
   pointer-events: none;
 }
+.app-status:has(a) { padding-block: 0; }
+.app-status a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: 8px;
+  color: inherit;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+.app-status a:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
 
 @supports (translate: 0 -100%) {
   .app-status {
