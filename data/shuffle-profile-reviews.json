@@ -18453,12 +18453,83 @@
                 }
               ],
               "grammarNote": "Nominal predicate sentence with elided copula; feminine noun dhvani takes the feminine adjective piyārī."
+            },
+            "verse-1a": {
+              "source": "चन्द्र बिम्ब सम वदन विराजे",
+              "sourceLanguage": "bra",
+              "sourceWords": [
+                {
+                  "text": "चन्द्र",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "बिम्ब",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "सम",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "वदन",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "विराजे",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "Candra bimba sama vadana virāje",
+              "english": "{2:Like }{1:the disc }{0:of the moon, }{3:Your face }{4:shines resplendent;}",
+              "words": [
+                {
+                  "roman": "Candra",
+                  "gloss": "moon",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bimba",
+                  "gloss": "disc / orb / reflection",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sama",
+                  "gloss": "like / resembling / equal to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vadana",
+                  "gloss": "face / countenance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "virāje",
+                  "gloss": "shines / looks resplendent / is radiant",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "grammarNote": "Intransitive verb virāje (Braj/Hindi present 3rd person singular) agreeing with vadana, qualified by the adjectival simile candra bimba sama."
             }
           },
           "originalInputHash": "8be88dabcc7235cd36d10ef08c7746f44d20ded7ed481b169cf5c5e9dc8e51c8",
-          "inputHash": "a1fdfc6ae6e6286ff008925ac412a8a322f8f381f3851dbf202416a776030cac",
+          "inputHash": "8d9b68a42ff1345a15ebcc55d4be6ec2849f600e3a8dadb653c0b6c44b050b45",
           "baseFeaturesHash": "eb39b4d4ed2ce5842fb9f8843ab575dad109807ce53d25a14cc27af3a8a1dfbf",
-          "evidenceHash": "dd91eed9ba5996e0e04c1e4571340a788335652c14770a7b26ce16026f95eb98"
+          "evidenceHash": "964988b91925f5482c18cd87f407543da20b672a016a6f7433f5b0d57f52ecdb"
         }
       }
     },

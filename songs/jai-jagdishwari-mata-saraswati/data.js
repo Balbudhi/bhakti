@@ -206,7 +206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Candra bimba sama vadana virāje",
-    "english": "{2:Like }{1:the disc }{0:of the moon, }{3:Your face }{4:shines resplendent;}",
+    "english": "{2:Like }{1:the orb }{0:of the moon, }{3:Your face }{4:shines resplendent;}",
     "words": [
       {
         "roman": "Candra",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bimba",
-        "gloss": "disc / orb / reflection",
+        "gloss": "orb; the round form of the moon here",
         "concept_key": "",
         "preserve_in_english": false
       },

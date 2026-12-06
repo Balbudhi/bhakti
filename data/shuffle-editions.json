@@ -10,6 +10,11 @@
       "id": 2,
       "inputDigest": "e0cdfb8b338563826573c6ec67208ccfcccbcb0f3f788d25dcadb4f1c634c1f2",
       "archiveSha256": "da7138ef0edf759e7f923fe9e45125017e979ed38acd5bd80f3197d12151d58d"
+    },
+    {
+      "id": 3,
+      "inputDigest": "d6a2c80457446c805fefc105e463e95699db77169fb733ff1b2624deff61ea07",
+      "archiveSha256": "233ea40fb0305b7d1d9e72bf6a30d9f2d0ca2fca105ed9a45e0967db2ecb0267"
     }
   ]
 }
