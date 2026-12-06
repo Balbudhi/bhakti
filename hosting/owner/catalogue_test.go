@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"io"
 	"net/http"
+	"os"
 	"strings"
 	"testing"
 	"time"
@@ -13,6 +14,46 @@ import (
 type catalogueTransport func(*http.Request) (*http.Response, error)
 
 func (f catalogueTransport) RoundTrip(r *http.Request) (*http.Response, error) { return f(r) }
+
+// Consume the actual generator output: a hand-written legacy fixture missed
+// the shuffle revision assignment that broke the deployed owner dashboard.
+func TestCatalogueCurrentProducer(t *testing.T) {
+	raw, err := os.ReadFile("../../data/songs.js")
+	if err != nil {
+		t.Fatal(err)
+	}
+	songs, err := parseCatalogue(raw)
+	if err != nil || len(songs) == 0 {
+		t.Fatalf("current catalogue: %v (%d songs)", err, len(songs))
+	}
+	prior := http.DefaultTransport
+	defer func() { http.DefaultTransport = prior }()
+	http.DefaultTransport = catalogueTransport(func(r *http.Request) (*http.Response, error) {
+		return &http.Response{StatusCode: 200, Body: io.NopCloser(strings.NewReader(string(raw))), Header: http.Header{}}, nil
+	})
+	b, code, _ := fixture(t)
+	b.enroll(code)
+	got := decode(t, b.request("GET", "/api/catalogue", nil), 200)
+	if len(got["songs"].([]any)) != len(songs) {
+		t.Fatal("catalogue was truncated")
+	}
+}
+
+func TestCatalogueRevisionGrammar(t *testing.T) {
+	const prefix = `window.BHAKTI_SONGS = [{"slug":"test-song","title":"Literal ]; inside title","languageTags":[],"subjectTags":[]}];`
+	const revision = `window.BHAKTI_SHUFFLE_REVISION = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";`
+	for _, suffix := range []string{"", "\n" + revision + "\n"} {
+		songs, err := parseCatalogue([]byte(prefix + suffix))
+		if err != nil || len(songs) != 1 || songs[0].Title != "Literal ]; inside title" {
+			t.Fatalf("valid suffix %q: %v", suffix, err)
+		}
+	}
+	for _, suffix := range []string{revision + "alert(1);", revision + revision, `window.BHAKTI_SHUFFLE_REVISION = "bad";`, `window.OTHER = "value";`, `alert(1);`} {
+		if _, err := parseCatalogue([]byte(prefix + suffix)); err == nil {
+			t.Fatalf("accepted suffix %q", suffix)
+		}
+	}
+}
 func TestCatalogueAuthBeforeFetchAndSelectedFields(t *testing.T) {
 	prior := http.DefaultTransport
 	defer func() { http.DefaultTransport = prior }()

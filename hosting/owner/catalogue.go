@@ -13,6 +13,7 @@ const catalogueURL = "https://bhakti.eeshan.xyz/data/songs.js"
 const maxCatalogueBytes = 2 << 20
 
 var catalogueSlug = regexp.MustCompile(`^[a-z0-9]+(?:-[a-z0-9]+)*$`)
+var catalogueRevision = regexp.MustCompile(`^window\.BHAKTI_SHUFFLE_REVISION = "[a-f0-9]{64}";$`)
 var errCatalogue = &apiError{503, "The library catalogue is unavailable. Please try again."}
 
 type catalogueSong struct {
@@ -25,11 +26,23 @@ type catalogueSong struct {
 func parseCatalogue(raw []byte) ([]catalogueSong, error) {
 	text := strings.TrimSpace(string(raw))
 	const prefix = "window.BHAKTI_SONGS = "
-	if !strings.HasPrefix(text, prefix) || !strings.HasSuffix(text, ";") {
+	if !strings.HasPrefix(text, prefix) {
 		return nil, errCatalogue
 	}
+	// Decode exactly one JSON value. Delimiters inside titles are ordinary data;
+	// only the generator's optional revision assignment may follow the array.
+	payload := strings.TrimPrefix(text, prefix)
+	decoder := json.NewDecoder(strings.NewReader(payload))
 	var songs []catalogueSong
-	if e := json.Unmarshal([]byte(strings.TrimSuffix(strings.TrimPrefix(text, prefix), ";")), &songs); e != nil || songs == nil {
+	if e := decoder.Decode(&songs); e != nil || songs == nil {
+		return nil, errCatalogue
+	}
+	tail := strings.TrimSpace(payload[decoder.InputOffset():])
+	if !strings.HasPrefix(tail, ";") {
+		return nil, errCatalogue
+	}
+	tail = strings.TrimSpace(strings.TrimPrefix(tail, ";"))
+	if tail != "" && !catalogueRevision.MatchString(tail) {
 		return nil, errCatalogue
 	}
 	seen := map[string]bool{}
