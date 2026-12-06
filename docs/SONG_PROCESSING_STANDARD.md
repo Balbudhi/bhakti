@@ -21,9 +21,19 @@ review. If it is not Sanskrit, the normal pipeline continues unchanged.
 
 - **Current provider:** OpenRouter, restored at the owner's instruction after
   Together did not offer the same audio-capable Gemini model.
-- **Baseline:** `google/gemini-3.7-flash`, high reasoning. Gemini 3.8 Flash is
-  the first quality challenger; the standard endpoints currently have equal
-  token prices. Neither model is declared best without song-specific evidence.
+- **Baseline:** `google/gemini-3.7-flash`. Source transcription and audit use
+  medium reasoning, as specified in `TRANSLATION_WORKFLOW.md`. Gemini 3.8 Flash
+  is supported as an explicit bounded audio alternative; the existing
+  [comparison](GEMINI_MODEL_QUALIFICATION.md) did not establish a consistently
+  better replacement. Keep the qualified semantic shuffle model unchanged.
+- **Prices checked 6 December 2026:** OpenRouter lists 3.7 Flash at $0.75 input
+  (including audio) / $3.75 output per million tokens, and 3.8 Flash at
+  $0.825 / $4.125: a 10% increase. Newer audio-capable Gemini 4 Hydrogen is
+  $1.50 / $7.50, Neon $3 / $15, and Carbon $4 / $20. These are standard rates,
+  not per-song estimates; output billing includes reasoning. Availability and
+  price alone do not establish sung-word or timing accuracy. Sources:
+  [OpenRouter model catalogue](https://openrouter.ai/api/v1/models) and
+  [Google model documentation](https://ai.google.dev/gemini-api/docs/models).
 - **Credentials:** owner-only `OPENROUTER_API_KEY_FILE` or the configured secure
   Bhakti key-file reference; hosted intake uses its encrypted OpenRouter secret.
   `BHAKTI_GEMINI_PROVIDER` defaults to `openrouter`; `BHAKTI_MODEL`/`--model`
