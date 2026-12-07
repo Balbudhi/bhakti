@@ -241,7 +241,9 @@ def _stage(root, run_dir, job, options):
         detail = str(exc)
         category = ('rate_limited' if '429' in detail else 'sign_in_required' if 'sign in' in detail.lower()
                     else 'retryable' if stage == 'acquisition' else 'review_required')
-        return mark('held', error=detail, error_type=type(exc).__name__, category=category)
+        evidence = ({'issues':exc.issues, 'evidence_path':str(exc.state_path), 'unit_id':exc.unit_id}
+                    if isinstance(exc, routes.UnitUnresolved) else {})
+        return mark('held', error=detail, error_type=type(exc).__name__, category=category, **evidence)
 
 
 def _execute(root, run_dir, jobs, options):
