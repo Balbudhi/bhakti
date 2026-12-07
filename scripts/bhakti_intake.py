@@ -397,6 +397,37 @@ def escalate_source(root, run_dir, slug, *, start, end, line_ids,
     return status(run_dir)
 
 
+def resolve_timing(root, run_dir, slug, *, start, end, timing_ids):
+    """Resolve named timing instances under the original shared run allowance."""
+    from bhakti_timing_resolution import resolve_timing as resolve
+    from bhakti_song_workflow import _lock
+    root, run_dir = Path(root).resolve(), Path(run_dir).resolve()
+    with _lock(run_dir / '.workflow.lock'):
+        _, jobs, options = _load(root, run_dir)
+        if slug not in {job['slug'] for job in jobs}:
+            raise ValueError('song is not in this run: ' + slug)
+        if (run_dir / 'staging' / slug / 'state.json').exists():
+            raise ValueError('staged songs require their existing revision workflow')
+        with bounded_intake_run(root, jobs, options):
+            if read(run_dir / 'refresh-pending.json'):
+                raise ValueError('an interrupted refresh is pending; use resume first')
+            song_dir = _song_dir(run_dir, slug)
+            _verify_media(song_dir)
+            _load_review_focus(song_dir, options)
+            audited = read(song_dir / '.transcription/pipeline/02-transcript-audit.json')
+            if not audited:
+                raise ValueError('complete the source audit before resolving timing')
+            audio = pipeline.preferred_listener_audio(song_dir)
+            resolve(song_dir, audited, audio, options, start=start, end=end, timing_ids=timing_ids)
+            state_path = run_dir / 'statuses' / f'{slug}.json'
+            prior = read(state_path)
+            if not (prior.get('stage') == 'export'
+                    and prior.get('packet_sha256') == _packet_identity(song_dir)):
+                write(state_path, {'slug': slug, 'status': 'timing-reviewed', 'stage': 'timing',
+                    'song_dir': str(song_dir), 'next': 'resume'})
+    return status(run_dir)
+
+
 def status(run_dir):
     run_dir = Path(run_dir).resolve()
     manifest, run = (read(run_dir/name) for name in ('intake.json','run.json'))
@@ -507,11 +538,16 @@ def main(argv=None):
             p.add_argument('--codex-workers', type=int, default=4, choices=range(1,6))
             p.add_argument('--codex-timeout-seconds', type=float, default=1800)
             p.add_argument('--max-revision-rounds', type=int, default=3)
-    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate','escalate-source'):
+    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate','escalate-source','resolve-timing'):
         p = commands.add_parser(command)
         p.add_argument('run', type=Path)
         if command == 'refresh':
             p.add_argument('slug'); p.add_argument('--stage', choices=('source','timing','gloss'), required=True)
+        if command == 'resolve-timing':
+            p.add_argument('slug')
+            p.add_argument('--start', type=float, required=True)
+            p.add_argument('--end', type=float, required=True)
+            p.add_argument('--timing-id', action='append', required=True, dest='timing_ids')
         if command == 'escalate-source':
             p.add_argument('slug')
             p.add_argument('--start', type=float, required=True)
@@ -576,6 +612,9 @@ def main(argv=None):
         elif args.command == 'escalate-source':
             result = escalate_source(ROOT, args.run, args.slug, start=args.start, end=args.end,
                 line_ids=args.line_ids, model=args.model, context_file=args.context_file)
+        elif args.command == 'resolve-timing':
+            result = resolve_timing(ROOT, args.run, args.slug, start=args.start, end=args.end,
+                timing_ids=args.timing_ids)
         elif args.command == 'adopt': result = adopt(ROOT, args.run, args.slug)
         else: result = export(ROOT, args.run, args.slug)
         print(json.dumps(result, ensure_ascii=False, indent=2))
