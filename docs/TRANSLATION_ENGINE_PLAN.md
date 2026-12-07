@@ -1,5 +1,176 @@
 # Contextual translation engine
 
+## Current extension: source principles, contextual retention and matched trials
+
+**Outcome:** make the existing pipeline follow the owner's semantic and poetic
+standard, grounded in the actual translation writings of Aurobindo and the working
+Vedanta/Prakriya procedures; measure quality and resource use on protected-reference
+and new-recording cases before expanding. The earlier three-song release is complete;
+its results below remain historical evidence, not proof of this extension.
+
+**Current step:** matched Codex/Gemini/Claude writing and independent source/craft
+adjudication are complete. The clarified popup guidance reaches intake and repair,
+with tested cache invalidation when it changes. Maninder Ji's *Kade Sanu Bhi Maa Chithiya Paa* has independently reviewed
+source, word meanings and English; exact onsets remain held. The completed pipeline
+changes release separately from that unfinished reader. **Next:** resolve its five
+remaining onset disagreements, then complete reader release checks and publication.
+Source preparation and independent code work can run in parallel;
+writing depends on settled source and release depends on actual checks.
+
+Actual consumers are `bhakti_intake.py`, `bhakti_song_editor.py`,
+`bhakti_translation_repair.py` and `compare_translation_models.py`. The catalog owns
+its root resolution and rendering schema; callers cannot silently create separate
+worktree dictionaries. Optional decisions preserve legacy records without fabricating
+historical judgments. New consequential choices distinguish `translate`, `form`
+(a transparent English formation), and `retain`, with active meanings, useful rejected
+alternatives and source evidence. Clear translations need no ritual of three candidates.
+A policy change does not silently certify old decisions under a new rule hash.
+
+The same source-only trial supplies each model the same reviewed senses, relations,
+images and source context, withholding existing English and popups. The owner's
+Koī Hor reference remains unchanged and is judged privately against these hypothetical
+outputs; its wording is absent from shared prompt examples. Preservation trials remain
+a separate condition. Requests share the existing cumulative $3/16-paid-call and
+12-subscription-call comparison allowance. The single new recording has a separate
+$3/12-call, 1,800-second preparation allowance. Failures and unknown outcomes remain
+charged or reserved; acquisition recovery does not reset an allowance or deadline.
+
+Required evidence: reviewed source semantics; current-condition preservation;
+source-only no-leak and source-drift tests; real worktree/catalog retrieval; optional
+rendering roundtrip and evidence references; guarded text-only Claude transport;
+actual caller tests and usage receipts; independent semantic and English review;
+new-song source/audio/timing, subject and shuffle checks; desktop/mobile reader
+inspection and every first-syllable seek before publication. Prompt bytes, reported
+tokens, subscription use and paid dollars are different measures. No universal best
+model, perfect translation or globally optimal cost claim follows from a small trial.
+
+### The operating sequence
+
+1. Reuse accepted source and owner English. New recordings establish the actual sung
+   words and each occurrence, including pickups, before translation. Existing-reader
+   repairs use the accepted text without paying to transcribe it again.
+2. Retrieve only matching language/context candidates from the lexicon and local
+   catalog. Resolve consequential uncertainty from focused dictionaries, actual usage
+   and relevant commentary. A familiar Sanskrit derivation does not decide a Punjabi
+   borrowing. Missing historical dictionary coverage alone is not a hold.
+3. Settle the word map, relations, images and jointly active meanings. For difficult
+   terms choose adequate English, a phrase, a transparent formation or justified
+   retention. Record a reusable contextual decision; names retain their identities.
+4. Write natural, rhythmic English constrained by that map. Give each popup a direct
+   short meaning; keep research and grammatical explanation private unless indispensable
+   to understanding the word. Read the complete stanza for voice, imagery and cadence.
+5. Review meaning and English separately. Correct the concrete failing passage and
+   its affected context, retaining good lines and all owner-protected English. A source
+   problem returns to source work; stylistic polishing cannot settle it. A completed
+   model response is a candidate for editorial adjudication, not publication approval.
+6. Reuse unchanged reviewed artifacts. Independent songs can run concurrently under
+   shared call, cost and time limits; dependent stages remain ordered. Release still
+   requires exact audio seeks, contextual tags, shuffle qualification and reader checks.
+
+The command interface is [BHAKTI_INTAKE.md](BHAKTI_INTAKE.md); the maintained editorial
+rules are [ADD_A_SONG.md](ADD_A_SONG.md). Ordinary callers need neither provider internals
+nor the historical experiment record below.
+
+### What comes from Aurobindo, and what is our engineering
+
+The focused primary-source reading uses six CWSA volumes, not a claim to have read
+all the Complete Works. Exact text/PDF loci and file identities are retained privately
+in `translation-principles-20261206/aurobindo.json`.
+
+| Primary passage | Supported principle and its limit |
+| --- | --- |
+| *Hymns to the Mystic Fire*, CWSA 16, Foreword, pp. 22–23 | Begin from exact language, sense and thought structure; seek living English and poetic force. A phrase may express a connotation one word cannot. Its Vedic interpretation is not a universal vernacular dictionary. |
+| *Letters on Poetry and Art*, CWSA 27, pp. 199, 201, 650 | Close meaning with the receiving language's natural turn; do not change substance, suppress images or justify bad English by etymology. Some letters concern Bengali; applying the principle to English is our inference. |
+| *Kena and Other Upanishads*, CWSA 18, pp. 167–170; Kena I.4 | Foreign terms can obstruct understanding; familiar English such as self/spirit can also mislead. The early unpublished essay and later retention of Brahman must be read together: neither blanket retention nor blanket substitution follows. |
+| *Isha Upanishad*, CWSA 17, pp. 331–332 | Interpretive depth remains answerable to grammar and usage; do not fit a preselected doctrine to the words. Our application: ancient etymological force does not automatically survive in a modern borrowing. |
+| *The Future Poetry*, CWSA 26, p. 164; *Translations*, CWSA 5, pp. 374–375 | Cadenced prose can carry poetry without forced meter; poetic translation has different forms and tradeoffs. His own broad liberties are not permission to override this site's fidelity or owner locks. |
+
+Our word-first record, short popup format, contextual catalog, immutable owner English,
+independent reviews and API budgets are engineering/product choices. The owner's
+preserve-image requirement is stricter than some liberties Aurobindo describes. We
+adopt his attention to meaning and English, not an archaic imitation of his voice.
+The working Vedanta Gita rulebook and English craft reference support contextual
+candidate comparison; Prakriya supplies focused source lookup, not an authoritative
+unfinished interpreter. Their verse-specific term policies do not govern every song.
+
+### Source-only writing and prompt-size measurements
+
+Five independently settled Punjabi passages from the protected Koī Hor reader were
+sent with the existing English and popups withheld. A sixth request construction
+remained held; its approved English was not used to resolve the source. Each model
+received the same 17,051-byte prompt and schema. These are small reference-song
+cases, not a whole-language or autonomous-publication qualification.
+
+| Route | Reported input / output tokens | Seconds | Additional paid USD |
+| --- | ---: | ---: | ---: |
+| Subscription Codex `gpt-6-astra`, high | 14,359 / 1,809 | 52.23 | Subscription; no per-call dollar figure |
+| Gemini 4 Carbon, low | 4,176 / 1,063 | 18.12 | 0.037964 |
+| Claude Opus 5.5, low | 7,135 / 995 | 11.70 | 0.048440 |
+
+Both paid routes used their verified pinned providers with no fallback. The two
+new paid calls cost $0.086404; cumulative comparison spending is $1.025784, including
+prior failed provider calls. Two configuration failures occurred before provider
+dispatch; their exact traces and caller snapshot proved non-dispatch. Their attempt
+rows remain, with explicit linked retries and no reset of the ledger or limits.
+Codex's reported input includes managed-session overhead; tokenizers and service
+accounting differ, so these counts are not a per-word efficiency ranking. The local
+subscription inventory listed `gpt-6-astra`, not the newer 6.2 IDs in public API docs.
+
+Independent model-blind review favored Codex's English on these five passages, with
+Claude close and Carbon less successful at intimacy and directness. This supports
+keeping Codex as the primary writer for this workload; it does not establish a universal
+model ranking. The owner's reference was inspected only after source-visible judgments.
+
+One focused Codex rerun clarified the popup/private-analysis boundary. All 32 popups
+remained covered; their displayed text went from 150 to 61 whitespace-delimited words.
+Independent reading found improvement in all five sets without major English losses.
+One auxiliary gloss still imported English `have` into Punjabi `ae`: local editorial
+correction should keep the literal `is` and link the English perfect to the grouped
+verb. No protected reader or raw model output was changed. The clarification is useful,
+not a substitute for word-map judgment. Null English links in these trial outputs do
+not test production mapping correctness.
+
+The rerun used 16,624 total tokens versus 16,168, and 71.46 seconds versus 52.23.
+Shorter displayed popups did not reduce total usage. Keep this quality improvement
+distinct from the measured prompt-size reduction below; do not rerun all models solely
+to seek a cleaner score.
+
+The intake author previously received raw timing-search/refinement envelopes that
+were unnecessary for translation. The compact projection retains the complete
+source and word/sense packets, final sequence/timings, uncertainties, file identities,
+owner constraints and compiler checks. Rebuilding prompts offline with identical
+saved evidence and the same current policy reduced Sewa author input from 358,276
+to 189,156 bytes (47.2%), Sewa reviewer input from 397,403 to 228,283 (42.56%), and
+Tere author input from 300,973 to 187,970 (37.55%). These are byte measurements,
+not estimated token or monetary savings. Actual editor/compiler/reviewer integration
+is tested; a live compact-intake author has not yet been claimed from this test song.
+
+The new Kade recording test found genuine source defects: occurrence notes contained
+sung pickups omitted from reusable lyric definitions, and onset disagreements occurred
+in separated regions. Its original paid preparation remains an honest hold. The
+ordinary `song.py` route can consume attributed source corrections and align them
+locally; it must not masquerade as an accepted autonomous intake result. The principles
+remain the same whichever source-establishment route is appropriate.
+
+Textual review accepted 48 definitions in 94 performed occurrences after preserving
+the sung pickups. Local alignment was inadequate: 59 of 94 scores were below 0.25,
+and 25 starts differed by more than 0.5 seconds from both earlier measurements. These
+are diagnostic discrepancies, not known true onsets. A separate manual-source timing
+phase is authorized for two independent full-recording hearings, retaining the original
+expired preparation's seven calls and $1.488294. Its maximum remaining allowance is
+five calls/$1.511706 under the original cumulative ceiling, with a new 30-minute phase
+deadline. The original expired run and ledger remain frozen; one parent-bound phase
+prevents another output directory from multiplying that remainder. No prior or local
+measurement is silently promoted to accepted timing.
+
+The two new full-recording hearings cost $0.462801 and preserved all 94 occurrences.
+They agreed on 89 starts; five differed by 0.55–0.65 seconds and remained held under
+the unchanged agreement rule. Cumulative audio preparation is nine calls/$1.951095.
+The next correction must retain those 89 pairs and address only the five failures
+under the same remaining allowance and deadline. Translation is already reviewed;
+timing failure is not a reason to regenerate it. Completed pipeline maintenance can
+ship independently of an unpublished recording with unresolved onsets.
+
 ## Active translation repair qualification — 6 December 2026
 
 **Outcome:** the existing supported song tool must review and repair accepted lyrics,

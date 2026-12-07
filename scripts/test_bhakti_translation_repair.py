@@ -16,6 +16,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import bhakti_translation_repair as repair
+import bhakti_translation_policy as policy
 
 
 CONTRACT = "Preserve semantic contributions, imagery, connotations and good English."
@@ -111,6 +112,51 @@ class RepairContractTests(unittest.TestCase):
         self.assertNotIn('"start"', prompt)
         self.assertEqual(self.path.read_bytes(), before)
         self.assertEqual(json.loads((self.run_dir / "state.json").read_text())["status"], "prepared")
+
+    def test_actual_run_uses_shared_popup_guidance_once_and_keeps_rationale_private(self):
+        self.prepare()
+        response = self.repaired()
+        response['sense_decisions'][0]['contextual_reason'] = 'PRIVATE-SENSE-RATIONALE-SENTINEL'
+        invoke, calls = self.runner([self.discovery(), response, self.reviewed()])
+        result = repair.run(self.root, self.run_dir, contract=CONTRACT, catalog=CATALOG, runner=invoke)
+        self.assertEqual(result['status'], 'reviewed-candidate')
+        self.assertEqual(len(calls), 3)
+        for call in calls:
+            self.assertEqual(call['prompt'].count(policy.popup_output_guidance()), 1)
+        self.assertIn('patches[].words[].gloss', calls[1]['prompt'])
+        self.assertIn('sense_decisions[].grammatical_role', calls[1]['prompt'])
+        self.assertIn('sense_decisions[].contextual_reason', calls[1]['prompt'])
+        self.assertIn('findings[].detail', calls[0]['prompt'])
+        self.assertIn('findings[].detail', calls[2]['prompt'])
+        candidate = json.loads((self.run_dir / 'candidate.json').read_text())
+        self.assertEqual(candidate['SONG_LINES']['a']['words'][0]['gloss'], 'vehicle')
+        self.assertNotIn('PRIVATE-SENSE-RATIONALE-SENTINEL', json.dumps(candidate))
+        saved = [json.loads(path.read_text()) for path in (self.run_dir / 'requests').glob('*.json')]
+        repaired = next(item for item in saved if item['request']['stage'] == 'repair')
+        self.assertEqual(repaired['result']['packet']['sense_decisions'][0]['contextual_reason'],
+                         'PRIVATE-SENSE-RATIONALE-SENTINEL')
+        self.assertEqual(repair.load_javascript(self.path.read_bytes()), self.reader)
+
+    def test_policy_dependency_change_blocks_completed_candidate_cache_and_export(self):
+        original_policy = Path(policy.__file__)
+        self.assertIn(original_policy, repair.ENGINE_FILES)
+        local_policy = self.root / 'policy-engine.py'
+        local_policy.write_bytes(original_policy.read_bytes())
+        engine = tuple(local_policy if path == original_policy else path for path in repair.ENGINE_FILES)
+        with patch.object(repair, 'ENGINE_FILES', engine):
+            snapshot = self.prepare()
+            invoke, calls = self.runner([self.discovery(), self.repaired(), self.reviewed()])
+            result = repair.run(self.root, self.run_dir, contract=CONTRACT, catalog=CATALOG, runner=invoke)
+            self.assertEqual(result['status'], 'reviewed-candidate')
+            local_policy.write_text(local_policy.read_text() + '\n# changed popup guidance implementation\n')
+            with self.assertRaisesRegex(ValueError, 'Stale'):
+                repair.run(self.root, self.run_dir, contract=CONTRACT, catalog=CATALOG, runner=invoke)
+            with self.assertRaisesRegex(ValueError, 'Stale'):
+                repair.export_candidate(self.root, self.run_dir, contract=CONTRACT, catalog=CATALOG)
+        self.assertEqual(len(calls), 3)
+        frozen = json.loads((self.run_dir / 'input.json').read_text())
+        self.assertEqual(frozen['contract'], snapshot['contract'])
+        self.assertEqual(frozen['catalog'], snapshot['catalog'])
 
     def seed_review(self):
         return {"source_sha256": hashlib.sha256(self.path.read_bytes()).hexdigest(),
@@ -490,6 +536,24 @@ class RepairContractTests(unittest.TestCase):
             "coverage": ["a", "b", "instrumental"], "findings": []})
         with self.assertRaises(ValueError):
             repair.validate_response(snapshot, "discovery", {"coverage": ["a", "b"], "findings": []})
+
+
+    def test_rendering_schema_and_validation_share_catalog_contract(self):
+        import bhakti_translation_catalog as catalog
+        snapshot = self.prepare()
+        response = self.repaired()
+        rendering = {'mode': 'translate', 'active_meanings': [
+            {'id': 'vehicle', 'text': 'concrete vehicle', 'evidence_ids': []}], 'candidates_checked': []}
+        response['sense_decisions'][0]['rendering'] = rendering
+        repair.validate_response(snapshot, 'repair', response, findings=[self.finding()])
+        schema = repair.output_schema('repair')['properties']['sense_decisions']['items']['properties']['rendering']
+        self.assertIn(catalog.rendering_schema(), schema['anyOf'])
+        response['sense_decisions'][0]['rendering']['active_meanings'][0]['evidence_ids'] = ['unselected']
+        with self.assertRaises(ValueError):
+            repair.validate_response(snapshot, 'repair', response, findings=[self.finding()])
+        # Existing saved repair responses remain readable without fabricated decisions.
+        response['sense_decisions'][0].pop('rendering')
+        repair.validate_response(snapshot, 'repair', response, findings=[self.finding()])
 
 
 if __name__ == "__main__":

@@ -14,6 +14,7 @@ import os
 from pathlib import Path
 import re
 import tempfile
+import subprocess
 
 from bhakti_lexical_retrieval import LANGUAGES, exact_entries, line_language, lookup_tables, token, word_tokens
 
@@ -22,8 +23,89 @@ QUERY_FIELDS = {'source_slug', 'language', 'line_id', 'source_text', 'roman',
                 'tokens', 'word_indices', 'neighbors', 'rules'}
 PROPOSAL_FIELDS = {'query', 'unit_kind', 'meaning', 'popup', 'english', 'basis',
                    'reason', 'rule_ids', 'evidence'}
-OPTIONAL_FIELDS = {'components', 'relations', 'identity', 'contextual_relationship'}
+OPTIONAL_FIELDS = {'components', 'relations', 'identity', 'contextual_relationship', 'rendering'}
 REVIEWED = {'reviewed', 'owner_approved'}
+
+
+
+RENDERING_MODES = ('translate', 'form', 'retain')
+MAX_RENDERING_CANDIDATES = 4
+
+
+def catalog_root(repo_root: Path) -> Path:
+    """Use the main checkout's private catalog across linked worktrees, without writes.
+
+    Explicit configuration must name an existing directory; exports outside Git
+    use their local private directory. Unsupported Git layouts require configuration.
+    Existing witness paths remain untouched.
+    """
+    configured = os.environ.get('BHAKTI_TRANSLATION_CATALOG_ROOT')
+    if configured is not None:
+        path = Path(configured).expanduser()
+        _require(bool(configured.strip()) and path.is_absolute() and path.is_dir(),
+                 'BHAKTI_TRANSLATION_CATALOG_ROOT must name an existing absolute directory')
+        return path.resolve()
+    root = Path(repo_root).resolve()
+    _require(root.is_dir(), 'repository directory unavailable')
+    result = subprocess.run(['git', '-C', str(root), 'rev-parse', '--path-format=absolute',
+                             '--is-bare-repository', '--git-common-dir'],
+                            capture_output=True, text=True, env={**os.environ, 'LC_ALL': 'C'})
+    if result.returncode:
+        if 'not a git repository' in result.stderr and not (root / '.git').exists():
+            return root / '.transcription/translation-catalog'
+        raise ValueError('Cannot resolve shared catalog Git directory')
+    rows = result.stdout.strip().splitlines()
+    _require(len(rows) == 2 and rows[0] == 'false', 'Unsupported bare Git catalog layout')
+    common = Path(rows[1]).resolve()
+    _require(common.name == '.git' and common.is_dir(),
+             'Unsupported Git catalog layout; configure BHAKTI_TRANSLATION_CATALOG_ROOT')
+    return common.parent / '.transcription/translation-catalog'
+
+
+def rendering_schema() -> dict:
+    """Shared optional private decision shape; no duplicate chosen meaning/reason."""
+    text = {'type': 'string'}
+    refs = {'type': 'array', 'items': text}
+    def obj(fields):
+        return {'type': 'object', 'properties': fields, 'required': list(fields),
+                'additionalProperties': False}
+    return obj({'mode': {'type': 'string', 'enum': list(RENDERING_MODES)},
+        'active_meanings': {'type': 'array', 'minItems': 1, 'items': obj(
+            {'id': text, 'text': text, 'evidence_ids': refs})},
+        'candidates_checked': {'type': 'array', 'maxItems': MAX_RENDERING_CANDIDATES,
+            'items': obj({'english': text, 'lacks': refs, 'adds_or_misleads': text,
+                          'evidence_ids': refs})}})
+
+
+def validate_rendering(value: dict, evidence_ids) -> None:
+    """Validate structure/reference custody only; reviewers judge meaning and losses.
+
+    Empty candidates are valid for clear translations and retained names. The
+    editorial policy determines when a consequential choice needs comparison.
+    """
+    _require(isinstance(value, dict) and set(value) ==
+             {'mode', 'active_meanings', 'candidates_checked'}, 'invalid rendering decision fields')
+    _require(value['mode'] in RENDERING_MODES, 'invalid rendering mode')
+    meanings, candidates = value['active_meanings'], value['candidates_checked']
+    _require(isinstance(meanings, list) and meanings, 'rendering requires active meanings')
+    _require(isinstance(candidates, list) and len(candidates) <= MAX_RENDERING_CANDIDATES,
+             'too many rendering candidates')
+    known_evidence, active = set(evidence_ids), set()
+    def refs(items, known):
+        _require(isinstance(items, list) and all(_text(x) for x in items)
+                 and len(items) == len(set(items)) and set(items) <= known,
+                 'unresolved or duplicated rendering reference')
+    for row in meanings:
+        _require(isinstance(row, dict) and set(row) == {'id', 'text', 'evidence_ids'}
+                 and _text(row['id']) and _text(row['text']) and row['id'] not in active,
+                 'invalid or duplicate active meaning')
+        active.add(row['id']); refs(row['evidence_ids'], known_evidence)
+    for row in candidates:
+        _require(isinstance(row, dict) and set(row) ==
+                 {'english', 'lacks', 'adds_or_misleads', 'evidence_ids'}
+                 and _text(row['english']) and isinstance(row['adds_or_misleads'], str),
+                 'invalid rendering candidate')
+        refs(row['lacks'], active); refs(row['evidence_ids'], known_evidence)
 
 
 def _require(condition, message):
@@ -102,6 +184,8 @@ def _validate_proposal(proposal):
         seen.add(item['id'])
         _require(Path(item['path']).is_absolute()
                  and re.fullmatch(r'[0-9a-f]{64}', item['sha256']), 'invalid witness identity')
+    if 'rendering' in proposal:
+        validate_rendering(proposal['rendering'], seen)
     kinds = {item['kind'] for item in evidence}
     _require(proposal['basis'] != 'dictionary_supported' or 'dictionary' in kinds,
              'dictionary support requires dictionary evidence')
@@ -182,7 +266,58 @@ def _registry(root):
         _load_record(record)
         _require(key == record['id'] and record['status'] in REVIEWED,
                  'registry contains an unreviewed or misidentified record')
+    _validate_supersessions(result)
     return result
+
+
+
+def _validate_supersessions(registry):
+    relations = registry.get('supersessions', {})
+    records = registry['decisions']
+    _require(isinstance(relations, dict), 'invalid supersession registry')
+    for old_id, event in relations.items():
+        _require(old_id in records and isinstance(event, dict) and set(event) ==
+                 {'replacement_id', 'reviewer', 'reason'} and _text(event['reviewer'])
+                 and _text(event['reason']), 'invalid supersession event')
+        new_id = event['replacement_id']
+        _require(isinstance(new_id, str) and new_id in records and new_id != old_id,
+                 'supersession references missing or identical record')
+        old, new = records[old_id], records[new_id]
+        _require(old['status'] != 'owner_approved', 'owner-approved decision cannot be superseded')
+        _require(old['query'] == new['query'] and old['unit_kind'] == new['unit_kind'],
+                 'supersession requires identical source context and unit kind')
+    for start in relations:
+        seen, node = set(), start
+        while node in relations:
+            _require(node not in seen, 'cyclic supersession')
+            seen.add(node); node = relations[node]['replacement_id']
+
+
+def supersede(root: Path, decision_id: str, replacement_id: str, *, reviewer: str, reason: str) -> dict:
+    """Record an explicit reviewed occurrence correction without altering old records.
+
+    Both records must share their complete query and unit kind. Owner-approved
+    records require a separate owner-authorized policy change, outside this API.
+    """
+    _require(_text(reviewer) and _text(reason), 'supersession reviewer and reason required')
+    root = Path(root)
+    _require(root.is_dir(), 'catalog unavailable')
+    event = {'replacement_id': replacement_id, 'reviewer': reviewer, 'reason': reason}
+    with (root / '.catalog.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        registry = _registry(root)
+        relations = registry.setdefault('supersessions', {})
+        if decision_id in relations:
+            _require(relations[decision_id] == event, 'conflicting supersession')
+            return copy.deepcopy(event)
+        _require(replacement_id in registry['decisions'], 'replacement has not been reviewed')
+        _require(replacement_id not in relations, 'replacement is already superseded')
+        errors = _evidence_errors(registry['decisions'][replacement_id])
+        _require(not errors, '; '.join(errors))
+        relations[decision_id] = event
+        _validate_supersessions(registry)
+        _atomic(root / 'decisions.json', registry)
+    return copy.deepcopy(event)
 
 
 def propose(root: Path, proposal: dict) -> dict:
@@ -221,6 +356,8 @@ def review(root: Path, proposal_id: str, *, reviewer: str, reason: str,
         errors = _evidence_errors(record)
         _require(not errors, '; '.join(errors))
         registry = _registry(root)
+        _require(owner_approval is None or proposal_id not in registry.get('supersessions', {}),
+                 'cannot grant owner approval to a superseded decision')
         previous = registry['decisions'].get(proposal_id)
         if previous and (owner_approval is None or previous['status'] == 'owner_approved'):
             if owner_approval is not None:
@@ -252,9 +389,13 @@ def _context_errors(record, query):
 def check(root: Path, decision_id: str, *, query: dict) -> dict:
     """Check exact reuse against current context and local evidence; never modify history."""
     _validate_query(query)
-    record = _registry(root)['decisions'].get(decision_id)
+    registry = _registry(root)
+    record = registry['decisions'].get(decision_id)
     if record is None:
         return {'current': False, 'reasons': ['decision has not been reviewed']}
+    if decision_id in registry.get('supersessions', {}):
+        return {'current': False, 'reasons': ['decision explicitly superseded'],
+                'replacement_id': registry['supersessions'][decision_id]['replacement_id']}
     reasons = _dependency_errors(record, query) + _context_errors(record, query)
     return {'current': not reasons, 'reasons': reasons}
 
@@ -294,11 +435,13 @@ def lookup(root: Path, query: dict, *, lexicon: dict | None = None,
            conventions: dict | None = None) -> dict:
     """Return local candidates and reviewed precedents; analogies still need contextual review."""
     _validate_query(query)
-    return _lookup_records(_registry(root)['decisions'].values(), query, lexicon, conventions)
+    registry = _registry(root)
+    return _lookup_records(registry['decisions'].values(), query, lexicon, conventions,
+                           supersessions=registry.get('supersessions', {}))
 
 
-def _lookup_records(records, query, lexicon=None, conventions=None, *, witness_cache=None):
-    result = {'exact': [], 'analogies': [], 'stale': [], 'dictionary_candidates': [],
+def _lookup_records(records, query, lexicon=None, conventions=None, *, witness_cache=None, supersessions=None):
+    result = {'exact': [], 'analogies': [], 'stale': [], 'superseded': [], 'dictionary_candidates': [],
               'conventions': _conventions(query, conventions)}
     for record in records:
         prior = record['query']
@@ -307,6 +450,9 @@ def _lookup_records(records, query, lexicon=None, conventions=None, *, witness_c
             or any(prior[key] != query[key] for key in ('source_text', 'roman', 'tokens')))
         same_surface = prior['language'] == query['language'] and _surfaces(prior) == _surfaces(query)
         if not same_location and not same_surface:
+            continue
+        if record['id'] in (supersessions or {}):
+            result['superseded'].append({'id': record['id'], **supersessions[record['id']]})
             continue
         errors = _dependency_errors(record, query, witness_cache)
         if same_location:
@@ -416,7 +562,8 @@ def reader_context(root: Path, slug: str, reader: dict, *, rules: dict,
     """Project only relevant local choices/candidates, with deduplicated evidence and no raw entries."""
     state = _reader_state(reader)
     views, _, skipped = state
-    records = list(_registry(root)['decisions'].values())
+    registry = _registry(root)
+    records = list(registry['decisions'].values())
     by_location, by_first = {}, {}
     for record in records:
         query = record['query']
@@ -425,7 +572,7 @@ def reader_context(root: Path, slug: str, reader: dict, *, rules: dict,
     native, roman, _ = lookup_tables(lexicon) if lexicon is not None else ({}, {}, {})
     naming = conventions.get('occurrences', []) if conventions else []
     bindings, decisions, evidence, entries, stale, names, conflicts = [], {}, {}, {}, {}, {}, {}
-    witness_cache = {}
+    witness_cache, superseded = {}, {}
     for line_id, view in views.items():
         if view['language'] == 'und':
             continue
@@ -448,7 +595,7 @@ def reader_context(root: Path, slug: str, reader: dict, *, rules: dict,
         for indices in sorted(spans):
             query = _reader_query(slug, reader, line_id, indices, rules, state)
             found = _lookup_records(candidates.values(), query, conventions=conventions,
-                                    witness_cache=witness_cache)
+                                    witness_cache=witness_cache, supersessions=registry.get('supersessions', {}))
             entry_ids = []
             for surface in dict.fromkeys([' '.join(_surfaces(query))] + _surfaces(query)):
                 key = (view['language'], token(surface))
@@ -459,14 +606,21 @@ def reader_context(root: Path, slug: str, reader: dict, *, rules: dict,
             for record in found['exact'] + found['analogies']:
                 compact = {k: copy.deepcopy(record[k]) for k in
                     ('id', 'status', 'unit_kind', 'meaning', 'popup', 'english', 'basis', 'reason',
-                     'components', 'relations', 'identity', 'contextual_relationship') if k in record}
+                     'components', 'relations', 'identity', 'contextual_relationship', 'rendering') if k in record}
                 compact['passage'] = {k: record['query'][k] for k in ('source_slug', 'language', 'line_id', 'word_indices')}
                 compact['evidence_ids'] = []
+                evidence_map = {}
                 for item in record['evidence']:
                     eid = _digest(item)
                     evidence[eid] = {**item, 'id': eid}
                     compact['evidence_ids'].append(eid)
+                    evidence_map[item['id']] = eid
+                if 'rendering' in compact:
+                    for row in compact['rendering']['active_meanings'] + compact['rendering']['candidates_checked']:
+                        row['evidence_ids'] = [evidence_map[eid] for eid in row['evidence_ids']]
                 decisions[record['id']] = compact
+            for record in found['superseded']:
+                superseded[record['id']] = record
             for record in found['stale']:
                 stale[record['id']] = {'id': record['id'], 'reasons': record['reasons']}
             for record in found['conventions']['matches']:
@@ -482,4 +636,4 @@ def reader_context(root: Path, slug: str, reader: dict, *, rules: dict,
     return {'version': VERSION, 'bindings': bindings, 'decisions': list(decisions.values()),
             'evidence': list(evidence.values()), 'dictionary_entries': list(entries.values()),
             'conventions': {'matches': list(names.values()), 'conflicts': list(conflicts.values())},
-            'stale': list(stale.values()), 'skipped': skipped}
+            'stale': list(stale.values()), 'superseded': list(superseded.values()), 'skipped': skipped}

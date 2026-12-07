@@ -242,6 +242,21 @@ class IntakeTest(unittest.TestCase):
         resolve.assert_called_once_with(intake.ROOT, self.run, 'test-song', start=104., end=148.5,
                                         timing_ids=['occ-013-r03', 'occ-013-r04'])
 
+    def test_timing_resolution_cli_forwards_context_and_partial_hold_preserves_status(self):
+        context = self.root / 'pickup-context.json'
+        with patch.object(intake, 'resolve_timing', return_value={}) as resolve, contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(intake.main(['resolve-timing', str(self.run), 'test-song', '--start', '104', '--end', '148.5',
+                '--timing-id', 'occ-013-r03', '--context-file', str(context)]), 0)
+        self.assertEqual(resolve.call_args.kwargs['context_file'], context)
+        self.start()
+        before = intake.read(self.run / 'statuses/test-song.json')
+        with patch('bhakti_timing_resolution.resolve_timing', side_effect=ValueError('Remaining held timing IDs: other')) as operation:
+            with self.assertRaisesRegex(ValueError, 'Remaining held'):
+                intake.resolve_timing(self.root, self.run, 'test-song', start=104, end=148.5,
+                    timing_ids=['occ-013-r03'], context_file=context)
+        self.assertEqual(operation.call_args.kwargs['context_file'], context)
+        self.assertEqual(intake.read(self.run / 'statuses/test-song.json'), before)
+
     def test_external_ledger_status_and_resume_without_environment(self):
         external = self.root/'.transcription/shared/ledger.json'
         with patch.dict(os.environ, {'BHAKTI_API_RUN_LEDGER':str(external)}):

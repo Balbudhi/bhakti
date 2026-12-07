@@ -88,8 +88,11 @@ class EditorTests(unittest.TestCase):
 
     def test_selected_catalog_reaches_writer_and_invalidates_frozen_editor_inputs(self):
         with patch.object(editor, 'ROOT', self.root), patch(
-                'bhakti_translation_catalog.reader_context', return_value={'meaning': 'REVIEWED_CONTEXT_A'}) as lookup:
+                'bhakti_translation_catalog.reader_context', return_value={'meaning': 'REVIEWED_CONTEXT_A'}) as lookup, patch(
+                'bhakti_translation_catalog.catalog_root', return_value=self.root / 'shared-catalog') as location:
             first = editor._inputs(self.song, 'gpt-6-astra')
+            location.assert_called_once_with(self.root)
+            self.assertEqual(lookup.call_args.args[0], self.root / 'shared-catalog')
             self.assertIn('REVIEWED_CONTEXT_A', editor._prompt('author', first, {}))
             lookup.return_value = {'meaning': 'REVIEWED_CONTEXT_B'}
             second = editor._inputs(self.song, 'gpt-6-astra')
