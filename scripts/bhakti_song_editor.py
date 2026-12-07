@@ -566,7 +566,9 @@ def review_candidate(song_dir: Path, author_dir: Path, candidate_path: Path, *, 
     """Explicit bounded CURRENT-evidence review of a known completed proposal.
 
     The original author allowance is unchanged. Reason/timeout do not identify a
-    phase: the same candidate plus current evidence can dispatch one reviewer.
+    phase: the same candidate plus current evidence and any completed prior
+    review can dispatch one reviewer. A returned review-only proposal can be
+    continued with that saved review's findings without reopening its old phase.
     Explicit max_revision_rounds=1 permits one compiler/reviewer-directed repair
     within that same phase deadline; it never replenishes a saved allowance.
     A policy/tool correction may require a new current-policy review; no claim
@@ -593,14 +595,20 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
         raise ValueError('an author/reviewer outcome is unknown; reconcile it before starting a review phase')
     origin = next((row for row in state['attempts'] if Path(row['directory']).resolve() == candidate_path.parent), None)
     prior_review_path = None
-    if origin is None and candidate_path.parent.name == 'repair':
-        prior_dir = candidate_path.parent.parent
+    if origin is None:
+        repaired = candidate_path.parent.name == 'repair'
+        prior_dir = candidate_path.parent.parent if repaired else candidate_path.parent
         recorded = any(Path(row['directory']).resolve() == prior_dir for row in state.get('review_phases', []))
         if recorded and prior_dir.parent == author_dir / 'review-phases':
             prior = _json(prior_dir / 'phase.json')
+            prior_request = _json(prior_dir / 'request.json')
+            prior_candidate_hash = prior.get('repair_sha256') if repaired else prior.get('candidate_sha256')
+            prior_author_hash = prior.get('repair_author_sha256') if repaired else prior_request.get('author_packet_sha256')
             if (prior.get('status') not in {'held', 'accepted'} or prior.get('phase_key') != prior_dir.name
-                    or _hash(candidate_path) != prior.get('repair_sha256')
-                    or _hash(candidate_path.parent / 'author.json') != prior.get('repair_author_sha256')):
+                    or prior_request.get('phase_key') != prior_dir.name
+                    or prior_request.get('input_sha256') != prior.get('input_sha256')
+                    or _hash(candidate_path) != prior_candidate_hash
+                    or _hash(candidate_path.parent / 'author.json') != prior_author_hash):
                 raise ValueError('recorded repair candidate or author identity changed')
             origin = {'directory': str(candidate_path.parent), 'input_sha256': prior['input_sha256']}
             prior_review_path = prior_dir / 'review.json'
@@ -608,11 +616,26 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             review = review_answer.get('packet')
             prior_expected = _json(prior_dir / 'expected.json')
             if (review_answer.get('receipt', {}).get('status') != 'completed' or _schema_errors(review, REVIEW_SCHEMA)
-                    or review['candidate_sha256'] != prior['repair_sha256']
+                    or review['candidate_sha256'] != prior_candidate_hash
                     or review['input_sha256'] != prior['input_sha256']
                     or sorted(review['covered_line_ids']) != sorted(row['id'] for row in prior_expected['lines'])
                     or review['covered_occurrence_ids'] != [row['occurrence_id'] for row in prior_expected['sequence']]):
                 raise ValueError('prior review does not bind the complete recorded repair candidate')
+            if prior.get('review_sha256'):
+                if _hash(prior_review_path) != prior['review_sha256']:
+                    raise ValueError('prior review content changed')
+            else:
+                # Older completed phases predate the review hash. Their original
+                # transport result and receipt supply independent saved evidence;
+                # never manufacture a hash or completion receipt to admit them.
+                receipt_path = Path(review_answer.get('receipt_path', '')).resolve()
+                transport_dir = receipt_path.parent
+                if (transport_dir.parent != author_dir / '.bhakti-codex' or receipt_path.name != 'receipt.json'
+                        or _json(receipt_path) != review_answer.get('receipt')
+                        or _json(transport_dir / 'result.json') != review
+                        or review_answer['receipt'].get('completed') is not True
+                        or review_answer['receipt'].get('turn_status') != 'completed'):
+                    raise ValueError('prior review lacks unchanged completed transport evidence')
     if not origin or candidate_path.name != 'song.txt':
         raise ValueError('candidate must belong to a known completed author attempt')
     author_path = candidate_path.parent / 'author.json'
@@ -624,7 +647,10 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
     inputs = _inputs(song_dir, model)
     expected = {**_expected(inputs), 'slug': song_dir.name}
     candidate_hash = _hash(candidate_path)
-    key = _digest({'candidate_sha256': candidate_hash, 'input_sha256': inputs['input_sha256']})
+    key_identity = {'candidate_sha256': candidate_hash, 'input_sha256': inputs['input_sha256']}
+    if prior_review_path:
+        key_identity['prior_review_sha256'] = _hash(prior_review_path)
+    key = _digest(key_identity)
     phase_dir = author_dir / 'review-phases' / key
     phase_path = phase_dir / 'phase.json'
     phase = _json(phase_path) if phase_path.exists() else None
@@ -824,6 +850,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             answer = run_codex(author_dir, prompt, REVIEW_SCHEMA, model=model,
                 timeout_seconds=min(1800, max(.01, phase['deadline_at'] - time.time())))
             _write(phase_dir / 'review.json', answer)
+            phase['review_sha256'] = _hash(phase_dir / 'review.json')
             phase['status'] = 'reviewer-completed'
             _write(phase_path, phase)
         review = _json(phase_dir / 'review.json')['packet']
