@@ -27,12 +27,15 @@ import prepare_library_review
 from prepare_library_review import load_javascript
 
 ENGINE_FILES = (Path(__file__), Path(translation_catalog.__file__), Path(translation_policy.__file__), Path(bhakti_codex.__file__), Path(editorial_baselines.__file__),
-                Path(prepare_library_review.__file__), Path(__file__).with_name("song.py"))
+                Path(prepare_library_review.__file__), Path(__file__).with_name("song.py"),
+                Path(__file__).with_name("bhakti_translation_decisions.py"))
 STATUSES = frozenset(("prepared", "running", "candidate", "needs-evidence", "needs-revision",
                       "reviewed-candidate", "failed", "unknown-outcome"))
 DEFAULT_MODEL = "gpt-6-astra"
 MAX_ARTIFACT_BYTES = 8_000_000
 COMPACT_WORKFLOW = "compact-propose-review"
+RENDERING_DECISION_PROTOCOL = 1
+DECISION_EVIDENCE_KINDS = ("contextual-inference", "dictionary-supported", "traditional-interpretation", "unresolved")
 
 
 def _json(value):
@@ -108,7 +111,8 @@ def _validate_transport(transport, model):
 
 def prepare(root: Path, slug: str, run_dir: Path, *, contract: str, catalog: dict,
             model: str = DEFAULT_MODEL, reviewed_findings: dict | None = None,
-            workflow: str | None = None, transport: dict | None = None) -> dict:
+            workflow: str | None = None, transport: dict | None = None,
+            rendering_decision_protocol: int | None = None) -> dict:
     """Freeze one existing reader. Existing identical preparation is reusable."""
     root, run_dir = _private_directory(root, run_dir)
     if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
@@ -119,6 +123,9 @@ def prepare(root: Path, slug: str, run_dir: Path, *, contract: str, catalog: dic
         raise ValueError("An exact model is required")
     if workflow not in (None, COMPACT_WORKFLOW):
         raise ValueError("Unknown repair workflow")
+    if rendering_decision_protocol is not None and (type(rendering_decision_protocol) is not int
+            or rendering_decision_protocol != RENDERING_DECISION_PROTOCOL):
+        raise ValueError("Unsupported rendering decision protocol")
     if workflow == COMPACT_WORKFLOW:
         _validate_transport(transport, model)
         if reviewed_findings is not None:
@@ -140,8 +147,11 @@ def prepare(root: Path, slug: str, run_dir: Path, *, contract: str, catalog: dic
                 "engine": _engine_identity(workflow=workflow)}
     stage, status, findings = "discovery", "prepared", []
     if workflow == COMPACT_WORKFLOW:
-        snapshot.update(workflow=workflow, transport=copy.deepcopy(transport))
+        snapshot.update(workflow=workflow, transport=copy.deepcopy(transport),
+                        rendering_decision_protocol=RENDERING_DECISION_PROTOCOL)
         stage = "propose"
+    elif rendering_decision_protocol is not None:
+        snapshot['rendering_decision_protocol'] = rendering_decision_protocol
     if reviewed_findings is not None:
         fields = ('source_sha256', 'reviewer', 'reason', 'coverage', 'findings')
         _keys(reviewed_findings, fields, fields)
@@ -174,6 +184,7 @@ def _verified_snapshot(root, run_dir, contract, catalog, model=None):
     if _hash(snapshot) != identity:
         raise ValueError("Frozen input was modified")
     snapshot["identity"] = identity
+    _decision_protocol(snapshot)
     if (snapshot["root"] != str(root) or snapshot["contract"] != contract
             or snapshot["catalog"] != catalog or snapshot["engine"] != _engine_identity(workflow=snapshot.get("workflow"))
             or (model is not None and snapshot["model"] != model)):
@@ -253,16 +264,27 @@ def _merge_evidence(*groups):
     return list(selected.values())
 
 
-def _evidence_ids(snapshot, evidence):
+def _evidence_records(snapshot, evidence):
     catalog = _compact_catalog(snapshot.get("catalog", {}))
     # Local custody fields are not semantic differences between a selected
     # catalog record and an explicitly supplied copy of the same evidence.
     supplied = [{key: value for key, value in row.items() if key not in {"path", "sha256"}}
                 for row in _merge_evidence(evidence)]
-    return {row["id"] for row in _merge_evidence(catalog["evidence"], supplied)}
+    return _merge_evidence(catalog["evidence"], supplied)
 
 
-def _compact_prompt(snapshot, stage, reader, findings, evidence):
+def _evidence_ids(snapshot, evidence):
+    return {row["id"] for row in _evidence_records(snapshot, evidence)}
+
+
+def _decision_protocol(snapshot):
+    version = snapshot.get("rendering_decision_protocol")
+    if version is not None and (type(version) is not int or version != RENDERING_DECISION_PROTOCOL):
+        raise ValueError("Unsupported rendering decision protocol")
+    return version
+
+
+def _compact_prompt(snapshot, stage, reader, findings, evidence, sense_decisions):
     if stage not in {"propose", "review"}:
         raise ValueError("Compact workflow only proposes once and reviews once")
     ids = list(reader["SONG_LINES"])
@@ -286,6 +308,8 @@ def _compact_prompt(snapshot, stage, reader, findings, evidence):
         "catalog": _compact_catalog(snapshot["catalog"]), "prior_findings": list(findings),
         "evidence": [{key: value for key, value in row.items() if key not in {"path", "sha256"}}
                      for row in _merge_evidence(evidence)]}
+    if _decision_protocol(snapshot) and stage == "review":
+        context["proposed_sense_decisions"] = list(sense_decisions)
     task = ("Propose only concrete repairs after inspecting every line, word meaning and performed context. "
         "Return coverage and findings, then patches, sense_decisions and one disposition for each finding from this same response. "
         "Settle affected senses before English. Every changed gloss needs a sense_decision covering its word index, even for a popup-only patch. "
@@ -301,6 +325,15 @@ def _compact_prompt(snapshot, stage, reader, findings, evidence):
         "New findings in this review have no disposition yet. "
         "Return ready only when no concrete defect or consequential uncertainty remains; otherwise report it. "
         "Prior confidence, fluent English and valid links do not prove fidelity. Findings detail is private review rationale.")
+    if _decision_protocol(snapshot):
+        task += (" Each sense decision requires unit_kind (word, name, compound or idiom) and a nonnull rendering "
+                 "with mode translate/form/retain and active meanings. Form and non-name retention require a serious "
+                 "English alternative in candidates_checked; clear translations and retained names may leave it empty. "
+                 "Use evidence_kind contextual-inference, dictionary-supported, traditional-interpretation or unresolved. "
+                 "Dictionary/traditional bases require matching cited evidence; unresolved requires a needs_evidence finding."
+                 if stage == "propose" else
+                 " Review the proposed sense and rendering decisions against the source and candidate, including their "
+                 "active meanings and consequential alternatives; report defects in findings. Their inclusion is not authority.")
     return (snapshot["contract"] + "\n\n" + task + "\n"
         "words entries are [roman,gloss], with zero-based position as word index. order entries are "
         "[zero-based line position,repeat count,section]; every performed entry is retained. "
@@ -311,10 +344,11 @@ def _compact_prompt(snapshot, stage, reader, findings, evidence):
 
 
 def stage_prompt(snapshot: dict, stage: str, *, candidate: dict | None = None,
-                 findings=(), evidence=()) -> str:
+                 findings=(), evidence=(), sense_decisions=(), active_decision_finding_ids=()) -> str:
     """Shared fixture/live prompt. Each unique line and performed order appear once."""
     if snapshot.get("workflow") == COMPACT_WORKFLOW:
-        return _compact_prompt(snapshot, stage, candidate if candidate is not None else snapshot["reader"], findings, evidence)
+        return _compact_prompt(snapshot, stage, candidate if candidate is not None else snapshot["reader"],
+                               findings, evidence, sense_decisions)
     if stage not in ("discovery", "repair", "review"):
         raise ValueError("Unknown repair stage")
     reader = candidate if candidate is not None else snapshot["reader"]
@@ -365,6 +399,22 @@ def stage_prompt(snapshot: dict, stage: str, *, candidate: dict | None = None,
                "evidence": list(evidence),
                "prior_review_provenance": {key: snapshot.get('reviewed_findings', {}).get(key)
                    for key in ('source_sha256', 'reviewer', 'reason')}}
+    if _decision_protocol(snapshot):
+        if stage == 'repair':
+            context['prior_sense_decisions'] = list(sense_decisions)
+            context['active_decision_finding_ids'] = list(active_decision_finding_ids)
+            instructions[stage] += (' Return the complete current sense_decisions list: preserve untouched prior rows exactly; '
+                'when changing an overlapping unit, explicitly settle its entire source-index scope. '
+                'Only actual patch scopes or active_decision_finding_ids authorize replacing prior decisions; '
+                'other prior findings remain for accountability. '
+                'Each decision requires unit_kind (word/name/compound/idiom), nonnull rendering with active meanings '
+                'and mode translate/form/retain. Form and non-name retention require checked English alternatives. '
+                'Use evidence_kind contextual-inference, dictionary-supported, traditional-interpretation or unresolved; '
+                'dictionary/traditional bases require matching cited evidence.')
+        elif stage == 'review':
+            context['proposed_sense_decisions'] = list(sense_decisions)
+            instructions[stage] += (' Review the proposed sense and rendering decisions against source and candidate, including '
+                            'active meanings and consequential alternatives; report defects in findings.')
     popup_fields = (
         "Put reader meanings in patches[].words[].gloss; put grammatical analysis and supporting rationale in "
         "sense_decisions[].grammatical_role, sense_decisions[].contextual_reason and dispositions[].reason."
@@ -372,7 +422,8 @@ def stage_prompt(snapshot: dict, stage: str, *, candidate: dict | None = None,
         "The supplied words[].gloss values are reader popups; findings[].detail holds private review rationale."
     )
     return (snapshot["contract"] + "\n\n" + instructions[stage] + "\n\n"
-            + translation_policy.popup_output_guidance() + "\n" + popup_fields + "\n\n" + _json(context))
+            + translation_policy.popup_output_guidance() + "\n" + popup_fields
+            + ("\nCONTEXT_JSON\n" if _decision_protocol(snapshot) else "\n\n") + _json(context))
 
 
 def _object(properties, required=None):
@@ -380,10 +431,11 @@ def _object(properties, required=None):
             "additionalProperties": False}
 
 
-def output_schema(stage: str) -> dict:
+def output_schema(stage: str, *, rendering_decision_protocol=None) -> dict:
     """Strict structured output schema shared by subscription and benchmark adapters."""
     if stage == "propose":
-        return _object({**output_schema("discovery")["properties"], **output_schema("repair")["properties"]})
+        return _object({**output_schema("discovery")["properties"],
+                        **output_schema("repair", rendering_decision_protocol=rendering_decision_protocol)["properties"]})
     string = {"type": "string"}
     indices = {"type": "array", "items": {"type": "integer", "minimum": 0}}
     array = lambda item: {"type": "array", "items": item}
@@ -397,13 +449,18 @@ def output_schema(stage: str) -> dict:
         # Optional patch fields have nullable schema slots for strict-model output;
         # omitted slots are also accepted by the boundary validator.
         nullable = {"type": ["string", "null"]}
+        decision = {"line_id": string, "word_indices": indices,
+            "chosen_meaning": string, "grammatical_role": string, "contextual_reason": string,
+            "evidence_kind": string, "evidence_ids": array(string),
+            "rendering": {"anyOf": [translation_catalog.rendering_schema(), {"type": "null"}]}}
+        if rendering_decision_protocol == RENDERING_DECISION_PROTOCOL:
+            decision.update(unit_kind={"type": "string", "enum": ["word", "name", "compound", "idiom"]},
+                            rendering=translation_catalog.rendering_schema(),
+                            evidence_kind={"type": "string", "enum": list(DECISION_EVIDENCE_KINDS)})
         return _object({"patches": array(_object({"line_id": string, "english": nullable,
             "grammarNote": nullable, "words": array(_object({"index": {"type": "integer", "minimum": 0},
                                                                "gloss": string}))})),
-            "sense_decisions": array(_object({"line_id": string, "word_indices": indices,
-                "chosen_meaning": string, "grammatical_role": string, "contextual_reason": string,
-                "evidence_kind": string, "evidence_ids": array(string),
-                "rendering": {"anyOf": [translation_catalog.rendering_schema(), {"type": "null"}]}})),
+            "sense_decisions": array(_object(decision)),
             "dispositions": array(disposition)})
     if stage == "review":
         return _object({"coverage": array(string), "findings": array(finding),
@@ -488,9 +545,11 @@ def _linked_senses(english: str) -> dict:
     return result
 
 
-def validate_response(snapshot: dict, stage: str, response: dict, *, findings=(), evidence=()) -> None:
+def validate_response(snapshot: dict, stage: str, response: dict, *, findings=(), evidence=(), prior_decisions=(),
+                      active_decision_finding_ids=()) -> None:
     """Validate protocol accountability, not the truth of a linguistic judgment."""
-    schema = output_schema(stage)
+    protocol = _decision_protocol(snapshot)
+    schema = output_schema(stage, rendering_decision_protocol=protocol)
     _keys(response, schema["properties"], schema["required"])
     lines = snapshot["reader"]["SONG_LINES"]
     if stage == "propose":
@@ -512,10 +571,14 @@ def validate_response(snapshot: dict, stage: str, response: dict, *, findings=()
         if (any(row["line_id"] in unresolved for row in response["patches"])
                 or any(row["finding_id"] in unresolved_ids and row["status"] != "retained" for row in response["dispositions"])):
             raise ValueError("Unresolved evidence must remain retained without patches on that line")
+        if protocol and any(row.get("evidence_kind") == "unresolved" and row.get("line_id") not in unresolved
+                            for row in response["sense_decisions"]):
+            raise ValueError("An unresolved decision requires a needs_evidence finding")
         settled = {key: response[key] for key in output_schema("repair")["properties"]}
         settled["dispositions"] = [row for row in response["dispositions"] if row["finding_id"] not in unresolved_ids]
         validate_response(snapshot, "repair", settled,
-            findings=[row for row in all_findings if not row["needs_evidence"]], evidence=evidence)
+            findings=[row for row in all_findings if not row["needs_evidence"]], evidence=evidence,
+            prior_decisions=prior_decisions, active_decision_finding_ids=active_decision_finding_ids)
         return
     if stage in ("discovery", "review"):
         coverage = response["coverage"]
@@ -558,7 +621,17 @@ def validate_response(snapshot: dict, stage: str, response: dict, *, findings=()
         for decision in decisions:
             keys = ("line_id", "word_indices", "chosen_meaning", "grammatical_role", "contextual_reason",
                     "evidence_kind", "evidence_ids")
-            _keys(decision, (*keys, "rendering"), keys)
+            if protocol:
+                keys = (*keys, "unit_kind", "rendering")
+                _keys(decision, keys, keys)
+                if decision["unit_kind"] not in ("word", "name", "compound", "idiom"):
+                    raise ValueError("Invalid decision unit_kind")
+                if decision["rendering"] is None:
+                    raise ValueError("New decisions require nonnull rendering")
+                if decision["evidence_kind"] not in DECISION_EVIDENCE_KINDS:
+                    raise ValueError("Invalid decision evidence_kind")
+            else:
+                _keys(decision, (*keys, "rendering"), keys)
             _word_indices(lines, decision["line_id"], decision["word_indices"])
             for key in ("chosen_meaning", "grammatical_role", "contextual_reason", "evidence_kind"):
                 _text(decision[key])
@@ -566,7 +639,17 @@ def validate_response(snapshot: dict, stage: str, response: dict, *, findings=()
                 raise ValueError("Evidence identities must be strings")
             if decision.get("rendering") is not None:
                 translation_catalog.validate_rendering(decision["rendering"], decision["evidence_ids"])
-            if snapshot.get("workflow") == COMPACT_WORKFLOW and not set(decision["evidence_ids"]) <= _evidence_ids(snapshot, evidence):
+            if protocol:
+                rendering = decision["rendering"]
+                if (rendering["mode"] == "form" or (rendering["mode"] == "retain" and decision["unit_kind"] != "name")):
+                    if not rendering["candidates_checked"]:
+                        raise ValueError("Form or non-name retention requires a checked English alternative")
+                required_kind = {"dictionary-supported": "dictionary",
+                                 "traditional-interpretation": "traditional"}.get(decision["evidence_kind"])
+                if required_kind and not any(row.get("kind") == required_kind
+                        and row["id"] in decision["evidence_ids"] for row in _evidence_records(snapshot, evidence)):
+                    raise ValueError("Asserted source basis requires matching cited evidence")
+            if (protocol or snapshot.get("workflow") == COMPACT_WORKFLOW) and not set(decision["evidence_ids"]) <= _evidence_ids(snapshot, evidence):
                 raise ValueError("Sense decision cites evidence not supplied to this request")
             covered.update((decision["line_id"], index) for index in decision["word_indices"])
         changed_words = {(patch["line_id"], word["index"]) for patch in response["patches"]
@@ -580,8 +663,33 @@ def validate_response(snapshot: dict, stage: str, response: dict, *, findings=()
                                  if before.get(index) != after.get(index))
         affected = changed_words | {(finding["line_id"], index) for finding in findings
                                    for index in finding["word_indices"]}
+        if protocol:
+            unresolved_lines = {row['line_id'] for row in decisions if row['evidence_kind'] == 'unresolved'}
+            if any(patch['line_id'] in unresolved_lines for patch in response['patches']):
+                raise ValueError('Unresolved decision lines cannot be patched')
+            active_ids = set(active_decision_finding_ids)
+            if not active_ids <= {row['id'] for row in findings}:
+                raise ValueError('Active decision finding is absent from current findings')
+            touched = changed_words | {(finding['line_id'], index) for finding in findings
+                                       if finding['id'] in active_ids for index in finding['word_indices']}
+            for prior in prior_decisions:
+                scope = {(prior['line_id'], index) for index in prior['word_indices']}
+                if not scope & touched and prior not in decisions:
+                    raise ValueError('Complete decisions must preserve untouched prior rows exactly')
+                if scope & touched and not scope <= covered:
+                    raise ValueError('Overlapping prior decision requires its complete source-index scope')
+            if any(row['evidence_kind'] == 'unresolved' and not any(
+                    finding['line_id'] == row['line_id'] and finding['needs_evidence'] for finding in findings)
+                    for row in decisions) and stage != 'propose':
+                # Compact proposals separately bind unresolved rows to their hold findings;
+                # their settled subset omits those findings before this shared validation.
+                if snapshot.get('workflow') != COMPACT_WORKFLOW:
+                    raise ValueError('An unresolved decision requires a needs_evidence finding')
         if not affected <= covered:
-            raise ValueError("Affected word senses were not settled before English")
+            missing = affected - covered
+            detail = "; ".join(f"{line_id} {sorted(index for line, index in missing if line == line_id)}"
+                               for line_id in sorted({line for line, _ in missing}))
+            raise ValueError("Affected word senses were not settled before English: " + detail)
     if stage == "review":
         if response["verdict"] not in ("ready", "needs-revision", "needs-evidence"):
             raise ValueError("Unknown review verdict")
@@ -608,6 +716,81 @@ def _load_request(path):
     return saved
 
 
+def _proposed_decisions(run_dir, snapshot, state):
+    """Recover exact decisions from a completed proposal or attributed correction."""
+    local = state.get("local_revision")
+    if not local and not state.get('last_repair_request'):
+        if state.get('sense_decisions_sha256') not in (None, _hash([])):
+            raise ValueError('Decisions lack an author source')
+        return []
+    if local:
+        revision_id = local.get("id", "")
+        if not re.fullmatch(r"[0-9a-f]{64}", revision_id):
+            raise ValueError("Invalid local decision source")
+        record = _read(run_dir / "local-revisions" / (revision_id + ".json"))
+        correction = record["correction"]
+        if (_hash(record) != local["record_sha256"] or _hash(correction) != revision_id
+                or correction["input_identity"] != snapshot["identity"]
+                or correction["source_request_id"] != local["source_request_id"]
+                or record["candidate_sha256"] != _hash(_read(run_dir / "candidate.json"))):
+            raise ValueError("Local decision source changed")
+        source_id, response = correction["source_request_id"], correction["response"]
+    else:
+        source_id = state.get("last_repair_request", "")
+        response = None
+    if not re.fullmatch(r"[0-9a-f]{64}", source_id):
+        raise ValueError("Invalid proposal decision source")
+    saved = _load_request(run_dir / "requests" / (source_id + ".json"))
+    if not local:
+        response = saved['result']['packet']
+        if snapshot.get('workflow') == COMPACT_WORKFLOW and _read(run_dir / 'proposal.json') != response:
+            raise ValueError('Proposal decision source changed')
+    if (saved.get("status") != "completed"
+            or (local and saved["result_sha256"] != record["source_result_sha256"])
+            or (not local and saved["request"]["stage"] not in ('propose', 'repair'))
+            or saved["request"].get("evidence", []) != state.get("proposal_evidence", [])):
+        raise ValueError("Proposal decision source or evidence changed")
+    decisions = response["sense_decisions"]
+    if _hash(decisions) != state.get("sense_decisions_sha256"):
+        raise ValueError("Proposed sense decisions changed")
+    return copy.deepcopy(decisions)
+
+
+def _check_review_decisions(request, decisions):
+    if (request.get("sense_decisions_sha256") != _hash(decisions)
+            or json.loads(request["prompt"].split("\nCONTEXT_JSON\n", 1)[1]).get("proposed_sense_decisions") != decisions):
+        raise ValueError("Review request does not bind the proposed sense decisions")
+
+
+def _decision_export(run_dir, snapshot, state):
+    decisions = _proposed_decisions(run_dir, snapshot, state)
+    if any(row['evidence_kind'] == 'unresolved' for row in decisions):
+        raise ValueError('Unresolved sense decisions cannot be accepted or exported')
+    digest = _hash(decisions)
+    review_id = state.get("review_request", "")
+    if not re.fullmatch(r"[0-9a-f]{64}", review_id):
+        raise ValueError("Accepted decisions lack a review request")
+    saved = _load_request(run_dir / "requests" / (review_id + ".json"))
+    _check_review_decisions(saved["request"], decisions)
+    if (state.get("reviewed_sense_decisions_sha256") != digest or saved.get("status") != "completed"
+            or saved["request"]["stage"] != "review"
+            or saved["request"]["candidate_sha256"] != state["candidate_sha256"]
+            or saved["result"]["packet"] != _read(run_dir / "review.json")
+            or _hash(saved["result"]["packet"]) != state["review_sha256"]):
+        raise ValueError("Accepted review does not bind these sense decisions")
+    cited = {identity for decision in decisions for identity in decision["evidence_ids"]}
+    available = {}
+    # Prefer the frozen catalog witness when a supplied record repeats its ID.
+    # Admission already compares semantic content without the private custody fields.
+    for item in snapshot["catalog"].get("evidence", []) + state.get("proposal_evidence", []):
+        if item["id"] in cited:
+            available.setdefault(item["id"], copy.deepcopy(item))
+    if set(available) != cited:
+        raise ValueError("Reviewed decision evidence is unavailable")
+    return {"sense_decisions": decisions, "sense_decisions_sha256": digest,
+            "sense_decision_evidence": list(available.values())}
+
+
 def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
         model: str | None = None, max_calls: int = 3, max_rounds: int = 1,
         timeout_seconds: float = 600, deadline: float | None = None, runner=None,
@@ -626,6 +809,7 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
     with _lock(run_dir):
         snapshot = _verified_snapshot(root, run_dir, contract, catalog, model)
         compact = snapshot.get("workflow") == COMPACT_WORKFLOW
+        protocol = _decision_protocol(snapshot)
         if compact:
             _validate_transport(transport, snapshot["model"])
             if transport != snapshot["transport"]:
@@ -638,6 +822,8 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
         if state["input_identity"] != snapshot["identity"]:
             raise ValueError("State belongs to another input")
         if state["status"] in ("reviewed-candidate", "failed", "unknown-outcome"):
+            if protocol and state["status"] == "reviewed-candidate":
+                _decision_export(run_dir, snapshot, state)
             return state
         if compact and (state["status"] == "needs-evidence" or state.get("compact_review_completed")):
             return state
@@ -659,6 +845,11 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
         limits = state["limits"]
         if state["status"] == "needs-evidence" and not evidence:
             return state
+        if protocol and state['status'] == 'needs-evidence':
+            previous_evidence = state.get('proposal_evidence', [])
+            merged_evidence = _merge_evidence(previous_evidence, evidence)
+            if {row['id'] for row in merged_evidence} <= {row['id'] for row in previous_evidence}:
+                return state
         candidate = _read(run_dir / "candidate.json") if (run_dir / "candidate.json").exists() else snapshot["reader"]
         while True:
             stage = state["stage"]
@@ -666,16 +857,33 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
                 raise ValueError("Compact workflow cannot dispatch an extra repair stage")
             working_reader = snapshot["reader"] if compact and stage == "propose" else candidate
             working = dict(snapshot, reader=working_reader)
-            request_evidence = (_merge_evidence(state.get("proposal_evidence", []), evidence) if compact else evidence)
-            if compact:
+            request_evidence = (_merge_evidence(state.get("proposal_evidence", []), evidence) if compact or protocol else evidence)
+            if compact or protocol:
                 _evidence_ids(snapshot, request_evidence)
+            decisions = _proposed_decisions(run_dir, snapshot, state) if protocol and stage in ('repair', 'review') else []
+            unresolved_lines = {row['line_id'] for row in decisions if row['evidence_kind'] == 'unresolved'}
+            if protocol and stage == 'review' and unresolved_lines:
+                state.update(status='needs-evidence', stage='review' if compact else 'repair',
+                    reason='Unresolved decisions require settled authoring before review',
+                    active_decision_finding_ids=[row['id'] for row in state['findings']
+                        if row['line_id'] in unresolved_lines and row['needs_evidence']])
+                return _save_state(run_dir, state)
+            active_ids = state.get('active_decision_finding_ids', []) if protocol else []
             prompt = stage_prompt(snapshot, stage, candidate=working_reader,
-                                  findings=state["findings"], evidence=request_evidence)
-            schema = output_schema(stage)
+                                  findings=state["findings"], evidence=request_evidence, sense_decisions=decisions,
+                                  active_decision_finding_ids=active_ids)
+            schema = output_schema(stage, rendering_decision_protocol=protocol)
             request = {"stage": stage, "prompt": prompt, "schema": schema, "model": snapshot["model"],
                        "candidate_sha256": _hash(working_reader)}
             if compact:
                 request.update(transport=copy.deepcopy(transport), evidence=copy.deepcopy(request_evidence))
+            elif protocol:
+                request['evidence'] = copy.deepcopy(request_evidence)
+            if protocol and stage in ('repair', 'review'):
+                request['sense_decisions_sha256' if stage == 'review' else 'prior_sense_decisions_sha256'] = _hash(decisions)
+                if stage == 'repair':
+                    request['prior_sense_decisions'] = copy.deepcopy(decisions)
+                    request['active_decision_finding_ids'] = list(active_ids)
             request_id = _hash(request)
             requests = run_dir / "requests"
             requests.mkdir(mode=0o700, exist_ok=True)
@@ -696,6 +904,12 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
                 raise ValueError("Stored proposal differs from the original source reader")
             if saved and stage == "review" and request["candidate_sha256"] != _hash(candidate):
                 raise ValueError("Stored review belongs to a different candidate")
+            if protocol and stage == "review":
+                _check_review_decisions(request, decisions)
+            if protocol and stage == 'repair' and (request.get('prior_sense_decisions') != decisions
+                    or request.get('prior_sense_decisions_sha256') != _hash(decisions)
+                    or request.get('active_decision_finding_ids') != active_ids):
+                raise ValueError('Repair request differs from prior decision context')
             if saved and saved["status"] != "completed":
                 state.update(status="unknown-outcome", reason="Earlier request has no confirmed completion")
                 return _save_state(run_dir, state)
@@ -741,7 +955,8 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
                 response = result.get("packet")
             try:
                 validate_response(working, stage, response, findings=state["findings"],
-                                  evidence=request.get("evidence", evidence))
+                                  evidence=request.get("evidence", evidence), prior_decisions=decisions,
+                                  active_decision_finding_ids=active_ids)
             except (ValueError, TypeError, KeyError) as exc:
                 state.update(status="failed", reason="Malformed " + stage + " response: " + str(exc))
                 return _save_state(run_dir, state)
@@ -755,6 +970,8 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
                 _write(run_dir / "candidate.json", candidate)
                 state.update(status="candidate", stage="review", findings=response["findings"],
                     proposal_evidence=copy.deepcopy(request["evidence"]), last_repair_request=request_id)
+                if protocol:
+                    state["sense_decisions_sha256"] = _hash(response["sense_decisions"])
                 if any(finding["needs_evidence"] for finding in response["findings"]):
                     state.update(status="needs-evidence", reason="Proposal retains unresolved source or meaning evidence")
                     return _save_state(run_dir, state)
@@ -771,12 +988,27 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
                 _write(run_dir / "candidate.json", candidate)
                 _write(run_dir / ("repair-" + str(state["rounds"]) + ".json"), response)
                 state.update(status="candidate", stage="review", last_repair_request=request_id)
+                if protocol:
+                    state.update(sense_decisions_sha256=_hash(response['sense_decisions']),
+                                 proposal_evidence=copy.deepcopy(request['evidence']))
+                    state.pop('local_revision', None)
+                    if any(row['evidence_kind'] == 'unresolved' for row in response['sense_decisions']):
+                        unresolved_lines = {row['line_id'] for row in response['sense_decisions']
+                                            if row['evidence_kind'] == 'unresolved'}
+                        state.update(status='needs-evidence', stage='repair', reason='Repair retains unresolved sense evidence',
+                            active_decision_finding_ids=[row['id'] for row in state['findings']
+                                if row['line_id'] in unresolved_lines and row['needs_evidence']])
+                        return _save_state(run_dir, state)
             else:
                 _write(run_dir / "review.json", response)
                 if response["verdict"] == "ready":
                     _write(run_dir / "candidate.json", candidate)
                     state.update(status="reviewed-candidate", candidate_sha256=_hash(candidate),
                                  review_sha256=_hash(response))
+                    if protocol:
+                        state.update(sense_decisions_sha256=_hash(decisions),
+                                     reviewed_sense_decisions_sha256=_hash(decisions), review_request=request_id,
+                                     active_decision_finding_ids=[])
                     return _save_state(run_dir, state)
                 previous = {finding["id"]: finding for finding in state["findings"]}
                 for finding in response["findings"]:
@@ -785,6 +1017,9 @@ def run(root: Path, run_dir: Path, *, contract: str, catalog: dict,
                         return _save_state(run_dir, state)
                     previous[finding["id"]] = finding
                 state["findings"] = list(previous.values())
+                if protocol:
+                    state['active_decision_finding_ids'] = sorted({row['id'] for row in response['findings']}
+                        | {row['finding_id'] for row in response['dispositions'] if row['status'] == 'retained'})
                 state["status"] = response["verdict"]
                 if compact:
                     state["compact_review_completed"] = True
@@ -832,5 +1067,7 @@ def export_candidate(root: Path, run_dir: Path, *, contract: str, catalog: dict)
                   "source_sha256": snapshot["source_sha256"], "candidate_sha256": state["candidate_sha256"],
                   "review_sha256": state["review_sha256"], "patches": patches,
                   "candidate": candidate, "review": review}
+        if _decision_protocol(snapshot):
+            result.update(_decision_export(run_dir, snapshot, state))
         _write(run_dir / "export.json", result)
         return result

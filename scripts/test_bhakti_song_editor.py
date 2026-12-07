@@ -70,6 +70,12 @@ class EditorTests(unittest.TestCase):
                       'covered_occurrence_ids': ['occ-000', 'occ-001', 'occ-002'], 'findings': [], 'unresolved': []}
             if self.reviews:
                 packet.update(self.reviews.pop(0))
+        if 'schema_version' in schema['properties']:
+            packet = {'schema_version': 2, **packet}
+            if payload['role'] == 'author':
+                packet.setdefault('sense_decisions', [])
+            else:
+                packet.setdefault('sense_decisions_sha256', payload['decision_record']['sense_decisions_sha256'])
         return {'packet': packet, 'receipt': {'status': 'completed', 'thread_id': f'fresh-{len(self.calls)}'}}
 
     def run_editor(self, **kwargs):

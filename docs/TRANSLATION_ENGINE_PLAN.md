@@ -2,6 +2,42 @@
 
 ## Current extension: fewer tokens with the same writing model
 
+### Active correction: make rendering decisions reach review and reuse
+
+The latest inspection found a functional gap: the catalog was supplied to writers,
+but new translate/form/retain decisions were optional, hidden from the repair
+reviewer, dropped from export and never returned to the catalog. Intake's final
+author schema could not emit them. The written procedure therefore exceeded what
+the actual callers enforced.
+
+The current slice connects that loop without adding a model call. Newly prepared
+compact repairs record the affected contextual senses and rendering choices;
+intake records consequential choices without expanding every ordinary word into
+an essay. Existing review calls receive those exact decisions. Ordinary English
+and short phrases are preferred when adequate; intelligible formations and
+retention require a contextual reason, with serious alternatives for difficult
+choices. Names are retained for identity, not because their components cannot be
+translated. New records do not retrospectively certify historical packets.
+
+Accepted repair exports carry the exact decision list and evidence. The existing
+source/craft adjudication binds that list and selects useful lexical decisions
+for reuse; pronoun-position bookkeeping need not become dictionary entries.
+Application first validates the compiled candidate and prepares scoped catalog
+proposals. Only after adoption does it promote the selected adjudicated choices
+through the existing catalog API. A catalog write failure remains explicitly
+pending and retryable without rolling back accepted reader changes. Context,
+language, source spans, linked English groups, evidence and operative rules stay
+bound; no global spelling substitution or automatic owner approval is introduced.
+
+Implementation order: independent repair-custody, local-correction and intake
+schema changes; then adoption/catalog integration using the reviewed export
+interface; finally connected storage/compiler/CLI tests and semantic pilot
+inspection. Tests must cover grouped-word scope, changed evidence, owner locks,
+old packet compatibility, interrupted adoption/promotion and actual subsequent
+exact-versus-analogous retrieval. Successful plumbing does not itself qualify
+autonomous translation quality. The paid experiment remains at $0.891188;
+this correction has not dispatched further API requests.
+
 **Outcome:** reduce repeated text and redundant stages in existing-song repair while
 preserving the full semantic and English-craft standard. The owner explicitly excluded
 cheaper-model comparisons. Hold `anthropic/claude-opus-5.5`, low reasoning, fixed for

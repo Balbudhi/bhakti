@@ -12,15 +12,18 @@ from pathlib import Path
 import bhakti_translation_repair as repair
 
 
-def _source_request(run_dir, state):
-    if state['status'] == 'failed' and state['stage'] == 'repair':
+def _source_request(run_dir, state, *, compact=False):
+    failed_stage = 'propose' if compact else 'repair'
+    if state['status'] == 'failed' and state['stage'] == failed_stage:
         request_id = state.get('active_request', '')
         if not isinstance(request_id, str) or not re.fullmatch(r'[0-9a-f]{64}', request_id):
             raise ValueError('Failed repair lacks its original request identity')
         saved = repair._load_request(run_dir / 'requests' / (request_id + '.json'))
-        if saved.get('status') != 'completed' or saved['request']['stage'] != 'repair':
+        if saved.get('status') != 'completed' or saved['request']['stage'] != failed_stage:
             raise ValueError('Local correction requires a confirmed completed repair response')
         return request_id, saved, None
+    if compact:
+        raise ValueError('Compact correction requires a confirmed failed proposal; completed reviews cannot be revised')
     if state['status'] == 'reviewed-candidate':
         prior_review = repair._read(run_dir / 'review.json')
         if repair._hash(prior_review) != state.get('review_sha256'):
@@ -54,11 +57,13 @@ def _read_record(path, correction):
 
 def revise(root: Path, run_dir: Path, response: dict, *, contract: str, catalog: dict,
            reviewer: str, reason: str) -> dict:
-    """Validate an attributed full repair packet and resume at fresh review.
+    """Validate an attributed full repair/proposal packet for fresh review.
 
     Exact repetition before review is idempotent. An interruption after writing
     the candidate resumes only from the same immutable local correction receipt.
     No counters, deadlines, source identities or original model packets change.
+    Compact proposals with unresolved source remain held; completed compact
+    reviews cannot be revised under their already-spent two-call allowance.
     """
     root, run_dir = repair._private_directory(root, run_dir)
     for value in (reviewer, reason):
@@ -66,6 +71,8 @@ def revise(root: Path, run_dir: Path, response: dict, *, contract: str, catalog:
             raise ValueError('Local correction requires its reviewer and substantive reason')
     with repair._lock(run_dir):
         snapshot = repair._verified_snapshot(root, run_dir, contract, catalog)
+        compact = snapshot.get('workflow') == repair.COMPACT_WORKFLOW
+        protocol = repair._decision_protocol(snapshot)
         if ((run_dir / 'application/manifest.json').exists()
                 or (run_dir / 'application/state.json').exists()):
             raise ValueError('Prepared or adopted application prevents candidate revision')
@@ -75,7 +82,9 @@ def revise(root: Path, run_dir: Path, response: dict, *, contract: str, catalog:
         candidate_path = run_dir / 'candidate.json'
         current = repair._read(candidate_path) if candidate_path.exists() else snapshot['reader']
         previous = state.get('local_revision')
-        if state['status'] == 'candidate' and state['stage'] == 'review' and previous:
+        pending = state['status'] == 'candidate' or (protocol and state['status'] == 'needs-evidence')
+        pending_stage = state['stage'] == 'review' or (protocol and state['status'] == 'needs-evidence' and state['stage'] == 'repair')
+        if pending and pending_stage and previous:
             correction = _correction(snapshot, previous['source_request_id'], response, reviewer, reason)
             revision_id = repair._hash(correction)
             if revision_id != previous['id']:
@@ -86,7 +95,9 @@ def revise(root: Path, run_dir: Path, response: dict, *, contract: str, catalog:
                     or repair._hash(current) != record['candidate_sha256']):
                 raise ValueError('Pending local correction or candidate changed')
             return state
-        request_id, saved, prior_review = _source_request(run_dir, state)
+        request_id, saved, prior_review = _source_request(run_dir, state, compact=compact)
+        if compact and saved['request'].get('transport') != snapshot['transport']:
+            raise ValueError('Completed proposal transport differs from frozen inputs')
         correction = _correction(snapshot, request_id, response, reviewer, reason)
         revision_id = repair._hash(correction)
         directory = run_dir / 'local-revisions'
@@ -97,16 +108,31 @@ def revise(root: Path, run_dir: Path, response: dict, *, contract: str, catalog:
         if repair._hash(before) != expected_before:
             raise ValueError('Current candidate differs from the completed request input')
         working = dict(snapshot, reader=before)
+        correction_stage = 'propose' if compact else 'repair'
+        evidence = saved['request'].get('evidence', []) if compact or protocol else ()
+        prior_decisions = (repair._proposed_decisions(run_dir, snapshot, state)
+                           if protocol and state.get('sense_decisions_sha256') else [])
+        active_decision_findings = (saved['request'].get('active_decision_finding_ids', [])
+                                   if protocol and state['status'] == 'failed' else [])
+        if protocol and state['status'] == 'failed' and saved['request']['stage'] == 'repair':
+            if (saved['request'].get('prior_sense_decisions') != prior_decisions
+                    or saved['request'].get('prior_sense_decisions_sha256') != repair._hash(prior_decisions)):
+                raise ValueError('Failed repair differs from its frozen prior decisions')
         if state['status'] == 'failed':
             try:
-                repair.validate_response(working, 'repair', saved['result']['packet'], findings=state['findings'])
+                repair.validate_response(working, correction_stage, saved['result']['packet'],
+                                         findings=state['findings'], evidence=evidence,
+                                         prior_decisions=prior_decisions,
+                                         active_decision_finding_ids=active_decision_findings)
             except (ValueError, TypeError, KeyError):
                 pass
             else:
                 raise ValueError('Original response is valid; it is not a failed repair to correct')
         else:
             repair.validate_response(working, 'review', prior_review, findings=state['findings'])
-        repair.validate_response(working, 'repair', response, findings=state['findings'])
+        repair.validate_response(working, correction_stage, response, findings=state['findings'],
+                                 evidence=evidence, prior_decisions=prior_decisions,
+                                 active_decision_finding_ids=active_decision_findings)
         candidate = repair.apply_patches(working, response['patches'])
         candidate_sha = repair._hash(candidate)
         if state['status'] == 'reviewed-candidate' and candidate_sha == expected_before:
@@ -140,8 +166,25 @@ def revise(root: Path, run_dir: Path, response: dict, *, contract: str, catalog:
                      reason='Locally authored correction awaits fresh review',
                      local_revision={'id': revision_id, 'record_sha256': repair._hash(expected_record),
                                      'source_request_id': request_id, 'reviewer': reviewer})
-        if saved['request']['stage'] == 'repair':
+        if compact:
+            state.update(findings=copy.deepcopy(response['findings']),
+                         proposal_evidence=copy.deepcopy(evidence))
+            if any(finding['needs_evidence'] for finding in response['findings']):
+                state.update(status='needs-evidence', reason='Local proposal retains unresolved source or meaning evidence')
+        if protocol:
+            state.update(sense_decisions_sha256=repair._hash(response['sense_decisions']),
+                         proposal_evidence=copy.deepcopy(evidence))
+            if any(row['evidence_kind'] == 'unresolved' for row in response['sense_decisions']):
+                state.update(status='needs-evidence', stage='review' if compact else 'repair',
+                             reason='Local correction retains unresolved sense evidence')
+                if not compact:
+                    unresolved_lines = {row['line_id'] for row in response['sense_decisions']
+                                        if row['evidence_kind'] == 'unresolved'}
+                    state['active_decision_finding_ids'] = sorted(finding['id'] for finding in state['findings']
+                        if finding['needs_evidence'] and finding['line_id'] in unresolved_lines)
+        if saved['request']['stage'] in ('repair', 'propose'):
             state['last_repair_request'] = request_id
-        for key in ('active_request', 'candidate_sha256', 'review_sha256'):
+        for key in ('active_request', 'candidate_sha256', 'review_sha256',
+                    'reviewed_sense_decisions_sha256', 'review_request'):
             state.pop(key, None)
         return repair._save_state(run_dir, state)

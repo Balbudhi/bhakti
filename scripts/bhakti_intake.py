@@ -551,11 +551,12 @@ def repair_context(slug, *, workflow=None):
         from bhakti_repair_api import repair_context as compact_context
         return compact_context(ROOT, slug)
     from bhakti_translation_catalog import catalog_root, reader_context
+    from bhakti_translation_decisions import catalog_rules
     from bhakti_translation_policy import editorial_contract
     from prepare_library_review import load_javascript
     contract = editorial_contract()
     reader = load_javascript((ROOT / 'songs' / slug / 'data.js').read_bytes())
-    rules = {'contextual-translation': hashlib.sha256(contract.encode()).hexdigest()}
+    rules = catalog_rules()
     catalog = reader_context(catalog_root(ROOT), slug, reader,
         rules=rules, lexicon=read(ROOT / 'data/bhakti_lexicon.json') or None,
         conventions=read(ROOT / 'data/translation_conventions.json') or None)
@@ -680,7 +681,8 @@ def main(argv=None):
             slug = frozen.get('slug') if isinstance(frozen, dict) else None
             if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
                 raise ValueError('Invalid song slug')
-            contract, catalog = repair_context(slug)
+            contract, catalog = (repair_context(slug, workflow=frozen['workflow'])
+                if frozen.get('workflow') == 'compact-propose-review' else repair_context(slug))
             result = revision.revise(ROOT, args.run, json.loads(args.response.read_text()),
                 contract=contract, catalog=catalog, reviewer=args.reviewer, reason=args.reason)
             print(json.dumps(result, ensure_ascii=False, indent=2))
@@ -707,7 +709,7 @@ def main(argv=None):
                     adoption.recover_application(ROOT, args.run)
                 contract, catalog = (repair_context(slug, workflow=frozen['workflow'])
                     if frozen.get('workflow') == 'compact-propose-review' else repair_context(slug))
-                if state.get('status') == 'applied':
+                if state.get('status') in ('applied', 'catalog-pending'):
                     # The original reader is intentionally stale after adoption;
                     # the application's idempotent branch verifies adopted hashes.
                     result = adoption.apply_application(ROOT, args.run, contract=contract, catalog=catalog)
@@ -737,10 +739,13 @@ def main(argv=None):
             if args.command == 'repair-export':
                 result = repair.export_candidate(ROOT, args.run, contract=contract, catalog=catalog)
             else:
+                existing = read(args.run_dir / 'input.json')
                 findings = (json.loads(args.findings_file.read_text()) if args.findings_file else
-                            read(args.run_dir / 'input.json').get('reviewed_findings'))
+                            existing.get('reviewed_findings'))
                 repair.prepare(ROOT, slug, args.run_dir, contract=contract, catalog=catalog,
-                               model=args.model, reviewed_findings=findings)
+                               model=args.model, reviewed_findings=findings,
+                               rendering_decision_protocol=(existing.get('rendering_decision_protocol')
+                                   if existing else repair.RENDERING_DECISION_PROTOCOL))
                 if args.prepare_only:
                     result = {'status': 'prepared', 'run': str(args.run_dir), 'slug': slug}
                 else:
