@@ -59,10 +59,15 @@ total **$0.891188**; their original bounded dispatch window has expired. No new 
 requests were made for the implementation or subscription pilots. A qualified cheap
 per-song API price and unattended library-wide quality remain unestablished.
 
-**Current step:** finish the supported command/documentation checks and apply only the
-source-reviewed Satgur changes through the normal song release procedure. **Next:**
-reduce the remaining actual request overhead using these retained inputs and quality
-criteria; do not repeat a library audit or change models. Reuse the completed source
+**Current step:** the supported commands and documentation are checked. The six
+source-reviewed Satgur definitions are applied to the public reader source; all 53
+`song.py release` checks pass. In-app Browser checks covered desktop, 390px mobile,
+all seven changed popups and all 64 line-play controls against preserved timestamps.
+No recording or first-syllable timestamp changed; this was seek-behavior verification,
+not a new auditory timing review. Only Satgur review receipts changed; public shuffle
+features are unchanged and the paired catalogue revision was refreshed. **Next:**
+publish this scoped change, then reduce remaining request overhead using retained
+inputs and quality criteria; do not repeat a library audit or change models. Reuse the completed source
 judgments and owner baseline. Current actual callers are `bhakti_intake.py`,
 `bhakti_repair_api.py`, and their repair/export/adoption modules. Required checks cover
 source and owner preservation, complete decision coverage, contextual catalog retrieval,

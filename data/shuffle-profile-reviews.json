@@ -315464,12 +315464,264 @@
               ],
               "nameTable": false,
               "grammarNote": "Combined performed return of units002 and003. Retain accepted third-person vāsai/pīvai/lahai rather than canonical second-person forms; the implicit generic subject is one. The final object is the abode of peace, not two coordinated objects."
+            },
+            "line-003": {
+              "english": "{0:then} {2:one attains} {3:the abode} {1:of peace}.",
+              "grammarNote": "The performance has lahai (third-person singular). Sukhu … mahalu forms the abode-of-peace image despite intervening verb; Darpan explicitly explains sukh mahalu as sukh dā ṭikāṇā. Do not coordinate peace and a separate mansion. The heard final u is preserved in source and Roman.",
+              "nameTable": false,
+              "roman": "tā sukhu lahai mahalu",
+              "source": "ਤਾ ਸੁਖੁ ਲਹੈ ਮਹਲੁ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਤਾ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਸੁਖੁ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਲਹੈ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਮਹਲੁ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "words": [
+                {
+                  "concept_key": "",
+                  "gloss": "then; thereby",
+                  "preserve_in_english": false,
+                  "roman": "tā"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "peace; spiritual bliss",
+                  "preserve_in_english": false,
+                  "roman": "sukhu"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "attains; finds",
+                  "preserve_in_english": false,
+                  "roman": "lahai"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "abode; dwelling, here the abode of peace",
+                  "preserve_in_english": false,
+                  "roman": "mahalu"
+                }
+              ]
+            },
+            "line-014": {
+              "english": "{0:He Himself }{2:dyed them }{1:in the dye-vat, }{3:and through the Word }{4:He gathered them }{5:into union.}",
+              "grammarNote": "The divine Lord from the preceding context is the doer of dyeing and joining. The attached third-person suffix in raṅgionu/laionu marks that doer, not the object them; them is contextually supplied for the devotees. Raṅgaṇi is in the dye-vat, not a celestial vat. Milāi completes the joining construction.",
+              "nameTable": false,
+              "roman": "āpe raṅgaṇi raṅgionu sabade laionu milāi",
+              "source": "ਆਪੇ ਰੰਗਣਿ ਰੰਗਿਓਨੁ ਸਬਦੇ ਲਇਓਨੁ ਮਿਲਾਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਆਪੇ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਰੰਗਣਿ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਰੰਗਿਓਨੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਸਬਦੇ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਲਇਓਨੁ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਮਿਲਾਇ",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "words": [
+                {
+                  "concept_key": "",
+                  "gloss": "Himself; of His own accord",
+                  "preserve_in_english": false,
+                  "roman": "āpe"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "in the dye-vat",
+                  "preserve_in_english": false,
+                  "roman": "raṅgaṇi"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "he dyed; he colored, with the divine doer indicated by the suffix",
+                  "preserve_in_english": false,
+                  "roman": "raṅgionu"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "through the sacred word",
+                  "preserve_in_english": false,
+                  "roman": "sabade"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "he took; he gathered, with the divine doer indicated by the suffix",
+                  "preserve_in_english": false,
+                  "roman": "laionu"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "into union; joining them",
+                  "preserve_in_english": false,
+                  "roman": "milāi"
+                }
+              ]
+            },
+            "line-021": {
+              "english": "{0:Truth }{1:is the earning, }{2:Truth }{3,4:is the capital; }{6:true is the }{7:renown }{5:of the one who is true.}",
+              "grammarNote": "Preserve the trading images earning and capital. Sace is the possessor of true renown: the person who is true, supported by Darpan37 and parallel M3 wording on27. It does not mean through the True One. The True One is the devotional referent behind the repeated Truth.",
+              "nameTable": false,
+              "roman": "sacu khaṭaṇā sacu rāsi hai sace sacī soi",
+              "source": "ਸਚੁ ਖਟਣਾ ਸਚੁ ਰਾਸਿ ਹੈ ਸਚੇ ਸਚੀ ਸੋਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸਚੁ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਖਟਣਾ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਸਚੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਰਾਸਿ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਹੈ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਸਚੇ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਸਚੀ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਸੋਇ",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "words": [
+                {
+                  "concept_key": "",
+                  "gloss": "Truth; the True One",
+                  "preserve_in_english": false,
+                  "roman": "sacu"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "the earning; profit",
+                  "preserve_in_english": false,
+                  "roman": "khaṭaṇā"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "Truth; the True One",
+                  "preserve_in_english": false,
+                  "roman": "sacu"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "capital; trading stock",
+                  "preserve_in_english": false,
+                  "roman": "rāsi"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "is",
+                  "preserve_in_english": false,
+                  "roman": "hai"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "of the one who is true; of the person united with the True One",
+                  "preserve_in_english": false,
+                  "roman": "sace"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "true; spotless",
+                  "preserve_in_english": false,
+                  "roman": "sacī"
+                },
+                {
+                  "concept_key": "",
+                  "gloss": "renown; glorious reputation",
+                  "preserve_in_english": false,
+                  "roman": "soi"
+                }
+              ]
             }
           },
           "originalInputHash": "fa8b1a651b00e31bcc53b095d7f48d90db54c504672a7cd116269d155011d9c5",
-          "inputHash": "96084040dac2b1390af8dac816207dc7ec88a0dc2cceab8399f99ec8fe177eec",
+          "inputHash": "c5c35a8cb0c3bd5463c14af99c9f2687431f00a9731f2ca7389f605ac0555a88",
           "baseFeaturesHash": "869abd92700a89871570b164a61616385b8b9e05b3ccacb18bd8fa531a014018",
-          "evidenceHash": "e920c64fc01bc2b279c70e8865b5bc0a9fe0a6528e39befcfc61ce00ce4e0a8f"
+          "evidenceHash": "a196c8ed1327b1a1bb98c65bb5214d1f3bae9b262ab56e81eb8cc23e8f9e515e"
         }
       },
       "audio": {
