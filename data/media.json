@@ -3517,6 +3517,18 @@
         "sha256": "aebdb4abfc331d4cc4385c5941bc972d687e903f995a158c98746661a37ac225"
       }
     ],
+    "tere-hawale-meri": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tere-hawale-meri-29840810d93b7e55f5a49f62067e9ddd9db96385f3c35de133a646bec28dfbeb.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "29840810d93b7e55f5a49f62067e9ddd9db96385f3c35de133a646bec28dfbeb"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tere-hawale-meri-13c10ef695f74c8b82bbc183cf7adb139c75a9a9ba5541a9366ca44c990df39f.m4a",
+        "type": "audio/mp4",
+        "sha256": "13c10ef695f74c8b82bbc183cf7adb139c75a9a9ba5541a9366ca44c990df39f"
+      }
+    ],
     "tero-chakar-kare-pukar": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tero-chakar-kare-pukar.m4a",
