@@ -3182,6 +3182,13 @@
         "sha256": "96e51fa15abc425cee947a1a696c7e2dcc545536eb0ca932a72efbb63dec37f2"
       }
     ],
+    "sewa-sumiran-karke": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sewa-sumiran-karke-7d8302f7bea8ee3eb09b87aaa3dbb9012f1a74b1727185f4c9d4a3376ba82ff5.m4a",
+        "type": "audio/mp4",
+        "sha256": "7d8302f7bea8ee3eb09b87aaa3dbb9012f1a74b1727185f4c9d4a3376ba82ff5"
+      }
+    ],
     "shankar-ho": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shankar-ho.m4a",

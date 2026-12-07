@@ -368361,6 +368361,121 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "113bed22": {
+      "slug": "sewa-sumiran-karke",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "d5c60e64b78a73403b688ef75a7456d3f9f435e9b685dc0b480ca7dc69dcb873",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "9d469a332db332f4f18106346c3171f10ed34d7d71dc17aa732c87308b001b15",
+          "extractionRequestIds": [
+            "a47fa18312c94ba1adbb0ec343822fb9"
+          ],
+          "reviewRequestIds": [
+            "a268c5b3f3b644bd9a5cb8e1f1e29793"
+          ],
+          "coveredLineCount": 17
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.grace",
+              "weight": 0.35714285714285715
+            },
+            {
+              "id": "theme.humility",
+              "weight": 0.14285714285714288
+            },
+            {
+              "id": "theme.service",
+              "weight": 0.35714285714285715
+            },
+            {
+              "id": "theme.surrender",
+              "weight": 0.14285714285714288
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.praise",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "action.remembrance",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.devi",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "197c8d0a357185c102992a9373e1273919e643a3266c01828644e1d40715c6da",
+        "mediaSha256": "7d8302f7bea8ee3eb09b87aaa3dbb9012f1a74b1727185f4c9d4a3376ba82ff5",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "9358f7da79303d946722ae879fd3006e3950d3d2ecd1ebd4dffec4e8f5ba8c12",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 44100,
+          "channels": 2,
+          "durationSeconds": 478.934785
+        },
+        "receiptHash": "2616712c7ab9b7e4d526a29ddf3749f8348b43edc0a8bc82e6cf1b5b848ba858",
+        "physical": {
+          "whole": {
+            "integratedLufs": -14.7,
+            "truePeakDbfs": -2.7,
+            "rmsDbfs": -14.258333140575772,
+            "centroidHz": 1580.7192257445677
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -14.80501975408641,
+              "centroidHz": 1353.8651663330975
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 478.9348125,
+              "rmsDbfs": -14.258333140575772,
+              "centroidHz": 1580.7192257445677
+            },
+            "end": {
+              "startSeconds": 448.9348125,
+              "endSeconds": 478.9348125,
+              "rmsDbfs": -14.996105133780057,
+              "centroidHz": 1483.1186413763276
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }
