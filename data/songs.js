@@ -12600,6 +12600,37 @@ window.BHAKTI_SONGS = [
     "queueNumber": 277
   },
   {
+    "slug": "sewa-sumiran-karke",
+    "queueId": "113bed22",
+    "title": "Sevā Sumiran Karke",
+    "credit": "Suresh Ji",
+    "languageTags": [
+      "Punjabi",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Seva Sumiran Karke",
+      "Sakti",
+      "Durga"
+    ],
+    "writer": "",
+    "singer": "Suresh Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sewa-sumiran-karke-7d8302f7bea8ee3eb09b87aaa3dbb9012f1a74b1727185f4c9d4a3376ba82ff5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 392
+  },
+  {
     "slug": "hamari-hai-jagdambe-maat",
     "queueId": "932c2e5b",
     "title": "Hamārī Hai Jagadambe Māt",
@@ -13906,4 +13937,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "8844db44af19142ef96faf4e44ad3650cce03707703b4363b5b5ce1bcc0fae49";
+window.BHAKTI_SHUFFLE_REVISION = "f8bcd43be0afd06d89d3701b33b038a7907928c554e7c7a0cf1e924c0206dbbb";

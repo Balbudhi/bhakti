@@ -11728,6 +11728,20 @@
           "reason": "Contextual Viṭṭhala identification: the 1894 Nāmdev Gāthā places this exact poem 1394 (printed p.309; PDF p.387) in saguṇa–nirguṇa svarūpa varṇana, among poems explicitly addressing Pāṇḍuraṅga, Keśava, Viṭṭhala and Hari. A primary performer/label publication of this exact composition also identifies its Viṭṭhala devotional tradition. These poem-specific witnesses support the addressee beyond authorship or album membership; the name is not explicitly sung in this performance."
         }
       ]
+    },
+    "sewa-sumiran-karke": {
+      "addTags": [
+        "Vaiṣṇo Devī"
+      ],
+      "evidence": [
+        {
+          "tag": "Vaiṣṇo Devī",
+          "lineId": "inv-jaikara",
+          "source": "ਜੈਕਾਰਾ ਮੇਰੀ ਸ਼ੇਰਾਂਵਾਲੀ ਮਈਆ ਜੀ ਦਾ",
+          "reason": "The exact performance publisher Shraddha MH ONE identifies this Suresh Ji recording as Maa Vaishno Devi Morning Aarti Bhajan, dated 3 November 2019. In this performance the invoked Śerāṃvālī Maīā is the shrine deity Vaiṣṇo Devī; this is contextual addressee identification, not a claim that the name is sung.",
+          "url": "https://www.youtube.com/watch?v=SQr_t0W1NVo"
+        }
+      ]
     }
   }
 }
