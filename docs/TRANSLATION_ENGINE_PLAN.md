@@ -1,73 +1,73 @@
 # Contextual translation engine
 
-## Current extension: fewer tokens with the same writing model
+## Current state: compact requests and reviewed local corrections
 
-### Active correction: make rendering decisions reach review and reuse
+**Outcome:** minimize repeated text and redundant model stages while preserving
+source meaning, contextual word choices, English craft and owner-approved English.
+The owner excluded cheaper-model comparisons. The API experiments below held
+Opus 5.5 and its settings fixed; the subsequent subscription trials used the existing
+Codex route. These are different routes, not a model-quality ranking.
 
-The latest inspection found a functional gap: the catalog was supplied to writers,
-but new translate/form/retain decisions were optional, hidden from the repair
-reviewer, dropped from export and never returned to the catalog. Intake's final
-author schema could not emit them. The written procedure therefore exceeded what
-the actual callers enforced.
+**Implemented:** API and new subscription repairs use compact unique line definitions,
+performance-order references and deduplicated catalog evidence. Both retain the full
+editorial contract. The writer must preserve useful existing note facts; the reviewer
+sees original notes only where notes changed. Contextual translate/form/retain decisions
+pass through writing, review, export and selected catalog adoption. Actual built intake
+readers also have a post-build catalog export/adoption command. Legacy runs retain their
+original protocol. No global spelling replacement or automatic model approval is used.
 
-The current slice connects that loop without adding a model call. Newly prepared
-compact repairs record the affected contextual senses and rendering choices;
-intake records consequential choices without expanding every ordinary word into
-an essay. Existing review calls receive those exact decisions. Ordinary English
-and short phrases are preferred when adequate; intelligible formations and
-retention require a contextual reason, with serious alternatives for difficult
-choices. Names are retained for identity, not because their components cannot be
-translated. New records do not retrospectively certify historical packets.
+The same-reader actual CLI measurement changed writing prompts from 46,837 to 35,161
+bytes and review prompts from 53,254 to 41,583 bytes: **23.3% less combined prompt
+text**, with the full contract unchanged. This is a byte reduction, not a controlled
+token-saving measurement.
 
-Accepted repair exports carry the exact decision list and evidence. The existing
-source/craft adjudication binds that list and selects useful lexical decisions
-for reuse; pronoun-position bookkeeping need not become dictionary entries.
-Application first validates the compiled candidate and prepares scoped catalog
-proposals. Only after adoption does it promote the selected adjudicated choices
-through the existing catalog API. A catalog write failure remains explicitly
-pending and retryable without rolling back accepted reader changes. Context,
-language, source spans, linked English groups, evidence and operative rules stay
-bound; no global spelling substitution or automatic owner approval is introduced.
+### Completed subscription pilot and local correction
 
-Implementation order: independent repair-custody, local-correction and intake
-schema changes; then adoption/catalog integration using the reviewed export
-interface; finally connected storage/compiler/CLI tests and semantic pilot
-inspection. Tests must cover grouped-word scope, changed evidence, owner locks,
-old packet compatibility, interrupted adoption/promotion and actual subsequent
-exact-versus-analogous retrieval. Successful plumbing does not itself qualify
-autonomous translation quality. The paid experiment remains at $0.891188;
-this correction has not dispatched further API requests.
+The first historical pilot used 47,981 input + 9,982 output tokens in about 324 seconds.
+Independent reading accepted its five targeted English repairs but found lost note
+facts. Its four source holds were resolved against the retained Darpan Ang 37 excerpt;
+the candidate was not published. This exposed the note-visibility problem corrected above.
 
-**Outcome:** reduce repeated text and redundant stages in existing-song repair while
-preserving the full semantic and English-craft standard. The owner explicitly excluded
-cheaper-model comparisons. Hold `anthropic/claude-opus-5.5`, low reasoning, fixed for
-the API experiment; measure request packaging and stage count, not model selection.
+The subsequent current-reader Satgur pilot used **43,231 input + 4,789 output = 48,020
+tokens**, two calls and about **173 seconds**, with **no paid API calls**. It corrected
+the according-to-will source links and removed unsupported “spotless” from the popup
+for sacī. The independent review accepted those changes. The model's whole-song review
+then identified four additional popup findings. Local source reading produced five
+concise popup edits: literal components without duplicated peace/union, divine agency,
+and the explicit relationship between the Nānak signature and Gurū Amar Dās.
 
-**Current step:** `bhakti_intake.py repair-api` is implemented and mechanically
-verified. The bounded same-model trial below found lower request overhead but
-failed whole-song quality qualification. Its compact
-workflow proposes sparse repairs and then independently reviews the complete candidate,
-using two calls per song. Unique definitions appear once with compact performance-order
-references; source, word map, contextual evidence, owner locks and naming rules remain.
-The prior subscription workflow remains available. **Next:** resolve the recorded
-missed-defect and changed-span-accounting failures before another qualification;
-do not use this result to begin automatic library repair.
+A separately attributed local review covered changed lines and their performed
+neighbors. Export, private adoption, idempotent adoption retry and subsequent catalog
+retrieval all succeeded. Four selected contextual decisions entered the shared catalog.
+The original model verdict remains `needs-revision`; the final export records the
+independent local acceptance. **No additional model call was needed for those local
+corrections.** English, source, notes, word identities, order and timing were preserved.
+The pilot adopted a private reader fixture; it did not itself publish the public song.
 
-The experiment has one cumulative $1 ceiling, at most 13 requests and a 30-minute
-dispatch deadline. Use identical model, reasoning and output limits for the legacy
-three-stage and compact two-stage comparison. Report their combined workflow difference;
-it cannot isolate the effect of any single prompt change. Never renew spending after a
-failure or retry an unknown outcome. Current-song tests reuse existing completed reviews
-and focus on known failure classes, preservation and names; this is not a library audit.
+`repair-revise --local-editorial` and `repair-review-local` expose this route without
+requiring callers to inspect implementation or calculate custody hashes. The latter
+returns an unaccepted review template with exact source context and evidence. The
+existing exporter is the final validator; a template is not an editorial judgment.
+Intake catalog promotion similarly requires an explicit selected, adjudicated set after
+validating the actual built reader. Interrupted catalog writes remain retryable.
 
-Actual callers are `bhakti_intake.py`, `bhakti_repair_api.py` and the existing repair,
-export and adoption modules. The adapter owns process concurrency and frozen transport;
-the existing provider ledger owns aggregate spending. Implement the reviewed compact
-repair core and the independent adapter first, then join the CLI and real same-model
-trial. Required checks cover full context/coverage, protected English, sparse patch
-validation, unchanged legacy behavior, interrupted requests, fixed limits and model,
-parallel workers, and independent semantic/craft reading. A failed review stays held;
-no automatic third call or publication follows. Lower tokens alone do not qualify a route.
+**Evidence and limits:** the two subscription pilots have different findings, evidence
+and outputs, so their token totals do not establish a controlled speed or token saving.
+Subscription usage is measured resource consumption, not zero cost. Forty-eight thousand
+tokens for this small repair still exceeds the intended efficiency. The paid experiments
+total **$0.891188**; their original bounded dispatch window has expired. No new paid
+requests were made for the implementation or subscription pilots. A qualified cheap
+per-song API price and unattended library-wide quality remain unestablished.
+
+**Current step:** finish the supported command/documentation checks and apply only the
+source-reviewed Satgur changes through the normal song release procedure. **Next:**
+reduce the remaining actual request overhead using these retained inputs and quality
+criteria; do not repeat a library audit or change models. Reuse the completed source
+judgments and owner baseline. Current actual callers are `bhakti_intake.py`,
+`bhakti_repair_api.py`, and their repair/export/adoption modules. Required checks cover
+source and owner preservation, complete decision coverage, contextual catalog retrieval,
+real CLI/compiler/storage, interrupted adoption, bounded parallel requests, and
+independent source/English reading. Mechanical checks alone do not qualify translation.
 
 ### December 7 measured result: same model, incomplete quality qualification
 

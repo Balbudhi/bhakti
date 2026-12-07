@@ -154,10 +154,19 @@ def _serialize(reader):
     return content
 
 
+def export_candidate(root: Path, run_dir: Path, *, contract: str, catalog: dict):
+    """Dispatch by explicit editorial provenance; never relabel a model verdict."""
+    adjudication = repair._read(Path(run_dir) / 'adjudication.json') if (Path(run_dir) / 'adjudication.json').exists() else {}
+    if adjudication.get('review_origin') == 'local-editorial':
+        from bhakti_translation_repair_local import export_candidate as local_export
+        return local_export(root, run_dir, contract=contract, catalog=catalog)
+    return repair.export_candidate(root, run_dir, contract=contract, catalog=catalog)
+
+
 def prepare_application(root: Path, run_dir: Path, *, contract: str, catalog: dict):
     """Create checked proposed files and hash preconditions, without adoption."""
     root, run_dir = repair._private_directory(root, run_dir)
-    exported = repair.export_candidate(root, run_dir, contract=contract, catalog=catalog)
+    exported = export_candidate(root, run_dir, contract=contract, catalog=catalog)
     adjudication_sha = _adjudication(run_dir, exported)
     catalog_fields = {}
     if 'sense_decisions' in exported:
@@ -315,6 +324,9 @@ def _catalog_packet(root, run_dir, manifest, contract, *, adopted):
             or repair._hash((run_dir / 'input.json').read_bytes()) != manifest['catalog_input_sha256']):
         raise ValueError('Catalog application context or exported decision packet changed')
     exported = repair._read(run_dir / 'export.json')
+    if exported.get('review_origin') == 'local-editorial':
+        from bhakti_translation_repair_local import verify_provenance
+        verify_provenance(run_dir, exported)
     if (_adjudication(run_dir, exported) != manifest['adjudication_sha256']
             or exported['sense_decisions_sha256'] != manifest['sense_decisions_sha256']
             or exported['candidate_sha256'] != manifest['candidate_sha256']
@@ -373,7 +385,7 @@ def apply_application(root: Path, run_dir: Path, *, contract: str, catalog: dict
             return _finish_catalog(root, run_dir, manifest, state, contract)
         if state["status"] in ("applying", "recovery-needed"):
             state = _rollback(root, run_dir, manifest)
-        exported = repair.export_candidate(root, run_dir, contract=contract, catalog=catalog)
+        exported = export_candidate(root, run_dir, contract=contract, catalog=catalog)
         if (_adjudication(run_dir, exported) != manifest["adjudication_sha256"]
                 or exported["candidate_sha256"] != manifest["candidate_sha256"]):
             raise ValueError("Adjudication changed after application preparation")

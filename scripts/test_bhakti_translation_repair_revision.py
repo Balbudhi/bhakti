@@ -435,5 +435,120 @@ class SubscriptionRevisionTests(unittest.TestCase):
             repair.export_candidate(self.root, self.run_dir, contract=compact.CONTRACT, catalog={})
 
 
+class LocalEditorialRevisionTests(SubscriptionRevisionTests):
+    # Reuse fixtures, not the parent class's test population.
+    test_reviewed_subscription_correction_preserves_complete_decisions_then_fresh_review = None
+    test_failed_later_subscription_correction_keeps_prior_decisions = None
+    test_subscription_correction_with_unresolved_decision_stays_held = None
+
+    def held_review(self, *, needs_evidence=False):
+        repair.prepare(self.root, self.slug, self.run_dir, contract=compact.CONTRACT, catalog={},
+            rendering_decision_protocol=1, reviewed_findings={
+                'source_sha256': repair._hash(self.path.read_bytes()), 'reviewer': 'source-reader',
+                'reason': 'Concrete source defect checked.', 'coverage': ['a', 'b'], 'findings': [self.finding()]})
+        finding = {**self.finding(), 'id': 'name-b', 'line_id': 'b',
+                   'detail': 'Clarify the Name popup.', 'needs_evidence': needs_evidence}
+        review = {**self.reviewed(), 'findings': [finding],
+                  'verdict': 'needs-evidence' if needs_evidence else 'needs-revision'}
+        invoke, calls = self.runner([self.repaired(), review])
+        state = repair.run(self.root, self.run_dir, contract=compact.CONTRACT, catalog={},
+                           runner=invoke, max_calls=2, max_rounds=1)
+        self.assertEqual(state['status'], review['verdict'])
+        self.assertEqual(len(calls), 2)
+        return state
+
+    def corrected(self):
+        response = self.second_packet()
+        response['patches'][0]['grammarNote'] = 'The address invokes the devotional Name.'
+        response['dispositions'].append({**self.resolution(), 'finding_id': 'name-b', 'line_id': 'b',
+                                         'reason': 'The popup now gives the contextual meaning directly.'})
+        return response
+
+    def locally_revise(self, response=None, **kwargs):
+        return revision.revise(self.root, self.run_dir, response or self.corrected(),
+            contract=compact.CONTRACT, catalog={}, reviewer='correction-author',
+            reason='Resolve the localized popup finding without altering visible English.',
+            local_editorial=True, **kwargs)
+
+    def test_local_editorial_correction_retains_whole_review_and_closed_limits(self):
+        before = self.held_review()
+        files = {path: path.read_bytes() for path in [self.run_dir/'input.json', self.run_dir/'review.json',
+                  *list((self.run_dir/'requests').glob('*.json'))]}
+        with self.assertRaises(ValueError): self.revise(self.corrected())
+        state = self.locally_revise()
+        self.assertEqual((state['status'], state['stage']), ('candidate', 'review'))
+        self.assertEqual(state['local_revision']['review_origin'], 'local-editorial')
+        for key in ('calls', 'rounds', 'limits', 'metrics', 'findings', 'input_identity'):
+            self.assertEqual(state[key], before[key])
+        for path, data in files.items(): self.assertEqual(path.read_bytes(), data)
+        record = repair._read(next((self.run_dir/'local-revisions').glob('*.json')))
+        self.assertEqual(record['correction']['review_origin'], 'local-editorial')
+        self.assertEqual(record['prior_review']['verdict'], 'needs-revision')
+        self.assertEqual(record['prior_state'], before)
+        self.assertEqual(self.locally_revise(), state)
+        with self.assertRaises(ValueError):
+            repair.export_candidate(self.root, self.run_dir, contract=compact.CONTRACT, catalog={})
+        with self.assertRaises(ValueError): self.revise(self.corrected())
+
+    def test_local_editorial_scope_rejects_english_source_unresolved_and_missing_accounting(self):
+        before = self.held_review()
+        variants = []
+        bad = self.corrected(); bad['patches'][0]['english'] = '{0:Another Name}'; variants.append(bad)
+        bad = self.corrected(); bad['patches'][0]['source'] = 'changed'; variants.append(bad)
+        bad = self.corrected(); bad['sense_decisions'][1]['evidence_kind'] = 'unresolved'; variants.append(bad)
+        bad = self.corrected(); bad['dispositions'] = bad['dispositions'][:1]; variants.append(bad)
+        bad = self.corrected(); bad['sense_decisions'] = bad['sense_decisions'][1:]; variants.append(bad)
+        for bad in variants:
+            with self.subTest(packet=bad), self.assertRaises(ValueError): self.locally_revise(bad)
+        self.assertEqual(repair._read(self.run_dir/'state.json'), before)
+        self.assertFalse((self.run_dir/'local-revisions').exists())
+        corrected = self.corrected()
+        corrected['patches'][0]['english'] = '{0:Na}{0:me}'
+        self.assertEqual(self.locally_revise(corrected)['status'], 'candidate')
+
+    def test_local_editorial_refuses_uncertain_unknown_or_tampered_review(self):
+        before = self.held_review(needs_evidence=True)
+        with self.assertRaises(ValueError): self.locally_revise()
+        state = copy.deepcopy(before); state['status'] = 'unknown-outcome'
+        repair._write(self.run_dir/'state.json', state)
+        with self.assertRaises(ValueError): self.locally_revise()
+        repair._write(self.run_dir/'state.json', before)
+        review = repair._read(self.run_dir/'review.json'); review['verdict'] = 'needs-revision'
+        repair._write(self.run_dir/'review.json', review)
+        before['status'] = 'needs-revision'; repair._write(self.run_dir/'state.json', before)
+        with self.assertRaises(ValueError): self.locally_revise()
+
+    def test_local_editorial_interrupted_candidate_write_recovers_exact_receipt(self):
+        before = self.held_review()
+        write = repair._write
+        def interrupt(path, value):
+            write(path, value)
+            if path.name == 'candidate.json': raise KeyboardInterrupt()
+        with patch.object(repair, '_write', interrupt), self.assertRaises(KeyboardInterrupt):
+            self.locally_revise()
+        self.assertEqual(repair._read(self.run_dir/'state.json'), before)
+        other = self.corrected(); other['patches'][0]['grammarNote'] = 'A different authored correction.'
+        with self.assertRaises(ValueError): self.locally_revise(other)
+        self.assertEqual(self.locally_revise()['calls'], 2)
+
+    def test_compact_completed_two_call_review_accepts_only_explicit_local_correction(self):
+        compact.CompactRepairTests.prepare(self)
+        proposal = {'coverage': ['a', 'b'], 'findings': [self.finding()], **self.repaired()}
+        finding = {**self.finding(), 'id': 'name-b', 'line_id': 'b', 'detail': 'Clarify this popup.'}
+        invoke, calls = self.runner([proposal, {**self.reviewed(), 'findings': [finding], 'verdict': 'needs-revision'}])
+        before = repair.run(self.root, self.run_dir, contract=compact.CONTRACT, catalog={},
+                            runner=invoke, model=compact.TRANSPORT['model'], transport=compact.TRANSPORT)
+        self.assertEqual(before['status'], 'needs-revision')
+        originals = {path: path.read_bytes() for path in [self.run_dir/'review.json',
+                     *list((self.run_dir/'requests').glob('*.json'))]}
+        with self.assertRaises(ValueError): self.revise(self.corrected())
+        state = self.locally_revise()
+        self.assertEqual(state['local_revision']['review_origin'], 'local-editorial')
+        for key in ('calls', 'rounds', 'limits', 'metrics', 'findings'):
+            self.assertEqual(state[key], before[key])
+        self.assertEqual((len(calls), state['calls']), (2, 2))
+        for path, data in originals.items(): self.assertEqual(path.read_bytes(), data)
+
+
 if __name__ == '__main__':
     unittest.main()
