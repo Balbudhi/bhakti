@@ -15,6 +15,35 @@ investigation or repeatedly ask them to restate it.
 
 ## Repair an existing translation
 
+For an experimental, bounded parallel API test of existing readers, use:
+
+```sh
+python3 scripts/bhakti_intake.py repair-api SLUG ANOTHER_SLUG --run-dir .transcription/repairs/api-test --budget-usd 1 --workers 2
+```
+
+This text-only route uses the existing Claude Opus 5.5 writer with low reasoning.
+It reduces repeated context and combines diagnosis with sparse proposed repairs;
+the second call independently checks the complete candidate. It retains source,
+word meanings, performance order, relevant catalog evidence and exact owner English.
+The default output ceiling is 4,096 tokens per call; the aggregate call ceiling is
+twice the number of songs. Up to five song processes may run concurrently. Parallelism
+reduces waiting time, not tokens or per-call prices. No audio is uploaded or retranscribed.
+
+`--prepare-only` saves batch settings without dispatch. Credentials come only from
+the owner-only file named by `OPENROUTER_API_KEY_FILE`. The dollar ceiling, request
+ceiling and 30-minute deadline persist; reuse does not renew them. Provider usage
+receipts record actual tokens and costs, including unsuccessful calls when reported.
+Unknown outcomes remain held. A failed review or source question stops that song;
+there is no automatic third request. The compact route supports private export and
+adoption after editorial adjudication below. The subscription revision/continuation
+commands below do not extend this two-call API allowance.
+
+The December 7 test reduced request overhead but did **not** qualify automatic
+library repair: independent reading found missed defects even after a model returned
+`ready`. Keep the source/craft adjudication below. The measured results and remaining
+failures are in `TRANSLATION_ENGINE_PLAN.md`; do not repeat the experiment merely
+because its model review says ready or its JSON passes validation.
+
 Text-only repairs reuse the accepted lyrics, word identities and performance order;
 they do not retranscribe audio. The supported command prepares a frozen private
 reader, checks every English line and popup, settles affected meanings, proposes a

@@ -1,6 +1,83 @@
 # Contextual translation engine
 
-## Current extension: source principles, contextual retention and matched trials
+## Current extension: fewer tokens with the same writing model
+
+**Outcome:** reduce repeated text and redundant stages in existing-song repair while
+preserving the full semantic and English-craft standard. The owner explicitly excluded
+cheaper-model comparisons. Hold `anthropic/claude-opus-5.5`, low reasoning, fixed for
+the API experiment; measure request packaging and stage count, not model selection.
+
+**Current step:** `bhakti_intake.py repair-api` is implemented and mechanically
+verified. The bounded same-model trial below found lower request overhead but
+failed whole-song quality qualification. Its compact
+workflow proposes sparse repairs and then independently reviews the complete candidate,
+using two calls per song. Unique definitions appear once with compact performance-order
+references; source, word map, contextual evidence, owner locks and naming rules remain.
+The prior subscription workflow remains available. **Next:** resolve the recorded
+missed-defect and changed-span-accounting failures before another qualification;
+do not use this result to begin automatic library repair.
+
+The experiment has one cumulative $1 ceiling, at most 13 requests and a 30-minute
+dispatch deadline. Use identical model, reasoning and output limits for the legacy
+three-stage and compact two-stage comparison. Report their combined workflow difference;
+it cannot isolate the effect of any single prompt change. Never renew spending after a
+failure or retry an unknown outcome. Current-song tests reuse existing completed reviews
+and focus on known failure classes, preservation and names; this is not a library audit.
+
+Actual callers are `bhakti_intake.py`, `bhakti_repair_api.py` and the existing repair,
+export and adoption modules. The adapter owns process concurrency and frozen transport;
+the existing provider ledger owns aggregate spending. Implement the reviewed compact
+repair core and the independent adapter first, then join the CLI and real same-model
+trial. Required checks cover full context/coverage, protected English, sparse patch
+validation, unchanged legacy behavior, interrupted requests, fixed limits and model,
+parallel workers, and independent semantic/craft reading. A failed review stays held;
+no automatic third call or publication follows. Lower tokens alone do not qualify a route.
+
+### December 7 measured result: same model, incomplete quality qualification
+
+All ten paid calls used the existing Opus 5.5 route, low reasoning and a 4,096-token
+output ceiling. Total spending was **$0.863896**, with no unknown costs, under the
+original $1 allowance. Current readers were tested with two simultaneous requests
+within the frozen three-worker ceiling so conservative cost reservations would fit.
+No production reader, owner English, media or timing changed.
+
+| Test | Calls | Input / output tokens | Paid USD | Actual outcome |
+| --- | ---: | ---: | ---: | --- |
+| Historical Satgur, legacy workflow | 2 | 43,259 / 4,066 | 0.254356 | Repair rejected: English omitted a source-word link; no final review |
+| Same historical reader, compact workflow | 2 | 31,266 / 2,410 | 0.173264 | Model returned ready; independent reading rejected whole-song qualification |
+| Current Tere | 2 | 24,934 / 1,315 | 0.126036 | No changes; main English preservation supported, minor title capitalization missed |
+| Current Satgur | 2 | 30,904 / 746 | 0.138536 | Review found a possible popup cleanup but attached dispositions to new findings; rejected |
+| Owner-protected Koī Hor | 1 | 8,490 / 1,234 | 0.058640 | Popup-only proposal lacked required sense decisions; rejected, owner English untouched |
+| Historical Satgur, revised prompt proposal only | 1 | 16,291 / 2,395 | 0.113064 | Still missed noncatalog defects; collateral pronoun change lacked sense accounting; rejected |
+
+The first compact attempt used 28.8% fewer total reported tokens and 31.9% less
+money than the failed legacy attempt. This is **not** a completed three-call versus
+two-call saving: legacy stopped early, and neither attempt passed independent
+whole-song quality judgment. Both used the same source and catalog. Prompt
+representation, contract and stage count changed together; the trial does not
+isolate any single cause or establish a globally optimal prompt.
+
+Compact correctly repaired three manmukh definitions but missed inward-home popup
+wording, circular presence, lasting dye/awkward absorption, a dangling meeting
+subject and True-One/Guru-orientation attachment. Legacy found more but retained
+some bad English and introduced a missing love-word link. Model `ready` is therefore
+not a substitute for the independent source/craft gate. The next prompt explicitly
+audits current notes as fallible, reads rendered English and reaches beyond catalog
+matches; one proposal trial did not demonstrate adequate improvement. Validators
+remain strict, with regressions for the observed malformed responses.
+
+The representative compact prompt is 32,569 bytes: 17,286 line context, 9,267 catalog,
+4,780 instructions and 1,001 performance order. Existing notes contain real agency,
+imagery and source-variant decisions. Do not discard them merely to reduce counts.
+Lossless sharing of identical catalog blocks could remove 3,062 bytes (9.4%); this
+was measured offline, not implemented or claimed as a token saving. Avoid another
+model search or repeated full-song trial without a discriminating change.
+
+Private inputs, raw responses, exact usage, unchanged-source identities and independent
+judgments are retained in `.transcription/compact-api-repair-20261207` in the working
+checkout. The ordinary song procedure and completed review reuse remain authoritative.
+
+## Completed extension: source principles, contextual retention and matched trials
 
 **Outcome:** make the existing pipeline follow the owner's semantic and poetic
 standard, grounded in the actual translation writings of Aurobindo and the working
