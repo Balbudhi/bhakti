@@ -552308,7 +552308,7 @@
     "zara-to-itana-bata-do-sai": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read all English and Roman context; inspect changed line links and preserve concrete devotional forms. Every retained semantic feature was reread against its cited source lines; previous reductions are preserved."
+        "reason": "Read all 13 Hindi definitions with word maps and complete stanzas after owner report; repaired linked English and popups. Rechecked each retained shuffle feature against its source lines. No renewed whole-library certification or fresh audio transcription."
       },
       "beforeLines": {
         "refrain_2": {
@@ -552561,17 +552561,568 @@
               ]
             }
           ]
+        },
+        "refrain_1": {
+          "source": "ज़रा तो इतना बता दो साईं",
+          "roman": "Zarā to itnā batā do Sāīṃ",
+          "english": "{3:Tell me }{0:just }{2:this much }{1:at least, }{4:O Sai.}",
+          "words": [
+            {
+              "roman": "Zarā",
+              "gloss": "just, a little; at least"
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed, then; emphatic particle"
+            },
+            {
+              "roman": "itnā",
+              "gloss": "this much"
+            },
+            {
+              "roman": "batā do",
+              "gloss": "please tell, reveal"
+            },
+            {
+              "roman": "Sāīṃ",
+              "gloss": "holy master"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "ज़रा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "इतना",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "बता",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "दो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "साईं",
+              "wordIndices": [
+                4
+              ]
+            }
+          ]
+        },
+        "refrain_3": {
+          "source": "मुझी में रहकर मुझी से अपनी",
+          "roman": "Mujhī meṃ rahkar mujhī se apnī",
+          "english": "{1:Dwelling}{0: in me alone,}{2: through me alone,}{3: Your own…}",
+          "words": [
+            {
+              "roman": "Mujhī meṃ",
+              "gloss": "in me alone"
+            },
+            {
+              "roman": "rahkar",
+              "gloss": "remaining, dwelling"
+            },
+            {
+              "roman": "mujhī se",
+              "gloss": "from, through me alone"
+            },
+            {
+              "roman": "apnī",
+              "gloss": "Your own"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "मुझी",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "रहकर",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "मुझी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "से",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "अपनी",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
+        },
+        "refrain_4": {
+          "source": "खोज ये कैसी करा रहे हो",
+          "roman": "Khoj ye kaisī karā rahe ho",
+          "english": "…{2:what kind of }{0:search }{1:is this }{3:You are making me undertake?}",
+          "words": [
+            {
+              "roman": "Khoj",
+              "gloss": "search, quest"
+            },
+            {
+              "roman": "ye",
+              "gloss": "this"
+            },
+            {
+              "roman": "kaisī",
+              "gloss": "what kind of"
+            },
+            {
+              "roman": "karā rahe ho",
+              "gloss": "You are having [it] done; making [someone] do"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "खोज",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ये",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "कैसी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "करा",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "रहे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
+        },
+        "refrain_partial": {
+          "source": "ज़रा तो इतना",
+          "roman": "Zarā to itnā",
+          "english": "{0:Just }{2:this much }{1:at least…}",
+          "words": [
+            {
+              "roman": "Zarā",
+              "gloss": "just, a little"
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed; emphatic particle"
+            },
+            {
+              "roman": "itnā",
+              "gloss": "this much"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "ज़रा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "इतना",
+              "wordIndices": [
+                2
+              ]
+            }
+          ]
+        },
+        "verse_1_1": {
+          "source": "हृदय भी तुम हो तुम हो जीवन",
+          "roman": "Hṛdaya bhī tum ho tum ho jīvan",
+          "english": "{2:You }{3:are }{1:also }{0:the heart; }{4:You }{5:are }{6:life.}",
+          "words": [
+            {
+              "roman": "Hṛdaya",
+              "gloss": "heart"
+            },
+            {
+              "roman": "bhī",
+              "gloss": "also, even"
+            },
+            {
+              "roman": "tum",
+              "gloss": "You"
+            },
+            {
+              "roman": "ho",
+              "gloss": "are"
+            },
+            {
+              "roman": "tum",
+              "gloss": "You"
+            },
+            {
+              "roman": "ho",
+              "gloss": "are"
+            },
+            {
+              "roman": "jīvan",
+              "gloss": "life"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "हृदय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जीवन",
+              "wordIndices": [
+                6
+              ]
+            }
+          ]
+        },
+        "verse_1_2": {
+          "source": "प्रेम तुम ही हो तुम ही हो प्रीतम",
+          "roman": "Prem tum hī ho tum hī ho prītam",
+          "english": "{0:Love }{1:is You alone; }{3:the Beloved }{2:is You alone.}",
+          "words": [
+            {
+              "roman": "Prem",
+              "gloss": "love"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "prītam",
+              "gloss": "beloved"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "प्रेम",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "प्रीतम",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
+        },
+        "verse_1_3": {
+          "source": "पुकारता मन",
+          "roman": "Pukārtā man",
+          "english": "{1:The mind }{0:calls out; }",
+          "words": [
+            {
+              "roman": "Pukārtā",
+              "gloss": "calling out"
+            },
+            {
+              "roman": "man",
+              "gloss": "mind, heart"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "पुकारता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मन",
+              "wordIndices": [
+                1
+              ]
+            }
+          ]
+        },
+        "verse_2_1": {
+          "source": "प्राण तुम ही हो तुम हो स्पंदन",
+          "roman": "Prāṇ tum hī ho tum ho spandan",
+          "english": "{0:Life-breath }{1:is You alone; }{2:You }{3:are }{4:its pulsation.}",
+          "words": [
+            {
+              "roman": "Prāṇ",
+              "gloss": "life-breath, vital force"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "tum",
+              "gloss": "You"
+            },
+            {
+              "roman": "ho",
+              "gloss": "are"
+            },
+            {
+              "roman": "spandan",
+              "gloss": "pulsation, heartbeat"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "प्राण",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "स्पंदन",
+              "wordIndices": [
+                4
+              ]
+            }
+          ]
+        },
+        "verse_2_2": {
+          "source": "नैन तुम ही हो तुम ही हो दर्शन",
+          "roman": "Nain tum hī ho tum hī ho darśan",
+          "english": "{0:The eyes }{1:are You alone; }{3:sacred vision }{2:is You alone.}",
+          "words": [
+            {
+              "roman": "Nain",
+              "gloss": "eyes"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "darśan",
+              "gloss": "sacred sight, vision, audience with the divine"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "नैन",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "दर्शन",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
         }
       },
       "afterLines": {
         "refrain_2": {
           "source": "लगी ये कैसी लगा रहे हो",
           "roman": "Lagī ye kaisī lagā rahe ho",
-          "english": "{2:What }{0:longing }{3:are You stirring }{1:in me?}",
+          "english": "{2:What }{1:is this }{0:longing }{3:You awaken?}",
           "words": [
             {
               "roman": "Lagī",
-              "gloss": "attachment, longing, a feeling that has taken hold"
+              "gloss": "longing"
             },
             {
               "roman": "ye",
@@ -552583,7 +553134,7 @@
             },
             {
               "roman": "lagā rahe ho",
-              "gloss": "You are causing to take hold, instilling"
+              "gloss": "You awaken; cause to take hold"
             }
           ],
           "sourceWords": [
@@ -552628,7 +553179,7 @@
         "verse_1_4": {
           "source": "तुम्ही को फिर क्यों तुम्ही तो मन में समा रहे हो",
           "roman": "Tumhī ko phir kyoṃ tumhī to man meṃ samā rahe ho",
-          "english": "{1:then }{2:why }{0:to You alone, }when {3:You }{4:yourself }{6:fill }{5:the heart?}",
+          "english": "{1:Then }{2:why does it call }{0:to You alone, }{4:when }{3:You alone }{6:fill }{5:the heart?}",
           "words": [
             {
               "roman": "Tumhī ko",
@@ -552636,7 +553187,7 @@
             },
             {
               "roman": "phir",
-              "gloss": "then, again"
+              "gloss": "then"
             },
             {
               "roman": "kyoṃ",
@@ -552648,15 +553199,15 @@
             },
             {
               "roman": "to",
-              "gloss": "indeed, after all"
+              "gloss": "indeed; after all"
             },
             {
               "roman": "man meṃ",
-              "gloss": "in the mind, heart"
+              "gloss": "within the heart"
             },
             {
               "roman": "samā rahe ho",
-              "gloss": "You are pervading, dwelling within"
+              "gloss": "You fill; pervade"
             }
           ],
           "sourceWords": [
@@ -552731,7 +553282,7 @@
         "verse_2_4": {
           "source": "तुम्ही को ढूँढूँ ये कैसी रीति चला रहे हो",
           "roman": "Tumhī ko ḍhūṇḍhūṃ ye kaisī rīti chalā rahe ho",
-          "english": "…{1:I search for }{0:You alone: }{3:what kind of }{4:way }{2:is this }{5:You have set me on?}",
+          "english": "{1:I seek }{0:You alone—}{3:what }{4:way }{2:is this }{5:You have of doing things?}",
           "words": [
             {
               "roman": "Tumhī ko",
@@ -552751,11 +553302,11 @@
             },
             {
               "roman": "rīti",
-              "gloss": "way, custom, practice"
+              "gloss": "way; manner"
             },
             {
               "roman": "chalā rahe ho",
-              "gloss": "You are carrying on, setting in motion"
+              "gloss": "You carry on; conduct"
             }
           ],
           "sourceWords": [
@@ -552814,12 +553365,572 @@
               ]
             }
           ]
+        },
+        "refrain_1": {
+          "source": "ज़रा तो इतना बता दो साईं",
+          "roman": "Zarā to itnā batā do Sāīṃ",
+          "english": "{3:Tell me }{0,1,2:just this, }{4:O Sāī—}",
+          "words": [
+            {
+              "roman": "Zarā",
+              "gloss": "just; a little"
+            },
+            {
+              "roman": "to",
+              "gloss": "at least; indeed"
+            },
+            {
+              "roman": "itnā",
+              "gloss": "this much"
+            },
+            {
+              "roman": "batā do",
+              "gloss": "please tell, reveal"
+            },
+            {
+              "roman": "Sāīṃ",
+              "gloss": "holy master; Sāī Bābā"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "ज़रा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "इतना",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "बता",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "दो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "साईं",
+              "wordIndices": [
+                4
+              ]
+            }
+          ]
+        },
+        "refrain_3": {
+          "source": "मुझी में रहकर मुझी से अपनी",
+          "roman": "Mujhī meṃ rahkar mujhī se apnī",
+          "english": "{1:Dwelling }{0:right within me, }{2:You have me seek }{3:Yourself—}",
+          "words": [
+            {
+              "roman": "Mujhī meṃ",
+              "gloss": "in me myself"
+            },
+            {
+              "roman": "rahkar",
+              "gloss": "remaining, dwelling"
+            },
+            {
+              "roman": "mujhī se",
+              "gloss": "through me; by me"
+            },
+            {
+              "roman": "apnī",
+              "gloss": "Your own; for Yourself, with “search”"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "मुझी",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "रहकर",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "मुझी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "से",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "अपनी",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
+        },
+        "refrain_4": {
+          "source": "खोज ये कैसी करा रहे हो",
+          "roman": "Khoj ye kaisī karā rahe ho",
+          "english": "{2:what }{1:is this }{0:search }{3:You set me on?}",
+          "words": [
+            {
+              "roman": "Khoj",
+              "gloss": "search, quest"
+            },
+            {
+              "roman": "ye",
+              "gloss": "this"
+            },
+            {
+              "roman": "kaisī",
+              "gloss": "what kind of"
+            },
+            {
+              "roman": "karā rahe ho",
+              "gloss": "You make me undertake"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "खोज",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ये",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "कैसी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "करा",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "रहे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
+        },
+        "refrain_partial": {
+          "source": "ज़रा तो इतना",
+          "roman": "Zarā to itnā",
+          "english": "{0,1,2:Just this much…}",
+          "words": [
+            {
+              "roman": "Zarā",
+              "gloss": "just, a little"
+            },
+            {
+              "roman": "to",
+              "gloss": "at least; indeed"
+            },
+            {
+              "roman": "itnā",
+              "gloss": "this much"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "ज़रा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "इतना",
+              "wordIndices": [
+                2
+              ]
+            }
+          ]
+        },
+        "verse_1_1": {
+          "source": "हृदय भी तुम हो तुम हो जीवन",
+          "roman": "Hṛdaya bhī tum ho tum ho jīvan",
+          "english": "{2:You }{3:are }{0:the heart }{1:too; }{4:You }{5:are }{6:life.}",
+          "words": [
+            {
+              "roman": "Hṛdaya",
+              "gloss": "heart"
+            },
+            {
+              "roman": "bhī",
+              "gloss": "also, even"
+            },
+            {
+              "roman": "tum",
+              "gloss": "You"
+            },
+            {
+              "roman": "ho",
+              "gloss": "are"
+            },
+            {
+              "roman": "tum",
+              "gloss": "You"
+            },
+            {
+              "roman": "ho",
+              "gloss": "are"
+            },
+            {
+              "roman": "jīvan",
+              "gloss": "life"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "हृदय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जीवन",
+              "wordIndices": [
+                6
+              ]
+            }
+          ]
+        },
+        "verse_1_2": {
+          "source": "प्रेम तुम ही हो तुम ही हो प्रीतम",
+          "roman": "Prem tum hī ho tum hī ho prītam",
+          "english": "{1:You alone are }{0:love; }{2:You alone are }{3:the Beloved.}",
+          "words": [
+            {
+              "roman": "Prem",
+              "gloss": "love"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "prītam",
+              "gloss": "beloved"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "प्रेम",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "प्रीतम",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
+        },
+        "verse_1_3": {
+          "source": "पुकारता मन",
+          "roman": "Pukārtā man",
+          "english": "{1:The heart }{0:calls out—}",
+          "words": [
+            {
+              "roman": "Pukārtā",
+              "gloss": "calling out"
+            },
+            {
+              "roman": "man",
+              "gloss": "heart; the inward mind that longs"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "पुकारता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मन",
+              "wordIndices": [
+                1
+              ]
+            }
+          ]
+        },
+        "verse_2_1": {
+          "source": "प्राण तुम ही हो तुम हो स्पंदन",
+          "roman": "Prāṇ tum hī ho tum ho spandan",
+          "english": "{1:You alone are }{0:the life-breath; }{2:You }{3:are }{4:the pulse.}",
+          "words": [
+            {
+              "roman": "Prāṇ",
+              "gloss": "life-breath; vital breath"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "tum",
+              "gloss": "You"
+            },
+            {
+              "roman": "ho",
+              "gloss": "are"
+            },
+            {
+              "roman": "spandan",
+              "gloss": "pulse; pulsation"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "प्राण",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "स्पंदन",
+              "wordIndices": [
+                4
+              ]
+            }
+          ]
+        },
+        "verse_2_2": {
+          "source": "नैन तुम ही हो तुम ही हो दर्शन",
+          "roman": "Nain tum hī ho tum hī ho darśan",
+          "english": "{1:You alone are }{0:the eyes; }{2:You alone are }{3:the seeing.}",
+          "words": [
+            {
+              "roman": "Nain",
+              "gloss": "eyes"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "tum hī ho",
+              "gloss": "You alone are"
+            },
+            {
+              "roman": "darśan",
+              "gloss": "seeing; beholding the divine"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "नैन",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ही",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "दर्शन",
+              "wordIndices": [
+                3
+              ]
+            }
+          ]
         }
       },
       "lineEvidence": {
-        "refrain_2": "Current whole-song reading: Natural English syntax and collocation; preserve the source image and meaning.",
-        "verse_1_4": "Current whole-song reading: Remove bracketed translator insertion; preceding line supplies the mind calls out.",
-        "verse_2_4": "Current whole-song reading: Natural English syntax and collocation; preserve the source image and meaning."
+        "refrain_2": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_1_4": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_2_4": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "refrain_1": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "refrain_3": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "refrain_4": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "refrain_partial": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_1_1": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_1_2": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_1_3": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_2_1": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing.",
+        "verse_2_2": "2026-12-07 Hindi source and complete connected-stanza reading: retain direct address, emphatic identity, wondering questions and the calling/seeking paradox; repair English syntax and source-word links without adding a doctrinal claim. Preserve performed text, order and timing."
       },
       "featureDispositions": [
         {
@@ -552827,7 +553938,7 @@
           "id": "theme.beloved_relationship",
           "disposition": "retain",
           "factor": 1,
-          "reason": "Divinity is both love and beloved. Current wording repairs preserve this source-grounded meaning.",
+          "reason": "Prem and prītam identify the addressee as love and Beloved in verse_1_2; emphatic identities retained.",
           "sourceLineIds": [
             "verse_1_2"
           ]
@@ -552837,7 +553948,7 @@
           "id": "theme.divine_presence",
           "disposition": "retain",
           "factor": 1,
-          "reason": "Divinity is heart, life, breath, eyes and vision. Current wording repairs preserve this source-grounded meaning.",
+          "reason": "Hṛdaya/jīvan and prāṇ/spandan/nain/darśan identify the addressee with heart/life/breath/pulse/eyes/seeing; no invented external path or doctrinal clause.",
           "sourceLineIds": [
             "verse_1_1",
             "verse_2_1",
@@ -552849,7 +553960,7 @@
           "id": "theme.longing",
           "disposition": "retain",
           "factor": 1,
-          "reason": "Asks about yearning stirred by the beloved. Current wording repairs preserve this source-grounded meaning.",
+          "reason": "Lagī in refrain_2 explicitly names longing; the wondering kaisī and addressee agency remain.",
           "sourceLineIds": [
             "refrain_2"
           ]
@@ -552859,7 +553970,7 @@
           "id": "action.petition",
           "disposition": "retain",
           "factor": 1,
-          "reason": "Directly asks Sai to explain. Current wording repairs preserve this source-grounded meaning.",
+          "reason": "Batā do directly asks Sāī to tell the speaker in refrain_1.",
           "sourceLineIds": [
             "refrain_1"
           ]
@@ -552869,7 +553980,7 @@
           "id": "subject.sai",
           "disposition": "retain",
           "factor": 1,
-          "reason": "Sai is explicit addressee. Current wording repairs preserve this source-grounded meaning.",
+          "reason": "Sāī is directly addressed in refrain_1; existing reviewed recording identity retained.",
           "sourceLineIds": [
             "refrain_1"
           ],
