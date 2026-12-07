@@ -35,8 +35,19 @@ ceiling and 30-minute deadline persist; reuse does not renew them. Provider usag
 receipts record actual tokens and costs, including unsuccessful calls when reported.
 Unknown outcomes remain held. A failed review or source question stops that song;
 there is no automatic third request. The compact route supports private export and
-adoption after editorial adjudication below. The subscription revision/continuation
-commands below do not extend this two-call API allowance.
+adoption after editorial adjudication below. A confirmed malformed first proposal
+can be corrected locally with `repair-revise`: supply the full `coverage`,
+`findings`, `patches`, `sense_decisions` and `dispositions` packet, then rerun the
+same `repair-api` batch with its original settings. It uses the remaining review
+call. It cannot revise a completed second review or extend the two-call allowance.
+
+New API and subscription repair runs require each affected sense decision to record its semantic unit,
+active meanings and `translate`, `form` or `retain` choice. Clear English choices
+and retained names need no invented alternatives. A formation or retained non-name
+must record a serious English alternative and its loss or misleading implication.
+The existing second call reads these exact decisions alongside the complete
+candidate; export binds their hash. Historical packets remain historical and do
+not acquire this procedure's certification merely by being reopened.
 
 The December 7 test reduced request overhead but did **not** qualify automatic
 library repair: independent reading found missed defects even after a model returned
@@ -62,6 +73,12 @@ reset them. A changed source, contract, selected catalog or engine invalidates
 reuse. Unknown outcomes remain held. `--evidence-file` accepts an array of inspected
 source records for a specific consequential evidence question. Missing dictionary
 coverage alone is not a reason to hold a contextual translation.
+
+New subscription repairs carry the complete current decision list through later
+revisions. Unaffected decisions remain intact; changing an overlapping unit requires
+settling that unit's whole scope again. Resolved findings retained for history do
+not authorize rewriting unrelated decisions. Previously prepared flagless runs
+retain their original protocol rather than acquiring unperformed review work.
 
 Repair calls use the supplied passage, word map, findings and evidence without
 shell or web tools. When a consequential question needs research, the coordinating
@@ -122,6 +139,14 @@ and writes `RUN/adjudication.json` using the exact hashes from `repair-export`:
 This is the agent's editorial judgment, not a request for user permission. Then
 prepare and adopt the checked local files:
 
+For an export containing `sense_decisions`, the adjudication also requires
+`sense_decisions_sha256` copied from that export and `catalog_decision_indices`:
+a sorted list of zero-based decision positions selected for reuse. Inspect both
+the exact decisions and candidate before accepting them. Select useful word, name,
+compound or idiom choices; omit incidental bookkeeping. An empty selection is
+valid and explicit. Selected English links must cover the complete semantic unit;
+do not attach a grouped phrase to only one of its source words.
+
 ```sh
 python3 scripts/bhakti_intake.py repair-adopt RUN --prepare-only
 python3 scripts/bhakti_intake.py repair-adopt RUN
@@ -129,8 +154,13 @@ python3 scripts/bhakti_intake.py repair-adopt RUN
 
 Preparation compiles canonical `song.txt` privately when present. Adoption updates
 only the checked reader and authoring text, preserving source, IAST, word identities,
-metadata, performance order, timings, media and protected English. It makes no model
-calls and does not commit, push or deploy. For interrupted adoption, run
+metadata, performance order, timings, media and protected English. Selected,
+adjudicated decisions are saved through the shared catalog after reader adoption,
+with their contextual senses, exact realization and evidence. They become
+`reviewed`, never automatically `owner_approved`. A `catalog-pending` result means
+the reader was adopted but catalog saving needs completion; repeat `repair-adopt`
+to finish safely without another translation call. It makes no model
+calls and does not commit, push or deploy. For interrupted reader adoption, run
 `python3 scripts/bhakti_intake.py repair-recover RUN`; it restores transaction-owned
 files from retained backups and refuses to overwrite another writer's changes.
 Complete the normal release checks before publication. These commands do not
@@ -204,6 +234,15 @@ researches unresolved meanings, corrects the word map, writes the linked English
 and reviews it in a separate context according to [ADD_A_SONG.md](ADD_A_SONG.md).
 Concrete findings return to the author for correction. The audio models do not
 write the fluent English.
+
+New editorial packets also record a bounded list of consequential rendering
+decisions, with the same translate/form/retain distinction. The existing reviewer
+receives the decisions and their source references together with compiled English
+and popups. Accepted artifacts preserve the exact decision record. A new research
+reference remains an author claim for the reviewer to inspect; it is not relabeled
+as a verified dictionary witness. Older completed packets remain readable and are
+explicitly marked as lacking this decision record. Intake catalog promotion is a
+separate remaining integration step; acceptance alone does not populate the catalog.
 
 Codex uses the existing AccountControl managed engine and the owner's ChatGPT
 subscription, following the Time Crystals research-worker pattern. It requires

@@ -21,7 +21,6 @@ class CompactRepairTests(unittest.TestCase):
     runner = fixtures.RepairContractTests.runner
     finding = fixtures.RepairContractTests.finding
     resolution = fixtures.RepairContractTests.resolution
-    repaired = fixtures.RepairContractTests.repaired
     reviewed = fixtures.RepairContractTests.reviewed
     patch = fixtures.RepairContractTests.patch
 
@@ -32,6 +31,14 @@ class CompactRepairTests(unittest.TestCase):
 
     def proposal(self):
         return {'coverage': ['a', 'b'], 'findings': [self.finding()], **self.repaired()}
+
+    def repaired(self):
+        packet = fixtures.RepairContractTests.repaired(self)
+        packet['sense_decisions'][0].update(unit_kind='word', rendering={
+            'mode': 'translate', 'active_meanings': [
+                {'id': 'vehicle', 'text': 'a concrete vehicle', 'evidence_ids': []}],
+            'candidates_checked': []})
+        return packet
 
     def execute(self, responses, *, catalog=None, evidence=(), transport=None, **kwargs):
         invoke, calls = self.runner(responses)
@@ -84,6 +91,7 @@ class CompactRepairTests(unittest.TestCase):
         self.assertEqual(self.path.read_bytes(), before)
         (self.run_dir / 'adjudication.json').write_text(json.dumps({'status': 'accepted',
             'candidate_sha256': exported['candidate_sha256'], 'review_sha256': exported['review_sha256'],
+            'sense_decisions_sha256': exported['sense_decisions_sha256'], 'catalog_decision_indices': [0],
             'reviewer': 'source-craft-review', 'reason': 'The concrete vehicle sense is complete.'}))
         self.assertEqual(adoption.prepare_application(self.root, self.run_dir, contract=CONTRACT, catalog={})['status'], 'prepared')
         self.assertEqual(adoption.apply_application(self.root, self.run_dir, contract=CONTRACT, catalog={})['status'], 'applied')
@@ -205,7 +213,8 @@ class CompactRepairTests(unittest.TestCase):
         snapshot = repair.prepare(self.root, self.slug, self.run_dir, contract=CONTRACT, catalog={})
         self.assertNotIn('workflow', snapshot)
         self.assertNotIn('transport', snapshot)
-        invoke, calls = self.runner([{'coverage': ['a', 'b'], 'findings': [self.finding()]}, self.repaired(), self.reviewed()])
+        invoke, calls = self.runner([{'coverage': ['a', 'b'], 'findings': [self.finding()]},
+                                    fixtures.RepairContractTests.repaired(self), self.reviewed()])
         result = repair.run(self.root, self.run_dir, contract=CONTRACT, catalog={}, runner=invoke)
         self.assertEqual(result['status'], 'reviewed-candidate')
         self.assertEqual(len(calls), 3)
@@ -414,6 +423,165 @@ class CompactRepairTests(unittest.TestCase):
         self.assertTrue(all(row['meaning'] == 'will' for row in projected['decisions']))
         self.assertNotIn('meaning', projected['shared'])
         self.assertEqual(self.expand_catalog_projection(projected), short)
+
+    def test_new_protocol_requires_rendering_and_explicit_unit_kind(self):
+        snapshot = self.prepare()
+        self.assertEqual(snapshot['rendering_decision_protocol'], 1)
+        repair.validate_response(snapshot, 'propose', self.proposal())
+        for field, value in [('rendering', None), ('unit_kind', None), ('unit_kind', 'guess'),
+                             ('evidence_kind', 'contextual')]:
+            response = self.proposal()
+            response['sense_decisions'][0][field] = value
+            with self.subTest(field=field, value=value), self.assertRaisesRegex(ValueError, 'rendering|unit_kind|evidence_kind'):
+                repair.validate_response(snapshot, 'propose', response)
+        response = self.proposal()
+        del response['sense_decisions'][0]['rendering']
+        result, calls = self.execute([response])
+        self.assertEqual(result['status'], 'failed')
+        self.assertEqual(len(calls), 1)
+
+    def test_consequential_form_or_non_name_retention_requires_alternative(self):
+        snapshot = self.prepare()
+        for mode in ('form', 'retain'):
+            response = self.proposal()
+            response['sense_decisions'][0]['rendering']['mode'] = mode
+            with self.subTest(mode=mode), self.assertRaisesRegex(ValueError, 'candidate|alternative'):
+                repair.validate_response(snapshot, 'propose', response)
+            response['sense_decisions'][0]['rendering']['candidates_checked'] = [
+                {'english': 'vehicle', 'lacks': ['vehicle'],
+                 'adds_or_misleads': 'Fixture comparison requires substantive semantic review.', 'evidence_ids': []}]
+            repair.validate_response(snapshot, 'propose', response)
+        name = self.proposal()
+        name['sense_decisions'][0].update(unit_kind='name')
+        name['sense_decisions'][0]['rendering']['mode'] = 'retain'
+        repair.validate_response(snapshot, 'propose', name)
+
+    def test_unresolved_decision_cannot_reach_review_without_source_hold(self):
+        snapshot = self.prepare()
+        response = self.proposal()
+        response['sense_decisions'][0]['evidence_kind'] = 'unresolved'
+        with self.assertRaisesRegex(ValueError, 'unresolved|Unresolved'):
+            repair.validate_response(snapshot, 'propose', response)
+        response['findings'][0]['needs_evidence'] = True
+        response['dispositions'][0]['status'] = 'retained'
+        response['patches'] = []
+        result, calls = self.execute([response])
+        self.assertEqual(result['status'], 'needs-evidence', result)
+        self.assertEqual(len(calls), 1)
+
+    def test_claimed_dictionary_or_traditional_basis_requires_matching_cited_evidence(self):
+        snapshot = self.prepare()
+        for basis, kind in [('dictionary-supported', 'dictionary'), ('traditional-interpretation', 'traditional')]:
+            response = self.proposal()
+            response['sense_decisions'][0]['evidence_kind'] = basis
+            with self.subTest(basis=basis), self.assertRaisesRegex(ValueError, 'evidence'):
+                repair.validate_response(snapshot, 'propose', response)
+            response['sense_decisions'][0]['evidence_ids'] = ['cited']
+            with self.assertRaisesRegex(ValueError, 'evidence'):
+                repair.validate_response(snapshot, 'propose', response,
+                    evidence=[{'id': 'cited', 'kind': 'contextual', 'claim': 'A contextual inference.'}])
+            repair.validate_response(snapshot, 'propose', response,
+                evidence=[{'id': 'cited', 'kind': kind, 'claim': 'An inspected source claim.'}])
+
+    def test_exact_decisions_flow_through_review_and_export_with_cited_evidence(self):
+        catalog_evidence = {'id': 'catalog-e1', 'kind': 'dictionary', 'claim': 'Vehicle.',
+                            'path': '/private/dictionary', 'sha256': '1' * 64, 'locus': 'entry vehicle'}
+        supplied_evidence = {'id': 'supplied-e1', 'kind': 'contextual', 'claim': 'Concrete image.',
+                            'path': '/private/passage', 'sha256': '2' * 64, 'locus': 'line a'}
+        catalog = {'evidence': [catalog_evidence]}
+        self.prepare(catalog=catalog)
+        response = self.proposal()
+        response['sense_decisions'][0]['evidence_ids'] = ['catalog-e1', 'supplied-e1']
+        response['sense_decisions'][0]['rendering']['active_meanings'][0]['evidence_ids'] = ['catalog-e1']
+        second = copy.deepcopy(response['sense_decisions'][0])
+        second.update(line_id='b', chosen_meaning='Name', unit_kind='name', evidence_ids=[])
+        second['rendering'] = {'mode': 'retain', 'active_meanings': [
+            {'id': 'name', 'text': 'the devotional Name', 'evidence_ids': []}], 'candidates_checked': []}
+        response['sense_decisions'].append(second)
+        result, calls = self.execute([response, self.reviewed()], catalog=catalog,
+            evidence=[supplied_evidence, {'id': 'unused', 'claim': 'Not cited.'}])
+        self.assertEqual(result['status'], 'reviewed-candidate', result)
+        decisions = response['sense_decisions']
+        author_request = json.loads((self.run_dir / 'requests' / (result['last_repair_request'] + '.json')).read_text())
+        decision_schema = author_request['request']['schema']['properties']['sense_decisions']['items']
+        self.assertIn('unit_kind', decision_schema['required'])
+        self.assertEqual(decision_schema['properties']['rendering']['type'], 'object')
+        self.assertEqual(decision_schema['properties']['evidence_kind']['enum'],
+                         ['contextual-inference', 'dictionary-supported', 'traditional-interpretation', 'unresolved'])
+        self.assertIn('Each sense decision requires unit_kind', calls[0]['prompt'])
+        self.assertEqual(self.context(calls[1]['prompt'])['proposed_sense_decisions'], decisions)
+        self.assertIn('Review the proposed sense and rendering decisions', calls[1]['prompt'])
+        digest = repair._hash(decisions)
+        self.assertEqual(result['sense_decisions_sha256'], digest)
+        self.assertEqual(result['reviewed_sense_decisions_sha256'], digest)
+        reviewed_request = json.loads((self.run_dir / 'requests' / (result['review_request'] + '.json')).read_text())
+        self.assertEqual(reviewed_request['request']['sense_decisions_sha256'], digest)
+        exported = repair.export_candidate(self.root, self.run_dir, contract=CONTRACT, catalog=catalog)
+        self.assertEqual(exported['sense_decisions'], decisions)
+        self.assertEqual(exported['sense_decisions_sha256'], digest)
+        self.assertEqual({row['id']: row for row in exported['sense_decision_evidence']},
+                         {row['id']: row for row in [catalog_evidence, supplied_evidence]})
+
+    def test_decision_export_rejects_tampered_source_state_and_review_request(self):
+        self.prepare()
+        result, _ = self.execute([self.proposal(), self.reviewed()])
+        proposal_path, state_path = self.run_dir / 'proposal.json', self.run_dir / 'state.json'
+        review_path = self.run_dir / 'requests' / (result['review_request'] + '.json')
+        originals = {path: path.read_bytes() for path in (proposal_path, state_path, review_path)}
+        for target in ('proposal', 'state-proposal', 'state-review', 'request'):
+            with self.subTest(target=target):
+                for path, raw in originals.items(): path.write_bytes(raw)
+                path = proposal_path if target == 'proposal' else review_path if target == 'request' else state_path
+                value = json.loads(path.read_text())
+                if target == 'proposal': value['sense_decisions'][0]['rendering']['mode'] = 'retain'
+                elif target == 'request': value['request']['sense_decisions_sha256'] = 'f' * 64
+                else: value['sense_decisions_sha256' if target == 'state-proposal' else 'reviewed_sense_decisions_sha256'] = 'f' * 64
+                path.write_text(json.dumps(value))
+                with self.assertRaises(ValueError):
+                    repair.export_candidate(self.root, self.run_dir, contract=CONTRACT, catalog={})
+
+    def test_changed_decisions_before_review_refused_without_second_dispatch(self):
+        self.prepare()
+        invoke, calls = self.runner([self.proposal(), self.reviewed()])
+        original_save = repair._save_state
+        def interrupt(folder, state):
+            result = original_save(folder, state)
+            if state['status'] == 'candidate': raise KeyboardInterrupt()
+            return result
+        with patch.object(repair, '_save_state', side_effect=interrupt), self.assertRaises(KeyboardInterrupt):
+            repair.run(self.root, self.run_dir, contract=CONTRACT, catalog={}, transport=TRANSPORT, runner=invoke)
+        path = self.run_dir / 'proposal.json'
+        value = json.loads(path.read_text()); value['sense_decisions'][0]['contextual_reason'] = 'Changed later.'
+        path.write_text(json.dumps(value))
+        with self.assertRaises(ValueError):
+            repair.run(self.root, self.run_dir, contract=CONTRACT, catalog={}, transport=TRANSPORT, runner=invoke)
+        self.assertEqual(len(calls), 1)
+
+    def test_historical_compact_snapshot_is_not_upgraded_to_new_decision_protocol(self):
+        snapshot = self.prepare()
+        snapshot.pop('rendering_decision_protocol', None)
+        snapshot.pop('identity'); snapshot['identity'] = repair._hash(snapshot)
+        (self.run_dir / 'input.json').write_text(json.dumps(snapshot))
+        state_path = self.run_dir / 'state.json'
+        state = json.loads(state_path.read_text()); state['input_identity'] = snapshot['identity']
+        state_path.write_text(json.dumps(state))
+        original = (self.run_dir / 'input.json').read_bytes()
+        response = {'coverage': ['a', 'b'], 'findings': [self.finding()],
+                    **fixtures.RepairContractTests.repaired(self)}
+        result, calls = self.execute([response, self.reviewed()])
+        self.assertEqual(result['status'], 'reviewed-candidate', result)
+        self.assertNotIn('proposed_sense_decisions', self.context(calls[1]['prompt']))
+        exported = repair.export_candidate(self.root, self.run_dir, contract=CONTRACT, catalog={})
+        self.assertNotIn('sense_decisions', exported)
+        self.assertEqual((self.run_dir / 'input.json').read_bytes(), original)
+        with self.assertRaisesRegex(ValueError, 'different frozen inputs'): self.prepare()
+        self.assertEqual((self.run_dir / 'input.json').read_bytes(), original)
+
+    def test_missing_sense_error_identifies_exact_line_and_indices(self):
+        snapshot = self.prepare()
+        response = self.proposal(); response['sense_decisions'] = []
+        with self.assertRaisesRegex(ValueError, r'Affected word senses.*a \[0\]'):
+            repair.validate_response(snapshot, 'propose', response)
 
 
 if __name__ == '__main__':

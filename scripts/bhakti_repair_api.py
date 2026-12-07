@@ -19,6 +19,7 @@ import time
 import bhakti_translation_repair as repair
 import bhakti_translation_policy as policy
 import bhakti_translation_catalog as catalog
+from bhakti_translation_decisions import catalog_rules
 import process_song_gemini as gemini
 
 VERSION = 1
@@ -121,7 +122,7 @@ def repair_context(root, slug):
     reader = repair.load_javascript((root/'songs'/slug/'data.js').read_bytes())
     # Retrieval uses the same editorial rule identity as other callers. The
     # compact transport contract does not pretend prior decisions were re-reviewed.
-    rules = {'contextual-translation':repair._hash(policy.editorial_contract().encode())}
+    rules = catalog_rules()
     optional = lambda name: json.loads((root/'data'/name).read_text()) if (root/'data'/name).exists() else None
     selected = catalog.reader_context(catalog.catalog_root(root), slug, reader, rules=rules,
         lexicon=optional('bhakti_lexicon.json'), conventions=optional('translation_conventions.json'))

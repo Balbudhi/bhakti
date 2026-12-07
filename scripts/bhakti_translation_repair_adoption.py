@@ -16,6 +16,9 @@ import tempfile
 from pathlib import Path
 
 import bhakti_translation_repair as repair
+import bhakti_translation_decisions as decisions
+import bhakti_translation_catalog as translation_catalog
+import editorial_baselines
 
 
 def _replace(path: Path, content: bytes):
@@ -46,6 +49,11 @@ def _adjudication(run_dir, exported):
             or any(not isinstance(record.get(key), str) or not record[key].strip()
                    for key in ("reviewer", "reason"))):
         raise ValueError("Adjudication does not accept this exact candidate and review")
+    if 'sense_decisions' in exported:
+        if (record.get('sense_decisions_sha256') != exported.get('sense_decisions_sha256')
+                or repair._hash(exported['sense_decisions']) != exported.get('sense_decisions_sha256')
+                or 'catalog_decision_indices' not in record):
+            raise ValueError('Adjudication must bind the exact decisions and select catalog inclusions')
     return repair._hash(path.read_bytes())
 
 
@@ -151,6 +159,23 @@ def prepare_application(root: Path, run_dir: Path, *, contract: str, catalog: di
     root, run_dir = repair._private_directory(root, run_dir)
     exported = repair.export_candidate(root, run_dir, contract=contract, catalog=catalog)
     adjudication_sha = _adjudication(run_dir, exported)
+    catalog_fields = {}
+    if 'sense_decisions' in exported:
+        adjudication = repair._read(run_dir / 'adjudication.json')
+        proposals = decisions.build_proposals(exported, adjudication['catalog_decision_indices'])
+        if repair._read(run_dir / 'export.json') != exported:
+            raise ValueError('Saved decision export differs from the adjudicated packet')
+        editorial_baselines.assert_english_preserved(exported['slug'], exported['candidate']['SONG_LINES'], root=root)
+        catalog_fields = {
+            'sense_decisions_sha256': exported['sense_decisions_sha256'],
+            'catalog_proposals': proposals,
+            'catalog_rules': decisions.catalog_rules(),
+            'catalog_prompt_sha256': repair._hash(contract.encode()),
+            'catalog_root': str(translation_catalog.catalog_root(root)),
+            'catalog_export_sha256': repair._hash((run_dir / 'export.json').read_bytes()),
+            'catalog_input_sha256': repair._hash((run_dir / 'input.json').read_bytes()),
+            'catalog_owner_baseline_sha256': repair._hash(editorial_baselines.load_baselines(root).get(exported['slug'])),
+        }
     slug = exported["slug"]
     app_dir = run_dir / "application"
     with repair._lock(app_dir):
@@ -196,7 +221,11 @@ def prepare_application(root: Path, run_dir: Path, *, contract: str, catalog: di
                     "review_sha256": exported["review_sha256"],
                     "adjudication_sha256": adjudication_sha,
                     "source_sha256": exported["source_sha256"],
-                    "authoring_sha256": authoring_sha, "targets": targets}
+                    "authoring_sha256": authoring_sha, "targets": targets, **catalog_fields}
+        if catalog_fields:
+            manifest['catalog_reader_sha256'] = next(
+                (target['proposed_sha256'] for target in targets if target['role'] == 'reader'),
+                exported['source_sha256'])
         repair._write(app_dir / "manifest.json", manifest)
         state = {"status": "prepared", "manifest_sha256": repair._hash(manifest)}
         repair._write(app_dir / "state.json", state)
@@ -272,6 +301,65 @@ def recover_application(root: Path, run_dir: Path):
         return _rollback(root, run_dir, manifest)
 
 
+def _catalog_packet(root, run_dir, manifest, contract, *, adopted):
+    """Recheck the immutable accepted packet without requiring the old reader.
+
+    Native repair export requires pre-adoption bytes. After adoption its exact
+    persisted export is the authority, bound here with the adjudication, input,
+    candidate, review, rules and this song's owner baseline.
+    """
+    if (decisions.catalog_rules() != manifest['catalog_rules']
+            or repair._hash(contract.encode()) != manifest['catalog_prompt_sha256']
+            or str(translation_catalog.catalog_root(root)) != manifest['catalog_root']
+            or repair._hash((run_dir / 'export.json').read_bytes()) != manifest['catalog_export_sha256']
+            or repair._hash((run_dir / 'input.json').read_bytes()) != manifest['catalog_input_sha256']):
+        raise ValueError('Catalog application context or exported decision packet changed')
+    exported = repair._read(run_dir / 'export.json')
+    if (_adjudication(run_dir, exported) != manifest['adjudication_sha256']
+            or exported['sense_decisions_sha256'] != manifest['sense_decisions_sha256']
+            or exported['candidate_sha256'] != manifest['candidate_sha256']
+            or repair._hash(exported['candidate']) != manifest['candidate_sha256']
+            or repair._hash(repair._read(run_dir / 'candidate.json')) != manifest['candidate_sha256']
+            or repair._hash(repair._read(run_dir / 'review.json')) != manifest['review_sha256']):
+        raise ValueError('Adjudicated catalog candidate or decisions changed')
+    baseline = editorial_baselines.load_baselines(root).get(manifest['slug'])
+    if repair._hash(baseline) != manifest['catalog_owner_baseline_sha256']:
+        raise ValueError('Owner baseline changed after catalog application preparation')
+    editorial_baselines.assert_english_preserved(manifest['slug'], exported['candidate']['SONG_LINES'], root=root)
+    adjudication = repair._read(run_dir / 'adjudication.json')
+    proposals = decisions.build_proposals(exported, adjudication['catalog_decision_indices'])
+    if proposals != manifest['catalog_proposals']:
+        raise ValueError('Catalog projection differs from the adjudicated manifest')
+    if adopted:
+        _check_targets(root, run_dir / 'application', manifest, allowed='proposed')
+        reader = root / 'songs' / manifest['slug'] / 'data.js'
+        if repair._hash(reader.read_bytes()) != manifest['catalog_reader_sha256']:
+            raise ValueError('Adopted reader changed before catalog completion')
+    return adjudication
+
+
+def _finish_catalog(root, run_dir, manifest, state, contract):
+    if 'catalog_proposals' not in manifest:
+        return state
+    if state.get('catalog_status') != 'complete':
+        state.update(status='catalog-pending', catalog_status='pending')
+        repair._write(run_dir / 'application/state.json', state)
+    # Validation failures remain visible and never trigger reader rollback.
+    adjudication = _catalog_packet(root, run_dir, manifest, contract, adopted=True)
+    if state.get('catalog_status') == 'complete':
+        return state
+    try:
+        ids = decisions.promote(root, manifest['catalog_proposals'], adjudication)
+    except (OSError, ValueError) as exc:
+        state['catalog_error'] = str(exc)
+        repair._write(run_dir / 'application/state.json', state)
+        return state
+    state.update(status='applied', catalog_status='complete', catalog_decision_ids=ids)
+    state.pop('catalog_error', None)
+    repair._write(run_dir / 'application/state.json', state)
+    return state
+
+
 def apply_application(root: Path, run_dir: Path, *, contract: str, catalog: dict):
     """Adopt checked files under one per-song lock; no commit, push or release."""
     root, run_dir = repair._private_directory(root, run_dir)
@@ -280,15 +368,17 @@ def apply_application(root: Path, run_dir: Path, *, contract: str, catalog: dict
     with _song_lock(root, manifest["slug"]), repair._lock(app_dir):
         manifest = _manifest(root, run_dir)
         state = repair._read(app_dir / "state.json")
-        if state["status"] == "applied":
+        if state["status"] in ("applied", "catalog-pending"):
             _check_targets(root, app_dir, manifest, allowed="proposed")
-            return state
+            return _finish_catalog(root, run_dir, manifest, state, contract)
         if state["status"] in ("applying", "recovery-needed"):
             state = _rollback(root, run_dir, manifest)
         exported = repair.export_candidate(root, run_dir, contract=contract, catalog=catalog)
         if (_adjudication(run_dir, exported) != manifest["adjudication_sha256"]
                 or exported["candidate_sha256"] != manifest["candidate_sha256"]):
             raise ValueError("Adjudication changed after application preparation")
+        if 'catalog_proposals' in manifest:
+            _catalog_packet(root, run_dir, manifest, contract, adopted=False)
         if not any(target["role"] == "authoring" for target in manifest["targets"]):
             authoring = root / ".transcription/songs" / manifest["slug"] / "song.txt"
             current_sha = repair._hash(authoring.read_bytes()) if authoring.exists() else None
@@ -311,4 +401,4 @@ def apply_application(root: Path, run_dir: Path, *, contract: str, catalog: dict
             raise
         state["status"] = "applied"
         repair._write(app_dir / "state.json", state)
-        return state
+        return _finish_catalog(root, run_dir, manifest, state, contract)

@@ -42,6 +42,7 @@ class RepairCliTests(unittest.TestCase):
         frozen = json.loads((self.run_dir / 'input.json').read_text())
         self.assertEqual(frozen['reader']['SONG_LINES']['a']['source'], 'नाम')
         self.assertIn('CONTEXTUAL TRANSLATION', frozen['contract'])
+        self.assertEqual(frozen['rendering_decision_protocol'], 1)
         self.assertEqual(result['status'], 'prepared')
         self.assertEqual(self.public.read_bytes(), self.original)
 
@@ -94,7 +95,10 @@ class RepairCliTests(unittest.TestCase):
                           'sense_decisions': [{'line_id': 'a', 'word_indices': [0],
                               'chosen_meaning': 'divine Name', 'grammatical_role': 'noun',
                               'contextual_reason': 'The devotional usage is active here.',
-                              'evidence_kind': 'contextual-inference', 'evidence_ids': []}],
+                              'evidence_kind': 'contextual-inference', 'evidence_ids': [],
+                              'unit_kind': 'word', 'rendering': {'mode': 'translate',
+                                  'active_meanings': [{'id': 'name', 'text': 'divine Name', 'evidence_ids': []}],
+                                  'candidates_checked': []}}],
                           'dispositions': [disposition]}
             else:
                 packet = {'coverage': ['a'], 'findings': [finding]}
@@ -105,6 +109,8 @@ class RepairCliTests(unittest.TestCase):
         (self.run_dir / 'adjudication.json').write_text(json.dumps({
             'status': 'accepted', 'candidate_sha256': state['candidate_sha256'],
             'review_sha256': state['review_sha256'], 'reviewer': 'coordinating-agent',
+            'sense_decisions_sha256': state['reviewed_sense_decisions_sha256'],
+            'catalog_decision_indices': [],
             'reason': 'The contextual popup is warranted; the sound English remains unchanged.'}))
 
     def test_adopt_prepare_only_keeps_public_reader_unchanged(self):
@@ -180,7 +186,10 @@ class RepairCliTests(unittest.TestCase):
         response = {'patches': [{'line_id': 'a', 'english': '{0:the Name}'}],
             'sense_decisions': [{'line_id': 'a', 'word_indices': [0], 'chosen_meaning': 'divine Name',
                 'grammatical_role': 'noun', 'contextual_reason': 'Definite devotional reference.',
-                'evidence_kind': 'contextual-inference', 'evidence_ids': []}],
+                'evidence_kind': 'contextual-inference', 'evidence_ids': [], 'unit_kind': 'word',
+                'rendering': {'mode': 'translate',
+                    'active_meanings': [{'id': 'name', 'text': 'divine Name', 'evidence_ids': []}],
+                    'candidates_checked': []}}],
             'dispositions': [{'finding_id': 'name-gloss', 'line_id': 'a', 'status': 'resolved',
                 'reason': 'The contextual popup and English agree.'}]}
         path = self.root / 'correction.json'
@@ -215,6 +224,28 @@ class RepairCliTests(unittest.TestCase):
         self.assertEqual(result, again)
         self.assertEqual(result['limits'], dict(before['limits'], max_calls=2))
         self.assertEqual(result['calls'], 1)
+        self.assertEqual(self.public.read_bytes(), self.original)
+
+    def test_compact_local_revision_uses_frozen_workflow_context(self):
+        import bhakti_translation_repair as repair
+        with patch.object(intake, 'ROOT', self.root):
+            contract, catalog = intake.repair_context('tiny', workflow=repair.COMPACT_WORKFLOW)
+        transport = {'engine': 'openrouter', 'model': 'anthropic/claude-opus-5.5',
+                     'reasoning_effort': 'low', 'max_completion_tokens': 4096, 'adapter_version': 1}
+        repair.prepare(self.root, 'tiny', self.run_dir, contract=contract, catalog=catalog,
+                       workflow=repair.COMPACT_WORKFLOW, model=transport['model'], transport=transport)
+        failed = repair.run(self.root, self.run_dir, contract=contract, catalog=catalog,
+                            transport=transport, runner=lambda *a, **kw: {'packet': {}, 'receipt': {}})
+        self.assertEqual(failed['status'], 'failed')
+        response = {'coverage': ['a'], 'findings': [], 'patches': [],
+                    'sense_decisions': [], 'dispositions': []}
+        correction = self.root / 'correction.json'
+        correction.write_text(json.dumps(response))
+        with patch('bhakti_codex.run_codex', side_effect=AssertionError('No new model call')):
+            code, result = self.call(['repair-revise', str(self.run_dir), str(correction),
+                                     '--reviewer', 'editor', '--reason', 'The existing Name sense is sound.'])
+        self.assertEqual(code, 0, result)
+        self.assertEqual((result['status'], result['stage'], result['calls']), ('candidate', 'review', 1))
         self.assertEqual(self.public.read_bytes(), self.original)
 
 

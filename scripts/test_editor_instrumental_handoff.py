@@ -53,9 +53,10 @@ class InstrumentalHandoffTests(unittest.TestCase):
         context = json.loads(prompt.split('\nCONTEXT_JSON\n', 1)[1])
         self.calls.append(context)
         if context['role'] == 'author':
-            packet = {'song_txt': self.f.complete, 'research': [], 'unresolved': []}
+            packet = {'schema_version': 2, 'sense_decisions': [], 'song_txt': self.f.complete, 'research': [], 'unresolved': []}
         else:
-            packet = {'candidate_sha256': context['candidate_sha256'], 'input_sha256': context['input_sha256'],
+            packet = {'schema_version': 2, 'sense_decisions_sha256': context['decision_record']['sense_decisions_sha256'],
+                'candidate_sha256': context['candidate_sha256'], 'input_sha256': context['input_sha256'],
                 'status': 'ready', 'covered_line_ids': ['a', 'b', 'inst'],
                 'covered_occurrence_ids': [row['occurrence_id'] for row in self.f.timing['sequence']],
                 'findings': [], 'unresolved': []}
@@ -75,7 +76,8 @@ class InstrumentalHandoffTests(unittest.TestCase):
         self.assertEqual(compiled['lines']['inst']['sourceLanguage'], 'und')
         self.assertEqual(compiled['lines']['a']['sourceLanguage'], 'hi')
         self.assertEqual(self.calls[-1]['effective_line_languages']['a'], 'hi')
-        self.assertEqual(self.calls[-1]['evidence']['pipeline/02-transcript-audit.json']['packet']['verified_lines'][0]['language'], 'pa-hi')
+        # Existing editorial projection uses the reviewed language; the raw packet remains unchanged below.
+        self.assertEqual(self.calls[-1]['evidence']['pipeline/02-transcript-audit.json']['packet']['verified_lines'][0]['language'], 'hi')
         for field in ('source', 'roman', 'english', 'words', 'sourceWords'):
             self.assertFalse(compiled['lines']['inst'][field])
         self.assertEqual(self.audit_path.read_bytes(), self.raw_audit)

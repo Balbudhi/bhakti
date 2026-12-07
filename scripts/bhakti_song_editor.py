@@ -19,6 +19,8 @@ import subprocess
 import sys
 import time
 
+from bhakti_translation_catalog import rendering_schema, validate_rendering
+
 ROOT = Path(__file__).resolve().parents[1]
 CODE_ROOT = ROOT
 VERSION = 1
@@ -65,17 +67,110 @@ def _object(properties):
 TEXT = {'type': 'string'}
 UNRESOLVED = _object({'stage': {'type': 'string', 'enum': ['source', 'timing', 'gloss', 'editorial']},
                       'line_id': TEXT, 'problem': TEXT})
-AUTHOR_SCHEMA = _object({'song_txt': TEXT, 'research': {'type': 'array', 'items': _object({name: TEXT for name in ('issue', 'claim', 'reference', 'reason')})},
+LEGACY_AUTHOR_SCHEMA = _object({'song_txt': TEXT, 'research': {'type': 'array', 'items': _object({name: TEXT for name in ('issue', 'claim', 'reference', 'reason')})},
                          'unresolved': {'type': 'array', 'items': UNRESOLVED}})
 FINDING = _object({'line_id': TEXT, 'word_indices': {'type': 'array', 'items': {'type': 'integer'}},
                   'kind': {'type': 'string', 'enum': ['meaning', 'english', 'mapping', 'metadata', 'source', 'timing', 'gloss']},
                   'problem': TEXT, 'required_correction': TEXT, 'evidence': {'type': 'array', 'items': TEXT}})
-REVIEW_SCHEMA = _object({'candidate_sha256': TEXT, 'input_sha256': TEXT,
+LEGACY_REVIEW_SCHEMA = _object({'candidate_sha256': TEXT, 'input_sha256': TEXT,
                          'status': {'type': 'string', 'enum': ['ready', 'needs_revision', 'source_hold']},
                          'covered_line_ids': {'type': 'array', 'items': TEXT},
                          'covered_occurrence_ids': {'type': 'array', 'items': TEXT},
                          'findings': {'type': 'array', 'items': FINDING},
                          'unresolved': {'type': 'array', 'items': UNRESOLVED}})
+
+
+DECISION_SCHEMA = _object({
+    'unit_kind': {'type': 'string', 'enum': ['word', 'name', 'compound', 'idiom']},
+    'line_id': TEXT, 'word_indices': {'type': 'array', 'items': {'type': 'integer'}},
+    'chosen_meaning': TEXT, 'grammatical_role': TEXT, 'contextual_reason': TEXT,
+    'evidence_kind': {'type': 'string', 'enum': ['contextual-inference', 'dictionary-supported',
+        'traditional-interpretation', 'unresolved']}, 'evidence_ids': {'type': 'array', 'items': TEXT},
+    'rendering': rendering_schema()})
+AUTHOR_SCHEMA = _object({**LEGACY_AUTHOR_SCHEMA['properties'],
+    'schema_version': {'type': 'integer', 'enum': [2]},
+    'sense_decisions': {'type': 'array', 'maxItems': 64, 'items': DECISION_SCHEMA}})
+REVIEW_SCHEMA = _object({**LEGACY_REVIEW_SCHEMA['properties'],
+    'schema_version': {'type': 'integer', 'enum': [2]}, 'sense_decisions_sha256': TEXT})
+
+
+def _author_errors(packet, *, legacy=False):
+    schema = LEGACY_AUTHOR_SCHEMA if legacy and isinstance(packet, dict) and 'schema_version' not in packet else AUTHOR_SCHEMA
+    return _schema_errors(packet, schema)
+
+
+def _saved_review_errors(packet):
+    schema = LEGACY_REVIEW_SCHEMA if isinstance(packet, dict) and 'schema_version' not in packet else REVIEW_SCHEMA
+    return _schema_errors(packet, schema)
+
+
+def _decision_evidence(inputs, research=()):
+    evidence = {'artifact:' + key.removeprefix('evidence/'): {'kind': 'supplied_artifact', 'sha256': value}
+        for key, value in inputs.get('identity', {}).get('files', {}).items() if key.startswith('evidence/')}
+    catalog = inputs.get('catalog', {})
+    for row in catalog.get('evidence', []):
+        evidence[row['id']] = {'kind': 'catalog_witness', 'record': row}
+    for row in catalog.get('dictionary_entries', []):
+        evidence[row['entry_id']] = {'kind': 'supplied_dictionary_entry', 'record': row}
+    for index, row in enumerate(research):
+        evidence[f'research:{index}'] = {'kind': 'author_claim', 'record': row}
+    return evidence
+
+
+def _decision_errors(packet, compiled, inputs):
+    errors = _author_errors(packet, legacy=True)
+    if errors or 'schema_version' not in packet:
+        return errors
+    known = _decision_evidence(inputs, packet['research'])
+    seen = set()
+    for row in packet['sense_decisions']:
+        label = row['line_id']; indices = row['word_indices']
+        words = compiled.get('lines', {}).get(label, {}).get('words', [])
+        if (not indices or indices != sorted(set(indices)) or
+                any(type(i) is not int or not 0 <= i < len(words) for i in indices)):
+            errors.append(f'{label}: decision word_indices do not bind compiled words')
+            continue
+        identity = (label, tuple(indices))
+        if identity in seen:
+            errors.append(f'{label}: duplicate decision span')
+        seen.add(identity)
+        for key in ('chosen_meaning', 'grammatical_role', 'contextual_reason', 'evidence_kind'):
+            if not row[key].strip():
+                errors.append(f'{label}: decision {key} is empty')
+        refs = row['evidence_ids']
+        if len(refs) != len(set(refs)) or not set(refs) <= known.keys():
+            errors.append(f'{label}: decision cites unknown or repeated evidence IDs')
+        basis = row['evidence_kind']
+        expected_kind = {'dictionary-supported': 'dictionary', 'traditional-interpretation': 'traditional'}.get(basis)
+        if expected_kind:
+            support = [known[ref] for ref in refs if ref in known]
+            admitted = any((item['kind'] == 'catalog_witness' and item['record'].get('kind') == expected_kind)
+                or (item['kind'] == 'supplied_dictionary_entry' and expected_kind == 'dictionary')
+                or (item['kind'] == 'author_claim' and item['record']['reference'].strip()) for item in support)
+            if not admitted:
+                errors.append(f'{label}: decision {basis} requires matching supplied support or an inspectable research claim')
+        if basis == 'unresolved':
+            errors.append(f'{label}: unresolved decision requires editorial correction before acceptance')
+        rendering = row['rendering']
+        if (rendering['mode'] == 'form' or rendering['mode'] == 'retain' and row['unit_kind'] != 'name') and not rendering['candidates_checked']:
+            errors.append(f'{label}: consequential rendering requires a serious alternative')
+        try:
+            validate_rendering(rendering, refs)
+        except ValueError as error:
+            errors.append(f'{label}: {error}')
+    return errors
+
+
+def _decision_record(packet, compiled, inputs, candidate_hash):
+    evidence = _decision_evidence(inputs, packet['research'])
+    references = {ref for row in packet.get('sense_decisions', []) for ref in row['evidence_ids']}
+    return {'schema_version': packet.get('schema_version', 1),
+        'status': 'recorded' if packet.get('schema_version') == 2 else 'legacy-unrecorded',
+        'sense_decisions': packet.get('sense_decisions', []),
+        'evidence': {ref: evidence[ref] for ref in sorted(references)},
+        'sense_decisions_sha256': _digest(packet.get('sense_decisions', [])),
+        'candidate_sha256': candidate_hash, 'input_sha256': inputs['input_sha256'],
+        'compiled_words_sha256': _digest(compiled['lines'])}
 
 
 def _schema_errors(value, schema, name='response'):
@@ -90,6 +185,8 @@ def _schema_errors(value, schema, name='response'):
     if kind == 'array':
         if not isinstance(value, list):
             return [f'{name}: expected array']
+        if len(value) < schema.get('minItems', 0) or len(value) > schema.get('maxItems', math.inf):
+            return [f'{name}: array length outside allowed bounds']
         return [problem for i, item in enumerate(value) for problem in _schema_errors(item, schema['items'], f'{name}[{i}]')]
     if kind == 'string' and not isinstance(value, str) or kind == 'integer' and type(value) is not int:
         return [f'{name}: expected {kind}']
@@ -375,8 +472,32 @@ def _prompt(role, inputs, payload):
         if role == 'author' else
         'Review reader popups as meanings. Put actionable review rationale in findings.problem and findings.required_correction.'
     )
+    decision_guidance = (
+        'For consequential contextual sense or translate/form/retain choices, record at most 64 sense_decisions; '
+        'clear ordinary words need no record and an empty list is valid. Bind each to actual zero-based word_indices '
+        'in the final song_txt word rows, with unit_kind, chosen_meaning, grammatical_role and contextual_reason. '
+        'Reuse good English and unaffected choices; revise only where the passage warrants it. '
+        'Use the shared rendering shape for active meanings and serious alternatives; do not invent losses. '
+        'Formations and retention of non-names require at least one serious English alternative; clear translations '
+        'and proper names may leave alternatives empty. Use evidence_kind contextual-inference, dictionary-supported, '
+        'traditional-interpretation or unresolved. Supported bases require a matching supplied source or an inspectable '
+        'research reference; contextual artifacts alone do not establish dictionary or traditional support. '
+        'Evidence IDs must name supplied decision_evidence, or research:N for the zero-based research array. '
+        'A research:N entry is an author claim, not a verified dictionary witness. Distinguish contextual inference '
+        'from supplied source support and cited-but-unverified research; no lookup is required for ordinary clear words. '
+        'On revision, preserve or correct the supplied prior_sense_decisions against the final compiled word divisions.'
+        if role == 'author' else
+        'Independently assess ALL supplied decision_record.sense_decisions against compiled source words, neighboring '
+        'lines, popups and linked English. Check the chosen sense, grammar, active meanings, alternative losses and '
+        'translate/form/retain choice. Report defects through existing line_id/word_indices findings. Copy the exact '
+        'decision_record.sense_decisions_sha256 into your response. A matching hash is custody, not semantic proof. '
+        'A legacy-unrecorded record does not certify the new decision-recording procedure. Research:N references '
+        'are author claims, not independently verified dictionary witnesses; inspect decisive cited support. '
+        'For dictionary-supported or traditional-interpretation choices citing new research, inspect the actual '
+        'reference and report a concrete finding when it is unavailable or does not support the claim. '
+    )
     project_rules = inputs['paths']['policy/AGENTS.md'].read_text()
-    return task + '\n' + research + '\n' + editorial_contract() + '\n' + popup_output_guidance() + '\n' + popup_fields + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
+    return task + '\n' + decision_guidance + '\n' + research + '\n' + editorial_contract() + '\n' + popup_output_guidance() + '\n' + popup_fields + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
         {'role': role, 'input_sha256': inputs['input_sha256'], 'evidence': _editorial_evidence(inputs),
          'evidence_artifact_hashes': {key.removeprefix('evidence/'): value
              for key, value in inputs['identity']['files'].items() if key.startswith('evidence/')},
@@ -385,6 +506,7 @@ def _prompt(role, inputs, payload):
          'protected_english': {'version': baselines['version'], 'songs': {slug: protected} if protected else {}},
          'translation_conventions': {'version': 1, 'occurrences': conventions['matches']},
          'contextual_catalog': inputs.get('catalog', {}),
+         'decision_evidence': _decision_evidence(inputs, payload.get('research', [])),
          'alignment': inputs['align'], **payload}, ensure_ascii=False)
 
 
@@ -400,18 +522,19 @@ def _refresh(findings):
 def _prior_author(candidate_path):
     """Recover prior research only alongside its known complete candidate text."""
     if not candidate_path:
-        return {'prior_research': [], 'prior_author_unresolved': []}
+        return {'prior_research': [], 'prior_author_unresolved': [], 'prior_sense_decisions': []}
     path = Path(candidate_path)
     try:
         packet = _json(path.parent / 'author.json')['packet']
-        if not _schema_errors(packet, AUTHOR_SCHEMA) and packet['song_txt'] == path.read_text():
-            return {'prior_research': packet['research'], 'prior_author_unresolved': packet['unresolved']}
+        if not _author_errors(packet, legacy=True) and packet['song_txt'] == path.read_text():
+            return {'prior_research': packet['research'], 'prior_author_unresolved': packet['unresolved'],
+                    'prior_sense_decisions': packet.get('sense_decisions', [])}
     except (OSError, ValueError, KeyError, TypeError):
         pass
-    return {'prior_research': [], 'prior_author_unresolved': []}
+    return {'prior_research': [], 'prior_author_unresolved': [], 'prior_sense_decisions': []}
 
 
-def _review_errors(review, candidate_hash, inputs, expected):
+def _review_errors(review, candidate_hash, inputs, expected, decision_record):
     errors = _schema_errors(review, REVIEW_SCHEMA)
     if errors:
         return errors
@@ -420,6 +543,8 @@ def _review_errors(review, candidate_hash, inputs, expected):
     if (sorted(review['covered_line_ids']) != sorted(line['id'] for line in expected['lines'])
             or review['covered_occurrence_ids'] != [row['occurrence_id'] for row in expected['sequence']]):
         errors.append('review lacks exact full line and occurrence coverage')
+    if review['sense_decisions_sha256'] != decision_record['sense_decisions_sha256']:
+        errors.append('review decision hash does not bind the supplied decisions')
     errors.extend(review['findings'])
     errors.extend(review['unresolved'])
     if review['status'] != 'ready' and not errors:
@@ -569,12 +694,22 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
                     state['needs_refresh'] = validation['needs_refresh']
                     break
                 continue
+            errors = _decision_errors(packet, validation['compiled'], inputs)
+            if errors:
+                state['issues'] = errors
+                continue
             if time.time() >= state['deadline_at']:
                 break
             candidate_hash = _hash(candidate)
+            decision_record = _decision_record(packet, validation['compiled'], inputs, candidate_hash)
+            decision_path = attempt / 'decisions.json'
+            _write(decision_path, decision_record)
+            result['decision_record_json'] = str(decision_path)
+            decision_artifacts = {path: _hash(path) for path in (attempt / 'author.json', decision_path)}
             reviewer_prompt = _prompt('reviewer', inputs,
                 {'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
                  'compiled': validation['compiled'], 'research': packet['research'],
+                 'decision_record': decision_record,
                  'subject_candidates': validation['subject_candidates'],
                  'author_unresolved': packet['unresolved']})
             state['attempts'][-1]['status'] = 'reviewer-started'
@@ -587,7 +722,7 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
             _write(state_path, state)
             state['review_json'] = result['review_json'] = str(review_path)
             review = review_answer['packet']
-            errors = _review_errors(review, candidate_hash, inputs, expected)
+            errors = _review_errors(review, candidate_hash, inputs, expected, decision_record)
             state['issues'] = errors
             needs = _refresh(errors)
             if needs:
@@ -595,6 +730,9 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
                 break
             if errors:
                 continue
+            if any(_hash(path) != digest for path, digest in decision_artifacts.items()):
+                state['issues'] = ['Author or decision record changed during review; acceptance refused.']
+                break
             if (_inputs(song_dir, model)['input_sha256'] != inputs['input_sha256'] or _hash(candidate) != candidate_hash):
                 state['issues'] = ['Evidence or candidate changed during review; acceptance refused.']
                 break
@@ -603,7 +741,7 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
             result['status'] = 'ready-for-release'
             state['attempts'][-1]['status'] = 'accepted'
             state['accepted'] = {'input_sha256': inputs['input_sha256'],
-                                 'artifacts': {str(path): _hash(path) for path in (candidate, validation_path, review_path)},
+                                 'artifacts': {str(path): _hash(path) for path in (candidate, validation_path, review_path, attempt / 'author.json', decision_path)},
                                  'result': dict(result)}
             return finish()
         except Exception as error:
@@ -681,7 +819,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             review_answer = _json(prior_review_path)
             review = review_answer.get('packet')
             prior_expected = _json(prior_dir / 'expected.json')
-            if (review_answer.get('receipt', {}).get('status') != 'completed' or _schema_errors(review, REVIEW_SCHEMA)
+            if (review_answer.get('receipt', {}).get('status') != 'completed' or _saved_review_errors(review)
                     or review['candidate_sha256'] != prior_candidate_hash
                     or review['input_sha256'] != prior['input_sha256']
                     or sorted(review['covered_line_ids']) != sorted(row['id'] for row in prior_expected['lines'])
@@ -707,7 +845,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
     author_path = candidate_path.parent / 'author.json'
     author = _json(author_path)
     packet = author.get('packet')
-    if (author.get('receipt', {}).get('status') != 'completed' or _schema_errors(packet, AUTHOR_SCHEMA)
+    if (author.get('receipt', {}).get('status') != 'completed' or _author_errors(packet, legacy=True)
             or candidate_path.read_text() != packet['song_txt']):
         raise ValueError('candidate bytes do not match a completed saved author packet')
     inputs = _inputs(song_dir, model)
@@ -753,7 +891,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             or _hash(author_path) != request['author_packet_sha256']):
         raise ValueError('saved author proposal or review-phase identity changed')
     packet = _json(phase_dir / 'author.json')['packet']
-    if _schema_errors(packet, AUTHOR_SCHEMA) or packet['song_txt'] != (phase_dir / 'song.txt').read_text():
+    if _author_errors(packet, legacy=True) or packet['song_txt'] != (phase_dir / 'song.txt').read_text():
         raise ValueError('frozen author proposal differs from its candidate')
     prior_findings = []
     if request.get('prior_review_sha256'):
@@ -772,7 +910,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
         if _hash(candidate) != phase['repair_sha256'] or _hash(repair_author) != phase['repair_author_sha256']:
             raise ValueError('saved compiler repair artifacts changed')
         packet = _json(repair_author)['packet']
-        if _schema_errors(packet, AUTHOR_SCHEMA) or packet['song_txt'] != candidate.read_text():
+        if _author_errors(packet, legacy=True) or packet['song_txt'] != candidate.read_text():
             raise ValueError('saved compiler repair differs from its author packet')
         candidate_hash = phase['repair_sha256']
     result = {'slug': song_dir.name, 'status': 'held', 'issues': [], 'input_sha256': inputs['input_sha256'],
@@ -796,7 +934,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
                                   for row in state['review_phases']]
         if result['status'] == 'ready-for-release':
             artifacts = [candidate, phase_dir / 'validation.json', phase_dir / 'review.json',
-                         phase_dir / 'request.json', phase_dir / 'author.json', phase_dir / 'song.txt']
+                         phase_dir / 'request.json', phase_dir / 'author.json', phase_dir / 'song.txt', phase_dir / 'decisions.json']
             if phase.get('repair_sha256'):
                 artifacts.append(phase_dir / 'repair/author.json')
             if request.get('prior_review_sha256'):
@@ -843,7 +981,8 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             phase['validation_sha256'] = _hash(validation_path)
             phase['status'] = 'validated'
             _write(phase_path, phase)
-        repair_findings = [*validation['issues'], *prior_findings]
+        decision_issues = _decision_errors(packet, validation['compiled'], inputs) if validation['status'] == 'valid' else []
+        repair_findings = [*validation['issues'], *decision_issues, *prior_findings]
         if (repair_findings and not validation.get('needs_refresh')
                 and phase.get('author_calls', 0) < phase.get('max_revision_rounds', 0)):
             if time.time() >= phase['deadline_at']:
@@ -854,6 +993,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             repair_prompt = _prompt('author', inputs, {'song_txt': candidate.read_text(),
                 'findings': repair_findings, 'prior_research': packet['research'],
                 'prior_author_unresolved': packet['unresolved'],
+                'prior_sense_decisions': packet.get('sense_decisions', []),
                 'repair_scope': 'Correct only the concrete compiler or prior reviewer findings and their necessary dependencies. '
                     'Preserve good English and all unaffected word glosses. Preserve exact verified source, '
                     'romanization, languages, order and onsets. Research only affected meanings or word divisions as needed. '
@@ -899,12 +1039,27 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
         if validation['status'] != 'valid':
             result['issues'] = validation['issues']
             return finish()
-        prompt = _prompt('reviewer', inputs, {'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
+        decision_issues = _decision_errors(packet, validation['compiled'], inputs)
+        if decision_issues:
+            result['issues'] = decision_issues
+            return finish()
+        decision_record = _decision_record(packet, validation['compiled'], inputs, candidate_hash)
+        decision_path = phase_dir / 'decisions.json'
+        if decision_path.exists() and _json(decision_path) != decision_record:
+            raise ValueError('Frozen decision record changed')
+        _write(decision_path, decision_record)
+        result['decision_record_json'] = str(decision_path)
+        decision_artifacts = {path: _hash(path) for path in (candidate.parent / 'author.json', decision_path)}
+        prompt = _prompt('reviewer', inputs, {'decision_record': decision_record,
+            'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
             'compiled': validation['compiled'], 'research': packet['research'], 'author_unresolved': packet['unresolved'],
             'subject_candidates': validation['subject_candidates'],
             'prior_findings': prior_findings,
             'proposal_context': {'mode': 'untrusted prior author proposal under current evidence and policy',
                                  'original_input_sha256': origin['input_sha256'], 'reason': phase['reason']}})
+        if any(_hash(path) != digest for path, digest in decision_artifacts.items()):
+            result['issues'] = ['Author or decision record changed during review; acceptance refused.']
+            return finish()
         if (_inputs(song_dir, model)['input_sha256'] != inputs['input_sha256'] or _hash(candidate) != candidate_hash):
             raise ValueError('evidence or candidate changed before review dispatch')
         if time.time() >= phase['deadline_at']:
@@ -920,8 +1075,11 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             phase['status'] = 'reviewer-completed'
             _write(phase_path, phase)
         review = _json(phase_dir / 'review.json')['packet']
-        result['issues'] = _review_errors(review, candidate_hash, inputs, expected)
+        result['issues'] = _review_errors(review, candidate_hash, inputs, expected, decision_record)
         if result['issues']:
+            return finish()
+        if any(_hash(path) != digest for path, digest in decision_artifacts.items()):
+            result['issues'] = ['Author or decision record changed during review; acceptance refused.']
             return finish()
         if (_inputs(song_dir, model)['input_sha256'] != inputs['input_sha256'] or _hash(candidate) != candidate_hash):
             raise ValueError('evidence or candidate changed during review; acceptance refused')
