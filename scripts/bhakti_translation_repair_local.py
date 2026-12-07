@@ -14,10 +14,14 @@ import bhakti_translation_repair as repair
 import bhakti_translation_repair_revision as revision
 
 
-def checked_scope(before, candidate):
+def checked_scope(before, candidate, review_scope=None):
     """Full changed definitions plus immediate neighbors in performed order."""
     changed = {key for key, value in before['SONG_LINES'].items()
                if value != candidate['SONG_LINES'][key]}
+    if review_scope is not None:
+        if not changed <= set(review_scope['editable_line_ids']):
+            raise ValueError('Local correction is outside editable passage scope')
+        return {'changed_line_ids': sorted(changed), 'checked_line_ids': sorted(review_scope['context_line_ids'])}
     order = [row['ref'] for row in before['SONG_SEQUENCE']]
     checked = set(changed)
     for index, line_id in enumerate(order):
@@ -97,8 +101,7 @@ def _material(run_dir, snapshot):
     findings.update({row['id']: row for row in review['findings']})
     if list(findings.values()) != prior_state['findings']:
         raise ValueError('Local correction changed whole-review findings')
-    active = {row['id'] for row in review['findings']} | {
-        row['finding_id'] for row in review['dispositions'] if row['status'] == 'retained'}
+    active = repair.active_review_finding_ids(review)
     if (any(findings[key]['needs_evidence'] for key in active)
             or any(row['evidence_kind'] == 'unresolved' for row in decisions_before)):
         raise ValueError('Unresolved source cannot be locally finalized')
@@ -110,7 +113,7 @@ def _material(run_dir, snapshot):
     if any(_visible(row.get('english', '')) != _visible(candidate['SONG_LINES'][key].get('english', ''))
            for key, row in before['SONG_LINES'].items()):
         raise ValueError('Local editorial correction changed visible English')
-    scope = checked_scope(before, candidate)
+    scope = checked_scope(before, candidate, snapshot.get('review_scope'))
     if not scope['changed_line_ids']:
         raise ValueError('Local correction makes no reader change')
     if candidate != repair._read(run_dir / 'candidate.json') or repair._hash(candidate) != record['candidate_sha256']:
@@ -133,7 +136,7 @@ def _material(run_dir, snapshot):
         raise ValueError('Local author cannot independently adjudicate their correction')
     # This validates accountability only; the caller supplies an actual source/craft review.
     repair.validate_response(dict(snapshot, reader=candidate), 'review', {
-        'coverage': list(candidate['SONG_LINES']), 'findings': [],
+        'coverage': repair.coverage_ids(snapshot), 'findings': [],
         'dispositions': adjudication['dispositions'], 'verdict': 'ready'}, findings=list(findings.values()))
     selected = adjudication.get('catalog_decision_indices')
     if (not isinstance(selected, list) or any(type(i) is not int or not 0 <= i < len(decisions) for i in selected)
@@ -141,14 +144,15 @@ def _material(run_dir, snapshot):
         raise ValueError('Local adjudication must explicitly select catalog decisions')
     cited = {key for row in decisions for key in row['evidence_ids']}
     available = {}
-    for row in snapshot['catalog'].get('evidence', []) + evidence:
+    for row in repair._scoped_catalog(snapshot).get('evidence', []) + evidence:
         if row['id'] in cited:
             available.setdefault(row['id'], copy.deepcopy(row))
     if set(available) != cited:
         raise ValueError('Local decisions cite unavailable evidence')
     paths = [run_dir / name for name in ('input.json', 'candidate.json', 'review.json', 'adjudication.json')]
     paths += [record_path, request_path]
-    proof = {'coverage_origin': 'whole-model-review-plus-local-delta', **scope,
+    proof = {'coverage_origin': ('bounded-passage-model-review-plus-local-delta' if 'review_scope' in snapshot
+                                else 'whole-model-review-plus-local-delta'), **scope,
         'base_review_request_id': request_id, 'base_review_result_sha256': saved['result_sha256'],
         'local_revision_id': revision_id, 'local_revision_record_sha256': repair._hash(record),
         'correction_author': correction['reviewer'], 'reviewer': adjudication['reviewer'],
@@ -160,7 +164,7 @@ def _material(run_dir, snapshot):
         'review_sha256': repair._hash(review), 'patches': repair._diff(snapshot['reader'], candidate),
         'candidate': candidate, 'review': review, 'review_origin': 'local-editorial', 'local_review': proof,
         'sense_decisions': decisions, 'sense_decisions_sha256': repair._hash(decisions),
-        'sense_decision_evidence': list(available.values())}
+        'sense_decision_evidence': list(available.values()), **repair.scope_provenance(snapshot)}
 
 
 def export_candidate(root, run_dir, *, contract, catalog):

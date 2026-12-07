@@ -59,20 +59,65 @@ total **$0.891188**; their original bounded dispatch window has expired. No new 
 requests were made for the implementation or subscription pilots. A qualified cheap
 per-song API price and unattended library-wide quality remain unestablished.
 
-**Current step:** the supported commands and documentation are checked. The six
-source-reviewed Satgur definitions are applied to the public reader source; all 53
-`song.py release` checks pass. In-app Browser checks covered desktop, 390px mobile,
-all seven changed popups and all 64 line-play controls against preserved timestamps.
-No recording or first-syllable timestamp changed; this was seek-behavior verification,
-not a new auditory timing review. Only Satgur review receipts changed; public shuffle
-features are unchanged and the paired catalogue revision was refreshed. **Next:**
-publish this scoped change, then reduce remaining request overhead using retained
-inputs and quality criteria; do not repeat a library audit or change models. Reuse the completed source
-judgments and owner baseline. Current actual callers are `bhakti_intake.py`,
-`bhakti_repair_api.py`, and their repair/export/adoption modules. Required checks cover
-source and owner preservation, complete decision coverage, contextual catalog retrieval,
-real CLI/compiler/storage, interrupted adoption, bounded parallel requests, and
-independent source/English reading. Mechanical checks alone do not qualify translation.
+**Current step:** Satgur corrections and the compact/local-review commands are deployed
+at commit `6ca87539`; the live reader matches the checked release. All 53 release
+checks, desktop/390px mobile rendering, seven corrected popups and all 64 seek
+controls passed. Timestamps and media were preserved; this was not a new auditory
+first-syllable review.
+
+### Completed passage-scoped repair trial
+
+The optional passage scope is implemented in the subscription command and parallel
+API batch. Exact-reader supplied findings are prerequisites. An attributed scope
+names editable definitions and complete semantic context, includes relevant catalog
+choices and keeps original performance order with omitted definitions identified.
+The full reader remains frozen for source, owner-English and preservation checks.
+New defects on read-only context hold for explicit expansion. Export describes
+bounded passage review, never a renewed whole-song certification.
+
+A controlled Satgur fixture restored two known defects in the otherwise published
+reader: the will-phrase source links/kai popup and the unsupported sacī “spotless”
+popup. Independently selected context covered nine of 21 definitions. With the same
+fixture and actual candidate, full versus scoped prompts measured:
+
+| Stage | Full prompt bytes | Scoped prompt bytes |
+| --- | ---: | ---: |
+| Writer | 43,881 | 29,886 |
+| Reviewer | 45,013 | 31,018 |
+
+That is **31.5% less combined prompt text**, not a controlled token reduction.
+The actual scoped subscription run used **37,279 input + 2,138 output = 39,417
+tokens** in **55.7 seconds**, two calls, and **no paid API requests**. Reported cache
+and reasoning tokens are subsets, not additional tokens. Subscription overhead is
+included in usage; these counts cannot be attributed entirely to the supplied lyrics.
+The earlier 48,020-token trial used different inputs and is not a matched control.
+
+Independent source reading accepted both repairs and their contextual decisions.
+The candidate exactly equals the published baseline; only the three injected fields
+changed. Omitted definitions were verified unchanged, not newly semantically reviewed.
+Existing catalog choices were reused; no duplicate entries were promoted.
+
+The live review repeated the two prior finding objects while explicitly resolving
+both, which exposed an overly strict validator. Review now permits exact settled
+history but rejects changed identity/content, new findings, retained dispositions,
+missing dispositions and evidence-held echoes. Later rounds reopen only new or
+retained findings, preserving settled decisions in the runner and local review.
+Raw responses remain unchanged.
+After that deterministic fix, the same two captured responses passed in a separately
+attributed offline revalidation with identical prompts/schemas and zero new model
+calls or tokens. The original failed run and usage receipts remain intact.
+
+The integrated scope/history/compact/API/local/revision/CLI suite passed 128 tests.
+Required contract, subject, trim and shuffle audits passed; the trim audit found no
+local trim evidence in this isolated checkout and does not certify all audio intros.
+Private receipts and the independent verdict are in
+`.transcription/compact-api-repair-20261207/passage-procedure-v1`.
+
+**Next use:** apply this bounded route to concrete reported defects, reusing compatible
+reviews and catalog decisions. Full review remains available for unreviewed songs.
+This trial qualifies the two demonstrated repairs and passage/preservation mechanics;
+it does not establish automatic whole-library quality or a new per-song API price.
+The expired paid experiment allowance was not renewed.
 
 ### December 7 measured result: same model, incomplete quality qualification
 
