@@ -545,8 +545,11 @@ def adopt(root, run_dir, slug):
                 'next_command':f'python3 scripts/song.py build {slug}'}
 
 
-def repair_context(slug):
+def repair_context(slug, *, workflow=None):
     """Recompute current local evidence so stale frozen repairs cannot be exported."""
+    if workflow == 'compact-propose-review':
+        from bhakti_repair_api import repair_context as compact_context
+        return compact_context(ROOT, slug)
     from bhakti_translation_catalog import catalog_root, reader_context
     from bhakti_translation_policy import editorial_contract
     from prepare_library_review import load_javascript
@@ -562,6 +565,18 @@ def repair_context(slug):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
+    p = commands.add_parser('repair-api', help='Compact text-only proposals and review; private, bounded API batch')
+    p.add_argument('slugs', nargs='+')
+    p.add_argument('--run-dir', type=Path, required=True)
+    p.add_argument('--budget-usd', type=float, required=True)
+    p.add_argument('--model', default='anthropic/claude-opus-5.5')
+    p.add_argument('--workers', type=int, default=4)
+    p.add_argument('--max-tokens', type=int, default=4096)
+    p.add_argument('--reasoning-effort', choices=('low','medium','high'), default='low')
+    p.add_argument('--timeout-seconds', type=float, default=180)
+    p.add_argument('--deadline-seconds', type=float, default=1800)
+    p.add_argument('--max-api-calls', type=int)
+    p.add_argument('--prepare-only', action='store_true')
     p = commands.add_parser('repair', help='Private contextual review of an existing reader')
     p.add_argument('slug')
     p.add_argument('--run-dir', type=Path, required=True)
@@ -690,7 +705,8 @@ def main(argv=None):
                     if args.prepare_only:
                         raise ValueError('Interrupted adoption requires repair-recover before private preparation')
                     adoption.recover_application(ROOT, args.run)
-                contract, catalog = repair_context(slug)
+                contract, catalog = (repair_context(slug, workflow=frozen['workflow'])
+                    if frozen.get('workflow') == 'compact-propose-review' else repair_context(slug))
                 if state.get('status') == 'applied':
                     # The original reader is intentionally stale after adoption;
                     # the application's idempotent branch verifies adopted hashes.
@@ -701,12 +717,23 @@ def main(argv=None):
                         result = adoption.apply_application(ROOT, args.run, contract=contract, catalog=catalog)
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return int(result['status'] not in ('prepared', 'applied', 'rolled-back'))
+        elif args.command == 'repair-api':
+            import bhakti_repair_api as api
+            batch = api.prepare_batch(ROOT, args.slugs, args.run_dir, model=args.model,
+                budget_usd=args.budget_usd, workers=args.workers, max_tokens=args.max_tokens,
+                reasoning_effort=args.reasoning_effort, timeout_seconds=args.timeout_seconds,
+                deadline_seconds=args.deadline_seconds, max_api_calls=args.max_api_calls)
+            result = batch if args.prepare_only else api.run_batch(batch)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return int(not args.prepare_only and any(s['status'] != 'reviewed-candidate' for s in result['songs']))
         elif args.command in ('repair', 'repair-export'):
             import bhakti_translation_repair as repair
             slug = args.slug if args.command == 'repair' else read(args.run / 'input.json').get('slug')
             if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
                 raise ValueError('Invalid song slug')
-            contract, catalog = repair_context(slug)
+            frozen = read(args.run / 'input.json') if args.command == 'repair-export' else {}
+            contract, catalog = (repair_context(slug, workflow=frozen['workflow'])
+                if frozen.get('workflow') == 'compact-propose-review' else repair_context(slug))
             if args.command == 'repair-export':
                 result = repair.export_candidate(ROOT, args.run, contract=contract, catalog=catalog)
             else:
