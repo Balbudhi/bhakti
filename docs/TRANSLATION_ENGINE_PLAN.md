@@ -11,9 +11,10 @@ its results below remain historical evidence, not proof of this extension.
 **Current step:** matched Codex/Gemini/Claude writing and independent source/craft
 adjudication are complete. The clarified popup guidance reaches intake and repair,
 with tested cache invalidation when it changes. Maninder Ji's *Kade Sanu Bhi Maa Chithiya Paa* has independently reviewed
-source, word meanings and English; exact onsets remain held. The completed pipeline
-changes release separately from that unfinished reader. **Next:** resolve its five
-remaining onset disagreements, then complete reader release checks and publication.
+source, word meanings and English; all 94 onsets now pass timing review. The pipeline
+changes have deployed successfully. Desktop/mobile popup and all 80 line-seek checks
+passed, and the final new-song release run passed all 53 checks. The new reader is
+prepared for publication with its uploaded immutable audio. **Next:** verify its deployment.
 Source preparation and independent code work can run in parallel;
 writing depends on settled source and release depends on actual checks.
 
@@ -164,12 +165,25 @@ prevents another output directory from multiplying that remainder. No prior or l
 measurement is silently promoted to accepted timing.
 
 The two new full-recording hearings cost $0.462801 and preserved all 94 occurrences.
-They agreed on 89 starts; five differed by 0.55–0.65 seconds and remained held under
-the unchanged agreement rule. Cumulative audio preparation is nine calls/$1.951095.
-The next correction must retain those 89 pairs and address only the five failures
-under the same remaining allowance and deadline. Translation is already reviewed;
-timing failure is not a reason to regenerate it. Completed pipeline maintenance can
-ship independently of an unpublished recording with unresolved onsets.
+They agreed on 89 starts; five differed by 0.55–0.65 seconds and were held under
+the unchanged agreement rule. Two narrow correction hearings retained those 89 pairs
+and resolved only the five disagreements, with full source context and without prior
+timestamps supplied as answers. All 94 starts now pass the existing agreement rule;
+the five resolved pairs agree within 0.30 seconds. Cumulative audio preparation used
+11 calls/$2.191863, within the original 12-call/$3 ceiling. Original held results and
+ledgers remain preserved. The accepted starts were adopted into the manual authoring
+alignment; the reader builder applies its existing 20 ms adjustment exactly once.
+
+The translation was already reviewed and was not regenerated to repair timing.
+Desktop and 390-pixel in-app browser checks verified the reader and linked popups;
+all 80 final line buttons sought to the published starts (maximum observed playback
+advance before measurement: 0.229 seconds). A release check caught adjacent identical
+entries stored separately; these were grouped into 80 canonical repeat blocks without
+changing the 94-performance expansion, source, English or glosses. All 94 onset
+measurements remain in the private timing receipt. This establishes reader behavior in
+addition to the separate audio-onset evidence; it does not make provider agreement
+an infallible acoustic ground truth. Pipeline maintenance deployed independently
+before the new recording's release checks.
 
 ## Active translation repair qualification — 6 December 2026
 
