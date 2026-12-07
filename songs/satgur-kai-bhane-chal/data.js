@@ -36,7 +36,7 @@ window.SONG_LINES = {
     ]
   },
   "line-001": {
-    "english": "{3:Walk }{1:according to }{0:the True Guru's }{2:will.}",
+    "english": "{3:Walk }{0,1,2:according to the True Guru's will.}",
     "grammarNote": "Calu is the singular imperative addressed to the mind. Kai links the True Guru to bhāṇai; the whole phrase means walking in accordance with the Guru’s will.",
     "nameTable": false,
     "roman": "satigur kai bhāṇai calu",
@@ -77,7 +77,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "of; according to",
+        "gloss": "of",
         "preserve_in_english": false,
         "roman": "kai"
       },
@@ -221,7 +221,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "abode; dwelling, here the abode of peace",
+        "gloss": "abode; dwelling",
         "preserve_in_english": false,
         "roman": "mahalu"
       }
@@ -1127,7 +1127,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "he dyed; he colored, with the divine doer indicated by the suffix",
+        "gloss": "He dyed",
         "preserve_in_english": false,
         "roman": "raṅgionu"
       },
@@ -1139,7 +1139,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "he took; he gathered, with the divine doer indicated by the suffix",
+        "gloss": "He took",
         "preserve_in_english": false,
         "roman": "laionu"
       },
@@ -1787,7 +1787,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "true; spotless",
+        "gloss": "true; enduring",
         "preserve_in_english": false,
         "roman": "sacī"
       },
@@ -1889,7 +1889,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "shared poetic signature; Gurū Amar Dās",
+        "gloss": "shared poetic signature of the Sikh Gurūs; used by Gurū Amar Dās",
         "preserve_in_english": false,
         "roman": "nānak"
       },
@@ -2021,7 +2021,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "abode; dwelling, here the abode of peace",
+        "gloss": "abode; dwelling",
         "preserve_in_english": false,
         "roman": "mahalu"
       }

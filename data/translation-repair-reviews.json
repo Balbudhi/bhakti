@@ -333777,7 +333777,7 @@
     "satgur-kai-bhane-chal": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read the 21 definitions in performed context and the exact revised candidate. Bhāṇai remains will, encompassing what pleases the Guru. Manmukh now explicitly follows the mind’s desires, without conflating mind, ego and spiritual Self. The Lord is found close at hand; lasting dye/color, loving absorption, the True One and Guru-directed union retain the contextual Darpan reading. Fronting Guru-directed orientation removes the Nānak attachment ambiguity; When I met the Beloved resolves the dangling meeting clause while retaining passive cutting and the Word as means of union. Original source/IAST/order/timing/media and successful neighboring English remain unchanged. Independent source/craft review and fresh whole-song review support these scoped repairs. Every retained semantic feature was checked against its named performed source lines; recording and audio assessment are unchanged."
+        "reason": "Read the 21 definitions in performed context and the exact revised candidate. Bhāṇai remains will, encompassing what pleases the Guru. Manmukh now explicitly follows the mind’s desires, without conflating mind, ego and spiritual Self. The Lord is found close at hand; lasting dye/color, loving absorption, the True One and Guru-directed union retain the contextual Darpan reading. Fronting Guru-directed orientation removes the Nānak attachment ambiguity; When I met the Beloved resolves the dangling meeting clause while retaining passive cutting and the Word as means of union. Original source/IAST/order/timing/media and successful neighboring English remain unchanged. Independent source/craft review and fresh whole-song review support these scoped repairs. Every retained semantic feature was checked against its named performed source lines; recording and audio assessment are unchanged. December 7 follow-up: independently read the six changed definitions and performed neighbors against the retained Darpan evidence. These link/popup corrections leave every English sentence and the four retained semantic themes intact: the soul-bride/Beloved relation, renunciation, Guru guidance and meeting still occur in the same cited lines. No model reassessment or new whole-library certification is claimed."
       },
       "beforeLines": {
         "line-001": {
@@ -334919,11 +334919,263 @@
           ],
           "nameTable": false,
           "grammarNote": "Combined performed return of units002 and003. Retain accepted third-person vāsai/pīvai/lahai rather than canonical second-person forms; the implicit generic subject is one. The final object is the abode of peace, not two coordinated objects."
+        },
+        "line-003": {
+          "english": "{0:then} {2:one attains} {3:the abode} {1:of peace}.",
+          "grammarNote": "The performance has lahai (third-person singular). Sukhu … mahalu forms the abode-of-peace image despite intervening verb; Darpan explicitly explains sukh mahalu as sukh dā ṭikāṇā. Do not coordinate peace and a separate mansion. The heard final u is preserved in source and Roman.",
+          "nameTable": false,
+          "roman": "tā sukhu lahai mahalu",
+          "source": "ਤਾ ਸੁਖੁ ਲਹੈ ਮਹਲੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਤਾ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਸੁਖੁ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਲਹੈ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਮਹਲੁ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "words": [
+            {
+              "concept_key": "",
+              "gloss": "then; thereby",
+              "preserve_in_english": false,
+              "roman": "tā"
+            },
+            {
+              "concept_key": "",
+              "gloss": "peace; spiritual bliss",
+              "preserve_in_english": false,
+              "roman": "sukhu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "attains; finds",
+              "preserve_in_english": false,
+              "roman": "lahai"
+            },
+            {
+              "concept_key": "",
+              "gloss": "abode; dwelling, here the abode of peace",
+              "preserve_in_english": false,
+              "roman": "mahalu"
+            }
+          ]
+        },
+        "line-014": {
+          "english": "{0:He Himself }{2:dyed them }{1:in the dye-vat, }{3:and through the Word }{4:He gathered them }{5:into union.}",
+          "grammarNote": "The divine Lord from the preceding context is the doer of dyeing and joining. The attached third-person suffix in raṅgionu/laionu marks that doer, not the object them; them is contextually supplied for the devotees. Raṅgaṇi is in the dye-vat, not a celestial vat. Milāi completes the joining construction.",
+          "nameTable": false,
+          "roman": "āpe raṅgaṇi raṅgionu sabade laionu milāi",
+          "source": "ਆਪੇ ਰੰਗਣਿ ਰੰਗਿਓਨੁ ਸਬਦੇ ਲਇਓਨੁ ਮਿਲਾਇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਆਪੇ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਰੰਗਣਿ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਰੰਗਿਓਨੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਸਬਦੇ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਲਇਓਨੁ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਮਿਲਾਇ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "words": [
+            {
+              "concept_key": "",
+              "gloss": "Himself; of His own accord",
+              "preserve_in_english": false,
+              "roman": "āpe"
+            },
+            {
+              "concept_key": "",
+              "gloss": "in the dye-vat",
+              "preserve_in_english": false,
+              "roman": "raṅgaṇi"
+            },
+            {
+              "concept_key": "",
+              "gloss": "he dyed; he colored, with the divine doer indicated by the suffix",
+              "preserve_in_english": false,
+              "roman": "raṅgionu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "through the sacred word",
+              "preserve_in_english": false,
+              "roman": "sabade"
+            },
+            {
+              "concept_key": "",
+              "gloss": "he took; he gathered, with the divine doer indicated by the suffix",
+              "preserve_in_english": false,
+              "roman": "laionu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "into union; joining them",
+              "preserve_in_english": false,
+              "roman": "milāi"
+            }
+          ]
+        },
+        "line-021": {
+          "english": "{0:Truth }{1:is the earning, }{2:Truth }{3,4:is the capital; }{6:true is the }{7:renown }{5:of the one who is true.}",
+          "grammarNote": "Preserve the trading images earning and capital. Sace is the possessor of true renown: the person who is true, supported by Darpan37 and parallel M3 wording on27. It does not mean through the True One. The True One is the devotional referent behind the repeated Truth.",
+          "nameTable": false,
+          "roman": "sacu khaṭaṇā sacu rāsi hai sace sacī soi",
+          "source": "ਸਚੁ ਖਟਣਾ ਸਚੁ ਰਾਸਿ ਹੈ ਸਚੇ ਸਚੀ ਸੋਇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸਚੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਖਟਣਾ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਸਚੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਰਾਸਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਹੈ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਸਚੇ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਸਚੀ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਸੋਇ",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "words": [
+            {
+              "concept_key": "",
+              "gloss": "Truth; the True One",
+              "preserve_in_english": false,
+              "roman": "sacu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "the earning; profit",
+              "preserve_in_english": false,
+              "roman": "khaṭaṇā"
+            },
+            {
+              "concept_key": "",
+              "gloss": "Truth; the True One",
+              "preserve_in_english": false,
+              "roman": "sacu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "capital; trading stock",
+              "preserve_in_english": false,
+              "roman": "rāsi"
+            },
+            {
+              "concept_key": "",
+              "gloss": "is",
+              "preserve_in_english": false,
+              "roman": "hai"
+            },
+            {
+              "concept_key": "",
+              "gloss": "of the one who is true; of the person united with the True One",
+              "preserve_in_english": false,
+              "roman": "sace"
+            },
+            {
+              "concept_key": "",
+              "gloss": "true; spotless",
+              "preserve_in_english": false,
+              "roman": "sacī"
+            },
+            {
+              "concept_key": "",
+              "gloss": "renown; glorious reputation",
+              "preserve_in_english": false,
+              "roman": "soi"
+            }
+          ]
         }
       },
       "afterLines": {
         "line-001": {
-          "english": "{3:Walk }{1:according to }{0:the True Guru's }{2:will.}",
+          "english": "{3:Walk }{0,1,2:according to the True Guru's will.}",
           "grammarNote": "Calu is the singular imperative addressed to the mind. Kai links the True Guru to bhāṇai; the whole phrase means walking in accordance with the Guru’s will.",
           "nameTable": false,
           "roman": "satigur kai bhāṇai calu",
@@ -334964,7 +335216,7 @@
             },
             {
               "concept_key": "",
-              "gloss": "of; according to",
+              "gloss": "of",
               "preserve_in_english": false,
               "roman": "kai"
             },
@@ -335924,7 +336176,7 @@
             },
             {
               "concept_key": "",
-              "gloss": "shared poetic signature; Gurū Amar Dās",
+              "gloss": "shared poetic signature of the Sikh Gurūs; used by Gurū Amar Dās",
               "preserve_in_english": false,
               "roman": "nānak"
             },
@@ -336056,9 +336308,261 @@
             },
             {
               "concept_key": "",
-              "gloss": "abode; dwelling, here the abode of peace",
+              "gloss": "abode; dwelling",
               "preserve_in_english": false,
               "roman": "mahalu"
+            }
+          ]
+        },
+        "line-003": {
+          "english": "{0:then} {2:one attains} {3:the abode} {1:of peace}.",
+          "grammarNote": "The performance has lahai (third-person singular). Sukhu … mahalu forms the abode-of-peace image despite intervening verb; Darpan explicitly explains sukh mahalu as sukh dā ṭikāṇā. Do not coordinate peace and a separate mansion. The heard final u is preserved in source and Roman.",
+          "nameTable": false,
+          "roman": "tā sukhu lahai mahalu",
+          "source": "ਤਾ ਸੁਖੁ ਲਹੈ ਮਹਲੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਤਾ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਸੁਖੁ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਲਹੈ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਮਹਲੁ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "words": [
+            {
+              "concept_key": "",
+              "gloss": "then; thereby",
+              "preserve_in_english": false,
+              "roman": "tā"
+            },
+            {
+              "concept_key": "",
+              "gloss": "peace; spiritual bliss",
+              "preserve_in_english": false,
+              "roman": "sukhu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "attains; finds",
+              "preserve_in_english": false,
+              "roman": "lahai"
+            },
+            {
+              "concept_key": "",
+              "gloss": "abode; dwelling",
+              "preserve_in_english": false,
+              "roman": "mahalu"
+            }
+          ]
+        },
+        "line-014": {
+          "english": "{0:He Himself }{2:dyed them }{1:in the dye-vat, }{3:and through the Word }{4:He gathered them }{5:into union.}",
+          "grammarNote": "The divine Lord from the preceding context is the doer of dyeing and joining. The attached third-person suffix in raṅgionu/laionu marks that doer, not the object them; them is contextually supplied for the devotees. Raṅgaṇi is in the dye-vat, not a celestial vat. Milāi completes the joining construction.",
+          "nameTable": false,
+          "roman": "āpe raṅgaṇi raṅgionu sabade laionu milāi",
+          "source": "ਆਪੇ ਰੰਗਣਿ ਰੰਗਿਓਨੁ ਸਬਦੇ ਲਇਓਨੁ ਮਿਲਾਇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਆਪੇ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਰੰਗਣਿ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਰੰਗਿਓਨੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਸਬਦੇ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਲਇਓਨੁ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਮਿਲਾਇ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "words": [
+            {
+              "concept_key": "",
+              "gloss": "Himself; of His own accord",
+              "preserve_in_english": false,
+              "roman": "āpe"
+            },
+            {
+              "concept_key": "",
+              "gloss": "in the dye-vat",
+              "preserve_in_english": false,
+              "roman": "raṅgaṇi"
+            },
+            {
+              "concept_key": "",
+              "gloss": "He dyed",
+              "preserve_in_english": false,
+              "roman": "raṅgionu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "through the sacred word",
+              "preserve_in_english": false,
+              "roman": "sabade"
+            },
+            {
+              "concept_key": "",
+              "gloss": "He took",
+              "preserve_in_english": false,
+              "roman": "laionu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "into union; joining them",
+              "preserve_in_english": false,
+              "roman": "milāi"
+            }
+          ]
+        },
+        "line-021": {
+          "english": "{0:Truth }{1:is the earning, }{2:Truth }{3,4:is the capital; }{6:true is the }{7:renown }{5:of the one who is true.}",
+          "grammarNote": "Preserve the trading images earning and capital. Sace is the possessor of true renown: the person who is true, supported by Darpan37 and parallel M3 wording on27. It does not mean through the True One. The True One is the devotional referent behind the repeated Truth.",
+          "nameTable": false,
+          "roman": "sacu khaṭaṇā sacu rāsi hai sace sacī soi",
+          "source": "ਸਚੁ ਖਟਣਾ ਸਚੁ ਰਾਸਿ ਹੈ ਸਚੇ ਸਚੀ ਸੋਇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸਚੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਖਟਣਾ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਸਚੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਰਾਸਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਹੈ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਸਚੇ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਸਚੀ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਸੋਇ",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "words": [
+            {
+              "concept_key": "",
+              "gloss": "Truth; the True One",
+              "preserve_in_english": false,
+              "roman": "sacu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "the earning; profit",
+              "preserve_in_english": false,
+              "roman": "khaṭaṇā"
+            },
+            {
+              "concept_key": "",
+              "gloss": "Truth; the True One",
+              "preserve_in_english": false,
+              "roman": "sacu"
+            },
+            {
+              "concept_key": "",
+              "gloss": "capital; trading stock",
+              "preserve_in_english": false,
+              "roman": "rāsi"
+            },
+            {
+              "concept_key": "",
+              "gloss": "is",
+              "preserve_in_english": false,
+              "roman": "hai"
+            },
+            {
+              "concept_key": "",
+              "gloss": "of the one who is true; of the person united with the True One",
+              "preserve_in_english": false,
+              "roman": "sace"
+            },
+            {
+              "concept_key": "",
+              "gloss": "true; enduring",
+              "preserve_in_english": false,
+              "roman": "sacī"
+            },
+            {
+              "concept_key": "",
+              "gloss": "renown; glorious reputation",
+              "preserve_in_english": false,
+              "roman": "soi"
             }
           ]
         }
@@ -336067,14 +336571,17 @@
         "line-016": " Manmukh: plural people following their own minds, as in Darpan Ang 37. Preserve all four quarters, weariness, and failure to gain understanding. Avoid the philosophically ambiguous self-willed. Following one's own mind alone can suggest admirable independent thinking. Keep mind/desire orientation intelligible in English, contrasted with Guru guidance; do not confuse mind, ego or philosophical Self or hide the entire distinction only in the popup. Punjabi dictionary reviewed: https://www.srigurugranth.org/servlet/gurbani.dictionary?Param=ਮਨਮੁਖ . Preserve the line's existing agents, negatives and image.",
         "line-007": " Manmukh: Darpan Ang 37 explicitly explains following one’s own mind; Punjabi dictionary specifies the mind’s desires and contrast with gurmukh. Self-willed risks conflating ego-directed mind with spiritual Self. Preserve both negatives and the Guru’s Word as object of love. Following one's own mind alone can suggest admirable independent thinking. Keep mind/desire orientation intelligible in English, contrasted with Guru guidance; do not confuse mind, ego or philosophical Self or hide the entire distinction only in the popup. Punjabi dictionary reviewed: https://www.srigurugranth.org/servlet/gurbani.dictionary?Param=ਮਨਮੁਖ . Preserve the line's existing agents, negatives and image.",
         "line-020": "The speaker carried forward from the preceding first-person line meets the Beloved; when I met avoids a dangling English modifier while preserving passive cutting and union through the Word. Darpan Ang 37 supports the meeting and relief relation.",
-        "line-023": "The popup adds of the self to the inward home. Nij ghari is one's own home; keep the supported inward sense without implying a separately identified metaphysical Self. English need not change for this popup-only defect.",
+        "line-023": "The popup adds of the self to the inward home. Nij ghari is one's own home; keep the supported inward sense without implying a separately identified metaphysical Self. English need not change for this popup-only defect. December 7 compact repair: The repeated mahalu retains the same literal noun contribution. The combined return and its timings/source forms are unchanged.",
         "line-015": "Saca rang is lasting/fast color in this passage. Fixing their loving absorption is unnatural English. Preserve dye/color, its not washing away, the True One, and loving absorption without inventing an extra heart or intensifier.",
         "line-002": "The popup adds of the self to the inward home. Nij ghari is one's own home; keep the supported inward sense without implying a separately identified metaphysical Self. English need not change for this popup-only defect.",
         "line-010": "Current whole-song reading: Replaced through-demerit with ordinary English, preserving the causal claim and dye imagery elsewhere. Manmukhi: the same source-supported mind/Guru contrast governs this occurrence. Preserve Word as object of knowing and Lord as subject of distance; remove self/ego equivalence from the gloss. Following one's own mind alone can suggest admirable independent thinking. Keep mind/desire orientation intelligible in English, contrasted with Guru guidance; do not confuse mind, ego or philosophical Self or hide the entire distinction only in the popup. Punjabi dictionary reviewed: https://www.srigurugranth.org/servlet/gurbani.dictionary?Param=ਮਨਮੁਖ . Preserve the line's existing agents, negatives and image.",
         "line-018": "Current review: Make the implicit purpose/hope intelligible in English; Darpan explains the expectation that a friend would remove the pain. No changed interpretation.",
-        "line-022": " Name-popup review 2026-12-06: 5 the shared poetic signature of the Sikh Gurūs; here Gurū Amar Dās → shared poetic signature; Gurū Amar Dās. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Saci is union with the True One here, not only agreement with an abstract proposition. Make the union and Guru-facing orientation intelligible while preserving nonseparation and Nanak address.",
-        "line-001": " Bhāṇai: Darpan at Ang 37 reads the Guru’s razā; Mahan Kosh defines bhāṇā as command/wish/what pleases. Keep according to ... will; clarify the secondary pleasure gloss without adding harmony to the source.",
-        "line-012": "The Lord Himself is met in His presence is circular English. Convey finding Him Himself present/nearby, preserving Lord as encountered referent and the preceding pierced-mind image. Do not invent a second place or erase Himself."
+        "line-022": "Name-popup review 2026-12-06: 5 the shared poetic signature of the Sikh Gurūs; here Gurū Amar Dās → shared poetic signature; Gurū Amar Dās. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Saci is union with the True One here, not only agreement with an abstract proposition. Make the union and Guru-facing orientation intelligible while preserving nonseparation and Nanak address. December 7 compact repair: The popup now states the signature-author relationship explicitly, while preserving Nanak and Amar Das identities without inventing etymology.",
+        "line-001": "Bhāṇai: Darpan at Ang 37 reads the Guru’s razā; Mahan Kosh defines bhāṇā as command/wish/what pleases. Keep according to ... will; clarify the secondary pleasure gloss without adding harmony to the source. December 7 compact repair: The unchanged English now links the whole according-to-will construction to its three actual source contributors; kai remains possessive.",
+        "line-012": "The Lord Himself is met in His presence is circular English. Convey finding Him Himself present/nearby, preserving Lord as encountered referent and the preceding pierced-mind image. Do not invent a second place or erase Himself.",
+        "line-003": "December 7 compact repair: Mahalu now gives abode/dwelling. Sukhu still supplies peace in both popup and the linked English; the source-supported construction and performed third person remain.",
+        "line-014": "December 7 compact repair: He dyed and He took preserve the suffix-marked divine agent. The actual suffix explanation remains in the note; milai separately carries the joining contribution, without duplicating union.",
+        "line-021": "December 7 compact repair: True/enduring is supported by the supplied Darpan renown passage; spotless no longer adds moral purity. The repeated Truth and commerce imagery remain."
       },
       "featureDispositions": [
         {
