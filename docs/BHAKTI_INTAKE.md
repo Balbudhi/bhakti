@@ -100,6 +100,45 @@ review can seed `repair` through `--findings-file findings.json`, avoiding dupli
 discovery; the file binds `source_sha256`, `reviewer`, `reason`, complete line-ID
 `coverage`, and source-bound `findings`.
 
+For known defects in an already inspected reader, add an attributed passage scope
+instead of sending the whole song again:
+
+```sh
+python3 scripts/bhakti_intake.py repair SLUG --run-dir RUN --findings-file findings.json --scope-file scope.json --evidence-file evidence.json --max-calls 2
+```
+
+`scope.json` has `version: 1`, the exact reader `source_sha256`, `reviewer`, `reason`,
+`editable_line_ids` and `context_line_ids`. Context must include every editable line
+and complete semantic units needed to interpret the defects. Select it by reading the
+source; recurring refrains do not require every adjacent stanza merely by position.
+All seeded findings must be editable. The findings receipt still identifies the full
+reader that was inspected; a stale hash or historical finished mark cannot substitute.
+Resume the same run without repeating `--findings-file` or `--scope-file` to reuse
+those frozen inputs. Supply the evidence file until the first request has recorded it;
+later requests merge the saved evidence with any new inspected records.
+
+The measured nine-definition pilot reduced combined prompt bytes by 31.5% and
+restored both known defects exactly, using two subscription calls. This is a bounded
+repair result, not certification of every omitted passage or a per-song API price.
+Review may repeat an identical prior finding when its explicit disposition settles
+it; a new, changed, retained or evidence-held finding still blocks acceptance.
+
+The model sees complete selected source/IAST/English/word maps/notes, their relevant
+catalog records, and original performance order with omitted definitions explicitly
+identified. Review coverage is the declared context, while patches and sense decisions
+are restricted to editable lines. A defect found on read-only context holds the run
+for a newly justified scope; it cannot silently disappear or widen the saved scope.
+The full original reader remains frozen for source, owner-English, unchanged-field
+and adoption checks. Export records bounded passage review and the prior receipt;
+it does not certify untouched English or renew a whole-song completion mark.
+
+For parallel API repairs, `repair-api ... --review-packets packets.json` accepts a
+mapping from batch song slug to `{ "reviewed_findings": {...}, "review_scope": {...},
+"evidence": [...] }`. Supply only songs needing passage scope; other batch songs use
+the existing complete-reader route. The batch copies these values into its frozen
+settings, retaining its request/dollar/deadline ceilings. Changes require an explicit
+new scope/run, never editing a saved packet or renewing an expired allowance.
+
 For an incomplete repair packet or a concrete defect in an unadopted reviewed
 candidate, author a corrected **full repair response**: `patches`, contextual
 `sense_decisions`, and `dispositions` for every prior finding. Record the local
@@ -127,7 +166,8 @@ python3 scripts/bhakti_intake.py repair-revise RUN correction.json --reviewer co
 python3 scripts/bhakti_intake.py repair-review-local RUN > RUN/local-review-packet.json
 ```
 
-The packet contains each changed line and its performed neighbors once, previous
+The packet contains each changed line and its performed neighbors once (or the full
+declared semantic context for a passage-scoped run), previous
 values for changed fields, compact performance order with repeat counts, findings,
 contextual decisions and cited evidence. It supplies `adjudication_template` with
 exact hashes, pending status and unresolved dispositions. A different reviewing

@@ -577,6 +577,7 @@ def main(argv=None):
     p.add_argument('--timeout-seconds', type=float, default=180)
     p.add_argument('--deadline-seconds', type=float, default=1800)
     p.add_argument('--max-api-calls', type=int)
+    p.add_argument('--review-packets', type=Path, help='Per-song source-bound findings, passage scope and evidence JSON')
     p.add_argument('--prepare-only', action='store_true')
     p = commands.add_parser('repair', help='Private contextual review of an existing reader')
     p.add_argument('slug')
@@ -588,6 +589,7 @@ def main(argv=None):
     p.add_argument('--timeout-seconds', type=float, default=600)
     p.add_argument('--evidence-file', type=Path)
     p.add_argument('--findings-file', type=Path, help='Completed source-bound contextual review; skips duplicate discovery')
+    p.add_argument('--scope-file', type=Path, help='Attributed passage scope for exact-reader supplied findings')
     p = commands.add_parser('repair-export', help='Export a reviewed private patch; does not publish')
     p.add_argument('run', type=Path)
     p = commands.add_parser('repair-review-local', help='Read an attributed correction and pending independent review template; no model call')
@@ -743,7 +745,8 @@ def main(argv=None):
             batch = api.prepare_batch(ROOT, args.slugs, args.run_dir, model=args.model,
                 budget_usd=args.budget_usd, workers=args.workers, max_tokens=args.max_tokens,
                 reasoning_effort=args.reasoning_effort, timeout_seconds=args.timeout_seconds,
-                deadline_seconds=args.deadline_seconds, max_api_calls=args.max_api_calls)
+                deadline_seconds=args.deadline_seconds, max_api_calls=args.max_api_calls,
+                **({'review_packets': json.loads(args.review_packets.read_text())} if args.review_packets else {}))
             result = batch if args.prepare_only else api.run_batch(batch)
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return int(not args.prepare_only and any(s['status'] != 'reviewed-candidate' for s in result['songs']))
@@ -767,6 +770,8 @@ def main(argv=None):
                             existing.get('reviewed_findings'))
                 repair.prepare(ROOT, slug, args.run_dir, contract=contract, catalog=catalog,
                                model=args.model, reviewed_findings=findings,
+                               **({'review_scope': json.loads(args.scope_file.read_text())} if args.scope_file else
+                                  {'review_scope': existing['review_scope']} if existing.get('review_scope') else {}),
                                rendering_decision_protocol=(existing.get('rendering_decision_protocol')
                                    if existing else repair.RENDERING_DECISION_PROTOCOL))
                 if args.prepare_only:

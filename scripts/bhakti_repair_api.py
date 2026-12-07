@@ -30,7 +30,7 @@ MODELS = {DEFAULT_MODEL, 'google/gemini-4-carbon', 'google/gemini-4-argon'}
 
 def prepare_batch(root, slugs, directory, *, model=DEFAULT_MODEL, budget_usd,
                   workers=4, max_tokens=4096, reasoning_effort='low',
-                  timeout_seconds=180, deadline_seconds=1800, max_api_calls=None):
+                  timeout_seconds=180, deadline_seconds=1800, max_api_calls=None, review_packets=None):
     root, directory = repair._private_directory(root, directory)
     if (not isinstance(slugs, list) or not slugs or len(slugs) != len(set(slugs))
             or any(not isinstance(s, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', s) for s in slugs)
@@ -49,6 +49,18 @@ def prepare_batch(root, slugs, directory, *, model=DEFAULT_MODEL, budget_usd,
         reasoning_effort=reasoning_effort, timeout_seconds=timeout_seconds,
         deadline_seconds=deadline_seconds, max_api_calls=calls,
         ledger_path=str(directory/'api-ledger.json'))
+    if review_packets is not None:
+        if (not isinstance(review_packets, dict) or not set(review_packets) <= set(slugs)
+                or any(not isinstance(packet, dict)
+                    or set(packet) != {'reviewed_findings', 'review_scope', 'evidence'}
+                    or not isinstance(packet['reviewed_findings'], dict)
+                    or not isinstance(packet['review_scope'], dict)
+                    or not isinstance(packet['evidence'], list)
+                    for packet in review_packets.values())):
+            raise ValueError('Scoped review packets must name batch songs and include findings, scope and evidence')
+        # Copy the supplied values, not paths that another process could rewrite.
+        # Core preparation validates exact source and scope before any model call.
+        settings['review_packets'] = json.loads(json.dumps(review_packets, allow_nan=False))
     with repair._lock(directory):
         path = directory/'batch.json'
         if path.exists():
@@ -141,11 +153,15 @@ def run_worker(batch, slug):
     config = transport_config(batch)
     root = Path(batch['root']); run_dir = Path(batch['directory'])/slug
     contract, selected = repair_context(root, slug)
+    packet = batch.get('review_packets', {}).get(slug)
+    scoped = ({'reviewed_findings': packet['reviewed_findings'],
+               'review_scope': packet['review_scope']} if packet is not None else {})
     repair.prepare(root, slug, run_dir, contract=contract, catalog=selected,
-        model=batch['model'], workflow=WORKFLOW, transport=config)
+        model=batch['model'], workflow=WORKFLOW, transport=config, **scoped)
     result = repair.run(root, run_dir, contract=contract, catalog=selected,
         model=batch['model'], transport=config, max_calls=2, max_rounds=1,
-        timeout_seconds=batch['timeout_seconds'], deadline=batch['deadline_at'], runner=api_runner(config))
+        timeout_seconds=batch['timeout_seconds'], deadline=batch['deadline_at'], runner=api_runner(config),
+        **({'evidence': packet['evidence']} if packet is not None else {}))
     if result['status']=='reviewed-candidate':
         repair.export_candidate(root, run_dir, contract=contract, catalog=selected)
     return result

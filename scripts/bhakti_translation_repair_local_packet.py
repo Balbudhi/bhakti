@@ -53,8 +53,7 @@ def review_packet(root, run_dir, *, contract, catalog):
             raise ValueError('Inherited whole-review findings changed')
         if any(row['evidence_kind'] == 'unresolved' for row in prior_decisions + decisions):
             raise ValueError('Unresolved source decisions require evidence')
-        active = {row['id'] for row in review['findings']} | {
-            row['finding_id'] for row in review['dispositions'] if row['status'] == 'retained'}
+        active = repair.active_review_finding_ids(review)
         response = correction['response']
         repair.validate_response(working, 'repair', response, findings=list(findings.values()),
             evidence=request.get('evidence', []), prior_decisions=prior_decisions,
@@ -64,7 +63,7 @@ def review_packet(root, run_dir, *, contract, catalog):
                 local._visible(row.get('english', '')) != local._visible(candidate['SONG_LINES'][key].get('english', ''))
                 for key, row in before['SONG_LINES'].items()):
             raise ValueError('Local candidate changed or rewrote visible English')
-        scope = local.checked_scope(before, candidate)
+        scope = local.checked_scope(before, candidate, snapshot.get('review_scope'))
         if not scope['changed_line_ids']:
             raise ValueError('Local correction makes no reader change')
         template = {'status': 'pending', 'review_origin': 'local-editorial', 'reviewer': '', 'reason': '',
@@ -77,14 +76,16 @@ def review_packet(root, run_dir, *, contract, catalog):
                  'reason': 'Pending independent source and correction review.'} for row in findings.values()]}
         cited = {ref for row in decisions for ref in row['evidence_ids']}
         evidence = {}
-        for row in snapshot['catalog'].get('evidence', []) + request.get('evidence', []):
+        for row in repair._scoped_catalog(snapshot).get('evidence', []) + request.get('evidence', []):
             if row['id'] in cited:
                 evidence.setdefault(row['id'], row)
         if set(evidence) != cited:
             raise ValueError('Local decisions cite unavailable evidence')
         return copy.deepcopy({'status': 'pending-local-review', 'slug': snapshot['slug'],
             'input_identity': snapshot['identity'], 'correction_author': correction['reviewer'],
-            'coverage_origin': 'whole-model-review-plus-local-delta', **scope,
+            **repair.scope_provenance(snapshot),
+            'coverage_origin': ('bounded-passage-model-review-plus-local-delta' if 'review_scope' in snapshot
+                                else 'whole-model-review-plus-local-delta'), **scope,
             'adjudication_template': template, 'lines': [{'line_id': key,
                 'candidate': candidate['SONG_LINES'][key]}
                 for key in scope['checked_line_ids']],
