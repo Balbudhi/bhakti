@@ -4,12 +4,15 @@ Real files/ledger/CLI are exercised; only acquisition, audio analysis and paid
 provider stages are replaced. These tests do not certify provider quality.
 """
 import argparse
+import contextlib
+import io
 import json
 import os
 import subprocess
 from pathlib import Path
 import tempfile
 import unittest
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import bhakti_intake as intake
@@ -147,6 +150,51 @@ class IntakeTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'blocked'):
                 intake.escalate_source(self.root, self.run, 'test-song', start=75, end=98, line_ids=['speech'])
         operation.assert_not_called()
+
+    def test_timing_resolution_uses_original_allowance_and_marks_only_changed_packet(self):
+        self.start()
+        before_run = intake.read(self.run / 'run.json')
+        before_ledger = intake.read(self.run / 'api-ledger.json')
+        before_status = intake.read(self.run / 'statuses/test-song.json')
+        calls = []
+        def resolve(song_dir, audited, audio, options, **span):
+            calls.append(span)
+            self.assertEqual(options.unit_deadline_at, before_run['deadline_at'])
+            self.assertEqual(options.budget_usd, 5)
+            self.assertEqual(options.run_dir, self.run.resolve())
+            self.assertEqual(audited, intake.read(song_dir / '.transcription/pipeline/02-transcript-audit.json'))
+            self.assertEqual(audio, song_dir / 'audio.m4a')
+            if len(calls) == 2:
+                intake.write(song_dir / '.transcription/pipeline/03-timing.json', {'resolved': ['occ-013-r03']})
+            return {'resolved': ['occ-013-r03']}
+        with patch.dict('sys.modules', {'bhakti_timing_resolution': SimpleNamespace(resolve_timing=resolve)}):
+            intake.resolve_timing(self.root, self.run, 'test-song', start=104, end=148.5, timing_ids=['occ-013-r03'])
+            self.assertEqual(intake.read(self.run / 'statuses/test-song.json'), before_status)
+            result = intake.resolve_timing(self.root, self.run, 'test-song', start=104, end=148.5, timing_ids=['occ-013-r03'])
+        self.assertEqual(result['songs'][0]['status'], 'timing-reviewed')
+        self.assertEqual(result['songs'][0]['next'], 'resume')
+        self.assertEqual(calls, [{'start':104, 'end':148.5, 'timing_ids':['occ-013-r03']}] * 2)
+        self.assertEqual(intake.read(self.run / 'run.json'), before_run)
+        self.assertEqual(intake.read(self.run / 'api-ledger.json'), before_ledger)
+        self.assertEqual(self.calls, ['source', 'audit', 'timing', 'gloss'])
+
+    def test_timing_resolution_refuses_staging_before_dispatch(self):
+        self.start()
+        intake.write(self.run / 'staging/test-song/state.json', {'status':'pending'})
+        def forbidden(*args, **kwargs):
+            self.fail('staged song reached timing helper')
+        with patch.dict('sys.modules', {'bhakti_timing_resolution': SimpleNamespace(resolve_timing=forbidden)}):
+            with self.assertRaisesRegex(ValueError, 'staged'):
+                intake.resolve_timing(self.root, self.run, 'test-song', start=104, end=148.5, timing_ids=['occ-013-r03'])
+
+    def test_timing_resolution_cli_forwards_repeatable_ids(self):
+        with patch.object(intake, 'resolve_timing', create=True, return_value={'songs':[{'status':'timing-reviewed'}]}) as resolve, \
+                contextlib.redirect_stdout(io.StringIO()):
+            code = intake.main(['resolve-timing', str(self.run), 'test-song', '--start', '104', '--end', '148.5',
+                '--timing-id', 'occ-013-r03', '--timing-id', 'occ-013-r04'])
+        self.assertEqual(code, 0)
+        resolve.assert_called_once_with(intake.ROOT, self.run, 'test-song', start=104., end=148.5,
+                                        timing_ids=['occ-013-r03', 'occ-013-r04'])
 
     def test_external_ledger_status_and_resume_without_environment(self):
         external = self.root/'.transcription/shared/ledger.json'

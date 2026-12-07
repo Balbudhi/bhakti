@@ -128,6 +128,23 @@ The excerpt inherits the documented source-audit settings: medium reasoning and
 a 32,768-token response ceiling. A short clip does not justify a tiny response
 allowance: the first high-reasoning 8,192-token trial exhausted it before JSON.
 
+For a completed timing pass with a named disagreement, retain its agreeing
+measurements and recheck the affected repeat block in a short contextual clip:
+
+```sh
+python3 scripts/bhakti_intake.py resolve-timing RUN SLUG --start 94 --end 148.5 --timing-id occ-013-r03
+python3 scripts/bhakti_intake.py resume RUN
+```
+
+Use the timing ID returned in the failure and include the neighboring onsets in
+the clip (at most 120 seconds). The tool selects the matching saved timing pass,
+hears the full affected repeat block twice for counting context, and replaces only
+the disputed measurement. It preserves every agreeing pair, the original allowance,
+and failed evidence. Changed or unknown evidence remains a hold. Repeating the
+same completed correction reuses it; this command stops before word meanings and
+translation. Focused timing uses medium reasoning with a 32,768-token response
+ceiling; the same agreement and complete-performance checks still apply.
+
 Codex defaults to `gpt-6-astra`, high reasoning and four workers. Its separate
 limits are 30 minutes per song and at most three author/review rounds, persisted
 across continuation. These bound subscription use, not dollar charges. An
