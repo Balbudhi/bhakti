@@ -12039,6 +12039,37 @@
           "url": "https://www.youtube.com/watch?v=SQr_t0W1NVo"
         }
       ]
+    },
+    "kade-sanu-bhi-maa-chithiya-paa": {
+      "addTags": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ],
+      "removeTags": [
+        "Durgā"
+      ],
+      "performedSourcesSha256": "72fb01ef31145f5a3bae738239edcf21a5c5d5606b6bcee7b361919717d55de0",
+      "evidence": [
+        {
+          "tag": "Śakti",
+          "lineId": "pickup-kade-sanu-bhi-maa-chithiyan-paa",
+          "source": "ਕਦੇ ਸਾਨੂੰ ਬੀ ਮਾਂ ਚਿੱਠੀਆਂ ਪਾ",
+          "reason": "The Mother is the central performed addressee and prayer target throughout; retain the maintained Śakti umbrella for this reviewed Goddess devotion."
+        },
+        {
+          "tag": "Vaiṣṇo Devī",
+          "lineId": "inv-jaikara-sheranwali-da",
+          "source": "ਜੈਕਾਰਾ ਸ਼ੇਰਾਂਵਾਲੀ ਦਾ",
+          "reason": "This invocation and the repeated Mother appeals address the Goddess identified by the retained exact-video aYiyOnYGfAc Shraddha MH ONE title as Maa Vaishno Devi Bhajan. The performed words do not name Vaiṣṇo literally; identity uses verified recording-specific metadata context, not shared lion iconography or an assumed venue."
+        },
+        {
+          "operation": "remove",
+          "tag": "Durgā",
+          "lineId": "inv-jaikara-sheranwali-da",
+          "source": "ਜੈਕਾਰਾ ਸ਼ੇਰਾਂਵਾਲੀ ਦਾ",
+          "reason": "Śerā̃vālī in the performed invocation names the lion-riding Mother. Shared lion iconography does not independently identify a separate Durgā form in this recording-specific Vaiṣṇo Devī devotion; the whole performed text supplies no distinct Durgā name or narrative. Retain Śakti and the exact-recording Vaiṣṇo context; do not infer Durgā from the popup."
+        }
+      ]
     }
   }
 }

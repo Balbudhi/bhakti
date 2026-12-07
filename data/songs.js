@@ -7084,6 +7084,39 @@ window.BHAKTI_SONGS = [
     "queueNumber": 311
   },
   {
+    "slug": "kade-sanu-bhi-maa-chithiya-paa",
+    "queueId": "aabcffba",
+    "title": "Kade Sānū̃ Bī Mā̃ Ciṭṭhīā̃ Pā",
+    "credit": "Maninder Ji",
+    "languageTags": [
+      "Punjabi",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Kade Sanu Bhi Maa Chithiya Paa",
+      "Kade Sanu Vi Maa Chithiyan Pa",
+      "Kade Sanu Bhi Maa Chitya Paa",
+      "Kade Sanu Bi Ma Citthia Pa",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Maninder Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kade-sanu-bhi-maa-chithiya-paa-50c947a0cbd1f269ad333b35fbccfa88d46303441d5129d2ee084a5f9221d357.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 393
+  },
+  {
     "slug": "jhoothe-jag-ne",
     "queueId": "71764ce6",
     "title": "Jhūṭhe Jag Ne Liyā Mainū Lūṭ Mā",
@@ -13890,4 +13923,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "b002617b907843d83fa635bde8a9cc0dedb9f5f01ce376070af016f83a19719d";
+window.BHAKTI_SHUFFLE_REVISION = "096887e07015ebcff2d5fcd1bd88eea34d859722f048393159ffb8363e344296";

@@ -371483,6 +371483,113 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "aabcffba": {
+      "slug": "kade-sanu-bhi-maa-chithiya-paa",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "8567fc8717be872612bab63ef6ec67f30bf2ebbee0a0e9a7d16a30f2184eb624",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "08557c71c81c2f825ee8c64f12714606932886df4ab3007c64c70977aae5067b",
+          "extractionRequestIds": [
+            "da66ef8f0e2a496b8f265393489c509a"
+          ],
+          "reviewRequestIds": [
+            "bd5e75014cc143a0b5960dd7b46718c6"
+          ],
+          "coveredLineCount": 48
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.grace",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "theme.longing",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.petition",
+              "weight": 0.7142857142857143
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.28571428571428575
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.devi",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "c1bc2f365d7a9267732d0fee57da5e039d22cc9884a5228503c425f030f98dee",
+        "mediaSha256": "50c947a0cbd1f269ad333b35fbccfa88d46303441d5129d2ee084a5f9221d357",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "9358f7da79303d946722ae879fd3006e3950d3d2ecd1ebd4dffec4e8f5ba8c12",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 44100,
+          "channels": 2,
+          "durationSeconds": 470.180862
+        },
+        "receiptHash": "4b87815bdbfa3d808bb4b9d14c5b4521fd7594a4b00ecee0cf344d0c8677c93a",
+        "physical": {
+          "whole": {
+            "integratedLufs": -14.6,
+            "truePeakDbfs": -6.2,
+            "rmsDbfs": -14.22547739991117,
+            "centroidHz": 1633.2660829887518
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -23.603526366808705,
+              "centroidHz": 1455.553218220285
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 470.180875,
+              "rmsDbfs": -14.22547739991117,
+              "centroidHz": 1633.2660829887518
+            },
+            "end": {
+              "startSeconds": 440.180875,
+              "endSeconds": 470.180875,
+              "rmsDbfs": -16.14138572482641,
+              "centroidHz": 1546.6530653188233
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }
