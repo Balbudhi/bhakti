@@ -16,14 +16,9 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śiva",
-    "Viṣṇu",
-    "Lakṣmī",
     "Śakti",
     "Pārvatī",
-    "Durgā",
-    "Brahmā",
-    "Navagraha",
-    "Yama"
+    "Navagraha"
   ],
   "searchAliases": [
     "Kōlaṟu Patikam",

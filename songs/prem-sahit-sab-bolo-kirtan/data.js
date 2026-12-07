@@ -20,6 +20,7 @@ window.SONG_META = {
     "Lakṣmaṇa",
     "Sūrdās",
     "Tulsīdās",
+    "Mīrā",
     "Śakti"
   ],
   "searchAliases": [

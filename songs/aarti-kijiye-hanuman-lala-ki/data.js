@@ -14,7 +14,6 @@ window.SONG_META = {
     "Rāma",
     "Sītā",
     "Śakti",
-    "Lakṣmaṇa",
     "Añjanā"
   ],
   "searchAliases": [

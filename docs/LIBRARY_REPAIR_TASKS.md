@@ -2038,3 +2038,39 @@ the two-song playlist. Direct playback of Hamārī Hai Jagdambe Māt advanced to
 with a 7:16 duration, then was paused. Existing historical trim-review issues above
 remain separate and unresolved. The final committed tree is validated by the Pages
 workflow before deployment; no private review records enter the public site.
+
+### Subject-category refinement — 6 December 2026
+
+The owner's follow-up identified that the expanded subject filters included incidental
+cast members. The earlier review had treated some named actions, rescue beneficiaries,
+ritual roles and list entries as sufficient devotional portrayal. The subject procedure
+in [ADD_A_SONG.md](ADD_A_SONG.md#subject-tags-are-a-separate-review) now asks whether
+the song is a useful devotional choice under that subject, with contrasting examples.
+It sets no tag cap or minimum song count. Named gurus retain their specific tags;
+`Guru` remains abstract or unspecified devotion, and `Śakti` remains the umbrella for
+Goddess forms. The So Dar assembly and the Hanumān/Viṭṭhala prayer relationship remain
+eligible. Uncertain identifications require documented evidence questions and contextual
+judgment, with further evidence sought when material; retention or removal is not automatic.
+
+The [refinement record](../data/subject-tag-refinement-2026-12-06.json) records the
+specific decisions that supersede the earlier subject review, along with retained
+cases and validation. Incidental names remain searchable in performed lyrics and
+word meanings without becoming filter categories. This is a subject-tag correction,
+not a new translation, popup, timing or whole-library certification; earlier review
+records remain historical evidence.
+
+The completed contextual pass removes 51 assignments and adds four supported
+omissions across 23 songs; three further songs receive evidence-only corrections.
+The added identities are Matsya, Balarāma and Kapila in Viṣṇu Sahasranāma, grounded
+in the retained commentary, and Mīrā in Prem Sahit’s developed voiced devotion.
+The named source, exact performed witnesses, superseded rationales and retained
+borderline cases are recorded in the refinement JSON. Sacred tableaux and developed
+surrender scenes remain eligible; merely speaking, helping or being rescued does not.
+
+Validation preserved all source/IAST/English, popups, sequence, timings, audio and
+non-tag metadata across the 26 reviewed readers. The 386-reader contract, shuffle
+profile pairing and all 218 screened subject dispositions pass; 30,714 ready/deferred
+line-seek clicks pass. Desktop and 390px in-app reader/category checks pass. The
+private trim audit checks 115 records and still reports the same six historical
+trim-evidence failures recorded above; this tag-only repair changes none of those
+recordings, timings or private artifacts and does not claim listening clearance.

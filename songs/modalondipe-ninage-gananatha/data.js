@@ -17,8 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Gaṇeśa",
     "Viṣṇu",
-    "Viṭṭhala",
-    "Yudhiṣṭhira"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Ganesha",

@@ -17,14 +17,11 @@ window.SONG_META = {
     "Śakti",
     "Śiva",
     "Sītā",
-    "Pārvatī",
     "Brahmā",
     "Lakṣmaṇa",
     "Vibhīṣaṇa",
     "Śuka (Rāvaṇa’s envoy)",
-    "Samudra",
-    "Nala",
-    "Nīla"
+    "Samudra"
   ],
   "searchAliases": [
     "Hanuman",

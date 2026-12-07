@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Rāma",
-    "Śabarī"
+    "Rāma"
   ],
   "searchAliases": [
     "Shirdi Sai",

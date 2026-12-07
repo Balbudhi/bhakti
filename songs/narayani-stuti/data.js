@@ -22,7 +22,6 @@ window.SONG_META = {
     "Sarasvatī",
     "Gaṇeśa",
     "Viṣṇu",
-    "Śiva",
     "Pārvatī",
     "Kālī",
     "Indra",

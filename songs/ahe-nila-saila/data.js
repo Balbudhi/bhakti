@@ -11,9 +11,7 @@ window.SONG_META = {
   "subjectTags": [
     "Jagannātha",
     "Viṣṇu",
-    "Kṛṣṇa",
-    "Draupadī",
-    "Gajendra"
+    "Kṛṣṇa"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=K_zLigS4OKk",
   "searchAliases": [

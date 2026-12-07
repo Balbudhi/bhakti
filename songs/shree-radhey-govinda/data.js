@@ -15,9 +15,7 @@ window.SONG_META = {
     "Gaṇeśa",
     "Śakti",
     "Rādhā",
-    "Viṭṭhala",
-    "Tukārām",
-    "Nāmdev"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Krshna",

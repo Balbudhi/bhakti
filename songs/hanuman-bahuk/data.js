@@ -20,10 +20,7 @@ window.SONG_META = {
     "Pārvatī",
     "Brahmā",
     "Indra",
-    "Lakṣmaṇa",
-    "Sūrya",
-    "Bhīṣma",
-    "Droṇa"
+    "Lakṣmaṇa"
   ],
   "searchAliases": [
     "Hanuman",

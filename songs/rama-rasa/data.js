@@ -12,10 +12,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Nirguṇa",
-    "Dhruva",
-    "Prahlāda",
-    "Ravidās"
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Rama",
