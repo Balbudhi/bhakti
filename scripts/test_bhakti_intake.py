@@ -122,6 +122,23 @@ class IntakeTest(unittest.TestCase):
         self.assertEqual(state['songs'][0]['status'], 'held')
         self.assertIn('source uncertain', state['songs'][0]['error'])
 
+    def test_unresolved_timing_exposes_exact_issue_and_retained_evidence(self):
+        evidence = self.run / 'songs/test-song/.transcription/pipeline/route-state.json'
+        issues = [{'kind':'timing_uncertainty', 'timing_id':'occ-013-r03', 'detail':'First syllable unresolved'}]
+        failure = intake.routes.UnitUnresolved('timing:occ-000:occ-050', 'quality failure', issues, evidence)
+        self.mock('pipeline.align', side_effect=failure)
+        result = self.start()
+        row = intake.status(self.run)['songs'][0]
+        self.assertEqual(row['status'], 'held')
+        self.assertEqual(row['error'], str(failure))
+        self.assertEqual(row['error_type'], 'UnitUnresolved')
+        self.assertEqual(row['category'], 'review_required')
+        self.assertEqual(row['issues'], issues)
+        self.assertEqual(row['evidence_path'], str(evidence))
+        self.assertEqual(row['unit_id'], failure.unit_id)
+        self.assertEqual(intake.status(self.run)['calls'], 0)
+        self.assertNotIn('gloss', self.calls)
+
     def test_source_escalation_retains_run_limits_and_prepared_peer_state(self):
         self.start()
         before_run = intake.read(self.run / 'run.json')
