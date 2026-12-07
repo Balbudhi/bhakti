@@ -6968,6 +6968,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 250
   },
   {
+    "slug": "tere-hawale-meri",
+    "queueId": "95a9cb6b",
+    "title": "Tere Havāle Merī Gāṛī",
+    "credit": "Maninder Ji",
+    "languageTags": [
+      "Hindi",
+      "Punjabi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Tere Havale Meri Gari",
+      "Sakti",
+      "Durga",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Maninder Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tere-hawale-meri-29840810d93b7e55f5a49f62067e9ddd9db96385f3c35de133a646bec28dfbeb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tere-hawale-meri-13c10ef695f74c8b82bbc183cf7adb139c75a9a9ba5541a9366ca44c990df39f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 391
+  },
+  {
     "slug": "meri-vinti-yahi-hai-maa",
     "queueId": "f28f9d6e",
     "title": "Merī Bintī Yahī Hai Mā̃",
@@ -13870,4 +13906,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "789bca80241fcfaccb412647d888d88ddec844cbd363957d59c4c55a4c423077";
+window.BHAKTI_SHUFFLE_REVISION = "8844db44af19142ef96faf4e44ad3650cce03707703b4363b5b5ce1bcc0fae49";

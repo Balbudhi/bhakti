@@ -368250,6 +368250,117 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "95a9cb6b": {
+      "slug": "tere-hawale-meri",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "f43f3ae9a51d982546cad47149c24ed61a686290067809cc3966f7891f46e043",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "76a740c3c4ca4a00419c22f427af77df5edf0ca994860bfec61585963b0c1e48",
+          "extractionRequestIds": [
+            "6e814f9d61d248ae9955a20e6765197d"
+          ],
+          "reviewRequestIds": [
+            "2768d9a9632e454a915ffa75fbb5e988"
+          ],
+          "coveredLineCount": 28
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.joy",
+              "weight": 0.22222222222222224
+            },
+            {
+              "id": "theme.refuge",
+              "weight": 0.22222222222222224
+            },
+            {
+              "id": "theme.surrender",
+              "weight": 0.5555555555555556
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.petition",
+              "weight": 0.4
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.4
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.devi",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "0ade083b439bd36f222eb4d92c1fd790dc0fc81376c5a3ebcef491059e9d1275",
+        "mediaSha256": "29840810d93b7e55f5a49f62067e9ddd9db96385f3c35de133a646bec28dfbeb",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "opus",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 353.28
+        },
+        "receiptHash": "dc9114a3b92608d19368d46f478360df22adb4ff214beca3905b40488ca01329",
+        "physical": {
+          "whole": {
+            "integratedLufs": -11.3,
+            "truePeakDbfs": -3.1,
+            "rmsDbfs": -11.06201990704138,
+            "centroidHz": 1668.0484463093442
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -16.729551676113495,
+              "centroidHz": 1578.48477155828
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 353.271375,
+              "rmsDbfs": -11.06201990704138,
+              "centroidHz": 1668.0484463093442
+            },
+            "end": {
+              "startSeconds": 323.271375,
+              "endSeconds": 353.271375,
+              "rmsDbfs": -12.456454362852886,
+              "centroidHz": 1626.0692523362934
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }
