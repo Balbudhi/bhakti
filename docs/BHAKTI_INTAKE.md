@@ -183,8 +183,10 @@ whether that limit actually changes the passage's meaning.
 If the saved draft has compiler findings or a matching saved review, add
 `--repair-findings` to permit one targeted author pass followed by recompilation
 and independent review, all within that same phase deadline. Pass the returned
-corrected candidate to a subsequent explicit phase when a new review identifies
-a remaining defect. The tool verifies its saved author packet and prior review;
+candidate to a subsequent explicit phase when a new review identifies a remaining
+defect, including when the previous phase only reviewed it. The next phase binds
+that exact review and preserves the earlier allowance and artifacts. The tool
+verifies its saved author packet and prior review;
 the prior finding is a claim to check against current evidence. Original and
 corrected proposals are retained. Adding the flag later does not reopen a finished
 phase or renew its allowance. `--repair-compile-errors` remains an alias.

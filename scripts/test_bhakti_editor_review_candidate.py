@@ -195,6 +195,65 @@ class ReviewCandidateTests(unittest.TestCase):
             self.review(max_revision_rounds=1)
         self.assertEqual(len(self.f.calls), 2)
 
+    def review_only_hold(self):
+        self.finding = {'line_id': 'metadata.singer', 'word_indices': [], 'kind': 'metadata',
+            'problem': 'Supplied singer omitted', 'required_correction': 'Retain Maninder Ji', 'evidence': []}
+        self.f.reviews = [{'status': 'needs_revision', 'findings': [self.finding]}]
+        result = self.review(max_revision_rounds=1)
+        self.assertEqual(result['status'], 'held')
+        self.candidate = Path(result['candidate_song_txt'])
+        return result
+
+    def test_completed_review_only_proposal_can_continue_once_with_bound_findings(self):
+        prior = self.review_only_hold()
+        phase_before = Path(prior['review_phase_json']).read_bytes()
+        self.f.author_answers = [{'song_txt': 'singer: Maninder Ji\n' + self.f.complete,
+                                  'research': [], 'unresolved': []}]
+        result = self.review(max_revision_rounds=1)
+        self.assertEqual(result['status'], 'ready-for-release', result)
+        self.assertNotEqual(result['review_phase_json'], prior['review_phase_json'])
+        self.assertEqual([row['role'] for row in self.f.calls], ['reviewer', 'author', 'reviewer'])
+        self.assertIn(self.finding, self.f.calls[1]['findings'])
+        self.assertEqual(Path(prior['review_phase_json']).read_bytes(), phase_before)
+        self.assertEqual(editor._json(self.f.work / 'state.json')['attempts'], self.original['attempts'])
+        self.assertTrue(self.review(max_revision_rounds=1)['cached'])
+        self.assertEqual(len(self.f.calls), 3)
+
+    def test_review_only_continuation_refuses_changed_review_content(self):
+        prior = self.review_only_hold()
+        review = Path(prior['review_json'])
+        review.write_text(review.read_text().replace('Supplied singer omitted', 'Tampered semantic instruction'))
+        with self.assertRaisesRegex(ValueError, 'review.*changed'):
+            self.review(max_revision_rounds=1)
+        self.assertEqual(len(self.f.calls), 1)
+
+    def test_legacy_review_only_uses_retained_transport_evidence_without_rewriting_prior_phase(self):
+        prior = self.review_only_hold()
+        phase_path = Path(prior['review_phase_json'])
+        phase = editor._json(phase_path)
+        phase.pop('review_sha256')
+        editor._write(phase_path, phase)
+        review_path = Path(prior['review_json'])
+        answer = editor._json(review_path)
+        transport = self.f.work / '.bhakti-codex/retained-test'
+        receipt = {'status': 'completed', 'completed': True, 'turn_status': 'completed'}
+        editor._write(transport / 'receipt.json', receipt)
+        editor._write(transport / 'result.json', answer['packet'])
+        answer.update(receipt=receipt, receipt_path=str(transport / 'receipt.json'))
+        editor._write(review_path, answer)
+        phase_before = phase_path.read_bytes()
+        # A well-shaped altered finding still fails against original transport output.
+        changed = editor._json(review_path)
+        changed['packet']['findings'][0]['problem'] = 'Changed findings'
+        editor._write(review_path, changed)
+        with self.assertRaisesRegex(ValueError, 'transport evidence'):
+            self.review(max_revision_rounds=1)
+        editor._write(review_path, answer)
+        result = self.review(max_revision_rounds=1)
+        self.assertEqual(result['status'], 'ready-for-release', result)
+        self.assertEqual(phase_path.read_bytes(), phase_before)
+        self.assertEqual([row['role'] for row in self.f.calls], ['reviewer', 'author', 'reviewer'])
+
 
 if __name__ == '__main__':
     unittest.main()
