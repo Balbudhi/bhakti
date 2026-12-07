@@ -33,15 +33,15 @@ window.SONG_LINES = {
   "refrain_1": {
     "source": "ज़रा तो इतना बता दो साईं",
     "roman": "Zarā to itnā batā do Sāīṃ",
-    "english": "{3:Tell me }{0:just }{2:this much }{1:at least, }{4:O Sai.}",
+    "english": "{3:Tell me }{0,1,2:just this, }{4:O Sāī—}",
     "words": [
       {
         "roman": "Zarā",
-        "gloss": "just, a little; at least"
+        "gloss": "just; a little"
       },
       {
         "roman": "to",
-        "gloss": "indeed, then; emphatic particle"
+        "gloss": "at least; indeed"
       },
       {
         "roman": "itnā",
@@ -53,7 +53,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṃ",
-        "gloss": "holy master"
+        "gloss": "holy master; Sāī Bābā"
       }
     ],
     "sourceWords": [
@@ -98,11 +98,11 @@ window.SONG_LINES = {
   "refrain_2": {
     "source": "लगी ये कैसी लगा रहे हो",
     "roman": "Lagī ye kaisī lagā rahe ho",
-    "english": "{2:What }{0:longing }{3:are You stirring }{1:in me?}",
+    "english": "{2:What }{1:is this }{0:longing }{3:You awaken?}",
     "words": [
       {
         "roman": "Lagī",
-        "gloss": "attachment, longing, a feeling that has taken hold"
+        "gloss": "longing"
       },
       {
         "roman": "ye",
@@ -114,7 +114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā rahe ho",
-        "gloss": "You are causing to take hold, instilling"
+        "gloss": "You awaken; cause to take hold"
       }
     ],
     "sourceWords": [
@@ -159,11 +159,11 @@ window.SONG_LINES = {
   "refrain_3": {
     "source": "मुझी में रहकर मुझी से अपनी",
     "roman": "Mujhī meṃ rahkar mujhī se apnī",
-    "english": "{1:Dwelling}{0: in me alone,}{2: through me alone,}{3: Your own…}",
+    "english": "{1:Dwelling }{0:right within me, }{2:You have me seek }{3:Yourself—}",
     "words": [
       {
         "roman": "Mujhī meṃ",
-        "gloss": "in me alone"
+        "gloss": "in me myself"
       },
       {
         "roman": "rahkar",
@@ -171,11 +171,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mujhī se",
-        "gloss": "from, through me alone"
+        "gloss": "through me; by me"
       },
       {
         "roman": "apnī",
-        "gloss": "Your own"
+        "gloss": "Your own; for Yourself, with “search”"
       }
     ],
     "sourceWords": [
@@ -220,7 +220,7 @@ window.SONG_LINES = {
   "refrain_4": {
     "source": "खोज ये कैसी करा रहे हो",
     "roman": "Khoj ye kaisī karā rahe ho",
-    "english": "…{2:what kind of }{0:search }{1:is this }{3:You are making me undertake?}",
+    "english": "{2:what }{1:is this }{0:search }{3:You set me on?}",
     "words": [
       {
         "roman": "Khoj",
@@ -236,7 +236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karā rahe ho",
-        "gloss": "You are having [it] done; making [someone] do"
+        "gloss": "You make me undertake"
       }
     ],
     "sourceWords": [
@@ -281,7 +281,7 @@ window.SONG_LINES = {
   "refrain_partial": {
     "source": "ज़रा तो इतना",
     "roman": "Zarā to itnā",
-    "english": "{0:Just }{2:this much }{1:at least…}",
+    "english": "{0,1,2:Just this much…}",
     "words": [
       {
         "roman": "Zarā",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; emphatic particle"
+        "gloss": "at least; indeed"
       },
       {
         "roman": "itnā",
@@ -320,7 +320,7 @@ window.SONG_LINES = {
   "verse_1_1": {
     "source": "हृदय भी तुम हो तुम हो जीवन",
     "roman": "Hṛdaya bhī tum ho tum ho jīvan",
-    "english": "{2:You }{3:are }{1:also }{0:the heart; }{4:You }{5:are }{6:life.}",
+    "english": "{2:You }{3:are }{0:the heart }{1:too; }{4:You }{5:are }{6:life.}",
     "words": [
       {
         "roman": "Hṛdaya",
@@ -399,7 +399,7 @@ window.SONG_LINES = {
   "verse_1_2": {
     "source": "प्रेम तुम ही हो तुम ही हो प्रीतम",
     "roman": "Prem tum hī ho tum hī ho prītam",
-    "english": "{0:Love }{1:is You alone; }{3:the Beloved }{2:is You alone.}",
+    "english": "{1:You alone are }{0:love; }{2:You alone are }{3:the Beloved.}",
     "words": [
       {
         "roman": "Prem",
@@ -472,7 +472,7 @@ window.SONG_LINES = {
   "verse_1_3": {
     "source": "पुकारता मन",
     "roman": "Pukārtā man",
-    "english": "{1:The mind }{0:calls out; }",
+    "english": "{1:The heart }{0:calls out—}",
     "words": [
       {
         "roman": "Pukārtā",
@@ -480,7 +480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind, heart"
+        "gloss": "heart; the inward mind that longs"
       }
     ],
     "sourceWords": [
@@ -501,7 +501,7 @@ window.SONG_LINES = {
   "verse_1_4": {
     "source": "तुम्ही को फिर क्यों तुम्ही तो मन में समा रहे हो",
     "roman": "Tumhī ko phir kyoṃ tumhī to man meṃ samā rahe ho",
-    "english": "{1:then }{2:why }{0:to You alone, }when {3:You }{4:yourself }{6:fill }{5:the heart?}",
+    "english": "{1:Then }{2:why does it call }{0:to You alone, }{4:when }{3:You alone }{6:fill }{5:the heart?}",
     "words": [
       {
         "roman": "Tumhī ko",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phir",
-        "gloss": "then, again"
+        "gloss": "then"
       },
       {
         "roman": "kyoṃ",
@@ -521,15 +521,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed, after all"
+        "gloss": "indeed; after all"
       },
       {
         "roman": "man meṃ",
-        "gloss": "in the mind, heart"
+        "gloss": "within the heart"
       },
       {
         "roman": "samā rahe ho",
-        "gloss": "You are pervading, dwelling within"
+        "gloss": "You fill; pervade"
       }
     ],
     "sourceWords": [
@@ -604,11 +604,11 @@ window.SONG_LINES = {
   "verse_2_1": {
     "source": "प्राण तुम ही हो तुम हो स्पंदन",
     "roman": "Prāṇ tum hī ho tum ho spandan",
-    "english": "{0:Life-breath }{1:is You alone; }{2:You }{3:are }{4:its pulsation.}",
+    "english": "{1:You alone are }{0:the life-breath; }{2:You }{3:are }{4:the pulse.}",
     "words": [
       {
         "roman": "Prāṇ",
-        "gloss": "life-breath, vital force"
+        "gloss": "life-breath; vital breath"
       },
       {
         "roman": "tum hī ho",
@@ -624,7 +624,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "spandan",
-        "gloss": "pulsation, heartbeat"
+        "gloss": "pulse; pulsation"
       }
     ],
     "sourceWords": [
@@ -675,7 +675,7 @@ window.SONG_LINES = {
   "verse_2_2": {
     "source": "नैन तुम ही हो तुम ही हो दर्शन",
     "roman": "Nain tum hī ho tum hī ho darśan",
-    "english": "{0:The eyes }{1:are You alone; }{3:sacred vision }{2:is You alone.}",
+    "english": "{1:You alone are }{0:the eyes; }{2:You alone are }{3:the seeing.}",
     "words": [
       {
         "roman": "Nain",
@@ -691,7 +691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśan",
-        "gloss": "sacred sight, vision, audience with the divine"
+        "gloss": "seeing; beholding the divine"
       }
     ],
     "sourceWords": [
@@ -783,7 +783,7 @@ window.SONG_LINES = {
   "verse_2_4": {
     "source": "तुम्ही को ढूँढूँ ये कैसी रीति चला रहे हो",
     "roman": "Tumhī ko ḍhūṇḍhūṃ ye kaisī rīti chalā rahe ho",
-    "english": "…{1:I search for }{0:You alone: }{3:what kind of }{4:way }{2:is this }{5:You have set me on?}",
+    "english": "{1:I seek }{0:You alone—}{3:what }{4:way }{2:is this }{5:You have of doing things?}",
     "words": [
       {
         "roman": "Tumhī ko",
@@ -803,11 +803,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rīti",
-        "gloss": "way, custom, practice"
+        "gloss": "way; manner"
       },
       {
         "roman": "chalā rahe ho",
-        "gloss": "You are carrying on, setting in motion"
+        "gloss": "You carry on; conduct"
       }
     ],
     "sourceWords": [
