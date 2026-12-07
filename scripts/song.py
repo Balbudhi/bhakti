@@ -251,6 +251,12 @@ def compile_song(slug):
     for key, line in lines.items():
         tokens = line["tokens"]
         bad = lambda text: problems.append(f"line {line['row']} [{key}] {text}")
+        if line['section'] == 'instrumental':
+            if tokens or any(line[field].strip() for field in ('src', 'rom', 'en')):
+                bad('instrumental must have no words and empty source, roman and English')
+            readers[key] = {'source': '', 'sourceLanguage': 'und', 'sourceWords': [], 'roman': '',
+                            'english': '', 'words': [], 'nameTable': False, 'grammarNote': line['note']}
+            continue
         if not tokens:
             bad("has no words")
             continue

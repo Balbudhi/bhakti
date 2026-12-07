@@ -117,7 +117,14 @@ def _verify(state, root, run_dir, *, complete=False):
     if str(source) != state['source_dir'] or intake._media_identity(source) != state['media']:
         raise ValueError('prepared source/media identity changed during staging')
     transitions = {str(Path(item['destination']).resolve()): item for item in state['pairs']}
-    for item in state['input_files'].values():
+    historical_transfer = complete and state['status'] == 'complete'
+    for name, item in state['input_files'].items():
+        # Completed staging consumed the accepted handoff under the recorded
+        # engine and policies. Maintenance cannot undo that transfer or replay
+        # paid intake. Its exact source, artifacts and installed bytes remain
+        # checked below; this is not a new current-policy translation approval.
+        if historical_transfer and name.startswith(('engine/', 'policy/')):
+            continue
         path = Path(item['path'])
         transition = transitions.get(str(path.resolve()))
         allowed = {item['sha256']}
@@ -236,11 +243,12 @@ def _result(state, journal, *, cached=False):
             'align_json': str(root / '.transcription/songs' / slug / 'align.json'),
             'song_dir': str(root / 'songs' / slug), 'input_sha256': state['input_sha256'],
             'editorial_input_transition': state['editorial_input_transition'],
+            'verification_scope': 'Completed handoff transfer integrity; no renewed translation or current-policy certification.',
             'next_command': f'python3 scripts/song.py build {slug}'}
 
 
 def staging_status(root: Path, run_dir: Path, slug: str) -> dict:
-    """Inspect staged readiness without changing files, locks, or allowances."""
+    """Inspect handoff transfer integrity without renewing editorial approval."""
     root, run_dir = Path(root).resolve(), Path(run_dir).resolve()
     journal = run_dir / 'staging' / slug / 'state.json'
     if not journal.is_file():

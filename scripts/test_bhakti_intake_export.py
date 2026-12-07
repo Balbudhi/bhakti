@@ -68,6 +68,44 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(timing['order'], ['a*2', 'b*1', 'a*1'])
         self.assertEqual([max(0, round(s - .02, 2)) for s in timing['starts']], [1.2, 12, 20])
 
+    def test_true_instrumental_preserves_empty_source_and_performed_position(self):
+        self.audit['packet']['verified_lines'].append({'id': 'interlude', 'kind': 'instrumental',
+            'language': 'und', 'source_text': '', 'roman': ''})
+        self.audit['packet']['performance_order'].insert(2, {'line_id': 'interlude', 'occurrence': 1})
+        self.gloss['packet']['glosses'].append({'id': 'interlude', 'word_glosses': [], 'uncertainty': ''})
+        self.timing['sequence'].insert(1, {'occurrence_id': 'instrumental-1', 'ref': 'interlude', 'repeats': 1,
+            'section': 'instrumental', 'start': 6, 'end': 12})
+        self.write_packets()
+        result = export.export_song(self.source, self.out)
+        self.assertEqual(result['status'], 'manual-translation-required', result)
+        with patch.object(song, 'WORK', self.out.parent):
+            _, lines, order = song.parse('test-song')
+        self.assertEqual(order, ['a*2', 'interlude*1', 'b*1', 'a*1'])
+        self.assertEqual(lines['interlude']['tokens'], [])
+        self.assertEqual(lines['interlude']['lang'], 'und')
+        self.assertEqual(lines['interlude']['src'], '')
+        self.assertEqual(lines['interlude']['en'], '')
+        draft = (self.out / 'song.txt').read_text()
+        completed = draft.replace('\nen:\n', '\nen: {0:Victory, }{1:Mother}\n', 1)
+        completed = completed.replace('[b verse lang=sa]\nnamo | homage | नमो\nnamaḥ | homage | नमः\nen:',
+            '[b verse lang=sa]\nnamo | homage | नमो\nnamaḥ | homage | नमः\nen: {0:Homage, }{1:homage.}')
+        (self.out / 'song.txt').write_text(completed)
+        with patch.object(song, 'WORK', self.out.parent):
+            _, compiled, sequence = song.compile_song('test-song')
+        self.assertEqual(compiled['interlude']['words'], [])
+        self.assertEqual(compiled['interlude']['sourceLanguage'], 'und')
+        self.assertEqual(sequence[1], {'ref': 'interlude', 'section': 'instrumental', 'repeats': 1})
+        (self.out / 'song.txt').write_text(completed.replace('[interlude instrumental lang=und]\nen:',
+            '[interlude instrumental lang=und]\nen: instrumental music'))
+        with patch.object(song, 'WORK', self.out.parent), self.assertRaisesRegex(SystemExit, 'instrumental must'):
+            song.compile_song('test-song')
+        # A vocal row cannot obtain an empty-word exemption by changing kind.
+        self.audit['packet']['verified_lines'][0]['kind'] = 'instrumental'
+        self.write_packets()
+        held = export.export_song(self.source, self.root / 'vocal-mislabeled')
+        self.assertEqual(held['status'], 'held')
+        self.assertIn('instrumental', str(held['issues']))
+
     def test_agent_completed_draft_builds_with_original_measured_starts(self):
         import bhakti_intake as intake
         # Actual Tere Hawale onsets crossed opposite rounding boundaries when

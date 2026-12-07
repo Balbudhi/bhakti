@@ -102,6 +102,38 @@ for (const slug of ["sampurna-sundarakanda", "vishnu-sahasranama"]) {
   });
 }
 
+check("Empty instrumental passages stay internal while later lyric seeks and karaoke keep sequence indices", () => {
+  const app = setup("hanuman-chalisa");
+  try {
+    const { window, reader, audio } = app;
+    const vocal = app.data.lines[app.data.sequence[0].ref];
+    const data = { meta: { ...app.data.meta, lineLabels: { gap: "Instrumental" } },
+      lines: { before: vocal, gap: { source: "", roman: "", english: "", words: [], sourceWords: [], sourceLanguage: "und" },
+        after: vocal, mislabeled: vocal },
+      sequence: [{ ref: "before", section: "verse" }, { ref: "gap", section: "instrumental" },
+        { ref: "after", section: "verse" }, { ref: "mislabeled", section: "instrumental" }],
+      timings: [{ start: 0, end: 5 }, { start: 5, end: 10 }, { start: 10, end: 15 }, { start: 15, end: 20 }] };
+    window.BHAKTI_READER.setSong(data);
+    assert.deepEqual([...reader.querySelectorAll("article.line")].map(row => row.id),
+      ["ln-0-before", "ln-2-after", "ln-3-mislabeled"]);
+    assert.equal(reader.querySelectorAll(".line-seek").length, 3);
+    assert.equal(reader.querySelector(".line-label"), null, "Hidden passage must not expose a label");
+    assert.equal(data.sequence.length, 4); assert.equal(data.timings.length, 4);
+    app.start(1);
+    assert.equal(reader.querySelector(".is-singing").id, "ln-0-before");
+    app.time(5); audio.dispatchEvent(new window.Event("timeupdate"));
+    assert.equal(reader.querySelector(".is-singing"), null, "Instrumental clears the previous lyric");
+    app.time(10); audio.dispatchEvent(new window.Event("timeupdate"));
+    assert.equal(reader.querySelector(".is-singing").id, "ln-2-after");
+    audio.innerHTML = '<source src="https://example.test/audio.m4a">';
+    Object.defineProperty(audio, "readyState", { configurable: true, value: 1 });
+    audio.play = () => Promise.resolve(); audio.load = () => {};
+    app.time(0);
+    reader.querySelector("#ln-2-after .line-seek").dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
+    assert.equal(audio.currentTime, 10, "Later lyric retains original timing index");
+  } finally { app.dom.window.close(); }
+});
+
 check("Reopening the identical song keeps DOM, selection and seek-button identity", () => {
   const app = setup("hanuman-chalisa");
   try {

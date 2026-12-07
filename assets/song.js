@@ -617,6 +617,11 @@ function renderLineRange(context, start, end, interactive = true) {
     const entry = context.seq[idx];
     const line = displayLine(context.lines[entry.ref], entry.ref, PAGE_META);
     if (!line) continue;
+    // Keep the sequence/timing slot, but expose no lyric controls for an instrumental passage.
+    // A mislabeled passage containing any text or words must remain visible.
+    if (entry.section === "instrumental"
+      && [line.source, line.roman, line.english].every(text => !String(text || "").trim())
+      && !line.words?.length && !line.sourceWords?.length) continue;
     if (context.notices.has(idx)) html += renderSourceNotice(context.notices.get(idx));
     const marker = PAGE_META?.structuralMarkers?.[entry.ref];
     if (marker) html += renderStructuralMarker(marker);
