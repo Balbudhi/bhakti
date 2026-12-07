@@ -259,13 +259,10 @@
     "dhoop-aarti": {
       "addTags": [
         "Kṛṣṇa",
-        "Śakti",
-        "Lakṣmī",
         "Viṭṭhala",
         "Dattātreya",
         "Kubera",
-        "Śeṣa",
-        "Puṇḍalīka"
+        "Śeṣa"
       ],
       "evidence": [
         {
@@ -274,18 +271,6 @@
           "lineId": "line-039",
           "source": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम्",
           "reason": "The addressed/praised figure is explicitly Kṛṣṇa, Giridhara-Gopāla, or Śyāma of Braj; surrounding performed verses confirm the referent. Proper devotional name, not an author-name component or colour adjective."
-        },
-        {
-          "tag": "Śakti",
-          "lineId": "line-141",
-          "source": "रुसो मन सरस्वती चपल चित्त तेही रुसो",
-          "reason": "Actual named Sarasvati passage, already specifically classified Sarasvatī; parent closure applies without replacing Sai subject."
-        },
-        {
-          "tag": "Lakṣmī",
-          "lineId": "line-082",
-          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
-          "reason": "The performed lyric explicitly names Lakṣmī, including in the Lakṣmī-Nārāyaṇa or Lakṣmī’s beloved relationship. This is a divine-name reference, not an inferred wealth theme."
         },
         {
           "tag": "Viṭṭhala",
@@ -343,13 +328,6 @@
           "reason": "Śeṣa independently sings the Lord’s praise until weary; he is a meaningful liturgical participant."
         },
         {
-          "operation": "add",
-          "tag": "Puṇḍalīka",
-          "lineId": "line-027",
-          "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
-          "reason": "Puṇḍalīka is the awakened devotee exemplifying living faith in the sustained Paṇḍharpur worship passage; meaningful devotional participant."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "line-000",
@@ -376,12 +354,43 @@
           "lineId": "line-142",
           "source": "रुसो वपु दिशाखिला कठीण काल तोही रुसो",
           "reason": "Across the whole performed text, Sarasvatī appears only in the concession that mind, Sarasvatī and restless consciousness may be displeased (line-141). There is no independent prayer, worshipping action, sought grace or developed devotional portrayal of her. This matches withdrawal of incidental Indra/Yama/Candra proposals from the neighbouring list."
+        },
+        {
+          "operation": "remove",
+          "tag": "Lakṣmī",
+          "lineId": "line-082",
+          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "line-082",
+          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+        },
+        {
+          "operation": "remove",
+          "tag": "Puṇḍalīka",
+          "lineId": "line-027",
+          "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
+        },
+        {
+          "operation": "remove",
+          "tag": "Puṇḍalīka",
+          "lineId": "line-028",
+          "source": "पुंडलीक जागा भाव पुंडलीक जागा",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
         }
       ],
       "removeTags": [
         "Sītā",
         "Guru",
-        "Sarasvatī"
+        "Sarasvatī",
+        "Lakṣmī",
+        "Śakti",
+        "Puṇḍalīka"
       ],
       "performedSourcesSha256": "652987ad1b5a9aa6135d9fe7703196f15f0c148c6a74914adb79916aa2cb01ca"
     },
@@ -745,13 +754,6 @@
           "lineId": "chaupai-14"
         },
         {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "chaupai-11",
-          "source": "लाय सजीवन लखन जियाये । श्रीरघुबीर हरषि उर लाये ॥",
-          "reason": "Hanumān revives Lakṣmaṇa with the life-restoring herb, a substantive central rescue."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "doha-1a",
@@ -764,6 +766,13 @@
           "lineId": "chaupai-37",
           "source": "जय जय जय हनुमान गोसाईं । कृपा करहु गुरुदेव की नाईं ॥",
           "reason": "The opening salutes a teacher and Hanumān is asked to show a teacher’s grace, but the whole hymn is devoted to Hanumān. Incidental salutation and deity-as-teacher do not warrant Guru."
+        },
+        {
+          "operation": "add",
+          "tag": "Lakṣmaṇa",
+          "lineId": "closing-doha-1b",
+          "source": "राम लखन सीता सहित हृदय बसहु सुर भूप ॥",
+          "reason": "The closing prayer explicitly invites Hanumān together with Rāma, Lakṣmaṇa and Sītā to dwell in the heart. This independent invocation, not the rescue episode, justifies Lakṣmaṇa."
         }
       ],
       "removeTags": [
@@ -824,34 +833,18 @@
     },
     "kakad-aarti": {
       "addTags": [
-        "Lakṣmī",
         "Viṭṭhala",
-        "Śakti",
         "Dattātreya",
         "Kubera",
         "Śeṣa",
-        "Puṇḍalīka",
         "Allāh"
       ],
       "evidence": [
-        {
-          "tag": "Lakṣmī",
-          "lineId": "line-185",
-          "source": "अक्षय उनके घर में लक्ष्मी वास करे",
-          "reason": "The performed lyric explicitly names Lakṣmī, including in the Lakṣmī-Nārāyaṇa or Lakṣmī’s beloved relationship. This is a divine-name reference, not an inferred wealth theme."
-        },
         {
           "tag": "Viṭṭhala",
           "lineId": "line-117",
           "source": "शिरडी मेरा पंढरपुर साईं बाबा रमावर",
           "reason": "The performed stanza identifies Shirdi with Pandharpur and Sai with Ramā’s consort; neighboring Chandrabhaga and Pundalik complete the specific Vitthala devotional setting. This is a coordinated identity comparison, not a place-only guess."
-        },
-        {
-          "tag": "Śakti",
-          "lineId": "line-185",
-          "source": "अक्षय उनके घर में लक्ष्मी वास करे",
-          "reason": "Declared Śakti umbrella of the independently reviewed Lakṣmī subject; preserves the already-published classification and order.",
-          "operation": "add"
         },
         {
           "operation": "remove",
@@ -918,13 +911,6 @@
         },
         {
           "operation": "add",
-          "tag": "Puṇḍalīka",
-          "lineId": "line-119",
-          "source": "शुद्ध भक्ति चंद्रभागा भाव पुंडलीक जागा",
-          "reason": "Puṇḍalīka is the awakened devotee exemplifying living faith in the sustained Paṇḍharpur worship passage; meaningful devotional participant."
-        },
-        {
-          "operation": "add",
           "tag": "Allāh",
           "lineId": "line-039",
           "source": "मैं ना जानूँ मैं ना जानूँ मैं ना जानूँ अल्ला इलाही",
@@ -936,12 +922,43 @@
           "lineId": "line-029",
           "source": "श्री सच्चिदानंद सद्गुरु साईनाथ महाराज की जय",
           "reason": "The teacher/addressee is the specifically identified Sāī (and, where sung, Datta), not an abstract or unspecified Guru. Preserve named devotional identity; remove the former automatic Guru umbrella."
+        },
+        {
+          "operation": "remove",
+          "tag": "Lakṣmī",
+          "lineId": "line-185",
+          "source": "अक्षय उनके घर में लक्ष्मी वास करे",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "line-185",
+          "source": "अक्षय उनके घर में लक्ष्मी वास करे",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+        },
+        {
+          "operation": "remove",
+          "tag": "Puṇḍalīka",
+          "lineId": "line-119",
+          "source": "शुद्ध भक्ति चंद्रभागा भाव पुंडलीक जागा",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
+        },
+        {
+          "operation": "remove",
+          "tag": "Puṇḍalīka",
+          "lineId": "line-120",
+          "source": "पुंडलीक जागा भाव पुंडलीक जागा",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
         }
       ],
       "removeTags": [
         "Sītā",
         "Śiva",
-        "Guru"
+        "Guru",
+        "Lakṣmī",
+        "Śakti",
+        "Puṇḍalīka"
       ],
       "performedSourcesSha256": "afd09bf1201e1e4469457da3316ac11ca726f1ac9e1d1a26543d98987fd33c0d"
     },
@@ -1010,13 +1027,10 @@
     "madhyahna-aarti": {
       "addTags": [
         "Kṛṣṇa",
-        "Lakṣmī",
         "Viṭṭhala",
-        "Śakti",
         "Dattātreya",
         "Kubera",
-        "Śeṣa",
-        "Puṇḍalīka"
+        "Śeṣa"
       ],
       "evidence": [
         {
@@ -1027,23 +1041,10 @@
           "reason": "The addressed/praised figure is explicitly Kṛṣṇa, Giridhara-Gopāla, or Śyāma of Braj; surrounding performed verses confirm the referent. Proper devotional name, not an author-name component or colour adjective."
         },
         {
-          "tag": "Lakṣmī",
-          "lineId": "line-132",
-          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
-          "reason": "The performed lyric explicitly names Lakṣmī, including in the Lakṣmī-Nārāyaṇa or Lakṣmī’s beloved relationship. This is a divine-name reference, not an inferred wealth theme."
-        },
-        {
           "tag": "Viṭṭhala",
           "lineId": "line-048",
           "source": "शिर्डी माझे पंढरपूर साईबाबा रमावर",
           "reason": "The stanza identifies Śirḍī with Paṇḍharpur and Sai with Ramā’s consort; the adjacent Candrabhāgā and Puṇḍalīka identification establishes the Viṭṭhala setting."
-        },
-        {
-          "tag": "Śakti",
-          "lineId": "line-132",
-          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
-          "reason": "Declared Śakti umbrella of the independently reviewed Lakṣmī subject; preserves the already-published classification and order.",
-          "operation": "add"
         },
         {
           "operation": "remove",
@@ -1074,23 +1075,47 @@
           "reason": "Śeṣa independently sings the Lord’s praise until weary; he is a meaningful liturgical participant."
         },
         {
-          "operation": "add",
-          "tag": "Puṇḍalīka",
-          "lineId": "line-050",
-          "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
-          "reason": "Puṇḍalīka is the awakened devotee exemplifying living faith in the sustained Paṇḍharpur worship passage; meaningful devotional participant."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "line-000",
           "source": "श्री सच्चिदानंद सद्गुरू साईनाथ महाराज की जय",
           "reason": "The teacher/addressee is the specifically identified Sāī (and, where sung, Datta), not an abstract or unspecified Guru. Preserve named devotional identity; remove the former automatic Guru umbrella."
+        },
+        {
+          "operation": "remove",
+          "tag": "Lakṣmī",
+          "lineId": "line-132",
+          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "line-132",
+          "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+        },
+        {
+          "operation": "remove",
+          "tag": "Puṇḍalīka",
+          "lineId": "line-050",
+          "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
+        },
+        {
+          "operation": "remove",
+          "tag": "Puṇḍalīka",
+          "lineId": "line-051",
+          "source": "पुंडलीक जागा भाव पुंडलीक जागा",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
         }
       ],
       "removeTags": [
         "Sītā",
-        "Guru"
+        "Guru",
+        "Lakṣmī",
+        "Śakti",
+        "Puṇḍalīka"
       ],
       "performedSourcesSha256": "ae5ab7a148511917894f832142c115cfcf06b869d8945c9555bd80214307148f"
     },
@@ -1906,9 +1931,7 @@
       "addTags": [
         "Nirguṇa",
         "Gurbāṇī",
-        "Viṣṇu",
-        "Śiva",
-        "Brahmā"
+        "Śiva"
       ],
       "evidence": [
         {
@@ -1925,34 +1948,94 @@
           "reason": "Owner-requested Sikh sacred-song grouping, including Guru Gobind Singh compositions outside the Guru Granth Sahib. Verified source: Dasam Granth · Caritropākhyān 404 · Bentī Caupaī, stanzas 377–401."
         },
         {
-          "tag": "Viṣṇu",
-          "lineId": "line-27",
-          "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥",
-          "reason": "Bisan is the Braj form of Viṣṇu, explicitly manifested under Time; reference tag does not change the poem’s theology."
-        },
-        {
-          "tag": "Śiva",
-          "lineId": "line-26",
-          "source": "ਕਾਲ ਪਾਇ ਸਿਵਜੂ ਅਵਤਰਾ ॥",
-          "reason": "Sivjū explicitly names Śiva as incarnating under Time; reference tag does not change the poem’s theology."
-        },
-        {
-          "operation": "add",
-          "tag": "Brahmā",
-          "lineId": "line-25",
-          "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥",
-          "reason": "The performed line explicitly names Brahmā assuming a body under Time; also named at line-30 as Veda king. Named-reference tag, not the primary worship focus."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "patshahi-10-intro",
           "source": "ਪਾਤਿਸਾਹੀ ੧੦ ॥ ਕਬ੍ਯੋ ਬਾਚ ਬੇਨਤੀ ॥ ਚੌਪਈ ॥",
           "reason": "The whole passage centers on the Divine or its realization; the Guru’s instruction/grace is supporting context, not a separate abstract-guru devotional subject. No Guru tag from a passing teacher reference."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "line-25",
+          "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "line-27",
+          "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "line-28",
+          "source": "ਸਕਲ ਕਾਲ ਕਾ ਕੀਯਾ ਤਮਾਸਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "line-30",
+          "source": "ਬੇਦ ਰਾਜ ਬ੍ਰਹਮਾ ਜੂ ਥੀਯੋ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "line-32",
+          "source": "ਨਮਸਕਾਰ ਹੈ ਤਾਹਿ ਹਮਾਰਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "line-25",
+          "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "line-27",
+          "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "line-28",
+          "source": "ਸਕਲ ਕਾਲ ਕਾ ਕੀਯਾ ਤਮਾਸਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "line-30",
+          "source": "ਬੇਦ ਰਾਜ ਬ੍ਰਹਮਾ ਜੂ ਥੀਯੋ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "line-32",
+          "source": "ਨਮਸਕਾਰ ਹੈ ਤਾਹਿ ਹਮਾਰਾ ॥",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+        },
+        {
+          "operation": "add",
+          "tag": "Śiva",
+          "lineId": "line-74",
+          "source": "ਕਹੂੰ ਸਿਮਟਿ ਭਯੋ ਸੰਕਰ ਇਕੈਠਾ ॥",
+          "reason": "The central Divine explicitly becomes Śaṅkara in the performed manifestation passage. This supports the Śiva identity independently of earlier examples of beings subordinated to Time."
         }
       ],
       "removeTags": [
-        "Guru"
+        "Guru",
+        "Brahmā",
+        "Viṣṇu"
       ],
       "performedSourcesSha256": "4d9a75705ece48bfc00956b81d6165fe041ede7c87a6d82507ce3a1fd9836bbd"
     },
@@ -2189,7 +2272,8 @@
         "Rādhā",
         "Lakṣmaṇa",
         "Sūrdās",
-        "Tulsīdās"
+        "Tulsīdās",
+        "Mīrā"
       ],
       "evidence": [
         {
@@ -2266,6 +2350,34 @@
           "lineId": "ihan-hari-nisichar",
           "source": "इहाँ हरी निसिचर बैदेही",
           "reason": "Hari in ihāṃ hari nisicara baidehī is the verb abducted, not a Hari invocation. Whole performed text supplies Rāma/Kṛṣṇa devotion but no independent Viṣṇu/Hari name; remove the false-positive tag."
+        },
+        {
+          "operation": "add",
+          "tag": "Mīrā",
+          "lineId": "mere-to-girdhar",
+          "source": "मेरे तो गिरधर गोपाल",
+          "reason": "The performance develops Mīrā’s exclusive devotion through her quoted declaration, names her singing lute and voices its Giridhara refrain. This substantial portrayal meets the same threshold as the retained Sūrdās and Tulsīdās passages, beyond authorship or a one-line example."
+        },
+        {
+          "operation": "add",
+          "tag": "Mīrā",
+          "lineId": "dusro-na-koi",
+          "source": "दूसरो न कोई",
+          "reason": "The performance develops Mīrā’s exclusive devotion through her quoted declaration, names her singing lute and voices its Giridhara refrain. This substantial portrayal meets the same threshold as the retained Sūrdās and Tulsīdās passages, beyond authorship or a one-line example."
+        },
+        {
+          "operation": "add",
+          "tag": "Mīrā",
+          "lineId": "mira-ka-iktara",
+          "source": "मीरा का इक तारा बोले",
+          "reason": "The performance develops Mīrā’s exclusive devotion through her quoted declaration, names her singing lute and voices its Giridhara refrain. This substantial portrayal meets the same threshold as the retained Sūrdās and Tulsīdās passages, beyond authorship or a one-line example."
+        },
+        {
+          "operation": "add",
+          "tag": "Mīrā",
+          "lineId": "girdhar-nagar-1",
+          "source": "गिरधर नागर नटवर श्याम",
+          "reason": "The performance develops Mīrā’s exclusive devotion through her quoted declaration, names her singing lute and voices its Giridhara refrain. This substantial portrayal meets the same threshold as the retained Sūrdās and Tulsīdās passages, beyond authorship or a one-line example."
         }
       ],
       "removeTags": [
@@ -2333,7 +2445,10 @@
         "Paraśurāma",
         "Vyāsa",
         "Rukmiṇī",
-        "Satyabhāmā"
+        "Satyabhāmā",
+        "Matsya",
+        "Balarāma",
+        "Kapila"
       ],
       "evidence": [
         {
@@ -2438,6 +2553,34 @@
           "lineId": "stanza-22",
           "source": "अमृत्युः सर्वदृक् सिंहः सन्धाता सन्धिमान् स्थिरः ।\nअजो दुर्मर्षणः शास्ता विश्रुतात्मा सुरारिहा ॥",
           "reason": "Guru and Gurutama are qualities of the explicitly identified Viṣṇu. This is worship of Viṣṇu, not an abstract-guru song."
+        },
+        {
+          "operation": "add",
+          "tag": "Matsya",
+          "lineId": "stanza-57",
+          "source": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः ।\nत्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥",
+          "reason": "The invoked great-horned and horned forms are specifically the Fish saving the ark, established in the retained Śaṅkara/Sastry commentary at name 536 and already activated in the reviewed English and popup; this is a manifested identity, not a separate filter for an ordinary epithet."
+        },
+        {
+          "operation": "add",
+          "tag": "Matsya",
+          "lineId": "stanza-85",
+          "source": "उद्भवः सुन्दरः सुन्दो रत्ननाभः सुलोचनः ।\nअर्को वाजसनः शृङ्गी जयन्तः सर्वविज्जयी ॥",
+          "reason": "The invoked great-horned and horned forms are specifically the Fish saving the ark, established in the retained Śaṅkara/Sastry commentary at name 536 and already activated in the reviewed English and popup; this is a manifested identity, not a separate filter for an ordinary epithet."
+        },
+        {
+          "operation": "add",
+          "tag": "Balarāma",
+          "lineId": "stanza-60",
+          "source": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः ।\nआदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥",
+          "reason": "Halāyudha invokes the plough-bearing form identified as Balabhadra in the retained Śaṅkara/Sastry commentary at name 562 and as Balarāma in the reviewed English; apply the same canonical manifested-form standard as Vāmana and Varāha."
+        },
+        {
+          "operation": "add",
+          "tag": "Kapila",
+          "lineId": "stanza-57",
+          "source": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः ।\nत्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥",
+          "reason": "Maharṣiḥ Kapilācāryaḥ directly invokes the named sage and teacher; the retained Śaṅkara/Sastry commentary at name 531 identifies the Sāṅkhya teacher, already explicit in the reviewed English."
         }
       ],
       "removeTags": [
@@ -2562,16 +2705,12 @@
         "Viṣṇu",
         "Śiva",
         "Sītā",
-        "Pārvatī",
         "Śakti",
         "Brahmā",
         "Śeṣa",
         "Vibhīṣaṇa",
-        "Surasā",
         "Laṅkinī",
         "Trijaṭā",
-        "Mandodarī",
-        "Sugrīva",
         "Jāmbavān",
         "Lakṣmaṇa"
       ],
@@ -2594,12 +2733,6 @@
           "lineId": "line-013",
           "source": "जब लगि आवौं सीतहि देखी। होइहि काजु मोहि हरष बिसेषी ॥",
           "reason": "The performed lyric names Sītā (including Siyā, Sīya, Jānakī or Vaidehī), directly or in Rama’s consort relationship. Preserve the specific named goddess alongside the Śakti umbrella."
-        },
-        {
-          "tag": "Pārvatī",
-          "lineId": "line-044",
-          "source": "उमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई ॥",
-          "reason": "The performed lyric identifies Pārvatī through her explicit name, Umā/Gaurī/Girijā name, mountain-daughter identity, or Śiva/Gaṇeśa family relationship. Preserve the named goddess alongside Śakti."
         },
         {
           "tag": "Śakti",
@@ -2673,34 +2806,6 @@
         },
         {
           "operation": "add",
-          "tag": "Surasā",
-          "lineId": "line-023",
-          "source": "सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता ॥",
-          "reason": "Surasā tests Hanumān and grants her blessing; complete devotional trial episode."
-        },
-        {
-          "operation": "add",
-          "tag": "Surasā",
-          "lineId": "line-030",
-          "source": "जस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा ॥",
-          "reason": "Surasā tests Hanumān and grants her blessing; complete devotional trial episode."
-        },
-        {
-          "operation": "add",
-          "tag": "Surasā",
-          "lineId": "line-033",
-          "source": "मोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा ॥",
-          "reason": "Surasā tests Hanumān and grants her blessing; complete devotional trial episode."
-        },
-        {
-          "operation": "add",
-          "tag": "Surasā",
-          "lineId": "line-035",
-          "source": "आसिष देह गई सो हरषि चलेउ हनुमान",
-          "reason": "Surasā tests Hanumān and grants her blessing; complete devotional trial episode."
-        },
-        {
-          "operation": "add",
           "tag": "Laṅkinī",
           "lineId": "line-062",
           "source": "नाम लंकिनी एक निसिचरी। सो कह चलेसि मोहि निंदरी ॥",
@@ -2750,62 +2855,6 @@
         },
         {
           "operation": "add",
-          "tag": "Mandodarī",
-          "lineId": "line-128",
-          "source": "सुनत बचन पुनि मारन धावा। मयतनयाँ कहि नीति बुझावा ॥",
-          "reason": "Mandodarī restrains Rāvaṇa from killing Sītā and counsels him to cease enmity with Hari."
-        },
-        {
-          "operation": "add",
-          "tag": "Mandodarī",
-          "lineId": "line-417",
-          "source": "दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी ॥",
-          "reason": "Mandodarī restrains Rāvaṇa from killing Sītā and counsels him to cease enmity with Hari."
-        },
-        {
-          "operation": "add",
-          "tag": "Mandodarī",
-          "lineId": "line-418",
-          "source": "रहसि जोरि कर पति पग लागी। बोली बचन नीति रस पागी ॥",
-          "reason": "Mandodarī restrains Rāvaṇa from killing Sītā and counsels him to cease enmity with Hari."
-        },
-        {
-          "operation": "add",
-          "tag": "Mandodarī",
-          "lineId": "line-419",
-          "source": "कंत करष हरि सन परिहरहू। मोर कहा अति हित हियँ धरहु ॥",
-          "reason": "Mandodarī restrains Rāvaṇa from killing Sītā and counsels him to cease enmity with Hari."
-        },
-        {
-          "operation": "add",
-          "tag": "Sugrīva",
-          "lineId": "line-331",
-          "source": "सुनि सुग्रीव हरष कपि करि आए प्रभु काज",
-          "reason": "Sugrīva receives Hanumān and gives Rāma counsel concerning Vibhīṣaṇa; substantive narrative role."
-        },
-        {
-          "operation": "add",
-          "tag": "Sugrīva",
-          "lineId": "line-337",
-          "source": "सुनि सुग्रीव बहुरि तेहि मिलेऊ। कपिन्ह सहित रघुपति पहिं चलेऊ।",
-          "reason": "Sugrīva receives Hanumān and gives Rāma counsel concerning Vibhīṣaṇa; substantive narrative role."
-        },
-        {
-          "operation": "add",
-          "tag": "Sugrīva",
-          "lineId": "line-492",
-          "source": "कह सुग्रीव सुनहु रघुराई। आवा मिलन दसानन भाई ॥",
-          "reason": "Sugrīva receives Hanumān and gives Rāma counsel concerning Vibhīṣaṇa; substantive narrative role."
-        },
-        {
-          "operation": "add",
-          "tag": "Sugrīva",
-          "lineId": "line-495",
-          "source": "भेद हमार लेन सठ आवा। राखिअ बाँधि मोहि अस भावा ॥",
-          "reason": "Sugrīva receives Hanumān and gives Rāma counsel concerning Vibhīṣaṇa; substantive narrative role."
-        },
-        {
-          "operation": "add",
           "tag": "Jāmbavān",
           "lineId": "line-012a",
           "source": "जामवंत के वचन सुहाए। सुनि हनुमंत हृदय अति भाए ॥",
@@ -2824,27 +2873,6 @@
           "lineId": "line-347",
           "source": "पवनतनय के चरित सुहाए। जामवंत रघुपतिहि सुनाए ॥",
           "reason": "Jāmbavān encourages Hanumān and recounts his deeds to Rāma; active devotional narration."
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-506",
-          "source": "जग महुँ सखा निसाचर जेते। लछिमनु हनइ निमिष महुँ तेते ॥",
-          "reason": "Lakṣmaṇa is praised for protecting Rāma’s party and joins Rāma welcoming Vibhīṣaṇa; active companion, beyond a bare brother label."
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-511",
-          "source": "दूरिहि ते देखे द्वौ भ्राता। नयनानंद दान के दाता ॥",
-          "reason": "Lakṣmaṇa is praised for protecting Rāma’s party and joins Rāma welcoming Vibhīṣaṇa; active companion, beyond a bare brother label."
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-522",
-          "source": "अनुज सहित मिलि ढिग बैठारी। बोले बचन भगत भयहारी ॥",
-          "reason": "Lakṣmaṇa is praised for protecting Rāma’s party and joins Rāma welcoming Vibhīṣaṇa; active companion, beyond a bare brother label."
         },
         {
           "operation": "remove",
@@ -2866,10 +2894,169 @@
           "lineId": "line-436",
           "source": "राज धर्म तन तीनि कर होइ बेगिहीं नास",
           "reason": "Suraguru in the opening identifies Rāma himself as teacher of the gods. The subsequent generic guru maxim is incidental in the Rāma/Hanumān narrative; neither grounds an abstract-Guru subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Surasā",
+          "lineId": "line-023",
+          "source": "सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता ॥",
+          "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Surasā",
+          "lineId": "line-030",
+          "source": "जस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा ॥",
+          "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Surasā",
+          "lineId": "line-033",
+          "source": "मोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा ॥",
+          "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Surasā",
+          "lineId": "line-035",
+          "source": "आसिष देह गई सो हरषि चलेउ हनुमान",
+          "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Mandodarī",
+          "lineId": "line-128",
+          "source": "सुनत बचन पुनि मारन धावा। मयतनयाँ कहि नीति बुझावा ॥",
+          "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Mandodarī",
+          "lineId": "line-417",
+          "source": "दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी ॥",
+          "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Mandodarī",
+          "lineId": "line-418",
+          "source": "रहसि जोरि कर पति पग लागी। बोली बचन नीति रस पागी ॥",
+          "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Mandodarī",
+          "lineId": "line-419",
+          "source": "कंत करष हरि सन परिहरहू। मोर कहा अति हित हियँ धरहु ॥",
+          "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sugrīva",
+          "lineId": "line-331",
+          "source": "सुनि सुग्रीव हरष कपि करि आए प्रभु काज",
+          "reason": "Leadership, reunion and strategic counsel supply plot participation rather than an independently developed devotional subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sugrīva",
+          "lineId": "line-337",
+          "source": "सुनि सुग्रीव बहुरि तेहि मिलेऊ। कपिन्ह सहित रघुपति पहिं चलेऊ।",
+          "reason": "Leadership, reunion and strategic counsel supply plot participation rather than an independently developed devotional subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sugrīva",
+          "lineId": "line-492",
+          "source": "कह सुग्रीव सुनहु रघुराई। आवा मिलन दसानन भाई ॥",
+          "reason": "Leadership, reunion and strategic counsel supply plot participation rather than an independently developed devotional subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sugrīva",
+          "lineId": "line-495",
+          "source": "भेद हमार लेन सठ आवा। राखिअ बाँधि मोहि अस भावा ॥",
+          "reason": "Leadership, reunion and strategic counsel supply plot participation rather than an independently developed devotional subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-044",
+          "source": "उमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-239",
+          "source": "जासु नाम जपि सुनहु भवानी। भव बंधन काटहिं नर ग्यानी ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-308",
+          "source": "ता कर दूत अनल जेहिं सिरिजा। जरा न सो तेहि कारन गिरिजा ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-385",
+          "source": "सुनि प्रभु परम सरल कपि बानी। एवमस्तु तब कहेउ भवानी ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-386",
+          "source": "उमा राम सुभाउ जेहिं जाना। ताहि भजनु तजि भाव न आना ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-474",
+          "source": "उमा संत कइ इहइ बड़ाई। मंद करत जो करइ भलाई ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-480",
+          "source": "साधु अवग्या तुरत भवानी। कर कल्यान अखिल कै हानी ॥",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sarasvatī",
+          "lineId": "line-293",
+          "source": "बचन सुनत कपि मन मुसुकाना। भइ सहाय सारद मैं जाना ॥",
+          "reason": "Śāradā becoming an ally is a single inferred intervention in the plot, without invocation or a developed devotional portrayal."
+        },
+        {
+          "operation": "add",
+          "tag": "Lakṣmaṇa",
+          "lineId": "line-339",
+          "source": "फटिक सिला बैठे द्वौ भाई। परे सकल कपि चरनन्हि जाई ॥",
+          "reason": "Both brothers receive prostration, and Sītā asks for both their feet to be clasped; this devotional evidence supersedes the earlier military-role rationale."
+        },
+        {
+          "operation": "add",
+          "tag": "Lakṣmaṇa",
+          "lineId": "line-354",
+          "source": "अनुज समेत गहेहु प्रभु चरना। दीन बंधु प्रनतारति हरना ॥",
+          "reason": "Both brothers receive prostration, and Sītā asks for both their feet to be clasped; this devotional evidence supersedes the earlier military-role rationale."
         }
       ],
       "removeTags": [
-        "Guru"
+        "Guru",
+        "Surasā",
+        "Mandodarī",
+        "Sugrīva",
+        "Pārvatī",
+        "Sarasvatī"
       ],
       "performedSourcesSha256": "dae93b6e7128e8eb1abe667ade7cc4d84b73cdfe7dc1460bc228066bb5310c81"
     },
@@ -2892,7 +3079,6 @@
         "Rāma",
         "Sītā",
         "Śakti",
-        "Lakṣmaṇa",
         "Añjanā"
       ],
       "evidence": [
@@ -2925,21 +3111,22 @@
         },
         {
           "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "verse-3c",
-          "source": "लक्ष्मण मूर्छित पड़े सकारे । आनि सजीवन प्राण उबारे ॥",
-          "reason": "Lakṣmaṇa lies unconscious and is revived through Hanumān’s life-restoring herb: a substantial salvific participant."
-        },
-        {
-          "operation": "add",
           "tag": "Añjanā",
           "lineId": "verse-5c",
           "source": "कञ्चन थार कपूर लौ छाई । आरती करत अञ्जना माई ॥",
           "reason": "Añjanā actively performs the offering of lights; she is more than the mother named in Hanumān’s parentage."
+        },
+        {
+          "operation": "remove",
+          "tag": "Lakṣmaṇa",
+          "lineId": "verse-3c",
+          "source": "लक्ष्मण मूर्छित पड़े सकारे । आनि सजीवन प्राण उबारे ॥",
+          "reason": "Lakṣmaṇa is the unconscious beneficiary of Hanumān’s rescue; this performance contains no separate invocation of him."
         }
       ],
       "removeTags": [
-        "Viṣṇu"
+        "Viṣṇu",
+        "Lakṣmaṇa"
       ],
       "performedSourcesSha256": "bb5e3ee96f78d0846a454855c35f85d6b40f88c91c9e2d31ea6040314e4b98f5"
     },
@@ -3011,11 +3198,7 @@
     "sankat-mochan-naam-tiharo": {
       "addTags": [
         "Rāma",
-        "Sītā",
-        "Lakṣmaṇa",
-        "Sugrīva",
-        "Garuḍa",
-        "Suṣeṇa"
+        "Sītā"
       ],
       "evidence": [
         {
@@ -3032,55 +3215,76 @@
           "reason": "The performed lyric names Sītā (including Siyā, Sīya, Jānakī or Vaidehī), directly or in Rama’s consort relationship. Preserve the specific named goddess alongside the Śakti umbrella."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Lakṣmaṇa",
           "lineId": "v5-l1",
           "source": "बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।",
-          "reason": "Lakṣmaṇa is wounded and restored to life by Hanumān’s service; substantive recipient of rescue."
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
         },
         {
-          "operation": "add",
+          "operation": "remove",
+          "tag": "Lakṣmaṇa",
+          "lineId": "v5-l2",
+          "source": "लै गृह बैद्य सुषेन समेत तबै गिरि द्रोण सु बीर उपारो ॥",
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
+        },
+        {
+          "operation": "remove",
           "tag": "Lakṣmaṇa",
           "lineId": "v5-l3",
           "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
-          "reason": "Lakṣmaṇa is wounded and restored to life by Hanumān’s service; substantive recipient of rescue."
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
         },
         {
-          "operation": "add",
-          "tag": "Sugrīva",
-          "lineId": "v2-l1",
-          "source": "बालि की त्रास कपीस बसै गिरि जात महाप्रभु पंथ निहारो ।",
-          "reason": "The monkey king in fear of Vāli is relieved by Hanumān bringing Rāma; specific Sugrīva narrative."
+          "operation": "remove",
+          "tag": "Suṣeṇa",
+          "lineId": "v5-l1",
+          "source": "बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।",
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
         },
         {
-          "operation": "add",
-          "tag": "Sugrīva",
-          "lineId": "v2-l3",
-          "source": "कै द्विज रूप लिवाए महाप्रभु सो तुम दास के सोक निवारो ।",
-          "reason": "The monkey king in fear of Vāli is relieved by Hanumān bringing Rāma; specific Sugrīva narrative."
-        },
-        {
-          "operation": "add",
-          "tag": "Garuḍa",
-          "lineId": "v6-l3",
-          "source": "आनि खगेस तबै हनुमान जु बंधन काटि सुत्रास निवारो ।",
-          "reason": "The king of birds is brought to free Rāma’s army from the serpent bonds; specific Garuḍa rescue role."
-        },
-        {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Suṣeṇa",
           "lineId": "v5-l2",
           "source": "लै गृह बैद्य सुषेन समेत तबै गिरि द्रोण सु बीर उपारो ॥",
-          "reason": "The physician Suṣeṇa is brought to treat Lakṣmaṇa and receives the life-restoring herb; active rescue participant."
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Suṣeṇa",
           "lineId": "v5-l3",
           "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
-          "reason": "The physician Suṣeṇa is brought to treat Lakṣmaṇa and receives the life-restoring herb; active rescue participant."
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sugrīva",
+          "lineId": "v2-l1",
+          "source": "बालि की त्रास कपीस बसै गिरि जात महाप्रभु पंथ निहारो ।",
+          "reason": "Sugrīva is the beneficiary of Hanumān’s help in a brief episode; the prayer remains addressed to Hanumān."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sugrīva",
+          "lineId": "v2-l3",
+          "source": "कै द्विज रूप लिवाए महाप्रभु सो तुम दास के सोक निवारो ।",
+          "reason": "Sugrīva is the beneficiary of Hanumān’s help in a brief episode; the prayer remains addressed to Hanumān."
+        },
+        {
+          "operation": "remove",
+          "tag": "Garuḍa",
+          "lineId": "v6-l3",
+          "source": "आनि खगेस तबै हनुमान जु बंधन काटि सुत्रास निवारो ।",
+          "reason": "Garuḍa is a helper in the rescue episode, not a separate devotional subject."
         }
-      ]
+      ],
+      "removeTags": [
+        "Lakṣmaṇa",
+        "Suṣeṇa",
+        "Sugrīva",
+        "Garuḍa"
+      ],
+      "performedSourcesSha256": "4bd4180709a0b05f32f70d9a3c7fe176ac93e59af9c90c881551ed8f50076adc"
     },
     "maharaj-bhavani-brahmabhuvan-ki-rani": {
       "addTags": [
@@ -4052,18 +4256,6 @@
           "reason": "Explicit mother of all worlds; complete hymn to Lakshmi, preserve Lakṣmī."
         },
         {
-          "tag": "Kṛṣṇa",
-          "lineId": "l058",
-          "source": "नमोऽस्तु नन्दात्मजवल्लभायै",
-          "reason": "The goddess is called the beloved of Nanda’s son, an unambiguous Krishna kinship epithet; Dāmodara and Murāri elsewhere reinforce it."
-        },
-        {
-          "tag": "Viṣṇu",
-          "lineId": "l052",
-          "source": "नमोऽस्तु विष्णोरुरसि स्थितायै",
-          "reason": "The goddess dwells on Vishnu’s chest; explicit inflected Viṣṇu name, reinforced by Nārāyaṇa elsewhere."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "source": "तस्यै नमस्त्रिभुवनैकगुरोस्तरुण्यै",
@@ -4097,6 +4289,62 @@
           "lineId": "l036",
           "source": "शाकम्भरीति शशिशेखरवल्लभेति",
           "reason": "The worshipped Goddess is herself identified as Śiva’s beloved; this identifies the central goddess form, not a separate tag for incidental Śiva."
+        },
+        {
+          "operation": "add",
+          "tag": "Kṛṣṇa",
+          "lineId": "l001",
+          "source": "अङ्गं हरेः पुलकभूषणमाश्रयन्ती",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Kṛṣṇa",
+          "lineId": "l005",
+          "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Kṛṣṇa",
+          "lineId": "l006",
+          "source": "प्रेमत्रपाप्रणिहितानि गतागतानि",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Kṛṣṇa",
+          "lineId": "l015",
+          "source": "कामप्रदा भगवतोऽपि कटाक्षमाला",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Viṣṇu",
+          "lineId": "l001",
+          "source": "अङ्गं हरेः पुलकभूषणमाश्रयन्ती",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Viṣṇu",
+          "lineId": "l005",
+          "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Viṣṇu",
+          "lineId": "l006",
+          "source": "प्रेमत्रपाप्रणिहितानि गतागतानि",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
+        },
+        {
+          "operation": "add",
+          "tag": "Viṣṇu",
+          "lineId": "l015",
+          "source": "कामप्रदा भगवतोऽपि कटाक्षमाला",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities."
         }
       ],
       "removeTags": [
@@ -4641,9 +4889,7 @@
       "addTags": [
         "Śakti",
         "Rādhā",
-        "Viṭṭhala",
-        "Tukārām",
-        "Nāmdev"
+        "Viṭṭhala"
       ],
       "evidence": [
         {
@@ -4665,34 +4911,39 @@
           "reason": "The lyric explicitly says the saints sang Viṭṭhala’s name."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Tukārām",
           "lineId": "tukaram-aur-namdev",
           "source": "तुकाराम और नामदेव ने विट्ठल-विट्ठल गाया",
-          "reason": "Tukārām is narrated chanting Viṭṭhala’s name, a substantive devotional act rather than poet-credit metadata."
+          "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Tukārām",
           "lineId": "oh-vitthal-vitthal-gaya",
           "source": "ओह विट्ठल-विट्ठल गाया",
-          "reason": "Tukārām is narrated chanting Viṭṭhala’s name, a substantive devotional act rather than poet-credit metadata."
+          "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nāmdev",
           "lineId": "tukaram-aur-namdev",
           "source": "तुकाराम और नामदेव ने विट्ठल-विट्ठल गाया",
-          "reason": "Nāmadev is narrated chanting Viṭṭhala’s name, a substantive devotional act rather than a signature."
+          "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nāmdev",
           "lineId": "oh-vitthal-vitthal-gaya",
           "source": "ओह विट्ठल-विट्ठल गाया",
-          "reason": "Nāmadev is narrated chanting Viṭṭhala’s name, a substantive devotional act rather than a signature."
+          "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object."
         }
-      ]
+      ],
+      "removeTags": [
+        "Tukārām",
+        "Nāmdev"
+      ],
+      "performedSourcesSha256": "80c0f702ead6053eaaaf9bc0e9ebef277f68fffa3ae059fb408b1ff5dcec1f92"
     },
     "aarti-kunj-bihari-ki": {
       "addTags": [
@@ -5665,9 +5916,7 @@
       "performedSourcesSha256": "ace0b5051ed0b659ebd4a4a1d33cef639922fc2e9f7aac94249fa5810f648eec"
     },
     "patita-pavan-jai-raam": {
-      "addTags": [
-        "Śabarī"
-      ],
+      "addTags": [],
       "evidence": [
         {
           "operation": "remove",
@@ -5691,24 +5940,25 @@
           "lineId": "shabari-pujita-janaki-jivana"
         },
         {
-          "operation": "add",
-          "tag": "Śabarī",
-          "lineId": "shabari-pujita-janaki-jivana",
-          "source": "शबरी पूजित जानकी जीवन",
-          "reason": "Śabarī is explicitly the worshipper of Rāma, an active devotional role rather than a relative."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "saguna-svarupa-sai-ram",
           "source": "सगुण स्वरूप साईं राम",
           "reason": "The whole song’s devotional addressee is specifically named Śirḍī Sāī. Guru is only the old named-teacher umbrella and must be removed under the revised user policy; preserve the specific Sāī tag."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śabarī",
+          "lineId": "shabari-pujita-janaki-jivana",
+          "source": "शबरी पूजित जानकी जीवन",
+          "reason": "Worshipped by Śabarī is an identifying praise of Rāma, not a developed portrayal or independent invocation of Śabarī."
         }
       ],
       "removeTags": [
         "Sītā",
         "Śakti",
-        "Guru"
+        "Guru",
+        "Śabarī"
       ],
       "performedSourcesSha256": "a7c46b462bfc3d57385daf98498b0545fa9b19702d3dbd8a570f8a45fa7379a8"
     },
@@ -5767,10 +6017,7 @@
         "Śakti",
         "Brahmā",
         "Indra",
-        "Lakṣmaṇa",
-        "Sūrya",
-        "Bhīṣma",
-        "Droṇa"
+        "Lakṣmaṇa"
       ],
       "evidence": [
         {
@@ -5840,55 +6087,6 @@
           "reason": "Lakṣmaṇa is directly invoked with Rāma as a helper and object of healing devotion."
         },
         {
-          "operation": "add",
-          "tag": "Sūrya",
-          "lineId": "line-020",
-          "source": "भानु सो पढ़न हनुमान गए भानु मन अनुमानि सिसुकेलि कियो फेरफार सो",
-          "reason": "The Sun teaches the child Hanumān and responds to his feats; this is an independently narrated divine agent, not a radiance comparison."
-        },
-        {
-          "operation": "add",
-          "tag": "Sūrya",
-          "lineId": "line-021",
-          "source": "पाछिले पगनि गम गगन मगन मन क्रम को न भ्रम कपि बालक बिहार सो",
-          "reason": "The Sun teaches the child Hanumān and responds to his feats; this is an independently narrated divine agent, not a radiance comparison."
-        },
-        {
-          "operation": "add",
-          "tag": "Sūrya",
-          "lineId": "line-132",
-          "source": "तेरो बालि केलि बीर सुनि सहमद धीर भूलत सरीर सुधि सक्र रबि राहु की।",
-          "reason": "The Sun teaches the child Hanumān and responds to his feats; this is an independently narrated divine agent, not a radiance comparison."
-        },
-        {
-          "operation": "add",
-          "tag": "Bhīṣma",
-          "lineId": "line-025",
-          "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
-          "reason": "Droṇa and Bhīṣma actively attest Hanumān’s supreme heroic power; Bhīṣma’s testimony receives an additional complete narrative line."
-        },
-        {
-          "operation": "add",
-          "tag": "Bhīṣma",
-          "lineId": "line-035",
-          "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
-          "reason": "Droṇa and Bhīṣma actively attest Hanumān’s supreme heroic power; Bhīṣma’s testimony receives an additional complete narrative line."
-        },
-        {
-          "operation": "add",
-          "tag": "Droṇa",
-          "lineId": "line-025",
-          "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
-          "reason": "Droṇa and Bhīṣma actively attest Hanumān’s supreme heroic power; Bhīṣma’s testimony receives an additional complete narrative line."
-        },
-        {
-          "operation": "add",
-          "tag": "Droṇa",
-          "lineId": "line-035",
-          "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
-          "reason": "Droṇa and Bhīṣma actively attest Hanumān’s supreme heroic power; Bhīṣma’s testimony receives an additional complete narrative line."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "line-192",
@@ -5901,11 +6099,63 @@
           "lineId": "line-196",
           "source": "कहो हनुमान सो सुजान रामराय सो कृपानिधान संकर सो सावधान सुनिए",
           "reason": "Hanumān/Rāma are the devotional focus and Maheśa is explicitly the teacher. This named deity-teacher relation does not warrant generic Guru under the new policy."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sūrya",
+          "lineId": "line-020",
+          "source": "भानु सो पढ़न हनुमान गए भानु मन अनुमानि सिसुकेलि कियो फेरफार सो",
+          "reason": "Teaching Hanumān and observing his feats are narrative functions; the whole performed text supplies no independent prayer or developed devotional portrayal of Sūrya."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sūrya",
+          "lineId": "line-021",
+          "source": "पाछिले पगनि गम गगन मगन मन क्रम को न भ्रम कपि बालक बिहार सो",
+          "reason": "Teaching Hanumān and observing his feats are narrative functions; the whole performed text supplies no independent prayer or developed devotional portrayal of Sūrya."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sūrya",
+          "lineId": "line-132",
+          "source": "तेरो बालि केलि बीर सुनि सहमद धीर भूलत सरीर सुधि सक्र रबि राहु की।",
+          "reason": "Teaching Hanumān and observing his feats are narrative functions; the whole performed text supplies no independent prayer or developed devotional portrayal of Sūrya."
+        },
+        {
+          "operation": "remove",
+          "tag": "Bhīṣma",
+          "lineId": "line-025",
+          "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
+          "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Bhīṣma",
+          "lineId": "line-035",
+          "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
+          "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Droṇa",
+          "lineId": "line-025",
+          "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
+          "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects."
+        },
+        {
+          "operation": "remove",
+          "tag": "Droṇa",
+          "lineId": "line-035",
+          "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
+          "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects."
         }
       ],
       "removeTags": [
         "Kṛṣṇa",
-        "Guru"
+        "Guru",
+        "Sūrya",
+        "Bhīṣma",
+        "Droṇa"
       ],
       "performedSourcesSha256": "b028420f307675d81247618b290f4ea478fc454e7a60c725763ae432862fa10e"
     },
@@ -6598,8 +6848,7 @@
     },
     "modalondipe-ninage-gananatha": {
       "addTags": [
-        "Viṭṭhala",
-        "Yudhiṣṭhira"
+        "Viṭṭhala"
       ],
       "evidence": [
         {
@@ -6607,20 +6856,6 @@
           "lineId": "l013",
           "source": "ಮಂಗಳಮೂರುತಿ ಗುರು ರಂಗವಿಠ್ಠಲನ ಪಾದ",
           "reason": "Raṅgaviṭṭhala is named in the performed prayer as the Lord whose feet are sought, not only in a credit."
-        },
-        {
-          "operation": "add",
-          "tag": "Yudhiṣṭhira",
-          "lineId": "l010",
-          "source": "ಆದಿಯಲ್ಲಿ ಧರ್ಮರಾಜ ಪೂಜಿಸಿದ ನಿನ್ನ ಪಾದ",
-          "reason": "Dharmarāja is Yudhiṣṭhira in this kingship episode: he worships Gaṇeśa and gains his kingdom, an independent exemplary devotee."
-        },
-        {
-          "operation": "add",
-          "tag": "Yudhiṣṭhira",
-          "lineId": "l011",
-          "source": "ಸಾಧಿಸಿದ ರಾಜ್ಯ ಗಣನಾಥ",
-          "reason": "Dharmarāja is Yudhiṣṭhira in this kingship episode: he worships Gaṇeśa and gains his kingdom, an independent exemplary devotee."
         },
         {
           "operation": "remove",
@@ -6635,10 +6870,25 @@
           "lineId": "l014",
           "source": "ಹಿಂಗದೆ ಪಾಲಿಸೋ ಗಣನಾಥ",
           "reason": "The Gaṇeśa prayer asks for the feet of explicitly named teacher Raṅgaviṭṭhala. Preserve Gaṇeśa/Viṭṭhala and the meaningful devotional target, but not generic Guru."
+        },
+        {
+          "operation": "remove",
+          "tag": "Yudhiṣṭhira",
+          "lineId": "l010",
+          "source": "ಆದಿಯಲ್ಲಿ ಧರ್ಮರಾಜ ಪೂಜಿಸಿದ ನಿನ್ನ ಪಾದ",
+          "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet."
+        },
+        {
+          "operation": "remove",
+          "tag": "Yudhiṣṭhira",
+          "lineId": "l011",
+          "source": "ಸಾಧಿಸಿದ ರಾಜ್ಯ ಗಣನಾಥ",
+          "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet."
         }
       ],
       "removeTags": [
-        "Guru"
+        "Guru",
+        "Yudhiṣṭhira"
       ],
       "performedSourcesSha256": "0c23130ba383bb74618c7b76ce48e500d3e4707602a5d6e8709aae20d205b612"
     },
@@ -6986,9 +7236,7 @@
       "addTags": [
         "Viṭṭhala",
         "Kṛṣṇa",
-        "Viṣṇu",
-        "Dhruva",
-        "Nārada"
+        "Viṣṇu"
       ],
       "evidence": [
         {
@@ -7012,29 +7260,31 @@
           "reason": "Bīṭhulā is the named Viṭṭhala form of Kṛṣṇa/Viṣṇu, addressed as father and Rāma; retain Viṭṭhala plus its evidenced identities without asserting worship of an image."
         },
         {
-          "operation": "add",
-          "tag": "Dhruva",
-          "lineId": "g036",
-          "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ",
-          "reason": "An entire repeated petition names Dhruva and Nārada as devotees established by the Divine, requesting the same enduring place. Meaningful devotional participants, not genealogy."
-        },
-        {
-          "operation": "add",
-          "tag": "Nārada",
-          "lineId": "g036",
-          "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ",
-          "reason": "An entire repeated petition names Dhruva and Nārada as devotees established by the Divine, requesting the same enduring place. Meaningful devotional participants, not genealogy."
-        },
-        {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "g019",
           "source": "ਸਤਿਗੁਰ ਬੁਧਿ ਸਿਖਲਾਈ",
           "reason": "The whole passage centers on the Divine or its realization; the Guru’s instruction/grace is supporting context, not a separate abstract-guru devotional subject. No Guru tag from a passing teacher reference."
+        },
+        {
+          "operation": "remove",
+          "tag": "Dhruva",
+          "lineId": "g036",
+          "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ",
+          "reason": "The singer asks to be established where these exemplary devotees were established. This brief comparison does not make either an independent devotional subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Nārada",
+          "lineId": "g036",
+          "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ",
+          "reason": "The singer asks to be established where these exemplary devotees were established. This brief comparison does not make either an independent devotional subject."
         }
       ],
       "removeTags": [
-        "Guru"
+        "Guru",
+        "Dhruva",
+        "Nārada"
       ],
       "performedSourcesSha256": "de0f2d979f74d86e071b8f593dc161f27735ed7d1b69af52cc6246e06c9e5523"
     },
@@ -7490,15 +7740,12 @@
       "addTags": [
         "Śiva",
         "Sītā",
-        "Pārvatī",
         "Śakti",
         "Brahmā",
         "Lakṣmaṇa",
         "Vibhīṣaṇa",
         "Śuka (Rāvaṇa’s envoy)",
-        "Samudra",
-        "Nala",
-        "Nīla"
+        "Samudra"
       ],
       "evidence": [
         {
@@ -7512,12 +7759,6 @@
           "lineId": "line-095",
           "source": "सीता देइ मिलहु न त आवा कालु तुम्हार",
           "reason": "The performed lyric names Sītā (including Siyā, Sīya, Jānakī or Vaidehī), directly or in Rama’s consort relationship. Preserve the specific named goddess alongside the Śakti umbrella."
-        },
-        {
-          "tag": "Pārvatī",
-          "lineId": "line-001",
-          "source": "जान भुसुंडि संभु गिरिजाऊ॥",
-          "reason": "The performed lyric identifies Pārvatī through her explicit name, Umā/Gaurī/Girijā name, mountain-daughter identity, or Śiva/Gaṇeśa family relationship. Preserve the named goddess alongside Śakti."
         },
         {
           "tag": "Śakti",
@@ -7539,34 +7780,6 @@
           "source": "ब्रह्मा विष्णु महेश",
           "reason": "Add Brahmā: the concluding devotional promise names him with Viṣṇu and Maheśa as dwelling where the text is recited.",
           "lineId": "line-222"
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-090",
-          "source": "सुनि लछिमन सब निकट बोलाए",
-          "reason": "Lakṣmaṇa actively frees the spies and sends the letter; substantive narrative role."
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-091",
-          "source": "दया लागि हँसि तुरत छोड़ाए",
-          "reason": "Lakṣmaṇa actively frees the spies and sends the letter; substantive narrative role."
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-092",
-          "source": "रावन कर दीजहु यह पाती",
-          "reason": "Lakṣmaṇa actively frees the spies and sends the letter; substantive narrative role."
-        },
-        {
-          "operation": "add",
-          "tag": "Lakṣmaṇa",
-          "lineId": "line-093",
-          "source": "लछिमन बचन बाचु कुलघाती",
-          "reason": "Lakṣmaṇa actively frees the spies and sends the letter; substantive narrative role."
         },
         {
           "operation": "add",
@@ -7653,63 +7866,95 @@
           "reason": "The ocean takes brāhmaṇa form, begs forgiveness and gives bridge-building counsel; personified active devotee, not generic water."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nala",
           "lineId": "line-190",
           "source": "नाथ नील नल कपि द्वौ भाई",
-          "reason": "Nala is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nala",
           "lineId": "line-191",
           "source": "लरिकाईं रिषि आसिष पाई",
-          "reason": "Nala is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nala",
           "lineId": "line-192",
           "source": "तिन्ह कें परस किएँ गिरि भारे",
-          "reason": "Nala is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nala",
           "lineId": "line-193",
           "source": "तरिहहिं जलधि प्रताप तुम्हारे",
-          "reason": "Nala is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nīla",
           "lineId": "line-190",
           "source": "नाथ नील नल कपि द्वौ भाई",
-          "reason": "Nīla is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nīla",
           "lineId": "line-191",
           "source": "लरिकाईं रिषि आसिष पाई",
-          "reason": "Nīla is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nīla",
           "lineId": "line-192",
           "source": "तिन्ह कें परस किएँ गिरि भारे",
-          "reason": "Nīla is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Nīla",
           "lineId": "line-193",
           "source": "तरिहहिं जलधि प्रताप तुम्हारे",
-          "reason": "Nīla is explicitly named as the blessed bridge-builder through whose touch mountains float."
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-001",
+          "source": "जान भुसुंडि संभु गिरिजाऊ॥",
+          "reason": "Girijā/Bhavānī is the knower and listener addressed by the narrator, without a separate prayer or developed devotional action. Śakti remains through Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "line-158",
+          "source": "रिषि अगस्ति कीं साप भवानी। राक्षसु भयउ रहा मुनि ग्यानी॥",
+          "reason": "Girijā/Bhavānī is the knower and listener addressed by the narrator, without a separate prayer or developed devotional action. Śakti remains through Sītā."
+        },
+        {
+          "operation": "add",
+          "tag": "Lakṣmaṇa",
+          "lineId": "line-096",
+          "source": "तुरत नाइ लछिमन पद माथा",
+          "reason": "The envoys bow at Lakṣmaṇa’s feet and sing his virtues; this devotional portrayal independently justifies him, beyond military plot actions."
+        },
+        {
+          "operation": "add",
+          "tag": "Lakṣmaṇa",
+          "lineId": "line-097",
+          "source": "चले दूत बरनत गुन गाथा",
+          "reason": "The envoys bow at Lakṣmaṇa’s feet and sing his virtues; this devotional portrayal independently justifies him, beyond military plot actions."
         }
       ],
-      "removeTags": [],
+      "removeTags": [
+        "Nala",
+        "Nīla",
+        "Pārvatī"
+      ],
       "performedSourcesSha256": "1961b30d1011530d74a10e537f6105ba3a52c0eb8f38ee91b4d033a556c9f658"
     },
     "jai-jai-jai-giriraj-kishori": {
@@ -7789,7 +8034,6 @@
       "addTags": [
         "Gaṇeśa",
         "Viṣṇu",
-        "Śiva",
         "Pārvatī",
         "Kālī",
         "Śakti",
@@ -7823,12 +8067,6 @@
           "lineId": "tvam-vaishnavi-shaktiranantavirya",
           "source": "त्वं वैष्णवी शक्तिरनन्तवीर्या विश्वस्य बीजं परमासि माया।\nसम्मोहितं देवि समस्तमेतत्त्वं वै प्रसन्ना भुवि मुक्तिहेतुः॥",
           "reason": "Vaiṣṇavī is explicitly Vishnu’s power in the performed goddess praise; this is a relational reference, not classification from Nārāyaṇī spelling alone."
-        },
-        {
-          "tag": "Śiva",
-          "lineId": "shivadutisvarupena",
-          "source": "शिवदूतीस्वरूपेण हतदैत्यमहाबले।\nघोररूपे महारवे नारायणि नमोऽस्तु ते॥",
-          "reason": "Śivadūtī explicitly means the goddess having Śiva as messenger, naming the god relationally."
         },
         {
           "tag": "Pārvatī",
@@ -7967,9 +8205,18 @@
           "lineId": "shivadutisvarupena",
           "source": "शिवदूतीस्वरूपेण हतदैत्यमहाबले।\nघोररूपे महारवे नारायणि नमोऽस्तु ते॥",
           "reason": "The Goddess is substantively portrayed in the Śivadūtī manifestation with Śiva as her messenger, destroying the demon army."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śiva",
+          "lineId": "shivadutisvarupena",
+          "source": "शिवदूतीस्वरूपेण हतदैत्यमहाबले।\nघोररूपे महारवे नारायणि नमोऽस्तु ते॥",
+          "reason": "Śivadūtī names the Goddess’s form; unpacking the name’s messenger relationship does not establish an independently portrayed Śiva episode. Śivadūtī remains a directly invoked form."
         }
       ],
-      "removeTags": [],
+      "removeTags": [
+        "Śiva"
+      ],
       "performedSourcesSha256": "e1615fc6ff186b773dea3e3515ddefe46067c18b3dcead0dfd10d057d2eb0422"
     },
     "jagannath-jagannath": {
@@ -8029,9 +8276,7 @@
         "Kālī",
         "Lakṣmī",
         "Sarasvatī",
-        "Viṣṇu",
-        "Śakti",
-        "Brahmā"
+        "Śakti"
       ],
       "evidence": [
         {
@@ -8053,12 +8298,6 @@
           "reason": "Mahāsarasvatī is explicitly named in performed meditation."
         },
         {
-          "tag": "Viṣṇu",
-          "lineId": "line_02",
-          "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
-          "reason": "Hari is explicitly asleep while Brahma praises the goddess for Madhu/Kaitabha’s slaying; narrative confirms Vishnu identity."
-        },
-        {
           "tag": "Śakti",
           "lineId": "line_02",
           "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
@@ -8073,15 +8312,24 @@
           "lineId": "line_06"
         },
         {
-          "operation": "add",
-          "tag": "Brahmā",
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "line_02",
           "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
-          "reason": "Lotus-born Brahmā actively praises Mahākālikā for the killing of Madhu and Kaiṭabha; substantive devotional/narrative participation, matching retained Hari in the same episode.",
-          "lineId": "line_02"
+          "reason": "Hari’s sleep supplies temporal background to a brief retrospective reference to Brahmā’s praise of the Goddess; neither figure is independently invoked or developed in this performance."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "line_02",
+          "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
+          "reason": "Brahmā’s earlier praise is recalled in one identifying clause, without a developed worship scene or independent invocation in this performance. Like other brief worship precedents, the clause alone does not make him a devotional subject."
         }
       ],
       "removeTags": [
-        "Pārvatī"
+        "Pārvatī",
+        "Viṣṇu",
+        "Brahmā"
       ],
       "performedSourcesSha256": "b8e0be274b0802a330e1ccdb90fc27ce1ebcb0237bbb5b911cf4398747a5b41a"
     },
@@ -8418,9 +8666,7 @@
       "addTags": [
         "Kṛṣṇa",
         "Viṣṇu",
-        "Rāma",
-        "Yama",
-        "Mārkaṇḍeya"
+        "Rāma"
       ],
       "evidence": [
         {
@@ -8526,32 +8772,41 @@
           "lineId": "l038"
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Yama",
-          "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
-          "reason": "Add Yama: Death is the acting deity dragging away Mārkaṇḍeya when Śiva intervenes; a substantive participant in the rescue narrative, not a general mortality metaphor.",
-          "lineId": "l023"
+          "lineId": "l021",
+          "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ",
+          "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject."
         },
         {
-          "operation": "add",
+          "operation": "remove",
+          "tag": "Yama",
+          "lineId": "l023",
+          "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
+          "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject."
+        },
+        {
+          "operation": "remove",
           "tag": "Mārkaṇḍeya",
           "lineId": "l021",
           "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ",
-          "reason": "The child seized by Death and rescued by Śiva is a central beneficiary of the narrated saving act."
+          "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Mārkaṇḍeya",
           "lineId": "l023",
           "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
-          "reason": "The child seized by Death and rescued by Śiva is a central beneficiary of the narrated saving act."
+          "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject."
         }
       ],
       "removeTags": [
         "Pārvatī",
         "Lakṣmī",
         "Śakti",
-        "Viṭṭhala"
+        "Viṭṭhala",
+        "Yama",
+        "Mārkaṇḍeya"
       ],
       "performedSourcesSha256": "e83c02bb72a434cc217272eb323813de5319ade05a2864791100ab5843cd561c"
     },
@@ -9273,7 +9528,6 @@
         "Kubera",
         "Agni",
         "Kālī",
-        "Sarasvatī",
         "Kāmadeva",
         "Rati",
         "Vasanta",
@@ -9286,12 +9540,6 @@
           "lineId": "l083",
           "source": "गीतविद्याविनोदातितृष्णेन कृष्णेन सम्पूज्यसे",
           "reason": "Explicit inflected Kṛṣṇa name: Krishna worships the goddess out of love for musical knowledge."
-        },
-        {
-          "tag": "Śiva",
-          "lineId": "l014",
-          "source": "जय जननि सुधासमुद्रान्तरुद्यन्मणिद्वीपसंरूढबिल्वाटवीमध्यकल्पद्रुमाकल्पकादम्बकान्तारवासप्रिये कृत्तिवासःप्रिये सर्वलोकप्रिये",
-          "reason": "Kṛttivāsaḥpriyā identifies the goddess as beloved of skin-clad Śiva."
         },
         {
           "tag": "Lakṣmī",
@@ -9388,13 +9636,6 @@
         },
         {
           "operation": "add",
-          "tag": "Sarasvatī",
-          "lineId": "l104",
-          "source": "तस्य गीर्देवता किङ्करी",
-          "reason": "The goddess of speech is substantively portrayed serving the successful worshipper; not only a glossary relationship."
-        },
-        {
-          "operation": "add",
           "tag": "Kāmadeva",
           "lineId": "l078",
           "source": "पञ्चबाणेन रत्या च सम्भाविते",
@@ -9427,35 +9668,34 @@
           "lineId": "l069",
           "source": "तत्र विघ्नेशदुर्गावटुक्षेत्रपालैर्युते",
           "reason": "Kṣetrapāla is an explicitly accompanying attendant alongside Gaṇeśa and Durgā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sarasvatī",
+          "lineId": "l104",
+          "source": "तस्य गीर्देवता किङ्करी",
+          "reason": "The speech goddess serving a successful worshipper is a promised benefit, not an independent invocation or participation in the worship assembly."
+        },
+        {
+          "operation": "add",
+          "tag": "Śiva",
+          "lineId": "l064",
+          "source": "प्रह्वदेवेशलक्ष्मीशभूतेशतोयेशवाणीशकीनाशदैत्येशयक्षेशवाय्वग्निमाणिक्यसङ्घृष्टकोटीरबालातपोद्दामलाक्षारसारुण्यतारुण्यलक्ष्मीगृहीताङ्घ्रिपद्मे",
+          "reason": "Śiva belongs to the bowing divine assembly. This actual devotional action supports his tag independently of spouse-only epithets."
         }
       ],
-      "removeTags": [],
+      "removeTags": [
+        "Sarasvatī"
+      ],
       "performedSourcesSha256": "60992d1e291f053b0a16a2a0b6d6eecf042d7914f5a3815254ac86de4f19f0ac"
     },
     "kolaru-pathigam": {
       "addTags": [
-        "Viṣṇu",
-        "Lakṣmī",
         "Śakti",
         "Pārvatī",
-        "Durgā",
-        "Brahmā",
-        "Navagraha",
-        "Yama"
+        "Navagraha"
       ],
       "evidence": [
-        {
-          "tag": "Viṣṇu",
-          "lineId": "v9-l3",
-          "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
-          "reason": "Māl is the Tamil divine name for Viṣṇu, named alongside lotus-born Brahma and the gods."
-        },
-        {
-          "tag": "Lakṣmī",
-          "lineId": "v3-l3",
-          "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
-          "reason": "Tirumakaḷ, Tamil goddess of fortune, explicitly names Lakshmi alongside the other goddesses."
-        },
         {
           "tag": "Śakti",
           "lineId": "v3-l3",
@@ -9467,19 +9707,6 @@
           "lineId": "v3-l1",
           "source": "உருவளர் பவளமேனி ஒளிநீறணிந்து உமையோடும் வெள்ளை விடைமேல்",
           "reason": "The performed lyric identifies Pārvatī through Bhavānī/Umā, the mountain-daughter epithet, or her explicit relationship as Shiva’s consort/body-half or Skanda’s mother. This names the goddess form rather than deriving it from a credit."
-        },
-        {
-          "tag": "Durgā",
-          "lineId": "v3-l3",
-          "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
-          "reason": "The stag-mounted goddess of victory is the Tamil Durga form in this list of divine beings; iconography and goddess identity together establish the reference."
-        },
-        {
-          "operation": "add",
-          "tag": "Brahmā",
-          "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
-          "reason": "The lotus-seated Brahmā is one of the divine powers made beneficial to devotees in v9-l3–4, exactly alongside the retained Māl/Viṣṇu.",
-          "lineId": "v9-l3"
         },
         {
           "operation": "add",
@@ -9496,21 +9723,83 @@
           "reason": "The complete nine planetary powers are enumerated and described as harmless and good for devotees: a substantive collective protective role."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Yama",
           "lineId": "v4-l3",
           "source": "கொதியுறு காலன் அங்கி நமனோடு தூதர் கொடுநோய்க ளான பலவும்",
-          "reason": "Namaṉ with his messengers is explicitly a threat rendered beneficent by Śiva’s presence, a substantive named divine agent."
+          "reason": "Yama is one danger among fire, messengers and diseases rendered harmless by Śiva, not an independent devotional subject."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Yama",
           "lineId": "v4-l4",
           "source": "அதிகுணம் நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
-          "reason": "Namaṉ with his messengers is explicitly a threat rendered beneficent by Śiva’s presence, a substantive named divine agent."
+          "reason": "Yama is one danger among fire, messengers and diseases rendered harmless by Śiva, not an independent devotional subject."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "v9-l3",
+          "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
+          "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "v9-l4",
+          "source": "அலைகடல் மேரு நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+          "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "v9-l3",
+          "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
+          "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Brahmā",
+          "lineId": "v9-l4",
+          "source": "அலைகடல் மேரு நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+          "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal."
+        },
+        {
+          "operation": "remove",
+          "tag": "Lakṣmī",
+          "lineId": "v3-l3",
+          "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
+          "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form."
+        },
+        {
+          "operation": "remove",
+          "tag": "Lakṣmī",
+          "lineId": "v3-l4",
+          "source": "அருநெதி நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+          "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form."
+        },
+        {
+          "operation": "remove",
+          "tag": "Durgā",
+          "lineId": "v3-l3",
+          "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
+          "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form."
+        },
+        {
+          "operation": "remove",
+          "tag": "Durgā",
+          "lineId": "v3-l4",
+          "source": "அருநெதி நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+          "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form."
         }
       ],
-      "removeTags": [],
+      "removeTags": [
+        "Yama",
+        "Viṣṇu",
+        "Brahmā",
+        "Lakṣmī",
+        "Durgā"
+      ],
       "performedSourcesSha256": "ba6ffe48840f119861aa7183a841ecdc99b649017118c1a00d5f2aeefd015496"
     },
     "jagadamb-jagadamb": {
@@ -9594,12 +9883,6 @@
         "Sūrya"
       ],
       "evidence": [
-        {
-          "tag": "Lakṣmī",
-          "lineId": "l015",
-          "source": "ದೇವ ಪರಾಕು ಅಡಿಗಳ ನೀಡು ಭಕ್ತವತ್ಸಲ ಹೇ ಲಕುಮಿನಲ್ಲ",
-          "reason": "Lakuminalla is the Kannada name/relationship Lakshmi’s beloved; regional morphology hid the reference."
-        },
         {
           "tag": "Śiva",
           "lineId": "l008",
@@ -9688,6 +9971,13 @@
           "lineId": "l013",
           "source": "ಚಿಗಿಚಿಗಿದಾಡಲು ಮುಗುಳುನಗೆಯ ಮಹೋರಗಗಿರಿವಾಸ",
           "reason": "The sky’s jewel (Sun) joins the cosmic company praising and dancing before the Lord."
+        },
+        {
+          "operation": "add",
+          "tag": "Lakṣmī",
+          "lineId": "l017",
+          "source": "ಸಡಗರದಲಿ ರಮೆ ಪೊಡವಿಯೊಡನೆ ಕೂಡಿ",
+          "reason": "The singer asks the Lord to come joyfully with Ramā and Earth. This actual joint devotional invitation supports Lakṣmī beyond consort epithets."
         }
       ],
       "removeTags": [],
@@ -9696,9 +9986,7 @@
     "ahe-nila-saila": {
       "addTags": [
         "Viṣṇu",
-        "Kṛṣṇa",
-        "Draupadī",
-        "Gajendra"
+        "Kṛṣṇa"
       ],
       "evidence": [
         {
@@ -9722,34 +10010,39 @@
           "reason": "Jagannātha is praised through the distinctive enacted Kṛṣṇa episode of protecting Draupadī with inexhaustible garments; this is narrative identity, not glossary expansion."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Draupadī",
           "lineId": "l008",
           "source": "କୁରୁସଭା ତଳେ ଶୁଣି ଦ୍ରୌପଦୀର ଜଣାଣ",
-          "reason": "Draupadī calls out in the Kuru assembly and receives protection; central named beneficiary of the narrated rescue."
+          "reason": "Draupadī’s answered plea is a brief precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Draupadī",
           "lineId": "l009",
           "source": "କୋଟି ବସ୍ତ୍ର ଦେଇ ହେଳେ ଲଜ୍ଜା କଲ ବାରଣ",
-          "reason": "Draupadī calls out in the Kuru assembly and receives protection; central named beneficiary of the narrated rescue."
+          "reason": "Draupadī’s answered plea is a brief precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Gajendra",
           "lineId": "l004",
           "source": "ଗଜରାଜ ଚିନ୍ତା କଲା ଥାଇ ଘୋର ଜଳେଣ",
-          "reason": "The elephant king prays from the waters and is rescued from the crocodile by the discus: the distinctive Gajendra rescue identifies this devotional participant."
+          "reason": "The elephant’s rescue is a brief answered-prayer precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Gajendra",
           "lineId": "l005",
           "source": "ଚକ୍ର ପେଶି ଗ୍ରାହ ନାଶି ଉଦ୍ଧାରିଲ ଆପଣ",
-          "reason": "The elephant king prays from the waters and is rescued from the crocodile by the discus: the distinctive Gajendra rescue identifies this devotional participant."
+          "reason": "The elephant’s rescue is a brief answered-prayer precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus."
         }
-      ]
+      ],
+      "removeTags": [
+        "Draupadī",
+        "Gajendra"
+      ],
+      "performedSourcesSha256": "102a831142525dee8c62fc1bfd5df716a3aa925902734a8487255c2039c84215"
     },
     "ambe-tu-hai-jagdambe-kali": {
       "addTags": [
@@ -11157,56 +11450,60 @@
       ]
     },
     "rama-ho-rama": {
-      "addTags": [
-        "Kaikeyī",
-        "Kauśalyā"
-      ],
+      "addTags": [],
       "evidence": [
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Kaikeyī",
           "lineId": "verse-4-a",
           "source": "रामा हो रामा कैकयी जी डलेली",
-          "reason": "Kaikeyī independently offers gifts in Rāma’s birth celebration; she is an actor, not merely named as mother."
+          "reason": "Gift-giving in Rāma’s birth celebration is a narrative role; Kaikeyī is not independently invoked or devotionally portrayed."
         },
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Kauśalyā",
           "lineId": "verse-4-b",
           "source": "कौशल्या जी डलेली हो रतन पदारथ",
-          "reason": "Kauśalyā independently offers jewels and treasure in the birth celebration."
+          "reason": "Gift-giving in Rāma’s birth celebration is a narrative role; Kauśalyā is not independently invoked or devotionally portrayed."
         }
-      ]
+      ],
+      "removeTags": [
+        "Kaikeyī",
+        "Kauśalyā"
+      ],
+      "performedSourcesSha256": "751b91e08c3faf85dfc26fcdd2de8a8f85a6b960947d6cfd9b3e99936e7c254f"
     },
     "rama-rasa": {
-      "addTags": [
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Dhruva",
+          "lineId": "line-7",
+          "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+          "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals."
+        },
+        {
+          "operation": "remove",
+          "tag": "Prahlāda",
+          "lineId": "line-7",
+          "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+          "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals."
+        },
+        {
+          "operation": "remove",
+          "tag": "Ravidās",
+          "lineId": "line-7",
+          "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+          "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals."
+        }
+      ],
+      "removeTags": [
         "Dhruva",
         "Prahlāda",
         "Ravidās"
       ],
-      "evidence": [
-        {
-          "operation": "add",
-          "tag": "Dhruva",
-          "lineId": "line-7",
-          "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
-          "reason": "Dhruva drinks Rāma’s nectar as an exemplary devotee; independently narrated devotional act."
-        },
-        {
-          "operation": "add",
-          "tag": "Prahlāda",
-          "lineId": "line-7",
-          "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
-          "reason": "Prahlāda independently drinks Rāma’s nectar as an exemplary devotee."
-        },
-        {
-          "operation": "add",
-          "tag": "Ravidās",
-          "lineId": "line-7",
-          "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
-          "reason": "Ravidās repeatedly drinks Rāma’s nectar; substantive devotional portrayal beyond a name-list or signature."
-        }
-      ]
+      "performedSourcesSha256": "a4ac2d3c3bb35e4bd7a7cf56a919f1a9230e219edfa1a5941baa1b4c689b39b0"
     },
     "shiv-ka-naam-japo-sansari": {
       "addTags": [

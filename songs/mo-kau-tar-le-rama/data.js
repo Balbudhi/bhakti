@@ -19,9 +19,7 @@ window.SONG_META = {
     "Rāma",
     "Viṭṭhala",
     "Kṛṣṇa",
-    "Viṣṇu",
-    "Dhruva",
-    "Nārada"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Mo Kau Tari Le Rama",

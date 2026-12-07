@@ -26,7 +26,6 @@ window.SONG_META = {
     "Kubera",
     "Agni",
     "Kālī",
-    "Sarasvatī",
     "Kāmadeva",
     "Rati",
     "Vasanta",

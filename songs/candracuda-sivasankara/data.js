@@ -18,9 +18,7 @@ window.SONG_META = {
     "Śiva",
     "Kṛṣṇa",
     "Viṣṇu",
-    "Rāma",
-    "Yama",
-    "Mārkaṇḍeya"
+    "Rāma"
   ],
   "searchAliases": [
     "Candracuda Shivashangkara",

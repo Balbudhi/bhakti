@@ -1,0 +1,3229 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-06",
+  "scope": "Contextual subject-tag refinement after owner review of excessive categories; not a new translation or listening certification.",
+  "authoringContract": "docs/ADD_A_SONG.md#subject-tags-are-a-separate-review",
+  "supersedes": "Specific decisions for the listed song/tag pairs in data/subject-tag-review-2026-12-06.json. That file remains a historical record.",
+  "policy": "Tags classify devotional choice; plot roles, brief precedents, comparison figures and promised benefits alone do not qualify. Full performed context can independently justify a tag. Frequency and tag-count caps do not decide eligibility.",
+  "coverage": {
+    "candracuda-sivasankara": {
+      "beforeTags": [
+        "Śiva",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Rāma",
+        "Yama",
+        "Mārkaṇḍeya"
+      ],
+      "afterTags": [
+        "Śiva",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Rāma"
+      ],
+      "performedSourcesSha256": "e83c02bb72a434cc217272eb323813de5319ade05a2864791100ab5843cd561c",
+      "beforeReaderSha256": "e718540fa22ccc819dd194081a551ba72c5ea6fdf121dc7236d139cd73f647b6",
+      "decisions": [
+        {
+          "tag": "Yama",
+          "disposition": "remove",
+          "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject.",
+          "evidence": [
+            {
+              "lineId": "l021",
+              "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ",
+              "roman": "bāla mṛkaṇḍana kālanu eḷevāga",
+              "english": "{3:When} {2:Death} {3:was dragging away} {0:the young} {1:Mārkaṇḍeya}…"
+            },
+            {
+              "lineId": "l023",
+              "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
+              "roman": "bāla mṛkaṇḍana kālanu eḷevāga pālisidava nīne",
+              "english": "{3:When} {2:Death} {3:was dragging away} {0:the young} {1:Mārkaṇḍeya}, {5:you alone} {4:protected him}."
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Yama",
+              "disposition": "retain",
+              "reason": "Death actively seizes Mārkaṇḍeya in the rescue episode.",
+              "evidence": [
+                {
+                  "lineId": "l021",
+                  "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ",
+                  "roman": "bāla mṛkaṇḍana kālanu eḷevāga",
+                  "english": "When Death was dragging away the young Mārkaṇḍeya…"
+                },
+                {
+                  "lineId": "l023",
+                  "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
+                  "roman": "bāla mṛkaṇḍana kālanu eḷevāga pālisidava nīne",
+                  "english": "When Death was dragging away the young Mārkaṇḍeya, you alone protected him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Mārkaṇḍeya",
+          "disposition": "remove",
+          "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject.",
+          "evidence": [
+            {
+              "lineId": "l021",
+              "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ",
+              "roman": "bāla mṛkaṇḍana kālanu eḷevāga",
+              "english": "{3:When} {2:Death} {3:was dragging away} {0:the young} {1:Mārkaṇḍeya}…"
+            },
+            {
+              "lineId": "l023",
+              "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
+              "roman": "bāla mṛkaṇḍana kālanu eḷevāga pālisidava nīne",
+              "english": "{3:When} {2:Death} {3:was dragging away} {0:the young} {1:Mārkaṇḍeya}, {5:you alone} {4:protected him}."
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Mārkaṇḍeya",
+              "disposition": "add",
+              "reason": "The child seized by Death and rescued by Śiva is a central beneficiary of the narrated saving act.",
+              "evidence": [
+                {
+                  "lineId": "l021",
+                  "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ",
+                  "roman": "bāla mṛkaṇḍana kālanu eḷevāga",
+                  "english": "When Death was dragging away the young Mārkaṇḍeya…"
+                },
+                {
+                  "lineId": "l023",
+                  "source": "ಬಾಲ ಮೃಕಂಡನ ಕಾಲನು ಎಳೆವಾಗ ಪಾಲಿಸಿದವ ನೀನೆ",
+                  "roman": "bāla mṛkaṇḍana kālanu eḷevāga pālisidava nīne",
+                  "english": "When Death was dragging away the young Mārkaṇḍeya, you alone protected him."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "dd1509671b7dfa3ed8608369777ff5520d46e17bfceab9b094fbcbe35017f316"
+    },
+    "hanuman-bhajan-hariharan": {
+      "beforeTags": [
+        "Hanumān",
+        "Rāma",
+        "Viṣṇu",
+        "Śakti",
+        "Śiva",
+        "Sītā",
+        "Pārvatī",
+        "Brahmā",
+        "Lakṣmaṇa",
+        "Vibhīṣaṇa",
+        "Śuka (Rāvaṇa’s envoy)",
+        "Samudra",
+        "Nala",
+        "Nīla"
+      ],
+      "afterTags": [
+        "Hanumān",
+        "Rāma",
+        "Viṣṇu",
+        "Śakti",
+        "Śiva",
+        "Sītā",
+        "Brahmā",
+        "Lakṣmaṇa",
+        "Vibhīṣaṇa",
+        "Śuka (Rāvaṇa’s envoy)",
+        "Samudra"
+      ],
+      "performedSourcesSha256": "1961b30d1011530d74a10e537f6105ba3a52c0eb8f38ee91b4d033a556c9f658",
+      "beforeReaderSha256": "6bc46d2c599ab6eb2c1a510832afb489c8d271c95e42fa20b5b7522c80fa0a0a",
+      "decisions": [
+        {
+          "tag": "Nala",
+          "disposition": "remove",
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion.",
+          "evidence": [
+            {
+              "lineId": "line-190",
+              "source": "नाथ नील नल कपि द्वौ भाई",
+              "roman": "nātha nīla nala kapi dvau bhāī",
+              "english": "{0:“O Lord, }{4:the two }{3:monkey }{5:brothers, }{1:Nila }{2:and Nala,}"
+            },
+            {
+              "lineId": "line-191",
+              "source": "लरिकाईं रिषि आसिष पाई",
+              "roman": "larikāīṁ riṣi āsiṣa pāī",
+              "english": "{0:in their childhood }{3:received }{1:a sage's }{2:blessing.}"
+            },
+            {
+              "lineId": "line-192",
+              "source": "तिन्ह कें परस किएँ गिरि भारे",
+              "roman": "tinha kēṁ parasa kiēṁ giri bhārē",
+              "english": "{0,1:By their }{2,3:touch, }{5:massive }{4:mountains}"
+            },
+            {
+              "lineId": "line-193",
+              "source": "तरिहहिं जलधि प्रताप तुम्हारे",
+              "roman": "tarihahiṁ jaladhi pratāpa tumhārē",
+              "english": "{0:will float }{1:upon the ocean }{3:through your }{2:majesty.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Nala",
+              "disposition": "add",
+              "reason": "Nala is explicitly named as the blessed bridge-builder through whose touch mountains float.",
+              "evidence": [
+                {
+                  "lineId": "line-190",
+                  "source": "नाथ नील नल कपि द्वौ भाई",
+                  "english": "“O Lord, the two monkey brothers, Nila and Nala,"
+                },
+                {
+                  "lineId": "line-191",
+                  "source": "लरिकाईं रिषि आसिष पाई",
+                  "english": "in their childhood received a sage's blessing."
+                },
+                {
+                  "lineId": "line-192",
+                  "source": "तिन्ह कें परस किएँ गिरि भारे",
+                  "english": "By their touch, massive mountains"
+                },
+                {
+                  "lineId": "line-193",
+                  "source": "तरिहहिं जलधि प्रताप तुम्हारे",
+                  "english": "will float upon the ocean through your majesty."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Nīla",
+          "disposition": "remove",
+          "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion.",
+          "evidence": [
+            {
+              "lineId": "line-190",
+              "source": "नाथ नील नल कपि द्वौ भाई",
+              "roman": "nātha nīla nala kapi dvau bhāī",
+              "english": "{0:“O Lord, }{4:the two }{3:monkey }{5:brothers, }{1:Nila }{2:and Nala,}"
+            },
+            {
+              "lineId": "line-191",
+              "source": "लरिकाईं रिषि आसिष पाई",
+              "roman": "larikāīṁ riṣi āsiṣa pāī",
+              "english": "{0:in their childhood }{3:received }{1:a sage's }{2:blessing.}"
+            },
+            {
+              "lineId": "line-192",
+              "source": "तिन्ह कें परस किएँ गिरि भारे",
+              "roman": "tinha kēṁ parasa kiēṁ giri bhārē",
+              "english": "{0,1:By their }{2,3:touch, }{5:massive }{4:mountains}"
+            },
+            {
+              "lineId": "line-193",
+              "source": "तरिहहिं जलधि प्रताप तुम्हारे",
+              "roman": "tarihahiṁ jaladhi pratāpa tumhārē",
+              "english": "{0:will float }{1:upon the ocean }{3:through your }{2:majesty.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Nīla",
+              "disposition": "add",
+              "reason": "Nīla is explicitly named as the blessed bridge-builder through whose touch mountains float.",
+              "evidence": [
+                {
+                  "lineId": "line-190",
+                  "source": "नाथ नील नल कपि द्वौ भाई",
+                  "english": "“O Lord, the two monkey brothers, Nila and Nala,"
+                },
+                {
+                  "lineId": "line-191",
+                  "source": "लरिकाईं रिषि आसिष पाई",
+                  "english": "in their childhood received a sage's blessing."
+                },
+                {
+                  "lineId": "line-192",
+                  "source": "तिन्ह कें परस किएँ गिरि भारे",
+                  "english": "By their touch, massive mountains"
+                },
+                {
+                  "lineId": "line-193",
+                  "source": "तरिहहिं जलधि प्रताप तुम्हारे",
+                  "english": "will float upon the ocean through your majesty."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Pārvatī",
+          "disposition": "remove",
+          "reason": "Girijā/Bhavānī is the knower and listener addressed by the narrator, without a separate prayer or developed devotional action. Śakti remains through Sītā.",
+          "evidence": [
+            {
+              "lineId": "line-001",
+              "source": "जान भुसुंडि संभु गिरिजाऊ॥",
+              "roman": "jāna bhusuṇḍi sambhu girijāū.",
+              "english": "{1:Bhushundi, }{2:Shambhu, }{3:and Girija }{0:know it.}"
+            },
+            {
+              "lineId": "line-158",
+              "source": "रिषि अगस्ति कीं साप भवानी। राक्षसु भयउ रहा मुनि ग्यानी॥",
+              "roman": "riṣi agasti kīṁ sāpa bhavānī. rākṣasu bhayau rahā muni gyānī.",
+              "english": "{0:By Sage }{1:Agastya’s }{2,3:curse, }{4:O Bhavānī, }{6:he had become }{5:a demon, }{7:though he had been }{9:a wise }{8:sage.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Pārvatī",
+              "disposition": "retain",
+              "reason": "The performed lyric identifies Pārvatī through her explicit name, Umā/Gaurī/Girijā name, mountain-daughter identity, or Śiva/Gaṇeśa family relationship. Preserve the named goddess alongside Śakti.",
+              "evidence": [
+                {
+                  "lineId": "line-001",
+                  "source": "जान भुसुंडि संभु गिरिजाऊ॥",
+                  "english": "Bhushundi, Shambhu, and Girija know it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Lakṣmaṇa",
+          "disposition": "retain",
+          "reason": "The envoys bow at Lakṣmaṇa’s feet and sing his virtues; this devotional portrayal independently justifies him, beyond military plot actions.",
+          "evidence": [
+            {
+              "lineId": "line-096",
+              "source": "तुरत नाइ लछिमन पद माथा",
+              "roman": "turata nāi lachimana pada māthā",
+              "english": "{1:Bowing }{4:their heads }{2:at Lakṣmaṇa’s }{3:feet }{0:at once,}"
+            },
+            {
+              "lineId": "line-097",
+              "source": "चले दूत बरनत गुन गाथा",
+              "roman": "cale dūta baranata guna gāthā",
+              "english": "{1:the messengers }{0:departed, }{2:singing }{4:songs of his }{3:virtues.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmaṇa",
+              "disposition": "add",
+              "reason": "Lakṣmaṇa actively frees the spies and sends the letter; substantive narrative role.",
+              "evidence": [
+                {
+                  "lineId": "line-090",
+                  "source": "सुनि लछिमन सब निकट बोलाए",
+                  "english": "Hearing this, Lakṣmaṇa called them all near;"
+                },
+                {
+                  "lineId": "line-091",
+                  "source": "दया लागि हँसि तुरत छोड़ाए",
+                  "english": "feeling pity and smiling, he had them released at once."
+                },
+                {
+                  "lineId": "line-092",
+                  "source": "रावन कर दीजहु यह पाती",
+                  "english": "“Deliver this letter into Rāvaṇa’s hand:"
+                },
+                {
+                  "lineId": "line-093",
+                  "source": "लछिमन बचन बाचु कुलघाती",
+                  "english": "‘Read Lakṣmaṇa’s words, O destroyer of your clan!’"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "6e73abef5fa16d2d50ec39135fa530a285e709be242539a87dc762aa41673a6b"
+    },
+    "sampurna-sundarakanda": {
+      "beforeTags": [
+        "Hanumān",
+        "Rāma",
+        "Śakti",
+        "Sarasvatī",
+        "Viṣṇu",
+        "Śiva",
+        "Sītā",
+        "Pārvatī",
+        "Brahmā",
+        "Śeṣa",
+        "Vibhīṣaṇa",
+        "Surasā",
+        "Laṅkinī",
+        "Trijaṭā",
+        "Mandodarī",
+        "Sugrīva",
+        "Jāmbavān",
+        "Lakṣmaṇa"
+      ],
+      "afterTags": [
+        "Hanumān",
+        "Rāma",
+        "Śakti",
+        "Viṣṇu",
+        "Śiva",
+        "Sītā",
+        "Brahmā",
+        "Śeṣa",
+        "Vibhīṣaṇa",
+        "Laṅkinī",
+        "Trijaṭā",
+        "Jāmbavān",
+        "Lakṣmaṇa"
+      ],
+      "performedSourcesSha256": "dae93b6e7128e8eb1abe667ade7cc4d84b73cdfe7dc1460bc228066bb5310c81",
+      "beforeReaderSha256": "8e3468a5672eeb9e1779834c6ec69017015a4663a4ef63255b869157605b8f33",
+      "decisions": [
+        {
+          "tag": "Surasā",
+          "disposition": "remove",
+          "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā.",
+          "evidence": [
+            {
+              "lineId": "line-023",
+              "source": "सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता ॥",
+              "roman": "surasā nāma ahinha kai mātā। paṭhainhi āi kahī tehiṃ bātā ॥",
+              "english": "{5:They sent }{4:the mother }{3:of }{2:serpents, }{1:named }{0:Surasā; }{6:coming, }{8:she }{7:spoke }{9:these words:}"
+            },
+            {
+              "lineId": "line-030",
+              "source": "जस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा ॥",
+              "roman": "jasa jasa surasā badanu baṛhāvā। tāsu dūna kapi rūpa dekhāvā ॥",
+              "english": "{0,1:As }{2:Surasā }{4:expanded }{3:her mouth, }{7:the monkey }{9:displayed }{8:a form }{5,6:double that size.}"
+            },
+            {
+              "lineId": "line-033",
+              "source": "मोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा ॥",
+              "roman": "mohi suranha jehi lāgi paṭhāvā। budhi bala maramu tora mai pāvā ॥",
+              "english": "{2,3:“The purpose for which }{1:the gods }{4:sent }{0:me—}{9:I }{10:have discovered }{7:the secret depth }{8:of your }{5:intelligence }{6:and strength.}"
+            },
+            {
+              "lineId": "line-035",
+              "source": "आसिष देह गई सो हरषि चलेउ हनुमान",
+              "roman": "āsiṣa deha gaī so haraṣi caleu hanumāna.",
+              "english": "{1:Giving }{0:her blessing, }{3:she }{2:departed; }{4:rejoicing, }{6:Hanumān }{5:went on.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Surasā",
+              "disposition": "add",
+              "reason": "Surasā tests Hanumān and grants her blessing; complete devotional trial episode.",
+              "evidence": [
+                {
+                  "lineId": "line-023",
+                  "source": "सुरसा नाम अहिन्ह कै माता। पठइन्हि आइ कही तेहिं बाता ॥",
+                  "english": "They sent the mother of serpents, named Surasā; coming, she spoke these words:"
+                },
+                {
+                  "lineId": "line-030",
+                  "source": "जस जस सुरसा बदनु बढ़ावा। तासु दून कपि रूप देखावा ॥",
+                  "english": "As Surasā expanded her mouth, the monkey displayed a form double that size."
+                },
+                {
+                  "lineId": "line-033",
+                  "source": "मोहि सुरन्ह जेहि लागि पठावा। बुधि बल मरमु तोर मै पावा ॥",
+                  "english": "“The purpose for which the gods sent me—I have discovered the secret depth of your intelligence and strength."
+                },
+                {
+                  "lineId": "line-035",
+                  "source": "आसिष देह गई सो हरषि चलेउ हनुमान",
+                  "english": "Giving her blessing, she departed; rejoicing, Hanumān went on."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Mandodarī",
+          "disposition": "remove",
+          "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal.",
+          "evidence": [
+            {
+              "lineId": "line-128",
+              "source": "सुनत बचन पुनि मारन धावा। मयतनयाँ कहि नीति बुझावा ॥",
+              "roman": "sunata bacana puni mārana dhāvā | mayatanayām̐ kahi nīti bujhāvā ||",
+              "english": "{0:Upon hearing }{1:these words, }{4:he rushed forward }{2:again }{3:to kill her, }{5:but the daughter of Maya, }{6:citing }{7:righteous conduct, }{8:reasoned with him.}"
+            },
+            {
+              "lineId": "line-417",
+              "source": "दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी ॥",
+              "roman": "dūtanhi sana suni purajana bānī. mandōdarī adhika akulānī.",
+              "english": "{2:Hearing}{1: from}{0: the spies}{4: the words}{3: of the citizens, }{5:Mandodarī}{6: grew exceedingly}{7: distressed.}"
+            },
+            {
+              "lineId": "line-418",
+              "source": "रहसि जोरि कर पति पग लागी। बोली बचन नीति रस पागी ॥",
+              "roman": "rahasi jōri kara pati paga lāgī. bōlī bacana nīti rasa pāgī.",
+              "english": "{0:In private, }{1:folding}{2: her hands, }{5:she clasped}{3: her husband’s}{4: feet}{6: and spoke}{7: words}{10: steeped in the }{9:essence}{8: of statesmanship:}"
+            },
+            {
+              "lineId": "line-419",
+              "source": "कंत करष हरि सन परिहरहू। मोर कहा अति हित हियँ धरहु ॥",
+              "roman": "kanta karaṣa hari sana pariharahū. mōra kahā ati hita hiyam̐ dharahu.",
+              "english": "{0:‘O husband, }{4:abandon}{1: enmity}{3: with }{2:Hari; }{10:hold}{5: my}{6: counsel}{9: in your heart}{7: as supreme}{8: welfare.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Mandodarī",
+              "disposition": "add",
+              "reason": "Mandodarī restrains Rāvaṇa from killing Sītā and counsels him to cease enmity with Hari.",
+              "evidence": [
+                {
+                  "lineId": "line-128",
+                  "source": "सुनत बचन पुनि मारन धावा। मयतनयाँ कहि नीति बुझावा ॥",
+                  "english": "Upon hearing these words, he rushed forward again to kill her, but the daughter of Maya, citing righteous conduct, reasoned with him."
+                },
+                {
+                  "lineId": "line-417",
+                  "source": "दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी ॥",
+                  "english": "Hearing from the spies the words of the citizens, Mandodarī grew exceedingly distressed."
+                },
+                {
+                  "lineId": "line-418",
+                  "source": "रहसि जोरि कर पति पग लागी। बोली बचन नीति रस पागी ॥",
+                  "english": "In private, folding her hands, she clasped her husband’s feet and spoke words steeped in the essence of statesmanship:"
+                },
+                {
+                  "lineId": "line-419",
+                  "source": "कंत करष हरि सन परिहरहू। मोर कहा अति हित हियँ धरहु ॥",
+                  "english": "‘O husband, abandon enmity with Hari; hold my counsel in your heart as supreme welfare."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Sugrīva",
+          "disposition": "remove",
+          "reason": "Leadership, reunion and strategic counsel supply plot participation rather than an independently developed devotional subject.",
+          "evidence": [
+            {
+              "lineId": "line-331",
+              "source": "सुनि सुग्रीव हरष कपि करि आए प्रभु काज",
+              "roman": "suni sugrīva haraṣa kapi kari ā'e prabhu kāja.",
+              "english": "{0:Hearing this, }{1:Sugrīva }{2:rejoiced: }{3:“The monkeys }{5:have returned, }{4:having accomplished }{6:the master’s }{7:task.”}"
+            },
+            {
+              "lineId": "line-337",
+              "source": "सुनि सुग्रीव बहुरि तेहि मिलेऊ। कपिन्ह सहित रघुपति पहिं चलेऊ।",
+              "roman": "suni sugrīva bahuri tehi mile'ū. kapinha sahita raghupati pahiṁ cale'ū.",
+              "english": "{0:Hearing this, }{1:Sugrīva }{4:embraced }{3:him }{2:again, }{6:and along with }{5:the monkeys, }{9:set out }{7,8:to the presence of the guardian of Raghu’s line.}"
+            },
+            {
+              "lineId": "line-492",
+              "source": "कह सुग्रीव सुनहु रघुराई। आवा मिलन दसानन भाई ॥",
+              "roman": "kaha sugrīva sunahu raghurāī. āvā milana dasānana bhāī ॥",
+              "english": "{1:Sugriva}{0: says,}{2: “Listen,}{3: O King of Raghu’s line!}{6: The Ten-Headed One’s}{7: brother}{4: has come}{5: to meet you.”}"
+            },
+            {
+              "lineId": "line-495",
+              "source": "भेद हमार लेन सठ आवा। राखिअ बाँधि मोहि अस भावा ॥",
+              "roman": "bhēda hamāra lēna saṭha āvā. rākhia bām̐dhi mōhi asa bhāvā ॥",
+              "english": "{3:The rogue}{4: has come}{2: to extract}{1: our}{0: secrets;}{5: let him be kept}{6: bound—}{8:this}{9: seems proper}{7: to me.”}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Sugrīva",
+              "disposition": "add",
+              "reason": "Sugrīva receives Hanumān and gives Rāma counsel concerning Vibhīṣaṇa; substantive narrative role.",
+              "evidence": [
+                {
+                  "lineId": "line-331",
+                  "source": "सुनि सुग्रीव हरष कपि करि आए प्रभु काज",
+                  "english": "Hearing this, Sugrīva rejoiced: “The monkeys have returned, having accomplished the master’s task.”"
+                },
+                {
+                  "lineId": "line-337",
+                  "source": "सुनि सुग्रीव बहुरि तेहि मिलेऊ। कपिन्ह सहित रघुपति पहिं चलेऊ।",
+                  "english": "Hearing this, Sugrīva embraced him again, and along with the monkeys, set out to the presence of the guardian of Raghu’s line."
+                },
+                {
+                  "lineId": "line-492",
+                  "source": "कह सुग्रीव सुनहु रघुराई। आवा मिलन दसानन भाई ॥",
+                  "english": "Sugriva says, “Listen, O King of Raghu’s line! The Ten-Headed One’s brother has come to meet you.”"
+                },
+                {
+                  "lineId": "line-495",
+                  "source": "भेद हमार लेन सठ आवा। राखिअ बाँधि मोहि अस भावा ॥",
+                  "english": "The rogue has come to extract our secrets; let him be kept bound—this seems proper to me.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Pārvatī",
+          "disposition": "remove",
+          "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā.",
+          "evidence": [
+            {
+              "lineId": "line-044",
+              "source": "उमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई ॥",
+              "roman": "umā na kachu kapi kai adhikāī. prabhu pratāpa jo kālahi khāī.",
+              "english": "{0:O Umā,}{1,2: none of this}{5: greatness}{3,4: belongs to the monkey;}{6: it is the Lord’s}{7: majesty,}{8: which}{10: devours}{9: Time itself.}"
+            },
+            {
+              "lineId": "line-239",
+              "source": "जासु नाम जपि सुनहु भवानी। भव बंधन काटहिं नर ग्यानी ॥",
+              "roman": "jāsu nāma japi sunahu bhavānī. bhava baṃdhana kāṭahiṃ nara gyānī.",
+              "english": "{3:Listen, }{4:O Bhavānī: }{2:by chanting }{0:whose }{1:name }{9:wise }{8:mortals }{7:sever }{6:the bonds }{5:of worldly existence—}"
+            },
+            {
+              "lineId": "line-308",
+              "source": "ता कर दूत अनल जेहिं सिरिजा। जरा न सो तेहि कारन गिरिजा ॥",
+              "roman": "tā kara dūta anala jēhiṁ sirijā. jarā na sō tēhi kārana girijā.",
+              "english": "{2:He is the messenger }{1:of }{0:Him }{4:who }{5:created }{3:fire; }{9:for that }{10:reason, }{11:O Girija, }{8:he }{7:did not }{6:burn.}"
+            },
+            {
+              "lineId": "line-385",
+              "source": "सुनि प्रभु परम सरल कपि बानी। एवमस्तु तब कहेउ भवानी ॥",
+              "roman": "suni prabhu parama sarala kapi bānī. evamastu taba kaheu bhavānī.",
+              "english": "{0:Hearing }{4:the monkey’s }{2:supremely }{3:sincere }{5:words, }{1:the Lord }{7:then }{8:said, }{6:“So be it,” }{9:O Bhavānī.}"
+            },
+            {
+              "lineId": "line-386",
+              "source": "उमा राम सुभाउ जेहिं जाना। ताहि भजनु तजि भाव न आना ॥",
+              "roman": "umā rāma subhāu jehiṃ jānā. tāhi bhajanu taji bhāva na ānā.",
+              "english": "{0:O Umā, }{3,5:for one who }{4:knows }{1:Rāma’s }{2:nature, }{9,10:nothing else }{8:appeals }{7:but }{6:His worship.}"
+            },
+            {
+              "lineId": "line-474",
+              "source": "उमा संत कइ इहइ बड़ाई। मंद करत जो करइ भलाई ॥",
+              "roman": "umā santa kai ihai baṛāī. manda karata jō karai bhalāī.",
+              "english": "{0:O Uma, }{3:this very thing }{4:is the greatness }{1,2:of a saint: }{7:he who }{8:does }{9:good }{6:to one who does }{5:harm.}"
+            },
+            {
+              "lineId": "line-480",
+              "source": "साधु अवग्या तुरत भवानी। कर कल्यान अखिल कै हानी ॥",
+              "roman": "sādhu avagyā turata bhavānī. kara kalyāna akhila kai hānī ॥",
+              "english": "{1:Disrespect }{0:toward a saint, }{3:O Bhavani, }{2:immediately }{4:causes }{8:the destruction }{7:of }{6:all }{5:welfare.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Pārvatī",
+              "disposition": "retain",
+              "reason": "The performed lyric identifies Pārvatī through her explicit name, Umā/Gaurī/Girijā name, mountain-daughter identity, or Śiva/Gaṇeśa family relationship. Preserve the named goddess alongside Śakti.",
+              "evidence": [
+                {
+                  "lineId": "line-044",
+                  "source": "उमा न कछु कपि कै अधिकाई। प्रभु प्रताप जो कालहि खाई ॥",
+                  "english": "O Umā, none of this greatness belongs to the monkey; it is the Lord’s majesty, which devours Time itself."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Sarasvatī",
+          "disposition": "remove",
+          "reason": "Śāradā becoming an ally is a single inferred intervention in the plot, without invocation or a developed devotional portrayal.",
+          "evidence": [
+            {
+              "lineId": "line-293",
+              "source": "बचन सुनत कपि मन मुसुकाना। भइ सहाय सारद मैं जाना ॥",
+              "roman": "bacana sunata kapi mana musukānā. bhai sahāya sārada maiṁ jānā ||",
+              "english": "{1:Upon hearing }{0:these words, }{2:the monkey }{4:smiled }{3:in his mind: }{7:“Sharada }{5:has become }{6:an ally, }{8,9:I know.”}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Sarasvatī",
+              "disposition": "retain",
+              "reason": "Śāradā is explicitly recognized as Hanumān’s ally, acting in the narrative.",
+              "evidence": [
+                {
+                  "lineId": "line-293",
+                  "source": "बचन सुनत कपि मन मुसुकाना। भइ सहाय सारद मैं जाना ॥",
+                  "english": "Upon hearing these words, the monkey smiled in his mind: “Sharada has become an ally, I know.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Lakṣmaṇa",
+          "disposition": "retain",
+          "reason": "Both brothers receive prostration, and Sītā asks for both their feet to be clasped; this devotional evidence supersedes the earlier military-role rationale.",
+          "evidence": [
+            {
+              "lineId": "line-339",
+              "source": "फटिक सिला बैठे द्वौ भाई। परे सकल कपि चरनन्हि जाई ॥",
+              "roman": "phaṭika silā baiṭhe dvau bhā'ī. pare sakala kapi carananhi jā'ī.",
+              "english": "{3:Both }{4:brothers }{2:were seated }{0:on a crystal }{1:rock; }{9:going there, }{6:all }{7:the monkeys }{5:fell }{8:at their feet.}"
+            },
+            {
+              "lineId": "line-354",
+              "source": "अनुज समेत गहेहु प्रभु चरना। दीन बंधु प्रनतारति हरना ॥",
+              "roman": "anuja sameta gahehu prabhu caranā. dīna bandhu pranatārati haranā ॥",
+              "english": "{2:‘Clasp }{4:the feet }{3:of the Lord }{1:together with }{0:his younger brother—}{6:the friend }{5:of the humble, }{8:the dispeller }{7:of the distress of the surrendered:}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmaṇa",
+              "disposition": "add",
+              "reason": "Lakṣmaṇa is praised for protecting Rāma’s party and joins Rāma welcoming Vibhīṣaṇa; active companion, beyond a bare brother label.",
+              "evidence": [
+                {
+                  "lineId": "line-506",
+                  "source": "जग महुँ सखा निसाचर जेते। लछिमनु हनइ निमिष महुँ तेते ॥",
+                  "english": "O friend, as many night-roaming demons as there are in the world, Lakṣmaṇa can slay that many within the twinkling of an eye."
+                },
+                {
+                  "lineId": "line-511",
+                  "source": "दूरिहि ते देखे द्वौ भ्राता। नयनानंद दान के दाता ॥",
+                  "english": "From a distance he saw both brothers, the bestowers of the gift of delight to the eyes."
+                },
+                {
+                  "lineId": "line-522",
+                  "source": "अनुज सहित मिलि ढिग बैठारी। बोले बचन भगत भयहारी ॥",
+                  "english": "Meeting him together with his younger brother, he seated him close beside him and spoke words that dispel devotees’ fears."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "eb017eaccddd259445c841d26377ed96ee6ee23aced8b66f1a403bb9ad0f61be"
+    },
+    "hanuman-bahuk": {
+      "beforeTags": [
+        "Hanumān",
+        "Rāma",
+        "Viṣṇu",
+        "Śakti",
+        "Śiva",
+        "Gaṇeśa",
+        "Sītā",
+        "Pārvatī",
+        "Brahmā",
+        "Indra",
+        "Lakṣmaṇa",
+        "Sūrya",
+        "Bhīṣma",
+        "Droṇa"
+      ],
+      "afterTags": [
+        "Hanumān",
+        "Rāma",
+        "Viṣṇu",
+        "Śakti",
+        "Śiva",
+        "Gaṇeśa",
+        "Sītā",
+        "Pārvatī",
+        "Brahmā",
+        "Indra",
+        "Lakṣmaṇa"
+      ],
+      "performedSourcesSha256": "b028420f307675d81247618b290f4ea478fc454e7a60c725763ae432862fa10e",
+      "beforeReaderSha256": "cf24fa7fd719f8ccbaf35810fb1d214c560576b1b583ce2c66872d6a1d16d49d",
+      "decisions": [
+        {
+          "tag": "Sūrya",
+          "disposition": "remove",
+          "reason": "Teaching Hanumān and observing his feats are narrative functions; the whole performed text supplies no independent prayer or developed devotional portrayal of Sūrya.",
+          "evidence": [
+            {
+              "lineId": "line-020",
+              "source": "भानु सो पढ़न हनुमान गए भानु मन अनुमानि सिसुकेलि कियो फेरफार सो",
+              "roman": "bhānu so paṛhana hanumāna gaye bhānu mana anumāni sisukeli kiyo pheraphāra so",
+              "english": "{3:Hanuman }{4:went }{2:to learn }{0,1:from the Sun; }{5:the Sun, }{7:reckoning it }{8:child’s play }{6:in his mind, }{9:made }{11:such an evasive }{10:turn,}"
+            },
+            {
+              "lineId": "line-021",
+              "source": "पाछिले पगनि गम गगन मगन मन क्रम को न भ्रम कपि बालक बिहार सो",
+              "roman": "pāchile pagani gama gagana magana mana krama ko na bhrama kapi bālaka bihāra so",
+              "english": "{1:Stepping }{0:backward }{2:in flight }{3:across the sky }{4:with a delighted }{5:mind, }{8:without }{9:confusion }{6,7:in the sequence of his lessons, }{10,11,13:like a monkey-child }{12:at play,}"
+            },
+            {
+              "lineId": "line-132",
+              "source": "तेरो बालि केलि बीर सुनि सहमद धीर भूलत सरीर सुधि सक्र रबि राहु की।",
+              "roman": "tero bāli keli bīra suni sahamada dhīra bhūlata sarīra sudhi sakra rabi rāhu kī.",
+              "english": "{4:Hearing }{0:of your }{1:childhood }{2:play, }{3:O Hero, }{6:the steadfast }{5:tremble with fear, }{10:and Indra, }{11:the Sun, }{12:and Rahu }{7,9,13:lose consciousness }{8:of their bodies.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Sūrya",
+              "disposition": "add",
+              "reason": "The Sun teaches the child Hanumān and responds to his feats; this is an independently narrated divine agent, not a radiance comparison.",
+              "evidence": [
+                {
+                  "lineId": "line-020",
+                  "source": "भानु सो पढ़न हनुमान गए भानु मन अनुमानि सिसुकेलि कियो फेरफार सो",
+                  "roman": "bhānu so paṛhana hanumāna gaye bhānu mana anumāni sisukeli kiyo pheraphāra so",
+                  "english": "Hanuman went to learn from the Sun; the Sun, reckoning it child’s play in his mind, made such an evasive turn,"
+                },
+                {
+                  "lineId": "line-021",
+                  "source": "पाछिले पगनि गम गगन मगन मन क्रम को न भ्रम कपि बालक बिहार सो",
+                  "roman": "pāchile pagani gama gagana magana mana krama ko na bhrama kapi bālaka bihāra so",
+                  "english": "Stepping backward in flight across the sky with a delighted mind, without confusion in the sequence of his lessons, like a monkey-child at play,"
+                },
+                {
+                  "lineId": "line-132",
+                  "source": "तेरो बालि केलि बीर सुनि सहमद धीर भूलत सरीर सुधि सक्र रबि राहु की।",
+                  "roman": "tero bāli keli bīra suni sahamada dhīra bhūlata sarīra sudhi sakra rabi rāhu kī.",
+                  "english": "Hearing of your childhood play, O Hero, the steadfast tremble with fear, and Indra, the Sun, and Rahu lose consciousness of their bodies."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Bhīṣma",
+          "disposition": "remove",
+          "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects.",
+          "evidence": [
+            {
+              "lineId": "line-025",
+              "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
+              "roman": "kahyo drona bhīṣama samīrasuta mahābīra bīrarasa bārinidhi jāko bala jala bho",
+              "english": "{1:Drona }{2:and Bhishma }{0:declared: }{3:the Son of the Wind }{4:is the supreme hero, }{6:an ocean }{5:of the heroic mood }{7:whose }{8:strength }{10:is }{9:the water,}"
+            },
+            {
+              "lineId": "line-035",
+              "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
+              "roman": "bhīṣama kahata mere anumāna hanumāna sārikho trikāla na triloka mahābala bho",
+              "english": "{0:Bhishma }{1:declares: }{2:in my }{3:estimation, }{6,7:neither in the three times }{8:nor in the three worlds }{10:has there existed }{9:a champion of supreme might }{5:like }{4:Hanuman.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Bhīṣma",
+              "disposition": "add",
+              "reason": "Droṇa and Bhīṣma actively attest Hanumān’s supreme heroic power; Bhīṣma’s testimony receives an additional complete narrative line.",
+              "evidence": [
+                {
+                  "lineId": "line-025",
+                  "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
+                  "roman": "kahyo drona bhīṣama samīrasuta mahābīra bīrarasa bārinidhi jāko bala jala bho",
+                  "english": "Drona and Bhishma declared: the Son of the Wind is the supreme hero, an ocean of the heroic mood whose strength is the water,"
+                },
+                {
+                  "lineId": "line-035",
+                  "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
+                  "roman": "bhīṣama kahata mere anumāna hanumāna sārikho trikāla na triloka mahābala bho",
+                  "english": "Bhishma declares: in my estimation, neither in the three times nor in the three worlds has there existed a champion of supreme might like Hanuman."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Droṇa",
+          "disposition": "remove",
+          "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects.",
+          "evidence": [
+            {
+              "lineId": "line-025",
+              "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
+              "roman": "kahyo drona bhīṣama samīrasuta mahābīra bīrarasa bārinidhi jāko bala jala bho",
+              "english": "{1:Drona }{2:and Bhishma }{0:declared: }{3:the Son of the Wind }{4:is the supreme hero, }{6:an ocean }{5:of the heroic mood }{7:whose }{8:strength }{10:is }{9:the water,}"
+            },
+            {
+              "lineId": "line-035",
+              "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
+              "roman": "bhīṣama kahata mere anumāna hanumāna sārikho trikāla na triloka mahābala bho",
+              "english": "{0:Bhishma }{1:declares: }{2:in my }{3:estimation, }{6,7:neither in the three times }{8:nor in the three worlds }{10:has there existed }{9:a champion of supreme might }{5:like }{4:Hanuman.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Droṇa",
+              "disposition": "add",
+              "reason": "Droṇa and Bhīṣma actively attest Hanumān’s supreme heroic power; Bhīṣma’s testimony receives an additional complete narrative line.",
+              "evidence": [
+                {
+                  "lineId": "line-025",
+                  "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
+                  "roman": "kahyo drona bhīṣama samīrasuta mahābīra bīrarasa bārinidhi jāko bala jala bho",
+                  "english": "Drona and Bhishma declared: the Son of the Wind is the supreme hero, an ocean of the heroic mood whose strength is the water,"
+                },
+                {
+                  "lineId": "line-035",
+                  "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
+                  "roman": "bhīṣama kahata mere anumāna hanumāna sārikho trikāla na triloka mahābala bho",
+                  "english": "Bhishma declares: in my estimation, neither in the three times nor in the three worlds has there existed a champion of supreme might like Hanuman."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "1d4864d896f99b33206a4897f3e326eafbec6ec7590267b6cbce693dec30381b"
+    },
+    "sankat-mochan-naam-tiharo": {
+      "beforeTags": [
+        "Hanumān",
+        "Rāma",
+        "Sītā",
+        "Lakṣmaṇa",
+        "Sugrīva",
+        "Garuḍa",
+        "Suṣeṇa",
+        "Śakti"
+      ],
+      "afterTags": [
+        "Hanumān",
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "4bd4180709a0b05f32f70d9a3c7fe176ac93e59af9c90c881551ed8f50076adc",
+      "beforeReaderSha256": "d67696faf771b6468a71c877b4703479ef7a9c419cff739e29a2acf03284d5a0",
+      "decisions": [
+        {
+          "tag": "Lakṣmaṇa",
+          "disposition": "remove",
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects.",
+          "evidence": [
+            {
+              "lineId": "v5-l1",
+              "source": "बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।",
+              "roman": "bāna lagyo ura lachimana ke taba prāna taje suta rāvana māro |",
+              "english": "{5:When }{8,9:Ravana's son }{10:struck }{3,4:Lakshmana }{2:in the chest }{0,1:with his weapon, }{6:his life-breath }{7:departed.}"
+            },
+            {
+              "lineId": "v5-l2",
+              "source": "लै गृह बैद्य सुषेन समेत तबै गिरि द्रोण सु बीर उपारो ॥",
+              "roman": "lai gṛha baidya suṣena sameta tabai giri droṇa su bīra upāro ||",
+              "english": "{0:You brought }{2:the physician }{3:Suṣeṇa}, {1,4:house and all}; {5:then, }{8,9:mighty hero, }{10:you uprooted }{6:Mount }{7:Droṇa.}"
+            },
+            {
+              "lineId": "v5-l3",
+              "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
+              "roman": "āni sajīvana hātha daī taba lachimana ke tuma prāna ubāro |",
+              "english": "{0:You brought }{1:the life-restoring herb} and {3:placed it }{2:in the physician’s hand}; {4:then }{7:you }{9:saved }{5,6:Lakṣmaṇa’s }{8:life.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmaṇa",
+              "disposition": "add",
+              "reason": "Lakṣmaṇa is wounded and restored to life by Hanumān’s service; substantive recipient of rescue.",
+              "evidence": [
+                {
+                  "lineId": "v5-l1",
+                  "source": "बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।",
+                  "english": "When Ravana's son struck Lakshmana in the chest with his weapon, his life-breath departed."
+                },
+                {
+                  "lineId": "v5-l3",
+                  "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
+                  "english": "You brought the life-restoring herb and placed it in the physician’s hand; then you saved Lakṣmaṇa’s life."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Suṣeṇa",
+          "disposition": "remove",
+          "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects.",
+          "evidence": [
+            {
+              "lineId": "v5-l1",
+              "source": "बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।",
+              "roman": "bāna lagyo ura lachimana ke taba prāna taje suta rāvana māro |",
+              "english": "{5:When }{8,9:Ravana's son }{10:struck }{3,4:Lakshmana }{2:in the chest }{0,1:with his weapon, }{6:his life-breath }{7:departed.}"
+            },
+            {
+              "lineId": "v5-l2",
+              "source": "लै गृह बैद्य सुषेन समेत तबै गिरि द्रोण सु बीर उपारो ॥",
+              "roman": "lai gṛha baidya suṣena sameta tabai giri droṇa su bīra upāro ||",
+              "english": "{0:You brought }{2:the physician }{3:Suṣeṇa}, {1,4:house and all}; {5:then, }{8,9:mighty hero, }{10:you uprooted }{6:Mount }{7:Droṇa.}"
+            },
+            {
+              "lineId": "v5-l3",
+              "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
+              "roman": "āni sajīvana hātha daī taba lachimana ke tuma prāna ubāro |",
+              "english": "{0:You brought }{1:the life-restoring herb} and {3:placed it }{2:in the physician’s hand}; {4:then }{7:you }{9:saved }{5,6:Lakṣmaṇa’s }{8:life.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Suṣeṇa",
+              "disposition": "add",
+              "reason": "The physician Suṣeṇa is brought to treat Lakṣmaṇa and receives the life-restoring herb; active rescue participant.",
+              "evidence": [
+                {
+                  "lineId": "v5-l2",
+                  "source": "लै गृह बैद्य सुषेन समेत तबै गिरि द्रोण सु बीर उपारो ॥",
+                  "english": "You brought the physician Suṣeṇa, house and all; then, mighty hero, you uprooted Mount Droṇa."
+                },
+                {
+                  "lineId": "v5-l3",
+                  "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
+                  "english": "You brought the life-restoring herb and placed it in the physician’s hand; then you saved Lakṣmaṇa’s life."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Sugrīva",
+          "disposition": "remove",
+          "reason": "Sugrīva is the beneficiary of Hanumān’s help in a brief episode; the prayer remains addressed to Hanumān.",
+          "evidence": [
+            {
+              "lineId": "v2-l1",
+              "source": "बालि की त्रास कपीस बसै गिरि जात महाप्रभु पंथ निहारो ।",
+              "roman": "bāli kī trāsa kapīsa basai giri jāta mahāprabhu paṃtha nihāro |",
+              "english": "{2:In fear }{1:of }{0:Vali}, {3:the monkey king }{4:dwelled }{5:on the mountain}, {9:and watched }{8:the path }{7:of the supreme Lord }{6:passing by.}"
+            },
+            {
+              "lineId": "v2-l3",
+              "source": "कै द्विज रूप लिवाए महाप्रभु सो तुम दास के सोक निवारो ।",
+              "roman": "kai dvija rūpa livāe mahāprabhu so tuma dāsa ke soka nivāro |",
+              "english": "{0:Assuming }{2:the guise }{1:of a Brahmin}, {3:you brought }{4:the supreme Lord}; {5:thus }{6:you }{10:dispelled }{9:the sorrow }{8:of }{7:your servant.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Sugrīva",
+              "disposition": "add",
+              "reason": "The monkey king in fear of Vāli is relieved by Hanumān bringing Rāma; specific Sugrīva narrative.",
+              "evidence": [
+                {
+                  "lineId": "v2-l1",
+                  "source": "बालि की त्रास कपीस बसै गिरि जात महाप्रभु पंथ निहारो ।",
+                  "english": "In fear of Vali, the monkey king dwelled on the mountain, and watched the path of the supreme Lord passing by."
+                },
+                {
+                  "lineId": "v2-l3",
+                  "source": "कै द्विज रूप लिवाए महाप्रभु सो तुम दास के सोक निवारो ।",
+                  "english": "Assuming the guise of a Brahmin, you brought the supreme Lord; thus you dispelled the sorrow of your servant."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Garuḍa",
+          "disposition": "remove",
+          "reason": "Garuḍa is a helper in the rescue episode, not a separate devotional subject.",
+          "evidence": [
+            {
+              "lineId": "v6-l3",
+              "source": "आनि खगेस तबै हनुमान जु बंधन काटि सुत्रास निवारो ।",
+              "roman": "āni khagesa tabai hanumāna ju baṃdhana kāṭi sutrāsa nivāro |",
+              "english": "{0:Bringing }{1:the king of birds }{2:thereupon}, {4:O noble }{3:Hanuman}, {6:you severed }{5:the bonds }{8:and dispelled }{7:the dreadful terror.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Garuḍa",
+              "disposition": "add",
+              "reason": "The king of birds is brought to free Rāma’s army from the serpent bonds; specific Garuḍa rescue role.",
+              "evidence": [
+                {
+                  "lineId": "v6-l3",
+                  "source": "आनि खगेस तबै हनुमान जु बंधन काटि सुत्रास निवारो ।",
+                  "english": "Bringing the king of birds thereupon, O noble Hanuman, you severed the bonds and dispelled the dreadful terror."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "f70f62464015d3860b9dbf825b70e9125bcb7dc9031c62e7cdde64d83e61ea58"
+    },
+    "ahe-nila-saila": {
+      "beforeTags": [
+        "Jagannātha",
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Draupadī",
+        "Gajendra"
+      ],
+      "afterTags": [
+        "Jagannātha",
+        "Viṣṇu",
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "102a831142525dee8c62fc1bfd5df716a3aa925902734a8487255c2039c84215",
+      "beforeReaderSha256": "83803998c164f1b07c678e382da85c8ee784ecc847ed982c11841bd2a1715741",
+      "decisions": [
+        {
+          "tag": "Draupadī",
+          "disposition": "remove",
+          "reason": "Draupadī’s answered plea is a brief precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus.",
+          "evidence": [
+            {
+              "lineId": "l008",
+              "source": "କୁରୁସଭା ତଳେ ଶୁଣି ଦ୍ରୌପଦୀର ଜଣାଣ",
+              "roman": "kurusabhā taḷe śuṇi draupadīra jaṇāṇa",
+              "english": "{2:Hearing} {3:Draupadī’s} {4:plea} {1:in} the {0:Kuru assembly},"
+            },
+            {
+              "lineId": "l009",
+              "source": "କୋଟି ବସ୍ତ୍ର ଦେଇ ହେଳେ ଲଜ୍ଜା କଲ ବାରଣ",
+              "roman": "koṭi bastra dei heḷe lajjā kala bāraṇa",
+              "english": "{2:Giving} {0:ten million} {1:garments}, you {5,6:warded off} her {4:humiliation} {3:with ease}."
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Draupadī",
+              "disposition": "add",
+              "reason": "Draupadī calls out in the Kuru assembly and receives protection; central named beneficiary of the narrated rescue.",
+              "evidence": [
+                {
+                  "lineId": "l008",
+                  "source": "କୁରୁସଭା ତଳେ ଶୁଣି ଦ୍ରୌପଦୀର ଜଣାଣ",
+                  "roman": "kurusabhā taḷe śuṇi draupadīra jaṇāṇa"
+                },
+                {
+                  "lineId": "l009",
+                  "source": "କୋଟି ବସ୍ତ୍ର ଦେଇ ହେଳେ ଲଜ୍ଜା କଲ ବାରଣ",
+                  "roman": "koṭi bastra dei heḷe lajjā kala bāraṇa"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Gajendra",
+          "disposition": "remove",
+          "reason": "The elephant’s rescue is a brief answered-prayer precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus.",
+          "evidence": [
+            {
+              "lineId": "l004",
+              "source": "ଗଜରାଜ ଚିନ୍ତା କଲା ଥାଇ ଘୋର ଜଳେଣ",
+              "roman": "gajarāja cintā kalā thāi ghora jaḷeṇa",
+              "english": "{0:The elephant king} {1,2:thought of you}, {3:while} {5:in the} {4:terrible} {5:waters}."
+            },
+            {
+              "lineId": "l005",
+              "source": "ଚକ୍ର ପେଶି ଗ୍ରାହ ନାଶି ଉଦ୍ଧାରିଲ ଆପଣ",
+              "roman": "cakra peśi grāha nāśi uddhārila āpaṇa",
+              "english": "{1:Sending forth} the {0:discus} and {3:destroying} the {2:crocodile}, {5:you} {4:rescued him}."
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Gajendra",
+              "disposition": "add",
+              "reason": "The elephant king prays from the waters and is rescued from the crocodile by the discus: the distinctive Gajendra rescue identifies this devotional participant.",
+              "evidence": [
+                {
+                  "lineId": "l004",
+                  "source": "ଗଜରାଜ ଚିନ୍ତା କଲା ଥାଇ ଘୋର ଜଳେଣ",
+                  "roman": "gajarāja cintā kalā thāi ghora jaḷeṇa"
+                },
+                {
+                  "lineId": "l005",
+                  "source": "ଚକ୍ର ପେଶି ଗ୍ରାହ ନାଶି ଉଦ୍ଧାରିଲ ଆପଣ",
+                  "roman": "cakra peśi grāha nāśi uddhārila āpaṇa"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "9aa0d7fe08ccbe9cd2e1d39c911c4bf711256a775a3b3941fcda208b5adf4e52"
+    },
+    "rama-ho-rama": {
+      "beforeTags": [
+        "Rāma",
+        "Kaikeyī",
+        "Kauśalyā"
+      ],
+      "afterTags": [
+        "Rāma"
+      ],
+      "performedSourcesSha256": "751b91e08c3faf85dfc26fcdd2de8a8f85a6b960947d6cfd9b3e99936e7c254f",
+      "beforeReaderSha256": "9a9e02c6671fb1e19c29227bb20d19ddd4ea1c1860f9e30293364f9ee68faba2",
+      "decisions": [
+        {
+          "tag": "Kaikeyī",
+          "disposition": "remove",
+          "reason": "Gift-giving in Rāma’s birth celebration is a narrative role; Kaikeyī is not independently invoked or devotionally portrayed.",
+          "evidence": [
+            {
+              "lineId": "verse-4-a",
+              "source": "रामा हो रामा कैकयी जी डलेली",
+              "roman": "Rāmā ho Rāmā Kaikayī jī ḍalelī",
+              "english": "{1:O }{0:Rama, }{2:O Rama, }{3,4:Queen Kaikeyi }{5:offers}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Kaikeyī",
+              "disposition": "add",
+              "reason": "Kaikeyī independently offers gifts in Rāma’s birth celebration; she is an actor, not merely named as mother.",
+              "evidence": [
+                {
+                  "lineId": "verse-4-a",
+                  "source": "रामा हो रामा कैकयी जी डलेली",
+                  "roman": "Rāmā ho Rāmā Kaikayī jī ḍalelī"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Kauśalyā",
+          "disposition": "remove",
+          "reason": "Gift-giving in Rāma’s birth celebration is a narrative role; Kauśalyā is not independently invoked or devotionally portrayed.",
+          "evidence": [
+            {
+              "lineId": "verse-4-b",
+              "source": "कौशल्या जी डलेली हो रतन पदारथ",
+              "roman": "Kausalyā jī ḍalelī ho ratana padāratha",
+              "english": "{0,1:Queen Kaushalya }{2:offers, }{3:O, }{4,5:jewels and precious treasures}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Kauśalyā",
+              "disposition": "add",
+              "reason": "Kauśalyā independently offers jewels and treasure in the birth celebration.",
+              "evidence": [
+                {
+                  "lineId": "verse-4-b",
+                  "source": "कौशल्या जी डलेली हो रतन पदारथ",
+                  "roman": "Kausalyā jī ḍalelī ho ratana padāratha"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "9716c3f65619ffc2f2e00aafd5fd67522e3e60fa871d512bf115ab574beddcb3"
+    },
+    "modalondipe-ninage-gananatha": {
+      "beforeTags": [
+        "Gaṇeśa",
+        "Viṣṇu",
+        "Viṭṭhala",
+        "Yudhiṣṭhira"
+      ],
+      "afterTags": [
+        "Gaṇeśa",
+        "Viṣṇu",
+        "Viṭṭhala"
+      ],
+      "performedSourcesSha256": "0c23130ba383bb74618c7b76ce48e500d3e4707602a5d6e8709aae20d205b612",
+      "beforeReaderSha256": "b968dc3470f584e539ddb10676f5afd5a8a2b7128ebd0862bab01e9195823c07",
+      "decisions": [
+        {
+          "tag": "Yudhiṣṭhira",
+          "disposition": "remove",
+          "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet.",
+          "evidence": [
+            {
+              "lineId": "l010",
+              "source": "ಆದಿಯಲ್ಲಿ ಧರ್ಮರಾಜ ಪೂಜಿಸಿದ ನಿನ್ನ ಪಾದ",
+              "roman": "ādiyalli dharmarāja pūjisida ninna pāda",
+              "english": "{0:At the outset}, {1:Dharmarāja} {2:worshipped} {3:your} {4:feet}…"
+            },
+            {
+              "lineId": "l011",
+              "source": "ಸಾಧಿಸಿದ ರಾಜ್ಯ ಗಣನಾಥ",
+              "roman": "sādhisida rājya gaṇanātha",
+              "english": "{0:and gained} {1:the kingdom}, {2:Gaṇanātha}."
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Yudhiṣṭhira",
+              "disposition": "add",
+              "reason": "Dharmarāja is Yudhiṣṭhira in this kingship episode: he worships Gaṇeśa and gains his kingdom, an independent exemplary devotee.",
+              "evidence": [
+                {
+                  "lineId": "l010",
+                  "source": "ಆದಿಯಲ್ಲಿ ಧರ್ಮರಾಜ ಪೂಜಿಸಿದ ನಿನ್ನ ಪಾದ",
+                  "roman": "ādiyalli dharmarāja pūjisida ninna pāda",
+                  "english": "At the outset, Dharmarāja worshipped your feet…"
+                },
+                {
+                  "lineId": "l011",
+                  "source": "ಸಾಧಿಸಿದ ರಾಜ್ಯ ಗಣನಾಥ",
+                  "roman": "sādhisida rājya gaṇanātha",
+                  "english": "and gained the kingdom, Gaṇanātha."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "dc4fc38dab7aa52816873efe948ae3eb0f2ed433f80294aa74a02938648aaa94"
+    },
+    "patita-pavan-jai-raam": {
+      "beforeTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Śabarī"
+      ],
+      "afterTags": [
+        "Śirḍī Sāī",
+        "Rāma"
+      ],
+      "performedSourcesSha256": "a7c46b462bfc3d57385daf98498b0545fa9b19702d3dbd8a570f8a45fa7379a8",
+      "beforeReaderSha256": "0aea297b6f0c8851ccca04ab80e86e54037a2ccd2fd315704f2f3dc74fc4e8d9",
+      "decisions": [
+        {
+          "tag": "Śabarī",
+          "disposition": "remove",
+          "reason": "Worshipped by Śabarī is an identifying praise of Rāma, not a developed portrayal or independent invocation of Śabarī.",
+          "evidence": [
+            {
+              "lineId": "shabari-pujita-janaki-jivana",
+              "source": "शबरी पूजित जानकी जीवन",
+              "roman": "Śabarī pūjita jānakī jīvana",
+              "english": "{1:Worshiped }{0:by Shabari, }{3:life-breath of }{2:Janaki,}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śabarī",
+              "disposition": "add",
+              "reason": "Śabarī is explicitly the worshipper of Rāma, an active devotional role rather than a relative.",
+              "evidence": [
+                {
+                  "lineId": "shabari-pujita-janaki-jivana",
+                  "source": "शबरी पूजित जानकी जीवन",
+                  "english": "Worshiped by Shabari, life-breath of Janaki,"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "5ae00508448a32d01d73d6978b65f6b0ba57dc4779613c149f178871e7ef2857"
+    },
+    "aarti-kijiye-hanuman-lala-ki": {
+      "beforeTags": [
+        "Hanumān",
+        "Rāma",
+        "Sītā",
+        "Śakti",
+        "Lakṣmaṇa",
+        "Añjanā"
+      ],
+      "afterTags": [
+        "Hanumān",
+        "Rāma",
+        "Sītā",
+        "Śakti",
+        "Añjanā"
+      ],
+      "performedSourcesSha256": "bb5e3ee96f78d0846a454855c35f85d6b40f88c91c9e2d31ea6040314e4b98f5",
+      "beforeReaderSha256": "7b514bc8da0a0bc511955789406240eea9db74c55f6b8f7cd053ecb9710ca3ff",
+      "decisions": [
+        {
+          "tag": "Lakṣmaṇa",
+          "disposition": "remove",
+          "reason": "Lakṣmaṇa is the unconscious beneficiary of Hanumān’s rescue; this performance contains no separate invocation of him.",
+          "evidence": [
+            {
+              "lineId": "verse-3c",
+              "source": "लक्ष्मण मूर्छित पड़े सकारे । आनि सजीवन प्राण उबारे ॥",
+              "roman": "lakṣmaṇa mūrchita paṛe sakāre । āni sajīvana prāṇa ubāre ॥",
+              "english": "{0:When Lakshmana }{2:lay }{1:unconscious }{3:at daybreak, }{4:Hanuman brought }{5:the Sanjivani and }{7:saved }{6:his life.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmaṇa",
+              "disposition": "add",
+              "reason": "Lakṣmaṇa lies unconscious and is revived through Hanumān’s life-restoring herb: a substantial salvific participant.",
+              "evidence": [
+                {
+                  "lineId": "verse-3c",
+                  "source": "लक्ष्मण मूर्छित पड़े सकारे । आनि सजीवन प्राण उबारे ॥",
+                  "roman": "lakṣmaṇa mūrchita paṛe sakāre । āni sajīvana prāṇa ubāre ॥",
+                  "english": "When Lakshmana lay unconscious at daybreak, Hanuman brought the Sanjivani and saved his life."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "08d8737319e7d5f63fd6f4c5edfbd3ef2741d9e36c178b57655de7ea00547aaf"
+    },
+    "mo-kau-tar-le-rama": {
+      "beforeTags": [
+        "Gurbāṇī",
+        "Rāma",
+        "Viṭṭhala",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Dhruva",
+        "Nārada"
+      ],
+      "afterTags": [
+        "Gurbāṇī",
+        "Rāma",
+        "Viṭṭhala",
+        "Kṛṣṇa",
+        "Viṣṇu"
+      ],
+      "performedSourcesSha256": "de0f2d979f74d86e071b8f593dc161f27735ed7d1b69af52cc6246e06c9e5523",
+      "beforeReaderSha256": "cd2ae84e975907d4ef55b47872c9e6a85bced683d709f3b539d4b06f44726b0e",
+      "decisions": [
+        {
+          "tag": "Dhruva",
+          "disposition": "remove",
+          "reason": "The singer asks to be established where these exemplary devotees were established. This brief comparison does not make either an independent devotional subject.",
+          "evidence": [
+            {
+              "lineId": "g036",
+              "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ",
+              "roman": "Jahā jahā Dhūa Nārad ṭeke naiku ṭikāvahu mohi Tere nāme avalamb bahut jan udhare Nāme kī nij mat eh",
+              "english": "{0,1:Wherever }you {4:have established }{2:Dhruva }and {3:Nārada,} {6:establish }{7:me }{5:for ever.} With {8:your }{9:name }{10:as their support, }{11:many }{12:people }{13:have crossed over:} {18:this }is {14,15:Nāmadev’s }{16:own }{17:conviction.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Dhruva",
+              "disposition": "add",
+              "reason": "An entire repeated petition names Dhruva and Nārada as devotees established by the Divine, requesting the same enduring place. Meaningful devotional participants, not genealogy.",
+              "evidence": [
+                {
+                  "lineId": "g036",
+                  "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Nārada",
+          "disposition": "remove",
+          "reason": "The singer asks to be established where these exemplary devotees were established. This brief comparison does not make either an independent devotional subject.",
+          "evidence": [
+            {
+              "lineId": "g036",
+              "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ",
+              "roman": "Jahā jahā Dhūa Nārad ṭeke naiku ṭikāvahu mohi Tere nāme avalamb bahut jan udhare Nāme kī nij mat eh",
+              "english": "{0,1:Wherever }you {4:have established }{2:Dhruva }and {3:Nārada,} {6:establish }{7:me }{5:for ever.} With {8:your }{9:name }{10:as their support, }{11:many }{12:people }{13:have crossed over:} {18:this }is {14,15:Nāmadev’s }{16:own }{17:conviction.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Nārada",
+              "disposition": "add",
+              "reason": "An entire repeated petition names Dhruva and Nārada as devotees established by the Divine, requesting the same enduring place. Meaningful devotional participants, not genealogy.",
+              "evidence": [
+                {
+                  "lineId": "g036",
+                  "source": "ਜਹਾ ਜਹਾ ਧੂਅ ਨਾਰਦ ਟੇਕੇ ਨੈਕੁ ਟਿਕਾਵਹੁ ਮੋਹਿ ਤੇਰੇ ਨਾਮੇ ਅਵਲੰਬੁ ਬਹੁਤੁ ਜਨ ਉਧਰੇ ਨਾਮੇ ਕੀ ਨਿਜ ਮਤਿ ਏਹ"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "100fe56067b3f2ac6f26d4768e31349ef6d460bd8927132c4136057a082fe7cf"
+    },
+    "rama-rasa": {
+      "beforeTags": [
+        "Rāma",
+        "Nirguṇa",
+        "Dhruva",
+        "Prahlāda",
+        "Ravidās"
+      ],
+      "afterTags": [
+        "Rāma",
+        "Nirguṇa"
+      ],
+      "performedSourcesSha256": "a4ac2d3c3bb35e4bd7a7cf56a919f1a9230e219edfa1a5941baa1b4c689b39b0",
+      "beforeReaderSha256": "20e83320d699d56759530a9999a88bbf330d8df93b44f09c7c31dbdecdbf1603",
+      "decisions": [
+        {
+          "tag": "Dhruva",
+          "disposition": "remove",
+          "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals.",
+          "evidence": [
+            {
+              "lineId": "line-7",
+              "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+              "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa",
+              "english": "{0:Dhruva }{1:drank, }{2:Prahlāda }{3:drank, }{4:O }{6:revered }{5:ascetic, }{9:and Ravidās }{8:kept on }{7:drinking.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Dhruva",
+              "disposition": "add",
+              "reason": "Dhruva drinks Rāma’s nectar as an exemplary devotee; independently narrated devotional act.",
+              "evidence": [
+                {
+                  "lineId": "line-7",
+                  "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+                  "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Prahlāda",
+          "disposition": "remove",
+          "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals.",
+          "evidence": [
+            {
+              "lineId": "line-7",
+              "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+              "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa",
+              "english": "{0:Dhruva }{1:drank, }{2:Prahlāda }{3:drank, }{4:O }{6:revered }{5:ascetic, }{9:and Ravidās }{8:kept on }{7:drinking.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Prahlāda",
+              "disposition": "add",
+              "reason": "Prahlāda independently drinks Rāma’s nectar as an exemplary devotee.",
+              "evidence": [
+                {
+                  "lineId": "line-7",
+                  "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+                  "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Ravidās",
+          "disposition": "remove",
+          "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals.",
+          "evidence": [
+            {
+              "lineId": "line-7",
+              "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+              "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa",
+              "english": "{0:Dhruva }{1:drank, }{2:Prahlāda }{3:drank, }{4:O }{6:revered }{5:ascetic, }{9:and Ravidās }{8:kept on }{7:drinking.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Ravidās",
+              "disposition": "add",
+              "reason": "Ravidās repeatedly drinks Rāma’s nectar; substantive devotional portrayal beyond a name-list or signature.",
+              "evidence": [
+                {
+                  "lineId": "line-7",
+                  "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
+                  "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "3dc9ce4ea3163a4e7b4a6f612a8e6953bc18f687a79743118681a669a7f06a2d"
+    },
+    "shree-radhey-govinda": {
+      "beforeTags": [
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Gaṇeśa",
+        "Śakti",
+        "Rādhā",
+        "Viṭṭhala",
+        "Tukārām",
+        "Nāmdev"
+      ],
+      "afterTags": [
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Gaṇeśa",
+        "Śakti",
+        "Rādhā",
+        "Viṭṭhala"
+      ],
+      "performedSourcesSha256": "80c0f702ead6053eaaaf9bc0e9ebef277f68fffa3ae059fb408b1ff5dcec1f92",
+      "beforeReaderSha256": "0c3b5a77f7d43d40f2cd1cc118a10c0170715ae13f5b60405588153e078c5edb",
+      "decisions": [
+        {
+          "tag": "Tukārām",
+          "disposition": "remove",
+          "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object.",
+          "evidence": [
+            {
+              "lineId": "tukaram-aur-namdev",
+              "source": "तुकाराम और नामदेव ने विट्ठल-विट्ठल गाया",
+              "roman": "Tukārāma aura Nāmadēva nē Viṭṭhala-Viṭṭhala gāyā",
+              "english": "{0:Tukaram }{1:and }{2,3:Namdev }{5:sang }{4:Vitthal-Vitthal,}"
+            },
+            {
+              "lineId": "oh-vitthal-vitthal-gaya",
+              "source": "ओह विट्ठल-विट्ठल गाया",
+              "roman": "Ōha Viṭṭhala-Viṭṭhala gāyā",
+              "english": "{0:Oh, }{2:they sang }{1:Vitthal-Vitthal!}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Tukārām",
+              "disposition": "add",
+              "reason": "Tukārām is narrated chanting Viṭṭhala’s name, a substantive devotional act rather than poet-credit metadata.",
+              "evidence": [
+                {
+                  "lineId": "tukaram-aur-namdev",
+                  "source": "तुकाराम और नामदेव ने विट्ठल-विट्ठल गाया",
+                  "roman": "Tukārāma aura Nāmadēva nē Viṭṭhala-Viṭṭhala gāyā"
+                },
+                {
+                  "lineId": "oh-vitthal-vitthal-gaya",
+                  "source": "ओह विट्ठल-विट्ठल गाया",
+                  "roman": "Ōha Viṭṭhala-Viṭṭhala gāyā"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Nāmdev",
+          "disposition": "remove",
+          "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object.",
+          "evidence": [
+            {
+              "lineId": "tukaram-aur-namdev",
+              "source": "तुकाराम और नामदेव ने विट्ठल-विट्ठल गाया",
+              "roman": "Tukārāma aura Nāmadēva nē Viṭṭhala-Viṭṭhala gāyā",
+              "english": "{0:Tukaram }{1:and }{2,3:Namdev }{5:sang }{4:Vitthal-Vitthal,}"
+            },
+            {
+              "lineId": "oh-vitthal-vitthal-gaya",
+              "source": "ओह विट्ठल-विट्ठल गाया",
+              "roman": "Ōha Viṭṭhala-Viṭṭhala gāyā",
+              "english": "{0:Oh, }{2:they sang }{1:Vitthal-Vitthal!}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Nāmdev",
+              "disposition": "add",
+              "reason": "Nāmadev is narrated chanting Viṭṭhala’s name, a substantive devotional act rather than a signature.",
+              "evidence": [
+                {
+                  "lineId": "tukaram-aur-namdev",
+                  "source": "तुकाराम और नामदेव ने विट्ठल-विट्ठल गाया",
+                  "roman": "Tukārāma aura Nāmadēva nē Viṭṭhala-Viṭṭhala gāyā"
+                },
+                {
+                  "lineId": "oh-vitthal-vitthal-gaya",
+                  "source": "ओह विट्ठल-विट्ठल गाया",
+                  "roman": "Ōha Viṭṭhala-Viṭṭhala gāyā"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "c3b5e717563146520c79b792c365e4abb651d67ce70500dcb6d958c180fb2b82"
+    },
+    "kakad-aarti": {
+      "beforeTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Jagannātha",
+        "Lakṣmī",
+        "Viṭṭhala",
+        "Śakti",
+        "Dattātreya",
+        "Kubera",
+        "Śeṣa",
+        "Puṇḍalīka",
+        "Allāh"
+      ],
+      "afterTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Jagannātha",
+        "Viṭṭhala",
+        "Dattātreya",
+        "Kubera",
+        "Śeṣa",
+        "Allāh"
+      ],
+      "performedSourcesSha256": "afd09bf1201e1e4469457da3316ac11ca726f1ac9e1d1a26543d98987fd33c0d",
+      "beforeReaderSha256": "2f611b8123ab44dda483c052d4561197a484272dd87ab9b471cff47b35e221ee",
+      "decisions": [
+        {
+          "tag": "Lakṣmī",
+          "disposition": "remove",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed.",
+          "evidence": [
+            {
+              "lineId": "line-185",
+              "source": "अक्षय उनके घर में लक्ष्मी वास करे",
+              "roman": "akṣaya unake ghara meṁ lakṣmī vāsa kare",
+              "english": "{4:Lakṣmī}{5,6: dwells}{0: forever}{3: in }{1:their }{2:home,}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmī",
+              "disposition": "retain",
+              "reason": "Lakṣmī independently dwells in devotees’ homes as the fruit of meditation, beyond consort identification.",
+              "evidence": [
+                {
+                  "lineId": "line-185",
+                  "source": "अक्षय उनके घर में लक्ष्मी वास करे",
+                  "roman": "akṣaya unake ghara meṁ lakṣmī vāsa kare",
+                  "english": "Lakṣmī dwells forever in their home,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Śakti",
+          "disposition": "remove",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed.",
+          "evidence": [
+            {
+              "lineId": "line-185",
+              "source": "अक्षय उनके घर में लक्ष्मी वास करे",
+              "roman": "akṣaya unake ghara meṁ lakṣmī vāsa kare",
+              "english": "{4:Lakṣmī}{5,6: dwells}{0: forever}{3: in }{1:their }{2:home,}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śakti",
+              "disposition": "retain",
+              "reason": "Lakṣmī independently dwells in devotees’ homes as the fruit of meditation, beyond consort identification.",
+              "evidence": [
+                {
+                  "lineId": "line-185",
+                  "source": "अक्षय उनके घर में लक्ष्मी वास करे",
+                  "roman": "akṣaya unake ghara meṁ lakṣmī vāsa kare",
+                  "english": "Lakṣmī dwells forever in their home,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Puṇḍalīka",
+          "disposition": "remove",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka.",
+          "evidence": [
+            {
+              "lineId": "line-119",
+              "source": "शुद्ध भक्ति चंद्रभागा भाव पुंडलीक जागा",
+              "roman": "śuddha bhakti candrabhāgā bhāva puṇḍalīka jāgā",
+              "english": "{0:Pure }{1:devotion }{2:is the Chandrabhaga; }{3:devotional love }{5:has awakened }{4:as Pundalik.}"
+            },
+            {
+              "lineId": "line-120",
+              "source": "पुंडलीक जागा भाव पुंडलीक जागा",
+              "roman": "puṇḍalīka jāgā bhāva puṇḍalīka jāgā",
+              "english": "{0:Pundalik}{1: awoke; }{2:the devotional sentiment}{3: of Pundalik}{4: awoke.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Puṇḍalīka",
+              "disposition": "add",
+              "reason": "Puṇḍalīka is the awakened devotee exemplifying living faith in the sustained Paṇḍharpur worship passage; meaningful devotional participant.",
+              "evidence": [
+                {
+                  "lineId": "line-119",
+                  "source": "शुद्ध भक्ति चंद्रभागा भाव पुंडलीक जागा",
+                  "roman": "śuddha bhakti candrabhāgā bhāva puṇḍalīka jāgā",
+                  "english": "Pure devotion is the Chandrabhaga; devotional love has awakened as Pundalik."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "17159b2696dfd336262808b1e32e4e04a0137f0026a0276b781ba3a88068d362"
+    },
+    "madhyahna-aarti": {
+      "beforeTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Lakṣmī",
+        "Viṭṭhala",
+        "Śakti",
+        "Dattātreya",
+        "Kubera",
+        "Śeṣa",
+        "Puṇḍalīka"
+      ],
+      "afterTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Viṭṭhala",
+        "Dattātreya",
+        "Kubera",
+        "Śeṣa"
+      ],
+      "performedSourcesSha256": "ae5ab7a148511917894f832142c115cfcf06b869d8945c9555bd80214307148f",
+      "beforeReaderSha256": "147e3fd3f13acf69d1d975965e12deec3cebbe12ac67359db775146fdb4ae54f",
+      "decisions": [
+        {
+          "tag": "Lakṣmī",
+          "disposition": "remove",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed.",
+          "evidence": [
+            {
+              "lineId": "line-132",
+              "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+              "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+              "english": "{3:Lakshmi }{4,5:dwells }{0:perpetually }{1:in their }{2:home;}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmī",
+              "disposition": "retain",
+              "reason": "Lakṣmī independently dwells in devotees’ homes as the fruit of meditation, beyond consort identification.",
+              "evidence": [
+                {
+                  "lineId": "line-132",
+                  "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+                  "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+                  "english": "Lakshmi dwells perpetually in their home;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Śakti",
+          "disposition": "remove",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed.",
+          "evidence": [
+            {
+              "lineId": "line-132",
+              "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+              "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+              "english": "{3:Lakshmi }{4,5:dwells }{0:perpetually }{1:in their }{2:home;}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śakti",
+              "disposition": "retain",
+              "reason": "Lakṣmī independently dwells in devotees’ homes as the fruit of meditation, beyond consort identification.",
+              "evidence": [
+                {
+                  "lineId": "line-132",
+                  "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+                  "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+                  "english": "Lakshmi dwells perpetually in their home;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Puṇḍalīka",
+          "disposition": "remove",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka.",
+          "evidence": [
+            {
+              "lineId": "line-050",
+              "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
+              "roman": "śuddha bhaktī candrabhāgā bhāva puṇḍalīka jāgā",
+              "english": "{0:Pure }{1:devotion }{2:is the Chandrabhaga, }{3:faith }{5:is the wakeful }{4:Pundalik.}"
+            },
+            {
+              "lineId": "line-051",
+              "source": "पुंडलीक जागा भाव पुंडलीक जागा",
+              "roman": "puṇḍalīka jāgā bhāva puṇḍalīka jāgā",
+              "english": "{0:Pundalik }{1:is awake, }{2:faith }{4:is the wakeful }{3:Pundalik.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Puṇḍalīka",
+              "disposition": "add",
+              "reason": "Puṇḍalīka is the awakened devotee exemplifying living faith in the sustained Paṇḍharpur worship passage; meaningful devotional participant.",
+              "evidence": [
+                {
+                  "lineId": "line-050",
+                  "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
+                  "roman": "śuddha bhaktī candrabhāgā bhāva puṇḍalīka jāgā",
+                  "english": "Pure devotion is the Chandrabhaga, faith is the wakeful Pundalik."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "01f46d4ac50f6095576f217571b05c7059fc6ac0490c354b2b439904fa41e861"
+    },
+    "dhoop-aarti": {
+      "beforeTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Śakti",
+        "Lakṣmī",
+        "Viṭṭhala",
+        "Dattātreya",
+        "Kubera",
+        "Śeṣa",
+        "Puṇḍalīka"
+      ],
+      "afterTags": [
+        "Śirḍī Sāī",
+        "Rāma",
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Viṭṭhala",
+        "Dattātreya",
+        "Kubera",
+        "Śeṣa"
+      ],
+      "performedSourcesSha256": "652987ad1b5a9aa6135d9fe7703196f15f0c148c6a74914adb79916aa2cb01ca",
+      "beforeReaderSha256": "bd9a4b98ebd6cb605326d6c28492bb1ad8e30c9bb8c46a8fb490c062b7692dd3",
+      "decisions": [
+        {
+          "tag": "Lakṣmī",
+          "disposition": "remove",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed.",
+          "evidence": [
+            {
+              "lineId": "line-082",
+              "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+              "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+              "english": "{3:Lakṣmī }{4,5:dwells }{0:forever }{1:in their }{2:home.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmī",
+              "disposition": "retain",
+              "reason": "Lakṣmī independently dwells in devotees’ homes as the fruit of meditation, beyond consort identification.",
+              "evidence": [
+                {
+                  "lineId": "line-082",
+                  "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+                  "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+                  "english": "Lakṣmī dwells forever in their home."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Śakti",
+          "disposition": "remove",
+          "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed.",
+          "evidence": [
+            {
+              "lineId": "line-082",
+              "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+              "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+              "english": "{3:Lakṣmī }{4,5:dwells }{0:forever }{1:in their }{2:home.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śakti",
+              "disposition": "retain",
+              "reason": "Lakṣmī independently dwells in devotees’ homes as the fruit of meditation, beyond consort identification.",
+              "evidence": [
+                {
+                  "lineId": "line-082",
+                  "source": "अक्षय त्यांचे सदनी लक्ष्मी वास करी",
+                  "roman": "akṣaya tyāñce sadanī lakṣmī vāsa karī",
+                  "english": "Lakṣmī dwells forever in their home."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Puṇḍalīka",
+          "disposition": "remove",
+          "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka.",
+          "evidence": [
+            {
+              "lineId": "line-027",
+              "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
+              "roman": "Śuddha bhaktī Candrabhāgā bhāva Puṇḍalīka jāgā",
+              "english": "{0:Pure }{1:devotion }{2:is the Candrabhāgā; }{3:inner faith }{4:is Puṇḍalīka }{5:awake.}"
+            },
+            {
+              "lineId": "line-028",
+              "source": "पुंडलीक जागा भाव पुंडलीक जागा",
+              "roman": "Puṇḍalīka jāgā bhāva Puṇḍalīka jāgā",
+              "english": "{0:Puṇḍalīka }{1:is awake; }{2:inner faith }{3:is Puṇḍalīka }{4:awake.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Puṇḍalīka",
+              "disposition": "add",
+              "reason": "Puṇḍalīka is the awakened devotee exemplifying living faith in the sustained Paṇḍharpur worship passage; meaningful devotional participant.",
+              "evidence": [
+                {
+                  "lineId": "line-027",
+                  "source": "शुद्ध भक्ती चंद्रभागा भाव पुंडलीक जागा",
+                  "roman": "Śuddha bhaktī Candrabhāgā bhāva Puṇḍalīka jāgā",
+                  "english": "Pure devotion is the Candrabhāgā; inner faith is Puṇḍalīka awake."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "7c85d6ee7c1a21e1b2c938593a55c32f47c29f1dd85ed3bca65b1ead46add070"
+    },
+    "narayani-stuti": {
+      "beforeTags": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Durgā",
+        "Lakṣmī",
+        "Sarasvatī",
+        "Gaṇeśa",
+        "Viṣṇu",
+        "Śiva",
+        "Pārvatī",
+        "Kālī",
+        "Indra",
+        "Nṛsiṃha",
+        "Agni",
+        "Brahmāṇī",
+        "Māheśvarī",
+        "Kaumārī",
+        "Vaiṣṇavī",
+        "Vārāhī",
+        "Aindrī",
+        "Cāmuṇḍā",
+        "Kātyāyanī",
+        "Raktadantikā",
+        "Śatākṣī",
+        "Śākambharī",
+        "Bhīmā Devī",
+        "Bhrāmarī",
+        "Śivadūtī"
+      ],
+      "afterTags": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Durgā",
+        "Lakṣmī",
+        "Sarasvatī",
+        "Gaṇeśa",
+        "Viṣṇu",
+        "Pārvatī",
+        "Kālī",
+        "Indra",
+        "Nṛsiṃha",
+        "Agni",
+        "Brahmāṇī",
+        "Māheśvarī",
+        "Kaumārī",
+        "Vaiṣṇavī",
+        "Vārāhī",
+        "Aindrī",
+        "Cāmuṇḍā",
+        "Kātyāyanī",
+        "Raktadantikā",
+        "Śatākṣī",
+        "Śākambharī",
+        "Bhīmā Devī",
+        "Bhrāmarī",
+        "Śivadūtī"
+      ],
+      "performedSourcesSha256": "e1615fc6ff186b773dea3e3515ddefe46067c18b3dcead0dfd10d057d2eb0422",
+      "beforeReaderSha256": "f37335a6b3884786f80c509e22c075cbeef8fcb05c15e6df0c880e2ab6672534",
+      "decisions": [
+        {
+          "tag": "Śiva",
+          "disposition": "remove",
+          "reason": "Śivadūtī names the Goddess’s form; unpacking the name’s messenger relationship does not establish an independently portrayed Śiva episode. Śivadūtī remains a directly invoked form.",
+          "evidence": [
+            {
+              "lineId": "shivadutisvarupena",
+              "source": "शिवदूतीस्वरूपेण हतदैत्यमहाबले।\nघोररूपे महारवे नारायणि नमोऽस्तु ते॥",
+              "roman": "śivadūtīsvarūpeṇa hatadaityamahābale |\nghorarūpe mahārave nārāyaṇi namo'stu te ||",
+              "english": "{2:As} {0,1:Śivadūtī,} {0:with Śiva} {1:as your messenger,}{3: you destroyed} {5:the mighty} {4:demon} {6:army,}{7: terrible} {8:in form}{10: and roaring} {9:aloud.}{11: Nārāyaṇī,}{12: homage}{13: to you.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śiva",
+              "disposition": "retain",
+              "reason": "Śivadūtī makes Śiva her messenger in the destruction of the demon army; this is a service/narrative relationship beyond mere spouse identification.",
+              "evidence": [
+                {
+                  "lineId": "shivadutisvarupena",
+                  "source": "शिवदूतीस्वरूपेण हतदैत्यमहाबले।\nघोररूपे महारवे नारायणि नमोऽस्तु ते॥",
+                  "roman": "śivadūtīsvarūpeṇa hatadaityamahābale |\nghorarūpe mahārave nārāyaṇi namo'stu te ||",
+                  "english": "As Śivadūtī, with Śiva as your messenger, you destroyed the mighty demon army, terrible in form and roaring aloud. Nārāyaṇī, homage to you."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "5898e1a718204ffd6061c9279de1cb3452b1635a37ebae462befee469f4e0bce"
+    },
+    "shyamala-dandakam": {
+      "beforeTags": [
+        "Śyāmalā",
+        "Śakti",
+        "Kṛṣṇa",
+        "Śiva",
+        "Lakṣmī",
+        "Viṣṇu",
+        "Pārvatī",
+        "Durgā",
+        "Gaṇeśa",
+        "Brahmā",
+        "Indra",
+        "Vāyu",
+        "Yama",
+        "Varuṇa",
+        "Kubera",
+        "Agni",
+        "Kālī",
+        "Sarasvatī",
+        "Kāmadeva",
+        "Rati",
+        "Vasanta",
+        "Bhairava",
+        "Kṣetrapāla"
+      ],
+      "afterTags": [
+        "Śyāmalā",
+        "Śakti",
+        "Kṛṣṇa",
+        "Śiva",
+        "Lakṣmī",
+        "Viṣṇu",
+        "Pārvatī",
+        "Durgā",
+        "Gaṇeśa",
+        "Brahmā",
+        "Indra",
+        "Vāyu",
+        "Yama",
+        "Varuṇa",
+        "Kubera",
+        "Agni",
+        "Kālī",
+        "Kāmadeva",
+        "Rati",
+        "Vasanta",
+        "Bhairava",
+        "Kṣetrapāla"
+      ],
+      "performedSourcesSha256": "60992d1e291f053b0a16a2a0b6d6eecf042d7914f5a3815254ac86de4f19f0ac",
+      "beforeReaderSha256": "6003a2b000b94aec1352046cb4a8db2890fbc372fe5bcd44a7ffb34c30f8f262",
+      "decisions": [
+        {
+          "tag": "Sarasvatī",
+          "disposition": "remove",
+          "reason": "The speech goddess serving a successful worshipper is a promised benefit, not an independent invocation or participation in the worship assembly.",
+          "evidence": [
+            {
+              "lineId": "l104",
+              "source": "तस्य गीर्देवता किङ्करी",
+              "roman": "tasya gīrdevatā kiṅkarī",
+              "english": "{1:The goddess of speech} is {0:for that person} {2:a maidservant},"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Sarasvatī",
+              "disposition": "add",
+              "reason": "The goddess of speech is substantively portrayed serving the successful worshipper; not only a glossary relationship.",
+              "evidence": [
+                {
+                  "lineId": "l104",
+                  "source": "तस्य गीर्देवता किङ्करी",
+                  "english": "The goddess of speech is for that person a maidservant,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Śiva",
+          "disposition": "retain",
+          "reason": "Śiva belongs to the bowing divine assembly. This actual devotional action supports his tag independently of spouse-only epithets.",
+          "evidence": [
+            {
+              "lineId": "l064",
+              "source": "प्रह्वदेवेशलक्ष्मीशभूतेशतोयेशवाणीशकीनाशदैत्येशयक्षेशवाय्वग्निमाणिक्यसङ्घृष्टकोटीरबालातपोद्दामलाक्षारसारुण्यतारुण्यलक्ष्मीगृहीताङ्घ्रिपद्मे",
+              "roman": "prahvadeveśalakṣmīśabhūteśatoyeśavāṇīśakīnāśadaityeśayakṣeśavāyvagnimāṇikyasaṅghṛṣṭakoṭīrabālātapoddāmalākṣārasāruṇyatāruṇyalakṣmīgṛhītāṅghripadme",
+              "english": "{24:Whose lotus }{23:feet }{22:are embraced }{20:by the fresh }{21:splendour }{17,18:of lac-}{19:red colour, }{16:glowing intensely }{14:with the morning-}{15:sun radiance }{11:of the ruby-}{12:touched }{13:crowns }{0:of the bowing }{1:lord of the gods, }{2:lord of Lakṣmī, }{3:lord of beings, }{4:lord of waters, }{5:lord of Speech, }{6:Death, }{7:lord of Daityas, }{8:lord of Yakṣas, }{9:Wind }{10:and Fire.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śiva",
+              "disposition": "retain",
+              "reason": "Kṛttivāsaḥpriyā identifies the goddess as beloved of skin-clad Śiva.",
+              "evidence": [
+                {
+                  "lineId": "l014",
+                  "source": "जय जननि सुधासमुद्रान्तरुद्यन्मणिद्वीपसंरूढबिल्वाटवीमध्यकल्पद्रुमाकल्पकादम्बकान्तारवासप्रिये कृत्तिवासःप्रिये सर्वलोकप्रिये",
+                  "english": "Hail, O mother, who love dwelling in a kadamba forest adorned with wish-granting trees, within a bilva grove flourishing on the jewel-island rising in the nectar ocean, beloved of the skin-clad Śiva, beloved of all the worlds."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "ed280d050bb414b0572c4fbfc408ad6512a41b0657c4809595e8e06653c4f2d0"
+    },
+    "devi-dhyana": {
+      "beforeTags": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Kālī",
+        "Lakṣmī",
+        "Sarasvatī",
+        "Viṣṇu",
+        "Brahmā"
+      ],
+      "afterTags": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Kālī",
+        "Lakṣmī",
+        "Sarasvatī"
+      ],
+      "performedSourcesSha256": "b8e0be274b0802a330e1ccdb90fc27ce1ebcb0237bbb5b911cf4398747a5b41a",
+      "beforeReaderSha256": "fc3bc77240f735e0f8cf8e89d5c9d0c1561eb1a99e8ec2322b15e4afc9e07225",
+      "decisions": [
+        {
+          "tag": "Viṣṇu",
+          "disposition": "remove",
+          "reason": "Hari’s sleep supplies temporal background to a brief retrospective reference to Brahmā’s praise of the Goddess; neither figure is independently invoked or developed in this performance.",
+          "evidence": [
+            {
+              "lineId": "line_02",
+              "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
+              "roman": "nīlāśmadyutimāsyapādadaśakāṁ seve mahākālikāṁ yāmastautsvapite harau kamalajo hantuṁ madhuṁ kaiṭabham ||",
+              "english": "{5:I worship}{6: Mahākālikā,}{1: radiant}{0: as sapphire,}{4: with ten}{2: faces}{4: and ten}{3: feet,}{7: whom}{11: lotus}-{12:born Brahmā}{8: praised}{9: while}{10: Hari}{9: slept,}{13: for the slaying of}{14: Madhu}{15: and Kaiṭabha.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Viṣṇu",
+              "disposition": "retain",
+              "reason": "Hari sleeps while Brahmā praises the Goddess to enable the demons’ destruction: independent narrative roles.",
+              "evidence": [
+                {
+                  "lineId": "line_02",
+                  "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
+                  "roman": "nīlāśmadyutimāsyapādadaśakāṁ seve mahākālikāṁ yāmastautsvapite harau kamalajo hantuṁ madhuṁ kaiṭabham ||",
+                  "english": "I worship Mahākālikā, radiant as sapphire, with ten faces and ten feet, whom lotus-born Brahmā praised while Hari slept, for the slaying of Madhu and Kaiṭabha."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Brahmā",
+          "disposition": "remove",
+          "reason": "Brahmā’s earlier praise is recalled in one identifying clause, without a developed worship scene or independent invocation in this performance. Like other brief worship precedents, the clause alone does not make him a devotional subject.",
+          "evidence": [
+            {
+              "lineId": "line_02",
+              "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
+              "roman": "nīlāśmadyutimāsyapādadaśakāṁ seve mahākālikāṁ yāmastautsvapite harau kamalajo hantuṁ madhuṁ kaiṭabham ||",
+              "english": "{5:I worship}{6: Mahākālikā,}{1: radiant}{0: as sapphire,}{4: with ten}{2: faces}{4: and ten}{3: feet,}{7: whom}{11: lotus}-{12:born Brahmā}{8: praised}{9: while}{10: Hari}{9: slept,}{13: for the slaying of}{14: Madhu}{15: and Kaiṭabha.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Brahmā",
+              "disposition": "retain",
+              "reason": "Hari sleeps while Brahmā praises the Goddess to enable the demons’ destruction: independent narrative roles.",
+              "evidence": [
+                {
+                  "lineId": "line_02",
+                  "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
+                  "roman": "nīlāśmadyutimāsyapādadaśakāṁ seve mahākālikāṁ yāmastautsvapite harau kamalajo hantuṁ madhuṁ kaiṭabham ||",
+                  "english": "I worship Mahākālikā, radiant as sapphire, with ten faces and ten feet, whom lotus-born Brahmā praised while Hari slept, for the slaying of Madhu and Kaiṭabha."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "1ad7a08b8e9fec58e1ec7fcd4f9e713bd92236fce5bd828f899fc4afb42712c8"
+    },
+    "kolaru-pathigam": {
+      "beforeTags": [
+        "Śiva",
+        "Viṣṇu",
+        "Lakṣmī",
+        "Śakti",
+        "Pārvatī",
+        "Durgā",
+        "Brahmā",
+        "Navagraha",
+        "Yama"
+      ],
+      "afterTags": [
+        "Śiva",
+        "Śakti",
+        "Pārvatī",
+        "Navagraha"
+      ],
+      "performedSourcesSha256": "ba6ffe48840f119861aa7183a841ecdc99b649017118c1a00d5f2aeefd015496",
+      "beforeReaderSha256": "0e52650f2fd6ad9b82dbaed222e07bfaa842b1f692824d9daff650e33fa7a26d",
+      "decisions": [
+        {
+          "tag": "Yama",
+          "disposition": "remove",
+          "reason": "Yama is one danger among fire, messengers and diseases rendered harmless by Śiva, not an independent devotional subject.",
+          "evidence": [
+            {
+              "lineId": "v4-l3",
+              "source": "கொதியுறு காலன் அங்கி நமனோடு தூதர் கொடுநோய்க ளான பலவும்",
+              "roman": "kotiyuṟu kālaṉ aṅki namaṉōṭu tūtar koṭunōyka ḷāṉa palavum",
+              "english": "{0:wrathful}{1: Death,}{2: fire,}{3: Yama along with his}{4: messengers,}{6,7: and all the many}{5: severe afflictions}"
+            },
+            {
+              "lineId": "v4-l4",
+              "source": "அதிகுணம் நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+              "roman": "atikuṇam nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
+              "english": "{0:are supremely beneficial,}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Yama",
+              "disposition": "add",
+              "reason": "Namaṉ with his messengers is explicitly a threat rendered beneficent by Śiva’s presence, a substantive named divine agent.",
+              "evidence": [
+                {
+                  "lineId": "v4-l3",
+                  "source": "கொதியுறு காலன் அங்கி நமனோடு தூதர் கொடுநோய்க ளான பலவும்",
+                  "roman": "kotiyuṟu kālaṉ aṅki namaṉōṭu tūtar koṭunōyka ḷāṉa palavum",
+                  "english": "wrathful Death, fire, Yama along with his messengers, and all the many severe afflictions"
+                },
+                {
+                  "lineId": "v4-l4",
+                  "source": "அதிகுணம் நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+                  "roman": "atikuṇam nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
+                  "english": "are supremely beneficial, good, good; they are good, good—exceedingly so for His devotees."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Viṣṇu",
+          "disposition": "remove",
+          "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal.",
+          "evidence": [
+            {
+              "lineId": "v9-l3",
+              "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
+              "roman": "malarmicai yōṉum mālum maṟaiyōṭu tēvar varukāla māṉa palavum",
+              "english": "{1:He }{0:upon the lotus }{1:and }{2:Viṣṇu, }{3:along with }{3:the Vedas, }{4:the gods, }{7:and all the manifold things }{6:that constitute }{5:the future,}"
+            },
+            {
+              "lineId": "v9-l4",
+              "source": "அலைகடல் மேரு நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+              "roman": "alaikaṭal mēru nalla avai nalla nalla aṭiyā ravarkku mikavē",
+              "english": "{0:the surging sea }and {1:Mount Meru }are {2:good; }{3:they }are {4:good, }{5:good}, {8:exceedingly }so for {6,7:His devotees.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Viṣṇu",
+              "disposition": "retain",
+              "reason": "Māl and the lotus-seated Brahmā are expressly named among powers made beneficent to Śiva’s devotees.",
+              "evidence": [
+                {
+                  "lineId": "v9-l3",
+                  "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
+                  "roman": "malarmicai yōṉum mālum maṟaiyōṭu tēvar varukāla māṉa palavum",
+                  "english": "He upon the lotus and Viṣṇu, along with the Vedas, the gods, and all the manifold things that constitute the future,"
+                },
+                {
+                  "lineId": "v9-l4",
+                  "source": "அலைகடல் மேரு நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+                  "roman": "alaikaṭal mēru nalla avai nalla nalla aṭiyā ravarkku mikavē",
+                  "english": "the surging sea and Mount Meru are good; they are good, good, exceedingly so for His devotees."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Brahmā",
+          "disposition": "remove",
+          "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal.",
+          "evidence": [
+            {
+              "lineId": "v9-l3",
+              "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
+              "roman": "malarmicai yōṉum mālum maṟaiyōṭu tēvar varukāla māṉa palavum",
+              "english": "{1:He }{0:upon the lotus }{1:and }{2:Viṣṇu, }{3:along with }{3:the Vedas, }{4:the gods, }{7:and all the manifold things }{6:that constitute }{5:the future,}"
+            },
+            {
+              "lineId": "v9-l4",
+              "source": "அலைகடல் மேரு நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+              "roman": "alaikaṭal mēru nalla avai nalla nalla aṭiyā ravarkku mikavē",
+              "english": "{0:the surging sea }and {1:Mount Meru }are {2:good; }{3:they }are {4:good, }{5:good}, {8:exceedingly }so for {6,7:His devotees.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Brahmā",
+              "disposition": "retain",
+              "reason": "Māl and the lotus-seated Brahmā are expressly named among powers made beneficent to Śiva’s devotees.",
+              "evidence": [
+                {
+                  "lineId": "v9-l3",
+                  "source": "மலர்மிசை யோனும் மாலும் மறையோடு தேவர் வருகால மான பலவும்",
+                  "roman": "malarmicai yōṉum mālum maṟaiyōṭu tēvar varukāla māṉa palavum",
+                  "english": "He upon the lotus and Viṣṇu, along with the Vedas, the gods, and all the manifold things that constitute the future,"
+                },
+                {
+                  "lineId": "v9-l4",
+                  "source": "அலைகடல் மேரு நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+                  "roman": "alaikaṭal mēru nalla avai nalla nalla aṭiyā ravarkku mikavē",
+                  "english": "the surging sea and Mount Meru are good; they are good, good, exceedingly so for His devotees."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Lakṣmī",
+          "disposition": "remove",
+          "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form.",
+          "evidence": [
+            {
+              "lineId": "v3-l3",
+              "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
+              "roman": "tirumakaḷ kalaiyatūrti ceyamātu pūmi ticai teyvamāṉa palavum",
+              "english": "{0:the Goddess of Fortune,}{1: the stag-mounted}{2: goddess of victory,}{3: the Earth,}{6: and the many}{4,5: directional deities,}"
+            },
+            {
+              "lineId": "v3-l4",
+              "source": "அருநெதி நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+              "roman": "aruneti nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
+              "english": "{0:like precious wealth, are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmī",
+              "disposition": "retain",
+              "reason": "Tirumakaḷ and the stag-mounted victory Goddess are expressly described as beneficent to devotees, not just consorts in a name.",
+              "evidence": [
+                {
+                  "lineId": "v3-l3",
+                  "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
+                  "roman": "tirumakaḷ kalaiyatūrti ceyamātu pūmi ticai teyvamāṉa palavum",
+                  "english": "the Goddess of Fortune, the stag-mounted goddess of victory, the Earth, and the many directional deities,"
+                },
+                {
+                  "lineId": "v3-l4",
+                  "source": "அருநெதி நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+                  "roman": "aruneti nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
+                  "english": "like precious wealth, are good, good; they are good, good—exceedingly so for His devotees."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Durgā",
+          "disposition": "remove",
+          "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form.",
+          "evidence": [
+            {
+              "lineId": "v3-l3",
+              "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
+              "roman": "tirumakaḷ kalaiyatūrti ceyamātu pūmi ticai teyvamāṉa palavum",
+              "english": "{0:the Goddess of Fortune,}{1: the stag-mounted}{2: goddess of victory,}{3: the Earth,}{6: and the many}{4,5: directional deities,}"
+            },
+            {
+              "lineId": "v3-l4",
+              "source": "அருநெதி நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+              "roman": "aruneti nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
+              "english": "{0:like precious wealth, are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Durgā",
+              "disposition": "retain",
+              "reason": "Tirumakaḷ and the stag-mounted victory Goddess are expressly described as beneficent to devotees, not just consorts in a name.",
+              "evidence": [
+                {
+                  "lineId": "v3-l3",
+                  "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
+                  "roman": "tirumakaḷ kalaiyatūrti ceyamātu pūmi ticai teyvamāṉa palavum",
+                  "english": "the Goddess of Fortune, the stag-mounted goddess of victory, the Earth, and the many directional deities,"
+                },
+                {
+                  "lineId": "v3-l4",
+                  "source": "அருநெதி நல்ல நல்ல அவை நல்ல நல்ல அடியா ரவர்க்கு மிகவே",
+                  "roman": "aruneti nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
+                  "english": "like precious wealth, are good, good; they are good, good—exceedingly so for His devotees."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "23f9296c4d30086f6b40f91d32150d5d49389b5352528603549c01434ec47abb"
+    },
+    "benti-chaupai": {
+      "beforeTags": [
+        "Nirguṇa",
+        "Gurbāṇī",
+        "Viṣṇu",
+        "Śiva",
+        "Brahmā"
+      ],
+      "afterTags": [
+        "Nirguṇa",
+        "Gurbāṇī",
+        "Śiva"
+      ],
+      "performedSourcesSha256": "4d9a75705ece48bfc00956b81d6165fe041ede7c87a6d82507ce3a1fd9836bbd",
+      "beforeReaderSha256": "bf048638de739576f5c89455f6ec792d3484be6cd7d4ab168af66029513c56d1",
+      "decisions": [
+        {
+          "tag": "Brahmā",
+          "disposition": "remove",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects.",
+          "evidence": [
+            {
+              "lineId": "line-25",
+              "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥",
+              "roman": "Kāl pāi brahmā bapu dharā.",
+              "english": "{0,1:Under the sway of Time, }{2:Brahmā }{4:assumed }{3:a body.}"
+            },
+            {
+              "lineId": "line-27",
+              "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥",
+              "roman": "Kāl pāi kar bisan prakāsā.",
+              "english": "{1,2:Under the sway }{0:of Time, }{3:Viṣṇu }{4:was manifested.}"
+            },
+            {
+              "lineId": "line-28",
+              "source": "ਸਕਲ ਕਾਲ ਕਾ ਕੀਯਾ ਤਮਾਸਾ ॥",
+              "roman": "Sakal kāl kā kīyā tamāsā.",
+              "english": "{0:All is }{4:the spectacle }{3:enacted }{1,2:by Time.}"
+            },
+            {
+              "lineId": "line-30",
+              "source": "ਬੇਦ ਰਾਜ ਬ੍ਰਹਮਾ ਜੂ ਥੀਯੋ ॥",
+              "roman": "Bēd rāj brahmā jū thīyō.",
+              "english": "{4:and established }{2,3:revered Brahmā }{1:as the king }{0:of the Vedas,}"
+            },
+            {
+              "lineId": "line-32",
+              "source": "ਨਮਸਕਾਰ ਹੈ ਤਾਹਿ ਹਮਾਰਾ ॥",
+              "roman": "Namaskār hai tāhi hamārā.",
+              "english": "{3:I }{0,1:bow }{2:to That One.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Brahmā",
+              "disposition": "retain",
+              "reason": "Current complete performed passage rechecked: The performed line explicitly names Brahmā assuming a body under Time; also named at line-30 as Veda king. Named-reference tag, not the primary worship focus.",
+              "evidence": [
+                {
+                  "lineId": "line-25",
+                  "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Viṣṇu",
+          "disposition": "remove",
+          "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects.",
+          "evidence": [
+            {
+              "lineId": "line-25",
+              "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥",
+              "roman": "Kāl pāi brahmā bapu dharā.",
+              "english": "{0,1:Under the sway of Time, }{2:Brahmā }{4:assumed }{3:a body.}"
+            },
+            {
+              "lineId": "line-27",
+              "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥",
+              "roman": "Kāl pāi kar bisan prakāsā.",
+              "english": "{1,2:Under the sway }{0:of Time, }{3:Viṣṇu }{4:was manifested.}"
+            },
+            {
+              "lineId": "line-28",
+              "source": "ਸਕਲ ਕਾਲ ਕਾ ਕੀਯਾ ਤਮਾਸਾ ॥",
+              "roman": "Sakal kāl kā kīyā tamāsā.",
+              "english": "{0:All is }{4:the spectacle }{3:enacted }{1,2:by Time.}"
+            },
+            {
+              "lineId": "line-30",
+              "source": "ਬੇਦ ਰਾਜ ਬ੍ਰਹਮਾ ਜੂ ਥੀਯੋ ॥",
+              "roman": "Bēd rāj brahmā jū thīyō.",
+              "english": "{4:and established }{2,3:revered Brahmā }{1:as the king }{0:of the Vedas,}"
+            },
+            {
+              "lineId": "line-32",
+              "source": "ਨਮਸਕਾਰ ਹੈ ਤਾਹਿ ਹਮਾਰਾ ॥",
+              "roman": "Namaskār hai tāhi hamārā.",
+              "english": "{3:I }{0,1:bow }{2:to That One.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Viṣṇu",
+              "disposition": "retain",
+              "reason": "Current complete performed passage rechecked: Bisan is the Braj form of Viṣṇu, explicitly manifested under Time; reference tag does not change the poem’s theology.",
+              "evidence": [
+                {
+                  "lineId": "line-27",
+                  "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Śiva",
+          "disposition": "retain",
+          "reason": "The central Divine explicitly becomes Śaṅkara in the performed manifestation passage. This supports the Śiva identity independently of earlier examples of beings subordinated to Time.",
+          "evidence": [
+            {
+              "lineId": "line-74",
+              "source": "ਕਹੂੰ ਸਿਮਟਿ ਭਯੋ ਸੰਕਰ ਇਕੈਠਾ ॥",
+              "roman": "Kahū̃ simaṭ bhayō sankariṭhā.",
+              "english": "{0:Elsewhere, }{1:gathered inward, }{2:He became }{3:Śaṅkara, drawn into Himself.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Śiva",
+              "disposition": "retain",
+              "reason": "Current complete performed passage rechecked: Sivjū explicitly names Śiva as incarnating under Time; reference tag does not change the poem’s theology.",
+              "evidence": [
+                {
+                  "lineId": "line-26",
+                  "source": "ਕਾਲ ਪਾਇ ਸਿਵਜੂ ਅਵਤਰਾ ॥"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "9c723fb9c2989bd74f9e06d8be60ccbde77fba8c8595a4c682c0b966d7a4fa2c"
+    },
+    "hanuman-chalisa": {
+      "beforeTags": [
+        "Hanumān",
+        "Rāma",
+        "Viṣṇu",
+        "Sītā",
+        "Śiva",
+        "Śakti",
+        "Lakṣmaṇa"
+      ],
+      "afterTags": [
+        "Hanumān",
+        "Rāma",
+        "Viṣṇu",
+        "Sītā",
+        "Śiva",
+        "Śakti",
+        "Lakṣmaṇa"
+      ],
+      "performedSourcesSha256": "df07a88a04038f6ae920f113c4886967ee256b424f520a66cf7ab041d3a95da1",
+      "beforeReaderSha256": "0e3852544311e4bf04784446810c0347e77ad81effc5c6283165973509c92271",
+      "decisions": [
+        {
+          "tag": "Lakṣmaṇa",
+          "disposition": "retain",
+          "reason": "The closing prayer explicitly invites Hanumān together with Rāma, Lakṣmaṇa and Sītā to dwell in the heart. This independent invocation, not the rescue episode, justifies Lakṣmaṇa.",
+          "evidence": [
+            {
+              "lineId": "closing-doha-1b",
+              "source": "राम लखन सीता सहित हृदय बसहु सुर भूप ॥",
+              "roman": "rāma lakhana sītā sahita hṛdaya basahu sura bhūpa ॥",
+              "english": "{5:dwell}{4: in my heart}{3: along with}{0: Rama,}{1: Lakshmana,}{2: and Sita,}{7: O King}{6: of celestials.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmaṇa",
+              "disposition": "add",
+              "reason": "Hanumān revives Lakṣmaṇa with the life-restoring herb, a substantive central rescue.",
+              "evidence": [
+                {
+                  "lineId": "chaupai-11",
+                  "source": "लाय सजीवन लखन जियाये । श्रीरघुबीर हरषि उर लाये ॥",
+                  "roman": "lāya sajīvana lakhana jiyāye । śrīraghubīra haraṣi ura lāye ॥"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "0e3852544311e4bf04784446810c0347e77ad81effc5c6283165973509c92271"
+    },
+    "barayya-ba-ba-bhakutara-priya": {
+      "beforeTags": [
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Lakṣmī",
+        "Śiva",
+        "Viṭṭhala",
+        "Śakti",
+        "Brahmā",
+        "Indra",
+        "Nṛsiṃha",
+        "Veṅkaṭeśa",
+        "Bhūdevī",
+        "Candra",
+        "Sūrya"
+      ],
+      "afterTags": [
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Lakṣmī",
+        "Śiva",
+        "Viṭṭhala",
+        "Śakti",
+        "Brahmā",
+        "Indra",
+        "Nṛsiṃha",
+        "Veṅkaṭeśa",
+        "Bhūdevī",
+        "Candra",
+        "Sūrya"
+      ],
+      "performedSourcesSha256": "16c974870e52614c8dd76800485e4d4b7c4c85bd5c7bd8e24690030f618e5ff6",
+      "beforeReaderSha256": "c8c042ca902ab99aa185f1786b65ebf72ad3b9564d104b14cd89164aa22fa26f",
+      "decisions": [
+        {
+          "tag": "Lakṣmī",
+          "disposition": "retain",
+          "reason": "The singer asks the Lord to come joyfully with Ramā and Earth. This actual joint devotional invitation supports Lakṣmī beyond consort epithets.",
+          "evidence": [
+            {
+              "lineId": "l017",
+              "source": "ಸಡಗರದಲಿ ರಮೆ ಪೊಡವಿಯೊಡನೆ ಕೂಡಿ",
+              "roman": "saḍagaradali rame poḍaviyoḍane kūḍi",
+              "english": "{0:With joy}, {3:joined} {1:by Ramā} {2:and Earth}."
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Lakṣmī",
+              "disposition": "retain",
+              "reason": "Lakuminalla is the Kannada name/relationship Lakshmi’s beloved; regional morphology hid the reference.",
+              "evidence": [
+                {
+                  "lineId": "l015",
+                  "source": "ದೇವ ಪರಾಕು ಅಡಿಗಳ ನೀಡು ಭಕ್ತವತ್ಸಲ ಹೇ ಲಕುಮಿನಲ್ಲ",
+                  "english": "Divine Lord, hail! Grant me your feet, lover of devotees, O Lakṣmī’s beloved."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "c8c042ca902ab99aa185f1786b65ebf72ad3b9564d104b14cd89164aa22fa26f"
+    },
+    "kanakadhara-stotram": {
+      "beforeTags": [
+        "Lakṣmī",
+        "Śakti",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Sarasvatī",
+        "Śākambharī",
+        "Pārvatī"
+      ],
+      "afterTags": [
+        "Lakṣmī",
+        "Śakti",
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Sarasvatī",
+        "Śākambharī",
+        "Pārvatī"
+      ],
+      "performedSourcesSha256": "fe532022d2d5c629a6be4709959216205f29bd67e6bce09e8828729b11e8b31c",
+      "beforeReaderSha256": "7db2eee833adacd3334197acf9acd1141acb53606878e62086d1cb661772070d",
+      "decisions": [
+        {
+          "tag": "Kṛṣṇa",
+          "disposition": "retain",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities.",
+          "evidence": [
+            {
+              "lineId": "l001",
+              "source": "अङ्गं हरेः पुलकभूषणमाश्रयन्ती",
+              "roman": "aṅgaṃ hareḥ pulakabhūṣaṇamāśrayantī",
+              "english": "{4:Resting on }{1:Hari’s }{0:body, }{3:adorned with }{2:hairs rising in delight,}"
+            },
+            {
+              "lineId": "l005",
+              "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
+              "roman": "mugdhā muhurvidadhatī vadane murāreḥ",
+              "english": "{0:Lovely }are her glances, {2:returning }{1:again and again }{3:to the face }{4:of Murāri,}"
+            },
+            {
+              "lineId": "l006",
+              "source": "प्रेमत्रपाप्रणिहितानि गतागतानि",
+              "roman": "prematrapāpraṇihitāni gatāgatāni",
+              "english": "{3,4:journeys }{3:to }{4:and fro }{2:directed }{0:by love }{1:and bashfulness,}"
+            },
+            {
+              "lineId": "l015",
+              "source": "कामप्रदा भगवतोऽपि कटाक्षमाला",
+              "roman": "kāmapradā bhagavato'pi kaṭākṣamālā",
+              "english": "{2:a garland of sidelong glances, }{0:awakening desire }{1:even in the blessed Lord.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Kṛṣṇa",
+              "disposition": "retain",
+              "reason": "The goddess is called the beloved of Nanda’s son, an unambiguous Krishna kinship epithet; Dāmodara and Murāri elsewhere reinforce it.",
+              "evidence": [
+                {
+                  "lineId": "l058",
+                  "source": "नमोऽस्तु नन्दात्मजवल्लभायै",
+                  "english": "homage to the beloved of Nanda’s son."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "Viṣṇu",
+          "disposition": "retain",
+          "reason": "Hari/Murāri is developed throughout the Goddess’s loving glances, the divine couple’s delight and embrace. The sustained joint devotional image, not a consort identifier alone, supports these identities.",
+          "evidence": [
+            {
+              "lineId": "l001",
+              "source": "अङ्गं हरेः पुलकभूषणमाश्रयन्ती",
+              "roman": "aṅgaṃ hareḥ pulakabhūṣaṇamāśrayantī",
+              "english": "{4:Resting on }{1:Hari’s }{0:body, }{3:adorned with }{2:hairs rising in delight,}"
+            },
+            {
+              "lineId": "l005",
+              "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
+              "roman": "mugdhā muhurvidadhatī vadane murāreḥ",
+              "english": "{0:Lovely }are her glances, {2:returning }{1:again and again }{3:to the face }{4:of Murāri,}"
+            },
+            {
+              "lineId": "l006",
+              "source": "प्रेमत्रपाप्रणिहितानि गतागतानि",
+              "roman": "prematrapāpraṇihitāni gatāgatāni",
+              "english": "{3,4:journeys }{3:to }{4:and fro }{2:directed }{0:by love }{1:and bashfulness,}"
+            },
+            {
+              "lineId": "l015",
+              "source": "कामप्रदा भगवतोऽपि कटाक्षमाला",
+              "roman": "kāmapradā bhagavato'pi kaṭākṣamālā",
+              "english": "{2:a garland of sidelong glances, }{0:awakening desire }{1:even in the blessed Lord.}"
+            }
+          ],
+          "supersededDecisions": [
+            {
+              "tag": "Viṣṇu",
+              "disposition": "retain",
+              "reason": "The goddess dwells on Vishnu’s chest; explicit inflected Viṣṇu name, reinforced by Nārāyaṇa elsewhere.",
+              "evidence": [
+                {
+                  "lineId": "l052",
+                  "source": "नमोऽस्तु विष्णोरुरसि स्थितायै",
+                  "english": "homage to her who dwells on Viṣṇu’s chest;"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "afterReaderSha256": "7db2eee833adacd3334197acf9acd1141acb53606878e62086d1cb661772070d"
+    },
+    "vishnu-sahasranama": {
+      "beforeTags": [
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Lakṣmī",
+        "Rāma",
+        "Śakti",
+        "Oṃ",
+        "Brahmā",
+        "Nṛsiṃha",
+        "Vāmana",
+        "Varāha",
+        "Paraśurāma",
+        "Vyāsa",
+        "Rukmiṇī",
+        "Satyabhāmā"
+      ],
+      "afterTags": [
+        "Viṣṇu",
+        "Kṛṣṇa",
+        "Lakṣmī",
+        "Rāma",
+        "Śakti",
+        "Oṃ",
+        "Brahmā",
+        "Nṛsiṃha",
+        "Vāmana",
+        "Varāha",
+        "Paraśurāma",
+        "Vyāsa",
+        "Rukmiṇī",
+        "Satyabhāmā",
+        "Matsya",
+        "Balarāma",
+        "Kapila"
+      ],
+      "performedSourcesSha256": "da218ee536d661416c6c77f92ddf6f36204fcb74124171612851a75a6711f375",
+      "beforeReaderSha256": "f259e30a4be2142d27c9da79466d8f214f0b6311ffd5a7f89c760d38268d682d",
+      "decisions": [
+        {
+          "tag": "Matsya",
+          "disposition": "add",
+          "reason": "The invoked great-horned and horned forms are specifically the Fish saving the ark, established in the retained Śaṅkara/Sastry commentary at name 536 and already activated in the reviewed English and popup; this is a manifested identity, not a separate filter for an ordinary epithet.",
+          "evidence": [
+            {
+              "lineId": "stanza-57",
+              "source": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः ।\nत्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥",
+              "roman": "maharṣiḥ kapilācāryaḥ kṛtajño medinīpatiḥ tripadas tridaśādhyakṣo mahāśṛṅgaḥ kṛtāntakṛt",
+              "english": "{0:Kapila, the great sage and teacher} · {1:Creation and its knower} · {2:Lord of the earth} · {3:He of the three steps} · {4:Overseer of waking, dream, and deep sleep} · {5:The great-horned Fish} · {6:Destroyer of death}"
+            },
+            {
+              "lineId": "stanza-85",
+              "source": "उद्भवः सुन्दरः सुन्दो रत्ननाभः सुलोचनः ।\nअर्को वाजसनः शृङ्गी जयन्तः सर्वविज्जयी ॥",
+              "roman": "udbhavaḥ sundaraḥ sundo ratnanābhaḥ sulocanaḥ arko vājasanaḥ śṛṅgī jayantaḥ sarvavijjayī",
+              "english": "{0:Source of all arising} · {1:The beautiful one} · {2:The tender-hearted one} · {3:He whose navel is like a jewel} · {4:He of lovely eyes} · {5:The radiant sun} · {6:Giver of nourishment} · {7:The horned Fish} · {8:The victorious one} · {9:The all-knowing conqueror}"
+            }
+          ],
+          "supersededDecisions": []
+        },
+        {
+          "tag": "Balarāma",
+          "disposition": "add",
+          "reason": "Halāyudha invokes the plough-bearing form identified as Balabhadra in the retained Śaṅkara/Sastry commentary at name 562 and as Balarāma in the reviewed English; apply the same canonical manifested-form standard as Vāmana and Varāha.",
+          "evidence": [
+            {
+              "lineId": "stanza-60",
+              "source": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः ।\nआदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः ॥",
+              "roman": "bhagavān bhagahā ''nandī vanamālī halāyudhaḥ ādityo jyotirādityaḥ sahiṣṇur gatisattamaḥ",
+              "english": "{0:Bhagavān, possessor of divine excellences} · {1:He who withdraws those excellences} · {2:The blissful one} · {3:Wearer of the forest garland} · {4:Balarāma, bearer of the plough} · {5:Āditya, son of Aditi} · {6:The radiance within the sun} · {7:The forbearing one} · {8:The highest refuge}"
+            }
+          ],
+          "supersededDecisions": []
+        },
+        {
+          "tag": "Kapila",
+          "disposition": "add",
+          "reason": "Maharṣiḥ Kapilācāryaḥ directly invokes the named sage and teacher; the retained Śaṅkara/Sastry commentary at name 531 identifies the Sāṅkhya teacher, already explicit in the reviewed English.",
+          "evidence": [
+            {
+              "lineId": "stanza-57",
+              "source": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः ।\nत्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत् ॥",
+              "roman": "maharṣiḥ kapilācāryaḥ kṛtajño medinīpatiḥ tripadas tridaśādhyakṣo mahāśṛṅgaḥ kṛtāntakṛt",
+              "english": "{0:Kapila, the great sage and teacher} · {1:Creation and its knower} · {2:Lord of the earth} · {3:He of the three steps} · {4:Overseer of waking, dream, and deep sleep} · {5:The great-horned Fish} · {6:Destroyer of death}"
+            }
+          ],
+          "supersededDecisions": []
+        }
+      ],
+      "afterReaderSha256": "a53abb445bacf078014e2d5359b3258ab356780e3908976a430735387822486c"
+    },
+    "prem-sahit-sab-bolo-kirtan": {
+      "beforeTags": [
+        "Rāma",
+        "Kṛṣṇa",
+        "Hanumān",
+        "Sītā",
+        "Rādhā",
+        "Lakṣmaṇa",
+        "Sūrdās",
+        "Tulsīdās",
+        "Śakti"
+      ],
+      "afterTags": [
+        "Rāma",
+        "Kṛṣṇa",
+        "Hanumān",
+        "Sītā",
+        "Rādhā",
+        "Lakṣmaṇa",
+        "Sūrdās",
+        "Tulsīdās",
+        "Mīrā",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "5144bc294e1e16aaffa722ad81ee70dc66f2c62e1ac51f232eecd13deb238ecd",
+      "beforeReaderSha256": "7dff27e7d72ec3ac0d0993e4e027bafd38d3ef81e422d7c5be50e4663e27dc75",
+      "decisions": [
+        {
+          "tag": "Mīrā",
+          "disposition": "add",
+          "reason": "The performance develops Mīrā’s exclusive devotion through her quoted declaration, names her singing lute and voices its Giridhara refrain. This substantial portrayal meets the same threshold as the retained Sūrdās and Tulsīdās passages, beyond authorship or a one-line example.",
+          "evidence": [
+            {
+              "lineId": "mere-to-girdhar",
+              "source": "मेरे तो गिरधर गोपाल",
+              "roman": "mere to giradhara gopāla",
+              "english": "{2:Giridhara }{3:Gopāla }{1:alone }{0:is mine,}"
+            },
+            {
+              "lineId": "dusro-na-koi",
+              "source": "दूसरो न कोई",
+              "roman": "dūsaro na koī",
+              "english": "{1,2:none} {0:other.}"
+            },
+            {
+              "lineId": "mira-ka-iktara",
+              "source": "मीरा का इक तारा बोले",
+              "roman": "mīrā kā ika tārā bole",
+              "english": "{0,1:Mira's} {2:one-stringed} {3:lute} {4:speaks:}"
+            },
+            {
+              "lineId": "girdhar-nagar-1",
+              "source": "गिरधर नागर नटवर श्याम",
+              "roman": "giradhara nāgara naṭavara śyāma",
+              "english": "{0:Girdhar}, {1:clever beloved}, {2:supreme dancer} {3:Shyam!}"
+            }
+          ],
+          "supersededDecisions": []
+        }
+      ],
+      "afterReaderSha256": "dadb8d68a1977e14c6b46775b525cfcafee7e8a08162a63510572af59232dd52"
+    }
+  },
+  "retainedContextualCases": [
+    {
+      "slug": "namaskar-mera",
+      "tags": [
+        "Nānā Mahārāja"
+      ],
+      "lineIds": [
+        "guru-nityananda"
+      ],
+      "reason": "Directly invoked by this exact name. Uncertain biography does not erase the named devotional addressee; no fuller identity is asserted."
+    },
+    {
+      "slug": "hi-shivaa",
+      "tags": [
+        "Madhumatī Śyāmalā"
+      ],
+      "lineIds": [
+        "l014",
+        "l015"
+      ],
+      "reason": "The artist’s exact track title Hi Shivaa – Madhumati Shyamala Bhajan identifies this recording; its 5:28 duration matches the 328.461-second reader. This is performance-specific evidence, not an album-wide category.",
+      "sources": [
+        "https://music.apple.com/us/song/1805431697",
+        "https://music.amazon.it/albums/B0F3121SHM"
+      ]
+    },
+    {
+      "slug": "hi-shivaa",
+      "tags": [
+        "Kāmeśvarī",
+        "Lalitā",
+        "Chinnamastā",
+        "Bagalāmukhī",
+        "Bālā"
+      ],
+      "lineIds": [
+        "l012",
+        "l014",
+        "l016",
+        "l017"
+      ],
+      "reason": "Named divine figures form the sustained sacred tableau around the enthroned Goddess; no separate worship verb is required for every meaningful participant."
+    },
+    {
+      "slug": "shyamala-dandakam",
+      "tags": [
+        "Durgā",
+        "Gaṇeśa",
+        "Kṣetrapāla",
+        "Bhairava"
+      ],
+      "lineIds": [
+        "l066",
+        "l069",
+        "l072"
+      ],
+      "reason": "These deities accompany and surround the enthroned Goddess in the sustained sacred tableau."
+    },
+    {
+      "slug": "sampurna-sundarakanda",
+      "tags": [
+        "Laṅkinī"
+      ],
+      "lineIds": [
+        "line-065",
+        "line-068",
+        "line-069",
+        "line-070",
+        "line-071"
+      ],
+      "reason": "Joined-palms supplication, blessed sight of Rāma’s messenger, praise of saintly company and holding Rāma in the heart develop a devotional transformation beyond the test encounter."
+    },
+    {
+      "slug": "hanuman-bhajan-hariharan",
+      "tags": [
+        "Śuka (Rāvaṇa’s envoy)",
+        "Samudra"
+      ],
+      "lineIds": [
+        "line-150",
+        "line-157",
+        "line-159",
+        "line-172",
+        "line-180",
+        "line-194",
+        "line-205"
+      ],
+      "reason": "Śuka teaches Rāma’s compassion and repeatedly bows; Samudra offers gifts, confesses, praises, surrenders and worships. These are developed devotional portrayals, not merely messenger or obstacle roles."
+    },
+    {
+      "slug": "vishnu-sahasranama",
+      "tags": [
+        "Vyāsa",
+        "Rukmiṇī",
+        "Satyabhāmā",
+        "Vāmana",
+        "Varāha",
+        "Paraśurāma"
+      ],
+      "lineIds": [
+        "invocation-3",
+        "invocation-4",
+        "meditation-7",
+        "stanza-17",
+        "stanza-58",
+        "stanza-61"
+      ],
+      "reason": "Vyāsa is explicitly saluted; the goddesses belong to the contemplated joint depiction; the incarnation names identify specific manifested forms under the retained commentary."
+    },
+    {
+      "slug": "prem-sahit-sab-bolo-kirtan",
+      "tags": [
+        "Sūrdās",
+        "Tulsīdās"
+      ],
+      "reason": "Developed devotional petition, sacred vision and foot-dust passages qualify independently of authorship; the same criterion now includes Mīrā."
+    },
+    {
+      "slug": "kolaru-pathigam",
+      "tags": [
+        "Śiva",
+        "Pārvatī",
+        "Śakti",
+        "Navagraha"
+      ],
+      "lineIds": [
+        "v1-l3",
+        "v3-l1",
+        "v7-l1",
+        "v11-l3"
+      ],
+      "reason": "The divine couple is repeatedly depicted together; neutralizing planetary harm is the hymn’s central protective concern, unlike its brief catalogues of other powers."
+    }
+  ],
+  "counts": {
+    "songsWithTagChanges": 23,
+    "songsWithEvidenceUpdates": 26,
+    "removedAssignments": 51,
+    "addedAssignments": 4
+  },
+  "sourceReferences": [
+    {
+      "title": "Viṣṇu Sahasranāma, Śaṅkara commentary, R. Ananthakrishna Sastry translation (1927), retained local OCR",
+      "reference": "Commentary names 531 (Kapila), 536 (Matsya), 562 (Balabhadra/Balarāma)",
+      "sha256": "46703fd62de74a19ef224d86eaaba72eccee75403109fc00ac89ea58da9a0c33",
+      "custody": "Private retained research source; no source file or local path is exposed on song pages."
+    }
+  ],
+  "unresolvedScope": "No UI hierarchy or tag-count cap introduced. Uncertain biographical detail of Nānā Mahārāja remains unexpanded; the performed name itself is unambiguous. This refinement does not renew translation or listening certification.",
+  "catalogueBefore": {
+    "songs": 386,
+    "assignments": 1252,
+    "uniqueTags": 179,
+    "singletonTags": 115
+  },
+  "catalogueAfter": {
+    "songs": 386,
+    "assignments": 1205,
+    "uniqueTags": 164,
+    "singletonTags": 104
+  },
+  "verification": {
+    "readerPreservation": "All source, IAST, English, popups, sequence, timings, audio and non-tag metadata unchanged in all 26 reviewed readers.",
+    "pagePreservation": "Only existing song-meta lines changed in HTML.",
+    "cataloguePreservation": "Same song population; no non-tag song fields changed.",
+    "scope": "Meaningful checks of the metadata change, not new listening or translation certification.",
+    "checksPassed": [
+      "32 reviewed-tag tests",
+      "20 taxonomy tests",
+      "10 subject-screen tests",
+      "15 metadata-refresh tests",
+      "18 editorial-revision tests",
+      "17 library-filter tests",
+      "8 lyric-search tests",
+      "386-reader contract audit",
+      "386-song shuffle profile audit",
+      "218 subject candidate groups: zero unresolved",
+      "30,714 ready/deferred line-seek DOM clicks",
+      "Python compilation and diff whitespace check",
+      "Desktop and 390px in-app browser reader/category inspection"
+    ],
+    "preExistingTrimFailures": {
+      "checkedRecords": 115,
+      "count": 6,
+      "slugs": [
+        "akashi-zep-ghe-re-pakhara",
+        "anuraniya-thokada",
+        "arunachala-akshara-mana-malai",
+        "benti-chaupai",
+        "he-sadaguru-tume-mor-haatku-dhara",
+        "shri-guru-prarthana"
+      ],
+      "scope": "Same six retained private trim-evidence failures previously recorded. No audio, timing or private trim artifacts changed in this tag refinement; no listening clearance claimed."
+    }
+  }
+}

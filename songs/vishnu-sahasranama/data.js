@@ -28,7 +28,10 @@ window.SONG_META = {
     "Paraśurāma",
     "Vyāsa",
     "Rukmiṇī",
-    "Satyabhāmā"
+    "Satyabhāmā",
+    "Matsya",
+    "Balarāma",
+    "Kapila"
   ],
   "searchAliases": [
     "Visnu Sahasranama",

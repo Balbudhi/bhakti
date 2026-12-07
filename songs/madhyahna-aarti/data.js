@@ -15,13 +15,10 @@ window.SONG_META = {
     "Rāma",
     "Viṣṇu",
     "Kṛṣṇa",
-    "Lakṣmī",
     "Viṭṭhala",
-    "Śakti",
     "Dattātreya",
     "Kubera",
-    "Śeṣa",
-    "Puṇḍalīka"
+    "Śeṣa"
   ],
   "searchAliases": [
     "Shirdi Sai",

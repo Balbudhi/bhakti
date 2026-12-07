@@ -17,13 +17,10 @@ window.SONG_META = {
     "Kṛṣṇa",
     "Viṣṇu",
     "Jagannātha",
-    "Lakṣmī",
     "Viṭṭhala",
-    "Śakti",
     "Dattātreya",
     "Kubera",
     "Śeṣa",
-    "Puṇḍalīka",
     "Allāh"
   ],
   "searchAliases": [

@@ -2653,9 +2653,7 @@ window.BHAKTI_SONGS = [
     "subjectTags": [
       "Jagannātha",
       "Viṣṇu",
-      "Kṛṣṇa",
-      "Draupadī",
-      "Gajendra"
+      "Kṛṣṇa"
     ],
     "searchAliases": [
       "Ahe Nila Saila",
@@ -3789,7 +3787,6 @@ window.BHAKTI_SONGS = [
       "Kubera",
       "Agni",
       "Kālī",
-      "Sarasvatī",
       "Kāmadeva",
       "Rati",
       "Vasanta",
@@ -4178,9 +4175,7 @@ window.BHAKTI_SONGS = [
       "Vaiṣṇo Devī",
       "Kālī",
       "Lakṣmī",
-      "Sarasvatī",
-      "Viṣṇu",
-      "Brahmā"
+      "Sarasvatī"
     ],
     "searchAliases": [
       "Shakti",
@@ -4321,14 +4316,9 @@ window.BHAKTI_SONGS = [
     ],
     "subjectTags": [
       "Śiva",
-      "Viṣṇu",
-      "Lakṣmī",
       "Śakti",
       "Pārvatī",
-      "Durgā",
-      "Brahmā",
-      "Navagraha",
-      "Yama"
+      "Navagraha"
     ],
     "searchAliases": [
       "Kōlaṟu Patikam",
@@ -4672,45 +4662,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 190
   },
   {
-    "slug": "sankat-mochan-naam-tiharo",
-    "queueId": "ee27a809",
-    "title": "Sankat Mochan Naam Tiharo",
-    "credit": "Tulsīdās · Hari Om Sharan",
-    "languageTags": [
-      "Awadhi"
-    ],
-    "subjectTags": [
-      "Hanumān",
-      "Rāma",
-      "Sītā",
-      "Lakṣmaṇa",
-      "Sugrīva",
-      "Garuḍa",
-      "Suṣeṇa",
-      "Śakti"
-    ],
-    "searchAliases": [
-      "Hanuman",
-      "Tulsidas · Hari Om Sharan",
-      "Tulsidas",
-      "Tulasīdāsa",
-      "Tulasidas",
-      "Tulsi Das",
-      "Goswami Tulsidas"
-    ],
-    "writer": "Tulsīdās",
-    "singer": "Hari Om Sharan",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sankat-mochan-naam-tiharo.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Hanumān",
-    "queueNumber": 192
-  },
-  {
     "slug": "jo-kachu-sankat-hoye-hamaro",
     "queueId": "57e8dd36",
     "title": "Jo Kachu Sankat Hoye Hamaro",
@@ -4780,6 +4731,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 58
   },
   {
+    "slug": "sankat-mochan-naam-tiharo",
+    "queueId": "ee27a809",
+    "title": "Sankat Mochan Naam Tiharo",
+    "credit": "Tulsīdās · Hari Om Sharan",
+    "languageTags": [
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Hanumān",
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Hanuman",
+      "Tulsidas · Hari Om Sharan",
+      "Tulsidas",
+      "Tulasīdāsa",
+      "Tulasidas",
+      "Tulsi Das",
+      "Goswami Tulsidas"
+    ],
+    "writer": "Tulsīdās",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sankat-mochan-naam-tiharo.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 192
+  },
+  {
     "slug": "he-dukhbhanjan",
     "queueId": "748f4841",
     "title": "He Dukhbhanjan",
@@ -4824,7 +4810,6 @@ window.BHAKTI_SONGS = [
       "Rāma",
       "Sītā",
       "Śakti",
-      "Lakṣmaṇa",
       "Añjanā"
     ],
     "searchAliases": [
@@ -4905,14 +4890,11 @@ window.BHAKTI_SONGS = [
       "Śakti",
       "Śiva",
       "Sītā",
-      "Pārvatī",
       "Brahmā",
       "Lakṣmaṇa",
       "Vibhīṣaṇa",
       "Śuka (Rāvaṇa’s envoy)",
-      "Samudra",
-      "Nala",
-      "Nīla"
+      "Samudra"
     ],
     "searchAliases": [
       "Hanuman",
@@ -4959,19 +4941,14 @@ window.BHAKTI_SONGS = [
       "Hanumān",
       "Rāma",
       "Śakti",
-      "Sarasvatī",
       "Viṣṇu",
       "Śiva",
       "Sītā",
-      "Pārvatī",
       "Brahmā",
       "Śeṣa",
       "Vibhīṣaṇa",
-      "Surasā",
       "Laṅkinī",
       "Trijaṭā",
-      "Mandodarī",
-      "Sugrīva",
       "Jāmbavān",
       "Lakṣmaṇa"
     ],
@@ -5083,9 +5060,7 @@ window.BHAKTI_SONGS = [
       "Gaṇeśa",
       "Śakti",
       "Rādhā",
-      "Viṭṭhala",
-      "Tukārām",
-      "Nāmdev"
+      "Viṭṭhala"
     ],
     "searchAliases": [
       "Krshna",
@@ -5217,6 +5192,7 @@ window.BHAKTI_SONGS = [
       "Lakṣmaṇa",
       "Sūrdās",
       "Tulsīdās",
+      "Mīrā",
       "Śakti"
     ],
     "searchAliases": [
@@ -8413,13 +8389,10 @@ window.BHAKTI_SONGS = [
       "Kṛṣṇa",
       "Viṣṇu",
       "Jagannātha",
-      "Lakṣmī",
       "Viṭṭhala",
-      "Śakti",
       "Dattātreya",
       "Kubera",
       "Śeṣa",
-      "Puṇḍalīka",
       "Allāh"
     ],
     "searchAliases": [
@@ -8536,13 +8509,10 @@ window.BHAKTI_SONGS = [
       "Rāma",
       "Viṣṇu",
       "Kṛṣṇa",
-      "Lakṣmī",
       "Viṭṭhala",
-      "Śakti",
       "Dattātreya",
       "Kubera",
-      "Śeṣa",
-      "Puṇḍalīka"
+      "Śeṣa"
     ],
     "searchAliases": [
       "Shirdi Sai",
@@ -8583,13 +8553,10 @@ window.BHAKTI_SONGS = [
       "Rāma",
       "Viṣṇu",
       "Kṛṣṇa",
-      "Śakti",
-      "Lakṣmī",
       "Viṭṭhala",
       "Dattātreya",
       "Kubera",
-      "Śeṣa",
-      "Puṇḍalīka"
+      "Śeṣa"
     ],
     "searchAliases": [
       "Shirdi Sai",
@@ -8895,8 +8862,7 @@ window.BHAKTI_SONGS = [
     "subjectTags": [
       "Gaṇeśa",
       "Viṣṇu",
-      "Viṭṭhala",
-      "Yudhiṣṭhira"
+      "Viṭṭhala"
     ],
     "searchAliases": [
       "Ganesha",
@@ -9434,9 +9400,7 @@ window.BHAKTI_SONGS = [
     "subjectTags": [
       "Nirguṇa",
       "Gurbāṇī",
-      "Viṣṇu",
-      "Śiva",
-      "Brahmā"
+      "Śiva"
     ],
     "searchAliases": [
       "Message to God: Words of a Guru - Amazing Daily Protection Prayer!",
@@ -9900,7 +9864,10 @@ window.BHAKTI_SONGS = [
       "Paraśurāma",
       "Vyāsa",
       "Rukmiṇī",
-      "Satyabhāmā"
+      "Satyabhāmā",
+      "Matsya",
+      "Balarāma",
+      "Kapila"
     ],
     "searchAliases": [
       "Visnu Sahasranama",
@@ -9923,6 +9890,41 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 236
+  },
+  {
+    "slug": "patita-pavan-jai-raam",
+    "queueId": "231661a5",
+    "title": "Patita Pavan Jai Raam",
+    "credit": "Pandurang Dixit · Sapna Mukherjee",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī",
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Shirdi Sai",
+      "Sirdi Sai",
+      "Rama",
+      "Pandurang Dixit",
+      "Sapna Mukherjee"
+    ],
+    "writer": "Pandurang Dixit",
+    "singer": "Sapna Mukherjee",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/patita-pavan-jai-raam.mp3",
+        "type": "audio/mpeg"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/patita-pavan-jai-raam.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 161
   },
   {
     "slug": "madhur-madhur-sai-naam",
@@ -9963,42 +9965,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 123
   },
   {
-    "slug": "patita-pavan-jai-raam",
-    "queueId": "231661a5",
-    "title": "Patita Pavan Jai Raam",
-    "credit": "Pandurang Dixit · Sapna Mukherjee",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī",
-      "Rāma",
-      "Śabarī"
-    ],
-    "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Rama",
-      "Pandurang Dixit",
-      "Sapna Mukherjee"
-    ],
-    "writer": "Pandurang Dixit",
-    "singer": "Sapna Mukherjee",
-    "composer": "Pandurang Dixit",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/patita-pavan-jai-raam.mp3",
-        "type": "audio/mpeg"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/patita-pavan-jai-raam.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 161
-  },
-  {
     "slug": "hanuman-bahuk",
     "queueId": "19c9a0cb",
     "title": "Hanumān Bāhuk",
@@ -10017,10 +9983,7 @@ window.BHAKTI_SONGS = [
       "Pārvatī",
       "Brahmā",
       "Indra",
-      "Lakṣmaṇa",
-      "Sūrya",
-      "Bhīṣma",
-      "Droṇa"
+      "Lakṣmaṇa"
     ],
     "searchAliases": [
       "Hanuman",
@@ -10323,9 +10286,7 @@ window.BHAKTI_SONGS = [
       "Rāma",
       "Viṭṭhala",
       "Kṛṣṇa",
-      "Viṣṇu",
-      "Dhruva",
-      "Nārada"
+      "Viṣṇu"
     ],
     "searchAliases": [
       "Mo Kau Tari Le Rama",
@@ -12170,10 +12131,7 @@ window.BHAKTI_SONGS = [
     ],
     "subjectTags": [
       "Rāma",
-      "Nirguṇa",
-      "Dhruva",
-      "Prahlāda",
-      "Ravidās"
+      "Nirguṇa"
     ],
     "searchAliases": [
       "Rama",
@@ -12351,9 +12309,7 @@ window.BHAKTI_SONGS = [
       "Śiva",
       "Kṛṣṇa",
       "Viṣṇu",
-      "Rāma",
-      "Yama",
-      "Mārkaṇḍeya"
+      "Rāma"
     ],
     "searchAliases": [
       "Candracuda Shivashangkara",
@@ -13223,9 +13179,7 @@ window.BHAKTI_SONGS = [
       "Awadhi"
     ],
     "subjectTags": [
-      "Rāma",
-      "Kaikeyī",
-      "Kauśalyā"
+      "Rāma"
     ],
     "searchAliases": [
       "Rama",
@@ -13643,7 +13597,6 @@ window.BHAKTI_SONGS = [
       "Sarasvatī",
       "Gaṇeśa",
       "Viṣṇu",
-      "Śiva",
       "Pārvatī",
       "Kālī",
       "Indra",
@@ -13937,4 +13890,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "f8bcd43be0afd06d89d3701b33b038a7907928c554e7c7a0cf1e924c0206dbbb";
+window.BHAKTI_SHUFFLE_REVISION = "080d65c7eb57d514409e7e0f202f21e7774d670131eac5647e64431b5dbb38a3";

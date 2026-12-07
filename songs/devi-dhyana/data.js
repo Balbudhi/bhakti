@@ -19,9 +19,7 @@ window.SONG_META = {
     "Vaiṣṇo Devī",
     "Kālī",
     "Lakṣmī",
-    "Sarasvatī",
-    "Viṣṇu",
-    "Brahmā"
+    "Sarasvatī"
   ],
   "searchAliases": [
     "Shakti",

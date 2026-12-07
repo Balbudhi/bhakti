@@ -30455,5 +30455,9 @@
     "candidateGate": "384 songs;206 candidate groups;0 unresolved candidate dispositions. This does not certify unresolved source identities.",
     "preservation": "All384 readers checked: only3478 reviewed word glosses,3 recorded English corrections and subjectTags differ; source,IAST,sequence,timing,audio and othermetadata exact.",
     "followup": "The compound-name/knowledge-word corrections do not independently invoke additional subjects. Existing contextual exclusions reviewed against these exact edits; deity components inside poet names remain incidental."
+  },
+  "followUpReview": {
+    "path": "data/subject-tag-refinement-2026-12-06.json",
+    "scope": "Supersedes the listed song/tag decisions; earlier before/after values and hashes below are historical, not current certification."
   }
 }

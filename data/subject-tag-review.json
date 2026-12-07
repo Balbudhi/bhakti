@@ -325,6 +325,16 @@
         "decision": "dismiss",
         "inputHash": "7e60fb556d49475dad92004638bf34e89797554f756aa0771d82b35e0a2649f7",
         "reason": "The whole passage centers on the Divine or its realization; the Guru’s instruction/grace is supporting context, not a separate abstract-guru devotional subject. No Guru tag from a passing teacher reference."
+      },
+      "Brahmā": {
+        "decision": "dismiss",
+        "inputHash": "aec9c2244b90ba6a3f077a497033fd4792c4b81c3581c61c6348c2329e95ea8f",
+        "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "74cea00145d1a48a15dd5039f6ec4a4ac25f2a3b12f5b33f78dbbf35551b2c30",
+        "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
       }
     },
     "bhagyada-lakshmi-baramma": {
@@ -403,6 +413,16 @@
         "decision": "dismiss",
         "inputHash": "83795907cf22d3bed39cd96b2f4764d2e34d80f73cb2b6976d0244bd7e4e0f79",
         "reason": "Gaurī occurs only as the body from which Mahāsarasvatī arose, an origin/identity descriptor rather than independently worshipped Pārvatī. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "8630350a9bb3814acc2ffe3cda3418e9dc1e49273cbc4c36c426cb1b295e6d5a",
+        "reason": "Hari’s sleep supplies temporal background to a brief retrospective reference to Brahmā’s praise of the Goddess; neither figure is independently invoked or developed in this performance."
+      },
+      "Brahmā": {
+        "decision": "dismiss",
+        "inputHash": "f90f3e423a3aece5f1ef71ad65d70e8abe04a43c20fba8f4f10cff71084e891f",
+        "reason": "Brahmā’s earlier praise is recalled in one identifying clause, without a developed worship scene or independent invocation in this performance. Like other brief worship precedents, the clause alone does not make him a devotional subject."
       }
     },
     "devimahatmya-chapter-12": {
@@ -464,6 +484,21 @@
         "decision": "dismiss",
         "inputHash": "337e41cc17cf03c86e168068d7805b5acf9e9bef76ccbefa86f9de5c16e5b419",
         "reason": "The Moon is one item among celestial powers allowed to be displeased; this personification alone does not warrant a devotional subject."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "7363abb9f357f8a834971f91658b4977b805a015abae4b2fb79b677794c2cbd2",
+        "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "887d987964289a17f6ca7806bf7965b16fe6438eb250f9c68db580c8ec1e9ef9",
+        "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+      },
+      "Puṇḍalīka": {
+        "decision": "dismiss",
+        "inputHash": "1b011755a7d63e6f8348b0da71d2362dfe8eb18babecd64b9cc70b4480e919b5",
+        "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
       }
     },
     "endaro-mahanubhavulu": {
@@ -632,6 +667,21 @@
         "decision": "dismiss",
         "inputHash": "49ccf71befa1972bedf204e6d3f71329ab767a5c23ec1d095fdb5937e1907d4d",
         "reason": "The Maruts’ banquet service is an incidental historical clause inside a quoted sovereignty formula, not an independent devotional portrayal."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "e9adf4697677b3ad5dc13a2423b85add958aae90f2a7fb85fd58bdaa9e669b1a",
+        "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "75fdc737f1d6b7e325e088a3784efa03e8882a9dea6be1a3e0ce850178b7ab38",
+        "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+      },
+      "Puṇḍalīka": {
+        "decision": "dismiss",
+        "inputHash": "540656bcfe0634789053867e6d899a857d1da795bd89c54273acb13fa8070503",
+        "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
       }
     },
     "mahavir-hanuman-gosain": {
@@ -754,6 +804,11 @@
         "decision": "dismiss",
         "inputHash": "79c6b9865cf4393681c84fca1511e47962c0b224e446da72e7cc060c62445303",
         "reason": "The peacock belongs to Kaumārī’s iconography, and Yaśodā’s daughter is the Goddess herself; neither line names or describes Kṛṣṇa as its referent."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "97353b4310ca7fd6f9f0b6c931fcdc0f61f1b95cbc3c355f2e1eb000d86b28e6",
+        "reason": "Śivadūtī names the Goddess’s form; unpacking the name’s messenger relationship does not establish an independently portrayed Śiva episode. Śivadūtī remains a directly invoked form."
       }
     },
     "o-shirdi-ke-sai": {
@@ -836,6 +891,11 @@
         "decision": "dismiss",
         "inputHash": "ffb928afe5cb9eafa0cfe2f71c59e05093ffc39d2cd75c9efc2d503fa0a099ba",
         "reason": "Only the compact Ahalyā-deliverer epithet identifies Rāma. No developed Ahalyā portrayal or independent invocation; withdraw under the stronger scope."
+      },
+      "Śabarī": {
+        "decision": "dismiss",
+        "inputHash": "a7aa12d572a781e3e29da172dcbc18d3c22d4a9275a62f319baaed0d9fe177ca",
+        "reason": "Worshipped by Śabarī is an identifying praise of Rāma, not a developed portrayal or independent invocation of Śabarī."
       }
     },
     "pavamana-jagada-prana": {
@@ -935,6 +995,16 @@
         "decision": "dismiss",
         "inputHash": "c6b58ac8177eddc8c46ecb5a910905b558ec1d3c1e34615ece1efd226e9cc477",
         "reason": "Sītā occurs only in the Rāma glossary background; this is a Rāma birth song."
+      },
+      "Kaikeyī": {
+        "decision": "dismiss",
+        "inputHash": "4c479be1ebd55e5f12bda6ba266224528214e70aa80c202537939c49000a2a90",
+        "reason": "Gift-giving in Rāma’s birth celebration is a narrative role; Kaikeyī is not independently invoked or devotionally portrayed."
+      },
+      "Kauśalyā": {
+        "decision": "dismiss",
+        "inputHash": "82ddf23e795fe31e808ac4bc54ed569d3d9c5816e39f22f816eecfc3f84a0074",
+        "reason": "Gift-giving in Rāma’s birth celebration is a narrative role; Kauśalyā is not independently invoked or devotionally portrayed."
       }
     },
     "rama-rama-rama-bhajo": {
@@ -1068,6 +1138,31 @@
         "decision": "dismiss",
         "inputHash": "0affbce4fca66716075f2d3bdc042eac92dd7446468b60fafcc74708d7e0225e",
         "reason": "His orchard permission and brief escort of Vibhīṣaṇa do not develop him as a devotional subject; withdraw the cast-list expansion."
+      },
+      "Surasā": {
+        "decision": "dismiss",
+        "inputHash": "5fd69fab6016321da94b7046361d5af71e9953e281ad7faf6356472518acabd1",
+        "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā."
+      },
+      "Mandodarī": {
+        "decision": "dismiss",
+        "inputHash": "4d03e7b5acae808a83cb40c4ea0ff9b67d13d04431e35fa77790faf8b1ef429c",
+        "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal."
+      },
+      "Sugrīva": {
+        "decision": "dismiss",
+        "inputHash": "36c23eb7429eee59fb18933d2cb713b9ae210f08611b2ffc0fe5531d7c6ec919",
+        "reason": "Leadership, reunion and strategic counsel supply plot participation rather than an independently developed devotional subject."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "9fa73dce7c018672e5b23284782a65d5adfe8ccb792939324aa86de3c5cf4536",
+        "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "5914da5beb8b4d5c1f6eec222e8fd08de6e4245b0ab9fa5c6b9c05a9c361e062",
+        "reason": "Śāradā becoming an ally is a single inferred intervention in the plot, without invocation or a developed devotional portrayal."
       }
     },
     "sanjivana-giridhara": {
@@ -1188,6 +1283,11 @@
         "decision": "dismiss",
         "inputHash": "822dc98ad122759ae8a3d66ea31dfceabb27fc474d7a11343be5271431b65f75",
         "reason": "Ramā is the goddess name in the feminine vocative, not Rāma."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "baec4eae8a7d5fe61231be5aef60009759695291c8f41b62f481e99fc61e9fde",
+        "reason": "The speech goddess serving a successful worshipper is a promised benefit, not an independent invocation or participation in the worship assembly."
       }
     },
     "siri-ram-kahe-samjhayi": {
@@ -1334,6 +1434,21 @@
         "decision": "dismiss",
         "inputHash": "793e4b0ac08f37070270532d044b4c7584c0811266cf158bd5ac84f50dec33c1",
         "reason": "Rāvaṇa is Hanumān’s battle opponent. Opponent mentions, even repeated, are not enough without a meaningful devotional portrayal or invocation."
+      },
+      "Sūrya": {
+        "decision": "dismiss",
+        "inputHash": "a186fbcb086711102f2efd3edce42457280416d386bfa0c59f4b85ebedaa0afb",
+        "reason": "Teaching Hanumān and observing his feats are narrative functions; the whole performed text supplies no independent prayer or developed devotional portrayal of Sūrya."
+      },
+      "Bhīṣma": {
+        "decision": "dismiss",
+        "inputHash": "e9ac431530dc0004bbe4a530f5320a6ca1973adb0050768be086cb9ec6d2df1d",
+        "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects."
+      },
+      "Droṇa": {
+        "decision": "dismiss",
+        "inputHash": "2313aa15deae2c9df005083523325707d221939efd4d28f873820ec7d4d9690b",
+        "reason": "These named speakers provide brief testimony to Hanumān’s heroic strength. The separately bowing warriors are unnamed; their action cannot be assigned to these two to create devotional subjects."
       }
     },
     "bhor-bhai-din-chadh-gaya": {
@@ -1369,6 +1484,11 @@
         "decision": "dismiss",
         "inputHash": "9ab6f5df1de15c8a6a529961208c3d12392623323343445df80ea6600d8b6a04",
         "reason": "Vaikuṇṭha is the promised destination, not an invoked deity; the performed Raghunātha identity is Rāma and does not itself require a newly inferred Viṣṇu tag here. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
+      },
+      "Lakṣmaṇa": {
+        "decision": "dismiss",
+        "inputHash": "1185d8e4a574f96dd30121bc33adc0be187b1607c06c59793574c0a3b3333273",
+        "reason": "Lakṣmaṇa is the unconscious beneficiary of Hanumān’s rescue; this performance contains no separate invocation of him."
       }
     },
     "hanuman-chalisa": {
@@ -1490,6 +1610,21 @@
         "decision": "dismiss",
         "inputHash": "3795a2a4504135a013257dc609ba4201ef6e477cd9fc7c7d4cf7c57b1490c183",
         "reason": "The Maruts’ banquet service is an incidental historical clause inside a quoted sovereignty formula, not an independent devotional portrayal."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "60d83cbc6230b7dd33a71f1d9171676483e9b04fb5778afb96018baa0019ae71",
+        "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "df0776d98e821dccdf8f3a8da57c45df5195123322ee7cc78b2ff6ba2e24325a",
+        "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
+      },
+      "Puṇḍalīka": {
+        "decision": "dismiss",
+        "inputHash": "707839105adf8b06005e4a0b632309d5f50fac6fadaa732dcea4a6b390c2a940",
+        "reason": "Devotional feeling is metaphorically Puṇḍalīka, parallel to devotion as Candrabhāgā. This allegorical identification supplies neither an independent prayer nor a developed portrayal of Puṇḍalīka."
       }
     },
     "namah-parvatipati": {
@@ -1573,6 +1708,16 @@
         "decision": "dismiss",
         "inputHash": "8af4a32978c3172f2139f1ccd84325e8f8c5cba6b049fdcd39144ad0c5272348",
         "reason": "Kandarpa appears only as the opponent Śiva destroys. The narrated conquest does not make him a devotional addressee, desired devotional target, or worshipping participant."
+      },
+      "Yama": {
+        "decision": "dismiss",
+        "inputHash": "bae458983eebdd8889fe70bf49d6e535e2f4b8ec9265e8951d23d7f823752f59",
+        "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject."
+      },
+      "Mārkaṇḍeya": {
+        "decision": "dismiss",
+        "inputHash": "fbd88b6c667e6a663ae88fc033cfee3b7d11356532848adba2e4c003ba79d50f",
+        "reason": "The rescue antagonist and rescued child illustrate Śiva’s protection in a brief episode; neither is invoked or independently developed as a devotional subject."
       }
     },
     "he-shivshankar-he-karunakar": {
@@ -1851,6 +1996,11 @@
         "decision": "dismiss",
         "inputHash": "79ef5fae525e34970cf85d518b7a09a0f2beee3174bfc538dd8c8d6874fbd5ef",
         "reason": "The failed-worship opponent is a brief negative example, not a devotional target or meaningful positive devotional portrayal."
+      },
+      "Yudhiṣṭhira": {
+        "decision": "dismiss",
+        "inputHash": "54e3b0bcc1d212e680fc88fd0e0aa12d4082b0581e6f4a6689327c4e3dd7669c",
+        "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet."
       }
     },
     "balada-beka-re-lagila-ghanti": {
@@ -2365,6 +2515,16 @@
         "decision": "dismiss",
         "inputHash": "7df6edc4773ba5143596bb189b9da23e58c06609203e43f80043630f6285a7a0",
         "reason": "The whole passage centers on the Divine or its realization; the Guru’s instruction/grace is supporting context, not a separate abstract-guru devotional subject. No Guru tag from a passing teacher reference."
+      },
+      "Dhruva": {
+        "decision": "dismiss",
+        "inputHash": "46128060bcd29e6475919264bd15ee491242a4987351d5123cae3eb4de5ec514",
+        "reason": "The singer asks to be established where these exemplary devotees were established. This brief comparison does not make either an independent devotional subject."
+      },
+      "Nārada": {
+        "decision": "dismiss",
+        "inputHash": "7e99eaa76b9ec2bb8b0852961869c9b7715bf81b38238ea64fb15a2fe669ad67",
+        "reason": "The singer asks to be established where these exemplary devotees were established. This brief comparison does not make either an independent devotional subject."
       }
     },
     "sabh-gobind-hai": {
@@ -2424,6 +2584,21 @@
         "decision": "dismiss",
         "inputHash": "f2c51133b4aeafd83ef91089913761333456a2b55e66c37bebc4ce54f61ce106",
         "reason": "The closing named-drinker formulation functions as the poet’s devotional signature; do not turn it into an independent Kabīr subject tag."
+      },
+      "Dhruva": {
+        "decision": "dismiss",
+        "inputHash": "4dddd71c49bb7c16fd742cb7a65451dbfab8fbf7583f55e5d5a019bdb4abaf34",
+        "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals."
+      },
+      "Prahlāda": {
+        "decision": "dismiss",
+        "inputHash": "f0171b053c2ea6c99a86453bb1ecdd3c380ad618ee829202a272dc9ed4283557",
+        "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals."
+      },
+      "Ravidās": {
+        "decision": "dismiss",
+        "inputHash": "430d3133be51f40ac20c91ff23db763eb882c391d0df0eb26d986783ed45fc13",
+        "reason": "These are one-line examples of drinking Rāma’s nectar, rather than invoked figures or sustained devotional portrayals."
       }
     },
     "vaishnavaghari-sarvakal": {
@@ -2457,6 +2632,31 @@
         "decision": "dismiss",
         "inputHash": "9d8373a3cdf419ea465546b48aee492287fde1c6f691bbb48fdb3bce67c2ab4e",
         "reason": "The teacher is explicitly Śiva expounding the Vedas. A named deity serving as teacher does not receive generic Guru."
+      },
+      "Yama": {
+        "decision": "dismiss",
+        "inputHash": "1bd65ed7d991a1a5e044647547521f06eb07869fe179596868f17a612eddf934",
+        "reason": "Yama is one danger among fire, messengers and diseases rendered harmless by Śiva, not an independent devotional subject."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "8c33f8930e31ba89dbe805e6035527172d69ba73cf778c3340744e4a055bb5e4",
+        "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal."
+      },
+      "Brahmā": {
+        "decision": "dismiss",
+        "inputHash": "d05c82c8bd914bc1748869997dab2f8a69e75439ff02b93f32c50ba00b61b5c8",
+        "reason": "These figures occur in a catalogue of powers made favorable to Śiva’s devotees, alongside the Vedas, future events, the sea and Mount Meru. Enumeration alone is not independent invocation or substantial devotional portrayal."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "c65cbe5e35977e7b22ec5ea0cf7cd0e1922c300a2b89a64cc675bdb07d3c2eef",
+        "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form."
+      },
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "44d63f1b40d838bbc3310799a1fb19ad82ff2597cfbd50eef79ce21f2d90f17d",
+        "reason": "These goddesses are enumerated among powers rendered favorable to Śiva’s devotees, without an independent invocation or developed portrayal. Śakti remains through the repeatedly depicted joint Śiva–Pārvatī form."
       }
     },
     "siddha-kunjika-stotram": {
@@ -2483,6 +2683,21 @@
         "decision": "dismiss",
         "inputHash": "29192d7086e224f7f833308e708ef48dacf3d7a1abd8c3e64d96583c498eb23b",
         "reason": "Active antagonist questioning and rejecting counsel; no devotional address, praise, or conversion. Activity in the plot alone is insufficient."
+      },
+      "Nala": {
+        "decision": "dismiss",
+        "inputHash": "5d7cd6cc1d4435118b2254492f3c6ec6730cc9ff6a7afc5af94975568418c3d3",
+        "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
+      },
+      "Nīla": {
+        "decision": "dismiss",
+        "inputHash": "56b9fb9a39a018a201597f77638dcdac773372867ab01cea65719c902223a7fa",
+        "reason": "Bridge-building ability and help in the narrative do not independently make these figures subjects of devotion."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "ded344b0ad285ce129472040ee88583a0242f8ae1e9ba87194686a1ea9116e69",
+        "reason": "Girijā/Bhavānī is the knower and listener addressed by the narrator, without a separate prayer or developed devotional action. Śakti remains through Sītā."
       }
     },
     "sankat-mochan-naam-tiharo": {
@@ -2500,6 +2715,50 @@
         "decision": "dismiss",
         "inputHash": "2767fd8cb8af12b8bf1ea2904a13a84a7ec36058d4ea87497c4872646f0239a6",
         "reason": "The sun is primarily the celestial object swallowed and released in Hanumān’s prowess story. No independent solar worship or developed personal devotional role; withdraw."
+      },
+      "Lakṣmaṇa": {
+        "decision": "dismiss",
+        "inputHash": "4cd4a143dcfc4ad64e1ad83e4e913be350810e3d42b55d8faa6f7c9780f48d64",
+        "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
+      },
+      "Suṣeṇa": {
+        "decision": "dismiss",
+        "inputHash": "04ae1df36e30871ce1c62430742237cbb74e75e32e7c7a513a52891b24b12531",
+        "reason": "The unconscious beneficiary and the physician illustrate Hanumān’s rescue; they are not independently invoked or developed as devotional subjects."
+      },
+      "Sugrīva": {
+        "decision": "dismiss",
+        "inputHash": "128096e613854e4269ff12759efd0df340c098c8072d8da975cb658fc7d4d25e",
+        "reason": "Sugrīva is the beneficiary of Hanumān’s help in a brief episode; the prayer remains addressed to Hanumān."
+      },
+      "Garuḍa": {
+        "decision": "dismiss",
+        "inputHash": "4c343345c5bc96f5fe8a483be1524ec005b008d27c9f870ec4b21c7f87c11140",
+        "reason": "Garuḍa is a helper in the rescue episode, not a separate devotional subject."
+      }
+    },
+    "ahe-nila-saila": {
+      "Draupadī": {
+        "decision": "dismiss",
+        "inputHash": "ac5504eff62b8018f30daaf5dc50d4a8f2281b2cc5750adc50a38f92082f858c",
+        "reason": "Draupadī’s answered plea is a brief precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus."
+      },
+      "Gajendra": {
+        "decision": "dismiss",
+        "inputHash": "2ac777611bc7c068552eb2bf9e3336a5f08fde6449b21bd1f1a8a700b13163f4",
+        "reason": "The elephant’s rescue is a brief answered-prayer precedent supporting the singer’s appeal to Jagannātha, not an independent devotional focus."
+      }
+    },
+    "shree-radhey-govinda": {
+      "Tukārām": {
+        "decision": "dismiss",
+        "inputHash": "4c6116b6b7b14db569e77a4f14908137234f49ca665d599a7196e50d8a5f0c35",
+        "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object."
+      },
+      "Nāmdev": {
+        "decision": "dismiss",
+        "inputHash": "63414eedc7b5dddfec21846ae999ba00d68fc1a16757d2e325bf8164e21edd8b",
+        "reason": "These historical examples of singing Viṭṭhala’s name are brief precedents alongside Mīrā and Sūr, not a developed divine assembly. Viṭṭhala remains the named devotional object."
       }
     }
   }
