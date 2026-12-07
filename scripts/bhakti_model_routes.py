@@ -94,6 +94,10 @@ def model_pricing(model: str, input_token_upper_bound: int) -> dict[str, Any]:
     if model=='google/gemini-4-hydrogen':return {'prompt':1.5,'completion':7.5,'tier':'standard'}
     if model=='google/gemini-4-neon':return {'prompt':3.,'completion':15.,'tier':'standard'}
     if model=='google/gemini-4-carbon':return {'prompt':4.,'completion':20.,'tier':'standard'}
+    # Explicit text-quality comparisons only; transport capability is separate.
+    # Verified against the OpenRouter catalog on 2026-12-06.
+    if model in {'google/gemini-4-argon', 'anthropic/claude-opus-5.5'}:
+        return {'prompt':4.,'completion':20.,'tier':'standard'}
     if model==PRO_MODEL:
         return ({'prompt':4.,'completion':18.,'tier':'long-context'} if input_token_upper_bound>=200000
                 else {'prompt':2.,'completion':12.,'tier':'standard'})

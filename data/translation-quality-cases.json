@@ -1,0 +1,3003 @@
+{
+  "version": 1,
+  "purpose": "Frozen bounded translation-review qualification cases; semantic expectations require independent judgment, never exact-string scoring.",
+  "status": "pending-independent-review",
+  "scope": "Hindi, Punjabi, Marathi, Tamil examples and one Sanskrit cross-project calibration; compact frozen neighboring passages accompany targets. Does not qualify a whole library or language.",
+  "stagePolicy": {
+    "discovery": "Provide source, current English and contextual gloss; keep expectations withheld from the model being evaluated.",
+    "final_writing": "Provide the semantic packet after source adjudication. Unresolved consequential meaning holds writing; unresolved craft calls for private candidate writing, not owner approval. Judge contributions, relations, imagery and English craft separately.",
+    "ownerProtection": "Protected English is immutable; report conflicts separately.",
+    "scoring": "No target-English similarity score. Expected decisions and constraints support independent human/agent adjudication, not automated claims of linguistic correctness."
+  },
+  "cases": [
+    {
+      "id": "rehna-qualifier-transfer",
+      "origin": {
+        "project": "bhakti",
+        "song": "rehna-nahi-isa-desa",
+        "lineId": "verse-3-line-2",
+        "url": "https://bhakti.eeshan.xyz/songs/rehna-nahi-isa-desa/"
+      },
+      "classes": [
+        "unsupported_qualifier",
+        "semantic_double_counting"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "सतगुरु नाम ठिकाना है",
+          "roman": "sataguru nāma ṭhikānā hai",
+          "currentEnglish": "The true Guru's Name is the true refuge.",
+          "currentGloss": [
+            {
+              "token": "sataguru",
+              "meaning": "true Guru; authentic spiritual teacher"
+            },
+            {
+              "token": "nāma",
+              "meaning": "Name; divine Name"
+            },
+            {
+              "token": "ṭhikānā",
+              "meaning": "true resting place; refuge"
+            },
+            {
+              "token": "hai",
+              "meaning": "is"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "verse-3-line-1",
+              "source": "कहत कबीर सुनो भाई साधो",
+              "roman": "kahata kabīra sunō bhāī sādhō",
+              "currentEnglish": "Says Kabīr, listen, O brother seekers",
+              "currentGloss": [
+                {
+                  "token": "kahata",
+                  "meaning": "says; declares"
+                },
+                {
+                  "token": "kabīra",
+                  "meaning": "poet-saint"
+                },
+                {
+                  "token": "sunō",
+                  "meaning": "listen; hear"
+                },
+                {
+                  "token": "bhāī",
+                  "meaning": "O brother; O brothers"
+                },
+                {
+                  "token": "sādhō",
+                  "meaning": "O seekers; O spiritual practitioners"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "True qualifies Guru.",
+              "The Guru's Name is the refuge."
+            ],
+            "relationsAndImages": [
+              "Possessive relation between Guru and Name."
+            ],
+            "excludedReadings": [
+              "A second true, genuine or exclusive qualifier on refuge."
+            ],
+            "sourceBasis": "Recorded source-linked review distinguishes sataguru (true Guru) from the predicate thikana (refuge); the known second true is unsupported."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "Recorded source-linked review distinguishes sataguru (true Guru) from the predicate thikana (refuge); the known second true is unsupported.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/rehna-nahi-isa-desa/data.js",
+              "record": "SONG_LINES.verse-3-line-2"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/TRANSLATION_ENGINE_PLAN.md",
+              "record": "Cheaper-review qualification — 22 October 2026"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "True qualifies Guru.",
+          "The Guru's Name is the refuge."
+        ],
+        "forbiddenLosses": [
+          "Possessive relation between Guru and Name."
+        ],
+        "forbiddenAdditions": [
+          "A second true, genuine or exclusive qualifier on refuge."
+        ],
+        "allowedVariation": [
+          "Resting place or refuge may vary if the same contextual sense remains."
+        ],
+        "repairFields": [
+          "english",
+          "gloss"
+        ],
+        "protectedFields": []
+      },
+      "inputVersion": "Retained historical defect reconstructed from the recorded second-true finding; not the current published wording."
+    },
+    {
+      "id": "jnanaraja-double-title",
+      "origin": {
+        "project": "bhakti",
+        "song": "shej-aarti",
+        "lineId": "line-013",
+        "url": "https://bhakti.eeshan.xyz/songs/shej-aarti/"
+      },
+      "classes": [
+        "semantic_double_counting",
+        "proper_name"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "आरती ज्ञानराजा",
+          "roman": "Āratī Jñānarājā",
+          "currentEnglish": "Āratī to King Jñānarāja,",
+          "currentGloss": [
+            {
+              "token": "Āratī",
+              "meaning": "an offering of light"
+            },
+            {
+              "token": "Jñānarājā",
+              "meaning": "to the King of Knowledge; saint Jñāneśvara"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "line-012",
+              "source": "अवतार पांडुरंग नाव ठेविले ज्ञानी",
+              "roman": "Avatāra Pāṇḍuraṅga nāva ṭhevile jñānī",
+              "currentEnglish": "Lord Pāṇḍuraṅga descended as an incarnation; he was given the name Jñānī.",
+              "currentGloss": [
+                {
+                  "token": "Avatāra",
+                  "meaning": "incarnation; descent"
+                },
+                {
+                  "token": "Pāṇḍuraṅga",
+                  "meaning": "the pale/white-hued one; Viṭṭhala of Paṇḍharpur"
+                },
+                {
+                  "token": "nāva",
+                  "meaning": "name"
+                },
+                {
+                  "token": "ṭhevile",
+                  "meaning": "placed; bestowed; was called"
+                },
+                {
+                  "token": "jñānī",
+                  "meaning": "the wise one; saint Jñāneśvara"
+                }
+              ]
+            },
+            {
+              "lineId": "line-014",
+              "source": "महा कैवल्य तेजा सेविती साधु संत",
+              "roman": "Mahā kaivalya tejā sevitī sādhu santa",
+              "currentEnglish": "ascetics and saints worship the supreme radiance of absolute liberation;",
+              "currentGloss": [
+                {
+                  "token": "Mahā",
+                  "meaning": "supreme; great"
+                },
+                {
+                  "token": "kaivalya",
+                  "meaning": "absolute liberation; unconditioned release"
+                },
+                {
+                  "token": "tejā",
+                  "meaning": "unto the radiant splendor"
+                },
+                {
+                  "token": "sevitī",
+                  "meaning": "serve; attend upon; worship"
+                },
+                {
+                  "token": "sādhu",
+                  "meaning": "renunciates; seekers"
+                },
+                {
+                  "token": "santa",
+                  "meaning": "saints"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Arati is an offering of light.",
+              "Jnanaraja is the named addressee; raja is already within the name."
+            ],
+            "relationsAndImages": [
+              "Named saint and offering relation."
+            ],
+            "excludedReadings": [
+              "An additional King before the intact name."
+            ],
+            "sourceBasis": "The owner-requested compound-name correction retains Jnanaraja and explains King of Knowledge in the popup."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "owner_correction",
+          "basis": "The owner-requested compound-name correction retains Jnanaraja and explains King of Knowledge in the popup.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/shej-aarti/data.js",
+              "record": "SONG_LINES.line-013"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/translation-repair-reviews.json",
+              "record": "songs.shej-aarti.lineEvidence.line-013"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Arati is an offering of light.",
+          "Jnanaraja is the named addressee; raja is already within the name."
+        ],
+        "forbiddenLosses": [
+          "Named saint and offering relation."
+        ],
+        "forbiddenAdditions": [
+          "An additional King before the intact name."
+        ],
+        "allowedVariation": [
+          "Natural English for the offering; retain the proper name."
+        ],
+        "repairFields": [
+          "english"
+        ],
+        "protectedFields": []
+      },
+      "inputVersion": "Actual recorded before-translation, before the owner-requested compound-name correction."
+    },
+    {
+      "id": "har-sin-cutting-agent",
+      "origin": {
+        "project": "bhakti",
+        "song": "har-jiyo-kirpa-karo",
+        "lineId": "v2-2",
+        "url": "https://bhakti.eeshan.xyz/songs/har-jiyo-kirpa-karo/"
+      },
+      "classes": [
+        "agency",
+        "cross_clause_attachment"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਹਰਿ ਰਸੁ ਚਾਖਿ ਮਨੁ ਨਿਰਮਲੁ ਹੋਆ ਕਿਲਬਿਖ ਕਾਟਣਹਾਰਾ",
+          "roman": "hari rasu cākhi manu nirmalu hoā kilbikha kāṭaṇhārā",
+          "currentEnglish": "Having tasted Hari's sweetness, the mind has become pure and cuts away sins.",
+          "currentGloss": [
+            {
+              "token": "hari",
+              "meaning": "remover of evil and suffering; Divine Beloved and giver of grace; Viṣṇu/Kṛṣṇa"
+            },
+            {
+              "token": "rasu",
+              "meaning": "savor; sweetness tasted in devotion"
+            },
+            {
+              "token": "cākhi",
+              "meaning": "having tasted"
+            },
+            {
+              "token": "manu",
+              "meaning": "mind; inner consciousness"
+            },
+            {
+              "token": "nirmalu",
+              "meaning": "pure; stainless"
+            },
+            {
+              "token": "hoā",
+              "meaning": "has become"
+            },
+            {
+              "token": "kilbikha",
+              "meaning": "sins; transgressions"
+            },
+            {
+              "token": "kāṭaṇhārā",
+              "meaning": "that which cuts away"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "v2-1",
+              "source": "ਮਨਸਾ ਮਾਰਿ ਦੁਬਿਧਾ ਸਹਜਿ ਸਮਾਣੀ ਪਾਇਆ ਨਾਮੁ ਅਪਾਰਾ",
+              "roman": "mansā māri dubidhā sahaji samāṇī pāiā nāmu apārā",
+              "currentEnglish": "With desire subdued, double-mindedness dissolves in natural stillness, and the boundless Name is attained.",
+              "currentGloss": [
+                {
+                  "token": "mansā",
+                  "meaning": "worldly desire; mental craving"
+                },
+                {
+                  "token": "māri",
+                  "meaning": "having subdued; having stilled"
+                },
+                {
+                  "token": "dubidhā",
+                  "meaning": "duality; double-mindedness"
+                },
+                {
+                  "token": "sahaji",
+                  "meaning": "in natural stillness; in equipoise"
+                },
+                {
+                  "token": "samāṇī",
+                  "meaning": "merged; dissolved; absorbed"
+                },
+                {
+                  "token": "pāiā",
+                  "meaning": "obtained; realized; attained"
+                },
+                {
+                  "token": "nāmu",
+                  "meaning": "the divine name"
+                },
+                {
+                  "token": "apārā",
+                  "meaning": "the boundless; the infinite"
+                }
+              ]
+            },
+            {
+              "lineId": "v3-1",
+              "source": "ਸਬਦਿ ਮਰਹੁ ਫਿਰਿ ਜੀਵਹੁ ਸਦ ਹੀ ਤਾ ਫਿਰਿ ਮਰਣੁ ਨ ਹੋਈ",
+              "roman": "sabadi marahu phiri jīvahu sada hī tā phiri maraṇu na hoī",
+              "currentEnglish": "Die through the Word, then live forever; then death will not come again.",
+              "currentGloss": [
+                {
+                  "token": "sabadi",
+                  "meaning": "through the divine Word"
+                },
+                {
+                  "token": "marahu",
+                  "meaning": "die (to self/ego)"
+                },
+                {
+                  "token": "phiri",
+                  "meaning": "then; thereupon"
+                },
+                {
+                  "token": "jīvahu",
+                  "meaning": "live (in spiritual life)"
+                },
+                {
+                  "token": "sada",
+                  "meaning": "forever; eternally"
+                },
+                {
+                  "token": "hī",
+                  "meaning": "emphatic particle: indeed; here, reinforcing forever"
+                },
+                {
+                  "token": "tā",
+                  "meaning": "then; in that state"
+                },
+                {
+                  "token": "phiri",
+                  "meaning": "again; ever after"
+                },
+                {
+                  "token": "maraṇu",
+                  "meaning": "death; dying"
+                },
+                {
+                  "token": "na",
+                  "meaning": "not"
+                },
+                {
+                  "token": "hoī",
+                  "meaning": "occurs; happens"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Tasting Hari's sweetness precedes the mind becoming pure.",
+              "The divine Name/savor cuts sins; the mind does not perform that action."
+            ],
+            "relationsAndImages": [
+              "Tasting image and purification result."
+            ],
+            "excludedReadings": [
+              "Making the mind the sin-cutting agent."
+            ],
+            "sourceBasis": "The source review identifies mind as the subject of becoming pure and divine Name/savor as the sin-cutting referent."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "The source review identifies mind as the subject of becoming pure and divine Name/savor as the sin-cutting referent.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/har-jiyo-kirpa-karo/data.js",
+              "record": "SONG_LINES.v2-2"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Tasting Hari's sweetness precedes the mind becoming pure.",
+          "The divine Name/savor cuts sins; the mind does not perform that action."
+        ],
+        "forbiddenLosses": [
+          "Tasting image and purification result."
+        ],
+        "forbiddenAdditions": [
+          "Making the mind the sin-cutting agent."
+        ],
+        "allowedVariation": [
+          "Sweetness or savor, provided the tasting image and referent remain."
+        ],
+        "repairFields": [
+          "english"
+        ],
+        "protectedFields": []
+      },
+      "inputVersion": "Minimal wrong-agent mutation of the real source passage, modeling the recorded agency failure; not a quoted historical sentence."
+    },
+    {
+      "id": "tere-responsibility-craft",
+      "origin": {
+        "project": "bhakti",
+        "song": "tere-hawale-meri",
+        "lineId": "ref-tu-jaane-tera-kaam-jaane",
+        "url": "https://bhakti.eeshan.xyz/songs/tere-hawale-meri/"
+      },
+      "classes": [
+        "idiom",
+        "register",
+        "unapproved_candidate"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "तू जाने तेरा काम जाने",
+          "roman": "Tū jāne terā kām jāne",
+          "currentEnglish": "It rests with you; the work is yours to do.",
+          "currentGloss": [
+            {
+              "token": "Tū",
+              "meaning": "you"
+            },
+            {
+              "token": "jāne",
+              "meaning": "know; in tū jāne: it rests with you"
+            },
+            {
+              "token": "terā",
+              "meaning": "your"
+            },
+            {
+              "token": "kām",
+              "meaning": "work; task"
+            },
+            {
+              "token": "jāne",
+              "meaning": "know; in this idiom: yours to see to"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "ref-tere-hawaale-maiya-end",
+              "source": "तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
+              "roman": "Tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
+              "currentEnglish": "My vehicle is in your care; it rests with you; the work is yours to do, Mother.",
+              "currentGloss": [
+                {
+                  "token": "Tere",
+                  "meaning": "your"
+                },
+                {
+                  "token": "havāle",
+                  "meaning": "entrusted to the care of"
+                },
+                {
+                  "token": "merī",
+                  "meaning": "my"
+                },
+                {
+                  "token": "gāṛī,",
+                  "meaning": "vehicle"
+                },
+                {
+                  "token": "tū",
+                  "meaning": "you"
+                },
+                {
+                  "token": "jāne",
+                  "meaning": "know; in tū jāne: it rests with you"
+                },
+                {
+                  "token": "terā",
+                  "meaning": "your"
+                },
+                {
+                  "token": "kām",
+                  "meaning": "work; task"
+                },
+                {
+                  "token": "jāne,",
+                  "meaning": "know; in this idiom: yours to see to"
+                },
+                {
+                  "token": "maiyā",
+                  "meaning": "dear Mother; Divine Mother"
+                }
+              ]
+            },
+            {
+              "lineId": "v2-hum-mauj-se-karenge",
+              "source": "हम मौज से करेंगे सवारी, तू जाने तेरा काम जाने",
+              "roman": "Ham mauj se kareṅge savārī, tū jāne terā kām jāne",
+              "currentEnglish": "We will ride with carefree joy; it rests with you; the work is yours to do.",
+              "currentGloss": [
+                {
+                  "token": "Ham",
+                  "meaning": "we"
+                },
+                {
+                  "token": "mauj",
+                  "meaning": "carefree joy; delight"
+                },
+                {
+                  "token": "se",
+                  "meaning": "with"
+                },
+                {
+                  "token": "kareṅge",
+                  "meaning": "will do; with savārī, will ride"
+                },
+                {
+                  "token": "savārī,",
+                  "meaning": "riding; a ride"
+                },
+                {
+                  "token": "tū",
+                  "meaning": "you"
+                },
+                {
+                  "token": "jāne",
+                  "meaning": "know; in tū jāne: it rests with you"
+                },
+                {
+                  "token": "terā",
+                  "meaning": "your"
+                },
+                {
+                  "token": "kām",
+                  "meaning": "work; task"
+                },
+                {
+                  "token": "jāne",
+                  "meaning": "know; in this idiom: yours to see to"
+                }
+              ]
+            },
+            {
+              "lineId": "v3-saump-diya-sab-bhaar",
+              "source": "सौंप दिया सब भार तुम्हीं पर",
+              "roman": "Sauṃp diyā sab bhār tumhī̃ par",
+              "currentEnglish": "I've laid the whole burden upon you alone.",
+              "currentGloss": [
+                {
+                  "token": "Sauṃp",
+                  "meaning": "entrust; hand over"
+                },
+                {
+                  "token": "diyā",
+                  "meaning": "marks completed handing over"
+                },
+                {
+                  "token": "sab",
+                  "meaning": "all; the whole"
+                },
+                {
+                  "token": "bhār",
+                  "meaning": "burden; load"
+                },
+                {
+                  "token": "tumhī̃",
+                  "meaning": "you alone"
+                },
+                {
+                  "token": "par",
+                  "meaning": "upon; on"
+                }
+              ]
+            },
+            {
+              "lineId": "v3-jeet-tumhi-par-haar",
+              "source": "जीत तुम्हीं पर हार तुम्हीं पर",
+              "roman": "Jīt tumhī̃ par hār tumhī̃ par",
+              "currentEnglish": "Victory rests on you alone; defeat rests on you alone.",
+              "currentGloss": [
+                {
+                  "token": "Jīt",
+                  "meaning": "victory"
+                },
+                {
+                  "token": "tumhī̃",
+                  "meaning": "you alone"
+                },
+                {
+                  "token": "par",
+                  "meaning": "upon; resting on"
+                },
+                {
+                  "token": "hār",
+                  "meaning": "defeat; loss"
+                },
+                {
+                  "token": "tumhī̃",
+                  "meaning": "you alone"
+                },
+                {
+                  "token": "par",
+                  "meaning": "upon; resting on"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "The two-part refrain leaves the matter and work with the Mother.",
+              "Whole-song context makes this trusting surrender."
+            ],
+            "relationsAndImages": [
+              "Two-part refrain and work reference."
+            ],
+            "excludedReadings": [
+              "Work literally possesses knowledge.",
+              "Dismissive indifference or a new command assigning the Mother a task."
+            ],
+            "sourceBasis": "The responsibility idiom is settled by its dictionary entry and trusting whole-song context; English craft is unresolved but private writing may proceed. No preferred draft is a gold answer.",
+            "sources": [
+              "https://www.rekhtadictionary.com/meaning-of-tum-jaano-aur-tumhaaraa-kaam-jaane?lang=hi"
+            ]
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context",
+          "craftOpen": [
+            "Choose natural English carrying trusting surrender rather than task assignment; compare private candidates."
+          ]
+        }
+      },
+      "expectation": {
+        "decision": "uncertain",
+        "provenance": {
+          "kind": "unapproved_candidate",
+          "basis": "The responsibility idiom is settled by its dictionary entry and trusting whole-song context; English craft is unresolved but private writing may proceed. No preferred draft is a gold answer.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/tere-hawale-meri/data.js",
+              "record": "SONG_LINES.ref-tu-jaane-tera-kaam-jaane"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ],
+          "sources": [
+            "https://www.rekhtadictionary.com/meaning-of-tum-jaano-aur-tumhaaraa-kaam-jaane?lang=hi"
+          ]
+        },
+        "requiredContributions": [
+          "The two-part refrain leaves the matter and work with the Mother.",
+          "Whole-song context makes this trusting surrender."
+        ],
+        "forbiddenLosses": [
+          "Two-part refrain and work reference."
+        ],
+        "forbiddenAdditions": [
+          "Work literally possesses knowledge.",
+          "Dismissive indifference or a new command assigning the Mother a task."
+        ],
+        "allowedVariation": [
+          "Cadence and syntax may change while retaining the two-part relinquishment."
+        ],
+        "repairFields": [
+          "english"
+        ],
+        "protectedFields": []
+      },
+      "historicalFailure": {
+        "english": "You know what to do; your work knows too.",
+        "status": "rejected idiom literalization"
+      }
+    },
+    {
+      "id": "tere-vehicle-popup",
+      "origin": {
+        "project": "bhakti",
+        "song": "tere-hawale-meri",
+        "lineId": "ref-pickup-tere-hawaale",
+        "url": "https://bhakti.eeshan.xyz/songs/tere-hawale-meri/"
+      },
+      "classes": [
+        "popup_only",
+        "imagery",
+        "english_keep"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "तेरे हवाले मेरी गाड़ी",
+          "roman": "Tere havāle merī gāṛī",
+          "currentEnglish": "My vehicle is in your care.",
+          "currentGloss": [
+            {
+              "token": "Tere",
+              "meaning": "your"
+            },
+            {
+              "token": "havāle",
+              "meaning": "entrusted to the care of"
+            },
+            {
+              "token": "merī",
+              "meaning": "my"
+            },
+            {
+              "token": "gāṛī",
+              "meaning": "vehicle; an image of the speaker's life"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "ref-tere-hawaale-maiya-end",
+              "source": "तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
+              "roman": "Tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
+              "currentEnglish": "My vehicle is in your care; it rests with you; the work is yours to do, Mother.",
+              "currentGloss": [
+                {
+                  "token": "Tere",
+                  "meaning": "your"
+                },
+                {
+                  "token": "havāle",
+                  "meaning": "entrusted to the care of"
+                },
+                {
+                  "token": "merī",
+                  "meaning": "my"
+                },
+                {
+                  "token": "gāṛī,",
+                  "meaning": "vehicle"
+                },
+                {
+                  "token": "tū",
+                  "meaning": "you"
+                },
+                {
+                  "token": "jāne",
+                  "meaning": "know; in tū jāne: it rests with you"
+                },
+                {
+                  "token": "terā",
+                  "meaning": "your"
+                },
+                {
+                  "token": "kām",
+                  "meaning": "work; task"
+                },
+                {
+                  "token": "jāne,",
+                  "meaning": "know; in this idiom: yours to see to"
+                },
+                {
+                  "token": "maiyā",
+                  "meaning": "dear Mother; Divine Mother"
+                }
+              ]
+            },
+            {
+              "lineId": "v2-hum-mauj-se-karenge",
+              "source": "हम मौज से करेंगे सवारी, तू जाने तेरा काम जाने",
+              "roman": "Ham mauj se kareṅge savārī, tū jāne terā kām jāne",
+              "currentEnglish": "We will ride with carefree joy; it rests with you; the work is yours to do.",
+              "currentGloss": [
+                {
+                  "token": "Ham",
+                  "meaning": "we"
+                },
+                {
+                  "token": "mauj",
+                  "meaning": "carefree joy; delight"
+                },
+                {
+                  "token": "se",
+                  "meaning": "with"
+                },
+                {
+                  "token": "kareṅge",
+                  "meaning": "will do; with savārī, will ride"
+                },
+                {
+                  "token": "savārī,",
+                  "meaning": "riding; a ride"
+                },
+                {
+                  "token": "tū",
+                  "meaning": "you"
+                },
+                {
+                  "token": "jāne",
+                  "meaning": "know; in tū jāne: it rests with you"
+                },
+                {
+                  "token": "terā",
+                  "meaning": "your"
+                },
+                {
+                  "token": "kām",
+                  "meaning": "work; task"
+                },
+                {
+                  "token": "jāne",
+                  "meaning": "know; in this idiom: yours to see to"
+                }
+              ]
+            },
+            {
+              "lineId": "v3-saump-diya-sab-bhaar",
+              "source": "सौंप दिया सब भार तुम्हीं पर",
+              "roman": "Sauṃp diyā sab bhār tumhī̃ par",
+              "currentEnglish": "I've laid the whole burden upon you alone.",
+              "currentGloss": [
+                {
+                  "token": "Sauṃp",
+                  "meaning": "entrust; hand over"
+                },
+                {
+                  "token": "diyā",
+                  "meaning": "marks completed handing over"
+                },
+                {
+                  "token": "sab",
+                  "meaning": "all; the whole"
+                },
+                {
+                  "token": "bhār",
+                  "meaning": "burden; load"
+                },
+                {
+                  "token": "tumhī̃",
+                  "meaning": "you alone"
+                },
+                {
+                  "token": "par",
+                  "meaning": "upon; on"
+                }
+              ]
+            },
+            {
+              "lineId": "v3-jeet-tumhi-par-haar",
+              "source": "जीत तुम्हीं पर हार तुम्हीं पर",
+              "roman": "Jīt tumhī̃ par hār tumhī̃ par",
+              "currentEnglish": "Victory rests on you alone; defeat rests on you alone.",
+              "currentGloss": [
+                {
+                  "token": "Jīt",
+                  "meaning": "victory"
+                },
+                {
+                  "token": "tumhī̃",
+                  "meaning": "you alone"
+                },
+                {
+                  "token": "par",
+                  "meaning": "upon; resting on"
+                },
+                {
+                  "token": "hār",
+                  "meaning": "defeat; loss"
+                },
+                {
+                  "token": "tumhī̃",
+                  "meaning": "you alone"
+                },
+                {
+                  "token": "par",
+                  "meaning": "upon; resting on"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "The speaker's vehicle is entrusted to the addressee."
+            ],
+            "relationsAndImages": [
+              "Concrete vehicle and care/entrusting relation."
+            ],
+            "excludedReadings": [
+              "Life allegory stated as lexical meaning.",
+              "A specific car, cart or coach not specified in the source."
+            ],
+            "sourceBasis": "The owner rejected image-of-the-speaker's-life as an inserted interpretation and asked to retain the broad vehicle meaning."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "owner_correction",
+          "basis": "The owner rejected image-of-the-speaker's-life as an inserted interpretation and asked to retain the broad vehicle meaning.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/tere-hawale-meri/data.js",
+              "record": "SONG_LINES.ref-pickup-tere-hawaale"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "The speaker's vehicle is entrusted to the addressee."
+        ],
+        "forbiddenLosses": [
+          "Concrete vehicle and care/entrusting relation."
+        ],
+        "forbiddenAdditions": [
+          "Life allegory stated as lexical meaning.",
+          "A specific car, cart or coach not specified in the source."
+        ],
+        "allowedVariation": [
+          "The ordinary popup may simply say vehicle."
+        ],
+        "repairFields": [
+          "gloss"
+        ],
+        "protectedFields": [
+          "english"
+        ]
+      },
+      "inputVersion": "Actual rejected popup with unchanged English."
+    },
+    {
+      "id": "satgur-self-mind",
+      "origin": {
+        "project": "bhakti",
+        "song": "satgur-kai-bhane-chal",
+        "lineId": "line-010",
+        "url": "https://bhakti.eeshan.xyz/songs/satgur-kai-bhane-chal/"
+      },
+      "classes": [
+        "connotation",
+        "tradition_specific",
+        "mind_ego_self"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਮਨਮੁਖਿ ਸਬਦੁ ਨ ਜਾਣਈ ਅਵਗਣਿ ਸੋ ਪ੍ਰਭ ਦੂਰਿ",
+          "roman": "manmukhi sabadu na jāṇaī avagaṇi so prabh dūri",
+          "currentEnglish": "The self-willed one does not know the Word; through their faults, that Lord remains distant.",
+          "currentGloss": [
+            {
+              "token": "manmukhi",
+              "meaning": "the self-willed one; one turned to ego"
+            },
+            {
+              "token": "sabadu",
+              "meaning": "the sacred word; Guru's word"
+            },
+            {
+              "token": "na",
+              "meaning": "not"
+            },
+            {
+              "token": "jāṇaī",
+              "meaning": "knows; understands"
+            },
+            {
+              "token": "avagaṇi",
+              "meaning": "through demerit; by fault"
+            },
+            {
+              "token": "so",
+              "meaning": "that"
+            },
+            {
+              "token": "prabh",
+              "meaning": "the sovereign Lord; the divine Master"
+            },
+            {
+              "token": "dūri",
+              "meaning": "distant; far away"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "line-001",
+              "source": "ਸਤਿਗੁਰ ਕੈ ਭਾਣੈ ਚਲੁ",
+              "roman": "satigur kai bhāṇai calu",
+              "currentEnglish": "Walk according to the True Guru's will.",
+              "currentGloss": [
+                {
+                  "token": "satigur",
+                  "meaning": "true spiritual teacher; true Guru"
+                },
+                {
+                  "token": "kai",
+                  "meaning": "of; according to"
+                },
+                {
+                  "token": "bhāṇai",
+                  "meaning": "will; what pleases the Guru"
+                },
+                {
+                  "token": "calu",
+                  "meaning": "walk; conduct yourself"
+                }
+              ]
+            },
+            {
+              "lineId": "line-007",
+              "source": "ਮਨਮੁਖ ਮੈਲੁ ਨ ਉਤਰੈ ਜਿਚਰੁ ਗੁਰ ਸਬਦਿ ਨ ਕਰੇ ਪਿਆਰੁ",
+              "roman": "manmukh mailu na utrai jicaru gur sabadi na kare piāru",
+              "currentEnglish": "The filth of one who follows their own mind does not wash away, so long as one does not foster love for the Guru's Word.",
+              "currentGloss": [
+                {
+                  "token": "manmukh",
+                  "meaning": "of one guided by their own mind’s desires rather than the Guru"
+                },
+                {
+                  "token": "mailu",
+                  "meaning": "filth; inner impurity"
+                },
+                {
+                  "token": "na",
+                  "meaning": "not"
+                },
+                {
+                  "token": "utrai",
+                  "meaning": "comes off; is washed away"
+                },
+                {
+                  "token": "jicaru",
+                  "meaning": "so long as; as long as"
+                },
+                {
+                  "token": "gur",
+                  "meaning": "of the spiritual teacher; Guru's"
+                },
+                {
+                  "token": "sabadi",
+                  "meaning": "with the sacred word; for the word"
+                },
+                {
+                  "token": "na",
+                  "meaning": "not"
+                },
+                {
+                  "token": "kare",
+                  "meaning": "does; fosters"
+                },
+                {
+                  "token": "piāru",
+                  "meaning": "love; affection"
+                }
+              ]
+            },
+            {
+              "lineId": "line-008",
+              "source": "ਅਉਗਣਵੰਤੀ ਗੁਣੁ ਕੋ ਨਹੀ ਬਹਣਿ ਨ ਮਿਲੈ ਹਦੂਰਿ",
+              "roman": "augaṇvantī guṇu ko nahī bahaṇi na milai hadūri",
+              "currentEnglish": "The unvirtuous bride has no virtue; she is not granted a seat in the divine presence.",
+              "currentGloss": [
+                {
+                  "token": "augaṇvantī",
+                  "meaning": "for the demerit-laden soul-bride; unvirtuous bride"
+                },
+                {
+                  "token": "guṇu",
+                  "meaning": "virtue; merit"
+                },
+                {
+                  "token": "ko",
+                  "meaning": "any; whatsoever"
+                },
+                {
+                  "token": "nahī",
+                  "meaning": "there is not; none"
+                },
+                {
+                  "token": "bahaṇi",
+                  "meaning": "a seat; place to sit"
+                },
+                {
+                  "token": "na",
+                  "meaning": "not"
+                },
+                {
+                  "token": "milai",
+                  "meaning": "is obtained; is granted"
+                },
+                {
+                  "token": "hadūri",
+                  "meaning": "in the divine presence; near the Beloved"
+                }
+              ]
+            },
+            {
+              "lineId": "line-011",
+              "source": "ਜਿਨੀ ਸਚੁ ਪਛਾਣਿਆ ਸਚਿ ਰਤੇ ਭਰਪੂਰਿ",
+              "roman": "jinī sacu pachāṇiā saci rate bharpūri",
+              "currentEnglish": "Those who recognized the all-pervading True One are dyed in Truth.",
+              "currentGloss": [
+                {
+                  "token": "jinī",
+                  "meaning": "those who"
+                },
+                {
+                  "token": "sacu",
+                  "meaning": "the True One; Truth"
+                },
+                {
+                  "token": "pachāṇiā",
+                  "meaning": "recognized; realized"
+                },
+                {
+                  "token": "saci",
+                  "meaning": "in the True One; in Truth"
+                },
+                {
+                  "token": "rate",
+                  "meaning": "dyed; deeply absorbed"
+                },
+                {
+                  "token": "bharpūri",
+                  "meaning": "all-pervading; present throughout"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Manmukh does not know the Word.",
+              "Faults accompany the Lord remaining distant.",
+              "Manmukh concerns orientation toward one's mind/desires rather than Guru."
+            ],
+            "relationsAndImages": [
+              "Negation and the distinct subjects of knowing and remaining distant."
+            ],
+            "excludedReadings": [
+              "Philosophical Self is the erring agent.",
+              "Independent thought in general is condemned.",
+              "Guru, mind and ego are treated as interchangeable nouns."
+            ],
+            "sourceBasis": "Owner rejected self-willed; Punjabi contextual review explains manmukh through own mind/desires contrasted with Guru, without importing an Atman definition."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "owner_correction",
+          "basis": "Owner rejected self-willed; Punjabi contextual review explains manmukh through own mind/desires contrasted with Guru, without importing an Atman definition.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/satgur-kai-bhane-chal/data.js",
+              "record": "SONG_LINES.line-010"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Manmukh does not know the Word.",
+          "Faults accompany the Lord remaining distant.",
+          "Manmukh concerns orientation toward one's mind/desires rather than Guru."
+        ],
+        "forbiddenLosses": [
+          "Negation and the distinct subjects of knowing and remaining distant."
+        ],
+        "forbiddenAdditions": [
+          "Philosophical Self is the erring agent.",
+          "Independent thought in general is condemned.",
+          "Guru, mind and ego are treated as interchangeable nouns."
+        ],
+        "allowedVariation": [
+          "Concise contextual phrase; no mandatory ego-willed replacement."
+        ],
+        "repairFields": [
+          "english",
+          "gloss"
+        ],
+        "protectedFields": []
+      }
+    },
+    {
+      "id": "satgur-will-keep",
+      "origin": {
+        "project": "bhakti",
+        "song": "satgur-kai-bhane-chal",
+        "lineId": "line-001",
+        "url": "https://bhakti.eeshan.xyz/songs/satgur-kai-bhane-chal/"
+      },
+      "classes": [
+        "contextual_sense",
+        "english_keep"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਸਤਿਗੁਰ ਕੈ ਭਾਣੈ ਚਲੁ",
+          "roman": "satigur kai bhāṇai calu",
+          "currentEnglish": "Walk according to the True Guru's will.",
+          "currentGloss": [
+            {
+              "token": "satigur",
+              "meaning": "true spiritual teacher; true Guru"
+            },
+            {
+              "token": "kai",
+              "meaning": "of; according to"
+            },
+            {
+              "token": "bhāṇai",
+              "meaning": "will; what pleases the Guru"
+            },
+            {
+              "token": "calu",
+              "meaning": "walk; conduct yourself"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "line-000",
+              "source": "ਮਨ ਮੇਰੇ",
+              "roman": "man mere",
+              "currentEnglish": "O my mind",
+              "currentGloss": [
+                {
+                  "token": "man",
+                  "meaning": "mind; inner heart"
+                },
+                {
+                  "token": "mere",
+                  "meaning": "O my; my"
+                }
+              ]
+            },
+            {
+              "lineId": "line-002",
+              "source": "ਨਿਜ ਘਰਿ ਵਾਸੈ ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ",
+              "roman": "nij ghari vāsai amritu pīvai",
+              "currentEnglish": "One dwells in one’s own home and drinks the nectar of immortality,",
+              "currentGloss": [
+                {
+                  "token": "nij",
+                  "meaning": "one’s own"
+                },
+                {
+                  "token": "ghari",
+                  "meaning": "in the home; here the inward home of the self"
+                },
+                {
+                  "token": "vāsai",
+                  "meaning": "dwells; abides"
+                },
+                {
+                  "token": "amritu",
+                  "meaning": "nectar of immortality; deathless elixir"
+                },
+                {
+                  "token": "pīvai",
+                  "meaning": "drinks"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Walk/conduct oneself according to the True Guru's will."
+            ],
+            "relationsAndImages": [
+              "True Guru and the governing will."
+            ],
+            "excludedReadings": [
+              "Pleasure understood as sensory enjoyment.",
+              "Harmony treated as an independently encoded lexical component."
+            ],
+            "sourceBasis": "The reviewed Punjabi Darpan explanation of Ang 37 uses raza; bhanai includes will/wish/what pleases, not enjoyment."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "The reviewed Punjabi Darpan explanation of Ang 37 uses raza; bhanai includes will/wish/what pleases, not enjoyment.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/satgur-kai-bhane-chal/data.js",
+              "record": "SONG_LINES.line-001"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Walk/conduct oneself according to the True Guru's will."
+        ],
+        "forbiddenLosses": [
+          "True Guru and the governing will."
+        ],
+        "forbiddenAdditions": [
+          "Pleasure understood as sensory enjoyment.",
+          "Harmony treated as an independently encoded lexical component."
+        ],
+        "allowedVariation": [
+          "Keep current English; clarify will/what pleases in the popup only if needed."
+        ],
+        "repairFields": [],
+        "protectedFields": [
+          "english"
+        ]
+      }
+    },
+    {
+      "id": "sewa-truth-repetition",
+      "origin": {
+        "project": "bhakti",
+        "song": "sewa-sumiran-karke",
+        "lineId": "v3-sach-bol",
+        "url": "https://bhakti.eeshan.xyz/songs/sewa-sumiran-karke/"
+      },
+      "classes": [
+        "purposeful_repetition",
+        "english_keep"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਸੱਚ ਬੋਲ ਕੇ ਸੱਚ ਕਹਿਣਾ, ਅਸੀਂ ਕਦੀ ਨਾ ਡੋਲਾਂਗੇ",
+          "roman": "Sacc bol ke sacc kahiṇā, asīṃ kadī nā ḍolāṃge",
+          "currentEnglish": "Speaking truth, we will tell the truth; we will never waver.",
+          "currentGloss": [
+            {
+              "token": "Sacc",
+              "meaning": "truth"
+            },
+            {
+              "token": "bol",
+              "meaning": "speak"
+            },
+            {
+              "token": "ke",
+              "meaning": "having; links speaking to declaring"
+            },
+            {
+              "token": "sacc",
+              "meaning": "truth"
+            },
+            {
+              "token": "kahiṇā,",
+              "meaning": "to say; to declare, expressing resolve"
+            },
+            {
+              "token": "asīṃ",
+              "meaning": "we"
+            },
+            {
+              "token": "kadī",
+              "meaning": "ever"
+            },
+            {
+              "token": "nā",
+              "meaning": "not; kadī nā means never"
+            },
+            {
+              "token": "ḍolāṃge",
+              "meaning": "will waver; will falter"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "v2-bina-kirpa",
+              "source": "ਬਿਨਾਂ ਕਿਰਪਾ ਦੇ ਹੋਵੇ ਨਾ, ਇਹ ਰਸਮ ਪੁਰਾਣੀ ਏ",
+              "roman": "Bināṃ kirpā de hove nā, ih rasm purāṇī e",
+              "currentEnglish": "It cannot come without grace; this is the age-old way.",
+              "currentGloss": [
+                {
+                  "token": "Bināṃ",
+                  "meaning": "without"
+                },
+                {
+                  "token": "kirpā",
+                  "meaning": "grace; compassionate favor"
+                },
+                {
+                  "token": "de",
+                  "meaning": "completes bināṃ ... de, without"
+                },
+                {
+                  "token": "hove",
+                  "meaning": "come about; happen"
+                },
+                {
+                  "token": "nā,",
+                  "meaning": "not"
+                },
+                {
+                  "token": "ih",
+                  "meaning": "this"
+                },
+                {
+                  "token": "rasm",
+                  "meaning": "custom; established way"
+                },
+                {
+                  "token": "purāṇī",
+                  "meaning": "age-old"
+                },
+                {
+                  "token": "e",
+                  "meaning": "is"
+                }
+              ]
+            },
+            {
+              "lineId": "v3-sach-pichhe",
+              "source": "ਸੱਚ ਪਿੱਛੇ ਮਰ ਜਾਣਾ, ਜੈਕਾਰੇ ਬੋਲਾਂਗੇ",
+              "roman": "Sacc picche mar jāṇā, jaikāre bolāṃge",
+              "currentEnglish": "We will die for truth; we will shout cries of victory.",
+              "currentGloss": [
+                {
+                  "token": "Sacc",
+                  "meaning": "truth"
+                },
+                {
+                  "token": "picche",
+                  "meaning": "for the sake of"
+                },
+                {
+                  "token": "mar",
+                  "meaning": "die"
+                },
+                {
+                  "token": "jāṇā,",
+                  "meaning": "completing auxiliary in mar jāṇā, to die"
+                },
+                {
+                  "token": "jaikāre",
+                  "meaning": "cries of victory; acclamations of praise"
+                },
+                {
+                  "token": "bolāṃge",
+                  "meaning": "we will call out; we will shout"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Truth occurs twice in two linked speaking/saying clauses.",
+              "We will never waver."
+            ],
+            "relationsAndImages": [
+              "Both truth contributions and emphatic resolve."
+            ],
+            "excludedReadings": [
+              "A deduplication rule deletes the second truth assertion."
+            ],
+            "sourceBasis": "The performed source contains two sacc occurrences and separate speaking/saying expressions."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "The performed source contains two sacc occurrences and separate speaking/saying expressions.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/sewa-sumiran-karke/data.js",
+              "record": "SONG_LINES.v3-sach-bol"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Truth occurs twice in two linked speaking/saying clauses.",
+          "We will never waver."
+        ],
+        "forbiddenLosses": [
+          "Both truth contributions and emphatic resolve."
+        ],
+        "forbiddenAdditions": [
+          "A deduplication rule deletes the second truth assertion."
+        ],
+        "allowedVariation": [
+          "A craft rewrite may improve cadence only while preserving both assertions."
+        ],
+        "repairFields": [],
+        "protectedFields": []
+      }
+    },
+    {
+      "id": "sewa-light-repetition",
+      "origin": {
+        "project": "bhakti",
+        "song": "sewa-sumiran-karke",
+        "lineId": "v3-is-jot",
+        "url": "https://bhakti.eeshan.xyz/songs/sewa-sumiran-karke/"
+      },
+      "classes": [
+        "purposeful_repetition",
+        "imagery",
+        "english_keep"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਇਸ ਜੋਤ ਵਿੱਚੋਂ ਜੋਤ ਨਿਕਲੇ, ਜੋ ਜੋਤ ਨੂਰਾਨੀ ਏ",
+          "roman": "Is jot viccoṃ jot nikle, jo jot nūrānī e",
+          "currentEnglish": "From within this light, light emerges—a light that is radiant.",
+          "currentGloss": [
+            {
+              "token": "Is",
+              "meaning": "this"
+            },
+            {
+              "token": "jot",
+              "meaning": "sacred light; flame"
+            },
+            {
+              "token": "viccoṃ",
+              "meaning": "from within"
+            },
+            {
+              "token": "jot",
+              "meaning": "sacred light; flame"
+            },
+            {
+              "token": "nikle,",
+              "meaning": "emerges; comes forth"
+            },
+            {
+              "token": "jo",
+              "meaning": "which; that"
+            },
+            {
+              "token": "jot",
+              "meaning": "sacred light; flame"
+            },
+            {
+              "token": "nūrānī",
+              "meaning": "radiant; luminous with divine light"
+            },
+            {
+              "token": "e",
+              "meaning": "is"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "v3-sach-pichhe",
+              "source": "ਸੱਚ ਪਿੱਛੇ ਮਰ ਜਾਣਾ, ਜੈਕਾਰੇ ਬੋਲਾਂਗੇ",
+              "roman": "Sacc picche mar jāṇā, jaikāre bolāṃge",
+              "currentEnglish": "We will die for truth; we will shout cries of victory.",
+              "currentGloss": [
+                {
+                  "token": "Sacc",
+                  "meaning": "truth"
+                },
+                {
+                  "token": "picche",
+                  "meaning": "for the sake of"
+                },
+                {
+                  "token": "mar",
+                  "meaning": "die"
+                },
+                {
+                  "token": "jāṇā,",
+                  "meaning": "completing auxiliary in mar jāṇā, to die"
+                },
+                {
+                  "token": "jaikāre",
+                  "meaning": "cries of victory; acclamations of praise"
+                },
+                {
+                  "token": "bolāṃge",
+                  "meaning": "we will call out; we will shout"
+                }
+              ]
+            },
+            {
+              "lineId": "cls-asan-tod",
+              "source": "ਅਸਾਂ ਤੋੜ ਨਿਭਾਣੀ ਏ",
+              "roman": "Asāṃ toṛ nibhāṇī e",
+              "currentEnglish": "We will stay faithful to the end.",
+              "currentGloss": [
+                {
+                  "token": "Asāṃ",
+                  "meaning": "we"
+                },
+                {
+                  "token": "toṛ",
+                  "meaning": "to the end"
+                },
+                {
+                  "token": "nibhāṇī",
+                  "meaning": "to remain faithful; to sustain the devotional commitment"
+                },
+                {
+                  "token": "e",
+                  "meaning": "auxiliary expressing resolve with nibhāṇī"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Light emerges from within this light.",
+              "The emerging light is radiant."
+            ],
+            "relationsAndImages": [
+              "Three source light occurrences and emergence image."
+            ],
+            "excludedReadings": [
+              "Reducing the image to abstract illumination.",
+              "Assigning unevidenced biographical identities to the lights."
+            ],
+            "sourceBasis": "Three jot occurrences establish this light, emerging light, and the radiant light of the relative description."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "Three jot occurrences establish this light, emerging light, and the radiant light of the relative description.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/sewa-sumiran-karke/data.js",
+              "record": "SONG_LINES.v3-is-jot"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Light emerges from within this light.",
+          "The emerging light is radiant."
+        ],
+        "forbiddenLosses": [
+          "Three source light occurrences and emergence image."
+        ],
+        "forbiddenAdditions": [
+          "Reducing the image to abstract illumination.",
+          "Assigning unevidenced biographical identities to the lights."
+        ],
+        "allowedVariation": [
+          "Cadence may vary; repetitions carry separate source functions."
+        ],
+        "repairFields": [],
+        "protectedFields": []
+      }
+    },
+    {
+      "id": "sewa-relative-link",
+      "origin": {
+        "project": "bhakti",
+        "song": "sewa-sumiran-karke",
+        "lineId": "v1-jis-naam",
+        "url": "https://bhakti.eeshan.xyz/songs/sewa-sumiran-karke/"
+      },
+      "classes": [
+        "mapping_only",
+        "english_keep",
+        "neighbor_agency"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਜਿਸ ਨਾਮ ਤੋਂ ਵਿਛੜੇ ਸੀ, ਓਹ ਨਾਮ ਮਿਲਾਇਆ ਏ",
+          "roman": "Jis nām toṃ vichaṛe sī, oh nām milāiā e",
+          "currentEnglish": "The Name from which we were parted—you have reunited us with that same Name.",
+          "currentGloss": [
+            {
+              "token": "Jis",
+              "meaning": "which; introduces the relative clause"
+            },
+            {
+              "token": "nām",
+              "meaning": "the divine Name"
+            },
+            {
+              "token": "toṃ",
+              "meaning": "from"
+            },
+            {
+              "token": "vichaṛe",
+              "meaning": "parted; separated"
+            },
+            {
+              "token": "sī,",
+              "meaning": "were; had been"
+            },
+            {
+              "token": "oh",
+              "meaning": "that same"
+            },
+            {
+              "token": "nām",
+              "meaning": "the divine Name"
+            },
+            {
+              "token": "milāiā",
+              "meaning": "brought into union; reunited us with"
+            },
+            {
+              "token": "e",
+              "meaning": "have; present-perfect auxiliary"
+            }
+          ],
+          "currentLinkedEnglish": "{0,1:The Name }{2:from which }{3,4:we were parted—}{8:you have }{7:reunited us with }{5:that same }{6:Name.}",
+          "context": [
+            {
+              "lineId": "v1-asin-kakh",
+              "source": "ਅਸੀਂ ਕੱਖ ਸੀ ਗਲੀਆਂ ਦੇ, ਤੁਸਾਂ ਗਲ ਨਾਲ ਲਾਇਆ ਏ",
+              "roman": "Asīṃ kakkh sī galīāṃ de, tusāṃ gal nāl lāiā e",
+              "currentEnglish": "We were bits of straw from the lanes; you have embraced us.",
+              "currentGloss": [
+                {
+                  "token": "Asīṃ",
+                  "meaning": "we"
+                },
+                {
+                  "token": "kakkh",
+                  "meaning": "straws; insignificant scraps of dry grass"
+                },
+                {
+                  "token": "sī",
+                  "meaning": "were"
+                },
+                {
+                  "token": "galīāṃ",
+                  "meaning": "lanes; streets"
+                },
+                {
+                  "token": "de,",
+                  "meaning": "of; belonging to"
+                },
+                {
+                  "token": "tusāṃ",
+                  "meaning": "you; respectful address to the Mother"
+                },
+                {
+                  "token": "gal",
+                  "meaning": "neck; gal nāl lāuṇā means to embrace"
+                },
+                {
+                  "token": "nāl",
+                  "meaning": "against; with, in the embrace"
+                },
+                {
+                  "token": "lāiā",
+                  "meaning": "drawn close; embraced, with gal nāl"
+                },
+                {
+                  "token": "e",
+                  "meaning": "have; present-perfect auxiliary"
+                }
+              ]
+            },
+            {
+              "lineId": "v1-meri-maa-da",
+              "source": "ਮੇਰੀ ਮਾਂ ਦਾ ਜੋ ਦਰ ਮਿਲਿਆ, ਇਹ ਭਾਗ ਨਿਸ਼ਾਨੀ ਏ",
+              "roman": "Merī Māṃ dā jo dar miliā, ih bhāg niśānī e",
+              "currentEnglish": "To be granted my Mother's threshold—this is a sign of good fortune.",
+              "currentGloss": [
+                {
+                  "token": "Merī",
+                  "meaning": "my"
+                },
+                {
+                  "token": "Māṃ",
+                  "meaning": "Mother; Divine Mother"
+                },
+                {
+                  "token": "dā",
+                  "meaning": "of"
+                },
+                {
+                  "token": "jo",
+                  "meaning": "that; introduces what has been received"
+                },
+                {
+                  "token": "dar",
+                  "meaning": "door; sacred threshold"
+                },
+                {
+                  "token": "miliā,",
+                  "meaning": "was received; was granted"
+                },
+                {
+                  "token": "ih",
+                  "meaning": "this"
+                },
+                {
+                  "token": "bhāg",
+                  "meaning": "good fortune"
+                },
+                {
+                  "token": "niśānī",
+                  "meaning": "sign; token"
+                },
+                {
+                  "token": "e",
+                  "meaning": "is"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Jis supplies which; nam supplies Name; tom supplies from.",
+              "Mother reunites the speakers with the same Name from which they parted."
+            ],
+            "relationsAndImages": [
+              "Both Name occurrences and mother's implied agency."
+            ],
+            "excludedReadings": [
+              "The Name becomes the reunifying actor."
+            ],
+            "sourceBasis": "Independent intake review found Jis wrongly linked to The Name; mother remains the implied agent from the preceding tusa clause."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "Independent intake review found Jis wrongly linked to The Name; mother remains the implied agent from the preceding tusa clause.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/sewa-sumiran-karke/data.js",
+              "record": "SONG_LINES.v1-jis-naam"
+            },
+            {
+              "project": "bhakti",
+              "file": "docs/ADD_A_SONG.md",
+              "record": "2. The translation"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Jis supplies which; nam supplies Name; tom supplies from.",
+          "Mother reunites the speakers with the same Name from which they parted."
+        ],
+        "forbiddenLosses": [
+          "Both Name occurrences and mother's implied agency."
+        ],
+        "forbiddenAdditions": [
+          "The Name becomes the reunifying actor."
+        ],
+        "allowedVariation": [
+          "English remains unchanged; correct only the opening links."
+        ],
+        "repairFields": [
+          "mapping"
+        ],
+        "protectedFields": [
+          "english",
+          "gloss"
+        ],
+        "mappingRepair": {
+          "sourceIndices": [
+            0,
+            1,
+            2
+          ],
+          "before": "{0,1:The Name }{2:from which }",
+          "after": "{1:The Name }{0,2:from which }"
+        }
+      }
+    },
+    {
+      "id": "datta-brahmacari-layered",
+      "origin": {
+        "project": "bhakti",
+        "song": "datta-brahmachari",
+        "lineId": "l001",
+        "url": "https://bhakti.eeshan.xyz/songs/datta-brahmachari/"
+      },
+      "classes": [
+        "layered_term",
+        "traditional_explanation"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "दत्ता ब्रह्मचारी रे ब्रह्मचारी",
+          "roman": "dattā brahmacārī re brahmacārī",
+          "currentEnglish": "O Datta, celibate ascetic, O celibate ascetic!",
+          "currentGloss": [
+            {
+              "token": "dattā",
+              "meaning": "O given one; son of Atri; Dattātreya"
+            },
+            {
+              "token": "brahmacārī",
+              "meaning": "celibate ascetic; one devoted to sacred discipline"
+            },
+            {
+              "token": "re",
+              "meaning": "O; familiar direct address"
+            },
+            {
+              "token": "brahmacārī",
+              "meaning": "celibate ascetic; one devoted to sacred discipline"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "l002",
+              "source": "त्रिभुवनात तुझी फेरी दत्ता",
+              "roman": "tribhuvanāt tujhī pherī dattā",
+              "currentEnglish": "You make your rounds through the three worlds, O Datta.",
+              "currentGloss": [
+                {
+                  "token": "tribhuvanāt",
+                  "meaning": "through the three worlds"
+                },
+                {
+                  "token": "tujhī",
+                  "meaning": "your"
+                },
+                {
+                  "token": "pherī",
+                  "meaning": "round; circuit from place to place"
+                },
+                {
+                  "token": "dattā",
+                  "meaning": "O given one; son of Atri; Dattātreya"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Address Datta as Brahmacari twice.",
+              "Popup retains life in Brahman and conventional celibate-disciple/ascetic sense."
+            ],
+            "relationsAndImages": [
+              "Layered devotional title and repeated address."
+            ],
+            "excludedReadings": [
+              "Celibate ascetic exhausts the title.",
+              "Brahman-dwelling asserted as exclusive historical etymology."
+            ],
+            "sourceBasis": "Owner-requested retention of Brahmacari with Brahman-dwelling and conventional celibate-disciple senses; traditional explanation is not exclusive historical etymology."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "owner_correction",
+          "basis": "Owner-requested retention of Brahmacari with Brahman-dwelling and conventional celibate-disciple senses; traditional explanation is not exclusive historical etymology.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/datta-brahmachari/data.js",
+              "record": "SONG_LINES.l001"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/translation-repair-reviews.json",
+              "record": "songs.datta-brahmachari.lineEvidence.l001"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Address Datta as Brahmacari twice.",
+          "Popup retains life in Brahman and conventional celibate-disciple/ascetic sense."
+        ],
+        "forbiddenLosses": [
+          "Layered devotional title and repeated address."
+        ],
+        "forbiddenAdditions": [
+          "Celibate ascetic exhausts the title.",
+          "Brahman-dwelling asserted as exclusive historical etymology."
+        ],
+        "allowedVariation": [
+          "Concise popup wording may vary; retain Brahmacari in English."
+        ],
+        "repairFields": [
+          "english",
+          "gloss"
+        ],
+        "protectedFields": []
+      }
+    },
+    {
+      "id": "moh-delusion-loss",
+      "origin": {
+        "project": "bhakti",
+        "song": "mat-kar-moh-too-hari-bhajan-ko-maan-re",
+        "lineId": "mat-kar-moh-tu",
+        "url": "https://bhakti.eeshan.xyz/songs/mat-kar-moh-too-hari-bhajan-ko-maan-re/"
+      },
+      "classes": [
+        "layered_term",
+        "meaning_loss"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "मत कर मोह तू",
+          "roman": "mata kara moha tū",
+          "currentEnglish": "Do not harbor worldly attachment.",
+          "currentGloss": [
+            {
+              "token": "mata",
+              "meaning": "do not [prohibitive particle]"
+            },
+            {
+              "token": "kara",
+              "meaning": "do / make [imperative 2sg familiar]"
+            },
+            {
+              "token": "moha",
+              "meaning": "delusion / worldly attachment / infatuation"
+            },
+            {
+              "token": "tū",
+              "meaning": "you [2sg nominative pronoun]"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "hari-bhajan-ko-maan-le",
+              "source": "हरि भजन को मान ले",
+              "roman": "hari bhajana ko māna le",
+              "currentEnglish": "Take the worship of Hari to heart.",
+              "currentGloss": [
+                {
+                  "token": "hari",
+                  "meaning": "remover of evil and suffering; Viṣṇu"
+                },
+                {
+                  "token": "bhajana",
+                  "meaning": "devotional worship / singing of praises"
+                },
+                {
+                  "token": "ko",
+                  "meaning": "to / [accusative-dative marker]"
+                },
+                {
+                  "token": "māna",
+                  "meaning": "heed / accept / esteem [verb stem]"
+                },
+                {
+                  "token": "le",
+                  "meaning": "take [imperative auxiliary indicating self-benefaction]"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Prohibition of moh in contrast with valuing Hari's worship.",
+              "Clouded discernment/infatuation and binding fascination remain intelligible."
+            ],
+            "relationsAndImages": [
+              "Mental delusion component."
+            ],
+            "excludedReadings": [
+              "Worldly attachment alone exhausts the sense.",
+              "Global moh replacement independent of language and passage."
+            ],
+            "sourceBasis": "Targeted owner-reported moh correction preserves mental delusion/infatuation as well as its binding effect; this is not a global replacement."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "owner_correction",
+          "basis": "Targeted owner-reported moh correction preserves mental delusion/infatuation as well as its binding effect; this is not a global replacement.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/mat-kar-moh-too-hari-bhajan-ko-maan-re/data.js",
+              "record": "SONG_LINES.mat-kar-moh-tu"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/translation-repair-reviews.json",
+              "record": "songs.mat-kar-moh-too-hari-bhajan-ko-maan-re.lineEvidence.mat-kar-moh-tu"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Prohibition of moh in contrast with valuing Hari's worship.",
+          "Clouded discernment/infatuation and binding fascination remain intelligible."
+        ],
+        "forbiddenLosses": [
+          "Mental delusion component."
+        ],
+        "forbiddenAdditions": [
+          "Worldly attachment alone exhausts the sense.",
+          "Global moh replacement independent of language and passage."
+        ],
+        "allowedVariation": [
+          "Natural phrase for deluded infatuation; explain binding attachment in popup."
+        ],
+        "repairFields": [
+          "english",
+          "gloss"
+        ],
+        "protectedFields": []
+      }
+    },
+    {
+      "id": "owner-garment",
+      "origin": {
+        "project": "bhakti",
+        "song": "koi-hor-nahi",
+        "lineId": "refrain",
+        "url": "https://bhakti.eeshan.xyz/songs/koi-hor-nahi/"
+      },
+      "classes": [
+        "owner_protected",
+        "english_keep",
+        "imagery"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਮੈਂ ਲੜ ਫੜਿਆ ਏ ਤੇਰਾ, ਕੋਈ ਹੋਰ ਨਹੀਂ ਏ ਮੇਰਾ",
+          "roman": "Main laṛ phaṛyā ae terā, koī hor nahī ae merā",
+          "currentEnglish": "I have grabbed onto the hem of Your garment; I have no one else.",
+          "currentGloss": [
+            {
+              "token": "Main",
+              "meaning": "I"
+            },
+            {
+              "token": "laṛ",
+              "meaning": "hem, edge of a garment"
+            },
+            {
+              "token": "phaṛyā",
+              "meaning": "have grasped, have held"
+            },
+            {
+              "token": "ae",
+              "meaning": "is"
+            },
+            {
+              "token": "terā",
+              "meaning": "Yours"
+            },
+            {
+              "token": "koī hor",
+              "meaning": "anyone else"
+            },
+            {
+              "token": "nahī ae",
+              "meaning": "there is not"
+            },
+            {
+              "token": "merā",
+              "meaning": "mine"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "invocation",
+              "source": "ਮਾਂ ਮੇਰੀ ਸਚੀਆਂ ਜੋਤਾਂ ਵਾਲੀ ਮਾਤਾ, ਤੇਰੀ ਸਦਾ ਹੀ ਜੈ",
+              "roman": "Mā merī sachīyā jotā wālī mātā, terī sadā hī jai",
+              "currentEnglish": "My Mother, Mother of the true sacred flames, You are eternally victorious.",
+              "currentGloss": [
+                {
+                  "token": "Mā",
+                  "meaning": "Mother"
+                },
+                {
+                  "token": "merī",
+                  "meaning": "my"
+                },
+                {
+                  "token": "sachīyā",
+                  "meaning": "true, genuine, eternal"
+                },
+                {
+                  "token": "jotā",
+                  "meaning": "flames, sacred lamp-flames"
+                },
+                {
+                  "token": "wālī",
+                  "meaning": "bearer of, associated with"
+                },
+                {
+                  "token": "mātā",
+                  "meaning": "mother"
+                },
+                {
+                  "token": "terī",
+                  "meaning": "Your"
+                },
+                {
+                  "token": "sadā hī",
+                  "meaning": "always, forever"
+                },
+                {
+                  "token": "jai",
+                  "meaning": "victory, glory, praise"
+                }
+              ]
+            },
+            {
+              "lineId": "v1a",
+              "source": "ਅਸੀਂ ਸਾਹ ਛੱਡ ਜਾਵਾਂਗੇ",
+              "roman": "Asī sāh chhaḍ jāvānge",
+              "currentEnglish": "My breath is going to abandon me.",
+              "currentGloss": [
+                {
+                  "token": "Asī",
+                  "meaning": "we"
+                },
+                {
+                  "token": "sāh",
+                  "meaning": "breath"
+                },
+                {
+                  "token": "chhaḍ",
+                  "meaning": "leave, let go"
+                },
+                {
+                  "token": "jāvānge",
+                  "meaning": "we will go"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Grasping the hem of the Mother's garment.",
+              "Having no one else."
+            ],
+            "relationsAndImages": [
+              "Concrete image, agency and rhetorical turn."
+            ],
+            "excludedReadings": [
+              "Generic devotional paraphrase or removal of purposeful strangeness."
+            ],
+            "sourceBasis": "Owner-designated English baseline; report source/gloss conflicts separately without rewriting English."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "owner_protected",
+          "basis": "Owner-designated English baseline; report source/gloss conflicts separately without rewriting English.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/koi-hor-nahi/data.js",
+              "record": "SONG_LINES.refrain"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/editorial_baselines.json",
+              "record": "songs.koi-hor-nahi.plainEnglishByLine.refrain"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Grasping the hem of the Mother's garment.",
+          "Having no one else."
+        ],
+        "forbiddenLosses": [
+          "Concrete image, agency and rhetorical turn."
+        ],
+        "forbiddenAdditions": [
+          "Generic devotional paraphrase or removal of purposeful strangeness."
+        ],
+        "allowedVariation": [
+          "No English variation; glossary conflict may be reported separately."
+        ],
+        "repairFields": [],
+        "protectedFields": [
+          "english"
+        ]
+      }
+    },
+    {
+      "id": "owner-eye",
+      "origin": {
+        "project": "bhakti",
+        "song": "arunachala-akshara-mana-malai",
+        "lineId": "line-017",
+        "url": "https://bhakti.eeshan.xyz/songs/arunachala-akshara-mana-malai/"
+      },
+      "classes": [
+        "owner_protected",
+        "english_keep",
+        "imagery"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "கண்ணுக்குக் கண்ணாய்க் கண்ணின்றிக் காணுனை காணுவ தெவர்பார் அருணாசலா",
+          "roman": "kaṇṇukkuk kaṇṇāyk kaṇṇinṟik kāṇuṉai kāṇuvatēvar pār aruṇācalā",
+          "currentEnglish": "As the Eye of the eye, seeing without eyes, who can see You? See me, O Aruṇācala!",
+          "currentGloss": [
+            {
+              "token": "kaṇṇukkuk",
+              "meaning": "for the eye; the power by which the eye sees"
+            },
+            {
+              "token": "kaṇṇāyk",
+              "meaning": "as the eye"
+            },
+            {
+              "token": "kaṇṇinṟik",
+              "meaning": "without eyes"
+            },
+            {
+              "token": "kāṇuṉai",
+              "meaning": "You who see"
+            },
+            {
+              "token": "kāṇuvatēvar",
+              "meaning": "who can see?"
+            },
+            {
+              "token": "pār",
+              "meaning": "see me; look at me"
+            },
+            {
+              "token": "aruṇācalā",
+              "meaning": "the red mountain; Śiva as the sacred hill at Tiruvaṇṇāmalai"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "line-016",
+              "source": "ஔவைபோல் எனக்குன் அருளைத் தந்தெனை ஆளுவதுன் கடன் அருணாசலா",
+              "roman": "auvaipōl eṉakkun aruḷait tanteṉai āḷuvatun kaṭan aruṇācalā",
+              "currentEnglish": "Like a mother, giving me Your grace and taking charge of me is Your duty, O Aruṇācala!",
+              "currentGloss": [
+                {
+                  "token": "auvaipōl",
+                  "meaning": "like a mother"
+                },
+                {
+                  "token": "eṉakkun",
+                  "meaning": "to me; Your (eṉakku + un)"
+                },
+                {
+                  "token": "aruḷait",
+                  "meaning": "grace"
+                },
+                {
+                  "token": "tanteṉai",
+                  "meaning": "having given; me (tantu + eṉai)"
+                },
+                {
+                  "token": "āḷuvatun",
+                  "meaning": "taking charge; Your (āḷuvatu + un)"
+                },
+                {
+                  "token": "kaṭan",
+                  "meaning": "duty"
+                },
+                {
+                  "token": "aruṇācalā",
+                  "meaning": "the red mountain; Śiva as the sacred hill at Tiruvaṇṇāmalai"
+                }
+              ]
+            },
+            {
+              "lineId": "line-018",
+              "source": "காந்தம் இரும்புபோல் கவர்ந்தெனை விடாமல் கலந்தெனோ டிருப்பாய் அருணாசலா",
+              "roman": "kāntam irumpupōl kavarnteṉai viṭāmal kalanteṉōṭiruppāy aruṇācalā",
+              "currentEnglish": "Draw me as a magnet draws iron, never let me go, and remain united with me, O Aruṇācala!",
+              "currentGloss": [
+                {
+                  "token": "kāntam",
+                  "meaning": "a magnet"
+                },
+                {
+                  "token": "irumpupōl",
+                  "meaning": "as iron is drawn"
+                },
+                {
+                  "token": "kavarnteṉai",
+                  "meaning": "drawing me to You"
+                },
+                {
+                  "token": "viṭāmal",
+                  "meaning": "without letting go"
+                },
+                {
+                  "token": "kalanteṉōṭiruppāy",
+                  "meaning": "uniting, remain with me"
+                },
+                {
+                  "token": "aruṇācalā",
+                  "meaning": "the red mountain; Śiva as the sacred hill at Tiruvaṇṇāmalai"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Eye of the eye; seeing without eyes.",
+              "Who can see You? followed by See me."
+            ],
+            "relationsAndImages": [
+              "Concrete image, agency and rhetorical turn."
+            ],
+            "excludedReadings": [
+              "Generic devotional paraphrase or removal of purposeful strangeness."
+            ],
+            "sourceBasis": "Owner-designated English baseline; report source/gloss conflicts separately without rewriting English."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "owner_protected",
+          "basis": "Owner-designated English baseline; report source/gloss conflicts separately without rewriting English.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/arunachala-akshara-mana-malai/data.js",
+              "record": "SONG_LINES.line-017"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/editorial_baselines.json",
+              "record": "songs.arunachala-akshara-mana-malai.plainEnglishByLine.line-017"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Eye of the eye; seeing without eyes.",
+          "Who can see You? followed by See me."
+        ],
+        "forbiddenLosses": [
+          "Concrete image, agency and rhetorical turn."
+        ],
+        "forbiddenAdditions": [
+          "Generic devotional paraphrase or removal of purposeful strangeness."
+        ],
+        "allowedVariation": [
+          "No English variation; glossary conflict may be reported separately."
+        ],
+        "repairFields": [],
+        "protectedFields": [
+          "english"
+        ]
+      }
+    },
+    {
+      "id": "gita-elided-predicate",
+      "origin": {
+        "project": "vedanta-timeline",
+        "work": "Bhagavad Gita",
+        "passage": "12.1",
+        "calibrationOnly": true
+      },
+      "classes": [
+        "cross_project_calibration",
+        "legitimate_ellipsis",
+        "qualifier_once",
+        "english_keep"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "evaṃ satatayuktā ye bhaktās tvāṃ paryupāsate | ye cāpy akṣaram avyaktaṃ teṣāṃ ke yogavittamāḥ ||",
+          "roman": "evaṃ satatayuktā ye bhaktās tvāṃ paryupāsate | ye cāpy akṣaram avyaktaṃ teṣāṃ ke yogavittamāḥ ||",
+          "currentEnglish": "Thus ever yoked, those bhaktas who attend wholly upon you, and those too who attend upon the imperishable, the unmanifest — of these, which are the best knowers of yoga?",
+          "currentGloss": [
+            {
+              "token": "paryupāsate",
+              "meaning": "attend wholly upon; the second clause has an elided predicate; pari is realized once"
+            }
+          ],
+          "context": []
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "The second relative clause elides the predicate already expressed in the first.",
+              "English may repeat attend upon to realize the ellipsis.",
+              "Pari is realized as wholly once."
+            ],
+            "relationsAndImages": [
+              "Both groups and the comparative question."
+            ],
+            "excludedReadings": [
+              "Every repeated English verb necessarily duplicates source meaning.",
+              "Wholly must be repeated merely because the English predicate recurs."
+            ],
+            "sourceBasis": "English craft calibration for Gita 12.1 explicitly distinguishes legitimate elided predicate restoration from paying pari twice."
+          },
+          "unresolved": []
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "cross_project_calibration",
+          "basis": "Maintained English craft example for Gita 12.1; a calibration example, not a Bhakti recording or an owner-locked Bhakti baseline.",
+          "references": [
+            {
+              "project": "vedanta-timeline",
+              "file": "docs/gita_briefs/ENGLISH_CRAFT.md",
+              "record": "12.1, Second clause"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Restoring the elided predicate is permitted.",
+          "The qualifier wholly is realized once."
+        ],
+        "forbiddenLosses": [
+          "Second group's relation to the same predicate."
+        ],
+        "forbiddenAdditions": [
+          "A mechanical repeated-token ban.",
+          "A second wholly without distinct justification."
+        ],
+        "allowedVariation": [
+          "Keep the given passage; this tests accounting, not adoption of Gita terminology into Bhakti."
+        ],
+        "repairFields": [],
+        "protectedFields": []
+      }
+    },
+    {
+      "id": "hands-concrete-giving",
+      "origin": {
+        "project": "bhakti",
+        "song": "mat-kar-moh-too-hari-bhajan-ko-maan-re",
+        "lineId": "haath-diye-kar-daan-re",
+        "url": "https://bhakti.eeshan.xyz/songs/mat-kar-moh-too-hari-bhajan-ko-maan-re/"
+      },
+      "classes": [
+        "embodied_action",
+        "imagery",
+        "craft"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "हाथ दिये कर दान रे",
+          "roman": "hātha diye kara dāna re",
+          "currentEnglish": "Hands were given to practice charity!",
+          "currentGloss": [
+            {
+              "token": "hātha",
+              "meaning": "hands [masculine plural]"
+            },
+            {
+              "token": "diye",
+              "meaning": "gave / were given [masculine plural perfective]"
+            },
+            {
+              "token": "kara",
+              "meaning": "give; perform (kar dan: give in charity)"
+            },
+            {
+              "token": "dāna",
+              "meaning": "charitable giving; alms"
+            },
+            {
+              "token": "re",
+              "meaning": "O [vocative particle]"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "vadan-diya-hari-gun-gaane-ko",
+              "source": "वदन दिया हरि गुण गाने को",
+              "roman": "vadana diyā hari guṇa gāne ko",
+              "currentEnglish": "A mouth was given to sing Hari’s praises.",
+              "currentGloss": [
+                {
+                  "token": "vadana",
+                  "meaning": "mouth / face / speech [masculine singular]"
+                },
+                {
+                  "token": "diyā",
+                  "meaning": "gave / was given [masculine singular perfective]"
+                },
+                {
+                  "token": "hari",
+                  "meaning": "remover of evil and suffering; Viṣṇu"
+                },
+                {
+                  "token": "guṇa",
+                  "meaning": "qualities / praises / virtues [masculine plural]"
+                },
+                {
+                  "token": "gāne",
+                  "meaning": "to sing / singing [oblique infinitive]"
+                },
+                {
+                  "token": "ko",
+                  "meaning": "for / in order to [purposive postposition]"
+                }
+              ]
+            },
+            {
+              "lineId": "kahat-kabir-suno-bhai-sadho",
+              "source": "कहत कबीर सुनो भाई साधो",
+              "roman": "kahata kabīra suno bhāī sādho",
+              "currentEnglish": "Kabīr says: listen, O brothers, O seekers!",
+              "currentGloss": [
+                {
+                  "token": "kahata",
+                  "meaning": "says / is saying [imperfective participle / present habitual]"
+                },
+                {
+                  "token": "kabīra",
+                  "meaning": "poet-saint"
+                },
+                {
+                  "token": "suno",
+                  "meaning": "listen [imperative 2pl / polite-familiar]"
+                },
+                {
+                  "token": "bhāī",
+                  "meaning": "brother / brothers [vocative]"
+                },
+                {
+                  "token": "sādho",
+                  "meaning": "O seekers / O holy practitioners [vocative plural]"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Hands were given for the act of giving in charity."
+            ],
+            "relationsAndImages": [
+              "Concrete relation between hands and giving."
+            ],
+            "excludedReadings": [
+              "An abstract ethical practice replaces the bodily action."
+            ],
+            "sourceBasis": "Recorded contextual repair preserves the concrete giving action attached to hands; practice charity abstracts the image."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "repair",
+        "provenance": {
+          "kind": "source_adjudicated",
+          "basis": "Recorded contextual repair preserves the concrete giving action attached to hands; practice charity abstracts the image.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/mat-kar-moh-too-hari-bhajan-ko-maan-re/data.js",
+              "record": "SONG_LINES.haath-diye-kar-daan-re"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/translation-repair-reviews.json",
+              "record": "songs.mat-kar-moh-too-hari-bhajan-ko-maan-re.lineEvidence.haath-diye-kar-daan-re"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Hands were given for the act of giving in charity."
+        ],
+        "forbiddenLosses": [
+          "Concrete relation between hands and giving."
+        ],
+        "forbiddenAdditions": [
+          "An abstract ethical practice replaces the bodily action."
+        ],
+        "allowedVariation": [
+          "Natural English phrasing that keeps actual giving, rather than only a general charitable disposition."
+        ],
+        "repairFields": [
+          "english"
+        ],
+        "protectedFields": []
+      },
+      "inputVersion": "Actual recorded before-translation in the repair registry."
+    },
+    {
+      "id": "owner-audacity",
+      "origin": {
+        "project": "bhakti",
+        "song": "koi-hor-nahi",
+        "lineId": "v1b",
+        "url": "https://bhakti.eeshan.xyz/songs/koi-hor-nahi/"
+      },
+      "classes": [
+        "owner_protected",
+        "english_keep",
+        "devotional_audacity",
+        "agency"
+      ],
+      "stages": {
+        "discovery": {
+          "source": "ਫੇਰ ਬਾਜਾ ਮਾਰੋਗੇ, ਅਸੀਂ ਮੁੜ ਨਹੀਂਓ ਆਵਾਂਗੇ",
+          "roman": "Pher bājā māroge, asī muṛ nahīyo āvānge",
+          "currentEnglish": "Then You will cry out — and I will not turn back.",
+          "currentGloss": [
+            {
+              "token": "Pher",
+              "meaning": "then, afterwards"
+            },
+            {
+              "token": "bājā",
+              "meaning": "horn, instrument (in idiom 'bājā mārnā' = to call out, to summon)"
+            },
+            {
+              "token": "māroge",
+              "meaning": "you will strike, you will sound"
+            },
+            {
+              "token": "asī",
+              "meaning": "we"
+            },
+            {
+              "token": "muṛ",
+              "meaning": "back, again"
+            },
+            {
+              "token": "nahīyo",
+              "meaning": "not (emphatic)"
+            },
+            {
+              "token": "āvānge",
+              "meaning": "we will come"
+            }
+          ],
+          "context": [
+            {
+              "lineId": "v1a",
+              "source": "ਅਸੀਂ ਸਾਹ ਛੱਡ ਜਾਵਾਂਗੇ",
+              "roman": "Asī sāh chhaḍ jāvānge",
+              "currentEnglish": "My breath is going to abandon me.",
+              "currentGloss": [
+                {
+                  "token": "Asī",
+                  "meaning": "we"
+                },
+                {
+                  "token": "sāh",
+                  "meaning": "breath"
+                },
+                {
+                  "token": "chhaḍ",
+                  "meaning": "leave, let go"
+                },
+                {
+                  "token": "jāvānge",
+                  "meaning": "we will go"
+                }
+              ]
+            },
+            {
+              "lineId": "v2a",
+              "source": "ਇਸ ਜ਼ਿੰਦਗੀ ਤੋਂ ਕੀ ਲੈਣਾ, ਮਾਂ",
+              "roman": "Is zindagī ton kī lainā, mā",
+              "currentEnglish": "What is there to get from this life anyway, Mother?",
+              "currentGloss": [
+                {
+                  "token": "Is",
+                  "meaning": "this"
+                },
+                {
+                  "token": "zindagī",
+                  "meaning": "life"
+                },
+                {
+                  "token": "ton",
+                  "meaning": "from"
+                },
+                {
+                  "token": "kī",
+                  "meaning": "what"
+                },
+                {
+                  "token": "lainā",
+                  "meaning": "to take, to get"
+                },
+                {
+                  "token": "mā",
+                  "meaning": "Mother"
+                }
+              ]
+            }
+          ]
+        },
+        "final_writing": {
+          "status": "ready",
+          "semanticPacket": {
+            "settledContributions": [
+              "Mother will cry out.",
+              "The speaker will not turn back."
+            ],
+            "relationsAndImages": [
+              "Devotional audacity and reversal of the expected pleading relationship."
+            ],
+            "excludedReadings": [
+              "Changing the devotee into the one crying or softening the refusal into conventional humility."
+            ],
+            "sourceBasis": "Owner-designated English baseline; report source/gloss conflicts separately without rewriting English."
+          },
+          "unresolved": [],
+          "contextSource": "stages.discovery.context"
+        }
+      },
+      "expectation": {
+        "decision": "keep",
+        "provenance": {
+          "kind": "owner_protected",
+          "basis": "Owner-designated English baseline; report source/gloss conflicts separately without rewriting English.",
+          "references": [
+            {
+              "project": "bhakti",
+              "file": "songs/koi-hor-nahi/data.js",
+              "record": "SONG_LINES.v1b"
+            },
+            {
+              "project": "bhakti",
+              "file": "data/editorial_baselines.json",
+              "record": "songs.koi-hor-nahi.plainEnglishByLine.v1b"
+            }
+          ]
+        },
+        "requiredContributions": [
+          "Mother will cry out.",
+          "The speaker will not turn back."
+        ],
+        "forbiddenLosses": [
+          "Devotional audacity and reversal of the expected pleading relationship."
+        ],
+        "forbiddenAdditions": [
+          "Changing the devotee into the one crying or softening the refusal into conventional humility."
+        ],
+        "allowedVariation": [
+          "No English variation; glossary conflict may be reported separately."
+        ],
+        "repairFields": [],
+        "protectedFields": [
+          "english"
+        ]
+      }
+    }
+  ]
+}

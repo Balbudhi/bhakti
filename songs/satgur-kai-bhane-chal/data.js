@@ -1,54 +1,9 @@
-window.SONG_META = {
-  "title": "Satigur Kai Bhāṇai Calu",
-  "subtitle": "Gurbāṇī",
-  "credit": "Gurū Amar Dās · Bhai Harjinder Singh (Srinagar Wale)",
-  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
-  "writer": "Gurū Amar Dās",
-  "writerAttribution": "Poet",
-  "translator": "",
-  "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
-  "vocalist": "",
-  "composer": "",
-  "ensemble": "",
-  "languages": [
-    "Punjabi"
-  ],
-  "subjectTags": [
-    "Gurbāṇī",
-    "Nirguṇa",
-    "Guru"
-  ],
-  "searchAliases": [
-    "Satigur Kai Bhanai Calu",
-    "Gurbani",
-    "Guru Amar Das · Bhai Harjinder Singh (Srinagar Wale)",
-    "Guru Amar Das",
-    "Nirguna",
-    "Satgur Kai Bhanai Chal",
-    "Sikh",
-    "Sikhi",
-    "Guru Amardas",
-    "Amar Das",
-    "Amardas"
-  ],
-  "audioSources": [
-    {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/satgur-kai-bhane-chal-49a1c90b87a653f7b424be617bac9b803bcf5cd1b1d9131e5617bf40ddff7670.webm",
-      "type": "audio/webm; codecs=opus"
-    },
-    {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/satgur-kai-bhane-chal-e53927fa08572bdce43f4321e86c5cec5c96f45fed7620b19527cc9dd96a6b9a.m4a",
-      "type": "audio/mp4"
-    }
-  ],
-  "timingStatus": "start-only-reviewed",
-  "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
-};
-
 window.SONG_LINES = {
   "line-000": {
+    "english": "{0,1:O my mind}",
+    "grammarNote": "Vocative self-address: the speaker addresses their own mind. The two immediately repeated calls in each audited paired group are represented by sequence repeats=2; the complete performed wording and first onset are preserved.",
+    "nameTable": false,
+    "roman": "man mere",
     "source": "ਮਨ ਮੇਰੇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -65,26 +20,26 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "man mere",
-    "english": "{0,1:O my mind}",
     "words": [
       {
-        "roman": "man",
-        "gloss": "mind; inner heart",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "mind; inner heart",
+        "preserve_in_english": false,
+        "roman": "man"
       },
       {
-        "roman": "mere",
-        "gloss": "O my; my",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "O my; my",
+        "preserve_in_english": false,
+        "roman": "mere"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Vocative self-address: the speaker addresses their own mind. The two immediately repeated calls in each audited paired group are represented by sequence repeats=2; the complete performed wording and first onset are preserved."
+    ]
   },
   "line-001": {
+    "english": "{3:Walk }{1:according to }{0:the True Guru's }{2:will.}",
+    "grammarNote": "Calu is the singular imperative addressed to the mind. Kai links the True Guru to bhāṇai; the whole phrase means walking in accordance with the Guru’s will.",
+    "nameTable": false,
+    "roman": "satigur kai bhāṇai calu",
     "source": "ਸਤਿਗੁਰ ਕੈ ਭਾਣੈ ਚਲੁ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -113,38 +68,38 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "satigur kai bhāṇai calu",
-    "english": "{3:Walk }{1:according to }{0:the True Guru's }{2:will.}",
     "words": [
       {
-        "roman": "satigur",
+        "concept_key": "",
         "gloss": "true spiritual teacher; true Guru",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "satigur"
       },
       {
-        "roman": "kai",
+        "concept_key": "",
         "gloss": "of; according to",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kai"
       },
       {
-        "roman": "bhāṇai",
-        "gloss": "will; pleasure",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "will; what pleases the Guru",
+        "preserve_in_english": false,
+        "roman": "bhāṇai"
       },
       {
-        "roman": "calu",
+        "concept_key": "",
         "gloss": "walk; conduct yourself",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "calu"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Calu is the singular imperative addressed to the mind. Kai links the True Guru to bhāṇai; the whole phrase means walking in accordance with the Guru’s will."
+    ]
   },
   "line-002": {
+    "english": "{2:One dwells} {0,1:in one’s own home} and {4:drinks} {3:the nectar of immortality},",
+    "grammarNote": "The accepted performance has vāsai and pīvai, third-person singular, rather than the canonical second-person vasahi/pīvahi. An implicit generic subject is supplied as one; no silent substitution of canonical you/future. Ghari is locative. Own home remains a concrete image whose inward sense belongs in the popup.",
+    "nameTable": false,
+    "roman": "nij ghari vāsai amritu pīvai",
     "source": "ਨਿਜ ਘਰਿ ਵਾਸੈ ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -179,44 +134,44 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "nij ghari vāsai amritu pīvai",
-    "english": "{2:One dwells} {0,1:in one’s own home} and {4:drinks} {3:the nectar of immortality},",
     "words": [
       {
-        "roman": "nij",
+        "concept_key": "",
         "gloss": "one’s own",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "nij"
       },
       {
-        "roman": "ghari",
-        "gloss": "in the home; here the inward home of the self",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "in the home; inward dwelling",
+        "preserve_in_english": false,
+        "roman": "ghari"
       },
       {
-        "roman": "vāsai",
+        "concept_key": "",
         "gloss": "dwells; abides",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "vāsai"
       },
       {
-        "roman": "amritu",
+        "concept_key": "",
         "gloss": "nectar of immortality; deathless elixir",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "amritu"
       },
       {
-        "roman": "pīvai",
-        "gloss": "drinks",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "drinks",
+        "preserve_in_english": false,
+        "roman": "pīvai"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The accepted performance has vāsai and pīvai, third-person singular, rather than the canonical second-person vasahi/pīvahi. An implicit generic subject is supplied as one; no silent substitution of canonical you/future. Ghari is locative. Own home remains a concrete image whose inward sense belongs in the popup."
+    ]
   },
   "line-003": {
+    "english": "{0:then} {2:one attains} {3:the abode} {1:of peace}.",
+    "grammarNote": "The performance has lahai (third-person singular). Sukhu … mahalu forms the abode-of-peace image despite intervening verb; Darpan explicitly explains sukh mahalu as sukh dā ṭikāṇā. Do not coordinate peace and a separate mansion. The heard final u is preserved in source and Roman.",
+    "nameTable": false,
+    "roman": "tā sukhu lahai mahalu",
     "source": "ਤਾ ਸੁਖੁ ਲਹੈ ਮਹਲੁ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -245,38 +200,38 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "tā sukhu lahai mahalu",
-    "english": "{0:then} {2:one attains} {3:the abode} {1:of peace}.",
     "words": [
       {
-        "roman": "tā",
+        "concept_key": "",
         "gloss": "then; thereby",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "tā"
       },
       {
-        "roman": "sukhu",
+        "concept_key": "",
         "gloss": "peace; spiritual bliss",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sukhu"
       },
       {
-        "roman": "lahai",
+        "concept_key": "",
         "gloss": "attains; finds",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "lahai"
       },
       {
-        "roman": "mahalu",
-        "gloss": "abode; dwelling, here the abode of peace",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "abode; dwelling, here the abode of peace",
+        "preserve_in_english": false,
+        "roman": "mahalu"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The performance has lahai (third-person singular). Sukhu … mahalu forms the abode-of-peace image despite intervening verb; Darpan explicitly explains sukh mahalu as sukh dā ṭikāṇā. Do not coordinate peace and a separate mansion. The heard final u is preserved in source and Roman."
+    ]
   },
   "line-004": {
+    "english": "{0:The virtuous bride }{2:found }{1:the True One, }{4:forsaking }{3:craving }{5:and corrupting vices.}",
+    "grammarNote": "Guṇvantī is the feminine virtuous one, read as the soul-bride in the native commentary. Taji, having abandoned, relates to craving and vices; the bride finds the True One.",
+    "nameTable": false,
+    "roman": "guṇvantī sacu pāiā trisnā taji vikār",
     "source": "ਗੁਣਵੰਤੀ ਸਚੁ ਪਾਇਆ ਤ੍ਰਿਸਨਾ ਤਜਿ ਵਿਕਾਰ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -317,50 +272,50 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "guṇvantī sacu pāiā trisnā taji vikār",
-    "english": "{0:The virtuous bride }{2:found }{1:the True One, }{4:forsaking }{3:craving }{5:and corrupting vices.}",
     "words": [
       {
-        "roman": "guṇvantī",
+        "concept_key": "",
         "gloss": "virtuous soul-bride; one endowed with spiritual qualities",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "guṇvantī"
       },
       {
-        "roman": "sacu",
+        "concept_key": "",
         "gloss": "the True One; Truth",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sacu"
       },
       {
-        "roman": "pāiā",
+        "concept_key": "",
         "gloss": "found; realized",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "pāiā"
       },
       {
-        "roman": "trisnā",
+        "concept_key": "",
         "gloss": "craving; burning thirst",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "trisnā"
       },
       {
-        "roman": "taji",
+        "concept_key": "",
         "gloss": "having abandoned; forsaking",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "taji"
       },
       {
-        "roman": "vikār",
-        "gloss": "corrupting vices; evil passions",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "corrupting vices; evil passions",
+        "preserve_in_english": false,
+        "roman": "vikār"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Guṇvantī is the feminine virtuous one, read as the soul-bride in the native commentary. Taji, having abandoned, relates to craving and vices; the bride finds the True One."
+    ]
   },
   "line-005": {
+    "english": "{1:Through }{0:the Guru's }{1:Word, }{2:the mind }{3:is dyed, }{4:and the tongue }{3:is dyed }{5,6:in loving devotion.}",
+    "grammarNote": "The mind is dyed through the Guru’s Word. The following tongue clause shares the omitted dyeing predicate: Darpan explicitly says the tongue is dyed in loving affection. English reuses word index 3; no new source token or unsupported speaking/filling/sweetening action is inserted.",
+    "nameTable": false,
+    "roman": "gur sabadī manu raṅgiā rasanā prem piāri",
     "source": "ਗੁਰ ਸਬਦੀ ਮਨੁ ਰੰਗਿਆ ਰਸਨਾ ਪ੍ਰੇਮ ਪਿਆਰਿ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -407,56 +362,56 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "gur sabadī manu raṅgiā rasanā prem piāri",
-    "english": "{1:Through }{0:the Guru's }{1:Word, }{2:the mind }{3:is dyed, }{4:and the tongue }{3:is dyed }{5,6:in loving devotion.}",
     "words": [
       {
-        "roman": "gur",
+        "concept_key": "",
         "gloss": "of the spiritual teacher; Guru's",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "gur"
       },
       {
-        "roman": "sabadī",
+        "concept_key": "",
         "gloss": "through the sacred word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabadī"
       },
       {
-        "roman": "manu",
+        "concept_key": "",
         "gloss": "mind; inner heart",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "manu"
       },
       {
-        "roman": "raṅgiā",
+        "concept_key": "",
         "gloss": "dyed; imbued with love",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "raṅgiā"
       },
       {
-        "roman": "rasanā",
+        "concept_key": "",
         "gloss": "tongue",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "rasanā"
       },
       {
-        "roman": "prem",
+        "concept_key": "",
         "gloss": "love; devotional affection",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "prem"
       },
       {
-        "roman": "piāri",
-        "gloss": "with deep affection; in loving devotion",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "with deep affection; in loving devotion",
+        "preserve_in_english": false,
+        "roman": "piāri"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The mind is dyed through the Guru’s Word. The following tongue clause shares the omitted dyeing predicate: Darpan explicitly says the tongue is dyed in loving affection. English reuses word index 3; no new source token or unsupported speaking/filling/sweetening action is inserted."
+    ]
   },
   "line-006": {
+    "english": "{0:Without }{1:the True Guru, }{2,3:no one }{4:has attained Him; }{5,8:reflect }{7:within the mind }{6:and see.}",
+    "grammarNote": "Without the True Guru governs the negative universal no one. Kari vīcāri is reflected together as reflect; mani locates the reflection within the mind. Vekhahu asks the hearer to see/consider. The object Him is the preceding True One.",
+    "nameTable": false,
+    "roman": "binu satigur kinai na pāio kari vekhahu mani vīcāri",
     "source": "ਬਿਨੁ ਸਤਿਗੁਰ ਕਿਨੈ ਨ ਪਾਇਓ ਕਰਿ ਵੇਖਹੁ ਮਨਿ ਵੀਚਾਰਿ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -515,68 +470,68 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "binu satigur kinai na pāio kari vekhahu mani vīcāri",
-    "english": "{0:Without }{1:the True Guru, }{2,3:no one }{4:has attained Him; }{5,8:reflect }{7:within the mind }{6:and see.}",
     "words": [
       {
-        "roman": "binu",
+        "concept_key": "",
         "gloss": "without",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "binu"
       },
       {
-        "roman": "satigur",
+        "concept_key": "",
         "gloss": "the true spiritual teacher; true Guru",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "satigur"
       },
       {
-        "roman": "kinai",
+        "concept_key": "",
         "gloss": "by anyone; anyone",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kinai"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "pāio",
+        "concept_key": "",
         "gloss": "was obtained; attained",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "pāio"
       },
       {
-        "roman": "kari",
+        "concept_key": "",
         "gloss": "having made; doing",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kari"
       },
       {
-        "roman": "vekhahu",
+        "concept_key": "",
         "gloss": "see; examine and behold",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "vekhahu"
       },
       {
-        "roman": "mani",
+        "concept_key": "",
         "gloss": "in the mind; within the heart",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "mani"
       },
       {
-        "roman": "vīcāri",
-        "gloss": "contemplation; discerning reflection",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "contemplation; discerning reflection",
+        "preserve_in_english": false,
+        "roman": "vīcāri"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Without the True Guru governs the negative universal no one. Kari vīcāri is reflected together as reflect; mani locates the reflection within the mind. Vekhahu asks the hearer to see/consider. The object Him is the preceding True One."
+    ]
   },
   "line-007": {
+    "english": "{1:The filth }{0:of one who follows their own mind’s desires }{2:does not }{3:wash away, }{4:so long as }{7:they do not }{8,9:love }{5:the Guru's }{6:Word.}",
+    "grammarNote": "The filth of one following their own mind does not come off while love for the Guru’s Word is absent. Both negatives remain; the Word is the object of love, not its possessor or the impurity’s agent.",
+    "nameTable": false,
+    "roman": "manmukh mailu na utrai jicaru gur sabadi na kare piāru",
     "source": "ਮਨਮੁਖ ਮੈਲੁ ਨ ਉਤਰੈ ਜਿਚਰੁ ਗੁਰ ਸਬਦਿ ਨ ਕਰੇ ਪਿਆਰੁ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -641,74 +596,74 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "manmukh mailu na utrai jicaru gur sabadi na kare piāru",
-    "english": "{1:The filth }{0:of the self-willed }{2:does not }{3:wash away, }{4:so long as }{7:one does not }{8:foster }{9:love }{6:for }{5:the Guru's }{6:Word.}",
     "words": [
       {
-        "roman": "manmukh",
-        "gloss": "of the self-willed one; ego-guided person's",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "of one guided by their own mind’s desires rather than the Guru",
+        "preserve_in_english": false,
+        "roman": "manmukh"
       },
       {
-        "roman": "mailu",
+        "concept_key": "",
         "gloss": "filth; inner impurity",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "mailu"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "utrai",
+        "concept_key": "",
         "gloss": "comes off; is washed away",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "utrai"
       },
       {
-        "roman": "jicaru",
+        "concept_key": "",
         "gloss": "so long as; as long as",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "jicaru"
       },
       {
-        "roman": "gur",
+        "concept_key": "",
         "gloss": "of the spiritual teacher; Guru's",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "gur"
       },
       {
-        "roman": "sabadi",
+        "concept_key": "",
         "gloss": "with the sacred word; for the word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabadi"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "kare",
-        "gloss": "does; fosters",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "does; with piāru, loves",
+        "preserve_in_english": false,
+        "roman": "kare"
       },
       {
-        "roman": "piāru",
+        "concept_key": "",
         "gloss": "love; affection",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "piāru"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The self-willed person’s filth does not come off while love for the Guru’s Word is absent. Both negatives remain; the Word is the object of love, not its possessor or the impurity’s agent."
+    ]
   },
   "line-008": {
+    "english": "{0:The unvirtuous bride }{2,3:has no }{1:virtue; }{5:she is not }{6:granted }{4:a seat }{7:in the divine presence.}",
+    "grammarNote": "The unvirtuous feminine soul-bride has no virtue and is not granted sitting in the divine presence. Bahaṇi is sitting, rendered a seat in retained English; the passive does not make the court or divine presence an agent. Accepted spelling augaṇvantī lacks the older transcript’s u after guṇ.",
+    "nameTable": false,
+    "roman": "augaṇvantī guṇu ko nahī bahaṇi na milai hadūri",
     "source": "ਅਉਗਣਵੰਤੀ ਗੁਣੁ ਕੋ ਨਹੀ ਬਹਣਿ ਨ ਮਿਲੈ ਹਦੂਰਿ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -761,62 +716,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "augaṇvantī guṇu ko nahī bahaṇi na milai hadūri",
-    "english": "{0:The unvirtuous bride }{2,3:has no }{1:virtue; }{5:she is not }{6:granted }{4:a seat }{7:in the divine presence.}",
     "words": [
       {
-        "roman": "augaṇvantī",
+        "concept_key": "",
         "gloss": "for the demerit-laden soul-bride; unvirtuous bride",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "augaṇvantī"
       },
       {
-        "roman": "guṇu",
+        "concept_key": "",
         "gloss": "virtue; merit",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "guṇu"
       },
       {
-        "roman": "ko",
+        "concept_key": "",
         "gloss": "any; whatsoever",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "ko"
       },
       {
-        "roman": "nahī",
+        "concept_key": "",
         "gloss": "there is not; none",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "nahī"
       },
       {
-        "roman": "bahaṇi",
+        "concept_key": "",
         "gloss": "a seat; place to sit",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "bahaṇi"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "milai",
+        "concept_key": "",
         "gloss": "is obtained; is granted",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "milai"
       },
       {
-        "roman": "hadūri",
-        "gloss": "in the divine presence; near the Beloved",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "in the divine presence; near the Beloved",
+        "preserve_in_english": false,
+        "roman": "hadūri"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The unvirtuous feminine soul-bride has no virtue and is not granted sitting in the divine presence. Bahaṇi is sitting, rendered a seat in retained English; the passive does not make the court or divine presence an agent. Accepted spelling augaṇvantī lacks the older transcript’s u after guṇ."
+    ]
   },
   "line-010": {
+    "english": "{0:One who follows their own mind’s desires }{2:does not }{3:know }{1:the Word; }{4:through their faults, }{5:that }{6:Lord }{7:remains distant.}",
+    "grammarNote": "One following their own mind fails to know the Word; avagaṇi supplies through/because of demerit. So prabh is the subject of far away. The accepted performance source has prabh without final u, retained here; the Lord is not the one who does not know.",
+    "nameTable": false,
+    "roman": "manmukhi sabadu na jāṇaī avagaṇi so prabh dūri",
     "source": "ਮਨਮੁਖਿ ਸਬਦੁ ਨ ਜਾਣਈ ਅਵਗਣਿ ਸੋ ਪ੍ਰਭ ਦੂਰਿ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -869,62 +824,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "manmukhi sabadu na jāṇaī avagaṇi so prabh dūri",
-    "english": "{0:The self-willed one }{2:does not }{3:know }{1:the Word; }{4:through their faults, }{5:that }{6:Lord }{7:remains distant.}",
     "words": [
       {
-        "roman": "manmukhi",
-        "gloss": "the self-willed one; one turned to ego",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "one guided by their own mind’s desires rather than the Guru",
+        "preserve_in_english": false,
+        "roman": "manmukhi"
       },
       {
-        "roman": "sabadu",
+        "concept_key": "",
         "gloss": "the sacred word; Guru's word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabadu"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "jāṇaī",
+        "concept_key": "",
         "gloss": "knows; understands",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "jāṇaī"
       },
       {
-        "roman": "avagaṇi",
+        "concept_key": "",
         "gloss": "through demerit; by fault",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "avagaṇi"
       },
       {
-        "roman": "so",
+        "concept_key": "",
         "gloss": "that",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "so"
       },
       {
-        "roman": "prabh",
+        "concept_key": "",
         "gloss": "the sovereign Lord; the divine Master",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "prabh"
       },
       {
-        "roman": "dūri",
-        "gloss": "distant; far away",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "distant; far away",
+        "preserve_in_english": false,
+        "roman": "dūri"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The self-willed one fails to know the Word; avagaṇi supplies through/because of demerit. So prabh is the subject of far away. The accepted performance source has prabh without final u, retained here; the Lord is not the one who does not know."
+    ]
   },
   "line-011": {
+    "english": "{0:Those who }{2:recognized }{5:the all-pervading }{1:True One }{4:are dyed }{3:in Truth.}",
+    "grammarNote": "Selected native-commentary reading takes bharpūri, all-pervading, with the recognized True One, while rate says those recognizing are dyed in Truth. Darpan37 explicitly interprets recognizing the eternally true God dwelling everywhere; the same M3 context on27 corroborates this. Fully/brimful is a lexical alternative preserved in the prior review, not the selected attachment.",
+    "nameTable": false,
+    "roman": "jinī sacu pachāṇiā saci rate bharpūri",
     "source": "ਜਿਨੀ ਸਚੁ ਪਛਾਣਿਆ ਸਚਿ ਰਤੇ ਭਰਪੂਰਿ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -965,50 +920,50 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "jinī sacu pachāṇiā saci rate bharpūri",
-    "english": "{0:Those who }{2:recognized }{5:the all-pervading }{1:True One }{4:are dyed }{3:in Truth.}",
     "words": [
       {
-        "roman": "jinī",
+        "concept_key": "",
         "gloss": "those who",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "jinī"
       },
       {
-        "roman": "sacu",
+        "concept_key": "",
         "gloss": "the True One; Truth",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sacu"
       },
       {
-        "roman": "pachāṇiā",
+        "concept_key": "",
         "gloss": "recognized; realized",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "pachāṇiā"
       },
       {
-        "roman": "saci",
+        "concept_key": "",
         "gloss": "in the True One; in Truth",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "saci"
       },
       {
-        "roman": "rate",
+        "concept_key": "",
         "gloss": "dyed; deeply absorbed",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "rate"
       },
       {
-        "roman": "bharpūri",
-        "gloss": "all-pervading; present throughout",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "all-pervading; present throughout",
+        "preserve_in_english": false,
+        "roman": "bharpūri"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Selected native-commentary reading takes bharpūri, all-pervading, with the recognized True One, while rate says those recognizing are dyed in Truth. Darpan37 explicitly interprets recognizing the eternally true God dwelling everywhere; the same M3 context on27 corroborates this. Fully/brimful is a lexical alternative preserved in the prior review, not the selected attachment."
+    ]
   },
   "line-012": {
+    "english": "{1:Through }{0:the Guru's }{1:Word, }{2:the mind }{3:is pierced, }{4:and the Lord }{6:Himself }{5:is found }{7:close at hand.}",
+    "grammarNote": "The Word is the instrument of piercing. The Lord Himself is encountered close at hand; no physical movement is implied.",
+    "nameTable": false,
+    "roman": "gur sabadī manu bedhiā prabhu miliā āpi hadūri",
     "source": "ਗੁਰ ਸਬਦੀ ਮਨੁ ਬੇਧਿਆ ਪ੍ਰਭੁ ਮਿਲਿਆ ਆਪਿ ਹਦੂਰਿ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1061,62 +1016,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "gur sabadī manu bedhiā prabhu miliā āpi hadūri",
-    "english": "{1:Through }{0:the Guru's }{1:Word, }{2:the mind }{3:is pierced, }{4:and the Lord }{6:Himself }{5:is met }{7:in His presence.}",
     "words": [
       {
-        "roman": "gur",
+        "concept_key": "",
         "gloss": "of the spiritual teacher; Guru's",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "gur"
       },
       {
-        "roman": "sabadī",
+        "concept_key": "",
         "gloss": "through the sacred word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabadī"
       },
       {
-        "roman": "manu",
+        "concept_key": "",
         "gloss": "mind; inner heart",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "manu"
       },
       {
-        "roman": "bedhiā",
+        "concept_key": "",
         "gloss": "pierced; deeply penetrated",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "bedhiā"
       },
       {
-        "roman": "prabhu",
+        "concept_key": "",
         "gloss": "the sovereign Lord; the divine Master",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "prabhu"
       },
       {
-        "roman": "miliā",
-        "gloss": "met; united with",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "met; found",
+        "preserve_in_english": false,
+        "roman": "miliā"
       },
       {
-        "roman": "āpi",
+        "concept_key": "",
         "gloss": "Himself; in person",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "āpi"
       },
       {
-        "roman": "hadūri",
-        "gloss": "in the divine presence; visibly manifest",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "close at hand; present",
+        "preserve_in_english": false,
+        "roman": "hadūri"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The mind is the patient of piercing; sabadī supplies the Word as instrument. The Lord Himself is met in direct presence. Do not add an arrow or a Lord stepping forward; retained passive English does not assert an unspoken physical movement."
+    ]
   },
   "line-014": {
+    "english": "{0:He Himself }{2:dyed them }{1:in the dye-vat, }{3:and through the Word }{4:He gathered them }{5:into union.}",
+    "grammarNote": "The divine Lord from the preceding context is the doer of dyeing and joining. The attached third-person suffix in raṅgionu/laionu marks that doer, not the object them; them is contextually supplied for the devotees. Raṅgaṇi is in the dye-vat, not a celestial vat. Milāi completes the joining construction.",
+    "nameTable": false,
+    "roman": "āpe raṅgaṇi raṅgionu sabade laionu milāi",
     "source": "ਆਪੇ ਰੰਗਣਿ ਰੰਗਿਓਨੁ ਸਬਦੇ ਲਇਓਨੁ ਮਿਲਾਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1157,50 +1112,50 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "āpe raṅgaṇi raṅgionu sabade laionu milāi",
-    "english": "{0:He Himself }{2:dyed them }{1:in the dye-vat, }{3:and through the Word }{4:He gathered them }{5:into union.}",
     "words": [
       {
-        "roman": "āpe",
+        "concept_key": "",
         "gloss": "Himself; of His own accord",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "āpe"
       },
       {
-        "roman": "raṅgaṇi",
+        "concept_key": "",
         "gloss": "in the dye-vat",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "raṅgaṇi"
       },
       {
-        "roman": "raṅgionu",
+        "concept_key": "",
         "gloss": "he dyed; he colored, with the divine doer indicated by the suffix",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "raṅgionu"
       },
       {
-        "roman": "sabade",
+        "concept_key": "",
         "gloss": "through the sacred word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabade"
       },
       {
-        "roman": "laionu",
+        "concept_key": "",
         "gloss": "he took; he gathered, with the divine doer indicated by the suffix",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "laionu"
       },
       {
-        "roman": "milāi",
-        "gloss": "into union; joining them",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "into union; joining them",
+        "preserve_in_english": false,
+        "roman": "milāi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The divine Lord from the preceding context is the doer of dyeing and joining. The attached third-person suffix in raṅgionu/laionu marks that doer, not the object them; them is contextually supplied for the devotees. Raṅgaṇi is in the dye-vat, not a celestial vat. Milāi completes the joining construction."
+    ]
   },
   "line-015": {
+    "english": "{0:The lasting }{1:color }{2:does not }{3:wash away }{4:for those who, }{7,8:absorbed in love, }{6:are dyed }{5:in the True One.}",
+    "grammarNote": "Sacā describes color that holds. Saci names the True One. Liv lāi expresses fixing attention in loving absorption, rendered together as absorbed in love.",
+    "nameTable": false,
+    "roman": "sacā raṅgu na utrai jo saci rate liv lāi",
     "source": "ਸਚਾ ਰੰਗੁ ਨ ਉਤਰੈ ਜੋ ਸਚਿ ਰਤੇ ਲਿਵ ਲਾਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1259,68 +1214,68 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "sacā raṅgu na utrai jo saci rate liv lāi",
-    "english": "{0:The true }{1:color }{2:does not }{3:wash away }{4:for those who }{6:are dyed }{5:in Truth, }{8:fixing }{7:their loving absorption.}",
     "words": [
       {
-        "roman": "sacā",
-        "gloss": "true; fast",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "lasting; true in the sense of color that holds",
+        "preserve_in_english": false,
+        "roman": "sacā"
       },
       {
-        "roman": "raṅgu",
+        "concept_key": "",
         "gloss": "color; devotional dye",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "raṅgu"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "utrai",
+        "concept_key": "",
         "gloss": "washes away; fades",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "utrai"
       },
       {
-        "roman": "jo",
+        "concept_key": "",
         "gloss": "who; those who",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "jo"
       },
       {
-        "roman": "saci",
-        "gloss": "in the True One; in Truth",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "in the True One",
+        "preserve_in_english": false,
+        "roman": "saci"
       },
       {
-        "roman": "rate",
+        "concept_key": "",
         "gloss": "are dyed; are steeped",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "rate"
       },
       {
-        "roman": "liv",
+        "concept_key": "",
         "gloss": "loving absorption; single-minded focus",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "liv"
       },
       {
-        "roman": "lāi",
-        "gloss": "attuning; fixing",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "fixing; with liv, becoming absorbed in love",
+        "preserve_in_english": false,
+        "roman": "lāi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "The true dye/color does not come off. Jo links those dyed in Truth with fixing loving absorption, liv lāi. The textile image and the attentional act both remain; no literal paint or unrelated color is introduced."
+    ]
   },
   "line-016": {
+    "english": "{2:Wandering through }{0:all four }{1:directions, }{4:those who follow their own minds’ desires }{3:grew weary, }{6:yet they do not }{7:find }{5:understanding.}",
+    "grammarNote": "All four quarters indicate the full range of wandering. Thake says those following their own minds have grown weary; the negative remains on obtaining understanding. The direction phrase does not mean four individual people.",
+    "nameTable": false,
+    "roman": "cāre kuṇḍā bhavi thake manmukh būjh na pāi",
     "source": "ਚਾਰੇ ਕੁੰਡਾ ਭਵਿ ਥਕੇ ਮਨਮੁਖ ਬੂਝ ਨ ਪਾਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1373,62 +1328,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "cāre kuṇḍā bhavi thake manmukh būjh na pāi",
-    "english": "{2:Wandering through }{0:all four }{1:directions, }{4:the self-willed }{3:grew weary, }{6:yet they do not }{7:find }{5:understanding.}",
     "words": [
       {
-        "roman": "cāre",
+        "concept_key": "",
         "gloss": "all four",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "cāre"
       },
       {
-        "roman": "kuṇḍā",
+        "concept_key": "",
         "gloss": "quarters; directions of the world",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kuṇḍā"
       },
       {
-        "roman": "bhavi",
+        "concept_key": "",
         "gloss": "having roamed; wandering through",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "bhavi"
       },
       {
-        "roman": "thake",
+        "concept_key": "",
         "gloss": "became exhausted; grew weary",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "thake"
       },
       {
-        "roman": "manmukh",
-        "gloss": "the self-willed ones; ego-guided people",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "those guided by their own minds’ desires rather than the Guru",
+        "preserve_in_english": false,
+        "roman": "manmukh"
       },
       {
-        "roman": "būjh",
+        "concept_key": "",
         "gloss": "understanding; discernment",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "būjh"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "pāi",
-        "gloss": "find; obtain",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "find; obtain",
+        "preserve_in_english": false,
+        "roman": "pāi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "All four quarters indicate the full range of wandering. Thake says the self-willed have grown weary; the negative remains on obtaining understanding. The direction phrase does not mean four individual people."
+    ]
   },
   "line-017": {
+    "english": "{0:Whomever }{1:the True Guru }{2:unites, }{3:that one }{4:meets Him, }{7:merging }{5:in the True }{6:Word.}",
+    "grammarNote": "Correlative jisu … so: whomever the True Guru causes to meet, that person meets the Lord. Sacai sabadi locates merging in the True Word; the Word is not a second person who meets.",
+    "nameTable": false,
+    "roman": "jisu satiguru mele so milai sacai sabadi samāi",
     "source": "ਜਿਸੁ ਸਤਿਗੁਰੁ ਮੇਲੇ ਸੋ ਮਿਲੈ ਸਚੈ ਸਬਦਿ ਸਮਾਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1481,62 +1436,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "jisu satiguru mele so milai sacai sabadi samāi",
-    "english": "{0:Whomever }{1:the True Guru }{2:unites, }{3:that one }{4:meets Him, }{7:merging }{5:in the True }{6:Word.}",
     "words": [
       {
-        "roman": "jisu",
+        "concept_key": "",
         "gloss": "whom; whomever",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "jisu"
       },
       {
-        "roman": "satiguru",
+        "concept_key": "",
         "gloss": "the true spiritual teacher; true Guru",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "satiguru"
       },
       {
-        "roman": "mele",
+        "concept_key": "",
         "gloss": "unites; causes to meet",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "mele"
       },
       {
-        "roman": "so",
+        "concept_key": "",
         "gloss": "that one; only they",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "so"
       },
       {
-        "roman": "milai",
+        "concept_key": "",
         "gloss": "meets; is united",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "milai"
       },
       {
-        "roman": "sacai",
+        "concept_key": "",
         "gloss": "in the true; through the true",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sacai"
       },
       {
-        "roman": "sabadi",
+        "concept_key": "",
         "gloss": "sacred word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabadi"
       },
       {
-        "roman": "samāi",
-        "gloss": "merging; being absorbed",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "merging; being absorbed",
+        "preserve_in_english": false,
+        "roman": "samāi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Correlative jisu … so: whomever the True Guru causes to meet, that person meets the Lord. Sacai sabadi locates merging in the True Word; the Word is not a second person who meets."
+    ]
   },
   "line-018": {
+    "english": "{3:I grew weary }{2:making }{1:many }{0:friends, }hoping {7:someone }{6:might cut away }{4:my }{5:pain.}",
+    "grammarNote": "Thakī is feminine, continuing the soul-bride’s voice. Making many friends carries the expectation that someone might cut away her pain, explicitly explained in Darpan; retain that purpose reading and the concrete cutting image. Actual ghanere has dental n rather than the older retroflex spelling.",
+    "nameTable": false,
+    "roman": "mitra ghanere kari thakī merā dukhu kāṭai koi",
     "source": "ਮਿਤ੍ਰ ਘਨੇਰੇ ਕਰਿ ਥਕੀ ਮੇਰਾ ਦੁਖੁ ਕਾਟੈ ਕੋਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1589,62 +1544,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "mitra ghanere kari thakī merā dukhu kāṭai koi",
-    "english": "{3:I grew weary }{2:making }{1:many }{0:friends, }hoping {7:someone }{6:might cut away }{4:my }{5:pain.}",
     "words": [
       {
-        "roman": "mitra",
+        "concept_key": "",
         "gloss": "friends; worldly companions",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "mitra"
       },
       {
-        "roman": "ghanere",
+        "concept_key": "",
         "gloss": "many; numerous",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "ghanere"
       },
       {
-        "roman": "kari",
+        "concept_key": "",
         "gloss": "making; having made",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kari"
       },
       {
-        "roman": "thakī",
+        "concept_key": "",
         "gloss": "I grew weary; I wore myself out",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "thakī"
       },
       {
-        "roman": "merā",
+        "concept_key": "",
         "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "merā"
       },
       {
-        "roman": "dukhu",
+        "concept_key": "",
         "gloss": "pain; suffering",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "dukhu"
       },
       {
-        "roman": "kāṭai",
+        "concept_key": "",
         "gloss": "might cut away; may remove",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kāṭai"
       },
       {
-        "roman": "koi",
-        "gloss": "someone; anyone",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "someone; anyone",
+        "preserve_in_english": false,
+        "roman": "koi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Thakī is feminine, continuing the soul-bride’s voice. Making many friends carries the expectation that someone might cut away her pain, explicitly explained in Darpan; retain that purpose reading and the concrete cutting image. Actual ghanere has dental n rather than the older retroflex spelling."
+    ]
   },
   "line-020": {
+    "english": "{0:When I met }{1:the Beloved, }{2:pain }{3:was cut away, }{4:and through the Word }{5:union }{6:takes place.}",
+    "grammarNote": "The understood subject of mili is the speaker carried forward from line-018; English supplies I to avoid a dangling modifier. Pain remains the subject of passive cutting, with no named cutting agent. Sabadi marks the Word as the means of union.",
+    "nameTable": false,
+    "roman": "mili prītam dukhu kaṭiā sabadi milāvā hoi",
     "source": "ਮਿਲਿ ਪ੍ਰੀਤਮ ਦੁਖੁ ਕਟਿਆ ਸਬਦਿ ਮਿਲਾਵਾ ਹੋਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1691,56 +1646,56 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "mili prītam dukhu kaṭiā sabadi milāvā hoi",
-    "english": "{0:Upon meeting }{1:the Beloved, }{2:pain }{3:was cut away, }{4:and through the Word }{5:union }{6:takes place.}",
     "words": [
       {
-        "roman": "mili",
+        "concept_key": "",
         "gloss": "having met; upon meeting",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "mili"
       },
       {
-        "roman": "prītam",
+        "concept_key": "",
         "gloss": "the Beloved; dearest Lord",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "prītam"
       },
       {
-        "roman": "dukhu",
+        "concept_key": "",
         "gloss": "pain; suffering",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "dukhu"
       },
       {
-        "roman": "kaṭiā",
+        "concept_key": "",
         "gloss": "was cut away; was eradicated",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "kaṭiā"
       },
       {
-        "roman": "sabadi",
+        "concept_key": "",
         "gloss": "through the sacred word",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sabadi"
       },
       {
-        "roman": "milāvā",
+        "concept_key": "",
         "gloss": "union; divine meeting",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "milāvā"
       },
       {
-        "roman": "hoi",
-        "gloss": "takes place; happens",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "takes place; happens",
+        "preserve_in_english": false,
+        "roman": "hoi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "On meeting the Beloved, pain was cut away; the clause remains passive. Sabadi marks the Word as the means of union. Do not invent a knot or transfer an explicit cutting action to the Beloved."
+    ]
   },
   "line-021": {
+    "english": "{0:Truth }{1:is the earning, }{2:Truth }{3,4:is the capital; }{6:true is the }{7:renown }{5:of the one who is true.}",
+    "grammarNote": "Preserve the trading images earning and capital. Sace is the possessor of true renown: the person who is true, supported by Darpan37 and parallel M3 wording on27. It does not mean through the True One. The True One is the devotional referent behind the repeated Truth.",
+    "nameTable": false,
+    "roman": "sacu khaṭaṇā sacu rāsi hai sace sacī soi",
     "source": "ਸਚੁ ਖਟਣਾ ਸਚੁ ਰਾਸਿ ਹੈ ਸਚੇ ਸਚੀ ਸੋਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1793,62 +1748,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "sacu khaṭaṇā sacu rāsi hai sace sacī soi",
-    "english": "{0:Truth }{1:is the earning, }{2:Truth }{3,4:is the capital; }{6:true is the }{7:renown }{5:of the one who is true.}",
     "words": [
       {
-        "roman": "sacu",
-        "gloss": "Truth; the True One",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "Truth; the True One",
+        "preserve_in_english": false,
+        "roman": "sacu"
       },
       {
-        "roman": "khaṭaṇā",
+        "concept_key": "",
         "gloss": "the earning; profit",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "khaṭaṇā"
       },
       {
-        "roman": "sacu",
+        "concept_key": "",
         "gloss": "Truth; the True One",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sacu"
       },
       {
-        "roman": "rāsi",
+        "concept_key": "",
         "gloss": "capital; trading stock",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "rāsi"
       },
       {
-        "roman": "hai",
+        "concept_key": "",
         "gloss": "is",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "hai"
       },
       {
-        "roman": "sace",
+        "concept_key": "",
         "gloss": "of the one who is true; of the person united with the True One",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sace"
       },
       {
-        "roman": "sacī",
+        "concept_key": "",
         "gloss": "true; spotless",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sacī"
       },
       {
-        "roman": "soi",
-        "gloss": "renown; glorious reputation",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "renown; glorious reputation",
+        "preserve_in_english": false,
+        "roman": "soi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Preserve the trading images earning and capital. Sace is the possessor of true renown: the person who is true, supported by Darpan37 and parallel M3 wording on27. It does not mean through the True One. The True One is the devotional referent behind the repeated Truth."
+    ]
   },
   "line-022": {
+    "english": "{6,7:Having turned toward the Guru, }{2:those }{1:united }{0:with the True One }{3:do not }{4:separate, }{5:O Nānak.}",
+    "grammarNote": "Saci identifies the True One with whom union occurs. Gurmukhi hoi expresses becoming oriented toward the Guru. Nānak remains the shared poetic signature used by Gurū Amar Dās.",
+    "nameTable": false,
+    "roman": "saci mile se na vichuṛahi nānak gurmukhi hoi",
     "source": "ਸਚਿ ਮਿਲੇ ਸੇ ਨ ਵਿਛੁੜਹਿ ਨਾਨਕ ਗੁਰਮੁਖਿ ਹੋਇ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -1901,62 +1856,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "saci mile se na vichuṛahi nānak gurmukhi hoi",
-    "english": "{2:Those }{1:united }{0:in Truth }{3:do not }{4:separate, }{5:O Nānak, }{7:having become }{6:Guru-guided.}",
     "words": [
       {
-        "roman": "saci",
-        "gloss": "in the True One; to Truth",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "with the True One; in the True One",
+        "preserve_in_english": false,
+        "roman": "saci"
       },
       {
-        "roman": "mile",
+        "concept_key": "",
         "gloss": "united; joined",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "mile"
       },
       {
-        "roman": "se",
+        "concept_key": "",
         "gloss": "they; those",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "se"
       },
       {
-        "roman": "na",
+        "concept_key": "",
         "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "na"
       },
       {
-        "roman": "vichuṛahi",
+        "concept_key": "",
         "gloss": "separate; are parted",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "vichuṛahi"
       },
       {
-        "roman": "nānak",
+        "concept_key": "",
         "gloss": "shared poetic signature; Gurū Amar Dās",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "nānak"
       },
       {
-        "roman": "gurmukhi",
+        "concept_key": "",
         "gloss": "one turned toward the Guru; guru-guided",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "gurmukhi"
       },
       {
-        "roman": "hoi",
-        "gloss": "becoming; having become",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "becoming; having become",
+        "preserve_in_english": false,
+        "roman": "hoi"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Those united in Truth do not separate. Nānak is the shared poetic signature of the Sikh Gurūs, here Gurū Amar Dās (M3), not a claim that Gurū Nānak composed this hymn. Gurmukhi hoi expresses becoming oriented toward the Guru."
+    ]
   },
   "line-023": {
+    "english": "{2:One dwells} {0,1:in one’s own home} and {4:drinks} {3:the nectar of immortality}; {5:then} {7:one attains} {8:the abode} {6:of peace}.",
+    "grammarNote": "Combined performed return of units002 and003. Retain accepted third-person vāsai/pīvai/lahai rather than canonical second-person forms; the implicit generic subject is one. The final object is the abode of peace, not two coordinated objects.",
+    "nameTable": false,
+    "roman": "nij ghari vāsai amritu pīvai tā sukhu lahai mahalu",
     "source": "ਨਿਜ ਘਰਿ ਵਾਸੈ ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ ਤਾ ਸੁਖੁ ਲਹੈ ਮਹਲੁ",
     "sourceLanguage": "pa",
     "sourceWords": [
@@ -2015,647 +1970,692 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "nij ghari vāsai amritu pīvai tā sukhu lahai mahalu",
-    "english": "{2:One dwells} {0,1:in one’s own home} and {4:drinks} {3:the nectar of immortality}; {5:then} {7:one attains} {8:the abode} {6:of peace}.",
     "words": [
       {
-        "roman": "nij",
+        "concept_key": "",
         "gloss": "one’s own",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "nij"
       },
       {
-        "roman": "ghari",
-        "gloss": "in the home; here the inward home of the self",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "in the home; inward dwelling",
+        "preserve_in_english": false,
+        "roman": "ghari"
       },
       {
-        "roman": "vāsai",
+        "concept_key": "",
         "gloss": "dwells; abides",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "vāsai"
       },
       {
-        "roman": "amritu",
+        "concept_key": "",
         "gloss": "nectar of immortality; deathless elixir",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "amritu"
       },
       {
-        "roman": "pīvai",
+        "concept_key": "",
         "gloss": "drinks",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "pīvai"
       },
       {
-        "roman": "tā",
+        "concept_key": "",
         "gloss": "then; thereby",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "tā"
       },
       {
-        "roman": "sukhu",
+        "concept_key": "",
         "gloss": "peace; spiritual bliss",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "sukhu"
       },
       {
-        "roman": "lahai",
+        "concept_key": "",
         "gloss": "attains; finds",
-        "concept_key": "",
-        "preserve_in_english": false
+        "preserve_in_english": false,
+        "roman": "lahai"
       },
       {
-        "roman": "mahalu",
-        "gloss": "abode; dwelling, here the abode of peace",
         "concept_key": "",
-        "preserve_in_english": false
+        "gloss": "abode; dwelling, here the abode of peace",
+        "preserve_in_english": false,
+        "roman": "mahalu"
       }
-    ],
-    "nameTable": false,
-    "grammarNote": "Combined performed return of units002 and003. Retain accepted third-person vāsai/pīvai/lahai rather than canonical second-person forms; the implicit generic subject is one. The final object is the abode of peace, not two coordinated objects."
+    ]
   }
+};
+
+window.SONG_META = {
+  "audioSources": [
+    {
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/satgur-kai-bhane-chal-49a1c90b87a653f7b424be617bac9b803bcf5cd1b1d9131e5617bf40ddff7670.webm",
+      "type": "audio/webm; codecs=opus"
+    },
+    {
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/satgur-kai-bhane-chal-e53927fa08572bdce43f4321e86c5cec5c96f45fed7620b19527cc9dd96a6b9a.m4a",
+      "type": "audio/mp4"
+    }
+  ],
+  "composer": "",
+  "credit": "Gurū Amar Dās · Bhai Harjinder Singh (Srinagar Wale)",
+  "ensemble": "",
+  "languages": [
+    "Punjabi"
+  ],
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
+  "searchAliases": [
+    "Satigur Kai Bhanai Calu",
+    "Gurbani",
+    "Guru Amar Das · Bhai Harjinder Singh (Srinagar Wale)",
+    "Guru Amar Das",
+    "Nirguna",
+    "Satgur Kai Bhanai Chal",
+    "Sikh",
+    "Sikhi",
+    "Guru Amardas",
+    "Amar Das",
+    "Amardas"
+  ],
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
+  "sourceStatus": "reviewed",
+  "subjectTags": [
+    "Gurbāṇī",
+    "Nirguṇa",
+    "Guru"
+  ],
+  "subtitle": "Gurbāṇī",
+  "timingStatus": "start-only-reviewed",
+  "title": "Satigur Kai Bhāṇai Calu",
+  "translationStatus": "gloss-derived literal",
+  "translator": "",
+  "translatorAttribution": "",
+  "vocalist": "",
+  "writer": "Gurū Amar Dās",
+  "writerAttribution": "Poet"
 };
 
 window.SONG_SEQUENCE = [
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-002",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-003",
-    "section": "refrain",
-    "repeats": 1
+    "repeats": 1,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-002",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-003",
-    "section": "refrain",
-    "repeats": 1
+    "repeats": 1,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-004",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-005",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-006",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-007",
-    "section": "verse",
-    "repeats": 1
+    "repeats": 1,
+    "section": "verse"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-008",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-010",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-011",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-012",
-    "section": "verse",
-    "repeats": 1
+    "repeats": 1,
+    "section": "verse"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-014",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-015",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-016",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-017",
-    "section": "verse",
-    "repeats": 1
+    "repeats": 1,
+    "section": "verse"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-018",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-020",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-021",
-    "section": "verse",
-    "repeats": 2
+    "repeats": 2,
+    "section": "verse"
   },
   {
     "ref": "line-022",
-    "section": "verse",
-    "repeats": 1
+    "repeats": 1,
+    "section": "verse"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-002",
-    "section": "refrain",
-    "repeats": 1
+    "repeats": 1,
+    "section": "refrain"
   },
   {
     "ref": "line-023",
-    "section": "verse",
-    "repeats": 1
+    "repeats": 1,
+    "section": "verse"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-002",
-    "section": "refrain",
-    "repeats": 1
+    "repeats": 1,
+    "section": "refrain"
   },
   {
     "ref": "line-023",
-    "section": "verse",
-    "repeats": 1
+    "repeats": 1,
+    "section": "verse"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-000",
-    "section": "refrain",
-    "repeats": 2
+    "repeats": 2,
+    "section": "refrain"
   },
   {
     "ref": "line-001",
-    "section": "refrain",
-    "repeats": 8
+    "repeats": 8,
+    "section": "refrain"
   }
 ];
 
 window.SONG_TIMINGS = [
   {
-    "start": 3.6,
-    "end": 11.8
+    "end": 11.8,
+    "start": 3.6
   },
   {
-    "start": 11.8,
-    "end": 23.3
+    "end": 23.3,
+    "start": 11.8
   },
   {
-    "start": 23.3,
-    "end": 31.7
+    "end": 31.7,
+    "start": 23.3
   },
   {
-    "start": 31.7,
-    "end": 42.7
+    "end": 42.7,
+    "start": 31.7
   },
   {
-    "start": 42.7,
-    "end": 50.3
+    "end": 50.3,
+    "start": 42.7
   },
   {
-    "start": 50.3,
-    "end": 62.4
+    "end": 62.4,
+    "start": 50.3
   },
   {
-    "start": 62.4,
-    "end": 77.2
+    "end": 77.2,
+    "start": 62.4
   },
   {
-    "start": 77.2,
-    "end": 83.2
+    "end": 83.2,
+    "start": 77.2
   },
   {
-    "start": 83.2,
-    "end": 94.1
+    "end": 94.1,
+    "start": 83.2
   },
   {
-    "start": 94.1,
-    "end": 101.6
+    "end": 101.6,
+    "start": 94.1
   },
   {
-    "start": 101.6,
-    "end": 113.2
+    "end": 113.2,
+    "start": 101.6
   },
   {
-    "start": 113.2,
-    "end": 128.1
+    "end": 128.1,
+    "start": 113.2
   },
   {
-    "start": 128.1,
-    "end": 133.6
+    "end": 133.6,
+    "start": 128.1
   },
   {
-    "start": 133.6,
-    "end": 144.8
+    "end": 144.8,
+    "start": 133.6
   },
   {
-    "start": 144.8,
-    "end": 152.2
+    "end": 152.2,
+    "start": 144.8
   },
   {
-    "start": 152.2,
-    "end": 183.7
+    "end": 183.7,
+    "start": 152.2
   },
   {
-    "start": 183.7,
-    "end": 212.3
+    "end": 212.3,
+    "start": 183.7
   },
   {
-    "start": 212.3,
-    "end": 238.1
+    "end": 238.1,
+    "start": 212.3
   },
   {
-    "start": 238.1,
-    "end": 264.3
+    "end": 264.3,
+    "start": 238.1
   },
   {
-    "start": 264.3,
-    "end": 277.0
+    "end": 277,
+    "start": 264.3
   },
   {
-    "start": 277.0,
-    "end": 288.0
+    "end": 288,
+    "start": 277
   },
   {
-    "start": 288.0,
-    "end": 295.1
+    "end": 295.1,
+    "start": 288
   },
   {
-    "start": 295.1,
-    "end": 306.1
+    "end": 306.1,
+    "start": 295.1
   },
   {
-    "start": 306.1,
-    "end": 313.2
+    "end": 313.2,
+    "start": 306.1
   },
   {
-    "start": 313.2,
-    "end": 347.2
+    "end": 347.2,
+    "start": 313.2
   },
   {
-    "start": 347.2,
-    "end": 375.6
+    "end": 375.6,
+    "start": 347.2
   },
   {
-    "start": 375.6,
-    "end": 402.3
+    "end": 402.3,
+    "start": 375.6
   },
   {
-    "start": 402.3,
-    "end": 427.3
+    "end": 427.3,
+    "start": 402.3
   },
   {
-    "start": 427.3,
-    "end": 439.5
+    "end": 439.5,
+    "start": 427.3
   },
   {
-    "start": 439.5,
-    "end": 450.7
+    "end": 450.7,
+    "start": 439.5
   },
   {
-    "start": 450.7,
-    "end": 457.5
+    "end": 457.5,
+    "start": 450.7
   },
   {
-    "start": 457.5,
-    "end": 468.8
+    "end": 468.8,
+    "start": 457.5
   },
   {
-    "start": 468.8,
-    "end": 475.5
+    "end": 475.5,
+    "start": 468.8
   },
   {
-    "start": 475.5,
-    "end": 506.3
+    "end": 506.3,
+    "start": 475.5
   },
   {
-    "start": 506.3,
-    "end": 535.8
+    "end": 535.8,
+    "start": 506.3
   },
   {
-    "start": 535.8,
-    "end": 562.7
+    "end": 562.7,
+    "start": 535.8
   },
   {
-    "start": 562.7,
-    "end": 587.8
+    "end": 587.8,
+    "start": 562.7
   },
   {
-    "start": 587.8,
-    "end": 600.7
+    "end": 600.7,
+    "start": 587.8
   },
   {
-    "start": 600.7,
-    "end": 611.9
+    "end": 611.9,
+    "start": 600.7
   },
   {
-    "start": 611.9,
-    "end": 618.5
+    "end": 618.5,
+    "start": 611.9
   },
   {
-    "start": 618.5,
-    "end": 629.6
+    "end": 629.6,
+    "start": 618.5
   },
   {
-    "start": 629.6,
-    "end": 636.1
+    "end": 636.1,
+    "start": 629.6
   },
   {
-    "start": 636.1,
-    "end": 671.7
+    "end": 671.7,
+    "start": 636.1
   },
   {
-    "start": 671.7,
-    "end": 701.0
+    "end": 701,
+    "start": 671.7
   },
   {
-    "start": 701.0,
-    "end": 726.9
+    "end": 726.9,
+    "start": 701
   },
   {
-    "start": 726.9,
-    "end": 751.9
+    "end": 751.9,
+    "start": 726.9
   },
   {
-    "start": 751.9,
-    "end": 764.1
+    "end": 764.1,
+    "start": 751.9
   },
   {
-    "start": 764.1,
-    "end": 774.7
+    "end": 774.7,
+    "start": 764.1
   },
   {
-    "start": 774.7,
-    "end": 781.6
+    "end": 781.6,
+    "start": 774.7
   },
   {
-    "start": 781.6,
-    "end": 792.2
+    "end": 792.2,
+    "start": 781.6
   },
   {
-    "start": 792.2,
-    "end": 799.1
+    "end": 799.1,
+    "start": 792.2
   },
   {
-    "start": 799.1,
-    "end": 810.2
+    "end": 810.2,
+    "start": 799.1
   },
   {
-    "start": 810.2,
-    "end": 817.2
+    "end": 817.2,
+    "start": 810.2
   },
   {
-    "start": 817.2,
-    "end": 829.4
+    "end": 829.4,
+    "start": 817.2
   },
   {
-    "start": 829.4,
-    "end": 840.0
+    "end": 840,
+    "start": 829.4
   },
   {
-    "start": 840.0,
-    "end": 846.9
+    "end": 846.9,
+    "start": 840
   },
   {
-    "start": 846.9,
-    "end": 858.1
+    "end": 858.1,
+    "start": 846.9
   },
   {
-    "start": 858.1,
-    "end": 865.0
+    "end": 865,
+    "start": 858.1
   },
   {
-    "start": 865.0,
-    "end": 877.1
+    "end": 877.1,
+    "start": 865
   },
   {
-    "start": 877.1,
-    "end": 887.6
+    "end": 887.6,
+    "start": 877.1
   },
   {
-    "start": 887.6,
-    "end": 894.6
+    "end": 894.6,
+    "start": 887.6
   },
   {
-    "start": 894.6,
-    "end": 905.1
+    "end": 905.1,
+    "start": 894.6
   },
   {
-    "start": 905.1,
-    "end": 911.9
+    "end": 911.9,
+    "start": 905.1
   },
   {
-    "start": 911.9,
-    "end": 957.226
+    "end": 957.226,
+    "start": 911.9
   }
 ];

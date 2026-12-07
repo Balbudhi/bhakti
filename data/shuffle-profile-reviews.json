@@ -314325,113 +314325,269 @@
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
-            "line-018": {
-              "source": "ਮਿਤ੍ਰ ਘਨੇਰੇ ਕਰਿ ਥਕੀ ਮੇਰਾ ਦੁਖੁ ਕਾਟੈ ਕੋਇ",
+            "line-001": {
+              "source": "ਸਤਿਗੁਰ ਕੈ ਭਾਣੈ ਚਲੁ",
               "sourceLanguage": "pa",
               "sourceWords": [
                 {
-                  "text": "ਮਿਤ੍ਰ",
+                  "text": "ਸਤਿਗੁਰ",
                   "wordIndices": [
                     0
                   ]
                 },
                 {
-                  "text": "ਘਨੇਰੇ",
+                  "text": "ਕੈ",
                   "wordIndices": [
                     1
                   ]
                 },
                 {
-                  "text": "ਕਰਿ",
+                  "text": "ਭਾਣੈ",
                   "wordIndices": [
                     2
                   ]
                 },
                 {
-                  "text": "ਥਕੀ",
+                  "text": "ਚਲੁ",
                   "wordIndices": [
                     3
                   ]
-                },
-                {
-                  "text": "ਮੇਰਾ",
-                  "wordIndices": [
-                    4
-                  ]
-                },
-                {
-                  "text": "ਦੁਖੁ",
-                  "wordIndices": [
-                    5
-                  ]
-                },
-                {
-                  "text": "ਕਾਟੈ",
-                  "wordIndices": [
-                    6
-                  ]
-                },
-                {
-                  "text": "ਕੋਇ",
-                  "wordIndices": [
-                    7
-                  ]
                 }
               ],
-              "roman": "mitra ghanere kari thakī merā dukhu kāṭai koi",
-              "english": "{3:I grew weary }{2:making }{1:many }{0:friends, }{7:that someone }{6:might cut away }{4:my }{5:pain.}",
+              "roman": "satigur kai bhāṇai calu",
+              "english": "{3:Walk }{1:according to }{0:the True Guru's }{2:will.}",
               "words": [
                 {
-                  "roman": "mitra",
-                  "gloss": "friends; worldly companions",
+                  "roman": "satigur",
+                  "gloss": "true spiritual teacher; true Guru",
                   "concept_key": "",
                   "preserve_in_english": false
                 },
                 {
-                  "roman": "ghanere",
-                  "gloss": "many; numerous",
+                  "roman": "kai",
+                  "gloss": "of; according to",
                   "concept_key": "",
                   "preserve_in_english": false
                 },
                 {
-                  "roman": "kari",
-                  "gloss": "making; having made",
+                  "roman": "bhāṇai",
+                  "gloss": "will; pleasure",
                   "concept_key": "",
                   "preserve_in_english": false
                 },
                 {
-                  "roman": "thakī",
-                  "gloss": "I grew weary; I wore myself out",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                },
-                {
-                  "roman": "merā",
-                  "gloss": "my",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                },
-                {
-                  "roman": "dukhu",
-                  "gloss": "pain; suffering",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                },
-                {
-                  "roman": "kāṭai",
-                  "gloss": "might cut away; may remove",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                },
-                {
-                  "roman": "koi",
-                  "gloss": "someone; anyone",
+                  "roman": "calu",
+                  "gloss": "walk; conduct yourself",
                   "concept_key": "",
                   "preserve_in_english": false
                 }
               ],
               "nameTable": false,
-              "grammarNote": "Thakī is feminine, continuing the soul-bride’s voice. Making many friends carries the expectation that someone might cut away her pain, explicitly explained in Darpan; retain that purpose reading and the concrete cutting image. Actual ghanere has dental n rather than the older retroflex spelling."
+              "grammarNote": "Calu is the singular imperative addressed to the mind. Kai links the True Guru to bhāṇai; the whole phrase means walking in accordance with the Guru’s will."
+            },
+            "line-002": {
+              "source": "ਨਿਜ ਘਰਿ ਵਾਸੈ ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਨਿਜ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਘਰਿ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਵਾਸੈ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਅੰਮ੍ਰਿਤੁ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਪੀਵੈ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "nij ghari vāsai amritu pīvai",
+              "english": "{2:One dwells} {0,1:in one’s own home} and {4:drinks} {3:the nectar of immortality},",
+              "words": [
+                {
+                  "roman": "nij",
+                  "gloss": "one’s own",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ghari",
+                  "gloss": "in the home; here the inward home of the self",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vāsai",
+                  "gloss": "dwells; abides",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "amritu",
+                  "gloss": "nectar of immortality; deathless elixir",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pīvai",
+                  "gloss": "drinks",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "The accepted performance has vāsai and pīvai, third-person singular, rather than the canonical second-person vasahi/pīvahi. An implicit generic subject is supplied as one; no silent substitution of canonical you/future. Ghari is locative. Own home remains a concrete image whose inward sense belongs in the popup."
+            },
+            "line-007": {
+              "source": "ਮਨਮੁਖ ਮੈਲੁ ਨ ਉਤਰੈ ਜਿਚਰੁ ਗੁਰ ਸਬਦਿ ਨ ਕਰੇ ਪਿਆਰੁ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਮਨਮੁਖ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਮੈਲੁ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਨ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਉਤਰੈ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਜਿਚਰੁ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਗੁਰ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਸਬਦਿ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਨ",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ਕਰੇ",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "ਪਿਆਰੁ",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "manmukh mailu na utrai jicaru gur sabadi na kare piāru",
+              "english": "{1:The filth }{0:of the self-willed }{2:does not }{3:wash away, }{4:so long as }{7:one does not }{8:foster }{9:love }{6:for }{5:the Guru's }{6:Word.}",
+              "words": [
+                {
+                  "roman": "manmukh",
+                  "gloss": "of the self-willed one; ego-guided person's",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mailu",
+                  "gloss": "filth; inner impurity",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "utrai",
+                  "gloss": "comes off; is washed away",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jicaru",
+                  "gloss": "so long as; as long as",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gur",
+                  "gloss": "of the spiritual teacher; Guru's",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabadi",
+                  "gloss": "with the sacred word; for the word",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kare",
+                  "gloss": "does; fosters",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "piāru",
+                  "gloss": "love; affection",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "The self-willed person’s filth does not come off while love for the Guru’s Word is absent. Both negatives remain; the Word is the object of love, not its possessor or the impurity’s agent."
             },
             "line-010": {
               "source": "ਮਨਮੁਖਿ ਸਬਦੁ ਨ ਜਾਣਈ ਅਵਗਣਿ ਸੋ ਪ੍ਰਭ ਦੂਰਿ",
@@ -314541,6 +314697,546 @@
               "nameTable": false,
               "grammarNote": "The self-willed one fails to know the Word; avagaṇi supplies through/because of demerit. So prabh is the subject of far away. The accepted performance source has prabh without final u, retained here; the Lord is not the one who does not know."
             },
+            "line-012": {
+              "source": "ਗੁਰ ਸਬਦੀ ਮਨੁ ਬੇਧਿਆ ਪ੍ਰਭੁ ਮਿਲਿਆ ਆਪਿ ਹਦੂਰਿ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਗੁਰ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਸਬਦੀ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਮਨੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਬੇਧਿਆ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਪ੍ਰਭੁ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਮਿਲਿਆ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਆਪਿ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਹਦੂਰਿ",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "gur sabadī manu bedhiā prabhu miliā āpi hadūri",
+              "english": "{1:Through }{0:the Guru's }{1:Word, }{2:the mind }{3:is pierced, }{4:and the Lord }{6:Himself }{5:is met }{7:in His presence.}",
+              "words": [
+                {
+                  "roman": "gur",
+                  "gloss": "of the spiritual teacher; Guru's",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabadī",
+                  "gloss": "through the sacred word",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "manu",
+                  "gloss": "mind; inner heart",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bedhiā",
+                  "gloss": "pierced; deeply penetrated",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "prabhu",
+                  "gloss": "the sovereign Lord; the divine Master",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "miliā",
+                  "gloss": "met; united with",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āpi",
+                  "gloss": "Himself; in person",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hadūri",
+                  "gloss": "in the divine presence; visibly manifest",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "The mind is the patient of piercing; sabadī supplies the Word as instrument. The Lord Himself is met in direct presence. Do not add an arrow or a Lord stepping forward; retained passive English does not assert an unspoken physical movement."
+            },
+            "line-015": {
+              "source": "ਸਚਾ ਰੰਗੁ ਨ ਉਤਰੈ ਜੋ ਸਚਿ ਰਤੇ ਲਿਵ ਲਾਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸਚਾ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਰੰਗੁ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਨ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਉਤਰੈ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਜੋ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਸਚਿ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਰਤੇ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਲਿਵ",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ਲਾਇ",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "sacā raṅgu na utrai jo saci rate liv lāi",
+              "english": "{0:The true }{1:color }{2:does not }{3:wash away }{4:for those who }{6:are dyed }{5:in Truth, }{8:fixing }{7:their loving absorption.}",
+              "words": [
+                {
+                  "roman": "sacā",
+                  "gloss": "true; fast",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "raṅgu",
+                  "gloss": "color; devotional dye",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "utrai",
+                  "gloss": "washes away; fades",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jo",
+                  "gloss": "who; those who",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saci",
+                  "gloss": "in the True One; in Truth",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rate",
+                  "gloss": "are dyed; are steeped",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "liv",
+                  "gloss": "loving absorption; single-minded focus",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lāi",
+                  "gloss": "attuning; fixing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "The true dye/color does not come off. Jo links those dyed in Truth with fixing loving absorption, liv lāi. The textile image and the attentional act both remain; no literal paint or unrelated color is introduced."
+            },
+            "line-016": {
+              "source": "ਚਾਰੇ ਕੁੰਡਾ ਭਵਿ ਥਕੇ ਮਨਮੁਖ ਬੂਝ ਨ ਪਾਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਚਾਰੇ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਕੁੰਡਾ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਭਵਿ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਥਕੇ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਮਨਮੁਖ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਬੂਝ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਨ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਪਾਇ",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "cāre kuṇḍā bhavi thake manmukh būjh na pāi",
+              "english": "{2:Wandering through }{0:all four }{1:directions, }{4:the self-willed }{3:grew weary, }{6:yet they do not }{7:find }{5:understanding.}",
+              "words": [
+                {
+                  "roman": "cāre",
+                  "gloss": "all four",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kuṇḍā",
+                  "gloss": "quarters; directions of the world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhavi",
+                  "gloss": "having roamed; wandering through",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "thake",
+                  "gloss": "became exhausted; grew weary",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "manmukh",
+                  "gloss": "the self-willed ones; ego-guided people",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "būjh",
+                  "gloss": "understanding; discernment",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāi",
+                  "gloss": "find; obtain",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "All four quarters indicate the full range of wandering. Thake says the self-willed have grown weary; the negative remains on obtaining understanding. The direction phrase does not mean four individual people."
+            },
+            "line-018": {
+              "source": "ਮਿਤ੍ਰ ਘਨੇਰੇ ਕਰਿ ਥਕੀ ਮੇਰਾ ਦੁਖੁ ਕਾਟੈ ਕੋਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਮਿਤ੍ਰ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਘਨੇਰੇ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਕਰਿ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਥਕੀ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਮੇਰਾ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਦੁਖੁ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਕਾਟੈ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਕੋਇ",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "mitra ghanere kari thakī merā dukhu kāṭai koi",
+              "english": "{3:I grew weary }{2:making }{1:many }{0:friends, }{7:that someone }{6:might cut away }{4:my }{5:pain.}",
+              "words": [
+                {
+                  "roman": "mitra",
+                  "gloss": "friends; worldly companions",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ghanere",
+                  "gloss": "many; numerous",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kari",
+                  "gloss": "making; having made",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "thakī",
+                  "gloss": "I grew weary; I wore myself out",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "merā",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dukhu",
+                  "gloss": "pain; suffering",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kāṭai",
+                  "gloss": "might cut away; may remove",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "koi",
+                  "gloss": "someone; anyone",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "Thakī is feminine, continuing the soul-bride’s voice. Making many friends carries the expectation that someone might cut away her pain, explicitly explained in Darpan; retain that purpose reading and the concrete cutting image. Actual ghanere has dental n rather than the older retroflex spelling."
+            },
+            "line-020": {
+              "source": "ਮਿਲਿ ਪ੍ਰੀਤਮ ਦੁਖੁ ਕਟਿਆ ਸਬਦਿ ਮਿਲਾਵਾ ਹੋਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਮਿਲਿ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਪ੍ਰੀਤਮ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਦੁਖੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਕਟਿਆ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਸਬਦਿ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਮਿਲਾਵਾ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਹੋਇ",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "mili prītam dukhu kaṭiā sabadi milāvā hoi",
+              "english": "{0:Upon meeting }{1:the Beloved, }{2:pain }{3:was cut away, }{4:and through the Word }{5:union }{6:takes place.}",
+              "words": [
+                {
+                  "roman": "mili",
+                  "gloss": "having met; upon meeting",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "prītam",
+                  "gloss": "the Beloved; dearest Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dukhu",
+                  "gloss": "pain; suffering",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kaṭiā",
+                  "gloss": "was cut away; was eradicated",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabadi",
+                  "gloss": "through the sacred word",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "milāvā",
+                  "gloss": "union; divine meeting",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hoi",
+                  "gloss": "takes place; happens",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "On meeting the Beloved, pain was cut away; the clause remains passive. Sabadi marks the Word as the means of union. Do not invent a knot or transfer an explicit cutting action to the Beloved."
+            },
             "line-022": {
               "source": "ਸਚਿ ਮਿਲੇ ਸੇ ਨ ਵਿਛੁੜਹਿ ਨਾਨਕ ਗੁਰਮੁਖਿ ਹੋਇ",
               "sourceLanguage": "pa",
@@ -314648,12 +315344,132 @@
               ],
               "nameTable": false,
               "grammarNote": "Those united in Truth do not separate. Nānak is the shared poetic signature of the Sikh Gurūs, here Gurū Amar Dās (M3), not a claim that Gurū Nānak composed this hymn. Gurmukhi hoi expresses becoming oriented toward the Guru."
+            },
+            "line-023": {
+              "source": "ਨਿਜ ਘਰਿ ਵਾਸੈ ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ ਤਾ ਸੁਖੁ ਲਹੈ ਮਹਲੁ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਨਿਜ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਘਰਿ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਵਾਸੈ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਅੰਮ੍ਰਿਤੁ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਪੀਵੈ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਤਾ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਸੁਖੁ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਲਹੈ",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ਮਹਲੁ",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "nij ghari vāsai amritu pīvai tā sukhu lahai mahalu",
+              "english": "{2:One dwells} {0,1:in one’s own home} and {4:drinks} {3:the nectar of immortality}; {5:then} {7:one attains} {8:the abode} {6:of peace}.",
+              "words": [
+                {
+                  "roman": "nij",
+                  "gloss": "one’s own",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ghari",
+                  "gloss": "in the home; here the inward home of the self",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vāsai",
+                  "gloss": "dwells; abides",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "amritu",
+                  "gloss": "nectar of immortality; deathless elixir",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pīvai",
+                  "gloss": "drinks",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tā",
+                  "gloss": "then; thereby",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sukhu",
+                  "gloss": "peace; spiritual bliss",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lahai",
+                  "gloss": "attains; finds",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahalu",
+                  "gloss": "abode; dwelling, here the abode of peace",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "Combined performed return of units002 and003. Retain accepted third-person vāsai/pīvai/lahai rather than canonical second-person forms; the implicit generic subject is one. The final object is the abode of peace, not two coordinated objects."
             }
           },
           "originalInputHash": "fa8b1a651b00e31bcc53b095d7f48d90db54c504672a7cd116269d155011d9c5",
-          "inputHash": "4a232b891cdef3b2a6b01e33f4ddaa38a8ddcc0985a7afa02a3b87e45076773d",
+          "inputHash": "96084040dac2b1390af8dac816207dc7ec88a0dc2cceab8399f99ec8fe177eec",
           "baseFeaturesHash": "869abd92700a89871570b164a61616385b8b9e05b3ccacb18bd8fa531a014018",
-          "evidenceHash": "adc2243192397bdc0964d164b6e67a61e1b36d88eb8c92b821057540bc8c9f55"
+          "evidenceHash": "e920c64fc01bc2b279c70e8865b5bc0a9fe0a6528e39befcfc61ce00ce4e0a8f"
         }
       },
       "audio": {
@@ -368237,7 +369053,7 @@
       "semantic": {
         "assessment": "reviewed",
         "outcome": "known",
-        "inputHash": "f43f3ae9a51d982546cad47149c24ed61a686290067809cc3966f7891f46e043",
+        "inputHash": "154ace590998aa60428e040ffe6c33bee7a7841cf9b313209d166af3f340e98c",
         "method": {
           "id": "source-grounded-semantic-review",
           "version": 4,
@@ -368248,12 +369064,12 @@
         },
         "review": {
           "kind": "independent-model",
-          "recordHash": "76a740c3c4ca4a00419c22f427af77df5edf0ca994860bfec61585963b0c1e48",
+          "recordHash": "36bad5dd89ce813207518cc1100f950d93a4f9bd386f7157eb160fa883e7d7ec",
           "extractionRequestIds": [
-            "6e814f9d61d248ae9955a20e6765197d"
+            "164ebc91531c4d668354fc94bb602ddd"
           ],
           "reviewRequestIds": [
-            "2768d9a9632e454a915ffa75fbb5e988"
+            "538865303d70439fa3bbe4a73add16dd"
           ],
           "coveredLineCount": 28
         },
@@ -368274,10 +369090,6 @@
           ],
           "actions": [
             {
-              "id": "action.petition",
-              "weight": 0.4
-            },
-            {
               "id": "action.praise",
               "weight": 0.4
             }
@@ -368291,7 +369103,1252 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "ref-ho-tu-jaane-tera-kaam-jaane": {
+              "source": "हो तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "हो",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "Ho tū jāne terā kām jāne",
+              "english": "{0:Oh, }{1,2:it rests with you; }{4:the work }{3,5:is yours to do.}",
+              "words": [
+                {
+                  "roman": "Ho",
+                  "gloss": "oh; sung exclamation",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ref-maiya-tere-hawaale-maiya": {
+              "source": "मैया, तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैया,",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तेरे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हवाले",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "गाड़ी,",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "जाने,",
+                  "wordIndices": [
+                    9
+                  ]
+                },
+                {
+                  "text": "मैया",
+                  "wordIndices": [
+                    10
+                  ]
+                }
+              ],
+              "roman": "Maiyā, tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
+              "english": "{0:Mother, }{3:my }{4:vehicle }{1,2:is in your care; }{5,6:it rests with you; }{8:the work }{7,9:is yours to do, }{10:Mother.}",
+              "words": [
+                {
+                  "roman": "Maiyā,",
+                  "gloss": "dear Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tere",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "havāle",
+                  "gloss": "entrusted to the care of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gāṛī,",
+                  "gloss": "vehicle",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne,",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiyā",
+                  "gloss": "dear Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ref-o-maiya-tere-hawaale": {
+              "source": "ओ मैया, तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "ओ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मैया,",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तेरे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "हवाले",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "गाड़ी,",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    9
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    10
+                  ]
+                }
+              ],
+              "roman": "O maiyā, tere havāle merī gāṛī, tū jāne terā kām jāne",
+              "english": "{0:O }{1:Mother, }{4:my }{5:vehicle }{2,3:is in your care; }{6,7:it rests with you; }{9:the work }{8,10:is yours to do.}",
+              "words": [
+                {
+                  "roman": "O",
+                  "gloss": "O",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiyā,",
+                  "gloss": "dear Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tere",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "havāle",
+                  "gloss": "entrusted to the care of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gāṛī,",
+                  "gloss": "vehicle",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ref-o-maiya-tere-hawaale-maiya": {
+              "source": "ओ मैया, तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "ओ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मैया,",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तेरे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "हवाले",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "गाड़ी,",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    9
+                  ]
+                },
+                {
+                  "text": "जाने,",
+                  "wordIndices": [
+                    10
+                  ]
+                },
+                {
+                  "text": "मैया",
+                  "wordIndices": [
+                    11
+                  ]
+                }
+              ],
+              "roman": "O maiyā, tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
+              "english": "{0:O }{1:Mother, }{4:my }{5:vehicle }{2,3:is in your care; }{6,7:it rests with you; }{9:the work }{8,10:is yours to do, }{11:Mother.}",
+              "words": [
+                {
+                  "roman": "O",
+                  "gloss": "O",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiyā,",
+                  "gloss": "dear Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tere",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "havāle",
+                  "gloss": "entrusted to the care of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gāṛī,",
+                  "gloss": "vehicle",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne,",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiyā",
+                  "gloss": "dear Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ref-tere-hawaale-chorus": {
+              "source": "तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "तेरे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "हवाले",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "गाड़ी,",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "Tere havāle merī gāṛī, tū jāne terā kām jāne",
+              "english": "{2:My }{3:vehicle }{0,1:is in your care; }{4,5:it rests with you; }{7:the work }{6,8:is yours to do.}",
+              "words": [
+                {
+                  "roman": "Tere",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "havāle",
+                  "gloss": "entrusted to the care of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gāṛī,",
+                  "gloss": "vehicle",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ref-tere-hawaale-maiya-end": {
+              "source": "तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "तेरे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "हवाले",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "गाड़ी,",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "जाने,",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "मैया",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "Tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
+              "english": "{2:My }{3:vehicle }{0,1:is in your care; }{4,5:it rests with you; }{7:the work }{6,8:is yours to do, }{9:Mother.}",
+              "words": [
+                {
+                  "roman": "Tere",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "havāle",
+                  "gloss": "entrusted to the care of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gāṛī,",
+                  "gloss": "vehicle",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne,",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiyā",
+                  "gloss": "dear Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "The two-part refrain leaves the matter and responsibility for the work with the Mother. Its tone here is trusting surrender."
+            },
+            "ref-tu-jaane-tera-kaam-jaane": {
+              "source": "तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "Tū jāne terā kām jāne",
+              "english": "{0,1:It rests with you; }{3:the work }{2,4:is yours to do.}",
+              "words": [
+                {
+                  "roman": "Tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v1-meri-mit-gayi-chinta": {
+              "source": "मेरी मिट गई चिंता सारी, तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मिट",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "गई",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "चिंता",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "सारी,",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "Merī miṭ gaī cintā sārī, tū jāne terā kām jāne",
+              "english": "{4:All }{0:my }{3:worry }{1,2:has vanished; }{5,6:it rests with you; }{8:the work }{7,9:is yours to do.}",
+              "words": [
+                {
+                  "roman": "Merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "miṭ",
+                  "gloss": "vanish; be erased",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gaī",
+                  "gloss": "marks completion: has vanished",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cintā",
+                  "gloss": "worry; anxiety",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sārī,",
+                  "gloss": "all; entire",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v2-hum-mauj-se-karenge": {
+              "source": "हम मौज से करेंगे सवारी, तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "हम",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मौज",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "से",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "करेंगे",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "सवारी,",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "Ham mauj se kareṅge savārī, tū jāne terā kām jāne",
+              "english": "{0:We }{3,4:will ride }{2:with }{1:carefree joy; }{5,6:it rests with you; }{8:the work }{7,9:is yours to do.}",
+              "words": [
+                {
+                  "roman": "Ham",
+                  "gloss": "we",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mauj",
+                  "gloss": "carefree joy; delight",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "se",
+                  "gloss": "with",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kareṅge",
+                  "gloss": "will do; with savārī, will ride",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "savārī,",
+                  "gloss": "riding; a ride",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v3-rakh-lena-laaj-hamaari": {
+              "source": "रख लेना लाज हमारी, तू जाने तेरा काम जाने",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "रख",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "लेना",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "लाज",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "हमारी,",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "तेरा",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "काम",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "जाने",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "Rakh lenā lāj hamārī, tū jāne terā kām jāne",
+              "english": "{0,1:Please preserve }{3:our }{2:honor; }{4,5:it rests with you; }{7:the work }{6,8:is yours to do.}",
+              "words": [
+                {
+                  "roman": "Rakh",
+                  "gloss": "keep; preserve",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lenā",
+                  "gloss": "completes the request: please be sure to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lāj",
+                  "gloss": "honor; dignity",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hamārī,",
+                  "gloss": "our",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in tū jāne: it rests with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kām",
+                  "gloss": "work; task",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāne",
+                  "gloss": "know; in this idiom: yours to see to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "154ace590998aa60428e040ffe6c33bee7a7841cf9b313209d166af3f340e98c",
+          "inputHash": "53fa36d0efc9b927e14547fa41fe2e6dad876d233072c231f638dab686a9571e",
+          "baseFeaturesHash": "c29e6112118f6d360e5a5af3873e290f3444203367475ca68a85dd23eaa8e16c",
+          "evidenceHash": "16cdb76bb151535120dd7133957d816ce6a6063792786e4083f59de2bdf4997e"
+        }
       },
       "audio": {
         "inputHash": "0ade083b439bd36f222eb4d92c1fd790dc0fc81376c5a3ebcef491059e9d1275",
@@ -368348,7 +370405,7 @@
       "semantic": {
         "assessment": "reviewed",
         "outcome": "known",
-        "inputHash": "d5c60e64b78a73403b688ef75a7456d3f9f435e9b685dc0b480ca7dc69dcb873",
+        "inputHash": "a1a2c9582ce6c1eacce548458797269b7f7fbd1c84b1bac2237c0a92a458a231",
         "method": {
           "id": "source-grounded-semantic-review",
           "version": 4,
@@ -368359,12 +370416,12 @@
         },
         "review": {
           "kind": "independent-model",
-          "recordHash": "9d469a332db332f4f18106346c3171f10ed34d7d71dc17aa732c87308b001b15",
+          "recordHash": "db758bca46d2f3b7e8f7673ef2828bd191b27e3e78e17f21168b675c96b67208",
           "extractionRequestIds": [
-            "a47fa18312c94ba1adbb0ec343822fb9"
+            "d7a916f706544a9ea70eef3f7aef574d"
           ],
           "reviewRequestIds": [
-            "a268c5b3f3b644bd9a5cb8e1f1e29793"
+            "79c8fe63d9594bc19c3a722aee7b11b4"
           ],
           "coveredLineCount": 17
         },
@@ -368406,7 +370463,976 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "spk-tali-haziri": {
+              "source": "ताली सभी हाथ खोल के लगाएँ, ढीली ताली नहीं, ताली की आवाज़ माँ के दरबार तक पहुँचे। एक बार सभी भक्त जन अपने-अपने हाथ ऊपर उठा कर सभी माँ के चरणों में अपनी-अपनी हाज़िरी दीजिए। हाथ सभी ऊपर। माँ भगवती आप भक्तों की हाज़िरी स्वीकार करें, आपकी झोलियाँ भरें, आपकी मुरादें पूरी करें, आपका जीवन खुशियों से भर दे। ताली सभी।",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "ताली",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "सभी",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हाथ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "खोल",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "के",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "लगाएँ,",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ढीली",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ताली",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "नहीं,",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "ताली",
+                  "wordIndices": [
+                    9
+                  ]
+                },
+                {
+                  "text": "की",
+                  "wordIndices": [
+                    10
+                  ]
+                },
+                {
+                  "text": "आवाज़",
+                  "wordIndices": [
+                    11
+                  ]
+                },
+                {
+                  "text": "माँ",
+                  "wordIndices": [
+                    12
+                  ]
+                },
+                {
+                  "text": "के",
+                  "wordIndices": [
+                    13
+                  ]
+                },
+                {
+                  "text": "दरबार",
+                  "wordIndices": [
+                    14
+                  ]
+                },
+                {
+                  "text": "तक",
+                  "wordIndices": [
+                    15
+                  ]
+                },
+                {
+                  "text": "पहुँचे।",
+                  "wordIndices": [
+                    16
+                  ]
+                },
+                {
+                  "text": "एक",
+                  "wordIndices": [
+                    17
+                  ]
+                },
+                {
+                  "text": "बार",
+                  "wordIndices": [
+                    18
+                  ]
+                },
+                {
+                  "text": "सभी",
+                  "wordIndices": [
+                    19
+                  ]
+                },
+                {
+                  "text": "भक्त",
+                  "wordIndices": [
+                    20
+                  ]
+                },
+                {
+                  "text": "जन",
+                  "wordIndices": [
+                    21
+                  ]
+                },
+                {
+                  "text": "अपने-अपने",
+                  "wordIndices": [
+                    22
+                  ]
+                },
+                {
+                  "text": "हाथ",
+                  "wordIndices": [
+                    23
+                  ]
+                },
+                {
+                  "text": "ऊपर",
+                  "wordIndices": [
+                    24
+                  ]
+                },
+                {
+                  "text": "उठा",
+                  "wordIndices": [
+                    25
+                  ]
+                },
+                {
+                  "text": "कर",
+                  "wordIndices": [
+                    26
+                  ]
+                },
+                {
+                  "text": "सभी",
+                  "wordIndices": [
+                    27
+                  ]
+                },
+                {
+                  "text": "माँ",
+                  "wordIndices": [
+                    28
+                  ]
+                },
+                {
+                  "text": "के",
+                  "wordIndices": [
+                    29
+                  ]
+                },
+                {
+                  "text": "चरणों",
+                  "wordIndices": [
+                    30
+                  ]
+                },
+                {
+                  "text": "में",
+                  "wordIndices": [
+                    31
+                  ]
+                },
+                {
+                  "text": "अपनी-अपनी",
+                  "wordIndices": [
+                    32
+                  ]
+                },
+                {
+                  "text": "हाज़िरी",
+                  "wordIndices": [
+                    33
+                  ]
+                },
+                {
+                  "text": "दीजिए।",
+                  "wordIndices": [
+                    34
+                  ]
+                },
+                {
+                  "text": "हाथ",
+                  "wordIndices": [
+                    35
+                  ]
+                },
+                {
+                  "text": "सभी",
+                  "wordIndices": [
+                    36
+                  ]
+                },
+                {
+                  "text": "ऊपर।",
+                  "wordIndices": [
+                    37
+                  ]
+                },
+                {
+                  "text": "माँ",
+                  "wordIndices": [
+                    38
+                  ]
+                },
+                {
+                  "text": "भगवती",
+                  "wordIndices": [
+                    39
+                  ]
+                },
+                {
+                  "text": "आप",
+                  "wordIndices": [
+                    40
+                  ]
+                },
+                {
+                  "text": "भक्तों",
+                  "wordIndices": [
+                    41
+                  ]
+                },
+                {
+                  "text": "की",
+                  "wordIndices": [
+                    42
+                  ]
+                },
+                {
+                  "text": "हाज़िरी",
+                  "wordIndices": [
+                    43
+                  ]
+                },
+                {
+                  "text": "स्वीकार",
+                  "wordIndices": [
+                    44
+                  ]
+                },
+                {
+                  "text": "करें,",
+                  "wordIndices": [
+                    45
+                  ]
+                },
+                {
+                  "text": "आपकी",
+                  "wordIndices": [
+                    46
+                  ]
+                },
+                {
+                  "text": "झोलियाँ",
+                  "wordIndices": [
+                    47
+                  ]
+                },
+                {
+                  "text": "भरें,",
+                  "wordIndices": [
+                    48
+                  ]
+                },
+                {
+                  "text": "आपकी",
+                  "wordIndices": [
+                    49
+                  ]
+                },
+                {
+                  "text": "मुरादें",
+                  "wordIndices": [
+                    50
+                  ]
+                },
+                {
+                  "text": "पूरी",
+                  "wordIndices": [
+                    51
+                  ]
+                },
+                {
+                  "text": "करें,",
+                  "wordIndices": [
+                    52
+                  ]
+                },
+                {
+                  "text": "आपका",
+                  "wordIndices": [
+                    53
+                  ]
+                },
+                {
+                  "text": "जीवन",
+                  "wordIndices": [
+                    54
+                  ]
+                },
+                {
+                  "text": "खुशियों",
+                  "wordIndices": [
+                    55
+                  ]
+                },
+                {
+                  "text": "से",
+                  "wordIndices": [
+                    56
+                  ]
+                },
+                {
+                  "text": "भर",
+                  "wordIndices": [
+                    57
+                  ]
+                },
+                {
+                  "text": "दे।",
+                  "wordIndices": [
+                    58
+                  ]
+                },
+                {
+                  "text": "ताली",
+                  "wordIndices": [
+                    59
+                  ]
+                },
+                {
+                  "text": "सभी।",
+                  "wordIndices": [
+                    60
+                  ]
+                }
+              ],
+              "roman": "Tālī sabhī hāth khol ke lagāeṃ, ḍhīlī tālī nahīṃ, tālī kī āvāz Māṃ ke darbār tak pahuṃce. Ek bār sabhī bhakt jan apne-apne hāth ūpar uṭhā kar sabhī Māṃ ke caraṇoṃ meṃ apnī-apnī hāzirī dījie. Hāth sabhī ūpar. Māṃ Bhagvatī āp bhaktoṃ kī hāzirī svīkār kareṃ, āpkī jholiyāṃ bhareṃ, āpkī murādeṃ pūrī kareṃ, āpkā jīvan khuśiyoṃ se bhar de. Tālī sabhī.",
+              "english": "{1:Everyone, }{3,4:open }{2:your hands wide }{0,5:and clap—}{8:no }{6:half-hearted }{7:clapping! }{11:Let the sound }{10:of }{9:your clapping }{16:reach }{15:all the way to }{12,13:Mother's }{14:court. }{19:All }{20,21:you devotees, }{25,26:raise }{22:your own }{23:hands }{24:up }{17,18:once, }{27:and all of you, }{34:present }{32,33:yourselves, each one, }{31:at }{28,29:Mother's }{30:feet. }{36:Everyone, }{35:hands }{37:up! }{38:May Mother }{39:Bhagvatī }{44,45:accept }{40,42:your }{43:presence, }{41:devotees, }{48:fill }{46:your }{47:outstretched cloth pouches, }{51,52:fulfill }{49:your }{50:wishes, }{57,58:and fill }{53:your }{54:lives }{56:with }{55:joy. }{59:Clap, }{60:everyone!}",
+              "words": [
+                {
+                  "roman": "Tālī",
+                  "gloss": "clap; clapping",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabhī",
+                  "gloss": "everyone",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hāth",
+                  "gloss": "hands",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "khol",
+                  "gloss": "open; spread wide",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ke",
+                  "gloss": "having; links opening the hands to clapping",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lagāeṃ,",
+                  "gloss": "clap; polite exhortation with tālī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ḍhīlī",
+                  "gloss": "slack; half-hearted",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tālī",
+                  "gloss": "clapping",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nahīṃ,",
+                  "gloss": "no; not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tālī",
+                  "gloss": "clapping",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kī",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āvāz",
+                  "gloss": "sound",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Māṃ",
+                  "gloss": "Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ke",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "darbār",
+                  "gloss": "royal court; the Mother's sacred court",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tak",
+                  "gloss": "all the way to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pahuṃce.",
+                  "gloss": "may reach; let it reach",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Ek",
+                  "gloss": "one",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bār",
+                  "gloss": "time; ek bār means once",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabhī",
+                  "gloss": "all",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhakt",
+                  "gloss": "devoted; devotee",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jan",
+                  "gloss": "people; bhakt jan means devotees",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "apne-apne",
+                  "gloss": "each one's own",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hāth",
+                  "gloss": "hands",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ūpar",
+                  "gloss": "up",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "uṭhā",
+                  "gloss": "raise",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kar",
+                  "gloss": "having; links raising the hands to presenting oneself",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabhī",
+                  "gloss": "everyone; all of you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Māṃ",
+                  "gloss": "Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ke",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caraṇoṃ",
+                  "gloss": "feet; reverential expression",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "meṃ",
+                  "gloss": "at",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "apnī-apnī",
+                  "gloss": "each one's own",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hāzirī",
+                  "gloss": "attendance; presenting oneself before the Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dījie.",
+                  "gloss": "please offer; present",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Hāth",
+                  "gloss": "hands",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabhī",
+                  "gloss": "everyone",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ūpar.",
+                  "gloss": "up",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Māṃ",
+                  "gloss": "Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Bhagvatī",
+                  "gloss": "Goddess; Divine Mother; Durgā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āp",
+                  "gloss": "you; addresses the devotees",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaktoṃ",
+                  "gloss": "devotees",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kī",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hāzirī",
+                  "gloss": "attendance; presence before the Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svīkār",
+                  "gloss": "acceptance; svīkār kareṃ means may she accept",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kareṃ,",
+                  "gloss": "may do; completes the prayer for acceptance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āpkī",
+                  "gloss": "your; addresses the devotees",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jholiyāṃ",
+                  "gloss": "cloth pouches held out to receive gifts or blessings",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhareṃ,",
+                  "gloss": "may she fill",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āpkī",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "murādeṃ",
+                  "gloss": "wishes; heart's desires",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pūrī",
+                  "gloss": "fulfilled; complete",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kareṃ,",
+                  "gloss": "may she make; pūrī kareṃ means may she fulfill",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āpkā",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jīvan",
+                  "gloss": "life",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "khuśiyoṃ",
+                  "gloss": "joys; happiness",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "se",
+                  "gloss": "with",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhar",
+                  "gloss": "fill",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "de.",
+                  "gloss": "completing auxiliary; bhar de means may she fill",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Tālī",
+                  "gloss": "clap",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sabhī.",
+                  "gloss": "everyone",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "Mother Bhagvatī is the subject of the blessings. Āp bhaktoṃ and the following possessives address the congregation."
+            },
+            "v1-meri-maa-da": {
+              "source": "ਮੇਰੀ ਮਾਂ ਦਾ ਜੋ ਦਰ ਮਿਲਿਆ, ਇਹ ਭਾਗ ਨਿਸ਼ਾਨੀ ਏ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਮੇਰੀ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਮਾਂ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਦਾ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਜੋ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਦਰ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਮਿਲਿਆ,",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਇਹ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਭਾਗ",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ਨਿਸ਼ਾਨੀ",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "ਏ",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "Merī Māṃ dā jo dar miliā, ih bhāg niśānī e",
+              "english": "{3,5:To be granted }{0:my }{1,2:Mother's }{4:threshold—}{6:this }{9:is }{8:a sign of }{7:good fortune.}",
+              "words": [
+                {
+                  "roman": "Merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "Māṃ",
+                  "gloss": "Mother; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dā",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jo",
+                  "gloss": "that; introduces what has been received",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dar",
+                  "gloss": "door; sacred threshold",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "miliā,",
+                  "gloss": "was received; was granted",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ih",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhāg",
+                  "gloss": "good fortune",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "niśānī",
+                  "gloss": "sign; token",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "e",
+                  "gloss": "is",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v3-sach-pichhe": {
+              "source": "ਸੱਚ ਪਿੱਛੇ ਮਰ ਜਾਣਾ, ਜੈਕਾਰੇ ਬੋਲਾਂਗੇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੱਚ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਪਿੱਛੇ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਮਰ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਜਾਣਾ,",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਜੈਕਾਰੇ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਬੋਲਾਂਗੇ",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "Sacc picche mar jāṇā, jaikāre bolāṃge",
+              "english": "{2,3:We will die }{1:for }{0:truth; }{5:we will shout }{4:cries of victory.}",
+              "words": [
+                {
+                  "roman": "Sacc",
+                  "gloss": "truth",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "picche",
+                  "gloss": "for the sake of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mar",
+                  "gloss": "die",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāṇā,",
+                  "gloss": "completing auxiliary in mar jāṇā, to die",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jaikāre",
+                  "gloss": "cries of victory; acclamations of praise",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bolāṃge",
+                  "gloss": "we will call out; we will shout",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "a1a2c9582ce6c1eacce548458797269b7f7fbd1c84b1bac2237c0a92a458a231",
+          "inputHash": "9f63709aae254cbf20a5f81f5cf69eb24553fd58ef6db6759fa3e244752069ab",
+          "baseFeaturesHash": "896593cf155b75f6ea643f4e14dd4c34410c325e6623f8836d0fba237d0bc513",
+          "evidenceHash": "62fa276e8ad624c0554c68de7458f01148a4974b1cb02e277ecd0f9753b84934"
+        }
       },
       "audio": {
         "inputHash": "197c8d0a357185c102992a9373e1273919e643a3266c01828644e1d40715c6da",

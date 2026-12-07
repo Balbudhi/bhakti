@@ -24,6 +24,7 @@ PRICES = {
     'google/gemini-4-hydrogen': (1.5, 7.5),
     'google/gemini-4-neon': (3., 15.),
     'google/gemini-4-carbon': (4., 20.),
+    'google/gemini-4-argon': (4., 20.),
 }
 
 
@@ -37,7 +38,7 @@ class Gemini4CallerTests(unittest.TestCase):
             'BHAKTI_GEMINI_PROVIDER': 'openrouter',
             'BHAKTI_API_RUN_LEDGER': str(self.ledger),
             'BHAKTI_API_RUN_BUDGET_USD': '2',
-            'BHAKTI_API_RUN_MAX_CALLS': '6',
+            'BHAKTI_API_RUN_MAX_CALLS': '7',
         })
         env.start()
         self.addCleanup(env.stop)
@@ -83,7 +84,7 @@ class Gemini4CallerTests(unittest.TestCase):
         with patch.object(client.subprocess, 'Popen', side_effect=launch), patch.object(
                 client.urllib.request, 'urlopen', side_effect=AssertionError('network forbidden')):
             for model, (prompt_price, completion_price) in PRICES.items():
-                for audio in (False, True):
+                for audio in ((False,) if model == 'google/gemini-4-argon' else (False, True)):
                     with self.subTest(model=model, audio=audio):
                         payload = self.payload(model, audio)
                         before = copy.deepcopy(payload)
@@ -121,9 +122,9 @@ class Gemini4CallerTests(unittest.TestCase):
                         self.assertEqual(wire['provider']['max_price'], prices)
                         self.assertEqual(wire['provider']['only'], ['google-ai-studio'])
                         self.assertFalse(wire['provider']['allow_fallbacks'])
-        self.assertEqual(len(self.jobs), 6)
+        self.assertEqual(len(self.jobs), 7)
         states = list((self.root / 'routes').rglob('route-state.json'))
-        self.assertEqual(len(states), 6)
+        self.assertEqual(len(states), 7)
         for path in states:
             state = json.loads(path.read_text())
             self.assertEqual(state['status'], 'accepted')
@@ -134,8 +135,8 @@ class Gemini4CallerTests(unittest.TestCase):
         self.assertEqual(client.model_routes.FLASH_MODEL, 'google/gemini-3.7-flash')
         self.assertEqual(client.model_routes.PRO_MODEL, 'google/gemini-3.1-pro-preview')
 
-    def test_unknown_and_unapproved_argon_rejected_before_dispatch(self):
-        for model in ('unreviewed/model', 'google/gemini-4-argon'):
+    def test_unknown_model_rejected_before_dispatch(self):
+        for model in ('unreviewed/model',):
             with self.subTest(model=model), patch.object(client.subprocess, 'Popen') as child:
                 with self.assertRaisesRegex(RuntimeError, 'supported OpenRouter'):
                     client._bounded_call(self.payload(model), '', None, 5)
@@ -144,6 +145,15 @@ class Gemini4CallerTests(unittest.TestCase):
                 self.assertFalse(list(self.root.glob('*-responses')))
                 with self.assertRaisesRegex(client.model_routes.RunFatal, 'unsupported bounded'):
                     client.model_routes.model_pricing(model, 0)
+
+    def test_argon_audio_is_not_qualified_by_a_text_only_experiment(self):
+        for payload_audio, argument_audio in ((True, False), (False, True), (True, True)):
+            with self.subTest(payload_audio=payload_audio, argument_audio=argument_audio), patch.object(client.subprocess, 'Popen') as child:
+                with self.assertRaisesRegex(RuntimeError, 'text-only'):
+                    client._bounded_call(self.payload('google/gemini-4-argon', payload_audio), '',
+                                         self.audio if argument_audio else None, 5)
+                child.assert_not_called()
+                self.assertFalse(self.ledger.exists())
 
 
 if __name__ == '__main__':

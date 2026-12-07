@@ -885,7 +885,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tālī sabhī hāth khol ke lagāeṃ, ḍhīlī tālī nahīṃ, tālī kī āvāz Māṃ ke darbār tak pahuṃce. Ek bār sabhī bhakt jan apne-apne hāth ūpar uṭhā kar sabhī Māṃ ke caraṇoṃ meṃ apnī-apnī hāzirī dījie. Hāth sabhī ūpar. Māṃ Bhagvatī āp bhaktoṃ kī hāzirī svīkār kareṃ, āpkī jholiyāṃ bhareṃ, āpkī murādeṃ pūrī kareṃ, āpkā jīvan khuśiyoṃ se bhar de. Tālī sabhī.",
-    "english": "{1:Everyone, }{3,4:open }{2:your hands wide }{0,5:and clap—}{8:no }{6:half-hearted }{7:clapping! }{11:Let the sound }{10:of }{9:your clapping }{16:reach }{15:all the way to }{12,13:Mother's }{14:court. }{19:All }{20,21:you devotees, }{25,26:raise }{22:your own }{23:hands }{24:up }{17,18:once, }{27:and all of you, }{34:present }{32,33:yourselves, each one, }{31:at }{28,29:Mother's }{30:feet. }{36:Everyone, }{35:hands }{37:up! }{38:May Mother }{39:Bhagvatī }{44,45:accept }{40,42:your }{43:attendance, }{41:devotees, }{48:fill }{46:your }{47:outstretched cloth pouches, }{51,52:fulfill }{49:your }{50:wishes, }{57,58:and fill }{53:your }{54:lives }{56:with }{55:joy. }{59:Clap, }{60:everyone!}",
+    "english": "{1:Everyone, }{3,4:open }{2:your hands wide }{0,5:and clap—}{8:no }{6:half-hearted }{7:clapping! }{11:Let the sound }{10:of }{9:your clapping }{16:reach }{15:all the way to }{12,13:Mother's }{14:court. }{19:All }{20,21:you devotees, }{25,26:raise }{22:your own }{23:hands }{24:up }{17,18:once. }{34:Present }{33:yourselves, }{27,32:each and every one of you, }{31:at }{28,29:Mother's }{30:feet. }{36:Everyone, }{35:hands }{37:up! }{41:Devotees, }{38:may Mother }{39:Bhagvatī }{43,44,45:receive }{40,42:you, }{48:fill }{46:your }{47:outstretched cloth pouches, }{51,52:fulfill }{49:your }{50:wishes, }{57,58:and fill }{53:your }{54:lives }{56:with }{55:joy. }{59:Clap, }{60:everyone!}",
     "words": [
       {
         "roman": "Tālī",
@@ -1087,7 +1087,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance; presenting oneself before the Mother",
+        "gloss": "presence; presenting oneself before the Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance; presence before the Mother",
+        "gloss": "presence before the Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1333,7 +1333,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Asīṃ kakkh sī galīāṃ de, tusāṃ gal nāl lāiā e",
-    "english": "{0:We }{2:were }{1:straws }{4:of }{3:the lanes; }{5:you }{9:have }{6,7,8:embraced us.}",
+    "english": "{0:We }{2:were }{1:bits of straw }{4:from }{3:the lanes; }{5:you }{9:have }{6,7,8:embraced us.}",
     "words": [
       {
         "roman": "Asīṃ",
@@ -1585,7 +1585,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī Māṃ dā jo dar miliā, ih bhāg niśānī e",
-    "english": "{3:That }{5:we were granted }{0:my }{1,2:Mother's }{4:threshold—}{6:this }{9:is }{8:a sign of }{7:good fortune.}",
+    "english": "{3,5:To have found }{0:my }{1,2:Mother's }{4:threshold—}{6:this }{9:is }{8:a sign of }{7:good fortune.}",
     "words": [
       {
         "roman": "Merī",
@@ -1619,7 +1619,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miliā,",
-        "gloss": "was received; was granted",
+        "gloss": "was found; was received",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2173,7 +2173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sacc picche mar jāṇā, jaikāre bolāṃge",
-    "english": "{2,3:We will die }{1:for }{0:truth; }{5:we will shout }{4:cries of victory.}",
+    "english": "{2,3:We will die }{1:for }{0:truth; }{5:we will raise }{4:cries of victory.}",
     "words": [
       {
         "roman": "Sacc",

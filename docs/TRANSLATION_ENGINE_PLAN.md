@@ -1,5 +1,318 @@
 # Contextual translation engine
 
+## Active translation repair qualification — 6 December 2026
+
+**Outcome:** the existing supported song tool must review and repair accepted lyrics,
+English and popups with the owner's full semantic and literary standard, reuse a local
+source-grounded meaning/name catalog, and measure quality and resource use. The three
+current repairs have now been locally adopted after source/craft adjudication and fresh
+review, with source, IAST, performance order and timings preserved. The release run
+passed all 53 checks; desktop/mobile popups and all 161 displayed line-seek controls
+were checked. No broad library run is part of qualification.
+
+**Current result:** the bounded caller and both 17-case comparisons are implemented and
+independently reviewed. V2 supports subscription authoring with fresh review and
+coordinating-agent source/craft adjudication; no model is qualified for autonomous repair.
+The three-song application is included in this release. Future repairs carry discovered
+source questions forward and use the measured packet-only runtime for prepared
+repair/review packets. The experiment results below distinguish model
+defects from fixture and caller defects; successful JSON is not editorial acceptance.
+Actual callers are the subscription intake editor and a new supported existing-reader
+repair command. Keep audio/transcription/timing work out of text-only repair.
+
+### Required editorial behavior
+
+The maintained editorial authority remains ADD_A_SONG.md. Its compact machine-facing
+contract must be consumed by both intake and repair; changing an unused policy string
+is not integration. The recovered Vedanta/Prakriya source references and their actual
+examples govern this design without importing the Gita term table or paused interpreter.
+
+- Account for each semantic contribution and its attachment: source word/construction,
+  English content phrase, grammatical relation, qualifier, negation, agency and emphasis.
+  Catch double payment (the second true applied to refuge), collapsed active distinctions,
+  and a name plus a second translation of its own component. Necessary English grammar,
+  lexical paraphrase and a repeated elided predicate are legitimate. Do not implement
+  a repeated-index/word ban; preserve source repetition and supported root echoes.
+- Establish contextual word meanings before writing English. An objection to a sense
+  returns to that decision; polishing a sentence cannot repair a wrong word map.
+  Every relevant source contribution must remain intelligible in the sentence, with
+  contextual popups that agree with it. Good English cannot depend on opening a popup
+  to recover the principal meaning or conceal a conceptual ambiguity.
+- Preserve actual images, relations, voice, register, argument, ambiguity and jointly
+  active meanings. Do not replace a vehicle with life, hands giving with abstract charity,
+  or the devotee's audacity with conventional piety. Commentary can clarify or challenge
+  the reading; its doctrinal application must not be smuggled into the lyric.
+- Evaluate ordinary English associations independently of dictionary equivalence:
+  self/mind/ego, governable/biddable, affection/fondness, hardly won and passing dear.
+  Use source-language grammar, usage and relevant traditional commentary. Sanskrit
+  derivation and English cognacy alone do not establish a vernacular sense or a good
+  English rendering. Preserve corpus-specific owner-approved terms and text exactly.
+- Read complete stanzas as English: first-hearing clarity, cadence, clause weight,
+  tenderness or force, concrete verbs, repetition and sound. Correct syntax before
+  sacrificing meaning. Fidelity and literary quality are separate judgments; no weighted
+  average can compensate for a material semantic defect. Retain good passages.
+
+Use the best supported contextual reading even when a historical dictionary is absent.
+Ordinary clear meanings need no ceremonial lookup. Look up consequential ambiguities,
+rare usages, cultural references and technical terms when that can improve the result.
+Distinguish an unavailable citation or narrower identification from genuinely unresolved
+meaning; a defensible broader rendering may be sufficient. Keep uncertainty private and
+specific. Never invent source consultation, and never let a missing citation by itself
+trigger repeated model calls or prevent a good translation.
+
+### Interface and state contract
+
+A new existing-reader operation takes selected published slugs or a frozen evaluation
+case manifest, a private run directory, exact engine/model, requested scope, concurrency,
+absolute deadline and call/round limits; paid arms also require a dollar ceiling. It
+returns a per-song state, immutable input/candidate/review artifacts, specific unresolved
+findings, scoped proposed patches and observed metrics. It does not publish.
+
+The durable input binds source, IAST, word identities, current English/glosses/notes,
+metadata, order/timings/media, owner baseline, operative contract, catalog decisions and
+model settings. Compact model inputs omit audio receipts, timings and duplicated full
+reader objects. Discovery receives each unique lyric/current English, its compact current
+word-gloss/note map, and the performed order once. This covers popup-only defects without
+duplicating neighboring passages. Discovery localizes defects and consequential evidence
+needs; it cannot finalize repaired English before the contextual word meanings are settled. Repair receives
+the affected word map and inspected evidence once, settles senses, then patches only
+permitted English/gloss/link/note fields. A final fresh review sees the proposed passage
+in its complete context and retained findings. A clean response cannot erase an earlier
+concrete unresolved finding without a source-bound disposition.
+
+States distinguish prepared, running, candidate, needs-evidence, needs-revision,
+reviewed-candidate, failed and unknown-outcome. Changed input invalidates reuse; identical
+completed requests reuse exact artifacts. Unknown transport outcomes are not blindly
+retried or treated as zero cost. Limits cause an explicit hold, never acceptance.
+Independent songs may run in parallel; one writer owns each run/song and shared monetary
+reservations remain process-safe. Research, repair and review have distinct capabilities;
+model output never writes public files directly.
+
+A separate explicit application operation verifies current original identity, protected
+English and the accepted candidate/review identity, preserves every immutable layer,
+updates canonical song.txt when present, and checks with the actual compiler and reader
+contracts. It returns the existing song.py release path. Stale originals, malformed
+patches, invented IDs, unrelated edits and source/order/timing changes fail closed.
+Ordinary intake must consume the same tested semantic/literary contract without losing
+its source, metadata, timing or compiler requirements.
+
+### Local meanings and names
+
+Extend the existing lexicon and retrieval interfaces before introducing parallel stores.
+Keep attested meanings, traditional explanations, editorial sense choices and name
+identities distinct. Catalog language/tradition, native/IAST forms, lemma or phrase,
+sense, grammatical/contextual restrictions, English candidates and rejected misleading
+alternatives, concrete image/root echo when supported, citations/excerpts and evidence
+identity. Names include meaningful components, identity and evidenced relationships;
+idioms are reusable multiword units. Proposals and reviewed decisions are different
+states. Usage records bind a decision to the passage that justified it. No global
+surface-spelling-to-English mapping, unsupported invented etymology, or unqualified
+cross-language reuse. A sourced borrowing or Sanskrit formation may inform a vernacular
+reading; it does not determine that reading without the actual language and passage. Lookups are local and unmetered; reuse a decision only when this occurrence fits.
+
+### Qualification and measurement
+
+Freeze real historical failures and good controls before comparing prompts/models.
+Include the extra true in Rehna, Jnanaraja plus King, Har Jiu agency, the Tere responsibility
+idiom and intrusive vehicle allegory, manmukh/Self ambiguity, bhānai retain-control,
+Sewa's two truths/three lights/two Names and mapping-only repair, Brahmacari and moh,
+concrete giving hands, legitimate lexical paraphrases and owner-protected English.
+Label owner corrections, source-adjudicated expectations and unapproved model proposals
+separately. Freeze required contributions, permissible alternatives, forbidden losses and
+additions, and keep controls in data/translation-quality-cases.json. The three current
+songs are application/regression cases, since they already shaped the policy. Reserve
+genuinely untouched passages for generalization; keep expected findings, gold English
+and model identity out of evaluation inputs. Include correct English with a wrong popup
+and a legitimate repeated elided predicate whose qualifier is paid only once.
+
+Offline tests must reject wrong source/IDs, stale context/catalog, protected edits,
+unknown-outcome replay, missing coverage, lost findings and unrelated field mutations;
+they must permit legitimate repetition and scoped popup-only/meaning-preserving repairs.
+Exercise the actual parser/compiler and real filesystem persistence. Semantic cases are
+judged against their source expectations, not exact preferred sentence strings.
+
+Initial live comparison: subscription Codex versus verified available Gemini Argon/Carbon;
+try Opus 5.5 if needed to resolve remaining craft failures. Compare discovery on identical
+source/current-text packets separately from final writing on the same independently
+settled senses, grammatical relations, images and evidence. Record stage and total cost
+per acceptable result, all model parameters and warm/cold cache differences. The entire
+initial paid experiment is capped at $3 and 16 requests; subscription work is capped at
+12 calls, each at most 600 seconds. At most four independent calls in flight. No blind
+retries. These are abort limits, not targets. A phase needing more must first state the
+new discriminating question; do not reset an exhausted allowance under a new run name.
+
+Record actual input/output/cached/reasoning tokens where reported, elapsed wall time,
+call count, exact prompt/output bytes, known/unknown paid cost and reuse. Missing tokens
+are unknown, not zero; reasoning is part of completion, not additive. Assess missed
+semantic defects, new defects, unnecessary changes, source-supported resolution and
+English quality separately. Compare model-blind labels with source-visible review and retain failed trials. Small-case success qualifies only its declared scope, never perfect translations
+or every language. Promote a contract/model/route only when its concrete failures are
+closed and the current song outputs satisfy both meaning and craft review.
+
+
+### Measured v1 experiment — 6 December 2026
+
+Seventeen frozen regression cases were sent separately to discovery and final writing.
+Writing received settled semantic packets; discovery did not. These are development
+cases, not unseen generalization. The user-prompt sizes were 38,278 and 44,092 UTF-8
+bytes respectively. Model-blind reviewers assessed source meaning and English separately.
+
+| Model / reasoning | Stage | Input / completion tokens | Elapsed seconds | Paid USD | Response |
+| --- | --- | ---: | ---: | ---: | --- |
+| Codex `gpt-6-astra` / high | Discovery | 24,623 / 5,760 | 188.6 | Subscription | Structured |
+| Codex `gpt-6-astra` / high | Writing | 25,928 / 3,722 | 92.6 | Subscription | Structured |
+| Gemini 4 Argon / high | Discovery | 10,987 / 8,192 | 120.2 | 0.207788 | Length exhausted; empty content |
+| Gemini 4 Argon / high | Writing | 12,256 / 8,192 | 105.4 | 0.212864 | Length exhausted; empty content |
+| Gemini 4 Argon / low | Discovery | 10,987 / 2,020 | 36.4 | 0.084348 | Structured |
+| Gemini 4 Argon / low | Writing | 12,256 / 1,364 | 22.3 | 0.076304 | Structured; later mapping failure |
+| Gemini 4 Carbon / low | Discovery | 10,987 / 2,350 | 40.6 | 0.090948 | Structured |
+| Gemini 4 Carbon / low | Writing | 12,256 / 1,583 | 14.8 | 0.080684 | Structured |
+
+The six paid calls cost **$0.752936**, including **$0.420652** for the failed high-reasoning
+Argon calls. Each failed response reported 8,189 reasoning tokens within its 8,192
+completion tokens. Their exact terminal responses were reconciled as invalid output;
+the charges, request rows and failed artifacts remain in the original ledger. Low
+reasoning was a new recorded condition, not a replay or budget reset. Its four calls
+cost $0.332284 and returned JSON, but JSON completion did not establish translation
+quality. Reasoning is included in completion counts, never added again. Codex counts
+include managed-session overhead; subscription dollar cost is not reported as zero.
+Elapsed values are per call, not a sum of parallel wall time. Reported cached input was
+zero throughout this v1 experiment.
+
+**Discovery:** all three successful routes missed the central Brahmacārī and moh
+meaning losses. Codex also revived the rejected personified-work analysis of Tere's
+idiom. All detected useful defects, but popup, cultural-name and contextual judgments
+still produced missed findings or unnecessary changes. No discovery route qualified.
+
+**Final writing:** supplying meanings improved several cases, but no complete batch
+met the standard. Blind review favored Carbon as a starting point for this small set,
+Argon's restrained Tere wording, and Codex's predicate-linked Sewa mapping; those are
+passage-specific observations, not a model ranking for other songs. Outstanding defects
+included manmukh's English connotation, intrusive or incomplete popups, unsupported
+source resolution, and failure to carry a supplied layered meaning into the line.
+Argon's c10 separately returned sound plain English and malformed word order in
+`linkedEnglish`. The caller now checks exact visible-text equality using
+`editorial_baselines.plain_english`, slot syntax and index bounds. The original result
+is retained as failed review evidence; its explanatory claim is not a rendering test.
+
+**Fixture corrections:** v1 omitted the Gītā calibration's separate term policy and
+owner locks on neighboring rows, and incorrectly settled the giving-hands imperative
+as a purpose clause. These confound some apparent model failures. V2 supplies explicit
+context and reviewed evidence, corrects the imperative packet, and keeps the original
+v1 cases and results unchanged. A changed policy or evidence packet has a new identity;
+v2 must not be represented as an identical-input model comparison with v1.
+
+Evidence: the private `comparison/state.json`, cumulative `comparison/paid-ledger.json`,
+per-attempt receipts and `comparison/blind-review/review-{A,B,C}.json` under
+`.transcription/translation-qualification-20261206/`. Anonymous labels were A = Codex,
+B = Argon low, C = Carbon low; identities were matched to retained packets after review.
+
+### Measured evidence-assisted v2 — 6 December 2026
+
+The same seventeen development cases received explicit language and scoped term
+policies, verified neighboring owner locks, corrected semantic packets, and reviewed
+source evidence for Brahmacārī and moh. The shared editorial policy also changed.
+This tests evidence reuse and the revised workflow, not a controlled model-only quality
+delta from v1. Discovery and writing were independent calls; the writer did not receive
+the discovery output. Prompt sizes were 47,377 and 55,089 UTF-8 bytes respectively.
+
+| Model / reasoning | Stage | Input / completion tokens | Elapsed seconds | Paid USD |
+| --- | --- | ---: | ---: | ---: |
+| Codex `gpt-6-astra` / high | Discovery | 27,050 / 3,130 | 98.7 | Subscription |
+| Codex `gpt-6-astra` / high | Writing | 28,709 / 3,756 | 97.0 | Subscription |
+| Gemini 4 Carbon / low | Discovery | 13,650 / 1,999 | 40.1 | 0.094580 |
+| Gemini 4 Carbon / low | Writing | 15,276 / 1,538 | 18.9 | 0.091864 |
+
+All four returned structurally valid packets; none qualified the entire batch for
+unattended application. V2 added **$0.186444** in paid usage. The unchanged cumulative
+ledger records **$0.939380 across eight paid calls**, including both failed Argon high
+calls, against the $3 / 16-call ceiling. Four subscription calls were used against the
+12-call allowance. Cached input remained zero. Receipt token counts include reasoning
+within completion, and per-call durations overlap. Paid raw-output byte counts remain
+unknown because the adapter exposes parsed packets; packet bytes are recorded separately.
+
+**Discovery:** blind review found Codex the strongest tested starting point in this
+set. It found Sewa's actual `jis`/Name link defect while retaining the Mother's agency
+from the preceding line. Carbon missed that link and incorrectly treated the carried
+subject as invented. Both used supplied evidence to recover Brahmacārī's active layers
+and moh's cognitive loss; this is evidence-assisted recognition, not unaided research.
+Both retained the will reading, deliberate repetitions and protected English. Neither
+surfaced Tere's remaining full-refrain cadence problem adequately.
+
+**Writing:** Codex repaired the actual Sewa links; Carbon retained the wrong links
+despite a correct visible sentence. Text-equality validation cannot establish semantic
+mapping. Codex preserved layered names and integrated delusion with attachment, but
+still needed popup cleanup (including an unresolved “Name or savor” alternative) and
+poetic revision in context. Both independently installed calling-idiom popups before
+the source question was settled. Codex discovery had correctly held that very question;
+its finding was not carried into this independent writing trial. Carbon also treated
+locked English as proof of the disputed meaning. Owner preservation is not source
+verification, and an unresolved popup must not be adopted merely to match the baseline.
+
+**Caller correction after the trials:** v2's writing fixture contained
+`ownerProtection`, `adjudicationLimit` and `sourceQuestions`, but the projection omitted
+them. Models cannot be charged with ignoring those unseen fields. The caller now
+projects the first two as strings and the last as a separate string list, validates
+their types, and continues withholding expectation fields. Inputs without these fields
+retain their prior case projection. Nineteen offline caller tests pass, including the
+regression for this omission. Frozen v2 prompts, outputs, receipts and reviews remain
+unchanged; no model rerun was used to test the plumbing fix.
+
+**Operating decision:** use the subscription author, a fresh reviewer, then coordinating
+agent adjudication of concrete source and English-craft findings. Pass discoveries and
+open source questions forward; preserve good text and owner locks; repair only affected
+fields and review the actual rendered wording and links. Carbon low remains a tested
+optional comparison route, not the default. These results do not justify another model
+purchase or an Opus trial: the demonstrated input, handoff and local craft failures must
+be resolved first. No route has earned unattended publication or a “perfect translation”
+claim.
+
+Evidence: the same cumulative state/ledger and retained per-attempt receipts, plus
+`comparison/blind-review/review-{D,E}.json`. After blind review, packet equality identified
+D = Carbon low and E = Codex high. The frozen v2 case hash begins `8cbd09b94e11f04b`,
+and its policy hash begins `33bf748fff888958`.
+
+### Application context cost and packet-only probe — 6 December 2026
+
+The first ten production repair/review dispatches consumed 926,752 total tokens,
+including 893,475 input and 575,488 cached input tokens. This is not a counter-summing
+error: ten distinct threads each retained their last owned cumulative usage event.
+First-inference input across those calls totaled 245,680; tool continuations added
+647,795 input tokens as the growing context was processed again. Sanitized events show
+15 shell and 11 web items. They omit tool arguments/results, so they do not establish
+which documents were reread. This snapshot excludes the later final Tere review.
+With that final review included, the completed production application totals eleven
+subscription calls and 1,011,123 tokens: 975,677 input and 35,446 output, including
+627,968 cached input. The packet-only probe below is additional and counted separately.
+
+The adapter now accepts explicit `source_research=False`: no native environments,
+shell or web, with a supplied-evidence boundary and an instruction to report missing
+decisive evidence. Existing-reader repair/review and future matched comparisons use
+this mode. Research-enabled intake retains its previous default. This moves targeted
+source acquisition to the coordinating agent's existing evidence/hold path; it does
+not authorize guessing or eliminating source research when the packet is inadequate.
+The request and receipt record the mode, and comparison identity includes it.
+
+One bounded probe reused the exact archived final Satgur review prompt, schema and
+`gpt-6-astra` high model setting. Only the runtime tool availability and developer
+evidence boundary changed. The original call used 136,700 input + 2,386 output =
+139,086 total tokens in 74.45 seconds. Packet-only used 22,117 input + 1,864 output =
+23,981 total in 48.78 seconds, with one usage event and no observed shell/web items.
+That is **82.8% fewer total tokens in this one comparison**, not a universal savings
+estimate. The original included 92,160 cached input tokens; the probe had none.
+Both returned `ready`, covering 21 definitions and nine prior finding dispositions.
+Independent review checked those definitions, findings and both responses and found
+no concrete quality loss for this settled-evidence packet. This is neither new source
+verification nor general semantic equivalence. Total-token savings are not a measured
+subscription-quota or dollar saving: cached input differs substantially between runs.
+The probe did not alter the production candidate or publication state.
+
+Evidence: private `production-context-audit.json` and
+`packet-only-satgur-probe/{frozen-request,comparison,result,semantic-review}.json` plus its native receipt
+and sanitized events under the qualification directory. The probe is one additional
+subscription call, separate from the production and v1/v2 comparison call counts.
+
+
 Status checkpoint — 22 October 2026: the contextual-sense, indexed-retrieval,
 bounded Flash→Pro routing, retained-review-finding and targeted-repair components
 are implemented. The live priority run used a private corpus of **178 entries /

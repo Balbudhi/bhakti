@@ -75,9 +75,15 @@ class PromptTests(unittest.TestCase):
         for role in ('author', 'reviewer'):
             with self.subTest(role=role):
                 prompt = self.prompt(role)
-                self.assertIn('local tool, file, or research source is unavailable, report unresolved stage editorial', prompt)
+                self.assertIn('An unavailable dictionary or narrower historical identification alone is not an unresolved meaning', prompt)
                 self.assertIn('An unsettled word sense or derivation also remains editorial', prompt)
                 self.assertIn('not as a substitute for your own lexical research', prompt)
+
+    def test_both_actual_consumers_receive_shared_editorial_contract_once(self):
+        # Changing an unused policy constant must not satisfy this integration check.
+        with patch.object(policy, 'editorial_contract', return_value='FROZEN_CONTEXTUAL_CONTRACT'):
+            for role in ('author', 'reviewer'):
+                self.assertEqual(self.prompt(role).count('FROZEN_CONTEXTUAL_CONTRACT'), 1)
 
     def test_private_subject_check_and_supplied_credits_have_explicit_owners(self):
         author = self.prompt()
