@@ -27,8 +27,11 @@ class PromptTests(unittest.TestCase):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content)
             self.paths['policy/' + name] = path
-        self.inputs = {'paths': self.paths, 'input_sha256': 'frozen-input', 'align': {}, 'evidence': {
+        self.inputs = {'paths': self.paths, 'input_sha256': 'frozen-input', 'identity': {'files': {}}, 'align': {}, 'evidence': {
+            'source.json': {},
             'intake-job.json': {'slug': 'test-song'},
+            'pipeline/03-timing.json': {'sequence': [], 'uncertain_occurrence_ids': [], 'validation_errors': []},
+            'pipeline/04-glosses.json': {'packet': {'glosses': []}},
             'pipeline/02-transcript-audit.json': {'packet': {
                 'metadata': {'languages': ['Sanskrit']},
                 'verified_lines': [{'id': 'a', 'source_text': 'हरि', 'roman': 'hari', 'language': 'sa'}]}}}}

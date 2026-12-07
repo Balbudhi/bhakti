@@ -20,11 +20,13 @@ from contextlib import contextmanager
 from pathlib import Path
 
 import bhakti_codex
+import bhakti_translation_catalog as translation_catalog
+import bhakti_translation_policy as translation_policy
 import editorial_baselines
 import prepare_library_review
 from prepare_library_review import load_javascript
 
-ENGINE_FILES = (Path(__file__), Path(bhakti_codex.__file__), Path(editorial_baselines.__file__),
+ENGINE_FILES = (Path(__file__), Path(translation_catalog.__file__), Path(translation_policy.__file__), Path(bhakti_codex.__file__), Path(editorial_baselines.__file__),
                 Path(prepare_library_review.__file__), Path(__file__).with_name("song.py"))
 STATUSES = frozenset(("prepared", "running", "candidate", "needs-evidence", "needs-revision",
                       "reviewed-candidate", "failed", "unknown-outcome"))
@@ -207,7 +209,14 @@ def stage_prompt(snapshot: dict, stage: str, *, candidate: dict | None = None,
                "evidence": list(evidence),
                "prior_review_provenance": {key: snapshot.get('reviewed_findings', {}).get(key)
                    for key in ('source_sha256', 'reviewer', 'reason')}}
-    return snapshot["contract"] + "\n\n" + instructions[stage] + "\n\n" + _json(context)
+    popup_fields = (
+        "Put reader meanings in patches[].words[].gloss; put grammatical analysis and supporting rationale in "
+        "sense_decisions[].grammatical_role, sense_decisions[].contextual_reason and dispositions[].reason."
+        if stage == "repair" else
+        "The supplied words[].gloss values are reader popups; findings[].detail holds private review rationale."
+    )
+    return (snapshot["contract"] + "\n\n" + instructions[stage] + "\n\n"
+            + translation_policy.popup_output_guidance() + "\n" + popup_fields + "\n\n" + _json(context))
 
 
 def _object(properties, required=None):
@@ -235,7 +244,8 @@ def output_schema(stage: str) -> dict:
                                                                "gloss": string}))})),
             "sense_decisions": array(_object({"line_id": string, "word_indices": indices,
                 "chosen_meaning": string, "grammatical_role": string, "contextual_reason": string,
-                "evidence_kind": string, "evidence_ids": array(string)})),
+                "evidence_kind": string, "evidence_ids": array(string),
+                "rendering": {"anyOf": [translation_catalog.rendering_schema(), {"type": "null"}]}})),
             "dispositions": array(disposition)})
     if stage == "review":
         return _object({"coverage": array(string), "findings": array(finding),
@@ -366,12 +376,14 @@ def validate_response(snapshot: dict, stage: str, response: dict, *, findings=()
         for decision in decisions:
             keys = ("line_id", "word_indices", "chosen_meaning", "grammatical_role", "contextual_reason",
                     "evidence_kind", "evidence_ids")
-            _keys(decision, keys, keys)
+            _keys(decision, (*keys, "rendering"), keys)
             _word_indices(lines, decision["line_id"], decision["word_indices"])
             for key in ("chosen_meaning", "grammatical_role", "contextual_reason", "evidence_kind"):
                 _text(decision[key])
             if not isinstance(decision["evidence_ids"], list) or any(not isinstance(x, str) for x in decision["evidence_ids"]):
                 raise ValueError("Evidence identities must be strings")
+            if decision.get("rendering") is not None:
+                translation_catalog.validate_rendering(decision["rendering"], decision["evidence_ids"])
             covered.update((decision["line_id"], index) for index in decision["word_indices"])
         changed_words = {(patch["line_id"], word["index"]) for patch in response["patches"]
                          for word in patch.get("words", [])}

@@ -39,6 +39,75 @@ def _allowance(options):
         raise ValueError('Timing resolution requires the unchanged active intake allowance')
 
 
+
+def require_current_context(context):
+    """Recheck source-bound context before each paid hearing and cache reuse."""
+    if context is None:
+        return
+    if _hash(context['path']) != context['sha256'] or _read(context['path']) != context['content']:
+        raise ValueError('Timing context changed')
+    for witness in context['content']['evidence']:
+        if _hash(witness['path']) != witness['sha256']:
+            raise ValueError('Timing context witness changed')
+
+
+def _occurrence_context(path, audited, occurrences):
+    if path is None:
+        return None
+    path = Path(path).resolve()
+    raw = path.read_bytes()
+    if not 0 < len(raw) <= 65536:
+        raise ValueError('Timing context must contain 1 to 65536 bytes')
+    content = json.loads(raw)
+    if (not isinstance(content, dict) or set(content) != {'version', 'source_audit_sha256', 'evidence', 'occurrences'}
+            or content['version'] != 1 or not isinstance(content['evidence'], list) or not content['evidence']
+            or not isinstance(content['occurrences'], list)):
+        raise ValueError('Invalid timing context schema')
+    source_matches = False
+    for witness in content['evidence']:
+        if (not isinstance(witness, dict) or set(witness) != {'path', 'sha256'}
+                or not isinstance(witness['path'], str) or not Path(witness['path']).is_absolute()
+                or not isinstance(witness['sha256'], str) or _hash(witness['path']) != witness['sha256']):
+            raise ValueError('Timing context witness hash changed or invalid')
+        if witness['sha256'] == content['source_audit_sha256']:
+            source_matches = _read(witness['path']).get('packet') == audited['packet']
+    if not source_matches:
+        raise ValueError('Timing context source audit differs from frozen source')
+    available = {row['timing_id'] for row in pipeline.expanded_timing_targets(occurrences)}
+    seen = set()
+    for row in content['occurrences']:
+        if (not isinstance(row, dict) or set(row) != {'timing_id', 'source_text', 'roman', 'note'}
+                or any(not isinstance(value, str) for value in row.values())
+                or row['timing_id'] not in available or row['timing_id'] in seen
+                or not row['source_text'].strip() or not row['roman'].strip()):
+            raise ValueError('Timing context has invalid or duplicate timing occurrence')
+        seen.add(row['timing_id'])
+    return {'path': str(path), 'sha256': hashlib.sha256(raw).hexdigest(), 'content': content}
+
+
+def _saved_regions(directory, occurrences, duration, audio_hash, identity, held, parent):
+    saved = []
+    seen = set()
+    for receipt_path in sorted((directory / 'regions').glob('*/selection.json')):
+        item = _read(receipt_path)
+        request = _read(receipt_path.parent / 'request.json')
+        if (request['parent'] != parent or routes._digest(request) != receipt_path.parent.name
+                or request['region'] != item['region'] or request['select_timing_ids'] != item['select_timing_ids']
+                or Path(item['path']) != receipt_path.parent / 'accepted.json'):
+            raise ValueError('Saved regional timing request changed')
+        require_current_context(item['region'].get('reviewed_occurrence_context'))
+        if _hash(item['path']) != item['sha256']:
+            raise ValueError('Saved regional timing report hash changed')
+        rows = pipeline.selected_joint_pairs([{**item, 'report': _read(item['path'])}],
+            occurrences, duration, audio_hash, identity)
+        selected = {row['timing_id'] for row in rows}
+        if not selected <= held or selected & seen:
+            raise ValueError('Saved regional timing selection conflicts with failed IDs')
+        seen.update(selected)
+        saved.append(item)
+    return saved, seen
+
+
 def _parent(song_dir, occurrences, audio_hash, identity, duration):
     matches = []
     for path in sorted((song_dir / '.transcription/pipeline/joint-timing').glob('*/route-state.json')):
@@ -52,7 +121,7 @@ def _parent(song_dir, occurrences, audio_hash, identity, duration):
         candidate_path = path.parent / ('flash' if len(attempts) == 1 else 'pro') / 'candidate.json'
         report = _read(candidate_path)
         region = report.get('region', {})
-        if region.get('target_timing_ids') or len(region.get('target_occurrences', [])) != len(occurrences):
+        if region.get('resolution_parent_sha256') or region.get('target_timing_ids') or len(region.get('target_occurrences', [])) != len(occurrences):
             continue
         try:
             pipeline.validate_joint_region_source(region, occurrences, duration)
@@ -72,7 +141,7 @@ def _parent(song_dir, occurrences, audio_hash, identity, duration):
 
 
 def resolve_timing(song_dir: Path, audited: dict, audio: Path, options, *, start: float,
-                   end: float, timing_ids: list[str]) -> dict:
+                   end: float, timing_ids: list[str], context_file: Path | None = None) -> dict:
     """Repair only declared held IDs with two contextual independent hearings.
 
     All affected original repeat blocks are heard in full for repeat counting;
@@ -112,14 +181,15 @@ def resolve_timing(song_dir: Path, audited: dict, audio: Path, options, *, start
         canonical = pipeline.canonical_timing_audio(audio, Path(temporary) / 'timing.m4a')
         canonical_hash = _hash(canonical)
         parent_path, report, pairs = _parent(song_dir, occurrences, canonical_hash, identity, duration)
-        if timing_ids != pairs['held_timing_ids']:
-            raise ValueError('Requested IDs must cover exactly the currently failed measurements')
+        held = set(pairs['held_timing_ids'])
+        if not set(timing_ids) <= held:
+            raise ValueError('Requested IDs must select currently failed measurements')
+        context = _occurrence_context(context_file, audited, occurrences)
         by_id = {row['timing_id']: row for row in pipeline.expanded_timing_targets(occurrences)}
         affected = {by_id[key]['occurrence_id'] for key in timing_ids}
         indices = [i for i, row in enumerate(occurrences) if row['occurrence_id'] in affected]
-        if indices != list(range(indices[0], indices[-1] + 1)):
-            raise ValueError('Resolve one contiguous contextual block at a time')
         first, last = indices[0], indices[-1]
+        indices = list(range(first, last + 1))
         preceding = occurrences[first - 1] if first else None
         following = occurrences[last + 1] if last + 1 < len(occurrences) else None
         agreed = {row['timing_id']: row for row in pairs['agreed']}
@@ -132,18 +202,60 @@ def resolve_timing(song_dir: Path, audited: dict, audio: Path, options, *, start
         for hearing in report['independent_passes']:
             if any(not start < row['start'] < end for row in hearing['starts'] if row['timing_id'] in target_ids):
                 raise ValueError('Contextual excerpt must contain the whole affected repeat block')
-        region = {'index': 0, 'clip_start': float(start), 'clip_end': float(end), 'target_indices': indices,
+        parent_hash = _hash(parent_path)
+        region = {'index': 0, 'resolution_parent_sha256': parent_hash, 'clip_start': float(start), 'clip_end': float(end), 'target_indices': indices,
             'target_occurrences': targets, 'preceding_context': preceding, 'following_context': following,
             'retained_anchor_starts': {row['occurrence_id']: anchors[row['occurrence_id']] for row in (preceding, following)
                                        if row and row['occurrence_id'] in anchors},
             'prompt_version': 4, 'reasoning_effort': 'medium', 'max_completion_tokens': 32768}
-        plan = {'version': 1, 'audio_sha256': canonical_hash, 'source_identity': identity,
+        if context is not None:
+            region['reviewed_occurrence_context'] = context
+        base = {'version': 1, 'audio_sha256': canonical_hash, 'source_identity': identity,
             'ordered_occurrences': occurrences, 'duration_seconds': duration,
-            'retained': [{'path': str(parent_path), 'sha256': _hash(parent_path), 'region': report['region'],
-                'input_fingerprint': report['input_fingerprint'], 'select_timing_ids': list(agreed)}],
-            'pending': [{'region': region, 'select_timing_ids': timing_ids}],
+            'parent_path': str(parent_path), 'parent_sha256': parent_hash}
+        directory = private / 'pipeline/timing-resolutions' / routes._digest(base)
+        request = {'parent': base, 'region': region, 'select_timing_ids': timing_ids,
             'resolution_models': {'base': options.model, 'pro': options.pro_model}}
-        directory = private / 'pipeline/timing-resolutions' / routes._digest(plan)
+        regional = directory / 'regions' / routes._digest(request)
+        request_path = regional / 'request.json'
+        if request_path.exists() and _read(request_path) != request:
+            raise ValueError('Frozen regional timing request changed')
+        saved, resolved = _saved_regions(directory, occurrences, duration, canonical_hash, identity, held, base)
+        receipt_path = regional / 'selection.json'
+        target = private / 'pipeline/03-timing.json'
+        if not receipt_path.exists():
+            if set(timing_ids) & resolved:
+                raise ValueError('Requested IDs already have a different accepted regional resolution')
+            if target.exists():
+                raise ValueError('Existing canonical timing is not this validated resolution; preserve it')
+            routes.atomic_json(request_path, request)
+            try:
+                scoped = pipeline.run_joint_timing_unit(song_dir, canonical, region, duration, options, identity)
+            finally:
+                require_current_context(context)
+                if _hash(audio) != original_audio_hash or _hash(audited_path) != audited_hash:
+                    raise ValueError('Source or audio changed during timing resolution')
+            selected = {'region': region, 'input_fingerprint': scoped['input_fingerprint'],
+                'select_timing_ids': timing_ids, 'report': scoped}
+            pipeline.selected_joint_pairs([selected], occurrences, duration, canonical_hash, identity)
+            report_path = regional / 'accepted.json'
+            routes.atomic_json(report_path, scoped)
+            receipt = {key: value for key, value in selected.items() if key != 'report'}
+            receipt.update(path=str(report_path), sha256=_hash(report_path))
+            routes.atomic_json(receipt_path, receipt)
+            saved, resolved = _saved_regions(directory, occurrences, duration, canonical_hash, identity, held, base)
+        remaining = [key for key in pairs['held_timing_ids'] if key not in resolved]
+        routes.atomic_json(directory / 'progress.json', {'parent': base,
+            'resolved_timing_ids': sorted(resolved), 'remaining_timing_ids': remaining})
+        if remaining:
+            raise ValueError('Saved regional timing; remaining held timing IDs: ' + ', '.join(remaining))
+        # Only the existing complete-performance validator may produce canonical
+        # timing. Every scoped route is now retained exact evidence; no requests
+        # are pending in this final assembly.
+        plan = {key: base[key] for key in ('version', 'audio_sha256', 'source_identity', 'ordered_occurrences', 'duration_seconds')}
+        parent_evidence = ([{'path': str(parent_path), 'sha256': parent_hash, 'region': report['region'],
+            'input_fingerprint': report['input_fingerprint'], 'select_timing_ids': list(agreed)}] if agreed else [])
+        plan.update(retained=[*parent_evidence, *saved], pending=[])
         plan_path = directory / 'plan.json'
         if plan_path.exists():
             if _read(plan_path) != plan:
@@ -151,7 +263,6 @@ def resolve_timing(song_dir: Path, audited: dict, audio: Path, options, *, start
         else:
             routes.atomic_json(plan_path, plan)
         plan_hash = _hash(plan_path)
-        target = private / 'pipeline/03-timing.json'
         if target.exists():
             existing = _read(target)
             if (existing.get('input_fingerprint') == fingerprint
@@ -171,6 +282,8 @@ def resolve_timing(song_dir: Path, audited: dict, audio: Path, options, *, start
         problems = errors + pipeline.timing_uncertainty_errors(result)
         if problems:
             raise ValueError('Resolved timing is incomplete: ' + '; '.join(problems))
+        for item in saved:
+            require_current_context(item['region'].get('reviewed_occurrence_context'))
         if _hash(audio) != original_audio_hash or _hash(audited_path) != audited_hash:
             raise ValueError('Source or audio changed during timing resolution')
         routes.atomic_json(target, result)

@@ -399,7 +399,7 @@ def escalate_source(root, run_dir, slug, *, start, end, line_ids,
     return status(run_dir)
 
 
-def resolve_timing(root, run_dir, slug, *, start, end, timing_ids):
+def resolve_timing(root, run_dir, slug, *, start, end, timing_ids, context_file=None):
     """Resolve named timing instances under the original shared run allowance."""
     from bhakti_timing_resolution import resolve_timing as resolve
     from bhakti_song_workflow import _lock
@@ -420,7 +420,8 @@ def resolve_timing(root, run_dir, slug, *, start, end, timing_ids):
             if not audited:
                 raise ValueError('complete the source audit before resolving timing')
             audio = pipeline.preferred_listener_audio(song_dir)
-            resolve(song_dir, audited, audio, options, start=start, end=end, timing_ids=timing_ids)
+            resolve(song_dir, audited, audio, options, start=start, end=end, timing_ids=timing_ids,
+                **({'context_file': context_file} if context_file is not None else {}))
             state_path = run_dir / 'statuses' / f'{slug}.json'
             prior = read(state_path)
             if not (prior.get('stage') == 'export'
@@ -546,13 +547,13 @@ def adopt(root, run_dir, slug):
 
 def repair_context(slug):
     """Recompute current local evidence so stale frozen repairs cannot be exported."""
-    from bhakti_translation_catalog import reader_context
+    from bhakti_translation_catalog import catalog_root, reader_context
     from bhakti_translation_policy import editorial_contract
     from prepare_library_review import load_javascript
     contract = editorial_contract()
     reader = load_javascript((ROOT / 'songs' / slug / 'data.js').read_bytes())
     rules = {'contextual-translation': hashlib.sha256(contract.encode()).hexdigest()}
-    catalog = reader_context(ROOT / '.transcription/translation-catalog', slug, reader,
+    catalog = reader_context(catalog_root(ROOT), slug, reader,
         rules=rules, lexicon=read(ROOT / 'data/bhakti_lexicon.json') or None,
         conventions=read(ROOT / 'data/translation_conventions.json') or None)
     return contract, catalog
@@ -587,12 +588,14 @@ def main(argv=None):
     p.add_argument('run', type=Path)
     p.add_argument('--additional-calls', type=int, required=True)
     p.add_argument('--reason', required=True)
-    for command in ('catalog-lookup', 'catalog-propose', 'catalog-review', 'catalog-check'):
+    for command in ('catalog-lookup', 'catalog-propose', 'catalog-review', 'catalog-check', 'catalog-supersede'):
         p = commands.add_parser(command)
         p.add_argument('input', help='Query/proposal JSON path, or stored proposal/decision ID')
-        if command == 'catalog-review':
+        if command in ('catalog-review', 'catalog-supersede'):
             p.add_argument('--reviewer', required=True)
             p.add_argument('--reason', required=True)
+        if command == 'catalog-supersede':
+            p.add_argument('replacement', help='Reviewed replacement decision ID')
         if command == 'catalog-check':
             p.add_argument('--query', type=Path, required=True)
     for command in ('prepare', 'run'):
@@ -626,6 +629,7 @@ def main(argv=None):
             p.add_argument('--start', type=float, required=True)
             p.add_argument('--end', type=float, required=True)
             p.add_argument('--timing-id', action='append', required=True, dest='timing_ids')
+            p.add_argument('--context-file', type=Path, help='Hash-bound reviewed per-occurrence source/pickup context')
         if command == 'escalate-source':
             p.add_argument('slug')
             p.add_argument('--start', type=float, required=True)
@@ -723,7 +727,7 @@ def main(argv=None):
             return int(args.command == 'repair' and result['status'] not in ('prepared', 'reviewed-candidate'))
         elif args.command.startswith('catalog-'):
             import bhakti_translation_catalog as catalog
-            folder = ROOT / '.transcription/translation-catalog'
+            folder = catalog.catalog_root(ROOT)
             if args.command == 'catalog-lookup':
                 result = catalog.lookup(folder, json.loads(Path(args.input).read_text()),
                     lexicon=read(ROOT / 'data/bhakti_lexicon.json') or None,
@@ -732,6 +736,9 @@ def main(argv=None):
                 result = catalog.propose(folder, json.loads(Path(args.input).read_text()))
             elif args.command == 'catalog-review':
                 result = catalog.review(folder, args.input, reviewer=args.reviewer, reason=args.reason)
+            elif args.command == 'catalog-supersede':
+                result = catalog.supersede(folder, args.input, args.replacement,
+                    reviewer=args.reviewer, reason=args.reason)
             else:
                 result = catalog.check(folder, args.input, query=json.loads(args.query.read_text()))
             print(json.dumps(result, ensure_ascii=False, indent=2))
@@ -784,7 +791,7 @@ def main(argv=None):
                 line_ids=args.line_ids, model=args.model, context_file=args.context_file)
         elif args.command == 'resolve-timing':
             result = resolve_timing(ROOT, args.run, args.slug, start=args.start, end=args.end,
-                timing_ids=args.timing_ids)
+                timing_ids=args.timing_ids, **({'context_file': args.context_file} if args.context_file is not None else {}))
         elif args.command == 'review-language':
             result = review_language(ROOT, args.run, args.slug, line_id=args.line_id,
                 language=args.language, reason=args.reason)

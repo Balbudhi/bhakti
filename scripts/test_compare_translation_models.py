@@ -55,6 +55,163 @@ class BenchmarkTests(unittest.TestCase):
         return bench.run(self.root / 'experiment', self.manifest, 'discovery',
                          engine='codex', model='gpt-6-astra', **kwargs)
 
+    def test_missing_paid_credentials_fails_before_attempt_reservation(self):
+        with patch.dict(os.environ, {}, clear=True):
+            with self.assertRaisesRegex(ValueError, 'OPENROUTER_API_KEY_FILE'):
+                bench.run(self.root / 'experiment', self.manifest, 'discovery',
+                          engine='openrouter', model='google/gemini-4-carbon')
+        self.assertFalse((self.root / 'experiment/state.json').exists())
+        self.assertFalse((self.root / 'experiment/paid-ledger.json').exists())
+
+    def test_unusable_paid_credentials_never_reserve_or_dispatch(self):
+        key = self.root / 'key'
+        for case in ('missing', 'insecure', 'empty', 'unreadable'):
+            with self.subTest(case=case):
+                if key.exists(): key.unlink()
+                if case != 'missing':
+                    key.write_text('test-secret' if case != 'empty' else '  ')
+                    key.chmod(0o644 if case == 'insecure' else 0o600)
+                with patch.dict(os.environ, {'OPENROUTER_API_KEY_FILE': str(key)}), \
+                     patch.object(bench.gemini, 'call') as call:
+                    if case == 'unreadable':
+                        with patch.object(Path, 'read_text', side_effect=PermissionError('private')):
+                            with self.assertRaises(ValueError):
+                                bench.run(self.root/'experiment', self.manifest, 'discovery',
+                                          engine='openrouter', model='google/gemini-4-carbon')
+                    else:
+                        with self.assertRaises(ValueError):
+                            bench.run(self.root/'experiment', self.manifest, 'discovery',
+                                      engine='openrouter', model='google/gemini-4-carbon')
+                    call.assert_not_called()
+                self.assertFalse((self.root/'experiment/state.json').exists())
+                self.assertFalse((self.root/'experiment/paid-ledger.json').exists())
+
+    def preflight_failure(self):
+        root = self.root/'experiment'; root.mkdir()
+        frozen = {'engine': 'openrouter', 'model': 'google/gemini-4-carbon', 'timeout': 600,
+                  'max_tokens': 8192, 'reasoning_effort': 'high',
+                  'prepared': bench.prepare(self.manifest, 'discovery')}
+        identity = bench.digest(frozen)
+        failure = root/(identity+'.failure.json')
+        failure.write_text(json.dumps({'error_type': 'KeyError', 'receipt': None, 'result': None,
+                                       'elapsed_seconds': 0.00001}))
+        state = {'version': 1, 'attempts': {identity: {'engine': 'openrouter',
+                 'status': 'unknown-outcome', 'frozen': frozen, 'failure_path': str(failure)}}}
+        (root/'state.json').write_text(json.dumps(state))
+        ledger = root/'paid-ledger.json'
+        ledger.write_text(json.dumps({'budget_usd': 3, 'max_calls': 16, 'requests': [], 'blocked': False}))
+        # A literal retained historical caller, not the implementation under test.
+        caller = self.root/'historical-caller.py'
+        caller.write_text("key_path = Path(os.environ['OPENROUTER_API_KEY_FILE']).expanduser()\n"
+                          "result = gemini.call(model, secret, prompt)\n")
+        evidence = self.root/'observed-preflight.json'
+        evidence.write_text(json.dumps({'status': 'verified-terminal-predispatch-configuration-failures',
+            'attempts': [{'identity': identity, 'model': frozen['model'], 'failure_path': str(failure),
+                          'failure_sha256': bench.hashlib.sha256(failure.read_bytes()).hexdigest()}],
+            'captured_trace': 'Traceback (most recent call last):\n  File "compare_translation_models.py", line 278, in run\n'
+                              "    key_path = Path(os.environ['OPENROUTER_API_KEY_FILE']).expanduser()\n"
+                              '  File "<frozen os>", line 709, in __getitem__\n'
+                              "KeyError: 'OPENROUTER_API_KEY_FILE'\n",
+            'tool_observations': [{'session_id': 123, 'chunk_id': 'abc', 'exit_code': 1}],
+            'ledger_sha256_observed_after': bench.hashlib.sha256(ledger.read_bytes()).hexdigest(),
+            'ledger_requests_observed_after': 0, 'pre_call_hash_available': False,
+            'source': 'Exact terminal observation, saved afterwards.'}))
+        return root, identity, frozen, failure, ledger, caller, evidence
+
+    def acknowledge_fixture(self, root, identity, caller, evidence):
+        with patch.object(bench, 'LEGACY_PREFLIGHT_CALLER_SHA256', bench.hashlib.sha256(caller.read_bytes()).hexdigest()):
+            return bench.acknowledge_preflight_failure(root, identity, evidence, caller=caller)
+
+    def test_preflight_retry_retains_history_and_caches_exact_retry(self):
+        root, identity, frozen, failure, ledger, caller, evidence = self.preflight_failure()
+        old_failure = failure.read_bytes(); old_ledger = ledger.read_bytes()
+        self.acknowledge_fixture(root, identity, caller, evidence)
+        original = json.loads((root/'state.json').read_text())['attempts'][identity]
+        self.assertEqual(original['status'], 'failed-preflight')
+        self.assertEqual(original['frozen'], frozen)
+        key = self.root/'key'; key.write_text('test-secret'); key.chmod(0o600)
+        with patch.dict(os.environ, {'OPENROUTER_API_KEY_FILE': str(key)}), \
+             patch.object(bench.gemini, 'call', return_value={'packet': self.output()}) as call:
+            first = bench.run(root, self.manifest, 'discovery', engine='openrouter',
+                              model=frozen['model'], retry_of=identity)
+            second = bench.run(root, self.manifest, 'discovery', engine='openrouter',
+                               model=frozen['model'], retry_of=identity)
+        self.assertEqual(call.call_count, 1)
+        self.assertEqual(first, second)
+        self.assertEqual(first['identity'], bench.digest(dict(frozen, retry_of=identity)))
+        state = json.loads((root/'state.json').read_text())
+        self.assertEqual(len(state['attempts']), 2)
+        self.assertEqual(state['attempts'][identity], original)
+        self.assertEqual(failure.read_bytes(), old_failure)
+        self.assertEqual(ledger.read_bytes(), old_ledger)
+
+    def test_retry_rejects_unknown_changed_settings_tampered_proof_and_exhausted_cap(self):
+        root, identity, frozen, failure, ledger, caller, evidence = self.preflight_failure()
+        retry = dict(frozen, retry_of=identity)
+        with self.assertRaisesRegex(RuntimeError, 'preflight'):
+            bench._reserve(root, bench.digest(retry), retry)
+        self.acknowledge_fixture(root, identity, caller, evidence)
+        for key, value in [('model', 'another'), ('reasoning_effort', 'low'),
+                           ('max_tokens', 4096), ('timeout', 300), ('prepared', {})]:
+            altered = dict(retry, **{key: value})
+            with self.subTest(setting=key), self.assertRaises(RuntimeError):
+                bench._reserve(root, bench.digest(altered), altered)
+        old = evidence.read_bytes(); evidence.write_bytes(old+b' ')
+        with self.assertRaises(RuntimeError): bench._reserve(root, bench.digest(retry), retry)
+        evidence.write_bytes(old)
+        state = json.loads((root/'state.json').read_text())
+        state['attempts'].update({str(i): {'engine': 'openrouter', 'status': 'completed'} for i in range(15)})
+        (root/'state.json').write_text(json.dumps(state))
+        with self.assertRaisesRegex(RuntimeError, 'Cumulative'):
+            bench._reserve(root, bench.digest(retry), retry)
+        self.assertEqual(len(json.loads((root/'state.json').read_text())['attempts']), 16)
+
+    def test_preflight_reconciliation_requires_exact_trace_caller_failure_and_ledger(self):
+        root, identity, frozen, failure, ledger, caller, evidence = self.preflight_failure()
+        good = json.loads(evidence.read_text())
+        for key, value in [('captured_trace', "KeyError: 'anything'"),
+                           ('ledger_sha256_observed_after', '0'*64), ('tool_observations', [])]:
+            evidence.write_text(json.dumps(dict(good, **{key: value})))
+            with self.subTest(field=key), self.assertRaises(RuntimeError):
+                self.acknowledge_fixture(root, identity, caller, evidence)
+        evidence.write_text(json.dumps(good))
+        with self.assertRaises(RuntimeError):
+            bench.acknowledge_preflight_failure(root, identity, evidence, caller=caller)
+        failure.write_text(json.dumps({'error_type': 'TimeoutError', 'receipt': None, 'result': None}))
+        with self.assertRaises(RuntimeError): self.acknowledge_fixture(root, identity, caller, evidence)
+        self.assertEqual(json.loads((root/'state.json').read_text())['attempts'][identity]['status'], 'unknown-outcome')
+
+    def test_failed_retry_cannot_be_replayed_or_retried_again(self):
+        root, identity, frozen, failure, ledger, caller, evidence = self.preflight_failure()
+        self.acknowledge_fixture(root, identity, caller, evidence)
+        key = self.root/'key'; key.write_text('test-secret'); key.chmod(0o600)
+        with patch.dict(os.environ, {'OPENROUTER_API_KEY_FILE': str(key)}), \
+             patch.object(bench.gemini, 'call', side_effect=TimeoutError('unknown')) as call:
+            with self.assertRaises(TimeoutError):
+                bench.run(root, self.manifest, 'discovery', engine='openrouter',
+                          model=frozen['model'], retry_of=identity)
+            with self.assertRaises(RuntimeError):
+                bench.run(root, self.manifest, 'discovery', engine='openrouter',
+                          model=frozen['model'], retry_of=identity)
+            retry_id = bench.digest(dict(frozen, retry_of=identity))
+            with self.assertRaises(RuntimeError):
+                bench.run(root, self.manifest, 'discovery', engine='openrouter',
+                          model=frozen['model'], retry_of=retry_id)
+        self.assertEqual(call.call_count, 1)
+        self.assertEqual(len(json.loads((root/'state.json').read_text())['attempts']), 2)
+
+    def test_later_ledger_activity_preserves_reconciliation_and_single_retry_reservation(self):
+        root, identity, frozen, failure, ledger, caller, evidence = self.preflight_failure()
+        self.acknowledge_fixture(root, identity, caller, evidence)
+        accounting = json.loads(ledger.read_text())
+        accounting['requests'].append({'id': 'later-unrelated-completed-call', 'status': 'parsed'})
+        ledger.write_text(json.dumps(accounting)); current_ledger = ledger.read_bytes()
+        retry = dict(frozen, retry_of=identity); retry_id = bench.digest(retry)
+        self.assertIsNone(bench._reserve(root, retry_id, retry))
+        with self.assertRaises(RuntimeError): bench._reserve(root, retry_id, retry)
+        self.assertEqual(len(json.loads((root/'state.json').read_text())['attempts']), 2)
+        self.assertEqual(ledger.read_bytes(), current_ledger)
+
     def test_stage_projection_neutralizes_ids_and_withholds_expectations(self):
         discovery = bench.prepare(self.manifest, 'discovery')
         prompt = discovery['prompt']
@@ -356,6 +513,149 @@ class BenchmarkTests(unittest.TestCase):
             self.assertEqual(result['metrics']['provider'], 'openrouter')
             self.assertEqual(call.call_count, 1)
         self.assertNotIn('test-not-a-real-key', (self.root / 'experiment/state.json').read_text())
+
+    def source_only_fixture(self):
+        case = self.data['cases'][0]
+        case['expectation']['provenance']['kind'] = 'owner_protected'
+        current = case['stages']['discovery']
+        current['currentEnglish'] = 'OWNER-TARGET-SENTINEL'
+        current['currentLinkedEnglish'] = '{0:OWNER-TARGET-SENTINEL}'
+        current['currentGloss'][0]['meaning'] = 'OLD-POPUP-SENTINEL'
+        current['context'][0]['currentEnglish'] = 'NEIGHBOR-TARGET-SENTINEL'
+        current['context'][0]['currentLinkedEnglish'] = '{0:NEIGHBOR-LINK-SENTINEL}'
+        current['context'][0]['currentGloss'] = [{'token': 'he', 'meaning': 'NEIGHBOR-GLOSS-SENTINEL'}]
+        current['grammarNote'] = 'NOTE-SENTINEL'
+        current['sourceEvidence'] = [{'english': 'EVIDENCE-RENDERING-SENTINEL'}]
+        writing = case['stages']['final_writing']
+        writing['semanticPacket']['settledContributions'] = ['TARGET-DERIVED-SENTINEL']
+        writing['semanticPacket']['ownerProtection'] = 'OWNER-TARGET-SENTINEL'
+        writing['source_semantics'] = {'status': 'reviewed', 'reviewer': 'source-reviewer',
+            'reason': 'Independently settled the source noun and address.',
+            'source_sha256': bench.digest(bench.source_only_input(current)),
+            'semanticPacket': {'settledContributions': ['The noun denotes a name.'],
+                              'relationsAndImages': [], 'excludedReadings': [], 'sources': []}}
+        self.save()
+        return case
+
+    def test_source_only_withholds_all_existing_renderings_and_uses_separate_review(self):
+        self.source_only_fixture()
+        before = self.manifest.read_bytes()
+        prepared = bench.prepare(self.manifest, 'final_writing', condition='source_only')
+        for sentinel in ('OWNER-TARGET', 'OLD-POPUP', 'NEIGHBOR-TARGET', 'NEIGHBOR-LINK',
+                         'NEIGHBOR-GLOSS', 'NOTE-SENTINEL', 'EVIDENCE-RENDERING', 'TARGET-DERIVED', 'ANSWER-KEY'):
+            self.assertNotIn(sentinel, prepared['prompt'])
+        self.assertIn('The noun denotes a name.', prepared['prompt'])
+        self.assertIn('nāma', prepared['prompt'])
+        self.assertEqual(prepared['condition'], 'source_only')
+        candidate = self.output('final_writing')
+        candidate['cases'][0].update(english='A name', linkedEnglish=None,
+                                     changedGlosses=[{'tokenIndex': 0, 'meaning': 'name'}])
+        bench.validate_output(prepared, candidate)
+        self.assertEqual(self.manifest.read_bytes(), before)
+        # The ordinary route still validates admitted source evidence independently.
+        self.data['cases'][0]['stages']['discovery'].pop('sourceEvidence')
+        self.save()
+        current = bench.prepare(self.manifest, 'final_writing')
+        self.assertTrue(current['cases'][0]['lockedEnglish'])
+        with self.assertRaises(ValueError): bench.validate_output(current, candidate)
+
+    def test_source_only_popup_scope_requires_every_token_once_without_length_cap(self):
+        case = self.source_only_fixture()
+        original = case['stages']['discovery']
+        original['source'] = 'नाम हे'; original['roman'] = 'nāma he'
+        original['currentGloss'].append({'token': 'he', 'meaning': 'WITHHELD'})
+        case['stages']['final_writing']['source_semantics']['source_sha256'] = bench.digest(bench.source_only_input(original))
+        self.save()
+        prepared = bench.prepare(self.manifest, 'final_writing', condition='source_only')
+        self.assertEqual(prepared['popup_scope'], 'complete-source-tokens-v2')
+        complete = self.output('final_writing')
+        complete['cases'][0].update(linkedEnglish=None, changedGlosses=[
+            {'tokenIndex': 1, 'meaning': 'O; directly addresses the person being called rather than describing someone absent'},
+            {'tokenIndex': 0, 'meaning': 'name'}])
+        bench.validate_output(prepared, complete)  # Coverage is a set; popup quality is not a word count.
+        for indices in ([], [0], [1], [0, 0], [0, 2], [-1, 1]):
+            candidate = copy.deepcopy(complete)
+            candidate['cases'][0]['changedGlosses'] = [{'tokenIndex': i, 'meaning': 'meaning'} for i in indices]
+            with self.subTest(indices=indices), self.assertRaises(ValueError):
+                bench.validate_output(prepared, candidate)
+
+    def test_source_only_popup_instruction_separates_reader_meaning_from_analysis(self):
+        self.source_only_fixture()
+        prepared = bench.prepare(self.manifest, 'final_writing', condition='source_only')
+        for instruction in ('every sourceTokens index exactly once', 'direct, concise reader-facing meaning',
+                            'grammatical analysis in senseChoices', 'grammar that is essential to the meaning',
+                            "source’s intimacy and register", 'devotion alone does not require elevated or archaic English'):
+            self.assertIn(instruction, prepared['prompt'])
+        self.assertEqual(prepared['policy_hash'], bench.digest(bench.editorial_contract()))
+
+    def test_writing_builders_include_shared_popup_guidance_but_discovery_does_not(self):
+        self.source_only_fixture()
+        self.data['cases'][0]['stages']['discovery'].pop('sourceEvidence'); self.save()
+        with patch.object(bench, 'popup_output_guidance', return_value='SHARED-POPUP-OUTPUT-GUIDANCE'):
+            for condition in ('current', 'source_only'):
+                prepared = bench.prepare(self.manifest, 'final_writing', condition=condition)
+                self.assertIn('SHARED-POPUP-OUTPUT-GUIDANCE', prepared['prompt'])
+                self.assertEqual(prepared['policy_hash'], bench.digest(bench.editorial_contract()))
+            self.assertNotIn('SHARED-POPUP-OUTPUT-GUIDANCE', bench.prepare(self.manifest, 'discovery')['prompt'])
+
+    def test_unmarked_historical_source_only_and_current_route_retain_delta_popups(self):
+        self.source_only_fixture()
+        new = bench.prepare(self.manifest, 'final_writing', condition='source_only')
+        historical = copy.deepcopy(new); historical.pop('popup_scope', None)
+        candidate = self.output('final_writing'); candidate['cases'][0]['linkedEnglish'] = None
+        bench.validate_output(historical, candidate)
+        self.assertNotEqual(bench.digest(new), bench.digest(historical))
+        self.data['cases'][0]['stages']['discovery'].pop('sourceEvidence'); self.save()
+        current = bench.prepare(self.manifest, 'final_writing')
+        self.assertNotIn('popup_scope', current)
+        candidate['cases'][0].update(english='OWNER-TARGET-SENTINEL', linkedEnglish='{0:OWNER-TARGET-SENTINEL}')
+        bench.validate_output(current, candidate)
+
+    def test_source_only_requires_reviewed_source_bound_packet_without_rendering_fields(self):
+        case = self.source_only_fixture()
+        record = copy.deepcopy(case['stages']['final_writing']['source_semantics'])
+        for change in ('missing', 'unreviewed', 'no-reviewer', 'no-reason', 'unresolved', 'stale-source', 'rendering'):
+            case['stages']['final_writing']['source_semantics'] = copy.deepcopy(record)
+            item = case['stages']['final_writing']['source_semantics']
+            if change == 'missing': del case['stages']['final_writing']['source_semantics']
+            elif change == 'unreviewed': item['status'] = 'draft'
+            elif change == 'no-reviewer': item['reviewer'] = ''
+            elif change == 'no-reason': item['reason'] = ''
+            elif change == 'unresolved': item['unresolved'] = ['Source sense still uncertain.']
+            elif change == 'stale-source': item['source_sha256'] = '0' * 64
+            elif change == 'rendering': item['semanticPacket']['english'] = 'LEAK'
+            self.save()
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                bench.prepare(self.manifest, 'final_writing', condition='source_only')
+        case['stages']['final_writing']['source_semantics'] = record
+        case['stages']['discovery']['context'][0]['source'] = 'बदला'
+        self.save()
+        with self.assertRaises(ValueError):
+            bench.prepare(self.manifest, 'final_writing', condition='source_only')
+        with self.assertRaises(ValueError):
+            bench.prepare(self.manifest, 'discovery', condition='source_only')
+
+    def test_conditions_share_cumulative_attempts_and_exact_replay(self):
+        self.source_only_fixture()
+        self.data['cases'][0]['stages']['discovery'].pop('sourceEvidence')
+        self.save()
+        def invoke(workspace, prompt, schema, **kwargs):
+            packet = self.output('final_writing')
+            if 'OWNER-TARGET-SENTINEL' in prompt:
+                packet['cases'][0].update(english='OWNER-TARGET-SENTINEL', linkedEnglish='{0:OWNER-TARGET-SENTINEL}')
+            else:
+                packet['cases'][0]['linkedEnglish'] = None
+                packet['cases'][0]['changedGlosses'] = [{'tokenIndex': 0, 'meaning': 'name'}]
+            return {'packet': packet, 'receipt': {}}
+        root = self.root / 'experiment'
+        with patch.object(bench.codex, 'run_codex', side_effect=invoke) as call:
+            current = bench.run(root, self.manifest, 'final_writing', engine='codex', model='gpt-6-astra')
+            source = bench.run(root, self.manifest, 'final_writing', engine='codex', model='gpt-6-astra', condition='source_only')
+            replay = bench.run(root, self.manifest, 'final_writing', engine='codex', model='gpt-6-astra', condition='source_only')
+        self.assertNotEqual(current['identity'], source['identity'])
+        self.assertEqual(source, replay)
+        self.assertEqual(call.call_count, 2)
+        self.assertEqual(len(json.loads((root / 'state.json').read_text())['attempts']), 2)
 
 
 if __name__ == '__main__': unittest.main()

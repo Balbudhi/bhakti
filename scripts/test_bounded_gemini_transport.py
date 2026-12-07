@@ -64,6 +64,86 @@ class BoundedTransportTests(unittest.TestCase):
         return client.call(client.GEMINI_MODEL, "test-secret-never-persist", prompt, audio=None,
                            timeout=timeout, max_completion_tokens=512, max_attempts=6)
 
+    def test_claude_text_route_uses_real_ledger_and_anthropic_parameters(self):
+        model = 'anthropic/claude-opus-5.5'
+        self.response['model'] = model
+        schema = {'type': 'object', 'properties': {'ok': {'type': 'boolean'}}, 'required': ['ok']}
+        result = client.call(model, 'test-secret-never-persist', 'fixture', audio=None, timeout=3,
+                             response_schema=schema, reasoning_effort='high', max_completion_tokens=128, max_attempts=1)
+        self.assertEqual(result['packet'], {'ok': True})
+        wire = self.requests[0]
+        self.assertEqual(wire['provider']['only'], ['anthropic'])
+        self.assertEqual(wire['provider']['order'], ['anthropic'])
+        self.assertFalse(wire['provider']['allow_fallbacks'])
+        self.assertEqual(wire['provider']['max_price'], {'prompt': 4., 'completion': 20.})
+        self.assertNotIn('temperature', wire)
+        self.assertEqual(wire['reasoning'], {'effort': 'high'})
+        self.assertEqual(wire['response_format']['json_schema']['schema'], schema)
+        ledger = json.loads((self.root / 'ledger.json').read_text())
+        self.assertEqual(len(ledger['requests']), 1)
+        self.assertEqual(ledger['requests'][0]['price_per_million'], {'prompt': 4., 'completion': 20.})
+        self.assertEqual(ledger['requests'][0]['reported_cost_usd'], .00001)
+
+    def test_claude_rejects_audio_before_encoding_or_reservation(self):
+        model = 'anthropic/claude-opus-5.5'
+        with patch.object(client, 'encoded_audio', side_effect=AssertionError('must reject before reading audio')):
+            with self.assertRaisesRegex(RuntimeError, 'text-only'):
+                client.call(model, '', 'fixture', audio=self.root / 'missing.wav', timeout=3, max_completion_tokens=128)
+        for content in ({'type': 'input_audio', 'input_audio': {'data': 'AA==', 'format': 'wav'}},
+                        {'type': 'image_url', 'image_url': {'url': 'https://example.org/x.png'}},
+                        {'type': 'file', 'file': {'file_data': 'AA=='}}):
+            payload = {'model': model, 'max_tokens': 128, 'messages': [{'role': 'user', 'content': [content]}]}
+            with self.assertRaisesRegex(RuntimeError, 'text-only'):
+                client._bounded_call(payload, '', None, 3)
+        self.assertEqual(self.requests, [])
+        self.assertFalse((self.root / 'ledger.json').exists())
+
+    def test_claude_wrong_resolved_model_is_retained_and_blocks_replay(self):
+        self.response['model'] = 'wrong/model'
+        for _ in range(2):
+            with self.assertRaises(RuntimeError):
+                client.call('anthropic/claude-opus-5.5', '', 'fixture', audio=None, timeout=3,
+                            max_completion_tokens=128, max_attempts=1)
+        self.assertEqual(len(self.requests), 1)
+        ledger = json.loads((self.root / 'ledger.json').read_text())
+        self.assertTrue(ledger['blocked'])
+        self.assertEqual(ledger['requests'][0]['reported_cost_usd'], .00001)
+
+    def test_benchmark_conditions_share_existing_paid_ledger_and_remaining_calls(self):
+        import compare_translation_models as bench
+        model = 'anthropic/claude-opus-5.5'
+        current = {'source': 'नाम', 'roman': 'nāma', 'currentEnglish': 'Name',
+                   'currentGloss': [{'token': 'nāma', 'meaning': 'name'}], 'context': []}
+        semantics = {'settledContributions': ['The noun denotes name.'],
+                     'relationsAndImages': [], 'excludedReadings': [], 'sources': []}
+        source_record = {'status': 'reviewed', 'reviewer': 'reviewer', 'reason': 'The noun is settled.',
+                         'source_sha256': bench.digest(bench.source_only_input(current)), 'semanticPacket': semantics}
+        case = {'id': 'name', 'stages': {'discovery': current, 'final_writing': {
+            'status': 'ready', 'unresolved': [], 'semanticPacket': semantics, 'source_semantics': source_record}}}
+        manifest = self.root / 'cases.json'; manifest.write_text(json.dumps({'cases': [case]}))
+        experiment = self.root / 'comparison'; experiment.mkdir()
+        old = [{'id': 'old-' + str(i), 'status': 'parsed', 'reservation_usd': .001,
+                'reported_cost_usd': .001} for i in range(14)]
+        ledger_path = experiment / 'paid-ledger.json'
+        ledger_path.write_text(json.dumps({'version': 1, 'budget_usd': 3., 'max_calls': 16,
+                                         'blocked': False, 'requests': old}))
+        key = self.root / 'key'; key.write_text('test-secret'); key.chmod(0o600)
+        packet = {'cases': [{'id': 'c01', 'english': 'Name', 'linkedEnglish': None,
+                            'changedGlosses': [], 'senseChoices': ['noun'], 'unresolved': []}]}
+        self.response['model'] = model
+        self.response['choices'][0]['message']['content'] = json.dumps(packet)
+        with patch.dict(os.environ, {'OPENROUTER_API_KEY_FILE': str(key)}):
+            for condition in ('current', 'source_only'):
+                bench.run(experiment, manifest, 'final_writing', engine='openrouter', model=model,
+                          condition=condition, max_tokens=128)
+            with self.assertRaises(RuntimeError):
+                bench.run(experiment, manifest, 'final_writing', engine='openrouter', model=model,
+                          condition='source_only', max_tokens=129)
+        ledger = json.loads(ledger_path.read_text())
+        self.assertEqual(ledger['requests'][:14], old)
+        self.assertEqual((len(ledger['requests']), ledger['max_calls'], ledger['budget_usd']), (16, 16, 3.))
+        self.assertEqual(len(self.requests), 2)
+
     def ledger(self):
         return json.loads((self.root / "ledger.json").read_text())
 

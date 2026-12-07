@@ -139,7 +139,7 @@ def _inputs(song_dir, model):
     identity = {'version': VERSION, 'model': model, 'files': hashes}
     evidence = {name: _json(song_dir / '.transcription' / name) for name in PACKETS}
     effective_audit = project_audit(song_dir, evidence['pipeline/02-transcript-audit.json'])
-    from bhakti_translation_catalog import reader_context
+    from bhakti_translation_catalog import catalog_root, reader_context
     from bhakti_translation_policy import editorial_contract
     source = effective_audit['packet']
     glosses = {row['id']: row for row in evidence['pipeline/04-glosses.json']['packet']['glosses']}
@@ -153,7 +153,7 @@ def _inputs(song_dir, model):
                   'SONG_SEQUENCE': source['performance_order']}
     lexicon_path = ROOT / 'data/bhakti_lexicon.json'
     conventions = _json(paths['policy/data/translation_conventions.json'])
-    catalog = reader_context(ROOT / '.transcription/translation-catalog', slug, projection,
+    catalog = reader_context(catalog_root(ROOT), slug, projection,
         rules={'contextual-translation': hashlib.sha256(editorial_contract().encode()).hexdigest()},
         lexicon=_json(lexicon_path) if lexicon_path.exists() else None,
         conventions=conventions or None)
@@ -282,8 +282,30 @@ def _validate(candidate, inputs, expected, attempt_dir, timeout_seconds):
     return _json(result_path), result_path
 
 
+def _editorial_evidence(inputs):
+    """Project settled evidence, retaining complete originals outside the prompt.
+
+    Timing search/refinement traces are upstream diagnostics, not new editorial
+    authority. The final sequence, uncertainty/error signals and source identity
+    remain bound by the unchanged input files and compiler gates. Semantic packets
+    remain whole: a verbose sense decision can contain a decisive distinction.
+    """
+    evidence = inputs['evidence']
+    timing = evidence['pipeline/03-timing.json']
+    return {
+        'source.json': evidence['source.json'],
+        'intake-job.json': evidence['intake-job.json'],
+        'pipeline/02-transcript-audit.json': {
+            'packet': inputs.get('effective_audit', evidence['pipeline/02-transcript-audit.json'])['packet']},
+        'pipeline/03-timing.json': {key: timing[key] for key in (
+            'input_fingerprint', 'duration_seconds', 'sequence', 'uncertain_occurrence_ids',
+            'validation_errors', 'publication_status') if key in timing},
+        'pipeline/04-glosses.json': {'packet': evidence['pipeline/04-glosses.json']['packet']},
+    }
+
+
 def _prompt(role, inputs, payload):
-    from bhakti_translation_policy import editorial_contract, resolve_naming_conventions
+    from bhakti_translation_policy import editorial_contract, popup_output_guidance, resolve_naming_conventions
     slug = inputs['evidence']['intake-job.json']['slug']
     baselines = _json(inputs['paths']['policy/data/editorial_baselines.json'])
     protected = baselines['songs'].get(slug)
@@ -348,9 +370,16 @@ def _prompt(role, inputs, payload):
                  'source, romanization, or English; keep them empty and never translate an instrumentation description. '
                  'The effective_line_languages map is a source-bound language-classification correction; use it '
                  'without changing the raw performed text or importing another language sense.')
+    popup_fields = (
+        'Word meanings in song_txt become reader popups. Put supporting analysis in research.claim and research.reason.'
+        if role == 'author' else
+        'Review reader popups as meanings. Put actionable review rationale in findings.problem and findings.required_correction.'
+    )
     project_rules = inputs['paths']['policy/AGENTS.md'].read_text()
-    return task + '\n' + research + '\n' + editorial_contract() + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
-        {'role': role, 'input_sha256': inputs['input_sha256'], 'evidence': inputs['evidence'],
+    return task + '\n' + research + '\n' + editorial_contract() + '\n' + popup_output_guidance() + '\n' + popup_fields + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
+        {'role': role, 'input_sha256': inputs['input_sha256'], 'evidence': _editorial_evidence(inputs),
+         'evidence_artifact_hashes': {key.removeprefix('evidence/'): value
+             for key, value in inputs['identity']['files'].items() if key.startswith('evidence/')},
          'effective_line_languages': {row['id']: row.get('sourceLanguage') or row.get('language')
                                      for row in source['verified_lines']},
          'protected_english': {'version': baselines['version'], 'songs': {slug: protected} if protected else {}},

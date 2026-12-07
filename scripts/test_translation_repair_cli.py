@@ -218,5 +218,34 @@ class RepairCliTests(unittest.TestCase):
         self.assertEqual(self.public.read_bytes(), self.original)
 
 
+    def test_repair_context_uses_shared_catalog_location(self):
+        with patch.object(intake, 'ROOT', self.root), patch(
+                'bhakti_translation_catalog.catalog_root', return_value=self.root / 'shared') as location, patch(
+                'bhakti_translation_catalog.reader_context', return_value={'bindings': []}) as lookup:
+            intake.repair_context('tiny')
+            location.assert_called_once_with(self.root)
+            self.assertEqual(lookup.call_args.args[0], self.root / 'shared')
+
+
+    def test_catalog_supersede_cli_uses_supported_registry_operation(self):
+        import bhakti_translation_catalog as catalog
+        query = {'source_slug': 'tiny', 'language': 'hi', 'line_id': 'a', 'source_text': 'नाम',
+            'roman': 'nām', 'tokens': ['nām'], 'word_indices': [0], 'neighbors': [], 'rules': {'context': 'v1'}}
+        proposal = {'query': query, 'unit_kind': 'word', 'meaning': 'name', 'popup': 'name',
+            'english': 'name', 'basis': 'contextual_inference', 'reason': 'Fixture context.',
+            'rule_ids': ['context'], 'evidence': []}
+        folder = self.root / '.transcription/translation-catalog'
+        old = catalog.propose(folder, proposal)
+        catalog.review(folder, old['id'], reviewer='test', reason='First reviewed choice.')
+        new = catalog.propose(folder, {**proposal, 'english': 'the Name'})
+        catalog.review(folder, new['id'], reviewer='test', reason='Revised occurrence.')
+        code, result = self.call(['catalog-supersede', old['id'], new['id'], '--reviewer', 'test',
+                                  '--reason', 'Exact occurrence correction.'])
+        self.assertEqual(code, 0)
+        self.assertEqual(result['replacement_id'], new['id'])
+        self.assertEqual([x['id'] for x in catalog.lookup(folder, query)['exact']], [new['id']])
+        self.assertEqual(self.public.read_bytes(), self.original)
+
+
 if __name__ == '__main__':
     unittest.main()

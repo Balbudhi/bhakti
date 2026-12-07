@@ -4,6 +4,8 @@ import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
 import multiprocessing
+import os
+import subprocess
 from pathlib import Path
 import sys
 import tempfile
@@ -416,6 +418,156 @@ class CatalogTests(unittest.TestCase):
         for sense_id in ('hi.man.mind', 'hi.maya.worldly'):
             for field in ('context_hints', 'prohibitions'):
                 self.assertEqual(projected[sense_id][field], original[sense_id][field])
+
+
+    def test_rendering_roundtrip_projection_and_legacy(self):
+        reader = {'SONG_META': {'languages': ['Hindi']},
+                  'SONG_LINES': {'a': {'source': 'गाड़ी', 'sourceLanguage': 'hi',
+                    'roman': 'gāṛī', 'words': [{'roman': 'gāṛī', 'gloss': 'vehicle'}]}},
+                  'SONG_SEQUENCE': [{'ref': 'a'}]}
+        proposal = copy.deepcopy(self.proposal)
+        proposal['query'] = catalog.reader_query('test', reader, 'a', [0], rules=self.query['rules'])
+        proposal['rendering'] = {'mode': 'translate',
+            'active_meanings': [{'id': 'vehicle', 'text': 'a vehicle without specified subtype',
+                                 'evidence_ids': ['gari-entry']}], 'candidates_checked': []}
+        proposal['evidence'].append({**proposal['evidence'][0], 'id': 'other-entry'})
+        proposal['rendering']['candidates_checked'] = [{'english': 'cart',
+            'lacks': ['vehicle'], 'adds_or_misleads': 'narrower than the source',
+            'evidence_ids': ['other-entry']}]
+        record = self.promoted(proposal)
+        context = catalog.reader_context(self.root, 'test', reader, rules=self.query['rules'])
+        rendered = next(x for x in context['decisions'] if x['id'] == record['id'])
+        self.assertEqual(rendered['rendering']['mode'], 'translate')
+        active = rendered['rendering']['active_meanings'][0]
+        self.assertEqual(active['text'], proposal['rendering']['active_meanings'][0]['text'])
+        self.assertEqual(len(active['evidence_ids']), 1)
+        alternative = rendered['rendering']['candidates_checked'][0]
+        self.assertEqual(len(alternative['evidence_ids']), 1)
+        self.assertNotEqual(active['evidence_ids'], alternative['evidence_ids'])
+        self.assertTrue(set(alternative['evidence_ids']) <= {x['id'] for x in context['evidence']})
+        self.assertTrue(set(active['evidence_ids']) <= {x['id'] for x in context['evidence']})
+        self.assertNotIn('rendering', self.promoted())
+        # Structural validation does not claim these choices are semantically sound.
+        for mode in ('form', 'retain'):
+            proposal['rendering']['mode'] = mode
+            proposal['rendering']['candidates_checked'] = [{'english': 'cart',
+                'lacks': ['vehicle'], 'adds_or_misleads': 'specifies a narrower vehicle',
+                'evidence_ids': []}]
+            self.assertEqual(self.promoted(proposal)['rendering']['mode'], mode)
+
+    def test_rendering_rejects_unresolved_references_and_unbounded_candidates(self):
+        valid = {'mode': 'translate', 'active_meanings': [
+            {'id': 'v', 'text': 'vehicle', 'evidence_ids': ['gari-entry']}],
+            'candidates_checked': []}
+        invalid = []
+        bad = copy.deepcopy(valid); bad['mode'] = 'automatic'; invalid.append(bad)
+        bad = copy.deepcopy(valid); bad['active_meanings'][0]['evidence_ids'] = ['invented']; invalid.append(bad)
+        bad = copy.deepcopy(valid); bad['active_meanings'].append(copy.deepcopy(bad['active_meanings'][0])); invalid.append(bad)
+        bad = copy.deepcopy(valid); bad['candidates_checked'] = [{'english': 'cart', 'lacks': ['unknown'],
+            'adds_or_misleads': '', 'evidence_ids': []}]; invalid.append(bad)
+        bad = copy.deepcopy(valid); bad['candidates_checked'] = [{'english': 'cart', 'lacks': ['v'],
+            'adds_or_misleads': '', 'evidence_ids': []}] * 5; invalid.append(bad)
+        for value in invalid:
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                self.proposed({**self.proposal, 'rendering': value})
+
+    def test_shared_catalog_real_linked_worktree_and_override(self):
+        main = self.base / 'main'; main.mkdir()
+        def git(*args):
+            return subprocess.run(['git', '-C', str(main), *args], check=True,
+                                  capture_output=True, text=True).stdout.strip()
+        git('init', '-q'); git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid',
+                               'commit', '--allow-empty', '-qm', 'fixture')
+        linked = self.base / 'linked'; git('worktree', 'add', '--detach', str(linked))
+        shared = (main / '.transcription/translation-catalog').resolve()
+        with patch.dict(os.environ, {}, clear=False):
+            os.environ.pop('BHAKTI_TRANSLATION_CATALOG_ROOT', None)
+            self.assertEqual(catalog.catalog_root(main), shared)
+            self.assertEqual(catalog.catalog_root(linked), shared)
+            proposal = catalog.propose(shared, self.proposal)
+            record = catalog.review(shared, proposal['id'], reviewer='test', reason='Fixture checked')
+            self.assertEqual(catalog.lookup(catalog.catalog_root(linked), self.query)['exact'][0]['id'], record['id'])
+            self.assertFalse((linked / '.transcription').exists())
+            with patch.dict(os.environ, {'BHAKTI_TRANSLATION_CATALOG_ROOT': str(shared)}):
+                self.assertEqual(catalog.catalog_root(linked), shared)
+            with patch.dict(os.environ, {'BHAKTI_TRANSLATION_CATALOG_ROOT': str(self.base / 'missing')}):
+                with self.assertRaises(ValueError): catalog.catalog_root(linked)
+        bare = self.base / 'bare.git'
+        subprocess.run(['git', 'init', '--bare', '-q', str(bare)], check=True)
+        with self.assertRaises(ValueError): catalog.catalog_root(bare)
+        exported = self.base / 'export'; exported.mkdir()
+        self.assertEqual(catalog.catalog_root(exported), (exported / '.transcription/translation-catalog').resolve())
+        self.assertFalse((exported / '.transcription').exists())
+
+
+    def test_supersede_preserves_records_and_serves_only_explicit_replacement(self):
+        old = self.promoted()
+        replacement = self.promoted({**self.proposal, 'english': 'a vehicle'})
+        original = json.loads((self.root / 'decisions.json').read_text())['decisions']
+        event = catalog.supersede(self.root, old['id'], replacement['id'],
+                                  reviewer='context-review', reason='Occurrence article repaired.')
+        saved = json.loads((self.root / 'decisions.json').read_text())
+        self.assertEqual(saved['decisions'], original)
+        self.assertEqual(saved['supersessions'][old['id']], event)
+        self.assertEqual(catalog.supersede(self.root, old['id'], replacement['id'],
+                         reviewer='context-review', reason='Occurrence article repaired.'), event)
+        found = self.lookup()
+        self.assertEqual([x['id'] for x in found['exact']], [replacement['id']])
+        self.assertEqual(found['superseded'][0]['id'], old['id'])
+        self.assertEqual(found['superseded'][0]['replacement_id'], replacement['id'])
+        analogous = copy.deepcopy(self.query); analogous['source_slug'] = 'new-passage'
+        analogy = self.lookup(analogous)
+        self.assertEqual([x['id'] for x in analogy['analogies']], [replacement['id']])
+        self.assertEqual([x['id'] for x in analogy['superseded']], [old['id']])
+        self.assertFalse(catalog.check(self.root, old['id'], query=self.query)['current'])
+        self.assertTrue(catalog.check(self.root, replacement['id'], query=self.query)['current'])
+        later = self.promoted({**self.proposal, 'english': 'the vehicle'})
+        catalog.supersede(self.root, replacement['id'], later['id'], reviewer='context-review', reason='Definite context.')
+        self.assertEqual([x['id'] for x in self.lookup()['exact']], [later['id']])
+        with self.assertRaises(ValueError):
+            catalog.supersede(self.root, later['id'], old['id'], reviewer='test', reason='Cycle attempt.')
+        with self.assertRaises(ValueError):
+            catalog.supersede(self.root, old['id'], later['id'], reviewer='test', reason='Conflicting replacement.')
+
+    def test_supersede_rejects_unrelated_unreviewed_owner_locked_and_empty_reason(self):
+        old = self.promoted()
+        other = copy.deepcopy(self.proposal); other['query']['line_id'] = 'other'
+        unrelated = self.promoted(other)
+        proposal = self.proposed({**self.proposal, 'english': 'a vehicle'})
+        for replacement in [old['id'], unrelated['id'], proposal['id'], '0' * 64]:
+            with self.subTest(replacement=replacement), self.assertRaises(ValueError):
+                catalog.supersede(self.root, old['id'], replacement, reviewer='test', reason='Not allowed.')
+        newer = self.promoted({**self.proposal, 'english': 'a vehicle'})
+        for reviewer, reason in [('', 'why'), ('test', '')]:
+            with self.assertRaises(ValueError):
+                catalog.supersede(self.root, old['id'], newer['id'], reviewer=reviewer, reason=reason)
+        catalog.review(self.root, old['id'], reviewer='owner-record', reason='Explicit statement recorded.',
+            owner_approval={'reference': 'fixture-owner-request', 'statement': 'Keep this wording.'})
+        with self.assertRaises(ValueError):
+            catalog.supersede(self.root, old['id'], newer['id'], reviewer='test', reason='No owner override.')
+
+    def test_supersession_corrupt_references_and_cycles_fail_on_reload(self):
+        old = self.promoted(); new = self.promoted({**self.proposal, 'english': 'a vehicle'})
+        path = self.root / 'decisions.json'; saved = json.loads(path.read_text())
+        variants = [
+            {old['id']: {'replacement_id': '0' * 64, 'reviewer': 'test', 'reason': 'missing'}},
+            {old['id']: {'replacement_id': new['id'], 'reviewer': 'test', 'reason': 'first'},
+             new['id']: {'replacement_id': old['id'], 'reviewer': 'test', 'reason': 'cycle'}}]
+        for relations in variants:
+            path.write_text(json.dumps({**saved, 'supersessions': relations}))
+            with self.assertRaises(ValueError): self.lookup()
+
+    def test_reader_context_reports_superseded_without_duplicate_current_choices(self):
+        reader = {'SONG_META': {'languages': ['Hindi']}, 'SONG_LINES': {'a': {
+            'source': 'गाड़ी', 'sourceLanguage': 'hi', 'roman': 'gāṛī',
+            'words': [{'roman': 'gāṛī', 'gloss': 'vehicle'}]}}, 'SONG_SEQUENCE': [{'ref': 'a'}]}
+        p = copy.deepcopy(self.proposal)
+        p['query'] = catalog.reader_query('test', reader, 'a', [0], rules=self.query['rules'])
+        old = self.promoted(p); new = self.promoted({**p, 'english': 'a vehicle'})
+        catalog.supersede(self.root, old['id'], new['id'], reviewer='test', reason='Occurrence form.')
+        result = catalog.reader_context(self.root, 'test', reader, rules=self.query['rules'])
+        self.assertEqual([x['id'] for x in result['decisions']], [new['id']])
+        self.assertEqual([x['id'] for x in result['superseded']], [old['id']])
 
 
 if __name__ == '__main__':

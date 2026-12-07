@@ -116,7 +116,14 @@ python3 scripts/bhakti_intake.py catalog-lookup query.json
 python3 scripts/bhakti_intake.py catalog-propose proposal.json
 python3 scripts/bhakti_intake.py catalog-review PROPOSAL_ID --reviewer REVIEW_ID --reason 'Source and contextual choice checked.'
 python3 scripts/bhakti_intake.py catalog-check DECISION_ID --query query.json
+python3 scripts/bhakti_intake.py catalog-supersede OLD_ID REVIEWED_REPLACEMENT_ID --reviewer REVIEW_ID --reason 'Occurrence realization corrected.'
 ```
+
+Linked worktrees share the main checkout’s private catalog; an explicit
+`BHAKTI_TRANSLATION_CATALOG_ROOT` may name another existing directory. Supersession
+requires the same exact source/context and records the replacement without altering
+history. Superseded entries are reported but not offered as current choices. This
+operation cannot replace owner-approved records.
 
 A new occurrence receives analogous choices, not an automatically selected meaning.
 Changed source/context or witness bytes invalidate only affected decisions. Keep
@@ -257,9 +264,58 @@ the clip (at most 120 seconds). The tool selects the matching saved timing pass,
 hears the full affected repeat block twice for counting context, and replaces only
 the disputed measurement. It preserves every agreeing pair, the original allowance,
 and failed evidence. Changed or unknown evidence remains a hold. Repeating the
-same completed correction reuses it; this command stops before word meanings and
-translation. Focused timing uses medium reasoning with a 32,768-token response
+same completed correction reuses it. Distant disagreements may be resolved in
+separate calls: accepted regions are cached while the command reports the remaining
+held IDs; canonical timing and success status require complete coverage. This
+command stops before word meanings and translation. Focused timing uses medium reasoning with a 32,768-token response
 ceiling; the same agreement and complete-performance checks still apply.
+
+An optional `--context-file FILE.json` supplies reviewed per-occurrence pickup
+notes without changing the frozen source or its timing IDs. Its version-1 object
+contains `source_audit_sha256`, `evidence` (absolute `path` and `sha256` pairs),
+and `occurrences` (`timing_id`, `source_text`, `roman`, `note`). One cited audit
+must match the canonical source packet; the wrapper may contain additional route
+metadata. The file and witnesses are checked before each hearing and cached reuse;
+only relevant occurrence notes enter the two independent requests. A changed
+witness or file remains a hold. Notes supply evidence, not provider instructions.
+
+For an independently reviewed **manual source correction** after a preparation has
+expired, the narrow timing continuation can consume new occurrence-specific lyric
+definitions without inventing an accepted provider transcript. Both parent deadlines
+must already be expired, every request outcome settled, and enough of its original
+allowance must remain for two hearings. The coordinating agent records why the active
+task authorizes this bounded continuation; it is not a request for routine user approval.
+
+```sh
+python3 scripts/bhakti_manual_alignment.py prepare --root /absolute/main-checkout \
+  --parent-run RUN --phase PRIVATE_PHASE --handoff HANDOFF.json \
+  --source-review INDEPENDENT_REVIEW.json --audio ORIGINAL_AUDIO \
+  --authorization-ref ACTIVE_TASK --reason 'Corrected performed source needs onset verification.' --dry-run
+# Repeat without --dry-run to freeze the inspected phase, then:
+python3 scripts/bhakti_manual_alignment.py run PRIVATE_PHASE
+```
+
+This supports an unchanged recording up to 900 seconds. It uses the existing timing
+engine for two independent hearings, complete occurrence coverage and agreement checks.
+The parent ledger and source receipts remain unchanged; one registered successor owns
+only the remaining calls/dollars, with a 30-minute phase deadline. It does not acquire,
+transcribe, translate or publish again. Local alignment can be retained for comparison
+but cannot certify starts. Changed inputs, an interrupted or uncertain execution, and
+unresolved onset disagreements remain explicit holds; rerunning does not renew limits.
+
+When both hearings completed but disagree on specific starts, preserve the held result
+and request the supported correction:
+
+```sh
+python3 scripts/bhakti_manual_timing_resolution.py PRIVATE_PHASE --dry-run
+python3 scripts/bhakti_manual_timing_resolution.py PRIVATE_PHASE
+```
+
+It retains agreeing independent pairs, supplies the full performed-source context and
+hears only the disputed timing targets twice. It uses the same accumulating ledger and
+original phase deadline; it neither extends the allowance nor replays unknown requests.
+The new resolution receipt preserves the original hold and requires complete source,
+order and onset validation before timing can be adopted.
 
 Codex defaults to `gpt-6-astra`, high reasoning and four workers. Its separate
 limits are 30 minutes per song and at most three author/review rounds, persisted

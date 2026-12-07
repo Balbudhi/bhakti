@@ -125,6 +125,27 @@ The primary popup and English must use the same sense. Keep a non-name untransla
 only when the best English wording would lose essential meaning; explain that
 decision in the review record and give an understandable English popup.
 
+For a consequential choice, compare an ordinary English word, a short phrase and,
+when useful, a transparent English formation against retaining the source term.
+Record the chosen mode (`translate`, `form`, or `retain`), the active meanings and
+any serious alternative's loss or misleading implication in the local catalog or
+private review. Do not manufacture alternatives for a clear everyday word. Knowing
+what a term means but lacking adequate English is different from not knowing its
+meaning; retention cannot conceal unresolved source. A formation must preserve the
+source members and their relation, and sound intelligible in ordinary English.
+Consistency belongs to a language, sense and context, not a spelling: reuse a choice
+when those agree, and explain a meaningful departure. Popups give the selected sense
+and any indispensable layer concisely. They must not compensate for an active
+contribution dropped by an English rendering; a justified retained term is explained
+there. They are not dictionary menus.
+
+This follows Aurobindo's exact-language basis and attention to living English
+(*Hymns to the Mystic Fire*, CWSA 16, pp. 22–23), together with his warning that both
+unfamiliar Sanskrit and familiar English can mislead (*Kena and Other Upanishads*,
+CWSA 18, pp. 167–170). These are contextual principles, not a universal retain list
+or a requirement to imitate his diction. The source distinctions and engineering
+applications are recorded in [the engine plan](TRANSLATION_ENGINE_PLAN.md).
+
 Look things up when a word is uncertain, rare, regional or doctrinally loaded:
 Sanskrit with `cd ~/Dev/prakriya && python3 scripts/lookup/lookup.py kosha WORD --dict ap90`;
 other languages in their own dictionaries. Follow `/Users/eeshan/Dev/RESEARCH-SOURCES.md`

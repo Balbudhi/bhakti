@@ -13,7 +13,15 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-POLICY_VERSION = 14
+POLICY_VERSION = 15
+
+
+def popup_output_guidance():
+    """Clarify reader popup versus private analysis roles under ADD_A_SONG."""
+    return ('Give each popup a direct, concise reader-facing meaning in this passage. '
+            'Keep explanations and grammatical analysis in private analysis fields; retain grammar that is essential to the meaning. '
+            'Preserve supported meaning and relationships rather than optimizing for a word count. '
+            'Match the source’s intimacy and register; devotion alone does not require elevated or archaic English.')
 
 
 def editorial_contract():
@@ -67,8 +75,14 @@ association; moving the distinction solely into a popup does not fix the sentenc
 Translate ordinary words and philosophical concepts into precise intelligible
 English, allowing a short phrase or transparent compound when needed. Retain genuine
 proper names; explain evidenced meaning, relevant relationship and identity in the
-popup without circular name repetition or invented derivation. Retaining a non-name
-requires a specific contextual reason and an intelligible explanation. Do not flatten
+popup without circular name repetition or invented derivation. For consequential
+choices, compare the best English word, phrase or transparent formation with retention;
+record translate/form/retain and the essential loss or misleading implication of serious
+alternatives. Clear words need no candidate ritual. A formation must preserve supported
+members and their relation. Knowing the meaning but lacking adequate English differs
+from unresolved source; retention cannot hide the latter. Reuse decisions when language,
+sense and context agree, never by spelling alone. Retaining a non-name requires a
+specific contextual reason and an intelligible explanation. Do not flatten
 a named form to generic God/Lord or substitute a culturally unrelated referent.
 A tradition label does not erase a name's evidenced cultural identity. A broader
 Divine Beloved referent can coexist with that identity; do not strip it merely

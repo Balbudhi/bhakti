@@ -230,6 +230,11 @@ def _bounded_call(payload: dict[str, Any], api_key: str, audio: Path | None,
         raise RuntimeError('bounded API run is blocked; review saved evidence before another dispatch')
     budget = float(os.environ.get('BHAKTI_API_RUN_BUDGET_USD', '0'))
     cap = payload.get('max_tokens')
+    claude = payload.get('model') == 'anthropic/claude-opus-5.5'
+    if claude and (audio is not None or any(
+            part.get('type') != 'text' for message in payload.get('messages', [])
+            for part in message.get('content', []) if isinstance(part, dict))):
+        raise RuntimeError('Claude qualification route is text-only')
     if payload.get('model') == 'google/gemini-4-argon' and (audio is not None or any(
             part.get('type') == 'input_audio' for message in payload.get('messages', [])
             for part in message.get('content', []) if isinstance(part, dict))):
@@ -237,10 +242,10 @@ def _bounded_call(payload: dict[str, Any], api_key: str, audio: Path | None,
     if (provider_name() != 'openrouter' or payload.get('model') not in {
             model_routes.FLASH_MODEL, model_routes.PRO_MODEL, 'google/gemini-3.8-flash',
             'google/gemini-4-hydrogen', 'google/gemini-4-neon', 'google/gemini-4-carbon',
-            'google/gemini-4-argon'}
+            'google/gemini-4-argon', 'anthropic/claude-opus-5.5'}
             or not math.isfinite(budget) or budget <= 0 or type(cap) is not int or not 0 < cap <= 65536
             or not math.isfinite(timeout) or timeout <= 0):
-        message='bounded API requires supported OpenRouter Gemini, positive budget/deadline and explicit max_tokens <=65536'
+        message='bounded API requires supported OpenRouter model, positive budget/deadline and explicit max_tokens <=65536'
         if unit_context: raise model_routes.RunFatal(message)
         raise RuntimeError(message)
     evidence = json.loads(json.dumps(payload))
@@ -257,6 +262,11 @@ def _bounded_call(payload: dict[str, Any], api_key: str, audio: Path | None,
     payload = {**payload, 'provider': {'only':['google-ai-studio'], 'order':['google-ai-studio'],
         'ignore':['google-ai-studio/flex','google-ai-studio/priority'], 'allow_fallbacks':False,
         'require_parameters':True, 'max_price':{key:pricing[key] for key in ('prompt','completion')}}}
+    if claude:
+        payload.pop('temperature', None)
+        payload['provider'] = {'only': ['anthropic'], 'order': ['anthropic'], 'allow_fallbacks': False,
+            'require_parameters': True, 'max_price': {key: pricing[key] for key in ('prompt', 'completion')}}
+        evidence.pop('temperature', None)
     evidence['provider'] = payload['provider']
     # Match the child worker's exact default-ASCII JSON body, including routing
     # fields. A deterministic size failure must precede reservation or artifacts
@@ -373,7 +383,8 @@ def _bounded_call(payload: dict[str, Any], api_key: str, audio: Path | None,
         if status in {408,429,500,502,503,504}:scoped_failure('http-transient','http-failed',f'HTTP {status}')
         if status!=200:raise model_routes.RunFatal(f'HTTP {status} requires run-level resolution')
         if not isinstance(result,dict):scoped_failure('invalid-model-output','invalid-model-output','HTTP200 body is not a JSON object')
-        if unit_context and result.get('model') and result['model']!=payload['model']:
+        if ((unit_context and result.get('model') and result['model'] != payload['model'])
+                or (claude and result.get('model') != payload['model'])):
             raise model_routes.RunFatal('resolved model differs from routed model')
         return result,(path,budget,request_id)
     except (model_routes.UnitTransportFailure,RecordedFailure,_InFlightBudgetDeferred):raise
@@ -631,6 +642,9 @@ def call(
     if "BHAKTI_API_RUN_MAX_CALLS" in os.environ and not os.environ.get("BHAKTI_API_RUN_LEDGER"):
         raise model_routes.RunFatal("BHAKTI_API_RUN_MAX_CALLS requires a bounded run ledger")
     provider = provider_name()
+    if model == 'anthropic/claude-opus-5.5' and (audio is not None or provider != 'openrouter'
+            or not os.environ.get('BHAKTI_API_RUN_LEDGER')):
+        raise RuntimeError('Claude qualification requires the bounded OpenRouter text-only route')
     if unit_context is not None:
         if provider != 'openrouter' or not os.environ.get('BHAKTI_API_RUN_LEDGER'):
             raise model_routes.RunFatal('unit model routing requires bounded OpenRouter ledger')
