@@ -13,6 +13,122 @@ The owner states they have the rights or permissions needed for songs they ask
 to add. Reuse that standing declaration. Do not start a routine permissions
 investigation or repeatedly ask them to restate it.
 
+## Repair an existing translation
+
+Text-only repairs reuse the accepted lyrics, word identities and performance order;
+they do not retranscribe audio. The supported command prepares a frozen private
+reader, checks every English line and popup, settles affected meanings, proposes a
+scoped repair, and requests a fresh review:
+
+```sh
+python3 scripts/bhakti_intake.py repair SLUG --run-dir .transcription/repairs/SLUG --prepare-only
+python3 scripts/bhakti_intake.py repair SLUG --run-dir .transcription/repairs/SLUG
+python3 scripts/bhakti_intake.py repair-export .transcription/repairs/SLUG
+```
+
+The default allowance is three subscription calls, one repair round, at most 600
+seconds per call. Set `--max-calls` and `--max-rounds` when preparing execution if
+the task needs more. First-dispatch limits persist; another invocation does not
+reset them. A changed source, contract, selected catalog or engine invalidates
+reuse. Unknown outcomes remain held. `--evidence-file` accepts an array of inspected
+source records for a specific consequential evidence question. Missing dictionary
+coverage alone is not a reason to hold a contextual translation.
+
+Repair calls use the supplied passage, word map, findings and evidence without
+shell or web tools. When a consequential question needs research, the coordinating
+agent obtains the relevant source passage and resumes with `--evidence-file`.
+This avoids repeated tool-driven context loading during routine review.
+
+`reviewed-candidate` means a model completed review, not that the translation is
+certified or published. Export remains private. Inspect the proposed wording against
+its source, imagery, cultural connotations and English craft. A completed contextual
+review can seed `repair` through `--findings-file findings.json`, avoiding duplicate
+discovery; the file binds `source_sha256`, `reviewer`, `reason`, complete line-ID
+`coverage`, and source-bound `findings`.
+
+For an incomplete repair packet or a concrete defect in an unadopted reviewed
+candidate, author a corrected **full repair response**: `patches`, contextual
+`sense_decisions`, and `dispositions` for every prior finding. Record the local
+authorship, then continue the same run for fresh review:
+
+```sh
+python3 scripts/bhakti_intake.py repair-revise RUN correction.json --reviewer coordinating-agent --reason 'Corrected the idiom and its English connotation against the whole refrain.'
+python3 scripts/bhakti_intake.py repair SLUG --run-dir RUN --evidence-file evidence.json
+python3 scripts/bhakti_intake.py repair-export RUN
+```
+
+Omit `--evidence-file` when no additional source records are needed; otherwise reuse
+the inspected evidence when continuing. Local revision makes no model call. It keeps
+the original response, review and usage, attributes the correction separately, and
+preserves the remaining call/round/deadline allowance. An identical pending correction
+is reusable. Unknown outcomes, stale inputs, prepared adoption, and revisions back to
+an already reviewed candidate remain held; a local edit cannot manufacture acceptance.
+
+If a corrected candidate reaches its persisted call ceiling just before fresh review,
+the coordinating agent may explicitly extend that ceiling after inspecting the known
+request history:
+
+```sh
+python3 scripts/bhakti_intake.py repair-continue RUN --additional-calls 1 --reason 'A concrete idiom correction needs fresh review.'
+```
+
+This records the extension without calling a model. It preserves elapsed time,
+rounds and previous usage; it cannot extend the deadline, clear an unknown outcome,
+or exceed twelve total calls. Resume `repair` afterwards. The extension itself is
+never editorial acceptance.
+
+After the fresh review, the coordinating agent assesses meaning and English craft
+and writes `RUN/adjudication.json` using the exact hashes from `repair-export`:
+
+```json
+{
+  "status": "accepted",
+  "candidate_sha256": "COPY_FROM_EXPORT",
+  "review_sha256": "COPY_FROM_EXPORT",
+  "reviewer": "coordinating-agent",
+  "reason": "Record the actual source, connotation, imagery and English-craft judgment."
+}
+```
+
+This is the agent's editorial judgment, not a request for user permission. Then
+prepare and adopt the checked local files:
+
+```sh
+python3 scripts/bhakti_intake.py repair-adopt RUN --prepare-only
+python3 scripts/bhakti_intake.py repair-adopt RUN
+```
+
+Preparation compiles canonical `song.txt` privately when present. Adoption updates
+only the checked reader and authoring text, preserving source, IAST, word identities,
+metadata, performance order, timings, media and protected English. It makes no model
+calls and does not commit, push or deploy. For interrupted adoption, run
+`python3 scripts/bhakti_intake.py repair-recover RUN`; it restores transaction-owned
+files from retained backups and refuses to overwrite another writer's changes.
+Complete the normal release checks before publication. These commands do not
+authorize a library-wide rewrite.
+
+The local catalog at `.transcription/translation-catalog` stores proposed and reviewed
+word, name, compound and idiom decisions with exact passage context. It uses the
+existing lexicon and naming conventions; lookup makes no model or network call:
+
+```sh
+python3 scripts/bhakti_intake.py catalog-lookup query.json
+python3 scripts/bhakti_intake.py catalog-propose proposal.json
+python3 scripts/bhakti_intake.py catalog-review PROPOSAL_ID --reviewer REVIEW_ID --reason 'Source and contextual choice checked.'
+python3 scripts/bhakti_intake.py catalog-check DECISION_ID --query query.json
+```
+
+A new occurrence receives analogous choices, not an automatically selected meaning.
+Changed source/context or witness bytes invalidate only affected decisions. Keep
+dictionary attestation, traditional explanation and contextual inference distinct;
+ordinary model acceptance never becomes owner approval. Preserve private evidence.
+
+For pipeline qualification, `scripts/compare_translation_models.py` separately tests
+defect discovery and final writing on frozen semantic packets. Its retained results
+need source-visible, model-blind adjudication; passing JSON schemas is not a quality
+score. Use the active scope and cumulative experiment ceilings in
+`TRANSLATION_ENGINE_PLAN.md`, retaining failed trials and their actual costs.
+
 ## Run a song or batch
 
 ```sh

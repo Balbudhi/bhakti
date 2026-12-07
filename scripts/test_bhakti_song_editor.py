@@ -86,6 +86,15 @@ class EditorTests(unittest.TestCase):
         self.assertEqual(self.run_editor()['status'], 'ready-for-release')
         self.assertEqual(len(self.calls), 2)
 
+    def test_selected_catalog_reaches_writer_and_invalidates_frozen_editor_inputs(self):
+        with patch.object(editor, 'ROOT', self.root), patch(
+                'bhakti_translation_catalog.reader_context', return_value={'meaning': 'REVIEWED_CONTEXT_A'}) as lookup:
+            first = editor._inputs(self.song, 'gpt-6-astra')
+            self.assertIn('REVIEWED_CONTEXT_A', editor._prompt('author', first, {}))
+            lookup.return_value = {'meaning': 'REVIEWED_CONTEXT_B'}
+            second = editor._inputs(self.song, 'gpt-6-astra')
+        self.assertNotEqual(first['input_sha256'], second['input_sha256'])
+
     def test_bad_link_is_corrected_before_any_reviewer_call(self):
         self.author_answers = [{'song_txt': self.complete.replace('{1:Mother!}', 'Mother!'), 'research': [], 'unresolved': []}]
         result = self.run_editor()

@@ -77,6 +77,20 @@ English phrase must open the meaning of the corresponding source word or unit.
 5. Compare with any published translation or captions you find. Yours must be at least as
    good on every line. Take a better reading; do not copy wording.
 
+Account for meaning, not just token coverage. A qualifier belongs to the expression it
+qualifies: the true Guru's Name does not become the **true** refuge unless the source
+says that too. A retained compound name must not have its own component translated a
+second time beside it. Conversely, preserve actual repetition and a legitimately
+repeated elided verb; do not repeat its intensifier without support. Different source
+words may share an English word when their distinctions remain clear. A duplicate-word
+ban or a forced synonym is not semantic review.
+
+Check English associations as well as lexical meaning, then read the complete stanza
+for cadence, clarity, warmth and force. A dictionary equivalent can suggest the wrong
+attitude or philosophical meaning in English. Check every popup and note even when the
+sentence is good. A popup or linkage defect alone does not justify rewriting good English.
+Keep commentary's explanation distinct from what the lyric itself says.
+
 ### Names and popups
 
 Keep genuine divine names (Hari, Rāma, Śyāma) in English, including Hindu names in
@@ -117,8 +131,24 @@ other languages in their own dictionaries. Follow `/Users/eeshan/Dev/RESEARCH-SO
 for local holdings, research tools and source acquisition. Read the actual cited
 entry or textual witness; generated definitions, lookup rankings and parser output
 are not source evidence. Dictionary senses are candidates chosen by grammar and
-the whole passage. A commentary supplies comparison or a witnessed traditional
-explanation; it cannot substitute for checking the sung language and syntax.
+the whole passage. Missing historical dictionary coverage is not missing meaning:
+make the best supported contextual judgment, and record genuine consequential
+uncertainty separately. Ordinary clear words need no lookup. A defensible broader
+meaning may be sufficient when a narrower identification cannot be established.
+Never claim to have consulted a source that was not read.
+
+Reuse the local meaning/name catalog as contextual evidence. Keep dictionary senses,
+traditional analyses, name identities and reviewed passage choices distinct. A choice
+from a different passage is an analogy requiring contextual selection; it is not a
+global replacement. Store useful new word, name, compound and idiom decisions with
+their language, actual source span, context, evidence and review status. A model's
+proposal is not an owner-approved translation.
+
+Keep mind, ego and Self distinct: “self” must not casually replace
+“ego” where it can suggest the spiritual Self. For Punjabi manmukh, explain the
+person’s orientation toward their own mind and its desires, in contrast with the
+Guru; do not import an account of Ātman from another tradition. A commentary supplies
+comparison or a witnessed traditional explanation; it cannot substitute for checking the sung language and syntax.
 Sanskrit derivation alone does not establish a Hindi, Punjabi or other-language sense.
 
 [`data/bhakti_lexicon.json`](../data/bhakti_lexicon.json) contains cited,

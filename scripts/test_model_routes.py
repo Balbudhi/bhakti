@@ -140,6 +140,14 @@ class ModelRouteTests(unittest.TestCase):
         self.assertEqual(len(self.calls), 1)
         self.assertEqual(self.state()['status'], 'accepted')
 
+    def test_opt_in_argon_and_opus_pricing_keeps_default_routes(self):
+        self.assertEqual(routes.FLASH_MODEL, 'google/gemini-3.7-flash')
+        self.assertEqual(routes.PRO_MODEL, 'google/gemini-3.1-pro-preview')
+        for model in ('google/gemini-4-argon', 'anthropic/claude-opus-5.5'):
+            for tokens in (0, 199999, 200000, 1048576):
+                self.assertEqual(routes.model_pricing(model, tokens),
+                                 {'prompt': 4., 'completion': 20., 'tier': 'standard'})
+
     def test_pro_pricing_tier_switch_and_unsupported_model_fail_closed(self):
         self.assertEqual(routes.model_pricing(routes.FLASH_MODEL,250000)['prompt'],.75)
         self.assertEqual(routes.model_pricing(routes.PRO_MODEL,199999),{'prompt':2.,'completion':12.,'tier':'standard'})

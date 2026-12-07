@@ -118,7 +118,7 @@ def _inputs(song_dir, model):
     paths = {'evidence/' + name: path for name, path in handoff_paths.items()}
     paths.update({'policy/' + name: ROOT / name for name in POLICIES})
     paths.update({'draft/song.txt': Path(selected['song_txt']), 'draft/align.json': Path(selected['align_json']), 'draft/receipt.json': Path(selected['receipt'])})
-    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py', 'bhakti_handoff_annotations.py'):
+    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'bhakti_translation_catalog.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py', 'bhakti_handoff_annotations.py'):
         paths['engine/' + name] = CODE_ROOT / 'scripts' / name
     media = [p for p in sorted(song_dir.glob('audio.*')) if p.suffix in {'.m4a', '.mp3', '.wav', '.webm', '.opus', '.ogg', '.flac', '.aac', '.aif', '.aiff'}]
     if not media:
@@ -139,8 +139,27 @@ def _inputs(song_dir, model):
     identity = {'version': VERSION, 'model': model, 'files': hashes}
     evidence = {name: _json(song_dir / '.transcription' / name) for name in PACKETS}
     effective_audit = project_audit(song_dir, evidence['pipeline/02-transcript-audit.json'])
+    from bhakti_translation_catalog import reader_context
+    from bhakti_translation_policy import editorial_contract
+    source = effective_audit['packet']
+    glosses = {row['id']: row for row in evidence['pipeline/04-glosses.json']['packet']['glosses']}
+    projected = {}
+    for row in source['verified_lines']:
+        line = dict(row)
+        if row['id'] in glosses:
+            line['words'] = glosses[row['id']]['word_glosses']
+        projected[row['id']] = line
+    projection = {'SONG_META': source.get('metadata', {}), 'SONG_LINES': projected,
+                  'SONG_SEQUENCE': source['performance_order']}
+    lexicon_path = ROOT / 'data/bhakti_lexicon.json'
+    conventions = _json(paths['policy/data/translation_conventions.json'])
+    catalog = reader_context(ROOT / '.transcription/translation-catalog', slug, projection,
+        rules={'contextual-translation': hashlib.sha256(editorial_contract().encode()).hexdigest()},
+        lexicon=_json(lexicon_path) if lexicon_path.exists() else None,
+        conventions=conventions or None)
+    identity['selected_catalog_sha256'] = _digest(catalog)
     return {'identity': identity, 'input_sha256': _digest(identity), 'paths': paths, 'evidence': evidence,
-            'effective_audit': effective_audit,
+            'effective_audit': effective_audit, 'catalog': catalog,
             'draft': paths['draft/song.txt'].read_text(), 'align': _json(paths['draft/align.json']),
             'media': media, 'custody': custody}
 
@@ -264,7 +283,7 @@ def _validate(candidate, inputs, expected, attempt_dir, timeout_seconds):
 
 
 def _prompt(role, inputs, payload):
-    from bhakti_translation_policy import resolve_naming_conventions
+    from bhakti_translation_policy import editorial_contract, resolve_naming_conventions
     slug = inputs['evidence']['intake-job.json']['slug']
     baselines = _json(inputs['paths']['policy/data/editorial_baselines.json'])
     protected = baselines['songs'].get(slug)
@@ -311,7 +330,8 @@ def _prompt(role, inputs, payload):
     )
     research = ('Use tools for focused read-only research only when a word is uncertain, rare, regional, or doctrinally loaded. '
                 'Resolve ordinary lexical or imagery ambiguity through that research and contextual editing. '
-                'If a needed local tool, file, or research source is unavailable, report unresolved stage editorial. '
+                'An unavailable dictionary or narrower historical identification alone is not an unresolved meaning. '
+                'Use the best supported contextual reading; retain a specific editorial finding only when the meaning remains genuinely unsettled. '
                 'An unsettled word sense or derivation also remains editorial when the supplied words and per-word evidence are intact. '
                 'Use unresolved stage gloss only for an identifiable defect in the upstream per-word evidence that requires '
                 'a new gloss-stage request, not as a substitute for your own lexical research; explain why editorial repair is insufficient. '
@@ -329,12 +349,13 @@ def _prompt(role, inputs, payload):
                  'The effective_line_languages map is a source-bound language-classification correction; use it '
                  'without changing the raw performed text or importing another language sense.')
     project_rules = inputs['paths']['policy/AGENTS.md'].read_text()
-    return task + '\n' + research + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
+    return task + '\n' + research + '\n' + editorial_contract() + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
         {'role': role, 'input_sha256': inputs['input_sha256'], 'evidence': inputs['evidence'],
          'effective_line_languages': {row['id']: row.get('sourceLanguage') or row.get('language')
                                      for row in source['verified_lines']},
          'protected_english': {'version': baselines['version'], 'songs': {slug: protected} if protected else {}},
          'translation_conventions': {'version': 1, 'occurrences': conventions['matches']},
+         'contextual_catalog': inputs.get('catalog', {}),
          'alignment': inputs['align'], **payload}, ensure_ascii=False)
 
 

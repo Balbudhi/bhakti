@@ -13,7 +13,97 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-POLICY_VERSION = 12
+POLICY_VERSION = 14
+
+
+def editorial_contract():
+    """Shared literary/semantic standard, independent of audio and transport.
+
+    Used by the subscription intake editor and the compact reader-repair caller.
+    This is a task instruction, not evidence that an output meets the standard.
+    """
+    return """CONTEXTUAL TRANSLATION AND ENGLISH CRAFT
+Read the whole passage in performed order. First establish the contextual word
+meanings and relations; then compose English; then read it aloud in your mind as
+connected poetry. Discovery can locate defects before research, but cannot settle
+new English while its decisive word senses remain unresolved. Preserve good work
+and owner-approved English exactly. Repair only a concrete defect or consequential
+loss, not every difference from your preferred style.
+Treat a supplied settled semantic packet as an evidence-bound decision: implement
+its jointly active meanings, or identify a specific source conflict. Do not silently
+drop a supplied layer while claiming that the popup has preserved everything.
+
+Account for every semantic contribution: agent, action, object, relation, qualifier,
+negation, person, number, tense, modality and emphasis. Do not pay one contribution
+twice (a true Guru does not make the refuge true too), collapse active distinctions,
+or translate a component again beside its retained name. Necessary English grammar,
+lexical paraphrases and a repeated elided predicate are legitimate; do not repeat
+the predicate's modifier unless the source warrants it. Preserve actual repetition
+and wordplay. Identical English words are not inherently wrong and different source
+words do not demand artificial synonyms. Check what each phrase contributes.
+
+Preserve concrete images, personification, ambiguity, boldness, tenderness, voice
+and jointly active meanings. A vehicle remains a vehicle; an interpretation of it
+as life belongs only in supported commentary, not its literal gloss. A traditional
+explanation may reveal a layer already present; it cannot supply new lyric content.
+Use grammar and usage of the actual language. Sanskrit formation, dictionary roots
+and English cognacy alone do not establish a vernacular sense. Keep a traditional
+analysis distinct from historical etymology, and both distinct from contextual use.
+Identify an idiom as a construction before translating its individual predicates.
+An idiomatic grammatical subject does not by itself license a new personification.
+Preserve the phrase's function and tone in this poem, including a devotional use
+that differs from the idiom's usual dismissive or conversational force.
+
+Test English connotations independently of dictionary equivalence and technical
+meaning: self, mind and ego are not interchangeable; self-willed can suggest the
+spiritual Self or admirable independence when the source criticizes following one's
+own desires. Respect the particular tradition without importing another's theology.
+Check affection versus fondness, governable versus biddable, and unintended senses
+of phrases such as hardly won or passing dear. Do not replace one blanket rule with
+another. Preserve the source's force and cultural associations in this occurrence.
+After choosing a remedy, check that its actual English has removed the misleading
+association; moving the distinction solely into a popup does not fix the sentence.
+
+Translate ordinary words and philosophical concepts into precise intelligible
+English, allowing a short phrase or transparent compound when needed. Retain genuine
+proper names; explain evidenced meaning, relevant relationship and identity in the
+popup without circular name repetition or invented derivation. Retaining a non-name
+requires a specific contextual reason and an intelligible explanation. Do not flatten
+a named form to generic God/Lord or substitute a culturally unrelated referent.
+A tradition label does not erase a name's evidenced cultural identity. A broader
+Divine Beloved referent can coexist with that identity; do not strip it merely
+because the poem is Sikh, Sant or Sufi. Keep the popup direct and concise: evidenced
+meaning; contextual role or relationship; identity. Preserve both meaning and
+identity, omit redundant parts, and avoid 'here', 'also known as' or editorial filler.
+When a word has jointly active conventional and traditional meanings, preserve
+that layered significance in the chosen English or a justified retained title with
+an intelligible popup. A conventional gloss alone must not erase the other layer.
+
+Inspect every current popup and note even when the English is sound. Its primary
+meaning and the English must agree; dictionary alternatives are not interchangeable
+definitions. Link each English phrase to the actual source contribution. Numeric
+coverage is not semantic correctness. Distinguish a popup-only or mapping-only repair
+from a reason to rewrite the sentence. A sentence must convey its principal meaning
+without requiring the reader to open a popup.
+
+Use the best contextual reading the evidence supports. Ordinary clear words need no
+lookup. Consult local reviewed choices, language-appropriate dictionaries and relevant
+commentary for consequential uncertainty, rare usage or cultural detail; research only
+the question that matters. Missing dictionary coverage is not missing meaning. A
+defensible broad reading can be better than an unsupported narrow one. Record genuine
+uncertainty and consequential alternatives privately, never invent a consulted source,
+and never label contextual inference dictionary-verified. Prior catalog choices in a
+new passage are candidates, not rules. Specific new evidence can reopen an old review.
+
+Finally assess meaning and English separately. Read adjacent lines for first-hearing
+clarity, idiom, cadence, clause weight, repetition, warmth and force. Remove calques,
+administrative prose, redundant English and decorative additions while preserving
+purposeful literal strangeness. Neither smoother English nor a high average score
+compensates for lost meaning. An unresolved concrete finding needs an evidenced
+disposition; a later clean response cannot simply erase it.
+"""
+
+
 NAME_MEANING_GUIDANCE = """When a name has an evidenced literal or traditional meaning, include that meaning
 in its clickable gloss as well as its contextual referent; identity alone is not
 a substitute for explaining a known meaning. The public popup gives a coherent,

@@ -246,7 +246,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛī",
-        "gloss": "vehicle; an image of the speaker's life",
+        "gloss": "vehicle",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -320,7 +320,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
-    "english": "{2:My }{3:vehicle }{0,1:is in your care; }{4,5:it is up to you; }{7:the work }{6,8:is your concern, }{9:Mother.}",
+    "english": "{2:My }{3:vehicle }{0,1:is in your care; }{4,5:I leave it to you; }{6,7,8:I leave the work to you, }{9:Mother.}",
     "words": [
       {
         "roman": "Tere",
@@ -342,7 +342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛī,",
-        "gloss": "vehicle; an image of the speaker's life",
+        "gloss": "vehicle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -354,7 +354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne,",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "The two-part refrain leaves the matter and responsibility for the work with the Mother. Its tone here is trusting surrender."
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "ref-tere-hawaale-chorus": {
     "source": "तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने",
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tere havāle merī gāṛī, tū jāne terā kām jāne",
-    "english": "{2:My }{3:vehicle }{0,1:is in your care; }{4,5:it is up to you; }{7:the work }{6,8:is your concern.}",
+    "english": "{2:My }{3:vehicle }{0,1:is in your care; }{4,5:I leave it to you; }{6,7,8:I leave the work to you.}",
     "words": [
       {
         "roman": "Tere",
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛī,",
-        "gloss": "vehicle; an image of the speaker's life",
+        "gloss": "vehicle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -480,7 +480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -498,13 +498,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "ref-maiya-tere-hawaale-maiya": {
     "source": "मैया, तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
@@ -578,7 +578,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā, tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
-    "english": "{0:Mother, }{3:my }{4:vehicle }{1,2:is in your care; }{5,6:it is up to you; }{8:the work }{7,9:is your concern, }{10:Mother.}",
+    "english": "{0:Mother, }{3:my }{4:vehicle }{1,2:is in your care; }{5,6:I leave it to you; }{7,8,9:I leave the work to you, }{10:Mother.}",
     "words": [
       {
         "roman": "Maiyā,",
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛī,",
-        "gloss": "vehicle; an image of the speaker's life",
+        "gloss": "vehicle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -618,7 +618,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -636,7 +636,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne,",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,7 +648,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "ref-o-maiya-tere-hawaale-maiya": {
     "source": "ओ मैया, तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने, मैया",
@@ -728,7 +728,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O maiyā, tere havāle merī gāṛī, tū jāne terā kām jāne, maiyā",
-    "english": "{0:O }{1:Mother, }{4:my }{5:vehicle }{2,3:is in your care; }{6,7:it is up to you; }{9:the work }{8,10:is your concern, }{11:Mother.}",
+    "english": "{0:O }{1:Mother, }{4:my }{5:vehicle }{2,3:is in your care; }{6,7:I leave it to you; }{8,9,10:I leave the work to you, }{11:Mother.}",
     "words": [
       {
         "roman": "O",
@@ -762,7 +762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛī,",
-        "gloss": "vehicle; an image of the speaker's life",
+        "gloss": "vehicle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -774,7 +774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -792,7 +792,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne,",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -804,7 +804,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "ref-o-maiya-tere-hawaale": {
     "source": "ओ मैया, तेरे हवाले मेरी गाड़ी, तू जाने तेरा काम जाने",
@@ -878,7 +878,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O maiyā, tere havāle merī gāṛī, tū jāne terā kām jāne",
-    "english": "{0:O }{1:Mother, }{4:my }{5:vehicle }{2,3:is in your care; }{6,7:it is up to you; }{9:the work }{8,10:is your concern.}",
+    "english": "{0:O }{1:Mother, }{4:my }{5:vehicle }{2,3:is in your care; }{6,7:I leave it to you; }{8,9,10:I leave the work to you.}",
     "words": [
       {
         "roman": "O",
@@ -912,7 +912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛī,",
-        "gloss": "vehicle; an image of the speaker's life",
+        "gloss": "vehicle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -924,7 +924,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -942,13 +942,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "ref-tu-jaane-tera-kaam-jaane": {
     "source": "तू जाने तेरा काम जाने",
@@ -986,7 +986,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū jāne terā kām jāne",
-    "english": "{0,1:It is up to you; }{3:the work }{2,4:is your concern.}",
+    "english": "{0,1:I leave it to you; }{2,3,4:I leave the work to you.}",
     "words": [
       {
         "roman": "Tū",
@@ -996,7 +996,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1014,13 +1014,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "ref-ho-tu-jaane-tera-kaam-jaane": {
     "source": "हो तू जाने तेरा काम जाने",
@@ -1064,7 +1064,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho tū jāne terā kām jāne",
-    "english": "{0:Oh, }{1,2:it is up to you; }{4:the work }{3,5:is your concern.}",
+    "english": "{0:Oh, }{1,2:I leave it to you; }{3,4,5:I leave the work to you.}",
     "words": [
       {
         "roman": "Ho",
@@ -1080,7 +1080,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1098,13 +1098,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "v1-jab-se-teri-sharan": {
     "source": "जब से तेरी शरण में आया",
@@ -1148,7 +1148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jab se terī śaraṇ mẽ āyā",
-    "english": "{0,1:Ever since }{5:I came }{4:into }{2:your }{3:shelter,}",
+    "english": "{0,1:Ever since }{5:I took }{3:refuge }{4:in }{2:you,}",
     "words": [
       {
         "roman": "Jab",
@@ -1238,7 +1238,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mā̃ jab se terī śaraṇ mẽ āyā",
-    "english": "{0:Mother, }{1,2:ever since }{6:I came }{5:into }{3:your }{4:shelter,}",
+    "english": "{0:Mother, }{1,2:ever since }{6:I took }{4:refuge }{5:in }{3:you,}",
     "words": [
       {
         "roman": "Mā̃",
@@ -1334,7 +1334,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O jab se terī śaraṇ mẽ āyā",
-    "english": "{0:Oh, }{1,2:ever since }{6:I came }{5:into }{3:your }{4:shelter,}",
+    "english": "{0:Oh, }{1,2:ever since }{6:I took }{4:refuge }{5:in }{3:you,}",
     "words": [
       {
         "roman": "O",
@@ -1508,7 +1508,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī miṭ gaī cintā sārī, tū jāne terā kām jāne",
-    "english": "{4:All }{0:my }{3:worry }{1,2:has vanished; }{5,6:it is up to you; }{8:the work }{7,9:is your concern.}",
+    "english": "{4:All }{0:my }{3:worry }{1,2:has vanished; }{5,6:I leave it to you; }{7,8,9:I leave the work to you.}",
     "words": [
       {
         "roman": "Merī",
@@ -1548,7 +1548,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1566,13 +1566,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "v2-manzil-tak-pahunchaaogi": {
     "source": "मंज़िल तक पहुँचाओगी तुम",
@@ -1928,7 +1928,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham mauj se kareṅge savārī, tū jāne terā kām jāne",
-    "english": "{0:We }{3,4:will ride }{2:with }{1:carefree joy; }{5,6:it is up to you; }{8:the work }{7,9:is your concern.}",
+    "english": "{0:We }{3,4:will ride }{2:with }{1:carefree joy; }{5,6:I leave it to you; }{7,8,9:I leave the work to you.}",
     "words": [
       {
         "roman": "Ham",
@@ -1968,7 +1968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1986,13 +1986,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "v3-saump-diya-sab-bhaar": {
     "source": "सौंप दिया सब भार तुम्हीं पर",
@@ -2414,7 +2414,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rakh lenā lāj hamārī, tū jāne terā kām jāne",
-    "english": "{0,1:Please preserve }{3:our }{2:honor; }{4,5:it is up to you; }{7:the work }{6,8:is your concern.}",
+    "english": "{0,1:Please preserve }{3:our }{2:honor; }{4,5:I leave it to you; }{6,7,8:I leave the work to you.}",
     "words": [
       {
         "roman": "Rakh",
@@ -2448,7 +2448,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with tū, leaves the matter up to you",
+        "gloss": "with tū: the matter is left to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2466,13 +2466,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "know; with terā kām, leaves responsibility for the work to you",
+        "gloss": "with terā kām: the work is left to you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": ""
+    "grammarNote": "The two-clause idiom leaves responsibility for the matter and the work with the addressee."
   },
   "close-jaikara-sheranwali-da": {
     "source": "जयकारा शेरांवाली दा",

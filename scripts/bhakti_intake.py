@@ -544,9 +544,57 @@ def adopt(root, run_dir, slug):
                 'next_command':f'python3 scripts/song.py build {slug}'}
 
 
+def repair_context(slug):
+    """Recompute current local evidence so stale frozen repairs cannot be exported."""
+    from bhakti_translation_catalog import reader_context
+    from bhakti_translation_policy import editorial_contract
+    from prepare_library_review import load_javascript
+    contract = editorial_contract()
+    reader = load_javascript((ROOT / 'songs' / slug / 'data.js').read_bytes())
+    rules = {'contextual-translation': hashlib.sha256(contract.encode()).hexdigest()}
+    catalog = reader_context(ROOT / '.transcription/translation-catalog', slug, reader,
+        rules=rules, lexicon=read(ROOT / 'data/bhakti_lexicon.json') or None,
+        conventions=read(ROOT / 'data/translation_conventions.json') or None)
+    return contract, catalog
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command', required=True)
+    p = commands.add_parser('repair', help='Private contextual review of an existing reader')
+    p.add_argument('slug')
+    p.add_argument('--run-dir', type=Path, required=True)
+    p.add_argument('--prepare-only', action='store_true')
+    p.add_argument('--model', default='gpt-6-astra')
+    p.add_argument('--max-calls', type=int, default=3)
+    p.add_argument('--max-rounds', type=int, default=1)
+    p.add_argument('--timeout-seconds', type=float, default=600)
+    p.add_argument('--evidence-file', type=Path)
+    p.add_argument('--findings-file', type=Path, help='Completed source-bound contextual review; skips duplicate discovery')
+    p = commands.add_parser('repair-export', help='Export a reviewed private patch; does not publish')
+    p.add_argument('run', type=Path)
+    p = commands.add_parser('repair-adopt', help='Adopt an adjudicated repair into local reader/authoring; does not publish')
+    p.add_argument('run', type=Path)
+    p.add_argument('--prepare-only', action='store_true', help='Compile proposed files privately without adopting them')
+    p = commands.add_parser('repair-recover', help='Restore transaction-owned files after interrupted local adoption')
+    p.add_argument('run', type=Path)
+    p = commands.add_parser('repair-revise', help='Record a local authored correction and require fresh review')
+    p.add_argument('run', type=Path)
+    p.add_argument('response', type=Path, help='Corrected full repair response JSON')
+    p.add_argument('--reviewer', required=True)
+    p.add_argument('--reason', required=True)
+    p = commands.add_parser('repair-continue', help='Authorize bounded review calls after an observed ceiling hold')
+    p.add_argument('run', type=Path)
+    p.add_argument('--additional-calls', type=int, required=True)
+    p.add_argument('--reason', required=True)
+    for command in ('catalog-lookup', 'catalog-propose', 'catalog-review', 'catalog-check'):
+        p = commands.add_parser(command)
+        p.add_argument('input', help='Query/proposal JSON path, or stored proposal/decision ID')
+        if command == 'catalog-review':
+            p.add_argument('--reviewer', required=True)
+            p.add_argument('--reason', required=True)
+        if command == 'catalog-check':
+            p.add_argument('--query', type=Path, required=True)
     for command in ('prepare', 'run'):
         p = commands.add_parser(command)
         p.add_argument('source', nargs='?', help='Exact song URL or local audio')
@@ -596,7 +644,99 @@ def main(argv=None):
                            action='store_true', help='Allow one correction of saved review or compiler findings within the same deadline')
     args = parser.parse_args(argv)
     try:
-        if args.command in ('prepare', 'run'):
+        if args.command == 'repair-continue':
+            import bhakti_translation_repair_continuation as continuation
+            frozen = read(args.run / 'input.json')
+            slug = frozen.get('slug') if isinstance(frozen, dict) else None
+            if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+                raise ValueError('Invalid song slug')
+            contract, catalog = repair_context(slug)
+            result = continuation.continue_review(ROOT, args.run, contract=contract, catalog=catalog,
+                additional_calls=args.additional_calls, reason=args.reason)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0
+        elif args.command == 'repair-revise':
+            import bhakti_translation_repair_revision as revision
+            frozen = read(args.run / 'input.json')
+            slug = frozen.get('slug') if isinstance(frozen, dict) else None
+            if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+                raise ValueError('Invalid song slug')
+            contract, catalog = repair_context(slug)
+            result = revision.revise(ROOT, args.run, json.loads(args.response.read_text()),
+                contract=contract, catalog=catalog, reviewer=args.reviewer, reason=args.reason)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return int(result['status'] != 'candidate')
+        elif args.command in ('repair-adopt', 'repair-recover'):
+            import bhakti_translation_repair_adoption as adoption
+            if args.command == 'repair-recover':
+                # Recovery uses the journal's exact owned bytes. Requiring a
+                # semantic context from a partial reader would obstruct repair.
+                result = adoption.recover_application(ROOT, args.run)
+            else:
+                frozen = read(args.run / 'input.json')
+                if not isinstance(frozen, dict):
+                    raise ValueError('Invalid frozen repair input')
+                slug = frozen.get('slug')
+                if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+                    raise ValueError('Invalid song slug')
+                state = read(args.run / 'application/state.json')
+                if not isinstance(state, dict):
+                    raise ValueError('Invalid application state')
+                if state.get('status') in ('applying', 'recovery-needed'):
+                    if args.prepare_only:
+                        raise ValueError('Interrupted adoption requires repair-recover before private preparation')
+                    adoption.recover_application(ROOT, args.run)
+                contract, catalog = repair_context(slug)
+                if state.get('status') == 'applied':
+                    # The original reader is intentionally stale after adoption;
+                    # the application's idempotent branch verifies adopted hashes.
+                    result = adoption.apply_application(ROOT, args.run, contract=contract, catalog=catalog)
+                else:
+                    result = adoption.prepare_application(ROOT, args.run, contract=contract, catalog=catalog)
+                    if not args.prepare_only:
+                        result = adoption.apply_application(ROOT, args.run, contract=contract, catalog=catalog)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return int(result['status'] not in ('prepared', 'applied', 'rolled-back'))
+        elif args.command in ('repair', 'repair-export'):
+            import bhakti_translation_repair as repair
+            slug = args.slug if args.command == 'repair' else read(args.run / 'input.json').get('slug')
+            if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+                raise ValueError('Invalid song slug')
+            contract, catalog = repair_context(slug)
+            if args.command == 'repair-export':
+                result = repair.export_candidate(ROOT, args.run, contract=contract, catalog=catalog)
+            else:
+                findings = (json.loads(args.findings_file.read_text()) if args.findings_file else
+                            read(args.run_dir / 'input.json').get('reviewed_findings'))
+                repair.prepare(ROOT, slug, args.run_dir, contract=contract, catalog=catalog,
+                               model=args.model, reviewed_findings=findings)
+                if args.prepare_only:
+                    result = {'status': 'prepared', 'run': str(args.run_dir), 'slug': slug}
+                else:
+                    evidence = json.loads(args.evidence_file.read_text()) if args.evidence_file else []
+                    if not isinstance(evidence, list):
+                        raise ValueError('Evidence file must contain an array of inspected source records')
+                    result = repair.run(ROOT, args.run_dir, contract=contract, catalog=catalog,
+                        model=args.model, max_calls=args.max_calls, max_rounds=args.max_rounds,
+                        timeout_seconds=args.timeout_seconds, evidence=evidence)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return int(args.command == 'repair' and result['status'] not in ('prepared', 'reviewed-candidate'))
+        elif args.command.startswith('catalog-'):
+            import bhakti_translation_catalog as catalog
+            folder = ROOT / '.transcription/translation-catalog'
+            if args.command == 'catalog-lookup':
+                result = catalog.lookup(folder, json.loads(Path(args.input).read_text()),
+                    lexicon=read(ROOT / 'data/bhakti_lexicon.json') or None,
+                    conventions=read(ROOT / 'data/translation_conventions.json') or None)
+            elif args.command == 'catalog-propose':
+                result = catalog.propose(folder, json.loads(Path(args.input).read_text()))
+            elif args.command == 'catalog-review':
+                result = catalog.review(folder, args.input, reviewer=args.reviewer, reason=args.reason)
+            else:
+                result = catalog.check(folder, args.input, query=json.loads(args.query.read_text()))
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return int(args.command == 'catalog-check' and not result['current'])
+        elif args.command in ('prepare', 'run'):
             if args.batch:
                 if args.source or args.slug:
                     raise ValueError('use one source with --slug, or --batch')
