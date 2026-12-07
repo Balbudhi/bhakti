@@ -103,6 +103,25 @@ class EditorTests(unittest.TestCase):
         self.assertEqual(len(self.calls[1]['compiled']['sequence']), 3)
         self.assertEqual(len(self.calls[1]['compiled']['lines']['a']['words']), 2)
 
+    def test_private_subject_screen_reaches_reviewer_without_public_reader(self):
+        result = self.run_editor()
+        self.assertEqual(result['status'], 'ready-for-release', result)
+        self.assertFalse((self.root / 'songs/test-song').exists())
+        report = self.calls[1]['subject_candidates']
+        self.assertEqual(report['songsScanned'], 1)
+        self.assertEqual(report['performedLinesScanned'], 2)
+        self.assertEqual(report['resultCount'], 0)
+        self.assertIn('neither matches nor no matches certify', report['notice'])
+        self.assertEqual(report, editor._json(Path(result['validation_json']))['subject_candidates'])
+
+    def test_private_subject_leads_are_reported_without_automatic_tagging(self):
+        self.complete = self.complete.replace('mātā | Mother', 'mātā | flute')
+        result = self.run_editor()
+        self.assertEqual(result['status'], 'ready-for-release', result)
+        report = self.calls[1]['subject_candidates']
+        self.assertTrue(any(row['candidateTag'] == 'Kṛṣṇa' for row in report['results']))
+        self.assertNotIn('Kṛṣṇa', self.calls[1]['compiled']['meta']['subjectTags'])
+
     def test_supported_broad_gloss_precision_limit_reaches_independent_review(self):
         note = {'stage': 'gloss', 'line_id': 'a', 'problem': 'Exact physical weapon type unestablished; broader missile weapon sense supported.'}
         research = [{'issue': 'weapon identity', 'claim': 'broad weapon class supported',

@@ -43,6 +43,8 @@ class ReviewCandidateTests(unittest.TestCase):
         self.assertEqual(len(self.f.calls), 1)
         self.assertEqual(self.f.calls[0]['research'], self.packet['research'])
         self.assertEqual(self.f.calls[0]['author_unresolved'], self.packet['unresolved'])
+        self.assertEqual(self.f.calls[0]['subject_candidates']['songsScanned'], 1)
+        self.assertEqual(self.f.calls[0]['subject_candidates']['performedLinesScanned'], 2)
 
     def test_interrupted_phase_blocks_new_policy_phase_and_ordinary_authoring(self):
         phase = self.f.work / 'review-phases/interrupted/phase.json'

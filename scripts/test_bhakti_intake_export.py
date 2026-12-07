@@ -70,7 +70,15 @@ class ExportTests(unittest.TestCase):
 
     def test_agent_completed_draft_builds_with_original_measured_starts(self):
         import bhakti_intake as intake
+        # Actual Tere Hawale onsets crossed opposite rounding boundaries when
+        # +20ms export compensation was subtracted by the real song.py build.
+        self.timing['duration_seconds'] = 60
+        for row, start, end in zip(self.timing['sequence'], [17.025, 23.275, 42.075], [23.275, 42.075, 60]):
+            row.update(start=start, end=end)
+        self.write_packets()
         export.export_song(self.source, self.out)
+        exported = json.loads((self.out / 'align.json').read_text())
+        self.assertEqual(exported['intake_measured_starts'], [17.025, 23.275, 42.075])
         text = (self.out / 'song.txt').read_text()
         text = text.replace('\nen:\n', '\nen: {0:Victory, }{1:Mother}\n', 1)
         text = text.replace('\nen:\n', '\nen: {0:Homage, }{1:homage.}\n', 1)
@@ -82,7 +90,7 @@ class ExportTests(unittest.TestCase):
             audio.setnchannels(1)
             audio.setsampwidth(2)
             audio.setframerate(8000)
-            audio.writeframes(b'\0\0' * 8000 * 30)
+            audio.writeframes(b'\0\0' * 8000 * 60)
         jobs = intake._jobs(self.root, [{'slug': 'test-song', 'source': str(prepared / 'audio.wav')}])
         options = intake.make_options(run)
         intake.write(run / 'intake.json', {'version': 1, 'jobs': jobs, 'options': intake._settings(options)})
@@ -100,8 +108,30 @@ class ExportTests(unittest.TestCase):
             song.build('test-song')
         data = (reader / 'data.js').read_text()
         timings = json.loads(data.split('window.SONG_TIMINGS = ')[1].split(';')[0])
-        self.assertEqual([row['start'] for row in timings], [1.2, 12, 20])
+        self.assertEqual([row['start'] for row in timings], [17.02, 23.27, 42.08])
         self.assertTrue((reader / 'index.html').is_file())
+
+    def test_cached_export_with_rounding_drift_is_replaced_by_private_candidate(self):
+        self.timing['sequence'][0]['start'] = .015
+        self.write_packets()
+        first = export.export_song(self.source, self.out)
+        align_path = self.out / 'align.json'
+        align = json.loads(align_path.read_text())
+        align['starts'][0] = round(.015 + .02, 5)  # Old exporter encoding.
+        align_path.write_text(json.dumps(align))
+        receipt_path = Path(first['review_json'])
+        receipt = json.loads(receipt_path.read_text())
+        receipt['generated_hashes']['align.json'] = export._hash(align_path)
+        receipt_path.write_text(json.dumps(receipt))
+        old_align = align_path.read_bytes()
+        old_draft = (self.out / 'song.txt').read_bytes()
+        result = export.export_song(self.source, self.out)
+        self.assertNotIn('cached', result)
+        corrected = json.loads(Path(result['candidate_align_json']).read_text())
+        self.assertEqual(max(0, round(corrected['starts'][0] - .02, 2)), .01)
+        self.assertEqual(corrected['intake_measured_starts'][0], .015)
+        self.assertEqual(align_path.read_bytes(), old_align)
+        self.assertEqual((self.out / 'song.txt').read_bytes(), old_draft)
 
     def test_existing_manual_text_and_alignment_are_never_overwritten(self):
         self.out.mkdir(parents=True)

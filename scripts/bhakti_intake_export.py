@@ -181,7 +181,9 @@ def _draft(source: dict, job: dict, audit: dict, timing: dict, gloss: dict, revi
     text.extend(['', 'order: ' + ' '.join(refs), ''])
     # song.py build subtracts 20 ms from local alignment positions. These packet
     # starts already denote first syllables; compensate exactly once at export.
-    align = {'order': refs, 'starts': [round(start + .02, 5) for start in starts],
+    # Quantize before compensation: otherwise floating-point addition/subtraction
+    # can flip a half-centisecond onset across build's final rounding boundary.
+    align = {'order': refs, 'starts': [round(round(start, 2) + .02, 2) for start in starts],
              'intake_measured_starts': starts, 'intake_note': 'Includes +0.02 seconds to compensate song.py build; public starts rounded to 0.01 second.'}
     return '\n'.join(text), align
 
@@ -219,10 +221,15 @@ def export_song(song_dir: Path, output_dir: Path) -> dict[str, Any]:
                         and receipt.get('source_directory') == review['source_directory']
                         and receipt.get('input_hashes') == review['input_hashes']
                         and receipt.get('generated_hashes') == {name: _hash(output_dir / name) for name in ('song.txt', 'align.json')}):
+                    cached = _read(output_dir / 'align.json')
+                    measured = _read(packets / '03-timing.json')['sequence']
+                    if ([max(0, round(start - .02, 2)) for start in cached['starts']]
+                            != [round(row['start'], 2) for row in measured]):
+                        continue  # Old compensation may drift at a rounding boundary.
                     return {'status': 'manual-translation-required', 'issues': [], 'cached': True,
                             'song_txt': str(output_dir / 'song.txt'), 'align_json': str(output_dir / 'align.json'),
                             'review_json': str(previous), 'manual_metadata_fields': receipt.get('manual_metadata_fields', [])}
-            except (OSError, ValueError):
+            except (OSError, ValueError, KeyError, TypeError):
                 continue  # A broken or edited old receipt cannot authorize reuse.
         text, align = _draft(_read(private / 'source.json'), _read(private / 'intake-job.json'),
                              _read(packets / '02-transcript-audit.json'), _read(packets / '03-timing.json'),

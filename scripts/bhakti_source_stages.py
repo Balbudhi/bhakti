@@ -139,6 +139,9 @@ def _prior_high_identity(pipeline, song_dir, audio, stage, inputs, options):
 
 
 def _checked_projection(artifact, fingerprint, *, prior_fingerprint=None):
+    if '_source_escalation' in artifact:
+        from bhakti_source_escalation import verify_projection
+        return verify_projection(artifact, fingerprint)
     declaration = artifact.get('_source_route')
     if not isinstance(declaration,dict):
         return None
@@ -260,6 +263,48 @@ def transcript(pipeline,song_dir,source,audio,options):
                 lambda local:pipeline._transcript_once(song_dir,source,audio,local))
 
 
+def audit_setup(pipeline, song_dir, raw, options):
+    """Freeze relevant local parallels before a new audit, not before each retry.
+
+    Existing routed audits keep their original request when no context snapshot
+    exists. New snapshots bind only the cited excerpts, not the changing library.
+    """
+    witness = pipeline.source_witness.acquire(song_dir, song_dir.name)
+    untrusted = not isinstance(raw.get('_source_route'), dict)
+    request = pipeline.audited_source_request_contract(raw, witness, untrusted_draft=untrusted)
+    packet_dir = song_dir / '.transcription/pipeline'
+    snapshot_path = packet_dir / 'local-source-context.json'
+    snapshot = pipeline.read_packet(snapshot_path)
+    if snapshot is None:
+        existing_audit = (packet_dir / '02-transcript-audit.json').exists()
+        for path in (packet_dir / 'source-stages').glob('*/route-state.json'):
+            if str((pipeline.read_packet(path) or {}).get('unit_id', '')).startswith('source:audit'):
+                existing_audit = True
+                break
+        if not existing_audit:
+            from bhakti_source_context import source_context
+            job = pipeline.read_packet(song_dir / '.transcription/intake-job.json') or {}
+            rows = source_context(Path(pipeline.ROOT), raw['packet'].get('lines', []),
+                                  singer=job.get('singer'), exclude_slug=song_dir.name)
+            payload = {'version': 1, 'comparisons': rows}
+            snapshot = {**payload, 'sha256': digest(payload)}
+            routes.atomic_json(snapshot_path, snapshot)
+    if snapshot is not None:
+        payload = {key: value for key, value in snapshot.items() if key != 'sha256'}
+        if (snapshot.get('version') != 1 or not isinstance(snapshot.get('comparisons'), list)
+                or digest(payload) != snapshot.get('sha256')):
+            raise ValueError('local source context snapshot changed')
+        request['prompt'] += ('\n\nCONTEXTUAL SOURCE REVIEW:\n'
+            'Use the sound, surrounding sentence, grammar and relevant recurring phrases together. '
+            'A masked phoneme is not by itself a substantive uncertainty if converging evidence '
+            'establishes the wording. Reconsider the whole phrase rather than choosing only among '
+            'the first draft\'s guesses. Keep materially competing readings or conflicting evidence '
+            'uncertain. These existing recordings are comparison evidence, not replacement lyrics; '
+            'recording credits do not identify every spoken announcer. Preserve actual variants.\n'
+            + json.dumps(payload, ensure_ascii=False))
+    return witness, untrusted, request
+
+
 def audit(pipeline,song_dir,raw,audio,options):
     if raw.get('packet',{}).get('segmented'):
         result=pipeline.audit_long_transcript(song_dir,raw,audio,options)
@@ -267,11 +312,10 @@ def audit(pipeline,song_dir,raw,audio,options):
         return result
     if source_errors(raw,audited=False):
         raise ValueError('independent audit needs a structurally valid first draft')
-    witness=pipeline.source_witness.acquire(song_dir,song_dir.name)
+    witness, untrusted, request = audit_setup(pipeline, song_dir, raw, options)
     local=copy.copy(options);local.source_witness_snapshot=copy.deepcopy(witness)
-    local.source_draft_untrusted=not isinstance(raw.get('_source_route'),dict)
-    local.source_stage_request=pipeline.audited_source_request_contract(raw,witness,
-        untrusted_draft=local.source_draft_untrusted)
+    local.source_draft_untrusted=untrusted
+    local.source_stage_request=request
     local.source_stage_request=pipeline.focused_request(local.source_stage_request,options,'source')
     return _run(pipeline,song_dir,audio,'audit',{'draft':raw['packet'],'witness':witness,
                 'untrusted_draft':local.source_draft_untrusted},local,

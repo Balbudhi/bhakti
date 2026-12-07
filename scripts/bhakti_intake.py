@@ -167,6 +167,18 @@ def _gloss_options(options, audited):
     return local
 
 
+def _load_review_focus(song_dir, options):
+    options.review_focus = {}
+    for name, value in read(song_dir / '.transcription/review-focus.json').items():
+        if name not in {'source', 'timing', 'gloss'} or not isinstance(value, dict):
+            raise ValueError('invalid saved review focus')
+        text = value.get('text')
+        if not isinstance(text, str) or hashlib.sha256(text.encode()).hexdigest() != value.get('sha256'):
+            raise ValueError('saved review focus identity changed')
+        options.review_focus[name] = text
+        pipeline.review_focus_text(options, name)
+
+
 def _stage(root, run_dir, job, options):
     slug = job['slug']
     song_dir = _song_dir(run_dir, slug)
@@ -177,16 +189,7 @@ def _stage(root, run_dir, job, options):
         write(state_path, state)
         return state
     try:
-        focus = read(song_dir/'.transcription/review-focus.json')
-        options.review_focus = {}
-        for name, value in focus.items():
-            if name not in {'source','timing','gloss'} or not isinstance(value,dict):
-                raise ValueError('invalid saved review focus')
-            text = value.get('text')
-            if not isinstance(text,str) or hashlib.sha256(text.encode()).hexdigest() != value.get('sha256'):
-                raise ValueError('saved review focus identity changed')
-            options.review_focus[name] = text
-            pipeline.review_focus_text(options,name)
+        _load_review_focus(song_dir, options)
         mark('running')
         # All runs share this acquisition lock. Models remain parallel after
         # each exact recording is acquired; a 429 cannot trigger a retry storm.
@@ -356,6 +359,44 @@ def refresh(root, run_dir, slug, stage, focus=None):
     return status(options.run_dir)
 
 
+def escalate_source(root, run_dir, slug, *, start, end, line_ids,
+                    model='google/gemini-4-carbon', context_file=None):
+    """Resolve a named source span under the original run's shared allowance.
+
+    The source helper owns evidence selection and canonical audit adoption.
+    This operation never starts timing, gloss or editorial work; resume consumes
+    the accepted audit normally, retaining all already completed peer work.
+    """
+    from bhakti_source_escalation import escalate_source_span
+    from bhakti_song_workflow import _lock
+    root, run_dir = Path(root).resolve(), Path(run_dir).resolve()
+    with _lock(run_dir / '.workflow.lock'):
+        _, jobs, options = _load(root, run_dir)
+        if slug not in {job['slug'] for job in jobs}:
+            raise ValueError('song is not in this run: ' + slug)
+        if (run_dir / 'staging' / slug / 'state.json').exists():
+            raise ValueError('staged songs require their existing revision workflow')
+        with bounded_intake_run(root, jobs, options):
+            if read(run_dir / 'refresh-pending.json'):
+                raise ValueError('an interrupted refresh is pending; use resume first')
+            song_dir = _song_dir(run_dir, slug)
+            _verify_media(song_dir)
+            _load_review_focus(song_dir, options)
+            raw = read(song_dir / '.transcription/pipeline/01-transcript.json')
+            audio = pipeline.preferred_listener_audio(song_dir)
+            extra = {'context_file': Path(context_file).resolve()} if context_file is not None else {}
+            escalate_source_span(song_dir, raw, audio, options,
+                start=start, end=end, line_ids=line_ids, model=model, **extra)
+            state_path = run_dir / 'statuses' / f'{slug}.json'
+            prior = read(state_path)
+            if not (prior.get('stage') == 'export'
+                    and prior.get('packet_sha256') == _packet_identity(song_dir)):
+                write(state_path, {
+                    'slug': slug, 'status': 'source-reviewed', 'stage': 'audit',
+                    'song_dir': str(song_dir), 'next': 'resume'})
+    return status(run_dir)
+
+
 def status(run_dir):
     run_dir = Path(run_dir).resolve()
     manifest, run = (read(run_dir/name) for name in ('intake.json','run.json'))
@@ -466,11 +507,18 @@ def main(argv=None):
             p.add_argument('--codex-workers', type=int, default=4, choices=range(1,6))
             p.add_argument('--codex-timeout-seconds', type=float, default=1800)
             p.add_argument('--max-revision-rounds', type=int, default=3)
-    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate'):
+    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate','escalate-source'):
         p = commands.add_parser(command)
         p.add_argument('run', type=Path)
         if command == 'refresh':
             p.add_argument('slug'); p.add_argument('--stage', choices=('source','timing','gloss'), required=True)
+        if command == 'escalate-source':
+            p.add_argument('slug')
+            p.add_argument('--start', type=float, required=True)
+            p.add_argument('--end', type=float, required=True)
+            p.add_argument('--line-id', action='append', required=True, dest='line_ids')
+            p.add_argument('--model', default='google/gemini-4-carbon')
+            p.add_argument('--context-file', type=Path, help='Cited source comparisons and contextual reading for this passage')
         if command == 'export': p.add_argument('slug', nargs='?')
         if command in ('adopt', 'stage'): p.add_argument('slug')
         if command == 'review-candidate':
@@ -525,6 +573,9 @@ def main(argv=None):
             else:
                 result = resume(ROOT, args.run)
         elif args.command == 'refresh': result = refresh(ROOT, args.run, args.slug, args.stage)
+        elif args.command == 'escalate-source':
+            result = escalate_source(ROOT, args.run, args.slug, start=args.start, end=args.end,
+                line_ids=args.line_ids, model=args.model, context_file=args.context_file)
         elif args.command == 'adopt': result = adopt(ROOT, args.run, args.slug)
         else: result = export(ROOT, args.run, args.slug)
         print(json.dumps(result, ensure_ascii=False, indent=2))
