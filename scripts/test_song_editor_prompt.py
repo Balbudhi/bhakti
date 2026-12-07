@@ -79,6 +79,13 @@ class PromptTests(unittest.TestCase):
                 self.assertIn('An unsettled word sense or derivation also remains editorial', prompt)
                 self.assertIn('not as a substitute for your own lexical research', prompt)
 
+    def test_private_subject_check_and_supplied_credits_have_explicit_owners(self):
+        author = self.prompt()
+        self.assertIn('The compiler runs subject-candidate screening after building this private draft', author)
+        self.assertIn('do not run the canonical --slug command for this unpublished song', author)
+        self.assertIn('Preserve supplied intake-job credits unless concrete contrary evidence identifies a conflict', author)
+        self.assertIn('Use the supplied subject_candidates report', self.prompt('reviewer'))
+
 
 if __name__ == '__main__':
     unittest.main()

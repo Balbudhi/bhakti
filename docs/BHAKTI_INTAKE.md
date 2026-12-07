@@ -67,6 +67,21 @@ do not investigate its paused interpreter or scan unrelated projects. Clear word
 do not need repeated searches. Reviews include neighboring lines, all word
 meanings, names, English links and performed occurrences.
 
+Source review uses sound, sentence structure, neighboring lines and relevant
+recurring phrases together. For a familiar announcement, check existing local
+recordings before requesting another listen. Compare the whole phrase rather
+than repeatedly choosing among guesses from an earlier transcription. Recording
+credits do not necessarily identify the speaker of an announcement. A partially
+masked syllable can be resolved by converging context; materially different
+supported readings remain a specific open question. Preserve performance variants
+instead of replacing them with a familiar formula.
+New short-recording audits automatically retrieve a small set of matching local
+passages before their first verification request. The lookup uses source text and
+IAST, ranks specific overlap ahead of generic devotional phrases, and retains
+at most five recordings and 1,000 source words. It freezes cited excerpts once;
+unrelated library edits do not restart a completed audit. Historical audits keep
+their original evidence; supply focused context when reopening a concrete issue.
+
 The default audio API ceiling is **$5 for the whole run**, with four song workers (maximum
 five), a finite request limit and a four-hour deadline. Downloads are serialized
 to avoid amplifying platform rate limits; audio/model stages run concurrently.
@@ -88,6 +103,30 @@ are not retried by this repair step.
 Credentials stay in the configured `OPENROUTER_API_KEY_FILE`. Callers never copy
 keys, construct provider requests or manage individual model calls. Honor access
 and rate-limit outcomes returned by the tool; do not multiply retries.
+
+When the completed source audit names a word it still cannot distinguish, use
+the affected line ID and seconds in the prepared recording for a scoped listen:
+
+```sh
+python3 scripts/bhakti_intake.py escalate-source RUN SLUG --start 75 --end 98 --line-id spoken-line
+python3 scripts/bhakti_intake.py resume RUN
+```
+
+Pass `--context-file /absolute/path/comparisons.json` when supplying a focused
+contextual reading and cited passages. Both requests receive this evidence, and
+the tool binds its exact bytes to the result. Keep it limited to the disputed
+passage and relevant comparisons; it is evidence to weigh, not replacement lyrics.
+
+This uses `google/gemini-4-carbon` for the excerpt and the run's original model
+for a complete audit informed by that evidence. It retains the same spending
+ceiling, request limit and deadline. Only the selected source/romanized lines
+may change; other text and every performed occurrence must survive. Failed or
+uncertain observations remain private evidence. The command does not itself
+run timing, word meanings or translation; `resume` consumes an accepted audit
+through the normal stages. A successful identical listen is reused.
+The excerpt inherits the documented source-audit settings: medium reasoning and
+a 32,768-token response ceiling. A short clip does not justify a tiny response
+allowance: the first high-reasoning 8,192-token trial exhausted it before JSON.
 
 Codex defaults to `gpt-6-astra`, high reasoning and four workers. Its separate
 limits are 30 minutes per song and at most three author/review rounds, persisted
@@ -188,6 +227,31 @@ Compare stage/model cost, calls, concrete corrections, remaining findings and
 human spot checks. Keep unsuccessful trials and unknown request outcomes in the
 comparison. Change one prompt or routing decision at a time. A cheaper model is
 useful only if it preserves the relevant source meaning and protected wording.
+
+Use the following cases from the private qualification and intake trials as regression controls.
+Keep the source evidence, before/after candidate and exact changed fields with
+each trial; an example's previous acceptance does not certify a new output.
+
+| Case | Required behavior | Failure to catch |
+| --- | --- | --- |
+| Sudarśana popup | Explain the evidenced name meaning and discus identity; preserve the existing English and every unrelated gloss | A correct name with an opaque popup, or a one-word repair that rewrites the song |
+| Bhuśuṇḍī | Retain the supported broad weapon sense when its construction is uncertain | Invented physical detail to make the description sound definite |
+| Ghanānta moon comparison | Retain the autumn/end-of-rains sense supported by the inspected Apte entry and the whole moon comparison | Fluent English based on an unrelated dictionary alternative |
+| Native-script word divisions | Compile through the real song parser without detached vowel signs; preserve source text, IAST and English | A valid JSON response whose word boundaries break the reader |
+| Repeated sung lines | Preserve every performed occurrence and measured onset through export and build | Lost repetitions or rounding that shifts an onset |
+| Masked spoken devotional word | Retain uncertainty and request a bounded listen of the affected passage | Guessing the word or deleting the devotional speech to pass |
+| Completed work | Resume or re-review identical evidence without new audio calls or renewed allowances | Repeated expenditure hidden by a fresh run |
+
+Before qualifying tag repair, add an adjudicated performed-text example that
+distinguishes a relative mentioned only in an epithet from an independently
+invoked participant. The examples above do not yet establish tag-repair quality.
+
+For a repair trial, report the named defect fixed, remaining findings, unintended
+changed fields, and unchanged control passages alongside cost, latency and token
+usage. Separate deterministic checks from source-based editorial judgments.
+Keep the initial and repaired outputs so prompt changes can be compared on the
+same cases. A small model's routing decision is a hypothesis to test, not a
+quality verdict; escalation should name the unresolved word, image or relation.
 
 Future existing-reader procedures should select `translation`, `tags`, or
 `popups` explicitly, bind the current reader and evidence, and produce a scoped

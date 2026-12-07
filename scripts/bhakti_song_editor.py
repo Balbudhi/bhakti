@@ -116,7 +116,7 @@ def _inputs(song_dir, model):
     paths = {'evidence/' + name: song_dir / '.transcription' / name for name in PACKETS}
     paths.update({'policy/' + name: ROOT / name for name in POLICIES})
     paths.update({'draft/song.txt': Path(selected['song_txt']), 'draft/align.json': Path(selected['align_json']), 'draft/receipt.json': Path(selected['receipt'])})
-    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py'):
+    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py'):
         paths['engine/' + name] = CODE_ROOT / 'scripts' / name
     media = [p for p in sorted(song_dir.glob('audio.*')) if p.suffix in {'.m4a', '.mp3', '.wav', '.webm', '.opus', '.ogg', '.flac', '.aac', '.aif', '.aiff'}]
     if not media:
@@ -202,6 +202,12 @@ def _validate_worker(expected_path, slug, output_path):
                 result['issues'].append('build changed first-syllable starts')
                 result['needs_refresh'] = {'stage': 'timing', 'reason': result['issues'][-1]}
             result['compiled']['timings'] = built['SONG_TIMINGS']
+            import search_song_subjects
+            candidates = search_song_subjects.screen_reader(slug, built, context=1)
+            result['subject_candidates'] = {'mode': 'candidates', 'query': None, 'songsScanned': 1,
+                'performedLinesScanned': len(search_song_subjects.performed_lines(built)),
+                'resultCount': len(candidates), 'results': candidates,
+                'notice': 'Review leads only; neither matches nor no matches certify subject classification.'}
             if not result['issues']:
                 result['status'] = 'valid'
     except (Exception, SystemExit) as error:
@@ -264,6 +270,10 @@ def _prompt(role, inputs, payload):
         'Correct word meanings where grammar and the whole passage warrant it. Preserve exact source/IAST/language, '
         'performed order and timing. Resolve blank native pieces using the exact source; do not invent or drop letters. '
         'Keep protected English exactly. Complete reviewed title, roles, and subjects; omit unknown roles. '
+        'Preserve supplied intake-job credits unless concrete contrary evidence identifies a conflict; '
+        'a missing embedded artist tag does not invalidate a supplied singer credit. '
+        'Review subjects from the performed text. The compiler runs subject-candidate screening after building this private draft; '
+        'do not run the canonical --slug command for this unpublished song. '
         'Preserve existing English that already conveys the source well. On revision, correct the concrete findings '
         'and their affected context; do not rewrite sound lines merely to vary the wording. '
         'Prior research is a saved author claim to verify and reuse where supported, not an authoritative conclusion. '
@@ -276,6 +286,9 @@ def _prompt(role, inputs, payload):
         'names/relationships, concrete imagery, grammar, repetitions, omissions, and intelligible English. '
         'Preserve the literal image and supported figurative layers without inventing allegory. '
         'Check every unique line and every displayed occurrence. Structural validation is not semantic proof. '
+        'Use the supplied subject_candidates report from this exact private compiled reader, then review each lead in context. '
+        'An empty report does not certify tags; do not repeat the canonical --slug check for an unpublished song. '
+        'Check that supplied intake-job credits were retained unless a concrete conflict is documented. '
         'Do not change files. Return concrete findings or ready only after complete coverage. Copy exact input/candidate hashes. '
         'Use meaning, mapping, or english findings for incorrect contextual glosses or English that the author can repair. '
         'Use source, timing, or gloss findings only for an upstream evidence defect requiring that stage to be refreshed; '
@@ -496,6 +509,7 @@ def _edit_locked(song_dir, author_dir, model, max_rounds, timeout_seconds):
             reviewer_prompt = _prompt('reviewer', inputs,
                 {'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
                  'compiled': validation['compiled'], 'research': packet['research'],
+                 'subject_candidates': validation['subject_candidates'],
                  'author_unresolved': packet['unresolved']})
             state['attempts'][-1]['status'] = 'reviewer-started'
             _write(state_path, state)
@@ -795,6 +809,7 @@ def _review_candidate_locked(song_dir, author_dir, candidate_path, reason, model
             return finish()
         prompt = _prompt('reviewer', inputs, {'song_txt': candidate.read_text(), 'candidate_sha256': candidate_hash,
             'compiled': validation['compiled'], 'research': packet['research'], 'author_unresolved': packet['unresolved'],
+            'subject_candidates': validation['subject_candidates'],
             'prior_findings': prior_findings,
             'proposal_context': {'mode': 'untrusted prior author proposal under current evidence and policy',
                                  'original_input_sha256': origin['input_sha256'], 'reason': phase['reason']}})

@@ -119,6 +119,35 @@ class IntakeTest(unittest.TestCase):
         self.assertEqual(state['songs'][0]['status'], 'held')
         self.assertIn('source uncertain', state['songs'][0]['error'])
 
+    def test_source_escalation_retains_run_limits_and_prepared_peer_state(self):
+        self.start()
+        before_run = intake.read(self.run / 'run.json')
+        before_state = intake.read(self.run / 'statuses/test-song.json')
+        def evidence_only(song_dir, raw, audio, options, **span):
+            self.assertEqual(options.model, 'google/gemini-4-neon')
+            self.assertEqual(options.budget_usd, 5)
+            self.assertEqual(options.unit_deadline_at, before_run['deadline_at'])
+            self.assertEqual(span, {'start': 75, 'end': 98, 'line_ids': ['speech'],
+                                    'model': 'google/gemini-4-carbon'})
+            self.assertEqual(audio, song_dir / 'audio.m4a')
+            self.assertEqual(raw, intake.read(song_dir / '.transcription/pipeline/01-transcript.json'))
+        with patch('bhakti_source_escalation.escalate_source_span', side_effect=evidence_only) as operation:
+            intake.escalate_source(self.root, self.run, 'test-song', start=75, end=98, line_ids=['speech'])
+        operation.assert_called_once()
+        self.assertEqual(intake.read(self.run / 'run.json'), before_run)
+        self.assertEqual(intake.read(self.run / 'statuses/test-song.json'), before_state)
+        self.assertEqual(self.calls, ['source', 'audit', 'timing', 'gloss'])
+
+    def test_source_escalation_blocks_unknown_ledger_before_dispatch(self):
+        self.start()
+        ledger = intake.read(self.run / 'api-ledger.json')
+        ledger['blocked'] = True
+        intake.write(self.run / 'api-ledger.json', ledger)
+        with patch('bhakti_source_escalation.escalate_source_span') as operation:
+            with self.assertRaisesRegex(ValueError, 'blocked'):
+                intake.escalate_source(self.root, self.run, 'test-song', start=75, end=98, line_ids=['speech'])
+        operation.assert_not_called()
+
     def test_external_ledger_status_and_resume_without_environment(self):
         external = self.root/'.transcription/shared/ledger.json'
         with patch.dict(os.environ, {'BHAKTI_API_RUN_LEDGER':str(external)}):
