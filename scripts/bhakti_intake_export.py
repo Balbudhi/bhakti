@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 
 import source_word_map
+from bhakti_handoff_annotations import handoff_input_paths, project_audit
 
 LANGUAGES = {"Hindi": "hi", "Marathi": "mr", "Punjabi": "pa", "Braj": "bra", "Kannada": "kn",
              "Sanskrit": "sa", "Telugu": "te", "Tamil": "ta", "Odia": "or", "Gujarati": "gu",
@@ -88,6 +89,14 @@ def _draft(source: dict, job: dict, audit: dict, timing: dict, gloss: dict, revi
         row = glosses[key]
         if row.get('uncertainty'):
             raise ValueError(f"{key}: gloss uncertainty: {row['uncertainty']}")
+        if line.get('kind') == 'instrumental':
+            if (line.get('source_text', '').strip() or line.get('roman', '').strip()
+                    or row.get('word_glosses') != []):
+                raise ValueError(f'{key}: instrumental row contains performed words')
+            review['source_maps'][key] = []
+            review['semantic_frames'][key] = row.get('semantic_frame', {})
+            text.extend(['', f'[{key} instrumental lang=und]', 'en:', 'src:', 'rom:', 'note:'])
+            continue
         words = row.get('word_glosses')
         if not isinstance(words, list) or not words or any(not isinstance(word, dict) for word in words):
             raise ValueError(f'{key}: missing word glosses')
@@ -211,9 +220,9 @@ def export_song(song_dir: Path, output_dir: Path) -> dict[str, Any]:
     review: dict[str, Any] = {'source_directory': str(song_dir.resolve()), 'source_maps': {}, 'semantic_frames': {}, 'issues': []}
     result: dict[str, Any] = {'status': 'held', 'issues': review['issues']}
     try:
-        inputs = [private / 'source.json', private / 'intake-job.json', packets / '02-transcript-audit.json',
-                  packets / '03-timing.json', packets / '04-glosses.json']
-        review['input_hashes'] = {str(path.relative_to(private)): _hash(path) for path in inputs}
+        inputs = handoff_input_paths(song_dir)
+        review['input_hashes'] = {name: _hash(path) for name, path in inputs.items()}
+        audited = project_audit(song_dir, _read(packets / '02-transcript-audit.json'))
         for previous in output_dir.glob('intake-handoff-*.json'):
             try:
                 receipt = _read(previous)
@@ -232,7 +241,7 @@ def export_song(song_dir: Path, output_dir: Path) -> dict[str, Any]:
             except (OSError, ValueError, KeyError, TypeError):
                 continue  # A broken or edited old receipt cannot authorize reuse.
         text, align = _draft(_read(private / 'source.json'), _read(private / 'intake-job.json'),
-                             _read(packets / '02-transcript-audit.json'), _read(packets / '03-timing.json'),
+                             audited, _read(packets / '03-timing.json'),
                              _read(packets / '04-glosses.json'), review)
         result['manual_metadata_fields'] = review['manual_metadata_fields']
         song_path, align_path = output_dir / 'song.txt', output_dir / 'align.json'

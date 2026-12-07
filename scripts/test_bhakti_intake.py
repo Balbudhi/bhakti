@@ -79,6 +79,35 @@ class IntakeTest(unittest.TestCase):
         self.assertEqual(status['budget_usd'], 5)
         self.assertEqual(status['calls'], 0)
 
+    def test_language_review_is_scoped_and_does_not_replay_paid_stages(self):
+        self.start()
+        song_dir = self.run / 'songs/test-song'
+        audit_path = song_dir / '.transcription/pipeline/02-transcript-audit.json'
+        intake.write(audit_path, {'packet': {'verified_lines': [
+            {'id': 'inv', 'source_text': 'ਜੈਕਾਰਾ ਸ਼ੇਰਾਂਵਾਲੀ ਦਾ',
+             'roman': 'jaikārā śerāṃvālī dā', 'language': 'pa-hi', 'kind': 'invocation'}]}})
+        state_path = self.run / 'statuses/test-song.json'
+        state = intake.read(state_path)
+        state['packet_sha256'] = intake._packet_identity(song_dir)
+        intake.write(state_path, state)
+        before = audit_path.read_bytes()
+        calls = list(self.calls)
+        with self.assertRaisesRegex(ValueError, 'not in this run'):
+            intake.review_language(self.root, self.run, 'other', line_id='inv',
+                                   language='pa', reason='Punjabi construction')
+        intake.review_language(self.root, self.run, 'test-song', line_id='inv',
+                               language='pa', reason='Punjabi construction ending in dā')
+        from bhakti_handoff_annotations import project_audit
+        projected = project_audit(song_dir, intake.read(audit_path))
+        self.assertEqual(projected['packet']['verified_lines'][0]['language'], 'pa')
+        self.assertEqual(audit_path.read_bytes(), before)
+        self.assertEqual(self.calls, calls)
+        staged = self.run / 'staging/test-song/state.json'
+        intake.write(staged, {'status': 'staged'})
+        with self.assertRaisesRegex(ValueError, 'staged'):
+            intake.review_language(self.root, self.run, 'test-song', line_id='inv',
+                                   language='hi', reason='Must not alter staged input')
+
     def test_preflight_conflicts_before_effects(self):
         published = self.root/'songs/test-song/data.js'
         published.parent.mkdir(parents=True); published.write_text('keep')

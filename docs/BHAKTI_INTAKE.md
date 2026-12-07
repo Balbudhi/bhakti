@@ -168,6 +168,21 @@ python3 scripts/bhakti_intake.py refresh RUN song-name --stage gloss
 python3 scripts/bhakti_intake.py export RUN song-name
 ```
 
+If export reports an unresolved language classification, settle it from the
+performed wording and grammar, then record the decision without rerunning audio:
+
+```sh
+python3 scripts/bhakti_intake.py review-language RUN song-name --line-id invocation --language pa --reason 'Punjabi construction ending in dā'
+python3 scripts/bhakti_intake.py export RUN song-name
+python3 scripts/bhakti_intake.py finish RUN
+```
+
+This annotation is bound to the exact audited source. It changes only the
+handoff language classification; original audio, transcription, timings and gloss
+evidence remain intact. A changed audit requires a fresh contextual decision.
+Truly instrumental entries retain their sequence and timing positions internally,
+with no invented words or empty lyric row on the page.
+
 Resume reuses completed work. Refresh retains old evidence and replaces only the
 requested evidence and its dependencies. Neither command renews the spending
 allowance or deadline. Unknown request outcomes retain their reservation;

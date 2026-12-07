@@ -97,11 +97,13 @@ def _schema_errors(value, schema, name='response'):
 
 
 def _inputs(song_dir, model):
+    from bhakti_handoff_annotations import handoff_input_paths, project_audit
     slug = song_dir.name
     if not slug or any(c not in 'abcdefghijklmnopqrstuvwxyz0123456789-' for c in slug):
         raise ValueError('invalid song slug')
     draft = ROOT / '.transcription/songs' / slug
-    input_hashes = {name: _hash(song_dir / '.transcription' / name) for name in PACKETS}
+    handoff_paths = handoff_input_paths(song_dir)
+    input_hashes = {name: _hash(path) for name, path in handoff_paths.items()}
     selected = None
     receipts = sorted(draft.glob('intake-handoff-*.json'), key=lambda path: int(path.stem.rsplit('-', 1)[1]), reverse=True)
     for path in receipts:
@@ -113,10 +115,10 @@ def _inputs(song_dir, model):
             break
     if not selected:
         raise ValueError('No exported authoring pair matches current evidence; export the prepared song first.')
-    paths = {'evidence/' + name: song_dir / '.transcription' / name for name in PACKETS}
+    paths = {'evidence/' + name: path for name, path in handoff_paths.items()}
     paths.update({'policy/' + name: ROOT / name for name in POLICIES})
     paths.update({'draft/song.txt': Path(selected['song_txt']), 'draft/align.json': Path(selected['align_json']), 'draft/receipt.json': Path(selected['receipt'])})
-    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py'):
+    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py', 'bhakti_handoff_annotations.py'):
         paths['engine/' + name] = CODE_ROOT / 'scripts' / name
     media = [p for p in sorted(song_dir.glob('audio.*')) if p.suffix in {'.m4a', '.mp3', '.wav', '.webm', '.opus', '.ogg', '.flac', '.aac', '.aif', '.aiff'}]
     if not media:
@@ -136,13 +138,15 @@ def _inputs(song_dir, model):
     hashes = {name: _hash(path) for name, path in paths.items()}
     identity = {'version': VERSION, 'model': model, 'files': hashes}
     evidence = {name: _json(song_dir / '.transcription' / name) for name in PACKETS}
+    effective_audit = project_audit(song_dir, evidence['pipeline/02-transcript-audit.json'])
     return {'identity': identity, 'input_sha256': _digest(identity), 'paths': paths, 'evidence': evidence,
+            'effective_audit': effective_audit,
             'draft': paths['draft/song.txt'].read_text(), 'align': _json(paths['draft/align.json']),
             'media': media, 'custody': custody}
 
 
 def _expected(inputs):
-    packet = inputs['evidence']['pipeline/02-transcript-audit.json']['packet']
+    packet = inputs.get('effective_audit', inputs['evidence']['pipeline/02-transcript-audit.json'])['packet']
     timing = inputs['evidence']['pipeline/03-timing.json']
     if packet.get('uncertainties') or timing.get('validation_errors') or timing.get('uncertain_occurrence_ids'):
         raise ValueError('source or timing packet contains unresolved evidence')
@@ -183,6 +187,12 @@ def _validate_worker(expected_path, slug, output_path):
             result['issues'].append('source line population changed')
         for key, original in expected_lines.items():
             actual = lines.get(key, {})
+            if original.get('kind') == 'instrumental' and not original['source_text'] and not original['roman']:
+                if any(actual.get(field) for field in ('source', 'roman', 'english', 'words', 'sourceWords')):
+                    result['issues'].append(f'{key}: empty instrumental acquired invented lyric content')
+                if actual.get('sourceLanguage') != 'und':
+                    result['issues'].append(f'{key}: empty instrumental must retain und language')
+                continue
             language = original.get('sourceLanguage') or original.get('language') or expected['languages'][0]
             for field, value in [('source', original['source_text']), ('roman', original['roman']), ('sourceLanguage', LANGUAGES.get(language, language))]:
                 if actual.get(field) != value:
@@ -258,7 +268,7 @@ def _prompt(role, inputs, payload):
     slug = inputs['evidence']['intake-job.json']['slug']
     baselines = _json(inputs['paths']['policy/data/editorial_baselines.json'])
     protected = baselines['songs'].get(slug)
-    source = inputs['evidence']['pipeline/02-transcript-audit.json']['packet']
+    source = inputs.get('effective_audit', inputs['evidence']['pipeline/02-transcript-audit.json'])['packet']
     conventions = resolve_naming_conventions(slug, source['verified_lines'],
         source.get('metadata', {}).get('languages', []), full_source=source['verified_lines'])
     if conventions['conflicts']:
@@ -314,9 +324,15 @@ def _prompt(role, inputs, payload):
                 'Cite research privately with the supported sense and contextual reason. Reviewers must inspect cited references for decisive claims. '
                 'Ordinary clear words require no lookup. '
                 'Fresh source evidence requiring a changed lyric/order must be returned as unresolved, never silently adopted.')
+    research += (' Empty instrumental entries retain their IDs, section, order and timings but have no lyric words, '
+                 'source, romanization, or English; keep them empty and never translate an instrumentation description. '
+                 'The effective_line_languages map is a source-bound language-classification correction; use it '
+                 'without changing the raw performed text or importing another language sense.')
     project_rules = inputs['paths']['policy/AGENTS.md'].read_text()
     return task + '\n' + research + '\nPROJECT CONTRACT\n' + contract + '\nAPPLICABLE PROJECT RULES\n' + project_rules + '\nCONTEXT_JSON\n' + json.dumps(
         {'role': role, 'input_sha256': inputs['input_sha256'], 'evidence': inputs['evidence'],
+         'effective_line_languages': {row['id']: row.get('sourceLanguage') or row.get('language')
+                                     for row in source['verified_lines']},
          'protected_english': {'version': baselines['version'], 'songs': {slug: protected} if protected else {}},
          'translation_conventions': {'version': 1, 'occurrences': conventions['matches']},
          'alignment': inputs['align'], **payload}, ensure_ascii=False)

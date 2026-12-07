@@ -51,11 +51,23 @@ for (const { slug } of songs) {
     const sequence = app.window.SONG_SEQUENCE;
     const timings = app.window.SONG_TIMINGS;
     const rows = [...app.window.document.querySelectorAll("article.line")];
-    assert.equal(rows.length, sequence.length, `${slug}: every occurrence exists immediately`);
+    const visibleIndices = [];
+    sequence.forEach((entry, index) => {
+      const line = app.window.SONG_LINES[entry.ref];
+      assert.ok(line, `${slug}: definition exists for occurrence ${index}`);
+      const hidden = entry.section === "instrumental"
+        && [line.source, line.roman, line.english].every(text => !String(text || "").trim())
+        && !line.words?.length && !line.sourceWords?.length;
+      if (hidden) assert.equal(app.window.document.getElementById(`ln-${index}-${entry.ref}`), null,
+        `${slug}: empty instrumental has no lyric article or seek control`);
+      else visibleIndices.push(index);
+    });
+    assert.equal(rows.length, visibleIndices.length, `${slug}: every vocal occurrence exists immediately`);
     assert.equal(timings.length, sequence.length, `${slug}: complete timing map`);
     if (app.window.document.querySelectorAll(".lyric-chunk").length > 1) chunkedSongs++;
     const seen = new Set();
-    rows.forEach((row, i) => {
+    rows.forEach((row, rowIndex) => {
+      const i = visibleIndices[rowIndex];
       const label = `${slug} occurrence ${i} (${sequence[i].ref})`;
       assert.equal(row.id, `ln-${i}-${sequence[i].ref}`, `${label}: occurrence identity`);
       const buttons = row.querySelectorAll(".line-seek");
@@ -85,7 +97,7 @@ for (const { slug } of songs) {
       occurrences++;
     });
     const before = app.playCalls();
-    rows[0].dispatchEvent(new app.window.MouseEvent("click", { bubbles: true }));
+    rows[0]?.dispatchEvent(new app.window.MouseEvent("click", { bubbles: true }));
     assert.equal(app.playCalls(), before, `${slug}: ordinary lyric clicks do not seek`);
   } finally { app.dom.window.close(); }
 }

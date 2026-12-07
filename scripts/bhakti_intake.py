@@ -430,6 +430,29 @@ def resolve_timing(root, run_dir, slug, *, start, end, timing_ids):
     return status(run_dir)
 
 
+def review_language(root, run_dir, slug, *, line_id, language, reason):
+    """Record a contextual language decision without changing raw model evidence."""
+    from bhakti_handoff_annotations import REVIEW, review_language as annotate
+    from bhakti_song_workflow import _lock
+    root, run_dir = Path(root).resolve(), Path(run_dir).resolve()
+    with _lock(run_dir / '.workflow.lock'):
+        _, jobs, options = _load(root, run_dir)
+        if slug not in {job['slug'] for job in jobs}:
+            raise ValueError('song is not in this run: ' + slug)
+        if (run_dir / 'staging' / slug / 'state.json').exists():
+            raise ValueError('staged songs require their existing revision workflow')
+        with (run_dir / '.execution.lock').open('a') as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            if read(run_dir / 'refresh-pending.json'):
+                raise ValueError('an interrupted refresh is pending; use resume first')
+            song_dir = _require_prepared(run_dir, slug)
+            _verify_media(song_dir)
+            annotate(song_dir, line_id, language, reason)
+            return {'slug': slug, 'status': 'language-reviewed',
+                    'review_json': str(song_dir / '.transcription' / REVIEW),
+                    'next_command': f'python3 scripts/bhakti_intake.py export {run_dir} {slug}'}
+
+
 def status(run_dir):
     run_dir = Path(run_dir).resolve()
     manifest, run = (read(run_dir/name) for name in ('intake.json','run.json'))
@@ -540,11 +563,16 @@ def main(argv=None):
             p.add_argument('--codex-workers', type=int, default=4, choices=range(1,6))
             p.add_argument('--codex-timeout-seconds', type=float, default=1800)
             p.add_argument('--max-revision-rounds', type=int, default=3)
-    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate','escalate-source','resolve-timing'):
+    for command in ('status','metrics','resume','refresh','export','adopt','stage','finish','review-candidate','escalate-source','resolve-timing','review-language'):
         p = commands.add_parser(command)
         p.add_argument('run', type=Path)
         if command == 'refresh':
             p.add_argument('slug'); p.add_argument('--stage', choices=('source','timing','gloss'), required=True)
+        if command == 'review-language':
+            p.add_argument('slug')
+            p.add_argument('--line-id', required=True)
+            p.add_argument('--language', required=True)
+            p.add_argument('--reason', required=True)
         if command == 'resolve-timing':
             p.add_argument('slug')
             p.add_argument('--start', type=float, required=True)
@@ -617,6 +645,9 @@ def main(argv=None):
         elif args.command == 'resolve-timing':
             result = resolve_timing(ROOT, args.run, args.slug, start=args.start, end=args.end,
                 timing_ids=args.timing_ids)
+        elif args.command == 'review-language':
+            result = review_language(ROOT, args.run, args.slug, line_id=args.line_id,
+                language=args.language, reason=args.reason)
         elif args.command == 'adopt': result = adopt(ROOT, args.run, args.slug)
         else: result = export(ROOT, args.run, args.slug)
         print(json.dumps(result, ensure_ascii=False, indent=2))

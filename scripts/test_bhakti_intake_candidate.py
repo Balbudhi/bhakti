@@ -99,7 +99,7 @@ class CandidateTests(unittest.TestCase):
         policy.write_bytes(before)
         self.assertEqual(self.stage()['status'], 'staged')
 
-    def test_completed_receipt_does_not_ignore_changed_policy_or_manual_edit(self):
+    def test_completed_receipt_retains_transfer_integrity_after_policy_maintenance(self):
         result = self.stage()
         journal = Path(result['receipt_json'])
         original = journal.read_text()
@@ -110,8 +110,55 @@ class CandidateTests(unittest.TestCase):
             self.stage()
         journal.write_text(original)
         (self.root / 'AGENTS.md').write_text('new policy')
+        self.assertTrue(self.stage()['cached'])
+        self.assertEqual(journal.read_text(), original)
+        (self.fixture.draft / 'song.txt').write_text('OWNER CHANGE')
         with self.assertRaisesRegex(ValueError, 'changed|identity'):
             self.stage()
+
+    def test_published_peer_survives_engine_maintenance_in_two_song_resume(self):
+        # Freeze both jobs before staging; later manifest mutations remain errors.
+        manifest = intake.read(self.run / 'intake.json')
+        manifest['jobs'] += intake._jobs(self.root, [{'slug': 'unfinished-song', 'source': str(self.fixture.audio)}])
+        intake.write(self.run / 'intake.json', manifest)
+        result = self.stage()
+        journal = Path(result['receipt_json'])
+        state = intake.read(journal)
+        engine = self.root / 'engine-fixture.py'
+        engine.write_text('original engine')
+        state['input_files']['engine/engine-fixture.py'] = {'path': str(engine), 'sha256': staging._hash(engine)}
+        intake.write(journal, state)
+        before = journal.read_bytes()
+        engine.write_text('maintained engine')
+        (self.root / 'AGENTS.md').write_text('maintained policy')
+        (self.root / 'songs/test-song/data.js').write_text('published reader')
+        _, jobs, options = intake._load(self.root, self.run)
+        with patch.object(intake, '_stage') as dispatch:
+            intake._execute(self.root, self.run, jobs, options)
+        self.assertEqual([call.args[2]['slug'] for call in dispatch.call_args_list], ['unfinished-song'])
+        self.assertEqual(journal.read_bytes(), before)
+        self.assertTrue(staging.staging_status(self.root, self.run, 'test-song')['current'])
+
+    def test_complete_staging_still_binds_source_media_and_accepted_artifacts(self):
+        self.stage()
+        paths = [self.fixture.song / '.transcription/source.json', self.fixture.audio,
+                 Path(self.accepted['review_json'])]
+        for path in paths:
+            with self.subTest(path=path):
+                original = path.read_bytes()
+                path.write_bytes(original + b'\nchanged')
+                status = staging.staging_status(self.root, self.run, 'test-song')
+                self.assertEqual(status['status'], 'held')
+                path.write_bytes(original)
+
+    def test_final_pending_verification_does_not_skip_policy(self):
+        with patch.object(staging, '_install_one', side_effect=OSError('interrupted')):
+            with self.assertRaises(OSError):
+                self.stage()
+        state = intake.read(self.run / 'staging/test-song/state.json')
+        (self.root / 'AGENTS.md').write_text('changed during incomplete transfer')
+        with self.assertRaisesRegex(ValueError, 'accepted input changed'):
+            staging._verify(state, self.root.resolve(), self.run.resolve(), complete=True)
 
     def test_pending_handoff_preserves_a_later_manual_change(self):
         with patch.object(staging, '_install_one', side_effect=OSError('interrupted before rename')):
