@@ -333,6 +333,88 @@ class CompactRepairTests(unittest.TestCase):
             self.assertNotIn(value, prompt)
         self.assertEqual(json.loads((self.run_dir / 'input.json').read_text())['catalog'], catalog)
 
+    def shared_catalog_fixture(self):
+        decisions = []
+        for index in range(3):
+            decisions.append({'id': f'd{index}', 'status': 'reviewed', 'unit_kind': 'word',
+                'meaning': 'one guided by the desires of their own mind rather than the Guru',
+                'reason': 'Keep the mind/desire orientation and its contrast with Guru guidance.',
+                'rendering': {'mode': 'translate', 'active_meanings': [
+                    {'id': 'orientation', 'text': 'mind/desire orientation', 'evidence_ids': ['e1']}],
+                    'candidates_checked': [{'english': 'self-willed', 'lacks': ['orientation'],
+                        'adds_or_misleads': 'May suggest the Indic Self.', 'evidence_ids': ['e1']}]},
+                'basis': 'dictionary_supported', 'evidence_ids': ['e1'],
+                'passage': {'source_slug': self.slug, 'language': 'pa', 'line_id': f'line-{index}',
+                            'word_indices': [index]},
+                'english': ['of one who follows', 'One who follows', 'those who follow'][index],
+                'popup': ['of one guided', 'one guided', 'those guided'][index]})
+        return {'bindings': [{'line_id': f'line-{i}', 'word_indices': [i], 'exact': [f'd{i}'],
+                              'analogies': [f'd{(i + 1) % 3}'], 'dictionary_entry_ids': []} for i in range(3)],
+            'decisions': decisions,
+            'evidence': [{'id': 'e1', 'kind': 'dictionary', 'claim': 'Mind/desire orientation.',
+                          'locus': 'dictionary entry and contextual contrast'}],
+            'dictionary_entries': [], 'conventions': {'matches': [], 'conflicts': []}, 'skipped': []}
+
+    @staticmethod
+    def expand_catalog_projection(projected):
+        expanded = copy.deepcopy(projected)
+        shared = expanded.pop('shared', {})
+        for decision in expanded['decisions']:
+            for field in ('meaning', 'reason', 'rendering'):
+                if field + '_ref' in decision:
+                    decision[field] = copy.deepcopy(shared[field][decision.pop(field + '_ref')])
+        return expanded
+
+    def test_catalog_shared_blocks_roundtrip_without_losing_occurrence_custody(self):
+        catalog = self.shared_catalog_fixture()
+        original = copy.deepcopy(catalog)
+        snapshot = self.prepare(catalog=catalog)
+        for stage in ('propose', 'review'):
+            prompt = repair.stage_prompt(snapshot, stage)
+            projected = self.context(prompt)['catalog']
+            self.assertEqual(set(projected['shared']), {'meaning', 'reason', 'rendering'})
+            self.assertTrue(all(len(values) == 1 for values in projected['shared'].values()))
+            self.assertEqual(self.expand_catalog_projection(projected), original)
+            self.assertIn('Resolve each catalog decision FIELD_ref as catalog.shared[FIELD][index]', prompt)
+            self.assertLess(len(json.dumps(projected)), len(json.dumps(original)))
+        self.assertEqual(catalog, original)
+        self.assertEqual(json.loads((self.run_dir / 'input.json').read_text())['catalog'], original)
+
+    def test_catalog_interns_only_identical_blocks_and_preserves_missing_fields(self):
+        catalog = self.shared_catalog_fixture()
+        catalog['decisions'][2]['meaning'] += '.'
+        catalog['decisions'][2]['rendering']['active_meanings'][0]['evidence_ids'] = ['e2']
+        catalog['decisions'][2].pop('reason')
+        catalog['evidence'].append({'id': 'e2', 'kind': 'contextual', 'claim': 'Different evidence.', 'locus': 'line 2'})
+        catalog['decisions'][2]['evidence_ids'].append('e2')
+        projected = repair._compact_catalog(catalog)
+        self.assertEqual(self.expand_catalog_projection(projected), catalog)
+        different = projected['decisions'][2]
+        self.assertIn('meaning', different)
+        self.assertIn('rendering', different)
+        self.assertNotIn('reason', different)
+        self.assertNotIn('reason_ref', different)
+        self.assertEqual(projected['decisions'][0]['rendering_ref'], projected['decisions'][1]['rendering_ref'])
+
+    def test_catalog_shared_projection_is_deterministic_and_does_not_grow_unique_catalog(self):
+        catalog = self.shared_catalog_fixture()
+        before = copy.deepcopy(catalog)
+        self.assertEqual(repair._json(repair._compact_catalog(catalog)),
+                         repair._json(repair._compact_catalog(copy.deepcopy(catalog))))
+        self.assertEqual(catalog, before)
+        catalog['decisions'] = catalog['decisions'][:1]
+        catalog['bindings'] = [dict(catalog['bindings'][0], analogies=[])]
+        projected = repair._compact_catalog(catalog)
+        self.assertNotIn('shared', projected)
+        self.assertEqual(projected, catalog)
+        short = self.shared_catalog_fixture()
+        for row in short['decisions']:
+            row['meaning'] = 'will'
+        projected = repair._compact_catalog(short)
+        self.assertTrue(all(row['meaning'] == 'will' for row in projected['decisions']))
+        self.assertNotIn('meaning', projected['shared'])
+        self.assertEqual(self.expand_catalog_projection(projected), short)
+
 
 if __name__ == '__main__':
     unittest.main()

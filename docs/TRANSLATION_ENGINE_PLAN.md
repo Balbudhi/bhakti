@@ -45,10 +45,10 @@ No production reader, owner English, media or timing changed.
 | --- | ---: | ---: | ---: | --- |
 | Historical Satgur, legacy workflow | 2 | 43,259 / 4,066 | 0.254356 | Repair rejected: English omitted a source-word link; no final review |
 | Same historical reader, compact workflow | 2 | 31,266 / 2,410 | 0.173264 | Model returned ready; independent reading rejected whole-song qualification |
-| Current Tere | 2 | 24,934 / 1,315 | 0.126036 | No changes; main English preservation supported, minor title capitalization missed |
+| Current Tere | 2 | 24,934 / 1,315 | 0.126036 | No changes; preservation supported. Initial capitalization finding withdrawn against the documented lowercase-meaning rule |
 | Current Satgur | 2 | 30,904 / 746 | 0.138536 | Review found a possible popup cleanup but attached dispositions to new findings; rejected |
 | Owner-protected Koī Hor | 1 | 8,490 / 1,234 | 0.058640 | Popup-only proposal lacked required sense decisions; rejected, owner English untouched |
-| Historical Satgur, revised prompt proposal only | 1 | 16,291 / 2,395 | 0.113064 | Still missed noncatalog defects; collateral pronoun change lacked sense accounting; rejected |
+| Historical Satgur, revised prompt proposal only | 1 | 16,291 / 2,395 | 0.113064 | Sound will-popup clarification; two sentence-craft defects remained; collateral pronoun change lacked sense accounting; rejected |
 
 The first compact attempt used 28.8% fewer total reported tokens and 31.9% less
 money than the failed legacy attempt. This is **not** a completed three-call versus
@@ -57,10 +57,18 @@ whole-song quality judgment. Both used the same source and catalog. Prompt
 representation, contract and stage count changed together; the trial does not
 isolate any single cause or establish a globally optimal prompt.
 
-Compact correctly repaired three manmukh definitions but missed inward-home popup
-wording, circular presence, lasting dye/awkward absorption, a dangling meeting
-subject and True-One/Guru-orientation attachment. Legacy found more but retained
-some bad English and introduced a missing love-word link. Model `ready` is therefore
+Compact correctly repaired three manmukh definitions but missed two clear
+sentence-craft defects: unnatural "fixing their loving absorption" and a dangling
+meeting construction whose grammatical subject is pain. The initial independent
+oracle incorrectly counted six affected definitions as mandatory repairs. Rechecking
+the actual language, rather than matching the accepted reference, corrected that:
+the inward home of "self" is defensible contextual language; "true color" plus
+"does not wash away" already carries lastingness; capitalized Truth can carry the
+divine referent, and the Guru-orientation phrase has a defensible attachment.
+"Met in His presence" merits editorial consideration for redundancy, but is not a
+proven semantic error. No specific replacement, including an explicit "I", is required.
+Legacy found more possibilities but retained awkward English and introduced a
+missing love-word link. Model `ready` is therefore
 not a substitute for the independent source/craft gate. The next prompt explicitly
 audits current notes as fallible, reads rendered English and reaches beyond catalog
 matches; one proposal trial did not demonstrate adequate improvement. Validators
@@ -69,9 +77,22 @@ remain strict, with regressions for the observed malformed responses.
 The representative compact prompt is 32,569 bytes: 17,286 line context, 9,267 catalog,
 4,780 instructions and 1,001 performance order. Existing notes contain real agency,
 imagery and source-variant decisions. Do not discard them merely to reduce counts.
-Lossless sharing of identical catalog blocks could remove 3,062 bytes (9.4%); this
-was measured offline, not implemented or claimed as a token saving. Avoid another
+Lossless sharing of identical catalog meaning/reason/rendering blocks now removes
+3,062 bytes (9.4% of this original prompt; approximately 9% net after reference
+instructions). Exact reconstruction tests preserve all occurrence scope and evidence;
+short repeated values remain inline when sharing would increase size. This is measured
+byte reduction, not a claimed provider-token saving. Avoid another
 model search or repeated full-song trial without a discriminating change.
+
+A subsequent focused check of two editor-corrected lines with adjacent context cost
+**$0.027292** (3,603 input and 644 output tokens). It accepted the meeting construction
+and questioned the attentional force of `liv lāi`; this is a source/craft question to
+adjudicate, not an instruction to accept every model preference. The exact Darpan
+passage at Ang 37 was reopened for that question. This check covers only those two
+lines, not the whole song, and does not unlock compact export. Cumulative spending
+is **$0.891188 across 11 calls**, still within the original allowance. The next
+delivery step is a corrected proposal that passes validation and the actual application
+path, with source/craft adjudication and accurate attribution of editor intervention.
 
 Private inputs, raw responses, exact usage, unchanged-source identities and independent
 judgments are retained in `.transcription/compact-api-repair-20261207` in the working
