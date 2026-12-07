@@ -590,6 +590,8 @@ def main(argv=None):
     p.add_argument('--findings-file', type=Path, help='Completed source-bound contextual review; skips duplicate discovery')
     p = commands.add_parser('repair-export', help='Export a reviewed private patch; does not publish')
     p.add_argument('run', type=Path)
+    p = commands.add_parser('repair-review-local', help='Read an attributed correction and pending independent review template; no model call')
+    p.add_argument('run', type=Path)
     p = commands.add_parser('repair-adopt', help='Adopt an adjudicated repair into local reader/authoring; does not publish')
     p.add_argument('run', type=Path)
     p.add_argument('--prepare-only', action='store_true', help='Compile proposed files privately without adopting them')
@@ -600,10 +602,17 @@ def main(argv=None):
     p.add_argument('response', type=Path, help='Corrected full repair response JSON')
     p.add_argument('--reviewer', required=True)
     p.add_argument('--reason', required=True)
+    p.add_argument('--local-editorial', action='store_true', help='Attribute an English-preserving correction for independent local review; no model call')
     p = commands.add_parser('repair-continue', help='Authorize bounded review calls after an observed ceiling hold')
     p.add_argument('run', type=Path)
     p.add_argument('--additional-calls', type=int, required=True)
     p.add_argument('--reason', required=True)
+    for command in ('intake-catalog-export', 'intake-catalog-adopt'):
+        p = commands.add_parser(command, help='Select adjudicated intake meanings for contextual reuse after build')
+        p.add_argument('run', type=Path)
+        p.add_argument('slug')
+        if command == 'intake-catalog-adopt':
+            p.add_argument('--adjudication', type=Path, required=True)
     for command in ('catalog-lookup', 'catalog-propose', 'catalog-review', 'catalog-check', 'catalog-supersede'):
         p = commands.add_parser(command)
         p.add_argument('input', help='Query/proposal JSON path, or stored proposal/decision ID')
@@ -664,7 +673,16 @@ def main(argv=None):
                            action='store_true', help='Allow one correction of saved review or compiler findings within the same deadline')
     args = parser.parse_args(argv)
     try:
-        if args.command == 'repair-continue':
+        if args.command in ('intake-catalog-export', 'intake-catalog-adopt'):
+            import bhakti_intake_catalog as intake_catalog
+            if args.command == 'intake-catalog-export':
+                result = intake_catalog.catalog_packet(ROOT, args.run, args.slug)
+            else:
+                result = intake_catalog.adopt_decisions(ROOT, args.run, args.slug,
+                    json.loads(args.adjudication.read_text()))
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return int(result.get('status') == 'catalog-pending')
+        elif args.command == 'repair-continue':
             import bhakti_translation_repair_continuation as continuation
             frozen = read(args.run / 'input.json')
             slug = frozen.get('slug') if isinstance(frozen, dict) else None
@@ -684,7 +702,8 @@ def main(argv=None):
             contract, catalog = (repair_context(slug, workflow=frozen['workflow'])
                 if frozen.get('workflow') == 'compact-propose-review' else repair_context(slug))
             result = revision.revise(ROOT, args.run, json.loads(args.response.read_text()),
-                contract=contract, catalog=catalog, reviewer=args.reviewer, reason=args.reason)
+                contract=contract, catalog=catalog, reviewer=args.reviewer, reason=args.reason,
+                **({'local_editorial': True} if args.local_editorial else {}))
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return int(result['status'] != 'candidate')
         elif args.command in ('repair-adopt', 'repair-recover'):
@@ -728,16 +747,20 @@ def main(argv=None):
             result = batch if args.prepare_only else api.run_batch(batch)
             print(json.dumps(result, ensure_ascii=False, indent=2))
             return int(not args.prepare_only and any(s['status'] != 'reviewed-candidate' for s in result['songs']))
-        elif args.command in ('repair', 'repair-export'):
+        elif args.command in ('repair', 'repair-export', 'repair-review-local'):
             import bhakti_translation_repair as repair
             slug = args.slug if args.command == 'repair' else read(args.run / 'input.json').get('slug')
             if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
                 raise ValueError('Invalid song slug')
-            frozen = read(args.run / 'input.json') if args.command == 'repair-export' else {}
+            frozen = read(args.run / 'input.json') if args.command != 'repair' else {}
             contract, catalog = (repair_context(slug, workflow=frozen['workflow'])
                 if frozen.get('workflow') == 'compact-propose-review' else repair_context(slug))
-            if args.command == 'repair-export':
-                result = repair.export_candidate(ROOT, args.run, contract=contract, catalog=catalog)
+            if args.command == 'repair-review-local':
+                from bhakti_translation_repair_local_packet import review_packet
+                result = review_packet(ROOT, args.run, contract=contract, catalog=catalog)
+            elif args.command == 'repair-export':
+                from bhakti_translation_repair_adoption import export_candidate
+                result = export_candidate(ROOT, args.run, contract=contract, catalog=catalog)
             else:
                 existing = read(args.run_dir / 'input.json')
                 findings = (json.loads(args.findings_file.read_text()) if args.findings_file else

@@ -39,7 +39,9 @@ adoption after editorial adjudication below. A confirmed malformed first proposa
 can be corrected locally with `repair-revise`: supply the full `coverage`,
 `findings`, `patches`, `sense_decisions` and `dispositions` packet, then rerun the
 same `repair-api` batch with its original settings. It uses the remaining review
-call. It cannot revise a completed second review or extend the two-call allowance.
+call. The default route cannot revise a completed second review or extend the
+two-call allowance. The independent local correction route below can finish narrow
+popup, link or note corrections after that review without another model request.
 
 New API and subscription repair runs require each affected sense decision to record its semantic unit,
 active meanings and `translate`, `form` or `retain` choice. Clear English choices
@@ -73,6 +75,12 @@ reset them. A changed source, contract, selected catalog or engine invalidates
 reuse. Unknown outcomes remain held. `--evidence-file` accepts an array of inspected
 source records for a specific consequential evidence question. Missing dictionary
 coverage alone is not a reason to hold a contextual translation.
+
+New subscription repairs use the same compact line/order/catalog representation
+as API repairs, retaining the full editorial contract. Original notes accompany
+only changed notes in review, so deleting useful source facts remains visible
+without duplicating unchanged analysis. This reduces representation overhead;
+it does not reduce the review standard or establish a token-cost guarantee.
 
 New subscription repairs carry the complete current decision list through later
 revisions. Unaffected decisions remain intact; changing an overlapping unit requires
@@ -109,6 +117,32 @@ the original response, review and usage, attributes the correction separately, a
 preserves the remaining call/round/deadline allowance. An identical pending correction
 is reusable. Unknown outcomes, stale inputs, prepared adoption, and revisions back to
 an already reviewed candidate remain held; a local edit cannot manufacture acceptance.
+
+For a completed whole-song review whose remaining defects concern popups, links or
+notes, use an independent local review instead of resending the whole song. This
+route preserves the visible English and requires resolved source questions:
+
+```sh
+python3 scripts/bhakti_intake.py repair-revise RUN correction.json --reviewer correction-author --reason 'Describe the specific corrections.' --local-editorial
+python3 scripts/bhakti_intake.py repair-review-local RUN > RUN/local-review-packet.json
+```
+
+The packet contains each changed line and its performed neighbors once, previous
+values for changed fields, compact performance order with repeat counts, findings,
+contextual decisions and cited evidence. It supplies `adjudication_template` with
+exact hashes, pending status and unresolved dispositions. A different reviewing
+agent reads those lines against the evidence, inspects the inherited whole-song
+review, and writes `RUN/adjudication.json` from the template. Set `status` to
+`accepted` only after recording the actual reviewer, reason, dispositions and
+selected `catalog_decision_indices`; unresolved findings prevent export. Attribution
+records who performed the work; distinct names alone cannot establish independent
+judgment. Then run `repair-export` and the adoption commands below.
+
+The exporter validates the correction and inherited coverage. The original model
+verdict remains unchanged, including `needs-revision`; export identifies acceptance
+as `local-editorial`. Calls, usage, deadlines and spending limits remain unchanged.
+A changed English sentence, unresolved source question or unknown request outcome
+requires its appropriate review route. This command does not certify a whole library.
 
 If a corrected candidate reaches its persisted call ceiling just before fresh review,
 the coordinating agent may explicitly extend that ceiling after inspecting the known
@@ -241,8 +275,31 @@ receives the decisions and their source references together with compiled Englis
 and popups. Accepted artifacts preserve the exact decision record. A new research
 reference remains an author claim for the reviewer to inspect; it is not relabeled
 as a verified dictionary witness. Older completed packets remain readable and are
-explicitly marked as lacking this decision record. Intake catalog promotion is a
-separate remaining integration step; acceptance alone does not populate the catalog.
+explicitly marked as lacking this decision record. After staging and building the
+accepted reader, the coordinating agent selects useful decisions for the catalog:
+
+```sh
+python3 scripts/bhakti_intake.py intake-catalog-export RUN SLUG
+python3 scripts/bhakti_intake.py intake-catalog-adopt RUN SLUG --adjudication /absolute/path/adjudication.json
+```
+
+The first command returns the exact built reader, reviewed decisions and their
+identities without writing the catalog. The agent reads them in context and supplies
+`status: accepted`, `packet_sha256`, `reader_sha256`, `decision_record_sha256`,
+`review_sha256`, `catalog_decision_indices`, `reviewer`, `reason`, and `witnesses`.
+Select reusable lexical choices rather than every grammatical bookkeeping decision;
+an empty selection is valid. This is the agent's existing source/craft review, not a
+new permission request to the owner. The second command writes only the selected
+reviewed catalog choices; it never changes the reader or marks them owner-approved.
+
+Already admitted catalog witnesses are reused exactly. An untyped research claim
+needs an inspected file-backed witness with the same evidence ID, kind, path,
+SHA-256, locus and claim before that decision can be promoted; the original claim
+is retained as a claim. Do not invent witness support to satisfy the schema.
+`catalog-pending` exits unsuccessfully and retains its journal. Repeat the same
+command after resolving the reported write failure; partial promotion is idempotent.
+Changed reader, decision, review or selection requires renewed contextual judgment.
+Legacy intake remains usable but cannot acquire decisions it never recorded.
 
 Codex uses the existing AccountControl managed engine and the owner's ChatGPT
 subscription, following the Time Crystals research-worker pattern. It requires
