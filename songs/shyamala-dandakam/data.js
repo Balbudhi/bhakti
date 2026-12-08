@@ -10,27 +10,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śyāmalā",
-    "Śakti",
-    "Kṛṣṇa",
-    "Śiva",
-    "Lakṣmī",
-    "Viṣṇu",
-    "Pārvatī",
-    "Durgā",
-    "Gaṇeśa",
-    "Brahmā",
-    "Indra",
-    "Vāyu",
-    "Yama",
-    "Varuṇa",
-    "Kubera",
-    "Agni",
-    "Kālī",
-    "Kāmadeva",
-    "Rati",
-    "Vasanta",
-    "Bhairava",
-    "Kṣetrapāla"
+    "Śakti"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=qN3ALz_7vKg",
   "searchAliases": [

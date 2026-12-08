@@ -11,10 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Hanumān",
-    "Rāma",
-    "Sītā",
-    "Lakṣmaṇa",
-    "Śakti"
+    "Rāma"
   ],
   "searchAliases": [
     "Rama",

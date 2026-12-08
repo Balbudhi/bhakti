@@ -17,8 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Vaiṣṇo Devī",
-    "Durgā",
-    "Kālarātri"
+    "Durgā"
   ],
   "searchAliases": [
     "Durga Apaduddharastakam",

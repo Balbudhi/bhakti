@@ -12,9 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śiva",
     "Śakti",
-    "Pārvatī",
-    "Indra",
-    "Brahmā"
+    "Pārvatī"
   ],
   "searchAliases": [
     "Shiva",

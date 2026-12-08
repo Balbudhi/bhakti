@@ -13,12 +13,9 @@ window.SONG_META = {
     "Jagannātha",
     "Viṣṇu",
     "Śakti",
-    "Kṛṣṇa",
     "Nṛsiṃha",
     "Balarāma",
-    "Subhadrā",
-    "Vimalā",
-    "Navagraha"
+    "Subhadrā"
   ],
   "searchAliases": [
     "Jagannatha",

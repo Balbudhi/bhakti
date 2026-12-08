@@ -10,11 +10,7 @@ window.SONG_META = {
     "Braj"
   ],
   "subjectTags": [
-    "Gaṇeśa",
-    "Brahmā",
-    "Ṛddhi",
-    "Siddhi",
-    "Śakti"
+    "Gaṇeśa"
   ],
   "searchAliases": [
     "Ganesha",

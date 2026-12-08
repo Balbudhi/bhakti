@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Rāma",
-    "Kṛṣṇa"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Thora Dhyan Laga",

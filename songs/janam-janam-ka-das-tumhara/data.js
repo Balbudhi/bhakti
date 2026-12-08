@@ -10,10 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śiva",
-    "Gaṇeśa",
-    "Pārvatī",
-    "Śakti"
+    "Śiva"
   ],
   "searchAliases": [
     "Shiva",

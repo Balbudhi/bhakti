@@ -15,9 +15,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Viṣṇu",
-    "Śiva"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Krshna",

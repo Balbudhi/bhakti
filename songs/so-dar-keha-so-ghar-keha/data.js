@@ -16,14 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Nirguṇa",
-    "Śiva",
-    "Śakti",
-    "Brahmā",
-    "Indra",
-    "Yama",
-    "Citra",
-    "Gupta"
+    "Nirguṇa"
   ],
   "searchAliases": [
     "So Dar Keha",

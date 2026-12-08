@@ -11,15 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Viṣṇu",
-    "Lakṣmī",
-    "Pārvatī",
-    "Durgā",
-    "Śiva",
-    "Brahmā",
-    "Sūrya",
-    "Candra",
-    "Nārada"
+    "Lakṣmī"
   ],
   "searchAliases": [
     "Bolo Lakshmi Mat Ki Jay!",

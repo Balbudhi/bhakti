@@ -9,8 +9,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Śiva"
+    "Rāma"
   ],
   "searchAliases": [
     "Hey Kharari",

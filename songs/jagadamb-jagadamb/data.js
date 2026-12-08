@@ -10,13 +10,7 @@ window.SONG_META = {
     "Braj"
   ],
   "subjectTags": [
-    "Śakti",
-    "Viṣṇu",
-    "Śiva",
-    "Gaṇeśa",
-    "Brahmā",
-    "Kārtikeya",
-    "Nārada"
+    "Śakti"
   ],
   "searchAliases": [
     "Shakti",

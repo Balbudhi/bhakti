@@ -17,12 +17,6 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Vaiṣṇo Devī",
-    "Viṣṇu",
-    "Śiva",
-    "Brahmā",
-    "Indra",
-    "Kārtikeya",
-    "Sūrya",
     "Durgā"
   ],
   "searchAliases": [

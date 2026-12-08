@@ -13,8 +13,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Nirguṇa",
-    "Gurbāṇī",
-    "Śiva"
+    "Gurbāṇī"
   ],
   "searchAliases": [
     "Message to God: Words of a Guru - Amazing Daily Protection Prayer!",

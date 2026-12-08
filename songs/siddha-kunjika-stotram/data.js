@@ -17,12 +17,8 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Vaiṣṇo Devī",
-    "Śiva",
-    "Kālī",
-    "Pārvatī",
     "Durgā",
-    "Cāmuṇḍā",
-    "Bhairavī"
+    "Cāmuṇḍā"
   ],
   "searchAliases": [
     "Siddhakunyjika Stotram",

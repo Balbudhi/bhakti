@@ -17,8 +17,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Sūrya",
-    "Brahmā"
+    "Sūrya"
   ],
   "searchAliases": [
     "Tulsidas",

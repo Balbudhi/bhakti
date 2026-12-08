@@ -16,12 +16,9 @@ window.SONG_META = {
     "Rāma",
     "Kṛṣṇa",
     "Viṣṇu",
-    "Jagannātha",
     "Viṭṭhala",
     "Dattātreya",
-    "Kubera",
-    "Śeṣa",
-    "Allāh"
+    "Kubera"
   ],
   "searchAliases": [
     "Morning Arati",

@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Sītā",
-    "Lakṣmaṇa",
     "Śakti"
   ],
   "searchAliases": [

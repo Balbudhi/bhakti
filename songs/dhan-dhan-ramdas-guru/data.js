@@ -16,10 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Gurū Rām Dās",
-    "Gurū Nānak",
-    "Gurū Aṅgad",
-    "Gurū Amar Dās"
+    "Gurū Rām Dās"
   ],
   "searchAliases": [
     "Dhannu Dhannu Ramadasa Guru",

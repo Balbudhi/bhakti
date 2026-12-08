@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śiva",
-    "Gaṅgā",
-    "Śakti"
+    "Śiva"
   ],
   "searchAliases": [
     "Shiva Ka Nama Japo Samsari",

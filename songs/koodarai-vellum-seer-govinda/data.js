@@ -15,8 +15,7 @@ window.SONG_META = {
     "Tamil"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Viṣṇu"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Kudarai Vellum Sir Gōvinda",

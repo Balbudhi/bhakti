@@ -174,8 +174,8 @@
             "Lakṣmī"
           ],
           "originalInputHash": "37d04d81dc70cd14f5df94014b0546ef8b6c085c896a7441428d6f1e882eb83d",
-          "inputHash": "d7ccbac635eaa40765954ca36037370d22ac4948613e0090ba6f0c625e0bbaf4",
-          "evidenceHash": "d4e2de317d74c44b62679abd4746737d823509c6788e46c74a018d027d067603"
+          "inputHash": "aaf1d2bc9caa3f4ec2d4cec6a86d56c5e391c23d6c953ed3ac149ab8cff7383b",
+          "evidenceHash": "b5cc5fc00e613ffb05cdc34f2ee7ba5f7025490ce37c027643367d8c0b8a79ec"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -785,7 +785,7 @@
             }
           },
           "originalInputHash": "37d04d81dc70cd14f5df94014b0546ef8b6c085c896a7441428d6f1e882eb83d",
-          "inputHash": "6d510dc9c0f178e9cc09f83598c51292710003d2ff9104d8c83e8186e79e10a6",
+          "inputHash": "c2c467e948d4adf92926751f5ca870cb570a024910e16a672ec1cdf5b2264156",
           "baseFeaturesHash": "540b914eb54d236207b6676ea2eb00d38617c21260dc29297fb5e1fcab3177cb",
           "evidenceHash": "e013a548fd943680188860c0eb46e6f6e218df0d04e901b36f809a9a1761371b"
         }
@@ -3028,8 +3028,8 @@
             "Śiva"
           ],
           "originalInputHash": "25d0851374c311cca2fc80db0705a48a56eefa9100f256d0f79c65d2bbbe8eb7",
-          "inputHash": "85043868c22f1cc42d11b7578caf558bcd146509aa609c7e83c5095f46116136",
-          "evidenceHash": "adebf84f595498e9760b80f1fe5b142b759e81307c2decd240cf281daa936057"
+          "inputHash": "4349a55f6f28b57d13786233372d0332a02834d27e5b7d3965e58937ad4591bc",
+          "evidenceHash": "08f1367ee692ec85f1c6504d5f840a23f9ff1c534a5ef8e61ff7a78612c4b705"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -3691,7 +3691,7 @@
             }
           },
           "originalInputHash": "25d0851374c311cca2fc80db0705a48a56eefa9100f256d0f79c65d2bbbe8eb7",
-          "inputHash": "0018989d303f4a957aba56effcc7b9e7ae2afe7c674fd9341eda99e08f5890c5",
+          "inputHash": "39793b86a1cbdf28d15b4d14b56f50ed019e9ecd2b36ad46420c62d95ef0639f",
           "baseFeaturesHash": "11c20619512f521c36f5665d87f2b44396a510b59b739ec9d4e3fa4fe82acb8c",
           "evidenceHash": "e51062429630c32536cb808020b0c99046702883703e6a07e9ddd069aa36e294"
         }
@@ -4525,15 +4525,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Kṛṣṇa"
-          ],
-          "originalInputHash": "baf57e1c221ef2ce7b0eb41b656280e885385e7c4789f61aae93433a8b4dfabf",
-          "inputHash": "4777a8bc99d721a9408f82e1dc938554bfacc34d46160d1486d7fe7af074ad25",
-          "evidenceHash": "e8a21cf41f80259c326b989c5cb86fc5d215532a5bca4f809311155ec428505c"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -4907,7 +4898,7 @@
             }
           },
           "originalInputHash": "baf57e1c221ef2ce7b0eb41b656280e885385e7c4789f61aae93433a8b4dfabf",
-          "inputHash": "ccdcd10a697cf43ba9a086786650ec1559fa8ac8488a20db12402aab7f28c14c",
+          "inputHash": "56a7e85176261f5a994d0a35053e2a0c0d71dadd2744b795d7c7a53f4bc206dc",
           "baseFeaturesHash": "f8622c54fa8c4eba76a919d0b24948320f4619716175cafff9271232e7baab75",
           "evidenceHash": "26de8cfd33c8a47d75ad716c982e38fea7a63a60ec4e74132d79ced213296bef"
         }
@@ -5894,8 +5885,8 @@
             "Śakti"
           ],
           "originalInputHash": "821b328cf2d793458accee606a9d1b301c8da2cc31554b5149fa36f6f41beb89",
-          "inputHash": "64921c0478820ba60f4c3e544aa059bd3ed820c75763b717410f44458cb93b6c",
-          "evidenceHash": "a7859f48a9aa78fb766d1a01b8fead1afa250e23906ab1973b25d007e670ad2a"
+          "inputHash": "07a8d2071518824427f35be4fb84ebedd4179f7958d28158e60461b28f08fbc7",
+          "evidenceHash": "887f8f24e68487677dec0f4bca9a4d5baf951c752074142442f34dce5fc8c9cd"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -9227,7 +9218,7 @@
             }
           },
           "originalInputHash": "821b328cf2d793458accee606a9d1b301c8da2cc31554b5149fa36f6f41beb89",
-          "inputHash": "bc26c7262529627050289eb9b282223f9016f0b4fc4b5305da899a4e7c87aacc",
+          "inputHash": "b1758e07ef081c0c98d301384a8f5fbbd311319fe3c732201ea20c3d7052d7b3",
           "baseFeaturesHash": "a769e10d437b88d1735899e9c200a2416990745b3cd1dd122b330e628d494b7f",
           "evidenceHash": "1227659df6e1946ac8f2e4017f30d88a47c1e4c9c9e56910ea2a48ba7b66acca"
         }
@@ -12888,18 +12879,9 @@
             }
           },
           "originalInputHash": "7389659a5d4b5958bcd3f410fb46880c8268a22f01887bceb40c73d82832f39c",
-          "inputHash": "ba034424ce309edcbcc6d1f951b531303354a4217701fdf9062b0528093f1ff6",
+          "inputHash": "c8062dc1ef0513d500702bceb74acffa1783e63ab66be4bfc1c3419adf71383f",
           "baseFeaturesHash": "c4cb7631efc4e269e8181afee74b9c7a28de0b050fe99bb5ba2ee2e4d472ab16",
           "evidenceHash": "b9b766e20cf16eed868ba7505b9bae33d43b5ef61b01e72d88eb3ea4c1859401"
-        },
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Gaṇeśa"
-          ],
-          "originalInputHash": "7389659a5d4b5958bcd3f410fb46880c8268a22f01887bceb40c73d82832f39c",
-          "inputHash": "e63fbf4235e9537297590b31b0940f1af19af8b9e8083d4c48a535c3f23e14a1",
-          "evidenceHash": "34fb6d13304b6b3c619d070259301efe8318f8971394219c531cdb639aecb5f1"
         }
       }
     },
@@ -13965,15 +13947,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Gaṇeśa"
-          ],
-          "originalInputHash": "0722d6bf54f88ce3dbd7cab6c8f0c90edd0e4a3551567440e7e320effc3f739e",
-          "inputHash": "fe7f17af1d93e06394c56540fa6007f5029c6e51129e1240549432a274a6da97",
-          "evidenceHash": "3279f5750c4a159ccbed133b4c93f3be4cfb71f3e11822adc3fd39a215b42b58"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -14311,7 +14284,7 @@
             }
           },
           "originalInputHash": "0722d6bf54f88ce3dbd7cab6c8f0c90edd0e4a3551567440e7e320effc3f739e",
-          "inputHash": "aeb36c5b8e0aad9570ef7e67bd82e013c082811fe21ac9e930c18c3a01b6c368",
+          "inputHash": "b308d9807e6a5863dd6226cad4456c8ff8885af4d177f8dbcd0b06fa216b065a",
           "baseFeaturesHash": "cd09959b962b526534c2ea6827d77314ebd32eedf827c66751c14532c52e55bd",
           "evidenceHash": "6f6eff16ae7f7771a8354118a90d5064155f5f3972bfd70f28910b3ee6dfe58d"
         }
@@ -14418,16 +14391,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Kālī",
-            "Śakti"
-          ],
-          "originalInputHash": "3b630b4488edf57d2419e4c0ca8fc6b9a1eb6115fc83e5769fb6ab54181ad114",
-          "inputHash": "9fad448d5ae125b3df78b73ec67d9823d9f9bdce7ae767367d8cfaf1deb1f18f",
-          "evidenceHash": "0cd5267e3d21cb0d753845dac9f1c8fad3be6c1c175134e0cd5bca433cc9c26e"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -15071,7 +15034,7 @@
             }
           },
           "originalInputHash": "3b630b4488edf57d2419e4c0ca8fc6b9a1eb6115fc83e5769fb6ab54181ad114",
-          "inputHash": "5df66312db38f22e14287f0250f41101b5c929b1ab97f627944ae339c5429356",
+          "inputHash": "3d90e1fe6bcbca69f45aedad862407a9205f8fee0e8788bf8df330a4e543e4c8",
           "baseFeaturesHash": "aec754c002bd0ed8c2a96424d41a2a1543e506cdc975350bf3cc0b2764c01f79",
           "evidenceHash": "b9318196e39a8b8c9729ab967c41d8eaf1e0276b1592ad623072efbd251c5bd7"
         }
@@ -18006,7 +17969,7 @@
             }
           },
           "originalInputHash": "5d93e102f1998fc461600394502927d85cb3c2044ce9354d622edcbf5e7ddb74",
-          "inputHash": "5da2a2484e8129848261b0f220ace72f5702f207ec30b967aa25acfa9b776a88",
+          "inputHash": "ad7148ea10fa601120db90d82bc1300d238c11988f5d466cac81ead073ab3507",
           "baseFeaturesHash": "0f8df7b0fbc58969e064948d75a065ddab5d8af30ee214a948e62c9a845adfef",
           "evidenceHash": "e25b63bf98e060cf9e01832eb146e1818555f664cd85f4afd347da29a3b9f6cd"
         },
@@ -18017,8 +17980,8 @@
             "Guru"
           ],
           "originalInputHash": "5d93e102f1998fc461600394502927d85cb3c2044ce9354d622edcbf5e7ddb74",
-          "inputHash": "33bddce42d63e00996ec5d1d1fb18538ddff3bbf5e9bd433e3cdc80172c30920",
-          "evidenceHash": "38fef10425b747eaeef2349e9637f612c513fb6199ee38d923f76baa4a103a64"
+          "inputHash": "262500f5f751e77094c758477fd57199bc20192f1a70770b56fdf937d0384379",
+          "evidenceHash": "7a78d8cf08ce7730eb51e5673917ac5c5617f266d701f6c94d94c10db97ed365"
         }
       }
     },
@@ -21282,8 +21245,8 @@
             "Nirguṇa"
           ],
           "originalInputHash": "af28800121cfa3d185c29773c94b26e7d67408d64b03e089a635858210973506",
-          "inputHash": "b97ff922a90685e61581d67aa8d41029178653d11ae2617c81c6956dd56bae36",
-          "evidenceHash": "309231bc9adef12808f8527c360ff973076dac7146063eca7ec5eaf6963a9e5e"
+          "inputHash": "eab144815e79103cc1c71c8c00b8a7de1f9749f4293988c6a2edf24ecf96dc66",
+          "evidenceHash": "e90c14cd99ba65fe06f7bd14e99ab3220f94dbf0879756c1036efe62a7c1578d"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -21710,7 +21673,7 @@
             }
           },
           "originalInputHash": "af28800121cfa3d185c29773c94b26e7d67408d64b03e089a635858210973506",
-          "inputHash": "d10250b652b1069cd2c3a06014517a0229fa44bd16395c2f2dfb7dc708089e9f",
+          "inputHash": "018faacbbabf165e5de089f0a68fbddeee3ee7af6c06142c72ec84d2bc221180",
           "baseFeaturesHash": "ddeca930eddfc31ed13df28c519b49e7676249e87941ea23637b0309175ff082",
           "evidenceHash": "b84e6c962fb4bb78c156a8b8ef02c47d738d80cbbba9e0f18e8e6d4807065d3d"
         }
@@ -23492,8 +23455,8 @@
             "Śakti"
           ],
           "originalInputHash": "7fa13a37d7e9c46530048410dddd6c3db4cb9cb9d94948436f21b4b8c323b402",
-          "inputHash": "d0120c70988fa417a40541bf6ccd1297fe24280f168b38941dcd98ce49ed5836",
-          "evidenceHash": "2dc8a8370dbb9654b4a692cea1ba7d3d9705c345b1a0bf1b849ffda831cff9b1"
+          "inputHash": "490cdafc9fe65b50f2506ca99bc6dada1cc75c1826ed6d5089cec7e03e5171fb",
+          "evidenceHash": "1b510bad38b17a16d6c82d702da111af580fa3af822812449ca0a48d91fcd5bd"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -24424,7 +24387,7 @@
             }
           },
           "originalInputHash": "7fa13a37d7e9c46530048410dddd6c3db4cb9cb9d94948436f21b4b8c323b402",
-          "inputHash": "67a8329b6ca4b9f5635def60bdade13ba26c6312966849ee1ab625dfc53d6295",
+          "inputHash": "72b1a72e7477e3fa209bb58b0d8e084958e0ecf7597d4eb45a835db68336d319",
           "baseFeaturesHash": "6e501a92f5ab21975b068045213e7473a4a584cdde65a1d15462b30d199c270f",
           "evidenceHash": "79af86071073f88eaf656ab9aea48041691a84fedc918a2b351ed84b4208c789"
         }
@@ -26642,16 +26605,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Nirguṇa",
-            "Rāma"
-          ],
-          "originalInputHash": "04f0b2d97794b50c75f7dc18c7a33033ab9caa22bd00ade5e73f3970ee961319",
-          "inputHash": "484fd56c81761221e7662f76652d7587e1361c1d61a6bdc94d849e478449f874",
-          "evidenceHash": "7574ff803ec88c335d878a709cde055e6148d4c4fd1bdb12b3e70842dbe54a03"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -27257,7 +27210,7 @@
             }
           },
           "originalInputHash": "04f0b2d97794b50c75f7dc18c7a33033ab9caa22bd00ade5e73f3970ee961319",
-          "inputHash": "f2d0cd02e34ac82372e8578aa543ffc44322d41915de4292f5d70f7e9f8489f1",
+          "inputHash": "647b619b0d60ef5cccbfa3e6cfbb401505702c197bb04784ef05e4ebaf1d870e",
           "baseFeaturesHash": "3232efdadcf090b7e91adfa2232951049e77f289178234d5b0f321193eac6a27",
           "evidenceHash": "9666b4f5508134dbe00b42d1837586f6fcfc2398384349b0fbd1460592900bdb"
         }
@@ -29218,15 +29171,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Rāma"
-          ],
-          "originalInputHash": "03be58b789946eeb5db7ed76879acb83b0b4d48b42d390c1524b7bbb3de6d09a",
-          "inputHash": "d11ad548c3b4ae06be26a66d767994108209a1c23e52e8f78e2627a396cf7299",
-          "evidenceHash": "f60ed726371d13733da7f74eab4bf7cc4f8f76f7c0f5c3bd099bc4f057bf75fd"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -29598,7 +29542,7 @@
             }
           },
           "originalInputHash": "03be58b789946eeb5db7ed76879acb83b0b4d48b42d390c1524b7bbb3de6d09a",
-          "inputHash": "2b068c918b21948d3c800bd432ba37065a96c915b83743f06c21aa8e71a93f40",
+          "inputHash": "e6269adbf4fefb68b09ca1a31a8a5b9c0bcc4a45e7fd1598f9b242ea96d2da2a",
           "baseFeaturesHash": "20d857518f8c7393793c02101f390cfe9335da20441df55e57a1fcb98f315464",
           "evidenceHash": "4a9545ca52ee548b90e655a891c0e79db41c096cb16dbb0f5844c02b9593ff4a"
         }
@@ -30878,16 +30822,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śakti",
-            "Sarasvatī"
-          ],
-          "originalInputHash": "e8d6c124007cd0864a364872e42087477f39668d3f00c08687239f53ecaf06d9",
-          "inputHash": "d8498e3d068cd5f44f63a87db0b0ef1ca0393e6df0e3e597dae2ea79f1622f96",
-          "evidenceHash": "788eba1e297b9a3468397521a427023252b44288de2cc53b9892e241703950fd"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -31034,7 +30968,7 @@
             }
           },
           "originalInputHash": "e8d6c124007cd0864a364872e42087477f39668d3f00c08687239f53ecaf06d9",
-          "inputHash": "39df19714dab237dc32e179acfac9ff7ee1f6c9dcd2bd5522c6fd70cf1b878f3",
+          "inputHash": "cf6d448edcd9ae283d538215517817a1a505892e09c2d42bb794ce4802fddbb0",
           "baseFeaturesHash": "044f470c117b806ad571e0098861ad304bf36f119cc21496edfe1118b7955a76",
           "evidenceHash": "adb54b2d18a3454ebdc7d6227255e5f8de73911e43b802d2c549fc62306f161a"
         }
@@ -31158,8 +31092,8 @@
             "Śiva"
           ],
           "originalInputHash": "a5ed4c6e81084d8ae0f834f58254ae20a57e700b0dff39f8a0ad1c230f268912",
-          "inputHash": "e57d83891b30c2cfc28b01e1a8fda21bd7c3b14e1f613bc478ee3c74d800a74c",
-          "evidenceHash": "822fec4d4bf8da4b471e5f2ab54113d85b2e9824a15dff11d79180a69a50320e"
+          "inputHash": "43217c03e1575a5d3752df9c6e31849cd37dad153a9d74e5a425b8f1591803e3",
+          "evidenceHash": "447f0d3bdf6c06c350e76e121b477d3cbfd0cbc2e9b83ee63f541e581e7507ce"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -31650,7 +31584,7 @@
             }
           },
           "originalInputHash": "a5ed4c6e81084d8ae0f834f58254ae20a57e700b0dff39f8a0ad1c230f268912",
-          "inputHash": "5f2e8cc286a3123caaf5f107ccda735ec798750bc2159116275d03dac6a956bc",
+          "inputHash": "a6efe35a8860e95134d676e1c2fde5ea3cc123b9372c7166d4238484eeb5e524",
           "baseFeaturesHash": "53b243e6831868fd42611c28bf3868fac4a082d9e2dc97ebeb5bb087d114f23b",
           "evidenceHash": "9c83f2d9e85da67abc750a0a461a4856e9569ff45a41a711b24cd54166bf9756"
         }
@@ -32559,8 +32493,8 @@
             "Guru"
           ],
           "originalInputHash": "66561c8d86e3c4b5f5329e44b2dfcf463c9afb783abfc00684bb0fc381e89f28",
-          "inputHash": "a9260a729063fb34ac6715cd2a12afa63115eae9aaf96a574ba16266a1e407ca",
-          "evidenceHash": "453dd4104ddca6ddba363666d5f6f43052ed15e4b232767c083096819fd5178f"
+          "inputHash": "ca62cf23f2196d2c865d5bce68fb062b0a621245be5a9b125576dead1abb98bd",
+          "evidenceHash": "64268fd0a0073ea0f95ddf348392a2401c0c2d93f9ff14c3ddc7e23ed97d4900"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -32684,7 +32618,7 @@
             }
           },
           "originalInputHash": "66561c8d86e3c4b5f5329e44b2dfcf463c9afb783abfc00684bb0fc381e89f28",
-          "inputHash": "c2c77d3ca7ea9d5ab8e7b6770edfb58166b4d9c5e7d042d0a8fcf84b0bee94e7",
+          "inputHash": "0ec25aeab3bf16e41aabbc8028f59928cd1ff2b276269d9f11a871f97c845267",
           "baseFeaturesHash": "874aad248932dd9cc9ff96cfc85d5c7876b6f5a77ad732d558f61530d64de1be",
           "evidenceHash": "71c0aa88d76b3e5899333c4eb4673e2d2eca79d17bb887611340c00cd5490594"
         }
@@ -36429,8 +36363,8 @@
             "Śakti"
           ],
           "originalInputHash": "f17cb19d8e11908f2835f466f1fafa059cc65af0bb9046a1accecee0ede6b2d5",
-          "inputHash": "ae144b77f2b69255d7345f38fe76267883f9f83adb812f4bc51675f405f958ea",
-          "evidenceHash": "ae81cc989dc70eb3547b423d7840e6240ce1d25eb1f610be1d88ee7975a1ab79"
+          "inputHash": "9151eca7a2f3e7693f08515bc6099514c4e2f73400f6b736f075625e8c803d50",
+          "evidenceHash": "4be52696f88b21c4a5147ca0f6adb2286db904713840cb1722611df734f1d591"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -37469,7 +37403,7 @@
             }
           },
           "originalInputHash": "f17cb19d8e11908f2835f466f1fafa059cc65af0bb9046a1accecee0ede6b2d5",
-          "inputHash": "5f6fc588165dafc36e4517ee8a08fc89e95ab7a258768bcdb8922244e1df2f87",
+          "inputHash": "a525d31de6773ec2f517b587ac10766940434c1fa51236d9fcd07afd51e949a5",
           "baseFeaturesHash": "13d540e9eac1da71a00984d04e6a0efa17689fdf398498d00e96bf7c0f45e1f2",
           "evidenceHash": "8e6760912bb9673169daf44889b6c5c6107216026e707b2fa6c2e8d786d7ba45"
         }
@@ -39455,8 +39389,8 @@
             "Rāma"
           ],
           "originalInputHash": "3db1b6b921ead51d4ff0dd7503eb658170a648f606f725dccdad993ec2e2e29f",
-          "inputHash": "3e320419911cac2dc9c02c29b3ea53ef6309ae0b2767479ef3001edbe6e9cc9d",
-          "evidenceHash": "b21a8aef3d539078450f69a97eb057b897fe6ff09994ef7dde956007b33463bc"
+          "inputHash": "0582558d3ea43302dfda320d7e8677744bfdd3d724f9aad341c699c340279714",
+          "evidenceHash": "5295c7172233bf80ed5f847c64cf81b27e36db23dbfadaa9cd7d299df6a1b050"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -41988,7 +41922,7 @@
             }
           },
           "originalInputHash": "3db1b6b921ead51d4ff0dd7503eb658170a648f606f725dccdad993ec2e2e29f",
-          "inputHash": "2db7206fb105647a16c759d0f63f7595f54e7720b6ec4b45915fcdf7d7162864",
+          "inputHash": "b60014fbe8e8592afb8a960bfa8a6930a2809a46ca7f75b55f143da63bdc46b4",
           "baseFeaturesHash": "a6234a7f2bb6a5f3235a9f08df1032a992cea69ac8d239b0a8669d83fc6a1282",
           "evidenceHash": "8b73160657aab742f31d19427b0f5a95db6437c01dbd4226ad62c2cc79acc089"
         }
@@ -42124,8 +42058,8 @@
             "Rāma"
           ],
           "originalInputHash": "cdac1589026ab0264e99ed77aa62f82a3e7cd29b1275fea6b587aa620545c4f6",
-          "inputHash": "4b87a55f05193d4c8802e77b1da8826c87eb0588e4ec00991f48af3f3bac11ab",
-          "evidenceHash": "6419164928f06f0a0dca1c4ae717bda4114d45746daabad9485f2988e6aaee3f"
+          "inputHash": "2aedb14606d68f8b693af389b23c32c89f6760df3f65b4d38f8a33686b523069",
+          "evidenceHash": "20d79b613af6b92b600d5582336ad4c3a4905effef06c34f6a694aaa09a5d93b"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -43283,7 +43217,7 @@
             }
           },
           "originalInputHash": "cdac1589026ab0264e99ed77aa62f82a3e7cd29b1275fea6b587aa620545c4f6",
-          "inputHash": "34dedea85d3cc6a723a49363be170e88363191f2976394b89f8b0307c3ab1476",
+          "inputHash": "74c7aaa84c7185645a2b5958b89c1b497c5f235e16fc5925fccdd6b004a9f33c",
           "baseFeaturesHash": "cfa92c177af8ca0375c6d154d2292ce763f979979b8fdc44237f4257a0e653c1",
           "evidenceHash": "2ededfb377501aeafc2dbad41ffa485e09ad851f7ef87f2b9684847cabcdef5f"
         }
@@ -43422,8 +43356,8 @@
             "Rāma"
           ],
           "originalInputHash": "b95ed989b29936bf77afcb79bef69ee7c9e06314d29aa8e3c32e106386f4848d",
-          "inputHash": "c4749e69c2e3dae12177a05f776e6bfc4d91148bf6f33dad324c74677cd544b4",
-          "evidenceHash": "41219d792a6413ea2d5ba8fe03cff551bbf110abc451b39cd3b12b851de9080b"
+          "inputHash": "2b900e4fbf9a310914b259b24850cdecba83c341935cea811238012d22394e6d",
+          "evidenceHash": "65c8192bf76e3b32dc2dc7e5030967f9567377ab22e5cefa1d73145484bba5f1"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -44559,7 +44493,7 @@
             }
           },
           "originalInputHash": "b95ed989b29936bf77afcb79bef69ee7c9e06314d29aa8e3c32e106386f4848d",
-          "inputHash": "9e4b14c1f3e94b194dca158662404b05b44d4814b02bcb9dc929bc96de234710",
+          "inputHash": "04fcce3957a4ffddbeecdbb91796fda71f78a779905199450dff8a9b3d4084db",
           "baseFeaturesHash": "fbf660aaefb633f9782885c715bd981347e118f9b1c9994c5f2a4a6f1c790e55",
           "evidenceHash": "1d8d8d3aad8725d3907854c9de5638af6bcb288d555e0293901c2ddb286f64a5"
         }
@@ -44674,16 +44608,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Hanumān",
-            "Rāma"
-          ],
-          "originalInputHash": "cd7b33744aa9bc8e126b8d2c72331de264bdda1f9ff7eac3e01145b1084e9fab",
-          "inputHash": "5e7404a4d3f5af588bc4bb6e0ad97ba78ca82838246eb1984e972c385d686d2f",
-          "evidenceHash": "041353a7438db51dda71745af4548b1f3ae9015d6db2101f87ea947622964ca4"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -44984,7 +44908,7 @@
             }
           },
           "originalInputHash": "cd7b33744aa9bc8e126b8d2c72331de264bdda1f9ff7eac3e01145b1084e9fab",
-          "inputHash": "171ac5af91a3cdb25eb3801f5a897420f7fb1c4699ab680a03e8bd9381fd6966",
+          "inputHash": "d0dd9a91b0a90ee8f85dbf68fd67afe26d9b7b19031c0b227b4b6886221c1fd6",
           "baseFeaturesHash": "feed565d2fd078dd539a990788d3ef2aeea0da757fa4dbe5234864a4b4bec459",
           "evidenceHash": "29b7ca7fdd4a39d09bc8feb649b5fc365488e49b7af84ab3cfbf9ad40525df6c"
         }
@@ -45106,8 +45030,8 @@
             "Rāma"
           ],
           "originalInputHash": "36a5ba16c5925589fb487804b41979ebaef303b2428ccbdbe6b00d15e3e7f81a",
-          "inputHash": "9b2ba1e659514d65927134c90e1b05e4121e38be62104eaf1c3ae9f83e3c7bb7",
-          "evidenceHash": "8a711eb03a6f1619beaab8283a63adf9a7ff720fbd7616ead4b620905c2e9699"
+          "inputHash": "9344614d933e10a98bc5e70b8e218e90e7d8500a8b406d7c8af9df22db6e5511",
+          "evidenceHash": "4e49c17fd5334c8707f69ba804a336c4c1a1896d090ead11b619d2d64c6ac371"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -45398,7 +45322,7 @@
             }
           },
           "originalInputHash": "36a5ba16c5925589fb487804b41979ebaef303b2428ccbdbe6b00d15e3e7f81a",
-          "inputHash": "b620fd229474df7dae0349ba37d714b6f92d9ad4074fd62a74240cfb32bd2338",
+          "inputHash": "eb26d5ef4811f657cd7072dbc826a6b89cf2bf5241ff7891725f3974c734ed63",
           "baseFeaturesHash": "0fc9fd2ad5a15f6debcac6e23f99c2b31fa7f31749237b7873958ccc3bfa3bb9",
           "evidenceHash": "68594e40fddd52c7d9b535d4d39c2674252488c9381c0cb05201b2dfdc746491"
         }
@@ -45959,8 +45883,8 @@
             "Guru"
           ],
           "originalInputHash": "2d922809d2f37461e1dcff42f9f696eb8b436b7e0f57aaa58a68370cb768fbb7",
-          "inputHash": "2610a79b38a0823c3456ec89701e524a2de59c5687550b9d6690124d9d17e38b",
-          "evidenceHash": "dd8a22449565483b71de8a93c8ba0cda0bd5b29a306cfbb085b4fb0d36d6f99e"
+          "inputHash": "1be9150beb13d9f8230d677f0be07c83081c52710a6fc4d9ca8a8e151125bf48",
+          "evidenceHash": "4b3cea03e70215c0f68d93e2304034410f87b76da6890843a634573933ee014b"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -49668,7 +49592,7 @@
             }
           },
           "originalInputHash": "2d922809d2f37461e1dcff42f9f696eb8b436b7e0f57aaa58a68370cb768fbb7",
-          "inputHash": "405297461a4e1ea416a7468067bc72e475c3597386bc994239d802e1e04a8eb8",
+          "inputHash": "114b139ee34bcc45719fc6d1f619656875988e3f115bc692980ebabe3b3dccdd",
           "baseFeaturesHash": "37ab0c2167d05806b6b2a0852d5a0c2e7a011459c83545de8cc48883b39623df",
           "evidenceHash": "70f10545a04940b31fce1dc4b98ab0298a92c4d77408e7b4b9bc512bed39baf8"
         }
@@ -49806,8 +49730,8 @@
             "Śakti"
           ],
           "originalInputHash": "b2f3452d2f85a086d7b0dcf94ae0d6a6b64e2ff936e562cd7a27bfcc95f5487a",
-          "inputHash": "6f0c4488bfb6386e31995cfc592849f80bebcfb95002923d2833a9195f862238",
-          "evidenceHash": "37011f4f6d4e148dd2f48e63aadf1c4c9a52c3030eafceb9e595d735d27ac21a"
+          "inputHash": "6cd77b3a761af72ce887178e8c91393439e53e8b41132a2627abf08137850427",
+          "evidenceHash": "bad47543fad6f7aa454f9a5426602d3765874cc09657ad7f6d1825584478a3a7"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -59137,7 +59061,7 @@
             }
           },
           "originalInputHash": "b2f3452d2f85a086d7b0dcf94ae0d6a6b64e2ff936e562cd7a27bfcc95f5487a",
-          "inputHash": "4f1e4bf175021837f51ca665abc8807ff53a8ad4d0c464dd8b88a8cfe2e911bd",
+          "inputHash": "0cf2d596784609d715e42590b89caf68a74949f8cc29ee0991d9ed6c12836e7c",
           "baseFeaturesHash": "c49c9de1a0c2448ad133bc963d7c85896ed428959db6614c726580d2d2048372",
           "evidenceHash": "2ea955759bce8401d97fdd8ccd5e3923bddcdcf34f8434353e43f3c15a2d3d71"
         }
@@ -59232,8 +59156,8 @@
             "Guru"
           ],
           "originalInputHash": "b6eaf24f03619f1dfe254540857788de44c1b97794ce1ce358e684d03ab3d332",
-          "inputHash": "0daf506e0bb33fc728cd4234b5dc8281a5ce29c93a06111821576c87317ba2d2",
-          "evidenceHash": "c67ff9f9cd076410fc95cd29e395efeda018cabe27245c973797b1049bebcee7"
+          "inputHash": "e1e7087856273b3dbbe471dc47f35997665322fac37e14f9451fdd7142806c80",
+          "evidenceHash": "dd0793f0ccc4281d67a7b3017be6a4e4e26f29aa83ab12e6d78253e9023e978c"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -91420,7 +91344,7 @@
             }
           },
           "originalInputHash": "b6eaf24f03619f1dfe254540857788de44c1b97794ce1ce358e684d03ab3d332",
-          "inputHash": "cfc0516d635d3283aaea0e7facb4387b368932a2f6f24c3197635233b0fb30ab",
+          "inputHash": "65227b381c942d7c1b7016fe50d0918188734ab2a9a90e00ba327b0d0b7aa679",
           "baseFeaturesHash": "0a0432d2121f6f4b865ea86e9fd0925e8a14ffb8371ed7b00324f33e7539c231",
           "evidenceHash": "6ab3ad94a7e8bcaab2e60c1484071d7eabceb983023763b37039ce888567873e"
         }
@@ -91545,8 +91469,8 @@
             "Śakti"
           ],
           "originalInputHash": "b6cd4a926800544acc29094fdc8922caf0868229c54b36a1d7ec9ff5e6eff850",
-          "inputHash": "e529e789e488d9283d20d6b4291d3038f7e086fc4b250e6d08243c0cd6c2d85c",
-          "evidenceHash": "d68a3073ab3d90b535de3d8ef64d282f66be073d05b2bf8a39ec833a76486b4b"
+          "inputHash": "c2a7aea26d000790812adfaaffe495163df2525b1ba23dfde289e96b70e23596",
+          "evidenceHash": "c16f91592238f357d1d0cc2529a3a33d5871eb4cb9ee05f3a187ca28727b4c16"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -92521,7 +92445,7 @@
             }
           },
           "originalInputHash": "b6cd4a926800544acc29094fdc8922caf0868229c54b36a1d7ec9ff5e6eff850",
-          "inputHash": "9235f4bbafbae936556f02036082d29460cb502567b9939f99690683ba035ae3",
+          "inputHash": "c3cf57cb85c1de85a0317086e405dd8f3e5575aae7344abbff265a1ea18ed018",
           "baseFeaturesHash": "d2335932ae0e325aca423f662c9012c11fc7f288293cf9c2b91ca6cbd6fc34f1",
           "evidenceHash": "b2962b639207d2df827db399c524ac100a70d670341ec1edd096df37e115ca76"
         }
@@ -95222,15 +95146,6 @@
           "evidenceHash": "7816cd9bbc8145d0c2925d06a900f4115b20e5f964d34740a260c0f0d43adcb4"
         },
         "editorialAdjustments": [],
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Kṛṣṇa"
-          ],
-          "originalInputHash": "107b1ac16ec363871538b8354ef36dc8292bc59e73ad6a3a469fbf79a17b3d1c",
-          "inputHash": "1c44cd164351c1874d8c73402b1c0c6dc4e4e912ca5661891373e8ea11192a87",
-          "evidenceHash": "c19879062ef679c901fec8fe8b6cd883369480cd202cc598aa88ced59f0a4b26"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -95920,7 +95835,7 @@
             }
           },
           "originalInputHash": "107b1ac16ec363871538b8354ef36dc8292bc59e73ad6a3a469fbf79a17b3d1c",
-          "inputHash": "6c548ed13de0e3f34305ff398b9febd5a93aff9be791ffcc4700cc0a2b6a0257",
+          "inputHash": "48ade0941fb3ba276a52f3107c455211cbc951fbc0ca960c709fd186d5472852",
           "baseFeaturesHash": "eece86a8413402db4eb490ba30e062c0ee39dd9f14f1a3717c76438e5d810aab",
           "evidenceHash": "8d1203a3e753571636245bbede781c6a80b71f18936ec024b0629974543c8c15"
         }
@@ -97408,9 +97323,19 @@
             }
           },
           "originalInputHash": "c5e43caa94e6da71931dad2713cac0e08ea88b24aa19502d9e972a316b5c6594",
-          "inputHash": "41f0df670c962bfeba1fbd5df2fbf689d5fd81578f9cdceffe7ec579a3526f76",
+          "inputHash": "cd0de8d20e3fbb3a805e3fe150ce8cb1635305b3d476a759e340f0e20580111d",
           "baseFeaturesHash": "df361ffaedf436c2bad3c50ecd4b17e0224c47a3a3b1e24f50e88bf2e5b62f3d",
           "evidenceHash": "0a4601047d138f84e533522fdbd2bf0ea887154069dd8f94938850c95d03e92f"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Rāma",
+            "Viṣṇu"
+          ],
+          "originalInputHash": "c5e43caa94e6da71931dad2713cac0e08ea88b24aa19502d9e972a316b5c6594",
+          "inputHash": "38245c8e071230bccf9c6295fea9248fa316f3802267685a872d918cd58323ba",
+          "evidenceHash": "ded57bb555ce70120c6253b5cc5085b0896d3dfbb6d08d240e45b3ea353b1663"
         }
       }
     },
@@ -98429,9 +98354,19 @@
             }
           },
           "originalInputHash": "b3bc162776a6ff9f439cbf83a0b995779da9f7cff5c6a6bd876d19f13ced8771",
-          "inputHash": "c9897cfdbbad601371488a2ba857799887b5d98cfdf40f9eaa839f67175f328b",
+          "inputHash": "c283242b9e491a0c75cef9fc4161a0f84dee9c14caa50603af35bc80666bf99b",
           "baseFeaturesHash": "6cdb11529d285b6fa9ad6f9480c9b5fd71019f2bc3020d13c86a0d57474bf675",
           "evidenceHash": "f254b160a8813b01095ffe1abb95102db3d6e4848520c03a48388ae5098feb5e"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Rāma",
+            "Viṣṇu"
+          ],
+          "originalInputHash": "b3bc162776a6ff9f439cbf83a0b995779da9f7cff5c6a6bd876d19f13ced8771",
+          "inputHash": "cfddf850f1f36016011f10ecfd58c661598a0774e4f95dcd4a2c3cfd1cc84323",
+          "evidenceHash": "efd222f351f2043a4c74972697f010d4e4efc605ae20e06cf88494e70b7ac17a"
         }
       }
     },
@@ -98571,8 +98506,8 @@
             "Hanumān"
           ],
           "originalInputHash": "b221e2b80602b561c7342af0dfec160f81a90c8bbc1953b1cb5acb5f91ddf071",
-          "inputHash": "4989614179801777402b647acb254efb9b2d0cf15e604c69c860ab2abc1d57ca",
-          "evidenceHash": "112f2385a9dac18ed80ad71bda6668018aeb0e88531d0a61310a01d3238407c9"
+          "inputHash": "506efbc9170f6da176125fa0f803b3d1c38f8fd3465931eee67a46bb0a072791",
+          "evidenceHash": "fcb1240d8cc7fe9a7987a0a7cbaa423d49c81537f87818237a1809b8ae481957"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -99679,7 +99614,7 @@
             }
           },
           "originalInputHash": "b221e2b80602b561c7342af0dfec160f81a90c8bbc1953b1cb5acb5f91ddf071",
-          "inputHash": "5580df1a7eb004092da35549f0a2f0af34cafd83b14cd83f33f9d44c444d3af5",
+          "inputHash": "d08e3763e2d64a14669c41aea4cde0594b53ff0168c7d20f84fb41a5e6dfd1ae",
           "baseFeaturesHash": "415d88a8a3d1c82c9515cb38ba3c837da0b54dc1c0cab9e545c6f2360aae1cb5",
           "evidenceHash": "1a0de55c05b936584da9e8f5128d31c89037253106b8edb1cf9fada4982cfe3a"
         }
@@ -101585,8 +101520,8 @@
             "Śiva"
           ],
           "originalInputHash": "aef219b07e5b04390b4cb368df9b6179a74d742dc0b1a022de2b7866cb331756",
-          "inputHash": "c7cfaa07220fe02bafb973b50961e33b02f024c626c6aafe932855e3a77dace4",
-          "evidenceHash": "8944bd838bca7430ffcefce52fa8bb3c292240ff9af29ca5ffad857effe218b0"
+          "inputHash": "c59b6f2d4bb62e57b0dc3becfe6736936eede7b3687542afe26d426deafea3ee",
+          "evidenceHash": "7be035756e8a1286afd9cd34c46012ca0bae917658045e7991975a7924b7d6ef"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -103029,7 +102964,7 @@
             }
           },
           "originalInputHash": "aef219b07e5b04390b4cb368df9b6179a74d742dc0b1a022de2b7866cb331756",
-          "inputHash": "22ac594ecd46d813e97ee3fd818fddef657564c483600af36fef1a5f927ad9e1",
+          "inputHash": "be31853c025a7fa82fa6be5287bc128d0408876588489ec1900bfa8767cc15a6",
           "baseFeaturesHash": "9c4e96ce5df9bd7eecc0840a2b7ffc17216ca5532c61509d2a172ba60a788e6e",
           "evidenceHash": "e12739ea85bcfce1795e83adcb5da5b1192c00ada988f0ed5fd2d04c5a42b820"
         }
@@ -103159,8 +103094,8 @@
             "Lakṣmī"
           ],
           "originalInputHash": "117bbdb13b9bb88a3898338701299b9bc45e32b44b851781dee74b5ebf343d82",
-          "inputHash": "8269b36b14470d1a61acdc6adedb060b9185bcf15b8304997685c0c1c1af243f",
-          "evidenceHash": "baf6502e747b05ce0a12cf9fde83c589a6c020186fab3ffecc7cc9e8a5c46ffc"
+          "inputHash": "48eab2df6fa0a5e43ebd7d35e65bc527c0be3ebb958eeff97eef6525385a4509",
+          "evidenceHash": "5b183c482f3e8f58d391e13b1887c16d09c2dedd54f1e1cc8fe75764115f9103"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -105309,7 +105244,7 @@
             }
           },
           "originalInputHash": "117bbdb13b9bb88a3898338701299b9bc45e32b44b851781dee74b5ebf343d82",
-          "inputHash": "bc4cddc9ec9475ddf3f3b5b3478b8ed3e721717828b39dd38927af6c3d2b8663",
+          "inputHash": "bd697668e0c19da38b07512a5065c985c245e585b5866d7193295f404c040671",
           "baseFeaturesHash": "69818b9e12fae3c96aa324023694394e22310d4594412405acd0d7e2dfe418d3",
           "evidenceHash": "e9549466d5eb476ad8a968908b3c93f40754118c1d241cf67151f7c4218a2144"
         }
@@ -105398,8 +105333,8 @@
             "Guru"
           ],
           "originalInputHash": "409ac1552fe0160ef002df1d149882a1fedcdeef5f879a33785a393abd9f26cd",
-          "inputHash": "43f0d57e0eb01b5d58c7409897bcd90465edca792397af69263e672a506abd56",
-          "evidenceHash": "eef1aaebdd1d58f5513bb31c7d97e81c7dc420d51e2ded188160a4a19e9483b4"
+          "inputHash": "aa199bdab31147bed7ed9cc574d246793ab10a59107041991c89f2e7309cd19a",
+          "evidenceHash": "7e105a398393dfc58f94324fb2725d504ae439567e1357b6e50073bbd519c69c"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -109943,7 +109878,7 @@
             }
           },
           "originalInputHash": "409ac1552fe0160ef002df1d149882a1fedcdeef5f879a33785a393abd9f26cd",
-          "inputHash": "284cdca22f9b07ba4a07484953abd3bcb0fde07c86682a450bd65c8eb6700e4c",
+          "inputHash": "12df95e5647372653b9cb36a2e33bd33a4df3bef0f6239f28981fe2be9404590",
           "baseFeaturesHash": "a611803e2515b89961b33f08ad38992c713bc5b321218d8c9dda5f28ab999d90",
           "evidenceHash": "9eaaa8d5c2eee2e31e206a5ecaff700158984ca155c145a4fb044ab76cb552d8"
         }
@@ -110297,15 +110232,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva"
-          ],
-          "originalInputHash": "f0a7f83cf62f607a789767a65644559dcc1afcd21bbd6be76c49344e3551a684",
-          "inputHash": "46db413529abf89cc5841ac4ccf5988f2402df528d536e142efde6978b685848",
-          "evidenceHash": "22428e0d08d9e3b7a5ebf863b4559198edc857862f5572c33e68487f838d7ca0"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -111502,7 +111428,7 @@
             }
           },
           "originalInputHash": "f0a7f83cf62f607a789767a65644559dcc1afcd21bbd6be76c49344e3551a684",
-          "inputHash": "140b40802c57928e86e04a0a382698741daeb327bfdea838bc8c74e615a2aa9e",
+          "inputHash": "83cb2528414be925e42069e980c9527fa1bf15fca4101bbac1a8620e3419429b",
           "baseFeaturesHash": "0e2b9d5f4396646fe22f40e9b0e79eb40fff87fef59bf3314fc18847f43a90be",
           "evidenceHash": "21de17b7ccb51b837280457d960a38517d9d5781d0ee54bdf1c768d1af480e78"
         }
@@ -114212,9 +114138,19 @@
             }
           },
           "originalInputHash": "dea67460d7059ba4932ae93c9478ff92e7f4d34bc1a55991339e734114bf95a1",
-          "inputHash": "597f026ced908c993fbdf94256f550f10fab7cf060e3a17d71f0ac2b3339b07d",
+          "inputHash": "89559f5080035146addb09d7aa095eab7a65f744fea0eb3f140b9391becc6f4b",
           "baseFeaturesHash": "dc35b3b641f018a7bb8c45f1da5e4d2bb61aafa590260009ef1f890846f7b431",
           "evidenceHash": "495b70a1e03708816157d8f8a6038b92de8df5dec6f1477f6cdb57246a2c0e18"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Śiva",
+            "Rāma"
+          ],
+          "originalInputHash": "dea67460d7059ba4932ae93c9478ff92e7f4d34bc1a55991339e734114bf95a1",
+          "inputHash": "1e438474537b322df2564750ff4b1073638ca113d0363598447980c9f7fcc060",
+          "evidenceHash": "6182c06f26578ca4c83f22dcbcb83b252bfa41e520fd8e59684740199580e75c"
         }
       }
     },
@@ -114341,8 +114277,8 @@
             "Gaṇeśa"
           ],
           "originalInputHash": "2d44faa8697abee8712e951ef64f5a751eede7b864d9ee9c92fa1c5be2d1d344",
-          "inputHash": "eb0cf4a1e056dff7bc68b864bc099276598e547cfc77e4ba70baab8734e61fd3",
-          "evidenceHash": "957c8d8388915070be7f1a3c09638b16407847748530a04e06d1ea6464f9e854"
+          "inputHash": "5f46ad935e217749de2a2d8215e64b85f3e000b33039dd1556fa66e877b1a0c3",
+          "evidenceHash": "aecb2573a92754b1070026fd6856a879eacb9d07ae093a5991dfa2d9224b4f12"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -115195,7 +115131,7 @@
             }
           },
           "originalInputHash": "2d44faa8697abee8712e951ef64f5a751eede7b864d9ee9c92fa1c5be2d1d344",
-          "inputHash": "ca1c1478de3df7b41e0e7ffa35f884d75bc21e26c0f9770bd29dc57755a48ccf",
+          "inputHash": "dd4a54e6d498e21d9b3301cd5f3cf3cb5df97e0196744056cdc61e95ff8b0703",
           "baseFeaturesHash": "ea848791ef10ca26709917ecd101a681fb50beffe0fea323470f572c33b0f61e",
           "evidenceHash": "e665421ed8f9c89120c2b1d65a8ba9397a84752bbf1a78bf9a185c4d0edb7122"
         }
@@ -124328,8 +124264,8 @@
             "Śiva"
           ],
           "originalInputHash": "1ced82a857e58d55a68201d466dbd65a9bcfc8a8c36b4337d0bbc092a467fb59",
-          "inputHash": "7fe6d996b35a5ec4a19a1d8e541659485e919424642429dd0056606e8fcc9683",
-          "evidenceHash": "e785ed643a9c2fbb3d3da8ded3f91f77ba9cf9d41e099b9182e7d9065edb1c65"
+          "inputHash": "a8af5a4bf545a700915ec41be0c107229dc6ae8826ebdb99f25e4bd2bdf3c9d0",
+          "evidenceHash": "a1c6835276aab986ee4fe80d0bbb45c1c31b814940c0b14a47ce77d4053c6a13"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -125559,7 +125495,7 @@
             }
           },
           "originalInputHash": "1ced82a857e58d55a68201d466dbd65a9bcfc8a8c36b4337d0bbc092a467fb59",
-          "inputHash": "f5e96a0cf1dc910ffb2be607c637705914af5fe02373f3978a13d3e7cbd25681",
+          "inputHash": "bb0411640afc44c6449734e464e7d061c5e9c676f2896a885a110c34851790a6",
           "baseFeaturesHash": "c01a7c271a765a07339ca41aedcb86630ee545bf5985048ecf56bdfed78fa7a7",
           "evidenceHash": "e59e2c18ea599b71cd7f52536f95c8489c6c78470ebc90bbc77ace511cf9e5a6"
         }
@@ -125813,8 +125749,8 @@
             "Guru"
           ],
           "originalInputHash": "32bc81c395f5fb41d7e824e13c6b27691f171b8330ff6e7afd26eaaf1a67d118",
-          "inputHash": "d9d23091c4a0e88b38450428bcf9b1f9aea5cce4f1e019336e62c7967bfcbe6f",
-          "evidenceHash": "8672f33ccf8cf2ebce9f1022a6e774ed764f7f144b8c5ae22ac09dc45c5feb7d"
+          "inputHash": "31e29310bdb3add14195d3f4448ddb4ba56610a22bac790724ac5711966eaa56",
+          "evidenceHash": "db01f9e33b19a50e2a65fcbdf39706392b30165784ddbc1c6e52a57907333b51"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -126424,7 +126360,7 @@
             }
           },
           "originalInputHash": "32bc81c395f5fb41d7e824e13c6b27691f171b8330ff6e7afd26eaaf1a67d118",
-          "inputHash": "7f8455b129a64dc4ea3e7b3decfbcececba50769b310a41afacc258c613ec18f",
+          "inputHash": "c022f24636e6bf54f2882f93ed91990e505b1f9e1ad117a1a5554f68e3dcccd3",
           "baseFeaturesHash": "1801e503626e071510f3b3b3f39f4f39349590d081efacf1c94fdae3b5008c17",
           "evidenceHash": "0591f5497b6faa3982a8c3746089fed3193b2ed3f55c2a733bee16ac2dcc9f27"
         }
@@ -126792,19 +126728,9 @@
             }
           },
           "originalInputHash": "98710c8bdc85190c27b0b81efdd821508c476a2ab52010d866b16dc01dfb9bb1",
-          "inputHash": "179fd4e6e79fd4ba165358b314b310ab03cf39129bfb32838e6ad5766ab50c8b",
+          "inputHash": "7290731fdac4a04cc2a0bd4d358e007fcc1f4f8a0312e7d465f138b40b48dca0",
           "baseFeaturesHash": "813b600b9b978e798c6848ed3d948c24aab8cd5a0218164f1df623e150dc80df",
           "evidenceHash": "39880d5d5040ccb9392e22104e827242b8b6ebd2b9cac2d859e7586324510064"
-        },
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Vaiṣṇo Devī",
-            "Śakti"
-          ],
-          "originalInputHash": "98710c8bdc85190c27b0b81efdd821508c476a2ab52010d866b16dc01dfb9bb1",
-          "inputHash": "6dda6d64edaabbcdd8bb7330a9c423b6ad628adfdf79070c2e8697843b0e88a7",
-          "evidenceHash": "ee1fa90a664d2d5f97871af3a4fc4d303738b9c89ebf79626510790d3fd313b0"
         }
       }
     },
@@ -128963,7 +128889,7 @@
             }
           },
           "originalInputHash": "6f9d3a148d2f7aaa4c897d160377d3df6989846c3d0e61f1414da98cd75bacd7",
-          "inputHash": "cd21d875fbbc1db2b26b6936258ad5cdf7e8ece2f1bf6296f641504fb3324c9d",
+          "inputHash": "e2159cb50c74a59382e05158ea6fb2b8fb7fed2abb0b5582f9fcd07dde1ababd",
           "baseFeaturesHash": "d880def952212edaf0f1beefd441edf5ac5e39b2a5b83173e84f80d72ccb56e4",
           "evidenceHash": "ccc025f9089ef1e26a198d862dd3ddf214db0fee5c1eba11334050af9860f026"
         },
@@ -128975,8 +128901,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "6f9d3a148d2f7aaa4c897d160377d3df6989846c3d0e61f1414da98cd75bacd7",
-          "inputHash": "e4090098bb665f2e53a0e44ff3a324e79a167bab530970a0e29718d42e7224c4",
-          "evidenceHash": "e19e0cf61bd190b0c1b11001b5b1af537b105e7f9cd32548865140a2e8f62851"
+          "inputHash": "e8a4460e61eaf899349fe68cc63c287c56d250a8791aa3012b71f499f9cc1e6c",
+          "evidenceHash": "27be24086be49239c053b701eb38bb39c1de47a9f32f5bd2b745840cb179a6d7"
         }
       }
     },
@@ -129500,8 +129426,8 @@
             "Hanumān"
           ],
           "originalInputHash": "9f111ee95262e932b7be1919472566b8bbe5cb240dd82c6faebadb5dcfc58f98",
-          "inputHash": "c2e4417563b2d32e276e2662a2461d5f796f6aad7f45364455d8705f702d4550",
-          "evidenceHash": "c4576838f219beaac08fb1e75c3734909794bb154c80d067f538a59d46a193c5"
+          "inputHash": "a85fc69e676be73985d3479153e57a598c929c612f8f7dd49bdc4d98741f09cd",
+          "evidenceHash": "f0f8742a2ddb11c9c4dc6226ac3046589ebad29d30bcb0d2e6b4a97ac80c5fbb"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -131151,7 +131077,7 @@
             }
           },
           "originalInputHash": "9f111ee95262e932b7be1919472566b8bbe5cb240dd82c6faebadb5dcfc58f98",
-          "inputHash": "e8943a7b13de8a7ed20b4ddba6e4c4b428c4243ee7c70bcad3437c8478b5d8fb",
+          "inputHash": "4765f5ca865f20e584c710613a8e69f6513851cb487ed91f5dd9aff319e4c8ec",
           "baseFeaturesHash": "e50e922bf475e7b88e9df40379f5f165668ffdecfd6182f17b69c08de62acebc",
           "evidenceHash": "4c1e388ab6773b827765483087aa27047f48c90a1d4b5dc56e798b7b4f7eac64"
         }
@@ -132258,8 +132184,8 @@
             "Guru"
           ],
           "originalInputHash": "3d4499b7170686576c7a3c97f2501747ac3a68f1dc65ffe54f23a2a058454d2c",
-          "inputHash": "70767b145e0f585d9e4319e57576e2fbafe480071a97eb07070e1b7cec39cb74",
-          "evidenceHash": "b5e4358cd30143fccbcb050c7f42e4c991d9f2b2c6a983eb0198f03c5b25b03d"
+          "inputHash": "e6c9a0b5958f6fb1c7abe05de0a0ff75844c1e2a581f97a53e5cfcd6efe6726b",
+          "evidenceHash": "aee189297299d0544c9086995c9d9ee8f2d8b3933001e63e59e8f29cbf7b17ba"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -132325,7 +132251,7 @@
             }
           },
           "originalInputHash": "3d4499b7170686576c7a3c97f2501747ac3a68f1dc65ffe54f23a2a058454d2c",
-          "inputHash": "62cc39f2a2a9140d7b22dafc6ac18daa7957ea3953afcf51de304975a8e8d030",
+          "inputHash": "d53a253940eb55b430183c0f4a32608cac14df2d3cb45e4ab970068284f8164f",
           "baseFeaturesHash": "676b6f5fe7320ffe7f87e742fa13dacf64f22d052271ba8803405d46060f1861",
           "evidenceHash": "6a4700b1993e43a045af4c54095ed8a9209c79155460e00d307ea23e4534f702"
         }
@@ -134429,8 +134355,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "5c8b7417e191ba5b73456ac234d49895a46d99abd35ccc26965c0eadde00c7cc",
-          "inputHash": "165ee75a588b9b8f229103643ff6a51d8d2cd10b3493fe3c8d7a359dbf619b74",
-          "evidenceHash": "15d0bd619e64a6305ad7bf08e8f84291fda985b1ffb37907f6e3b6bb38e8e5dd"
+          "inputHash": "38d452b78108421991629766628bd0906ecb19e453a011ce95a4cfb2aa495599",
+          "evidenceHash": "bce7dd855950d934b4131b2f943e5f19847cbcdf599080a22dfde48ba41a58c9"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -134792,7 +134718,7 @@
             }
           },
           "originalInputHash": "5c8b7417e191ba5b73456ac234d49895a46d99abd35ccc26965c0eadde00c7cc",
-          "inputHash": "e997a4a3dd4439754300ef723d1cf497c5c2dfbec60b973cce5b6b5502990e60",
+          "inputHash": "14729058e09ead0a0103471c6ce6852e7b0e133a961817da10af953117eddb76",
           "baseFeaturesHash": "5b5694336c7bd3c2f02ca6a096bcd24a4454bba715f8f1194ff2092fb0b0dd8c",
           "evidenceHash": "131f3924724077db232ae182dc9bdbbf1b83da24be2b1e2c9df2901b3c4f3c80"
         }
@@ -137102,8 +137028,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "74513735cfe14f5e0c060583aaaa57609179d3ec118a6f7a1446169c4369b853",
-          "inputHash": "f3724c04ac2aed28698c1460f71251a361ca454204ca613fbdf3ea688de3bb20",
-          "evidenceHash": "3c872e1f8476a509024ea0bd4ed98ef3bb9cbd440d8fbb128e5d7c4cc83e72c3"
+          "inputHash": "608dd18bcf9530f1763e8549589ee848eadb3d94725822ebf2f033cbd7dd50b5",
+          "evidenceHash": "9772835d23ae52cb5f92b08f91508d66ed483103f5a3d75e7913edd0340b6631"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -141373,7 +141299,7 @@
             }
           },
           "originalInputHash": "74513735cfe14f5e0c060583aaaa57609179d3ec118a6f7a1446169c4369b853",
-          "inputHash": "2d61c7caba49707f22bd376a59f60b268dd93a3c9ccc6f7269ed4ebe13e9a03d",
+          "inputHash": "74183cb13fd4578e4d7579f40f1bff5a57aa7bcdfc37e23c6fbb9a39988ff85a",
           "baseFeaturesHash": "5ca055e327db98115edcc991a71aa778acb9a06259a8aa32e718d197d6159911",
           "evidenceHash": "416c159325c8e1818f6181af622bd5597251b996d5de645cd85f19984b0ecdde"
         }
@@ -149160,7 +149086,7 @@
             }
           },
           "originalInputHash": "ab78cabffa09d8b65a53da8046c520e79382f3536c7c77930831e48d0f2be119",
-          "inputHash": "280ab4fa0d609e539729e0cf791edbdc14864c356ff4135f066d9559c3d2c595",
+          "inputHash": "d87f4a75e995b9e10affc5102e28056e9f999c935911d9b78fb6ad8897c2bab8",
           "baseFeaturesHash": "0e328a582426b54aa2d3b6476cc7d92b2594580ce54a8321fbbfc632d3412df9",
           "evidenceHash": "1771f8a101fac322856b117f41c6cbaf7ab08f40c55fafdcf06dd2f00631542e"
         },
@@ -149173,8 +149099,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "ab78cabffa09d8b65a53da8046c520e79382f3536c7c77930831e48d0f2be119",
-          "inputHash": "ec0e286d72b80898485a97dcb2c750ade0e79b1813922af52083531844677516",
-          "evidenceHash": "6163e482a66b73b5746249f317ba217b3e37596adc0e678537e75991c73cadf2"
+          "inputHash": "73a2bb570b810b4c2a6a0a6ae9732a5e404bae202592fc18f3d15ad2a36cf9ab",
+          "evidenceHash": "477b2f338de556ee199745c070774eb404e2d68838f5f38afae94a0a843eebe5"
         }
       }
     },
@@ -149317,8 +149243,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "3c3992084ba262c18b6722be7a6d858d498478003a9c91c9574aaac00c7bc7ca",
-          "inputHash": "85cde266b4fd935ee50bdb3f9f8188a38e62034b91f01c59f62b89af90ba4179",
-          "evidenceHash": "84cc9fce73360b826f8ffdd79bea293b14defb026eda7237814fdc39c12d49ef"
+          "inputHash": "fee8452bcc748aa809aa0c2b1a6273520c9a9aa71e18122bcca85b0909951cce",
+          "evidenceHash": "ecd57aa5e5e9271c8e59fee4d60d7038bea0573321cb3447353c8cbbcbac0930"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -152645,7 +152571,7 @@
             }
           },
           "originalInputHash": "3c3992084ba262c18b6722be7a6d858d498478003a9c91c9574aaac00c7bc7ca",
-          "inputHash": "4f3580a0498e3e5e9ee30b458c59bdfb133a10811249a66b1b9551b9243a68c4",
+          "inputHash": "d19b9cc6c73b2f043b1023592ee10b0f4ae9f0496f69047c69e83fee6248c689",
           "baseFeaturesHash": "efd31b5d3358a9d4af42172fc03fbecc0e9529a54dc78a7cf0d287d82e4134e3",
           "evidenceHash": "97f647bafa5f9546250087866b536b4b6141f4661714dacdc9cb2cea8d8e7629"
         }
@@ -152797,8 +152723,8 @@
             "Guru"
           ],
           "originalInputHash": "e9d1ceca06182ee2a0f0e3a9e3e735d763bb0942fd1dc757835eaccf0d09be81",
-          "inputHash": "54d45fcc7d5f548cd167e18e5b98f3523179b6dd718bb2650c1ec16ef4208211",
-          "evidenceHash": "4176ed2644623486559b6d54742b8e7c870e9fb2778b7d90f482e639f02df88c"
+          "inputHash": "50e9d44c373e942a41eb13665e667136fd3f743107686a8c8193c5e6b8be0f8f",
+          "evidenceHash": "246ac876bce8dc69bc158f38d8a73f9da5c060f3c0e247ef0f3f126188f4f6bf"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -160128,7 +160054,7 @@
             }
           },
           "originalInputHash": "e9d1ceca06182ee2a0f0e3a9e3e735d763bb0942fd1dc757835eaccf0d09be81",
-          "inputHash": "91a87c2ddc79e4348f434c4714370fd09f2c4a8656168b9f44540358dbeabddc",
+          "inputHash": "c7e6f2adf4ef9c7c81a12c26cf3aed1dc3d46dd23e51e926ec70e7247e79814a",
           "baseFeaturesHash": "7ec6cdc7857f18b53f0a6d0ede4e8baf9bf8d8cf6917caa10a816d8540332645",
           "evidenceHash": "b691273528db58d7912c5994309f1174cd5cc86de52870025c6c9ccaacf0eec1"
         }
@@ -160267,8 +160193,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "55db1ec3df330b20bc1321b726c6b0d6f752ea2206d04c59c6297c13cf8cbece",
-          "inputHash": "5db5e2742a4a5d83b2ff303bfefb9b080d73ebc81e8425b13f598ab3097e2fb2",
-          "evidenceHash": "75e39f910833b206a8951b36d84d342a2e77688ed71fa4301df7ad3097fe5241"
+          "inputHash": "b18fa8a025b2ba094c3db1ce44c2c906a20f6c9029dc5cbb9812a397c1d3f30f",
+          "evidenceHash": "686b325c394a2a8c280e6a1be1d7f9b604a476f5bf121543aeb021d0e907929a"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -169574,7 +169500,7 @@
             }
           },
           "originalInputHash": "55db1ec3df330b20bc1321b726c6b0d6f752ea2206d04c59c6297c13cf8cbece",
-          "inputHash": "72c266aa8c3801a77899ded946b47dd781fc50af6c128556d61b086f23f3887d",
+          "inputHash": "d0be60a84594744aa1bb397383711629dccb8041f1ea2937deaaa4790534d7bb",
           "baseFeaturesHash": "60767dfbf1013289af48faa8517fe65e85156e24e346d86add351ac884dc57df",
           "evidenceHash": "6a4b7e8a86db8820b13fd0b0febc50b97416099bde3e6e5bd85cf60669b1e313"
         }
@@ -169678,8 +169604,8 @@
             "Śakti"
           ],
           "originalInputHash": "2e9408cbc5607848348dad39caea77d2af474255b342b6af7a4d0d5c6a05890c",
-          "inputHash": "a35c9b6e57cd735cf91e2270e042006583386db537eddb8cabd8d4be1181c8b2",
-          "evidenceHash": "21574376abed7068fb093c1e7fb897899b266a88a8f989a41cf765efd74a0705"
+          "inputHash": "e859718d1a5d46070651d79a6d160ed7fc844f5d6de9116ddba298fddde730e9",
+          "evidenceHash": "17e78063a5de11a4fc98ca9838bfccd29ae322ac88eb854413da6c6957fc00e1"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -176984,7 +176910,7 @@
             }
           },
           "originalInputHash": "2e9408cbc5607848348dad39caea77d2af474255b342b6af7a4d0d5c6a05890c",
-          "inputHash": "5a34b93285a576d621962e1f89d1c5d805e6f50fabdd74bf3f742835df03bd24",
+          "inputHash": "f5ebef24a11408dc36e78750870eff1286de1a2ca00092cf514afcd0697c798f",
           "baseFeaturesHash": "29bfdc3848dbe2647f97e08fa8e6ebcf3c7ef4c4e308bfa64fc8aa6f96cd1fd7",
           "evidenceHash": "5ded49a57ee67493b3fc4ba4ccc1fcf0166e3779ef5faaecb888be24f046e2a3"
         }
@@ -177815,16 +177741,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Lakṣmī",
-            "Śakti"
-          ],
-          "originalInputHash": "9f908b8dfb9494f55c2e6471d02b7372e6dbc515ec2f0288eb44384c478d217c",
-          "inputHash": "e76d75daa00b23e25f54aafaee1df4db3afb32a26e4b2f2d58a3cea41995f045",
-          "evidenceHash": "fd8cb4535f12c3da5ebef0a5584e684150dadcef430b87bfadf56677da1e4c95"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -178889,7 +178805,7 @@
             }
           },
           "originalInputHash": "9f908b8dfb9494f55c2e6471d02b7372e6dbc515ec2f0288eb44384c478d217c",
-          "inputHash": "057b4f7126bbb6441544bdf8200b4ff81c05f3707ab0fc7b9eb2e8d5b524d43c",
+          "inputHash": "45305618e80ee51fa5c902e5c58dcfa91da36ec73fb564a0ea5f77d165129866",
           "baseFeaturesHash": "866e6dca1bb3d4252ae0d502ea7bb95e6817984065c2a937162c67326fb32a6b",
           "evidenceHash": "99d548a6593af1aebe5b0389cae853c581f73e2a453f4e07fd4b1da1c4c25795"
         }
@@ -180924,15 +180840,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Rāma"
-          ],
-          "originalInputHash": "8eff63dfb407c8d8da11aba6768549db1f62383b9bb5a218563b647a2f7a5d1e",
-          "inputHash": "f0e0016bf82df3e7c3e6decb71c65b9cad1c68bd45ae2857f76ac7fc33ff2b79",
-          "evidenceHash": "d70ee8485678e8d0861ab656b5f84e81b2c46e1ac42343a982563f4d119c26bc"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -181934,7 +181841,7 @@
             }
           },
           "originalInputHash": "8eff63dfb407c8d8da11aba6768549db1f62383b9bb5a218563b647a2f7a5d1e",
-          "inputHash": "5176215609ec9d05f6455f9dc2ad3d3a55f946a104e936a0ff359f171ee91c53",
+          "inputHash": "c05aeb66c815e895c740853b75f542357ce313a48d17b5f69c66a94f0060f3e5",
           "baseFeaturesHash": "e48b7e54d17e542b0b2672bbc005a91cb844e5fdf0e638953d64857e15982ad1",
           "evidenceHash": "0cf0fa8f7a255e1df2a91d549f5c00bb4e826d0394036d28694376aeebb86a3d"
         }
@@ -182045,15 +181952,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva"
-          ],
-          "originalInputHash": "a401dabee32e98b82034f8ed4d75d1d570e26fa37427fb51747108a9ae8296be",
-          "inputHash": "a7365732c15636aad3c43ebf32edd3821b662e92d225356e59b5e0a013f6987e",
-          "evidenceHash": "60c492b89c447bd95cb865b68404fec827450a5d4fcd9e15978947ca33f4ac37"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -182592,7 +182490,7 @@
             }
           },
           "originalInputHash": "a401dabee32e98b82034f8ed4d75d1d570e26fa37427fb51747108a9ae8296be",
-          "inputHash": "8572aa6e87232856039b3b089f0bcb9bed8af6e7ead260557426db106aa9b7ef",
+          "inputHash": "1686578e4f60992ee203aa918850a13ca3606dccf5752e37501d0ea1e47e0851",
           "baseFeaturesHash": "5a4e66d7ea82e5c2b5cbac9cec0c04fab8d56e2e5124c9902aab15c515c7d6d8",
           "evidenceHash": "9470b821fb97755d8de6c2fae0e0ffb817a2149e4b1b79e969b68c4211a442fc"
         }
@@ -183772,8 +183670,8 @@
             "Śakti"
           ],
           "originalInputHash": "3e006a9cde95047ce3c53b88174decf9459cccd83bad756d7c7a47177f96a993",
-          "inputHash": "2701ab4d6b61ae158fec79028b54a53990694b2ba0458d1801af705e9cbb11ab",
-          "evidenceHash": "11dfdb6570ebf3e9abe07f2ceb1654438d5a351cb8c0f129cb4bcd3105ebb96a"
+          "inputHash": "91f4719af3df15d871ffbf8cad5a72cf6d82421fa4934c01effbd2327b4f7c1f",
+          "evidenceHash": "c2ce53a2e3582a689b77bdb6c9a4cff23a8709a1c0f4820c2774da72a8451a16"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -184301,7 +184199,7 @@
             }
           },
           "originalInputHash": "3e006a9cde95047ce3c53b88174decf9459cccd83bad756d7c7a47177f96a993",
-          "inputHash": "d3c8f4da6c5502245a1d956c1fceb66edf9c5095fd2e47d6ad6b125f28c8dc1a",
+          "inputHash": "e8377c4fb0c0d8528c514c9f92fa818685ece4462b6a2d5e0384b979707c6fcb",
           "baseFeaturesHash": "7229f6fbc86a40f9c511c46f6c21d1045e6fadc5870f1d3755d28f4738314190",
           "evidenceHash": "5c23cee4ca9863b388d992f747978b4a193d9f83efd884d2bbe8ec85151b83f2"
         }
@@ -185885,7 +185783,7 @@
             }
           },
           "originalInputHash": "45ae6686448ed09e856decf53da3046df7fe2286d0518acf1098fc4745b24c72",
-          "inputHash": "6ac714a4b6e58d824e020436ece5266826251a3cec6502b817d17554d664539c",
+          "inputHash": "f2aa418ab73e4a9e834a526a2ce3007e910910fece86ee28d918c40164b0064d",
           "baseFeaturesHash": "463891c1f8577924b132e1e5c813fbb52128917a37421aa37443d187bcf35157",
           "evidenceHash": "afaf5ba82f90296f1c44498dd9b2d3ca6d8fa0ce74994428d0fdec7a874af559"
         },
@@ -185895,8 +185793,8 @@
             "Rāma"
           ],
           "originalInputHash": "45ae6686448ed09e856decf53da3046df7fe2286d0518acf1098fc4745b24c72",
-          "inputHash": "16ea4a981c0c1b3b205ae48856338beb77fa3ce2a6b3419fa148b3106d4a25c4",
-          "evidenceHash": "8509264584a8bb953eb312b04c0e87ae5577a3e264072471023969a2afc9ff72"
+          "inputHash": "652532dda3ab96e978894279dd46af967f775a6bf02932ae345a961581a35655",
+          "evidenceHash": "706b923083f24b55bb5f3a60c9a45f4d9df8e02805db4618a6b0b3710efeaaad"
         }
       }
     },
@@ -186005,15 +185903,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Rāma"
-          ],
-          "originalInputHash": "9a6dfd91371a59910d82ecb25bda91929cd2ef5176aa71587c74de8388b4f339",
-          "inputHash": "294d27134e046a6dfa55660fc757c6efba92f85546d5a09a7c939831ad1f7bc0",
-          "evidenceHash": "93db086a6522b7678cb09f92be6f5c9b663aa130b5bb57b5235b06e8b963cc7b"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -186391,7 +186280,7 @@
             }
           },
           "originalInputHash": "9a6dfd91371a59910d82ecb25bda91929cd2ef5176aa71587c74de8388b4f339",
-          "inputHash": "3da49063af599d41c2162f8c781af6add7e2e00c50524db93feba928a4caf5b1",
+          "inputHash": "ca58a75de1206da2c1aad6f0c0dd2bc1965462470cdec7bc8e4b28097ed20dc7",
           "baseFeaturesHash": "723f458cc850716284285fd01d3c3b52fcf4033c076dba7fc9593d10e7c76291",
           "evidenceHash": "052f398c2a3b27755ad22774636474f83c6098f7a4499c8990b395013d1c605e"
         }
@@ -186522,8 +186411,8 @@
             "Gurbāṇī"
           ],
           "originalInputHash": "707afa12db36f22625a4dc4e99590601e9516ab1f4d98f0f46fd5325d7d51cd6",
-          "inputHash": "1ff4fce026dc9e9a33275149b24e6acf401ca21e2fdd417386745ea33dd9d01f",
-          "evidenceHash": "12df387fde1d7539148da9e34b3d3d920eec779ae8f265d603e078fc3520e4b7"
+          "inputHash": "f3e7b91b12242346b01ce043fd775a31914d8895d099015aae6fb97b85d51d68",
+          "evidenceHash": "885deca2789c3112a15e966861017eac3c9753de442e7e5817f7abe993f2b48c"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -187210,7 +187099,7 @@
             }
           },
           "originalInputHash": "707afa12db36f22625a4dc4e99590601e9516ab1f4d98f0f46fd5325d7d51cd6",
-          "inputHash": "6bb277e6c922465b79a3ffabd391f95a559f257d9892d8ef9f22b7a49f9f7da0",
+          "inputHash": "4835d9eb05aabc748085362133ca29d53ff33dfe6672fd44f62586e6bd36009b",
           "baseFeaturesHash": "4571a66e39436a0119aae6e621dd2090a1cc7485199a9fc39dd3ae21091b0cb2",
           "evidenceHash": "ee0929ce45b73bb88248994568e2ad1f64a6dbc822238e49ec2b6dad7e33bb6d"
         }
@@ -188789,7 +188678,7 @@
             }
           },
           "originalInputHash": "37cbeb7d0dc7ebd9fb29c2de58cd06cea9ea092a7339ed046f50fd728a6391c7",
-          "inputHash": "9cb0a98f82bf5f850f284c55f6e762277bd7695c44fc7570fd7325a5135c148a",
+          "inputHash": "68b6d2fc7ea3cdf45d0744c853f0aaf5a04d9a748d1845494d07351b0253d620",
           "baseFeaturesHash": "f5dfcba4730747d00631d5af7eb47312e9c4090f05fcb586b4e9aa0636c9ec20",
           "evidenceHash": "50525a562daa547359f287298aa3641529ca73f0b9de121687dc6343682d1c19"
         },
@@ -188801,8 +188690,8 @@
             "Guru"
           ],
           "originalInputHash": "37cbeb7d0dc7ebd9fb29c2de58cd06cea9ea092a7339ed046f50fd728a6391c7",
-          "inputHash": "693d98bae930464fa50305722c3a6cdaed975d74bad33947c7787a0032ef6a66",
-          "evidenceHash": "1f6e6f76dfde02eb9c5de552387126517b7b1c84324ae744e508085a650e7adb"
+          "inputHash": "65a3bba59f4335c4d3c840991bb4baebfafbfbce17ed2b57079bdbd87fde3ce9",
+          "evidenceHash": "7449f1afac8c79da9791acfd565ffc266b062bfda252ac93258b55728fc6bede"
         }
       },
       "audio": {
@@ -190202,7 +190091,7 @@
             }
           },
           "originalInputHash": "f4600e6162dbc17394127506785d93a31e0eb22a7bb7908ba73aa5a519d64e47",
-          "inputHash": "2b2752e0d6800b750a4cad2eacc2fae75136b051fc3cee12e8e30e9b89f77bab",
+          "inputHash": "6ae58571aaa973cc4680c314cad86f725ca5d73d70f5b3f1d0e92e3542a8c039",
           "baseFeaturesHash": "9af6f0b3845c3c7461e0b3d7798e91900f9c83a782ecf48290d7324a8ce3cfe2",
           "evidenceHash": "614c3864517f7cb436f7b61481469445cda9cc481458723ddfe9f17395682d4b"
         },
@@ -190214,8 +190103,8 @@
             "Guru"
           ],
           "originalInputHash": "f4600e6162dbc17394127506785d93a31e0eb22a7bb7908ba73aa5a519d64e47",
-          "inputHash": "50afb8745fb826f4ef8456a140b12b97a539ba5068ead96cc7a4f42fb25664ef",
-          "evidenceHash": "fa6a29e119cde71e7e33908efdb83cd0505a7a0a11fe6613c7a4e8cd4a0cbb9a"
+          "inputHash": "cf87131b261a10b61928eca8b41a7d723316da058609bf9ba96f7bc16e9822e3",
+          "evidenceHash": "88bf87742ea06a64bfb927c089501e0b2a61ccce3de78f67f9f62d7a8c4fc8b4"
         }
       },
       "audio": {
@@ -190893,7 +190782,7 @@
             }
           },
           "originalInputHash": "0cbcfdf1d4d227b042e4b7ed9a5c4d58bbf7a7bc659f9056f43084881f2f05e1",
-          "inputHash": "a643720df77ad1794562b230342aa9a8dba77dfb2c69195fb461a69d9a2830b4",
+          "inputHash": "c0895bab4ef08c33ec942e3a83e95517bfce61cc8646fae4b75144d210f2d1c7",
           "baseFeaturesHash": "78c57b02732a9e4ce808ef714596e085669138b31b3240de2bff1ba2d1494c28",
           "evidenceHash": "c187f0ca5f0664f889509c168f49f64fb5f6c28755a4a043181e4311519b125d"
         },
@@ -190905,8 +190794,8 @@
             "Guru"
           ],
           "originalInputHash": "0cbcfdf1d4d227b042e4b7ed9a5c4d58bbf7a7bc659f9056f43084881f2f05e1",
-          "inputHash": "2872bf44dab9503bfd0a253fa10f7714080a142cbe283716de7197dd68451390",
-          "evidenceHash": "2280da0c0a9a5d627330d56138518ffc717bf7899b1aa765824ef49a3eeb6c2f"
+          "inputHash": "096edceba33a12e342795502491c9a39300d71b7b853875fd7376df067446dee",
+          "evidenceHash": "53f995e652059c58f06fcf5eb34c1f94fb4d9c2cf813df95d68d508de5bb31be"
         }
       },
       "audio": {
@@ -192625,8 +192514,8 @@
             "Guru"
           ],
           "originalInputHash": "14f78a7d494e8be04395c46a17f26468214e89ce00e1a5de7176a1d1ed22402e",
-          "inputHash": "dc005cb012739306645c3c6374d319fa52b6e37a319dacd11fa9e74c3a197b6f",
-          "evidenceHash": "415f3c1d23e696a593da88f4c41984be92fa68d38b6361f33a0422932b33167d"
+          "inputHash": "14232cf1f2a5a63da2c38460c1516bbca7739e735e6b1b40742c4ef1d05e11ad",
+          "evidenceHash": "07a5ee4c8b79f7e6bd5082af8ccde229dfa13ff03e229ef4d832a2a53752ffa5"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -204902,7 +204791,7 @@
             }
           },
           "originalInputHash": "14f78a7d494e8be04395c46a17f26468214e89ce00e1a5de7176a1d1ed22402e",
-          "inputHash": "81bcf135f6a82bc8b9049bef9ca2022dd66bddf49de33470de7460d68219b0d4",
+          "inputHash": "b333acbfbdef79a77e8682caaa5f1ddfb9b0a6a2fac7ee5fb63f8de98ee39825",
           "baseFeaturesHash": "b994cd1c1fc0da35d9480f1b99910e793bb30e106bccf08c54cfc16fde93a248",
           "evidenceHash": "52a90a35e626faf91540debb993799d84bf7b96e956a6d3c2bc3b1ac8109c30e"
         }
@@ -205830,7 +205719,7 @@
             }
           },
           "originalInputHash": "1ec5e55f44eebd2e9ba81962e32fdb38fbe30b0747e11d56982b9c61aa81d8e2",
-          "inputHash": "aedb7262fca458560b62b4925f1c32d61ce45b209a27406359858c4940d46bfb",
+          "inputHash": "19122a2f7f3e20342e8b7ebe78b2befa718fd1ca9219bde051c7e50943bbf026",
           "baseFeaturesHash": "5454e517220fe5142a44f2cd80a532b04a7bd153d916c6c4125d37456db364eb",
           "evidenceHash": "4dbf22e979667c891145712d870b4abd1f468dcc4423ad5f86db18b15b6f5c46"
         },
@@ -205843,8 +205732,8 @@
             "Guru"
           ],
           "originalInputHash": "1ec5e55f44eebd2e9ba81962e32fdb38fbe30b0747e11d56982b9c61aa81d8e2",
-          "inputHash": "1ad5007c9906e99a9e5a4872249cce6b664f42ee0fa5deab11631e2fd2dc5973",
-          "evidenceHash": "f8dacdd6eeabd0990d054fe5db6108448253bfa836234ee11f944a9f8b603e1e"
+          "inputHash": "cebaab761c1d9e5720164596f6ad29fed1bb354fee31e20ade2542038344331d",
+          "evidenceHash": "fe39e89bde4e4ee176c5f44b5ffbdd5981b6f493e45d297f670834c78eb736f2"
         }
       },
       "audio": {
@@ -205976,8 +205865,8 @@
             "Guru"
           ],
           "originalInputHash": "da6cb543575a90f9a899d4f3ce5f39716a7e09438c60f928062b8216c9acee1b",
-          "inputHash": "2df9777359f1c02c24e8d8b1705eb4251c2b8dcb1e5e69b4b2286fe29d28cd4b",
-          "evidenceHash": "6a673800f3579ee53006606676e4256230b36f2771b9bc41143c9225f8a28e52"
+          "inputHash": "6d82fc5396c094907d64093f0f48e11c7e00b2684fdb09f3f03cf7a0907b40bb",
+          "evidenceHash": "bf729352518c552c08aa3aac6966b148d5ca3756f0ef4066eab8eb50bd1b2469"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -221329,7 +221218,7 @@
             }
           },
           "originalInputHash": "da6cb543575a90f9a899d4f3ce5f39716a7e09438c60f928062b8216c9acee1b",
-          "inputHash": "811b583cfc1b552aa541d1707f72e706cdf9b54156877493c8e4f230d3f2770c",
+          "inputHash": "2ef1a8ee26909b187a2de349a261c75a172ec443d9b4c0bf2ddfdbfa750b8f4f",
           "baseFeaturesHash": "911f9b22404091806976c2194ff5f9d44179933471696b153ce77b738cf2b97b",
           "evidenceHash": "226269a6586e59ff72a9bf8f8371472978b321db6c415fab34e947be5ce9ad1a"
         }
@@ -222788,8 +222677,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "dfdddab6dd5e9b83c89b3b0c4c2638166c484f0cd9ccbe3c5bd77d86df7e1e97",
-          "inputHash": "b2b6be31d4729e1661eeee2369d2eb8c81e4ce0ebf0814d67145067059fe6042",
-          "evidenceHash": "09a795c4ac8b3ae9dfca2b1e00b2e7c474963c88e6f447c5817cb9e0ca60bf0d"
+          "inputHash": "261879ff973fee7355a4b56fdbd2522f6b53472ff4a40d51a2fd9fcc064e7934",
+          "evidenceHash": "989a75c4c069fa88b8bb0b6858943740e31febe299d82002f83cda903c0143ae"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -223761,7 +223650,7 @@
             }
           },
           "originalInputHash": "dfdddab6dd5e9b83c89b3b0c4c2638166c484f0cd9ccbe3c5bd77d86df7e1e97",
-          "inputHash": "90b29a0bb49d05baededbc6deb708bbcd955b18df8ae9e2809d7b36cb4def50a",
+          "inputHash": "17c1e05e222a81d98710cb6b059e23c3ca3227c8c9f8b8b337b3e8e9528ced22",
           "baseFeaturesHash": "d38d402d4c7076102a776021fd972d78650fc86f4f347aab41c56c4dd5df8c4f",
           "evidenceHash": "db0a742fb5e1909ed44b867d4c9867ab49258602fe5e53531fde91429723cf77"
         }
@@ -225441,8 +225330,8 @@
             "Hanumān"
           ],
           "originalInputHash": "825e956eddff03565ac7ef50a5c84876e0347f8a1b3226a03edd28cb8893f8b9",
-          "inputHash": "80b479fe81c9d6aea971110ba595cd858e5406a2e3f2b4da6446d23a36661da6",
-          "evidenceHash": "6b9718decdcebbe676c981ecbea99caa732cf1cdd8a2070fbba3ba3d25cc6c89"
+          "inputHash": "23cfe04e3f5423fc4d55efd22e9837eb62075d477da8f2976ec94eddba313966",
+          "evidenceHash": "eee367b93a551af47a951616bf3900f192212eec7b0cf57b43975a422131de5a"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -226549,7 +226438,7 @@
             }
           },
           "originalInputHash": "825e956eddff03565ac7ef50a5c84876e0347f8a1b3226a03edd28cb8893f8b9",
-          "inputHash": "910dbad3ab92d4d2f48c42f1c0216fa3cceae0f8373480067f4dad4fde4dc4cf",
+          "inputHash": "7d8c606764ca3c02df96d7796c7316284883eeb74e9d7e8390298e0a96db9a9d",
           "baseFeaturesHash": "820e4b238fae54e36e23bb6d57f89b1fc9a9b3a239476df25784f0b02a720914",
           "evidenceHash": "83fa8ebf03d28161f300658fb0a059b7a9ac717fa7c98779140e4563edf71597"
         }
@@ -228055,7 +227944,7 @@
             }
           },
           "originalInputHash": "e495dc56de8891f980daceb0f55ac7f89356badf76170fa350209383bb9dbfa4",
-          "inputHash": "486530674834301a349e5ce10223a2353d4354579eaa4d3db83528797d2831b7",
+          "inputHash": "2a69f4c8f71422bc9a53942d58c6eed8d6ae7832fffc5a9191c7da768a6c34cd",
           "baseFeaturesHash": "b7670831eedd1c80005edab7214f1264d3cf0a37158f4a774a1b0d21ccf73608",
           "evidenceHash": "7bebe5f95d040ba9ea5ff3148a9883053d2cfcf735bad240cc17bd86048fb139"
         },
@@ -228067,8 +227956,8 @@
             "Guru"
           ],
           "originalInputHash": "e495dc56de8891f980daceb0f55ac7f89356badf76170fa350209383bb9dbfa4",
-          "inputHash": "da1a98926547a90e6ece1e7281e642b3a02ab7ec62b7f144f55bde70830dd69a",
-          "evidenceHash": "97bb27d126b0a7905e9661986a84dff85ee836b0a9b6deef81828b126fef5573"
+          "inputHash": "c06dea4303769695d4fa3f508da56a3de632b561f215517b6a7ee4321590a52d",
+          "evidenceHash": "b3dcd0a255039b5a5eb1837ebee27133e667db4d908f3609bb669823b7cd7c9f"
         }
       },
       "audio": {
@@ -228264,8 +228153,8 @@
             "Guru"
           ],
           "originalInputHash": "97020c52f5e0ccdeedddfa58ff7d3ccdbcadd1141da8bdd74a2e5b134d93875f",
-          "inputHash": "b5bfc6b75f593ac89356c2050234f8882f2a99834214d9620255a493e14aadbc",
-          "evidenceHash": "2130d938cce8eb42845f1c7ec65bbe1366fd31cd23d50fcf82a444c23f84f147"
+          "inputHash": "9965eee3026207a417e898482e8d2287b4011c26140b8e777bea8336f28450b4",
+          "evidenceHash": "ccdb7e539d8860e3b0feb397b8fa5cadc2a26b717f97c09a955d7c30f5d8c9bd"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -231214,7 +231103,7 @@
             }
           },
           "originalInputHash": "97020c52f5e0ccdeedddfa58ff7d3ccdbcadd1141da8bdd74a2e5b134d93875f",
-          "inputHash": "f3a7df9dd939982409fcfd3a708a2ef7b037ada1433f24f6d6c4ae2c44f38c11",
+          "inputHash": "ebf2b22dad809a2476551788bdf8cbb597897b073716d40fde2e6c882382d7b6",
           "baseFeaturesHash": "677d451aa7ba7885a6bb912642a51f422253a4dadb6c82a1815edaa252ba6bc3",
           "evidenceHash": "164e9c70b4e4b95930d5db50f6874a84ef43b3a0961c03e5ef7efdbda2d6c4b8"
         }
@@ -234784,18 +234673,9 @@
             }
           },
           "originalInputHash": "6e9f1724c14491d0cea06b8b130f41dba479d9ee3e5ec0c3fdaa15be56fa1151",
-          "inputHash": "2f264c52e7beacf23fefd75a7215619a17966206eec9460d1e986620760f2096",
+          "inputHash": "c7f40da20b50667e8292d49b1318134a441df73083e9c2cab460e531e3202e36",
           "baseFeaturesHash": "2301f2c680d4a01ca5975ecb1f31ddc2dbd1d23ecd079b57967054563e731dc8",
           "evidenceHash": "b413b14762a6148f1a890a464c1801de915d06b3db174c2efda3e555d8d9c542"
-        },
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Guru"
-          ],
-          "originalInputHash": "6e9f1724c14491d0cea06b8b130f41dba479d9ee3e5ec0c3fdaa15be56fa1151",
-          "inputHash": "76b077fad2b8d59b2c5469086beadadb8a0c1505094ecdf665ac6f1e007d8963",
-          "evidenceHash": "44d167f3b1f79ab99220c664f60d79c5bed306aef82cd89bc067e400650c1c91"
         }
       }
     },
@@ -236661,15 +236541,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Jagannātha"
-          ],
-          "originalInputHash": "192bfda16b008556fc9026048d16426663ef3afbc3e734775a826b2d1d26a28b",
-          "inputHash": "63f6f6b5db7af81754300776476e7eb7f8b647a275305232ac139b19a09dba78",
-          "evidenceHash": "675bd69a48da775f536ff9ec4bb82e053916f3c7f2afa34559f51e7d71197c7d"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -236971,7 +236842,7 @@
             }
           },
           "originalInputHash": "192bfda16b008556fc9026048d16426663ef3afbc3e734775a826b2d1d26a28b",
-          "inputHash": "7cf372583c8447156c8f6ee8d49c2ea35f83594c39c0a94369b07c1888aa9a11",
+          "inputHash": "631c70bad25381245541bd57456b4f4d4a71b7fbfdf5249574fedb49ac68f6ec",
           "baseFeaturesHash": "d8d85570bfa6817992725bdbc5f537cd08a3a273e7a4e94a5ab031051c3326be",
           "evidenceHash": "8be095761160ed2d37d5f91adcdea798fcb580cafb2538965fc3a3ca8fa10171"
         }
@@ -238157,8 +238028,8 @@
             "Nirguṇa"
           ],
           "originalInputHash": "49161a5cbc5cbf2f0da41fdfcae92b2bf1d37bab926ff2d3f1f0476d902fe2da",
-          "inputHash": "bc2b6e19ef06e9ec3bb53cf309dfdcd593a947737a37b95ab777824432417946",
-          "evidenceHash": "565baff276d450367fd1bd2cca9534cfa065519efb951e96681e91f7f68069d3"
+          "inputHash": "97b04b23ba94dffec7e0cf1f48c61656d1ac0112e48b0768092af1024058b711",
+          "evidenceHash": "7bf7c9492748f8e42b80a23af1d0ceb22b3546398641bc52aa7f63fddd07944a"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -238978,7 +238849,7 @@
             }
           },
           "originalInputHash": "49161a5cbc5cbf2f0da41fdfcae92b2bf1d37bab926ff2d3f1f0476d902fe2da",
-          "inputHash": "a27cde70836a06f7d1e964b42c834a97b85ee64b32c29073f021bd489df481c3",
+          "inputHash": "5ac1ae4d650034d828eb023cc924b21184db8f03ac31f74180ef66e450da1cc0",
           "baseFeaturesHash": "11c08382db981184135ee1af6d5450de5ba5655fd79b40b84fa2b3797c225785",
           "evidenceHash": "f25c7868f8f3396453cbef96e0d482eb18f1a05ea8c1f0ecddee0e6eac6f8840"
         }
@@ -239075,8 +238946,8 @@
             "Śakti"
           ],
           "originalInputHash": "803c2bef3c8a536f43d2ae871c96f5dfab02b2c5305934a0e1193f8febc9bf0a",
-          "inputHash": "34a9d8e3f5f598c71856f441824d08c430f47258a7fdce14aea7ca8fdc474da4",
-          "evidenceHash": "d01dae04b06e9dade6167c293749b0293a546d6ecff6d3f86f7744a17825da04"
+          "inputHash": "f74256e3160a1f24d641848702245674346e7caaa3647aebc1be98f0d20cd874",
+          "evidenceHash": "0f2b7f60833f5f1ad880a3daba1d9ad61249cbcd8bcb815b510e79547587da04"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -241082,7 +240953,7 @@
             }
           },
           "originalInputHash": "803c2bef3c8a536f43d2ae871c96f5dfab02b2c5305934a0e1193f8febc9bf0a",
-          "inputHash": "58ed26df4af09aa0c0b2060f16684475315825dd24b5fab5bf0bd3265f816aba",
+          "inputHash": "1de02c626b26310915ed0a9aa4a9deb85eae1984dcdbada56d7a665689b5a7d2",
           "baseFeaturesHash": "5292b92a9d4662d4d83c51e1a210b079f5792fe932cae67a0406cfe50fcf8d0e",
           "evidenceHash": "6de37678a2c49c71f41a3f6683c26f2e5f500bf10b9f29ee4c406d7e00d69d7e"
         }
@@ -252286,7 +252157,7 @@
             }
           },
           "originalInputHash": "451849a5a73bea1983b6cee487a7de6c6ef52cd60f5667f9398102f39fa8d126",
-          "inputHash": "78661a5765954559a5fc5086987df4a817f800e673e16487414c1c8edbbc27ee",
+          "inputHash": "cfe5c85f569d0f75ec1bd645a035557583a658e39b331407cdf939a952f0aeed",
           "baseFeaturesHash": "c89f73b8eb6e483b5d98fc747036385439065de92fc3934a78eac8343165951a",
           "evidenceHash": "9e1e022a4b1dade8e1661b3239303bb8c194fd2460dc6b9bd120897d0a697a90"
         },
@@ -252298,8 +252169,8 @@
             "Guru"
           ],
           "originalInputHash": "451849a5a73bea1983b6cee487a7de6c6ef52cd60f5667f9398102f39fa8d126",
-          "inputHash": "20042b646f0602cabc75d0cd483edd86b9ce9d3605a779893877f660a9749a3a",
-          "evidenceHash": "5366272adfd22e3fa2eb46f07656a0ab259cd9b81ba77effa23db3372ff9db1d"
+          "inputHash": "a063ed1d8dbec1c4a03287a9e3f8c026fec252e21fd6e94ca8bb5f980afca175",
+          "evidenceHash": "db1b54ac22264d0b434923d4c66bc19770437d605d7d110bb40bcd50f8320d5f"
         }
       }
     },
@@ -252967,7 +252838,7 @@
             }
           },
           "originalInputHash": "ab512a9c03956c1790e0f5a686c6612c58be31f2547cf147f4f1dee8f7493891",
-          "inputHash": "eaeb5d8df0606f5722024f2b5010267fba4b8e78931578b8dc2beee5abe5fc2f",
+          "inputHash": "97fdd15d70c6aa01e5ab6741176c31c7b824ce2bf07a1ef8c311b77424461f39",
           "baseFeaturesHash": "69cee9a2342bd0db28723209e9d61b8cac15717290a82d1cc55f1a0cc4dc1cdf",
           "evidenceHash": "22b6c8142ff712d789ac1b49d63d79b7daa01ce23b2915def8d844ec72286ffa"
         },
@@ -252979,8 +252850,8 @@
             "Guru"
           ],
           "originalInputHash": "ab512a9c03956c1790e0f5a686c6612c58be31f2547cf147f4f1dee8f7493891",
-          "inputHash": "08b1d405c5d40350574fa28dd285a067f1763d3b7897620a5ee868af0fd9b6d5",
-          "evidenceHash": "2a5d900bffa139632ed741361d772f6e5a699b6aed52327e244841e9d25ac4a4"
+          "inputHash": "00d8cc3a0afcafcd4acd22606dac3670d58be9d29984dc8d13cb01c36051f019",
+          "evidenceHash": "a4cda8612c7ae43a50d4dbbbdb4eccb9a617452da7f7d6c8becde81ed21cbde3"
         }
       },
       "audio": {
@@ -254167,7 +254038,7 @@
             }
           },
           "originalInputHash": "d6f9d0548535b8e017ab0ac8cb3c6bb665e31143c9284c7c390fb6e5731a3f22",
-          "inputHash": "89ef6e9d104151edb3e27ccc779c05f4933f054f3e36789cad62a37280cccf1f",
+          "inputHash": "20e1a0185961c9fc1c1e9a2053aadf8eb6ffc21676d0a8a16d8f347b42b183fa",
           "baseFeaturesHash": "68c02b4a4f2c1913b8f7b1cd5ad1a9c8a6327d100c03563ef213809efc76ea52",
           "evidenceHash": "a9b8e9778d45f832aadd868bfcba57184a90e9493ab3d7710e7264a196e444f5"
         },
@@ -254178,8 +254049,8 @@
             "Śiva"
           ],
           "originalInputHash": "d6f9d0548535b8e017ab0ac8cb3c6bb665e31143c9284c7c390fb6e5731a3f22",
-          "inputHash": "e740038ed766e7080e10d332ddd97d98cd4f265d2c980cf85e4e9b179d471288",
-          "evidenceHash": "2d3f579f77549cb1c20b1fd2697a4b4d17d6f21c2a76cd42186b16f4e23d26f0"
+          "inputHash": "08b13921a346dbe6f4bd8b7b1d980658201051eb7cefa3cfccb37b0ee1304fc4",
+          "evidenceHash": "597b5dd827b415a330b9f70de80c0eec6b60a822b02d277d760b3bc721c58027"
         }
       }
     },
@@ -254297,8 +254168,8 @@
             "Kālī"
           ],
           "originalInputHash": "ecd44815d1f768c746e7ea0f32c1f975701a501e2ce0b7c1183638aa6bbe8203",
-          "inputHash": "c276a84d0d393f2113040cf3bf388f4be0ef1bee96d2c688c5354c37947eb63c",
-          "evidenceHash": "77a81c72157ea2cbd3059cf5ece03423a8bb7a59d5be3474c704658b57adc20e"
+          "inputHash": "da497a1ff8e4473cc5c858add3e4557195a676d963c2793c0fe90ac6294caa37",
+          "evidenceHash": "9b4d3d0f5ae7726f52ee744bb161a865bb5097610bba5e0ea246eb1902db7b3a"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -254623,7 +254494,7 @@
             }
           },
           "originalInputHash": "ecd44815d1f768c746e7ea0f32c1f975701a501e2ce0b7c1183638aa6bbe8203",
-          "inputHash": "fdbe4b0d8464bd1500c264d705cb2958e94d78ff4e6d2a1a72511768b7f8285a",
+          "inputHash": "61105825e6ae9d77c412c77ab964098b61612e4a74116837b6021e62d1e9cd8e",
           "baseFeaturesHash": "45b25e90134ab3fb1444ada45b219ff1b88399122cfcbb196d7e48e967fa7fb5",
           "evidenceHash": "1f02cb103c56ff61ab543ffe678271380e1bc7bba934a850aeaee0586ec64d44"
         }
@@ -260205,8 +260076,8 @@
             "Guru"
           ],
           "originalInputHash": "244b8b39fe8672f38a483601361bcf9be6bdad38f8e96923fbaeed043777b15c",
-          "inputHash": "32c0ef9a4ba01cb6f1c91f2b5c72a1a27ffa986ee36ebf0a96f752f1fae0b88a",
-          "evidenceHash": "63943f94e17d0ffc4dba69a2b23b9dea38c63c4b67c719f905f4ea5c6db6c8a1"
+          "inputHash": "6d8a2e44ddcd91d79a437541e35ef3fa5402573e54c1daeb913bf0e48cd679b6",
+          "evidenceHash": "6fb43924efe46bb0d885c53e59579b0a4e3d282c3b260fcba4093ad0334c5156"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -260415,7 +260286,7 @@
             }
           },
           "originalInputHash": "244b8b39fe8672f38a483601361bcf9be6bdad38f8e96923fbaeed043777b15c",
-          "inputHash": "a443f1a26b38e78f6216ddcea13f2af0c2d26fc5a1348956ae0570e68cdcf893",
+          "inputHash": "20bd2c73fb17ba7841d6ca93e32511ce1241cf6393cb32d54942b6772349fba2",
           "baseFeaturesHash": "6004b8a64227acb7f814cf2419be3fb03dc91dd51aeaba5e3489a34500a2e033",
           "evidenceHash": "11595b35d230a7f5afc451abe690edec0e5b1d5d0ad6c6018c26a7c855420bf9"
         }
@@ -269339,15 +269210,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Rāma"
-          ],
-          "originalInputHash": "8b39282f8f40d871abccc3b475a435367d576780702bf16eb504b0d6b142fe95",
-          "inputHash": "26cd94c152a8828e6334a19beca07f6f0328cc40a7d58e63f299e88c2c5dd649",
-          "evidenceHash": "557f9c3f82befd88a93fb945e77e0254981a9ad7a5f2f728979fb2de532b077a"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -269885,7 +269747,7 @@
             }
           },
           "originalInputHash": "8b39282f8f40d871abccc3b475a435367d576780702bf16eb504b0d6b142fe95",
-          "inputHash": "c0f44d07a86d006958a8e20edef5cbe68af5454a90e58ad99445d75776495312",
+          "inputHash": "dc23f8a539204bbe12daee70a0d33c54a77d9198c655835adc2491862127cafc",
           "baseFeaturesHash": "d85456545234c1e7e436194c21001e367226eb18c464297cceaf2eda3beacc6f",
           "evidenceHash": "8c429777ec2d897f5c2bb4b4d1cd185607a1ba875c08b7083890dd0745bbc085"
         }
@@ -269999,8 +269861,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "8c063bef2c8aa0f550cbc59b268689383b87b3e17166c28efb49e602e07ffccd",
-          "inputHash": "86310af1722600e4ad6814d9a134c29bcf932da4dd58f2060c32b235978f3f82",
-          "evidenceHash": "9d677c447b1cd7064a3bad7dd61ed6319a5e8c7ce299179dc96712093b905ea9"
+          "inputHash": "602461481b5f7d6446adcd3e260f4041994de10dab9b3ec45a3d67b6c86ef8f9",
+          "evidenceHash": "da4ec9ba4d1dff91de505c84269f45efc1f729c2fe076b6f68b9b7155fbb3fdc"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -270149,7 +270011,7 @@
             }
           },
           "originalInputHash": "8c063bef2c8aa0f550cbc59b268689383b87b3e17166c28efb49e602e07ffccd",
-          "inputHash": "f37f02033fbdde573fcf6b36ee9506a5173665b341773e30e85aae255a8b0184",
+          "inputHash": "d0933aa3cba25822e4e881af4325d9360bc32989ca469365d0c10e5612e4bb85",
           "baseFeaturesHash": "2e3c78789cc4fa7198d9cea7def7e701b3c8ea9e44b05ee8442a08587a3254c1",
           "evidenceHash": "e79c0fd369556b91eeb8d99d3ea060735e58f0ef6125435c477f632f68863c19"
         }
@@ -270254,8 +270116,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "cb2a676fce219c6b25040f2c0389d158e6abc05beafb9722971d6f799443031c",
-          "inputHash": "80b46fe9d7a4047c9081f1d3b0eb4e1af3c9754d8b008c92dc97982686c648b5",
-          "evidenceHash": "1ac6095a347d2c7761bacbad5e32e60d469098132e9b4bcaa25ecaa72603c0ad"
+          "inputHash": "68fe9337dfdd06ab57f1c950f0579322957e116a4f3b29056f3f6505b6b16d5d",
+          "evidenceHash": "588502b97be54765ee94278773381070e12b816d0e17305ccb041429de143927"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -270570,7 +270432,7 @@
             }
           },
           "originalInputHash": "cb2a676fce219c6b25040f2c0389d158e6abc05beafb9722971d6f799443031c",
-          "inputHash": "d5df1e58cc04bdeb1cbcf9f6cc3b97be41cb761d262ccfdfdab942854b8579ec",
+          "inputHash": "223d061f188795feb35301518b432751fa18b919f2c384fd2281a5a289b34cfa",
           "baseFeaturesHash": "fadb8f7a13ec409cbd6d00f28d2b7d249921776ca0aa188d16153ba471f2cc00",
           "evidenceHash": "68e12b99a2e6a5a58877fdaafc4065acc09f522ca1561ad72e373e3722d8e7e2"
         }
@@ -270950,15 +270812,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Gaṇeśa"
-          ],
-          "originalInputHash": "42fe4295bc96b9e2bebc4f65d95d312b1340b4c60ae76413fdba821e0c16cb2a",
-          "inputHash": "86090d68b2ebab6084eb58c2e189a49561c55f5ee4a1325841c0b2d2b5079d17",
-          "evidenceHash": "4a553db639e163bac41441f5b455cab03e54f8f0dd8e0cbb1b4790fbd4cb276d"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -271492,7 +271345,7 @@
             }
           },
           "originalInputHash": "42fe4295bc96b9e2bebc4f65d95d312b1340b4c60ae76413fdba821e0c16cb2a",
-          "inputHash": "49c9237a3e58a1db38e3177d5c799ee6269bfc859b63211c97c504aa3fe2c08b",
+          "inputHash": "1f7295d3e6032aaf9bb7285302fb0bb8277b0668b23076cc54ba138763ce0c1f",
           "baseFeaturesHash": "3dc3fd2a7b09f99720708947f712c9c445ade25155544a77b9c37a78834de896",
           "evidenceHash": "90d036b016c1f1730bc20dadf612568274ead2582b347665b813801a481e23f5"
         }
@@ -271594,15 +271447,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Gaṇeśa"
-          ],
-          "originalInputHash": "5f4cfc7831c22197b651b1077c42c9b15a4985bbd23396963ff940eddf364bfa",
-          "inputHash": "2ebcb5f6d9378ddd9273899f283036874714208bac1dedec3c745e002756cae4",
-          "evidenceHash": "57731c3ed1bc24bf05b21fbb9fae8b12a3e3b20cbf9c912395bcc9735b1f1f31"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -272724,7 +272568,7 @@
             }
           },
           "originalInputHash": "5f4cfc7831c22197b651b1077c42c9b15a4985bbd23396963ff940eddf364bfa",
-          "inputHash": "704cd674f55214bd8f50161b5ecc44e598b96b179b049221a4dc2c806da8a7df",
+          "inputHash": "58c0cf8f70e33d8efa617432da893b9a20d2d8676e29a158f6653e8c17d1064d",
           "baseFeaturesHash": "3dc3fd2a7b09f99720708947f712c9c445ade25155544a77b9c37a78834de896",
           "evidenceHash": "af908a8832fa1bb7ad6a2c31b987593356efc7788587d4cad8db5e8c328c4894"
         }
@@ -275180,8 +275024,8 @@
             "Rāma"
           ],
           "originalInputHash": "b4554390e1b58d3966a4d390348153ae99c732a5a6d6ceb5846763f84ea0d916",
-          "inputHash": "cf83053ad749e43e742e6677d2a6018fed8ac14a4cab7cbfbbd38ea0d4dc036f",
-          "evidenceHash": "b63f35d083e22a197f796071f5fd47d7e0a94712e2c8bd405d548cce0b21d55e"
+          "inputHash": "8fc071741cd9788f90e3d56cf843e4e13f5c23c8661963a93d5134744c8e0127",
+          "evidenceHash": "97f9269beb9888b5b9dea5e0ed50734a1b719f80e16e3e35625635d583d3f955"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -275472,7 +275316,7 @@
             }
           },
           "originalInputHash": "b4554390e1b58d3966a4d390348153ae99c732a5a6d6ceb5846763f84ea0d916",
-          "inputHash": "9e51fd046834226ceb42752d3a5f6b7f3069ff63632a9ea13a0d2d81f7885b92",
+          "inputHash": "10585a4fe5f4a43754576467e92d8ad4852f2d1a0fa307da741624a846d7f38c",
           "baseFeaturesHash": "0bf041dc812550ba1f9b3245149dd026c7281369f907beeb2007ad268cb21449",
           "evidenceHash": "4fea336ced89d7313365208c9901bc3d71f2d2db70ae8eff11fd2c8638b496dc"
         }
@@ -276886,9 +276730,20 @@
             }
           },
           "originalInputHash": "34ce5d3fdb33edd54161a0e34d34f13b520c550c7a86c41656f11331c03735d1",
-          "inputHash": "98bf162f8112b2b8bcfd3a69a083cd6355fbd3ff4d16cb9f85f7c5b78cd953ff",
+          "inputHash": "9dd5cc80545ff718d4b2db8fba1586e16019a016dd01fba495c0108d997fd3db",
           "baseFeaturesHash": "44427efe00625ec3c79c168fade7088b3271fb4b47364a6d445a59d129553201",
           "evidenceHash": "44de581926bf01587d1cf58f499bb76c0d82a98120b14e962793507037e5cb3e"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Śiva",
+            "Rāma",
+            "Viṣṇu"
+          ],
+          "originalInputHash": "34ce5d3fdb33edd54161a0e34d34f13b520c550c7a86c41656f11331c03735d1",
+          "inputHash": "c68459ac997534a02450258edbf360cbfa6564e999e588577744cc9b8b66f30b",
+          "evidenceHash": "079f32ab7d0bca290b8ea694d4c72ff93ad71dba01b8cbe9067bcca9f46eff7c"
         }
       }
     },
@@ -278928,18 +278783,9 @@
             }
           },
           "originalInputHash": "de8e3388bb501d605a0bc6f1d8d1e2258327e3ca41fa2ca4a2fcd27f1bc4c44e",
-          "inputHash": "5bbc3c78fdeb0e5fcd844417d03b5ab5ebc15cf401a58bcf7d7fd71e65e0ca54",
+          "inputHash": "76561ffc9cee39af169afec4f1493c24c738b49f83ee4d5fe618e5d5a169e1e7",
           "baseFeaturesHash": "071af2620d18df0cd207754cdf167447aa8e5d580bd49022a66212ec0de42969",
           "evidenceHash": "d40eeb9966b28904279b03ae4d9906d9d67b1c7344005b834efc8b8e8055f8e2"
-        },
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva"
-          ],
-          "originalInputHash": "de8e3388bb501d605a0bc6f1d8d1e2258327e3ca41fa2ca4a2fcd27f1bc4c44e",
-          "inputHash": "49718351da246c38b99fcd2e611c751bcfdd7cbdbb847cced9464291659c4834",
-          "evidenceHash": "0086decc1ae836f5689880ff36f52acde844d7af2c691f23c6eb2d3b7eb137fd"
         }
       }
     },
@@ -279043,16 +278889,7 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva"
-          ],
-          "originalInputHash": "044462967e31aca6ca3cb2dd6d11fa02190bc5107097433f44c68afb4c839f3b",
-          "inputHash": "391d0fed06904f4456dbae0bbde2773b5715f18dce9e0afbd37ca40fd70674e3",
-          "evidenceHash": "5fe34156ddc09f5fca2ea4c4c8865caa78489e9e9b9ad0ef083ef5ed0c3ca0ea"
-        }
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       }
     },
     "416a39b1": {
@@ -279427,9 +279264,19 @@
             }
           },
           "originalInputHash": "65258920902994935c1c5e6e0c1c5bb93a3898cf65c6fb823886d4e8b0e0c81e",
-          "inputHash": "563ff2bf3109b91b0dde94400caaa2ba3c8fd1ec64cabcbe8cd9b777b35b0a4a",
+          "inputHash": "6e7e14d8ef6dc42ecb93c71455f09203eb5f872170330b40e900deae32f6aa41",
           "baseFeaturesHash": "66e655571cfea31406837f3eab767411fc54229e815135fde8d96287cf97df12",
           "evidenceHash": "9c436ad936778ae2fac26f7dcaeeb2cb90bb839558d846b284003d435cdb0cf6"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Kṛṣṇa",
+            "Viṣṇu"
+          ],
+          "originalInputHash": "65258920902994935c1c5e6e0c1c5bb93a3898cf65c6fb823886d4e8b0e0c81e",
+          "inputHash": "6733b0730a4747552e1da6b88bf0f96242e686848dd2f9d93142ea870f566fec",
+          "evidenceHash": "65f2b7ef6f5bddcc91620152c96fb6e8eddef1b9e8a022a2f272abfdb55d36db"
         }
       }
     },
@@ -281715,9 +281562,20 @@
             }
           },
           "originalInputHash": "2bebc9a13cc3ae87d17c16b820d28336da935061b5af50cd976834826cd76fda",
-          "inputHash": "5fd2998648d32c707adfeacd45d4d5f52eacbd43baf4daefa20be8d89976fb24",
+          "inputHash": "9c018b78db870aac528f5eac2c8e38f01253717b46da8407febb1eafa4d1cdcb",
           "baseFeaturesHash": "2d26ee0d296f650f7a4c7efffbfd5d192e8290ff1555ccc8002b5ba89bdb4855",
           "evidenceHash": "fb744a39d7e35fd362d6bd2d63b6616b0d57aad5ef0b56a96dc199767feeff53"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Kṛṣṇa",
+            "Viṣṇu",
+            "Rāma"
+          ],
+          "originalInputHash": "2bebc9a13cc3ae87d17c16b820d28336da935061b5af50cd976834826cd76fda",
+          "inputHash": "e82add62a602bf6f81477fcaf197556ada64926b89738505594e5f168314d3da",
+          "evidenceHash": "6420a28fc0b7fc578dd42a753e2db86533b33bd78c7e99d9893cd2a4e012447f"
         }
       }
     },
@@ -281829,8 +281687,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "b6aacfe81d2d881c209a7c8b95ce8f8f9217d41f1876d249d2282a643d917877",
-          "inputHash": "3f26e24494538c71ebc28d4e4d3131efa1ee61defc522073b7ba7d4f3ec28814",
-          "evidenceHash": "725c4eca805eb0e69857c4f343f9339638756cc8dc1684edd4b9db73ed2478a2"
+          "inputHash": "db8ada30a1626bda1420d2ea4c1db176101d161d0b6d027a1b2b16bde6ef9dcf",
+          "evidenceHash": "8532c41e6c3ffcb2e8557ac62d027fefa8dd78fdd2448c090bd68eabec2b3b02"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -282161,7 +282019,7 @@
             }
           },
           "originalInputHash": "b6aacfe81d2d881c209a7c8b95ce8f8f9217d41f1876d249d2282a643d917877",
-          "inputHash": "9aa77d0e03a618c0bab4df0101ed32b00a5f97810ec262e5b4b15448734ef3f0",
+          "inputHash": "2828bbac5d29ce5824e1c25998ac33d084f8bb458eba8c83edae699b74dc08a2",
           "baseFeaturesHash": "cdfd0a8d6f242e7c2abf4afb97e21059ed4c148d9c8a32acae3a2cf358212241",
           "evidenceHash": "eb3a8674931d8863d01c96d8c1bcd30c9502ea1887d744e468d6b963ec25c99b"
         }
@@ -288806,9 +288664,21 @@
             }
           },
           "originalInputHash": "e7a780eebf711b8403b769bdb1da19e771b9b8542083183795ae2a855293d0e2",
-          "inputHash": "4c2b341b8012ea19c63c738373d6b3ecc592419f7863f605f8aaeb40a0e71a48",
+          "inputHash": "b9646f2cc1644d58043207cbf0b006e50234fe9f9029881d5b7ef6b6302e20c9",
           "baseFeaturesHash": "8cdfb1a3704e6035e3a808d8540b1e3f76bd551255ed60e9bdb80cf9d318f50a",
           "evidenceHash": "fe76e70970fba35c0fe3eee5a23d8a41efc191e84a7f401c82fb37b27f012857"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Rāma",
+            "Śiva",
+            "Pārvatī",
+            "Śakti"
+          ],
+          "originalInputHash": "e7a780eebf711b8403b769bdb1da19e771b9b8542083183795ae2a855293d0e2",
+          "inputHash": "6640e07077836b45a7f407c574f0803b7f15d89ad28cae4315c2270ab7e01325",
+          "evidenceHash": "e383e8156ff255ba84c95f3f6f828254e9652d5b5cc7f9728b9c2a2ee8614f64"
         }
       },
       "audio": {
@@ -290731,9 +290601,19 @@
             }
           },
           "originalInputHash": "493b6d1d6556b91d4b93954cfef286eb5a1b3cfac6e5b1cc0514fdcd7b4c07b4",
-          "inputHash": "be895c685a962f1887669df71a6df4d457860ae878c87a71b16833ba98eec90f",
+          "inputHash": "9edfca17544311d24a9f35bcf768c883aa1bcb757be9c7caf8b69ebb7f7a2f9f",
           "baseFeaturesHash": "72a9de76a87800fec9e87ee640fbfa9e59f4b017ff6ef8c46333ea45887edf57",
           "evidenceHash": "4770c329e6dae8d946318c6e8d788442d0c09e89728049e7e22591aa0d1f9906"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Rāma",
+            "Śiva"
+          ],
+          "originalInputHash": "493b6d1d6556b91d4b93954cfef286eb5a1b3cfac6e5b1cc0514fdcd7b4c07b4",
+          "inputHash": "427346b4c879d58442dea1884644cb5fc54ea09c660c88b54d46fafeb356fdfa",
+          "evidenceHash": "5fbde4f23e7241b003e2e0e0065634873b92ad64396ad6eb7eb012d9d2ed0640"
         }
       }
     },
@@ -292292,9 +292172,20 @@
             }
           },
           "originalInputHash": "73dbedbd78ffa0e22bd6474f20f871aceb1ab6d3f31580dddce034f1d63a3ada",
-          "inputHash": "f971e9596af01a9a0ddc9b426e41e97c141d777ce080be8d816ed5624b84bf1f",
+          "inputHash": "61f58647d44a1caeec08a6e03e2e53b8b3d6723e5d38be8179c29b0486bc4018",
           "baseFeaturesHash": "99397cfb3ae68314fa59c2de635901628cfd9387d125b691ae8186b704608ff6",
           "evidenceHash": "fbfdee34384f8f90d5139eacd95daa0faa425f0f904fba87b926234510c73c26"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Rāma",
+            "Śiva",
+            "Hanumān"
+          ],
+          "originalInputHash": "73dbedbd78ffa0e22bd6474f20f871aceb1ab6d3f31580dddce034f1d63a3ada",
+          "inputHash": "6640d13d65eb1af2d21a8281bd3dd07faecac47b47420429c7898d42cbb103f2",
+          "evidenceHash": "47eeb04496f90f44d61629c2e4b0917400328df487568a075d6d2768c086e08c"
         }
       }
     },
@@ -294959,8 +294850,8 @@
             "Jagannātha"
           ],
           "originalInputHash": "c9cb4cea72f6aeb74bf386790ad8adf6451e608c51356e8c4cfad349ce81628a",
-          "inputHash": "70f4150606f1edc65feeb7ca9aace493e22c460b033e520c2d5796c4c2260262",
-          "evidenceHash": "d92a429495d538b22cdd6d869b70f24062186c8c428030f58e36fa269314531d"
+          "inputHash": "c2b720e6de6bdd7be5eb1739fbfe466a9dedf4ca69931a31ca5ebc5f892c88b8",
+          "evidenceHash": "9530a7785789e0808036735479dc11cdf5bf521635e6487650e18d00989e0ee8"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -295187,7 +295078,7 @@
             }
           },
           "originalInputHash": "c9cb4cea72f6aeb74bf386790ad8adf6451e608c51356e8c4cfad349ce81628a",
-          "inputHash": "f2b100d08bdda1c7399bf98073f27e3f0c0913843d4118a789f917829e67e8a1",
+          "inputHash": "96c33d0b8c70eeca1a692c84ccd8260d13006b59f8b85a43655fced7831a039f",
           "baseFeaturesHash": "7af52a2fd9d27268d370c8693ce40f86a6dbd996cd9a979c97d2705a13223d3e",
           "evidenceHash": "0f2fc3f0ecf8af569b12c0abd1e04564bbf832baa8579c6e8770f3a84ad8a89c"
         }
@@ -296300,8 +296191,8 @@
             "Rāma"
           ],
           "originalInputHash": "94f680e8440e0ab0f6d523787701f6ee517936cec34fb36e34ca3a4fb24731a9",
-          "inputHash": "b0d1b5e76a85e0e52b1f38ff598cb22bfb6cda7f2ff63472d8d5ea341d2dc3df",
-          "evidenceHash": "7f385bf6919069f0a6043163eca98b7188d19f20fe0e3d97fe43f24a9b12a513"
+          "inputHash": "1ef8af181d25bfd8a05f41ef040cf9db4ce1cfa8d1df22e81d248d397a110fc7",
+          "evidenceHash": "701f1cf23fed58d3a42a673b0c3ceb81d13b7698613139c618bc9df74d7b8393"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -296978,7 +296869,7 @@
             }
           },
           "originalInputHash": "94f680e8440e0ab0f6d523787701f6ee517936cec34fb36e34ca3a4fb24731a9",
-          "inputHash": "3c16d5be78e0cf1048aaee51a6acc6fb89e695bd57af7bb0dac93d6dbc24069f",
+          "inputHash": "8586ca42753d5357f14189cc075b3e926ea0c5a7ec1e45cad14586b37d2605ff",
           "baseFeaturesHash": "d955b118394ae641b703bd6b8ba90380ce581c63e444ca5ec016da3a021c0ad4",
           "evidenceHash": "dc741db0300cef7f7332395a66b2ce6f29b3d2820008b69530aea77d84e419e0"
         }
@@ -298376,15 +298267,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva"
-          ],
-          "originalInputHash": "a517947ac93cdae20e4c28ad27506e1a46fc5302db1bab8f1e724a04aed55e2b",
-          "inputHash": "76fe419e26d8581eaeb4dca582f4adcb7931d37b347dafbf12cfedd0070d1e12",
-          "evidenceHash": "a078eace48b41e257977a0814520ae3148cb47922bd703a6a031a117c35ad7fe"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -299290,7 +299172,7 @@
             }
           },
           "originalInputHash": "a517947ac93cdae20e4c28ad27506e1a46fc5302db1bab8f1e724a04aed55e2b",
-          "inputHash": "032d5432bf921759d01c8a74f587919eab89d9356af2ca5f7afb19084e373b72",
+          "inputHash": "6cb413f46aeb1fca919cf623aa82597ab0d452de5ebe22f07c8f92e5f70ba0e4",
           "baseFeaturesHash": "cd5fb64cf574cbd857e2ac771f8dcdbfe0d81f4f7e47a75324bcae178e8e1462",
           "evidenceHash": "51c7be9a67f6e70f3a9e27714726e080bc2514eb053f6745b3e19defe442b4f8"
         }
@@ -299405,8 +299287,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "c6744578038c25e18e128e5a4657298a3dd15ec1292151e83fbbcd5550160330",
-          "inputHash": "74ec58cce94c87e0c82f5424b2d74c55df0fbf4b262b55fdfc708174c4d03997",
-          "evidenceHash": "e2d6b755c0b6090e9c2723bfdbd28a3dd4d156149f5cca16ec4dbf438f1a443d"
+          "inputHash": "d8ff5bb241b349ec85a44409cdfaa3483fc6a537ac603f99310218e1c3b7f49f",
+          "evidenceHash": "be1e9b5d50f0457452e673a786e0bb7f0b94eeeb12c2155034c08230ee31fbb3"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -299683,7 +299565,7 @@
             }
           },
           "originalInputHash": "c6744578038c25e18e128e5a4657298a3dd15ec1292151e83fbbcd5550160330",
-          "inputHash": "13bc33cae32360ffaf00720a9e2b9058e87a764551c6b4ffce14981127f60c0b",
+          "inputHash": "f3145b9de29a0e48917258842ed8205faa6eb7585fd0a5e8a6271f046ce34b5d",
           "baseFeaturesHash": "7207b6df57db1ec97e5f12137fb06b64d39952c159eb4f54adae1a7c5a001911",
           "evidenceHash": "4ac7808cb4b8d4592364fc85df80e87357ed70a44d819f4afe644393621f23d4"
         }
@@ -301759,16 +301641,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śyāmalā",
-            "Śakti"
-          ],
-          "originalInputHash": "b39d06763b6644b8f902d1224067bc258f3b03d7af141e30b6bdf58872fe4d54",
-          "inputHash": "a6c1517f0da1452a25d8b5037cfce2ace596f6a85856b9d58269f35fd7199d3b",
-          "evidenceHash": "da82f9c79bfa38fda516562201efe5365edc3821e0fe76a61ff4ceea19c3285a"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -303799,7 +303671,7 @@
             }
           },
           "originalInputHash": "b39d06763b6644b8f902d1224067bc258f3b03d7af141e30b6bdf58872fe4d54",
-          "inputHash": "8bd0312aa74c34f964cde52cbc629efd079c4e8a7ab9637d2e7134649c0afb55",
+          "inputHash": "558444a6a05cc1979c7af8865f15aec9796725c89eede6b0d423d2f256618be1",
           "baseFeaturesHash": "9fe76b0318e28a259c8938e04ca1de9c510b8c98d151af8a6230786cefd02595",
           "evidenceHash": "9d376cec7e473159fdf2c3594396707246599438fa092a70343eedee21521c1e"
         }
@@ -305011,7 +304883,7 @@
             }
           },
           "originalInputHash": "82d79559c3ce2620ad46c9f8c69e01de1bb27549147de34e9f17c0317605f264",
-          "inputHash": "102085b6bbf9b80801e4f902b64253b43df3a02f1ddec432aa4ac2dcca7f2a08",
+          "inputHash": "ae5f9236203d92a3eccfe71be7902610c97527beff9032875f8ac34a31d98fc4",
           "baseFeaturesHash": "045aa2b3b7308e286251797fb5cc452d2f00639047f549be736a234d75b9b7e2",
           "evidenceHash": "2154e1781f0fe427bc991659aa1ef05532d7ea62b98f94cf738853933ac56e40"
         },
@@ -305022,8 +304894,8 @@
             "Guru"
           ],
           "originalInputHash": "82d79559c3ce2620ad46c9f8c69e01de1bb27549147de34e9f17c0317605f264",
-          "inputHash": "dc5de257d49343e971d806cbb7e7ffbeefd099ae5b33347855d69c8d554d28cb",
-          "evidenceHash": "88903b59bb081f277702dfd4c332677d947477267ad2f797d36c60ae3aeac5d6"
+          "inputHash": "c8e4f47a85530cb71e6ec1b6e17b37fee99f99be4409d9fa8426a19f906c357d",
+          "evidenceHash": "1ef4278b136c454f498df8174be6901d55e72fcdff5904b531864e24544e0030"
         }
       },
       "audio": {
@@ -305832,8 +305704,8 @@
             "Guru"
           ],
           "originalInputHash": "0973f9c3a670add713a30aa8702c04fa67ebb6d44432fc85cf18f0e524f186be",
-          "inputHash": "41894137b37c217223fc879a8769c78de08e48f4959d092c602f1061730fd43f",
-          "evidenceHash": "8d67ebda27033735f54dfa5de5c0117834a1af3ec486561e6396ddc280aeb92b"
+          "inputHash": "2c2a4fa09d4081a37974c8d358e767b696eba71cc258492508f6813428e85e0a",
+          "evidenceHash": "878e94ade6cd6685fa68ea35983e0d64f83c7b0fe93f03503fa3c615bd7b19bf"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -306220,7 +306092,7 @@
             }
           },
           "originalInputHash": "0973f9c3a670add713a30aa8702c04fa67ebb6d44432fc85cf18f0e524f186be",
-          "inputHash": "41d79a7c1f935a157127b11f96e3e4ad72347d9766c97ce09232d54332da5ece",
+          "inputHash": "1b280c9a93f4aac3aa5bb8510fb234a97fd90910abd1e42812c82831f86f79b3",
           "baseFeaturesHash": "33921af7490eca4ab1f4c80c1de5bc7271f9e3e524f47e66472ab56b00d387b7",
           "evidenceHash": "f7bdcb1215fb40a74fb832471fdf01059441d01380da5ea13c2736b1a92d4392"
         }
@@ -306348,8 +306220,8 @@
             "Guru"
           ],
           "originalInputHash": "d15e10a73c46e9eb2da8f02a9d8ef4159b773630e8c6bd5e1ef229d0af46d055",
-          "inputHash": "5a594d3e01d017fe077f72fef76cff7b9cf76e97dac1f8c8293d57ae87f45be2",
-          "evidenceHash": "fe3fd04d5dacc22949c9a42bda0668a58049e1190442865bff076e01664bb5af"
+          "inputHash": "2ad9901b590b31c2d2080cac1b77b5c89454f82ef362c4db8b4045c5102030fc",
+          "evidenceHash": "27601b32e105ee9520803c3aa2a2b5492ebf9181df9fad1ed7160b2c86e406e7"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -308108,7 +307980,7 @@
             }
           },
           "originalInputHash": "d15e10a73c46e9eb2da8f02a9d8ef4159b773630e8c6bd5e1ef229d0af46d055",
-          "inputHash": "b1957d394aae048684af626774d86bca04ea637f5e36f4f23b3b17fdd25b93a5",
+          "inputHash": "7591e0171ca02147cda8e01ca65242081a27fab27aa6f2523835a23bd363e367",
           "baseFeaturesHash": "c289056201ba67c4b8a2e46fe588146c7b5269303cfd6eedbf490967e2f4c613",
           "evidenceHash": "a186afb7e0c7a7255734335727c78bc618572d26a8223c9b04d715bf84393f29"
         }
@@ -313342,15 +313214,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Gaṇeśa"
-          ],
-          "originalInputHash": "5aaf7d340a4c69cb10748f3f993c80f7e6269e3204c4c7b1b3bf823ee5b4eebd",
-          "inputHash": "1cc93383bc3e7be3ed3bbc00f59af317be53ac2a40370a1845738b57fc60a0b3",
-          "evidenceHash": "48012e962dadfe3f4bb19e36ddd79c1f8e2a3f7615b66c8034094d5bc7d16c61"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -313496,7 +313359,7 @@
             }
           },
           "originalInputHash": "5aaf7d340a4c69cb10748f3f993c80f7e6269e3204c4c7b1b3bf823ee5b4eebd",
-          "inputHash": "0837b47e6d552701dc390d1c0cd1e4c25922a7cce3fe4699b4742fc62fd453aa",
+          "inputHash": "5a8d953b782d62f56cd18902dcabe43c0edd5cf8c735f37cdf9941526eecf147",
           "baseFeaturesHash": "ea74ce11cdf6374fbd26bdbd3a22ba18c284c917cb53bebbff6431f430f44faa",
           "evidenceHash": "bf27ecff33b6cbe509ec3373b6991a7ada645680aeea95c34a0d90cae3ca8d34"
         }
@@ -313604,15 +313467,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Viṣṇu"
-          ],
-          "originalInputHash": "e7b5f81e44fb710e456396a603ae4734c9f399979a45827866aef4639195eefb",
-          "inputHash": "036146af1749d93eae12eda6b1640a7337c4f31026d1283fb56de5f79cd88a4e",
-          "evidenceHash": "c6614f12b79b9383d9d57fbb01e08c2459185af48b42fae6f4ed2a8a61cb4d1f"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -313928,7 +313782,7 @@
             }
           },
           "originalInputHash": "e7b5f81e44fb710e456396a603ae4734c9f399979a45827866aef4639195eefb",
-          "inputHash": "8a29a5e41c5a25a70a6cba0a235d7676edb140dce7d48e44ee8bf28416f045ab",
+          "inputHash": "8269e0b05e78e60c3383d9737b0920070ac1ebadcca482a18309a4a34b448615",
           "baseFeaturesHash": "3969e79d442e8e953a14f26bb6b7db16a55a9b7813d63f8ecdf74aa694575726",
           "evidenceHash": "152d4b373e3b4a15b6307d4347db544d76749ce110a7356939c2bc348472568b"
         }
@@ -316776,15 +316630,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva"
-          ],
-          "originalInputHash": "0ec7dada560b6c196395c15d878e397493b948f2246c71f2eac1659f9df90531",
-          "inputHash": "044c28993f8126a2dc0f0af3b327757a4e5d860afaef28f3a1cab944a513c398",
-          "evidenceHash": "4727f3cd83ca22cab3cc2b02046c0c76b33bcc51938d1b67e97bf632ca10d21e"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -317976,7 +317821,7 @@
             }
           },
           "originalInputHash": "0ec7dada560b6c196395c15d878e397493b948f2246c71f2eac1659f9df90531",
-          "inputHash": "54dd863136088c9443b6eafc4c7bd9caa3160ab742b6f7018587b030d438215d",
+          "inputHash": "ba937ec25aab7aedd468d7bc4ae6c3eccb8bba3564ddc2dbda662023da509693",
           "baseFeaturesHash": "cdf81e8fcc50acd8b96a6ac674e2152dc63a84f0f9c2bcb5626657d6713c3f70",
           "evidenceHash": "0802833b33a6a32a35c9ee0b9099d53dbecd7aeccb19bdbcdde37d0582a5b4bd"
         }
@@ -321566,16 +321411,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Viṣṇu",
-            "Veṅkaṭeśa"
-          ],
-          "originalInputHash": "1708d0153bf6e0816064ab96599fb332643b75344f91646460802a54cc30a57e",
-          "inputHash": "da617655cb23b3788eb3f8d1cfeae4d654c748be09f5c26bf1a79d5aeffd1f30",
-          "evidenceHash": "b3b7869906377f369a5a73ff4b3cbb5b522f66092027c019184c9806d4bc375b"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -321663,7 +321498,7 @@
             }
           },
           "originalInputHash": "1708d0153bf6e0816064ab96599fb332643b75344f91646460802a54cc30a57e",
-          "inputHash": "bdfa45f1da5621900765825049bbf2e4b172a852848c8bd9268de30a0f277cca",
+          "inputHash": "7f0e8fe8116aa8db60b724c13dcaa6c8504e4bee65106f4e3b12f8b10b163d1f",
           "baseFeaturesHash": "c639a7cc09b4a598b530ca266afc85343761098c020528ba4eb46b8196efad8a",
           "evidenceHash": "48cafe66a16fc9d81baf9efc6291b0e2cd472725558db3ba838037716f73b5b0"
         }
@@ -322387,16 +322222,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Viṣṇu",
-            "Veṅkaṭeśa"
-          ],
-          "originalInputHash": "9550d04d72d0048e8ac93a86606444ed5f2286a0272f998e912c4cab8d1881a9",
-          "inputHash": "b19bd6ac4263338156a6e524b9ec4675dde3835bfbeda5a8d9ff059c5ef48cec",
-          "evidenceHash": "52874641224015850b41b9f589d4404d959f2ee9ef405ac84a2b231f1d703a54"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -322692,7 +322517,7 @@
             }
           },
           "originalInputHash": "9550d04d72d0048e8ac93a86606444ed5f2286a0272f998e912c4cab8d1881a9",
-          "inputHash": "1a46502c8719b6fbf59be361150429411a16eb65809cb585600c648cf240d3dd",
+          "inputHash": "c96908fda3c7cad1ee910f491c7595cd067f558863c7a8fe83074bfdb7a59f5f",
           "baseFeaturesHash": "5f79e008071843d5e3c188934fec898ff05e5c21ac28cc72b6b317aa1298379c",
           "evidenceHash": "044cb93a5dd90f4b020281c1fccb145746e46a0d3c9901b7ec2e5162235e3cb4"
         }
@@ -323503,8 +323328,8 @@
             "Vāyu"
           ],
           "originalInputHash": "3b8da071588cce7cb3c06cf6b8f0c25dfc7029b036ae073f74746a74d0d8d25b",
-          "inputHash": "1906813e517d54850917e149c9faccbcac5cc4878805ba756a70c0c9bba5905b",
-          "evidenceHash": "b1594294201bd8347049d22597e479aebe7a72ecc48564cbf024c4a3a7a1d46d"
+          "inputHash": "ae856a68a0f7134e828be0bfad356501169fad328cb5f404fba6fbda6cf0a781",
+          "evidenceHash": "651eb6f96f1d55a2252d18444e81ef8f6d19306d9bbdff36104b3fc932862c50"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -324093,7 +323918,7 @@
             }
           },
           "originalInputHash": "3b8da071588cce7cb3c06cf6b8f0c25dfc7029b036ae073f74746a74d0d8d25b",
-          "inputHash": "8f57c80bfd4980a99e06477e184a52841b395aa7c4f4902c308d2f368cabbf30",
+          "inputHash": "71a9bf5d6b77854a5369d0074a803b3cf0f0e9dcb8faadeaf7ae6172bf2ad86e",
           "baseFeaturesHash": "d13ccd8bbbd494082e17c84f65ff9bd1f2fd325267859638764a9ac4a75c1fe9",
           "evidenceHash": "ce8d5100b511b48e4fce11ae79ddc4506ddb83af32fe72d58eefcb69fb1e77d4"
         }
@@ -324890,16 +324715,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Viṣṇu",
-            "Veṅkaṭeśa"
-          ],
-          "originalInputHash": "ce1c77e6195f6ef9831f4c21f3cdb530a27f91c600c13cad985df10c7256dd5e",
-          "inputHash": "3093a39b69fe56c04f5e940d52059de3373f12b64d1543e64b20628e15460d4a",
-          "evidenceHash": "8cc6aa6b21a724d23bb420ab1abec8ae0115923a8315a9ba215cc69073c6f768"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -325066,7 +324881,7 @@
             }
           },
           "originalInputHash": "ce1c77e6195f6ef9831f4c21f3cdb530a27f91c600c13cad985df10c7256dd5e",
-          "inputHash": "a76df7ca22bb54bfce9b9c43c984aaaa9d3fac2c20b7d20011578c746496de0b",
+          "inputHash": "096081a04d00751dac974e0423b6f0c3e1dcbe45404d8c7daa9b4298865d0c3a",
           "baseFeaturesHash": "1772669f050dac83bb0c9261f1011f1a694c8267dbe059a7f9e5db61efeb39d6",
           "evidenceHash": "20bcbd5c3433a7acabf2d41874af2fe557ffb61abfc0df4d011871d9d114f447"
         }
@@ -325173,16 +324988,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Viṣṇu",
-            "Nṛsiṃha"
-          ],
-          "originalInputHash": "486474d103a2d91586303efc0d88e93d0211a542a578d811f9f10174e270d0ad",
-          "inputHash": "14c981ed21192551dad617e25dede5dec1946895b476af5364e26e8cf0b271e2",
-          "evidenceHash": "6261ec8e3bb0407d3a390d8dd53fba1e11422c7ecca130bc2d933c20f5140785"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -325770,7 +325575,7 @@
             }
           },
           "originalInputHash": "486474d103a2d91586303efc0d88e93d0211a542a578d811f9f10174e270d0ad",
-          "inputHash": "04b356ed33f7b233c9a0d16be1300725b08f09fa3ba28c39fa725b14c00e6880",
+          "inputHash": "a5f692ddefa843d7ece51630fc3371b13f3c0efc1b3f0b57b92bdf20fe8c3054",
           "baseFeaturesHash": "0c3e6be9c8c1674645224e274d728d3f71f5f577f5f02e137d300fbf2d10556e",
           "evidenceHash": "afc4d0b0761e1e5e4066513a619566289621d4315141cd010042bf6a6f0b196e"
         }
@@ -327407,8 +327212,8 @@
             "Veṅkaṭeśa"
           ],
           "originalInputHash": "9c08e9f46a568d952edbb177343f0de17d6107c500e87a15bf7caa71f5aa5c96",
-          "inputHash": "ce662e0706f5c4c0257c5e3130b412f59557730149408079338cb16b7b037a12",
-          "evidenceHash": "a4841b3c6f5c5461fc9158a1822b80ba52ce93d490a33e8ce55c79c76b91bc36"
+          "inputHash": "67fd1c01f06365407a8c15ec50c41306491a72a3e9974e9d93900b172891131c",
+          "evidenceHash": "b574a214903f399142f7c74d550fbe1ae4cfb5d5a526af29f9ddff58b0014921"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -327489,7 +327294,7 @@
             }
           },
           "originalInputHash": "9c08e9f46a568d952edbb177343f0de17d6107c500e87a15bf7caa71f5aa5c96",
-          "inputHash": "df7c61742aec7b78881ea08517d20c341cbb6b734082c58b3f861d07cf5c8687",
+          "inputHash": "f704f2609d0d86d58adf4828745a1dcbb36ef6a647b677537affb6720cabc857",
           "baseFeaturesHash": "c639a7cc09b4a598b530ca266afc85343761098c020528ba4eb46b8196efad8a",
           "evidenceHash": "67d3ee66d9b1b8286c1acd8f48e638a6b4cac21cc6b022de258877b36295b53c"
         }
@@ -327612,8 +327417,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "1cdc87008d5b551d86658ef86e5a3a937588e3e99544e406a82b2b527e96a860",
-          "inputHash": "865d2038389ffa781ac007b625b532c72356a57e57fe66afd8f3e76151520ed5",
-          "evidenceHash": "fd842bd91fa511fb4f71f47f6fa0c37dfcd4f5c0a9df8d2a050d102aa9d264fe"
+          "inputHash": "d5efceded9cdd4d5300ca63e6c08f22436c2d0e8e26d0587c3c5f04aed3a6d1b",
+          "evidenceHash": "94ed5fc161336fae012110cec69de418fda1bff6d2b4b7983cd45b9e942b7d79"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -328674,7 +328479,7 @@
             }
           },
           "originalInputHash": "1cdc87008d5b551d86658ef86e5a3a937588e3e99544e406a82b2b527e96a860",
-          "inputHash": "efb4220f93200b5ab9cca5a6614571c91f673afbcc8ce8e08becc21c1cc98c57",
+          "inputHash": "d30ee955fd6b1e358640cf4708714413e3baeaf8ae1a979b8380cf4eda2985c9",
           "baseFeaturesHash": "f7409e95f6518c340adbd8768afbf19c09f1950feeb15c3bc8b055127e25cc47",
           "evidenceHash": "38219a2e7d1392f731277cb7bd0bdef48cf9a8d428eac8fbb1ba8d191f42d9b6"
         }
@@ -328790,16 +328595,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śiva",
-            "Viṣṇu"
-          ],
-          "originalInputHash": "a73dbee99d453b9bfa380607828d67bf879213b5ddc5b773bae7be781d8ab259",
-          "inputHash": "ba61cabbab677bb1152e682212ea6fdae33703b8dae73e7b785f629e4ed9d9fb",
-          "evidenceHash": "cfe180a4c986a039763a95eddd4ee6c994934bcd2838c6543f0b5452f21162d4"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -329385,7 +329180,7 @@
             }
           },
           "originalInputHash": "a73dbee99d453b9bfa380607828d67bf879213b5ddc5b773bae7be781d8ab259",
-          "inputHash": "c9e1a51135fdaa7d0bfdb5de69d84c98b5bf8f162aac81c5f64a01359a7d34c6",
+          "inputHash": "b1771c7a186ef49cd828531ee47533c94135f07ee90f9be5f273da671d2d4015",
           "baseFeaturesHash": "d7472b398a5058267c8c343ad6838bc2245b20eceed6a350466f85d25380cb76",
           "evidenceHash": "79affa2f104d6f116db2284bfbbf62549922e661ca41ed06b713d19b72ec9ce3"
         }
@@ -329499,8 +329294,8 @@
             "Narasimha"
           ],
           "originalInputHash": "1ecec63fe90c3cf62c582102468626e15977c6a7bea45e900df2ac20e80c44fb",
-          "inputHash": "4a0318c93940fc61e6d77b3a927c7805204cfdffb9687a0cf513e065062ed625",
-          "evidenceHash": "9eda182ff20ab46f28f82a164b3eef4583873880830045c68bc81817d2241cc1"
+          "inputHash": "e35169b4fd28865ea5d9e15447d0151a6c38852233ed198fc6a74289da06ad39",
+          "evidenceHash": "c400837b8f0a52216b59129c6a68e006418df640959480df0840c10b93a38cfa"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -330003,7 +329798,7 @@
             }
           },
           "originalInputHash": "1ecec63fe90c3cf62c582102468626e15977c6a7bea45e900df2ac20e80c44fb",
-          "inputHash": "ba699744d3bce000695ba5d7f2928ea695daff9b6b91baa9126b45e03fe08463",
+          "inputHash": "bb06da344306846779ce98f6344a29a62bb711d28d440c585f25ea66e9d69fd4",
           "baseFeaturesHash": "ea43b4f93887f43a2ca94b2ae6e9a6b812bf1f3a64a496c7b74a41f01f1b504f",
           "evidenceHash": "984800d20ea759690e81d7523fcd253bb1925cc7cdb695ded94425e66e1f7259"
         }
@@ -330072,8 +329867,8 @@
             "Śakti"
           ],
           "originalInputHash": "2da546c3228d35d93a70a30105d1286e65132510cbc3e0f961df749be78e2a3d",
-          "inputHash": "7f1f3ebcf73e8b288b74dc4e13236dc1c5a04b74625008b1af81404c5f817c3b",
-          "evidenceHash": "7cdb297f2b4950c56a2269d31f65673c3ef1e3cbb0ba8e1c64cd023c1452f7c4"
+          "inputHash": "c201aff7f36502a6d6c0a2573cafd58fe017bbc205782ea3f515df44cb059456",
+          "evidenceHash": "18b62c9ca0a0c41df2c50e6613ae07c960ed02431bde76267a17493e0ca2b50d"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -330634,7 +330429,7 @@
             }
           },
           "originalInputHash": "2da546c3228d35d93a70a30105d1286e65132510cbc3e0f961df749be78e2a3d",
-          "inputHash": "2a29877d28e728fad0e4cb18f2c083b188d71b4b7c3caa1f8ab6e5536f2ab4af",
+          "inputHash": "1472356aaec50a423c9e00d8ce1e4b9a40bba993498c2c13cf924da349656c60",
           "baseFeaturesHash": "0f2f9de02eafc1434be61da62cf9194dcc181ead1cf9d3722ac8cdcb47125ab1",
           "evidenceHash": "f14fe12039408f6fd7ce6a64e313ee01a620de2159b77a837d729dfa2b215947"
         }
@@ -333221,7 +333016,7 @@
             }
           },
           "originalInputHash": "4093235ae5c7425051029ef441e70ac501a14ffd9773dd4cde4154b729977ab2",
-          "inputHash": "688c99faa8d2bbadf28fed22347c5207045353c0b5c67092609e66134c5884ca",
+          "inputHash": "b5ffae4ae4c6d839012a565081dc4e54708aea097f3ced5d3ccbb4a558245f60",
           "baseFeaturesHash": "4d6858396196858246eb462633cfac339d2a15a09428a26fc090f0d1707c3cfb",
           "evidenceHash": "3e370d3af149aa2ea9f4092fea4f246197fcedc62f84e17e51a24222572382dd"
         },
@@ -333239,8 +333034,8 @@
             "Guru"
           ],
           "originalInputHash": "4093235ae5c7425051029ef441e70ac501a14ffd9773dd4cde4154b729977ab2",
-          "inputHash": "0f164864cdce810ac3ef1cb1103f1ca7f56954ff3cf1b5d156e71219c85355f7",
-          "evidenceHash": "0b43a7471f3ace22d92af2b3969ed13364eb33680fe4e3f27ea4113d82585633"
+          "inputHash": "de7ce4c87d524b048a4876cd8523d69eea902cf53d92e2938fb316dc29c39203",
+          "evidenceHash": "135d29be371321d33dafb7c6d93d306cee86710794b182e61d4c8500f3bde8d5"
         }
       },
       "audio": {
@@ -333397,8 +333192,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "b77d465579eb16809df75e98be421ec9c36ac1b44f6c878baa917c6eabd19db8",
-          "inputHash": "cba474558cbc4fbc47d646cfc288b4cd1fd924fdfc3889d604210eb3228cdc6c",
-          "evidenceHash": "8cabf88ac46de35e383ed1d4138001ea5cb580c765136e57fe6f3468d6435aa8"
+          "inputHash": "0974b5cfb5dd412aa3946fde419d30a5c069174593e27dce1a2de9bb7ffb825a",
+          "evidenceHash": "f895a9982b80f3aceb546af8cfbe1f11bf3bbff57a559de8cb041bf36292c6cd"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -333755,7 +333550,7 @@
             }
           },
           "originalInputHash": "b77d465579eb16809df75e98be421ec9c36ac1b44f6c878baa917c6eabd19db8",
-          "inputHash": "a19b562fd4fb80435a985ee0004b41e9ff0885fb21ff1d69fea10745d2f37b66",
+          "inputHash": "e3881ab286fcaca32a8d814f45fd59fa7fe35553a9767aba11790737d557c1cf",
           "baseFeaturesHash": "184e65f8b378c6c181859cbda6a4677a44f1b88fab621726775ff6eaa3429a20",
           "evidenceHash": "83b3de2f6e39551329b200230f1c4162403a65c153f66abc3896cf6e010dbd2f"
         }
@@ -333825,8 +333620,8 @@
             "Guru"
           ],
           "originalInputHash": "fad8f8314381951fd9d70da951c141d488b22efafccf7138369111d424035f5d",
-          "inputHash": "3710332162ab33d93110af2bb436ad5656faa312eb3b70f7751d7053d2298bec",
-          "evidenceHash": "bc47419cfd71300cf1f44b717fbce18bab05f1d08a048d4d11d2963de61d86f8"
+          "inputHash": "09cca63f5a1b8f29407a03b126bba8bbea9b36f1c43910f5153e30d205ad3151",
+          "evidenceHash": "33e997f936cc03f0ea2f9454c2c925863b573db95af90f9fab12f632aa30f4c4"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -334264,7 +334059,7 @@
             }
           },
           "originalInputHash": "fad8f8314381951fd9d70da951c141d488b22efafccf7138369111d424035f5d",
-          "inputHash": "92e3a08c9e3852ef4d46c736b594196db866ecf28a4783b2f5d0c1b245094280",
+          "inputHash": "1e3537a177c4cab57b9acdfa4f5c716addcc154e61abad85e25cde5c2f55f242",
           "baseFeaturesHash": "8ebb38a1297a800952ccf34b632d3735472dcc7d213640baea854ed36f54b81e",
           "evidenceHash": "771dc654b0dc210c507b714e1d39dceab2996849b66706815baa8bc34cd127cb"
         }
@@ -334390,8 +334185,8 @@
             "Guru"
           ],
           "originalInputHash": "b9b21d7a9a893f6c6bf787afe46d12f9498961c9887ab832356230d838820c34",
-          "inputHash": "563460e0f8d4e5ad332743397e00db0b2fd12719a4156dc8bd3af09e7d2038e9",
-          "evidenceHash": "4c4db1e4f7bd5bf024c259a30d1e9ef86ac51accdd069c9b4bff1e4d099499d4"
+          "inputHash": "d24bdca8f2b0c5137f3ab9295a61869445e1810898a5ee36d5d97928f6108862",
+          "evidenceHash": "f152219a9a8c9b0560eaf8bcc30d3537673612a3628a0b68ef5e3b6536deb49d"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -334926,7 +334721,7 @@
             }
           },
           "originalInputHash": "b9b21d7a9a893f6c6bf787afe46d12f9498961c9887ab832356230d838820c34",
-          "inputHash": "a8c4e2f5150b4f04a939cd3c6e1470e4e92f0b3d833843e067600838a9f75c58",
+          "inputHash": "d72aac678e8c4200fef8c581c72f8da996ba3684376aa8e159a4b1bded31b82c",
           "baseFeaturesHash": "b031212617c290c4c437cc92e07db10bb91d86db3a3f3890c248fcd475980bf5",
           "evidenceHash": "3b2ada116f9da53a9969c9e3587023af3e3aff2516077298250a8b02732d6eaf"
         }
@@ -336493,7 +336288,7 @@
             }
           },
           "originalInputHash": "7bad18f90f886e8c5f37dbbafb818c29103c32534bb767c91f9332f527c4bddc",
-          "inputHash": "c1a6cf76e6f48d6c566c27cc645ac00ecac230d2ceb9685cb833e208ec226cbb",
+          "inputHash": "20801c1768ec70919f320f933c7aeebaf13863a2b2c83b493f9fd1fcf8e7386f",
           "baseFeaturesHash": "37fe491d60ba2edc5c2a259fe1b9252f29100bef71726b8725d5ed91938de59f",
           "evidenceHash": "5854623b5af0517bbaecb5078d923acdd7c61f27b444d29909e27f3466941cae"
         },
@@ -336507,8 +336302,8 @@
             "Guru"
           ],
           "originalInputHash": "7bad18f90f886e8c5f37dbbafb818c29103c32534bb767c91f9332f527c4bddc",
-          "inputHash": "0940198ce59e009745f06fd209c8728369656647ca4c13d190328165f5fc04b6",
-          "evidenceHash": "bfca166e7b498ad322205440139eca464e0e4159b8059c48908d66ee3830c3cd"
+          "inputHash": "fa7f5350d2f081048b7758dec956888320455e5e7e6b99d14af8e451054fbcb2",
+          "evidenceHash": "aac60f05261f896f1ed8403f86c816407b28a285665b5db37c2628fa1e487cfe"
         }
       },
       "audio": {
@@ -338812,8 +338607,8 @@
             "Śiva"
           ],
           "originalInputHash": "6b4340ca97d729054034d4f5f11109c3c5608df5aa165d6d388cae835bcfcdf5",
-          "inputHash": "43efd894459ab03ec590d363558ae5af1416a170223c383afe5b753074bc9e27",
-          "evidenceHash": "8a5939daa7d70a8b7bc94e24c5ff2bc37b7250067f236b5f2e066eb7b373838f"
+          "inputHash": "340643f42711e685f3ed8e428dd5888113a801929aa05ad68e9156f4cefd29b5",
+          "evidenceHash": "2f0f4fb2ca5eafe6d8160acb9206a17edac143cbc3ca03c2334a0a79c0875b3f"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -338976,7 +338771,7 @@
             }
           },
           "originalInputHash": "6b4340ca97d729054034d4f5f11109c3c5608df5aa165d6d388cae835bcfcdf5",
-          "inputHash": "cf33ed1d333590f01fea9062d0f7ecbc8d8f6fe534a44f7ce2a5674b11fe25ff",
+          "inputHash": "f41ad6fab43e912622bd77c2ba508f0155ae4e8ddd99f5a90e965350dee6bfa6",
           "baseFeaturesHash": "001f0d215686f6e96609ca83f88812012ef9cf871e67d6c416874018ca08a763",
           "evidenceHash": "945707b6ecf4c219597d186a18910f8954e57a661793fe1f85a6aa81cfa76a71"
         }
@@ -339086,8 +338881,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "cbf6b8d8ea704309b13f0dd8df6eaffb8781bcb6c206cc46a129867277bad6e6",
-          "inputHash": "d6f1d6c877eec6a58fbc5f20992faa033474a991bb67e8a49560a49d2444131c",
-          "evidenceHash": "101615bc987dbd361f7a870b7f347e8eed447378743f87a7375e30c98e1ed386"
+          "inputHash": "c7ad3f297a7f9e5db480a048ca718172f2861d6eebf00efe23da1f71cd325a58",
+          "evidenceHash": "404a103ec8d25c9a3fb6c44f9ed937cb4fc179e34a941b31b92f5f82a1206251"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -339260,7 +339055,7 @@
             }
           },
           "originalInputHash": "cbf6b8d8ea704309b13f0dd8df6eaffb8781bcb6c206cc46a129867277bad6e6",
-          "inputHash": "fddd5e0dc024f4c885bc54f1249117069cc96b2f9707a27571a81acd27e0e5fa",
+          "inputHash": "678b3491f5df8b531bdd084efdee45329e70f8126d09605c545ce4743d7ac815",
           "baseFeaturesHash": "48518838b8d2c37845b067db4d33f86ff9fee47d9596abd6ab03409d8ce72c43",
           "evidenceHash": "73f45fadf868a5ccfc0a9e15b6d8cdd3afb0dab948041a81732875ec55c25d27"
         }
@@ -340591,8 +340386,8 @@
             "Śakti"
           ],
           "originalInputHash": "ab18e7c77b89ab988f9b7075e948162dc896e38b5a45e5599b6aeecd53d88ab3",
-          "inputHash": "195823e691d7477af6cbf63e4284884256338b0b7bc363fe1e91edb61e3cfbbd",
-          "evidenceHash": "9888af5b703550e5d6697e735c50a6812f024ba12fe2ca9fc8480e0d3af4588c"
+          "inputHash": "a950b322c6f21e6af486118d9533b51e6b4bc49044bb4dd2a930fdee6eefd7f9",
+          "evidenceHash": "889966596515e4bb611dbebd35bdb1a9609cad7296a44cb8c083a83fea827d95"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -340787,7 +340582,7 @@
             }
           },
           "originalInputHash": "ab18e7c77b89ab988f9b7075e948162dc896e38b5a45e5599b6aeecd53d88ab3",
-          "inputHash": "2da53706900354485b25c0a598332a9ad04ada694791c5473915cd549f5d3d5c",
+          "inputHash": "6f2754d9c4204351302794cd33bdc8ba93b4b14790c5665b958c2f54b0da0b8c",
           "baseFeaturesHash": "0873c887bc23a7368abe082d2da80cea0de25eecc82939855b712b6e2bbfb752",
           "evidenceHash": "ecc3ba9c2bbf12edaae041f9a4c99af6b1c712c9fc7e2b1e738f431955034a54"
         }
@@ -342329,8 +342124,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "bba7ce9a04226e8fd5cf3dadb5fa6fb614a4a7024c2366df9792b51d50d0df89",
-          "inputHash": "5df483e73b3d9776b42bcbfd802f179d36a53ba1ebe6cc444d0e705746ee8139",
-          "evidenceHash": "82c0fb0146d18777957c9428a33bb07e3085fc7eda27b9af4762c8e429a05618"
+          "inputHash": "3787c6f926c66c02d84f313f1e1c279faabc7068a16c9e27504bc69454c62c71",
+          "evidenceHash": "2bb44911f74f90f819db104b30dd4c9544d61677aa042a29bcfcaaf6fd686f8d"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -342569,7 +342364,7 @@
             }
           },
           "originalInputHash": "bba7ce9a04226e8fd5cf3dadb5fa6fb614a4a7024c2366df9792b51d50d0df89",
-          "inputHash": "823d45cca7e2b133c968d84fbc54e5801d627059ed7bc04625de116a19d29b48",
+          "inputHash": "a03f36c64ccfe0eeece7d86ed9d54cdc7d54d30be02f2732e20db04dcfc0e9fd",
           "baseFeaturesHash": "f98943d0ee47be1fb02d10f7b1b590aca9af954fed6dde33090e39afc876c407",
           "evidenceHash": "eb63ed0516f3d9a9256e362473a662de8d56068df50aededaafcd79b269f1760"
         }
@@ -342950,8 +342745,8 @@
             "Guru"
           ],
           "originalInputHash": "17591ce4c75be0457c2d6f5a8b2dd93cbe1011c07d40a1ba26b999564ca31208",
-          "inputHash": "20034386487d194ac05952e6a8d7b12f7440b6dae378fd2efe50f44a3b34fbee",
-          "evidenceHash": "f1b2c6b9d1098407bd462e4bf59aba3b2393124e957a93116fa13039dcefee05"
+          "inputHash": "b4efeed10694bacd526388e12e09955df8860a919c101f0676d4581e283f0086",
+          "evidenceHash": "631c963cbcbee1a37fe5dd58ebf71a4e53c78ae03c26deb5930ac2a6fe692b2a"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -343252,7 +343047,7 @@
             }
           },
           "originalInputHash": "17591ce4c75be0457c2d6f5a8b2dd93cbe1011c07d40a1ba26b999564ca31208",
-          "inputHash": "77d5276128cbd38bfca9e9473f593b414de7d38e7aedac4489f82f27dc2a8f6e",
+          "inputHash": "bd6803c0f3f3e62c85d09f9aae07fcc934564377cde3b02737f0fb042cbed1db",
           "baseFeaturesHash": "594e098b0175835abada393cc840237f5c84154ccd05e25c80718927ac9f91d2",
           "evidenceHash": "6b1f667b5d1ea60a3d7b7c15009392faea2e06a2894f62dd204437142fbc422e"
         }
@@ -343370,8 +343165,8 @@
             "Kṛṣṇa"
           ],
           "originalInputHash": "7436ba5d3660a520afc6c1cae8704d12df06039173483ed276cbd233775cee58",
-          "inputHash": "91a4b2ca0ba35a6f2b504aab6fe9e75fd46e629081fcac3eacc8d0a19f095ba3",
-          "evidenceHash": "71e295666124042d86a413f00836ccc4082d80eec8f7aa3b2364fc37d4960df3"
+          "inputHash": "270909530e9a04fe31fbaa49a638539b1e0e2d65b848415769789aeb60cdf08d",
+          "evidenceHash": "d24f0158700ffb6be2090c27cf6cd0f2640e9bc7e7b1689405d1887468728150"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -343472,7 +343267,7 @@
             }
           },
           "originalInputHash": "7436ba5d3660a520afc6c1cae8704d12df06039173483ed276cbd233775cee58",
-          "inputHash": "48e0ef850e03ff6b0c16a3787dc7b3a6d0da678848ea77d1ffb6d86708968721",
+          "inputHash": "ece4bface9aaf9c4009ff5bd321d7bbb598b8b5e1e3bc1e89ad7351b37ea55d0",
           "baseFeaturesHash": "36c8ee0885f4e2172acccf8430c886110458338b9b9d692af9a00579f71cf168",
           "evidenceHash": "e01b91fddfbbfd5b741de5be02a7f4404ba95b9f677c98469ff8d56c47236901"
         }
@@ -343779,8 +343574,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "0ab7777fe6be53a65ee7e4c7e75ab88f1e35c9c0af6fa9cabc6fba76fcebb560",
-          "inputHash": "f651b496389d7cf0ed9207e14d0134b6b7d8a5123da408266c045ce58c961d57",
-          "evidenceHash": "225e395d11e3e15faf0958af8d8ce25976099899b7add8a91ca676a3a739fc71"
+          "inputHash": "4e828d5d5bd954d05a5f1e2c1ed9801baa430fb511c8dc260f13887a2651db32",
+          "evidenceHash": "ba72574c1a35be239d0a46b2b8b99489384e1e9c5547c60d4a0ea96c93f1c56f"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -343917,7 +343712,7 @@
             }
           },
           "originalInputHash": "0ab7777fe6be53a65ee7e4c7e75ab88f1e35c9c0af6fa9cabc6fba76fcebb560",
-          "inputHash": "771604f4242c48ebac8d184e11b64c60e7ecefd975de2e6d83fc6b6324226611",
+          "inputHash": "2cc5584c43a3e6581e599bc542007b652896939c62bea7f966fb8018a10fb736",
           "baseFeaturesHash": "39212b48b9a8fb8326a1a5bff84f87958793c9abd874e4ad26c7e5bc02f9e0e0",
           "evidenceHash": "3d938c582ffd5ed34a0480be172c7c3051f0e59392e2739f0399bfd67867ff93"
         }
@@ -345508,8 +345303,8 @@
             "Guru"
           ],
           "originalInputHash": "caeee49a6154ef441a35bec5a58c56d94d955e3d6d5dae8699851e1b670cab7b",
-          "inputHash": "b97c0693ebb2ef2fa2fe7ad095ef8742d6dbf1ff751bc799168840b3149b3fc0",
-          "evidenceHash": "a769749f4f659d2165b39693c50bec37a3dc6a5a8300f574cb042f4d3b52c6b9"
+          "inputHash": "ff9df3ad55644dc1009e570af4313325acddf71fd64414ea38b10c620843ea1b",
+          "evidenceHash": "b6e949777b48f9c5c9c1ec970d7290101cc18f772d61273dff86c9f44f718f20"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -347162,7 +346957,7 @@
             }
           },
           "originalInputHash": "caeee49a6154ef441a35bec5a58c56d94d955e3d6d5dae8699851e1b670cab7b",
-          "inputHash": "a006639f09c532246f941bccbde50a260113233576f7528feac1b855365e00fa",
+          "inputHash": "2c785f13bcf02eecef91bd26e2507e915b7784117cd5ab28930596204175f41a",
           "baseFeaturesHash": "f791bc33dce12389ed470ce7701f5af09f1c2f1293c355ff488a127ee34cc33f",
           "evidenceHash": "46f58e47fe838696a592a829100f8fab040569ff000fdcf95216e6cd7bafcc45"
         }
@@ -347585,17 +347380,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śakti",
-            "Kālī",
-            "Durgā"
-          ],
-          "originalInputHash": "816ebe2cbb98e62a684fb8750c05a571ab0dffb99c06c97a867491d03b5be028",
-          "inputHash": "6d8d6e1c9c3c72334c0a252d5ed2de9493c25052b877d83342178986be2cc468",
-          "evidenceHash": "7b705dc91ef5fcdb5db7ec58059e7626ac47d2eaec3ce07006487d63ad553051"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -347913,7 +347697,7 @@
             }
           },
           "originalInputHash": "816ebe2cbb98e62a684fb8750c05a571ab0dffb99c06c97a867491d03b5be028",
-          "inputHash": "4f4332c9bb2bea702caa4782db101142f70e00548acac7c4ed7e653ad4fc7d5e",
+          "inputHash": "b83c142cbaa69ebd711501d9ba9f520f5c8363ae4998eea13174a5d128c02506",
           "baseFeaturesHash": "af557c39e293e3a5ef0b66761ece1205d7603667063402b1b60fdbd60b197784",
           "evidenceHash": "b7ce3900b73a1aeebb08b44e089d7a0750a8c04f5f9d7bc8b207bbcef440145f"
         }
@@ -348018,8 +347802,8 @@
             "Vaiṣṇo Devī"
           ],
           "originalInputHash": "e743f2162c43a2649fc90990abf54e090c1782be9ade8fe9987d431a9419267f",
-          "inputHash": "fbb82fe28e440d9a48489a326a4c955eebfb9dc8029846df43a3d250c82c103e",
-          "evidenceHash": "f8302aba043fe7a7322721b436f614213d0152fd3d63d64bfdb5496e91b74ce6"
+          "inputHash": "93dac01e514e286a739ddc8e427633b9e50497a0efeb08478fa276ba17478a3a",
+          "evidenceHash": "2dd6f3958d2ae48e6cec903925dc8d9423880ccaa30d38a8824a207b43ec4bf2"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -348578,7 +348362,7 @@
             }
           },
           "originalInputHash": "e743f2162c43a2649fc90990abf54e090c1782be9ade8fe9987d431a9419267f",
-          "inputHash": "59e79f23b3b7b48954386e2b89a89149d8568aac97687b69020b5928b92b055f",
+          "inputHash": "d73159518b829d069ccc4ca537fef5067220fe5d019a229c14b55f3cadb2ba0d",
           "baseFeaturesHash": "28c10daad960239aa1c9a6368f5d66006c3ed08ea7f54a870d4c142ed55533d5",
           "evidenceHash": "37043eec6b918de67c3d276fc06fff81a245c0da80f553c34631626e18137460"
         }
@@ -348689,17 +348473,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śakti",
-            "Vaiṣṇo Devī",
-            "Durgā"
-          ],
-          "originalInputHash": "cb8dc2f32597459669072f96f8f1fa6e5ec17f5c9061bff6450c5a7668bfb705",
-          "inputHash": "e29445b6eaf32a258f9845a32401dc1dc6f54c8483987b4af9e0d8bf56c8e475",
-          "evidenceHash": "59b93ec0bd67c3c958a5a88cbfc648873a817f69962e6ae57894a993117d5dd4"
-        },
         "editorialTextRevision": {
           "version": 1,
           "priorLines": {
@@ -349209,7 +348982,7 @@
             }
           },
           "originalInputHash": "cb8dc2f32597459669072f96f8f1fa6e5ec17f5c9061bff6450c5a7668bfb705",
-          "inputHash": "68298e354b15fa4cb9c5093f40048a4cf04414078dcd95f26113e01272ae0652",
+          "inputHash": "29cf267c30b1591940617f57a56afba62065443b6236e7c1512a2cac1e56d1b6",
           "baseFeaturesHash": "6a95829b2a467b77615641a9b24098a2b7d447508a067e1502bfcd43668383fe",
           "evidenceHash": "6a4b90fa36002642c2821586f4378373239e17892b51c4f69235df65164021c1"
         }
@@ -349546,8 +349319,8 @@
             "Kālī"
           ],
           "originalInputHash": "1a766d313a20eb7a0de857aa204e3cb32e2c1abd310c74047be529d06e611393",
-          "inputHash": "40bcd0313182446fc6028ee4f40aa673aa41b1704026d09bf14c24d2a70d3c22",
-          "evidenceHash": "d8d972d0155304c8a65e48bb0a3de768afc03c63750bbdd0d99a707ecc2e9eb0"
+          "inputHash": "fb07403a6950dc4db7db6264aa1cc7baa611b5f425590f87330b641b4d326eb8",
+          "evidenceHash": "210be6f36e1383a9f54a48ccd370bf5afc6a4f31023df4c1e37bf49c49c090ef"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -350874,7 +350647,7 @@
             }
           },
           "originalInputHash": "1a766d313a20eb7a0de857aa204e3cb32e2c1abd310c74047be529d06e611393",
-          "inputHash": "100dc116d1e14f2d64323e8b753d26b1acda9f1a06eda7c960638ad677c83f4a",
+          "inputHash": "cf1506535c889af8fc12d6dc69cc469514db318264cf92fd2f9b70628273f9b6",
           "baseFeaturesHash": "23eb8b7ee01249301cc823416b2cbe5ba98445ed81aa56b428eecefd1308aacc",
           "evidenceHash": "4a1dd23fbc5e2639f8b72707223783440d2ff49b52789e0d6b34f94084b09c47"
         }
@@ -351222,8 +350995,8 @@
             "Sarasvatī"
           ],
           "originalInputHash": "cd03ed65e19595361d0788614f36a3283484f7520179e520c24dc761ea58b786",
-          "inputHash": "304215871d9ebe291713e5a6b066ceb914cc5d5c0742c529d52ed66a66f954c6",
-          "evidenceHash": "5957dde4afc3f7572a69155aa6faaf3a9f61efcf7b31aa93597605c29e742a3f"
+          "inputHash": "fe8fd37554e0bf16e5a73dca49ca2be557b339da407f9ca1fbbc4543316aa8b5",
+          "evidenceHash": "7f483f20992f751aa0e3b1b8526d04eead143123f1f2e0522b3b3a5bd4670467"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -355934,7 +355707,7 @@
             }
           },
           "originalInputHash": "cd03ed65e19595361d0788614f36a3283484f7520179e520c24dc761ea58b786",
-          "inputHash": "a9d2833ca47fb58deae575d22a8eb63d7500f113da4d52ae48ea5f6161c7cc4a",
+          "inputHash": "14e1fc05368a4703920d63dc310a7b7c6370bf54413161980380453d9a32ad41",
           "baseFeaturesHash": "92cedb2fcaf02b89277c06cf6f2bbaa86cfaaa973e702a72210cd097d8deff14",
           "evidenceHash": "0d3a74082d2106f32ff8b0cb0cda0454f443f893f158fdf24363bbdf441be963"
         }
@@ -357523,8 +357296,8 @@
             "Viṣṇu"
           ],
           "originalInputHash": "058d34adc6d8a6ec4a67d7341906a811eb47f5f3b01dfe075e3ef0520e78d9a8",
-          "inputHash": "66d75fd08a959631a5188f6b2693a43be61cc0ca02fa6804f1f6c01ec6901a9c",
-          "evidenceHash": "1078f4b848367bd284e457a3bed86e3ef8574f46997077527b34e88bfedb5cc8"
+          "inputHash": "67c59e54ca92ce0cbf11dc7dd66da971aed1083b3c8eacca39f6a91be6fa3093",
+          "evidenceHash": "fdc530e8c6e8a865e114bee7425b8da11d182871d9b49a3d7a802644382a6f1d"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -361539,7 +361312,7 @@
             }
           },
           "originalInputHash": "058d34adc6d8a6ec4a67d7341906a811eb47f5f3b01dfe075e3ef0520e78d9a8",
-          "inputHash": "900d574a8396d3b8244675b897e5f0ab5a92b7262907bb48e984021eff2d9652",
+          "inputHash": "981cee84b508217df29ae9f3f1e8d32a62caddaef5ed2bfca60e0fbea50bf26a",
           "baseFeaturesHash": "d165b401f73c0a5d11e45d2a27d4c5e3bc2e813e1e353f0671fdd73197cac020",
           "evidenceHash": "e1946d14f30a862dd3860b1230a565e3d6479052ade9c963e23ec240a2888f15"
         }
@@ -361984,8 +361757,8 @@
             "Śiva"
           ],
           "originalInputHash": "10923a89a3cca71b2af19773747617d0d0bd42803df53bae9753b8c82f199822",
-          "inputHash": "f50d708491439f49fa795b2b6b5e202fe1de0311cc8855916d5c2a9f08aea474",
-          "evidenceHash": "388e705157528f4af640af0a9260dc39dd9ac0fdf59074a5d95767194931ab0f"
+          "inputHash": "5b3dc3527ba9b460f780419b3227ce8cf89cc08d78e22ad08f705fed8f829cb3",
+          "evidenceHash": "62927d56315e8295119fdc71ad4e7636e2efa9a627af92f04dad5cadbe3df71f"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -362993,7 +362766,7 @@
             }
           },
           "originalInputHash": "10923a89a3cca71b2af19773747617d0d0bd42803df53bae9753b8c82f199822",
-          "inputHash": "e0ddbf775006311e757f1647bf0f59158f9747cab92c86fc6282fa47eb72f498",
+          "inputHash": "34ac2ac706e39cef3b2cdee06d5c0ad95618ab3b680eb67b7b0f638bd2d78cf9",
           "baseFeaturesHash": "d44903847193e291d945ab7a21519fadab3962617b1526a4eee969daa8c0675d",
           "evidenceHash": "0407faeff24df20df8422a36438ea8f9a4e69a80b289212af97059b47dda8968"
         }
@@ -366464,8 +366237,8 @@
             "Vaiṣṇo Devī"
           ],
           "originalInputHash": "d7c26ca5e622fcd1942c951460c4a706c65eb6787cde81d9cc00ce088e924e2c",
-          "inputHash": "fd036212e8061a98c8a4e82a91ec78cb8ad3c64b1e5793406b8ff07031ad7b8f",
-          "evidenceHash": "41da7118ea6fec3f54a4e1f8a5daa79c45a4a8e672dc28b3eea13950c9e77aed"
+          "inputHash": "d222d47d7c32252aa44ce29875a428d43ceb14004b211edc147cc1e8bb4b463f",
+          "evidenceHash": "8bfa6d4abdff20f015dce3d98d4b48b25fadc87e9f61594dcde0447cf99ef785"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -367515,7 +367288,7 @@
             }
           },
           "originalInputHash": "d7c26ca5e622fcd1942c951460c4a706c65eb6787cde81d9cc00ce088e924e2c",
-          "inputHash": "43ef568d23f3b7b78355f1dd2bb43baac8d5fdae963dfbe27ebd5665122643c1",
+          "inputHash": "b897d6d0cc4a8f402b8d6e79932c3605a49e86dcb5f41749fbf55e7e83269244",
           "baseFeaturesHash": "6e1ef4c07ceee8fd012ce3f9c766b5e7e271f59c5edb07f68f6b0548bd63c32e",
           "evidenceHash": "cc2bb6504cbbb845ea4c942b7bd1e18b7e9aa4641af4115696ec4ac1170ecb0d"
         }
@@ -367911,7 +367684,7 @@
             }
           },
           "originalInputHash": "9e7fc54883aacab88a635a4966a5e8183f8d204852b34596fc00ecb7a6ca162c",
-          "inputHash": "19f12d348c91495fefa35cd2a7409587265e98789feb8d5e13065cc54dc60cf7",
+          "inputHash": "99799b95a58d86b412b12cfc8209fa8e27d0da377389cf9003b2496559bcd52d",
           "baseFeaturesHash": "33ba8f988a82d72f2e29f43b46a334e6d214f0076c9bc4a4187ae8986447a573",
           "evidenceHash": "d13840ec66513502b2feafaa81dc7e79585c5b672c29a3dd6d9679db9ac38988"
         },
@@ -367925,8 +367698,8 @@
             "Kālī"
           ],
           "originalInputHash": "9e7fc54883aacab88a635a4966a5e8183f8d204852b34596fc00ecb7a6ca162c",
-          "inputHash": "1b7c33fc366530bd224d1673049bd9fad71746e4c290ed85a0019574e24a5c0d",
-          "evidenceHash": "74494b6054cd495d3c446d07606015b4b2e6fb26702fd1dac3b601b1319ce060"
+          "inputHash": "53446545f6fdaf3e3730cd918639490f3abefa112d90dd6e2e8e2b9952cd3b2f",
+          "evidenceHash": "123b007c388b8065e6492f464f4e5bfbc512bc3ac21f514034b252728f7680e7"
         }
       },
       "audio": {
@@ -368780,8 +368553,8 @@
             "Śiva"
           ],
           "originalInputHash": "d6af68678a249d503be0e5fd7acf7a967c5d34a2f9d5d4408ce75b0662181116",
-          "inputHash": "6f8939750f4fc6e2e1640a95078c3d99aceda16224c8eaa1873a5d1358f38300",
-          "evidenceHash": "73084475e70a1e803efbe3fdd7dbd8b7b10932093b62ff7e7f64f6e74e86385b"
+          "inputHash": "243efb2e08e239977d7f6bcd5c92f59ae08431f49e6968d6f71cdb2c4c5c1289",
+          "evidenceHash": "24babf8d969f47947b80d2ea51536473a6090f3bcd1ff3053f24bd459884d218"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -369796,7 +369569,7 @@
             }
           },
           "originalInputHash": "d6af68678a249d503be0e5fd7acf7a967c5d34a2f9d5d4408ce75b0662181116",
-          "inputHash": "8e7d0d8144d50e3d13d9469f0c2cc2e8c9a536d49c1b9e5e50bf969882d5e3ca",
+          "inputHash": "11eba842150a07d9920415ef08bdee2788446494637fa57e6a75d9cb3311d3c7",
           "baseFeaturesHash": "e4af4a5bf853f78ba760e77f554e87819359f99efad689d09277a7dc185beeac",
           "evidenceHash": "3cecac98bb55a4d09b411da8958550e5039051b2c2fc5152c35141fcfb1aae7c"
         }
@@ -371148,9 +370921,20 @@
             }
           },
           "originalInputHash": "154ace590998aa60428e040ffe6c33bee7a7841cf9b313209d166af3f340e98c",
-          "inputHash": "53fa36d0efc9b927e14547fa41fe2e6dad876d233072c231f638dab686a9571e",
+          "inputHash": "132cba5954b1894965cde444ac8f82fbedea7d8bc04c98c39e3f45e5a992cadd",
           "baseFeaturesHash": "c29e6112118f6d360e5a5af3873e290f3444203367475ca68a85dd23eaa8e16c",
           "evidenceHash": "16cdb76bb151535120dd7133957d816ce6a6063792786e4083f59de2bdf4997e"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Śakti",
+            "Durgā",
+            "Vaiṣṇo Devī"
+          ],
+          "originalInputHash": "154ace590998aa60428e040ffe6c33bee7a7841cf9b313209d166af3f340e98c",
+          "inputHash": "aa042b07cd2bc7e6ce4a36b19e85dad266cd7d4d109cd7b7697ebeb617cdf186",
+          "evidenceHash": "183662bebec94645bb3b1cf1e502681fca5c11be27ef4231b09bab76d2525a4c"
         }
       },
       "audio": {
@@ -372232,9 +372016,20 @@
             }
           },
           "originalInputHash": "a1a2c9582ce6c1eacce548458797269b7f7fbd1c84b1bac2237c0a92a458a231",
-          "inputHash": "9f63709aae254cbf20a5f81f5cf69eb24553fd58ef6db6759fa3e244752069ab",
+          "inputHash": "c8532cdbb55e8cd5d8cc25e38e920c208aa0c9849c8ef52f93b59ee7eaa69895",
           "baseFeaturesHash": "896593cf155b75f6ea643f4e14dd4c34410c325e6623f8836d0fba237d0bc513",
           "evidenceHash": "62fa276e8ad624c0554c68de7458f01148a4974b1cb02e277ecd0f9753b84934"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Śakti",
+            "Durgā",
+            "Vaiṣṇo Devī"
+          ],
+          "originalInputHash": "a1a2c9582ce6c1eacce548458797269b7f7fbd1c84b1bac2237c0a92a458a231",
+          "inputHash": "3ad992748a006c398a82385c498561689772ab90dafcaefea92a8dbd0d476225",
+          "evidenceHash": "2e499ea15e86930d5a3c44c179f29ac9aa1c20828a8c31321d6b22f2c697c715"
         }
       },
       "audio": {

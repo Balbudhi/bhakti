@@ -12,22 +12,13 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Kṛṣṇa",
-    "Hanumān",
-    "Śiva",
     "Lakṣmī",
     "Viṣṇu",
     "Viṭṭhala",
     "Śakti",
     "Dattātreya",
     "Rukmiṇī",
-    "Rāī",
-    "Garuḍa",
-    "Nārada",
-    "Tumburu",
-    "Śuka",
-    "Sanaka",
-    "Nāmdev",
-    "Janābāī"
+    "Rāī"
   ],
   "searchAliases": [
     "Shirdi Sai",

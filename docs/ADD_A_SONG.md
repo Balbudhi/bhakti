@@ -240,84 +240,81 @@ move on: five minutes of searching per song, no more. Tags are subjects, not alb
 
 ### Subject tags are a separate review
 
-Read the whole performed text for names, inflections, compounds, regional spellings,
-kinship, attributes and narratives: Murāri/Banvārī, Nanda’s son, the mountain-lifter,
-Girijā’s husband with trident and drum. Subject tags help a listener choose a devotion;
-they are not an index of its cast. Keep actual addressees, the intended destinations
-of prayers, specifically invoked divine forms or teachers, and substantial devotional
-portrayals that make the song a useful choice under that subject. A named action,
-rescue beneficiary, brief ritual role or list membership alone is insufficient.
-Read the whole passage: neither a minimum number of songs nor a fixed tag cap decides
-eligibility. A single song devoted to Ayyappa or Khaṇḍobā can justify that category.
-`Guru` is reserved for devotion to an abstract or unspecified spiritual teacher.
-A named guru receives that person's tag; being a teacher does not add `Guru`.
-An incidental teacher reference or a deity praised as a teacher is insufficient.
-Author signatures do not identify the guru being addressed.
-`Śakti` remains the umbrella for every reviewed Goddess form, alongside its
-specific name. Keep other specific forms alongside their established umbrella tags.
-A source-reviewed Viṭṭhala, Veṅkaṭeśa or Nṛsiṃha identity may retain Viṣṇu without a second literal
-Viṣṇu token; check that evidence before removal. This does not automatically add
-Viṣṇu to every Rāma/Kṛṣṇa passage or tag a relative named only in a gloss.
-Gurbāṇī/Nirguṇa may coexist with Kṛṣṇa, Viṣṇu or Śiva when those names participate
-in the devotion; this does not assert a different theology. The same contextual
-standard applies across traditions.
+Tags help a listener **find songs devoted to a figure**, not every song containing
+that figure's name. Make two separate decisions: whom does an expression identify,
+and does this performance belong in that figure's devotional results? A correct
+name, translation or popup establishes identity; it does not by itself justify a tag.
 
-A name used only to identify another deity's parent, child or spouse is incidental:
-“son of Śiva/Pārvatī” in a Gaṇeśa hymn does not add Śiva or Pārvatī; “Pārvatī's
-husband” can identify Śiva without adding Pārvatī. Check the entire song before
-removing a tag: an independent invocation or substantial portrayal elsewhere can
-justify it. Meaningful joint worship and devotional service relationships are not
-excluded merely because they involve relatives. Actual joint divine depictions
-(for example, the Goddess on the deity’s lap or the shared half-body form) qualify;
-a metaphor about being in a spouse’s heart alone does not. Oṃ qualifies when itself
-chanted, praised or meditated upon, not merely prefixed to another deity’s mantra.
-Passing comparisons, shared symbols, generic “Lord”, credits and glossary background
-do not independently justify tags.
-Nor does merely taking part in the plot: an antagonist, passing beneficiary or
-named relative is not automatically a devotional subject. Yaśodā's sustained play
-with the Divine Child in Jagadoddhārana qualifies; a single mention of someone the
-central deity rescued does not. A substantial devotional portrayal also includes
-Indra and the other figures singing in the divine assembly in Gurū Nānak's So Dar.
-These examples require reading the devotional relationship, not merely detecting
-an action verb. A saint directly addressed for refuge qualifies; a saint's name in
-a roster or an author's signature alone does not. Nammāḻvār qualifies in Uyarvara
-Uyar Nalam because the performed closing praises his words and takes refuge at his
-feet, independently of his authorship.
+Read the whole performed text, including the refrain, prayer and closing. Start
+with the central devotional addressee or subject. Keep another figure when the song
+makes that figure a meaningful devotional destination: an actual co-invocation,
+a distinct prayer or chant, a developed devotional subject, or the intended goal
+of the central prayer. Judge the role in this performance, not the count of names.
+A listener choosing that figure should receive a recognizably relevant devotion,
+without needing a hidden dictionary explanation to justify the result.
 
-Read prayer conclusions as well as narrative episodes. Lakṣmaṇa is a rescue
-beneficiary in Ārati Kījiye Hanumān Lālā Kī, but the closing prayer in Hanumān
-Cālīsā explicitly invites him with Rāma and Sītā into the heart; only the latter
-independently justifies that tag. A promised prosperity benefit does not by itself
-make Lakṣmī a separate subject. A narration's listener is not automatically one.
-A saint's developed voiced devotion can qualify, as Mīrā's declaration and singing
-lute do in Prem Sahit; a brief historical example of chanting a name alone does not.
+Use these distinctions:
 
-Specific manifested forms in a name litany follow the same contextual standard.
-Viṣṇu Sahasranāma's reviewed Matsya, Balarāma and Kapila passages identify actual
-forms, like its Vāmana and Varāha passages. Ordinary adjectives and synonymous
-epithets remain under their established identity; do not create a filter for each
-name. Meaningful sacred tableaux can qualify without assigning every participant
-a separate worship verb; read their place in the sustained devotional depiction.
-In Biḍuvenēnayya Hanuma, both Hanumān and Viṭṭhala qualify: the singer addresses
-Hanumān and refuses to let go until he reveals Purandara Viṭṭhala. The destination
-of a prayer can be a subject even when another figure is directly addressed.
-An established central form may be identified by its specific performed narrative
-or iconography without a literal name; uncertainty is not proof that its tag is wrong.
-Exact performance identification by its publisher, or a reliable witness to the
-composition’s devotional context, can also establish an unnamed addressee. Record
-the binding to this song and distinguish contextual identity from a sung name.
-An album category or the poet’s usual affiliation alone is insufficient.
+- **Successive devotions:** Namaskār Merā deliberately offers salutations to
+  different deities and teachers within its Sāī refrain. Its actual co-invocations
+  can retain their tags. A shared refrain does not erase them, and a brief prayer
+  can qualify. Closing salutations count too when they actually offer homage, as
+  in Siyāvar Rāmacandra Kī Jai; closing position alone does not disqualify them.
+  Apply this to named teachers and less common deities as well as
+  familiar ones; popularity is not a rule.
+- **Names of one central deity:** a sahasranāma or Goddess hymn may enumerate many
+  attributes, manifestations and shrine names while addressing one Divine figure.
+  Keep the central identity and useful established devotional grouping, not a
+  separate filter for each listed name or manifestation. Viṣṇu Sahasranāma does
+  not become a Matsya or Kapila song merely because those names are identified
+  correctly. Durgā Cālīsā and the Vindhyeśvarī hymn do not generate a filter for
+  every Goddess form they enumerate. A dedicated hymn to one such form can still
+  justify its own category.
+- **Supporting figures:** a parent or spouse identifier, attendant, narrative
+  participant, rescue example, preliminary conventional salute, promised benefit,
+  or member of a cosmic choir does not alone make a song devoted to that figure.
+  So Dar's named singers praise the central Divine; being in that assembly is no
+  automatic entitlement to a tag. A joint depiction also needs meaningful
+  devotional focus, not merely proximity to the principal deity.
+- **Comparisons and attributes:** moon-colored does not invoke Candra; a moon on
+  a deity's forehead does not either. Shared symbols and generic titles cannot
+  establish a separate subject. A real prayer to Candra can qualify elsewhere.
+- **Prayer destinations:** Biḍuvenēnayya Hanuma addresses Hanumān and asks him to
+  reveal Viṭṭhala. Both are central to what the singer seeks, so both qualify.
+  Barayya explicitly invites the Lord with Ramā and Earth; that joint invitation
+  qualifies them, unlike its assembly of onlookers. By contrast, a figure briefly
+  rescued in an episode need not receive a tag.
 
-The examples and detector aliases are not a closed list. Do not turn an expanded
-name inventory into an expanded tag list. When Narhari names the man-lion form, retain Nṛsiṃha
-alongside Viṣṇu. In the Sundarakāṇḍa, naraharī instead names Rāma as Hari in
-human form. Resolve the passage before assigning an identity. Reuse an established
-canonical label where available; otherwise record the evidenced name in IAST. For a group review, record each
-song's named references and contextual exclusions, including songs needing no
-changes. A clean keyword scan cannot replace that reading.
-Document uncertain identifications and seek further evidence when the distinction
-changes the tag decision. Apply contextual judgment without automatic retention or
-removal; avoid unsupported precise identities and arbitrary deletions.
+Rare tags and heavily tagged songs need particular scrutiny. Review every result
+under a category occurring once or twice: is it a worthwhile devotional choice,
+or only a list entry, comparison or incidental reference? Check whether an
+established label already expresses the same devotional identity. Do not remove
+categories solely for being rare, retain them solely because more songs might be
+added, impose a fixed tag cap, or use a whitelist of famous deities. A dedicated
+Ayyappa, Khaṇḍobā or named-guru hymn can justify a category with one song.
+
+`Guru` means devotion to an abstract or unspecified spiritual teacher. Named gurus
+receive their own tags when devotionally relevant, without a `Guru` umbrella.
+An author's signature does not identify the addressed guru. `Śakti` remains the
+umbrella for every qualifying Goddess devotion. Keep established central-form
+relationships where they help discovery: a Viṭṭhala, Veṅkaṭeśa or Nṛsiṃha hymn may
+also belong under Viṣṇu. This is not permission to expand each passing epithet or
+a deity's relative into another tag, or to add Viṣṇu to every Rāma/Kṛṣṇa song.
+
+Apply the same standard across traditions. Gurbāṇī/Nirguṇa can coexist with a
+named Divine subject when that name is a real devotional focus. Preserve Hindu
+figures' names in the lyrics and explain them accurately whether or not they
+qualify for a filter. Do not erase a central Hari/Gobind devotion because of its
+tradition, and do not turn an incidental name into a separate devotion.
+
+Read names in their language and context: Murāri/Banvārī, Nanda's son, Girijā's
+husband, regional spellings and compounds. A relational epithet can identify the
+central addressee without tagging the relative. Narhari can name Nṛsiṃha, while
+naraharī in a Rāma passage may mean Hari in human form. Identity must be resolved
+before category relevance is judged. Exact performance identification or a reliable
+composition witness may establish an unnamed central addressee; an album label or
+the poet's usual affiliation alone is insufficient. Record consequential uncertainty
+without inventing a precise identity or weakening an established central one.
 
 Search before deciding, using the free local command (no API calls):
 
@@ -327,32 +324,32 @@ python3 scripts/search_song_subjects.py --candidates --slug SLUG --json
 ```
 
 It searches source script, IAST, English and word meanings across performed lines.
-It is a lead generator, not a rule that every detected name must become a tag.
-Read each candidate with its neighbors and the whole poem. Record accepted contextual
-changes with an exact performed source witness and reason in
-[`data/song_tag_overrides.json`](../data/song_tag_overrides.json); `build` applies the same registry as the older pipeline.
-Record rejected candidate groups with their full-text hash and concrete reason in
-[`data/subject-tag-review.json`](../data/subject-tag-review.json). `--check` blocks new or stale unresolved candidates;
-a clean scan is coverage of its listed signals, not proof of exhaustive interpretation.
-A text edit invalidates a dismissal. Check actual catalogue filters after release.
-Keyword matches are suggestions, never automatic assignments. Both writers retain
-the explicitly reviewed subjects plus source-bound registry decisions. In particular,
-accent folding cannot decide between Ramā and Rāma, or Śyāmā and Śyāma.
-The [6 December refinement](../data/subject-tag-refinement-2026-12-06.json)
-supersedes the specific earlier tag decisions it identifies. Retain the earlier
-review as history; this refinement does not certify translation or every remaining tag.
+Candidates are review leads, never automatic assignments. Read each lead with its
+neighbors and the whole poem. Store accepted changes with exact performed source
+witnesses and reasons in [`data/song_tag_overrides.json`](../data/song_tag_overrides.json).
+Store rejected candidates with their meaning hash and reason in
+[`data/subject-tag-review.json`](../data/subject-tag-review.json). Both writers apply
+the same reviewed registry. Accent folding cannot decide Ramā/Rāma or Śyāmā/Śyāma.
+`--check` blocks new or stale unresolved candidates; passing it covers its signals,
+not every possible interpretation. A text edit requires review of affected decisions.
 
-For an existing reader, after recording the source-bound decision, run
+For a catalogue review, record all songs considered, retained and removed tags,
+relevant source lines, rare-category decisions and uncertain cases. The
+[7 December discovery review](../data/subject-tag-discovery-2026-12-07.json)
+supersedes earlier decisions for its listed song/tag pairs. Earlier assembly and
+manifestation examples are historical; they do not override this procedure.
+Tag review does not certify translation, transcription or timing.
+
+For an existing reader, after recording the decision, run
 `python3 scripts/song.py retag SLUG`. This updates reader/page metadata and the
 catalogue together, preserving lyrics, timings, audio and the original shuffle
-assessment. It records the tag correction separately from that assessment.
-Do not rebuild an existing reader from an older intake file just to change tags.
+assessment. The tag correction is recorded separately. Do not rebuild an existing
+reader from an older intake file just to change tags.
 
-The public search index includes released performed source, IAST, English and word
-meanings independently of subject tags; removing an incidental subject tag does not
-remove its name from lyric or popup search. The index is generated during assembly
-and loaded only when someone starts searching. Check both the resulting filter
-choices and representative name searches after a tag refinement.
+The public search index includes performed source, IAST, English and word meanings
+independently of subject tags. Removing a tag preserves search for that name.
+Check both the resulting filter choices and representative name searches after
+release. This distinction keeps devotional browsing useful without hiding the text.
 
 ## 4. song.txt
 

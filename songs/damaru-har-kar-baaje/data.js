@@ -10,9 +10,7 @@ window.SONG_META = {
     "Braj"
   ],
   "subjectTags": [
-    "Śiva",
-    "Pārvatī",
-    "Śakti"
+    "Śiva"
   ],
   "searchAliases": [
     "Shiva",

@@ -17,10 +17,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Vaiṣṇo Devī",
-    "Kālī",
-    "Brahmā",
-    "Pārvatī"
+    "Vaiṣṇo Devī"
   ],
   "searchAliases": [
     "Meri Dati Daya Har Ik Te Kardi E",

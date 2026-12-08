@@ -11,8 +11,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Jagannātha",
-    "Nirguṇa",
-    "Kṛṣṇa",
     "Viṣṇu"
   ],
   "searchAliases": [

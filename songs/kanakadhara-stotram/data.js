@@ -10,12 +10,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Lakṣmī",
-    "Śakti",
-    "Kṛṣṇa",
-    "Viṣṇu",
-    "Sarasvatī",
-    "Śākambharī",
-    "Pārvatī"
+    "Śakti"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=jLkDrPcfwY4",
   "searchAliases": [

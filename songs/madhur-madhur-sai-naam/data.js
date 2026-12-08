@@ -11,7 +11,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Rāma",
     "Viṣṇu"
   ],
   "searchAliases": [

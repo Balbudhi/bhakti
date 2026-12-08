@@ -15,10 +15,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Śiva",
-    "Kṛṣṇa",
-    "Viṣṇu",
-    "Rāma"
+    "Śiva"
   ],
   "searchAliases": [
     "Candracuda Shivashangkara",
