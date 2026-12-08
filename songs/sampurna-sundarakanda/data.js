@@ -15,8 +15,7 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Śakti",
-    "Sītā",
-    "Vibhīṣaṇa"
+    "Sītā"
   ],
   "searchAliases": [
     "Hanuman",

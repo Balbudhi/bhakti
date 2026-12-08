@@ -9,11 +9,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Śiva",
-    "Hanumān",
-    "Sītā",
-    "Śakti"
+    "Rāma"
   ],
   "searchAliases": [
     "Siyavar Ramchandra Ki Jai",

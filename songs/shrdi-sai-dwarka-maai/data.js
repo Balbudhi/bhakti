@@ -15,12 +15,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Rāma",
-    "Kṛṣṇa",
-    "Rādhā",
-    "Allāh",
-    "Śakti"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai Dvarakamai",

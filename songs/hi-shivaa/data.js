@@ -16,9 +16,9 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Madhumatī Śyāmalā",
     "Kālī",
-    "Dhūmāvatī"
+    "Dhūmāvatī",
+    "Śyāmalā"
   ],
   "searchAliases": [
     "Hi Shiva",

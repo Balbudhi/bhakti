@@ -84,12 +84,17 @@ assert.equal(matchesSearch(bySlug("ishwar-se-kuch-mangna-ho-to"), "Ishwar"), tru
 assert.equal(matchesSearch(bySlug("thanu-karagadavaralli"), "Akkamahadevi"), true);
 assert.equal(matchesSearch(bySlug("thanu-karagadavaralli"), "Sangeeta Katti"), true);
 assert.equal(matchesSearch(bySlug("jhoothe-jag-ne"), "Jhoothe"), true);
-for (const slug of ["koi-hor-nahi", "jhoothe-jag-ne", "duniya-de-dukhan"]) {
+for (const slug of ["koi-hor-nahi", "duniya-de-dukhan"]) {
   const vaishnoSong = bySlug(slug);
   assert.equal(vaishnoSong.subjectTags.includes("Śakti"), true);
   assert.equal(vaishnoSong.subjectTags.includes("Vaiṣṇo Devī"), true);
   assert.equal(matchesSearch(vaishnoSong, "Vaishno Devi"), true);
 }
+// A recording's generic Mother/shrine context must not override its named focus.
+const jhandewaliSong = bySlug("jhoothe-jag-ne");
+assert.equal(jhandewaliSong.subjectTags.includes("Śakti"), true);
+assert.equal(jhandewaliSong.subjectTags.includes("Vaiṣṇo Devī"), false);
+assert.deepEqual(Array.from(filterSongs([jhandewaliSong], { query: "Jhandewali" }), item => item.slug), ["jhoothe-jag-ne"]);
 
 // Exercise the generated catalogue, not just synthetic aliases: common English
 // poet/artist names must find the actual recordings carrying those credits.

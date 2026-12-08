@@ -10,8 +10,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Kṛṣṇa",
-    "Viṭṭhala",
-    "Yaśodā"
+    "Viṭṭhala"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=7oF-8QED6vk",
   "searchAliases": [

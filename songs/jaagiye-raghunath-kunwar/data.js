@@ -16,8 +16,7 @@ window.SONG_META = {
     "Awadhi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Sūrya"
+    "Rāma"
   ],
   "searchAliases": [
     "Tulsidas",

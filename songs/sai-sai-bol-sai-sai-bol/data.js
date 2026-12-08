@@ -15,16 +15,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Rāma",
-    "Śiva",
-    "Kṛṣṇa",
-    "Viṭṭhala",
-    "Viṣṇu",
-    "Dattātreya",
-    "Allāh",
-    "Jesus",
-    "Gurū Nānak"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Sai Sai Bol",

@@ -15,9 +15,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Hanumān",
-    "Viṣṇu",
-    "Viṭṭhala"
+    "Hanumān"
   ],
   "searchAliases": [
     "Sanyjivana Giridhara",

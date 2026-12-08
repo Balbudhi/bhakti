@@ -16,8 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Aruṇācala",
-    "Śiva",
-    "Gaṇeśa"
+    "Śiva"
   ],
   "searchAliases": [
     "Arunacala Aksharamanamalai",

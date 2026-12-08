@@ -10,10 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Rāma",
-    "Śiva",
-    "Kṛṣṇa"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",

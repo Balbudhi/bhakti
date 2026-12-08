@@ -2131,3 +2131,22 @@ remain immutable.
 The same contextual standard removes Sewa Sumiran’s unsupported Durgā tag: its
 recording-specific Vaiṣṇo Devī identity and Śakti umbrella remain, matching the
 other Mother/Śerāṃvālī songs without a distinct Durgā invocation.
+
+
+### 7 December 2026 — category collapse after owner correction
+
+The [corrective category review](../data/subject-tag-collapse-2026-12-07.json)
+supersedes the preceding discovery review for its changed pairs. The 387-song
+catalogue now has 41 subject categories rather than 90: 166 assignments removed
+across 60 songs, plus Madhumatī Śyāmalā consolidated into Śyāmalā. Allāh, Jesus
+and Mīrā no longer appear as filters. Names and translations remain in the readers
+and full-text search. The maintained rule is in
+[ADD_A_SONG.md](ADD_A_SONG.md#subject-tags-are-a-separate-review): whole-performance
+devotional usefulness or an independently useful constituent devotion; salutations,
+rosters, companion roles and inclusive identifications alone are insufficient.
+Earlier permissive examples are historical. Dedicated rare subjects, real prayer
+destinations, the abstract-Guru rule and qualifying Śakti grouping remain.
+
+Release validation: all-reader/content preservation, the repository release checks,
+desktop/mobile filter and search checks, followed by deployed metadata verification.
+No translation, Sanskrit-root, timing or new listening audit is claimed.

@@ -16,8 +16,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śakti",
-    "Vaiṣṇo Devī"
+    "Śakti"
   ],
   "searchAliases": [
     "Ya Devi Sarvabhutesu",

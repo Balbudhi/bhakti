@@ -18,7 +18,6 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
     "Kṛṣṇa",
     "Viṣṇu"
   ],

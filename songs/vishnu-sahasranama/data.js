@@ -15,8 +15,7 @@ window.SONG_META = {
     "Sanskrit"
   ],
   "subjectTags": [
-    "Viṣṇu",
-    "Kṛṣṇa"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Visnu Sahasranama",

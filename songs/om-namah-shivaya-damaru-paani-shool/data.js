@@ -12,8 +12,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śiva",
-    "Oṃ"
+    "Śiva"
   ],
   "searchAliases": [
     "Om Namah Shivaya: Damaru Pani Shula Pani",

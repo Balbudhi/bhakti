@@ -17,8 +17,7 @@ window.SONG_META = {
     "Punjabi"
   ],
   "subjectTags": [
-    "Śakti",
-    "Vaiṣṇo Devī"
+    "Śakti"
   ],
   "searchAliases": [
     "Devi Ksama Prarthana",

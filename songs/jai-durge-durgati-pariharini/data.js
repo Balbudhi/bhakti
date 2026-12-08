@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Durgā",
-    "Pārvatī"
+    "Durgā"
   ],
   "searchAliases": [
     "Jaya Durge Durgati Pariharini",
