@@ -13,12 +13,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Rāma",
-    "Kṛṣṇa",
-    "Viṣṇu",
-    "Viṭṭhala",
-    "Dattātreya",
-    "Kubera"
+    "Dattātreya"
   ],
   "searchAliases": [
     "Morning Arati",

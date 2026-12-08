@@ -11,14 +11,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Kṛṣṇa",
-    "Lakṣmī",
     "Viṣṇu",
-    "Viṭṭhala",
-    "Śakti",
-    "Dattātreya",
-    "Rukmiṇī",
-    "Rāī"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Shirdi Sai",

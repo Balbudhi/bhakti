@@ -9,8 +9,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Viṭṭhala"
+    "Kṛṣṇa"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=awsBgu5CkbY",
   "searchAliases": [

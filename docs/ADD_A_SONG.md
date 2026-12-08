@@ -246,22 +246,32 @@ and does this performance belong in that figure's devotional results? A correct
 name, translation or popup establishes identity; it does not by itself justify a tag.
 
 Read the whole performed text, including the refrain, prayer and closing. Start
-with the central devotional addressee or subject. Keep another figure when the song
-makes that figure a meaningful devotional destination: an actual co-invocation,
-a distinct prayer or chant, a developed devotional subject, or the intended goal
-of the central prayer. Judge the role in this performance, not the count of names.
-A listener choosing that figure should receive a recognizably relevant devotion,
-without needing a hidden dictionary explanation to justify the result.
+with the central devotional addressee or subject. Keep another figure when the
+whole performance, or an independently useful constituent devotion, makes this a
+worthwhile song to choose for that figure. A direct salutation, repeated name,
+joint invitation or inclusive identification is evidence to read in context,
+not an automatic entitlement to a category. Judge the performance's devotional
+purpose and structure, not the count of names or the presence of a worship verb.
+The listener should receive a recognizable devotion to the selected subject,
+not merely find that subject inside another devotion's roster.
 
 Use these distinctions:
 
-- **Successive devotions:** Namaskār Merā deliberately offers salutations to
-  different deities and teachers within its Sāī refrain. Its actual co-invocations
-  can retain their tags. A shared refrain does not erase them, and a brief prayer
-  can qualify. Closing salutations count too when they actually offer homage, as
-  in Siyāvar Rāmacandra Kī Jai; closing position alone does not disqualify them.
-  Apply this to named teachers and less common deities as well as
-  familiar ones; popularity is not a rule.
+- **Inclusive rosters:** Namaskār Merā and Sāī Sāī Bol belong under Śirḍī Sāī.
+  Their lists of deities and teachers express the inclusive Sāī devotion; the
+  salutations do not make each name a separate discovery category. Mīrā's brief
+  acclaim in Namaskār Merā does not make it a Mīrā song. Allāh and Jesus are not
+  catalogue categories under the owner's current scope; preserve and explain
+  those names where performed. The same roster test applies to familiar Hindu
+  names, saints and planets, without a popularity whitelist.
+- **Constituent devotions:** Shej Āratī contains developed, self-contained āratis
+  to Jñāneśvar and Tukārām as well as Sāī; those subjects remain useful choices.
+  Maṅgala Ślokagaḷu instead gathers a sequence of short prayers within its
+  Viṣṇu/Viṭṭhala devotional framework. Keep that collection-level identity,
+  without a category for each teacher, Lakṣmī or Hanumān in its sequence.
+  These are collection-level browsing decisions; the individual verses still
+  praise their named recipients. A dedicated hymn to any of those figures can qualify.
+  Opening or closing position alone neither qualifies nor excludes a subject.
 - **Names of one central deity:** a sahasranāma or Goddess hymn may enumerate many
   attributes, manifestations and shrine names while addressing one Divine figure.
   Keep the central identity and useful established devotional grouping, not a
@@ -281,9 +291,9 @@ Use these distinctions:
   establish a separate subject. A real prayer to Candra can qualify elsewhere.
 - **Prayer destinations:** Biḍuvenēnayya Hanuma addresses Hanumān and asks him to
   reveal Viṭṭhala. Both are central to what the singer seeks, so both qualify.
-  Barayya explicitly invites the Lord with Ramā and Earth; that joint invitation
-  qualifies them, unlike its assembly of onlookers. By contrast, a figure briefly
-  rescued in an episode need not receive a tag.
+  An invitation to bring companions, as in Barayya's Ramā and Earth, does not
+  alone make the performance a devotion to each companion. A figure briefly
+  rescued in an episode likewise need not receive a tag.
 
 Rare tags and heavily tagged songs need particular scrutiny. Review every result
 under a category occurring once or twice: is it a worthwhile devotional choice,
@@ -335,9 +345,12 @@ not every possible interpretation. A text edit requires review of affected decis
 
 For a catalogue review, record all songs considered, retained and removed tags,
 relevant source lines, rare-category decisions and uncertain cases. The
-[7 December discovery review](../data/subject-tag-discovery-2026-12-07.json)
-supersedes earlier decisions for its listed song/tag pairs. Earlier assembly and
-manifestation examples are historical; they do not override this procedure.
+[7 December category refinement](../data/subject-tag-collapse-2026-12-07.json)
+supersedes its listed decisions in the
+[earlier discovery review](../data/subject-tag-discovery-2026-12-07.json).
+Earlier assembly, manifestation and brief-salutation examples are historical;
+they do not override this procedure. The earlier permissive Namaskār Merā example
+is replaced by the owner's latest request for whole-performance discovery.
 Tag review does not certify translation, transcription or timing.
 
 For an existing reader, after recording the decision, run

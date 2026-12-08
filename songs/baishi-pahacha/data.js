@@ -11,11 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Jagannātha",
-    "Viṣṇu",
-    "Śakti",
-    "Nṛsiṃha",
-    "Balarāma",
-    "Subhadrā"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Jagannatha",

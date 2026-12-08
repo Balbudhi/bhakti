@@ -17,8 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śiva",
     "Śakti",
-    "Pārvatī",
-    "Navagraha"
+    "Pārvatī"
   ],
   "searchAliases": [
     "Kōlaṟu Patikam",

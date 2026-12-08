@@ -11,9 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Hanumān",
-    "Sītā",
-    "Śakti"
+    "Hanumān"
   ],
   "searchAliases": [
     "Maine Tere Hi Bharose",

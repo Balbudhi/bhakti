@@ -18,7 +18,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Vaiṣṇo Devī",
     "Cāmuṇḍā"
   ],
   "searchAliases": [

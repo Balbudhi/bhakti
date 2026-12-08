@@ -18,7 +18,6 @@ window.SONG_META = {
     "Durgā",
     "Lakṣmī",
     "Śakti",
-    "Kṛṣṇa",
     "Viṣṇu",
     "Viṭṭhala"
   ],

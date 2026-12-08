@@ -16,9 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Śakti",
-    "Viṭṭhala",
-    "Rukmiṇī"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Heci Dan De Ga Deva",

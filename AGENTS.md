@@ -99,10 +99,12 @@ English remains locked. Do not import Vedanta's full indexing engine or grammar 
 
 Use the maintained [subject-tag procedure](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review),
 including its contextual examples and evidence registries. Tags help listeners
-find songs devoted to a figure. Distinguish actual parallel homage and meaningful
-devotional focus from names enumerated as forms of one
-central deity. Correct name identity, direct salutation, a cosmic-choir role,
-comparison, plot participation or parent/spouse identifier alone is insufficient.
+find songs devoted to a figure through the whole performance or an independently
+useful constituent devotion. Inclusive rosters and identifications do not create
+a category for each name. Correct name identity, direct salutation, joint invitation,
+cosmic-choir role, comparison, plot participation or parent/spouse identifier alone
+is insufficient. Allāh and Jesus are outside the owner's current category scope;
+preserve their performed names and explanations.
 Review rare categories and heavily tagged songs contextually; no frequency cutoff
 or tag-count cap decides eligibility. `Guru` means abstract or unspecified guru
 devotion; named gurus receive their own tags when devotionally relevant, without

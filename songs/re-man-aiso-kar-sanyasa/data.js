@@ -12,10 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Gurbāṇī",
     "Nirguṇa",
-    "Kṛṣṇa",
-    "Gurū Nānak",
-    "Gurū Gobind Siṅgh",
-    "Gurū Granth Sāhib"
+    "Kṛṣṇa"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=KeppPoEjU9c",
   "searchAliases": [

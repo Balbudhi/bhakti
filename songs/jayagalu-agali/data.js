@@ -17,8 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Viṣṇu",
     "Kṛṣṇa",
-    "Viṭṭhala",
-    "Vijayadāsa"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Vishnu",

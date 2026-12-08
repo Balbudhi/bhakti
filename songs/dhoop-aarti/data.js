@@ -12,12 +12,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Rāma",
-    "Viṣṇu",
-    "Kṛṣṇa",
-    "Viṭṭhala",
-    "Dattātreya",
-    "Kubera"
+    "Dattātreya"
   ],
   "searchAliases": [
     "Shirdi Sai",

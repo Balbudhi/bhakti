@@ -17,8 +17,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Durgā",
-    "Pārvatī"
+    "Durgā"
   ],
   "translationStatus": "reviewed",
   "sourceStatus": "reviewed",

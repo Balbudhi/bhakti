@@ -16,21 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Viṭṭhala",
-    "Lakṣmī",
-    "Hanumān",
-    "Śakti",
-    "Jayatīrtha",
-    "Śrīpādarāja",
-    "Vyāsatīrtha",
-    "Vādirāja",
-    "Raghūttama Tīrtha",
-    "Rāghavendra",
-    "Satyabodha",
-    "Purandaradāsa",
-    "Vijayadāsa",
-    "Gopāladāsa",
-    "Jagannāthadāsa"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Mangala Shlōkagalu",

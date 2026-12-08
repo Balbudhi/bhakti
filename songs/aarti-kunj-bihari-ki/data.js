@@ -12,8 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Kṛṣṇa",
     "Śakti",
-    "Rādhā",
-    "Gaṅgā"
+    "Rādhā"
   ],
   "searchAliases": [
     "Krshna",

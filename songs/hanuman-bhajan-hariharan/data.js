@@ -11,7 +11,6 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Hanumān",
     "Rāma"
   ],
   "searchAliases": [

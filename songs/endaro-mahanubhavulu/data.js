@@ -9,8 +9,7 @@ window.SONG_META = {
     "Telugu"
   ],
   "subjectTags": [
-    "Rāma",
-    "Viṣṇu"
+    "Rāma"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=hIQPVd9HeiM",
   "searchAliases": [

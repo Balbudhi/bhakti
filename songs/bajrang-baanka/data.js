@@ -12,9 +12,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Hanumān",
-    "Rāma",
-    "Sītā",
-    "Śakti"
+    "Rāma"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=6CKW_rya3Pw",
   "searchAliases": [

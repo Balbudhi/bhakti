@@ -16,12 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Kṛṣṇa",
-    "Lakṣmī",
-    "Viṭṭhala",
-    "Śakti",
-    "Veṅkaṭeśa",
-    "Bhūdevī"
+    "Veṅkaṭeśa"
   ],
   "searchAliases": [
     "Vishnu",
