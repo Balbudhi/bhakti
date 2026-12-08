@@ -16,8 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Vaiṣṇo Devī",
-    "Śakti",
-    "Pārvatī"
+    "Śakti"
   ],
   "searchAliases": [
     "Vaishno Devi",

@@ -18,16 +18,10 @@ window.SONG_META = {
     "Viṣṇu",
     "Kṛṣṇa",
     "Lakṣmī",
-    "Śiva",
     "Viṭṭhala",
     "Śakti",
-    "Brahmā",
-    "Indra",
-    "Nṛsiṃha",
     "Veṅkaṭeśa",
-    "Bhūdevī",
-    "Candra",
-    "Sūrya"
+    "Bhūdevī"
   ],
   "searchAliases": [
     "Vishnu",

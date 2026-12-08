@@ -18,7 +18,6 @@ window.SONG_META = {
     "Gurbāṇī",
     "Rāma",
     "Viṭṭhala",
-    "Kṛṣṇa",
     "Viṣṇu"
   ],
   "searchAliases": [

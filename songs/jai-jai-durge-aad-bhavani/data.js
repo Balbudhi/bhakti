@@ -18,9 +18,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Vaiṣṇo Devī",
-    "Durgā",
-    "Viṣṇu",
-    "Brahmā"
+    "Durgā"
   ],
   "searchAliases": [
     "Jai Jai Durge Ad Bhavani",

@@ -15,11 +15,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Hanumān",
-    "Viṣṇu",
-    "Viṭṭhala",
-    "Brahmā",
-    "Nṛsiṃha"
+    "Hanumān"
   ],
   "searchAliases": [
     "Ghatikacaladi Ninta Shri Hanumanta",

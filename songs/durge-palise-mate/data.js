@@ -20,10 +20,7 @@ window.SONG_META = {
     "Śakti",
     "Kṛṣṇa",
     "Viṣṇu",
-    "Śiva",
-    "Viṭṭhala",
-    "Brahmā",
-    "Nṛsiṃha"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Durga",

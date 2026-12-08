@@ -13,8 +13,7 @@ window.SONG_META = {
     "Rajasthani"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Viṣṇu"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Krshna",

@@ -16,22 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Kṛṣṇa",
-    "Lakṣmī",
-    "Rāma",
-    "Śakti",
-    "Oṃ",
-    "Brahmā",
-    "Nṛsiṃha",
-    "Vāmana",
-    "Varāha",
-    "Paraśurāma",
-    "Vyāsa",
-    "Rukmiṇī",
-    "Satyabhāmā",
-    "Matsya",
-    "Balarāma",
-    "Kapila"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Visnu Sahasranama",

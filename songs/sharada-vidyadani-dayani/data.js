@@ -11,9 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Sarasvatī",
-    "Pārvatī",
-    "Śiva"
+    "Sarasvatī"
   ],
   "searchAliases": [
     "Shakti",

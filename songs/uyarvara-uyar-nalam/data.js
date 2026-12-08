@@ -10,8 +10,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Śiva",
-    "Brahmā",
     "Nammāḻvār"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=9LdvFUOSTQ8",

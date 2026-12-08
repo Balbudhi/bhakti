@@ -11,10 +11,7 @@ window.SONG_META = {
     "Sanskrit"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Rāma",
-    "Viṣṇu",
-    "Dattātreya"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Shirdi Sai",

@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Rāma",
-    "Allāh"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Jahan Dharti Chunti Hai",

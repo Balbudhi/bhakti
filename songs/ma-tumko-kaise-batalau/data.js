@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śāradā Devī",
-    "Śakti",
-    "Pārvatī"
+    "Śakti"
   ],
   "searchAliases": [
     "Shri Sharada Devi",

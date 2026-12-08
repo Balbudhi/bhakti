@@ -12,7 +12,6 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Durgā",
     "Vaiṣṇo Devī"
   ],
   "searchAliases": [

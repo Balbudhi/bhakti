@@ -16,8 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Kṛṣṇa",
-    "Viṭṭhala",
-    "Nṛsiṃha"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Tōlu Tōlu Tōlu Ranga",

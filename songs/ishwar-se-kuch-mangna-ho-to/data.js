@@ -15,8 +15,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Viṣṇu"
+    "Śirḍī Sāī"
   ],
   "translationStatus": "reviewed",
   "sourceStatus": "reviewed",

@@ -17,8 +17,7 @@ window.SONG_META = {
     "Kṛṣṇa",
     "Viṭṭhala",
     "Dattātreya",
-    "Kubera",
-    "Śeṣa"
+    "Kubera"
   ],
   "searchAliases": [
     "Shirdi Sai",

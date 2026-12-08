@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śiva",
-    "Viṣṇu",
-    "Brahmā"
+    "Śiva"
   ],
   "searchAliases": [
     "Shiva",

@@ -18,7 +18,6 @@ window.SONG_META = {
     "Viṣṇu",
     "Śakti",
     "Viṭṭhala",
-    "Lakṣmī",
     "Rukmiṇī"
   ],
   "searchAliases": [

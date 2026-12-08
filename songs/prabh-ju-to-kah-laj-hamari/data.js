@@ -19,8 +19,7 @@ window.SONG_META = {
     "Gurbāṇī",
     "Kṛṣṇa",
     "Viṣṇu",
-    "Śiva",
-    "Nṛsiṃha"
+    "Śiva"
   ],
   "searchAliases": [
     "Gurbani",

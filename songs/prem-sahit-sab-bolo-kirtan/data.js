@@ -14,13 +14,8 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Kṛṣṇa",
-    "Hanumān",
     "Sītā",
     "Rādhā",
-    "Lakṣmaṇa",
-    "Sūrdās",
-    "Tulsīdās",
-    "Mīrā",
     "Śakti"
   ],
   "searchAliases": [

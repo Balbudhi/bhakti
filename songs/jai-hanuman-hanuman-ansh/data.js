@@ -10,8 +10,6 @@ window.SONG_META = {
     "Marathi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Śiva",
     "Hanumān"
   ],
   "searchAliases": [

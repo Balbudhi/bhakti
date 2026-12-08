@@ -12,16 +12,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Hanumān",
-    "Rāma",
-    "Viṣṇu",
-    "Śakti",
-    "Śiva",
-    "Sītā",
-    "Brahmā",
-    "Lakṣmaṇa",
-    "Vibhīṣaṇa",
-    "Śuka (Rāvaṇa’s envoy)",
-    "Samudra"
+    "Rāma"
   ],
   "searchAliases": [
     "Hanuman",

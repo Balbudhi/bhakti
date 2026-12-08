@@ -16,8 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Viṭṭhala",
-    "Kṛṣṇa"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Yei Ho Vitthale Bhaktajanavatsale",

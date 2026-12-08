@@ -10,8 +10,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Jagannātha",
-    "Viṣṇu",
-    "Kṛṣṇa"
+    "Viṣṇu"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=K_zLigS4OKk",
   "searchAliases": [

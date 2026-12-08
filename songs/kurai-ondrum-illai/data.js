@@ -17,9 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Kṛṣṇa",
     "Viṣṇu",
-    "Śakti",
-    "Veṅkaṭeśa",
-    "Lakṣmī"
+    "Veṅkaṭeśa"
   ],
   "searchAliases": [
     "Kurai Onrum Illai",
