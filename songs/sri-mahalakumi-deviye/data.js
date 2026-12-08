@@ -17,12 +17,8 @@ window.SONG_META = {
   "subjectTags": [
     "Lakṣmī",
     "Śakti",
-    "Śiva",
     "Viṣṇu",
-    "Viṭṭhala",
-    "Brahmā",
-    "Indra",
-    "Candra"
+    "Viṭṭhala"
   ],
   "searchAliases": [
     "Shri Mahalakumi Dēviyē",

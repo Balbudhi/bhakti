@@ -16,8 +16,7 @@ window.SONG_META = {
     "Sanskrit"
   ],
   "subjectTags": [
-    "Gaṇeśa",
-    "Śiva"
+    "Gaṇeśa"
   ],
   "searchAliases": [
     "Ganesha",

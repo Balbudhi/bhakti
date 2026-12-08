@@ -10,8 +10,7 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Jagannātha",
-    "Kṛṣṇa"
+    "Jagannātha"
   ],
   "searchAliases": [
     "Jagannatha",

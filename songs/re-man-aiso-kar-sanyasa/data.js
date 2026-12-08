@@ -12,9 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Gurbāṇī",
     "Nirguṇa",
-    "Rāma",
     "Kṛṣṇa",
-    "Viṣṇu",
     "Gurū Nānak",
     "Gurū Gobind Siṅgh",
     "Gurū Granth Sāhib"

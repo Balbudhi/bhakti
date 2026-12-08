@@ -4,9 +4,7 @@ window.SONG_META = {
   "singer": "M. L. Vasanthakumari",
   "composer": "",
   "subjectTags": [
-    "Gaṇeśa",
-    "Viṣṇu",
-    "Viṭṭhala"
+    "Gaṇeśa"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=RshpIz5Wa48",
   "searchAliases": [

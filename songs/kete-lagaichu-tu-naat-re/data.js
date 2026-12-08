@@ -10,8 +10,7 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Śirḍī Sāī",
-    "Viṣṇu"
+    "Śirḍī Sāī"
   ],
   "searchAliases": [
     "Kete Lagaichu Tu Nata Re",

@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Nirguṇa",
-    "Rāma",
-    "Kṛṣṇa"
+    "Rāma"
   ],
   "searchAliases": [
     "Sun Sun Sadho Ji",

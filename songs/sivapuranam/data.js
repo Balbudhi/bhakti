@@ -9,8 +9,7 @@ window.SONG_META = {
     "Tamil"
   ],
   "subjectTags": [
-    "Śiva",
-    "Oṃ"
+    "Śiva"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=B33RVckEmvQ",
   "searchAliases": [

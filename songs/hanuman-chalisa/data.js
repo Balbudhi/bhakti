@@ -12,9 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Hanumān",
     "Rāma",
-    "Viṣṇu",
     "Sītā",
-    "Śiva",
     "Śakti",
     "Lakṣmaṇa"
   ],

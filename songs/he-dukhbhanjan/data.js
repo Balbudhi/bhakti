@@ -10,10 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Hanumān",
-    "Rāma",
-    "Sītā",
-    "Śakti"
+    "Hanumān"
   ],
   "searchAliases": [
     "Hanuman",

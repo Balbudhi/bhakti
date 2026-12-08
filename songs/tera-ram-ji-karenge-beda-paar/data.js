@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Viṣṇu"
+    "Rāma"
   ],
   "searchAliases": [
     "Rama",

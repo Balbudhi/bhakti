@@ -15,9 +15,7 @@ window.SONG_META = {
     "Telugu"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Viṣṇu",
-    "Rāma"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Jō Acyutananda",

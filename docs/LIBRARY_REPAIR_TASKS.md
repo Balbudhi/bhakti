@@ -1,5 +1,10 @@
 # Whole-library repair task
 
+Dated entries record historical decisions. Current tag selection follows
+[the devotional discovery procedure](ADD_A_SONG.md#subject-tags-are-a-separate-review)
+and the [7 December review](#devotional-discovery-tag-review--7-december-2026);
+earlier assembly/manifestation eligibility examples are superseded.
+
 ## Owner-directed Kabīr wording — 28 November 2026
 
 Update Kāyā v3-line2 to “What do you boast of there, proud one?” so the
@@ -2074,3 +2079,45 @@ line-seek clicks pass. Desktop and 390px in-app reader/category checks pass. The
 private trim audit checks 115 records and still reports the same six historical
 trim-evidence failures recorded above; this tag-only repair changes none of those
 recordings, timings or private artifacts and does not claim listening clearance.
+
+## Devotional discovery tag review — 7 December 2026
+
+The owner clarified that filters must find songs devoted to a figure. Prior reviews
+correctly identified many names but over-expanded tags from manifested forms,
+celestial choirs, supporting characters and name lists. The maintained rule is now
+[Subject tags are a separate review](ADD_A_SONG.md#subject-tags-are-a-separate-review).
+Actual successive homage remains eligible, including Namaskār Merā's different
+recipients. A name's identity and its eligibility as a discovery category are
+separate judgments. Earlier instructions that automatically retained So Dar's
+assembly or Viṣṇu Sahasranāma's individual manifestations are superseded.
+
+Scope: all 386 current readers, with individual review of the 123 categories used
+by one or two songs and of heavily tagged performances. The review records retained
+as well as removed subjects; frequency is a review priority, not a deletion rule.
+Sanskrit-root edits were set aside at the owner's request and are not part of this
+release. Source, translation, popups, audio and timings remain unchanged.
+
+The adjudicated review removes 435 assignments from 134 songs: 1,205 assignments
+become 770, and 164 filter categories become 90. The complete retained/removed
+decisions and all 123 rare-category reviews are recorded in
+[`data/subject-tag-discovery-2026-12-07.json`](../data/subject-tag-discovery-2026-12-07.json).
+Direct Hari devotions, joint invitations and actual closing salutations were
+retained during cross-batch review; name frequency did not override context.
+
+Validation: all 53 `song.py check` release checks passed, including the all-line
+seek test, filter/search behavior, contract, subject decisions, shuffle pairing,
+Python compilation, trim audit and diff checks. All 386 readers preserve their
+non-tag content; original semantic/audio assessments and text-review receipts
+remain intact. In-app Browser desktop and 390px checks verified the Candra filter,
+Indra lyric search and the simplified Vindhyeśvarī metadata. The generated public
+artifact excludes this review ledger and internal documentation.
+
+The main workspace's private trim audit still reports the same six pre-existing
+record discrepancies listed above; none of their recordings, timing or private
+trim evidence changed. The clean release snapshot passes its trim gate. This
+release makes no new listening or translation certification. The stopped
+Sanskrit-root branch and concurrent translation/process edits are excluded.
+
+The completed review and verified release snapshot cover song metadata, library
+filters, full-text search and paired shuffle profiles. Publication uses this
+scoped snapshot; concurrent working-tree changes require their own qualification.

@@ -16,11 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Veṅkaṭeśa",
-    "Lakṣmī",
-    "Śakti",
-    "Brahmā",
-    "Indra"
+    "Veṅkaṭeśa"
   ],
   "searchAliases": [
     "I Padamē Kada",

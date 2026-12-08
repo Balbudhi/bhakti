@@ -16,9 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Veṅkaṭeśa",
-    "Lakṣmī",
-    "Śakti"
+    "Veṅkaṭeśa"
   ],
   "searchAliases": [
     "Cittaja Guruda Niku Shrimangalam",
