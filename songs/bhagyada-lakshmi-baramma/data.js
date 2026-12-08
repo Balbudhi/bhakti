@@ -11,9 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Lakṣmī",
-    "Śakti",
-    "Oṃ",
-    "Sītā"
+    "Śakti"
   ],
   "searchAliases": [
     "Bhagyada Laksmi Baramma",

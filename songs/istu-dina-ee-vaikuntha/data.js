@@ -4,10 +4,7 @@ window.SONG_META = {
   "singer": "Dr. Vidyabhushana",
   "composer": "Dr. Vidyabhushana",
   "subjectTags": [
-    "Viṣṇu",
-    "Kṛṣṇa",
-    "Śiva",
-    "Brahmā"
+    "Viṣṇu"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=JdtBenxAEyI",
   "searchAliases": [

@@ -10,18 +10,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Rāma",
-    "Śiva",
-    "Hanumān",
-    "Viṣṇu",
-    "Brahmā",
-    "Candra",
-    "Sūrya",
-    "Sanaka",
-    "Sanandana",
-    "Prahlāda",
-    "Nārada",
-    "Tumburu",
-    "Śuka"
+    "Viṣṇu"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=hIQPVd9HeiM",
   "searchAliases": [

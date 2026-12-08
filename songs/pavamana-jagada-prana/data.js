@@ -17,8 +17,6 @@ window.SONG_META = {
   "subjectTags": [
     "Hanumān",
     "Vāyu",
-    "Rāma",
-    "Śiva",
     "Viṭṭhala"
   ],
   "searchAliases": [

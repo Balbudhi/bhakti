@@ -9,7 +9,6 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
     "Śiva",
     "Pārvatī",
     "Śakti"

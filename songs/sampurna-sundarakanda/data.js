@@ -15,16 +15,8 @@ window.SONG_META = {
     "Hanumān",
     "Rāma",
     "Śakti",
-    "Viṣṇu",
-    "Śiva",
     "Sītā",
-    "Brahmā",
-    "Śeṣa",
-    "Vibhīṣaṇa",
-    "Laṅkinī",
-    "Trijaṭā",
-    "Jāmbavān",
-    "Lakṣmaṇa"
+    "Vibhīṣaṇa"
   ],
   "searchAliases": [
     "Hanuman",

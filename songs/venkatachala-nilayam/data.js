@@ -16,12 +16,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Kṛṣṇa",
     "Viṭṭhala",
-    "Veṅkaṭeśa",
-    "Brahmā",
-    "Nārada",
-    "Tumburu"
+    "Veṅkaṭeśa"
   ],
   "searchAliases": [
     "Vengkatacala Nilayam",

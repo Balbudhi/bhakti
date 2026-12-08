@@ -12,7 +12,6 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Durgā",
-    "Śiva",
     "Pārvatī"
   ],
   "searchAliases": [

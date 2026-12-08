@@ -17,8 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Kālī",
-    "Durgā",
-    "Sarasvatī"
+    "Durgā"
   ],
   "searchAliases": [
     "Ambe Tu Hai Jagadambe Kali",

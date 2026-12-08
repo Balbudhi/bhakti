@@ -15,8 +15,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Nirguṇa",
-    "Viṣṇu"
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Aũga Na Jaũga",

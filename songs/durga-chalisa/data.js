@@ -11,23 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Kālī",
-    "Viṣṇu",
-    "Śiva",
-    "Sarasvatī",
-    "Pārvatī",
-    "Lakṣmī",
-    "Durgā",
-    "Hanumān",
-    "Brahmā",
-    "Nṛsiṃha",
-    "Annapūrṇā",
-    "Śaṅkarācārya",
-    "Mātaṅgī",
-    "Dhūmāvatī",
-    "Bhuvaneśvarī",
-    "Bagalāmukhī",
-    "Tārā"
+    "Durgā"
   ],
   "searchAliases": [
     "Shakti",

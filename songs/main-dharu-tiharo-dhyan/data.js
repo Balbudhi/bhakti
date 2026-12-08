@@ -11,8 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Kālī",
-    "Śakti",
-    "Śiva"
+    "Śakti"
   ],
   "searchAliases": [
     "Shakti",

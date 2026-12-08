@@ -16,9 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Gurbāṇī",
-    "Kṛṣṇa",
-    "Nirguṇa",
-    "Viṣṇu"
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Jo Nar Dukh Mein Dukh Nahi Mane",

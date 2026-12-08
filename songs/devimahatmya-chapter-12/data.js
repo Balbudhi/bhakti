@@ -17,11 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śakti",
     "Vaiṣṇo Devī",
-    "Lakṣmī",
-    "Durgā",
-    "Kālī",
-    "Brahmā",
-    "Alakṣmī"
+    "Durgā"
   ],
   "searchAliases": [
     "Devimahatmyam — Adhyaya 12",

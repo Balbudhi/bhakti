@@ -16,9 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śiva",
-    "Viṣṇu",
-    "Rāma",
-    "Indra"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Shiva",

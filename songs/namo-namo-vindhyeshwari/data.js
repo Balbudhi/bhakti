@@ -11,22 +11,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Kālī",
-    "Viṣṇu",
-    "Śiva",
-    "Sarasvatī",
-    "Lakṣmī",
-    "Durgā",
-    "Rādhā",
-    "Pārvatī",
-    "Vindhyeśvarī",
-    "Gaṅgā",
-    "Vārāhī",
-    "Śītalā",
-    "Hiṅglāj",
-    "Jvālā",
-    "Mumbā",
-    "Śeṣa"
+    "Vindhyeśvarī"
   ],
   "searchAliases": [
     "Shakti",

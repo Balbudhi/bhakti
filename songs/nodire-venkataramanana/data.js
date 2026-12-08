@@ -17,9 +17,7 @@ window.SONG_META = {
   "subjectTags": [
     "Viṣṇu",
     "Veṅkaṭeśa",
-    "Kṛṣṇa",
-    "Śiva",
-    "Viṭṭhala"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Nōdire Vengkataramanana",

@@ -17,11 +17,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
-    "Vaiṣṇo Devī",
-    "Lakṣmī",
-    "Sarasvatī",
-    "Kālī",
-    "Oṃ"
+    "Vaiṣṇo Devī"
   ],
   "searchAliases": [
     "Ya Devi Sarvabhutesu",

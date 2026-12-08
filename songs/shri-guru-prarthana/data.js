@@ -10,8 +10,7 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Guru",
-    "Oṃ"
+    "Guru"
   ],
   "searchAliases": [
     "Satpathy Baba",

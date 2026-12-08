@@ -12,14 +12,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śirḍī Sāī",
-    "Rāma",
-    "Kṛṣṇa",
-    "Viṭṭhala",
-    "Dattātreya",
     "Jñāneśvar",
-    "Tukārām",
-    "Nārada",
-    "Tumburu"
+    "Tukārām"
   ],
   "searchAliases": [
     "Shirdi Sai",

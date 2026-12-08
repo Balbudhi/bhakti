@@ -50,7 +50,6 @@ window.SONG_META = {
     "Ekanātha",
     "Nityānanda",
     "Puṇḍalīka",
-    "Oṃ",
     "Nānā Mahārāja"
   ],
   "searchAliases": [

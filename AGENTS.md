@@ -98,12 +98,17 @@ English remains locked. Do not import Vedanta's full indexing engine or grammar 
 ## Subject-tag review
 
 Use the maintained [subject-tag procedure](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review),
-including its contextual examples and evidence registries. Tags identify devotional
-addressees, prayer targets and meaningful devotional portrayals or invocations;
-passing mentions, plot participation, credits and parent/spouse identifiers alone
-do not qualify. `Guru` means abstract or unspecified guru devotion; named gurus
-receive their own tags without a `Guru` umbrella. Every reviewed Goddess form
-retains `Śakti`. Apply the same contextual standard across traditions.
+including its contextual examples and evidence registries. Tags help listeners
+find songs devoted to a figure. Distinguish actual parallel homage and meaningful
+devotional focus from names enumerated as forms of one
+central deity. Correct name identity, direct salutation, a cosmic-choir role,
+comparison, plot participation or parent/spouse identifier alone is insufficient.
+Review rare categories and heavily tagged songs contextually; no frequency cutoff
+or tag-count cap decides eligibility. `Guru` means abstract or unspecified guru
+devotion; named gurus receive their own tags when devotionally relevant, without
+a `Guru` umbrella.
+Every qualifying Goddess devotion retains `Śakti`. Apply the same contextual
+standard across traditions.
 
 ## Release checks
 

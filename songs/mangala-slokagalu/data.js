@@ -19,8 +19,6 @@ window.SONG_META = {
     "Viṭṭhala",
     "Lakṣmī",
     "Hanumān",
-    "Hayagrīva",
-    "Kṛṣṇa",
     "Śakti",
     "Jayatīrtha",
     "Śrīpādarāja",
@@ -32,8 +30,7 @@ window.SONG_META = {
     "Purandaradāsa",
     "Vijayadāsa",
     "Gopāladāsa",
-    "Jagannāthadāsa",
-    "Nṛsiṃha"
+    "Jagannāthadāsa"
   ],
   "searchAliases": [
     "Mangala Shlōkagalu",

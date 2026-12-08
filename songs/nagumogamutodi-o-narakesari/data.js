@@ -16,10 +16,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Viṣṇu",
-    "Nṛsiṃha",
-    "Lakṣmī",
-    "Śakti",
-    "Brahmā"
+    "Nṛsiṃha"
   ],
   "searchAliases": [
     "Nagumogamutōdi Ō Narakēsari",
