@@ -15,9 +15,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Gaṇeśa",
-    "Viṣṇu",
-    "Viṭṭhala"
+    "Gaṇeśa"
   ],
   "searchAliases": [
     "Ganesha",
@@ -485,15 +483,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādiyalli dharmarāja pūjisida ninna pāda",
-    "english": "{0:At the outset}, {1:Dharmarāja} {2:worshipped} {3:your} {4:feet}…",
+    "english": "{2:Having} {0:first} {2:worshipped} {3:your} {4:feet}, {1:Dharmarāja}…",
     "words": [
       {
         "roman": "ādiyalli",
-        "gloss": "at the outset"
+        "gloss": "first, at the outset"
       },
       {
         "roman": "dharmarāja",
-        "gloss": "king of righteousness; Yudhiṣṭhira"
+        "gloss": "king of righteousness; eldest Pāṇḍava; Yudhiṣṭhira"
       },
       {
         "roman": "pūjisida",
@@ -535,15 +533,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādhisida rājya gaṇanātha",
-    "english": "{0:and gained} {1:the kingdom}, {2:Gaṇanātha}.",
+    "english": "{0:won back} {1:his kingdom}, {2:O Gaṇanātha}.",
     "words": [
       {
         "roman": "sādhisida",
-        "gloss": "gained; achieved, with Dharmarāja as subject"
+        "gloss": "won back, regained"
       },
       {
         "roman": "rājya",
-        "gloss": "the kingdom"
+        "gloss": "kingdom"
       },
       {
         "roman": "gaṇanātha",
@@ -583,15 +581,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādhisida rājya gaṇanātha gaṇanātha",
-    "english": "{0:and gained} {1:the kingdom}, {2:Gaṇanātha}, {3:Gaṇanātha}.",
+    "english": "{0:won back} {1:his kingdom}, {2:O Gaṇanātha}, {3:Gaṇanātha}.",
     "words": [
       {
         "roman": "sādhisida",
-        "gloss": "gained; achieved, with Dharmarāja as subject"
+        "gloss": "won back, regained"
       },
       {
         "roman": "rājya",
-        "gloss": "the kingdom"
+        "gloss": "kingdom"
       },
       {
         "roman": "gaṇanātha",

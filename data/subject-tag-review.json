@@ -3674,23 +3674,33 @@
     "modalondipe-ninage-gananatha": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "c688310801d4d3678af2313590d9bdf76f99ef18275b878986e7e77dd856daae",
-        "reason": "Raṅgaviṭṭhala in l013 is the teacher whose feet the devotee asks Gaṇanātha to grant in l014. Viṭṭhala and Guru already represent this performed relationship; Kṛṣṇa appears only as the glossary’s broad form identification, without an independent Kṛṣṇa name or action."
+        "inputHash": "869f5f407b6cb7efcd0114242cfac24a4d1575d190be93bee82a12d5fe5a70f3",
+        "reason": "Kṛṣṇa appears in the explanation of Raṅgaviṭṭhala. The song addresses Gaṇanātha throughout and contains no independent Kṛṣṇa devotion."
       },
       "Guru": {
         "decision": "dismiss",
-        "inputHash": "0d5669a35920d7cbd77a6df46511a1a541399293b5662c00cad30097b2dd0df9",
-        "reason": "The Gaṇeśa prayer asks for the feet of explicitly named teacher Raṅgaviṭṭhala. Preserve Gaṇeśa/Viṭṭhala and the meaningful devotional target, but not generic Guru."
+        "inputHash": "cd223fc9c6d36727d5de5007738209560a4b173cd51571a6e9d45627872d9297",
+        "reason": "Guru describes Raṅgaviṭṭhala in the closing petition to Gaṇanātha. There is no separate prayer to an unnamed teacher."
       },
       "Rāvaṇa": {
         "decision": "dismiss",
-        "inputHash": "79ef5fae525e34970cf85d518b7a09a0f2beee3174bfc538dd8c8d6874fbd5ef",
-        "reason": "The failed-worship opponent is a brief negative example, not a devotional target or meaningful positive devotional portrayal."
+        "inputHash": "38f9a42467740500d76affe9d7200eee500b9ffedb71189a1c6c3981fd0789cf",
+        "reason": "Rāvaṇa’s failure to worship Gaṇanātha illustrates the cost of pride. The singer offers him no devotion."
       },
       "Yudhiṣṭhira": {
         "decision": "dismiss",
-        "inputHash": "54e3b0bcc1d212e680fc88fd0e0aa12d4082b0581e6f4a6689327c4e3dd7669c",
-        "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet."
+        "inputHash": "5a318aa54a7d158fe1e3b6e8a027df7f07bf8eb38c64b87cc2072ca6d1ee7eee",
+        "reason": "Dharmarāja wins back his kingdom after worshipping Gaṇanātha. His success contrasts with Rāvaṇa’s defeat and illustrates the power of worshipping Gaṇanātha."
+      },
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "2ef3d8ac4a4ff6d5380bbd12f67f68e67b25037c0c3b1ad22f7457a7a61e1ec2",
+        "reason": "The singer asks Gaṇanātha for Raṅgaviṭṭhala’s feet in the closing verse. The refrain, the two examples of worship and the petition all center on Gaṇanātha. The closing image does not develop a separate devotion to Viṭṭhala."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "61d4b40dd1f9e5e352e3cc762202a8216ef1047f85db716d395e498e8c5357b0",
+        "reason": "The only connection to Viṣṇu is through Raṅgaviṭṭhala in the closing request to Gaṇanātha. That request supplies no separate Viṭṭhala devotion for the Viṣṇu category to include."
       }
     },
     "balada-beka-re-lagila-ghanti": {
