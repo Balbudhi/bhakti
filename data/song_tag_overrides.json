@@ -18120,48 +18120,70 @@
       "performedSourcesSha256": "f05e68e336cfd8bb429a1deb94e41d07e3087a4cb36abcbdc65323777fe5e844"
     },
     "modalondipe-ninage-gananatha": {
-      "addTags": [
-        "Viṭṭhala"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Viṭṭhala",
-          "lineId": "l013",
-          "source": "ಮಂಗಳಮೂರುತಿ ಗುರು ರಂಗವಿಠ್ಠಲನ ಪಾದ",
-          "reason": "Raṅgaviṭṭhala is named in the performed prayer as the Lord whose feet are sought, not only in a credit."
-        },
         {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "l013",
           "source": "ಮಂಗಳಮೂರುತಿ ಗುರು ರಂಗವಿಠ್ಠಲನ ಪಾದ",
-          "reason": "The Gaṇeśa prayer asks for the feet of explicitly named teacher Raṅgaviṭṭhala. Preserve Gaṇeśa/Viṭṭhala and the meaningful devotional target, but not generic Guru."
+          "reason": "Guru describes Raṅgaviṭṭhala in the closing petition to Gaṇanātha. There is no separate prayer to an unnamed teacher."
         },
         {
           "operation": "remove",
           "tag": "Guru",
           "lineId": "l014",
           "source": "ಹಿಂಗದೆ ಪಾಲಿಸೋ ಗಣನಾಥ",
-          "reason": "The Gaṇeśa prayer asks for the feet of explicitly named teacher Raṅgaviṭṭhala. Preserve Gaṇeśa/Viṭṭhala and the meaningful devotional target, but not generic Guru."
+          "reason": "Guru describes Raṅgaviṭṭhala in the closing petition to Gaṇanātha. There is no separate prayer to an unnamed teacher."
         },
         {
           "operation": "remove",
           "tag": "Yudhiṣṭhira",
           "lineId": "l010",
           "source": "ಆದಿಯಲ್ಲಿ ಧರ್ಮರಾಜ ಪೂಜಿಸಿದ ನಿನ್ನ ಪಾದ",
-          "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet."
+          "reason": "Dharmarāja wins back his kingdom after worshipping Gaṇanātha. His success contrasts with Rāvaṇa’s defeat and illustrates the power of worshipping Gaṇanātha."
         },
         {
           "operation": "remove",
           "tag": "Yudhiṣṭhira",
           "lineId": "l011",
           "source": "ಸಾಧಿಸಿದ ರಾಜ್ಯ ಗಣನಾಥ",
-          "reason": "Yudhiṣṭhira is a short example of successful worship, contrasted with Rāvaṇa; the prayer addresses Gaṇeśa and seeks Raṅgaviṭṭhala’s feet."
+          "reason": "Dharmarāja wins back his kingdom after worshipping Gaṇanātha. His success contrasts with Rāvaṇa’s defeat and illustrates the power of worshipping Gaṇanātha."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l013",
+          "source": "ಮಂಗಳಮೂರುತಿ ಗುರು ರಂಗವಿಠ್ಠಲನ ಪಾದ",
+          "reason": "The singer asks Gaṇanātha for Raṅgaviṭṭhala’s feet in the closing verse. The refrain, the two examples of worship and the petition all center on Gaṇanātha. The closing image does not develop a separate devotion to Viṭṭhala."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l014",
+          "source": "ಹಿಂಗದೆ ಪಾಲಿಸೋ ಗಣನಾಥ",
+          "reason": "The singer asks Gaṇanātha for Raṅgaviṭṭhala’s feet in the closing verse. The refrain, the two examples of worship and the petition all center on Gaṇanātha. The closing image does not develop a separate devotion to Viṭṭhala."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "l013",
+          "source": "ಮಂಗಳಮೂರುತಿ ಗುರು ರಂಗವಿಠ್ಠಲನ ಪಾದ",
+          "reason": "The only connection to Viṣṇu is through Raṅgaviṭṭhala in the closing request to Gaṇanātha. That request supplies no separate Viṭṭhala devotion for the Viṣṇu category to include."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "l014",
+          "source": "ಹಿಂಗದೆ ಪಾಲಿಸೋ ಗಣನಾಥ",
+          "reason": "The only connection to Viṣṇu is through Raṅgaviṭṭhala in the closing request to Gaṇanātha. That request supplies no separate Viṭṭhala devotion for the Viṣṇu category to include."
         }
       ],
       "removeTags": [
         "Guru",
-        "Yudhiṣṭhira"
+        "Yudhiṣṭhira",
+        "Viṭṭhala",
+        "Viṣṇu"
       ],
       "performedSourcesSha256": "0c23130ba383bb74618c7b76ce48e500d3e4707602a5d6e8709aae20d205b612"
     },

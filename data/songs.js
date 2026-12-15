@@ -8473,9 +8473,7 @@ window.BHAKTI_SONGS = [
       "Kannada"
     ],
     "subjectTags": [
-      "Gaṇeśa",
-      "Viṣṇu",
-      "Viṭṭhala"
+      "Gaṇeśa"
     ],
     "searchAliases": [
       "Ganesha",
@@ -13322,4 +13320,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "b65706d91c8fb166a125c4d46a88517c7c344371b68fa1009520b1fca6ee7aa1";
+window.BHAKTI_SHUFFLE_REVISION = "35d97e5320898d4c2b490b650314b6d35930081603812269a4dffa32895ce4d0";
