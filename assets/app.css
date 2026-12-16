@@ -635,6 +635,11 @@ body.app-shell.has-keyboard-focus {
 }
 .app-scroll:focus-visible { outline: 1px solid var(--ink); outline-offset: -2px; }
 .app-scroll > .app-stage { min-height: 100%; }
+/* The status bar can soften content even inside an already inset viewport.
+   Offset the whole intro, including its absolutely positioned About control. */
+.app-shell .library-page {
+  border-top: calc(var(--app-safe-top) + 16px) solid transparent;
+}
 .app-shell .audio-player {
   grid-row: 2;
   position: relative;

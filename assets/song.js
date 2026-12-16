@@ -1048,20 +1048,66 @@ function activeTimingIndex(timings, time) {
   return segment && time >= segment.start && time < segment.end ? low : -1;
 }
 
-// scrollIntoView can also pan the outer document on iOS. In the installed
-// shell, lyric following owns only the inner reader scroll position.
-function scrollReaderArticle(article) {
+// One temporary band lives outside the paint-contained lyric chunks. Moving
+// its center and the scroll offset by the same fraction keeps it stationary
+// on screen between centered lines, even when their heights differ.
+const LYRIC_GLIDE_MS = 200;
+let cancelLyricGlide = null;
+function scrollReaderArticle(article, previous = null) {
+  cancelLyricGlide?.();
   if (!article) return;
   const scroller = article.closest(".app-scroll");
-  if (!scroller) {
-    article.scrollIntoView({ behavior: "auto", block: "center" });
+  const owner = scroller || window;
+  const start = scroller ? scroller.scrollTop : window.scrollY;
+  const height = scroller ? scroller.clientHeight : window.innerHeight;
+  const top = scroller ? scroller.getBoundingClientRect().top : 0;
+  const limit = (scroller || document.documentElement).scrollHeight - height;
+  const box = article.getBoundingClientRect();
+  const center = rect => rect.top + rect.height / 2;
+  const target = Math.max(0, Math.min(limit, start + center(box) - top - height / 2));
+  const move = y => owner.scrollTo({ top: y, behavior: "instant" });
+  if (!box.height) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    move(target);
     return;
   }
-  const box = article.getBoundingClientRect();
-  const viewport = scroller.getBoundingClientRect();
-  const target = scroller.scrollTop + box.top - viewport.top
-    - (scroller.clientHeight - box.height) / 2;
-  scroller.scrollTo({ top: Math.max(0, Math.min(target, scroller.scrollHeight - scroller.clientHeight)), behavior: "auto" });
+
+  const from = previous?.getBoundingClientRect();
+  let band = null;
+  if (from?.height && Math.abs(center(from) - center(box)) <= height) {
+    const root = readerRoot.getBoundingClientRect();
+    band = document.createElement("div");
+    band.className = "lyric-glide";
+    Object.assign(band.style, {
+      top: `${box.top - root.top}px`, left: `${box.left - root.left}px`,
+      width: `${box.width}px`, height: `${box.height}px`,
+    });
+    readerRoot.append(band);
+    article.classList.remove("is-highlighted");
+  } else if (Math.abs(target - start) < 1) return;
+
+  const began = performance.now();
+  let frame;
+  cancelLyricGlide = () => {
+    cancelAnimationFrame(frame);
+    band?.remove();
+    article.classList.add("is-highlighted");
+    cancelLyricGlide = null;
+  };
+  const step = now => {
+    if (!readerIsVisible() || !article.isConnected) return cancelLyricGlide();
+    const t = Math.max(0, Math.min(1, (now - began) / LYRIC_GLIDE_MS));
+    const remaining = 1 - t * t * (3 - 2 * t);
+    if (band) {
+      const dy = (center(from) - center(box)) * remaining;
+      const scale = 1 + (from.height / box.height - 1) * remaining;
+      band.style.transform = `translateY(${dy}px) scaleY(${scale})`;
+    }
+    if (t > 0) move(target + (start - target) * remaining);
+    if (t < 1) frame = requestAnimationFrame(step);
+    else cancelLyricGlide();
+  };
+  step(began);
 }
 
 function setupKaraoke() {
@@ -1071,22 +1117,41 @@ function setupKaraoke() {
 
   let activeIdx = -1;
   let karaokeFrame = 0;
-
-  let highlightedArticle = null;
-  const activeArticle = () => ensureRenderedThrough(activeIdx);
+  let singing = null;
+  let followedIdx = -1;
+  let highlighted = null;
+  let running = false;
   const updateKaraoke = () => {
     if (!readerIsVisible()) return;
     const timings = PAGE_TIMINGS || [];
     const time = audio.currentTime;
-    const nextIndex = activeTimingIndex(timings, time);
-    if (nextIndex === activeIdx) return;
-    activeIdx = nextIndex;
-    highlightedArticle?.classList.remove("is-singing");
-    const article = activeArticle();
-    highlightedArticle = article;
-    if (!article) return;
-    article.classList.add("is-singing");
-    if (lyricsFollowPlayback) scrollReaderArticle(article);
+    const index = activeTimingIndex(timings, time);
+    if (index !== activeIdx) {
+      activeIdx = index;
+      singing?.classList.remove("is-singing");
+      singing = ensureRenderedThrough(index);
+      singing?.classList.add("is-singing");
+    }
+    // Only the visual target leads. Never cut the last line short or
+    // anticipate an empty instrumental, a paused seek or a buffering clock.
+    let target = index;
+    if (lyricsFollowPlayback && running && !audio.paused && !audio.seeking
+        && (index < 0 || timings[index].end - time <= LYRIC_GLIDE_MS / 1000)) {
+      const ahead = activeTimingIndex(timings, time + LYRIC_GLIDE_MS / 1000);
+      if (ahead > index && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        target = ahead;
+      }
+    }
+    if (target === followedIdx) return;
+    const article = target === index ? singing : ensureRenderedThrough(target);
+    if (!article && target !== index) return;
+    cancelLyricGlide?.();
+    const previous = highlighted;
+    previous?.classList.remove("is-highlighted");
+    highlighted = article;
+    followedIdx = target;
+    article?.classList.add("is-highlighted");
+    if (lyricsFollowPlayback) scrollReaderArticle(article, previous);
   };
   const tickKaraoke = () => {
     karaokeFrame = 0;
@@ -1105,19 +1170,42 @@ function setupKaraoke() {
     karaokeFrame = 0;
   };
   const resetKaraoke = () => {
-    activeIdx = -1;
-    highlightedArticle?.classList.remove("is-singing");
-    highlightedArticle = null;
+    cancelLyricGlide?.();
+    activeIdx = followedIdx = -1;
+    singing?.classList.remove("is-singing");
+    highlighted?.classList.remove("is-highlighted");
+    singing = highlighted = null;
     startKaraokeClock();
   };
   readerClock = { refresh() {
     stopKaraokeClock();
     if (readerIsVisible()) startKaraokeClock();
+    else cancelLyricGlide?.();
   } };
 
-  audio.addEventListener("playing", startKaraokeClock);
-  audio.addEventListener("pause", stopKaraokeClock);
-  audio.addEventListener("ended", stopKaraokeClock);
+  audio.addEventListener("playing", () => {
+    running = true;
+    startKaraokeClock();
+  });
+  const suspend = () => {
+    running = false;
+    stopKaraokeClock();
+    updateKaraoke();
+  };
+  // A queued pause or underrun may already have been superseded by play().
+  audio.addEventListener("pause", () => { if (audio.paused) suspend(); });
+  audio.addEventListener("waiting", () => { if (audio.readyState < 3) suspend(); });
+  audio.addEventListener("ended", () => { if (audio.ended) suspend(); });
+  // A tap on Play immediately after seeking must not cancel centering.
+  for (const type of ["touchmove", "wheel", "resize"]) {
+    window.addEventListener(type, () => cancelLyricGlide?.(), { passive: true });
+  }
+  window.addEventListener("keydown", event => {
+    if (!event.defaultPrevented && !event.target.closest?.("button, input, [role=slider]")
+        && ["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "].includes(event.key)) {
+      cancelLyricGlide?.();
+    }
+  });
   audio.addEventListener("seeking", updateKaraoke);
   audio.addEventListener("seeked", updateKaraoke);
   audio.addEventListener("timeupdate", updateKaraoke);
@@ -1127,7 +1215,9 @@ function setupKaraoke() {
     readerClock?.refresh();
   });
   window.addEventListener("bhakti:lyrics-follow-change", event => {
-    if (event.detail?.enabled && readerIsVisible()) scrollReaderArticle(activeArticle());
+    cancelLyricGlide?.();
+    if (event.detail?.enabled && readerIsVisible()) scrollReaderArticle(singing);
+    else updateKaraoke();
   });
 
   // Seeking is explicit. Event delegation keeps this binding valid when the
@@ -1270,6 +1360,7 @@ function getPlaybackController(audio) {
   let pendingSeek = null;
   let retryPosition = null;
   let needsReload = false;
+  let networkRetried = false;
   const doc = audio.ownerDocument;
   const host = doc?.defaultView;
   let audioSession;
@@ -1353,8 +1444,8 @@ function getPlaybackController(audio) {
     pendingSeek = null;
   };
   const play = (start = null, { retry = false } = {}) => {
-    // Only a fresh user action retries a terminal failure. Automatic queue
-    // progression remains bounded, even when every source is unavailable.
+    // Terminal failures require an explicit retry. A dropped active connection
+    // has its own single retry budget below.
     if (retry && (failed || audio.error || needsReload) && (audio.querySelectorAll("source").length || audio.src)) {
       const resumeAt = Number.isFinite(start) ? start : retryPosition ?? audio.currentTime;
       reset();
@@ -1384,7 +1475,7 @@ function getPlaybackController(audio) {
     }, error => {
       if (token !== request || !intent) return;
       if (audio.error || error?.name === "NotSupportedError") {
-        fail();
+        handleMediaError();
         return;
       }
       pause();
@@ -1396,11 +1487,23 @@ function getPlaybackController(audio) {
     pause();
     failed = false;
     needsReload = false;
+    networkRetried = false;
     failedSources.clear();
+  };
+  const handleMediaError = () => {
+    // MEDIA_ERR_NETWORK can arrive through either the promise or the event.
+    // Reload invalidates the old request token and clears the native error.
+    if (audio.error?.code === 2 && intent && !audio.paused && !audio.ended
+        && !networkRetried && audioSession?.state !== "interrupted") {
+      play(pendingSeek ?? audio.currentTime, { retry: true });
+      networkRetried = true;
+      return;
+    }
+    fail();
   };
   audio.addEventListener("error", event => {
     if (event.target === audio) {
-      if (audio.error) fail();
+      if (audio.error) handleMediaError();
       return;
     }
     const source = event.target;
@@ -1462,9 +1565,14 @@ function getPlaybackController(audio) {
     isPending: () => intent && !playing,
   });
   PLAYBACK_CONTROLLERS.set(audio, controller);
-  // Preload can fail before this script binds. Restart only uninitialized media
-  // once, so all candidate errors are observed; preserve loaded/playing audio.
-  if (audio.paused && audio.readyState === 0 && audio.querySelectorAll("source").length) audio.load();
+  // Keep a parser-started download. If the browser has already moved past
+  // the first candidate we may have missed its error, so reselect once.
+  if (audio.paused && audio.readyState === 0) {
+    const sources = audio.querySelectorAll("source");
+    const loadingFirst = audio.networkState === 2 && !audio.error
+      && (sources.length === 1 || audio.currentSrc === sources[0]?.src);
+    if (sources.length && !loadingFirst) audio.load();
+  }
   return controller;
 }
 

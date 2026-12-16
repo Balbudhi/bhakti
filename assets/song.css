@@ -436,7 +436,6 @@ html, body {
   margin-right: -16px;
   text-align: left;
   border-radius: 4px;
-  transition: background-color 280ms ease;
 }
 .line-source,
 .line-roman,
@@ -486,7 +485,15 @@ html, body {
 }
 .line-seek:active { transform: scale(0.92); }
 .line-seek:focus-visible { outline: 2px solid var(--kh-ink); outline-offset: 2px; }
-.line.is-singing {
+#songRoot { position: relative; isolation: isolate; }
+.lyric-glide {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: 4px;
+}
+.lyric-glide,
+.line.is-highlighted {
   background: rgba(244, 234, 208, 0.06);
 }
 .line-roman {
