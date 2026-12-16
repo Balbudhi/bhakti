@@ -46,10 +46,13 @@ def prepare_release(staged: Path) -> None:
         '/' + path.relative_to(staged).as_posix(), path.read_bytes()) for path in resource_paths}
     # Bind install artwork to this release, including upgrades of installed apps.
     manifest = staged / 'manifest.webmanifest'
-    if manifest.is_file():
+    install_icons = set()
+    if '/assets/icon-192.png' in urls:
         metadata = json.loads(manifest.read_text())
         for icon in metadata.get('icons', []):
-            icon['src'] = urls['/' + icon['src'].lstrip('/')]
+            icon_path = '/' + icon['src'].lstrip('/')
+            install_icons.add(icon_path)
+            icon['src'] = urls[icon_path]
         manifest.write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + '\n')
         urls['/manifest.webmanifest'] = revision_url('/manifest.webmanifest', manifest.read_bytes())
     # Fonts/images are revisioned before CSS, so CSS itself has one stable hash.
@@ -127,8 +130,7 @@ def prepare_release(staged: Path) -> None:
     # asset (including unused styles, license texts and deferred shuffle data).
     required = {'/assets/release-map.js', '/manifest.webmanifest', '/assets/icon-192.png',
                 '/assets/media-session.js', '/assets/owner-entry.js', '/assets/visit.js', '/assets/player-icons.svg'}
-    if manifest.is_file():
-        required.update(urlsplit(icon['src']).path for icon in metadata.get('icons', []))
+    required.update(install_icons)
     home = (staged / 'index.html').read_text()
     required.update(urlsplit(raw).path for raw in re.findall(r'(?:src|href)=["\']([^"\']+)', home)
                     if raw.startswith('/'))
