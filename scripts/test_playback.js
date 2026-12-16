@@ -14,12 +14,12 @@ assert.ok(start >= 0, "The shared playback owner must be present");
 const context = vm.createContext({ WeakMap, Set, CustomEvent, Promise, showControlStatus() {} });
 vm.runInContext(source.slice(start, source.indexOf("function fmtTime", start)), context);
 
-function setup(count = 2, { readyState = 0, networkState = 2, paused = true } = {}) {
+function setup(count = 2, { readyState = 0, networkState = 2, paused = true, candidate = 0 } = {}) {
   const listeners = new Map();
   const requests = [];
   const problems = [];
   const audio = {
-    paused, ended: false, readyState, networkState, currentTime: 0,
+    paused, ended: false, readyState, networkState, currentTime: 0, currentSrc: "audio-" + candidate,
     error: null, loads: 0,
     addEventListener(type, callback, capture = false) {
       const entries = listeners.get(type) || [];
@@ -36,7 +36,7 @@ function setup(count = 2, { readyState = 0, networkState = 2, paused = true } = 
     pause() { this.paused = true; this.emit("pause"); },
     load() { this.loads++; this.networkState = 2; this.error = null; },
   };
-  audio.sources = Array.from({ length: count }, () => ({ tagName: "SOURCE", parentElement: audio }));
+  audio.sources = Array.from({ length: count }, (_, i) => ({ tagName: "SOURCE", src: "audio-" + i, parentElement: audio }));
   audio.addEventListener("bhakti:playback-problem", event => { problems.push(event.detail); event.preventDefault(); });
   const playback = context.getPlaybackController(audio);
   function failSource(node) {
@@ -111,6 +111,17 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   assert.equal(app.problems[1].advance, true);
   assert.equal(app.audio.paused, true);
 
+  app = setup(1, { networkState: 2 });
+  assert.equal(app.audio.loads, 0, "Keep the parser's in-flight metadata request");
+  app.failSource(app.audio.sources[0]);
+  assert.equal(app.problems.length, 1, "An in-flight candidate can still fail");
+
+  app = setup(2);
+  // At binding the first candidate is still loading. A fallback already in
+  // progress could instead mean the first candidate failed before binding.
+  assert.equal(app.audio.loads, 0);
+  app = setup(2, { candidate: 1 });
+  assert.equal(app.audio.loads, 1);
   // If source errors preceded binding, reselect once with listeners installed.
   app = setup(1, { networkState: 3 });
   assert.equal(app.audio.loads, 1);
@@ -185,8 +196,47 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.playback.play();
   assert.equal(app.requests.length, 2, "A policy rejection is not terminal source failure");
 
+  app = setup(1, { readyState: 1 });
+  app.playback.play();
+  app.audio.error = { code: 2 };
+  app.requests[0].reject({ name: "NotSupportedError" }); await flush();
+  app.audio.emit("error");
+  assert.equal(app.requests.length, 2, "Promise-first network error retries only once");
+  app.requests[1].reject({ name: "NotAllowedError" }); await flush();
+  assert.equal(app.problems.length, 1);
+  assert.equal(app.problems[0].advance, false, "Autoplay denial on reconnect keeps the song");
+  assert.equal(app.audio.paused, true);
+
+  // A dropped active stream gets one attempt at the same position, even
+  // when the previous play promise and the native error arrive separately.
+  app = setup(1, { readyState: 4 });
+  app.playback.play();
+  app.audio.emit("playing");
+  app.audio.currentTime = 73;
+  app.audio.readyState = 0;
+  app.audio.error = { code: 2 };
+  app.audio.emit("error");
+  assert.equal(app.audio.loads, 1);
+  assert.equal(app.requests.length, 2);
+  app.requests[0].reject({ name: "AbortError" }); await flush();
+  assert.equal(app.problems.length, 0);
+  app.audio.currentTime = 0;
+  app.audio.readyState = 1;
+  app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 73);
+  app.audio.error = { code: 2 };
+  app.audio.emit("error");
+  assert.equal(app.audio.loads, 1, "No retry loop");
+  assert.equal(app.problems[0].advance, true);
+  app = setup(1, { readyState: 4 });
+  app.playback.play(); app.playback.pause();
+  app.audio.error = { code: 2 };
+  app.audio.emit("error");
+  assert.equal(app.audio.loads, 0, "Never restart paused media");
+  assert.equal(app.problems[0].advance, false);
+
   // Terminal native media errors obey the same idle/active intent boundary.
-  app = setup(1);
+  app = setup(1, { networkState: 3 });
   app.audio.error = { code: 3 };
   app.audio.emit("error");
   assert.equal(app.problems[0].advance, false);
@@ -210,7 +260,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.requests[0].resolve();
   await flush();
   assert.equal(app.playback.isPlaying(), true);
-  app.audio.error = { code: 2 };
+  app.audio.error = { code: 3 };
   app.audio.emit("error");
   app.playback.play();
   assert.equal(app.audio.loads, 2, "Automatic failure handling cannot reload endlessly");

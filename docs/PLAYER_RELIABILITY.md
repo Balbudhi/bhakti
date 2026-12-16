@@ -8,7 +8,41 @@ seeking and update adoption must preserve the current listening session. Investi
 the reported iPhone Home Screen app cross-launch and floating player without
 claiming that a plausible cause is a reproduced device failure.
 
-Current step (2026-10-28): remove the rejected visible ±10-second controls and
+### Installed library and lyric following (2026-12-16)
+
+Give the lamp and About control breathing room below the installed viewport’s
+top inset. Keep the player and ordinary browser layout in place. During playback,
+begin moving to the next vocal line 200 ms before its cue. Interpolate scroll
+and highlight geometry together so the band stays centered between centered
+lines, including across reader chunks. Clamp at either end. The actual sung
+occurrence and all seek times still use the recording clock. Reduced motion
+is immediate. Unlinking, manual scrolling and navigation must stop pending movement.
+
+Keep one native audio element. Reuse an in-flight direct preload, overlap the
+first selected recording’s metadata with reader navigation, and keep queue
+play independent of reader loading. A transient active network error gets one
+same-recording recovery at the interrupted position. Never resume a user pause,
+override an autoplay denial or loop on unavailable media. Check with controlled
+events, real reader geometry, hosted byte ranges and the assembled application.
+The reported Android interruption has no device reproduction yet.
+
+Controlled frame tests cover centering between lines of different heights,
+input cancellation, reduced motion and stale writes after navigation. The
+in-app browser advanced between two hosted songs, played a valid fallback
+after a 404, and stopped on an exhausted list. In a simulated installed layout,
+the band stayed centered at 380 px in a 760 px reader while the text moved.
+A quick Play tap during a seek exposed premature cancellation. Only scroll
+gestures, navigation and layout changes should interrupt that motion.
+
+The 387-song check exercised 30,874 ready and deferred seeks. All 607 media
+URLs returned the first 4 KiB via HTTP 206. In 76 M4A files the media precedes
+the index. Explicit offsets returned the index for all 76, although suffix-only
+ranges returned HTTP 501. These probes do not establish full-file integrity or
+phone startup latency. No recordings or cue data changed.
+
+### Previous work (2026-10-28)
+
+Remove the rejected visible ±10-second controls and
 restore the compact player geometry from `b3df7865`. Clear timed-seek Media Session
 handlers so they do not compete with Previous/Next, retaining native scrubbing,
 position state and queue-boundary checks. Preserve the separately shipped offline

@@ -450,10 +450,11 @@
 
   const attemptPlay = () => playback.play(null, { retry: true });
 
-  const selectAudioSong = (item, { autoplay = false, force = false } = {}) => {
+  const selectAudioSong = (item, { autoplay = false, force = false, prepareOnly = false } = {}) => {
     if (!item) return;
     const changed = force || audio.dataset.songSlug !== item.slug;
     if (changed) {
+      if (visibleSongSlug && visibleSongSlug !== item.slug) window.BHAKTI_READER.setVisible(false);
       playback.reset();
       audio.replaceChildren(...resolvedSources(item).map(source => {
         const element = document.createElement("source");
@@ -467,6 +468,7 @@
       const elapsed = document.getElementById("apElapsed");
       if (elapsed) elapsed.textContent = "0:00";
     }
+    if (prepareOnly) return;
     player.hidden = false;
     document.body.classList.add("session-player-visible");
     requestAnimationFrame(setPlayerHeight);
@@ -699,6 +701,9 @@
       setQueueState(next);
       selectAudioSong(currentSong, { autoplay: wasPlaying, force: true });
     }
+    // Overlap metadata with the first reader fetch and swipe. Keep the
+    // player hidden and commit the session only if navigation succeeds.
+    if (!queueState && view === "library") selectAudioSong(bySlug.get(slug), { prepareOnly: true });
     const request = ++viewRequest;
     try {
       const [root, data] = await Promise.all([ensureSongRoot(slug), loadSongData(slug)]);
@@ -709,7 +714,6 @@
         if (!sameSong) window.BHAKTI_READER.setSong(data);
         visibleSongSlug = slug;
         cacheSongData(slug, data);
-        window.BHAKTI_READER.setVisible(true);
       }, scrollTop);
       if (request !== viewRequest) return;
       view = "song";
@@ -724,6 +728,8 @@
         setQueueState(state);
         selectAudioSong(state.items[0]);
       }
+      // Measure lyrics only after the incoming view has its resting position.
+      window.BHAKTI_READER.setVisible(true);
     } catch (error) {
       if (request !== viewRequest) return;
       console.error(`Bhakti song view failed for ${slug}`, error);

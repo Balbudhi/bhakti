@@ -175,3 +175,74 @@ test('playlist open/close preserves inner scroll and library popups dismiss on i
     assert.equal([...mobile.cssRules].find(r=>r.selectorText==='.app-shell.queue-open .app-scroll').style.overflow,'hidden');
   } finally {app.dom.window.close();}
 });
+
+test('follow starts before the cue and moves a single band with the scroll, then yields to input',async()=>{
+  const app=await boot({ios:false,touchApp:true});
+  const {w,d,audio}=app;
+  try {
+    const scroll=d.querySelector('.app-scroll');
+    Object.defineProperties(scroll,{clientHeight:{value:600},scrollHeight:{value:5000}});
+    scroll.getBoundingClientRect=()=>({top:0,height:600});
+    scroll.scrollTop=500;
+    const [first,second,third]=d.querySelectorAll('article.line');
+    const rect=(center,height)=>({top:center-height/2-scroll.scrollTop,height,width:320,left:20});
+    first.getBoundingClientRect=()=>rect(800,100);
+    second.getBoundingClientRect=()=>rect(1000,180);
+    third.getBoundingClientRect=()=>rect(1200,120);
+    d.getElementById('songRoot').getBoundingClientRect=()=>rect(2000,4000);
+    audio.paused=false;
+    const cue=Number(second.dataset.start);
+    const update=t=>{audio.currentTime=t;audio.dispatchEvent(new w.Event('timeupdate'));};
+    update(cue-.3);
+    assert.equal(scroll.scrollTop,500);
+    w.matchMedia=()=>({matches:false});
+    let now=0,id=0;
+    const frames=new Map();
+    w.requestAnimationFrame=fn=>{frames.set(++id,fn);return id;};
+    w.cancelAnimationFrame=key=>frames.delete(key);
+    w.performance.now=()=>now;
+    function frame(t){
+      now=t;
+      const callbacks=[...frames.values()];frames.clear();
+      callbacks.forEach(fn=>fn(t));
+    }
+    audio.dispatchEvent(new w.Event('playing'));
+    update(cue-.19);
+    frame(0);
+    const play=d.getElementById('apPlayPause');
+    play.dispatchEvent(new w.Event('pointerdown',{bubbles:true}));
+    play.dispatchEvent(new w.Event('touchstart',{bubbles:true}));
+    frame(100);
+    assert.ok(scroll.scrollTop>500 && scroll.scrollTop<700,'continuous movement before the next syllable');
+    assert.ok(first.classList.contains('is-singing'),'actual sung occurrence stays exact');
+    const bands=d.querySelectorAll('.lyric-glide');
+    assert.equal(bands.length,1);
+    const band=bands[0];
+    const shift=Number(band.style.transform.match(/translateY\(([-.\d]+)px\)/)[1]);
+    const bandCenter=parseFloat(band.style.top)+parseFloat(band.style.height)/2+shift-scroll.scrollTop;
+    assert.ok(Math.abs(bandCenter-300)<1,'the band stays centered as line height changes');
+    assert.equal(d.querySelector('.is-highlighted'),null,'no duplicate background during the glide');
+    assert.equal(w.scrollY,0);
+    update(cue);frame(210);
+    assert.equal(scroll.scrollTop,700);
+    assert.equal(d.querySelector('.is-singing'),second);
+    assert.equal(d.querySelector('.is-highlighted'),second);
+    assert.equal(d.querySelector('.lyric-glide'),null);
+    update(Number(third.dataset.start)-.19);frame(260);
+    assert.ok(scroll.scrollTop>700 && scroll.scrollTop<900);
+    scroll.dispatchEvent(new w.Event('touchmove',{bubbles:true}));
+    scroll.scrollTop=600;frame(500);
+    assert.equal(scroll.scrollTop,600,'manual scrolling takes over');
+    assert.equal(d.querySelector('.lyric-glide'),null);
+    d.getElementById('songSync').click();
+    update(Number(third.dataset.start));frame(800);
+    assert.equal(scroll.scrollTop,600);
+    assert.equal(d.querySelector('.is-singing'),third);
+    d.getElementById('songSync').click();
+    frame(870);
+    assert.ok(scroll.scrollTop>600 && scroll.scrollTop<900);
+    w.BHAKTI_READER.setVisible(false);
+    scroll.scrollTop=0;frame(1100);
+    assert.equal(scroll.scrollTop,0,'no late write to the library');
+  } finally {app.dom.window.close();}
+});

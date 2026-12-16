@@ -95,6 +95,18 @@ function setup(){
     const template=document.createElement('main');app.fetches[0].resolve(template);
     assert.equal(await rootA,template);assert.equal(await rootB,template);
     assert.equal(context.songRoot,template);
+    // First selection can fetch metadata while both reader resources are pending.
+    context.queueState=null;context.currentSong=null;context.songRoot=null;
+    const cold=run('showSong("b")');
+    assert.equal(app.audioSelections.at(-1)[0].slug,'b');
+    assert.equal(app.audioSelections.at(-1)[1].prepareOnly,true);
+    assert.equal(context.queueState,null,'preparation never commits a stale selection');
+    await run('showLibrary()');
+    app.fetches.at(-1).resolve(template);
+    await flush();
+    if(document.head.querySelector('script'))app.complete('b');
+    await cold;
+    assert.equal(context.queueState,null);
     console.log('app loading: versioned dedup, bounded/pinned LRU, retry, same-reader DOM/scroll, explicit release recovery and stale navigation passed');
   }finally{app.dom.window.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
