@@ -1,0 +1,5 @@
+# Bhakti app mark
+
+A lit lamp sits in the centre of an open eight-petalled lotus. In the [Bhāgavata Purāṇa 11.14.36–37](https://vedabase.io/en/library/sb/11/14/36-42/), Kṛṣṇa instructs Uddhava to visualize the heart lotus opening upwards. Its centre contains sun, moon and fire. The lamp is our way of drawing attention to that fire. The [Agni Purāṇa 320.10–14](https://www.wisdomlib.org/hinduism/book/the-agni-purana/d/doc1083550.html) gives the designer a practical method for the lotus, laying out directions and intermediate directions through the centre. The mark uses those eight axes. The spacing, petal shoulders, lamp and colour treatment are original to the app.
+
+Edit `assets/favicon.svg`, then run `uv run --no-project --with resvg-py==0.5.0 --with pillow scripts/draw_bhakti_icon.py`. The 512-pixel touch icon is opaque. The separate maskable version draws within the central safe circle. The assembly step stamps the current asset hashes into the browser links and install manifest. Existing song documents and reader identities stay untouched.

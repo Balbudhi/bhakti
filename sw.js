@@ -5,7 +5,7 @@ const DEVELOPMENT_SHELL = [
   "/assets/app.css", "/assets/library.js", "/assets/song.js", "/assets/queue.js",
   "/assets/app.js", "/assets/pwa.js", "/assets/media-session.js", "/assets/owner-entry.js", "/assets/visit.js",
   "/assets/icon-192.png", "/assets/player-icons.svg", "/data/songs.js",
-  "/assets/favicon.svg", "/assets/favicon.png",
+  "/assets/favicon-32.png", "/assets/icon-maskable-512.png", "/assets/favicon.svg", "/assets/favicon.png",
 ];
 const RELEASE = typeof BHAKTI_RELEASE === "undefined" ? {
   release: "development-v49", shell: DEVELOPMENT_SHELL,
