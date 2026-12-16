@@ -38,6 +38,12 @@ main {
   text-align: center;
 }
 
+.bhakti-mark {
+  position: absolute;
+  inset: -47px auto auto 50%;
+  transform: translateX(-50%);
+}
+
 .library-invocation,
 .library-invocation-roman,
 .library-invocation-english,
