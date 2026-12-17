@@ -8,6 +8,35 @@ seeking and update adoption must preserve the current listening session. Investi
 the reported iPhone Home Screen app cross-launch and floating player without
 claiming that a plausible cause is a reproduced device failure.
 
+### Buffering across app switches (2026-12-17)
+
+After Play or an automatic track change, keep the native request alive across
+visibility changes. The reader and playlist must show the action that cancels
+loading. A slow transfer can outlast the old 16-second timeout. Allow 32 seconds
+without media or download progress before a single automatic reconnect at the
+same position. When offline, wait for connectivity instead of skipping the
+queue. A second sustained stall needs an explicit retry. Never fight a pause,
+a platform denial, a replacement or an audio interruption. Keep healthy hidden
+playback free of polling and leave its reader fetch until the app is visible.
+
+Test the controller with deterministic events first, then the actual queue and
+controls. Implement the recovery policy in song.js before connecting the
+presentation in app.js and CSS. Check with delayed native responses and the
+assembled site. Device suspension remains outside the page's control.
+
+The in-app browser reproduced a premature pause with a 20-second first-byte
+delay. With this change the native audio element started at 20.2 seconds.
+A separate stalled response recovered on the next request at 32.1 seconds.
+A synthetic HTTP 503 before metadata surfaced as a source error with no
+MediaError. Once all candidates fail during an active request, allow the same
+single reconnect before treating the recording as unavailable. Idle preloads
+must never start playback.
+
+The local fixture used a silent WAV, real delayed HTTP responses and the
+production player. Simulated visibility and connectivity events also exercised
+reconnection, cancellation and repeated server errors. Actual background
+execution on a locked phone and OS playback permission remain unverified.
+
 ### Installed library and lyric following (2026-12-16)
 
 Give the lamp and About control breathing room below the installed viewport’s

@@ -246,3 +246,64 @@ test('follow starts before the cue and moves a single band with the scroll, then
     assert.equal(scroll.scrollTop,0,'no late write to the library');
   } finally {app.dom.window.close();}
 });
+
+test('hidden queue handoff requests audio immediately and loads only the current reader on return',async()=>{
+  const app=await boot({ios:false,touchApp:true});
+  const {w,d,audio}=app;
+  try {
+    const songs=w.BHAKTI_SONGS.slice(0,2);
+    for(const song of songs) d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song,position:'end'}}));
+    const visibility=value=>{
+      Object.defineProperty(d,'visibilityState',{configurable:true,value});
+      d.dispatchEvent(new w.Event('visibilitychange'));
+    };
+    const starts=[];
+    audio.play=()=>{
+      audio.paused=false;audio.ended=false;
+      starts.push(audio.dataset.songSlug);
+      audio.dispatchEvent(new w.Event('play'));
+      return new Promise(()=>{});
+    };
+    visibility('hidden');
+    for(const song of songs){
+      audio.ended=true;audio.paused=true;
+      audio.dispatchEvent(new w.Event('ended'));
+      assert.equal(starts.at(-1),song.slug);
+      await new Promise(resolve=>setImmediate(resolve));
+      assert.equal(d.head.querySelector('script[src*="/songs/"]'),null,'no competing reader transfer');
+    }
+    visibility('visible');
+    await new Promise(resolve=>setImmediate(resolve));
+    const script=d.head.querySelector('script[src*="/songs/"]');
+    assert.ok(script.src.includes('/songs/'+songs[1].slug+'/data.js'));
+    w.eval(read('songs/'+songs[1].slug+'/data.js'));
+    script.dispatchEvent(new w.Event('load'));
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(d.title,songs[1].title);
+    assert.equal(starts.length,2,'revealing the app does not restart the recording');
+    const control=d.getElementById('apPlayPause');
+    assert.equal(control.getAttribute('aria-label'),'Cancel loading');
+    control.click();
+    assert.equal(audio.paused,true);
+    assert.equal(control.getAttribute('aria-label'),'Play');
+  } finally {app.dom.window.close();}
+});
+
+test('a library Play that starts while hidden opens the playing reader on return',async()=>{
+  const app=await boot(); const {w,d,audio}=app;
+  try {
+    await w.BHAKTI_APP.showLibrary();
+    Object.defineProperty(d,'hidden',{get:()=>d.visibilityState==='hidden'});
+    Object.defineProperty(d,'visibilityState',{configurable:true,value:'hidden'});
+    d.dispatchEvent(new w.Event('visibilitychange'));
+    d.getElementById('apPlayPause').click();
+    audio.dispatchEvent(new w.Event('playing'));
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.ok(d.querySelector('.library-page'));
+    Object.defineProperty(d,'visibilityState',{configurable:true,value:'visible'});
+    d.dispatchEvent(new w.Event('visibilitychange'));
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.ok(d.querySelector('.song-page'));
+    assert.equal(audio.paused,false);
+  } finally {app.dom.window.close();}
+});

@@ -34,6 +34,14 @@ assert.equal(rows()[1].querySelector("[data-queue-drag]"), null, "The playing oc
 const originalRows = rows();
 const list = sheet.querySelector(".queue-list");
 const play = sheet.querySelector('[data-queue-action="queue-play"]');
+const idleIcon = play.innerHTML;
+context.playback.isPending = () => true;
+render(state);
+assert.equal(play.getAttribute("aria-label"), "Cancel loading");
+assert.notEqual(play.innerHTML, idleIcon, "Cancel loading must not look like Play");
+context.playback.isPending = () => false;
+render(state);
+assert.equal(play.innerHTML, idleIcon);
 const handle = originalRows[2].querySelector("[data-queue-drag]");
 handle.focus(); list.scrollTop = 71;
 const originalControls = [...sheet.querySelectorAll("button")];

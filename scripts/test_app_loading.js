@@ -7,7 +7,7 @@ const {JSDOM}=require('jsdom');
 const source=fs.readFileSync(require.resolve('../assets/app.js'),'utf8');
 const flush=async()=>{for(let i=0;i<8;i++)await Promise.resolve();};
 function setup(){
-  const dom=new JSDOM('<div class="app-stage"><main class="song-page"><div id="songRoot"><p>retained text</p></div></main></div>',{url:'https://bhakti.eeshan.xyz/songs/a/'});
+  const dom=new JSDOM('<div class="app-stage"><main class="song-page"><div id="songRoot"><p>retained text</p></div></main></div>',{url:'https://bhakti.eeshan.xyz/songs/a/',pretendToBeVisual:true});
   const {window}=dom, {document}=window;
   const library=document.createElement('main');library.className='library-page';
   const mounted=[],visibility=[],routes=[],fetches=[],audioSelections=[],errors=[],timers=new Map();
