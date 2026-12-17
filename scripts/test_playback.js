@@ -83,11 +83,19 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.audio.emit("waiting");
   assert.equal(app.playback.isPending(), false, "Pause cancels buffering intent");
 
-  // Full exhaustion with intent pauses and may advance, exactly once.
+  // A transient HTTP failure can exhaust every <source> without a MediaError.
+  // Try the recording once more before advancing, even on a slow network.
   app = setup();
   app.playback.play(17);
   app.failSource(app.audio.sources[0]);
   app.failSource(app.audio.sources[1]);
+  assert.equal(app.audio.loads, 1);
+  assert.equal(app.requests.length, 2);
+  assert.equal(app.problems.length, 0);
+  app.failSource(app.audio.sources[0]);
+  assert.equal(app.problems.length, 0, "Retry still permits the native fallback");
+  app.failSource(app.audio.sources[1]);
+  assert.equal(app.audio.loads, 1, "No automatic retry loop");
   assert.equal(app.audio.paused, true);
   assert.equal(app.playback.isPlaying(), false);
   assert.equal(app.problems.length, 1);
@@ -128,6 +136,9 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.playback.play();
   assert.equal(app.audio.loads, 1);
   assert.equal(app.requests.length, 1);
+  app.failSource(app.audio.sources[0]);
+  assert.equal(app.audio.loads, 2, "Preload recovery and one active retry");
+  assert.equal(app.problems.length, 0);
   app.failSource(app.audio.sources[0]);
   assert.equal(app.problems[0].advance, true);
 

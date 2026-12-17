@@ -113,11 +113,112 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   assert.equal(app.problems[0].advance, false, "Blocked recovery must not advance the queue");
   app.tick(60000); assert.equal(app.requests.length, 2);
 
+  // A hidden pending request still needs recovery. A healthy hidden track
+  // above is intentionally different. Progress buys time even before metadata.
+  app = setup();
+  app.audio.readyState = 0;
+  app.playback.play(71);
+  app.visible(false);
+  for (let i = 0; i < 5; i++) { app.tick(12000); app.audio.emit("progress"); }
+  assert.equal(app.audio.loads, 0, "Do not discard incoming data");
+  app.tick(32000);
+  assert.equal(app.requests.length, 2, "Stalled hidden startup reconnects");
+  assert.equal(app.audio.loads, 1);
+  app.requests[0].reject({ name: "AbortError" }); await flush();
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 71);
+  app.audio.readyState = 4; app.audio.emit("playing");
+  app.tick(60000); assert.equal(app.timers.size, 0);
+  assert.equal(app.playback.isPlaying(), true);
+  app.playback.pause();
+
+  app = setup(); app.start(); app.visible(false);
+  app.audio.readyState = 2; app.audio.emit("waiting");
+  app.tick(20000); app.visible(true); app.tick(12000);
+  assert.equal(app.audio.loads, 1, "App switches must not reset the stall interval");
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 42, "Resume an underrun in place");
+  app.playback.pause();
+
+  for (const cancel of ["pause", "reset", "native", "none"]) {
+    app = setup(); app.start(); app.visible(false);
+    app.win.navigator.onLine = false;
+    app.audio.error = {code: 2}; app.audio.emit("error");
+    assert.equal(app.audio.loads, 0, "Don't spend a retry offline");
+    assert.ok(app.playback.isPending());
+    assert.ok(!app.problems.some(problem => problem.advance));
+    if (cancel === "native") app.audio.pause();
+    else if (cancel !== "none") app.playback[cancel]();
+    app.tick(90000);
+    app.win.navigator.onLine = true; app.win.emit("online"); app.win.emit("online");
+    assert.equal(app.audio.loads, cancel === "none" ? 1 : 0, "Only a live request may resume");
+    if (cancel === "none") {
+      app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+      assert.equal(app.audio.currentTime, 42);
+    }
+    app.playback.pause();
+  }
+
+  // Waiting for data can be the only sign of a disconnected network.
+  // Once the browser reports a stall, resume on reconnect even if hidden.
+  app = setup(); app.start(); app.visible(false);
+  app.win.navigator.onLine = false;
+  app.audio.emit("stalled");
+  assert.equal(app.playback.isPlaying(), true, "Keep using buffered audio");
+  app.audio.readyState = 2; app.audio.emit("waiting"); app.audio.emit("stalled");
+  app.win.navigator.onLine = true; app.win.emit("online");
+  assert.equal(app.audio.loads, 1);
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 42);
+  app.audio.readyState = 4; app.audio.emit("playing");
+  app.audio.currentTime = 55; app.audio.emit("timeupdate");
+  app.audio.error = {code: 2}; app.audio.emit("error");
+  assert.equal(app.audio.loads, 2, "A later interruption gets its own recovery");
+  app.playback.pause();
+
+  app = setup(); app.audio.readyState = 0; app.playback.play(63); app.visible(false);
+  app.requests[0].reject({name:"AbortError"}); await flush();
+  assert.ok(app.playback.isPending(), "An aborted promise alone is not a pause");
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 63);
+  app.audio.readyState = 4; app.audio.emit("playing");
+  assert.ok(app.playback.isPlaying());
+  app.playback.pause();
+
+  // Connectivity can return while the process is suspended, without online.
+  app = setup(); app.start(); app.visible(false);
+  app.win.navigator.onLine = false; app.audio.error = {code:2}; app.audio.emit("error");
+  app.win.navigator.onLine = true; app.visible(true); app.win.emit("pageshow");
+  assert.equal(app.audio.loads, 1, "Restoration notices a missed online event once");
+  app.playback.pause();
+
+  // Failure before metadata is often reported on the source, without MediaError.
+  app = setup(); app.audio.readyState = 0; app.playback.play(39);
+  app.visible(false); app.win.navigator.onLine = false;
+  const sourceNode = {tagName: "SOURCE", parentElement: app.audio};
+  app.audio.querySelectorAll = () => [sourceNode];
+  app.audio.dispatchEvent({type: "error", target: sourceNode});
+  app.requests[0].reject({name:"NotSupportedError"}); await flush();
+  assert.ok(app.playback.isPending());
+  assert.ok(!app.problems.some(problem => problem.advance));
+  app.session.state = "interrupted"; app.session.emit("statechange");
+  app.win.navigator.onLine = true; app.win.emit("online");
+  assert.equal(app.audio.loads, 0);
+  app.session.state = "active"; app.session.emit("statechange");
+  assert.equal(app.audio.loads, 1);
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 39);
+  app.playback.pause();
+
   app = setup(); app.start(); app.tick(8000);
   app.playback.play(73, { retry: true }); // Reload has not produced metadata.
   assert.equal(app.audio.currentTime, 0);
-  app.tick(16000);
-  assert.equal(app.audio.paused, true);
+  app.tick(20000);
+  assert.equal(app.audio.paused, false, "Slow metadata must not cancel Play");
+  app.tick(12000);
+  assert.equal(app.audio.loads, 2, "One automatic reconnect after 32s without data");
+  app.tick(32000);
+  assert.equal(app.audio.paused, true, "A second full stall offers manual retry");
   app.playback.play(null, { retry: true });
   app.audio.readyState = 1; app.audio.emit("loadedmetadata");
   assert.equal(app.audio.currentTime, 73, "Timeout must retain a pending lyric seek across retries");
@@ -125,11 +226,11 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
 
   app = setup(); app.start(); app.audio.readyState = 2; app.audio.emit("waiting");
   app.tick(4000); assert.equal(app.requests.length, 1, "Buffering is not a frozen decoder");
-  app.tick(12000); assert.equal(app.playback.isPending(), false, "Loading cannot strand Cancel loading forever");
+  app.tick(60000); assert.equal(app.playback.isPending(), false, "Loading cannot strand Cancel loading forever");
   assert.equal(app.audio.paused, true); assert.equal(app.problems[0].advance, false);
   app = setup(); app.start(); app.audio.seeking = true; app.tick(4000);
   assert.equal(app.requests.length, 1, "Do not restart a legitimate seek");
-  app.tick(12000); assert.equal(app.audio.paused, true, "A stuck seek also has a bounded wait");
+  app.tick(60000); assert.equal(app.audio.paused, true, "A stuck seek also has a bounded wait");
   app = setup(); app.start(); app.session.state = "interrupted"; app.session.emit("statechange"); app.tick(60000);
   assert.equal(app.requests.length, 1, "Do not compete for audio focus during an interruption");
   app.session.state = "active"; app.session.emit("statechange"); app.audio.currentTime++; app.tick(4000);

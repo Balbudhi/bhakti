@@ -253,6 +253,7 @@
   let statusTimer = 0;
   let queueCloseTimer = 0;
   let viewRequest = 0;
+  let pendingReader = null;
   let dataLoadChain = Promise.resolve();
   let advancing = false;
   const TOUCH_DRAG_HOLD_MS = 350;
@@ -701,6 +702,12 @@
       setQueueState(next);
       selectAudioSong(currentSong, { autoplay: wasPlaying, force: true });
     }
+    // Background queue changes have already started native audio. Avoid
+    // competing with that transfer for lyrics nobody can see yet.
+    if (historyMode !== "none" && currentSong?.slug === slug && document.visibilityState === "hidden") {
+      pendingReader = { slug, historyMode, request: ++viewRequest };
+      return;
+    }
     // Overlap metadata with the first reader fetch and swipe. Keep the
     // player hidden and commit the session only if navigation succeeds.
     if (!queueState && view === "library") selectAudioSong(bySlug.get(slug), { prepareOnly: true });
@@ -766,10 +773,10 @@
     const pending = playback.isPending();
     const label = pending ? "Cancel loading" : `${playing ? "Pause" : "Play"} current song`;
     button.setAttribute("aria-busy", String(pending));
-    const icon = playing ? pauseIcon : playIcon;
-    if (button.dataset.playing !== String(playing)) {
-      button.innerHTML = icon;
-      button.dataset.playing = String(playing);
+    const canPause = playing || pending;
+    if (button.dataset.canPause !== String(canPause)) {
+      button.innerHTML = canPause ? pauseIcon : playIcon;
+      button.dataset.canPause = String(canPause);
     }
     button.setAttribute("aria-label", label);
     button.title = label;
@@ -1418,6 +1425,14 @@
     const slug = pathSlug();
     if (slug) showSong(slug, { historyMode: "none" });
     else showLibrary({ historyMode: "none" });
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible" || !pendingReader) return;
+    const { slug, historyMode, request } = pendingReader;
+    pendingReader = null;
+    if (request === viewRequest && currentSong?.slug === slug) {
+      void showSong(slug, { historyMode });
+    }
   });
   window.addEventListener("resize", setPlayerHeight, { passive: true });
 

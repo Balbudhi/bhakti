@@ -373,8 +373,9 @@ html, body {
 .ap-btn:active:not(:disabled) { transform: scale(0.94); }
 .ap-btn .ap-icon-play  { margin-left: 2px; }
 .ap-btn .ap-icon-pause { display: none; }
-.ap-btn.is-playing .ap-icon-play  { display: none; }
-.ap-btn.is-playing .ap-icon-pause { display: inline-block; }
+.ap-btn:is(.is-playing, [aria-busy="true"]) .ap-icon-play { display: none; }
+.ap-btn:is(.is-playing, [aria-busy="true"]) .ap-icon-pause { display: inline-block; }
+.ap-btn[aria-busy="true"] { border-style: dashed; }
 
 .ap-progress {
   flex: 1;
