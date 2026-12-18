@@ -3,8 +3,8 @@
 The initial review covered 387 published performances. It continued the
 [recording and source research](credit-research-2026-11-23.md). It left their
 sung texts, translations, timing maps, audio and prior translation reviews
-intact. The 13 film readers and ten related performances below bring the
-catalogue to 410. Positions count displayed occurrences from zero. A heading may
+intact. The 13 film readers and nine related performances below bring the
+catalogue to 409. Positions count displayed occurrences from zero. A heading may
 identify a new work, a return or a change of subject within one work. Only
 evidence of a different source or poet justifies a new attribution.
 
@@ -218,8 +218,8 @@ the direction of borrowing.
 
 The listening comparison used Pramod Medhi’s Mũh Pher Jidhar Dekhū̃, Anup
 Jalota’s Jai Śaṅkar Bhole and Anuradha Paudwal’s Mere To Giridhara Gopāla.
-The selections below retain the original audio streams. The two Gurumaa
-performances end before the unrelated closing music. The Marathi service
+The selections below retain the original audio streams. Gurumaa’s Prītam
+performance ends before the unrelated closing music. The Marathi service
 excerpt ends between complete abhaṅgas.
 
 | Recording selected | What to listen for |
@@ -231,7 +231,6 @@ excerpt ends between complete abhaṅgas.
 | [Baldev Kishan Sehgal](https://www.youtube.com/watch?v=ZQAR3bgFmPA) | The extended Kanhaiyā performance adapts couplets from an Urdu naʿt. [Radio Pakistan’s recording](https://www.youtube.com/watch?v=bcS1ht50JHo), [Naat Kainaat](https://www.naatkainaat.org/wiki/کوثر_بریلوی) and [Roohani Digest](https://roohanidigest.online/ar/صدیوں-سے-امتیوں-کے-قلوب-میں-بسی-ہوئی-نعت/) support Kausar Barelvi over the attribution to Kausar Niazi found on some lyric sites. His name applies only to the [source couplets](https://www.rajaazhar.com/naat-lyrics/jitna-diya-sarkar-ne-mujhko-utni-meri-auqat-nahi/). T-Series gives the [singer’s full name](https://www.youtube.com/watch?v=KmPcDsDB32s) and [music direction](https://www.youtube.com/watch?v=IiBUqGVRsQU). |
 | [Anandmurti Gurumaa, Prītam](https://www.youtube.com/watch?v=7sxfe8fwxBg) | Flute and a small answering group. The [singer’s text](https://gurumaa.com/read/bhajan-lyrics/gurumaa/jara-to-itna-bataa-do-pritam-lagi-ye-kaisi-laga-rahe-ho) adds a verse about singing. Scope her poet credit to this version. |
 | [Gurdas Maan](https://www.youtube.com/watch?v=9vsyoAbaC1Q) | Bowed strings introduce the prayer. The chorus answers the soloist. The [label](https://www.youtube.com/watch?v=yypCb1VGAp4) confirms his writing credit. His sung name occurs in the fourth verse, absent in the Sāī version. |
-| [Anandmurti Gurumaa, Śiv Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=T-dMrhD-Xz4) | Gaurā’s vow adapts [Tulsīdās, Bālakāṇḍa before dohā 81](https://bhav.vrindopnishad.in/grantha/ramcharitmanas/bal-kand/chaupaee-shlok-166). The Brahmānand attribution belongs to the other story. |
 | [Suresh Wadkar](https://www.youtube.com/watch?v=Ly8lhlgB3iQ) | The soloist and chorus exchange halves of [Śiva Mānasa Pūjā 5](https://sanskrit.safire.com/pdf/Shiva_Manasa_Puja_Trans.pdf#page=4). This setting by Arvind Hasabnis sings Jaya Jaya and closes with Śiva’s names. Compare the related Śivāparādha prayer above. |
 
 Three six-second windows from each of [Cākar Rākho Jī](https://music.apple.com/us/song/1173259577)
@@ -253,6 +252,11 @@ These performances remain useful textual comparisons.
 - Naresh Narsi’s chorus and high instrumental line crowd the voice. The
   Hiremath and Joshi bedtime prayer has a clear lead but a conspicuous
   repeating instrumental backing. Neither was selected.
+- [Gurumaa’s Śiv Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=T-dMrhD-Xz4)
+  was withdrawn after listening feedback. The repeated answers sound thin and
+  the percussion competes with the voices. Gaurā’s vow adapts [Tulsīdās,
+  Bālakāṇḍa before dohā 81](https://bhav.vrindopnishad.in/grantha/ramcharitmanas/bal-kand/chaupaee-shlok-166).
+  Keep this distinct from the film duet by Anup Jalota and Dilraj Kaur.
 - [Alok Ganguli’s transfer](https://www.youtube.com/watch?v=Ao8maLjZeW0)
   does include Bhasmāsura. It breaks off before the story resolves.
 - The [Deepak Varma selection](https://www.youtube.com/watch?v=PcSDNovtCCU)
