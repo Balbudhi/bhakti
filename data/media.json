@@ -261,6 +261,18 @@
         "sha256": "684633eb9e25b0036023e00c7f325ed58ff7845438b42679f0724e06adc15a8c"
       }
     ],
+    "aye-ri-main-to-prem-diwani-anuradha": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aye-ri-main-to-prem-diwani-anuradha-9393b8e00401913aa7635ea17258d8a5bc32ef6abec9ce400452476c69bea7f9.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "9393b8e00401913aa7635ea17258d8a5bc32ef6abec9ce400452476c69bea7f9"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aye-ri-main-to-prem-diwani-anuradha-b1bc2e9e409952cf4d43d5dd0df7ea84fab283de2dbcfaabed95196c8ec28fa9.m4a",
+        "type": "audio/mp4",
+        "sha256": "b1bc2e9e409952cf4d43d5dd0df7ea84fab283de2dbcfaabed95196c8ec28fa9"
+      }
+    ],
     "baba-tum-antaryami": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/baba-tum-antaryami.m4a",
@@ -390,6 +402,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhagyada-lakshmi-baramma.m4a",
         "type": "audio/mp4",
         "sha256": "d4d5a44a901bc4f3a4873c0d95d3639cf09167db8f70e1fe537e5a4a33695d7f"
+      }
+    ],
+    "bhaktichiya-poti-baba-maharaj-satarkar": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhaktichiya-poti-baba-maharaj-satarkar-f27a1ebf55d9ee637d90974758190c6274b9e6e2ca13c9fb1d89a42cb2ff2b07.m4a",
+        "type": "audio/mp4",
+        "sha256": "f27a1ebf55d9ee637d90974758190c6274b9e6e2ca13c9fb1d89a42cb2ff2b07"
       }
     ],
     "bhaktikoladi-vade": [
@@ -1783,6 +1802,13 @@
         "sha256": "ae6c09aee6190308e748a0d79d44bddaaa3a1c19cbabd9f5641bedaafa99b868"
       }
     ],
+    "kara-charana-kritam-suresh-wadkar": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kara-charana-kritam-suresh-wadkar-c6d370e2aa004d77564ae724eee72859b52a744300850fe9db93c3089581f557.m4a",
+        "type": "audio/mp4",
+        "sha256": "c6d370e2aa004d77564ae724eee72859b52a744300850fe9db93c3089581f557"
+      }
+    ],
     "kaya-nahin-teri-nahin-teri": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kaya-nahin-teri-nahin-teri.m4a",
@@ -2245,6 +2271,13 @@
         "sha256": "34efd4c03b7ce9d7020e4bc5b661ec2172678676154867e63fcbfbed87c5df1e"
       }
     ],
+    "mera-aap-ki-kripa-se-baldev-kishan-sehgal": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-kripa-se-baldev-kishan-sehgal-877c477f6227fd6b68b129c113e5caa33a4ac040e87fd407392b5cf17488c1e6.m4a",
+        "type": "audio/mp4",
+        "sha256": "877c477f6227fd6b68b129c113e5caa33a4ac040e87fd407392b5cf17488c1e6"
+      }
+    ],
     "mera-aap-ki-krupa-se": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-krupa-se.mp3",
@@ -2279,6 +2312,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-jeevan-tere.m4a",
         "type": "audio/mp4",
         "sha256": "84253008b1ee2436898a227548585c6a7f4e9d8e2cae2b823bbcfa20edbbb2c4"
+      }
+    ],
+    "mera-jivan-tere-hawale-anup-jalota": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-jivan-tere-hawale-anup-jalota-e645f30546a88f5d05bc5dc9136e7b8c7e061b3c6db9c28e4d60de94b54763b5.m4a",
+        "type": "audio/mp4",
+        "sha256": "e645f30546a88f5d05bc5dc9136e7b8c7e061b3c6db9c28e4d60de94b54763b5"
       }
     ],
     "mera-man-lochai": [
@@ -2460,6 +2500,18 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mohodadhi-kule.m4a",
         "type": "audio/mp4",
         "sha256": "c13dd90e47d7ce95ee3c0f42eaef5db21b6be63d0e7a675be9e108af2936b9c7"
+      }
+    ],
+    "muh-pher-jidhar-dekhu-gurdas-maan": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/muh-pher-jidhar-dekhu-gurdas-maan-0cf66830fdce8b0862f36c1799e8eb5d208803cf072d8f0ba0023f3823179190.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "0cf66830fdce8b0862f36c1799e8eb5d208803cf072d8f0ba0023f3823179190"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/muh-pher-jidhar-dekhu-gurdas-maan-2cd56ab8f03d2e82f602ee972837dd8368d96e642fbda313033e56db139687cc.m4a",
+        "type": "audio/mp4",
+        "sha256": "2cd56ab8f03d2e82f602ee972837dd8368d96e642fbda313033e56db139687cc"
       }
     ],
     "muha-fer-jidhar-dekhoon": [
@@ -2662,6 +2714,18 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/om-pandit-jasraj-mandukya.m4a",
         "type": "audio/mp4",
         "sha256": "cd06fbe28fd5df349ef0a348efd075d7115a989664a493de9509a267dbad9de7"
+      }
+    ],
+    "pag-ghungroo-bandh-meera-naachi-re-anuradha": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pag-ghungroo-bandh-meera-naachi-re-anuradha-f2720f794f274792a929d23be549906dc4e8b1640de8cb701e573b7ce2161290.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "f2720f794f274792a929d23be549906dc4e8b1640de8cb701e573b7ce2161290"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pag-ghungroo-bandh-meera-naachi-re-anuradha-b524d387dbaa6879ddcafa7ae4820c3e715745ecfeaf2aea18a3545b3b4ced87.m4a",
+        "type": "audio/mp4",
+        "sha256": "b524d387dbaa6879ddcafa7ae4820c3e715745ecfeaf2aea18a3545b3b4ced87"
       }
     ],
     "paluke-bangaramayena": [
@@ -3404,6 +3468,13 @@
         "sha256": "f7d19c9d753b1df0b8aa76c7c42b2d19324eca68e6587b870d3cd27d6d7bac9e"
       }
     ],
+    "shiv-bhola-bhandari-sadho-gurumaa": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiv-bhola-bhandari-sadho-gurumaa-ab96e8d65c8df7cec42eb5f5effb01454209e7d9af212a85f94d5e84cc050b76.m4a",
+        "type": "audio/mp4",
+        "sha256": "ab96e8d65c8df7cec42eb5f5effb01454209e7d9af212a85f94d5e84cc050b76"
+      }
+    ],
     "shiv-ka-naam-japo-sansari": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiv-ka-naam-japo-sansari.m4a",
@@ -3816,6 +3887,13 @@
         "sha256": "c3daadd72ce7b7341746e5db43aa15a4bd1c78ecc7eb36b9f89d8f32b0d45be9"
       }
     ],
+    "utha-utha-sadhu-sant-meshram": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/utha-utha-sadhu-sant-meshram-c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1.m4a",
+        "type": "audio/mp4",
+        "sha256": "c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1"
+      }
+    ],
     "uttho-uttho": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/uttho-uttho.m4a",
@@ -3990,6 +4068,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/zara-to-itana-bata-do-sai.m4a",
         "type": "audio/mp4",
         "sha256": "24faac740f60df31394510c696e2903532f423f0dfe39223f379f25dd3744c01"
+      }
+    ],
+    "zara-to-itna-batao-pritam-gurumaa": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/zara-to-itna-batao-pritam-gurumaa-8cea1529284d3443e5b8fc58ce280034541ecd682069ce8927eacae5108808e5.m4a",
+        "type": "audio/mp4",
+        "sha256": "8cea1529284d3443e5b8fc58ce280034541ecd682069ce8927eacae5108808e5"
       }
     ]
   }

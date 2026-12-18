@@ -41,6 +41,25 @@ repeatedly ask the owner to confirm it. This records the owner's representation,
 not an independently verified legal conclusion. Address specific contradictory
 evidence only for the affected song; do not reopen unrelated decisions.
 
+## Choosing a rendition
+
+For a related song or a suggested addition, listen alongside recordings the
+owner already likes. Compare the singing, the space given to the words, the
+accompaniment and the clarity of the sound. Favor traditional devotional
+performances with expressive, assured voices. A little archival hiss can be
+worth keeping when the voice is clear. A familiar name, a clean file or a
+matching title alone cannot establish that the performance belongs here.
+Try another rendition or leave it out if the singing, modern production or
+sound quality gets in the way.
+
+Check the beginning, middle and end before selecting, then hear the whole
+performance when preparing the reader. Identify the actual poem from its
+verses. A shared refrain can lead into a completely different story. Retain
+the original audio and source record privately. For an individual work from a
+longer service, preserve its complete opening and final response, document the
+cut, and tell listeners where it occurs in the larger performance. Keep the
+full service together when that is the requested work.
+
 ## 1. The words
 
 - Find the text first, by its opening words, then fix it to this recording. A stotra,
@@ -476,7 +495,7 @@ order: v1-a v1-b refrain v2-a*2 refrain
   more. The text inside the links, read in order, is the English line with its spaces.
 - `src:`/`rom:` only when punctuation or spacing differs from the joined words.
 - Sections: invocation, refrain, verse, bridge, closing, spoken. `lang=xx` on a line head
-  for a line in another language (`hi sa mr pa bra kn te ta or gu awa bn`).
+  for a line in another language (`hi sa mr pa bra kn te ta or gu awa bn raj ur mai`).
 - Cut spoken introductions and promotions from the audio before `new`.
 
 To revise a published song that has no song.txt, edit its `data.js` directly and run

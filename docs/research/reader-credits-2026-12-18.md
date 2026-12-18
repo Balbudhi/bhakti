@@ -1,9 +1,10 @@
 # Reader credits and parts · 18 December 2026
 
-This review covers the 387 published performances. It continues the
-[recording and source research](credit-research-2026-11-23.md). It leaves the
+The initial review covered 387 published performances. It continued the
+[recording and source research](credit-research-2026-11-23.md). It left their
 sung texts, translations, timing maps, audio and prior translation reviews
-intact. Positions count displayed occurrences from zero. A short heading may
+intact. The 13 film readers and ten related performances below bring the
+catalogue to 410. Positions count displayed occurrences from zero. A heading may
 identify a new work, a return or a change of subject within one work. Only
 evidence of a different source or poet justifies a new attribution.
 
@@ -199,7 +200,7 @@ the direction of borrowing.
 
 | Sāī performance | Recording to compare | What connects them |
 | --- | --- | --- |
-| Bholā Bhaṇḍārī | [Anandmurti Gurumaa](https://www.youtube.com/watch?v=T-dMrhD-Xz4) | [Brahmānand’s four Śiva stanzas](https://gurumaa.com/read/bhajan-lyrics/brahmanand/shiv-bhola-bhandari-sadho-shiv-bhola-bhandari) tell the Bhasmāsura story. The film adds Sāī to the refrain. |
+| Bholā Bhaṇḍārī | [Anandmurti Gurumaa](https://www.youtube.com/watch?v=T-dMrhD-Xz4) | [Brahmānand’s four Śiva stanzas](https://gurumaa.com/read/bhajan-lyrics/brahmanand/shiv-bhola-bhandari-sadho-shiv-bhola-bhandari) tell the Bhasmāsura story. The film adds Sāī to that refrain. Gurumaa sings different verses about Gaurā. |
 | Merā Jīvan Tere Havāle | [Anup Jalota, 1981](https://www.youtube.com/watch?v=T8Z3ZYwlH_M) | After two opening couplets the Sāī reader shares three verses with the [Prabhu text](https://wish4me.com/mera-jivan-tere-havale-parbhu/). At 13 Śirḍī Vāle stands where the other text calls to the flute player. Withdraw the earlier claim of a newly composed final stanza. |
 | Mũh Pher Jidhar Dekhū̃ | [Gurdas Maan, 1996](https://www.youtube.com/watch?v=9vsyoAbaC1Q) | The [Mātā bhajan](https://bhajanganga.com/mobile_bhajan/lyrics/id/27446/title/maa-tu-hee-nazar-aaye) matches the refrain and verses at 10, 18 and 26. The Sāī performance leaves out the sun and moon verse. |
 | Merā Āpkī Kṛpā Se | [Baldev Kishan Sehgal](https://www.youtube.com/watch?v=ZQAR3bgFmPA) | The Kanhaiyā refrain, oarless boat and the Lord’s company predate the Sāī duet. The older writer remains uncertain. |
@@ -211,7 +212,52 @@ the direction of borrowing.
 | Chhanan Chhan | Anuradha Paudwal’s [ankle bells](https://www.youtube.com/watch?v=NxCnb2Nc6m4) and [love’s madness](https://www.youtube.com/watch?v=OdVihdX6s2Q) | The two Mīrābāī openings echo in adjacent lines. The later Sāī verses are distinct. |
 | Kākaḍ and noon prayers | [Suresh Wadkar](https://www.youtube.com/watch?v=EBqHjJtzzaM) | The prayer beginning *Kara Caraṇa Kṛtam* ends in an address to Śiva. See the comparison above. |
 | Śej Āratī | [Mahesh Hiremath and Shubhangi Joshi](https://www.youtube.com/watch?v=e9HEa9xL9xE) | The lamps of knowledge and nine forms of devotion at 95–96 occur in the Datta setting with the response to Svāmī. |
-| Kākaḍ Āratī | [Baba Maharaj Satarkar](https://music.apple.com/in/song/6821996169) and [Dnyaneshwar Meshram](https://music.apple.com/in/song/1626278242) | Marathi previews match the Tukārām and Nāmadev passages behind the Hindi lines at 87–89 and 94–99 respectively. |
+| Kākaḍ Āratī | [Baba Maharaj Satarkar](https://music.apple.com/in/song/6821996169) and [Dnyaneshwar Meshram](https://music.apple.com/in/song/1626278242) | Compare the [Doī Kara Jore reader](https://bhakti.eeshan.xyz/songs/doi-kar-teka-hei-matha/) at 83–93 and 94–105 respectively. |
+
+## What the recordings established
+
+The listening comparison used Pramod Medhi’s Mũh Pher Jidhar Dekhū̃, Anup
+Jalota’s Jai Śaṅkar Bhole and Anuradha Paudwal’s Mere To Giridhara Gopāla.
+The selections below retain the original audio streams. The two Gurumaa
+performances end before the unrelated closing music. The Marathi service
+excerpt ends between complete abhaṅgas.
+
+| Recording selected | What to listen for |
+| --- | --- |
+| [Dnyaneshwar Meshram](https://www.youtube.com/watch?v=DaAc4p9n6XE) | [Nāmadev’s six stanzas](https://www.transliteral.org/pages/z70407005237/view) open the 2002 service. The lead and chorus finish the response at 2:42, before Uṭhā Sakaḷa Jana. The [Hindi service](https://bhakti.eeshan.xyz/songs/doi-kar-teka-hei-matha/) puts the brick before the journey to the temple. |
+| [Baba Maharaj Satarkar](https://www.youtube.com/watch?v=90R-r0sGq0Y) | Clear lead and cymbals over faint hiss. [IPRS p. 197](https://iprs.org/wp-content/uploads/2024/01/List_of_Authors_Other_Owners_for_Disclosure_Report_31st_Mar_2024.pdf#page=197) confirms the composer. The poem appears in [Tukārām’s Gāthā, 1577](https://mr.wikisource.org/wiki/तुकाराम_गाथा/गाथा_१५०१_ते_१८००) and in [a list of disputed additions, 289](https://warkarirojnishi.in/2020/06/४१०-क्षेपक-अभंग-संत-तुकार/). Qualify the attribution. |
+| [Anup Jalota](https://www.youtube.com/watch?v=T8Z3ZYwlH_M) | Voice, flute and plucked strings. The [LP credits](https://vinayakmusic.com/product/-gbkwf) and Universal identify him as poet, singer and composer. The third verse addresses the flute player. |
+| [Anuradha Paudwal, ankle bells](https://www.youtube.com/watch?v=NxCnb2Nc6m4) and [the lovesick singer](https://www.youtube.com/watch?v=OdVihdX6s2Q) | The two Mīrābāī echoes in Chan Na Na Chan come from separate songs. [T-Series](https://www.youtube.com/watch?v=0trKHlXDa-w) and [the second release credit](https://www.youtube.com/watch?v=OCtuld5fQ9I) identify Shekhar Kalyan. The second performance includes [Rajasthani forms](https://book.yugala.org/meera-sudha-sindhu/pada-0073). |
+| [Baldev Kishan Sehgal](https://www.youtube.com/watch?v=ZQAR3bgFmPA) | The extended Kanhaiyā performance adapts couplets from an Urdu naʿt. [Radio Pakistan’s recording](https://www.youtube.com/watch?v=bcS1ht50JHo), [Naat Kainaat](https://www.naatkainaat.org/wiki/کوثر_بریلوی) and [Roohani Digest](https://roohanidigest.online/ar/صدیوں-سے-امتیوں-کے-قلوب-میں-بسی-ہوئی-نعت/) support Kausar Barelvi over the attribution to Kausar Niazi found on some lyric sites. His name applies only to the [source couplets](https://www.rajaazhar.com/naat-lyrics/jitna-diya-sarkar-ne-mujhko-utni-meri-auqat-nahi/). T-Series gives the [singer’s full name](https://www.youtube.com/watch?v=KmPcDsDB32s) and [music direction](https://www.youtube.com/watch?v=IiBUqGVRsQU). |
+| [Anandmurti Gurumaa, Prītam](https://www.youtube.com/watch?v=7sxfe8fwxBg) | Flute and a small answering group. The [singer’s text](https://gurumaa.com/read/bhajan-lyrics/gurumaa/jara-to-itna-bataa-do-pritam-lagi-ye-kaisi-laga-rahe-ho) adds a verse about singing. Scope her poet credit to this version. |
+| [Gurdas Maan](https://www.youtube.com/watch?v=9vsyoAbaC1Q) | Bowed strings introduce the prayer. The chorus answers the soloist. The [label](https://www.youtube.com/watch?v=yypCb1VGAp4) confirms his writing credit. His sung name occurs in the fourth verse, absent in the Sāī version. |
+| [Anandmurti Gurumaa, Śiv Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=T-dMrhD-Xz4) | Gaurā’s vow adapts [Tulsīdās, Bālakāṇḍa before dohā 81](https://bhav.vrindopnishad.in/grantha/ramcharitmanas/bal-kand/chaupaee-shlok-166). The Brahmānand attribution belongs to the other story. |
+| [Suresh Wadkar](https://www.youtube.com/watch?v=Ly8lhlgB3iQ) | The soloist and chorus exchange halves of [Śiva Mānasa Pūjā 5](https://sanskrit.safire.com/pdf/Shiva_Manasa_Puja_Trans.pdf#page=4). This setting by Arvind Hasabnis sings Jaya Jaya and closes with Śiva’s names. Compare the related Śivāparādha prayer above. |
+
+Three six-second windows from each of [Cākar Rākho Jī](https://music.apple.com/us/song/1173259577)
+and [Mhāre Ghara Āo Prītama Pyārā](https://music.apple.com/us/song/1173259581)
+matched the library recordings at +29.977 seconds. Both credits name Shekhar
+Kalyan. Mere To Giridhara Gopāla belongs to a different Sony release. Its
+[album review](https://santabanta.com/cinema/bollywood/music/mere-to-giridhar-gopal-171/)
+names the music director but leaves the individual composition unconfirmed.
+
+### Versions left out
+
+The production choices below are listening judgments for this collection.
+These performances remain useful textual comparisons.
+
+- The backing tracks draw attention away from the words in the Hari recording by Rinky
+  Vishwakarma, the Satguru recording by Sudita Rai and both Rādhā recordings
+  by Kumar Vishu and JP Baba. Sarita Joshi’s bass and finger snaps led to
+  the quieter Prītam selection above.
+- Naresh Narsi’s chorus and high instrumental line crowd the voice. The
+  Hiremath and Joshi bedtime prayer has a clear lead but a conspicuous
+  repeating instrumental backing. Neither was selected.
+- [Alok Ganguli’s transfer](https://www.youtube.com/watch?v=Ao8maLjZeW0)
+  does include Bhasmāsura. It breaks off before the story resolves.
+- The [Deepak Varma selection](https://www.youtube.com/watch?v=PcSDNovtCCU)
+  and [alternate upload](https://www.youtube.com/watch?v=pR5llZ4cwlY)
+  could not be retrieved for listening. The [songbook](https://sahajayogasongbook.org/hindi/dam-dam-dam-ru-baje/) shares the drum and bell imagery but turns to Ādi Mā. It does not establish a source for the short film song.
 
 ## Shirdi Ke Sai Baba (1977)
 
