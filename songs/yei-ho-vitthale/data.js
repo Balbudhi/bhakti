@@ -49,8 +49,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "This abhaṅga opens with Bhaktajanavatsal, the call to Viṭṭhala as one who loves his devotees."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

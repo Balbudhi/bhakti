@@ -22,22 +22,23 @@ window.SONG_META = {
     "Shirdi Ke Sai Baba",
     "Shirdi Ke Sai Baba 1977",
     "Sumar Manuva",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4211s",
-  "sourceNote": "This film song brings together the sound of Oṃ, the Wheel of the Teaching, the crescent and star, and the sacred fire.",
   "sectionNotices": [
     {
       "sequenceIndex": 13,
       "title": "Gustākhī Māf Huzūr",
-      "poet": "",
-      "note": "The song pauses for a conversation about who will lead the way."
+      "poet": ""
     },
     {
       "sequenceIndex": 20,
       "title": "Sumar Manuvā",
-      "poet": "",
-      "note": "The film returns to the song in the middle of a word, as the singer recalls action and its fruit."
+      "poet": ""
     }
   ],
   "audioSources": [

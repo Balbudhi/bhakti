@@ -30,35 +30,35 @@ window.SONG_META = {
     "Sat Naam",
     "Waheguru",
     "Jo Bole So Nihal",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4921s",
-  "sourceNote": "As the devotees wait for Bābā to return, their call to chant his name is also a plea for him to speak. The film song includes the opening line of a hymn by Kabīr.",
   "writerAttribution": "Poet (film song)",
   "sectionNotices": [
     {
       "sequenceIndex": 28,
       "title": "Avval Allāh Nūr Upāyā",
       "poet": "Kabīr",
-      "note": "The singers repeat the opening line of Kabīr’s hymn in Rāga Prabhātī, Gurū Granth Sāhib, Aṅg 1349."
+      "note": "Gurū Granth Sāhib · Aṅg 1349 · Rāga Prabhātī."
     },
     {
       "sequenceIndex": 32,
       "title": "Kirpā Kar De",
-      "poet": "Manoj Kumar",
-      "note": "The film song resumes with a prayer in Punjabi. The singer addresses Sāī in the form of Gurū Nānak."
+      "poet": "Manoj Kumar"
     },
     {
       "sequenceIndex": 45,
       "title": "Sāī̃ Rām Sāī̃ Śyām",
-      "poet": "",
-      "note": "The chorus answers each singer. A second voice carries the call to chant Sāī’s name over the responses."
+      "poet": ""
     },
     {
       "sequenceIndex": 46,
       "title": "Subrahmaṇyam",
-      "poet": "",
-      "note": "A chant to Kārtikeya, the six-faced son of Śiva and Pārvatī."
+      "poet": ""
     },
     {
       "sequenceIndex": 47,
@@ -69,20 +69,17 @@ window.SONG_META = {
     {
       "sequenceIndex": 51,
       "title": "Sat Nām, Vāhegurū",
-      "poet": "",
-      "note": "The Sikh invocation and the calls to Sāī sound together."
+      "poet": ""
     },
     {
       "sequenceIndex": 58,
       "title": "Sāī̃ Rām Sāī̃ Śyām",
-      "poet": "",
-      "note": "A rising voice sings above the returning chant."
+      "poet": ""
     },
     {
       "sequenceIndex": 65,
       "title": "Jo Bole So Nihāl",
-      "poet": "",
-      "note": "A Sikh call and response closes the scene. Bābā answers the shout."
+      "poet": ""
     }
   ],
   "audioSources": [

@@ -48,8 +48,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 6,
       "title": "Śrutvā Dharmān Aśeṣeṇa",
-      "poet": "",
-      "note": "Yudhiṣṭhira asks Bhīṣma whom to worship."
+      "poet": ""
     },
     {
       "sequenceIndex": 22,
@@ -72,8 +71,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 153,
       "title": "Vanamālī Gadī Śārṅgī",
-      "poet": "",
-      "note": "A final prayer asks Viṣṇu to protect us."
+      "poet": ""
     }
   ],
   "lineLabels": {

@@ -50,8 +50,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Dukh Mẽ Sumiran",
-      "poet": "Kabīr",
-      "note": "A dohā on remembering God in joy as well as in sorrow opens the song."
+      "poet": "Kabīr"
     },
     {
       "sequenceIndex": 4,

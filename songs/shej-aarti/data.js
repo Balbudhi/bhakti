@@ -46,32 +46,28 @@ window.SONG_META = {
     {
       "sequenceIndex": 1,
       "title": "Pāñcāhī Tattvāñcī Āratī",
-      "poet": "Tukārām",
-      "note": "In this version the worshipper offers the lamp of the five elements to Sāīnātha."
+      "poet": "Tukārām"
     },
     {
       "sequenceIndex": 19,
       "title": "Āratī Jñānarājācī",
-      "poet": "Rāma Janārdanī Svāmī",
-      "note": "This hymn honours Jñāneśvar."
+      "poet": "Rāma Janārdanī Svāmī"
     },
     {
       "sequenceIndex": 40,
       "title": "Āratī Tukārāmācī",
-      "poet": "Rāmeśvar Bhaṭṭa",
-      "note": "Rāmeśvar Bhaṭṭa now offers the light to Tukārām."
+      "poet": "Rāmeśvar Bhaṭṭa"
     },
     {
       "sequenceIndex": 63,
       "title": "Jaya Jaya Sāīnātha",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The singers ask Sāī to lie down on a bed of flowers."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 89,
       "title": "Ātā Svāmī Sukhe",
       "poet": "Nirañjan Raghunāth",
-      "note": "The refrain adds Sāīnātha to Nirañjan Raghunāth’s Datta lullaby. The Śirḍī order of worship credits Kṛṣṇa Jogīśvara Bhīṣma for this version."
+      "note": "The Śirḍī service credits Kṛṣṇa Jogīśvara Bhīṣma for this adaptation of the Datta lullaby."
     },
     {
       "sequenceIndex": 115,
@@ -86,14 +82,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 117,
       "title": "Pāhe Prasādācī Vāṭ",
-      "poet": "Tukārām",
-      "note": "Tukārām waits to receive what remains of the Lord’s meal."
+      "poet": "Tukārām"
     },
     {
       "sequenceIndex": 123,
       "title": "Pāvalā Prasāda Ātā",
-      "poet": "Tukārām",
-      "note": "The worshipper has received prasād. The refrain now addresses both Gopāḷa and Sāī."
+      "poet": "Tukārām"
     },
     {
       "sequenceIndex": 135,
@@ -125,8 +119,7 @@ window.SONG_META = {
     127,
     129,
     133
-  ],
-  "sourceNote": "The evening prayers honour Jñāneśvar and Tukārām before the worshippers put Sāī to bed. Two abhaṅgs about receiving prasād close the service."
+  ]
 };
 
 window.SONG_LINES = {

@@ -32,7 +32,6 @@ window.SONG_META = {
     "Vitthala"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=90R-r0sGq0Y",
-  "sourceNote": "This dawn āratī addresses Viṭṭhala as Lord of Paṇḍharī. At Śirḍī, the refrain also calls on Sāīnātha.",
   "writerAttribution": "Poet (attributed)",
   "audioSources": [
     {

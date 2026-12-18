@@ -24,7 +24,6 @@ window.SONG_META = {
     "Krsna"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=NxCnb2Nc6m4",
-  "sourceNote": "In the Sāī bhajan Chan Na Na Chan, the singer ties bells to her feet and dances for Sāī just as Mīrā dances for Kṛṣṇa here.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pag-ghungroo-bandh-meera-naachi-re-anuradha-f2720f794f274792a929d23be549906dc4e8b1640de8cb701e573b7ce2161290.webm",

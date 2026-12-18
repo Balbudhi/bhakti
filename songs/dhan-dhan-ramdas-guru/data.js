@@ -47,8 +47,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 54,
       "title": "Vāhigurū",
-      "poet": "",
-      "note": "Closing invocation."
+      "poet": ""
     }
   ],
   "sourceNote": "Gurū Granth Sāhib · Aṅg 968 · Rāmakalī kī Vār · Pauṛī 7."

@@ -25,8 +25,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "The singers return to the opening salutation throughout the first two stanzas of the Hindi Śivāṣṭaka. The second stanza supplies the names from Rāmeśvara to Viśvanātha."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

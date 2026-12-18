@@ -37,13 +37,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Oṃ Namaḥ Śivāya",
-      "note": "The singer salutes Śiva in Sanskrit."
+      "title": "Oṃ Namaḥ Śivāya"
     },
     {
       "sequenceIndex": 4,
       "title": "Jāciye Girijāpati Kāsī",
-      "note": "The prayer in Braj begins here.",
       "poet": "Tulsīdās"
     }
   ],

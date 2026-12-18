@@ -37,14 +37,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Sūryāṣṭakam",
-      "poet": "",
-      "note": "The opening verse salutes the sun."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
       "title": "Jāgiye Raghunātha Kũvara",
-      "poet": "Tulsīdās",
-      "note": "As the birds begin to sing, the poet calls to Rāma to wake."
+      "poet": "Tulsīdās"
     }
   ]
 };

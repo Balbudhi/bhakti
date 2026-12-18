@@ -34,8 +34,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 75,
       "title": "Karpūragauraṃ Karuṇāvatāram",
-      "poet": "",
-      "note": "A separate Sanskrit verse salutes Śiva with Bhavānī."
+      "poet": ""
     }
   ]
 };

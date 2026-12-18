@@ -46,7 +46,7 @@ window.SONG_META = {
       "sequenceIndex": 23,
       "title": "Śrī Rudram · Namakam",
       "poet": "",
-      "note": "The final three salutations come from the eighth anuvāka."
+      "note": "Anuvāka 8."
     }
   ],
   "writerAttribution": "Poet (opening song)"

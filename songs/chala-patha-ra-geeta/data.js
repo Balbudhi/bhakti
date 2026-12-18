@@ -34,11 +34,9 @@ window.SONG_META = {
     {
       "sequenceIndex": 7,
       "title": "He Guru Gobinda Gosāī̃",
-      "poet": "Shri Chandra Bhanu Satpathy",
-      "note": "Only the opening lines of the prayer are sung here."
+      "poet": "Shri Chandra Bhanu Satpathy"
     }
-  ],
-  "sourceNote": "A spoken introduction traces the journey from birth to the Guru’s refuge."
+  ]
 };
 
 window.SONG_LINES = {

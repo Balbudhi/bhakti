@@ -33,7 +33,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The three stanzas also occur in a Khāṭū Śyām bhajan. Here the singer longs to become a bell in Sāī’s temple.",
   "adaptedSequenceIndices": [
     22,
     23,

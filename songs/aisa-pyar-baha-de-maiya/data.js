@@ -36,14 +36,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Devīmāhātmyam · 5",
-      "poet": "Vyāsa",
-      "note": "A salutation to the Goddess as compassion in every being."
+      "poet": "Vyāsa"
     },
     {
       "sequenceIndex": 2,
       "title": "Durgā Durgati Dūr Kar",
-      "poet": "",
-      "note": "A Hindi couplet asks Durgā to brighten the temple of the mind."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,

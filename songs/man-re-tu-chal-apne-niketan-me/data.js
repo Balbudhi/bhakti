@@ -33,7 +33,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "This Hindi version of the Bengali Man Cal Nija Niketane keeps the image of the mind abroad and the robbers on its road home.",
+  "sourceNote": "Hindi adaptation of Man Cal Nija Niketane.",
   "originalPoet": "Ayodhyānāth Pākṛāśi",
   "writerAttribution": "Poet (Hindi version)"
 };

@@ -40,14 +40,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Saṅkaṭamocana Hanumānāṣṭaka",
-      "poet": "Tulsīdās",
-      "note": "Two lines from the eighth stanza are sung in reverse order."
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 2,
       "title": "Jaya Jaya Jaya Hanumāna Gusāīṁ",
-      "poet": "",
-      "note": "A separate song takes up the plea for Hanumān’s help."
+      "poet": ""
     }
   ],
   "writerAttribution": "Poet (opening verse)"

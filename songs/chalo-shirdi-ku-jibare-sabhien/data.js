@@ -35,8 +35,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 16,
-      "title": "Śrī Sāinātha Mahārāja Kī Jaya",
-      "note": "The Odia song ends with the acclamation of Sāinātha."
+      "title": "Śrī Sāinātha Mahārāja Kī Jaya"
     }
   ]
 };

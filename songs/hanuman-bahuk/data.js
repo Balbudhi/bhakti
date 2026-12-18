@@ -56,11 +56,9 @@ window.SONG_META = {
     {
       "sequenceIndex": 201,
       "title": "Jay Hanumān",
-      "poet": "",
-      "note": "A chant to Hanumān follows the end of the poem."
+      "poet": ""
     }
-  ],
-  "sourceNote": "The invocations and recited title introduce the poem."
+  ]
 };
 
 window.SONG_LINES = {

@@ -37,17 +37,14 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Jāko Rākhe Sāīyāṃ",
-      "poet": "Kabīr",
-      "note": "Opening couplet."
+      "poet": "Kabīr"
     },
     {
       "sequenceIndex": 2,
       "title": "Sāī Merī Rakṣā Karnā",
-      "poet": "Anand Kumar",
-      "note": "The singer asks Bābā to watch over his children."
+      "poet": "Anand Kumar"
     }
-  ],
-  "sourceNote": "A couplet of Kabīr on divine protection introduces the plea to Sāī."
+  ]
 };
 
 window.SONG_LINES = {

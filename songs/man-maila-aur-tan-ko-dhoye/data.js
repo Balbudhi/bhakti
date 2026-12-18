@@ -32,8 +32,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Mailī Cādar Oṛh Ke",
-      "poet": "Hari Om Sharan",
-      "note": "The opening line comes from another of the poet’s songs."
+      "poet": "Hari Om Sharan"
     },
     {
       "sequenceIndex": 1,

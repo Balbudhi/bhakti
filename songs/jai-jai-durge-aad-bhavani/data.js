@@ -44,8 +44,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Jaikārā Śerāvālī Dā",
-      "note": "Two verses carry poets’ names. The same appeal to Durgā runs through the song."
+      "title": "Jaikārā Śerāvālī Dā"
     },
     {
       "sequenceIndex": 2,
@@ -54,13 +53,11 @@ window.SONG_META = {
     {
       "sequenceIndex": 23,
       "title": "Tū Śerāvālī Jagajananī",
-      "poet": "Madan Dās",
-      "note": "The poet credits the Mother’s grace for his very speech."
+      "poet": "Madan Dās"
     },
     {
       "sequenceIndex": 33,
-      "title": "Jai Jai Durge Ād Bhavānī",
-      "note": "The singers return to the prayer for deliverance."
+      "title": "Jai Jai Durge Ād Bhavānī"
     },
     {
       "sequenceIndex": 95,

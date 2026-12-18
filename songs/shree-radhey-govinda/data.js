@@ -38,14 +38,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Jay Gaṇeś Gaṇanāthā",
-      "poet": "",
-      "note": "The first two lines come from the Gaṇeśa prayer sung as Jay Gaṇeś Gaṇanāth Dayānidhi. A new petition follows."
+      "poet": ""
     },
     {
       "sequenceIndex": 5,
       "title": "Śrī Rādhe Govindā",
-      "poet": "Hari Om Sharan",
-      "note": "Calls to Nandalālā and Gopālā lead into the song to Rādhā and Kṛṣṇa."
+      "poet": "Hari Om Sharan"
     }
   ]
 };

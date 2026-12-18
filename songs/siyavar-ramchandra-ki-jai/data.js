@@ -14,7 +14,14 @@ window.SONG_META = {
   "searchAliases": [
     "Siyavar Ramchandra Ki Jai",
     "Hanuman Ansh",
-    "Siyāvar Rāmcandra Kī Jai"
+    "Siyāvar Rāmcandra Kī Jai",
+    "Hanuman Ansh songs",
+    "Hanuman Ansh movie songs",
+    "Neem Karoli movie songs",
+    "Neem Karoli Baba movie songs",
+    "Neem Karoli Baba film",
+    "Neeb Karori Baba movie",
+    "Neem Karori Baba movie"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

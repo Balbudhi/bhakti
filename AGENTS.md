@@ -7,6 +7,16 @@ Read and apply it before changing public UI, responsive behavior, controls,
 icons, disclosure, player layout, or motion. New features reuse the established
 language before introducing another surface or component style.
 
+Keep changes within the owner’s request. A change to song content, credits,
+or search does not authorize visual changes. Leave button sizes, hit areas,
+spacing, typography, and layout alone unless the owner requests a change to
+them. Preserve the design standard when recording editorial decisions.
+
+Omit descriptions by default. Keep comparisons and research in the editorial
+record. Use the existing roles, subject tags, and inline work headings. Add
+a short source or attribution note only when those would leave the reader
+with a misleading impression. Put film search terms in hidden `searchAliases`.
+
 This repository is a public static song library deployed at
 `https://bhakti.eeshan.xyz`. Its source/deployment repository is not a public
 product URL. Do not expose review packets, local paths, extraction notes, or

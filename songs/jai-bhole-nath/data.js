@@ -32,18 +32,15 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Pārvatī Jī Ne Ghor Tapasyā Karake",
-      "note": "The narrator describes Śiva bearing his trident, drum and the Gaṅgā."
+      "title": "Pārvatī Jī Ne Ghor Tapasyā Karake"
     },
     {
       "sequenceIndex": 1,
-      "title": "Ḍamarū Kā Rūp Maiṃ Dharūṃ",
-      "note": "The devotee longs to become Śiva’s drum."
+      "title": "Ḍamarū Kā Rūp Maiṃ Dharūṃ"
     },
     {
       "sequenceIndex": 33,
-      "title": "Oṃ Namaḥ Śivāya",
-      "note": "The singers take up the mantra of Śiva."
+      "title": "Oṃ Namaḥ Śivāya"
     }
   ],
   "writerAttribution": "Poet (song)"

@@ -34,8 +34,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "adaptedSequenceIndices": [],
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (original litany)",
-  "sourceNote": "The 108 names of Sāīnātha. The third name here includes Śiva alongside Kṛṣṇa, Rāma and Hanumān."
+  "writerAttribution": "Poet (original litany)"
 };
 
 window.SONG_LINES = {

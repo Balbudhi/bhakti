@@ -21,10 +21,13 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sai Baba",
     "Sai Ram Sai Syam",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=498s",
-  "sourceNote": "The singers call on Sāī as Rām and Śyām, then sing the two names in reverse. A wordless solo rises over the chorus as the chant quickens.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-223059a8ef8f4fad4c5971eb08278957a6cb6df0967be90b218d08136f11ddab.webm",

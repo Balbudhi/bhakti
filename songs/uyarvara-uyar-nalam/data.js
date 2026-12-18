@@ -36,19 +36,16 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Tiruvāymoḻi · 1.1",
-      "poet": "Nammāḻvār",
-      "note": "The first ten verses and the poet’s closing verse."
+      "poet": "Nammāḻvār"
     },
     {
       "sequenceIndex": 52,
       "title": "Tiruvāymoḻi Nūṟṟantāti · 1",
-      "poet": "Maṇavāḷa Māmuṉikaḷ",
-      "note": "A later poet gathers the meaning of these verses into a single stanza."
+      "poet": "Maṇavāḷa Māmuṉikaḷ"
     },
     {
       "sequenceIndex": 56,
-      "title": "Āḻvār Tiruvaṭikaḷē Caraṇam",
-      "note": "The singers take refuge at the poet’s feet."
+      "title": "Āḻvār Tiruvaṭikaḷē Caraṇam"
     }
   ]
 };

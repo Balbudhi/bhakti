@@ -50,8 +50,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 15,
       "title": "Vāhigurū",
-      "poet": "",
-      "note": "Closing invocation."
+      "poet": ""
     }
   ],
   "sourceNote": "Gurū Granth Sāhib · Aṅg 587–588 · Vaḍahaṃsa kī Vār · Mahallā 4 · Pauṛī 5."

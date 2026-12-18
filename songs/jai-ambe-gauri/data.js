@@ -34,7 +34,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The last verse retains Śivānanda Svāmī’s signature. The recording credits Balbir Nirdosh for this version.",
   "sectionNotices": [
     {
       "sequenceIndex": 0,
@@ -42,8 +41,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 2,
-      "title": "Jay Ambe Gaurī",
-      "note": "The opening calls to Ambā and Durgā give way to the hymn."
+      "title": "Jay Ambe Gaurī"
     },
     {
       "sequenceIndex": 49,

@@ -43,8 +43,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 19,
-      "title": "Bole So Nihāl",
-      "note": "The congregation’s call and response follow the verse."
+      "title": "Bole So Nihāl"
     }
   ]
 };

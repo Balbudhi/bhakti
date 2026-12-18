@@ -33,17 +33,14 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "This version of the bhajan addresses the Mother as Śeroṃvālī, the Rider of Lions.",
   "sectionNotices": [
     {
       "sequenceIndex": 15,
-      "title": "Tumhīṃ Ho Merī Māṃ Śeroṃvālī",
-      "note": "Here the singer adds a stanza about taking refuge at the Mother’s feet."
+      "title": "Tumhīṃ Ho Merī Māṃ Śeroṃvālī"
     },
     {
       "sequenceIndex": 25,
-      "title": "Tumhīṃ To Merī Yeh Ātmā Ho",
-      "note": "The song returns to the verse about the self and the Supreme Self."
+      "title": "Tumhīṃ To Merī Yeh Ātmā Ho"
     }
   ]
 };

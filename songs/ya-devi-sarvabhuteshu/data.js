@@ -46,14 +46,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Devīmāhātmyam · 5",
-      "poet": "Vyāsa",
-      "note": "The singers select forms of the Goddess from the hymn and add bhakti, devotion, to the litany."
+      "poet": "Vyāsa"
     },
     {
       "sequenceIndex": 25,
       "title": "Bhadrakālī Mātā Kī Jai",
-      "poet": "",
-      "note": "The Sanskrit litany gives way to acclamations of the Mother."
+      "poet": ""
     }
   ]
 };

@@ -28,56 +28,47 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Śrī Sāīnātha Prabhātāṣṭaka",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "In this Hindi version of the Marathi dawn hymn, each of the eight stanzas ends with a plea to the Guru."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 37,
       "title": "Sāī Raham Nazar Karnā",
-      "poet": "Dās Gaṇū Mahārāj",
-      "note": "The first of two Hindi songs by Dās Gaṇū asks Sāī to watch over his children."
+      "poet": "Dās Gaṇū Mahārāj"
     },
     {
       "sequenceIndex": 56,
       "title": "Raham Nazar Karo",
-      "poet": "Dās Gaṇū Mahārāj",
-      "note": "In the second song, Gaṇū calls himself the broom of Sāī’s mosque."
+      "poet": "Dās Gaṇū Mahārāj"
     },
     {
       "sequenceIndex": 77,
       "title": "Tujhe Kyā Dū̃ Sā̃vare",
-      "poet": "Janābāī",
-      "note": "In this Hindi rendering the response addresses the Sadguru in place of Sā̃vare."
+      "poet": "Janābāī"
     },
     {
       "sequenceIndex": 89,
       "title": "Śrī Sadguru Bābā Sāī Ho",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The Hindi version compares the Guru to a boat on the ocean of worldly life."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 103,
       "title": "Pañcāratī",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The responses repeat the names Bābā and Sāī as the five lights are offered."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 113,
       "title": "Āratī Sāī Bābā",
-      "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": "Adkar’s Marathi hymn asks for rest in the dust of Sāī’s feet. The prayer is sung here in Hindi."
+      "poet": "Mādhavrao Vāmanrao Adkar"
     },
     {
       "sequenceIndex": 140,
       "title": "Jaya Deva Datta Avadhūta",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The Hindi rendering addresses both Datta and Sāī as Avadhūta."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 166,
       "title": "Śirḍī Merā Paṇḍharpur",
-      "poet": "Dās Gaṇū Mahārāj",
-      "note": "In this Hindi version, Śirḍī becomes Paṇḍharpur and pure devotion becomes its river, the Candrabhāgā."
+      "poet": "Dās Gaṇū Mahārāj"
     },
     {
       "sequenceIndex": 174,
@@ -89,25 +80,24 @@ window.SONG_META = {
       "sequenceIndex": 176,
       "title": "Tvameva Mātā",
       "poet": "",
-      "note": "In the Pāṇḍava Gītā, verse 28, Gāndhārī addresses the Lord as both mother and father."
+      "note": "Pāṇḍava Gītā · 28."
     },
     {
       "sequenceIndex": 178,
       "title": "Kāyena Vācā",
       "poet": "",
-      "note": "This prayer turns the counsel of the Bhāgavata Purāṇa (11.2.36) into a personal offering to Nārāyaṇa."
+      "note": "Adapted from Bhāgavata Purāṇa 11.2.36."
     },
     {
       "sequenceIndex": 180,
       "title": "Acyutāṣṭakam",
-      "poet": "Ādi Śaṅkarācārya",
-      "note": "The opening verse gathers the names of Kṛṣṇa and Rāma."
+      "poet": "Ādi Śaṅkarācārya"
     },
     {
       "sequenceIndex": 182,
       "title": "Hare Rāma, Hare Kṛṣṇa",
       "poet": "",
-      "note": "The sixteen names of the Kalisantaraṇa Upaniṣad, verse 2."
+      "note": "Kalisantaraṇa Upaniṣad · 2."
     },
     {
       "sequenceIndex": 184,
@@ -119,37 +109,35 @@ window.SONG_META = {
       "sequenceIndex": 185,
       "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
       "poet": "",
-      "note": "Hariḥ Oṃ introduces the last verse of the Puruṣa Sūkta (Ṛgveda 10.90.16)."
+      "note": "Ṛgveda · 10.90.16."
     },
     {
       "sequenceIndex": 187,
       "title": "Vaiśravaṇa Mantra",
       "poet": "",
-      "note": "A prayer to Kubera from the Taittirīya Āraṇyaka (1.31.6)."
+      "note": "Taittirīya Āraṇyaka · 1.31.6."
     },
     {
       "sequenceIndex": 190,
       "title": "Oṃ Svasti Sāmrājyaṃ Bhaujyaṃ",
       "poet": "",
-      "note": "The royal blessing and the verse on Marutta come from the Aitareya Brāhmaṇa (8.15)."
+      "note": "Aitareya Brāhmaṇa · 8.15."
     },
     {
       "sequenceIndex": 194,
       "title": "Śrī Nārāyaṇa Vāsudevāya",
-      "poet": "",
-      "note": "The service adds this acclamation after the Vedic passages."
+      "poet": ""
     },
     {
       "sequenceIndex": 196,
       "title": "Namaskārāṣṭaka · Ananta Terā Stavan",
-      "poet": "Mohanirāj Paṇḍit",
-      "note": "The Hindi version of the Marathi Namaskārāṣṭaka asks how anyone can praise the Infinite."
+      "poet": "Mohanirāj Paṇḍit"
     },
     {
       "sequenceIndex": 227,
       "title": "Aise Āo Bābā Sāī Digambarā",
       "poet": "",
-      "note": "In the Hindi refrain, Sāī takes Datta’s place. The verses still address the son of Anasūyā and Atri."
+      "note": "Hindi adaptation of Aisā Yeī Bā Datta Digambarā."
     },
     {
       "sequenceIndex": 248,
@@ -159,8 +147,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 308,
       "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
-      "poet": "Ādi Śaṅkarācārya",
-      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
+      "poet": "Ādi Śaṅkarācārya"
     },
     {
       "sequenceIndex": 312,
@@ -190,8 +177,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "The morning prayers begin in Hindi, with songs by Dās Gaṇū Mahārāj and Hindi versions of Marathi hymns. The Sanskrit prayers begin after Nāmadev’s verse."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

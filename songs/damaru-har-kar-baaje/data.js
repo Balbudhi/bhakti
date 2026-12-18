@@ -30,14 +30,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
-      "poet": "Tulsīdās",
-      "note": "The opening Sanskrit verse asks Śiva for protection."
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 5,
       "title": "Ḍamarū Har Kar Bāje",
-      "poet": "",
-      "note": "The song takes up the sound of Śiva’s drum."
+      "poet": ""
     }
   ]
 };

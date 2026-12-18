@@ -32,20 +32,17 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Śuklāmbaradharaṃ Viṣṇum",
-      "poet": "",
-      "note": "A Sanskrit meditation for the removal of obstacles."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
       "title": "Abhīpsitārthasiddhyartham",
-      "poet": "",
-      "note": "The second Sanskrit verse salutes Gaṇapati."
+      "poet": ""
     },
     {
       "sequenceIndex": 5,
       "title": "Gaṇapat Vighna Haran",
-      "poet": "",
-      "note": "The song turns to the crescent moon on Gaṇapati’s brow."
+      "poet": ""
     }
   ]
 };

@@ -92,7 +92,8 @@ function setup(slug) {
     assert.equal(meta.title, "Sāī̃ Tere Caraṇõ Kī");
     assert.deepEqual(initial[0], ["Poet (original verses)", "Indra Prakash Mehta"]);
     assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["35", "58"]);
-    assert.match(meta.sourceNote, /Rādhā/);
+    assert.doesNotMatch(meta.sourceNote || "", /Rādhā/);
+    assert.match(notices[0].textContent, /added|absent/i);
     assert.equal(notices[0].querySelector("h2").textContent, "Bas Ik Tamannā Hai");
   }
   if (slug === "om-jai-gangadhar-aarti") {
@@ -102,7 +103,15 @@ function setup(slug) {
   if (["jaya-jagdisha-hare", "kara-charana-kritam-suresh-wadkar"].includes(slug)) {
     assert.equal(notices.length, 0, slug);
   }
+  if (["shiv-bhola-bhandari-sadho-gurumaa", "bhola-bhandari-sai",
+       "zara-to-itna-batao-pritam-gurumaa", "mera-jivan-tere-hawale-anup-jalota"].includes(slug)) {
+    assert.equal(meta.sourceNote, undefined, slug + ": omit comparisons in the header");
+  }
+  if (slug === "bhola-bhandari-sai") {
+    assert.ok(meta.subjectTags.includes("Śirḍī Sāī") && meta.subjectTags.includes("Śiva"));
+  }
   if (slug === "shiv-bhola-bhandari-sadho-gurumaa") {
+    assert.ok(!meta.subjectTags.includes("Śirḍī Sāī"));
     assert.deepEqual(notices.map(n => n.id), ["part-4", "part-5"]);
     assert.equal(notices[0].querySelector("[data-library-kind=poet]").dataset.tag, "Tulsīdās");
     assert.equal(notices[1].querySelector("[data-library-kind=poet]"), null);

@@ -40,7 +40,7 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 157 · Gauṛī Bairāgaṇi · Mahallā 1. The refrain comes first, followed by the verses of the doe, cuckoo, fish and snake."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 157 · Gauṛī Bairāgaṇi · Mahallā 1."
 };
 
 window.SONG_LINES = {

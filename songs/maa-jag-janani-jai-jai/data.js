@@ -30,8 +30,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "This āratī to the Mother of the universe follows the thirteen stanzas of the Devī hymn in the Āratī Saṅgraha."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

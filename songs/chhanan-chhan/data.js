@@ -32,7 +32,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The refrain echoes Mīrābāī’s Pag Ghũgharū Bā̃dh Mīrā Nācī Re and E Rī Maĩ To Prem Dīvānī. Here the dancer ties bells to her feet and declares herself mad with love for Sāī."
+  "sourceNote": "The refrain echoes Mīrābāī’s Pag Ghũgharū Bā̃dh Mīrā Nācī Re and E Rī Maĩ To Prem Dīvānī."
 };
 
 window.SONG_LINES = {

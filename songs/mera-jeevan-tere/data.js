@@ -38,23 +38,19 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Jaba Hama Jahāṃ Meṃ Paidā Hue",
-      "poet": "Kabīr",
-      "note": "Opening couplet, in a performance variant."
+      "poet": "Kabīr"
     },
     {
       "sequenceIndex": 2,
       "title": "Jaise Karama Karoge",
-      "poet": "",
-      "note": "Additional opening couplet."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,
       "title": "Merā Jīvan Tere Havāle",
-      "poet": "Anup Jalota",
-      "note": "Pramod Medhi adapts Anup Jalota’s prayer to Prabhu. In the last verse he addresses the Lord of Śirḍī where Jalota sings of the flute player, Kṛṣṇa."
+      "poet": "Anup Jalota"
     }
   ],
-  "sourceNote": "Two couplets introduce the Sāī version of Merā Jīvan Tere Havāle. All three verses also occur in a version addressed to Prabhu.",
   "adaptedSequenceIndices": [
     4,
     5,

@@ -44,14 +44,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Kṣīrābdhiśayana",
-      "poet": "Pedda Tirumalācārya",
-      "note": "A Telugu prayer to Veṅkaṭeśvara."
+      "poet": "Pedda Tirumalācārya"
     },
     {
       "sequenceIndex": 16,
       "title": "Śrībhāṣya Maṅgala",
-      "poet": "Rāmānuja",
-      "note": "The recitation closes with the Sanskrit verse that opens the Śrībhāṣya."
+      "poet": "Rāmānuja"
     }
   ]
 };

@@ -26,7 +26,6 @@ window.SONG_META = {
     "Krsna"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=OdVihdX6s2Q",
-  "sourceNote": "Mīrā tells a friend she is mad with love for Kṛṣṇa. The singer of Chan Na Na Chan echoes her words in a declaration of love for Sāī.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aye-ri-main-to-prem-diwani-anuradha-9393b8e00401913aa7635ea17258d8a5bc32ef6abec9ce400452476c69bea7f9.webm",

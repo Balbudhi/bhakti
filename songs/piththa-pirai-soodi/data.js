@@ -36,14 +36,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Periyapurāṇam",
-      "poet": "Cēkkiḻār",
-      "note": "This verse tells how Cuntarar began his hymn and quotes its opening words."
+      "poet": "Cēkkiḻār"
     },
     {
       "sequenceIndex": 10,
       "title": "Tēvāram · 7.001",
-      "poet": "Cuntarar",
-      "note": "The hymn itself begins here. The singer gathers the endings of its ten verses together at the close."
+      "poet": "Cuntarar"
     }
   ]
 };

@@ -33,7 +33,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Baldev Kishan Sehgal sings this refrain to Kanhaiyā. Here the singers call on Bābā. Both versions picture a boat sailing without an oar.",
   "adaptedSequenceIndices": [
     1,
     6,

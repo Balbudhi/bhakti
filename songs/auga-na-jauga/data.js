@@ -44,14 +44,13 @@ window.SONG_META = {
     {
       "sequenceIndex": 10,
       "title": "Guft Quddūs-e Faqīr",
-      "poet": "ʿAbd al-Quddūs Gangohī",
-      "note": "A Persian couplet on passing away and abiding in God."
+      "poet": "ʿAbd al-Quddūs Gangohī"
     },
     {
       "sequenceIndex": 11,
       "title": "Āū̃gā Nā Jāū̃gā",
       "poet": "Kabīr",
-      "note": "The refrain appears in Śyām Sundar Dās’s Kabīr Granthāvalī, pada 331."
+      "note": "Kabīr Granthāvalī · Pada 331."
     },
     {
       "sequenceIndex": 12,
@@ -78,8 +77,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 16,
       "title": "Gurāṅ Ke Śabad",
-      "poet": "Kabīr",
-      "note": "The sung words vary from the text printed in a 1924 collection of Kabīr’s songs."
+      "poet": "Kabīr"
     },
     {
       "sequenceIndex": 27,
@@ -123,8 +121,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "singerGroup": true,
-  "writerAttribution": "Poet (main song)",
-  "sourceNote": "Three poets’ verses on passing away and abiding in God lead into Kabīr’s song."
+  "writerAttribution": "Poet (main song)"
 };
 
 window.SONG_LINES = {

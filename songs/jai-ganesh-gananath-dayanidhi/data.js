@@ -30,7 +30,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 17,
       "title": "Muktānanda Sahāya Karo Prabhu",
-      "note": "Here the singer asks for help for Muktānanda. In Brahmanand’s version, the poet gives his own name."
+      "note": "The name Muktānanda replaces the poet’s signature."
     },
     {
       "sequenceIndex": 19,
@@ -38,8 +38,7 @@ window.SONG_META = {
       "poet": "Brahmanand"
     }
   ],
-  "writerAttribution": "Poet (original)",
-  "sourceNote": "The first four verses follow Brahmanand’s prayer to Gaṇeśa. The closing petition changes the name."
+  "writerAttribution": "Poet (original)"
 };
 
 window.SONG_LINES = {

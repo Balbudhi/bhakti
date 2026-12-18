@@ -41,8 +41,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Arun Paudwal",
-  "sourceNote": "The saying about a wayward child and a mother echoes the Devī Aparādha Kṣamāpana Stotram."
+  "musicDirector": "Arun Paudwal"
 };
 
 window.SONG_LINES = {

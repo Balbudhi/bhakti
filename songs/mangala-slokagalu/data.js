@@ -43,18 +43,15 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Śuklāmbaradharaṃ Viṣṇum",
-      "note": "A prayer for the removal of obstacles."
+      "title": "Śuklāmbaradharaṃ Viṣṇum"
     },
     {
       "sequenceIndex": 1,
-      "title": "Sarvavighnapraśamanam",
-      "note": "A prayer to Hari for victory."
+      "title": "Sarvavighnapraśamanam"
     },
     {
       "sequenceIndex": 3,
-      "title": "Samacaraṇasarojam",
-      "note": "The worshipper pictures Viṭṭhala standing with his hands on his hips."
+      "title": "Samacaraṇasarojam"
     },
     {
       "sequenceIndex": 7,
@@ -62,33 +59,27 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 8,
-      "title": "Buddhirbalaṃ Yaśo Dhairyam",
-      "note": "A verse on the gifts of remembering Hanumān."
+      "title": "Buddhirbalaṃ Yaśo Dhairyam"
     },
     {
       "sequenceIndex": 10,
-      "title": "Citraiḥ Padaiśca Gambhīraiḥ",
-      "note": "The first of five salutations to teachers praises the words of Jayatīrtha."
+      "title": "Citraiḥ Padaiśca Gambhīraiḥ"
     },
     {
       "sequenceIndex": 11,
-      "title": "Taṃ Vande Nṛsiṃhatīrthanilayam",
-      "note": "A salutation to Śrīpādarāja."
+      "title": "Taṃ Vande Nṛsiṃhatīrthanilayam"
     },
     {
       "sequenceIndex": 13,
-      "title": "Arthikalpitakalpo’yaṃ",
-      "note": "A prayer to Vyāsatīrtha."
+      "title": "Arthikalpitakalpo’yaṃ"
     },
     {
       "sequenceIndex": 14,
-      "title": "Tapovidyāviraktyādi",
-      "note": "A salutation to Vādirāja."
+      "title": "Tapovidyāviraktyādi"
     },
     {
       "sequenceIndex": 16,
-      "title": "Praṇamatkāmadhenuṃ Ca",
-      "note": "A prayer to the author of the Bhāvabodha."
+      "title": "Praṇamatkāmadhenuṃ Ca"
     },
     {
       "sequenceIndex": 17,
@@ -100,23 +91,19 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 22,
-      "title": "Manmano’bhīṣṭavaradam",
-      "note": "The first of four salutations to the Haridāsas honors Purandaradāsa."
+      "title": "Manmano’bhīṣṭavaradam"
     },
     {
       "sequenceIndex": 23,
-      "title": "Ajñānatimiracchedam",
-      "note": "A salutation to Vijayadāsa."
+      "title": "Ajñānatimiracchedam"
     },
     {
       "sequenceIndex": 25,
-      "title": "Gopaprakarasaṅkāśam",
-      "note": "A salutation to Gopāladāsa."
+      "title": "Gopaprakarasaṅkāśam"
     },
     {
       "sequenceIndex": 26,
-      "title": "Jalajeṣṭhanibhākāram",
-      "note": "A salutation to Jagannāthadāsa."
+      "title": "Jalajeṣṭhanibhākāram"
     }
   ]
 };

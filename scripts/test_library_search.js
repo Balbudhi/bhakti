@@ -202,4 +202,33 @@ const exactAndNear = [
 assert.deepEqual(Array.from(filterSongs(exactAndNear,{query:'Guru Gobind Singh'}),s=>s.slug),['exact-name']);
 assert.equal(filterSongs(exactAndNear,{query:'Guru Gobind Singh',languages:['Hindi']}).length,0,'facets cannot enable fuzzy alternatives to an exact name');
 
+// These are the soundtrack recordings, excluding other renditions of the same bhajans.
+const filmSearches = [
+  {
+    queries: ["Sai movie", "Sai Baba movie", "Shirdi Sai Baba film", "Shirdi Ke Sai Baba 1977",
+      "Sai film", "Shirdi Sai film", "Sai Baba movie songs", "Sai movie songs"],
+    slugs: [
+      "sainath-tere-hazaron-haath", "bhola-bhandari-sai", "deepavali-manayi-suhani",
+      "dukhiyon-ke-daata", "sai-baba-bolo", "dar-bhi-chhoda", "sumar-manva",
+      "dum-dum-damaroo", "raham-nazar-karo-shirdi-1977", "sai-baba-bolo-opening",
+      "sai-ram-sai-shyam-1977", "shirdi-mera-pandharpur-1977", "shirdi-ke-sai-baba-selections",
+    ],
+  },
+  {
+    queries: ["Neem Karoli movie", "Neem Karoli Baba film", "Neem Karoli", "Hanuman Ansh",
+      "Hanuman Ansh movie", "Hanuman Ansh songs", "Neem Karoli movie songs"],
+    slugs: [
+      "aavagaman", "bajrang-baanka", "hey-kharari", "hriday-mein-jinke-sitaram",
+      "jai-hanuman-hanuman-ansh", "maine-tere-hi-bharose", "parvati-hanuman-ansh",
+      "raam-bhajan-ki-or", "saasa-haale", "siyavar-ramchandra-ki-jai", "vaishnav-jan-to",
+    ],
+  },
+];
+for (const { queries, slugs } of filmSearches) {
+  for (const query of queries) {
+    const results = filterSongs(context.window.BHAKTI_SONGS, { query });
+    assert.deepEqual(Array.from(results, row => row.slug).sort(), [...slugs].sort(), query);
+  }
+}
+
 process.stdout.write("library search aliases and cached fields: ok\n");

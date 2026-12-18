@@ -24,10 +24,13 @@ window.SONG_META = {
     "Shirdi Ke Sai Baba 1977",
     "Bhasmasur",
     "Sirdi Sai",
-    "Siva"
+    "Siva",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6061s",
-  "sourceNote": "This duet adds Sāī’s name to the refrain of Brahmānand’s Śiva bhajan. The verse about Girijā names Harihara in place of Hari and asks the demon to teach the dance instead of showing it.",
   "writerAttribution": "Poet (original verses)",
   "audioSources": [
     {

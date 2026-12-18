@@ -22,7 +22,11 @@ window.SONG_META = {
     "Shirdi Ke Sai Baba",
     "Shirdi Ke Sai Baba 1977",
     "Sainath Tere Hazarom Hath",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=7373s",
   "audioSources": [

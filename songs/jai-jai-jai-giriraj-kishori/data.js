@@ -33,7 +33,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Rāmcaritmānas · Bālakāṇḍa. Sītā prays to Gaurī in the garden before the contest of the bow."
+  "sourceNote": "Rāmcaritmānas · Bālakāṇḍa."
 };
 
 window.SONG_LINES = {

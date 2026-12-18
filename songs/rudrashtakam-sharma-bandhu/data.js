@@ -52,13 +52,11 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 19,
-      "title": "Phalaśrutiḥ",
-      "note": "The singers repeat the opening stanza before the verse on the blessing of recitation."
+      "title": "Phalaśrutiḥ"
     },
     {
       "sequenceIndex": 21,
-      "title": "Oṃ Namaḥ Śivāya",
-      "note": "The chant returns, followed by the hymn’s opening line."
+      "title": "Oṃ Namaḥ Śivāya"
     }
   ]
 };

@@ -41,25 +41,21 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The singers weave other verses into Tufail Hoshiarpuri’s poem, returning to its refrain and the image of being steeped in love.",
   "sectionNotices": [
     {
       "sequenceIndex": 14,
       "title": "Yahī Merī Bandagī Hai",
-      "poet": "",
-      "note": "The added lines bring temple and mosque into the same prayer."
+      "poet": ""
     },
     {
       "sequenceIndex": 18,
       "title": "Papīhe O Papīhe",
-      "poet": "",
-      "note": "An Urdu address to the bird whose cry sounds like pī, “beloved”."
+      "poet": ""
     },
     {
       "sequenceIndex": 22,
       "title": "Kāṭūṅ Torī Coṅc",
-      "poet": "Mīrābāī",
-      "note": "A variant of the verse in which the lover threatens to cut off the bird’s beak."
+      "poet": "Mīrābāī"
     },
     {
       "sequenceIndex": 26,
@@ -70,8 +66,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 27,
       "title": "Ab Qismat Ke Hāth Hai",
-      "poet": "",
-      "note": "The singers insert vows and couplets between returns of the refrain."
+      "poet": ""
     },
     {
       "sequenceIndex": 31,
@@ -88,8 +83,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 40,
       "title": "Sajanī Pātī Tab Likhūṅ",
-      "poet": "",
-      "note": "The question echoes Mīrābāī’s song about writing to a beloved who lives in one’s own heart."
+      "poet": ""
     },
     {
       "sequenceIndex": 44,
@@ -112,20 +106,17 @@ window.SONG_META = {
     {
       "sequenceIndex": 56,
       "title": "Sāṃsoṃ Kī Mālā",
-      "poet": "Tufail Hoshiarpuri",
-      "note": "The singer repeats prem, “love”, where the printed poem names Śyām."
+      "poet": "Tufail Hoshiarpuri"
     },
     {
       "sequenceIndex": 71,
       "title": "Piyā, In Nainan Meñ",
-      "poet": "Kabīr",
-      "note": "The singer rewords the couplet about closing the eyes around the Beloved."
+      "poet": "Kabīr"
     },
     {
       "sequenceIndex": 72,
       "title": "Aisī Ḍūbī",
-      "poet": "Tufail Hoshiarpuri",
-      "note": "The singers answer each of the following couplets with the same phrase from the poem."
+      "poet": "Tufail Hoshiarpuri"
     },
     {
       "sequenceIndex": 73,
@@ -144,8 +135,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 84,
       "title": "Hāth Chhuṛāvat Jāt Ho",
-      "poet": "Sūrdās",
-      "note": "A couplet about Kṛṣṇa slipping out of the poet’s hand."
+      "poet": "Sūrdās"
     },
     {
       "sequenceIndex": 86,
@@ -168,8 +158,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 101,
       "title": "Aisī Ḍūbī",
-      "poet": "Tufail Hoshiarpuri",
-      "note": "The singers resume the verse about becoming one with Śyām and sing the remaining selections in a different order."
+      "poet": "Tufail Hoshiarpuri"
     }
   ]
 };

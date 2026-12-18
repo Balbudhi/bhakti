@@ -35,13 +35,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Māṇikyavīṇām Upalālayantīṃ",
-      "note": "Four verses invoke the Goddess before the daṇḍaka."
+      "title": "Māṇikyavīṇām Upalālayantīṃ"
     },
     {
       "sequenceIndex": 13,
-      "title": "Jaya Janani",
-      "note": "The long lines of the Śyāmalā Daṇḍakam begin here."
+      "title": "Jaya Janani"
     }
   ]
 };

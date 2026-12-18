@@ -16,10 +16,13 @@ window.SONG_META = {
     "Shirdi Ke Sai Baba",
     "Shirdi Ke Sai Baba 1977",
     "Pandurang Dikshit",
-    "Dar Bhi Chora"
+    "Dar Bhi Chora",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3463s",
-  "sourceNote": "In the film, Gaṇū and his companions plan to put Sāī Bābā to the test with a dancer’s love song.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dar-bhi-chhoda-387bb89f4fa2280e739d0bb37bb2169f8e04345e1953aa2fcb7f74e6bc2826da.webm",

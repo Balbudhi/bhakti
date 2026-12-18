@@ -37,8 +37,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "The singers pair Sāī’s name with other sacred names. The same four pairs of lines recur, with the response folded into the chant."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

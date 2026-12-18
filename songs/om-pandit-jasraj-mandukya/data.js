@@ -36,13 +36,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Māṇḍūkya Upaniṣad · 12",
-      "note": "The singer begins with the closing words of the verse, then circles back to its opening."
+      "title": "Māṇḍūkya Upaniṣad · 12"
     },
     {
       "sequenceIndex": 19,
-      "title": "Oṃ",
-      "note": "The recitation gives way to the syllable alone."
+      "title": "Oṃ"
     }
   ]
 };

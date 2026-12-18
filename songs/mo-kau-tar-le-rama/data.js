@@ -53,13 +53,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Rāg Goṇḍ",
-      "note": "The reciter names the rāga and the poet."
+      "title": "Rāg Goṇḍ"
     },
     {
       "sequenceIndex": 3,
-      "title": "Mo Kau Tār Le Rāmā",
-      "note": "Nāmadev asks Rāma to carry him across."
+      "title": "Mo Kau Tār Le Rāmā"
     }
   ]
 };

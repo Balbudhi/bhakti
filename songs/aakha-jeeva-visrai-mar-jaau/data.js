@@ -53,8 +53,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 54,
-      "title": "Vāhigurū",
-      "note": "The singers close with a repetition of the divine name."
+      "title": "Vāhigurū"
     }
   ]
 };

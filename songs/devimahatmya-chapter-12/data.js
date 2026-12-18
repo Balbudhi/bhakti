@@ -42,14 +42,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Dhyāna",
-      "poet": "",
-      "note": "A meditation on the Goddess precedes the chapter."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
       "title": "Devīmāhātmyam · 12",
-      "poet": "Vyāsa",
-      "note": "The Goddess speaks of the fruits of reciting and hearing her praises."
+      "poet": "Vyāsa"
     }
   ]
 };

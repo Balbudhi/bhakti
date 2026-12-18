@@ -39,8 +39,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Ōm Trilōka Janani",
-      "poet": "",
-      "note": "The opening prayer and spoken introduction describe the worship of Lakṣmī."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,

@@ -59,50 +59,45 @@ window.SONG_META = {
     {
       "sequenceIndex": 9,
       "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Prabhāta Samaya",
-      "poet": "Janābāī",
-      "note": "Janābāī places herself behind Nāmadev as he sings before Pāṇḍuraṅga."
+      "poet": "Janābāī"
     },
     {
       "sequenceIndex": 17,
       "title": "Bhūpālī · Uṭho Uṭho Śrī Sāīnātha",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The call to wake turns to Sāīnātha."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 41,
       "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Aba To Darśana Do",
-      "poet": "Nāmadev",
-      "note": "Nāmadev returns to Pāṇḍuraṅga and asks Rāī and Rakhumābāī to wake him."
+      "poet": "Nāmadev"
     },
     {
       "sequenceIndex": 53,
       "title": "Pañcāratī",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The worshippers take up a lamp with five wicks."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 57,
       "title": "Kākaḍ Āratī",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Desire, anger, pride and envy form the wick. Detachment supplies the ghee."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 83,
       "title": "Bhakti Ke Udara Meṃ",
       "poet": "Tukārām",
-      "note": "In this Hindi version of Bhaktīciyā Poṭī Bodh Kākaḍā, “Mere Sāīnāthā” answers the call to Paṇḍharīnātha. In the closing verse, Bābā stands on the brick."
+      "note": "Hindi adaptation of Bhaktīciyā Poṭī Bodh Kākaḍā."
     },
     {
       "sequenceIndex": 94,
       "title": "Uṭho Sādhu Santa",
       "poet": "Nāmadev",
-      "note": "In this adaptation of Uṭhā Uṭhā Sādhusanta, Bābā and Sadguru replace Viṭṭhala and Pāṇḍuraṅga."
+      "note": "Hindi adaptation of Uṭhā Uṭhā Sādhusanta."
     },
     {
       "sequenceIndex": 106,
       "title": "Sāīnātha Guru Merī Māī",
       "poet": "Sāvitrībāī Teṇḍulkar",
-      "note": "The Hindi version of Sāīnātha Guru Mājhe Āī calls first Sāīnātha and then Dattarāja “my mother”."
+      "note": "Hindi version of Sāīnātha Guru Mājhe Āī."
     },
     {
       "sequenceIndex": 109,
@@ -118,8 +113,7 @@ window.SONG_META = {
     103
   ],
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (Marathi original)",
-  "sourceNote": "This Hindi rendering of the Marathi morning service opens with four bhūpālīs, songs sung at dawn."
+  "writerAttribution": "Poet (Marathi original)"
 };
 
 window.SONG_LINES = {

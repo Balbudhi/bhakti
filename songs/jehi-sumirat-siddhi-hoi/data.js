@@ -32,12 +32,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The first two soraṭhās of the Bālakāṇḍa in the Rāmcaritmānas. The first invokes Gaṇeśa.",
+  "sourceNote": "Rāmcaritmānas · Bālakāṇḍa · Soraṭhās 1–2.",
   "sectionNotices": [
     {
       "sequenceIndex": 10,
-      "title": "Mūka Hoi Bācāla",
-      "note": "The singers weave the refrain to Gaṇanāyaka into the second soraṭhā."
+      "title": "Mūka Hoi Bācāla"
     }
   ]
 };

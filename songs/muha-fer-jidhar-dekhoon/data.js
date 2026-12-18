@@ -33,7 +33,6 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (original)",
-  "sourceNote": "This version of the Mātā bhajan addresses Sāī and Bābā where the original calls on Mā̃.",
   "adaptedSequenceIndices": [
     0,
     1,

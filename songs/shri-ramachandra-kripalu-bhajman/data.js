@@ -38,14 +38,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
-      "poet": "Tulsīdās",
-      "note": "A Sanskrit invocation to Rāma with Sītā at his left."
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 4,
       "title": "Vinaya Patrikā",
-      "poet": "Tulsīdās",
-      "note": "The song draws on a second work by the same poet. The stanza about Rāma’s crown comes before the prayer to the friend of the lowly."
+      "poet": "Tulsīdās"
     }
   ]
 };

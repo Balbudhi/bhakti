@@ -14,7 +14,14 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Jai Hanuman",
-    "Hanuman Ansh"
+    "Hanuman Ansh",
+    "Hanuman Ansh songs",
+    "Hanuman Ansh movie songs",
+    "Neem Karoli movie songs",
+    "Neem Karoli Baba movie songs",
+    "Neem Karoli Baba film",
+    "Neeb Karori Baba movie",
+    "Neem Karori Baba movie"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
@@ -34,14 +41,13 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Maṅgal Kī Mūrat",
-      "poet": "Shreyas Dharmadhikari & Rishi Pathak",
-      "note": "A Hindi prayer to Hanumān from the film Hanuman Ansh."
+      "poet": "Shreyas Dharmadhikari & Rishi Pathak"
     },
     {
       "sequenceIndex": 36,
       "title": "Bhīmarūpī Mārutī Stotra",
       "poet": "Samarth Rāmdās",
-      "note": "The song closes with the opening verse of the Marathi hymn."
+      "note": "Only the opening verse is sung here."
     }
   ]
 };

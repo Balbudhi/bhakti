@@ -43,13 +43,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 1,
-      "title": "Jisne Likhī Apne Hāthoṃ Se",
-      "note": "The opening couplet pictures the author of the world’s destiny arriving as a beggar."
+      "title": "Jisne Likhī Apne Hāthoṃ Se"
     },
     {
       "sequenceIndex": 3,
-      "title": "Śirḍī Sāī Dvārakāmāī",
-      "note": "The voices take up the chant of Sāī’s names."
+      "title": "Śirḍī Sāī Dvārakāmāī"
     }
   ]
 };

@@ -36,13 +36,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 13,
-      "title": "Tālī Sabhī Hāth Khol Kar Ke",
-      "note": "The singer pauses to ask everyone to clap and offer their prayers."
+      "title": "Tālī Sabhī Hāth Khol Kar Ke"
     },
     {
       "sequenceIndex": 20,
-      "title": "Ho Sapnõ Kī Māyā Kā Saṃsār Jhūṭhā",
-      "note": "The bhajan resumes."
+      "title": "Ho Sapnõ Kī Māyā Kā Saṃsār Jhūṭhā"
     }
   ]
 };

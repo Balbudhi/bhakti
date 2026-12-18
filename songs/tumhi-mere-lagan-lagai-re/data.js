@@ -29,17 +29,15 @@ window.SONG_META = {
   ],
   "subtitle": "",
   "writerAttribution": "Poet (adaptation)",
-  "sourceNote": "The opening echoes Kabīr’s Tohi Mori Lagan. In his poem the faqīr wakes the sleeper with a word. Here he takes the sleeper by the arm.",
+  "sourceNote": "The opening echoes Kabīr’s Tohi Mori Lagan.",
   "sectionNotices": [
     {
       "sequenceIndex": 4,
-      "title": "Manvā Lāge Na Kahī̃",
-      "note": "The singer turns from the sleeping devotee in Kabīr’s poem to the Beloved’s breath within."
+      "title": "Manvā Lāge Na Kahī̃"
     },
     {
       "sequenceIndex": 14,
-      "title": "Ham To Sovat Rahlī",
-      "note": "The adapted lines about the sleeper return."
+      "title": "Ham To Sovat Rahlī"
     }
   ]
 };

@@ -31,7 +31,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The refrain calls Sāī and Bābā where another version calls Hari. Both ask for the same crossing in the little boat.",
   "adaptedSequenceIndices": [
     0,
     1,
@@ -48,13 +47,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 4,
-      "title": "Ro-Ro Kar Tumhẽ Pukārā Hai",
-      "note": "This plea for someone to turn to is absent from the version sung by Rinky Vishwakarma."
+      "title": "Ro-Ro Kar Tumhẽ Pukārā Hai"
     },
     {
       "sequenceIndex": 9,
-      "title": "Lākhõ Ko Daraś Dikhāyā Hai",
-      "note": "This verse and the next also appear in Rinky Vishwakarma’s version."
+      "title": "Lākhõ Ko Daraś Dikhāyā Hai"
     },
     {
       "sequenceIndex": 22,

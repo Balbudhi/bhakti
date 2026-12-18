@@ -49,7 +49,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Rāga Dhanāsarī. Gurū Nānak’s āratī appears on Aṅg 13 and 663. The singers move from the opening stanza to the last two lines of the third, then sing the fourth. The closing words follow Aṅg 663."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 13 and 663 · Rāga Dhanāsarī."
 };
 
 window.SONG_LINES = {
