@@ -35,21 +35,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "An invitation to Śirḍī leads from stories of Sāī’s miracles to his teaching that one Lord watches over all.",
-  "writerAttribution": "Poet (joint)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 7,
-      "title": "Come to Śirḍī"
-    },
-    {
-      "sequenceIndex": 13,
-      "title": "The fire at Dvārakāmāī"
-    },
-    {
-      "sequenceIndex": 19,
-      "title": "One Lord of all"
-    }
-  ]
+  "writerAttribution": "Poet (joint)"
 };
 
 window.SONG_LINES = {

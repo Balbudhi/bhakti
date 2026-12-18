@@ -48,11 +48,12 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 1,
-      "title": "Vande Vijayadaṃ Harim"
+      "title": "Sarvavighnapraśamanam",
+      "note": "A prayer to Hari for victory."
     },
     {
       "sequenceIndex": 3,
-      "title": "Viṭṭhalaṃ Cintayāmi",
+      "title": "Samacaraṇasarojam",
       "note": "The worshipper pictures Viṭṭhala standing with his hands on his hips."
     },
     {
@@ -61,29 +62,33 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 8,
-      "title": "Hanūmat Smaraṇam",
+      "title": "Buddhirbalaṃ Yaśo Dhairyam",
       "note": "A verse on the gifts of remembering Hanumān."
     },
     {
       "sequenceIndex": 10,
-      "title": "Jayatīrtha",
-      "note": "The first of five salutations to teachers."
+      "title": "Citraiḥ Padaiśca Gambhīraiḥ",
+      "note": "The first of five salutations to teachers praises the words of Jayatīrtha."
     },
     {
       "sequenceIndex": 11,
-      "title": "Śrīpādarāja"
+      "title": "Taṃ Vande Nṛsiṃhatīrthanilayam",
+      "note": "A salutation to Śrīpādarāja."
     },
     {
       "sequenceIndex": 13,
-      "title": "Vyāsatīrtha"
+      "title": "Arthikalpitakalpo’yaṃ",
+      "note": "A prayer to Vyāsatīrtha."
     },
     {
       "sequenceIndex": 14,
-      "title": "Vādirāja"
+      "title": "Tapovidyāviraktyādi",
+      "note": "A salutation to Vādirāja."
     },
     {
       "sequenceIndex": 16,
-      "title": "The author of the Bhāvabodha"
+      "title": "Praṇamatkāmadhenuṃ Ca",
+      "note": "A prayer to the author of the Bhāvabodha."
     },
     {
       "sequenceIndex": 17,
@@ -91,24 +96,27 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 19,
-      "title": "Śrī Satyabodha"
+      "title": "Śrīsatyabodho Nijakāmadhenuḥ"
     },
     {
       "sequenceIndex": 22,
-      "title": "Purandaradāsa",
-      "note": "The first of four salutations to the Haridāsas."
+      "title": "Manmano’bhīṣṭavaradam",
+      "note": "The first of four salutations to the Haridāsas honors Purandaradāsa."
     },
     {
       "sequenceIndex": 23,
-      "title": "Vijayadāsa"
+      "title": "Ajñānatimiracchedam",
+      "note": "A salutation to Vijayadāsa."
     },
     {
       "sequenceIndex": 25,
-      "title": "Gopāladāsa"
+      "title": "Gopaprakarasaṅkāśam",
+      "note": "A salutation to Gopāladāsa."
     },
     {
       "sequenceIndex": 26,
-      "title": "Jagannāthadāsa"
+      "title": "Jalajeṣṭhanibhākāram",
+      "note": "A salutation to Jagannāthadāsa."
     }
   ]
 };

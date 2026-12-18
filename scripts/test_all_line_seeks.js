@@ -27,8 +27,6 @@ function setup(slug) {
   });
   const { window } = dom;
   window.matchMedia = () => ({ matches: false });
-  let scrolled;
-  window.Element.prototype.scrollIntoView = function () { scrolled = this; };
   // Prevent offscreen enrichment: every plain occurrence must remain seekable.
   window.IntersectionObserver = class { observe() {} unobserve() {} disconnect() {} };
   const audio = window.document.getElementById("songAudio");
@@ -66,18 +64,14 @@ function setup(slug) {
     }
   }
   const notices = [...window.document.querySelectorAll(".source-notice")];
-  const parts = [...window.document.querySelectorAll(".song-parts [data-part]")];
-  const targets = [...notices];
-  if (meta.sectionNotices?.[0]?.sequenceIndex > 0) targets.unshift(window.document.querySelector("article.line"));
-  if (targets.length > 1) {
-    assert.equal(parts.length, targets.length, slug);
-    parts.forEach((button, i) => {
-      assert.equal(button.textContent, targets[i].querySelector("h2")?.textContent || "Opening", slug);
-      button.click();
-      assert.equal(scrolled, targets[i], slug);
-      assert.equal(window.document.activeElement, targets[i], slug);
-      assert.equal(playCalls, 0, slug);
-    });
+  assert.equal(window.document.querySelector(".song-hero details, [data-part]"), null, slug);
+  for (const [kind, tags] of [["subject", meta.subjectTags], ["language", meta.languages]]) {
+    const buttons = window.document.querySelectorAll(`.song-meta-tags button[data-library-kind="${kind}"]`);
+    assert.deepEqual(Array.from(buttons, el => el.dataset.tag), [...(tags || [])], slug);
+    for (const button of buttons) {
+      assert.ok(!button.matches(".tag-filter"), slug + ": library filter padding leaked into reader");
+      assert.equal(button.querySelector(".song-tag")?.textContent, button.dataset.tag, slug);
+    }
   }
   assert.equal(notices.length, (meta.sectionNotices || []).length, slug);
   notices.forEach((node, i) => {
@@ -97,8 +91,21 @@ function setup(slug) {
   if (slug === "sai-tere-charnon-ki") {
     assert.equal(meta.title, "Sāī̃ Tere Caraṇõ Kī");
     assert.deepEqual(initial[0], ["Poet (original verses)", "Indra Prakash Mehta"]);
-    assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["8", "35", "58"]);
-    assert.match(notices[0].textContent, /Rādhā/);
+    assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["35", "58"]);
+    assert.match(meta.sourceNote, /Rādhā/);
+    assert.equal(notices[0].querySelector("h2").textContent, "Bas Ik Tamannā Hai");
+  }
+  if (slug === "om-jai-gangadhar-aarti") {
+    assert.deepEqual(notices.map(n => [n.id, n.querySelector("h2").textContent]),
+      [["part-75", "Karpūragauraṃ Karuṇāvatāram"]]);
+  }
+  if (["jaya-jagdisha-hare", "kara-charana-kritam-suresh-wadkar"].includes(slug)) {
+    assert.equal(notices.length, 0, slug);
+  }
+  if (slug === "shiv-bhola-bhandari-sadho-gurumaa") {
+    assert.deepEqual(notices.map(n => n.id), ["part-4", "part-5"]);
+    assert.equal(notices[0].querySelector("[data-library-kind=poet]").dataset.tag, "Tulsīdās");
+    assert.equal(notices[1].querySelector("[data-library-kind=poet]"), null);
   }
   if (["sai-sai-bol-sai-sai-bol", "shrdi-sai-dwarka-maai"].includes(slug)) {
     assert.deepEqual(people("Poet"), ["Jayshree Medhi"]);
@@ -107,8 +114,8 @@ function setup(slug) {
   }
   if (slug === "sai-baba-bolo") {
     assert.deepEqual(people("Singer"), ["Mohammed Rafi", "Jani Babu", "Anup Jalota", "Anuradha Paudwal"]);
-    assert.equal(notices[2].querySelector("[data-library-kind=poet]").dataset.tag, "Kabīr");
-    assert.equal(notices[3].querySelector("[data-library-kind=poet]").dataset.tag, "Manoj Kumar");
+    assert.equal(window.document.querySelector("#part-28 [data-library-kind=poet]").dataset.tag, "Kabīr");
+    assert.equal(window.document.querySelector("#part-32 [data-library-kind=poet]").dataset.tag, "Manoj Kumar");
   }
   if (slug === "shirdi-ke-sai-baba-selections") {
     assert.deepEqual(notices.map(n => n.querySelector("[data-library-kind=poet]")?.dataset.tag),

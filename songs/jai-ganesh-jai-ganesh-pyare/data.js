@@ -28,25 +28,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "The necklace of pearls"
-    },
-    {
-      "sequenceIndex": 6,
-      "title": "Saffron and jewels"
-    },
-    {
-      "sequenceIndex": 9,
-      "title": "Protector of devotees"
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "The power of Gaṇeśa’s name",
-      "note": "Tulsīdās signs the stanza with a bow at Gaṇeśa’s feet."
-    }
-  ]
+  "sourceNote": "Tulsīdās signs the final stanza with a bow at Gaṇeśa’s feet."
 };
 
 window.SONG_LINES = {

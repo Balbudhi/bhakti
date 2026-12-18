@@ -131,13 +131,13 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 189,
-      "title": "Royal blessing and the verse on Marutta",
+      "title": "Oṃ Svasti Sāmrājyaṃ Bhaujyaṃ",
       "poet": "",
-      "note": "From the Aitareya Brāhmaṇa (8.15)."
+      "note": "The royal blessing and the verse on Marutta come from the Aitareya Brāhmaṇa (8.15)."
     },
     {
       "sequenceIndex": 192,
-      "title": "Dedication to Sāī",
+      "title": "Śrī Nārāyaṇa Vāsudevāya",
       "poet": "",
       "note": "The service adds this acclamation after the Vedic passages."
     },

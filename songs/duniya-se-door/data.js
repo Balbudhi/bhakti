@@ -36,25 +36,25 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Mana Meṃ Hai Basī Basa Cāha Yahī",
+      "title": "Man Meṃ Hai Basī Bas Cāh Yahī",
       "poet": "",
       "note": "The singer asks never to forget the Beloved."
     },
     {
       "sequenceIndex": 4,
-      "title": "Duniyā Se Dila Lagākar",
+      "title": "Duniyā Se Dil Lagākar",
       "poet": "",
       "note": "The refrain and first stanza share their wording with the ghazal sung by Jagjit Singh."
     },
     {
       "sequenceIndex": 12,
-      "title": "Sāī as the refuge",
+      "title": "Jisko Tū Samjhe Apnā",
       "poet": "Shubhram Bahal",
       "note": "The singer turns from the loss of worldly possessions to the help Sāī offers."
     },
     {
       "sequenceIndex": 24,
-      "title": "Acclamation of Sāīnātha",
+      "title": "Sadguru Sāīnāth Mahārāj Kī Jay",
       "poet": "",
       "note": ""
     }

@@ -46,7 +46,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 17,
-      "title": "Jaikārā",
+      "title": "Sacciyā̃ Jotā̃ Vālī Mātā",
       "poet": "",
       "note": "The congregation answers each call in praise of the Mother."
     }

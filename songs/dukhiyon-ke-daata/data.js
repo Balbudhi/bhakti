@@ -26,20 +26,8 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6540s",
   "sectionNotices": [
     {
-      "sequenceIndex": 4,
-      "title": "Satyavān’s life restored",
-      "poet": "",
-      "note": "In the Mahābhārata, Sāvitrī wins back her husband’s life. The singer asks for the same gift."
-    },
-    {
-      "sequenceIndex": 11,
-      "title": "The herb that saved Lakṣmaṇa",
-      "poet": "",
-      "note": "The singer recalls the Rāmāyaṇa and asks that the sacred ash have the same power as the herb."
-    },
-    {
       "sequenceIndex": 15,
-      "title": "Jay Jay Sāīnāth",
+      "title": "Sāīnāth Sāīnāth Jay Jay Sāīnāth",
       "poet": "",
       "note": "In the film a chorus takes up Sāī’s name as the prayer to Śiva ends."
     }
@@ -56,7 +44,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The singer asks for her husband’s life as Sāvitrī did for Satyavān in the Mahābhārata. She prays that the sacred ash may work like the herb that saved Lakṣmaṇa in the Rāmāyaṇa."
 };
 
 window.SONG_LINES = {

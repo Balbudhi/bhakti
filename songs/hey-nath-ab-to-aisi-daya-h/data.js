@@ -26,17 +26,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (this version)",
-  "sourceNote": "The prayer ends here with the wish for selfless love and freedom from fear. A longer version continues with a plea for the strength to do good works.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 7,
-      "title": "A life spent in pursuit of happiness"
-    },
-    {
-      "sequenceIndex": 18,
-      "title": "A prayer to wake for good"
-    }
-  ]
+  "sourceNote": "The prayer ends here with the wish for selfless love and freedom from fear. A longer version continues with a plea for the strength to do good works."
 };
 
 window.SONG_LINES = {

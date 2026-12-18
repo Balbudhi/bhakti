@@ -34,20 +34,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
-      "sequenceIndex": 3,
-      "title": "Crown and sandalwood"
-    },
-    {
-      "sequenceIndex": 7,
-      "title": "Lamps lit with water"
-    },
-    {
-      "sequenceIndex": 10,
-      "title": "Wishes fulfilled"
-    },
-    {
       "sequenceIndex": 15,
-      "title": "Sadguru Sāīnātha Mahārāja Kī Jaya"
+      "title": "Sadguru Sāīnāth Mahārāj Kī Jay"
     }
   ]
 };

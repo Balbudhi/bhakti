@@ -32,17 +32,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "The Hindi song takes its opening address to Kṛṣṇa from the Marathi bhūpāḷī. Its verses evoke the waking Yamunā and Kṛṣṇa’s flute.",
-  "writerAttribution": "Poet (Marathi original)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 6,
-      "title": "The sages and the temple bells"
-    },
-    {
-      "sequenceIndex": 13,
-      "title": "The Yamunā awakens"
-    }
-  ]
+  "writerAttribution": "Poet (Marathi original)"
 };
 
 window.SONG_LINES = {

@@ -27,26 +27,6 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=339s",
   "sourceNote": "A solo voice and a chorus trade calls in this early scene. The longer performance later in the film weaves verses between the calls.",
   "writerAttribution": "Poet (film song)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "Rām and Śyām",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 5,
-      "title": "Allāh and Maulā",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 9,
-      "title": "Nānak and Gobind",
-      "poet": "",
-      "note": ""
-    }
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-92f98064404ad3f63cc930ef3a8188379c0cb56a85450d843ff52cec64164a6b.webm",

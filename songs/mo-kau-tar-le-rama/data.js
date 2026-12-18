@@ -53,7 +53,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "The heading",
+      "title": "Rāg Goṇḍ",
       "note": "The reciter names the rāga and the poet."
     },
     {

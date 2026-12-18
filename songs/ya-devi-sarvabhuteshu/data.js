@@ -51,7 +51,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 25,
-      "title": "Jaikārā",
+      "title": "Bhadrakālī Mātā Kī Jai",
       "poet": "",
       "note": "The Sanskrit litany gives way to acclamations of the Mother."
     }

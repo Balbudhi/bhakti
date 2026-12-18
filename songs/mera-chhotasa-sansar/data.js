@@ -48,21 +48,17 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 4,
-      "title": "A cry for help",
+      "title": "Ro-Ro Kar Tumhẽ Pukārā Hai",
       "note": "This plea for someone to turn to is absent from the version sung by Rinky Vishwakarma."
     },
     {
       "sequenceIndex": 9,
-      "title": "The sight granted to others",
-      "note": "The two versions share this verse and the next. Here the singer pleads with Sāī for the sight granted to so many others."
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "Ages apart"
+      "title": "Lākhõ Ko Daraś Dikhāyā Hai",
+      "note": "This verse and the next also appear in Rinky Vishwakarma’s version."
     },
     {
       "sequenceIndex": 22,
-      "title": "Acclamation of Sāīnātha",
+      "title": "Sadguru Sāīnāth Mahārāj Kī Jay",
       "poet": "",
       "note": ""
     }

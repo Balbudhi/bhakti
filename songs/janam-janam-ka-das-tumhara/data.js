@@ -33,7 +33,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Spoken introduction",
+      "title": "Is Sansār Meṃ Hī Nahīṃ",
       "note": "The narrator describes the worship of Śiva in all three worlds."
     },
     {

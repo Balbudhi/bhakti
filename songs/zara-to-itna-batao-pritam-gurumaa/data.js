@@ -23,34 +23,8 @@ window.SONG_META = {
     "Nirguna"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=7sxfe8fwxBg",
-  "sourceNote": "The refrain asks the same question as Zarā To Itnā Batā Do Sāī̃. Here it is addressed to Prītam, the Beloved. A third verse turns to the act of singing itself.",
+  "sourceNote": "The refrain addresses Prītam, the Beloved, in place of Sāī in Zarā To Itnā Batā Do Sāī̃. The second verse pairs the eyes with creation instead of sight. A third verse turns to singing itself.",
   "writerAttribution": "Poet (this version)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 4,
-      "title": "The lover and the Beloved",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 11,
-      "title": "Breath and heartbeat",
-      "poet": "",
-      "note": "Where the Sāī verse pairs the eyes with seeing, this one pairs them with creation."
-    },
-    {
-      "sequenceIndex": 19,
-      "title": "The song and the singer’s tongue",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 23,
-      "title": "The question returns",
-      "poet": "",
-      "note": "The closing refrain takes up the last verse’s question about divine play."
-    }
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/zara-to-itna-batao-pritam-gurumaa-8cea1529284d3443e5b8fc58ce280034541ecd682069ce8927eacae5108808e5.m4a",

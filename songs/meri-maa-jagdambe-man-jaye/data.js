@@ -36,16 +36,6 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
-      "sequenceIndex": 7,
-      "title": "An invitation to clap",
-      "note": "The singer addresses the congregation."
-    },
-    {
-      "sequenceIndex": 8,
-      "title": "The bhajan resumes",
-      "note": "The Punjabi verses resume at the Mother’s door."
-    },
-    {
       "sequenceIndex": 63,
       "title": "Ik Mā̃ Ko Hī Apnā Mīt Banā",
       "note": "The singer switches to Hindi and asks the listener to make the Mother their closest friend."

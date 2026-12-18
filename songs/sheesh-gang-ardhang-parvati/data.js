@@ -40,21 +40,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 4,
-      "title": "Śiva Āratī",
+      "title": "Śīśa Gaṅga Aradhaṅga Pārvatī",
       "poet": "",
       "note": "The Braj hymn opens with Gaṅgā on Śiva’s head and Pārvatī as half his body."
-    },
-    {
-      "sequenceIndex": 8,
-      "title": "The song of the Gandharvas"
-    },
-    {
-      "sequenceIndex": 13,
-      "title": "Voices in the forest"
-    },
-    {
-      "sequenceIndex": 19,
-      "title": "The six seasons of Kailāsa"
     }
   ]
 };

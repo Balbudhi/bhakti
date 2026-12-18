@@ -65,7 +65,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 40,
-      "title": "The Goddess and the gods",
+      "title": "Devyuvāca",
       "poet": "Vyāsa",
       "note": "The same chapter continues with the Goddess offering a boon and promising to return."
     }

@@ -25,14 +25,6 @@ window.SONG_META = {
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=Ly8lhlgB3iQ",
   "sourceNote": "The fifth and final verse of Śiva Mānasa Pūjā asks Śiva’s forgiveness. In the Śirḍī āratīs the closing address to Mahādeva Śambhu becomes a call to Sāīnāth.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 8,
-      "title": "A plea for forgiveness",
-      "poet": "",
-      "note": "The soloist and chorus turn from naming the offenses to asking Śiva to forgive them all."
-    }
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kara-charana-kritam-suresh-wadkar-c6d370e2aa004d77564ae724eee72859b52a744300850fe9db93c3089581f557.m4a",

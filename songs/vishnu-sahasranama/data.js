@@ -41,39 +41,39 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Invocation",
+      "title": "Śuklāmbaradharaṃ Viṣṇum",
       "poet": "",
       "note": ""
     },
     {
       "sequenceIndex": 6,
-      "title": "Yudhiṣṭhira and Bhīṣma",
+      "title": "Śrutvā Dharmān Aśeṣeṇa",
       "poet": "",
-      "note": ""
+      "note": "Yudhiṣṭhira asks Bhīṣma whom to worship."
     },
     {
       "sequenceIndex": 22,
-      "title": "Ritual assignment",
+      "title": "Viniyogaḥ",
       "poet": "",
       "note": ""
     },
     {
       "sequenceIndex": 37,
-      "title": "Meditation",
+      "title": "Dhyānam",
       "poet": "",
       "note": ""
     },
     {
       "sequenceIndex": 45,
-      "title": "The thousand names",
+      "title": "Viṣṇu Sahasranāma",
       "poet": "",
       "note": ""
     },
     {
-      "sequenceIndex": 152,
-      "title": "Closing",
+      "sequenceIndex": 153,
+      "title": "Vanamālī Gadī Śārṅgī",
       "poet": "",
-      "note": ""
+      "note": "A final prayer asks Viṣṇu to protect us."
     }
   ],
   "lineLabels": {

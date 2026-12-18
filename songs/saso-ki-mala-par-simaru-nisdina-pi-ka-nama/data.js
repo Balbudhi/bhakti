@@ -45,7 +45,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 14,
-      "title": "Bandagī and Pūjā",
+      "title": "Yahī Merī Bandagī Hai",
       "poet": "",
       "note": "The added lines bring temple and mosque into the same prayer."
     },
@@ -63,15 +63,27 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 26,
-      "title": "Sā̃soṃ Kī Mālā",
+      "title": "Sāṃsoṃ Kī Mālā",
       "poet": "Tufail Hoshiarpuri",
       "note": ""
     },
     {
       "sequenceIndex": 27,
-      "title": "Verses to the Beloved",
+      "title": "Ab Qismat Ke Hāth Hai",
       "poet": "",
       "note": "The singers insert vows and couplets between returns of the refrain."
+    },
+    {
+      "sequenceIndex": 31,
+      "title": "Maiṅ Pī Kī Mūrat Ko Pūjūṅ"
+    },
+    {
+      "sequenceIndex": 34,
+      "title": "Pī Ke Nām Kā Hūṅ Maiṅ Pujārī"
+    },
+    {
+      "sequenceIndex": 37,
+      "title": "Ham Aur Nahīṅ Kachu Kām Ke"
     },
     {
       "sequenceIndex": 40,
@@ -87,7 +99,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 48,
-      "title": "Sā̃soṃ Kī Mālā",
+      "title": "Sāṃsoṃ Kī Mālā",
       "poet": "Tufail Hoshiarpuri",
       "note": ""
     },
@@ -99,20 +111,20 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 56,
-      "title": "The refrain and the colour of love",
+      "title": "Sāṃsoṃ Kī Mālā",
       "poet": "Tufail Hoshiarpuri",
       "note": "The singer repeats prem, “love”, where the printed poem names Śyām."
     },
     {
       "sequenceIndex": 71,
-      "title": "Dohā · Piyā, In Nainan Meñ",
+      "title": "Piyā, In Nainan Meñ",
       "poet": "Kabīr",
       "note": "The singer rewords the couplet about closing the eyes around the Beloved."
     },
     {
       "sequenceIndex": 72,
       "title": "Aisī Ḍūbī",
-      "poet": "",
+      "poet": "Tufail Hoshiarpuri",
       "note": "The singers answer each of the following couplets with the same phrase from the poem."
     },
     {
@@ -120,6 +132,14 @@ window.SONG_META = {
       "title": "Prītam Ham Tum Ek Haiñ",
       "poet": "",
       "note": ""
+    },
+    {
+      "sequenceIndex": 78,
+      "title": "Prītam Tumre Saṅg Hai"
+    },
+    {
+      "sequenceIndex": 81,
+      "title": "Phokaṭ Pūjā Pāṭh Taje"
     },
     {
       "sequenceIndex": 84,
@@ -141,13 +161,13 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 97,
-      "title": "The wandering joganī",
+      "title": "Joganiyā Kā Bhes Banā Ke",
       "poet": "",
       "note": ""
     },
     {
       "sequenceIndex": 101,
-      "title": "Return to the poem",
+      "title": "Aisī Ḍūbī",
       "poet": "Tufail Hoshiarpuri",
       "note": "The singers resume the verse about becoming one with Śyām and sing the remaining selections in a different order."
     }

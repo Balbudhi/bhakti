@@ -37,18 +37,6 @@ window.SONG_META = {
   "writerAttribution": "Poet (film song)",
   "sectionNotices": [
     {
-      "sequenceIndex": 5,
-      "title": "A plea to open his eyes",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 17,
-      "title": "The water of Zamzam",
-      "poet": "",
-      "note": "The singer calls Sāī the very face of God and asks for the water of the sacred well in Mecca."
-    },
-    {
       "sequenceIndex": 28,
       "title": "Avval Allāh Nūr Upāyā",
       "poet": "Kabīr",
@@ -56,13 +44,13 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 32,
-      "title": "In the form of Nānak",
+      "title": "Kirpā Kar De",
       "poet": "Manoj Kumar",
       "note": "The film song resumes with a prayer in Punjabi. The singer addresses Sāī in the form of Gurū Nānak."
     },
     {
       "sequenceIndex": 45,
-      "title": "The answering voices",
+      "title": "Sāī̃ Rām Sāī̃ Śyām",
       "poet": "",
       "note": "The chorus answers each singer. A second voice carries the call to chant Sāī’s name over the responses."
     },
@@ -74,7 +62,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 47,
-      "title": "The chant of Sāī’s names",
+      "title": "Allāh Sāī̃ Maulā Sāī̃",
       "poet": "",
       "note": ""
     },
@@ -86,7 +74,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 58,
-      "title": "Rām and Śyām",
+      "title": "Sāī̃ Rām Sāī̃ Śyām",
       "poet": "",
       "note": "A rising voice sings above the returning chant."
     },

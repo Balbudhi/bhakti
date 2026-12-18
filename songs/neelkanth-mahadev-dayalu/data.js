@@ -36,7 +36,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Spoken introduction",
+      "title": "Dukhiyoṃ Par Kṛpā Karne Vāle",
       "note": "The narrator describes the fragrance that fills the air at the remembrance of Śiva’s name."
     },
     {

@@ -34,19 +34,7 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 24,
-      "title": "The fruit of recitation",
-      "note": "A verse on the blessing of reciting the hymn follows the eight stanzas."
-    },
-    {
-      "sequenceIndex": 26,
-      "title": "Closing words",
-      "note": "The reciter names Tulsīdās."
-    }
-  ]
+  "sourceNote": "This hymn comes from the Uttarakāṇḍa of the Rāmcaritmānas. After the eight stanzas the reciter gives the blessing for those who recite them and names Tulsīdās."
 };
 
 window.SONG_LINES = {

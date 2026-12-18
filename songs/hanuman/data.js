@@ -31,7 +31,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 24,
-      "title": "Terā Sumiran",
+      "title": "Terā Sumirana Hanumata Bīrā",
       "note": "The singer brings together the Cālīsā’s lines on relief from illness and the power of Hanumān’s name."
     }
   ]

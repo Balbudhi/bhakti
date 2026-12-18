@@ -49,19 +49,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Rāga Dhanāsarī. The closing words of this selection follow Aṅg 663. Gurū Nānak’s āratī also appears on Aṅg 13.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 2,
-      "title": "The light revealed by the Guru",
-      "note": "From the sky’s offering of lamps, the singers move to the last lines of the third stanza."
-    },
-    {
-      "sequenceIndex": 3,
-      "title": "The thirst for grace",
-      "note": "In the fourth stanza, Nānak likens himself to the pied cuckoo waiting for rain."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Rāga Dhanāsarī. Gurū Nānak’s āratī appears on Aṅg 13 and 663. The singers move from the opening stanza to the last two lines of the third, then sing the fourth. The closing words follow Aṅg 663."
 };
 
 window.SONG_LINES = {

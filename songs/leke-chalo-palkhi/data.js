@@ -32,25 +32,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 4,
-      "title": "The thorny road"
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "A companion in sorrow and joy"
-    },
-    {
-      "sequenceIndex": 24,
-      "title": "Beyond religious differences"
-    },
-    {
-      "sequenceIndex": 34,
-      "title": "Sadguru Sāīnātha Mahārāja Kī Jaya"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

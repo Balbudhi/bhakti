@@ -32,19 +32,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 9,
-      "title": "An invitation to clap",
-      "note": "The singer addresses the congregation."
-    },
-    {
-      "sequenceIndex": 10,
-      "title": "The bhajan resumes",
-      "note": "The singer returns to the theme of tears and repentance."
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

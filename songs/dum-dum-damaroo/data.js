@@ -28,22 +28,9 @@ window.SONG_META = {
   "sourceNote": "The singers hear the names of Sāī and Śiva in the beat of the drum and the ringing of the bell.",
   "sectionNotices": [
     {
-      "sequenceIndex": 6,
-      "title": "The bell answers the drum",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "The call to Śiva",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 16,
-      "title": "Sāīnāth",
-      "poet": "",
-      "note": "The solo voice calls out over the chorus as it repeats the opening lines."
+      "sequenceIndex": 26,
+      "title": "Dekhā Gurudev",
+      "note": "A spoken question overlaps the last call to Sāīnāth."
     }
   ],
   "audioSources": [

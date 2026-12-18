@@ -29,21 +29,15 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 13,
-      "title": "On the way to Bābā",
+      "title": "Gustākhī Māf Huzūr",
       "poet": "",
       "note": "The song pauses for a conversation about who will lead the way."
     },
     {
       "sequenceIndex": 20,
-      "title": "The Wheel of the Teaching",
+      "title": "Sumar Manuvā",
       "poet": "",
-      "note": "The film cuts back to the song in the middle of a word. The verse turns to action and its fruit."
-    },
-    {
-      "sequenceIndex": 35,
-      "title": "A monument to unity",
-      "poet": "",
-      "note": "The symbols of the different faiths give way to a shared acclamation of Sāīnāth."
+      "note": "The film returns to the song in the middle of a word, as the singer recalls action and its fruit."
     }
   ],
   "audioSources": [

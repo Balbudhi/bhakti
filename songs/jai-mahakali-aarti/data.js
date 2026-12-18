@@ -33,21 +33,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 4,
-      "title": "The many names of Kālī"
-    },
-    {
-      "sequenceIndex": 8,
-      "title": "The garland of skulls"
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "The Mother whom the gods adore"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

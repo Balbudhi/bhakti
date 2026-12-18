@@ -50,18 +50,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "This abhaṅga opens with Bhaktajanavatsal, the call to Viṭṭhala as one who loves his devotees.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 12,
-      "title": "A rain cloud clothed in yellow"
-    },
-    {
-      "sequenceIndex": 21,
-      "title": "Nāmā’s address to the Mother",
-      "note": "The poet calls Viṭṭhala the Mother of the universe."
-    }
-  ]
+  "sourceNote": "This abhaṅga opens with Bhaktajanavatsal, the call to Viṭṭhala as one who loves his devotees."
 };
 
 window.SONG_LINES = {

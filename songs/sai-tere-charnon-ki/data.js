@@ -35,24 +35,19 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
-      "sequenceIndex": 8,
-      "title": "A drop of mercy",
-      "note": "A version sung to Rādhā also asks for the dust of her feet and a drop of the mercy that rains down day and night."
-    },
-    {
       "sequenceIndex": 35,
-      "title": "Additional verses",
+      "title": "Bas Ik Tamannā Hai",
       "poet": "",
       "note": "The printed poem ends before this wish to see Sāī at the moment of death."
     },
     {
       "sequenceIndex": 58,
-      "title": "Closing refrain",
+      "title": "Sāī̃ Tere Caraṇõ Kī",
       "poet": "Indra Prakash Mehta",
       "note": "The opening prayer for the dust of Sāī’s feet returns."
     }
   ],
-  "sourceNote": "The refrain and first three verses adapt Mehta’s poem Sāī Caraṇoṃ Kī Dhūli, published in Śrī Sāī Līlā in May 1982. The singer adds three verses.",
+  "sourceNote": "The refrain and first three verses adapt Mehta’s Sāī Caraṇoṃ Kī Dhūli (Śrī Sāī Līlā, May 1982). A version addressed to Rādhā also asks for the dust of her feet and a drop of mercy.",
   "writerAttribution": "Poet (original verses)"
 };
 

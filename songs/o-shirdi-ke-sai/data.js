@@ -35,21 +35,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "Each verse asks Sāī why the world he made is so full of contradictions.",
-  "writerAttribution": "Poet (joint)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 5,
-      "title": "Devotion and self-interest"
-    },
-    {
-      "sequenceIndex": 13,
-      "title": "Sleepless wealth and dry bread"
-    },
-    {
-      "sequenceIndex": 20,
-      "title": "Money comes between people"
-    }
-  ]
+  "writerAttribution": "Poet (joint)"
 };
 
 window.SONG_LINES = {

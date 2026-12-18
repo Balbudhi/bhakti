@@ -42,33 +42,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 2,
-      "title": "The Mother’s mercy"
-    },
-    {
-      "sequenceIndex": 15,
-      "title": "The eight-armed Mother"
-    },
-    {
-      "sequenceIndex": 35,
-      "title": "The birth of the gods"
-    },
-    {
-      "sequenceIndex": 56,
-      "title": "The cry of Jay Mātā Dī"
-    },
-    {
-      "sequenceIndex": 78,
-      "title": "The sword"
-    },
-    {
-      "sequenceIndex": 100,
-      "title": "Ambā rides the lion"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

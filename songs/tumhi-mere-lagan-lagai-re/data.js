@@ -34,12 +34,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 4,
       "title": "Manvā Lāge Na Kahī̃",
-      "note": "The song turns to the longing for the Beloved and the breath within."
+      "note": "The singer turns from the sleeping devotee in Kabīr’s poem to the Beloved’s breath within."
     },
     {
       "sequenceIndex": 14,
       "title": "Ham To Sovat Rahlī",
-      "note": "The image of the sleeper under the sheet returns."
+      "note": "The adapted lines about the sleeper return."
     }
   ]
 };

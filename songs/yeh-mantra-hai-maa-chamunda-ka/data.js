@@ -37,41 +37,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Jaikārā Śerāvālī Dā"
-    },
-    {
-      "sequenceIndex": 2,
-      "title": "The power of the mantra"
-    },
-    {
-      "sequenceIndex": 6,
-      "title": "Navārṇa Mantra"
-    },
-    {
-      "sequenceIndex": 7,
-      "title": "The song returns"
-    },
-    {
-      "sequenceIndex": 11,
-      "title": "Navārṇa Mantra"
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "The final appeal"
-    },
-    {
-      "sequenceIndex": 16,
-      "title": "Navārṇa Mantra"
-    },
-    {
-      "sequenceIndex": 17,
-      "title": "Jaikārā Śerāvālī Dā"
-    }
-  ],
-  "sourceNote": "The singers frame three rounds of the Hindi song and Sanskrit mantra with a Punjabi call and its Hindi response."
+  "sourceNote": "The singers open and close with a Punjabi call and its Hindi response. Each round of the Hindi bhajan ends with the Sanskrit Navārṇa Mantra."
 };
 
 window.SONG_LINES = {

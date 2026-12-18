@@ -45,18 +45,6 @@ window.SONG_META = {
   "dataAssetVersion": "gurbani-editorial-20261022-2",
   "sectionNotices": [
     {
-      "sequenceIndex": 16,
-      "title": "Beyond measure"
-    },
-    {
-      "sequenceIndex": 25,
-      "title": "Desire and anger cast out"
-    },
-    {
-      "sequenceIndex": 34,
-      "title": "Nānak, Lahaṇā and Amar Dās"
-    },
-    {
       "sequenceIndex": 54,
       "title": "Vāhigurū",
       "poet": "",

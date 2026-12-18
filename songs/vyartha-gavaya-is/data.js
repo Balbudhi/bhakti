@@ -40,22 +40,7 @@ window.SONG_META = {
     26,
     27
   ],
-  "writerAttribution": "Poet (this version)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 6,
-      "title": "The sound of the bell"
-    },
-    {
-      "sequenceIndex": 20,
-      "title": "Sāī’s abode",
-      "note": "The line about the shrine names Sāī here."
-    },
-    {
-      "sequenceIndex": 34,
-      "title": "A rosary of the Name"
-    }
-  ]
+  "writerAttribution": "Poet (this version)"
 };
 
 window.SONG_LINES = {

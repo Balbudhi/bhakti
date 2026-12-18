@@ -30,35 +30,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 2,
-      "title": "The strength of Añjanā’s son"
-    },
-    {
-      "sequenceIndex": 6,
-      "title": "Hanumān’s mission to Laṅkā",
-      "note": "Hanumān crosses the ocean and brings back news of Sītā."
-    },
-    {
-      "sequenceIndex": 10,
-      "title": "The rescue of Lakṣmaṇa"
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "The descent to Pātāla"
-    },
-    {
-      "sequenceIndex": 18,
-      "title": "Añjanā’s golden tray",
-      "note": "Gods, mortals and sages offer lights. Hanumān’s mother holds the camphor flame."
-    },
-    {
-      "sequenceIndex": 22,
-      "title": "The promise of Vaikuṇṭha"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {
