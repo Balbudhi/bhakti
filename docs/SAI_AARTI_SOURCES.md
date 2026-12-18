@@ -5,7 +5,28 @@ recordings published by Wings Music. Section boundaries follow the independently
 audited performance order. Poet labels are component-level evidence, not an
 album-wide writer claim.
 
-Primary recording sources:
+## Reading the six recordings
+
+See [the two morning recordings](KAKAD_ARTI_SOURCES.md) and the
+[full review of performed parts](research/reader-credits-2026-12-18.md#six-sāī-services-checked-against-performed-order).
+All positions are zero-based. The short Hindi Āratī Sāī Bābā at
+`shree-sai-aarti` opens with an acclamation. Adkar’s āratī starts at 1.
+The Sanskrit conclusion of the Mahimna Stotram begins at 27, the prayer
+for forgiveness at 34 and the final acclamation at 35. The similarly
+indexed `shejarti` contains 108 names and belongs outside these services.
+
+| Recording | Notices | Namaskārāṣṭaka | Aisā Yeī Bā | Mahimna Stotram | Prayer for forgiveness |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kākaḍ, later portion | 24 | 196 | 227 | 248 | 308 |
+| Madhyāhna | 20 | 111 | 143 | 164 | 205 |
+| Dhūp | 19 | 55 | 87 | 108 | 193 |
+
+The ten Śej notices include the āratis for Jñāneśvar at 19 and Tukārām
+at 40. At 89 the refrain adds Sāīnātha to Nirañjan Raghunāth’s Datta
+lullaby. The service order credits Bhīṣma for this version. Two abhaṅgs
+about prasād follow the acclamation, at 117 and 123.
+
+## Recording sources
 
 - Madhyāhna: <https://www.youtube.com/watch?v=MeymifhKpn0>
 - Dhūp: <https://www.youtube.com/watch?v=lqSyMbXmbyM>
