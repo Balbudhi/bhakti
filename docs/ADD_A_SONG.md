@@ -50,7 +50,9 @@ performances with expressive, assured voices. A little archival hiss can be
 worth keeping when the voice is clear. A familiar name, a clean file or a
 matching title alone cannot establish that the performance belongs here.
 Try another rendition or leave it out if the singing, modern production or
-sound quality gets in the way.
+sound quality gets in the way. Check sustained notes and the answering
+voices separately. A traditional refrain can still have weak singing or a
+crowded mix. Compare each rendition on its own merits, even within one album.
 
 Check the beginning, middle and end before selecting, then hear the whole
 performance when preparing the reader. Identify the actual poem from its
