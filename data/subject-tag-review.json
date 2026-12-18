@@ -5990,6 +5990,32 @@
         "inputHash": "148aaed69493cf8c8c7be9aa7ca2a55387b6d2f262bac2fa3a7f8418a47f6fb5",
         "reason": "A crescent and a star accompany other symbols of faith in a prayer to Sāī. The crescent here does not invoke Śiva."
       }
+    },
+    "bhaktichiya-poti-baba-maharaj-satarkar": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "38e64537806dea06166bebff2f2d7f6a4914cb002221de41c7ac0b6a868f8e7a",
+        "reason": "Rāhī and Rakhumāī stand beside Viṭṭhala and fan him. The worshippers offer the light to the Lord of Paṇḍharī throughout."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "e013bdc697868b0ba878822924773656fc98f9593a0e2f84580b586bb29b38df",
+        "reason": "The peacock feathers belong to the fans waved beside Viṭṭhala. They do not introduce a separate prayer to Kṛṣṇa."
+      }
+    },
+    "pag-ghungroo-bandh-meera-naachi-re-anuradha": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "c35caa5a19f2ad27974c655485bd4fc1aa439f3a07d40353ff4fdb1e90323e40",
+        "reason": "Mīrā calls herself Nārāyaṇ’s maid. Her closing lines identify the very Lord she serves as Giridhar Nāgar, Kṛṣṇa."
+      }
+    },
+    "utha-utha-sadhu-sant-meshram": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "3585ce4681e12de751332697d4af82c5fad9770d22167f9354a784ad86ebe349",
+        "reason": "Rukmiṇī’s husband and Keśava on the brick are Viṭṭhala, the Lord whom the singers wake at daybreak. Every stanza leads to his morning āratī."
+      }
     }
   }
 }

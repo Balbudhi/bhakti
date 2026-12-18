@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Cākar Rākho Jī",
-  "subtitle": "Kṛṣṇa",
-  "credit": "Mīrābāī · Anuradha Paudwal",
+  "subtitle": "Mīrā (1989)",
+  "credit": "Mīrābāī · Anuradha Paudwal · Shekhar Kalyan",
   "pageCredit": "Anuradha Paudwal",
   "writer": "Mīrābāī",
   "singer": "Anuradha Paudwal",
   "vocalist": "",
-  "composer": "",
+  "composer": "Shekhar Kalyan",
   "ensemble": "",
   "languages": [
     "Braj",

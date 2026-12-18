@@ -67,6 +67,84 @@ window.BHAKTI_SONGS = [
     "queueNumber": 26
   },
   {
+    "slug": "zara-to-itna-batao-pritam-gurumaa",
+    "queueId": "0dd87400",
+    "title": "Zarā To Itnā Batā Do Prītam",
+    "credit": "Anandmurti Gurumaa",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Zara To Itna Batao Pritam",
+      "Jara To Itna Bataa Do Pritam",
+      "Zara To Itna Bataa Do Preetam",
+      "Lagi Ye Kaisi Laga Rahe Ho",
+      "Aastha",
+      "Guruma",
+      "Zara To Itna Bata Do Pritam",
+      "Nirguna"
+    ],
+    "writer": "Anandmurti Gurumaa",
+    "singer": "Anandmurti Gurumaa",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/zara-to-itna-batao-pritam-gurumaa-8cea1529284d3443e5b8fc58ce280034541ecd682069ce8927eacae5108808e5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "writerAttribution": "Poet (this version)",
+    "subtitle": "Nirguṇa",
+    "queueNumber": 416
+  },
+  {
+    "slug": "shiv-bhola-bhandari-sadho-gurumaa",
+    "queueId": "161e2f54",
+    "title": "Śiv Bholā Bhaṇḍārī Sādho",
+    "credit": "Anandmurti Gurumaa",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "searchAliases": [
+      "Shiv Bhola Bhandari Sadho",
+      "Shiv Bhola Bhandari",
+      "Anandmurti Guru Maa",
+      "Astitva Se Mulaqaat",
+      "Bam Bam Lahari",
+      "Bam Bam Laheri",
+      "Gaura",
+      "Shambhu",
+      "Tulsidas",
+      "Ramcharitmanas",
+      "Siv Bhola Bhandari Sadho",
+      "Siva",
+      "Sakti",
+      "Parvati"
+    ],
+    "writer": "",
+    "singer": "Anandmurti Gurumaa",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiv-bhola-bhandari-sadho-gurumaa-ab96e8d65c8df7cec42eb5f5effb01454209e7d9af212a85f94d5e84cc050b76.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 414
+  },
+  {
     "slug": "datta-brahmachari",
     "queueId": "fd30b520",
     "title": "Dattā Brahmacārī Re Brahmacārī",
@@ -270,6 +348,40 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Baishi Pahacha",
     "queueNumber": 93
+  },
+  {
+    "slug": "mera-jivan-tere-hawale-anup-jalota",
+    "queueId": "293561ee",
+    "title": "Merā Jīvan Tere Havāle",
+    "credit": "Anup Jalota",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Mera Jivan Tere Hawale",
+      "Mera Jeevan Tere Hawale",
+      "Mera Jeevan Tere Hawale Prabhu",
+      "Prabhu Ise Pag Pag Tu Hi Sambhale",
+      "Anoop Jalota",
+      "Bansi Wale",
+      "Rang De Chunariya",
+      "Mera Jivan Tere Havale",
+      "Krsna"
+    ],
+    "writer": "Anup Jalota",
+    "singer": "Anup Jalota",
+    "composer": "Anup Jalota",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-jivan-tere-hawale-anup-jalota-e645f30546a88f5d05bc5dc9136e7b8c7e061b3c6db9c28e4d60de94b54763b5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rang De Chunariya",
+    "queueNumber": 411
   },
   {
     "slug": "jaya-jagdisha-hare",
@@ -802,10 +914,48 @@ window.BHAKTI_SONGS = [
     "queueNumber": 144
   },
   {
+    "slug": "pag-ghungroo-bandh-meera-naachi-re-anuradha",
+    "queueId": "92fdeda0",
+    "title": "Pag Ghũgharū Bā̃dh Mīrā Nācī Re",
+    "credit": "Mīrābāī · Anuradha Paudwal · Shekhar Kalyan",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Pag Ghungroo Bandh Meera Naachi Re",
+      "Pag Ghungroo Baandh Meera Nachi Re",
+      "Pag Ghunghroo Bandh",
+      "Meera",
+      "Meera Bai",
+      "Mira Bai",
+      "Pag Ghugharu Badh Mira Naci Re",
+      "Mirabai",
+      "Krsna"
+    ],
+    "writer": "Mīrābāī",
+    "singer": "Anuradha Paudwal",
+    "composer": "Shekhar Kalyan",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pag-ghungroo-bandh-meera-naachi-re-anuradha-f2720f794f274792a929d23be549906dc4e8b1640de8cb701e573b7ce2161290.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pag-ghungroo-bandh-meera-naachi-re-anuradha-b524d387dbaa6879ddcafa7ae4820c3e715745ecfeaf2aea18a3545b3b4ced87.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Mīrā (1989)",
+    "queueNumber": 413
+  },
+  {
     "slug": "chakar-rakho-ji",
     "queueId": "77e5ac2d",
     "title": "Cākar Rākho Jī",
-    "credit": "Mīrābāī · Anuradha Paudwal",
+    "credit": "Mīrābāī · Anuradha Paudwal · Shekhar Kalyan",
     "languageTags": [
       "Braj",
       "Rajasthani"
@@ -828,7 +978,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Mīrābāī",
     "singer": "Anuradha Paudwal",
-    "composer": "",
+    "composer": "Shekhar Kalyan",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/chakar-rakho-ji.webm",
@@ -839,14 +989,54 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
-    "subtitle": "Kṛṣṇa",
+    "subtitle": "Mīrā (1989)",
     "queueNumber": 27
+  },
+  {
+    "slug": "aye-ri-main-to-prem-diwani-anuradha",
+    "queueId": "d2d91b61",
+    "title": "E Rī Maĩ To Prem Dīvānī",
+    "credit": "Mīrābāī · Anuradha Paudwal · Shekhar Kalyan",
+    "languageTags": [
+      "Braj",
+      "Rajasthani"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Aye Ri Main To Prem Diwani",
+      "Ae Ri Main To Prem Deewani",
+      "He Ri Main To Prem Diwani",
+      "Mero Darad Na Jane Koy",
+      "Meera",
+      "Meera Bai",
+      "Mira Bai",
+      "E Ri Mai To Prem Divani",
+      "Mirabai",
+      "Krsna"
+    ],
+    "writer": "Mīrābāī",
+    "singer": "Anuradha Paudwal",
+    "composer": "Shekhar Kalyan",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aye-ri-main-to-prem-diwani-anuradha-9393b8e00401913aa7635ea17258d8a5bc32ef6abec9ce400452476c69bea7f9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aye-ri-main-to-prem-diwani-anuradha-b1bc2e9e409952cf4d43d5dd0df7ea84fab283de2dbcfaabed95196c8ec28fa9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Mīrā (1989)",
+    "queueNumber": 407
   },
   {
     "slug": "mhare-ghar-ao-pritam-pyara",
     "queueId": "8f8a03f9",
     "title": "Mhāre Ghara Āo Prītama Pyārā",
-    "credit": "Mīrābāī · Anuradha Paudwal",
+    "credit": "Mīrābāī · Anuradha Paudwal · Shekhar Kalyan",
     "languageTags": [
       "Braj",
       "Rajasthani"
@@ -868,7 +1058,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Mīrābāī",
     "singer": "Anuradha Paudwal",
-    "composer": "",
+    "composer": "Shekhar Kalyan",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mhare-ghar-ao-pritam-pyara.webm",
@@ -879,7 +1069,7 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
-    "subtitle": "Kṛṣṇa",
+    "subtitle": "Mīrā (1989)",
     "queueNumber": 148
   },
   {
@@ -1828,6 +2018,95 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 33
+  },
+  {
+    "slug": "bhaktichiya-poti-baba-maharaj-satarkar",
+    "queueId": "d2e3d936",
+    "title": "Bhaktīciyā Poṭī Bodh Kākaḍā",
+    "credit": "Tukārām · Baba Maharaj Satarkar",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "searchAliases": [
+      "Bhaktichiya Poti Bodh Kadka",
+      "Bhaktichiya Poti Bodh Kakada",
+      "Ovalu Aarti Majhya Pandharinatha",
+      "Kakad Aarti",
+      "Sant Tukaram",
+      "Tukaram Maharaj",
+      "Vitthal",
+      "Vithal",
+      "Vithoba",
+      "Pandurang",
+      "Pandharinath",
+      "भक्तीचिया पोटी बोध काकडा",
+      "Bhakticiya Poti Bodh Kakada",
+      "Tukaram",
+      "Visnu",
+      "Vitthala"
+    ],
+    "writer": "Tukārām",
+    "singer": "Baba Maharaj Satarkar",
+    "composer": "Baba Maharaj Satarkar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhaktichiya-poti-baba-maharaj-satarkar-f27a1ebf55d9ee637d90974758190c6274b9e6e2ca13c9fb1d89a42cb2ff2b07.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "writerAttribution": "Poet (attributed)",
+    "subtitle": "Viṣṇu",
+    "queueNumber": 408
+  },
+  {
+    "slug": "mera-aap-ki-kripa-se-baldev-kishan-sehgal",
+    "queueId": "f9c37644",
+    "title": "Merā Āpkī Kṛpā Se Sab Kām Ho Rahā Hai",
+    "credit": "Baldev Kishan Sehgal",
+    "languageTags": [
+      "Hindi",
+      "Urdu"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Rādhā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Mera Aap Ki Kripa Se Sab Kaam Ho Raha Hai",
+      "Karte Ho Tum Kanhaiya",
+      "Baldev Krishan",
+      "Baldev Krishna Jagadhari Wale",
+      "Baldev Krishan Sehgal",
+      "Jitna Diya Sarkar Ne",
+      "Kausar Barailvi",
+      "Radhe Radhe Govind",
+      "Mera Aap Ki Krupa Se",
+      "Krishna",
+      "Mera Apki Krpa Se Sab Kam Ho Raha Hai",
+      "Krsna",
+      "Radha",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Baldev Kishan Sehgal",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-kripa-se-baldev-kishan-sehgal-877c477f6227fd6b68b129c113e5caa33a4ac040e87fd407392b5cf17488c1e6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Kausar Barelvi"
+    ],
+    "musicDirector": "Balram Gupta",
+    "subtitle": "Sanwariya Le Chal Parli Paar",
+    "queueNumber": 410
   },
   {
     "slug": "re-man-aiso-kar-sanyasa",
@@ -4607,6 +4886,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 266
   },
   {
+    "slug": "utha-utha-sadhu-sant-meshram",
+    "queueId": "a90d99f7",
+    "title": "Uṭhā Uṭhā Sādhusanta",
+    "credit": "Nāmadev · Dnyaneshwar Meshram",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "searchAliases": [
+      "Utha Utha Sadhu Sant",
+      "Utha Utha Sadhusant",
+      "Sant Namdev",
+      "Namdeo",
+      "Kakad Aarti",
+      "Kakda Arti",
+      "Pandurang",
+      "Vitthal",
+      "Dnyaneshwar Meshram",
+      "Utha Utha Sadhusanta",
+      "Namadev",
+      "Visnu",
+      "Vitthala"
+    ],
+    "writer": "Nāmadev",
+    "singer": "Dnyaneshwar Meshram",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/utha-utha-sadhu-sant-meshram-c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 415
+  },
+  {
     "slug": "biduvenenayya-hanuma",
     "queueId": "19825bbe",
     "title": "Biḍuvenēnayya Hanuma",
@@ -4976,6 +5294,47 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 239
+  },
+  {
+    "slug": "muh-pher-jidhar-dekhu-gurdas-maan",
+    "queueId": "a7e136ec",
+    "title": "Mũh Pher Jidhar Dekhū̃",
+    "credit": "Gurdas Maan · Shyam–Surender",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Muh Pher Jidhar Dekhu",
+      "Muh Pher Jidhar Dekhun",
+      "Munh Pher Jidhar Dekhoon",
+      "Mujhe Tu Hi Nazar Aaye Maa",
+      "Bas Tu Hi Nazar Aaye",
+      "Gurdas Mann",
+      "Shyam Surinder",
+      "Vaishno Mata",
+      "Vaishno Devi",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "Gurdas Maan",
+    "singer": "Gurdas Maan",
+    "composer": "Shyam–Surender",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/muh-pher-jidhar-dekhu-gurdas-maan-0cf66830fdce8b0862f36c1799e8eb5d208803cf072d8f0ba0023f3823179190.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/muh-pher-jidhar-dekhu-gurdas-maan-2cd56ab8f03d2e82f602ee972837dd8368d96e642fbda313033e56db139687cc.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gal Paake Maaiya Diyaan Chunniyaa",
+    "queueNumber": 412
   },
   {
     "slug": "durge-palise-mate",
@@ -13440,6 +13799,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 44
   },
   {
+    "slug": "kara-charana-kritam-suresh-wadkar",
+    "queueId": "f7e12087",
+    "title": "Kara Caraṇa Kṛtaṃ",
+    "credit": "Ādi Śaṅkarācārya · Suresh Wadkar · Arvind Hasabnis",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Kar Charan Kritam",
+      "Kara Charana Kritam",
+      "Karacharana Kritam Vaa",
+      "Shiva Manasa Puja",
+      "Mere Bhagwan Shri Shivji",
+      "Suresh Wadekar",
+      "Kara Carana Krtam",
+      "Adi Sankaracarya",
+      "Siva"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Suresh Wadkar",
+    "composer": "Arvind Hasabnis",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kara-charana-kritam-suresh-wadkar-c6d370e2aa004d77564ae724eee72859b52a744300850fe9db93c3089581f557.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 409
+  },
+  {
     "slug": "sai-ram-sai-shyam-1977",
     "queueId": "a9465224",
     "title": "Sāī̃ Rām Sāī̃ Śyām",
@@ -14527,4 +14920,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "29ef25162aeeded3feb33b0a25205250a593a9c1ee0cc12d5d3c86de41136ab9";
+window.BHAKTI_SHUFFLE_REVISION = "3c2f9e6563b49a38c609dfd223a7183c091c660038faf526ceea5a89b901c321";

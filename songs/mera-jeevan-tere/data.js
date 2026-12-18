@@ -49,9 +49,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 4,
-      "title": "Merā Jīvana Tere Havāle",
+      "title": "Merā Jīvan Tere Havāle",
       "poet": "Anup Jalota",
-      "note": "The refrain and verses follow the bhajan Anup Jalota sang to Prabhu."
+      "note": "Anup Jalota wrote and sang this prayer to Prabhu. Here Pramod Medhi turns to Sāī."
     },
     {
       "sequenceIndex": 12,
