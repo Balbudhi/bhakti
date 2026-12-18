@@ -27,8 +27,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "Sadhana Sargam sings the three verses also heard in O Bhagavān. Here the refrain invites Sāī into the temple of the heart."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

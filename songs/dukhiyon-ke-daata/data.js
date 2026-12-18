@@ -21,15 +21,18 @@ window.SONG_META = {
     "Pandurang Dikshit",
     "Dukhiyom Ke Data",
     "Siva",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6540s",
   "sectionNotices": [
     {
       "sequenceIndex": 15,
       "title": "Sāīnāth Sāīnāth Jay Jay Sāīnāth",
-      "poet": "",
-      "note": "In the film a chorus takes up Sāī’s name as the prayer to Śiva ends."
+      "poet": ""
     }
   ],
   "audioSources": [
@@ -44,8 +47,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "The singer asks for her husband’s life as Sāvitrī did for Satyavān in the Mahābhārata. She prays that the sacred ash may work like the herb that saved Lakṣmaṇa in the Rāmāyaṇa."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

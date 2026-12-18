@@ -34,7 +34,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Sāī goes from door to door asking for alms. In the last verse the singer becomes the beggar.",
   "writerAttribution": "Poet (joint)"
 };
 

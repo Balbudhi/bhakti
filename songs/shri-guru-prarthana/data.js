@@ -33,8 +33,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 1,
-      "title": "Śrīgurudeba",
-      "note": "Oṃ opens the prayer and returns between its verses."
+      "title": "Śrīgurudeba"
     }
   ],
   "writerAttribution": "Poet (song)"

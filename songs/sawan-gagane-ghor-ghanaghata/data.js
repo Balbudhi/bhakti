@@ -35,8 +35,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "In this song from Bhānusiṃher Padābalī, the signature Bhānu recalls Tagore’s pen name, Bhānusiṃha."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

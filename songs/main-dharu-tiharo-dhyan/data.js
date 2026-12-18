@@ -34,14 +34,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Bhairavī Dhyāna",
-      "poet": "",
-      "note": "The Sanskrit verse pictures Bhairavī worshipping Śiva on Mount Kailāsa."
+      "poet": ""
     },
     {
       "sequenceIndex": 6,
       "title": "Maĩ Dharū̃ Tihāro Dhyān",
-      "poet": "Kālīrām",
-      "note": "The Braj song turns to Kālī."
+      "poet": "Kālīrām"
     }
   ]
 };

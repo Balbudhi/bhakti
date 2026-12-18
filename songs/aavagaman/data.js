@@ -13,7 +13,14 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Aavagaman",
-    "Hanuman Ansh"
+    "Hanuman Ansh",
+    "Hanuman Ansh songs",
+    "Hanuman Ansh movie songs",
+    "Neem Karoli movie songs",
+    "Neem Karoli Baba movie songs",
+    "Neem Karoli Baba film",
+    "Neeb Karori Baba movie",
+    "Neem Karori Baba movie"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

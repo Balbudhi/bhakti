@@ -35,14 +35,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Karpūragauraṃ Karuṇāvatāram",
-      "poet": "",
-      "note": "A Sanskrit salutation to Śiva with Bhavānī."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,
       "title": "Śīśa Gaṅga Aradhaṅga Pārvatī",
-      "poet": "",
-      "note": "The Braj hymn opens with Gaṅgā on Śiva’s head and Pārvatī as half his body."
+      "poet": ""
     }
   ]
 };

@@ -33,55 +33,48 @@ window.SONG_META = {
   ],
   "musicDirector": "Balram Gupta",
   "sourceUrl": "https://www.youtube.com/watch?v=ZQAR3bgFmPA",
-  "sourceNote": "Sehgal sings to Kanhaiyā. In the Śirḍī Sāī version of this bhajan, the singers address Bābā and keep the image of a boat moving without an oar.",
   "sectionNotices": [
     {
       "sequenceIndex": 41,
       "title": "Jitnā Diyā Sarkār Ne",
       "poet": "Kausar Barelvi",
-      "note": "These three couplets adapt an Urdu naʿt, a poem in praise of the Prophet Muhammad. Here the gifts come from Kanhaiyā."
+      "note": "Three couplets adapted from Kausar Barelvi’s Urdu naʿt."
     },
     {
       "sequenceIndex": 51,
       "title": "Saṃsār Meṃ Aisā Koī Bhī Prāṇī Nahī̃",
-      "poet": "",
-      "note": "Sehgal pauses to explain the couplet in Hindi."
+      "poet": ""
     },
     {
       "sequenceIndex": 57,
       "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
-      "poet": "Kausar Barelvi",
-      "note": "Sehgal resumes the second couplet of the naʿt."
+      "poet": "Kausar Barelvi"
     },
     {
       "sequenceIndex": 59,
       "title": "Zarā Ākar Batāẽ To Sahī",
-      "poet": "",
-      "note": "Sehgal asks his listeners where their gifts came from."
+      "poet": ""
     },
     {
       "sequenceIndex": 61,
       "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
-      "poet": "Kausar Barelvi",
-      "note": "The couplet resumes. A beggar holds out the hem of a garment to receive alms."
+      "poet": "Kausar Barelvi"
     },
     {
       "sequenceIndex": 69,
       "title": "Ġaur To Kar Śyām Kī Tujh Par",
       "poet": "Kausar Barelvi",
-      "note": "In the last couplet Śyām takes the place of Sarkār, and dās, “servant,” replaces the poet’s name."
+      "note": "The singer substitutes dās for the poet’s signature."
     },
     {
       "sequenceIndex": 77,
       "title": "Maĩ To Nahī̃ Hū̃ Qābil",
-      "poet": "",
-      "note": "Sehgal returns to the bhajan. Where he sang pār, “far shore,” he now sings pyār, “love.”"
+      "poet": ""
     },
     {
       "sequenceIndex": 90,
       "title": "Rādhe Rādhe Govind Govind Rādhe",
-      "poet": "",
-      "note": "Sehgal and the chorus take turns singing the two names as the recording fades."
+      "poet": ""
     }
   ],
   "audioSources": [

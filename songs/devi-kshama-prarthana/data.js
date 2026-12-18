@@ -41,14 +41,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Kṣamā Prārthanā",
-      "poet": "",
-      "note": "The Sanskrit prayer asks forgiveness for omissions in worship."
+      "poet": ""
     },
     {
       "sequenceIndex": 17,
       "title": "Sacciyā̃ Jotā̃ Vālī Mātā",
-      "poet": "",
-      "note": "The congregation answers each call in praise of the Mother."
+      "poet": ""
     }
   ]
 };

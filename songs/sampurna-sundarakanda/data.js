@@ -102,20 +102,17 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Rāmcaritmānas · Bālakāṇḍa",
-      "poet": "Tulsīdās",
-      "note": "A line from the childhood of Rāma opens the recitation."
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 1,
       "title": "Sundarakāṇḍa · Maṅgalācaraṇa",
-      "poet": "Tulsīdās",
-      "note": "Three Sanskrit verses praise Rāma and Hanumān."
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 13,
       "title": "Sundarakāṇḍa · Dohās 1–47",
-      "poet": "Tulsīdās",
-      "note": "The narrative begins with Hanumān preparing to leap across the ocean and ends here with Vibhīṣaṇa at Rāma’s feet."
+      "poet": "Tulsīdās"
     }
   ]
 };

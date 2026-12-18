@@ -29,7 +29,6 @@ window.SONG_META = {
     }
   ],
   "writerAttribution": "Poet (this version)",
-  "sourceNote": "The same question and both verses are also sung to Bhagavān and to Prītam, the Beloved. Here the singer asks Sāī why he makes us search for him when he lives within us.",
   "adaptedSequenceIndices": [
     0,
     2,

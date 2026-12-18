@@ -30,7 +30,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The poets tell a single story. The singer looks back on three moments when Sāī came to his aid.",
   "writerAttribution": "Poet (joint)"
 };
 

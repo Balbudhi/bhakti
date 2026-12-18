@@ -48,8 +48,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 2,
-      "title": "Mujhe Apanī Śaraṇ Mẽ Le Lo Mā̃",
-      "note": "The singer calls out to the Mother before asking for shelter."
+      "title": "Mujhe Apanī Śaraṇ Mẽ Le Lo Mā̃"
     }
   ]
 };

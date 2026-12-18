@@ -34,7 +34,7 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "sourceNote": "This hymn comes from the Uttarakāṇḍa of the Rāmcaritmānas. After the eight stanzas the reciter gives the blessing for those who recite them and names Tulsīdās."
+  "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa."
 };
 
 window.SONG_LINES = {

@@ -41,14 +41,12 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Raghupati Rāghava Rājā Rāma",
-      "note": "The singers weave verses by three poets into the chanting of Rāma’s and Kṛṣṇa’s names."
+      "title": "Raghupati Rāghava Rājā Rāma"
     },
     {
       "sequenceIndex": 7,
       "title": "Rāmacaritamānasa · Kiṣkindhākāṇḍa",
-      "poet": "Tulsīdās",
-      "note": "Rāma tells Hanumān how he and Lakṣmaṇa came to be searching for Sītā."
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 13,
@@ -57,8 +55,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 20,
       "title": "Dīnana Dukha Harana Deva",
-      "poet": "Sūrdās",
-      "note": "The first and last lines of the poem meet here."
+      "poet": "Sūrdās"
     },
     {
       "sequenceIndex": 22,
@@ -66,8 +63,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 29,
-      "title": "Sarayū Ke Nīra Tīra",
-      "note": "The kīrtan recalls Tulsīdās’s vision of Rāma on the bank of the Sarayū."
+      "title": "Sarayū Ke Nīra Tīra"
     },
     {
       "sequenceIndex": 31,
@@ -76,8 +72,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 38,
       "title": "Mere To Giradhara Gopāla",
-      "poet": "Mīrābāī",
-      "note": "The singers move from the verse about the spreading vine of love to the poem’s refrain."
+      "poet": "Mīrābāī"
     },
     {
       "sequenceIndex": 42,
@@ -85,8 +80,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 47,
-      "title": "Raghupati Rāghava Rājā Rāma",
-      "note": "The opening chant returns."
+      "title": "Raghupati Rāghava Rājā Rāma"
     }
   ],
   "writerAttribution": "Poet (part)"

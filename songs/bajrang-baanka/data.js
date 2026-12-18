@@ -18,7 +18,14 @@ window.SONG_META = {
   "searchAliases": [
     "Bajrang Baanka",
     "Bajrang Banka",
-    "Hanuman Ansh"
+    "Hanuman Ansh",
+    "Hanuman Ansh songs",
+    "Hanuman Ansh movie songs",
+    "Neem Karoli movie songs",
+    "Neem Karoli Baba movie songs",
+    "Neem Karoli Baba film",
+    "Neeb Karori Baba movie",
+    "Neem Karori Baba movie"
   ],
   "songAssetVersion": "music-direction-20261115",
   "timingStatus": "start-only-reviewed",
@@ -38,14 +45,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Rāmarakṣā Stotram · 36",
-      "poet": "Budhakauśika",
-      "note": "The Sanskrit verse ends with the cry of Rāma’s name."
+      "poet": "Budhakauśika"
     },
     {
       "sequenceIndex": 4,
       "title": "Rām Nām Kī Khū̃ṭī",
-      "poet": "Sadhu Tiwari",
-      "note": "The singer takes up that cry and carries it into the Hindi song."
+      "poet": "Sadhu Tiwari"
     }
   ]
 };

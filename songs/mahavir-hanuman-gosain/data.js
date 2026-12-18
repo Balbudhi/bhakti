@@ -33,8 +33,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Jaya Śrī Hanumāna",
-      "poet": "",
-      "note": "An invocation to Hanumān precedes the song."
+      "poet": ""
     },
     {
       "sequenceIndex": 1,
@@ -43,8 +42,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 5,
       "title": "Jaya Jaya Jaya Bajaraṅga Balī",
-      "poet": "",
-      "note": "The verses echo the Hanumān Cālīsā and name Tulsīdās as one who sang Hanumān’s glory."
+      "poet": ""
     }
   ]
 };

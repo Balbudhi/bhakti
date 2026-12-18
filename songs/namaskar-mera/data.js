@@ -43,12 +43,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Four lines in praise of Sāīnātha lead into a litany of divine names and saints.",
   "sectionNotices": [
     {
       "sequenceIndex": 4,
-      "title": "Hari Oṃ Gaṇeśā",
-      "note": "Each salutation returns to Sāīnātha."
+      "title": "Hari Oṃ Gaṇeśā"
     },
     {
       "sequenceIndex": 46,

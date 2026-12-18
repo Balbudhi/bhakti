@@ -59,8 +59,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 30,
       "title": "Dukh Meṃ Sumiran Sab Kare",
-      "poet": "Kabīr",
-      "note": "The singer starts with the second half of the first line."
+      "poet": "Kabīr"
     },
     {
       "sequenceIndex": 35,
@@ -72,8 +71,7 @@ window.SONG_META = {
       "title": "Pattā Bolā Vṛkṣa Se",
       "poet": "Kabīr"
     }
-  ],
-  "sourceNote": "The leaf speaks first. The tree replies, and the singer weaves in five more couplets before returning to the leaf."
+  ]
 };
 
 window.SONG_LINES = {

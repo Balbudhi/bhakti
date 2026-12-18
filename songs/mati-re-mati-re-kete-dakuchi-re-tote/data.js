@@ -27,8 +27,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "The call of the earth also runs through the poet’s Hindi song Māṭī Re Māṭī Re. In this Odia version the house of sand falls away."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

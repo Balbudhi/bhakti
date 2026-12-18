@@ -32,7 +32,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Manhar Udhas sang the same opening in 1999. Here the devotee watches Bābā’s morning bath after the āratī at Śirḍī.",
   "writerAttribution": "Poet (this recording)"
 };
 

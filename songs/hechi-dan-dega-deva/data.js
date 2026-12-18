@@ -43,7 +43,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "A sung response invoking Pāṇḍuraṅg and Viṭhū Rakhumāī opens the performance and returns between the verses of Tukārām’s abhaṅg.",
   "sectionNotices": [
     {
       "sequenceIndex": 1,

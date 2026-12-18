@@ -263,10 +263,15 @@ move on: five minutes of searching per song, no more. Tags are subjects, not alb
 ### Titles, people and works within a recording
 
 Use one reviewed IAST title for the performed song. Keep the release spelling and
-other titles in search aliases. A source poem with another title belongs in a short
-explanation. Keep the same title and role labels on the static page, in the live
-reader and in search results. Check the playlist too.
+other titles in search aliases. Keep the same title and role labels on the static
+page, in the live reader and in search results. Check the playlist too.
 
+- Use hidden `searchAliases` for film titles, common spellings and likely searches.
+  Apply them to every verified recording from that film, including short excerpts.
+  For Shirdi Ke Sai Baba include “Sai movie” and “Sai Baba movie”. For Hanuman
+  Ansh include “Hanuman Ansh” and “Neem Karoli movie”. Check the results against
+  the soundtrack list and exclude unrelated renditions. Film membership alone
+  never adds a visible subject, badge, credit or explanatory paragraph.
 - Give each named singer a separate Singer credit and filter choice, even in a
   duet. Write full names separated by ` & `. If the release bills one ensemble
   under a name containing a separator, set `singerGroup: true`. Keep established
@@ -280,10 +285,13 @@ reader and in search results. Check the playlist too.
   refrains and closing prayers. For every āratī, identify the individual hymns and
   prayers. Do the same for medleys, multiple poets, excerpts and adaptations.
   Keep one recording. Mark each change of work or authorship just before its
-  first sung line. Explain what changes in a few words. A joint credit for one
-  poem does not justify assigning individual stanzas to its coauthors.
-- Use `sourceNote` for a short whole-song explanation or citation. Put this below
-  the credits without a second title. Use `sectionNotices` for actual changes of
+  first sung line. A joint credit for one poem does not justify assigning
+  individual stanzas to its coauthors.
+- Leave `sourceNote` and the inline `note` out by default. Use one short citation
+  or clarification only where the credit, title and text leave a real question
+  about the source or who wrote which words. Put it at the relevant passage or,
+  if it applies to the whole work, with the credits. Avoid repeating it.
+  Use `sectionNotices` for actual changes of
   source, including returns after intervening texts. Each notice has a zero-based
   `sequenceIndex` in the final displayed order, a `title`, and optional `poet`
   and `note`. An opening work already identified by the header needs no duplicate
@@ -295,12 +303,15 @@ changes of imagery and repeats. For example, Oṃ Jaya Gaṅgādhara needs just 
 notice for the separate closing prayer Karpūragauraṃ Karuṇāvatāram. The Śirḍī
 services contain several independent prayers, each with its own title. Follow
 the same practice for inserted shayari. Use the reviewed IAST name of the work
-or its opening words as the inline heading. Put the explanation in the note.
+or its opening words as the inline heading.
 Show all component credits where they belong in the text, without a parts menu.
 
-For a continuous adaptation, use a brief source note to identify the earlier
-version and what changed. Mark a distinct insertion, a run of added verses,
-and a return to another poet’s text where the performance establishes them.
+Keep plot summaries, recording comparisons and research history in the
+editorial record. Never annotate a source song just to mention a later version.
+For example, Gurumaa’s Śiv Bholā Bhaṇḍārī needs no mention of Sāī. The film
+duet already carries the Śirḍī Sāī and Śiva tags. A change of addressee alone
+needs no paragraph. Keep distinct insertions, additions and returns to another
+poet’s text marked where the performance establishes them.
 Keep a brief name-call or uninterrupted list of names intact. Use the same
 reviewed spelling of a person across roles and recordings once identity is
 established. Keep alternate spellings searchable. Test both directions by

@@ -31,22 +31,24 @@ window.SONG_META = {
     "Sirdi Sai",
     "Vitthala",
     "Visnu",
-    "Krsna"
+    "Krsna",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "musicDirector": "Pandurang Dixit",
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3881s",
-  "sourceNote": "Gaṇū hears a song and recites his own prayer over it. The Hindi verses share the central image of his Marathi hymn Śirḍī Mājhe Paṇḍharpūr. Here he sees the Gaṅgā and Jamunā where the hymn speaks of the Candrabhāgā.",
   "writerAttribution": "Poet (source hymn)",
   "sectionNotices": [
     {
       "sequenceIndex": 2,
       "title": "Śirḍī Merā Paṇḍharpur",
-      "note": "Gaṇū begins to speak over the singing. Both voices call on Viṭṭhal as Ghanaśyām."
+      "note": "Gaṇū recites his prayer over the singing."
     },
     {
       "sequenceIndex": 12,
-      "title": "Śirḍī Merā Paṇḍharpur",
-      "note": "The singers return to the opening line as Gaṇū finishes his prayer to Sāīnāth."
+      "title": "Śirḍī Merā Paṇḍharpur"
     }
   ],
   "audioSources": [

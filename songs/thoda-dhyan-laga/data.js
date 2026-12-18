@@ -34,7 +34,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Sudita Rai sings the same three verses to the Satguru. Here the refrain calls on Sāī, and the singer asks us to open the eyes of the mind.",
   "writerAttribution": "Poet (this version)",
   "adaptedSequenceIndices": [
     1,

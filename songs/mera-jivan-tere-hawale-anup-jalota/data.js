@@ -24,7 +24,6 @@ window.SONG_META = {
     "Krsna"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=T8Z3ZYwlH_M",
-  "sourceNote": "Pramod Medhi’s Sāī version adds two opening couplets to this bhajan from Anup Jalota’s 1981 album. Where Jalota addresses Kṛṣṇa as the Flute Player, Medhi calls on the Lord of Śirḍī.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-jivan-tere-hawale-anup-jalota-e645f30546a88f5d05bc5dc9136e7b8c7e061b3c6db9c28e4d60de94b54763b5.m4a",

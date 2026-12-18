@@ -41,20 +41,17 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Mahākālikā",
-      "poet": "",
-      "note": "The first of three meditations pictures the Goddess with ten faces and ten feet."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
       "title": "Mahālakṣmī",
-      "poet": "",
-      "note": "The slayer of the buffalo demon sits on a lotus."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,
       "title": "Mahāsarasvatī",
-      "poet": "",
-      "note": "The Goddess emerges from Gaurī’s body."
+      "poet": ""
     }
   ]
 };

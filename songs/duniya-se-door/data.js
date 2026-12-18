@@ -37,20 +37,18 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Man Meṃ Hai Basī Bas Cāh Yahī",
-      "poet": "",
-      "note": "The singer asks never to forget the Beloved."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,
       "title": "Duniyā Se Dil Lagākar",
       "poet": "",
-      "note": "The refrain and first stanza share their wording with the ghazal sung by Jagjit Singh."
+      "note": "The refrain and first stanza also occur in the ghazal sung by Jagjit Singh."
     },
     {
       "sequenceIndex": 12,
       "title": "Jisko Tū Samjhe Apnā",
-      "poet": "Shubhram Bahal",
-      "note": "The singer turns from the loss of worldly possessions to the help Sāī offers."
+      "poet": "Shubhram Bahal"
     },
     {
       "sequenceIndex": 24,
@@ -58,8 +56,7 @@ window.SONG_META = {
       "poet": "",
       "note": ""
     }
-  ],
-  "sourceNote": "The singer opens with a prayer and recasts a ghazal as a call to repeat Sāī’s name."
+  ]
 };
 
 window.SONG_LINES = {

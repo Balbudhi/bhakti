@@ -22,10 +22,13 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sai Baba",
     "Dipavali Manai Suhani",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=2356s",
-  "sourceNote": "The song recalls how Sāī Bābā lit the lamps in his mosque with water when the shopkeepers refused him oil (Śrī Sāī Saccarita, chapter 5).",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-dbf714c511d31bd11f70ddf9c4ea958fbd059363a3994755e67e249fb6ffcf3f.webm",

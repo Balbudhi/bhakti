@@ -38,16 +38,15 @@ window.SONG_META = {
       "sequenceIndex": 35,
       "title": "Bas Ik Tamannā Hai",
       "poet": "",
-      "note": "The printed poem ends before this wish to see Sāī at the moment of death."
+      "note": "The next three verses are absent from the printed poem."
     },
     {
       "sequenceIndex": 58,
       "title": "Sāī̃ Tere Caraṇõ Kī",
-      "poet": "Indra Prakash Mehta",
-      "note": "The opening prayer for the dust of Sāī’s feet returns."
+      "poet": "Indra Prakash Mehta"
     }
   ],
-  "sourceNote": "The refrain and first three verses adapt Mehta’s Sāī Caraṇoṃ Kī Dhūli (Śrī Sāī Līlā, May 1982). A version addressed to Rādhā also asks for the dust of her feet and a drop of mercy.",
+  "sourceNote": "The refrain and first three verses adapt Mehta’s Sāī Caraṇoṃ Kī Dhūli (Śrī Sāī Līlā, May 1982).",
   "writerAttribution": "Poet (original verses)"
 };
 

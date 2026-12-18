@@ -37,8 +37,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 29,
-      "title": "Jaya Jaya Jagannātha",
-      "note": "After the twenty-second step, the closing prayer echoes the opening of Jagannātha Jagannātha."
+      "title": "Jaya Jaya Jagannātha"
     }
   ]
 };

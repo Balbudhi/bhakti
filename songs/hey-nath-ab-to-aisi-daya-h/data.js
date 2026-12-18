@@ -25,8 +25,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (this version)",
-  "sourceNote": "The prayer ends here with the wish for selfless love and freedom from fear. A longer version continues with a plea for the strength to do good works."
+  "writerAttribution": "Poet (this version)"
 };
 
 window.SONG_LINES = {

@@ -36,8 +36,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "The singers open and close with a Punjabi call and its Hindi response. Each round of the Hindi bhajan ends with the Sanskrit Navārṇa Mantra."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

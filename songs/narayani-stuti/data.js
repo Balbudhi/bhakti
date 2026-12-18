@@ -48,26 +48,22 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Gaṇeśa Vandana",
-      "poet": "",
-      "note": "A prayer to Gaṇeśa to remove obstacles."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
       "title": "Durgā Dhyāna",
-      "poet": "",
-      "note": "A salutation to Durgā leads into a meditation on her form."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,
       "title": "Devīmāhātmyam · 11",
-      "poet": "Vyāsa",
-      "note": "The sage tells how the gods praised Nārāyaṇī."
+      "poet": "Vyāsa"
     },
     {
       "sequenceIndex": 40,
       "title": "Devyuvāca",
-      "poet": "Vyāsa",
-      "note": "The same chapter continues with the Goddess offering a boon and promising to return."
+      "poet": "Vyāsa"
     }
   ]
 };

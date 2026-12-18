@@ -38,7 +38,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The opening hymn of the Vinaya Patrikā. This rendition skips the couplet describing Gaṇeśa’s book and axe and goes straight to Tulsīdās’s closing prayer."
+  "sourceNote": "Vinaya Patrikā · 1."
 };
 
 window.SONG_LINES = {

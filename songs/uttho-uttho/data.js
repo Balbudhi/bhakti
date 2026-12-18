@@ -33,8 +33,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (Marathi original)",
-  "sourceNote": "This Hindi version of Giridhar’s Marathi dawn hymn Uṭhā Uṭhā Sakal Jan calls Gaṇeśa Vighneśvara in place of Moreśvara and omits the poet’s signature."
+  "writerAttribution": "Poet (Marathi original)"
 };
 
 window.SONG_LINES = {

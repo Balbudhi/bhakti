@@ -23,7 +23,6 @@ window.SONG_META = {
     "Nirguna"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=7sxfe8fwxBg",
-  "sourceNote": "The refrain addresses Prītam, the Beloved, in place of Sāī in Zarā To Itnā Batā Do Sāī̃. The second verse pairs the eyes with creation instead of sight. A third verse turns to singing itself.",
   "writerAttribution": "Poet (this version)",
   "audioSources": [
     {

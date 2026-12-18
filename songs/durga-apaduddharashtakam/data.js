@@ -36,12 +36,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Each of the eight verses ends with a plea to Durgā, Deliverer of the World.",
   "sectionNotices": [
     {
       "sequenceIndex": 33,
-      "title": "Śaraṇam Asi",
-      "note": "A ninth verse gathers those who seek her protection. The recording ends before the verses on the fruits of recitation."
+      "title": "Śaraṇam Asi"
     }
   ]
 };

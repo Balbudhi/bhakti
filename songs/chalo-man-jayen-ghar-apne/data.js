@@ -36,7 +36,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "These Hindi lyrics draw on the Bengali Man Cal Nija Niketane. The mind sets out for home by the light of love.",
+  "sourceNote": "Hindi adaptation of Man Cal Nija Niketane.",
   "originalPoet": "Ayodhyānāth Pākṛāśi",
   "writerAttribution": "Poet (Hindi version)"
 };

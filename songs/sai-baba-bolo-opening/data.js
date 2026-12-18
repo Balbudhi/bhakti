@@ -22,10 +22,13 @@ window.SONG_META = {
     "Allah Sai Bolo",
     "Nanak Sai Bolo",
     "Sai Baba Bolo  Opening Chant",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=339s",
-  "sourceNote": "A solo voice and a chorus trade calls in this early scene. The longer performance later in the film weaves verses between the calls.",
   "writerAttribution": "Poet (film song)",
   "audioSources": [
     {

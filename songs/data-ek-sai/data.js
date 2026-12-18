@@ -36,25 +36,23 @@ window.SONG_META = {
       "sequenceIndex": 3,
       "title": "Dātā Ek Sāī",
       "poet": "Hari Om Sharan",
-      "note": "The singers substitute Sāī for Rāma in the refrain of Dātā Ek Rām."
+      "note": "Adapted from the refrain of Dātā Ek Rām."
     },
     {
       "sequenceIndex": 7,
       "title": "Sāre Jagat Ke Sāī Haĩ Svāmī",
-      "poet": "Kishore Gagare & Jayshree Medhi",
-      "note": "New verses address Sāī as the Lord of the world."
+      "poet": "Kishore Gagare & Jayshree Medhi"
     },
     {
       "sequenceIndex": 28,
       "title": "Merā Jīvan Hai Sāī Ke Havāle",
       "poet": "",
-      "note": "This stanza echoes the refrain of another Sāī bhajan."
+      "note": "This stanza echoes the refrain of Merā Jīvan Tere Havāle."
     },
     {
       "sequenceIndex": 33,
       "title": "Sāī Ek Sāgar Hai",
-      "poet": "",
-      "note": "The singers return to Dātā Ek Sāī."
+      "poet": ""
     }
   ],
   "adaptedSequenceIndices": [

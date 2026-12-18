@@ -37,14 +37,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Śrī Kṛṣṇāṣṭakam",
-      "poet": "",
-      "note": "The opening Sanskrit verse salutes Kṛṣṇa as the teacher of the world."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
       "title": "Āratī Kuñjabihārī Kī",
-      "poet": "",
-      "note": "The Braj hymn begins with the names Kuñjabihārī, Giridhara and Murārī."
+      "poet": ""
     }
   ]
 };

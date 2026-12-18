@@ -40,19 +40,17 @@ window.SONG_META = {
       "sequenceIndex": 0,
       "title": "Rāmcaritmānas · Sundarakāṇḍa",
       "poet": "Tulsīdās",
-      "note": "A continuous sung extract from Sundarakāṇḍa 48 through the canto’s conclusion."
+      "note": "From dohā 48 to the end of the canto."
     },
     {
       "sequenceIndex": 216,
       "title": "Bolo Pavanasuta Hanumāna Kī Jaya",
-      "poet": "",
-      "note": "The listeners acclaim Rāma and Hanumān after the recitation."
+      "poet": ""
     },
     {
       "sequenceIndex": 220,
       "title": "Dūra Karo Dukha Darda Saba",
-      "poet": "",
-      "note": "A Hindi prayer to Raghunātha follows the end of the canto."
+      "poet": ""
     }
   ],
   "adaptedSequenceIndices": [],

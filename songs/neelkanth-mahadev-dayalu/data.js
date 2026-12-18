@@ -36,13 +36,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Dukhiyoṃ Par Kṛpā Karne Vāle",
-      "note": "The narrator describes the fragrance that fills the air at the remembrance of Śiva’s name."
+      "title": "Dukhiyoṃ Par Kṛpā Karne Vāle"
     },
     {
       "sequenceIndex": 1,
-      "title": "Nīlkaṇṭh Mahādev Dayālu",
-      "note": "The devotee asks for a ray of light from Śiva’s eyes."
+      "title": "Nīlkaṇṭh Mahādev Dayālu"
     }
   ]
 };

@@ -39,35 +39,36 @@ window.SONG_META = {
     "Tulsidas",
     "Hanuman",
     "Shirdi Ke Sai Baba  Four Short Prayers and Verses",
-    "Visnu"
+    "Visnu",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "musicDirector": "Pandurang Dixit",
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3076s",
-  "sourceNote": "Four excerpts from separate scenes, joined here in film order. Two voices share the Gītā verse. A lone singer, a temple chorus and a fragment of a couplet follow.",
+  "sourceNote": "Four excerpts from separate scenes, joined in film order.",
   "sectionNotices": [
     {
       "sequenceIndex": 0,
       "title": "Vāsāṃsi Jīrṇāni · Bhagavad Gītā 2.22",
-      "poet": "Vyāsa",
-      "note": "Kṛṣṇa compares taking on a new body to putting on fresh clothes."
+      "poet": "Vyāsa"
     },
     {
       "sequenceIndex": 4,
       "title": "Mailī Cādar Oṛh Ke Kaise",
-      "poet": "Hari Om Sharan",
-      "note": "The singer joins the opening of the bhajan to a question from the next verse. The stained shawl stands for the body we received pure."
+      "poet": "Hari Om Sharan"
     },
     {
       "sequenceIndex": 8,
       "title": "Oṃ Jaya Jagadīśa Hare",
-      "poet": "Paṇḍit Śraddhārām Phillaurī",
-      "note": "The voices overlap in this opening of the āratī to Viṣṇu. They return to the refrain before the usual promise of relief from trouble."
+      "poet": "Paṇḍit Śraddhārām Phillaurī"
     },
     {
       "sequenceIndex": 14,
       "title": "Citrakūṭ Ke Ghāṭ Par",
       "poet": "",
-      "note": "The singer breaks off halfway through a couplet about Tulsīdās meeting Rāma. In the story, Hanumān calls out the verse to help the poet recognize him."
+      "note": "The film breaks off midway through this couplet."
     }
   ],
   "audioSources": [

@@ -32,14 +32,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Rāma Nāma Sohī Jāniye",
-      "poet": "",
-      "note": "An opening couplet finds Rāma everywhere, in every heart."
+      "poet": ""
     },
     {
       "sequenceIndex": 4,
       "title": "Terā Rām Jī Kareṅge Beṛā Pār",
-      "poet": "",
-      "note": "The song asks the listener to entrust the boat to Rāma."
+      "poet": ""
     }
   ]
 };

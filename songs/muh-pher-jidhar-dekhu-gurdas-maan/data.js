@@ -27,7 +27,6 @@ window.SONG_META = {
     "Vaisno Devi"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=9vsyoAbaC1Q",
-  "sourceNote": "The chorus answers Gurdas Maan’s prayer to Vaiṣṇo Devī. Pramod Medhi’s Sāī version adapts the first three verses and omits the last, where Maan sings his own name.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/muh-pher-jidhar-dekhu-gurdas-maan-0cf66830fdce8b0862f36c1799e8eb5d208803cf072d8f0ba0023f3823179190.webm",

@@ -37,13 +37,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 63,
-      "title": "Ik Mā̃ Ko Hī Apnā Mīt Banā",
-      "note": "The singer switches to Hindi and asks the listener to make the Mother their closest friend."
+      "title": "Ik Mā̃ Ko Hī Apnā Mīt Banā"
     },
     {
       "sequenceIndex": 71,
-      "title": "Merī Mā̃ Jagadambe",
-      "note": "The Punjabi refrain returns."
+      "title": "Merī Mā̃ Jagadambe"
     }
   ]
 };

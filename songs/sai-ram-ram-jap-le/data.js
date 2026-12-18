@@ -27,8 +27,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "In the last verse the poet signs as Dās, playing on dās, “servant.”"
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

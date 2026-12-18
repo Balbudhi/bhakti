@@ -66,13 +66,13 @@ The current measures and breakpoints live in `assets/site.css:26-39,365-408` and
 ### Song titles and attribution
 
 Use one centered title. Keep every name with its visible role even when it is
-the only credit. A duet gets two Singer entries, a named group gets one. Place
-a brief whole-song source note with the credits. At a change of work use a
-quiet left-aligned heading, local Poet credit when known, and a short explanation
-where needed. Use one hairline between regions. Omit a second rule immediately
-below the header and keep notices outside timed lyrics. The catalogue and
-playlist use explicit role labels too. Distinguish poets of individual parts
-from joint authors. In the reader, names and tags open the matching library
+the only credit. A duet gets two Singer entries, a named group gets one. Omit
+descriptive paragraphs by default. At a change of work use a quiet left-aligned
+heading and local Poet credit when known. Keep a necessary source clarification
+in one place, next to the credit it qualifies. Use one hairline between regions.
+Omit a second rule immediately below the header and keep notices outside
+timed lyrics. The catalogue and playlist use explicit role labels too.
+Distinguish poets of individual parts from joint authors. In the reader, names and tags open the matching library
 filter. When a name has both roles, make each role independently selectable.
 Show each component title and its poets inline at the first sung line, as for
 inserted shayari. Keep the header free of a parts menu. Use the work’s name

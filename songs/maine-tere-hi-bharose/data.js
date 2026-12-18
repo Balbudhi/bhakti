@@ -16,7 +16,14 @@ window.SONG_META = {
   "searchAliases": [
     "Maine Tere Hi Bharose",
     "Hanuman Ansh",
-    "Suneel Lodhi"
+    "Suneel Lodhi",
+    "Hanuman Ansh songs",
+    "Hanuman Ansh movie songs",
+    "Neem Karoli movie songs",
+    "Neem Karoli Baba movie songs",
+    "Neem Karoli Baba film",
+    "Neeb Karori Baba movie",
+    "Neem Karori Baba movie"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

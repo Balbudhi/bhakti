@@ -33,13 +33,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Jo Bhī Prāṇī",
-      "note": "The narrator tells how even Brahmā and Viṣṇu meditate on Śiva."
+      "title": "Jo Bhī Prāṇī"
     },
     {
       "sequenceIndex": 1,
-      "title": "Tum Śaṅkar Ho Avināśī",
-      "note": "The devotee addresses Śiva as the imperishable one."
+      "title": "Tum Śaṅkar Ho Avināśī"
     }
   ],
   "writerAttribution": "Poet (song)"

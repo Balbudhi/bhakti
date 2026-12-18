@@ -23,17 +23,19 @@ window.SONG_META = {
     "Kakad Aarti",
     "Raham Nazar Karo  Sai Raham Nazar Karna",
     "Das Ganu Maharaj",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "musicDirector": "Pandurang Dixit",
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=50s",
-  "sourceNote": "The opening credits join two prayers from the morning āratī at Śirḍī. In the first, Gaṇū calls himself the broom of Bābā’s mosque.",
   "sectionNotices": [
     {
       "sequenceIndex": 22,
       "title": "Sāī̃ Raham Nazar Karnā",
-      "poet": "Dās Gaṇū Mahārāj",
-      "note": "The chorus turns to a prayer for Sāī’s children, then sings the verse in which a blind servant asks to see the Lord."
+      "poet": "Dās Gaṇū Mahārāj"
     }
   ],
   "audioSources": [

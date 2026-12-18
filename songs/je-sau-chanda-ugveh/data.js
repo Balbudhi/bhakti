@@ -42,7 +42,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 463 · Āsā kī Vār · Mahallā 2. The words Mahallā Dūjā identify the second Gurū, Aṅgad."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 463 · Āsā kī Vār · Mahallā 2."
 };
 
 window.SONG_LINES = {

@@ -33,13 +33,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Is Sansār Meṃ Hī Nahīṃ",
-      "note": "The narrator describes the worship of Śiva in all three worlds."
+      "title": "Is Sansār Meṃ Hī Nahīṃ"
     },
     {
       "sequenceIndex": 4,
-      "title": "He Śiv Śaṅkar Naṭarājā",
-      "note": "The devotee addresses the Lord of Dance."
+      "title": "He Śiv Śaṅkar Naṭarājā"
     }
   ],
   "writerAttribution": "Poet (song)"

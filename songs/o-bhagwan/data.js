@@ -26,8 +26,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "Deepak Kumar sings the three verses also heard in Man Ke Pāvan Mandir Mẽ. Here each verse returns to a plea for Sāī to listen."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

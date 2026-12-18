@@ -31,8 +31,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sourceNote": "Tagore set this Bengali prayer to a melody adapted from a Kannada bhajan."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

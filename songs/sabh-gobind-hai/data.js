@@ -53,8 +53,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 37,
       "title": "Vāhigurū",
-      "poet": "",
-      "note": "Closing invocation."
+      "poet": ""
     }
   ],
   "sourceNote": "Gurū Granth Sāhib · Aṅg 485 · Rāga Āsā · Hymn 1."

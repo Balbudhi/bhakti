@@ -46,8 +46,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Gurū Garīb Nivāj",
-      "note": "The opening salutations lead into three verses from the Gurū Granth Sāhib."
+      "title": "Gurū Garīb Nivāj"
     },
     {
       "sequenceIndex": 13,
@@ -69,14 +68,12 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 29,
-      "title": "Gurū Garīb Nivāj",
-      "note": "The singer returns briefly to the opening salutation."
+      "title": "Gurū Garīb Nivāj"
     },
     {
       "sequenceIndex": 30,
       "title": "Re Man Aiso Kari Sannyāsā",
-      "poet": "Gurū Gobind Siṅgh",
-      "note": "The singer announces Rāga Rāmakalī before the hymn from the Dasam Granth."
+      "poet": "Gurū Gobind Siṅgh"
     }
   ]
 };

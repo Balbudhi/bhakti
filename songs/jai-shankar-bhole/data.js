@@ -32,18 +32,15 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Bhagavāna Śiva Śaṅkara",
-      "note": "The narrator recalls how Śiva drank the poison that rose from the ocean."
+      "title": "Bhagavāna Śiva Śaṅkara"
     },
     {
       "sequenceIndex": 1,
-      "title": "Jaya Śaṅkara Bhole",
-      "note": "The singers praise Śiva as Nīlakaṇṭha, the Blue-Throated One."
+      "title": "Jaya Śaṅkara Bhole"
     },
     {
       "sequenceIndex": 27,
-      "title": "Aisā Deva Kahā̃ Hai",
-      "note": "Śiva gives his devotees wealth while he himself wanders the cremation grounds."
+      "title": "Aisā Deva Kahā̃ Hai"
     }
   ],
   "writerAttribution": "Poet (song)"

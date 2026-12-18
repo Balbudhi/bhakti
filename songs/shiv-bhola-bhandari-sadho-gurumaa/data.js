@@ -31,19 +31,17 @@ window.SONG_META = {
     "Parvati"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=T-dMrhD-Xz4",
-  "sourceNote": "Here Gaurā vows to marry Śiva. Brahmānand’s bhajan opens with the same words but tells the story of Bhasmāsur. The film Shirdi Ke Sai Baba (1977) adds Sāī’s name to Brahmānand’s refrain.",
   "sectionNotices": [
     {
       "sequenceIndex": 4,
       "title": "Varū̃ Śambhu Na Ta Rahū̃ Kũvārī",
       "poet": "Tulsīdās",
-      "note": "The singers adapt a line from the Bālakāṇḍa of the Rāmcaritmānas, just before dohā 81."
+      "note": "Adapted from Rāmcaritmānas · Bālakāṇḍa, before dohā 81."
     },
     {
       "sequenceIndex": 5,
       "title": "Tap Karne Kī Man Mẽ Sādhī",
-      "poet": "",
-      "note": "The bhajan resumes with Gaurā’s resolve to practise austerities."
+      "poet": ""
     }
   ],
   "audioSources": [

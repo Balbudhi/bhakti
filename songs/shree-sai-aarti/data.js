@@ -42,20 +42,17 @@ window.SONG_META = {
     {
       "sequenceIndex": 1,
       "title": "Āratī Sāī Bābā",
-      "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": "The worshipper asks to rest in the dust of Sāī’s feet."
+      "poet": "Mādhavrao Vāmanrao Adkar"
     },
     {
       "sequenceIndex": 27,
       "title": "Śrī Sāīnātha Mahimna Stotram",
-      "poet": "Upāsanī Bābā Mahārāj",
-      "note": "The singer begins with the ninth verse, Śrī Sāīśa Kṛpānidhe."
+      "poet": "Upāsanī Bābā Mahārāj"
     },
     {
       "sequenceIndex": 34,
       "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
-      "poet": "Ādi Śaṅkarācārya",
-      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
+      "poet": "Ādi Śaṅkarācārya"
     },
     {
       "sequenceIndex": 35,
@@ -67,8 +64,7 @@ window.SONG_META = {
   "adaptedSequenceIndices": [
     34
   ],
-  "sourceStatus": "reviewed",
-  "sourceNote": "A Hindi rendering of Adkar’s Marathi āratī leads into the closing verses of a Sanskrit hymn and a prayer for forgiveness."
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

@@ -22,15 +22,17 @@ window.SONG_META = {
     "Shirdi Ke Sai Baba 1977",
     "Dam Dam Damaru",
     "Sirdi Sai",
-    "Siva"
+    "Siva",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=5567s",
-  "sourceNote": "The singers hear the names of Sāī and Śiva in the beat of the drum and the ringing of the bell.",
   "sectionNotices": [
     {
       "sequenceIndex": 26,
-      "title": "Dekhā Gurudev",
-      "note": "A spoken question overlaps the last call to Sāīnāth."
+      "title": "Dekhā Gurudev"
     }
   ],
   "audioSources": [

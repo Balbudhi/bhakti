@@ -29,7 +29,6 @@ window.SONG_META = {
     "Vitthala"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=DaAc4p9n6XE",
-  "sourceNote": "This abhaṅga opens Dnyaneshwar Meshram’s longer morning service. The devotees hurry to see Viṭṭhala standing on his brick. The Śirḍī morning āratī takes up their call to rise and turns it toward Sāī.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/utha-utha-sadhu-sant-meshram-c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1.m4a",

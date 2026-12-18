@@ -27,12 +27,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The bhajan echoes several lines from Tulsīdās’s Hanumān Cālīsā.",
   "sectionNotices": [
     {
       "sequenceIndex": 24,
-      "title": "Terā Sumirana Hanumata Bīrā",
-      "note": "The singer brings together the Cālīsā’s lines on relief from illness and the power of Hanumān’s name."
+      "title": "Terā Sumirana Hanumata Bīrā"
     }
   ]
 };

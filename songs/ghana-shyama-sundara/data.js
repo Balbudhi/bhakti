@@ -31,7 +31,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The Hindi song takes its opening address to Kṛṣṇa from the Marathi bhūpāḷī. Its verses evoke the waking Yamunā and Kṛṣṇa’s flute.",
   "writerAttribution": "Poet (Marathi original)"
 };
 

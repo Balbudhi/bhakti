@@ -36,13 +36,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Kaun Kahtā Hai",
-      "note": "The opening lines rebuke those who make excuses when the call comes."
+      "title": "Kaun Kahtā Hai"
     },
     {
       "sequenceIndex": 4,
-      "title": "Sāī To Bulāe",
-      "note": "The refrain urges the listener to set out without delay."
+      "title": "Sāī To Bulāe"
     }
   ],
   "writerAttribution": "Poet (joint)"

@@ -49,56 +49,50 @@ window.SONG_META = {
     {
       "sequenceIndex": 1,
       "title": "Pañcāratī",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The worshippers offer a lamp with five wicks."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 9,
       "title": "Āratī Sāī Bābā",
-      "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": "Adkar asks for rest in the dust of Sāī’s feet."
+      "poet": "Mādhavrao Vāmanrao Adkar"
     },
     {
       "sequenceIndex": 35,
       "title": "Jaya Deva Datta Avadhūta",
-      "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The refrain addresses both Datta and Sāī as Avadhūta."
+      "poet": "Kṛṣṇa Jogīśvara Bhīṣma"
     },
     {
       "sequenceIndex": 65,
       "title": "Śirḍī Mājhe Paṇḍharpur",
-      "poet": "Dās Gaṇū Mahārāj",
-      "note": "For Dās Gaṇū, Śirḍī is Paṇḍharpur and pure devotion is its river, the Candrabhāgā."
+      "poet": "Dās Gaṇū Mahārāj"
     },
     {
       "sequenceIndex": 73,
       "title": "Ghālin Loṭāṅgaṇ",
-      "poet": "Nāmadev",
-      "note": "Nāmadev’s Marathi verse ends with his name. The prayers that follow are in Sanskrit."
+      "poet": "Nāmadev"
     },
     {
       "sequenceIndex": 77,
       "title": "Tvameva Mātā",
       "poet": "",
-      "note": "In the Pāṇḍava Gītā, verse 28, Gāndhārī addresses the Lord as both mother and father."
+      "note": "Pāṇḍava Gītā · 28."
     },
     {
       "sequenceIndex": 81,
       "title": "Kāyena Vācā",
       "poet": "",
-      "note": "This prayer turns the counsel of the Bhāgavata Purāṇa (11.2.36) into a personal offering to Nārāyaṇa."
+      "note": "Adapted from Bhāgavata Purāṇa 11.2.36."
     },
     {
       "sequenceIndex": 85,
       "title": "Acyutāṣṭakam",
-      "poet": "Ādi Śaṅkarācārya",
-      "note": "The opening verse gathers the names of Kṛṣṇa and Rāma."
+      "poet": "Ādi Śaṅkarācārya"
     },
     {
       "sequenceIndex": 89,
       "title": "Hare Rāma, Hare Kṛṣṇa",
       "poet": "",
-      "note": "The sixteen names of the Kalisantaraṇa Upaniṣad, verse 2."
+      "note": "Kalisantaraṇa Upaniṣad · 2."
     },
     {
       "sequenceIndex": 91,
@@ -110,25 +104,24 @@ window.SONG_META = {
       "sequenceIndex": 92,
       "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
       "poet": "",
-      "note": "Hariḥ Oṃ introduces the last verse of the Puruṣa Sūkta (Ṛgveda 10.90.16)."
+      "note": "Ṛgveda · 10.90.16."
     },
     {
       "sequenceIndex": 94,
       "title": "Vaiśravaṇa Mantra",
       "poet": "",
-      "note": "A prayer to Kubera from the Taittirīya Āraṇyaka (1.31.6)."
+      "note": "Taittirīya Āraṇyaka · 1.31.6."
     },
     {
       "sequenceIndex": 100,
       "title": "Oṃ Svasti Sāmrājyaṃ Bhaujyaṃ",
       "poet": "",
-      "note": "The royal blessing and the verse on Marutta come from the Aitareya Brāhmaṇa (8.15). The recitation breaks off midway through the verse on Marutta."
+      "note": "Aitareya Brāhmaṇa · 8.15."
     },
     {
       "sequenceIndex": 110,
       "title": "Śrī Nārāyaṇa Vāsudevāya",
-      "poet": "",
-      "note": "The service adds this acclamation after the Vedic passages."
+      "poet": ""
     },
     {
       "sequenceIndex": 111,
@@ -140,19 +133,17 @@ window.SONG_META = {
       "sequenceIndex": 143,
       "title": "Aisā Yeī Bā Sāī Digambarā",
       "poet": "",
-      "note": "Adapted from the Datta hymn Aisā Yeī Bā Datta Digambarā, replacing Datta with Sāī in the refrain."
+      "note": "Adapted from Aisā Yeī Bā Datta Digambarā."
     },
     {
       "sequenceIndex": 164,
       "title": "Śrī Sāīnātha Mahimna Stotram",
-      "poet": "Upāsanī Bābā Mahārāj",
-      "note": "The hymn recalls the neem tree under which Sāī lived. The bitter tree now drips nectar."
+      "poet": "Upāsanī Bābā Mahārāj"
     },
     {
       "sequenceIndex": 205,
       "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
-      "poet": "Ādi Śaṅkarācārya",
-      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
+      "poet": "Ādi Śaṅkarācārya"
     },
     {
       "sequenceIndex": 209,
@@ -166,8 +157,7 @@ window.SONG_META = {
     143,
     161,
     208
-  ],
-  "sourceNote": "The noon service moves from Marathi hymns to Sanskrit prayers and Vedic blessings. Two Marathi prayers follow before the Sanskrit hymn to Sāīnātha."
+  ]
 };
 
 window.SONG_LINES = {

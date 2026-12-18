@@ -34,7 +34,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "An invitation to Śirḍī leads from stories of Sāī’s miracles to his teaching that one Lord watches over all.",
   "writerAttribution": "Poet (joint)"
 };
 

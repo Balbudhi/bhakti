@@ -73,8 +73,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 70,
       "title": "Merā Manu Locai",
-      "poet": "Gurū Arjan",
-      "note": "Gurū Granth Sāhib · Aṅg 96–97 · Refrain."
+      "poet": "Gurū Arjan"
     },
     {
       "sequenceIndex": 71,
@@ -91,8 +90,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 79,
       "title": "Merā Manu Locai",
-      "poet": "Gurū Arjan",
-      "note": "Gurū Granth Sāhib · Aṅg 96–97 · Refrain."
+      "poet": "Gurū Arjan"
     },
     {
       "sequenceIndex": 80,
@@ -103,8 +101,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 84,
       "title": "Merā Manu Locai",
-      "poet": "Gurū Arjan",
-      "note": "Gurū Granth Sāhib · Aṅg 96–97 · Refrain."
+      "poet": "Gurū Arjan"
     }
   ]
 };

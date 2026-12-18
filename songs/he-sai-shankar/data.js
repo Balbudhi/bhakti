@@ -38,19 +38,16 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (adaptation)",
   "originalPoet": "Vasant Dev",
-  "sourceNote": "The opening reworks He Śivaśaṅkar He Karuṇākar. The singer calls on Sāī Śaṅkar and keeps the image of Śiva’s ringing vīṇā.",
   "sectionNotices": [
     {
       "sequenceIndex": 15,
       "title": "Śraddhā Sabūrī Kā Mantra Sikhāyā",
-      "poet": "",
-      "note": "This stanza turns to Sāī’s teaching of śraddhā and sabūrī and his eleven promises."
+      "poet": ""
     },
     {
       "sequenceIndex": 22,
       "title": "He Sāī Śaṅkar",
-      "poet": "",
-      "note": "The adapted opening prayer returns."
+      "poet": ""
     }
   ],
   "adaptedSequenceIndices": [

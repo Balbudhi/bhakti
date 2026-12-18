@@ -38,8 +38,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Bolo Lakṣmī Māt Kī Jay",
-      "poet": "",
-      "note": "The opening calls acclaim Lakṣmī and Mahālakṣmī."
+      "poet": ""
     },
     {
       "sequenceIndex": 2,
