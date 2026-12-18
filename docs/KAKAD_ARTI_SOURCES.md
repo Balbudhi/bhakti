@@ -1,7 +1,9 @@
 # Kākaḍ Āratī component sources
 
-The published song page is one continuous recording. Its small source notices are
-manual editorial metadata; they are not inferred by the transcription model.
+Two Pramod Medhi recordings cover complementary portions of the morning
+service. Each keeps its own sequence, beginning at zero. The
+[performance review](research/reader-credits-2026-12-18.md#six-sāī-services-checked-against-performed-order)
+records the language changes and the evidence for original and adapted texts.
 
 The Shree Saibaba Sansthan Trust's official Aarti directory establishes the
 Kākaḍ Āratī component order and titles:
@@ -25,23 +27,42 @@ Additional cross-checks:
   `Jaya Deva Datta Avadhūta` — Kṛṣṇa Jogīśvara Bhīṣma:
   https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf
 
-The Hindi Pramod Medhi `Kakad Aarti Suryoday Purav` song page follows the
-same six source components in its Hindi rendering: Tukārām's opening Bhūpālī,
-Janābāī's `Uṭho Pāṇḍuraṅga`, Bhīṣma's `Uṭho Uṭho Śrī Sāīnātha`, Nāmdev's
-second Bhūpālī, and Bhīṣma's Pañcāratī and Kākaḍ Āratī. The component order
-and authors are cross-checked against:
+## Doī Kara Jore
 
-- https://bhaktikalpa.com/Shirdi_sai1.aspx
+The [first recording](https://bhakti.eeshan.xyz/songs/doi-kar-teka-hei-matha/)
+is sung in Hindi. The opening and closing acclamations are at 0 and 109.
+The Marathi source credits follow the [morning order](https://www.shirdibaba.org/aartis/aka.htm)
+and [the Udupi temple text](https://www.shirdisaimandirudupi.com/kakad-arathi.html).
+Compare the [bhūpālīs and lamp prayers](https://bhaktikalpa.com/Shirdi_sai1.aspx).
 
-## Adaptation markers
+| First occurrence | Component | Poet of the Marathi source |
+| ---: | --- | --- |
+| 1 | Doī Kara Jore | Tukārām |
+| 9 | Uṭho Pāṇḍuraṅga Prabhāta Samaya | Janābāī |
+| 17 | Uṭho Uṭho Śrī Sāīnātha | Kṛṣṇa Jogīśvara Bhīṣma |
+| 41 | Uṭho Pāṇḍuraṅga Aba To Darśana Do | Nāmadev |
+| 53 | Pañcāratī | Kṛṣṇa Jogīśvara Bhīṣma |
+| 57 | Kākaḍ Āratī | Kṛṣṇa Jogīśvara Bhīṣma |
+| 83 | Āratī Utārūṁ | Tukārām |
+| 94 | Uṭho Sādhu Santa | Nāmadev |
+| 106 | Sāīnātha Guru Merī Māī | Sāvitrībāī Teṇḍulkar |
 
-Only exact displayed response lines supported by comparison are marked `Sai
-adaptation`:
+The Sāī response and the figure on the brick occur at 86 and 93. Bābā
+and Sadguru replace Viṭṭhala and Pāṇḍuraṅga at 96 and 103. The Hindi
+adaptations retain the poets of the underlying Marathi works.
 
-- sequence 78 and 87: the paired `Sadguru` response within Sant Janābāī's
-  `Tujhe Kyā Dū̃ Sā̃vare`;
-- sequence 105, 108, 110, and 112: the explicit Sai/Bābā response lines in
-  Kṛṣṇa Jogīśvara Bhīṣma's `Pañcāratī` passage.
+## Prabhātāṣṭaka and the later morning prayers
+
+The [second recording](https://bhakti.eeshan.xyz/songs/kakad-aarti/)
+starts with the Hindi Prabhātāṣṭaka and has 24 notices. All remaining
+indices on this page refer to this recording. The line badges mark specific
+changes within the larger passages.
+
+- At 78 and 87 the response addresses the Sadguru in Janābāī’s song.
+- The Pañcāratī at 103 has Sāī and Bābā responses at 105, 108, 110 and 112.
+- The dedication at 194–195 follows the Vedic texts.
+- At 227 and 245 the Hindi call Aise Āo Bābā Sāī Digambarā addresses Sāī.
+- The prayer for forgiveness at 308 ends with Sāīnātha at 311.
 
 The badge means that this displayed line is the Sai form used in the recording.
 It does not attribute the substituted divine name to the original poet. When a
