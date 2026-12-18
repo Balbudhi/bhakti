@@ -32,22 +32,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 6,
-      "title": "Tears at the Mother’s name"
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "The crossing",
-      "note": "The Daughter of the Mountain carries her devotees across the ocean of worldly life."
-    },
-    {
-      "sequenceIndex": 25,
-      "title": "Bhavānī on her lion"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

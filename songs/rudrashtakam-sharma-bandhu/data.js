@@ -39,9 +39,21 @@ window.SONG_META = {
   "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa.",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Oṃ Namaḥ Śivāya",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Rudrāṣṭakam",
+      "poet": "",
+      "note": ""
+    },
+    {
       "sequenceIndex": 19,
-      "title": "The fruit of recitation",
-      "note": "A verse on the blessing of reciting the hymn follows the eight stanzas."
+      "title": "Phalaśrutiḥ",
+      "note": "The singers repeat the opening stanza before the verse on the blessing of recitation."
     },
     {
       "sequenceIndex": 21,

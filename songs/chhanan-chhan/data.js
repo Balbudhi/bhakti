@@ -32,25 +32,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The refrain echoes two songs of Mīrābāī. The dancer ties bells to her feet and declares herself mad with love, here for Sāī.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 2,
-      "title": "The dancer’s ankle bells"
-    },
-    {
-      "sequenceIndex": 7,
-      "title": "A veil bearing Sāī’s name"
-    },
-    {
-      "sequenceIndex": 17,
-      "title": "Leaving the world behind"
-    },
-    {
-      "sequenceIndex": 28,
-      "title": "Sāī as Kṛṣṇa"
-    }
-  ]
+  "sourceNote": "The refrain echoes Mīrābāī’s Pag Ghũgharū Bā̃dh Mīrā Nācī Re and E Rī Maĩ To Prem Dīvānī. Here the dancer ties bells to her feet and declares herself mad with love for Sāī."
 };
 
 window.SONG_LINES = {

@@ -31,7 +31,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Rāma Nāma",
+      "title": "Rāma Nāma Sohī Jāniye",
       "poet": "",
       "note": "An opening couplet finds Rāma everywhere, in every heart."
     },

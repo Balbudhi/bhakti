@@ -32,12 +32,12 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Spoken introduction",
+      "title": "Pārvatī Jī Ne Ghor Tapasyā Karake",
       "note": "The narrator describes Śiva bearing his trident, drum and the Gaṅgā."
     },
     {
       "sequenceIndex": 1,
-      "title": "Ḍamarū Kā Rūp",
+      "title": "Ḍamarū Kā Rūp Maiṃ Dharūṃ",
       "note": "The devotee longs to become Śiva’s drum."
     },
     {

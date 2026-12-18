@@ -29,12 +29,12 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 17,
-      "title": "The closing petition",
+      "title": "Muktānanda Sahāya Karo Prabhu",
       "note": "Here the singer asks for help for Muktānanda. In Brahmanand’s version, the poet gives his own name."
     },
     {
       "sequenceIndex": 19,
-      "title": "Return to the opening prayer",
+      "title": "Jaya Gaṇeśa Gaṇanāthā Dayānidhi",
       "poet": "Brahmanand"
     }
   ],

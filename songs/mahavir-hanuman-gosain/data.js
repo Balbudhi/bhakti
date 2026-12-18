@@ -32,13 +32,17 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Maṅgala Mūrati Māruta Nandana",
+      "title": "Jaya Śrī Hanumāna",
       "poet": "",
       "note": "An invocation to Hanumān precedes the song."
     },
     {
+      "sequenceIndex": 1,
+      "title": "Maṅgala Mūrati Māruta Nandana"
+    },
+    {
       "sequenceIndex": 5,
-      "title": "Jay Jay Jay Bajaraṅga Balī",
+      "title": "Jaya Jaya Jaya Bajaraṅga Balī",
       "poet": "",
       "note": "The verses echo the Hanumān Cālīsā and name Tulsīdās as one who sang Hanumān’s glory."
     }

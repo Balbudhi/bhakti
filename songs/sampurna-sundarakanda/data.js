@@ -107,7 +107,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 1,
-      "title": "Sundarakāṇḍa · Prayers",
+      "title": "Sundarakāṇḍa · Maṅgalācaraṇa",
       "poet": "Tulsīdās",
       "note": "Three Sanskrit verses praise Rāma and Hanumān."
     },

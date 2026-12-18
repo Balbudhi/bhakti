@@ -74,8 +74,17 @@ below the header and keep notices outside timed lyrics. The catalogue and
 playlist use explicit role labels too. Distinguish poets of individual parts
 from joint authors. In the reader, names and tags open the matching library
 filter. When a name has both roles, make each role independently selectable.
-Use a compact native disclosure for the list of parts and poets in a composite
-performance. A part link moves to its notice without starting audio.
+Show each component title and its poets inline at the first sung line, as for
+inserted shayari. Keep the header free of a parts menu. Use the work’s name
+or opening words. Ordinary changes of image or stanza need no heading.
+
+Keep the same compact subject and language pills before and after the reader
+loads. At phone size use 9px type with 6px vertical and 9px horizontal padding
+inside a hairline border. Give the transparent button a 44px touch target.
+Keep the credit typography quiet at rest and show keyboard focus clearly.
+Keep both top controls on solid ground at least 16px below the safe area,
+including when an installed viewport reports a zero inset. Preserve that
+clearance during a swipe and reserve space for the title below the controls.
 
 ## Controls and icons
 

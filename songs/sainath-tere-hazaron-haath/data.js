@@ -25,32 +25,6 @@ window.SONG_META = {
     "Sirdi Sai"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=7373s",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 14,
-      "title": "The faces of Sāī",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 23,
-      "title": "The neem tree’s sweet shade",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 31,
-      "title": "An ocean of mercy",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 40,
-      "title": "A temple for all",
-      "poet": "",
-      "note": ""
-    }
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-3bacb4e5d70cfcc47fb308f8103f15aa6badeef341de3957423c7a16c92d0f19.webm",

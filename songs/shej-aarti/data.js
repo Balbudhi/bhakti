@@ -75,9 +75,13 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 115,
-      "title": "Sāīnātha and Gurudeva Datta",
+      "title": "Sadguru Sāīnātha Mahārāja Kī Jaya",
       "poet": "",
       "note": ""
+    },
+    {
+      "sequenceIndex": 116,
+      "title": "Śrī Gurudeva Datta"
     },
     {
       "sequenceIndex": 117,

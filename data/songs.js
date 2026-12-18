@@ -101,6 +101,50 @@ window.BHAKTI_SONGS = [
     "queueNumber": 416
   },
   {
+    "slug": "shiv-bhola-bhandari-sadho-gurumaa",
+    "queueId": "161e2f54",
+    "title": "Śiv Bholā Bhaṇḍārī Sādho",
+    "credit": "Anandmurti Gurumaa",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "searchAliases": [
+      "Shiv Bhola Bhandari Sadho",
+      "Shiv Bhola Bhandari",
+      "Anandmurti Guru Maa",
+      "Astitva Se Mulaqaat",
+      "Bam Bam Lahari",
+      "Bam Bam Laheri",
+      "Gaura",
+      "Shambhu",
+      "Tulsidas",
+      "Ramcharitmanas",
+      "Siv Bhola Bhandari Sadho",
+      "Siva",
+      "Sakti",
+      "Parvati"
+    ],
+    "writer": "",
+    "singer": "Anandmurti Gurumaa",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiv-bhola-bhandari-sadho-gurumaa-ab96e8d65c8df7cec42eb5f5effb01454209e7d9af212a85f94d5e84cc050b76.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 414
+  },
+  {
     "slug": "datta-brahmachari",
     "queueId": "fd30b520",
     "title": "Dattā Brahmacārī Re Brahmacārī",
@@ -14876,4 +14920,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "6c2892959069fa7a806abe5e09e4d8c68d23a450f1353be3908aacc9b9b2712b";
+window.BHAKTI_SHUFFLE_REVISION = "b395c9046f02a699d6e723940d3f946d2533e3e019b873e1b2bfe081db06b534";

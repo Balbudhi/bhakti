@@ -44,13 +44,13 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 216,
-      "title": "Acclamations",
+      "title": "Bolo Pavanasuta Hanumāna Kī Jaya",
       "poet": "",
       "note": "The listeners acclaim Rāma and Hanumān after the recitation."
     },
     {
       "sequenceIndex": 220,
-      "title": "Hindi closing bhajan",
+      "title": "Dūra Karo Dukha Darda Saba",
       "poet": "",
       "note": "A Hindi prayer to Raghunātha follows the end of the canto."
     }

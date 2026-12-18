@@ -49,14 +49,6 @@ window.SONG_META = {
       "sequenceIndex": 1,
       "title": "Heci Dān De Gā Devā",
       "poet": "Tukārām"
-    },
-    {
-      "sequenceIndex": 11,
-      "title": "The company of saints"
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "Tukā’s plea"
     }
   ]
 };

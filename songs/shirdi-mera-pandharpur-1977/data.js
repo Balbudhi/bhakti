@@ -39,16 +39,14 @@ window.SONG_META = {
   "writerAttribution": "Poet (source hymn)",
   "sectionNotices": [
     {
-      "sequenceIndex": 1,
-      "title": "The song and Gaṇū’s prayer",
-      "poet": "",
-      "note": "The sung line about Viṭṭhal continues under the spoken prayer. The two voices meet on the same words."
+      "sequenceIndex": 2,
+      "title": "Śirḍī Merā Paṇḍharpur",
+      "note": "Gaṇū begins to speak over the singing. Both voices call on Viṭṭhal as Ghanaśyām."
     },
     {
-      "sequenceIndex": 8,
-      "title": "The rivers at Śirḍī",
-      "poet": "",
-      "note": "Gaṇū goes on to salute Sāīnāth as the singers return to the opening line."
+      "sequenceIndex": 12,
+      "title": "Śirḍī Merā Paṇḍharpur",
+      "note": "The singers return to the opening line as Gaṇū finishes his prayer to Sāīnāth."
     }
   ],
   "audioSources": [

@@ -31,31 +31,30 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (adaptation)",
-  "sourceNote": "The refrain recasts Dātā Ek Rām for Sāī. The verses that follow are different.",
   "sectionNotices": [
     {
       "sequenceIndex": 3,
-      "title": "The adapted refrain",
+      "title": "Dātā Ek Sāī",
       "poet": "Hari Om Sharan",
-      "note": "The refrain substitutes Sāī for Rāma."
+      "note": "The singers substitute Sāī for Rāma in the refrain of Dātā Ek Rām."
     },
     {
       "sequenceIndex": 7,
-      "title": "Verses to Sāī",
+      "title": "Sāre Jagat Ke Sāī Haĩ Svāmī",
       "poet": "Kishore Gagare & Jayshree Medhi",
-      "note": "The singer finds Sāī in the notes of the scale, from sā to nī."
+      "note": "New verses address Sāī as the Lord of the world."
     },
     {
       "sequenceIndex": 28,
-      "title": "Merā Jīvan Tere Havāle",
+      "title": "Merā Jīvan Hai Sāī Ke Havāle",
       "poet": "",
       "note": "This stanza echoes the refrain of another Sāī bhajan."
     },
     {
       "sequenceIndex": 33,
-      "title": "Sāī, the ocean",
+      "title": "Sāī Ek Sāgar Hai",
       "poet": "",
-      "note": ""
+      "note": "The singers return to Dātā Ek Sāī."
     }
   ],
   "adaptedSequenceIndices": [

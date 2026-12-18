@@ -290,10 +290,17 @@ reader and in search results. Check the playlist too.
   heading. Credit component poets locally. Their names also belong in search and
   the poet filter. Never infer authorship from a sung name alone.
 
-For a single āratī or jointly written bhajan, use short headings at meaningful
-turns in the prayer, even when the poet stays the same. Distinguish these from
-a switch to another work. For a continuous adaptation, identify what changed,
-where the verses begin and where an inserted or closing prayer takes over.
+Keep a single āratī or jointly written bhajan continuous through ordinary verses,
+changes of imagery and repeats. For example, Oṃ Jaya Gaṅgādhara needs just one
+notice for the separate closing prayer Karpūragauraṃ Karuṇāvatāram. The Śirḍī
+services contain several independent prayers, each with its own title. Follow
+the same practice for inserted shayari. Use the reviewed IAST name of the work
+or its opening words as the inline heading. Put the explanation in the note.
+Show all component credits where they belong in the text, without a parts menu.
+
+For a continuous adaptation, use a brief source note to identify the earlier
+version and what changed. Mark a distinct insertion, a run of added verses,
+and a return to another poet’s text where the performance establishes them.
 Keep a brief name-call or uninterrupted list of names intact. Use the same
 reviewed spelling of a person across roles and recordings once identity is
 established. Keep alternate spellings searchable. Test both directions by
@@ -303,7 +310,7 @@ sung language of each part, separately from the language of its source.
 
 In song.txt, put these fields above the first line. Supply notices as one JSON
 array on one line. For example, if the first added verse starts at displayed
-occurrence 36, write `sectionNotices: [{"sequenceIndex":35,"title":"Additional verses","note":"The last three verses are absent from the printed poem."}]`.
+occurrence 36, write `sectionNotices: [{"sequenceIndex":35,"title":"Bas Ik Tamannā Hai","note":"The last three verses are absent from the printed poem."}]`.
 Check each boundary against the performance after any order change.
 
 For a catalogue credit correction, edit the reviewed SONG_META fields in the

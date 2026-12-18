@@ -35,17 +35,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sourceNote": "This Hindi version of the Bengali Man Cal Nija Niketane keeps the image of the mind abroad and the robbers on its road home.",
   "originalPoet": "Ayodhyānāth Pākṛāśi",
-  "writerAttribution": "Poet (Hindi version)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 4,
-      "title": "The body of five elements"
-    },
-    {
-      "sequenceIndex": 9,
-      "title": "Robbers on the road home"
-    }
-  ]
+  "writerAttribution": "Poet (Hindi version)"
 };
 
 window.SONG_LINES = {

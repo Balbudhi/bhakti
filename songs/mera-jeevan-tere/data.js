@@ -51,18 +51,7 @@ window.SONG_META = {
       "sequenceIndex": 4,
       "title": "Merā Jīvan Tere Havāle",
       "poet": "Anup Jalota",
-      "note": "Anup Jalota wrote and sang this prayer to Prabhu. Here Pramod Medhi turns to Sāī."
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "The gift of life",
-      "note": "Where another version addresses the flute player, Kṛṣṇa, this one calls on the Lord of Śirḍī."
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "Closing refrain",
-      "poet": "",
-      "note": ""
+      "note": "Pramod Medhi adapts Anup Jalota’s prayer to Prabhu. In the last verse he addresses the Lord of Śirḍī where Jalota sings of the flute player, Kṛṣṇa."
     }
   ],
   "sourceNote": "Two couplets introduce the Sāī version of Merā Jīvan Tere Havāle. All three verses also occur in a version addressed to Prabhu.",

@@ -34,22 +34,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (Marathi original)",
-  "sourceNote": "This Hindi dawn song follows Giridhar’s Marathi hymn Uṭhā Uṭhā Sakal Jan.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 5,
-      "title": "Meditation on Gaṇeśa"
-    },
-    {
-      "sequenceIndex": 10,
-      "title": "Siddhi Vināyaka"
-    },
-    {
-      "sequenceIndex": 15,
-      "title": "The prayer to Vighneśvara",
-      "note": "The Hindi prayer calls Gaṇeśa Vighneśvara in place of Moreśvara and omits Giridhar’s signature."
-    }
-  ]
+  "sourceNote": "This Hindi version of Giridhar’s Marathi dawn hymn Uṭhā Uṭhā Sakal Jan calls Gaṇeśa Vighneśvara in place of Moreśvara and omits the poet’s signature."
 };
 
 window.SONG_LINES = {

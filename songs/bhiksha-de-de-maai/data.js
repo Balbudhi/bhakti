@@ -32,25 +32,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 3,
-      "title": "Tongs, bowl and staff"
-    },
-    {
-      "sequenceIndex": 9,
-      "title": "The gift returned tenfold"
-    },
-    {
-      "sequenceIndex": 15,
-      "title": "Giving and letting go"
-    },
-    {
-      "sequenceIndex": 21,
-      "title": "The visitor in disguise"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

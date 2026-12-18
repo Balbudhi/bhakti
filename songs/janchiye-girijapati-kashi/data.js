@@ -42,7 +42,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 4,
-      "title": "The Lord of Kāśī",
+      "title": "Jāciye Girijāpati Kāsī",
       "note": "The prayer in Braj begins here.",
       "poet": "Tulsīdās"
     }

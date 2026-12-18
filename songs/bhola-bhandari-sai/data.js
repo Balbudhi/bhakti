@@ -27,34 +27,8 @@ window.SONG_META = {
     "Siva"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6061s",
-  "sourceNote": "This duet weaves Sāī’s name into the refrain of Brahmānand’s Śiva bhajan. In the earlier song, the demon is asked to show a dance. Here he is asked to teach it.",
+  "sourceNote": "This duet adds Sāī’s name to the refrain of Brahmānand’s Śiva bhajan. The verse about Girijā names Harihara in place of Hari and asks the demon to teach the dance instead of showing it.",
   "writerAttribution": "Poet (original verses)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 9,
-      "title": "The fatal boon",
-      "poet": "",
-      "note": "Bhasmāsur wins a boon from Śiva and turns it against him."
-    },
-    {
-      "sequenceIndex": 18,
-      "title": "Girijā’s likeness",
-      "poet": "",
-      "note": "In Brahmānand’s verse, Hari takes the form of Śiva’s wife. Here the singer calls him Harihara."
-    },
-    {
-      "sequenceIndex": 25,
-      "title": "The dance",
-      "poet": "",
-      "note": "The boon takes effect on Bhasmāsur himself. The next line carries Brahmānand’s signature."
-    },
-    {
-      "sequenceIndex": 31,
-      "title": "Śiva and Sāī",
-      "poet": "",
-      "note": "As the refrain ends, Dilraj Kaur and Anup Jalota begin alternating the names of Śiva and Sāī before their voices join again."
-    }
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-11606cd863481284cb5f82b8023d2224271f6df7166ccb00e73507deff0a4936.webm",

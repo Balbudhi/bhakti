@@ -41,7 +41,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 1,
-      "title": "Āratī Sāī Bābā · Hindi",
+      "title": "Āratī Sāī Bābā",
       "poet": "Mādhavrao Vāmanrao Adkar",
       "note": "The worshipper asks to rest in the dust of Sāī’s feet."
     },

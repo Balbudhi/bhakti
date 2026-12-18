@@ -43,8 +43,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 10,
-      "title": "Persian couplet",
-      "poet": "ʿAbd al-Quddūs Gangohī"
+      "title": "Guft Quddūs-e Faqīr",
+      "poet": "ʿAbd al-Quddūs Gangohī",
+      "note": "A Persian couplet on passing away and abiding in God."
     },
     {
       "sequenceIndex": 11,
@@ -54,7 +55,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 12,
-      "title": "Inserted couplet"
+      "title": "Maut Ā Ke Faqīroṅ Se"
     },
     {
       "sequenceIndex": 13,
@@ -82,7 +83,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 27,
-      "title": "Hum Jo Marenge"
+      "title": "Ham Jo Mareṅge"
     },
     {
       "sequenceIndex": 28,

@@ -43,22 +43,13 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 1,
-      "title": "The faqīr of Śirḍī",
+      "title": "Jisne Likhī Apne Hāthoṃ Se",
       "note": "The opening couplet pictures the author of the world’s destiny arriving as a beggar."
     },
     {
       "sequenceIndex": 3,
       "title": "Śirḍī Sāī Dvārakāmāī",
       "note": "The voices take up the chant of Sāī’s names."
-    },
-    {
-      "sequenceIndex": 40,
-      "title": "Dayā Karo",
-      "note": "The prayer for mercy opens a cycle of shorter, repeated responses."
-    },
-    {
-      "sequenceIndex": 95,
-      "title": "The opening chant returns"
     }
   ]
 };

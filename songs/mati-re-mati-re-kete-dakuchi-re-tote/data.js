@@ -28,17 +28,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The call of the earth also runs through the poet’s Hindi song Māṭī Re Māṭī Re. In this Odia version the house of sand falls away.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 9,
-      "title": "Born and raised in earth"
-    },
-    {
-      "sequenceIndex": 19,
-      "title": "The house of sand"
-    }
-  ]
+  "sourceNote": "The call of the earth also runs through the poet’s Hindi song Māṭī Re Māṭī Re. In this Odia version the house of sand falls away."
 };
 
 window.SONG_LINES = {

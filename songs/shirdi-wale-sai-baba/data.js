@@ -28,21 +28,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 3,
-      "title": "At Bābā’s door"
-    },
-    {
-      "sequenceIndex": 7,
-      "title": "Sāī’s name at dawn and dusk"
-    },
-    {
-      "sequenceIndex": 11,
-      "title": "A prayer for relief"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

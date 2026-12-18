@@ -58,20 +58,6 @@ window.SONG_META = {
     39,
     40,
     41
-  ],
-  "sectionNotices": [
-    {
-      "sequenceIndex": 10,
-      "title": "Those who walked with me"
-    },
-    {
-      "sequenceIndex": 18,
-      "title": "A sinner’s wish"
-    },
-    {
-      "sequenceIndex": 26,
-      "title": "To live and die in Your name"
-    }
   ]
 };
 

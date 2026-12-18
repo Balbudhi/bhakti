@@ -36,20 +36,6 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sourceNote": "Sudita Rai sings the same three verses to the Satguru. Here the refrain calls on Sāī, and the singer asks us to open the eyes of the mind.",
   "writerAttribution": "Poet (this version)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 15,
-      "title": "Rāma and Kṛṣṇa in Sāī"
-    },
-    {
-      "sequenceIndex": 31,
-      "title": "The shelter of grace"
-    },
-    {
-      "sequenceIndex": 47,
-      "title": "Guru and disciple"
-    }
-  ],
   "adaptedSequenceIndices": [
     1,
     16,

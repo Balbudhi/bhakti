@@ -45,15 +45,6 @@ window.SONG_META = {
       "title": "Āratī Kuñjabihārī Kī",
       "poet": "",
       "note": "The Braj hymn begins with the names Kuñjabihārī, Giridhara and Murārī."
-    },
-    {
-      "sequenceIndex": 9,
-      "title": "Rādhikā and Kṛṣṇa among the vines"
-    },
-    {
-      "sequenceIndex": 15,
-      "title": "The descent of Gaṅgā",
-      "note": "The hymn traces the river from Kṛṣṇa’s feet to Śiva’s matted hair."
     }
   ]
 };

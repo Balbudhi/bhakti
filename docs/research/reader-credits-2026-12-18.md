@@ -3,10 +3,11 @@
 The initial review covered 387 published performances. It continued the
 [recording and source research](credit-research-2026-11-23.md). It left their
 sung texts, translations, timing maps, audio and prior translation reviews
-intact. The 13 film readers and nine related performances below bring the
-catalogue to 409. Positions count displayed occurrences from zero. A heading may
-identify a new work, a return or a change of subject within one work. Only
-evidence of a different source or poet justifies a new attribution.
+intact. The 13 film readers and ten related performances below bring the
+catalogue to 410. Positions count displayed occurrences from zero. The second
+pass reviewed all 165 readers with notices. Inline headings identify distinct
+texts, quotations, prayers and returns by title or opening words. Ordinary
+stanzas stay together. A change of subject alone establishes no new attribution.
 
 ### Titles, roles and filters
 
@@ -18,8 +19,8 @@ evidence of a different source or poet justifies a new attribution.
   A by-part credit on the library row explains a match. A joint credit means
   that two people wrote the same work. The four joint Sāī bhajans beginning
   Jīvan Ke Har Moṛ, Leke Bheṣ Faqīrī Kā, O Śirḍī Ke Sāī and Sukh Kā Dukh Kā
-  use the changes of image in their stanzas. Neither poet is assigned
-  individual stanzas.
+  keep the joint credit above the complete song. The stanzas have no
+  individual assignments.
 - The two named singers in [Har Jiyo Kirpa Karo](https://www.youtube.com/watch?v=AceYwQfDPJA)
   also appear on the [Delhi Wale release](https://music.amazon.in/albums/B07566DSNB).
   Preserve both spellings of each name for search. Use the catalogue’s
@@ -83,14 +84,14 @@ Ranges include both endpoints. The formula kī jaya and the adjoining royal titl
 
 ### Single āratīs, selections and related hymns
 
-The short descriptive headings within one hymn follow the sung stanzas and their changes of subject. They do not designate separate works or authors. Repeated invocations stay with the verse they answer. The positions below count displayed occurrences from zero.
+The stanza descriptions below record the comparison. The reader shows a heading only where a distinct passage begins. Repeated invocations stay with the verse they answer. The positions below count displayed occurrences from zero.
 
 - [Gurū Granth Sāhib, Aṅg 663](https://www.searchgurbani.com/guru-granth-sahib/shabad/2504/line/3) has *kamala* and *nāmi* in the closing stanza, as in this reader. Compare *kavala* and *nāi* on [Aṅg 13](https://gurbanischool.com/sehaj-path/ang-13/). In **Gagana Mai Thālu** the opening leads directly to the end of stanza 3 at occurrence 2, then to stanza 4 at occurrence 3. All three passages are by Gurū Nānak.
 - The [Devī āratī](https://omaartisangrah.in/aarti/jagajanani-jai-jai-maa-jagajanani-jai-jai) reproduces the text attributed there to Gita Press, *Āratī Saṅgraha*, pp. 47–48. In **Mā̃ Jaga Jananī Jaya Jaya** all thirteen stanzas occur in order, from 5 through 53. The plea at 49 and 53 follows the praise of the Mother’s forms. [Shruti Sadolikar’s Gaṇeśa āratī](https://www.youtube.com/watch?v=tno0fYYm1U0) sings “Pyāre” and names Tulsīdās at 15. It is distinct from the familiar “Devā” text.
 - **Ambe Tū Hai Jagadambe Kālī** at 20–29 echoes the contrast between a wayward son and a bad mother in [Devī Aparādha Kṣamāpana Stotram](https://bhakti.eeshan.xyz/songs/devi-aparadha-kshamapana-stotram/). This echo gives no authorship credit for the Hindi hymn. The first stanza asks the Mother to ride to the rescue. The last asks for a place in her heart.
 - **Jaya Śiva Śaṅkara Jaya Gaṅgādhara** uses selected lines of the [Hindi Śivāṣṭaka](https://www.jyotishshastra.com/jyotish/mantra-arti-chalisa-pdf/shivashtak-in-hindi-jai-shiv-shankar-jai-gangadhar). The first four lines of stanza 1 give way at 19 to names from stanza 2. At 32 the opening returns. The performance does not sing all eight stanzas.
 - **Yeī Vo Viṭṭhale** sings *bhaktajanavatsal* before *yeī vo viṭṭhale*. The [abhaṅga](https://www.shivpreetsingh.com/2018/08/sant-namdev-abhangs.html) has a rain-cloud image and Nāmā’s appeal to the Mother of the world. The similarly named [Yeī Ho Viṭṭhale Mājhe Māulī](https://www.transliteral.org/pages/z070713152031/view) is a different āratī. **Uṭho Uṭho** is a dawn prayer. **Jab Subah Kī Āratī** is a personal account of worship in Śirḍī. Its verses move from the bath and washing of the feet to the new cloth, crown, flowers and unasked-for gifts.
-- Keep the shared source notices on the Sanskrit invocations or closing prayer of **Āratī Kuñjabihārī Kī**, **Śīśa Gaṅga Aradhaṅga Pārvatī** and **Oṃ Jaya Gaṅgādhara** separate from the stanza descriptions. In **Bhor Bhaī Din Caṛh Gayā** the question about the tray at 8 is answered at 14. In **Jay Ambe Gaurī** the sung signature belongs to the blessing at 49. In **Jay Lakṣmī Mātā** the opening calls precede the hymn at 2.
+- Keep the shared source notices on the Sanskrit invocations or closing prayer of **Āratī Kuñjabihārī Kī**, **Śīśa Gaṅga Aradhaṅga Pārvatī** and **Oṃ Jaya Gaṅgādhara** at the actual change of text. The closing prayer in **Oṃ Jaya Gaṅgādhara** begins at 75. In **Bhor Bhaī Din Caṛh Gayā** the question about the tray at 8 is answered at 14. In **Jay Ambe Gaurī** the sung signature belongs to the blessing at 49. In **Jay Lakṣmī Mātā** the opening calls precede the hymn at 2.
 - **Āratī Kījai Hanumān Lalā Kī** follows the existing Tulsīdās credit. A [related hymn attributed to Rāmānand by Rāmacandra Śukla](https://hindwi.org/aalochna/first-semester/sagundhara-rambhakti-shakha-acharya-ramchandra-shukla-aalochna?sort=) has a different order and ending, including Rāmānand’s name. The sung performance includes the golden tray and Añjanā’s camphor flame, and sings neither poet’s signature. Do not assign separate stanzas of this recording to both poets.
 
 ### Sāī bhajans and related Hindi and Odia songs
@@ -218,8 +219,8 @@ the direction of borrowing.
 
 The listening comparison used Pramod Medhi’s Mũh Pher Jidhar Dekhū̃, Anup
 Jalota’s Jai Śaṅkar Bhole and Anuradha Paudwal’s Mere To Giridhara Gopāla.
-The selections below retain the original audio streams. Gurumaa’s Prītam
-performance ends before the unrelated closing music. The Marathi service
+The selections below retain the original audio streams. Both Gurumaa
+performances end before the unrelated closing music. The Marathi service
 excerpt ends between complete abhaṅgas.
 
 | Recording selected | What to listen for |
@@ -231,6 +232,7 @@ excerpt ends between complete abhaṅgas.
 | [Baldev Kishan Sehgal](https://www.youtube.com/watch?v=ZQAR3bgFmPA) | The extended Kanhaiyā performance adapts couplets from an Urdu naʿt. [Radio Pakistan’s recording](https://www.youtube.com/watch?v=bcS1ht50JHo), [Naat Kainaat](https://www.naatkainaat.org/wiki/کوثر_بریلوی) and [Roohani Digest](https://roohanidigest.online/ar/صدیوں-سے-امتیوں-کے-قلوب-میں-بسی-ہوئی-نعت/) support Kausar Barelvi over the attribution to Kausar Niazi found on some lyric sites. His name applies only to the [source couplets](https://www.rajaazhar.com/naat-lyrics/jitna-diya-sarkar-ne-mujhko-utni-meri-auqat-nahi/). T-Series gives the [singer’s full name](https://www.youtube.com/watch?v=KmPcDsDB32s) and [music direction](https://www.youtube.com/watch?v=IiBUqGVRsQU). |
 | [Anandmurti Gurumaa, Prītam](https://www.youtube.com/watch?v=7sxfe8fwxBg) | Flute and a small answering group. The [singer’s text](https://gurumaa.com/read/bhajan-lyrics/gurumaa/jara-to-itna-bataa-do-pritam-lagi-ye-kaisi-laga-rahe-ho) adds a verse about singing. Scope her poet credit to this version. |
 | [Gurdas Maan](https://www.youtube.com/watch?v=9vsyoAbaC1Q) | Bowed strings introduce the prayer. The chorus answers the soloist. The [label](https://www.youtube.com/watch?v=yypCb1VGAp4) confirms his writing credit. His sung name occurs in the fourth verse, absent in the Sāī version. |
+| [Gurumaa, Śiv Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=T-dMrhD-Xz4) | Restored for listening. The percussion competes with the answering voices. Gaurā’s vow at 4 adapts [Tulsīdās, Bālakāṇḍa before dohā 81](https://bhav.vrindopnishad.in/grantha/ramcharitmanas/bal-kand/chaupaee-shlok-166). The bhajan resumes at 5. The film duet tells the story of Bhasmāsura. |
 | [Suresh Wadkar](https://www.youtube.com/watch?v=Ly8lhlgB3iQ) | The soloist and chorus exchange halves of [Śiva Mānasa Pūjā 5](https://sanskrit.safire.com/pdf/Shiva_Manasa_Puja_Trans.pdf#page=4). This setting by Arvind Hasabnis sings Jaya Jaya and closes with Śiva’s names. Compare the related Śivāparādha prayer above. |
 
 Three six-second windows from each of [Cākar Rākho Jī](https://music.apple.com/us/song/1173259577)
@@ -252,11 +254,6 @@ These performances remain useful textual comparisons.
 - Naresh Narsi’s chorus and high instrumental line crowd the voice. The
   Hiremath and Joshi bedtime prayer has a clear lead but a conspicuous
   repeating instrumental backing. Neither was selected.
-- [Gurumaa’s Śiv Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=T-dMrhD-Xz4)
-  was withdrawn after listening feedback. The repeated answers sound thin and
-  the percussion competes with the voices. Gaurā’s vow adapts [Tulsīdās,
-  Bālakāṇḍa before dohā 81](https://bhav.vrindopnishad.in/grantha/ramcharitmanas/bal-kand/chaupaee-shlok-166).
-  Keep this distinct from the film duet by Anup Jalota and Dilraj Kaur.
 - [Alok Ganguli’s transfer](https://www.youtube.com/watch?v=Ao8maLjZeW0)
   does include Bhasmāsura. It breaks off before the story resolves.
 - The [Deepak Varma selection](https://www.youtube.com/watch?v=PcSDNovtCCU)
@@ -289,7 +286,7 @@ times refer to the film, rounded down to the second.
 | [2:02:53](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=7373s) | [Sāīnāth Tere Hazāroṃ Hāth](https://www.youtube.com/watch?v=B_VggIDc-hY) | Mohammed Rafi and Usha Mangeshkar sing Manoj Kumar’s lyric. The closing reprise at 2:19:18 repeats this recording. Twenty-four windows aligned with one continuous passage of the duet. |
 
 The thirteenth reader joins four short excerpts in film order. The heading
-of each excerpt links to its actual starting row. No added silence separates
+of each excerpt appears above its first line. No added silence separates
 the clips. The excerpts remain identifiable through their titles and poets.
 
 | Index | Film passage | Credit |

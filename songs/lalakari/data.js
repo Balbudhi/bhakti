@@ -31,13 +31,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "At Śirḍī, attendants proclaim Sāīnātha’s titles at the close of the āratī. Here a cry of victory leads into that call.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "The proclamation of titles"
-    }
-  ]
+  "sourceNote": "At Śirḍī, attendants proclaim Sāīnātha’s titles at the close of the āratī. Here a cry of victory leads into that call."
 };
 
 window.SONG_LINES = {

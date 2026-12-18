@@ -45,7 +45,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 2,
-      "title": "Jay Jay Jay Hanumān Gusāī̃",
+      "title": "Jaya Jaya Jaya Hanumāna Gusāīṁ",
       "poet": "",
       "note": "A separate song takes up the plea for Hanumān’s help."
     }

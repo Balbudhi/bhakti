@@ -34,32 +34,6 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=90R-r0sGq0Y",
   "sourceNote": "This dawn āratī addresses Viṭṭhala as Lord of Paṇḍharī. At Śirḍī, the refrain also calls on Sāīnātha.",
   "writerAttribution": "Poet (attributed)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 6,
-      "title": "The offering to Paṇḍharīnātha",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "A glimpse of his face",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 22,
-      "title": "The peacock-feather fans",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 30,
-      "title": "The Lord on the brick",
-      "poet": "",
-      "note": ""
-    }
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhaktichiya-poti-baba-maharaj-satarkar-f27a1ebf55d9ee637d90974758190c6274b9e6e2ca13c9fb1d89a42cb2ff2b07.m4a",

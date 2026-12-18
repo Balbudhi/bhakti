@@ -27,10 +27,9 @@ class SongUiContractTests(unittest.TestCase):
                 self.assertEqual(text.count('id="apTime"'), 1)
                 self.assertEqual(text.count('id="apElapsed"'), 1)
                 self.assertEqual(text.count('id="apDuration"'), 1)
-                self.assertRegex(text, r'song\.js\?v=contract-\d{8}-\d+')
-                self.assertRegex(text, r'data\.js\?v=contract-\d{8}-\d+')
-                self.assertRegex(text, r'pwa\.js\?v=contract-\d{8}-\d+')
-                self.assertRegex(text, r'song\.css\?v=contract-\d{8}-\d+')
+                # The assembly step fingerprints these references for deployment.
+                for asset in ('song.js', 'data.js', 'pwa.js', 'song.css'):
+                    self.assertEqual(text.count(f'{asset}?v='), 1)
                 self.assertEqual(text.count('id="songShare"'), 1)
                 self.assertEqual(text.count('id="songSync"'), 1)
                 self.assertEqual(text.count('player-icons.svg#icon-lock'), 1)
@@ -98,19 +97,18 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('<p>These pages are produced by an AI-based transcription, timing, and translation pipeline. Any errors belong to the pipeline, not to the poet, singer, or musician.</p>', page)
         self.assertNotIn('please forgive', page.casefold())
         self.assertNotIn('corrections are welcome', page.casefold())
-        self.assertIn('song.singer || song.credit', script)
-        self.assertIn('song.singer || song.credit ? `<span class="credit">', script)
+        self.assertIn('creditLine(song) ? `<span class="credit">${escapeHtml(creditLine(song))}', script)
         self.assertIn('"all-subjects"', script)
         self.assertIn('"all-languages"', script)
 
-    def test_credit_roles_pluralize_for_named_collaborators(self) -> None:
-        script = (ROOT / "assets" / "song.js").read_text(encoding="utf-8")
-        pipeline = (ROOT / "scripts" / "bhakti_pipeline.py").read_text(encoding="utf-8")
-        self.assertIn('(?:&|and)', script)
-        self.assertIn('`${role}s`', script)
-        self.assertIn('["vocalist", "Vocalist"]', script)
-        self.assertIn('["ensemble", "Recital"]', script)
-        self.assertIn('def display_roles(', pipeline)
+    def test_singers_have_individual_roles_unless_billed_as_a_group(self) -> None:
+        import re
+        for slug, expected in [
+            ("sai-baba-bolo", ["Mohammed Rafi", "Jani Babu", "Anup Jalota", "Anuradha Paudwal"]),
+            ("auga-na-jauga", ["Maulvi Haider Hassan Vehranwale Qawwal and Party"]),
+        ]:
+            page = (ROOT / "songs" / slug / "index.html").read_text(encoding="utf-8")
+            self.assertEqual(re.findall(r"<dt>Singer</dt><dd>([^<]+)</dd>", page), expected)
 
     def test_every_text_layer_uses_the_same_interactive_word_mapping(self) -> None:
         script = (ROOT / "assets" / "song.js").read_text(encoding="utf-8")
@@ -156,13 +154,10 @@ class SongUiContractTests(unittest.TestCase):
         )
 
     def test_the_generator_still_reproduces_every_committed_song_page(self) -> None:
-        """The generator and the committed pages must not drift apart.
+        """Compare complete templates before assembly assigns final content hashes.
 
-        Song pages are generated output, so any edit to the template or to an
-        asset cache-buster has to be made in the generator and re-emitted. This
-        caught a real drift: the pages were bumped to one app.css version while
-        the generator still wrote the previous one, which would have silently
-        reverted 229 pages on the next regeneration.
+        Reader drafts retain different version strings for these three scripts.
+        test_release_integrity.js verifies actual deployed resource hashes.
         """
         import json
         import re
@@ -170,6 +165,10 @@ class SongUiContractTests(unittest.TestCase):
 
         sys.path.insert(0, str(ROOT / "scripts"))
         import bhakti_pipeline
+
+        def template(html):
+            return re.sub(r'(src="(?:data|/assets/song|/data/songs)\.js\?v=)[a-zA-Z0-9.-]+(?=")',
+                          r'\1VERSION', html)
 
         drifted = []
         for song_dir in sorted((ROOT / "songs").iterdir()):
@@ -181,7 +180,7 @@ class SongUiContractTests(unittest.TestCase):
                               data.read_text(encoding="utf-8"), re.S)
             self.assertIsNotNone(match, f"{song_dir.name} has no SONG_META")
             meta = json.loads(match.group(1))
-            if bhakti_pipeline.page_html(meta, song_dir.name) != page.read_text(encoding="utf-8"):
+            if template(bhakti_pipeline.page_html(meta, song_dir.name)) != template(page.read_text(encoding="utf-8")):
                 drifted.append(song_dir.name)
         self.assertEqual(drifted, [], "generator output no longer matches these committed pages")
 
@@ -216,7 +215,11 @@ class SongUiContractTests(unittest.TestCase):
         icons = (ROOT / "assets" / "player-icons.svg").read_text(encoding="utf-8")
         self.assertIn('background-color: var(--kh-bg);', song_css)
         self.assertIn('opacity: 1;', song_css)
-        self.assertIn('top: max(8px, calc(env(safe-area-inset-top) - 16px));', song_css)
+        self.assertIn('--song-control-top: calc(env(safe-area-inset-top, 0px) + 16px);', song_css)
+        self.assertNotRegex(song_css, r'env\(safe-area-inset-top[^)]*\)\s*-')
+        self.assertIn('top: var(--song-control-top);', song_css)
+        self.assertIn('top: calc(var(--song-control-top) + var(--app-swipe-scroll, 0px));',
+                      (ROOT / "assets" / "app.css").read_text(encoding="utf-8"))
         self.assertIn('sync-icon-unlock', song_css)
         self.assertIn('player-icons.svg#icon-lock', pipeline)
         self.assertIn('player-icons.svg#icon-unlock', pipeline)

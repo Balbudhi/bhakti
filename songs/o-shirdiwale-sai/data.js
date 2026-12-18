@@ -33,25 +33,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 7,
-      "title": "An open door to heaven"
-    },
-    {
-      "sequenceIndex": 18,
-      "title": "Bowing at Sāī’s feet"
-    },
-    {
-      "sequenceIndex": 29,
-      "title": "Light and sacred fire"
-    },
-    {
-      "sequenceIndex": 40,
-      "title": "The end of rebirth"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

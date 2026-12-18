@@ -36,24 +36,6 @@ window.SONG_META = {
   "sourceNote": "Sehgal sings to Kanhaiyā. In the Śirḍī Sāī version of this bhajan, the singers address Bābā and keep the image of a boat moving without an oar.",
   "sectionNotices": [
     {
-      "sequenceIndex": 5,
-      "title": "The boat without an oar",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 17,
-      "title": "With You beside me",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 29,
-      "title": "A faltering voice",
-      "poet": "",
-      "note": ""
-    },
-    {
       "sequenceIndex": 41,
       "title": "Jitnā Diyā Sarkār Ne",
       "poet": "Kausar Barelvi",
@@ -61,43 +43,43 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 51,
-      "title": "The Lord’s gifts",
+      "title": "Saṃsār Meṃ Aisā Koī Bhī Prāṇī Nahī̃",
       "poet": "",
-      "note": "Sehgal pauses to explain the verse."
+      "note": "Sehgal pauses to explain the couplet in Hindi."
     },
     {
       "sequenceIndex": 57,
-      "title": "The second couplet resumes",
+      "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
       "poet": "Kausar Barelvi",
-      "note": "Sehgal repeats the challenge to anyone who denies the Lord’s gifts."
+      "note": "Sehgal resumes the second couplet of the naʿt."
     },
     {
       "sequenceIndex": 59,
-      "title": "A question to the listeners",
+      "title": "Zarā Ākar Batāẽ To Sahī",
       "poet": "",
-      "note": ""
+      "note": "Sehgal asks his listeners where their gifts came from."
     },
     {
       "sequenceIndex": 61,
-      "title": "Gifts at the door",
+      "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
       "poet": "Kausar Barelvi",
-      "note": "A beggar holds out the hem of a garment to receive alms."
+      "note": "The couplet resumes. A beggar holds out the hem of a garment to receive alms."
     },
     {
       "sequenceIndex": 69,
-      "title": "Śyām’s favor",
+      "title": "Ġaur To Kar Śyām Kī Tujh Par",
       "poet": "Kausar Barelvi",
       "note": "In the last couplet Śyām takes the place of Sarkār, and dās, “servant,” replaces the poet’s name."
     },
     {
       "sequenceIndex": 77,
-      "title": "The bhajan returns",
+      "title": "Maĩ To Nahī̃ Hū̃ Qābil",
       "poet": "",
-      "note": "The singer now asks how he can win Kanhaiyā’s love, pyār. Earlier he asked how he could reach His far shore, pār."
+      "note": "Sehgal returns to the bhajan. Where he sang pār, “far shore,” he now sings pyār, “love.”"
     },
     {
       "sequenceIndex": 90,
-      "title": "Rādhā and Govinda",
+      "title": "Rādhe Rādhe Govind Govind Rādhe",
       "poet": "",
       "note": "Sehgal and the chorus take turns singing the two names as the recording fades."
     }

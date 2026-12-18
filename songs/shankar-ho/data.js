@@ -33,7 +33,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Spoken introduction",
+      "title": "Jo Bhī Prāṇī",
       "note": "The narrator tells how even Brahmā and Viṣṇu meditate on Śiva."
     },
     {

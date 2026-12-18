@@ -28,25 +28,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "In the last verse the poet signs as Dās, playing on dās, “servant.”",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 8,
-      "title": "The diamond of human birth"
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "Seeds of good deeds"
-    },
-    {
-      "sequenceIndex": 20,
-      "title": "The short span of life"
-    },
-    {
-      "sequenceIndex": 26,
-      "title": "The servant’s prayer"
-    }
-  ]
+  "sourceNote": "In the last verse the poet signs as Dās, playing on dās, “servant.”"
 };
 
 window.SONG_LINES = {

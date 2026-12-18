@@ -34,16 +34,14 @@ window.SONG_META = {
   ],
   "sectionNotices": [
     {
-      "sequenceIndex": 8,
-      "title": "The emerald-dark Mother"
+      "sequenceIndex": 0,
+      "title": "Māṇikyavīṇām Upalālayantīṃ",
+      "note": "Four verses invoke the Goddess before the daṇḍaka."
     },
     {
       "sequenceIndex": 13,
-      "title": "The daṇḍaka begins"
-    },
-    {
-      "sequenceIndex": 112,
-      "title": "The plea for protection"
+      "title": "Jaya Janani",
+      "note": "The long lines of the Śyāmalā Daṇḍakam begin here."
     }
   ]
 };

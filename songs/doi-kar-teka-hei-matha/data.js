@@ -88,9 +88,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 83,
-      "title": "Āratī Utārūṁ",
+      "title": "Bhakti Ke Udara Meṃ",
       "poet": "Tukārām",
-      "note": "The reply to Paṇḍharīnātha’s name is “Mere Sāīnāthā”. In the closing verse, Bābā stands on the brick."
+      "note": "In this Hindi version of Bhaktīciyā Poṭī Bodh Kākaḍā, “Mere Sāīnāthā” answers the call to Paṇḍharīnātha. In the closing verse, Bābā stands on the brick."
     },
     {
       "sequenceIndex": 94,

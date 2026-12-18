@@ -32,7 +32,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Spoken introduction",
+      "title": "Bhagavāna Śiva Śaṅkara",
       "note": "The narrator recalls how Śiva drank the poison that rose from the ocean."
     },
     {
@@ -42,7 +42,7 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 27,
-      "title": "Spoken reflection",
+      "title": "Aisā Deva Kahā̃ Hai",
       "note": "Śiva gives his devotees wealth while he himself wanders the cremation grounds."
     }
   ],

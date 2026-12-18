@@ -42,7 +42,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 15,
-      "title": "Faith and patience",
+      "title": "Śraddhā Sabūrī Kā Mantra Sikhāyā",
       "poet": "",
       "note": "This stanza turns to Sāī’s teaching of śraddhā and sabūrī and his eleven promises."
     },

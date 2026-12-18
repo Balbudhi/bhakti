@@ -43,30 +43,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 2,
-      "title": "Lakṣmī Āratī",
+      "title": "Jay Lakṣmī Mātā",
       "poet": "",
       "note": ""
-    },
-    {
-      "sequenceIndex": 6,
-      "title": "Umā, Ramā and Brahmāṇī",
-      "note": "The singers praise Lakṣmī in the forms of the Divine Mother."
-    },
-    {
-      "sequenceIndex": 16,
-      "title": "Guardian of the world’s treasure"
-    },
-    {
-      "sequenceIndex": 21,
-      "title": "A home where Lakṣmī dwells"
-    },
-    {
-      "sequenceIndex": 31,
-      "title": "The jewels of the Ocean of Milk"
-    },
-    {
-      "sequenceIndex": 36,
-      "title": "The blessing of singing the āratī"
     }
   ]
 };

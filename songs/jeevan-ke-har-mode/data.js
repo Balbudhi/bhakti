@@ -31,21 +31,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "The poets tell a single story. The singer looks back on three moments when Sāī came to his aid.",
-  "writerAttribution": "Poet (joint)",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 8,
-      "title": "Two sips of sacred ash"
-    },
-    {
-      "sequenceIndex": 18,
-      "title": "Betrayal and blame"
-    },
-    {
-      "sequenceIndex": 28,
-      "title": "A debt beyond repayment"
-    }
-  ]
+  "writerAttribution": "Poet (joint)"
 };
 
 window.SONG_LINES = {

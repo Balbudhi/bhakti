@@ -43,28 +43,13 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Jaikārā Śerāvālī Dā"
+    },
+    {
       "sequenceIndex": 2,
-      "title": "The plea for refuge"
-    },
-    {
-      "sequenceIndex": 16,
-      "title": "From door to door"
-    },
-    {
-      "sequenceIndex": 28,
-      "title": "No one returns empty-handed"
-    },
-    {
-      "sequenceIndex": 40,
-      "title": "Jay Jay Mā̃"
-    },
-    {
-      "sequenceIndex": 44,
-      "title": "At Bhavānī’s feet"
-    },
-    {
-      "sequenceIndex": 68,
-      "title": "The gift of devotion"
+      "title": "Mujhe Apanī Śaraṇ Mẽ Le Lo Mā̃",
+      "note": "The singer calls out to the Mother before asking for shelter."
     }
   ]
 };

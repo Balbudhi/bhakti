@@ -33,8 +33,8 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 1,
-      "title": "The soul and Time",
-      "note": "As the soul goes from branch to branch, Time follows from leaf to leaf."
+      "title": "Jība Ḍāḷe Ḍāḷe Yāe Lo",
+      "note": "After the spoken introduction, the soul moves from branch to branch and Time follows from leaf to leaf."
     }
   ],
   "writerAttribution": "Poet (song)"

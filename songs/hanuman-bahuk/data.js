@@ -46,15 +46,11 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Gaṇeśa and Jānakī’s Lord"
-    },
-    {
-      "sequenceIndex": 2,
-      "title": "The poet and the title"
+      "title": "Śrī Gaṇeśāya Namaḥ"
     },
     {
       "sequenceIndex": 4,
-      "title": "The crossing of the sea",
+      "title": "Hanumān Bāhuk",
       "poet": "Tulsīdās"
     },
     {

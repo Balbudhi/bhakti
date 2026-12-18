@@ -27,33 +27,7 @@ window.SONG_META = {
     "Vaisno Devi"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=9vsyoAbaC1Q",
-  "sourceNote": "The chorus answers Gurdas Maan’s prayer to Vaiṣṇo Devī. In Pramod Medhi’s version, the first three verses become a prayer to Sāī.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 6,
-      "title": "Those who walked with us",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 19,
-      "title": "A sinner’s prayer",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 31,
-      "title": "Those who sit in the dust",
-      "poet": "",
-      "note": ""
-    },
-    {
-      "sequenceIndex": 43,
-      "title": "The sun and moon",
-      "poet": "",
-      "note": "Gurdas Maan sings his own name in the last line. The Sāī version omits this stanza."
-    }
-  ],
+  "sourceNote": "The chorus answers Gurdas Maan’s prayer to Vaiṣṇo Devī. Pramod Medhi’s Sāī version adapts the first three verses and omits the last, where Maan sings his own name.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/muh-pher-jidhar-dekhu-gurdas-maan-0cf66830fdce8b0862f36c1799e8eb5d208803cf072d8f0ba0023f3823179190.webm",

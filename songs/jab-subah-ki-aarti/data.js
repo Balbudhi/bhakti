@@ -33,35 +33,6 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "Manhar Udhas sang the same opening in 1999. Here the devotee watches Bābā’s morning bath after the āratī at Śirḍī.",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 4,
-      "title": "Bābā’s bath",
-      "note": "As Bābā bathes, the devotee feels his own sins wash away."
-    },
-    {
-      "sequenceIndex": 8,
-      "title": "Milk and water",
-      "note": "At Bābā’s feet, the desire for revenge gives way to forgiveness."
-    },
-    {
-      "sequenceIndex": 12,
-      "title": "The new cloth"
-    },
-    {
-      "sequenceIndex": 16,
-      "title": "The crown",
-      "note": "As the priest crowns Bābā, the devotee lets go of his pride."
-    },
-    {
-      "sequenceIndex": 20,
-      "title": "A shower of flowers and tears"
-    },
-    {
-      "sequenceIndex": 23,
-      "title": "Gifts beyond asking"
-    }
-  ],
   "writerAttribution": "Poet (this recording)"
 };
 

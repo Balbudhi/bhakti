@@ -31,21 +31,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 8,
-      "title": "One flower in an empty garden"
-    },
-    {
-      "sequenceIndex": 16,
-      "title": "A broken boat in the whirlpool"
-    },
-    {
-      "sequenceIndex": 24,
-      "title": "A hand held out to Sāī"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

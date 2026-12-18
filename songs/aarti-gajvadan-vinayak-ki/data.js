@@ -28,22 +28,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 5,
-      "title": "The crescent on Gaṇeśa’s brow"
-    },
-    {
-      "sequenceIndex": 14,
-      "title": "The Lord of Ṛddhi and Siddhi",
-      "note": "The prayer turns to devotion, learning and humility."
-    },
-    {
-      "sequenceIndex": 23,
-      "title": "The elephant’s trunk and the goad"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

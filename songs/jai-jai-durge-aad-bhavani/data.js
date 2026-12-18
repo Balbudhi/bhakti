@@ -48,6 +48,10 @@ window.SONG_META = {
       "note": "Two verses carry poets’ names. The same appeal to Durgā runs through the song."
     },
     {
+      "sequenceIndex": 2,
+      "title": "Jai Jai Durge Ād Bhavānī"
+    },
+    {
       "sequenceIndex": 23,
       "title": "Tū Śerāvālī Jagajananī",
       "poet": "Madan Dās",

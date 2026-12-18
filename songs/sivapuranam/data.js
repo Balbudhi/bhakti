@@ -31,20 +31,6 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sivapuranam-2e7c1fcf29cc1723f625140646a29ac1484238d9d4fa9c1ef8e9d2613e6fb7de.m4a",
       "type": "audio/mp4"
     }
-  ],
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "Long live the name of Śiva"
-    },
-    {
-      "sequenceIndex": 176,
-      "title": "The blessing for those who recite"
-    },
-    {
-      "sequenceIndex": 180,
-      "title": "Tirucciṟṟampalam"
-    }
   ]
 };
 

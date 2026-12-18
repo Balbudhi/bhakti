@@ -51,12 +51,12 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 18,
-      "title": "Salutations to the Goddess",
+      "title": "Namaste Rudrarūpiṇyai",
       "note": "The verses identify the seed syllables with forms of the Goddess."
     },
     {
       "sequenceIndex": 42,
-      "title": "Śiva’s parting words",
+      "title": "Idaṃ Tu Kuñjikāstotram",
       "note": "Śiva asks Pārvatī to guard the hymn."
     }
   ]
