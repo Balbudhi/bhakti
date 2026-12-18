@@ -51,13 +51,12 @@ window.SONG_META = {
       "sequenceIndex": 4,
       "title": "Merā Jīvana Tere Havāle",
       "poet": "Anup Jalota",
-      "note": "The refrain and two stanzas adapt the bhajan that the Universal recording credits to Anup Jalota."
+      "note": "The refrain and verses follow the bhajan Anup Jalota sang to Prabhu."
     },
     {
       "sequenceIndex": 12,
-      "title": "Additional stanza",
-      "poet": "Kishore Gagare & Jayshree Medhi",
-      "note": "This version adds a final appeal to the Lord of Śirḍī."
+      "title": "The gift of life",
+      "note": "Where another version addresses the flute player, Kṛṣṇa, this one calls on the Lord of Śirḍī."
     },
     {
       "sequenceIndex": 14,
@@ -66,7 +65,18 @@ window.SONG_META = {
       "note": ""
     }
   ],
-  "sourceNote": "Two couplets introduce a Sāī version of Anup Jalota’s bhajan. The last verse addresses the Lord of Śirḍī."
+  "sourceNote": "Two couplets introduce the Sāī version of Merā Jīvan Tere Havāle. All three verses also occur in a version addressed to Prabhu.",
+  "adaptedSequenceIndices": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+  ]
 };
 
 window.SONG_LINES = {

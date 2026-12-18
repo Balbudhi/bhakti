@@ -27,6 +27,29 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/zara-to-itana-bata-do-sai.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "writerAttribution": "Poet (this version)",
+  "sourceNote": "The same question and both verses are also sung to Bhagavān and to Prītam, the Beloved. Here the singer asks Sāī why he makes us search for him when he lives within us.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 7,
+      "title": "The heart and its Beloved"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Breath and sight"
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "The question returns"
+    }
+  ],
+  "adaptedSequenceIndices": [
+    0,
+    2,
+    11,
+    18,
+    20
   ]
 };
 

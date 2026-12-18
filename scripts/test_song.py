@@ -53,6 +53,26 @@ class SongText(unittest.TestCase):
         self.assertEqual(meta['sectionNotices'][0]['poet'], 'Mīrābāī')
         self.assertEqual(meta['writerAttribution'], 'Poet (original verses)')
 
+    def test_reviewed_empty_subjects(self):
+        text = """title: Vāsāṃsi Jīrṇāni
+languages: Sanskrit
+subjects: []
+
+[clothes verse]
+vāsāṃsi | garments | वासांसि
+jīrṇāni | worn out | जीर्णानि
+en: {1:Worn-out }{0:garments}
+
+order: clothes
+"""
+        meta = self.compile(text)[0]
+        self.assertEqual(meta["subjectTags"], [])
+        self.assertEqual(meta["subtitle"], "")
+        self.assertNotIn("[]", meta["searchAliases"])
+        self.assertEqual(self.compile("subtitle: Film (1977)\n" + text)[0]["subtitle"], "Film (1977)")
+        self.assertIn("subjects", self.rejected(text.replace("subjects: []", "subjects: ")))
+        self.assertIn("subjects", self.rejected(text.replace("subjects: []", "subjects: [], Guru")))
+
     def test_good(self):
         meta, lines, order = self.compile(GOOD)
         line = lines["r-1"]

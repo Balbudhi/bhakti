@@ -301,6 +301,84 @@ window.BHAKTI_SONGS = [
     "queueNumber": 95
   },
   {
+    "slug": "sumar-manva",
+    "queueId": "39be2d65",
+    "title": "Sumar Manuvā",
+    "credit": "Pandurang Dixit · Anup Jalota",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sumar Manva",
+      "Sumar Manwa",
+      "Sumar Manuwa",
+      "Sumer Manwa",
+      "Sumar Re Panch Tatva Suvichar",
+      "Pandurang Dikshit",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Sumar Manuva",
+      "Sirdi Sai"
+    ],
+    "writer": "Pandurang Dixit",
+    "singer": "Anup Jalota",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-bd432351d97a21632dd24c6b85d6175739a3cc8e298b30dc31b1d6259d858d61.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-69b2004f5b83dafd7ff6796e04f038b2924dec5f5883333b7c25c803b4eec2a5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 406
+  },
+  {
+    "slug": "dum-dum-damaroo",
+    "queueId": "becaf68e",
+    "title": "Ḍam Ḍam Ḍamarū",
+    "credit": "Anup Jalota · Pandurang Dixit",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī",
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Dum Dum Damaroo",
+      "Dam Dam Damru Baje",
+      "Dum Dum Damroo Baje",
+      "Pandurang Dikshit",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Dam Dam Damaru",
+      "Sirdi Sai",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "Anup Jalota",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-6d9835dbd3a429096e76e4df1b173298543d12dd557e2d6a128eb982999190b0.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-0048a47f2ad1afd0934b34b4b365ffea2a2da0c10c075180b48ab83d2e14f925.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 398
+  },
+  {
     "slug": "jai-shankar-bhole",
     "queueId": "e312ca97",
     "title": "Jaya Śaṅkara Bhole",
@@ -493,6 +571,52 @@ window.BHAKTI_SONGS = [
     "writerAttribution": "Poet (song)",
     "subtitle": "Śiva",
     "queueNumber": 78
+  },
+  {
+    "slug": "bhola-bhandari-sai",
+    "queueId": "14a5b9b3",
+    "title": "Bholā Bhaṇḍārī",
+    "credit": "Brahmānand · Anup Jalota & Dilraj Kaur · Pandurang Dixit",
+    "languageTags": [
+      "Hindi",
+      "Braj"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī",
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Bhola Bhandari",
+      "Bhola Bhandari Sai Bhola Bhandari",
+      "Shiv Bhola Bhandari",
+      "Brahmanand",
+      "Pandurang Dikshit",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Bhasmasur",
+      "Sirdi Sai",
+      "Siva"
+    ],
+    "writer": "Brahmānand",
+    "singer": "Anup Jalota & Dilraj Kaur",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-11606cd863481284cb5f82b8023d2224271f6df7166ccb00e73507deff0a4936.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-4e6a7c5025717858a87f50ce3db145f5f4070992f5a291c3018e5ace26a5ba29.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Anup Jalota",
+      "Dilraj Kaur"
+    ],
+    "writerAttribution": "Poet (original verses)",
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 394
   },
   {
     "slug": "anandache-dohi",
@@ -1168,6 +1292,39 @@ window.BHAKTI_SONGS = [
     "queueNumber": 369
   },
   {
+    "slug": "dar-bhi-chhoda",
+    "queueId": "866aac54",
+    "title": "Dar Bhī Choṛā",
+    "credit": "Dev Kishan · Asha Bhosle · Pandurang Dixit",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Dar Bhi Chhoda",
+      "Tujhe Man Mein Basa Ke",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Dar Bhi Chora"
+    ],
+    "writer": "Dev Kishan",
+    "singer": "Asha Bhosle",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dar-bhi-chhoda-387bb89f4fa2280e739d0bb37bb2169f8e04345e1953aa2fcb7f74e6bc2826da.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dar-bhi-chhoda-47f83120ecae0f1ed63a7d7ff840c2da35f991d0904f66c3c941d45f53db61ee.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 395
+  },
+  {
     "slug": "rom-rom-mein-basne-wale-ram",
     "queueId": "9c7c7fa8",
     "title": "Rom Rom Meṃ Basne Vāle Rām",
@@ -1198,6 +1355,83 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Neel Kamal",
     "queueNumber": 177
+  },
+  {
+    "slug": "deepavali-manayi-suhani",
+    "queueId": "72a8473b",
+    "title": "Dīpāvalī Manāī Suhānī",
+    "credit": "Pandurang Dixit · Asha Bhosle",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Deepavali Manayi Suhani",
+      "Deepawali Manai Suhani",
+      "Diwali",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Shirdi Sai",
+      "Sai Baba",
+      "Dipavali Manai Suhani",
+      "Sirdi Sai"
+    ],
+    "writer": "Pandurang Dixit",
+    "singer": "Asha Bhosle",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-dbf714c511d31bd11f70ddf9c4ea958fbd059363a3994755e67e249fb6ffcf3f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-576bd6b3d33415280b2bb2c1691269ebc78698837807b9263e13f0f91c5fd8b0.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 396
+  },
+  {
+    "slug": "dukhiyon-ke-daata",
+    "queueId": "d58e260c",
+    "title": "Dukhiyoṃ Ke Dātā",
+    "credit": "Dev Kishan · Asha Bhosle · Pandurang Dixit",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva",
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Dukhiyon Ke Daata",
+      "O Dukhiyo Ke Data",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Dukhiyom Ke Data",
+      "Siva",
+      "Sirdi Sai"
+    ],
+    "writer": "Dev Kishan",
+    "singer": "Asha Bhosle",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dukhiyon-ke-daata-9f69acfaceab7a5bfb0b9f9817615ed278c6774594c29fb07c4f920ee42e1b64.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dukhiyon-ke-daata-7e1a9b6b5e7e999af604de2d691502ea2541c227a1a479f343611cc861bb8bad.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 397
   },
   {
     "slug": "devi-aparadha-kshamapana-stotram",
@@ -4148,6 +4382,7 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (this version)",
     "queueNumber": 228
   },
   {
@@ -4569,6 +4804,100 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 185
+  },
+  {
+    "slug": "raham-nazar-karo-shirdi-1977",
+    "queueId": "1aca9256",
+    "title": "Raham Nazar Karo · Sāī̃ Raham Nazar Karnā",
+    "credit": "Dās Gaṇū Mahārāj",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Reham Nazar Karo",
+      "Rahem Nazar Karo",
+      "Sai Raham Nazar Karna",
+      "Das Ganu",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Kakad Aarti",
+      "Raham Nazar Karo  Sai Raham Nazar Karna",
+      "Das Ganu Maharaj",
+      "Sirdi Sai"
+    ],
+    "writer": "Dās Gaṇū Mahārāj",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-7e068b1bba3edd35eb7f3d8d5b90e3c1ffc64d5ff6f4a49847e6f4cb10af14ca.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-6fc223ad2312af89c994da0f013c7a56b715b2c8f06d7e3f63f88f55acfb6c70.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Dās Gaṇū Mahārāj"
+    ],
+    "musicDirector": "Pandurang Dixit",
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 399
+  },
+  {
+    "slug": "shirdi-mera-pandharpur-1977",
+    "queueId": "25092622",
+    "title": "Śirḍī Merā Paṇḍharpur",
+    "credit": "Dās Gaṇū Mahārāj",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī",
+      "Viṭṭhala",
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Shirdi Mera Pandharpur",
+      "Shirdi Maze Pandharpur",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Vithal",
+      "Vitthal",
+      "Ghanshyam",
+      "Das Ganu",
+      "Manmohan Krishna",
+      "Sirdi Mera Pandharpur",
+      "Das Ganu Maharaj",
+      "Sirdi Sai",
+      "Vitthala",
+      "Visnu",
+      "Krsna"
+    ],
+    "writer": "Dās Gaṇū Mahārāj",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-802a519d736fe7f2f4becdb40c3e18f4366e77428f12d5dd8f8bee54fc677587.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-2bc781ac44e03495b5b0c52a93d9dbf46cf17571e4ea92dba7c903734d6eab77.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "writerAttribution": "Poet (source hymn)",
+    "musicDirector": "Pandurang Dixit",
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 405
   },
   {
     "slug": "ee-padame-kada",
@@ -7225,6 +7554,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 370
   },
   {
+    "slug": "sai-baba-bolo-opening",
+    "queueId": "cd8aec2d",
+    "title": "Sāī̃ Bābā Bolo · Opening Chant",
+    "credit": "Manoj Kumar · Pandurang Dixit",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sai Baba Bolo",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Sai Ram Bolo",
+      "Sai Shyam Bolo",
+      "Allah Sai Bolo",
+      "Nanak Sai Bolo",
+      "Sai Baba Bolo  Opening Chant",
+      "Sirdi Sai"
+    ],
+    "writer": "Manoj Kumar",
+    "singer": "",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-92f98064404ad3f63cc930ef3a8188379c0cb56a85450d843ff52cec64164a6b.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-d6151c32d93ea9e672cdb7f3beed16beb54e37016b26af8b474175b4260af3db.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "writerAttribution": "Poet (film song)",
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 401
+  },
+  {
     "slug": "balam-aao-hamare-geh-re",
     "queueId": "20b91240",
     "title": "Bālam Āvo Hamāre Geh Re",
@@ -7381,6 +7750,107 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 158
+  },
+  {
+    "slug": "sai-baba-bolo",
+    "queueId": "53b991ff",
+    "title": "Sāī̃ Bābā Bolo",
+    "credit": "Manoj Kumar · Mohammed Rafi & Jani Babu & Anup Jalota & Anuradha Paudwal · Pandurang Dixit",
+    "languageTags": [
+      "Hindi",
+      "Punjabi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sai Baba Bolo",
+      "Sai Baba Bolo Sai Baba Bolo",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Mohd. Rafi",
+      "Mohammad Rafi",
+      "Jaani Babu Qawwal",
+      "Pandurang Dikshit",
+      "Awwal Allah Noor Upaya",
+      "Aval Allah Nur Upaya",
+      "Nanak Sai",
+      "Govind Sai",
+      "Subramanyam",
+      "Sat Naam",
+      "Waheguru",
+      "Jo Bole So Nihal",
+      "Sirdi Sai"
+    ],
+    "writer": "Manoj Kumar",
+    "singer": "Mohammed Rafi & Jani Babu & Anup Jalota & Anuradha Paudwal",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-11bc03f72d5273b9a0152a3343db9968e41faa2465f8fad451c72a8ee3d33562.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-6946426c506d5cc3d110fabce0fbff9755e092a7d20d72afef85590f895653c1.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Mohammed Rafi",
+      "Jani Babu",
+      "Anup Jalota",
+      "Anuradha Paudwal"
+    ],
+    "sectionPoets": [
+      "Kabīr",
+      "Manoj Kumar"
+    ],
+    "writerAttribution": "Poet (film song)",
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 400
+  },
+  {
+    "slug": "sainath-tere-hazaron-haath",
+    "queueId": "fa6afb1e",
+    "title": "Sāīnāth Tere Hazāroṃ Hāth",
+    "credit": "Manoj Kumar · Mohammed Rafi & Usha Mangeshkar · Pandurang Dixit",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sainath Tere Hazaron Haath",
+      "Sainath Tere Hazaaron Haath",
+      "Tu Hi Fakir Tu Hi Hai Raja",
+      "Sai Nath Tere Hazaro Hath",
+      "Pandurang Dikshit",
+      "Mohd. Rafi",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Sainath Tere Hazarom Hath",
+      "Sirdi Sai"
+    ],
+    "writer": "Manoj Kumar",
+    "singer": "Mohammed Rafi & Usha Mangeshkar",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-3bacb4e5d70cfcc47fb308f8103f15aa6badeef341de3957423c7a16c92d0f19.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-a4bb0b056ac0a3956152a342ba2122bcba4c7633a67fe2734fc1730b8786900d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Mohammed Rafi",
+      "Usha Mangeshkar"
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 403
   },
   {
     "slug": "raam-bhajan-ki-or",
@@ -7849,7 +8319,7 @@ window.BHAKTI_SONGS = [
     "slug": "jab-subah-ki-aarti",
     "queueId": "817c8ed9",
     "title": "Jab Subah Kī Āratī",
-    "credit": "Pramod Medhi · Sudhanshu–Samir",
+    "credit": "Sanjayraj Gourinandan · Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
     ],
@@ -7863,7 +8333,7 @@ window.BHAKTI_SONGS = [
       "Jab Subah Ki Aarti Khatam Hui Aur Baba Ne Snan Kiya",
       "Sudhanshu–Samir"
     ],
-    "writer": "",
+    "writer": "Sanjayraj Gourinandan",
     "singer": "Pramod Medhi",
     "composer": "Sudhanshu–Samir",
     "audioSources": [
@@ -7876,6 +8346,7 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (this recording)",
     "subtitle": "Sai Teri Kripa Se",
     "queueNumber": 74
   },
@@ -8085,9 +8556,7 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Kabīr",
-      "Anup Jalota",
-      "Kishore Gagare",
-      "Jayshree Medhi"
+      "Anup Jalota"
     ],
     "writerAttribution": "Poet (adaptation)",
     "subtitle": "Śirḍī Sāī",
@@ -8747,7 +9216,7 @@ window.BHAKTI_SONGS = [
     "slug": "sai-sai-bol-sai-sai-bol",
     "queueId": "1ad68fc1",
     "title": "Sāī Sāī Bol",
-    "credit": "Pramod Medhi, Sachidanand Appa & Anupama Deshpande",
+    "credit": "Jayshree Medhi · Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat · Sudhanshu",
     "languageTags": [
       "Hindi"
     ],
@@ -8760,11 +9229,15 @@ window.BHAKTI_SONGS = [
       "Sirdi Sai",
       "Rama",
       "Shiva",
-      "Siva"
+      "Siva",
+      "Rachana - Jayshree Medhi",
+      "Rachana Jayshri Medhi",
+      "Jayshri Medhi",
+      "Mohammed Salamat"
     ],
-    "writer": "",
-    "singer": "Pramod Medhi, Sachidanand Appa & Anupama Deshpande",
-    "composer": "",
+    "writer": "Jayshree Medhi",
+    "singer": "Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat",
+    "composer": "Sudhanshu",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-sai-bol-sai-sai-bol.mp3",
@@ -8774,10 +9247,62 @@ window.BHAKTI_SONGS = [
     "singers": [
       "Pramod Medhi",
       "Sachidanand Appa",
-      "Anupama Deshpande"
+      "Anupama Deshpande",
+      "Nitin Diskalkar",
+      "Swapnil Bandodkar",
+      "Vaishali Samant",
+      "Shrikant Narayan",
+      "Mohd. Salamat"
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 301
+  },
+  {
+    "slug": "shrdi-sai-dwarka-maai",
+    "queueId": "abaaa57d",
+    "title": "Śirḍī Sāī Dvārakāmāī",
+    "credit": "Jayshree Medhi · Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat · Sudhanshu",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Shirdi Sai Dvarakamai",
+      "Sirdi Sai Dvarakamai",
+      "Shirdi Sai",
+      "Sirdi Sai",
+      "Rama",
+      "Shirdi Sai Dwarka Maai",
+      "Jayshree Medhi",
+      "Sudhanshu",
+      "Rachana - Jayshree Medhi",
+      "Rachana Jayshri Medhi",
+      "Jayshri Medhi",
+      "Mohammed Salamat"
+    ],
+    "writer": "Jayshree Medhi",
+    "singer": "Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat",
+    "composer": "Sudhanshu",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shrdi-sai-dwarka-maai.mp3",
+        "type": "audio/mpeg"
+      }
+    ],
+    "singers": [
+      "Pramod Medhi",
+      "Sachidanand Appa",
+      "Anupama Deshpande",
+      "Nitin Diskalkar",
+      "Swapnil Bandodkar",
+      "Vaishali Samant",
+      "Shrikant Narayan",
+      "Mohd. Salamat"
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 302
   },
   {
     "slug": "jo-achyutananda",
@@ -10333,6 +10858,68 @@ window.BHAKTI_SONGS = [
     "queueNumber": 51
   },
   {
+    "slug": "shirdi-ke-sai-baba-selections",
+    "queueId": "3c4ad1b5",
+    "title": "Shirdi Ke Sai Baba · Four Short Prayers and Verses",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Vasamsi Jirnani",
+      "Vasansi Jirnani",
+      "Vasamsi Jeernani",
+      "Bhagavad Gītā",
+      "Bhagavad Gita 2.22",
+      "Bhagavadgita 2.22",
+      "Krishna",
+      "Kṛṣṇa",
+      "Arjuna",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Maili Chadar Odh Ke Kaise",
+      "Maili Chadar Odhe Ke",
+      "Hey Pawan Parmeshwar Mere",
+      "Om Jai Jagdish Hare",
+      "Om Jai Jagadish Hare",
+      "Pandit Shardha Ram Phillauri",
+      "Shraddha Ram Phillauri",
+      "Chitrakoot Ke Ghat Par",
+      "Chitrakut",
+      "Ramghat",
+      "Tulsidas",
+      "Hanuman",
+      "Shirdi Ke Sai Baba  Four Short Prayers and Verses",
+      "Visnu"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-ke-sai-baba-selections-4a2f877e49448967097a379aff47f6928403e5745e847a0202a7ece7b5ff2001.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-ke-sai-baba-selections-0cc3fe00a5d73dff2f896bb151929cdd075baece50d1fbf3bd23a646d0c68777.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Vyāsa",
+      "Hari Om Sharan",
+      "Paṇḍit Śraddhārām Phillaurī"
+    ],
+    "musicDirector": "Pandurang Dixit",
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 404
+  },
+  {
     "slug": "jai-hanuman-hanuman-ansh",
     "queueId": "5b911c1a",
     "title": "Jai Hanumān",
@@ -11715,7 +12302,7 @@ window.BHAKTI_SONGS = [
     "slug": "mera-aap-ki-krupa-se",
     "queueId": "5026652a",
     "title": "Merā Āpkī Kṛpā Se",
-    "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
+    "credit": "Vipin Raj · Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
     ],
@@ -11730,7 +12317,7 @@ window.BHAKTI_SONGS = [
       "Pramod Medhi",
       "Mera Aap Ki Krupa Se"
     ],
-    "writer": "",
+    "writer": "Vipin Raj",
     "singer": "Shubhram Bahal & Pramod Medhi",
     "composer": "Sudhanshu–Samir",
     "audioSources": [
@@ -11747,6 +12334,7 @@ window.BHAKTI_SONGS = [
       "Shubhram Bahal",
       "Pramod Medhi"
     ],
+    "writerAttribution": "Poet (this recording)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 139
   },
@@ -11947,47 +12535,6 @@ window.BHAKTI_SONGS = [
     "ensemble": "Shri Mata Vaishno Devi Bhawan",
     "subtitle": "Śakti",
     "queueNumber": 377
-  },
-  {
-    "slug": "shrdi-sai-dwarka-maai",
-    "queueId": "abaaa57d",
-    "title": "Śirḍī Sāī Dvārakāmāī",
-    "credit": "Rachana & Jayshree Medhi · Soham Chakraborty & Sunny Nair · Sudhanshu",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī"
-    ],
-    "searchAliases": [
-      "Shirdi Sai Dvarakamai",
-      "Sirdi Sai Dvarakamai",
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Rama",
-      "Shirdi Sai Dwarka Maai",
-      "Rachana",
-      "Jayshree Medhi",
-      "Soham Chakraborty",
-      "Sunny Nair",
-      "Sudhanshu"
-    ],
-    "writer": "Rachana & Jayshree Medhi",
-    "singer": "Soham Chakraborty & Sunny Nair",
-    "composer": "Sudhanshu",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shrdi-sai-dwarka-maai.mp3",
-        "type": "audio/mpeg"
-      }
-    ],
-    "singers": [
-      "Soham Chakraborty",
-      "Sunny Nair"
-    ],
-    "writerAttribution": "Poet (joint)",
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 302
   },
   {
     "slug": "sivapuranam",
@@ -12891,6 +13438,44 @@ window.BHAKTI_SONGS = [
     "writerAttribution": "Poet (part)",
     "subtitle": "Nirguṇa",
     "queueNumber": 44
+  },
+  {
+    "slug": "sai-ram-sai-shyam-1977",
+    "queueId": "a9465224",
+    "title": "Sāī̃ Rām Sāī̃ Śyām",
+    "credit": "Pandurang Dixit",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sai Ram Sai Shyam",
+      "Sai Shyam Sai Ram",
+      "Shirdi Ke Sai Baba",
+      "Shirdi Ke Sai Baba 1977",
+      "Pandurang Dikshit",
+      "Shirdi Sai",
+      "Sai Baba",
+      "Sai Ram Sai Syam",
+      "Sirdi Sai"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Pandurang Dixit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-223059a8ef8f4fad4c5971eb08278957a6cb6df0967be90b218d08136f11ddab.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-569fb750a7bee5e552fcc92e06c3a1282b90fb82c35e858b2551e84509c0eca8.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Shirdi Ke Sai Baba (1977)",
+    "queueNumber": 402
   },
   {
     "slug": "ekdant-gajvadan",
@@ -13942,4 +14527,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "71457487f13ef74e7863206d7c3f5ae2a0b5a76baa28dbdcd49ffd1b4a2caa02";
+window.BHAKTI_SHUFFLE_REVISION = "29ef25162aeeded3feb33b0a25205250a593a9c1ee0cc12d5d3c86de41136ab9";

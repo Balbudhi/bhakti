@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Śirḍī Sāī Dvārakāmāī",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Rachana & Jayshree Medhi · Soham Chakraborty & Sunny Nair · Sudhanshu",
-  "pageCredit": "Soham Chakraborty & Sunny Nair",
-  "writer": "Rachana & Jayshree Medhi",
-  "writerAttribution": "Poet (joint)",
+  "credit": "Jayshree Medhi · Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat · Sudhanshu",
+  "pageCredit": "Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat",
+  "writer": "Jayshree Medhi",
+  "writerAttribution": "Poet",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Soham Chakraborty & Sunny Nair",
+  "singer": "Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat",
   "vocalist": "",
   "composer": "Sudhanshu",
   "ensemble": "",
@@ -24,11 +24,12 @@ window.SONG_META = {
     "Sirdi Sai",
     "Rama",
     "Shirdi Sai Dwarka Maai",
-    "Rachana",
     "Jayshree Medhi",
-    "Soham Chakraborty",
-    "Sunny Nair",
-    "Sudhanshu"
+    "Sudhanshu",
+    "Rachana - Jayshree Medhi",
+    "Rachana Jayshri Medhi",
+    "Jayshri Medhi",
+    "Mohammed Salamat"
   ],
   "audioSources": [
     {
@@ -48,7 +49,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 3,
       "title": "Śirḍī Sāī Dvārakāmāī",
-      "note": "The two singers take up the chant of Sāī’s names."
+      "note": "The voices take up the chant of Sāī’s names."
     },
     {
       "sequenceIndex": 40,

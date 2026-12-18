@@ -80,6 +80,11 @@
       "id": 16,
       "inputDigest": "2a08aef83873c48d75c74d4e898970ae404b62ceb5d8022b156e8ef9323b727a",
       "archiveSha256": "07868070b9549cb0a183ec6b4ce14327b89669677d6de12fb8ebf8081f92838a"
+    },
+    {
+      "id": 17,
+      "inputDigest": "6b7f3346a3e14fd161e0b5d9d2e27c9f9cb92088bd5067ee1deb184d38c8b952",
+      "archiveSha256": "3580f2fed2f7e72af926106de7422e5c6f014633bc987101c9b5c010a91f16f6"
     }
   ]
 }

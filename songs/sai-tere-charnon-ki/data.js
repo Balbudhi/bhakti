@@ -35,6 +35,11 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
+      "sequenceIndex": 8,
+      "title": "A drop of mercy",
+      "note": "A version sung to Rādhā also asks for the dust of her feet and a drop of the mercy that rains down day and night."
+    },
+    {
       "sequenceIndex": 35,
       "title": "Additional verses",
       "poet": "",
