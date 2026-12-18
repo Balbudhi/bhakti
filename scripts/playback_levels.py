@@ -1,0 +1,172 @@
+"""Constant, peak-bounded playback gain. Work only on isolated copies."""
+from __future__ import annotations
+
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import shutil
+import struct
+import subprocess
+
+
+def quantum(ext: str) -> float:
+    if ext == '.webm':
+        return 1 / 256
+    if ext in ('.m4a', '.mp3'):
+        return 5 * math.log10(2)
+    raise ValueError(f'Unsupported gain format: {ext}')
+
+
+def steps(ext: str, lufs: float, peak: float) -> int:
+    """Nearest representable gain, biased down only to protect true peaks."""
+    if not (math.isfinite(lufs) and math.isfinite(peak) and lufs > -70):
+        raise ValueError('Missing or gated-out programme')
+    unit = quantum(ext)
+    return min(round((-19 - lufs) / unit), math.floor((-1.1 - peak) / unit))
+
+
+def measure(path: Path) -> tuple[float, float]:
+    """Integrated LUFS and dBTP, measured over the entire listener stream."""
+    result = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-nostats', '-xerror',
+        '-i', path, '-map', '0:a:0', '-af', 'ebur128=peak=true:framelog=verbose:dualmono=true',
+        '-f', 'null', '-'], check=True, text=True, stderr=subprocess.PIPE)
+    summary = result.stderr.rsplit('Summary:', 1)[-1]
+    return (float(re.search(r'I:\s+([-\d.]+) LUFS', summary)[1]),
+            float(re.search(r'Peak:\s+([-\d.]+) dBFS', summary)[1]))
+
+
+def adjust(src: Path, dest: Path, units: int) -> None:
+    """Preserve packets and container timing. Only change coded gain fields."""
+    if src.suffix != dest.suffix or dest.exists():
+        raise ValueError('Need a new file of the same format')
+    quantum(src.suffix)
+    shutil.copyfile(src, dest)
+    if src.suffix == '.webm':
+        # Stereo Opus CodecPrivate (63 A2, length 19). Avoid remuxing, which
+        # can change pre-skip, end padding, timestamps and seek indexes.
+        with dest.open('r+b') as stream:
+            header = stream.read(65536)
+            marker = b'\x63\xa2\x93OpusHead\x01\x02'
+            if header.count(marker) != 1 or header.count(b'OpusHead') != 1:
+                raise ValueError('Expected one stereo Opus header')
+            offset = header.index(marker) + 3 + 16
+            gain = struct.unpack_from('<h', header, offset)[0]
+            stream.seek(offset)
+            stream.write(struct.pack('<h', gain + units))
+    else:
+        subprocess.run(['mp3rgain', '-q', '-s', 's', '-g', str(units), dest],
+                       check=True, stdout=subprocess.DEVNULL)
+
+
+def verify_gain(src: Path, dest: Path, db: float) -> None:
+    """Null-test every decoded sample against a scaled original, including tails."""
+    import numpy as np
+
+    def decode(path):
+        return subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'fatal', '-xerror', '-i', path,
+            '-map', '0:a:0', '-f', 'f32le', '-'], stdout=subprocess.PIPE)
+
+    scale = 10 ** (db / 20)
+    count = 0
+    with decode(src) as original, decode(dest) as result:
+        while True:
+            left = original.stdout.read(1024 * 1024)
+            right = result.stdout.read(1024 * 1024)
+            if len(left) != len(right):
+                raise ValueError('Decoded length changed')
+            if not left:
+                break
+            count += len(left)
+            error = np.frombuffer(left, '<f4') * scale - np.frombuffer(right, '<f4')
+            peak = np.max(np.abs(error))
+            if not peak < 0.00001:
+                raise ValueError(f'Unexpected decoded gain or timing: residual {peak}')
+        if not count or original.wait() or result.wait():
+            raise ValueError('Incomplete decode')
+
+
+MANIFEST = 'data/playback-levels.json'
+TAG = 'playback-v1'
+
+
+def pending_uploads(files: list[Path], assets: dict[str, str]) -> list[Path]:
+    """A same-name asset is reusable only when GitHub confirms its digest."""
+    pending = []
+    for path in files:
+        if path.name not in assets:
+            pending.append(path)
+        elif assets[path.name] != 'sha256:' + path.stem:
+            raise ValueError(f'Playback asset conflict: {path.name}')
+    return pending
+
+
+def publish_copies(repository: str, originals: dict[str, Path], previous: dict,
+                   staging: Path) -> dict:
+    """Extend the hash-indexed ledger under the publisher's media lock."""
+    records = previous.copy()
+    copies = []
+    for digest, src in originals.items():
+        if digest in records:
+            continue
+        loudness, peak = measure(src)
+        units = steps(src.suffix, loudness, peak)
+        row = {'lufs': loudness, 'peak': peak, 'steps': units}
+        if units:
+            dest = staging / ('matched' + src.suffix)
+            adjust(src, dest, units)
+            verify_gain(src, dest, units * quantum(src.suffix))
+            with dest.open('rb') as stream:
+                row['sha256'] = hashlib.file_digest(stream, 'sha256').hexdigest()
+            copies.append(dest.rename(staging / (row['sha256'] + src.suffix)))
+        records[digest] = row
+
+    def missing():
+        response = subprocess.check_output(['gh', 'release', 'view', TAG, '--repo', repository,
+                                            '--json', 'assets'])
+        return pending_uploads(copies, {a['name']: a['digest'] for a in json.loads(response)['assets']})
+
+    pending = missing() if copies else []
+    if pending:
+        subprocess.run(['gh', 'release', 'upload', TAG, '--repo', repository, *pending], check=True)
+        if missing():
+            raise RuntimeError('Incomplete playback upload')
+    return records
+
+
+def apply_to_site(site: Path, media: dict, records: dict) -> None:
+    """Resolve both native player paths in the validated copy before SRI hashing."""
+    base = f"https://github.com/{media['repository']}/releases/download/{TAG}/"
+    catalogue = site / 'data/songs.js'
+    text = catalogue.read_text()
+    start = text.index('[')
+    songs, end = json.JSONDecoder().raw_decode(text, start)
+    for song in songs:
+        slug = song['slug']
+        page = site / 'songs' / slug / 'index.html'
+        html = page.read_text()
+        for source, original in zip(song['audioSources'], media['songs'][slug], strict=True):
+            digest = original['sha256']
+            if (source['src'] != original['src'] or source['type'] != original['type']
+                    or source.get('sha256', digest) != digest):
+                raise ValueError(f'{slug}: stale audio source')
+            ext = Path(original['src']).suffix
+            row = records.get(digest)
+            if not row or row['steps'] != steps(ext, row['lufs'], row['peak']):
+                raise ValueError(f'{slug}: missing or stale playback gain for {digest}')
+            if not row['steps']:
+                continue
+            matched = row.get('sha256', '')
+            if not re.fullmatch('[a-f0-9]{64}', matched) or matched == digest:
+                raise ValueError(f'{slug}: invalid playback digest')
+            url = base + matched + ext
+            old = f'<source src="{source["src"]}"'
+            if html.count(old) != 1:
+                raise ValueError(f'{slug}: expected one matching source in reader')
+            html = html.replace(old, f'<source src="{url}"')
+            source['src'] = url
+            if 'sha256' in source:
+                source['sha256'] = matched
+        page.write_text(html)
+    catalogue.write_text(text[:start] + json.dumps(songs, indent=2, ensure_ascii=False) + text[end:])

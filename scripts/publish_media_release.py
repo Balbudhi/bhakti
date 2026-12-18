@@ -19,6 +19,7 @@ import subprocess
 import tempfile
 from urllib.parse import quote, unquote
 
+import playback_levels
 from bhakti_model_routes import atomic_json
 from bhakti_pipeline import listener_audio_sources, read_packet
 
@@ -181,6 +182,17 @@ def publish_locked(args, selected, directories) -> int:
         if pending:
             command('gh', 'release', 'upload', args.tag, '--repo', repository, *pending)
         check_inputs()
+        levels_path = ROOT / playback_levels.MANIFEST
+        if not args.manifest_only and levels_path.is_file():
+            before = levels_path.read_bytes()
+            previous_levels = json.loads(before)
+            levels = playback_levels.publish_copies(repository,
+                {digest: path for _, path, _, digest in frozen}, previous_levels, Path(temporary))
+            check_inputs()
+            if levels_path.read_bytes() != before:
+                raise RuntimeError('Playback levels changed during publication')
+            if levels != previous_levels:
+                atomic_json(levels_path, levels)
         if (MANIFEST.read_bytes() if MANIFEST.is_file() else None) != previous_bytes:
             raise RuntimeError('media manifest changed during publication')
         for slug, rows in published.items():

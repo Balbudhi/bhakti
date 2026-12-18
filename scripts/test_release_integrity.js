@@ -12,6 +12,35 @@ const site = path.join(root, '_site');
 const pages = ['index.html', ...fs.readdirSync(path.join(root, 'songs'))
   .filter(slug => fs.existsSync(path.join(root, 'songs', slug, 'index.html')))
   .map(slug => `songs/${slug}/index.html`)];
+const media = JSON.parse(fs.readFileSync(path.join(root, 'data/media.json')));
+const levels = JSON.parse(fs.readFileSync(path.join(root, 'data/playback-levels.json')));
+const expected = new Map();
+const catalogue = fs.readFileSync(path.join(root, 'data/songs.js'), 'utf8');
+const start = catalogue.indexOf('[');
+const end = catalogue.lastIndexOf(']') + 1;
+const songs = JSON.parse(catalogue.slice(start, end));
+for (const song of songs) {
+  const originals = media.songs[song.slug];
+  assert.equal(song.audioSources.length, originals.length);
+  for (const [index, source] of song.audioSources.entries()) {
+    const original = originals[index];
+    assert.equal(source.src, original.src);
+    assert.equal(source.type, original.type);
+    const level = levels[original.sha256];
+    assert.ok(level, song.slug + ': missing playback assessment');
+    const ext = path.extname(source.src);
+    const gain = level.steps * (ext === '.webm' ? 1/256 : 5 * Math.log10(2));
+    assert.ok(level.peak + gain <= -1.09999, song.slug + ': unsafe peak');
+    if (!level.steps) continue;
+    assert.match(level.sha256, /^[a-f0-9]{64}$/);
+    source.src = `https://github.com/${media.repository}/releases/download/playback-v1/${level.sha256}${ext}`;
+    if (source.sha256) source.sha256 = level.sha256;
+  }
+  expected.set(song.slug, song.audioSources.map(source => [source.src, source.type]));
+}
+assert.equal(fs.readFileSync(path.join(site,'data/songs.js'), 'utf8'),
+  catalogue.slice(0, start) + JSON.stringify(songs, null, 2) + catalogue.slice(end),
+  'Only verified playback sources change in the deployed catalogue');
 let checked = 0;
 for (const file of pages) {
   const original = new JSDOM(fs.readFileSync(path.join(root, file), 'utf8'));
@@ -21,7 +50,9 @@ for (const file of pages) {
     assert.equal(doc.title, source.title, `${file}: preserve title`);
     const sources = document => [...document.querySelectorAll('audio source')]
       .map(node => [node.getAttribute('src'), node.getAttribute('type')]);
-    assert.deepEqual(sources(doc), sources(source), `${file}: audio sources unchanged`);
+    const slug = file.split('/')[1];
+    assert.deepEqual(sources(doc), slug ? expected.get(slug) : sources(source),
+      `${file}: direct reader and queue select the same formats and levels`);
     assert.equal(doc.querySelectorAll('#songAudio').length, 1);
     for (const element of doc.querySelectorAll('script[src],link[rel="stylesheet"]')) {
       const value = element.getAttribute('src') || element.getAttribute('href');
@@ -41,9 +72,8 @@ for (const file of pages) {
     }
   } finally { original.window.close(); deployed.window.close(); }
 }
-assert.deepEqual(fs.readFileSync(path.join(site,'data/songs.js')), fs.readFileSync(path.join(root,'data/songs.js')));
 assert.deepEqual(fs.readFileSync(path.join(site,'data/shuffle-profiles.js')), fs.readFileSync(path.join(root,'data/shuffle-profiles.js')));
 for (const file of fs.readdirSync(path.join(site, 'assets/fonts')).filter(file => file.endsWith('.woff2'))) {
   assert.equal(fs.readFileSync(path.join(site, 'assets/fonts', file)).subarray(0,4).toString(), 'wOF2');
 }
-console.log(`Release integrity: ${pages.length} entrypoints, ${checked} exact resource revisions/SRI, original audio sources and all song data preserved`);
+console.log(`Release integrity: ${pages.length} entrypoints, ${checked} exact resource revisions/SRI, matched playback sources and original reader data verified`);

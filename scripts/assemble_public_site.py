@@ -12,6 +12,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import tempfile
+import playback_levels
 import bhakti_shuffle_profiles as shuffle_profiles
 import build_shuffle_editions as shuffle_editions
 from build_search_index import build_search_index
@@ -161,9 +162,18 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
     for song in songs:
         require_completed_boundary_transaction(song)
     profile_paths = [root / path for path in (shuffle_profiles.POLICY, shuffle_profiles.REVIEWS,
-        shuffle_profiles.TAXONOMY, 'data/media.json', 'data/song_tag_overrides.json',
+        shuffle_profiles.TAXONOMY, playback_levels.MANIFEST, 'data/media.json', 'data/song_tag_overrides.json',
         shuffle_profiles.TEXT_REPAIRS, shuffle_profiles.LANGUAGE_REVISIONS) if (root / path).is_file()]
     profile_fingerprints = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in profile_paths}
+    playback_inputs = None
+    if root / playback_levels.MANIFEST in profile_fingerprints:
+        inputs = [root / 'data/media.json', root / playback_levels.MANIFEST]
+        playback_inputs = []
+        for path in inputs:
+            content = path.read_bytes()
+            if hashlib.sha256(content).hexdigest() != profile_fingerprints[path]:
+                raise RuntimeError('Playback inputs changed during public assembly')
+            playback_inputs.append(json.loads(content))
     edition_snapshot = None
     if (root / shuffle_editions.MANIFEST).exists() or (root / shuffle_editions.REGISTRY).exists():
         edition_snapshot = shuffle_editions.check(root)
@@ -215,6 +225,8 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
                 or (root / shuffle_editions.REGISTRY).exists()):
             if shuffle_editions.check(root) != edition_snapshot:
                 raise RuntimeError('shuffle edition changed during public assembly')
+        if playback_inputs is not None:
+            playback_levels.apply_to_site(staged, *playback_inputs)
         build_search_index(staged)
         # Crawlers receive the public catalogue and performed text in the first
         # response; use the live renderers before binding document integrity.
