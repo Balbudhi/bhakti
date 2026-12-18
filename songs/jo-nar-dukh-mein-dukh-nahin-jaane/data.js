@@ -46,14 +46,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Jo Naru Dukh Mai Dukhu Nahī Mānai",
-      "poet": "Gurū Teg Bahādar",
-      "note": "Gurū Granth Sāhib · Aṅg 633 · Rāga Soraṭhi · Mahallā 9."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 633 · Rāga Soraṭhi · Mahallā 9."
 };
 
 window.SONG_LINES = {

@@ -133,12 +133,20 @@ class PipelineTests(unittest.TestCase):
                                                "grammar_note": "", "uncertainty": ""}]}}
         translations = {"packet": {"translations": [{"id": "line-one", "literal_english": "Om.",
             "segments": [{"text": "Om.", "word_indices": [0]}], "uncertainty": ""}]}}
-        job = {"slug": "composite-song", "source": "unused", "title": "Composite", "languages": ["Sanskrit"],
-               "sectionNotices": [{"sequenceIndex": 0, "title": "Source text", "poet": "Vedic Sanskrit", "note": "Exact recitation."}],
+        # This legacy packet must match the stored translation before generation.
+        packet_dir = song / ".transcription/pipeline"
+        packet_dir.mkdir(parents=True)
+        (packet_dir / "05-translation.json").write_text(json.dumps(translations))
+        job = {"slug": "composite-song", "singer": "One & Party", "singerGroup": True,
+               "sourceNote": "An opening prayer.", "source": "unused", "title": "Composite", "languages": ["Sanskrit"],
+               "sectionNotices": [{"sequenceIndex": 0, "title": "Source text", "poet": "Example poet", "note": "Exact recitation."}],
                "adaptedSequenceIndices": [0]}
         pipeline.generate(song, job, {}, audited, timing, glosses, translations)
         data = (song / "data.js").read_text(encoding="utf-8")
         self.assertIn('"sectionNotices"', data)
+        self.assertIn('"singerGroup": true', data)
+        self.assertIn('An opening prayer.', (song / 'index.html').read_text())
+        self.assertIn('Example poet', (self.root / 'data/songs.js').read_text())
         self.assertIn('"adaptedSequenceIndices"', data)
         registry = self.root / 'scripture-boundary-test.json'
         registry.write_text(json.dumps({'composite-song': {'writer': 'Known writer',
@@ -554,7 +562,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(job["writer"], "Tufail Hoshiarpuri")
         self.assertEqual(job["singer"], "Nusrat Fateh Ali Khan")
         self.assertEqual(job["subjectTags"], ["Kṛṣṇa"])
-        self.assertEqual(job["writerAttribution"], "Poem")
+        self.assertEqual(job["writerAttribution"], "Poet (main poem)")
         self.assertNotIn("composer", job)
         self.assertNotIn("creditEvidence", job)
 

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jaagiye Raghunath Kunwar",
+  "title": "Jāgiye Raghunātha Kũvara",
   "subtitle": "",
   "credit": "Tulsīdās · Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -21,7 +21,8 @@ window.SONG_META = {
   "searchAliases": [
     "Tulsidas",
     "Rajan Mishra",
-    "Sajan Mishra"
+    "Sajan Mishra",
+    "Jaagiye Raghunath Kunwar"
   ],
   "audioSources": [
     {
@@ -31,7 +32,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Sūryāṣṭakam",
+      "poet": "",
+      "note": "The opening verse salutes the sun."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Jāgiye Raghunātha Kũvara",
+      "poet": "Tulsīdās",
+      "note": "As the birds begin to sing, the poet calls to Rāma to wake."
+    }
+  ]
 };
 
 window.SONG_LINES = {

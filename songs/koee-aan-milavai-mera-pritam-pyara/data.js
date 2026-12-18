@@ -46,14 +46,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Koī Āṇi Milāvai Merā Prītamu Piārā",
-      "poet": "Gurū Rām Dās",
-      "note": "Gurū Granth Sāhib · Aṅg 757 · Rāga Sūhī · Mahallā 4 · Stanzas 1–6 and refrain."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 757 · Rāga Sūhī · Mahallā 4 · Stanzas 1–6 and refrain."
 };
 
 window.SONG_LINES = {

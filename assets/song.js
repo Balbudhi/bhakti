@@ -468,8 +468,15 @@ function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSecon
   `;
 }
 
+// Match credit_names in the static generator. Named ensembles keep their billing.
+function creditNames(value, group = false) {
+  const names = group ? [value] : value.split(/\s*(?:·|;|&|,|\band\b)\s*/iu);
+  return [...new Set(names.map(name => name.trim()).filter(Boolean))];
+}
+
 function renderSourceNotice(notice) {
-  const poet = notice.poet ? `<p class="source-notice-poet"><span>Poet</span>${escapeHtml(notice.poet)}</p>` : "";
+  const poet = creditNames(notice.poet || "").map(name =>
+    `<p class="source-notice-poet"><span>Poet</span>${escapeHtml(name)}</p>`).join("");
   const detail = notice.note ? `<p class="source-notice-detail">${escapeHtml(notice.note)}</p>` : "";
   return `<aside class="source-notice"><h2>${escapeHtml(notice.title || "")}</h2>${poet}${detail}</aside>`;
 }
@@ -565,18 +572,16 @@ function renderSongMeta() {
 
   hero.querySelectorAll(".song-attrib, .song-credit").forEach(element => element.remove());
   const people = new Map();
-  [["writer", meta.writerAttribution || "Poet"], ["translator", meta.translatorAttribution || "Translation"], ["singer", "Singer"], ["vocalist", "Vocalist"], ["composer", "Composer"], ["musicDirector", "Music direction"], ["ensemble", "Recital"]].forEach(([field, role]) => {
-    const person = String(meta[field] || "").trim();
-    if (!person) return;
-    people.set(person, [...(people.get(person) || []), role]);
+  [["writer", meta.writerAttribution || "Poet"], ["originalPoet", "Poet (original)"], ["translator", meta.translatorAttribution || "Translation"], ["singer", "Singer"], ["vocalist", "Vocalist"], ["composer", "Composer"], ["musicDirector", "Music direction"], ["ensemble", "Recital"]].forEach(([field, role]) => {
+    const group = field !== "writer" && (field !== "singer" || meta.singerGroup);
+    for (const person of creditNames(String(meta[field] || ""), group)) {
+      const label = field === "composer" && creditNames(person).length > 1 ? "Composers" : role;
+      people.set(person, [...(people.get(person) || []), label]);
+    }
   });
-  const displayRoles = (person, roles) => {
-    const peopleCount = String(person).split(/\s+(?:&|and)\s+/i).filter(Boolean).length;
-    return roles.map(role => role === "Recital" || role === "Music direction" || peopleCount === 1 ? role : `${role}s`).join(" · ");
-  };
   const credits = [...people].map(([person, roles]) => `
     <div class="song-credit-entry">
-      <dt>${escapeHtml(displayRoles(person, roles))}</dt>
+      <dt>${escapeHtml(roles.join(" · "))}</dt>
       <dd>${escapeHtml(person)}</dd>
     </div>`).join("");
   const tags = [
@@ -591,8 +596,9 @@ function renderSongMeta() {
     songMeta.className = "song-meta";
     hero.querySelector(".song-hint")?.before(songMeta);
   }
-  songMeta.innerHTML = `${credits ? `<dl class="song-credits">${credits}</dl>` : ""}${tags ? `<div class="song-meta-tags" aria-label="Tags">${tags}</div>` : ""}${editionSwitch}`;
-  songMeta.hidden = !credits && !tags && !editionSwitch;
+  const note = meta.sourceNote ? `<p class="song-source-note">${escapeHtml(meta.sourceNote)}</p>` : "";
+  songMeta.innerHTML = `${credits ? `<dl class="song-credits">${credits}</dl>` : ""}${tags ? `<div class="song-meta-tags" aria-label="Tags">${tags}</div>` : ""}${note}${editionSwitch}`;
+  songMeta.hidden = !credits && !tags && !note && !editionSwitch;
   songMeta.querySelectorAll(".edition-select").forEach(select => select.addEventListener("change", () => {
     selectedTextEdition = select.value || selectedEdition(meta);
     try { localStorage.setItem(`bhakti:text-edition:${location.pathname}`, selectedTextEdition); } catch (_) {}

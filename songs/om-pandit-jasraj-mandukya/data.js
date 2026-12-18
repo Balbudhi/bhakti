@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Oṃ",
+  "title": "Oṃ · Māṇḍūkya Upaniṣad",
   "subtitle": "Oṃ",
   "credit": "Pandit Jasraj",
   "pageCredit": "Pandit Jasraj",
@@ -17,7 +17,8 @@ window.SONG_META = {
   "searchAliases": [
     "Om",
     "Pandit Jasraj Om",
-    "Mandukya Upanishad Om"
+    "Mandukya Upanishad Om",
+    "Oṃ"
   ],
   "audioSources": [
     {
@@ -31,7 +32,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Māṇḍūkya Upaniṣad · 12",
+      "note": "The singer begins with the closing words of the verse, then circles back to its opening."
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "Oṃ",
+      "note": "The recitation gives way to the syllable alone."
+    }
+  ]
 };
 
 window.SONG_LINES = {

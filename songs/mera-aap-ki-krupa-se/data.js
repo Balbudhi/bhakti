@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mera Aap Ki Krupa Se",
+  "title": "Merā Āpkī Kṛpā Se",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Shubhram Bahal & Pramod Medhi",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Sudhanshu–Samir",
     "Shubhram Bahal",
     "Pramod Medhi",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Mera Aap Ki Krupa Se"
   ],
   "audioSources": [
     {
@@ -33,12 +34,19 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
+  "sourceNote": "The singer addresses Bābā where the Kṛṣṇa version of the refrain names Kanhaiyā.",
+  "adaptedSequenceIndices": [
+    1,
+    6,
+    11,
+    16
+  ],
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
-      "title": "Mera Aap Ki Krupa Se",
+      "sequenceIndex": 18,
+      "title": "Acclamation of Sāīnātha",
       "poet": "",
-      "note": "Also sung as a Kṛṣṇa bhajan; this version addresses Bābā where the Kṛṣṇa text names Kanhaiyā."
+      "note": ""
     }
   ]
 };

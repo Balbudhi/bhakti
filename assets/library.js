@@ -44,7 +44,8 @@
     if (!songSearchFields.has(song)) {
       const { title, writer, singer, composer, ensemble, credit, subtitle, slug } = song;
       const fields = [
-        [title], [writer, singer, composer, ensemble, credit],
+        [title], [writer, singer, composer, ensemble, credit, song.musicDirector, song.vocalist, song.translator, song.originalPoet,
+          ...(song.sectionPoets || [])],
         [subtitle, slug, ...(song.searchAliases || [])],
         [...(song.subjectTags || []), ...(song.languageTags || [])],
       ].map(values => values.filter(Boolean).flatMap(searchForms));
@@ -326,18 +327,30 @@
   };
 
   // Split explicit joint credits only; retain each credited spelling as supplied.
-  const poetsFor = song => typeof song.writer === "string" ? song.writer
+  const writersFor = song => typeof song.writer === "string" ? song.writer
     .split(/\s*(?:·|;|&|,|\band\b)\s*/iu)
     .map(name => name.trim())
     .filter(name => name && !/^(?:others?|other poets|traditional)$/i.test(name)) : [];
 
-  // A bare name does not say whether it is the poet or the singer.
+  const poetsFor = song => [...writersFor(song), song.originalPoet, ...(song.sectionPoets || [])].filter(Boolean);
+  const singersFor = song => song.singers || (song.singer ? [song.singer] : []);
+
+  // Section poets belong to their passages. Never promote them to whole-song authors.
   const creditLine = song => {
-    const [writer, singer, ensemble] = [song.writer, song.singer, song.ensemble].map(name => String(name || "").trim());
-    if (!writer && !singer && !ensemble) return String(song.credit || "").trim();
-    if (writer && writer === singer) return `Written and sung by ${writer}`;
-    const performed = singer ? `sung by ${singer}` : ensemble ? `sung at ${ensemble}` : "";
-    return [writer && `By ${writer}`, writer ? performed : performed.replace(/^s/, "S")].filter(Boolean).join(" · ");
+    const people = new Map();
+    const add = (name, role) => {
+      if (name) people.set(name, [...(people.get(name) || []), role]);
+    };
+    writersFor(song).forEach(name => add(name, song.writerAttribution || "Poet"));
+    add(song.originalPoet, "Poet (original)");
+    singersFor(song).forEach(name => add(name, "Singer"));
+    add(song.vocalist, "Vocalist");
+    add(song.ensemble, "Recital");
+    if (!people.size) {
+      add(song.composer, "Composer");
+      add(song.musicDirector, "Music direction");
+    }
+    return [...people].map(([person, roles]) => `${roles.join(" · ")} ${person}`).join(" · ");
   };
 
   const filterSongs = (songs, { languages = [], subjects = [], poets = [], singers = [], query = "", lyricIndex = null } = {}) => {
@@ -377,7 +390,7 @@
         || [...selectedLanguages].some(tag => song.languageTags.includes(tag));
       const matchesSubject = !selectedSubjects.size
         || [...selectedSubjects].some(tag => song.subjectTags.includes(tag));
-      const matchesSinger = !selectedSingers.size || selectedSingers.has(song.singer);
+      const matchesSinger = !selectedSingers.size || singersFor(song).some(name => selectedSingers.has(name));
       const matchesPoet = !selectedPoets.size || poetsFor(song).some(poet => selectedPoets.has(poet));
       return matchesLanguage && matchesSubject && matchesPoet && matchesSinger;
     });
@@ -550,7 +563,7 @@
     const selectedPoets = new Set();
     const languages = [...new Set(songs.flatMap(song => song.languageTags || []).sort())];
     const subjects = [...new Set(songs.flatMap(song => song.subjectTags || []).sort())];
-    const singers = [...new Set(songs.map(song => song.singer).filter(singer => typeof singer === "string" && singer.trim()))]
+    const singers = [...new Set(songs.flatMap(singersFor))]
       .sort((left, right) => sortKey(left).localeCompare(sortKey(right)));
     const poets = [...new Set(songs.flatMap(poetsFor))]
       .sort((left, right) => sortKey(left).localeCompare(sortKey(right)));

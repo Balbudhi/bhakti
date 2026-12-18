@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Kakad Aarti Suryoday Purav",
+  "title": "Kākaḍ Āratī · Doī Kara Jore",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Tukārām; Sant Janabai; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev · Pramod Medhi",
+  "credit": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev · Pramod Medhi",
   "pageCredit": "Pramod Medhi",
-  "writer": "Tukārām; Sant Janabai; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev",
+  "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev",
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
@@ -29,7 +29,8 @@ window.SONG_META = {
     "Nāmdev",
     "Sant Namdev",
     "Namadeva",
-    "Bhagat Namdev"
+    "Bhagat Namdev",
+    "Kakad Aarti Suryoday Purav"
   ],
   "audioSources": [
     {
@@ -41,63 +42,75 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
+      "sequenceIndex": 1,
       "title": "Bhūpālī · Doī Kara Jore",
-      "poet": "Sant Tukārām",
-      "note": "Hindi rendering of a Marathi original."
+      "poet": "Tukārām",
+      "note": ""
     },
     {
       "sequenceIndex": 9,
-      "title": "Bhūpālī · Uṭho Pāṇḍuraṅga",
-      "poet": "Sant Janābāī",
-      "note": "Hindi rendering of a Marathi original."
+      "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Prabhāta Samaya",
+      "poet": "Janābāī",
+      "note": ""
     },
     {
       "sequenceIndex": 17,
       "title": "Bhūpālī · Uṭho Uṭho Śrī Sāīnātha",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of a Marathi original."
+      "note": ""
     },
     {
       "sequenceIndex": 41,
-      "title": "Bhūpālī · Uṭho Pāṇḍuraṅga",
-      "poet": "Sant Nāmdev",
-      "note": "Hindi rendering of a Marathi original."
+      "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Aba To Darśana Do",
+      "poet": "Nāmadev",
+      "note": ""
     },
     {
       "sequenceIndex": 53,
       "title": "Pañcāratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of a Marathi original."
+      "note": ""
     },
     {
       "sequenceIndex": 57,
       "title": "Kākaḍ Āratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of a Marathi original."
+      "note": ""
     },
     {
       "sequenceIndex": 83,
       "title": "Āratī Utārūṁ",
-      "poet": "Sant Tukārām",
-      "note": "Hindi rendering of Tukārām’s Marathi ārati."
+      "poet": "Tukārām",
+      "note": "The answer to Paṇḍharīnātha’s name here is “Mere Sāīnāthā”."
     },
     {
       "sequenceIndex": 94,
       "title": "Uṭho Sādhu Santa",
-      "poet": "Sant Nāmdev",
-      "note": "Hindi adaptation of Uṭhā Uṭhā Sādhusanta; Bābā and Sadguru replace Viṭṭhala and Pāṇḍuraṅga."
+      "poet": "Nāmadev",
+      "note": "In this adaptation of Uṭhā Uṭhā Sādhusanta, Bābā and Sadguru replace Viṭṭhala and Pāṇḍuraṅga."
     },
     {
       "sequenceIndex": 106,
       "title": "Sāīnātha Guru Merī Māī",
       "poet": "",
       "note": "Hindi rendering of the Marathi liturgical refrain Sāīnātha Guru Mājhe Āī."
+    },
+    {
+      "sequenceIndex": 109,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
     }
   ],
-  "adaptedSequenceIndices": [],
+  "adaptedSequenceIndices": [
+    86,
+    93,
+    96,
+    103
+  ],
   "sourceStatus": "reviewed",
-  "writerAttribution": "Original Marathi poets"
+  "writerAttribution": "Poet (Marathi original)",
+  "sourceNote": "This Hindi rendering of the Marathi morning service opens with four bhūpālīs, songs sung at dawn."
 };
 
 window.SONG_LINES = {

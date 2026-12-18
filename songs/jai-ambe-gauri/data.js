@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Jai Ambe Gauri",
+  "title": "Jai Ambe Gaurī",
   "subtitle": "Śakti",
-  "credit": "Balbir Nirdosh · Lata Mangeshkar · Surendra Kohli",
+  "credit": "Śivānanda Svāmī · Lata Mangeshkar · Surendra Kohli",
   "pageCredit": "Lata Mangeshkar",
-  "writer": "Balbir Nirdosh",
+  "writer": "Śivānanda Svāmī",
   "singer": "Lata Mangeshkar",
   "composer": "Surendra Kohli",
   "languages": [
@@ -19,7 +19,10 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Jai Ambe Gauri",
+    "Balbir Nirdosh",
+    "Shivanand Swami"
   ],
   "audioSources": [
     {
@@ -29,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The last verse bears Śivānanda Svāmī’s signature. The release credits Balbir Nirdosh for the lyrics of this version."
 };
 
 window.SONG_LINES = {

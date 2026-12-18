@@ -29,6 +29,20 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jai-hanuman-hanuman-ansh-30173c35b833b2ab6629b0b81554eba2c57872f70f40cf2d4a0d084259f71511.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Maṅgal Kī Mūrat",
+      "poet": "Shreyas Dharmadhikari & Rishi Pathak",
+      "note": "A Hindi prayer to Hanumān from the film Hanuman Ansh."
+    },
+    {
+      "sequenceIndex": 36,
+      "title": "Bhīmarūpī Mārutī Stotra",
+      "poet": "Samarth Rāmdās",
+      "note": "The song closes with the opening verse of the Marathi hymn."
+    }
   ]
 };
 

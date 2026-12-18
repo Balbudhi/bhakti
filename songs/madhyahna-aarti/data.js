@@ -41,7 +41,7 @@ window.SONG_META = {
       "sequenceIndex": 1,
       "title": "Pañcāratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Noon opening ārati."
+      "note": "The noon service opens with an offering of five lamps."
     },
     {
       "sequenceIndex": 9,
@@ -64,14 +64,62 @@ window.SONG_META = {
     {
       "sequenceIndex": 73,
       "title": "Ghālin Loṭāṅgaṇ",
-      "poet": "Sant Nāmdev",
-      "note": "Followed by traditional Sanskrit prayers and divine names."
+      "poet": "Nāmadev",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 77,
+      "title": "Tvameva Mātā",
+      "poet": "",
+      "note": "In the Pāṇḍava Gītā, verse 28, Gāndhārī addresses the Lord as both mother and father."
+    },
+    {
+      "sequenceIndex": 81,
+      "title": "Kāyena Vācā",
+      "poet": "",
+      "note": "This prayer turns the counsel of the Bhāgavata Purāṇa (11.2.36) into a personal offering to Nārāyaṇa."
+    },
+    {
+      "sequenceIndex": 85,
+      "title": "Acyutāṣṭakam",
+      "poet": "Ādi Śaṅkarācārya",
+      "note": "The opening verse gathers the names of Kṛṣṇa and Rāma."
+    },
+    {
+      "sequenceIndex": 89,
+      "title": "Hare Rāma, Hare Kṛṣṇa",
+      "poet": "",
+      "note": "The sixteen names of the Kalisantaraṇa Upaniṣad, verse 2."
+    },
+    {
+      "sequenceIndex": 91,
+      "title": "Śrī Gurudeva Datta",
+      "poet": "",
+      "note": ""
     },
     {
       "sequenceIndex": 92,
-      "title": "Puṣpāñjali",
+      "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
       "poet": "",
-      "note": ""
+      "note": "Hariḥ Oṃ introduces the last verse of the Puruṣa Sūkta (Ṛgveda 10.90.16)."
+    },
+    {
+      "sequenceIndex": 94,
+      "title": "Vaiśravaṇa Mantra",
+      "poet": "",
+      "note": "A prayer to Kubera from the Taittirīya Āraṇyaka (1.31.6)."
+    },
+    {
+      "sequenceIndex": 100,
+      "title": "Royal blessing and the verse on Marutta",
+      "poet": "",
+      "note": "From the Aitareya Brāhmaṇa (8.15). The recitation breaks off midway through the verse on Marutta."
+    },
+    {
+      "sequenceIndex": 110,
+      "title": "Dedication to Sāī",
+      "poet": "",
+      "note": "The service adds this acclamation after the Vedic passages."
     },
     {
       "sequenceIndex": 111,
@@ -95,10 +143,21 @@ window.SONG_META = {
       "sequenceIndex": 205,
       "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "Sāī adaptation of the Śaiva forgiveness verse, replacing Śrī Mahādeva Śambho with Śrīprabho Sāīnātha; followed by acclamations."
+      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+    },
+    {
+      "sequenceIndex": 209,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
     }
   ],
-  "adaptedSequenceIndices": []
+  "adaptedSequenceIndices": [
+    110,
+    143,
+    161,
+    208
+  ]
 };
 
 window.SONG_LINES = {

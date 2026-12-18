@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sukh Ka Dukh Ka",
+  "title": "Sukh Kā Dukh Kā",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Rama",
     "Kishore Gagare & Jayshree Medhi",
     "Pramod Medhi",
-    "Suresh–Sanjay"
+    "Suresh–Sanjay",
+    "Sukh Ka Dukh Ka"
   ],
   "audioSources": [
     {
@@ -32,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The two poets bring the listener to Śirḍī, from the sacred fire at Dvārakāmāī to the garden at Leṇḍī."
 };
 
 window.SONG_LINES = {

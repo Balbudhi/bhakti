@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Main Dharu Tiharo Dhyan",
+  "title": "Maĩ Dharū̃ Tihāro Dhyān",
   "subtitle": "Kālī",
   "credit": "Kālīrām · Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Shakti",
     "Sakti",
     "Kaliram · Ashwini Bhide",
-    "Kaliram"
+    "Kaliram",
+    "Main Dharu Tiharo Dhyan"
   ],
   "audioSources": [
     {
@@ -27,7 +28,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Bhairavī Dhyāna",
+      "poet": "",
+      "note": "The Sanskrit verse pictures Bhairavī worshipping Śiva on Mount Kailāsa."
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Maĩ Dharū̃ Tihāro Dhyān",
+      "poet": "Kālīrām",
+      "note": "The Braj song turns to Kālī."
+    }
+  ]
 };
 
 window.SONG_LINES = {

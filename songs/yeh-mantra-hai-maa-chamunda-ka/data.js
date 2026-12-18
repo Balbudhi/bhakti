@@ -36,7 +36,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Mā̃ Cāmuṇḍā",
+      "poet": "",
+      "note": "The Hindi song introduces the mantra and describes the power of reciting it."
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Navārṇa Mantra",
+      "poet": "",
+      "note": "The Sanskrit invocation to Cāmuṇḍā follows."
+    }
+  ]
 };
 
 window.SONG_LINES = {

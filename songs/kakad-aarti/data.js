@@ -43,8 +43,8 @@ window.SONG_META = {
     {
       "sequenceIndex": 77,
       "title": "Tujhe Kyā Dū̃ Sā̃vare",
-      "poet": "Sant Janābāī",
-      "note": "Hindi rendering of the Marathi original. Adapted for Sai worship; Sai-specific substitutions are marked."
+      "poet": "Janābāī",
+      "note": "In this Hindi rendering the response addresses the Sadguru in place of Sā̃vare."
     },
     {
       "sequenceIndex": 89,
@@ -56,7 +56,7 @@ window.SONG_META = {
       "sequenceIndex": 103,
       "title": "Pañcāratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of the Marathi original. Sai-specific response lines are marked."
+      "note": "The Hindi responses add the names Bābā and Sāī."
     },
     {
       "sequenceIndex": 113,
@@ -79,37 +79,62 @@ window.SONG_META = {
     {
       "sequenceIndex": 174,
       "title": "Ghālin Loṭāṅgaṇ",
-      "poet": "Sant Nāmdev",
-      "note": "Presented here in a Hindi rendering."
+      "poet": "Nāmadev",
+      "note": "A Hindi rendering of Nāmadev’s Marathi prayer."
     },
     {
       "sequenceIndex": 176,
-      "title": "Closing Prayers",
-      "poet": ""
+      "title": "Tvameva Mātā",
+      "poet": "",
+      "note": "In the Pāṇḍava Gītā, verse 28, Gāndhārī addresses the Lord as both mother and father."
+    },
+    {
+      "sequenceIndex": 178,
+      "title": "Kāyena Vācā",
+      "poet": "",
+      "note": "This prayer turns the counsel of the Bhāgavata Purāṇa (11.2.36) into a personal offering to Nārāyaṇa."
+    },
+    {
+      "sequenceIndex": 180,
+      "title": "Acyutāṣṭakam",
+      "poet": "Ādi Śaṅkarācārya",
+      "note": "The opening verse gathers the names of Kṛṣṇa and Rāma."
+    },
+    {
+      "sequenceIndex": 182,
+      "title": "Hare Rāma, Hare Kṛṣṇa",
+      "poet": "",
+      "note": "The sixteen names of the Kalisantaraṇa Upaniṣad, verse 2."
+    },
+    {
+      "sequenceIndex": 184,
+      "title": "Śrī Gurudeva Datta",
+      "poet": "",
+      "note": ""
     },
     {
       "sequenceIndex": 185,
-      "title": "Puruṣa Sūkta — Ṛgveda 10.90.16",
+      "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
       "poet": "",
-      "note": "The verse is recited intact after the liturgical opening Hariḥ Oṃ."
+      "note": "Hariḥ Oṃ introduces the last verse of the Puruṣa Sūkta (Ṛgveda 10.90.16)."
     },
     {
       "sequenceIndex": 187,
-      "title": "Vaiśravaṇa (Kubera) mantra — Taittirīya Āraṇyaka 1.31.6",
+      "title": "Vaiśravaṇa Mantra",
       "poet": "",
-      "note": "The liturgical Oṃ precedes an otherwise intact salutation to Vaiśravaṇa (Kubera)."
+      "note": "A prayer to Kubera from the Taittirīya Āraṇyaka (1.31.6)."
     },
     {
       "sequenceIndex": 190,
-      "title": "Royal benediction and Marutta verse — Aitareya Brāhmaṇa 8.15",
+      "title": "Royal blessing and the verse on Marutta",
       "poet": "",
-      "note": "The Vedic quotation runs through the Marutta verse at sequence 193; the next two lines are the Sai liturgy’s added dedication and acclamation."
+      "note": "From the Aitareya Brāhmaṇa (8.15)."
     },
     {
       "sequenceIndex": 194,
-      "title": "Sai dedication",
+      "title": "Dedication to Sāī",
       "poet": "",
-      "note": "Liturgical addition following the Vedic benedictions."
+      "note": "The service adds this acclamation after the Vedic passages."
     },
     {
       "sequenceIndex": 196,
@@ -121,7 +146,7 @@ window.SONG_META = {
       "sequenceIndex": 227,
       "title": "Aisā Yeī Bā Sāī Digambarā",
       "poet": "",
-      "note": "Hindi adaptation of the Marathi Datta hymn Aisā Yeī Bā Datta Digambarā, addressing Sāī in the refrain."
+      "note": "The Hindi refrain calls on Sāī Digambara in place of Datta Digambara."
     },
     {
       "sequenceIndex": 248,
@@ -132,12 +157,13 @@ window.SONG_META = {
       "sequenceIndex": 308,
       "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "Sāī adaptation of the Śaiva forgiveness verse, replacing Śrī Mahādeva Śambho with Śrīprabho Sāīnātha."
+      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
     },
     {
       "sequenceIndex": 312,
-      "title": "Closing Acclamations",
-      "poet": ""
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
     }
   ],
   "adaptedSequenceIndices": [
@@ -148,7 +174,10 @@ window.SONG_META = {
     110,
     112,
     194,
-    195
+    195,
+    227,
+    245,
+    311
   ],
   "audioSources": [
     {

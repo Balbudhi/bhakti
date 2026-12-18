@@ -38,21 +38,21 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 1,
-      "title": "Pācāhī Tattvāñcī Āratī",
-      "poet": "Sant Tukārām",
-      "note": "Sai-adapted form; substituted names are marked."
+      "title": "Pāñcāhī Tattvāñcī Āratī",
+      "poet": "Tukārām",
+      "note": "In this version the worshipper offers the lamp of the five elements to Sāīnātha."
     },
     {
       "sequenceIndex": 19,
       "title": "Āratī Jñānarājācī",
       "poet": "Rāma Janārdanī Svāmī",
-      "note": "Directed to Jñāneśvar; not relabeled as Sai."
+      "note": "This hymn honours Jñāneśvar."
     },
     {
       "sequenceIndex": 40,
       "title": "Āratī Tukārāmācī",
       "poet": "Rāmeśvar Bhaṭṭa",
-      "note": "Directed to Tukārām; not relabeled as Sai."
+      "note": "Rāmeśvar Bhaṭṭa now offers the light to Tukārām."
     },
     {
       "sequenceIndex": 63,
@@ -63,20 +63,32 @@ window.SONG_META = {
     {
       "sequenceIndex": 89,
       "title": "Ātā Svāmī Sukhe",
+      "poet": "Nirañjan Raghunāth",
+      "note": "The refrain of this Datta lullaby adds Sāīnātha’s name. Some Sāī service books attribute this version to Kṛṣṇa Jogīśvara Bhīṣma."
+    },
+    {
+      "sequenceIndex": 115,
+      "title": "Sāīnātha and Gurudeva Datta",
       "poet": "",
-      "note": "Datta śejāratī in a Sāī recension; Sāī ārati editions attribute this version to Kṛṣṇa Jogīśvara Bhīṣma."
+      "note": ""
     },
     {
       "sequenceIndex": 117,
       "title": "Pāhe Prasādācī Vāṭ",
-      "poet": "Sant Tukārām",
+      "poet": "Tukārām",
       "note": ""
     },
     {
       "sequenceIndex": 123,
       "title": "Pāvalā Prasāda Ātā",
-      "poet": "Sant Tukārām",
-      "note": "Sai substitutions are marked."
+      "poet": "Tukārām",
+      "note": "The refrain here addresses both Gopāḷa and Sāī."
+    },
+    {
+      "sequenceIndex": 135,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
     }
   ],
   "adaptedSequenceIndices": [
@@ -90,6 +102,13 @@ window.SONG_META = {
     13,
     15,
     17,
+    89,
+    93,
+    97,
+    101,
+    105,
+    109,
+    113,
     123,
     125,
     127,

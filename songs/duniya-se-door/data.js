@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Duniya Se Dil Lagakar",
+  "title": "Duniyā Se Dil Lagākar",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shubhram Bahal · Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Shubhram Bahal & Pramod Medhi",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Shubhram Bahal",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Duniya Se Dil Lagakar"
   ],
   "audioSources": [
     {
@@ -31,7 +32,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Adaptation",
+  "writerAttribution": "Poet (adaptation)",
   "sectionNotices": [
     {
       "sequenceIndex": 0,
@@ -44,6 +45,18 @@ window.SONG_META = {
       "title": "Duniyā Se Dila Lagākar",
       "poet": "",
       "note": "Sāī adaptation sharing the refrain and opening stanza with the ghazal recorded by Jagjit Singh."
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Sāī as the refuge",
+      "poet": "Shubhram Bahal",
+      "note": "The singer turns from the loss of worldly possessions to the help Sāī offers."
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "Acclamation of Sāīnātha",
+      "poet": "",
+      "note": ""
     }
   ]
 };

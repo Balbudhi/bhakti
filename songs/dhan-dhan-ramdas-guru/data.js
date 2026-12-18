@@ -44,18 +44,13 @@ window.SONG_META = {
   "dataAssetVersion": "gurbani-editorial-20261022-2",
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
-      "title": "Dhannu Dhannu Rāmadāsa Guru",
-      "poet": "Sattā · Balvaṇḍ",
-      "note": "Gurū Granth Sāhib · Aṅg 968 · Rāmakalī kī Vār · Pauṛī 7."
-    },
-    {
       "sequenceIndex": 54,
       "title": "Vāhigurū",
       "poet": "",
       "note": "Closing invocation."
     }
-  ]
+  ],
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 968 · Rāmakalī kī Vār · Pauṛī 7."
 };
 
 window.SONG_LINES = {

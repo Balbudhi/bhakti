@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "He Sai Shankar",
+  "title": "He Sāī Śaṅkar",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -19,7 +19,9 @@ window.SONG_META = {
     "Siva",
     "Kishore Gagare & Jayshree Medhi",
     "Pramod Medhi",
-    "Suresh–Sanjay"
+    "Suresh–Sanjay",
+    "He Sai Shankar",
+    "Vasant Dev"
   ],
   "audioSources": [
     {
@@ -33,7 +35,33 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "writerAttribution": "Poet (adaptation)",
+  "originalPoet": "Vasant Dev",
+  "sourceNote": "The opening reworks He Śivaśaṅkar He Karuṇākar. The singer calls on Sāī Śaṅkar and keeps the image of Śiva’s ringing vīṇā.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 15,
+      "title": "Faith and patience",
+      "poet": "",
+      "note": "This stanza turns to Sāī’s teaching of śraddhā and sabūrī and his eleven promises."
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "He Sāī Śaṅkar",
+      "poet": "",
+      "note": "The adapted opening prayer returns."
+    }
+  ],
+  "adaptedSequenceIndices": [
+    1,
+    3,
+    7,
+    14,
+    22,
+    26,
+    27
+  ]
 };
 
 window.SONG_LINES = {

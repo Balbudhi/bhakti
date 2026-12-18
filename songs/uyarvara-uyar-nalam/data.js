@@ -31,6 +31,25 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/uyarvara-uyar-nalam-b69e007491f63df29640568ccd599c7eb7aa4d5bf1c5f013133823b123d28b18.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Tiruvāymoḻi · 1.1",
+      "poet": "Nammāḻvār",
+      "note": "The first ten verses and the poet’s closing verse."
+    },
+    {
+      "sequenceIndex": 52,
+      "title": "Tiruvāymoḻi Nūṟṟantāti · 1",
+      "poet": "Maṇavāḷa Māmuṉikaḷ",
+      "note": "A later poet gathers the meaning of these verses into a single stanza."
+    },
+    {
+      "sequenceIndex": 56,
+      "title": "Āḻvār Tiruvaṭikaḷē Caraṇam",
+      "note": "The singers take refuge at the poet’s feet."
+    }
   ]
 };
 

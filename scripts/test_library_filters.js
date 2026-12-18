@@ -73,12 +73,12 @@ function mount(catalogue = songs, geometry = {}) {
 
 test('a library row says who wrote and who sang', () => {
   const { creditLine } = mount().api;
-  assert.equal(creditLine({writer: 'Tulsīdās', singer: 'Hari Om Sharan'}), 'By Tulsīdās · sung by Hari Om Sharan');
-  assert.equal(creditLine({writer: '', singer: 'Maninder Ji'}), 'Sung by Maninder Ji');
-  assert.equal(creditLine({writer: 'Kabīr', singer: ''}), 'By Kabīr');
-  assert.equal(creditLine({writer: 'X', singer: 'X'}), 'Written and sung by X');
-  assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'By Vyāsa · sung at Bhawan');
-  assert.equal(creditLine({ensemble: 'Bhawan'}), 'Sung at Bhawan');
+  assert.equal(creditLine({writer: 'Tulsīdās', singer: 'Hari Om Sharan'}), 'Poet Tulsīdās · Singer Hari Om Sharan');
+  assert.equal(creditLine({writer: '', singer: 'Maninder Ji'}), 'Singer Maninder Ji');
+  assert.equal(creditLine({writer: 'Kabīr', singer: ''}), 'Poet Kabīr');
+  assert.equal(creditLine({writer: 'X', singer: 'X'}), 'Poet · Singer X');
+  assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'Poet Vyāsa · Recital Bhawan');
+  assert.equal(creditLine({ensemble: 'Bhawan'}), 'Recital Bhawan');
   assert.equal(creditLine({credit: ''}), '');
 });
 const visible = app => Array.from(app.controller.getVisibleSongs(), s => s.slug).sort();
@@ -316,4 +316,24 @@ test('retained rows expose exactly the filtered order and empty search hides eve
     assert.deepEqual(rendered(), expected());
     assert.equal(app.list.querySelector('.library-empty').hidden, expected().length > 0);
   }
+});
+
+test('individual singer and source poet facets reach the performance without splitting a team', () => {
+  const app = mount([
+    {...songs[0], singer:'A & B', singers:['A','B'], sectionPoets:['Mīrābāī'], writerAttribution:'Poet (adaptation)'},
+    {...songs[1], singer:'C & Party'},
+  ]);
+  assert.equal(app.button('singer','A & B'), undefined);
+  assert.ok(app.button('singer','C & Party'));
+  assert.equal(app.button('singer','Party'), undefined);
+  app.click('singer','B');
+  app.click('poet','Mīrābāī');
+  assert.deepEqual(visible(app), ['one']);
+  assert.match(app.list.html,/Poet \(adaptation\) Kabīr/);
+  assert.match(app.list.html,/Singer A · Singer B/);
+  app.search.value = 'mirabai';
+  app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
+  assert.deepEqual(visible(app), ['one']);
+  assert.equal(app.api.creditLine({credit:'Bare name'}), '');
+  assert.equal(app.api.creditLine({composer:'X'}), 'Composer X');
 });

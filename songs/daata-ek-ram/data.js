@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Daata Ek Ram",
+  "title": "Dātā Ek Rām",
   "subtitle": "Rāma",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Daata Ek Ram"
   ],
   "audioSources": [
     {

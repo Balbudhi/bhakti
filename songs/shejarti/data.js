@@ -29,13 +29,6 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Śrī Sāī Aṣṭottaraśatanāmāvalī",
-      "poet": ""
-    }
-  ],
   "adaptedSequenceIndices": [],
   "sourceStatus": "reviewed"
 };

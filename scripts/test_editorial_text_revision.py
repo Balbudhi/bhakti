@@ -171,6 +171,30 @@ class EditorialTextRevisionTests(unittest.TestCase):
                                   for key,value in self.changed.items()))
         return path
 
+    def test_catalogue_shares_one_receipt_snapshot_only_within_a_build(self):
+        import hashlib
+        import shutil
+        revised = self.prepare()
+        source = self.write_reader()
+        other = self.root / 'songs/second'
+        shutil.copytree(source.parent, other)
+        second_id = hashlib.blake2s(b'second', digest_size=4).hexdigest()
+        self.save(profiles.REVIEWS, {'schemaVersion': 1, 'profiles': {
+            self.queue_id: revised, second_id: {**revised, 'slug': 'second'}}})
+        self.save(profiles.TEXT_REPAIRS, {'version': 1, 'songs': {
+            'example': self.evidence, 'second': self.evidence}})
+        media = profiles.read_json(self.root / 'data/media.json')
+        media['songs']['second'] = media['songs']['example']
+        self.save('data/media.json', media)
+        catalogue = [{'slug': 'example', 'queueId': self.queue_id}, {'slug': 'second', 'queueId': second_id}]
+        with patch.object(profiles, 'read_json', wraps=profiles.read_json) as read:
+            document = profiles.build_public_profiles(self.root, catalogue)
+            self.assertEqual(len(document['profiles']), 2)
+            self.assertEqual(sum(c.args[0] == self.root / profiles.TEXT_REPAIRS for c in read.call_args_list), 1)
+        self.save_receipt()  # the next build must see that the second receipt is gone
+        with self.assertRaisesRegex(ValueError, 'second.*receipt missing'):
+            profiles.build_public_profiles(self.root, catalogue)
+
     def test_batch_refresh_is_atomic_on_validation_and_idempotent(self):
         import refresh_reviewed_text_profiles as command
         self.prepare(); source=self.write_reader(); before_source=source.read_bytes()

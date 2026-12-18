@@ -51,8 +51,38 @@ window.SONG_META = {
     {
       "sequenceIndex": 44,
       "title": "Ghālin Loṭāṅgaṇ",
-      "poet": "Sant Nāmdev",
-      "note": "Followed by traditional Sanskrit prayers and divine names."
+      "poet": "Nāmadev",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 46,
+      "title": "Tvameva Mātā",
+      "poet": "",
+      "note": "In the Pāṇḍava Gītā, verse 28, Gāndhārī addresses the Lord as both mother and father."
+    },
+    {
+      "sequenceIndex": 48,
+      "title": "Kāyena Vācā",
+      "poet": "",
+      "note": "This prayer turns the counsel of the Bhāgavata Purāṇa (11.2.36) into a personal offering to Nārāyaṇa."
+    },
+    {
+      "sequenceIndex": 50,
+      "title": "Acyutāṣṭakam",
+      "poet": "Ādi Śaṅkarācārya",
+      "note": "The opening verse gathers the names of Kṛṣṇa and Rāma."
+    },
+    {
+      "sequenceIndex": 52,
+      "title": "Hare Rāma, Hare Kṛṣṇa",
+      "poet": "",
+      "note": "The sixteen names of the Kalisantaraṇa Upaniṣad, verse 2."
+    },
+    {
+      "sequenceIndex": 54,
+      "title": "Śrī Gurudeva Datta",
+      "poet": "",
+      "note": ""
     },
     {
       "sequenceIndex": 55,
@@ -76,22 +106,49 @@ window.SONG_META = {
       "sequenceIndex": 144,
       "title": "Śrī Guruprasāda Yācanā · Ruso Mama",
       "poet": "B. V. Dev",
-      "note": "Also known as Ruso Mama; a component of the traditional Dhoop Āratī cycle."
+      "note": "The prayer asks that the Guru’s favour endure even if everyone else turns away."
     },
     {
       "sequenceIndex": 184,
-      "title": "Mantra Puṣpāñjali",
+      "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
       "poet": "",
-      "note": "A ritual compilation rather than one authored song: Ṛgveda 10.90.16 opens it, the Kubera prayer is Taittirīya Āraṇyaka 1.31.6, and the sovereignty blessing is Aitareya Brāhmaṇa 8.15.1. These are anonymously transmitted Vedic texts."
+      "note": "Hariḥ Oṃ introduces the last verse of the Puruṣa Sūkta (Ṛgveda 10.90.16)."
+    },
+    {
+      "sequenceIndex": 186,
+      "title": "Vaiśravaṇa Mantra",
+      "poet": "",
+      "note": "A prayer to Kubera from the Taittirīya Āraṇyaka (1.31.6)."
+    },
+    {
+      "sequenceIndex": 189,
+      "title": "Royal blessing and the verse on Marutta",
+      "poet": "",
+      "note": "From the Aitareya Brāhmaṇa (8.15)."
+    },
+    {
+      "sequenceIndex": 192,
+      "title": "Dedication to Sāī",
+      "poet": "",
+      "note": "The service adds this acclamation after the Vedic passages."
     },
     {
       "sequenceIndex": 193,
       "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "The closing forgiveness verse is a Shaiva prayer. This Sai recension replaces its standard final address, Śrī Mahādeva Śambho, with Śrīprabho Sāīnātha; that substitution is marked."
+      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+    },
+    {
+      "sequenceIndex": 195,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
     }
   ],
   "adaptedSequenceIndices": [
+    87,
+    105,
+    192,
     194
   ]
 };

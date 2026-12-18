@@ -41,7 +41,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Devīmāhātmyam · 5",
+      "poet": "Vyāsa",
+      "note": "The singers select forms of the Goddess from the hymn and add bhakti, devotion, to the litany."
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "Jaikārā",
+      "poet": "",
+      "note": "The Sanskrit litany gives way to acclamations of the Mother."
+    }
+  ]
 };
 
 window.SONG_LINES = {

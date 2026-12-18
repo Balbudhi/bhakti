@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sheesh Gang Ardhang Parvati",
+  "title": "Śīśa Gaṅga Aradhaṅga Pārvatī",
   "subtitle": "Śiva",
   "credit": "Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Shiva",
     "Siva",
     "Rajan Mishra",
-    "Sajan Mishra"
+    "Sajan Mishra",
+    "Sheesh Gang Ardhang Parvati"
   ],
   "audioSources": [
     {
@@ -28,7 +29,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Karpūragauraṃ Karuṇāvatāram",
+      "poet": "",
+      "note": "A Sanskrit salutation to Śiva with Bhavānī."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Śiva Āratī",
+      "poet": "",
+      "note": "The Braj hymn opens with Gaṅgā on Śiva’s head and Pārvatī as half his body."
+    }
+  ]
 };
 
 window.SONG_LINES = {

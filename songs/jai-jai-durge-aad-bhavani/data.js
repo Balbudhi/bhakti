@@ -40,7 +40,35 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Jaikārā Śerāvālī Dā",
+      "note": "Two verses carry poets’ names. The same appeal to Durgā runs through the song."
+    },
+    {
+      "sequenceIndex": 23,
+      "title": "Tū Śerāvālī Jagajananī",
+      "poet": "Madan Dās",
+      "note": "The poet credits the Mother’s grace for his very speech."
+    },
+    {
+      "sequenceIndex": 33,
+      "title": "Jai Jai Durge Ād Bhavānī",
+      "note": "The singers return to the prayer for deliverance."
+    },
+    {
+      "sequenceIndex": 95,
+      "title": "Janam Janam De Mahāmūrakh",
+      "poet": "Caman",
+      "note": "On the second singing, Caman gives his name in place of “the devotee”."
+    },
+    {
+      "sequenceIndex": 105,
+      "title": "Jai Jai Durge Ād Bhavānī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

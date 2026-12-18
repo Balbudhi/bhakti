@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shirdi Wale Sai Baba",
+  "title": "Śirḍī Vāle Sāī Bābā",
   "subtitle": "Śirḍī Sāī",
   "credit": "",
   "pageCredit": "",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Shirdi Wale Sai Baba"
   ],
   "audioSources": [
     {

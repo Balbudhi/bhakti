@@ -16,7 +16,8 @@ window.SONG_META = {
     "Man Re Tu Cal Apne Niketan Mem",
     "MAAN RE TU CHAL APNE NIKETAN MAI Hindi Version) www.tricolourproductions.net",
     "Maan Re Tu Chal Apne Niketan Mai",
-    "Man Re Tu Chal Apne Niketan Mein"
+    "Man Re Tu Chal Apne Niketan Mein",
+    "Ayodhyānāth Pākṛāśi"
   ],
   "audioSources": [
     {
@@ -30,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "This Hindi version of the Bengali Man Cal Nija Niketane keeps the image of the mind abroad and the robbers on its road home.",
+  "originalPoet": "Ayodhyānāth Pākṛāśi",
+  "writerAttribution": "Poet (Hindi version)"
 };
 
 window.SONG_LINES = {

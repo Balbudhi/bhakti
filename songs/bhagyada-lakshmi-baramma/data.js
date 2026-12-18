@@ -34,7 +34,20 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Mahālakṣmī Pūje",
+      "poet": "",
+      "note": "The opening prayer and spoken introduction describe the worship of Lakṣmī."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Bhāgyada Lakṣmī Bārāmma",
+      "poet": "Purandaradāsa"
+    }
+  ]
 };
 
 window.SONG_LINES = {

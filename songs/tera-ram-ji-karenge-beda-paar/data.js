@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Tera Ram Ji Karenge Beda Paar",
+  "title": "Terā Rām Jī Kareṅge Beṛā Pār",
   "subtitle": "Rāma",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Rama",
     "Vishnu",
     "Visnu",
-    "Hari Om Sharan"
+    "Hari Om Sharan",
+    "Tera Ram Ji Karenge Beda Paar"
   ],
   "audioSources": [
     {
@@ -26,7 +27,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Rāma Nāma",
+      "poet": "",
+      "note": "An opening couplet finds Rāma everywhere, in every heart."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Terā Rām Jī Kareṅge Beṛā Pār",
+      "poet": "",
+      "note": "The song asks the listener to entrust the boat to Rāma."
+    }
+  ]
 };
 
 window.SONG_LINES = {

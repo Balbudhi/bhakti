@@ -63,6 +63,16 @@ Rules:
 
 The current measures and breakpoints live in `assets/site.css:26-39,365-408` and `assets/song.css:27-34,546-658`.
 
+### Song titles and attribution
+
+Use one centered title. Keep every name with its visible role even when it is
+the only credit. A duet gets two Singer entries, a named group gets one. Place
+a brief whole-song source note with the credits. At a change of work use a
+quiet left-aligned heading, local Poet credit when known, and a short explanation
+where needed. Use one hairline between regions. Omit a second rule immediately
+below the header and keep notices outside timed lyrics. The catalogue and
+playlist use explicit role labels too.
+
 ## Controls and icons
 
 - Reuse the established circular family: 34px desktop, 36px mobile, 42px tablet/monitor, and the existing TV scale.

@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Prem Sahit Sab Bolo Kirtan",
+  "title": "Prem Sahit Sab Bolo Kīrtan",
   "subtitle": "Rāma",
-  "credit": "Sūrdās, Tulsīdās & others · Hari Om Sharan · Murli Manohar Swarup",
+  "credit": "Tulsīdās · Sūrdās · Mīrābāī · Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
-  "writer": "Sūrdās, Tulsīdās & others",
+  "writer": "Tulsīdās · Sūrdās · Mīrābāī",
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [
@@ -25,7 +25,8 @@ window.SONG_META = {
     "Surdas",
     "Tulsidas",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Prem Sahit Sab Bolo Kirtan"
   ],
   "audioSources": [
     {
@@ -35,7 +36,58 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Raghupati Rāghava Rājā Rāma",
+      "note": "The singers weave verses by three poets into the chanting of Rāma’s and Kṛṣṇa’s names."
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "Rāmacaritamānasa · Kiṣkindhākāṇḍa",
+      "poet": "Tulsīdās",
+      "note": "Rāma tells Hanumān how he and Lakṣmaṇa came to be searching for Sītā."
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Jaya Siyā Rāma"
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "Dīnana Dukha Harana Deva",
+      "poet": "Sūrdās",
+      "note": "The first and last lines of the poem meet here."
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "Muralī Manohara Rādhe Śyāma"
+    },
+    {
+      "sequenceIndex": 29,
+      "title": "Sarayū Ke Nīra Tīra",
+      "note": "The kīrtan recalls Tulsīdās’s vision of Rāma on the bank of the Sarayū."
+    },
+    {
+      "sequenceIndex": 31,
+      "title": "Śrī Rāma Jaya Rāma Sītā Rāma"
+    },
+    {
+      "sequenceIndex": 38,
+      "title": "Mere To Giradhara Gopāla",
+      "poet": "Mīrābāī",
+      "note": "The singers move from the verse about the spreading vine of love to the poem’s refrain."
+    },
+    {
+      "sequenceIndex": 42,
+      "title": "Giradhara Nāgara Naṭavara Śyāma"
+    },
+    {
+      "sequenceIndex": 47,
+      "title": "Raghupati Rāghava Rājā Rāma",
+      "note": "The opening chant returns."
+    }
+  ]
 };
 
 window.SONG_LINES = {

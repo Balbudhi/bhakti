@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Jaya Jagdisha Hare",
+  "title": "Oṃ Jaya Jagadīśa Hare",
   "subtitle": "Viṣṇu",
-  "credit": "Pandit Shardha Ram Phillauri · Anup Jalota",
+  "credit": "Paṇḍit Śraddhārām Phillaurī · Anup Jalota",
   "pageCredit": "Anup Jalota",
-  "writer": "Pandit Shardha Ram Phillauri",
+  "writer": "Paṇḍit Śraddhārām Phillaurī",
   "singer": "Anup Jalota",
   "composer": "",
   "languages": [
@@ -13,8 +13,10 @@ window.SONG_META = {
     "Viṣṇu"
   ],
   "searchAliases": [
-    "Shirdi Sai",
-    "Sirdi Sai"
+    "Om Jai Jagdish Hare",
+    "Pandit Shardha Ram Phillauri",
+    "Shraddha Ram Phillauri",
+    "Jaya Jagdisha Hare"
   ],
   "audioSources": [
     {

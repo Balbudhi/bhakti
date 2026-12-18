@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Ghanaśyāma Sundarā",
   "subtitle": "Kṛṣṇa",
-  "credit": "Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
+  "credit": "Honājī Bāḷā · Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
   "pageCredit": "Anuradha Paudwal & Ravindra Sathe",
-  "writer": "",
+  "writer": "Honājī Bāḷā",
   "singer": "Anuradha Paudwal & Ravindra Sathe",
   "composer": "Sudhanshu & Shank–Neel",
   "languages": [
@@ -30,7 +30,9 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The Hindi song takes its opening address to Kṛṣṇa from the Marathi bhūpāḷī. Its verses evoke the waking Yamunā and Kṛṣṇa’s flute.",
+  "writerAttribution": "Poet (Marathi original)"
 };
 
 window.SONG_LINES = {

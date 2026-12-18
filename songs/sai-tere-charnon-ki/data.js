@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Sai Tere Charnon Ki",
+  "title": "Sāī̃ Tere Caraṇõ Kī",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Pramod Medhi · Sudhanshu–Samir",
+  "credit": "Indra Prakash Mehta · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
-  "writer": "",
+  "writer": "Indra Prakash Mehta",
   "singer": "Pramod Medhi",
   "composer": "Sudhanshu–Samir",
   "languages": [
@@ -15,7 +15,10 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Sāī Caraṇoṃ Kī Dhūli",
+    "Sai Tere Charno Ki",
+    "Sai Tere Charnon Ki"
   ],
   "audioSources": [
     {
@@ -32,12 +35,20 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
-      "title": "Sāī Caraṇoṃ Kī Dhūli",
+      "sequenceIndex": 35,
+      "title": "Additional verses",
+      "poet": "",
+      "note": "The printed poem ends before this wish to see Sāī at the moment of death."
+    },
+    {
+      "sequenceIndex": 58,
+      "title": "Closing refrain",
       "poet": "Indra Prakash Mehta",
-      "note": "Related verses appear under his name in Śrī Sāī Līlā, May 1982; this performance varies the wording and adds verses."
+      "note": "The opening prayer for the dust of Sāī’s feet returns."
     }
-  ]
+  ],
+  "sourceNote": "The refrain and first three verses adapt Mehta’s poem Sāī Caraṇoṃ Kī Dhūli, published in Śrī Sāī Līlā in May 1982. The singer adds three verses.",
+  "writerAttribution": "Poet (original verses)"
 };
 
 window.SONG_LINES = {

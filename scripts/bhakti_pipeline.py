@@ -513,7 +513,8 @@ def normalise_jobs(options: argparse.Namespace) -> list[dict[str, Any]]:
         jobs.append({"slug": naming.slugify(title), "source": metadata.get("webpage_url") or source_value,
                      "title": title, "displayTitle": str(override.get("displayTitle") or ""), "subtitle": fields.get("album", ""),
                      "writer": writer, "singer": singer, "vocalist": str(override.get("vocalist") or ""),
-                     **({"writerAttribution": override["writerAttribution"]} if "writerAttribution" in override else {}),
+                     **{key: override[key] for key in ("writerAttribution", "sourceNote", "originalPoet", "singerGroup")
+                        if key in override},
                      "ensemble": str(override.get("ensemble") or ""), "composer": composer,
                      **({"musicDirector": music_director} if music_director else {}),
                      "languages": list(override.get("languages") or []),
@@ -545,7 +546,8 @@ def normalise_jobs(options: argparse.Namespace) -> list[dict[str, Any]]:
             video_id = parse_qs(source_url.query).get("v", [""])[0]
         override = source_credit_override({"id": video_id}) if re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id) else {}
         for field in ("title", "displayTitle", "writer", "writerAttribution", "singer", "vocalist", "ensemble",
-                      "composer", "musicDirector", "languages", "subjectTags", "searchAliases", "sourceFirstWitness"):
+                      "composer", "musicDirector", "languages", "subjectTags", "searchAliases", "sourceFirstWitness",
+                      "originalPoet", "sourceNote", "singerGroup"):
             if field in override:
                 job.setdefault(field, copy.deepcopy(override[field]))
         if "keepOriginal" in override:
@@ -5916,6 +5918,12 @@ def reviewed_display_title(candidate: str, lines: list[dict[str, Any]]) -> str:
     return candidate
 
 
+def credit_names(value: str, group: bool = False) -> list[str]:
+    """Full individual names, in billing order. A billed group is one identity."""
+    names = [value] if group else re.split(r"\s*(?:·|;|&|,|\band\b)\s*", value, flags=re.I)
+    return list(dict.fromkeys(name.strip() for name in names if name.strip()))
+
+
 def page_html(meta: dict[str, Any], slug: str) -> str:
     title = meta["title"]
     shuffle_assets = ('  <script src="/data/shuffle-profiles.js?v=shuffle-20261115"></script>\n'
@@ -5925,20 +5933,19 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
                            .replace('"', "&quot;").replace("'", "&#39;"))
     people: dict[str, list[str]] = {}
     for field, label in (("writer", str(meta.get("writerAttribution") or "Poet")),
+                         ("originalPoet", "Poet (original)"),
                          ("translator", str(meta.get("translatorAttribution") or "Translation")),
                          ("singer", "Singer"), ("vocalist", "Vocalist"),
                          ("composer", "Composer"), ("musicDirector", "Music direction"),
                          ("ensemble", "Recital")):
-        person = str(meta.get(field) or "").strip()
-        if person:
+        value = str(meta.get(field) or "").strip()
+        group = field != "writer" and (field != "singer" or meta.get("singerGroup"))
+        for person in credit_names(value, group):
+            if field == "composer" and len(credit_names(person)) > 1:
+                label = "Composers"
             people.setdefault(person, []).append(label)
-    def display_roles(person: str, roles: list[str]) -> str:
-        person_count = len([part for part in re.split(r"\s+(?:&|and)\s+", person, flags=re.I) if part])
-        return " · ".join(
-            role if role in ("Recital", "Music direction") or person_count == 1 else f"{role}s" for role in roles
-        )
     credits = "".join(
-        f'<div class="song-credit-entry"><dt>{escape(display_roles(person, roles))}</dt><dd>{escape(person)}</dd></div>'
+        f'<div class="song-credit-entry"><dt>{escape(" · ".join(roles))}</dt><dd>{escape(person)}</dd></div>'
         for person, roles in people.items()
     )
     tags = "".join(
@@ -5948,7 +5955,9 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
     )
     credit_html = f'<dl class="song-credits">{credits}</dl>' if credits else ""
     tag_html = f'<div class="song-meta-tags" aria-label="Tags">{tags}</div>' if tags else ""
-    meta_html = f'      <div class="song-meta">{credit_html}{tag_html}</div>\n'
+    note = meta.get("sourceNote")
+    note_html = f'<p class="song-source-note">{escape(note)}</p>' if note else ""
+    meta_html = f'      <div class="song-meta">{credit_html}{tag_html}{note_html}</div>\n'
     audio_sources = meta.get("audioSources") or [{"src": "audio.m4a", "type": "audio/mp4"}]
     source_html = "".join(f'<source src="{escape(source["src"])}" type="{escape(source["type"])}">' for source in audio_sources)
     canonical = f"{SITE_ORIGIN}/songs/{slug}/"
@@ -6054,7 +6063,16 @@ def catalogue_entry(song_dir: Path, meta: dict[str, Any]) -> dict[str, Any]:
         "composer": str(meta.get("composer") or ""),
         "audioSources": list(meta.get("audioSources") or [{"src": "audio.m4a", "type": "audio/mp4"}]),
     }
-    for field in ("musicDirector", "ensemble"):
+    singers = credit_names(entry["singer"], meta.get("singerGroup", False))
+    if len(singers) > 1:
+        entry["singers"] = singers
+    poets = list(dict.fromkeys(name for notice in meta.get("sectionNotices", [])
+                               for name in credit_names(notice.get("poet", ""))))
+    if poets:
+        entry["sectionPoets"] = poets
+    if meta.get("writerAttribution") and meta["writerAttribution"] != "Poet":
+        entry["writerAttribution"] = meta["writerAttribution"]
+    for field in ("musicDirector", "ensemble", "vocalist", "translator", "translatorAttribution", "originalPoet"):
         value = str(meta.get(field) or "").strip()
         if value:
             entry[field] = value
@@ -6186,6 +6204,8 @@ def reviewed_composite_metadata(job: dict[str, Any], sequence_length: int) -> tu
     manifest may carry these small display notices, and invalid indices must
     fail generation rather than silently attaching a notice to another line.
     """
+    if type(job.get("singerGroup", False)) is not bool or not isinstance(job.get("sourceNote", ""), str):
+        raise RuntimeError("singerGroup must be boolean and sourceNote must be text")
     notices = job.get("sectionNotices", [])
     adapted = job.get("adaptedSequenceIndices", [])
     if not isinstance(notices, list):
@@ -6198,15 +6218,15 @@ def reviewed_composite_metadata(job: dict[str, Any], sequence_length: int) -> tu
         if not isinstance(notice, dict):
             raise RuntimeError(f"sectionNotices[{index}] must be an object")
         sequence_index = notice.get("sequenceIndex")
-        title = str(notice.get("title") or "").strip()
+        title = notice.get("title")
         poet = notice.get("poet", "")
         note = notice.get("note", "")
-        if (not isinstance(sequence_index, int) or not 0 <= sequence_index < sequence_length
-                or sequence_index in seen_indices or not title
+        if (type(sequence_index) is not int or not 0 <= sequence_index < sequence_length
+                or sequence_index in seen_indices or not isinstance(title, str) or not title.strip()
                 or not isinstance(poet, str) or not isinstance(note, str)):
             raise RuntimeError(f"sectionNotices[{index}] is invalid for the reviewed sequence")
         seen_indices.add(sequence_index)
-        cleaned_notices.append({"sequenceIndex": sequence_index, "title": title,
+        cleaned_notices.append({"sequenceIndex": sequence_index, "title": title.strip(),
                                 "poet": poet.strip(), "note": note.strip()})
     cleaned_adapted = sorted(set(adapted))
     if any(not isinstance(index, int) or not 0 <= index < sequence_length for index in cleaned_adapted):
@@ -6393,6 +6413,9 @@ def _generate(song_dir: Path, job: dict[str, Any], source: dict[str, Any], audit
     times = [{"start": round(event["start"], 3), "end": round(event["end"], 3)} for event in timing["sequence"]]
     sequence, times, _ = compress_adjacent_reader_entries(sequence, times)
     notices, adapted_indices = reviewed_composite_metadata(job, len(sequence))
+    for key in ("sourceNote", "singerGroup", "originalPoet"):
+        if job.get(key):
+            meta[key] = job[key]
     if notices:
         meta["sectionNotices"] = notices
     if adapted_indices:

@@ -783,7 +783,7 @@
   };
 
   // A name in the playlist or on the lock screen says what it is.
-  const creditFor = item => globalThis.BHAKTI_SEARCH?.creditLine?.(bySlug.get(item.slug) || item) || item.credit || "";
+  const creditFor = item => globalThis.BHAKTI_SEARCH?.creditLine?.(bySlug.get(item.slug) || item) ?? "";
 
   // Occurrence IDs own retained rows; reordering never recreates their controls.
   const queueRows = new Map();

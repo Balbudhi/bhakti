@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Vyartha Gavāyā Ho...",
+  "title": "Vyartha Gavāyā Is Jīvan Ko",
   "subtitle": "Śirḍī Sāī",
   "credit": "S. B. Dubey · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "S. B. Dubey",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Vyartha Gavāyā Ho..."
   ],
   "audioSources": [
     {
@@ -32,14 +33,14 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Vyartha Gavāyā Ho...",
-      "poet": "",
-      "note": "Shares its three main stanzas with the Khāṭū Śyāma bhajan of this name; Sāī Dhāma replaces Khāṭū Dhāma here."
-    }
-  ]
+  "sourceNote": "The three stanzas also occur in a Khāṭū Śyām bhajan. Here the singer longs to become a bell in Sāī’s temple.",
+  "adaptedSequenceIndices": [
+    22,
+    23,
+    26,
+    27
+  ],
+  "writerAttribution": "Poet (this version)"
 };
 
 window.SONG_LINES = {

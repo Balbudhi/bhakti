@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shri Ramachandra Kripalu Bhajman",
+  "title": "Śrī Rāmacandra Kṛpālu Bhaju Mana",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Rama",
     "Tulsidas",
     "Rajan Mishra",
-    "Sajan Mishra"
+    "Sajan Mishra",
+    "Shri Ramachandra Kripalu Bhajman"
   ],
   "audioSources": [
     {
@@ -33,7 +34,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
+      "poet": "Tulsīdās",
+      "note": "A Sanskrit invocation to Rāma with Sītā at his left."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Vinaya Patrikā",
+      "poet": "Tulsīdās",
+      "note": "The song draws on a second work by the same poet. The stanza about Rāma’s crown comes before the prayer to the friend of the lowly."
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Āū̃gā Nā Jāū̃gā",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr and other poets · Maulvi Haider Hassan Vehranwale Qawwal and Party",
+  "credit": "Kabīr · Maulvi Haider Hassan Vehranwale Qawwal and Party",
   "pageCredit": "Maulvi Haider Hassan Vehranwale Qawwal and Party",
-  "writer": "Kabīr and other poets",
+  "writer": "Kabīr",
   "singer": "Maulvi Haider Hassan Vehranwale Qawwal and Party",
   "vocalist": "",
   "composer": "",
@@ -50,17 +50,35 @@ window.SONG_META = {
       "sequenceIndex": 11,
       "title": "Āū̃gā Nā Jāū̃gā",
       "poet": "Kabīr",
-      "note": "Core refrain attested in Śyām Sundar Dās's Kabīr Granthāvalī, pada 331."
+      "note": "The refrain appears in Śyām Sundar Dās’s Kabīr Granthāvalī, pada 331."
     },
     {
       "sequenceIndex": 12,
       "title": "Inserted couplet"
     },
     {
-      "sequenceIndex": 16,
-      "title": "Kabīr traditional song text",
+      "sequenceIndex": 13,
+      "title": "Āū̃gā Nā Jāū̃gā",
       "poet": "Kabīr",
-      "note": "Documented in a 1924 printed Kabīr-song sequence; oral variants are present."
+      "note": ""
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Maut Ā Ke Faqīroṅ Se",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "Āū̃gā Nā Jāū̃gā",
+      "poet": "Kabīr",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Gurāṅ Ke Śabad",
+      "poet": "Kabīr",
+      "note": "The sung words vary from the text printed in a 1924 collection of Kabīr’s songs."
     },
     {
       "sequenceIndex": 27,
@@ -72,9 +90,22 @@ window.SONG_META = {
       "note": "The verse carries the signature Bedam."
     },
     {
+      "sequenceIndex": 29,
+      "title": "Ham Jo Mareṅge",
+      "poet": "",
+      "note": ""
+    },
+    {
       "sequenceIndex": 30,
       "title": "Jīwnā Kyā Agyān Hai",
-      "note": "Attributed to Kabīr in this performance."
+      "note": "The singer attributes this couplet to Kabīr.",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 31,
+      "title": "Ham Jo Mareṅge",
+      "poet": "",
+      "note": ""
     }
   ],
   "audioSources": [
@@ -89,7 +120,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "singerGroup": true,
+  "writerAttribution": "Poet (main song)",
+  "sourceNote": "Three poets’ verses on passing away and abiding in God lead into Kabīr’s song."
 };
 
 window.SONG_LINES = {

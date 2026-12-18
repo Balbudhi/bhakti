@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mahavir Hanuman Gosain",
+  "title": "Mahāvīr Hanumān Gosāī̃",
   "subtitle": "Hanumān",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Hanuman",
     "Rama",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Mahavir Hanuman Gosain"
   ],
   "audioSources": [
     {
@@ -26,7 +27,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Maṅgala Mūrati Māruta Nandana",
+      "poet": "",
+      "note": "An invocation to Hanumān precedes the song."
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Jay Jay Jay Bajaraṅga Balī",
+      "poet": "",
+      "note": "The verses echo the Hanumān Cālīsā and name Tulsīdās as one who sang Hanumān’s glory."
+    }
+  ]
 };
 
 window.SONG_LINES = {

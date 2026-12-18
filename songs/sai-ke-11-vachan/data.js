@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sai Ke 11 Vachan",
+  "title": "Sāī Ke Gyārah Vacan",
   "subtitle": "Śirḍī Sāī",
   "credit": "Pramod Medhi",
   "pageCredit": "Pramod Medhi",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Pramod Medhi"
+    "Pramod Medhi",
+    "Sai Ke 11 Vachan"
   ],
   "audioSources": [
     {
@@ -30,14 +31,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Sāī Bābā’s Eleven Assurances",
-      "poet": "",
-      "note": "Hindi rendering of the Marathi verses beginning Śirḍīsa Jyāce Lāgatīla Pāya."
-    }
-  ]
+  "sourceNote": "A Hindi rendering of the eleven Marathi assurances beginning Śirḍīsa Jyāce Lāgatīla Pāya."
 };
 
 window.SONG_LINES = {

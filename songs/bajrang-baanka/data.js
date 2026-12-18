@@ -33,6 +33,20 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bajrang-baanka-5a9173990cd4a452318962ecc2082fa431b749d040d81840a4f17e021df4032d.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Rāmarakṣā Stotram · 36",
+      "poet": "Budhakauśika",
+      "note": "The Sanskrit verse ends with the cry of Rāma’s name."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Rām Nām Kī Khū̃ṭī",
+      "poet": "Sadhu Tiwari",
+      "note": "The singer takes up that cry and carries it into the Hindi song."
+    }
   ]
 };
 

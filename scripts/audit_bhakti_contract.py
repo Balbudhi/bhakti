@@ -98,7 +98,14 @@ def audit_song(directory: Path, catalogue_entry: dict[str, Any] | None = None) -
         problems.append("SONG_LINES is not an object")
         lines = {}
     if isinstance(meta, dict):
-        for role in ("writer", "translator", "singer", "vocalist", "composer", "musicDirector", "credit", "pageCredit", "writerAttribution"):
+        if type(meta.get("singerGroup", False)) is not bool:
+            problems.append("SONG_META singerGroup must be boolean")
+        for key in ("sourceNote", "originalPoet", "writerAttribution"):
+            if not isinstance(meta.get(key, ""), str):
+                problems.append(f"SONG_META {key} must be text")
+        if meta.get("writer") and meta.get("writerAttribution") and not re.match(r"^Poet\b", str(meta["writerAttribution"])):
+            problems.append("SONG_META writerAttribution must label the Poet and may qualify the scope")
+        for role in ("writer", "originalPoet", "translator", "singer", "vocalist", "composer", "musicDirector", "credit", "pageCredit", "writerAttribution"):
             if re.search(r"\btraditional\b", str(meta.get(role) or ""), re.I):
                 problems.append(f"SONG_META {role} uses a Traditional label; credit the tradition's poet or leave it empty")
     # Folded names are review leads, not proof of an identity. The separate
@@ -116,6 +123,9 @@ def audit_song(directory: Path, catalogue_entry: dict[str, Any] | None = None) -
         problems.append(f"reviewed subject tags: {exc}")
     if isinstance(meta, dict):
         if catalogue_entry is not None:
+            for key in ("title", "writer", "singer", "composer", "originalPoet"):
+                if meta.get(key, "") != catalogue_entry.get(key, ""):
+                    problems.append(f"catalogue {key} differs from SONG_META")
             if meta.get("languages") != catalogue_entry.get("languageTags"):
                 problems.append("catalogue languageTags differ from SONG_META languages")
             if meta.get("subjectTags") != catalogue_entry.get("subjectTags"):
@@ -212,13 +222,15 @@ def audit_song(directory: Path, catalogue_entry: dict[str, Any] | None = None) -
         else:
             notice_indices = []
             for notice_index, notice in enumerate(notices):
-                if (not isinstance(notice, dict) or not isinstance(notice.get("sequenceIndex"), int)
+                if (not isinstance(notice, dict) or type(notice.get("sequenceIndex")) is not int
                         or not 0 <= notice["sequenceIndex"] < len(sequence)
-                        or not str(notice.get("title", "")).strip()
+                        or not isinstance(notice.get("title"), str) or not notice["title"].strip()
                         or not isinstance(notice.get("poet", ""), str)
                         or not isinstance(notice.get("note", ""), str)):
                     problems.append(f"SONG_META sectionNotices[{notice_index}] is invalid")
                     continue
+                if re.search(r"\btraditional\b", notice.get("poet", ""), re.I):
+                    problems.append(f"SONG_META sectionNotices[{notice_index}] requires a named poet or no credit")
                 notice_indices.append(notice["sequenceIndex"])
             if len(notice_indices) != len(set(notice_indices)):
                 problems.append("SONG_META sectionNotices repeat a sequence index")

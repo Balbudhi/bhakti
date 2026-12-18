@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sheronwali Kripa Kijiye",
+  "title": "Śeroṃvālī Kṛpā Kījie",
   "subtitle": "Śakti",
   "credit": "Maninder Ji",
   "pageCredit": "Maninder Ji",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Shakti",
     "Sakti",
     "Vaishno Devi",
-    "Vaisno Devi"
+    "Vaisno Devi",
+    "Sheronwali Kripa Kijiye"
   ],
   "audioSources": [
     {
@@ -31,7 +32,29 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "Mā̃ Tere Dar Pe",
+      "note": "The opening prayer entrusts a boat to the Mother and asks her to bring it to shore."
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Ā̃cal Meṃ Chupā Lījie",
+      "note": "The singer now asks for shelter in the fold of her garment."
+    },
+    {
+      "sequenceIndex": 74,
+      "title": "Mā̃ Ke Pāgaloṃ Meṃ",
+      "note": "A second refrain asks to be counted among those mad with love for the Mother."
+    },
+    {
+      "sequenceIndex": 90,
+      "title": "Maiṃ To Ik Pāgal Hū̃",
+      "note": "The interrupted verse resumes."
+    }
+  ]
 };
 
 window.SONG_LINES = {

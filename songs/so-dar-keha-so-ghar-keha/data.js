@@ -47,14 +47,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "So Daru Kehā So Gharu Kehā",
-      "poet": "Gurū Nānak",
-      "note": "Gurū Granth Sāhib · Aṅg 6 · Japu Jī Sāhib · Pauṛī 27."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 6 · Japu Jī Sāhib · Pauṛī 27."
 };
 
 window.SONG_LINES = {

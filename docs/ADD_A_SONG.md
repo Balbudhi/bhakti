@@ -219,7 +219,8 @@ that every source, word analysis or recording has been independently verified.
 
 ## 3. The credits
 
-Poet, singer, composer: look in this order and stop when one is settled.
+Resolve poet, singer and composer separately. For each role, use this order and stop
+when the evidence settles it.
 
 1. The song itself: a poet's signature (Tulsī, Mīrā, Kabīr, Nānak…) or a known author.
 2. The source's own title and full caption; the file's tags; the rest of its CD.
@@ -237,6 +238,47 @@ another version of a song did not write this one. If a role is unknown leave it 
 move on: five minutes of searching per song, no more. Tags are subjects, not albums:
 `Śiva`, `Viṣṇu`, `Rāma`, `Kṛṣṇa`, `Śakti`, `Durgā`, `Kālī`, `Lakṣmī`, `Sarasvatī`, `Gaṇeśa`,
 `Hanumān`, `Guru`, `Śirḍī Sāī`, `Vaiṣṇo Devī`, `Nirguṇa`, `Gurbāṇī`, and others already used.
+
+### Titles, people and works within a recording
+
+Use one reviewed IAST title for the performed song. Keep the release spelling and
+other titles in search aliases. A source poem with another title belongs in a short
+explanation. Keep the same title and role labels on the static page, in the live
+reader and in search results. Check the playlist too.
+
+- Give each named singer a separate Singer credit and filter choice, even in a
+  duet. Write full names separated by ` & `. If the release bills one ensemble
+  under a name containing a separator, set `singerGroup: true`. Keep established
+  groups such as Sharma Bandhu together. Combine roles held by one person.
+- Name the Poet explicitly. Use `writerAttribution` to qualify the scope where
+  needed, e.g. `Poet (original verses)` or `Poet (adaptation)`. Distinguish
+  the source poet from whoever wrote new words. Leave unsupported names out.
+- If both an adapter and a different original poet are known, credit the adapter
+  in `writer` with the appropriate qualification and the source poet in `originalPoet`.
+- Read the complete performance, including invocations, quoted couplets, returning
+  refrains and closing prayers. For every āratī, identify the individual hymns and
+  prayers. Do the same for medleys, multiple poets, excerpts and adaptations.
+  Keep one recording. Mark each change of work or authorship just before its
+  first sung line. Explain what changes in a few words. A joint credit for one
+  poem does not justify assigning individual stanzas to its coauthors.
+- Use `sourceNote` for a short whole-song explanation or citation. Put this below
+  the credits without a second title. Use `sectionNotices` for actual changes of
+  source, including returns after intervening texts. Each notice has a zero-based
+  `sequenceIndex` in the final displayed order, a `title`, and optional `poet`
+  and `note`. An opening work already identified by the header needs no duplicate
+  heading. Credit component poets locally. Their names also belong in search and
+  the poet filter. Never infer authorship from a sung name alone.
+
+In song.txt, put these fields above the first line. Supply notices as one JSON
+array on one line. For example, if the first added verse starts at displayed
+occurrence 36, write `sectionNotices: [{"sequenceIndex":35,"title":"Additional verses","note":"The last three verses are absent from the printed poem."}]`.
+Check each boundary against the performance after any order change.
+
+For a catalogue credit correction, edit the reviewed SONG_META fields in the
+affected readers and run `python3 scripts/song.py credits`, then
+`python3 scripts/song.py check`. The first command rebuilds public headers and
+the catalogue from those readers without applying private drafts or reassessing
+music. It requires current shuffle assessments. It leaves review marks untouched.
 
 ### Subject tags are a separate review
 

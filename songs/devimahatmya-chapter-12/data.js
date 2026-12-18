@@ -37,7 +37,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Dhyāna",
+      "poet": "",
+      "note": "A meditation on the Goddess precedes the chapter."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Devīmāhātmyam · 12",
+      "poet": "Vyāsa",
+      "note": "The Goddess speaks of the fruits of reciting and hearing her praises."
+    }
+  ]
 };
 
 window.SONG_LINES = {

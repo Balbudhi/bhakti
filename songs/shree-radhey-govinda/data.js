@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shree Radhey Govinda",
+  "title": "Śrī Rādhe Govindā",
   "subtitle": "Kṛṣṇa",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -22,7 +22,8 @@ window.SONG_META = {
     "Ganesha",
     "Ganesa",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Shree Radhey Govinda"
   ],
   "audioSources": [
     {
@@ -32,7 +33,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Jay Gaṇeś Gaṇanāthā",
+      "poet": "",
+      "note": "The first two lines come from the Gaṇeśa prayer sung as Jay Gaṇeś Gaṇanāth Dayānidhi. A new petition follows."
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Śrī Rādhe Govindā",
+      "poet": "Hari Om Sharan",
+      "note": "Calls to Nandalālā and Gopālā lead into the song to Rādhā and Kṛṣṇa."
+    }
+  ]
 };
 
 window.SONG_LINES = {

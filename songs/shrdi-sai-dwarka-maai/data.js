@@ -38,7 +38,29 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "The faqīr of Śirḍī",
+      "note": "The opening couplet pictures the author of the world’s destiny arriving as a beggar."
+    },
+    {
+      "sequenceIndex": 3,
+      "title": "Śirḍī Sāī Dvārakāmāī",
+      "note": "The two singers take up the chant of Sāī’s names."
+    },
+    {
+      "sequenceIndex": 38,
+      "title": "Dayā Karo",
+      "note": "The call for mercy expands into a new cycle of responses."
+    },
+    {
+      "sequenceIndex": 95,
+      "title": "The opening chant returns",
+      "note": ""
+    }
+  ]
 };
 
 window.SONG_LINES = {

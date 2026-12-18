@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Om Jai Gangadhar Aarti",
+  "title": "Oṃ Jaya Gaṅgādhara",
   "subtitle": "Śiva",
   "credit": "Anuradha Paudwal · Dhananjay Mishra",
   "pageCredit": "Anuradha Paudwal",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Shiva",
     "Siva",
     "Anuradha Paudwal",
-    "Dhananjay Mishra"
+    "Dhananjay Mishra",
+    "Om Jai Gangadhar Aarti"
   ],
   "audioSources": [
     {
@@ -28,7 +29,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Śiva Āratī",
+      "poet": "",
+      "note": "On Kailāsa, Brahmā offers the light to Śiva."
+    },
+    {
+      "sequenceIndex": 75,
+      "title": "Karpūragauraṃ Karuṇāvatāram",
+      "poet": "",
+      "note": "A separate Sanskrit verse salutes Śiva with Bhavānī."
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Mahakali Aarti",
+  "title": "Jai Mahākālī Āratī",
   "subtitle": "Kālī",
   "credit": "Anuradha Paudwal · Dhananjay Mishra",
   "pageCredit": "Anuradha Paudwal",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Shiva",
     "Siva",
     "Anuradha Paudwal",
-    "Dhananjay Mishra"
+    "Dhananjay Mishra",
+    "Jai Mahakali Aarti"
   ],
   "audioSources": [
     {

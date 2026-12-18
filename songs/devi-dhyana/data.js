@@ -36,7 +36,27 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Mahākālikā",
+      "poet": "",
+      "note": "The first of three meditations pictures the Goddess with ten faces and ten feet."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Mahālakṣmī",
+      "poet": "",
+      "note": "The slayer of the buffalo demon sits on a lotus."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Mahāsarasvatī",
+      "poet": "",
+      "note": "The Goddess emerges from Gaurī’s body."
+    }
+  ]
 };
 
 window.SONG_LINES = {

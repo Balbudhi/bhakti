@@ -30,6 +30,20 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/piththa-pirai-soodi-a2dd88816208474d2fa04c5e5191c26385ef0d05483ed536c1edaa54a8670baf.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Periyapurāṇam",
+      "poet": "Cēkkiḻār",
+      "note": "This verse tells how Cuntarar began his hymn and quotes its opening words."
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "Tēvāram · 7.001",
+      "poet": "Cuntarar",
+      "note": "The hymn itself begins here. The singer gathers the endings of its ten verses together at the close."
+    }
   ]
 };
 

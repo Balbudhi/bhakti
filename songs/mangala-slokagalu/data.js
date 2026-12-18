@@ -39,7 +39,46 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Viṣṇu and Hari",
+      "note": "Two prayers for the removal of obstacles open this collection of Sanskrit verses."
+    },
+    {
+      "sequenceIndex": 3,
+      "title": "Viṭṭhalaṃ Cintayāmi",
+      "note": "The worshipper pictures Viṭṭhala standing with his hands on his hips."
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "Lakṣmīhṛdaya Stotram · 2"
+    },
+    {
+      "sequenceIndex": 8,
+      "title": "Hanūmat Smaraṇam",
+      "note": "A verse on the gifts of remembering Hanumān."
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "Salutations to the teachers",
+      "note": "The next five verses honour Jayatīrtha, Śrīpādarāja, Vyāsatīrtha, Vādirāja and the author of the Bhāvabodha."
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Aṇu Rāghavendra Stotram · 1"
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "Śrī Satyabodha"
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "Four Haridāsas",
+      "note": "The final verses honour Purandaradāsa, Vijayadāsa, Gopāladāsa and Jagannāthadāsa in turn."
+    }
+  ]
 };
 
 window.SONG_LINES = {

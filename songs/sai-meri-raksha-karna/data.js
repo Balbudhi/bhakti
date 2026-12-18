@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sai Meri Raksha Karna",
+  "title": "Sāī Merī Rakṣā Karnā",
   "subtitle": "Śirḍī Sāī",
   "credit": "Anand Kumar · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Anand Kumar",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Sai Meri Raksha Karna"
   ],
   "audioSources": [
     {
@@ -31,7 +32,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Lyrics for this recording",
+  "writerAttribution": "Poet (bhajan)",
   "sectionNotices": [
     {
       "sequenceIndex": 0,

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mera Chhotasa Sansar",
+  "title": "Merā Choṭā Sā Saṃsār",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Shubhram Bahal & Pramod Medhi",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Mera Chhotasa Sansar"
   ],
   "audioSources": [
     {
@@ -30,12 +31,21 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
+  "sourceNote": "This version of Merā Choṭā Sā Saṃsār, Hari Ā Jāo Ek Bār calls on Sāī in place of Hari.",
+  "adaptedSequenceIndices": [
+    0,
+    3,
+    8,
+    13,
+    18,
+    21
+  ],
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
-      "title": "Mera Chhotasa Sansar",
+      "sequenceIndex": 22,
+      "title": "Acclamation of Sāīnātha",
       "poet": "",
-      "note": "Shares verses with Merā Choṭā Sā Saṃsār, Hari Ā Jāo Ek Bār; this version addresses Sāī."
+      "note": ""
     }
   ]
 };
