@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jehi Sumirat Siddhi Hoi",
+  "title": "Jehi Sumirata Sidhi Hoī",
   "subtitle": "Gaṇeśa",
   "credit": "Tulsīdās · Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Jehi Sumirat Siddhi Hoi"
   ],
   "audioSources": [
     {
@@ -30,7 +31,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The first two soraṭhās of the Bālakāṇḍa in the Rāmcaritmānas. The first invokes Gaṇeśa.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 10,
+      "title": "Mūka Hoi Bācāla",
+      "note": "The singers weave the refrain to Gaṇanāyaka into the second soraṭhā."
+    }
+  ]
 };
 
 window.SONG_LINES = {

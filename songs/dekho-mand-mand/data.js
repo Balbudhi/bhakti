@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Dekho Mand Mand",
+  "title": "Dekho Mand Mand Muskāe Re",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shubhram Bahal · Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Shubhram Bahal & Pramod Medhi",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Shubhram Bahal",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Dekho Mand Mand"
   ],
   "audioSources": [
     {
@@ -30,7 +31,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 3,
+      "title": "Crown and sandalwood"
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "Lamps lit with water"
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "Wishes fulfilled"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "Sadguru Sāīnātha Mahārāja Kī Jaya"
+    }
+  ]
 };
 
 window.SONG_LINES = {

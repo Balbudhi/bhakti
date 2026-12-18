@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Ākhā Jīvā Visarai Mari Jāu",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Nānak · Bhai Harjinder Singh Ji (Srinagar Wale)",
-  "pageCredit": "Bhai Harjinder Singh Ji (Srinagar Wale)",
+  "credit": "Gurū Nānak · Bhai Harjinder Singh (Srinagar Wale)",
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Nānak",
   "writerAttribution": "Poet",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh Ji (Srinagar Wale)",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -33,7 +33,8 @@ window.SONG_META = {
     "Bhai Harjinder Singh",
     "Harjinder Singh Srinagar Wale",
     "Sikh",
-    "Sikhi"
+    "Sikhi",
+    "Bhai Harjinder Singh Ji (Srinagar Wale)"
   ],
   "audioSources": [
     {
@@ -47,7 +48,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 9–10 · Rāga Āsā · Mahallā 1.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 54,
+      "title": "Vāhigurū",
+      "note": "The singers close with a repetition of the divine name."
+    }
+  ]
 };
 
 window.SONG_LINES = {

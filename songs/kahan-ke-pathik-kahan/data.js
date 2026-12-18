@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Kahan Ke Pathik Kahan",
+  "title": "Kahā̃ Ke Pathik Kahā̃ Kīnhe Gavanavā̃",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Kahan Ke Pathik Kahan"
   ],
   "audioSources": [
     {

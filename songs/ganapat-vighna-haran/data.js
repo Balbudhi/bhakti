@@ -8,7 +8,6 @@ window.SONG_META = {
   "composer": "",
   "languages": [
     "Hindi",
-    "Marathi",
     "Sanskrit"
   ],
   "subjectTags": [
@@ -54,7 +53,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "shuklambaradharam-vishnum": {
     "source": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "शुक्ला",
@@ -161,7 +160,7 @@ window.SONG_LINES = {
   },
   "prasanna-vadanam-dhyayet": {
     "source": "प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "प्रसन्न",
@@ -244,7 +243,7 @@ window.SONG_LINES = {
   },
   "abhipsitartha-siddhyartham": {
     "source": "अभीप्सितार्थसिद्ध्यर्थं पूजितो यः सुरासुरैः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "अभीप्सिता",
@@ -351,7 +350,7 @@ window.SONG_LINES = {
   },
   "sarva-vighnaharas-tasmai": {
     "source": "सर्वविघ्नहरस्तस्मै गणाधिपतये नमः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सर्व",
@@ -446,7 +445,7 @@ window.SONG_LINES = {
   },
   "ganadhipataye-namah": {
     "source": "गणाधिपतये नमः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "गणाधिपतये",

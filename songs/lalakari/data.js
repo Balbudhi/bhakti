@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Lalakari",
+  "title": "Lalakārī · Śrī Sāīnātha Mahārāja Kī Jaya",
   "subtitle": "Śirḍī Sāī",
   "credit": "Pramod Medhi",
   "pageCredit": "Pramod Medhi",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Pramod Medhi"
+    "Pramod Medhi",
+    "Lalakari"
   ],
   "audioSources": [
     {

@@ -474,11 +474,31 @@ function creditNames(value, group = false) {
   return [...new Set(names.map(name => name.trim()).filter(Boolean))];
 }
 
+function libraryButton(kind, tag, text = tag, classes = "credit-filter") {
+  const label = text === tag ? kind : text;
+  return `<button type="button" class="${classes}" data-library-kind="${kind}" data-tag="${escapeHtml(tag)}"
+    aria-label="Show songs · ${escapeHtml(label)} · ${escapeHtml(tag)}">${escapeHtml(text)}</button>`;
+}
+
+function renderParts(meta) {
+  const notices = meta.sectionNotices || [];
+  const opening = notices[0]?.sequenceIndex > 0
+    ? '<li><button type="button" data-part="opening">Opening</button></li>' : "";
+  const count = notices.length + Number(Boolean(opening));
+  if (count < 2) return "";
+  const label = notices.some(part => part.poet) ? "Parts and poets" : "Parts";
+  const rows = notices.map(part => {
+    const poets = creditNames(part.poet || "").map(name => `<span>Poet · ${escapeHtml(name)}</span>`).join("");
+    return `<li><button type="button" data-part="part-${part.sequenceIndex}">${escapeHtml(part.title)}</button>${poets}</li>`;
+  }).join("");
+  return `<details class="song-parts"><summary>${label} (${count})</summary><ol>${opening}${rows}</ol></details>`;
+}
+
 function renderSourceNotice(notice) {
   const poet = creditNames(notice.poet || "").map(name =>
-    `<p class="source-notice-poet"><span>Poet</span>${escapeHtml(name)}</p>`).join("");
+    `<p class="source-notice-poet"><span>Poet</span>${libraryButton("poet", name)}</p>`).join("");
   const detail = notice.note ? `<p class="source-notice-detail">${escapeHtml(notice.note)}</p>` : "";
-  return `<aside class="source-notice"><h2>${escapeHtml(notice.title || "")}</h2>${poet}${detail}</aside>`;
+  return `<aside class="source-notice" tabindex="-1" id="part-${notice.sequenceIndex}"><h2>${escapeHtml(notice.title || "")}</h2>${poet}${detail}</aside>`;
 }
 
 function renderStructuralMarker(label) {
@@ -579,14 +599,18 @@ function renderSongMeta() {
       people.set(person, [...(people.get(person) || []), label]);
     }
   });
-  const credits = [...people].map(([person, roles]) => `
-    <div class="song-credit-entry">
-      <dt>${escapeHtml(roles.join(" · "))}</dt>
-      <dd>${escapeHtml(person)}</dd>
-    </div>`).join("");
+  const credits = [...people].map(([person, roles]) => {
+    const kind = role => role.startsWith("Poet") ? "poet" : role === "Singer" ? "singer" : "";
+    const choices = roles.map(kind).filter(Boolean);
+    // For a singer-poet, the two role labels lead to distinct sets of songs.
+    const labels = roles.map(role => choices.length > 1 && kind(role)
+      ? libraryButton(kind(role), person, role) : escapeHtml(role)).join(" · ");
+    const name = choices.length === 1 ? libraryButton(choices[0], person) : escapeHtml(person);
+    return `<div class="song-credit-entry"><dt>${labels}</dt><dd>${name}</dd></div>`;
+  }).join("");
   const tags = [
-    ...(meta.subjectTags || []).map(tag => `<span class="song-tag subject-tag">${escapeHtml(tag)}</span>`),
-    ...(meta.languages || []).map(tag => `<span class="song-tag language-tag">${escapeHtml(tag)}</span>`),
+    ...(meta.subjectTags || []).map(tag => libraryButton("subject", tag, tag, "song-tag subject-tag")),
+    ...(meta.languages || []).map(tag => libraryButton("language", tag, tag, "song-tag language-tag")),
   ].join("");
   selectedEdition(meta);
   const editionSwitch = renderEditionSwitch(meta);
@@ -597,8 +621,17 @@ function renderSongMeta() {
     hero.querySelector(".song-hint")?.before(songMeta);
   }
   const note = meta.sourceNote ? `<p class="song-source-note">${escapeHtml(meta.sourceNote)}</p>` : "";
-  songMeta.innerHTML = `${credits ? `<dl class="song-credits">${credits}</dl>` : ""}${tags ? `<div class="song-meta-tags" aria-label="Tags">${tags}</div>` : ""}${note}${editionSwitch}`;
-  songMeta.hidden = !credits && !tags && !note && !editionSwitch;
+  songMeta.innerHTML = `${credits ? `<dl class="song-credits">${credits}</dl>` : ""}${tags ? `<div class="song-meta-tags" aria-label="Tags">${tags}</div>` : ""}${note}${renderParts(meta)}${editionSwitch}`;
+  songMeta.querySelectorAll("[data-part]").forEach(button => button.addEventListener("click", () => {
+    const part = button.dataset.part === "opening"
+      ? document.querySelector("#songRoot article.line") : document.getElementById(button.dataset.part);
+    if (!part) return;
+    cancelLyricGlide?.();
+    part.tabIndex = -1;
+    part.focus({preventScroll: true});
+    part.scrollIntoView({block: "start"});
+  }));
+  songMeta.hidden = !songMeta.innerHTML;
   songMeta.querySelectorAll(".edition-select").forEach(select => select.addEventListener("change", () => {
     selectedTextEdition = select.value || selectedEdition(meta);
     try { localStorage.setItem(`bhakti:text-edition:${location.pathname}`, selectedTextEdition); } catch (_) {}

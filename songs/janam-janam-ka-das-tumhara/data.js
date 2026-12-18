@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Janam Janam Ka Das Tumhara",
+  "title": "Maiṃ To Janam-Janam Kā Dās Terā",
   "subtitle": "Śiva",
   "credit": "Amin Sangeet · Anup Jalota",
   "pageCredit": "Anup Jalota",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Ganesha",
     "Ganesa",
     "Amin Sangeet",
-    "Anup Jalota"
+    "Anup Jalota",
+    "Janam Janam Ka Das Tumhara"
   ],
   "audioSources": [
     {
@@ -28,7 +29,20 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Spoken introduction",
+      "note": "The narrator describes the worship of Śiva in all three worlds."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "He Śiv Śaṅkar Naṭarājā",
+      "note": "The devotee addresses the Lord of Dance."
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sai Ki Palki",
+  "title": "Sāī̃ Kī Pālakī",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Sukhwinder Singh",
   "pageCredit": "Sukhwinder Singh",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Sirdi Sai",
     "Shiva",
     "Siva",
-    "Shri Chandra Bhanu Satpathy"
+    "Shri Chandra Bhanu Satpathy",
+    "Sai Ki Palki"
   ],
   "audioSources": [
     {
@@ -27,7 +28,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "Lights and garlands"
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "Āratī at the Guru’s feet"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "The procession follows Sāī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

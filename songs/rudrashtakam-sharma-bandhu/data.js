@@ -35,6 +35,19 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/rudrashtakam-sharma-bandhu-e59500c94ee6dc727e628af2a05fec66702955dfa07750f9861c52028e26e02e.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 19,
+      "title": "The fruit of recitation",
+      "note": "A verse on the blessing of reciting the hymn follows the eight stanzas."
+    },
+    {
+      "sequenceIndex": 21,
+      "title": "Oṃ Namaḥ Śivāya",
+      "note": "The chant returns, followed by the hymn’s opening line."
+    }
   ]
 };
 

@@ -75,6 +75,74 @@ class ProfileContractTests(unittest.TestCase):
         taxonomy = copy.deepcopy(self.taxonomy); taxonomy['concepts'][0]['definition'] = 'Different'
         self.assertNotEqual(initial, profiles.semantic_input_hash(self.reader, taxonomy))
 
+    def test_source_bound_language_correction_keeps_assessment_and_fails_on_drift(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            path = root / profiles.LANGUAGE_REVISIONS
+            path.parent.mkdir()
+            self.qualification['methods']['semantic']['languages'].append('Braj')
+            original = copy.deepcopy(self.record)
+            row = {'priorLanguages': ['Hindi'], 'languages': ['Braj'],
+                   'priorStarts': [[0, 'hi']], 'starts': [[0, 'bra']],
+                   'sourceHash': profiles.digest([['a', 'मन']]),
+                   'reason': 'In this Braj context the mind remains the focus of inward attention.'}
+            part = self.record['semantic']
+            row['reviewHash'] = profiles.digest([row, part['inputHash'], part['features']])
+            def save():
+                path.write_text(json.dumps({'version': 1, 'songs': {'example': row}}))
+            def apply(reader):
+                profiles.apply_reviewed_languages(root, 'example', reader['SONG_META'],
+                                                  reader['SONG_LINES'], reader['SONG_SEQUENCE'])
+            def project(reader):
+                return profiles.project_song_profile('12345678', 'example', reader, self.taxonomy,
+                    self.media_hash, self.record, required=True, qualification=self.qualification, root=root)
+
+            save()
+            corrected = copy.deepcopy(self.reader)
+            apply(corrected)
+            apply(corrected)
+            self.assertEqual(corrected['SONG_META']['languages'], ['Braj'])
+            self.assertEqual(corrected['SONG_LINES']['a']['sourceLanguage'], 'bra')
+            self.assertEqual(project(corrected), self.project())
+            self.assertEqual(original, self.record)
+            with self.assertRaises(ValueError):
+                project(self.reader)
+            for change in [{'sourceLanguage': 'hi'}, {'source': 'तन'}, {'english': 'body'}]:
+                bad = copy.deepcopy(corrected)
+                bad['SONG_LINES']['a'].update(change)
+                with self.subTest(change=change), self.assertRaises(ValueError):
+                    project(bad)
+            different = copy.deepcopy(self.reader)
+            different['SONG_LINES']['a']['source'] = 'तन'
+            with self.assertRaises(ValueError):
+                apply(different)
+            self.assertEqual(different['SONG_META']['languages'], ['Hindi'])
+            self.qualification['methods']['semantic']['languages'] = ['Braj']
+            with self.assertRaisesRegex(ValueError, 'qualification'):
+                project(corrected)
+            self.qualification['methods']['semantic']['languages'].append('Hindi')
+            row['reason'] = 'Other unreviewed evidence'
+            save()
+            with self.assertRaises(ValueError):
+                project(corrected)
+            path.unlink()
+            with self.assertRaises(ValueError):
+                project(corrected)
+
+    def test_language_ranges_reject_conflicting_repeated_source_ids(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            path = root / profiles.LANGUAGE_REVISIONS
+            path.parent.mkdir()
+            source = [['a', 'मन'], ['a', 'मन']]
+            row = {'priorLanguages': ['Hindi'], 'languages': ['Hindi', 'Braj'],
+                   'priorStarts': [[0, 'hi']], 'starts': [[0, 'hi'], [1, 'bra']],
+                   'sourceHash': profiles.digest(source), 'reason': 'Mixed performance.'}
+            path.write_text(json.dumps({'version': 1, 'songs': {'example': row}}))
+            with self.assertRaisesRegex(ValueError, 'conflict'):
+                profiles.apply_reviewed_languages(root, 'example', self.reader['SONG_META'],
+                    self.reader['SONG_LINES'], self.reader['SONG_SEQUENCE'] * 2)
+
     def test_presentation_url_and_onset_changes_do_not_require_semantic_calls(self):
         changed = copy.deepcopy(self.reader)
         changed['SONG_META'].update(title='New spelling', credit='New credit')

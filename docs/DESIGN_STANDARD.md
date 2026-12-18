@@ -71,7 +71,11 @@ a brief whole-song source note with the credits. At a change of work use a
 quiet left-aligned heading, local Poet credit when known, and a short explanation
 where needed. Use one hairline between regions. Omit a second rule immediately
 below the header and keep notices outside timed lyrics. The catalogue and
-playlist use explicit role labels too.
+playlist use explicit role labels too. Distinguish poets of individual parts
+from joint authors. In the reader, names and tags open the matching library
+filter. When a name has both roles, make each role independently selectable.
+Use a compact native disclosure for the list of parts and poets in a composite
+performance. A part link moves to its notice without starting audio.
 
 ## Controls and icons
 

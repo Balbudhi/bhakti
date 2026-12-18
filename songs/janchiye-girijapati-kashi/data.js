@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Janchiye Girijapati Kashi",
+  "title": "Jāciye Girijāpati Kāsī",
   "subtitle": "Śiva",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Veena Sahasrabuddhe",
   "composer": "",
   "languages": [
-    "Braj"
+    "Braj",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Śiva",
@@ -21,7 +22,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Janchiye Girijapati Kashi"
   ],
   "audioSources": [
     {
@@ -31,13 +33,27 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Oṃ Namaḥ Śivāya",
+      "note": "The singer salutes Śiva in Sanskrit."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "The Lord of Kāśī",
+      "note": "The prayer in Braj begins here.",
+      "poet": "Tulsīdās"
+    }
+  ],
+  "writerAttribution": "Poet (Braj prayer)"
 };
 
 window.SONG_LINES = {
   "om-namah-shivaya-1": {
     "source": "ॐ नमः शिवाय नमः शिवाय",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "ॐ",
@@ -108,7 +124,7 @@ window.SONG_LINES = {
   },
   "gaurishvara-mahadeva": {
     "source": "गौरीश्वरा महादेवा नमो नमः",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "गौरीश्वरा",
@@ -167,7 +183,7 @@ window.SONG_LINES = {
   },
   "madanantakaya-muktipradaya": {
     "source": "मदनान्तकाय मुक्तिप्रदाय श्रीशंकराय नमो नमः",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "मदनान्तकाय",
@@ -238,7 +254,7 @@ window.SONG_LINES = {
   },
   "namo-namah-chant": {
     "source": "नमो नमः",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "नमो",

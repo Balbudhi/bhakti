@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Bhole Nath",
+  "title": "Jay Bhole Nāth",
   "subtitle": "Śiva",
   "credit": "Amin Sangeet · Anup Jalota",
   "pageCredit": "Anup Jalota",
@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Anup Jalota",
   "composer": "Amin Sangeet",
   "languages": [
-    "Hindi"
+    "Hindi",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Śiva"
@@ -16,7 +17,8 @@ window.SONG_META = {
     "Shiva",
     "Siva",
     "Amin Sangeet",
-    "Anup Jalota"
+    "Anup Jalota",
+    "Jai Bhole Nath"
   ],
   "audioSources": [
     {
@@ -26,7 +28,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Spoken introduction",
+      "note": "The narrator describes Śiva bearing his trident, drum and the Gaṅgā."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Ḍamarū Kā Rūp",
+      "note": "The devotee longs to become Śiva’s drum."
+    },
+    {
+      "sequenceIndex": 33,
+      "title": "Oṃ Namaḥ Śivāya",
+      "note": "The singers take up the mantra of Śiva."
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {
@@ -1921,7 +1941,7 @@ window.SONG_LINES = {
   },
   "om-namah-shivaya": {
     "source": "ॐ नमः शिवाय",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "ॐ",

@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Koī Āṇi Milāvai Merā Prītamu Piārā",
   "subtitle": "",
-  "credit": "Gurū Rām Dās · Bhai Harjinder Singh",
-  "pageCredit": "Bhai Harjinder Singh",
+  "credit": "Gurū Rām Dās · Bhai Harjinder Singh (Srinagar Wale)",
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Rām Dās",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -31,7 +31,8 @@ window.SONG_META = {
     "Guru Ram Das",
     "Guru Ramdas",
     "Ram Das",
-    "Ramdas"
+    "Ramdas",
+    "Bhai Harjinder Singh"
   ],
   "audioSources": [
     {

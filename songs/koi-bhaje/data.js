@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Koi Bhaje Krishna",
+  "title": "Koī Bhaje Kṛṣṇā, Koī Bhaje Rāmā",
   "subtitle": "Rāma · Kṛṣṇa",
   "credit": "Anant Thorat · Aparna Mayekar · Sandeep & Santosh",
   "pageCredit": "Aparna Mayekar",
@@ -22,7 +22,8 @@ window.SONG_META = {
     "Anant Thorat",
     "Aparna Mayekar",
     "Sandeep",
-    "Santosh"
+    "Santosh",
+    "Koi Bhaje Krishna"
   ],
   "audioSources": [
     {

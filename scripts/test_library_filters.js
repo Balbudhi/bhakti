@@ -41,6 +41,8 @@ function mount(catalogue = songs, geometry = {}) {
   const dispatch = root.dispatchEvent.bind(root);
   root.dispatchEvent = event => { root.events.push(event); return dispatch(event); };
   window.HTMLElement.prototype.getBoundingClientRect = function() {
+    if (this.matches('.tag-filter')) return {left: 438};
+    if (this.matches('.tag-row')) return {left: 18};
     if (this.matches('.song-queue-actions')) return {width: 184, height: 96};
     return geometry.anchor || {top: 500, bottom: 542, right: 374};
   };
@@ -331,9 +333,80 @@ test('individual singer and source poet facets reach the performance without spl
   assert.deepEqual(visible(app), ['one']);
   assert.match(app.list.html,/Poet \(adaptation\) Kabīr/);
   assert.match(app.list.html,/Singer A · Singer B/);
+  assert.match(app.list.html,/Poet \(part\) Mīrābāī/);
   app.search.value = 'mirabai';
   app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
   assert.deepEqual(visible(app), ['one']);
   assert.equal(app.api.creditLine({credit:'Bare name'}), '');
   assert.equal(app.api.creditLine({composer:'X'}), 'Composer X');
+  assert.equal(app.api.creditLine({composer:'A & B'}), 'Composers A & B');
+});
+
+test('following a reader credit selects that role alone and reveals the actual button', () => {
+  const app = mount();
+  app.click('language', 'Punjabi');
+  app.search.value = 'Three';
+  app.controller.selectFilter('poet', 'Singer A');
+  assert.deepEqual(visible(app), ['four']);
+  assert.equal(app.search.value, '');
+  assert.equal(app.filters.hidden, false);
+  assert.equal(app.filterToggle.getAttribute('aria-expanded'), 'true');
+  assert.equal(app.filterCount.textContent, '1');
+  const selected = app.button('poet', 'Singer A');
+  assert.equal(selected.getAttribute('aria-pressed'), 'true');
+  assert.equal(app.getFocused(), selected);
+  assert.equal(selected.parentElement.scrollLeft, 420);
+  app.controller.selectFilter('singer', 'Singer A');
+  assert.deepEqual(visible(app), ['one','three']);
+  app.controller.selectFilter('singer', 'Unknown');
+  assert.deepEqual(visible(app), ['one','three']);
+  app.click('all-singers', 'All');
+  assert.equal(visible(app).length, 4);
+});
+
+test('every published filter has exactly the performances credited in the readers', () => {
+  const root = path.resolve(__dirname, '..');
+  const catalogue = {};
+  const load = (file, target) => require('node:vm').runInNewContext(fs.readFileSync(path.join(root, file), 'utf8'), {window: target});
+  load('data/songs.js', catalogue);
+  const expected = new Map();
+  const include = (kind, names, slug) => {
+    for (const name of names.filter(Boolean)) {
+      const key = kind + '|' + name;
+      if (!expected.has(key)) expected.set(key, new Set());
+      expected.get(key).add(slug);
+    }
+  };
+  const individuals = text => (text || '').split(/\s*(?:,|;|·|&|\band\b)\s*/i);
+  for (const {slug} of catalogue.BHAKTI_SONGS) {
+    const reader = {};
+    load('songs/' + slug + '/data.js', reader);
+    const m = reader.SONG_META;
+    include('singer', m.singerGroup ? [m.singer] : individuals(m.singer), slug);
+    include('poet', [...individuals(m.writer), m.originalPoet,
+      ...(m.sectionNotices || []).flatMap(part => individuals(part.poet))], slug);
+    include('language', m.languages, slug);
+    include('subject', m.subjectTags, slug);
+  }
+  const app = mount(catalogue.BHAKTI_SONGS);
+  const buttons = app.filters.buttons.filter(b => !b.dataset.kind.startsWith('all-'));
+  assert.equal(buttons.length, expected.size);
+  for (const button of buttons) {
+    const {kind, tag} = button.dataset;
+    const key = kind + '|' + tag;
+    button.click();
+    assert.deepEqual(new Set(visible(app)), expected.get(key), key);
+    expected.delete(key);
+    button.click();
+  }
+  assert.equal(expected.size, 0);
+  app.controller.selectFilter('poet', 'Sāvitrībāī Teṇḍulkar');
+  assert.ok(visible(app).includes('doi-kar-teka-hei-matha'));
+  app.controller.selectFilter('singer', 'Pramod Medhi');
+  assert.ok(visible(app).includes('sai-sai-bol-sai-sai-bol'));
+  app.controller.selectFilter('language', 'Marathi');
+  assert.ok(visible(app).includes('shej-aarti'));
+  assert.ok(!visible(app).includes('kakad-aarti'));
+  assert.ok(!visible(app).includes('uttho-uttho'));
+  app.root.ownerDocument.defaultView.close();
 });

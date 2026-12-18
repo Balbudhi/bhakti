@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sāī Rām Rām Jap Le",
+  "title": "Sāī̃ Rām Rām Jap Le",
   "subtitle": "Śirḍī Sāī",
   "credit": "Dās",
   "pageCredit": "Dās",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Rama",
-    "Sai Ram Ram Jap Le"
+    "Sai Ram Ram Jap Le",
+    "Sāī Rām Rām Jap Le"
   ],
   "audioSources": [
     {
@@ -27,7 +28,25 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "In the last verse the poet signs as Dās, playing on dās, “servant.”"
+  "sourceNote": "In the last verse the poet signs as Dās, playing on dās, “servant.”",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "The diamond of human birth"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Seeds of good deeds"
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "The short span of life"
+    },
+    {
+      "sequenceIndex": 26,
+      "title": "The servant’s prayer"
+    }
+  ]
 };
 
 window.SONG_LINES = {

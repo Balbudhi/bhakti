@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Śirḍī Vāle Sāī Bābā",
+  "title": "Śirḍī Vāle Sāī̃ Bābā Ke Jo Dar Pe Jāegā",
   "subtitle": "Śirḍī Sāī",
   "credit": "",
   "pageCredit": "",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Sirdi Sai",
     "Shiva",
     "Siva",
-    "Shirdi Wale Sai Baba"
+    "Shirdi Wale Sai Baba",
+    "Śirḍī Vāle Sāī Bābā"
   ],
   "audioSources": [
     {
@@ -27,7 +28,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 3,
+      "title": "At Bābā’s door"
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "Sāī’s name at dawn and dusk"
+    },
+    {
+      "sequenceIndex": 11,
+      "title": "A prayer for relief"
+    }
+  ]
 };
 
 window.SONG_LINES = {

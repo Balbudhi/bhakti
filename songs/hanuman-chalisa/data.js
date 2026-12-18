@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Hanuman Chalisa",
+  "title": "Hanumān Cālīsā",
   "subtitle": "Hanumān",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Hanuman Chalisa"
   ],
   "editionNote": {
     "title": "Text note",

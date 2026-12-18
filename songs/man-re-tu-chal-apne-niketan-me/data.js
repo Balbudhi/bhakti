@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Man Re Tū Cal Apne Niketan Meṁ",
+  "title": "Man Re Tū Cal Apne Niketan Meṃ",
   "subtitle": "",
   "credit": "J. Misra · Suresh Wadkar",
   "pageCredit": "Suresh Wadkar",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "MAAN RE TU CHAL APNE NIKETAN MAI Hindi Version) www.tricolourproductions.net",
     "Maan Re Tu Chal Apne Niketan Mai",
     "Man Re Tu Chal Apne Niketan Mein",
-    "Ayodhyānāth Pākṛāśi"
+    "Ayodhyānāth Pākṛāśi",
+    "Man Re Tū Cal Apne Niketan Meṁ"
   ],
   "audioSources": [
     {
@@ -34,7 +35,17 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sourceNote": "This Hindi version of the Bengali Man Cal Nija Niketane keeps the image of the mind abroad and the robbers on its road home.",
   "originalPoet": "Ayodhyānāth Pākṛāśi",
-  "writerAttribution": "Poet (Hindi version)"
+  "writerAttribution": "Poet (Hindi version)",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "The body of five elements"
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "Robbers on the road home"
+    }
+  ]
 };
 
 window.SONG_LINES = {

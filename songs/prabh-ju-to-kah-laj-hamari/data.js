@@ -1,13 +1,13 @@
 window.SONG_META = {
-  "title": "Prabh Jū To Kah Lāj Hamārī",
+  "title": "Prabh Jīu To Kai Lāj Hamārī",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh",
-  "pageCredit": "Bhai Harjinder Singh",
+  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh (Srinagar Wale) · Bhai Harjinder Singh",
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Gobind Siṅgh",
   "writerAttribution": "Poet",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
   "composer": "Bhai Harjinder Singh",
   "ensemble": "",
@@ -28,7 +28,9 @@ window.SONG_META = {
     "Sikh",
     "Sikhi",
     "Guru Gobind",
-    "Guru Govind Singh"
+    "Guru Govind Singh",
+    "Bhai Harjinder Singh",
+    "Prabh Jū To Kah Lāj Hamārī"
   ],
   "audioSources": [
     {
@@ -42,7 +44,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Dasam Granth · Śabad Hazāre Pātisāhī 10 · Rāga Soraṭhi · Śabad 4.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 75,
+      "title": "Vāhigurū",
+      "note": "The singers close with a repetition of the divine name."
+    }
+  ]
 };
 
 window.SONG_LINES = {

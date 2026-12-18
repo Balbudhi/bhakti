@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Maili Chadar Odhe Ke",
+  "title": "Mailī Cādar Oṛh Ke",
   "subtitle": "",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -15,7 +15,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Maili Chadar Odhe Ke"
   ],
   "audioSources": [
     {

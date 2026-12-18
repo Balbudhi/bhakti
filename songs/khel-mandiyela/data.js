@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Khel Māṇḍiyelā",
+  "title": "Kheḷ Māṇḍīyelā",
   "subtitle": "",
   "credit": "Tukārām · Anuradha Paudwal",
   "pageCredit": "Anuradha Paudwal",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tukaram",
     "Khel Mandiyela Vithoba",
     "Sant Tukaram",
-    "Tukaram Maharaj"
+    "Tukaram Maharaj",
+    "Khel Māṇḍiyelā"
   ],
   "audioSources": [
     {

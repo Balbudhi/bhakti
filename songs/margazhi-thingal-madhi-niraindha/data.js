@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mārgaḻi Tiṅgaḷ Mati Niṟainta",
+  "title": "Mārkaḻit Tiṅkaḷ Mati Niṟainta",
   "subtitle": "Viṣṇu",
   "credit": "Āṇḍāḷ · M. L. Vasanthakumari",
   "pageCredit": "M. L. Vasanthakumari",
@@ -29,7 +29,8 @@ window.SONG_META = {
     "Krsna",
     "Margazhi Thingal",
     "Thiruppavai 1",
-    "Aandal"
+    "Aandal",
+    "Mārgaḻi Tiṅgaḷ Mati Niṟainta"
   ],
   "audioSources": [
     {

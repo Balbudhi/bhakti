@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shri Kshetra Biharii",
+  "title": "Śrīkṣetra Bihārī",
   "subtitle": "Jagannātha",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Jagannatha",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Shri Kshetra Biharii"
   ],
   "audioSources": [
     {

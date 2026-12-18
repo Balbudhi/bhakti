@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Hanuman",
+  "title": "Maṅgala Mūrati Rāma Dulāre",
   "subtitle": "Hanumān",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Rama",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Hanuman"
   ],
   "audioSources": [
     {
@@ -25,7 +26,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The bhajan echoes several lines from Tulsīdās’s Hanumān Cālīsā.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 24,
+      "title": "Terā Sumiran",
+      "note": "The singer brings together the Cālīsā’s lines on relief from illness and the power of Hanumān’s name."
+    }
+  ]
 };
 
 window.SONG_LINES = {

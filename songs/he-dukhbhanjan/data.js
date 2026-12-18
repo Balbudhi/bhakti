@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "He Dukhbhanjan",
+  "title": "He Dukh Bhañjan Māruti Nandan",
   "subtitle": "Hanumān",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Hanuman",
     "Rama",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "He Dukhbhanjan"
   ],
   "audioSources": [
     {

@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Mo Kau Tāri Le Rāmā",
   "subtitle": "Gurbāṇī",
-  "credit": "Nāmadev · Shiromani Raagi Bhai Balbir Singh Ji",
-  "pageCredit": "Shiromani Raagi Bhai Balbir Singh Ji",
+  "credit": "Nāmadev · Bhai Balbir Singh Ji",
+  "pageCredit": "Bhai Balbir Singh Ji",
   "writer": "Nāmadev",
   "writerAttribution": "Poet",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Shiromani Raagi Bhai Balbir Singh Ji",
+  "singer": "Bhai Balbir Singh Ji",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -33,7 +33,8 @@ window.SONG_META = {
     "Nāmdev",
     "Sant Namdev",
     "Namadeva",
-    "Bhagat Namdev"
+    "Bhagat Namdev",
+    "Shiromani Raagi Bhai Balbir Singh Ji"
   ],
   "audioSources": [
     {
@@ -47,7 +48,20 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 873 · Rāga Goṇḍ · Hymn 3.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "The heading",
+      "note": "The reciter names the rāga and the poet."
+    },
+    {
+      "sequenceIndex": 3,
+      "title": "Mo Kau Tār Le Rāmā",
+      "note": "Nāmadev asks Rāma to carry him across."
+    }
+  ]
 };
 
 window.SONG_LINES = {

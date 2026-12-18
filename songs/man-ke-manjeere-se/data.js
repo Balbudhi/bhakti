@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Man Ke Manjeere Se",
+  "title": "Man Ke Mañjīre Se",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "Man Ke Manjeere Se"
   ],
   "audioSources": [
     {

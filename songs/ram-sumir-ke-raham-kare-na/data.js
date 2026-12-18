@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Ram Sumir Ke Raham Kare Na",
+  "title": "Rāma Sumira Ke Rahama Kare Nā",
   "subtitle": "Rāma",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Rama",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Ram Sumir Ke Raham Kare Na"
   ],
   "audioSources": [
     {

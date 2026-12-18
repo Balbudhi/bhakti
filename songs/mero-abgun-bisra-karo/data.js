@@ -27,7 +27,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 5,
+      "title": "Caught in māyā"
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "The gift of shade"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "Between the shores of birth and death"
+    }
+  ]
 };
 
 window.SONG_LINES = {

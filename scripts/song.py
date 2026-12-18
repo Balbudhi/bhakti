@@ -445,7 +445,9 @@ def align(slug):
 
 def build(slug):
     import bhakti_pipeline as pipeline
+    import bhakti_shuffle_profiles as profiles
     meta, lines, sequence = compile_song(slug)
+    profiles.apply_reviewed_languages(ROOT, slug, meta, lines, sequence)
     stored = WORK / slug / "align.json"
     if not stored.is_file():
         fail("run align first")
@@ -531,7 +533,7 @@ def retag(slugs):
         return value
 
     for name in (profiles.POLICY, profiles.TAXONOMY, profiles.REVIEWS,
-                 'data/song_tag_overrides.json', 'data/media.json', profiles.TEXT_REPAIRS):
+                 'data/song_tag_overrides.json', 'data/media.json', profiles.TEXT_REPAIRS, profiles.LANGUAGE_REVISIONS):
         snapshot(ROOT / name)
     policy, reviews, taxonomy = profiles._configuration(ROOT)
     updated_reviews = copy.deepcopy(reviews)

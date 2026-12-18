@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Patita Pavan Jai Raam",
+  "title": "Patita Pāvana Jaya Rāmābhirāma",
   "subtitle": "Śirḍī Sāī",
   "credit": "Pandurang Dixit · Sapna Mukherjee",
   "pageCredit": "Sapna Mukherjee",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Sirdi Sai",
     "Rama",
     "Pandurang Dixit",
-    "Sapna Mukherjee"
+    "Sapna Mukherjee",
+    "Patita Pavan Jai Raam"
   ],
   "audioSources": [
     {

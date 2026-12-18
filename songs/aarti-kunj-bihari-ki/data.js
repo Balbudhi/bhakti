@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [
-    "Braj"
+    "Braj",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Kṛṣṇa",
@@ -44,6 +45,15 @@ window.SONG_META = {
       "title": "Āratī Kuñjabihārī Kī",
       "poet": "",
       "note": "The Braj hymn begins with the names Kuñjabihārī, Giridhara and Murārī."
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "Rādhikā and Kṛṣṇa among the vines"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "The descent of Gaṅgā",
+      "note": "The hymn traces the river from Kṛṣṇa’s feet to Śiva’s matted hair."
     }
   ]
 };
@@ -51,7 +61,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "shloka-1": {
     "source": "वसुदेवसुतं देवं कंसचाणूरमर्दनम्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "वसुदेव",
@@ -134,7 +144,7 @@ window.SONG_LINES = {
   },
   "shloka-2": {
     "source": "देवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "देवकी",

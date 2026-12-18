@@ -44,7 +44,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "What shall I make the tray of?"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Gold, agarwood and camphor"
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "The dawn cry returns"
+    }
+  ]
 };
 
 window.SONG_LINES = {

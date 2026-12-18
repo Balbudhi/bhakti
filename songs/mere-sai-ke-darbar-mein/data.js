@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mere Sai Ke Darbar Mein",
+  "title": "Mere Sāī̃ Ke Darbār Mẽ",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "Mere Sai Ke Darbar Mein"
   ],
   "audioSources": [
     {

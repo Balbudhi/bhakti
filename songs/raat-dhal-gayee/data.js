@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Raat Dhal Gayee",
+  "title": "Rāt Ḍhal Gaī",
   "subtitle": "Śirḍī Sāī",
   "credit": "Anant Thorat · Suhasini Nandgaonkar · Sandeep & Santosh",
   "pageCredit": "Suhasini Nandgaonkar",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Anant Thorat",
     "Suhasini Nandgaonkar",
     "Sandeep",
-    "Santosh"
+    "Santosh",
+    "Raat Dhal Gayee"
   ],
   "audioSources": [
     {

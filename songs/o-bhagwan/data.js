@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "O Bhagwan",
+  "title": "O Bhagavān",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "O Bhagwan"
   ],
   "audioSources": [
     {
@@ -25,7 +26,22 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Deepak Kumar sings the three verses also heard in Man Ke Pāvan Mandir Mẽ. Here each verse returns to a plea for Sāī to listen.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "A monsoon of compassion"
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "All places of pilgrimage"
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "The worship and the offering"
+    }
+  ]
 };
 
 window.SONG_LINES = {

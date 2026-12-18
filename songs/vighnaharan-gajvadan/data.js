@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Vighnaharan Gajvadan",
+  "title": "Vighna Haraṇa Gajavadana",
   "subtitle": "Gaṇeśa",
   "credit": "Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Ganesha",
     "Ganesa",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Vighnaharan Gajvadan"
   ],
   "audioSources": [
     {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mann Ke Pawan Mandir Main",
+  "title": "Man Ke Pāvan Mandir Mẽ",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Sadhana Sargam",
   "pageCredit": "Sadhana Sargam",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Sadhna Sargam",
-    "Shri Chandra Bhanu Satpathy"
+    "Shri Chandra Bhanu Satpathy",
+    "Mann Ke Pawan Mandir Main"
   ],
   "audioSources": [
     {
@@ -26,7 +27,26 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Sadhana Sargam sings the three verses also heard in O Bhagavān. Here the refrain invites Sāī into the temple of the heart.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 6,
+      "title": "A monsoon of compassion"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "All places of pilgrimage"
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "The worship and the offering"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "The call to Sāī returns"
+    }
+  ]
 };
 
 window.SONG_LINES = {

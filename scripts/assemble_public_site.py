@@ -162,7 +162,7 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
         require_completed_boundary_transaction(song)
     profile_paths = [root / path for path in (shuffle_profiles.POLICY, shuffle_profiles.REVIEWS,
         shuffle_profiles.TAXONOMY, 'data/media.json', 'data/song_tag_overrides.json',
-        shuffle_profiles.TEXT_REPAIRS) if (root / path).is_file()]
+        shuffle_profiles.TEXT_REPAIRS, shuffle_profiles.LANGUAGE_REVISIONS) if (root / path).is_file()]
     profile_fingerprints = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in profile_paths}
     edition_snapshot = None
     if (root / shuffle_editions.MANIFEST).exists() or (root / shuffle_editions.REGISTRY).exists():

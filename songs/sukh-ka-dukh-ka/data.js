@@ -34,7 +34,22 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The two poets bring the listener to Śirḍī, from the sacred fire at Dvārakāmāī to the garden at Leṇḍī."
+  "sourceNote": "An invitation to Śirḍī leads from stories of Sāī’s miracles to his teaching that one Lord watches over all.",
+  "writerAttribution": "Poet (joint)",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 7,
+      "title": "Come to Śirḍī"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "The fire at Dvārakāmāī"
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "One Lord of all"
+    }
+  ]
 };
 
 window.SONG_LINES = {

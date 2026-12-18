@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Baithe Hain Rama Lakhan",
+  "title": "Baiṭhe Haiṃ Rāma Lakhana Aru Sītā",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Baithe Hain Rama Lakhan"
   ],
   "audioSources": [
     {

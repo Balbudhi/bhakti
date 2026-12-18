@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "He Guru Gobinda Gosain",
+  "title": "He Guru Gobinda Gosāī̃",
   "subtitle": "Guru",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "He Guru Gobinda Gosain"
   ],
   "audioSources": [
     {

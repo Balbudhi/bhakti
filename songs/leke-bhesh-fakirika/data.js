@@ -34,7 +34,26 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "In this jointly written bhajan, Sāī goes from door to door asking for alms. In the last verse the singer becomes the beggar."
+  "sourceNote": "Sāī goes from door to door asking for alms. In the last verse the singer becomes the beggar.",
+  "writerAttribution": "Poet (joint)",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "Rāma’s name in the mosque"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Feeding the hungry"
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "Salām and Rām Rām"
+    },
+    {
+      "sequenceIndex": 29,
+      "title": "The singer holds out both hands"
+    }
+  ]
 };
 
 window.SONG_LINES = {

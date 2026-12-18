@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Shankar Bhole",
+  "title": "Jaya Śaṅkara Bhole",
   "subtitle": "Śiva",
   "credit": "Raajesh Johri · Anup Jalota",
   "pageCredit": "Anup Jalota",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Siva",
     "Rama",
     "Raajesh Johri",
-    "Anup Jalota"
+    "Anup Jalota",
+    "Jai Shankar Bhole"
   ],
   "audioSources": [
     {
@@ -27,7 +28,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Spoken introduction",
+      "note": "The narrator recalls how Śiva drank the poison that rose from the ocean."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Jaya Śaṅkara Bhole",
+      "note": "The singers praise Śiva as Nīlakaṇṭha, the Blue-Throated One."
+    },
+    {
+      "sequenceIndex": 27,
+      "title": "Spoken reflection",
+      "note": "Śiva gives his devotees wealth while he himself wanders the cremation grounds."
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {

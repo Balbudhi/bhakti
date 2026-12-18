@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Jai Jai Giriraj Kishori",
+  "title": "Jaya Jaya Jaya Girirāja Kiśorī",
   "subtitle": "Śakti",
   "credit": "Tulsīdās · Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Jai Jai Jai Giriraj Kishori"
   ],
   "audioSources": [
     {
@@ -31,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Rāmcaritmānas · Bālakāṇḍa. Sītā prays to Gaurī in the garden before the contest of the bow."
 };
 
 window.SONG_LINES = {

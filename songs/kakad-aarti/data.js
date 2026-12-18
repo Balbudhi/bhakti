@@ -7,7 +7,6 @@ window.SONG_META = {
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
-    "Marathi",
     "Hindi",
     "Sanskrit"
   ],
@@ -21,24 +20,28 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Morning Kakad Aarti",
-    "Pramod Medi"
+    "Pramod Medi",
+    "Mohaniraj Pandit",
+    "Mohiniraj Pandit"
   ],
   "sectionNotices": [
     {
       "sequenceIndex": 0,
       "title": "Śrī Sāīnātha Prabhātāṣṭaka",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of the Marathi original."
+      "note": "In this Hindi version of the Marathi dawn hymn, each of the eight stanzas ends with a plea to the Guru."
     },
     {
       "sequenceIndex": 37,
       "title": "Sāī Raham Nazar Karnā",
-      "poet": "Dās Gaṇū Mahārāj"
+      "poet": "Dās Gaṇū Mahārāj",
+      "note": "The first of two Hindi songs by Dās Gaṇū asks Sāī to watch over his children."
     },
     {
       "sequenceIndex": 56,
       "title": "Raham Nazar Karo",
-      "poet": "Dās Gaṇū Mahārāj"
+      "poet": "Dās Gaṇū Mahārāj",
+      "note": "In the second song, Gaṇū calls himself the broom of Sāī’s mosque."
     },
     {
       "sequenceIndex": 77,
@@ -50,37 +53,37 @@ window.SONG_META = {
       "sequenceIndex": 89,
       "title": "Śrī Sadguru Bābā Sāī Ho",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of the Marathi original."
+      "note": "The Hindi version compares the Guru to a boat on the ocean of worldly life."
     },
     {
       "sequenceIndex": 103,
       "title": "Pañcāratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The Hindi responses add the names Bābā and Sāī."
+      "note": "The responses repeat the names Bābā and Sāī as the five lights are offered."
     },
     {
       "sequenceIndex": 113,
       "title": "Āratī Sāī Bābā",
       "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": "Hindi rendering of the Marathi original."
+      "note": "Adkar’s Marathi hymn asks for rest in the dust of Sāī’s feet. The prayer is sung here in Hindi."
     },
     {
       "sequenceIndex": 140,
       "title": "Jaya Deva Datta Avadhūta",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "Hindi rendering of the Marathi original."
+      "note": "The Hindi rendering addresses both Datta and Sāī as Avadhūta."
     },
     {
       "sequenceIndex": 166,
-      "title": "Śirḍī Mājhe Paṇḍharpur",
+      "title": "Śirḍī Merā Paṇḍharpur",
       "poet": "Dās Gaṇū Mahārāj",
-      "note": "Hindi rendering of the Marathi original."
+      "note": "In this Hindi version, Śirḍī becomes Paṇḍharpur and pure devotion becomes its river, the Candrabhāgā."
     },
     {
       "sequenceIndex": 174,
-      "title": "Ghālin Loṭāṅgaṇ",
+      "title": "Sāṣṭāṅga Naman",
       "poet": "Nāmadev",
-      "note": "A Hindi rendering of Nāmadev’s Marathi prayer."
+      "note": "Nāmadev’s Marathi Ghālin Loṭāṅgaṇ is sung here in Hindi."
     },
     {
       "sequenceIndex": 176,
@@ -138,15 +141,15 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 196,
-      "title": "Anantā Tulā Te / Namaskāra Sāṣṭāṅga",
-      "poet": "Mohanirāj",
-      "note": "Hindi rendering of the Marathi original."
+      "title": "Namaskārāṣṭaka · Ananta Terā Stavan",
+      "poet": "Mohanirāj Paṇḍit",
+      "note": "The Hindi version of the Marathi Namaskārāṣṭaka asks how anyone can praise the Infinite."
     },
     {
       "sequenceIndex": 227,
-      "title": "Aisā Yeī Bā Sāī Digambarā",
+      "title": "Aise Āo Bābā Sāī Digambarā",
       "poet": "",
-      "note": "The Hindi refrain calls on Sāī Digambara in place of Datta Digambara."
+      "note": "In the Hindi refrain, Sāī takes Datta’s place. The verses still address the son of Anasūyā and Atri."
     },
     {
       "sequenceIndex": 248,
@@ -155,9 +158,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 308,
-      "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
+      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 312,
@@ -187,7 +190,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The morning prayers begin in Hindi, with songs by Dās Gaṇū Mahārāj and Hindi versions of Marathi hymns. The Sanskrit prayers begin after Nāmadev’s verse."
 };
 
 window.SONG_LINES = {
@@ -10348,7 +10352,7 @@ window.SONG_LINES = {
   },
   "line-127": {
     "source": "त्वमेव माता पिता त्वमेव त्वमेव बन्धुश्च सखा त्वमेव",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "tvameva mātā pitā tvameva tvameva bandhuśca sakhā tvameva",
     "english": "{0,1:You alone are mother}{2,3: and father;}{4,5: you alone are kinsman}{6,7: and friend.}",
     "words": [
@@ -10439,7 +10443,7 @@ window.SONG_LINES = {
   },
   "line-128": {
     "source": "त्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देव देव",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "tvameva vidyā draviṇaṁ tvameva tvameva sarvaṁ mama deva deva",
     "english": "{0,1:You alone are knowledge}{2,3: and wealth;}{4,5,6: you alone are my everything,}{7,8: O God of gods!}",
     "words": [
@@ -10540,7 +10544,7 @@ window.SONG_LINES = {
   },
   "line-129": {
     "source": "कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतिस्वभावात्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛtisvabhāvāt",
     "english": "{0:By body,}{1: by speech,}{2: by mind}{4: or}{3: by senses,}{5: by intellect}{7: or}{6: by self,}{7: or}{9: from}{8: innate}{9: disposition—}",
     "words": [
@@ -10651,7 +10655,7 @@ window.SONG_LINES = {
   },
   "line-130": {
     "source": "करोमि यद्यत् सकलं परस्मै नारायणायेति समर्पयामि",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "karomi yadyat sakalaṁ parasmai nārāyaṇāyeti samarpayāmi",
     "english": "{0,1:whatever I perform,}{2: all of that}{5: I surrender}{3,4: to the Supreme Narayana.}",
     "words": [
@@ -10722,7 +10726,7 @@ window.SONG_LINES = {
   },
   "line-131": {
     "source": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "acyutaṁ keśavaṁ rāmanārāyaṇaṁ kṛṣṇadāmodaraṁ vāsudevaṁ harim",
     "english": "{0:Acyuta,}{1: Keśava,}{2: Rāma-}{3:Nārāyaṇa,}{4: Kṛṣṇa-}{5:Dāmodara,}{6: Vāsudeva,}{7: Hari,}",
     "words": [
@@ -10813,7 +10817,7 @@ window.SONG_LINES = {
   },
   "line-132": {
     "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śrīdharaṁ mādhavaṁ gopikāvallabhaṁ jānakīnāyakaṁ rāmacandraṁ bhaje",
     "english": "{0:Śrīdhara,}{1: Mādhava,}{3: beloved}{2: of the cowherd maidens,}{5: lord}{4: of Jānakī,}{6: Rāmacandra—}{7:I adore you.}",
     "words": [
@@ -10904,7 +10908,7 @@ window.SONG_LINES = {
   },
   "line-133": {
     "source": "हरे राम हरे राम राम राम हरे हरे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "hare rāma hare rāma rāma rāma hare hare",
     "english": "{0,1:Hare Rama,}{2,3: Hare Rama,}{4,5: Rama Rama,}{6,7: Hare Hare.}",
     "words": [
@@ -10995,7 +10999,7 @@ window.SONG_LINES = {
   },
   "line-134": {
     "source": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "hare kṛṣṇa hare kṛṣṇa kṛṣṇa kṛṣṇa hare hare",
     "english": "{0,1:Hare Krishna,}{2,3: Hare Krishna,}{4,5: Krishna Krishna,}{6,7: Hare Hare.}",
     "words": [
@@ -11086,7 +11090,7 @@ window.SONG_LINES = {
   },
   "line-135": {
     "source": "श्री गुरुदेव दत्त",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śrī gurudeva datta",
     "english": "{0:Holy}{1: Gurudeva}{2: Datta.}",
     "words": [
@@ -12051,7 +12055,7 @@ window.SONG_LINES = {
   },
   "line-145": {
     "source": "श्री नारायण वासुदेवाय सच्चिदानन्द सद्गुरु",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śrī nārāyaṇa vāsudevāya saccidānanda sadguru",
     "english": "{0,1:To holy Narayana,}{2: Vasudeva,}{4: the True Guru,}{3: existence, consciousness, and bliss embodied.}",
     "words": [
@@ -15186,7 +15190,7 @@ window.SONG_LINES = {
   },
   "line-190": {
     "source": "सदासत्स्वरूपं चिदानन्दकन्दं",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sadā-sat-svarūpaṁ cid-ānanda-kandam",
     "english": "{2:Whose true nature is}{0: eternal}{1: reality,}{5: the root-source}{3: of consciousness}{4: and bliss,}",
     "words": [
@@ -15257,7 +15261,7 @@ window.SONG_LINES = {
   },
   "line-191": {
     "source": "जगत्सम्भवस्थानसंहारहेतुम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "jagat-sambhava-sthāna-saṁhāra-hetum",
     "english": "{4:The cause}{0: of the universe's}{1: creation,}{2: preservation,}{3: and dissolution,}",
     "words": [
@@ -15318,7 +15322,7 @@ window.SONG_LINES = {
   },
   "line-192": {
     "source": "स्वभक्तेच्छया मानुषं दर्शयन्तं",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sva-bhaktecchayā mānuṣaṁ darśayantam",
     "english": "{4:Taking}{3: a human form}{2: at the wish}{0: of his own}{1: devotees,}",
     "words": [
@@ -15379,7 +15383,7 @@ window.SONG_LINES = {
   },
   "line-193": {
     "source": "नमामीश्वरं सद्गुरुं साईनाथम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "namāmīśvaraṁ sadguruṁ sāīnātham",
     "english": "{0:I bow to the Lord,}{1: the true Guru,}{2: Lord Sai.}",
     "words": [
@@ -15420,7 +15424,7 @@ window.SONG_LINES = {
   },
   "line-194": {
     "source": "भवध्वान्तविध्वंसमार्तण्डमीड्यं",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhavadhvānta-vidhvaṁsa-mārtaṇḍam-īḍyam",
     "english": "{3:The sun}{2: destroying}{1: the darkness}{0: of worldly existence,}{4: the praiseworthy one,}",
     "words": [
@@ -15481,7 +15485,7 @@ window.SONG_LINES = {
   },
   "line-195": {
     "source": "मनोवागतीतं मुनिर्ध्यानगम्यम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "mano-vāg-atītaṁ munir-dhyāna-gamyam",
     "english": "{2:Transcending}{0: mind}{1: and speech,}{5: attainable}{4: through the meditation}{3: of sages,}",
     "words": [
@@ -15552,7 +15556,7 @@ window.SONG_LINES = {
   },
   "line-196": {
     "source": "जगद्व्यापकं निर्मलं निर्गुणं त्वां",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "jagat-vyāpakaṁ nirmalaṁ nirguṇaṁ tvām",
     "english": "{3:You,}{0: pervading the universe,}{1: stainless,}{2: and beyond attributes,}",
     "words": [
@@ -15603,7 +15607,7 @@ window.SONG_LINES = {
   },
   "line-197": {
     "source": "भवाम्भोधिमग्नार्दितानां जनानां",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhavāmbhodhi-magnārditānāṁ janānām",
     "english": "{4:For people}{2: submerged}{3: and suffering}{1: in the ocean}{0: of existence,}",
     "words": [
@@ -15664,7 +15668,7 @@ window.SONG_LINES = {
   },
   "line-198": {
     "source": "स्वपादाश्रितानां स्वभक्तिप्रियाणाम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sva-pādāśritānāṁ sva-bhakti-priyāṇām",
     "english": "{2:who seek shelter}{1: at}{0: his}{1: feet,}{5: dear}{4: through devotion}{3: to him,}",
     "words": [
@@ -15735,7 +15739,7 @@ window.SONG_LINES = {
   },
   "line-199": {
     "source": "समुद्धरणार्थं कलौ संभवन्तं",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "samuddharaṇārthaṁ kalau sambhavantam",
     "english": "{3:he appears}{2: in the Kali age}{1: to}{0: lift them out.}",
     "words": [
@@ -15786,7 +15790,7 @@ window.SONG_LINES = {
   },
   "line-200": {
     "source": "सदानिम्बवृक्षस्य मूलाधिवासात्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sadā-nimba-vṛkṣasya mūlādhivāsāt",
     "english": "{4:By dwelling}{0: always}{3: at the base}{2: of the}{1: neem}{2: tree,}",
     "words": [
@@ -15847,7 +15851,7 @@ window.SONG_LINES = {
   },
   "line-201": {
     "source": "सुधास्राविणं तिक्तमप्यप्रियन्तम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sudhā-srāviṇaṁ tiktam-apy-apriyantam",
     "english": "{1:he made it flow}{0: with nectar,}{3: though}{2: bitter}{4: and unappealing,}",
     "words": [
@@ -15908,7 +15912,7 @@ window.SONG_LINES = {
   },
   "line-202": {
     "source": "तरुं कल्पवृक्षाधिकं साधयन्तं",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "taruṁ kalpa-vṛkṣādhikaṁ sādhayantam",
     "english": "{4:making}{0: that tree}{3: surpass}{1: the wish-fulfilling}{2: tree.}",
     "words": [
@@ -15969,7 +15973,7 @@ window.SONG_LINES = {
   },
   "line-203": {
     "source": "सदा कल्पवृक्षस्य तस्याधिमूले",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sadā kalpavṛkṣasya tasyādhimūlē",
     "english": "{0:always}{2: at the base of that}{1: wish-fulfilling tree,}",
     "words": [
@@ -16010,7 +16014,7 @@ window.SONG_LINES = {
   },
   "line-204": {
     "source": "भवद्भावबुद्ध्या सपर्यादिसेवाम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhavadbhāvabuddhyā saparyādisēvām",
     "english": "{2:with the awareness}{0: of Your}{1: divine presence,}{3: worship}{4: and other}{5: ritual services}",
     "words": [
@@ -16081,7 +16085,7 @@ window.SONG_LINES = {
   },
   "line-205": {
     "source": "नृणां कुर्वतां भुक्तिमुक्तिप्रदन्तम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "nṛṇāṃ kurvatāṃ bhuktimuktipradantam",
     "english": "{0:to those}{1: who perform them,}{4: he grants}{2: enjoyment}{3: and liberation.}",
     "words": [
@@ -16142,7 +16146,7 @@ window.SONG_LINES = {
   },
   "line-206": {
     "source": "अनेकाश्रुतातर्क्यलीलाविलासैः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "anēkāśrutātarkyalīlāvilāsaiḥ",
     "english": "{4:Through displays}{0: of countless}{1: unheard-of}{2: and inconceivable}{3: divine games,}",
     "words": [
@@ -16203,7 +16207,7 @@ window.SONG_LINES = {
   },
   "line-207": {
     "source": "समाविष्कृतेशानभास्वत्प्रभावम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "samāviṣkṛtēśānabhāsvatprabhāvam",
     "english": "{0:who has fully manifested}{2: the radiant}{3: majesty}{1: of the Supreme Lord,}",
     "words": [
@@ -16254,7 +16258,7 @@ window.SONG_LINES = {
   },
   "line-208": {
     "source": "अहंभावहीनं प्रसन्नात्मभावम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "ahambhāvahīnaṃ prasannātmabhāvam",
     "english": "{1:free from}{0: egoism,}{3: possessing}{2: a serene and gracious}{3: inner self,}",
     "words": [
@@ -16305,7 +16309,7 @@ window.SONG_LINES = {
   },
   "line-209": {
     "source": "सतां विश्रमाराममेवाभिरामम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "satāṃ viśramārāmam ēvābhirāmam",
     "english": "{0:for the righteous,}{2: a delightful}{1: garden of rest,}",
     "words": [
@@ -16341,7 +16345,7 @@ window.SONG_LINES = {
   },
   "line-210": {
     "source": "सदा सज्जनैः संस्तुतं संनमद्भिः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sadā sajjanaiḥ saṃstutaṃ sannamadbhiḥ",
     "english": "{0:always}{2: praised}{1: by good people}{3: bowing down reverently,}",
     "words": [
@@ -16392,7 +16396,7 @@ window.SONG_LINES = {
   },
   "line-211": {
     "source": "जनामोददं भक्तभद्रप्रदन्तम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "janāmōdadaṃ bhaktabhadrapradantam",
     "english": "{2:giving}{1: joy}{0: to people,}{5: granting}{4: well-being}{3: to devotees,}",
     "words": [
@@ -16463,7 +16467,7 @@ window.SONG_LINES = {
   },
   "line-212": {
     "source": "अजन्माद्यमेकं परब्रह्म साक्षात्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "ajanmādyam ēkaṃ parabrahma sākṣāt",
     "english": "{0:the unborn and beginningless,}{1: one}{2: Supreme Brahman}{3: directly manifest,}",
     "words": [
@@ -16509,7 +16513,7 @@ window.SONG_LINES = {
   },
   "line-213": {
     "source": "स्वयं संभवं राममेवावतीर्णम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "svayaṃ saṃbhavaṃ rāmam ēvāvatīrṇam",
     "english": "{0,1:Self-manifested,}{2: Rāma}{3: himself incarnate,}",
     "words": [
@@ -16555,7 +16559,7 @@ window.SONG_LINES = {
   },
   "line-214": {
     "source": "भवद्दर्शनात् संपुनीतः प्रभोऽहम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhavaddarśanāt saṃpunītaḥ prabhō 'ham",
     "english": "{1:By beholding}{0: you,}{3: O Lord,}{4: I am}{2: wholly purified.}",
     "words": [
@@ -16616,7 +16620,7 @@ window.SONG_LINES = {
   },
   "line-215": {
     "source": "श्रीसायीश कृपानिधेऽखिलनृणां सर्वार्थसिद्धिप्रद",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śrīsāyīśa kṛpānidhē 'khilanṛṇāṃ sarvārthasiddhiprada",
     "english": "{0:O Lord Śrī Sāī,}{2: ocean}{1: of grace,}{8: who grants}{7: the fulfilment}{6: of}{5: every}{6: aim}{4: to}{3: all}{4: people!}",
     "words": [
@@ -16717,7 +16721,7 @@ window.SONG_LINES = {
   },
   "line-216": {
     "source": "युष्मत्पादरजःप्रभावमतुलं धातापि वक्ताक्षमः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "yuṣmatpādarajaprabhāvam atulaṃ dhātāpi vaktākṣamaḥ",
     "english": "{6:Even}{5: the Creator}{8: cannot}{7: express}{4: the incomparable}{3: power}{2: of the dust}{1: of}{0: your}{1: feet.}",
     "words": [
@@ -16819,7 +16823,7 @@ window.SONG_LINES = {
   },
   "line-217": {
     "source": "सद्भक्त्या शरणं कृताञ्जलिपुटं संप्रापितोऽस्मि प्रभो",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaṃ saṃprāpitō 'smi prabhō",
     "english": "{6:I have}{5: come}{2: for refuge,}{1: with}{0: true}{1: devotion}{3: and folded}{4: hands,}{7: O Lord.}",
     "words": [
@@ -16910,7 +16914,7 @@ window.SONG_LINES = {
   },
   "line-218": {
     "source": "श्रीमत्सायिपरेशपादकमलान् नान्यच्छरण्यं मम",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śrīmatsāyiparēśapādakamalān nānyac charaṇyaṃ mama",
     "english": "{7:I have}{5: no}{6: refuge}{4: but the lotus}{3: feet}{0: of the glorious}{2: supreme Lord}{1: Sāī.}",
     "words": [
@@ -17001,7 +17005,7 @@ window.SONG_LINES = {
   },
   "line-219": {
     "source": "साईरूपधर राघवोत्तमम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sāyīrūpadhara rāghavōttamam",
     "english": "{0:The bearer of the form of Sāī,}{1: the best of the Raghus,}",
     "words": [
@@ -17032,7 +17036,7 @@ window.SONG_LINES = {
   },
   "line-220": {
     "source": "भक्तकामविबुधद्रुमं प्रभुम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhaktakāmavibudhadrumaṃ prabhum",
     "english": "{2:the celestial}{3: wish-fulfilling tree}{0: for devotees'}{1: desires,}{4: the Lord,}",
     "words": [
@@ -17093,7 +17097,7 @@ window.SONG_LINES = {
   },
   "line-221": {
     "source": "माययोपहतचित्तशुद्धये",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "māyayōpahatacittaśuddhayē",
     "english": "{3:for the purification}{2: of the mind}{1: afflicted}{0: by delusion,}",
     "words": [
@@ -17144,7 +17148,7 @@ window.SONG_LINES = {
   },
   "line-222": {
     "source": "चिन्तयाम्यहमहर्निशं मुदा",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "cintayāmy aham aharniśaṃ mudā",
     "english": "{1:I myself}{0: contemplate,}{2: day and night}{3: with joy.}",
     "words": [
@@ -17185,7 +17189,7 @@ window.SONG_LINES = {
   },
   "line-223": {
     "source": "शरत्सुधांशुप्रतिमं प्रकाशम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śaratsudhāṃśupratimaṃ prakāśam",
     "english": "{3:Radiant}{2: as}{0: the autumn}{1: moon,}",
     "words": [
@@ -17236,7 +17240,7 @@ window.SONG_LINES = {
   },
   "line-224": {
     "source": "कृपातपत्रं तव साईनाथ",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "kṛpātapatraṃ tava sāyinātha",
     "english": "{1:Your }{0:umbrella of mercy, }{2:O Lord Sai,}",
     "words": [
@@ -17277,7 +17281,7 @@ window.SONG_LINES = {
   },
   "line-225": {
     "source": "त्वदीयपादाब्जसमाश्रितानाम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "tvadīyapādābjasamāśritānām",
     "english": "{3:for those who have sought shelter at}{0: Your}{2: lotus}{1: feet—}",
     "words": [
@@ -17328,7 +17332,7 @@ window.SONG_LINES = {
   },
   "line-226": {
     "source": "स्वच्छायया तापमपाकरोतु",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "svacchāyayā tāpam apākarōtu",
     "english": "{2:may it dispel}{1: their torment}{0: with its shade.}",
     "words": [
@@ -17364,7 +17368,7 @@ window.SONG_LINES = {
   },
   "line-227": {
     "source": "उपासनादैवत साईनाथ",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "upāsanādaivata sāyinātha",
     "english": "{1:O Deity}{0: of meditation and worship,}{2: O Lord Sai,}",
     "words": [
@@ -17405,7 +17409,7 @@ window.SONG_LINES = {
   },
   "line-228": {
     "source": "स्तवैर्मयोपासनिना स्तुतस्त्वम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "stavair mayōpāsaninā stutas tvam",
     "english": "{3:You are}{2: praised}{1: by me, Upāsanī,}{0: in these hymns.}",
     "words": [
@@ -17446,7 +17450,7 @@ window.SONG_LINES = {
   },
   "line-229": {
     "source": "रमेन्मनो मे तव पादयुग्मे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "ramēn manō mē tava pādayugmē",
     "english": "{0:May }{2:my }{1:mind }{0:delight }{4:at }{3:Your }{4:two feet,}",
     "words": [
@@ -17502,7 +17506,7 @@ window.SONG_LINES = {
   },
   "line-230": {
     "source": "भृङ्गो यथाब्जे मकरन्दलुब्धः",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhṛṅgō yathābjē makarandalubdhaḥ",
     "english": "{1:as }{0:a bee }{4:eager }{3:for nectar }delights {2:in a lotus.}",
     "words": [
@@ -17563,7 +17567,7 @@ window.SONG_LINES = {
   },
   "line-231": {
     "source": "अनेकजन्मार्जितपापसंक्षयो",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "anēkajanmārjitapāpasaṅkṣayō",
     "english": "{4:The utter destruction}{3: of sins}{2: accumulated}{1: through}{0: many}{1: births}",
     "words": [
@@ -17624,7 +17628,7 @@ window.SONG_LINES = {
   },
   "line-232": {
     "source": "भवेद्भवत्पादसरोजदर्शनात्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "bhavēd bhavatpādasarōjadarśanāt",
     "english": "{0:comes}{4: through the sight}{1: of Your}{3: lotus}{2: feet.}",
     "words": [
@@ -17685,7 +17689,7 @@ window.SONG_LINES = {
   },
   "line-233": {
     "source": "क्षमस्व सर्वानपराधपुञ्जकान्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "kṣamasva sarvān aparādhapuñjakān",
     "english": "{0:Forgive}{1: all}{3: these heaps}{2: of transgressions!}",
     "words": [
@@ -17736,7 +17740,7 @@ window.SONG_LINES = {
   },
   "line-234": {
     "source": "प्रसीद साईश गुरो दयानिधे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "prasīda sāyīśa gurō dayānidhē",
     "english": "{0:Be gracious,}{1: O Lord Sai,}{2: O Guru,}{3: O treasure-store of mercy!}",
     "words": [
@@ -17787,7 +17791,7 @@ window.SONG_LINES = {
   },
   "line-235": {
     "source": "श्रीसाईनाथचरणामृतपूतचित्तास्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śrīsāyināthacaraṇāmṛtapūtacittās",
     "english": "{5:Those whose minds}{4: are purified}{3: by the nectar}{2: of the feet}{1: of Lord}{0: Sri}{1: Sai,}",
     "words": [
@@ -17858,7 +17862,7 @@ window.SONG_LINES = {
   },
   "line-236": {
     "source": "तत्पादसेवनरताः सततं च भक्त्या",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "tatpādasevanaratāḥ satatañ ca bhaktyā",
     "english": "{3:engaged}{2: in the service}{1: of}{0: His}{1: feet}{4: constantly}{5: and}{6: with devotion,}",
     "words": [
@@ -17939,7 +17943,7 @@ window.SONG_LINES = {
   },
   "line-237": {
     "source": "संसारजन्यदुरितौघविनिर्गतास्ते",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "saṃsārajanyaduritaughavinirgatās tē",
     "english": "{4:freed from}{3: the flood}{2: of evils}{1: born}{0: of worldly existence,}{5: they}",
     "words": [
@@ -18011,7 +18015,7 @@ window.SONG_LINES = {
   },
   "line-238": {
     "source": "कैवल्यधाम परमं समवाप्नुवन्ति",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "kaivalyadhāma paramaṃ samavāpnuvanti",
     "english": "{3:fully attain}{2: the supreme}{1: abode}{0: of liberation.}",
     "words": [
@@ -18062,7 +18066,7 @@ window.SONG_LINES = {
   },
   "line-239": {
     "source": "स्तोत्रमेतत् पठेद् भक्त्या",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "stōtram ētat paṭhēd bhaktyā",
     "english": "{2:One who recites }{1:this }{0:hymn of praise }{3:with devotion,}",
     "words": [
@@ -18108,7 +18112,7 @@ window.SONG_LINES = {
   },
   "line-240": {
     "source": "यो नरस्तन्मनाः सदा",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "yō naras tanmanāḥ sadā",
     "english": "{0,1:whose }{2:mind is }{3:always }{2:absorbed in Him}",
     "words": [
@@ -18154,7 +18158,7 @@ window.SONG_LINES = {
   },
   "line-241": {
     "source": "सद्गुरोः साईनाथस्य",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "sadgurōḥ sāyināthasya",
     "english": "—{0:the true Guru }{1:Sāīnātha}—",
     "words": [
@@ -18185,7 +18189,7 @@ window.SONG_LINES = {
   },
   "line-242": {
     "source": "कृपापात्रं भवेद् ध्रुवम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "kṛpāpātraṃ bhavēd dhruvam",
     "english": "{1:shall }{2:surely }{1:become }{0:a vessel of His grace.}",
     "words": [
@@ -18226,7 +18230,7 @@ window.SONG_LINES = {
   },
   "line-243": {
     "source": "करचरणकृतं वाक्कायजं कर्मजं वा",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "karacaraṇakṛtaṃ vākkāyajaṃ karmajaṃ vā",
     "english": "{2:Committed}{0: with hands}{1: or feet,}{5: arising}{3: from speech}{4: or the body,}{8: or}{7: from}{6: actions,}",
     "words": [
@@ -18327,7 +18331,7 @@ window.SONG_LINES = {
   },
   "line-244": {
     "source": "श्रवणनयनजं वा मानसं वापराधम्",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "śravaṇanayanajaṃ vā mānasaṃ vāparādham",
     "english": "{6:offenses}{2: arising}{0: from hearing}{1: or sight,}{3,5: or}{4: from the mind—}",
     "words": [
@@ -18408,7 +18412,7 @@ window.SONG_LINES = {
   },
   "line-245": {
     "source": "विहितमविहितं वा सर्वमेतत् क्षमस्व",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "vihitam avihitaṃ vā sarvam ētat kṣamasva",
     "english": "{0:whether prescribed}{2: or}{1: prohibited,}{5: forgive}{3: all}{4: this,}",
     "words": [
@@ -18469,7 +18473,7 @@ window.SONG_LINES = {
   },
   "line-246": {
     "source": "जय जय करुणाब्धे श्रीप्रभो साईनाथ",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "sa",
     "roman": "jaya jaya karuṇābdhē śrīprabhō sāyinātha",
     "english": "{0:Victory,}{1: victory,}{2: O ocean of compassion,}{3: O glorious Lord}{4: Sai Nath!}",
     "words": [

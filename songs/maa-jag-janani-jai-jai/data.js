@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Maa Jag Janani Jai Jai",
+  "title": "Mā̃ Jaga Jananī Jaya Jaya",
   "subtitle": "Śakti",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Rama",
     "Vishnu",
     "Visnu",
-    "Hari Om Sharan"
+    "Hari Om Sharan",
+    "Maa Jag Janani Jai Jai"
   ],
   "audioSources": [
     {
@@ -29,7 +30,47 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "This āratī to the Mother of the universe follows the thirteen stanzas of the Devī hymn in the Āratī Saṅgraha.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 5,
+      "title": "The Mother as Brahman"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Creation, preservation and dissolution"
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "The forms of the Mother",
+      "note": "The hymn names her as Rāma and Sītā, Kṛṣṇa and Rādhā."
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "The ten Vidyās and nine Durgās"
+    },
+    {
+      "sequenceIndex": 29,
+      "title": "The highest abode and the cremation ground"
+    },
+    {
+      "sequenceIndex": 37,
+      "title": "Nectar and poison"
+    },
+    {
+      "sequenceIndex": 41,
+      "title": "Kālī and Kamalā"
+    },
+    {
+      "sequenceIndex": 45,
+      "title": "Power and its bearer"
+    },
+    {
+      "sequenceIndex": 49,
+      "title": "The children’s plea for refuge"
+    }
+  ]
 };
 
 window.SONG_LINES = {

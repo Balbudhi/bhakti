@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Shiva Shankar Jai Gangadhar",
+  "title": "Jaya Śiva Śaṅkara Jaya Gaṅgādhara",
   "subtitle": "Śiva",
   "credit": "Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Shiva",
-    "Siva"
+    "Siva",
+    "Jai Shiva Shankar Jai Gangadhar"
   ],
   "audioSources": [
     {
@@ -24,7 +25,24 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "This performance draws on the first two stanzas of the Hindi Śivāṣṭaka, returning repeatedly to the opening salutation.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "The crescent moon and the drum"
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "Śiva at the sacred shrines",
+      "note": "The singers draw together names from the second stanza, from Rāmeśvara to Viśvanātha."
+    },
+    {
+      "sequenceIndex": 32,
+      "title": "The Lord of Kailāsa",
+      "note": "The opening praise returns."
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Siyāvar Rāmcandra Kī Jai",
+  "title": "Siyāvar Rāmcandra Kī Jay",
   "credit": "Shantanu Sudame · Shantanu Sudame & Dhirendra Mulkalwar",
   "writer": "Shantanu Sudame",
   "writerAttribution": "Poet",
@@ -13,7 +13,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Siyavar Ramchandra Ki Jai",
-    "Hanuman Ansh"
+    "Hanuman Ansh",
+    "Siyāvar Rāmcandra Kī Jai"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

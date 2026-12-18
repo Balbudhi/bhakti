@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Bhanga Kudia Mu Sajai Rakhichi",
+  "title": "Bhaṅgā Kuṛiā Mo Sajāi Basichi",
   "subtitle": "Shri Sai Charane",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "Bhanga Kudia Mu Sajai Rakhichi"
   ],
   "audioSources": [
     {

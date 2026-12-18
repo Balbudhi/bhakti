@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Tumhī More Lagan Lagāī Re Fakīrwā",
+  "title": "Tū Hī More Lagan Lagāī Re Fakīrvā",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
@@ -9,7 +9,8 @@ window.SONG_META = {
     "Tumhi Mere Lagan Lagai Re",
     "Satpathy Baba",
     "Deepak Kumar",
-    "Shirdi Sai"
+    "Shirdi Sai",
+    "Tumhī More Lagan Lagāī Re Fakīrwā"
   ],
   "languages": [
     "Hindi"
@@ -26,7 +27,21 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "subtitle": ""
+  "subtitle": "",
+  "writerAttribution": "Poet (adaptation)",
+  "sourceNote": "The opening echoes Kabīr’s Tohi Mori Lagan. In his poem the faqīr wakes the sleeper with a word. Here he takes the sleeper by the arm.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "Manvā Lāge Na Kahī̃",
+      "note": "The song turns to the longing for the Beloved and the breath within."
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Ham To Sovat Rahlī",
+      "note": "The image of the sleeper under the sheet returns."
+    }
+  ]
 };
 
 window.SONG_LINES = {

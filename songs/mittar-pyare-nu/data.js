@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Mittar Piāre Nū̃",
   "subtitle": "",
-  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh",
-  "pageCredit": "Bhai Harjinder Singh",
+  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh (Srinagar Wale)",
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Gobind Siṅgh",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -29,7 +29,8 @@ window.SONG_META = {
     "Dasam Granth",
     "Guru Gobind Singh",
     "Guru Gobind",
-    "Guru Govind Singh"
+    "Guru Govind Singh",
+    "Bhai Harjinder Singh"
   ],
   "audioSources": [
     {

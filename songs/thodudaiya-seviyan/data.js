@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Tōṭuṭaiya Seviyan",
+  "title": "Tōṭuṭaiya Ceviyaṉ",
   "subtitle": "Śiva",
   "credit": "Tirujñānasambandar · Dharmapuram P. Swaminathan",
   "pageCredit": "Dharmapuram P. Swaminathan",
@@ -25,7 +25,8 @@ window.SONG_META = {
     "Tirujnanasambandar · Dharmapuram P. Swaminathan",
     "Tirujnyanasambandar",
     "Tirujnanasambandar",
-    "Thodudaiya Seviyan Dharmapuram P Swaminathan"
+    "Thodudaiya Seviyan Dharmapuram P Swaminathan",
+    "Tōṭuṭaiya Seviyan"
   ],
   "audioSources": [
     {

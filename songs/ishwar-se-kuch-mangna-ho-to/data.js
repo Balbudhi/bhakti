@@ -25,6 +25,20 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ishwar-se-kuch-mangna-ho-to.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "The stream of grace"
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "When the mind strays from prayer"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "A place at Sāīnātha’s feet"
+    }
   ]
 };
 

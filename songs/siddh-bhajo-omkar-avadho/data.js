@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Siddh Bhajo Omkar Avadho",
+  "title": "Siddha Bhajo Oṅkāra Avadho",
   "subtitle": "Gaṇeśa",
   "credit": "Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Ganesha",
     "Ganesa",
-    "Veena Sahasrabuddhe"
+    "Veena Sahasrabuddhe",
+    "Siddh Bhajo Omkar Avadho"
   ],
   "audioSources": [
     {

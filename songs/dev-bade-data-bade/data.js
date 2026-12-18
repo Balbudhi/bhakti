@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Dev Bade Data Bade",
+  "title": "Dev Baṛe Dātā Baṛe",
   "subtitle": "Śiva",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Dev Bade Data Bade"
   ],
   "audioSources": [
     {

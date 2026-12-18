@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jaake Priya Na Rama",
+  "title": "Jāke Priya Na Rāma Vaidehī",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Jaake Priya Na Rama"
   ],
   "audioSources": [
     {

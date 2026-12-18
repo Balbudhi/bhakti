@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Meri Maa Jagdambe Man Jaye",
+  "title": "Merī Mā̃ Jagadambe Man Jāye",
   "subtitle": "Śakti",
   "credit": "Suresh Ji",
   "pageCredit": "Suresh Ji",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Shakti",
     "Sakti",
     "Vaishno Devi",
-    "Vaisno Devi"
+    "Vaisno Devi",
+    "Meri Maa Jagdambe Man Jaye"
   ],
   "audioSources": [
     {
@@ -32,7 +33,29 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 7,
+      "title": "An invitation to clap",
+      "note": "The singer addresses the congregation."
+    },
+    {
+      "sequenceIndex": 8,
+      "title": "The bhajan resumes",
+      "note": "The Punjabi verses resume at the Mother’s door."
+    },
+    {
+      "sequenceIndex": 63,
+      "title": "Ik Mā̃ Ko Hī Apnā Mīt Banā",
+      "note": "The singer switches to Hindi and asks the listener to make the Mother their closest friend."
+    },
+    {
+      "sequenceIndex": 71,
+      "title": "Merī Mā̃ Jagadambe",
+      "note": "The Punjabi refrain returns."
+    }
+  ]
 };
 
 window.SONG_LINES = {

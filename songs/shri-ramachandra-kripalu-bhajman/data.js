@@ -13,8 +13,7 @@ window.SONG_META = {
   "ensemble": "",
   "languages": [
     "Sanskrit",
-    "Awadhi",
-    "Hindi"
+    "Awadhi"
   ],
   "subjectTags": [
     "Rāma"
@@ -306,7 +305,7 @@ window.SONG_LINES = {
   },
   "shri-ramachandra-kripalu": {
     "source": "श्री रामचन्द्र कृपालु भजु मन हरण भवभय दारुणम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "श्री",
@@ -414,7 +413,7 @@ window.SONG_LINES = {
   },
   "nava-kanja-lochana": {
     "source": "नवकञ्ज लोचन कञ्ज मुख कर कञ्ज पद कञ्जारुणम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नवकञ्ज",
@@ -522,7 +521,7 @@ window.SONG_LINES = {
   },
   "shri-rama-call": {
     "source": "श्री राम",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "श्री",
@@ -558,7 +557,7 @@ window.SONG_LINES = {
   },
   "kandarpa-aganita": {
     "source": "कन्दर्प अगणित अमित छवि नव नील नीरद सुन्दरम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कन्दर्प",
@@ -666,7 +665,7 @@ window.SONG_LINES = {
   },
   "pata-peeta-manahu": {
     "source": "पटपीत मानहु तड़ित रुचि शुचि नौमि जनक सुतावरम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पटपीत",
@@ -774,7 +773,7 @@ window.SONG_LINES = {
   },
   "sira-mukuta-kundala": {
     "source": "सिर मुकुट कुण्डल तिलक चारु उदारु अङ्ग विभूषणम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सिर",
@@ -882,7 +881,7 @@ window.SONG_LINES = {
   },
   "ajanubhuja-shara-chapa": {
     "source": "आजानुभुज शर चाप धर सङ्ग्राम जित खर दूषणम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "आजानुभुज",
@@ -990,7 +989,7 @@ window.SONG_LINES = {
   },
   "bhaju-deena-bandhu": {
     "source": "भजु दीनबन्धु दिनेश दानव दैत्य वंश निकन्दनम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "भजु",
@@ -1086,7 +1085,7 @@ window.SONG_LINES = {
   },
   "raghunanda-anandakanda": {
     "source": "रघुनन्द आनन्दकन्द कोशल चन्द दशरथ नन्दनम्",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रघुनन्द",
@@ -1398,7 +1397,7 @@ window.SONG_LINES = {
   },
   "shri-rama-closing": {
     "source": "श्री राम, श्री राम, हे श्री राम",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "श्री",

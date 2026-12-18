@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mahadeva Vishambar",
+  "title": "Mahādeva Viṣambhara",
   "subtitle": "",
   "credit": "Shruti Sadolikar",
   "pageCredit": "Shruti Sadolikar",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Śiva"
   ],
   "searchAliases": [
-    "Shruti Sadolikar"
+    "Shruti Sadolikar",
+    "Mahadeva Vishambar"
   ],
   "audioSources": [
     {

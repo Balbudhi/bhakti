@@ -8,7 +8,8 @@ window.SONG_META = {
   "composer": "Milind Mohite",
   "languages": [
     "Marathi",
-    "Sanskrit"
+    "Sanskrit",
+    "Hindi"
   ],
   "subjectTags": [
     "Śirḍī Sāī",
@@ -21,7 +22,9 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Madhyanh Aarti",
-    "Noon Aarti"
+    "Noon Aarti",
+    "Mohaniraj Pandit",
+    "Mohiniraj Pandit"
   ],
   "audioSources": [
     {
@@ -38,34 +41,40 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
+    },
+    {
       "sequenceIndex": 1,
       "title": "Pañcāratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": "The noon service opens with an offering of five lamps."
+      "note": "The worshippers offer a lamp with five wicks."
     },
     {
       "sequenceIndex": 9,
       "title": "Āratī Sāī Bābā",
       "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": ""
+      "note": "Adkar asks for rest in the dust of Sāī’s feet."
     },
     {
       "sequenceIndex": 35,
       "title": "Jaya Deva Datta Avadhūta",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": ""
+      "note": "The refrain addresses both Datta and Sāī as Avadhūta."
     },
     {
       "sequenceIndex": 65,
       "title": "Śirḍī Mājhe Paṇḍharpur",
       "poet": "Dās Gaṇū Mahārāj",
-      "note": "Sai devotional recasting of Paṇḍharpur and Viṭṭhala imagery."
+      "note": "For Dās Gaṇū, Śirḍī is Paṇḍharpur and pure devotion is its river, the Candrabhāgā."
     },
     {
       "sequenceIndex": 73,
       "title": "Ghālin Loṭāṅgaṇ",
       "poet": "Nāmadev",
-      "note": ""
+      "note": "Nāmadev’s Marathi verse ends with his name. The prayers that follow are in Sanskrit."
     },
     {
       "sequenceIndex": 77,
@@ -124,7 +133,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 111,
       "title": "Namaskārāṣṭaka · Anantā Tulā Te",
-      "poet": "Mohanirāj",
+      "poet": "Mohanirāj Paṇḍit",
       "note": ""
     },
     {
@@ -137,13 +146,13 @@ window.SONG_META = {
       "sequenceIndex": 164,
       "title": "Śrī Sāīnātha Mahimna Stotram",
       "poet": "Upāsanī Bābā Mahārāj",
-      "note": ""
+      "note": "The hymn recalls the neem tree under which Sāī lived. The bitter tree now drips nectar."
     },
     {
       "sequenceIndex": 205,
-      "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
+      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 209,
@@ -157,13 +166,14 @@ window.SONG_META = {
     143,
     161,
     208
-  ]
+  ],
+  "sourceNote": "The noon service moves from Marathi hymns to Sanskrit prayers and Vedic blessings. Two Marathi prayers follow before the Sanskrit hymn to Sāīnātha."
 };
 
 window.SONG_LINES = {
   "line-000": {
     "source": "श्री सच्चिदानंद सद्गुरू साईनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -6947,7 +6957,7 @@ window.SONG_LINES = {
   },
   "line-093": {
     "source": "श्री नारायण वासुदेवाय सच्चिदानन्द सद्गुरु साईंनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -14186,7 +14196,7 @@ window.SONG_LINES = {
   },
   "line-175": {
     "source": "श्री सच्चिदानन्द सद्गुरु साईनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -14281,7 +14291,7 @@ window.SONG_LINES = {
   },
   "line-176": {
     "source": "राजाधिराज योगिराज परब्रह्म साईनाथ महाराज",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "राजाधिराज",

@@ -33,7 +33,23 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Another version calls on the Satguru to come running. This refrain names Sāī and asks the listener to open the eyes of the mind.",
+  "writerAttribution": "Poet (this version)",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 15,
+      "title": "Rāma and Kṛṣṇa in Sāī"
+    },
+    {
+      "sequenceIndex": 31,
+      "title": "The shelter of grace"
+    },
+    {
+      "sequenceIndex": 47,
+      "title": "Guru and disciple"
+    }
+  ]
 };
 
 window.SONG_LINES = {

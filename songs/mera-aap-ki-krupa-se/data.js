@@ -18,7 +18,6 @@ window.SONG_META = {
     "Sudhanshu–Samir",
     "Shubhram Bahal",
     "Pramod Medhi",
-    "Sudhanshu–Samir",
     "Mera Aap Ki Krupa Se"
   ],
   "audioSources": [
@@ -42,6 +41,18 @@ window.SONG_META = {
     16
   ],
   "sectionNotices": [
+    {
+      "sequenceIndex": 3,
+      "title": "A boat without an oar"
+    },
+    {
+      "sequenceIndex": 8,
+      "title": "Shelter for the wanderer"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "In Your company"
+    },
     {
       "sequenceIndex": 18,
       "title": "Acclamation of Sāīnātha",

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chitrakoot Ati Vichitra",
+  "title": "Citrakūṭa Ati Vicitra",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Chitrakoot Ati Vichitra"
   ],
   "audioSources": [
     {

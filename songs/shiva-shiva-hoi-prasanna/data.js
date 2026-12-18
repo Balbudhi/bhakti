@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shiva Shiva Hoi Prasanna",
+  "title": "Śiva Śiva Hoi Prasanna",
   "subtitle": "Śiva",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -24,7 +24,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Shiva Shiva Hoi Prasanna"
   ],
   "audioSources": [
     {

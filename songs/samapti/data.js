@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Samapti",
+  "title": "Ādi Deva Oṅkāra Kā",
   "subtitle": "",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Samapti"
   ],
   "audioSources": [
     {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Kyun Nahin Manegi Meri Maa",
+  "title": "Kyõ Nahī̃ Mānegī Merī Mā̃",
   "subtitle": "Śakti",
   "credit": "Suresh Ji",
   "pageCredit": "Suresh Ji",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Shakti",
     "Sakti",
     "Vaishno Devi",
-    "Vaisno Devi"
+    "Vaisno Devi",
+    "Kyun Nahin Manegi Meri Maa"
   ],
   "audioSources": [
     {
@@ -31,7 +32,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 9,
+      "title": "An invitation to clap",
+      "note": "The singer addresses the congregation."
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "The bhajan resumes",
+      "note": "The singer returns to the theme of tears and repentance."
+    }
+  ]
 };
 
 window.SONG_LINES = {

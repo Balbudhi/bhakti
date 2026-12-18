@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Tū̃ Ṭhākuru Tum Pehi Ardāsi",
   "subtitle": "",
-  "credit": "Gurū Arjan · Bhai Harjinder Singh",
-  "pageCredit": "Bhai Harjinder Singh",
+  "credit": "Gurū Arjan · Bhai Harjinder Singh (Srinagar Wale)",
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Arjan",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -33,7 +33,8 @@ window.SONG_META = {
     "Guru Arjan Dev",
     "Guru Arjun Dev",
     "Arjan Dev",
-    "Arjun Dev"
+    "Arjun Dev",
+    "Bhai Harjinder Singh"
   ],
   "audioSources": [
     {

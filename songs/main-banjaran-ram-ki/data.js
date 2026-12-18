@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Mai Banjāran Rām Kī",
-  "credit": "Gurū Nānak · Bhai Nirmal Singh Ji Khalsa",
+  "title": "Mai Banajārani Rām Kī",
+  "credit": "Gurū Nānak · Bhai Nirmal Singh Khalsa",
   "writer": "Gurū Nānak",
   "writerAttribution": "Poet",
-  "singer": "Bhai Nirmal Singh Ji Khalsa",
+  "singer": "Bhai Nirmal Singh Khalsa",
   "composer": "",
   "languages": [
     "Punjabi"
@@ -23,7 +23,9 @@ window.SONG_META = {
     "Nanak",
     "Nānak",
     "Guru Nanak Dev",
-    "Nanak Dev"
+    "Nanak Dev",
+    "Bhai Nirmal Singh Ji Khalsa",
+    "Mai Banjāran Rām Kī"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
@@ -37,7 +39,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/main-banjaran-ram-ki-18dfa5af55dce35f044083c4c34e74ca3d6581f6fc1759ef3f469072ad795d13.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 157 · Gauṛī Bairāgaṇi · Mahallā 1. The refrain comes first, followed by the verses of the doe, cuckoo, fish and snake."
 };
 
 window.SONG_LINES = {

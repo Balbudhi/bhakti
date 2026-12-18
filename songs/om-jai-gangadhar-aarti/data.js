@@ -7,7 +7,7 @@ window.SONG_META = {
   "singer": "Anuradha Paudwal",
   "composer": "Dhananjay Mishra",
   "languages": [
-    "Hindi"
+    "Sanskrit"
   ],
   "subjectTags": [
     "Śiva",
@@ -36,6 +36,31 @@ window.SONG_META = {
       "title": "Śiva Āratī",
       "poet": "",
       "note": "On Kailāsa, Brahmā offers the light to Śiva."
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "The grove on Kailāsa"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "Gaurī beside Śiva"
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "The celestial dance",
+      "note": "The singers imitate the drum, the flute and the dancers’ anklets."
+    },
+    {
+      "sequenceIndex": 40,
+      "title": "The form of Śiva"
+    },
+    {
+      "sequenceIndex": 55,
+      "title": "Brahmā offers the lamps"
+    },
+    {
+      "sequenceIndex": 65,
+      "title": "The blessing of singing and listening"
     },
     {
       "sequenceIndex": 75,

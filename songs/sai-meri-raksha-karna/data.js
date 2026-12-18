@@ -44,9 +44,10 @@ window.SONG_META = {
       "sequenceIndex": 2,
       "title": "Sāī Merī Rakṣā Karnā",
       "poet": "Anand Kumar",
-      "note": "Lyrics credited on the Pramod Medhi recording."
+      "note": "The singer asks Bābā to watch over his children."
     }
-  ]
+  ],
+  "sourceNote": "A couplet of Kabīr on divine protection introduces the plea to Sāī."
 };
 
 window.SONG_LINES = {

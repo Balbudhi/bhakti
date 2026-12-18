@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Dake Aahe Jagannath",
+  "title": "Ḍāke Āhe Jagannātha",
   "subtitle": "Jagannātha",
   "credit": "Shri Chandra Bhanu Satpathy · Sudha Mishra",
   "pageCredit": "Sudha Mishra",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Jagannatha",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Dake Aahe Jagannath"
   ],
   "audioSources": [
     {

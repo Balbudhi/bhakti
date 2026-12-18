@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aao Aao Padharo Mere Guruwar",
+  "title": "Āo Āo Padhāro Mere Guruvar",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Satpathy Baba",
-    "Shri Chandra Bhanu Satpathy"
+    "Shri Chandra Bhanu Satpathy",
+    "Aao Aao Padharo Mere Guruwar"
   ],
   "audioSources": [
     {

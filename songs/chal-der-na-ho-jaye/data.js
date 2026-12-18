@@ -44,7 +44,8 @@ window.SONG_META = {
       "title": "Sāī To Bulāe",
       "note": "The refrain urges the listener to set out without delay."
     }
-  ]
+  ],
+  "writerAttribution": "Poet (joint)"
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "E Barashe Aasi Achi",
+  "title": "E Baraṣe Āsiachi",
   "subtitle": "Jagannātha",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Jagannatha",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "E Barashe Aasi Achi"
   ],
   "audioSources": [
     {

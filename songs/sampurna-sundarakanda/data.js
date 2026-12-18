@@ -9,7 +9,8 @@ window.SONG_META = {
   "composer": "",
   "ensemble": "",
   "languages": [
-    "Awadhi"
+    "Awadhi",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Hanumān",

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Koī Hor Nahī Hai Merā",
+  "title": "Koī Hor Nahī̃ E Merā",
   "subtitle": "Jai Mātā Dī",
   "credit": "Aman Ji · Shri Mata Vaishno Devi Bhawan",
   "writer": "",
@@ -9,7 +9,8 @@ window.SONG_META = {
     "Koi Hor Nahi Hai Mera",
     "Aman Ji",
     "Shri Mata Vaishno Devi Bhawan",
-    "Vaishno Devi"
+    "Vaishno Devi",
+    "Koī Hor Nahī Hai Merā"
   ],
   "languages": [
     "Punjabi"

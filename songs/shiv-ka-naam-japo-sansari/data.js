@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Śiva Kā Nāma Japo Saṁsārī",
+  "title": "Śiva Kā Nāma Japo Saṃsārī",
   "subtitle": "Śiva",
   "credit": "Vishweshwar Shakuntal · Anup Jalota · Dhananjay",
   "pageCredit": "Anup Jalota",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Siva",
     "Vishweshwar Shakuntal",
     "Anup Jalota",
-    "Dhananjay"
+    "Dhananjay",
+    "Śiva Kā Nāma Japo Saṁsārī"
   ],
   "audioSources": [
     {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Tumo Krupa Bina Prabhu",
+  "title": "Tuma Kṛpā Binā Prabhu",
   "subtitle": "",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -14,7 +14,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Tumo Krupa Bina Prabhu"
   ],
   "audioSources": [
     {

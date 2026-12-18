@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Yeī Ho Viṭṭhale Bhaktajanavatsale",
+  "title": "Yeī Vo Viṭṭhale",
   "subtitle": "Viṣṇu",
   "credit": "Nāmadev · Aruna Sairam",
   "pageCredit": "Aruna Sairam",
@@ -34,7 +34,8 @@ window.SONG_META = {
     "Vithoba",
     "Pandurang",
     "Namadeva",
-    "Bhagat Namdev"
+    "Bhagat Namdev",
+    "Yeī Ho Viṭṭhale Bhaktajanavatsale"
   ],
   "audioSources": [
     {
@@ -48,7 +49,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "This abhaṅga opens with Bhaktajanavatsal, the call to Viṭṭhala as one who loves his devotees.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 12,
+      "title": "A rain cloud clothed in yellow"
+    },
+    {
+      "sequenceIndex": 21,
+      "title": "Nāmā’s address to the Mother",
+      "note": "The poet calls Viṭṭhala the Mother of the universe."
+    }
+  ]
 };
 
 window.SONG_LINES = {

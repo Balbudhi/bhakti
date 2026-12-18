@@ -61,7 +61,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "line_01": {
     "source": "बोलो ॐ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "बोलो",
@@ -97,7 +97,7 @@ window.SONG_LINES = {
   },
   "line_02": {
     "source": "या देवी सर्वभूतेषु",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "या",
@@ -145,7 +145,7 @@ window.SONG_LINES = {
   },
   "line_03": {
     "source": "बुद्धिरूपेण संस्थिता",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "बुद्धिरूपेण",
@@ -181,7 +181,7 @@ window.SONG_LINES = {
   },
   "line_04": {
     "source": "नमस्तस्यै नमस्तस्यै",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "नमस्तस्यै",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
   },
   "line_05": {
     "source": "नमस्तस्यै नमो नमः",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "नमस्तस्यै",
@@ -265,7 +265,7 @@ window.SONG_LINES = {
   },
   "line_06": {
     "source": "शक्तिरूपेण संस्थिता",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "शक्तिरूपेण",
@@ -301,7 +301,7 @@ window.SONG_LINES = {
   },
   "line_07": {
     "source": "भक्तिरूपेण संस्थिता",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "भक्तिरूपेण",
@@ -337,7 +337,7 @@ window.SONG_LINES = {
   },
   "line_08": {
     "source": "लक्ष्मी रूपेण संस्थिता",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "लक्ष्मी",
@@ -385,7 +385,7 @@ window.SONG_LINES = {
   },
   "line_09": {
     "source": "दयारूपेण संस्थिता",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "दयारूपेण",
@@ -421,7 +421,7 @@ window.SONG_LINES = {
   },
   "line_10": {
     "source": "मातृरूपेण संस्थिता",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "मातृरूपेण",
@@ -457,7 +457,7 @@ window.SONG_LINES = {
   },
   "line_11": {
     "source": "भद्रकाली माता की जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "भद्रकाली",
@@ -517,7 +517,7 @@ window.SONG_LINES = {
   },
   "line_12": {
     "source": "वैष्णो माता की जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "वैष्णो",
@@ -577,7 +577,7 @@ window.SONG_LINES = {
   },
   "line_13": {
     "source": "लक्ष्मी माता की जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "लक्ष्मी",
@@ -637,7 +637,7 @@ window.SONG_LINES = {
   },
   "line_14": {
     "source": "सरस्वती माता की जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सरस्वती",
@@ -697,7 +697,7 @@ window.SONG_LINES = {
   },
   "line_15": {
     "source": "बोलो सच्चे दरबार की जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "बोलो",

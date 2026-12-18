@@ -38,13 +38,13 @@ window.SONG_META = {
       "sequenceIndex": 0,
       "title": "Mana Meṃ Hai Basī Basa Cāha Yahī",
       "poet": "",
-      "note": "Opening verses drawn from this prayer."
+      "note": "The singer asks never to forget the Beloved."
     },
     {
       "sequenceIndex": 4,
       "title": "Duniyā Se Dila Lagākar",
       "poet": "",
-      "note": "Sāī adaptation sharing the refrain and opening stanza with the ghazal recorded by Jagjit Singh."
+      "note": "The refrain and first stanza share their wording with the ghazal sung by Jagjit Singh."
     },
     {
       "sequenceIndex": 12,
@@ -58,7 +58,8 @@ window.SONG_META = {
       "poet": "",
       "note": ""
     }
-  ]
+  ],
+  "sourceNote": "The singer opens with a prayer and recasts a ghazal as a call to repeat Sāī’s name."
 };
 
 window.SONG_LINES = {

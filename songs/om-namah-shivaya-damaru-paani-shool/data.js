@@ -9,7 +9,8 @@ window.SONG_META = {
   "composer": "Ravindra Jain",
   "ensemble": "",
   "languages": [
-    "Hindi"
+    "Hindi",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Śiva"

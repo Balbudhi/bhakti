@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sampati Vandana",
+  "title": "Caraṇa Śaraṇa Meṃ Āye Ke",
   "subtitle": "Hanumān",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Hanuman",
     "Rama",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Sampati Vandana"
   ],
   "audioSources": [
     {

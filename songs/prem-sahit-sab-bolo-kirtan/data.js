@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Prem Sahit Sab Bolo Kīrtan",
+  "title": "Prema Sahita Saba Mila Ke Bolo",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Sūrdās · Mīrābāī · Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -26,7 +26,8 @@ window.SONG_META = {
     "Tulsidas",
     "Hari Om Sharan",
     "Murli Manohar Swarup",
-    "Prem Sahit Sab Bolo Kirtan"
+    "Prem Sahit Sab Bolo Kirtan",
+    "Prem Sahit Sab Bolo Kīrtan"
   ],
   "audioSources": [
     {
@@ -87,7 +88,8 @@ window.SONG_META = {
       "title": "Raghupati Rāghava Rājā Rāma",
       "note": "The opening chant returns."
     }
-  ]
+  ],
+  "writerAttribution": "Poet (part)"
 };
 
 window.SONG_LINES = {
@@ -294,7 +296,7 @@ window.SONG_LINES = {
   },
   "kausales-dasrath": {
     "source": "कौसलेस दसरथ के जाये",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कौसलेस",
@@ -353,7 +355,7 @@ window.SONG_LINES = {
   },
   "ham-pitu-bachan": {
     "source": "हम पितु बचन मानि बन आये",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "हम",
@@ -436,7 +438,7 @@ window.SONG_LINES = {
   },
   "naam-ram-lachiman": {
     "source": "नाम राम लछिमन दोउ भाई",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नाम",
@@ -507,7 +509,7 @@ window.SONG_LINES = {
   },
   "sang-nari-sukumari": {
     "source": "संग नारि सुकुमारि सुहाई",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "संग",
@@ -566,7 +568,7 @@ window.SONG_LINES = {
   },
   "ihan-hari-nisichar": {
     "source": "इहाँ हरी निसिचर बैदेही",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "इहाँ",
@@ -625,7 +627,7 @@ window.SONG_LINES = {
   },
   "bipra-phirahin-ham": {
     "source": "बिप्र फिरहिं हम खोजत तेही",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिप्र",
@@ -945,7 +947,7 @@ window.SONG_LINES = {
   },
   "deenan-dukh-haran": {
     "source": "दीनन दुख हरन देव संतन हितकारी",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "दीनन",
@@ -1028,7 +1030,7 @@ window.SONG_LINES = {
   },
   "surdas-dware-thadho": {
     "source": "सूरदास द्वारे ठाढ़ो आंधरो भिखारी",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "सूरदास",
@@ -1276,7 +1278,7 @@ window.SONG_LINES = {
   },
   "sarayu-ke-neer-teer": {
     "source": "सरयू के नीर तीर बिहरत रघुबंस बीर",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "सरयू",
@@ -1371,7 +1373,7 @@ window.SONG_LINES = {
   },
   "tulasidas-harakhi": {
     "source": "तुलसीदास हरखि निरखि चरनन रज पाई",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "तुलसीदास",
@@ -1679,7 +1681,7 @@ window.SONG_LINES = {
   },
   "ab-to-bel-phail": {
     "source": "अब तो बेल फैल गई सुन्दर फल होई",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "अब",
@@ -1786,7 +1788,7 @@ window.SONG_LINES = {
   },
   "mere-to-girdhar": {
     "source": "मेरे तो गिरधर गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "मेरे",
@@ -1845,7 +1847,7 @@ window.SONG_LINES = {
   },
   "dusro-na-koi": {
     "source": "दूसरो न कोई",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "दूसरो",

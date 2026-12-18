@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Namo Namo Vindhyeshwari",
+  "title": "Namo Namo Vindhyeśvarī",
   "subtitle": "Śakti",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Visnu",
     "Shiva",
     "Siva",
-    "Hari Om Sharan"
+    "Hari Om Sharan",
+    "Namo Namo Vindhyeshwari"
   ],
   "audioSources": [
     {

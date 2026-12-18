@@ -32,7 +32,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The opening names Sanatkumāra as the seer of the mantra and Kārtikeya as its deity.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 5,
+      "title": "Kārtikeya’s twenty-eight names",
+      "note": "Skanda recites his own names."
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "The fruit of recitation",
+      "note": "The verses promise eloquence to those who recite the names at dawn."
+    },
+    {
+      "sequenceIndex": 30,
+      "title": "Closing words",
+      "note": "The reciter cites the Rudrayāmala."
+    }
+  ]
 };
 
 window.SONG_LINES = {

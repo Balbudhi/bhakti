@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Zarā To Itnā Batā Do Sāī",
+  "title": "Zarā To Itnā Batā Do Sāī̃",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
@@ -10,7 +10,8 @@ window.SONG_META = {
     "Satpathy Baba",
     "Shirdi Sai",
     "Shri Chandra Bhanu Satpathy",
-    "Deepak Kumar"
+    "Deepak Kumar",
+    "Zarā To Itnā Batā Do Sāī"
   ],
   "languages": [
     "Hindi"

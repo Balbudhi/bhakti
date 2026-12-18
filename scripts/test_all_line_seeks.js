@@ -27,7 +27,8 @@ function setup(slug) {
   });
   const { window } = dom;
   window.matchMedia = () => ({ matches: false });
-  window.Element.prototype.scrollIntoView = function () {};
+  let scrolled;
+  window.Element.prototype.scrollIntoView = function () { scrolled = this; };
   // Prevent offscreen enrichment: every plain occurrence must remain seekable.
   window.IntersectionObserver = class { observe() {} unobserve() {} disconnect() {} };
   const audio = window.document.getElementById("songAudio");
@@ -57,7 +58,27 @@ function setup(slug) {
   const people = role => initial.filter(([roles]) => roles.split(" · ").includes(role)).map(([, name]) => name);
   assert.deepEqual(people("Singer").sort(), [...(song.singers || (song.singer ? [song.singer] : []))].sort(), slug);
   if (meta.writer) assert.ok(initial.some(([label]) => /^Poet\b/.test(label)), slug + ": poet role missing");
+  for (const [roles, name] of initial) {
+    for (const kind of ["poet", "singer"]) {
+      if (!roles.toLowerCase().split(" · ").some(label => label.split(" ")[0] === kind)) continue;
+      assert.ok([...window.document.querySelectorAll(".song-credits [data-library-kind]")].some(button =>
+        button.dataset.libraryKind === kind && button.dataset.tag === name), slug + " " + kind + " " + name);
+    }
+  }
   const notices = [...window.document.querySelectorAll(".source-notice")];
+  const parts = [...window.document.querySelectorAll(".song-parts [data-part]")];
+  const targets = [...notices];
+  if (meta.sectionNotices?.[0]?.sequenceIndex > 0) targets.unshift(window.document.querySelector("article.line"));
+  if (targets.length > 1) {
+    assert.equal(parts.length, targets.length, slug);
+    parts.forEach((button, i) => {
+      assert.equal(button.textContent, targets[i].querySelector("h2")?.textContent || "Opening", slug);
+      button.click();
+      assert.equal(scrolled, targets[i], slug);
+      assert.equal(window.document.activeElement, targets[i], slug);
+      assert.equal(playCalls, 0, slug);
+    });
+  }
   assert.equal(notices.length, (meta.sectionNotices || []).length, slug);
   notices.forEach((node, i) => {
     const expected = meta.sectionNotices[i];
@@ -69,6 +90,8 @@ function setup(slug) {
     for (const poet of node.querySelectorAll(".source-notice-poet")) {
       assert.equal(poet.firstElementChild.textContent, "Poet", slug);
       assert.ok(song.sectionPoets.includes(poet.lastChild.textContent), slug);
+      assert.equal(poet.lastChild.dataset.libraryKind, "poet", slug);
+      assert.equal(poet.lastChild.dataset.tag, poet.lastChild.textContent, slug);
     }
   });
   if (slug === "sai-tere-charnon-ki") {

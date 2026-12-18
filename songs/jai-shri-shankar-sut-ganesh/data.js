@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Shri Shankar Sut Ganesh",
+  "title": "Jaya Śrī Śaṅkara Suta Gaṇeśa",
   "subtitle": "Gaṇeśa",
   "credit": "Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Ganesha",
     "Ganesa",
-    "Ashwini Bhide"
+    "Ashwini Bhide",
+    "Jai Shri Shankar Sut Ganesh"
   ],
   "audioSources": [
     {

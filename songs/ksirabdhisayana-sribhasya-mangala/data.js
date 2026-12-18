@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Pedda Tirumalācārya & Rāmānuja",
   "pageCredit": "Pedda Tirumalācārya & Rāmānuja",
   "writer": "Pedda Tirumalācārya & Rāmānuja",
-  "writerAttribution": "Poet",
+  "writerAttribution": "Poet (part)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "",

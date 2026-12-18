@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Siri Ram Kahe Samjhayi",
+  "title": "Śrī Rāma Kahai Samajhāī",
   "subtitle": "Rāma",
   "credit": "Brahmanand · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
@@ -13,7 +13,8 @@ window.SONG_META = {
     "Rāma"
   ],
   "searchAliases": [
-    "Rama"
+    "Rama",
+    "Siri Ram Kahe Samjhayi"
   ],
   "audioSources": [
     {

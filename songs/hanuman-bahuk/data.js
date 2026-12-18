@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Sarita Joshi",
   "composer": "Dinesh Dubey",
   "languages": [
-    "Braj"
+    "Braj",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Hanumān",
@@ -44,6 +45,19 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Gaṇeśa and Jānakī’s Lord"
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "The poet and the title"
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "The crossing of the sea",
+      "poet": "Tulsīdās"
+    },
+    {
       "sequenceIndex": 201,
       "title": "Jay Hanumān",
       "poet": "",
@@ -56,7 +70,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "line-000": {
     "source": "श्री गणेशाय नमः",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "roman": "śrī gaṇeśāya namaḥ",
     "english": "{2:Salutations unto }{0:auspicious }{1:Ganesha.}",
     "words": [
@@ -103,7 +117,7 @@ window.SONG_LINES = {
   },
   "line-001": {
     "source": "श्री जानकीवल्लभो विजयते",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "roman": "śrī jānakīvallabho vijayate",
     "english": "{0:The glorious }{2:Beloved }{1:of Janaki }{3:reigns victorious.}",
     "words": [

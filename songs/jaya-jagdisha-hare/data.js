@@ -26,7 +26,41 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 7,
+      "title": "The fruit of meditation"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Mother and father"
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "The Lord within"
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "An ocean of compassion"
+    },
+    {
+      "sequenceIndex": 27,
+      "title": "Beyond the senses"
+    },
+    {
+      "sequenceIndex": 32,
+      "title": "At the Lord’s door"
+    },
+    {
+      "sequenceIndex": 37,
+      "title": "A prayer for devotion"
+    },
+    {
+      "sequenceIndex": 42,
+      "title": "Offering what is already Yours"
+    }
+  ]
 };
 
 window.SONG_LINES = {

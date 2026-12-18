@@ -100,6 +100,9 @@ Use one performed title, explicit roles and individual singer credits and filter
 except for a billed group. Review every āratī, multi-poet performance and
 adaptation for source changes. Explain variants briefly and mark each work
 at its actual occurrence without assigning additions to the original poet.
+In a single āratī or a jointly written bhajan, mark meaningful turns in the
+prayer without inventing author changes. Verify the sung language of each part
+and follow each person’s role from the reader to the matching library results.
 
 ## Subject-tag review
 

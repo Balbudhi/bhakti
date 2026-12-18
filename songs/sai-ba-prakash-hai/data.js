@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sai Ba Prakash Hai",
+  "title": "Jahā̃ Dhartī Chūtī Hai Ambar Ko",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Jahan Dharti Chunti Hai",
     "Shirdi Sai",
     "Sirdi Sai",
-    "Rama"
+    "Rama",
+    "Sai Ba Prakash Hai"
   ],
   "audioSources": [
     {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Prabhu Ham Pe Kripa Karna",
+  "title": "Prabhu Ham Pe Kṛpā Karnā",
   "subtitle": "Rāma",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Rama",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Prabhu Ham Pe Kripa Karna"
   ],
   "audioSources": [
     {

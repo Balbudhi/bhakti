@@ -202,6 +202,41 @@ html, body {
   line-height: 1.25;
   margin: 0;
 }
+.credit-filter, .song-parts button {
+  background: none;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--kh-rule);
+  text-underline-offset: .19em;
+}
+.credit-filter:hover, .song-parts button:hover { text-decoration-color: currentColor; }
+.song-parts {
+  color: var(--kh-ink-soft);
+  font: 500 13px/1.4 Inter, sans-serif;
+  max-width: min(100%, 36rem);
+}
+.song-parts summary { cursor: pointer; padding: 8px; }
+.song-parts ol { text-align: left; padding-left: 2em; }
+.song-parts li { margin-bottom: 8px; }
+.song-parts button {
+  min-height: 44px;
+  text-align: left;
+  color: var(--kh-ink);
+  font: 400 20px/1.25 var(--kh-iast-serif);
+}
+.song-parts span { display: block; }
+.source-notice, .line[tabindex="-1"] { scroll-margin-top: 5rem; }
+button.song-tag { background: none; cursor: pointer; }
+button.song-tag:hover { border-color: currentColor; }
+@media (pointer: coarse) {
+  .credit-filter, button.song-tag, .song-parts summary { min-height: 44px; min-width: 44px; }
+}
 .song-meta-tags {
   display: flex;
   flex-wrap: wrap;

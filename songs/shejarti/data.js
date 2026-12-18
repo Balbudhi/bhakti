@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Sāī Aṣṭottaraśatanāmāvalī",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Pramod Medhi",
+  "credit": "B. V. Narasiṃha Svāmī · Pramod Medhi",
   "pageCredit": "Pramod Medhi",
-  "writer": "",
+  "writer": "B. V. Narasiṃha Svāmī",
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
@@ -15,7 +15,10 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Pramod Medhi"
+    "Pramod Medhi",
+    "Narasimha Swami",
+    "108 names of Sai",
+    "Sai Ashtottara Shatanamavali"
   ],
   "audioSources": [
     {
@@ -30,7 +33,9 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "adaptedSequenceIndices": [],
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "writerAttribution": "Poet (original litany)",
+  "sourceNote": "The 108 names of Sāīnātha. The third name here includes Śiva alongside Kṛṣṇa, Rāma and Hanumān."
 };
 
 window.SONG_LINES = {

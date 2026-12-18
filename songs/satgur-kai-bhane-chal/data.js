@@ -2075,7 +2075,8 @@ window.SONG_META = {
   "translatorAttribution": "",
   "vocalist": "",
   "writer": "Gurū Amar Dās",
-  "writerAttribution": "Poet"
+  "writerAttribution": "Poet",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 36–37 · Sirī Rāga · Mahallā 3. The singers begin with the refrain and take up the opening stanza at Guṇvantī Sacu Pāiā."
 };
 
 window.SONG_SEQUENCE = [

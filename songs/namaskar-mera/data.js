@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Namaskar Mera",
+  "title": "Namaskār Merā",
   "subtitle": "Śirḍī Sāī",
   "credit": "Anant Thorat · Ashok Khare · Sandeep & Santosh",
   "pageCredit": "Ashok Khare",
@@ -27,7 +27,8 @@ window.SONG_META = {
     "Anant Thorat",
     "Ashok Khare",
     "Sandeep",
-    "Santosh"
+    "Santosh",
+    "Namaskar Mera"
   ],
   "audioSources": [
     {
@@ -41,7 +42,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Four lines in praise of Sāīnātha lead into a litany of divine names and saints.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "Hari Oṃ Gaṇeśā",
+      "note": "Each salutation returns to Sāīnātha."
+    },
+    {
+      "sequenceIndex": 46,
+      "title": "Śrī Sadguru Sāīnātha Mahārāja Kī Jaya"
+    }
+  ]
 };
 
 window.SONG_LINES = {

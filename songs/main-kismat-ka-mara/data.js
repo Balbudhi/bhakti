@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Main Kismat Ka Mara",
+  "title": "Maĩ Kismat Kā Mārā",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Kishore Gagare",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Main Kismat Ka Mara"
   ],
   "audioSources": [
     {
@@ -30,7 +31,29 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 6,
+      "title": "The wish to see"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "The wish to hear"
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "The wish to walk"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "The wish to touch Sāī’s feet"
+    },
+    {
+      "sequenceIndex": 33,
+      "title": "Sadguru Sāīnātha Mahārāja Kī Jaya"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Ānandāche Dohī",
+  "title": "Ānandāce Ḍohī",
   "subtitle": "",
   "credit": "Tukārām · Anuradha Paudwal",
   "pageCredit": "Anuradha Paudwal",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Anaandche Dohi",
     "Anandache Dohi Anand Tarang",
     "Sant Tukaram",
-    "Tukaram Maharaj"
+    "Tukaram Maharaj",
+    "Ānandāche Dohī"
   ],
   "audioSources": [
     {

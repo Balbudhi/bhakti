@@ -651,7 +651,7 @@
     history[mode === "replace" ? "replaceState" : "pushState"](state, "", path);
   };
 
-  const showLibrary = async ({ historyMode = "push" } = {}) => {
+  const showLibrary = async ({ historyMode = "push", filter = null } = {}) => {
     hideStatus();
     if (sharedReplayRequest) {
       cancelShuffle();
@@ -664,7 +664,8 @@
       if (request !== viewRequest) return;
       await transitionTo(root, "right", () => {
         window.BHAKTI_READER.setVisible(false);
-        window.BHAKTI_LIBRARY.mount(root);
+        const library = window.BHAKTI_LIBRARY.mount(root);
+        if (filter) library.selectFilter(filter.kind, filter.tag);
       });
       if (request !== viewRequest) return;
       view = "library";
@@ -1085,6 +1086,11 @@
     void showSong(currentSong.slug);
   });
   document.addEventListener("click", event => {
+    const choice = event.target.closest?.("[data-library-kind]");
+    if (choice && view === "song") {
+      showLibrary({ filter: { kind: choice.dataset.libraryKind, tag: choice.dataset.tag } });
+      return;
+    }
     const link = event.target.closest?.(".song-card-link");
     if (link && event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
       event.preventDefault();

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Mahākālī Āratī",
+  "title": "Jay Mahākālī Āratī",
   "subtitle": "Kālī",
   "credit": "Anuradha Paudwal · Dhananjay Mishra",
   "pageCredit": "Anuradha Paudwal",
@@ -22,7 +22,8 @@ window.SONG_META = {
     "Siva",
     "Anuradha Paudwal",
     "Dhananjay Mishra",
-    "Jai Mahakali Aarti"
+    "Jai Mahakali Aarti",
+    "Jai Mahākālī Āratī"
   ],
   "audioSources": [
     {
@@ -32,7 +33,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "The many names of Kālī"
+    },
+    {
+      "sequenceIndex": 8,
+      "title": "The garland of skulls"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "The Mother whom the gods adore"
+    }
+  ]
 };
 
 window.SONG_LINES = {
