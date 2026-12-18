@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Leke Chalo Palkhi",
+  "title": "Leke Calo Pālakī",
   "subtitle": "Śirḍī Sāī",
   "credit": "Vivek Mule · Pramod Medhi · Vidyut Goswami",
   "pageCredit": "Pramod Medhi",
@@ -7,8 +7,7 @@ window.SONG_META = {
   "singer": "Pramod Medhi",
   "composer": "Vidyut Goswami",
   "languages": [
-    "Hindi",
-    "Marathi"
+    "Hindi"
   ],
   "subjectTags": [
     "Śirḍī Sāī"
@@ -18,7 +17,8 @@ window.SONG_META = {
     "Sirdi Sai",
     "Vivek Mule",
     "Pramod Medhi",
-    "Vidyut Goswami"
+    "Vidyut Goswami",
+    "Leke Chalo Palkhi"
   ],
   "audioSources": [
     {
@@ -32,7 +32,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "The thorny road"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "A companion in sorrow and joy"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "Beyond religious differences"
+    },
+    {
+      "sequenceIndex": 34,
+      "title": "Sadguru Sāīnātha Mahārāja Kī Jaya"
+    }
+  ]
 };
 
 window.SONG_LINES = {

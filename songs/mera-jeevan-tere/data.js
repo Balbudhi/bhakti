@@ -65,7 +65,8 @@ window.SONG_META = {
       "poet": "",
       "note": ""
     }
-  ]
+  ],
+  "sourceNote": "Two couplets introduce a Sāī version of Anup Jalota’s bhajan. The last verse addresses the Lord of Śirḍī."
 };
 
 window.SONG_LINES = {

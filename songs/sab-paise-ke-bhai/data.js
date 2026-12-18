@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sab Paise Ke Bhāī",
+  "title": "Sab Paisā Ke Bhāī",
   "subtitle": "Kabīr",
   "credit": "Kabīr · Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Kabir Das",
     "Kabirdas",
     "Sant Kabir",
-    "Bhagat Kabir"
+    "Bhagat Kabir",
+    "Sab Paise Ke Bhāī"
   ],
   "audioSources": [
     {

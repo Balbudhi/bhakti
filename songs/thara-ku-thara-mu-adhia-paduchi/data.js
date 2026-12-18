@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Thara Ku Thara Mu Adhia Paduchi",
+  "title": "Tharaku Thara Mũ Adhiā Paḍuchi",
   "subtitle": "Shri Sai Charane",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "Thara Ku Thara Mu Adhia Paduchi"
   ],
   "audioSources": [
     {

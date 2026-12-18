@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aasa Sai Pashe Mora",
+  "title": "Āsa Sāi Pāśe Mora",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Aasa Sai Pashe Mora"
   ],
   "audioSources": [
     {

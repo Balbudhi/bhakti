@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sweekaro Mere Pranam",
+  "title": "Svīkāro Mere Paranāma",
   "subtitle": "Viṣṇu",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Sweekaro Mere Pranam"
   ],
   "audioSources": [
     {

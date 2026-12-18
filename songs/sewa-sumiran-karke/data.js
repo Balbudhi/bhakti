@@ -28,7 +28,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 11,
+      "title": "An invitation to clap",
+      "note": "The singer addresses the congregation."
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "The bhajan resumes",
+      "note": "The devotees recall how the Mother embraced them."
+    }
+  ]
 };
 
 window.SONG_LINES = {

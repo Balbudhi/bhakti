@@ -42,7 +42,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 441 · Mahallā 3 · Stanza 5."
 };
 
 window.SONG_LINES = {

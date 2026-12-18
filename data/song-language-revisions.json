@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "songs": {
+    "uttho-uttho": {
+      "priorLanguages": [
+        "Marathi"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "mr"]
+      ],
+      "starts": [
+        [0, "hi"]
+      ],
+      "reason": "The adaptation uses Hindi se, meṃ, kā, kī, karate haiṃ and unakī throughout. The Gaṇeśa prayer for knowledge and liberation is unchanged.",
+      "sourceHash": "def8016ee882b847ecc94f777d96d9ebe7bac7d1d03c2bfd866a4ffdeaf132fb",
+      "reviewHash": "54b7e0f0082bbc7b882ff8daad10414ed1f78945b434d561d75d0817cab6575c"
+    },
+    "om-jai-gangadhar-aarti": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "sa"]
+      ],
+      "starts": [
+        [0, "sa"]
+      ],
+      "reason": "The entire ārati uses Sanskrit, including tvaṃ māṃ pālaya and śivasāyujyaṃ gacchati. The closing Karpūragauraṃ prayer is also Sanskrit. The existing lines already identify the language of this praise of Śiva and Pārvatī.",
+      "sourceHash": "76eac40cc5ac7aae4412f6df8a951db32537aab13d1bef60a5c34146227e1def",
+      "reviewHash": "b0c3d67f2cf7b7a7055cf9c6689f34c4e06dfc2207dda9009519aa601b807b00"
+    },
+    "bhiksha-de-de-maai": {
+      "priorLanguages": [
+        "Hindi",
+        "Marathi"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"]
+      ],
+      "reason": "Tere dvār pe, das paṭ kar lauṭāye and uskā bhār uṭhāye belong to the Hindi alms narrative. The reference to Śirḍī does not introduce a Marathi passage or alter the devotion to Sāī.",
+      "sourceHash": "44c3cb4d7493e977bc208dfc1ab4dc8bf29784578c62963e6bcf3c99caf8451c",
+      "reviewHash": "4d1814278e1d3b418f1f43ddf002b5563132ce5c87cfc983d438f1c93a7b8522"
+    },
+    "leke-chalo-palkhi": {
+      "priorLanguages": [
+        "Hindi",
+        "Marathi"
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"]
+      ],
+      "reason": "Leke calo, tere, hai and sabakā bhalā carry the procession through all the Hindi verses. The Śirḍī destination and the palanquin do not supply a Marathi verse. The pilgrimage and equality themes stand.",
+      "sourceHash": "da5fb82cd1ab8045808da80bb5f0814dc3f64b3b5ce05e865accd1b019c0bf95",
+      "reviewHash": "0ad0a5b1018adc1a832764219ee69ca1111e1fd7420df91734c6c65a07809c33"
+    },
+    "kakad-aarti": {
+      "priorLanguages": [
+        "Marathi",
+        "Hindi",
+        "Sanskrit"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "hi"],
+        [185, "sa"],
+        [194, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [176, "sa"],
+        [195, "hi"],
+        [248, "sa"],
+        [312, "hi"]
+      ],
+      "reason": "The Marathi dawn hymns are sung here in Hindi, including bhāva se pukārūṃ and aise āo Bābā. Tvameva through Vāsudevāya and the later Sadā through Karacaraṇa prayers are Sanskrit. The Hindi acclamations use kī jaya. The service retains its petitions and offerings to Sāī.",
+      "sourceHash": "2bc1b749eda4e1a9a104da14e5e3837fbc1a6013321e47fbee8881db1ae0927c",
+      "reviewHash": "f60d6280c8bae928ebf86d16be666e857e7cb4f8bcd807100ed93f5c7c70666e"
+    },
+    "madhyahna-aarti": {
+      "priorLanguages": [
+        "Marathi",
+        "Sanskrit"
+      ],
+      "languages": [
+        "Marathi",
+        "Sanskrit",
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "mr"],
+        [77, "sa"],
+        [110, "mr"],
+        [164, "sa"],
+        [209, "mr"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [1, "mr"],
+        [77, "sa"],
+        [110, "hi"],
+        [111, "mr"],
+        [164, "sa"],
+        [209, "hi"]
+      ],
+      "reason": "The Marathi ārati and Sanskrit prayers are punctuated by Hindi kī jaya calls, including the line beginning Śrī Nārāyaṇa Vāsudevāya. They acclaim the same guru and do not change the prayers.",
+      "sourceHash": "98d350e9c940311cc392398874d0f8551c4b796a177141864c0675b08e017c3e",
+      "reviewHash": "b0aa60f237211f62ba8e85461de19dfb886cab3998247fe0dfa86f2ca0798657"
+    },
+    "dhoop-aarti": {
+      "priorLanguages": [
+        "Marathi",
+        "Sanskrit"
+      ],
+      "languages": [
+        "Marathi",
+        "Sanskrit",
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "mr"],
+        [184, "sa"],
+        [192, "mr"],
+        [193, "sa"],
+        [195, "mr"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [1, "mr"],
+        [46, "sa"],
+        [55, "mr"],
+        [108, "sa"],
+        [144, "mr"],
+        [184, "sa"],
+        [192, "hi"],
+        [193, "sa"],
+        [195, "hi"]
+      ],
+      "reason": "Tvameva and Sadā sadrūpam are Sanskrit passages alongside the late Vedic offering and the final forgiveness prayer. Marathi hymns resume at Anantā tulā and Ruso. The Hindi kī jaya calls acclaim Sāī throughout the service.",
+      "sourceHash": "a6239b69aba1c8861142aff8ea2635f9293aa02bc92faa52e94ecaf265d9ffde",
+      "reviewHash": "3a81c87101da3e81eacb1e0c2c36dfa26d8a03ad49aa271768dbd5b5642b9f5c"
+    },
+    "shej-aarti": {
+      "priorLanguages": [
+        "Marathi",
+        "Sanskrit"
+      ],
+      "languages": [
+        "Marathi",
+        "Sanskrit",
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "mr"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [1, "mr"],
+        [115, "hi"],
+        [116, "sa"],
+        [117, "mr"],
+        [135, "hi"]
+      ],
+      "reason": "Marathi bedtime and prasāda hymns surround the Sanskrit Śrī Gurudeva Datta invocation. Hindi kī jaya calls open, interrupt and close the same service to Sāī.",
+      "sourceHash": "9a17536b7efaddd3b0fe964d93fc8b3732f0d7100e91842c27201d6ef547cde9",
+      "reviewHash": "4a36b1fc90c0d124fd81ca291632ba7a1740f4dbd14289f66dc837765cf86af0"
+    },
+    "aarti-kunj-bihari-ki": {
+      "priorLanguages": [
+        "Braj"
+      ],
+      "languages": [
+        "Braj",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "bra"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [2, "bra"]
+      ],
+      "reason": "The opening Sanskrit verse ends with kṛṣṇaṃ vande jagadgurum. The Braj ārati begins with Āratī Kuñjabihārī Kī and continues the praise of Kṛṣṇa.",
+      "sourceHash": "0392d29d3b2f0db200a84cf09d2bac15e39a56434bae05b635d17007b4174567",
+      "reviewHash": "75f57add4963df87cb281c87f960f2b1b506571e94af0ad23caa8826b008471d"
+    },
+    "sheesh-gang-ardhang-parvati": {
+      "priorLanguages": [
+        "Braj"
+      ],
+      "languages": [
+        "Braj",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "bra"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [4, "bra"]
+      ],
+      "reason": "Karpūragauraṃ through bhavaṃ bhavānīsahitaṃ namāmi is the Sanskrit invocation. The Braj description of Śiva with Pārvatī begins with Śīśa Gaṅga.",
+      "sourceHash": "da12b2a3c244c53fe6831eb0327a21037adfd07b433cf278f32be2377f429dfb",
+      "reviewHash": "92ab65dea2ddb8948da45bcf95c4a2ba797e8366e5447ab12d76904383940030"
+    },
+    "sampurna-sundarakanda": {
+      "priorLanguages": [
+        "Awadhi"
+      ],
+      "languages": [
+        "Awadhi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "awa"],
+        [1, "sa"],
+        [13, "awa"]
+      ],
+      "starts": [
+        [0, "awa"],
+        [1, "sa"],
+        [13, "awa"]
+      ],
+      "reason": "The opening Awadhi line precedes three Sanskrit prayers, Śāntam, Nānyā spṛhā and Atulitabaladhāmam, before the Awadhi narrative resumes. Existing line codes already distinguish the invocations to Rāma and Hanumān.",
+      "sourceHash": "fe003d818beb6896fe06269b3f46e73ca2784e97b45d8fd0cedb68cbf24024f7",
+      "reviewHash": "cb527cbe2277bf2798d3dac48efe49e7299e9d58c0c6bdfd04c6d1b4450fe34b"
+    },
+    "main-dharu-tiharo-dhyan": {
+      "priorLanguages": [
+        "Braj"
+      ],
+      "languages": [
+        "Braj",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "sa"],
+        [6, "bra"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [6, "bra"]
+      ],
+      "reason": "The Sanskrit meditation on Bhairavī ends in bhairava-strī before the Braj petition maĩ dharū̃ tihāro dhyān. The existing lines already distinguish both parts of this meditation.",
+      "sourceHash": "39967d9fadbcebbcaf26c509e8e6546904db556855ff0538d6f3baaee45a0a92",
+      "reviewHash": "bacd4e9e270ae3701e1880caba84c5674e18aceb02e835f0444852aa8c2cdd66"
+    },
+    "om-namah-shivaya-damaru-paani-shool": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "sa"],
+        [2, "hi"],
+        [3, "sa"],
+        [4, "hi"],
+        [5, "sa"],
+        [6, "hi"],
+        [8, "sa"],
+        [9, "hi"],
+        [10, "sa"],
+        [11, "hi"],
+        [12, "sa"],
+        [13, "hi"],
+        [15, "sa"],
+        [16, "hi"],
+        [17, "sa"],
+        [18, "hi"],
+        [19, "sa"],
+        [20, "hi"],
+        [21, "sa"],
+        [22, "hi"],
+        [23, "sa"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [2, "hi"],
+        [3, "sa"],
+        [4, "hi"],
+        [5, "sa"],
+        [6, "hi"],
+        [8, "sa"],
+        [9, "hi"],
+        [10, "sa"],
+        [11, "hi"],
+        [12, "sa"],
+        [13, "hi"],
+        [15, "sa"],
+        [16, "hi"],
+        [17, "sa"],
+        [18, "hi"],
+        [19, "sa"],
+        [20, "hi"],
+        [21, "sa"],
+        [22, "hi"],
+        [23, "sa"]
+      ],
+      "reason": "The Sanskrit namaḥ śivāya refrain and Śambhavāya through śivatarāya invocations frame the Hindi praise of Śiva. The existing line codes distinguish the two.",
+      "sourceHash": "2f569070c167872a26771c1c32245e01ec75e930bc076aeafc9826da9012b02c",
+      "reviewHash": "d8ccd50beae078fff84e76df7dfc73b19b096df740eaed0ac5fb7d5accabe3bb"
+    },
+    "ganapat-vighna-haran": {
+      "priorLanguages": [
+        "Hindi",
+        "Marathi",
+        "Sanskrit"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [5, "hi"]
+      ],
+      "reason": "Śuklāmbaradharaṃ and Abhīpsitārthasiddhyarthaṃ are Sanskrit prayers. The continuing praise of Gaṇeśa uses Hindi aura and karata haiṃ. No Marathi section is performed.",
+      "sourceHash": "a64a2afbb2424c06b82c3ac06cd3b40322d6f3e458f1d10df6c69a719190fb10",
+      "reviewHash": "21e0465a2f8164fc7dcac30e0b1e8e8c844906a4d11f93f9e0eb70816d804777"
+    },
+    "janchiye-girijapati-kashi": {
+      "priorLanguages": [
+        "Braj"
+      ],
+      "languages": [
+        "Braj",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "bra"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [4, "bra"]
+      ],
+      "reason": "Sanskrit namaḥ śivāya and the following dative invocations introduce the Braj petition to Śiva, Jāciye girijāpati kāsī.",
+      "sourceHash": "8acb61c06fa05a2086036aa89357461ce84a7badf25beeb2fdbc560147d33ee7",
+      "reviewHash": "2190de9a045f1b15fb7b29ba185e25233b39c606e63c291c9d9ac03c9eb06beb"
+    },
+    "hanuman-bahuk": {
+      "priorLanguages": [
+        "Braj"
+      ],
+      "languages": [
+        "Braj",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "bra"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [2, "bra"]
+      ],
+      "reason": "Gaṇeśāya namaḥ and Jānakīvallabho vijayate are Sanskrit salutations. The title announcement introduces the Braj work on Hanumān. The opening salutation does not redirect the main prayer.",
+      "sourceHash": "57622e25064c5c29f9579df850f51c718e174bd47c80b639106469a6350c82e6",
+      "reviewHash": "331762d0c180ab728f63df9e12ab3f43c5e905a22e831572f8a36595b922ced3"
+    },
+    "jai-bhole-nath": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [33, "sa"]
+      ],
+      "reason": "The spoken opening and the song are Hindi. The separate final Sanskrit formula Oṃ namaḥ śivāya repeats the same devotion to Śiva.",
+      "sourceHash": "64d10bc8ab0f1b5862509fe03dfec62df8fefd957496a18c543db0af96988b4b",
+      "reviewHash": "ccbd4af92564b157f262e89bfbc1a6ac85e64e0f4924f908f27b8ce53e827538"
+    },
+    "hanuman-bhajan-hariharan": {
+      "priorLanguages": [
+        "Awadhi",
+        "Hindi"
+      ],
+      "languages": [
+        "Awadhi",
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, ""]
+      ],
+      "starts": [
+        [0, "awa"],
+        [216, "hi"]
+      ],
+      "reason": "The Awadhi Sundarakāṇḍa extract concludes at sādara sunahiṃ te tarahiṃ. Hindi acclamations and the prayer dūra karo follow, sustaining the devotion to Rāma and Hanumān.",
+      "sourceHash": "a2d7318d92c56d96f0635b5d8959581f140498fcd5f0f465a34fa2dd3bba27f7",
+      "reviewHash": "4a132b1008f27546a62943109fcdc19fccacdc8182014ffa3391bbfa3661dfb4"
+    },
+    "prem-sahit-sab-bolo-kirtan": {
+      "priorLanguages": [
+        "Hindi",
+        "Awadhi",
+        "Braj"
+      ],
+      "languages": [
+        "Hindi",
+        "Awadhi",
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [7, "awa"],
+        [13, "hi"],
+        [20, "bra"],
+        [22, "hi"],
+        [29, "bra"],
+        [31, "hi"],
+        [38, "bra"],
+        [42, "hi"]
+      ],
+      "reason": "The Hindi kīrtan alternates with the Awadhi Kausalesa passage and Braj passages beginning Dīnana dukha, Sarayū ke nīra and Aba to bela. The Hindi responses name the poets and return to the same invocations of Rāma and Kṛṣṇa.",
+      "sourceHash": "266b8c01c5333af91f5ab331ff4e6c896ec7470d02e4a615c6505a73b4e4fb6f",
+      "reviewHash": "012046a348d0d5de760c052a750eed02e4d7e75384ff608379473d864cbf29ff"
+    },
+    "ya-devi-sarvabhuteshu": {
+      "priorLanguages": [
+        "Sanskrit",
+        "Hindi"
+      ],
+      "languages": [
+        "Sanskrit",
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, ""]
+      ],
+      "starts": [
+        [0, "hi"],
+        [1, "sa"],
+        [25, "hi"]
+      ],
+      "reason": "Hindi bolo introduces the Sanskrit Yā Devī verses. Hindi kī jai calls return at Bhadrakālī, continuing the salutation to the Goddess.",
+      "sourceHash": "fc48e5fb885cfc96b5ced00db0707093917ee8ccfd941819905ece18cbc66c5d",
+      "reviewHash": "072ca5a6c858944b8361dd39fca228bd1978daa71622bca6486e780c7b04fa5b"
+    },
+    "yeh-mantra-hai-maa-chamunda-ka": {
+      "priorLanguages": [
+        "Hindi",
+        "Punjabi",
+        "Sanskrit"
+      ],
+      "languages": [
+        "Hindi",
+        "Punjabi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, ""]
+      ],
+      "starts": [
+        [0, "pa"],
+        [1, "hi"],
+        [6, "sa"],
+        [7, "hi"],
+        [11, "sa"],
+        [12, "hi"],
+        [16, "sa"],
+        [17, "pa"],
+        [18, "hi"]
+      ],
+      "reason": "The Punjabi call marked by dā opens and returns near the end. Hindi responses and explanation alternate with three Sanskrit Cāmuṇḍā mantras, all addressing the same Goddess.",
+      "sourceHash": "b1544554e6c13fea71020da2abcf2f111b81cd43b78794dfe128d9ea404b3cd3",
+      "reviewHash": "42e1717fd86c2241acbdd8c3ad5664207f8c63365eec55b911150ef9a30525d7"
+    },
+    "shri-ramachandra-kripalu-bhajman": {
+      "priorLanguages": [
+        "Sanskrit",
+        "Awadhi",
+        "Hindi"
+      ],
+      "languages": [
+        "Sanskrit",
+        "Awadhi"
+      ],
+      "priorStarts": [
+        [0, "sa"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [4, "awa"],
+        [20, "sa"],
+        [22, "awa"]
+      ],
+      "reason": "The Nīlāmbuja prayer and the closing Iti vadati to kuru prayer are Sanskrit. The main hymn combines Sanskrit compounds with vernacular bhaju mana and mānahu. Its existing Awadhi designation covers this portion. No separate modern Hindi song follows the praise of Rāma.",
+      "sourceHash": "aaba2b5a915c4846fd8173db6d599d0cb3e3fde904d378bb51053a257ae981fd",
+      "reviewHash": "1acffdb07d23154821a69fefb1ade73bb219b60f422c5c541daec238a11244df"
+    },
+    "jaagiye-raghunath-kunwar": {
+      "priorLanguages": [
+        "Sanskrit",
+        "Awadhi"
+      ],
+      "languages": [
+        "Sanskrit",
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, "sa"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [2, "bra"]
+      ],
+      "reason": "The Sanskrit Sūryāṣṭaka verse ends with namo’stu te. The following morning song uses Braj bhayo, gayo, rajanī ko and dīnana ko to awaken Rāma. The speaker and object of praise are unchanged.",
+      "sourceHash": "60e49f0c9e22126a9f59d31b89d8f52691145e02837cba9da882a4c3563b7060",
+      "reviewHash": "c9f39ffb0e3e84f2b33dda5e8b8d23f402aa35eb9e4b3e664057361a233a0008"
+    }
+  }
+}

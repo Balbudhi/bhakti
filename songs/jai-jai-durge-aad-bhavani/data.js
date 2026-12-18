@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Caman & Madan Dās · Jaipal Ji",
   "pageCredit": "Jaipal Ji",
   "writer": "Caman & Madan Dās",
-  "writerAttribution": "",
+  "writerAttribution": "Poet (part)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Jaipal Ji",

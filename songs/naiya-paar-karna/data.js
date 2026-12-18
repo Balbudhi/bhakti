@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Naiya Paar Karna",
+  "title": "Naiyā Pār Karnā",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Kishore Gagare",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Naiya Paar Karna"
   ],
   "audioSources": [
     {
@@ -30,7 +31,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "One flower in an empty garden"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "A broken boat in the whirlpool"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "A hand held out to Sāī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

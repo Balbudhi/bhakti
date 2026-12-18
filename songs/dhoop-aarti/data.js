@@ -8,7 +8,8 @@ window.SONG_META = {
   "composer": "Milind Mohite",
   "languages": [
     "Marathi",
-    "Sanskrit"
+    "Sanskrit",
+    "Hindi"
   ],
   "subjectTags": [
     "Śirḍī Sāī",
@@ -20,7 +21,9 @@ window.SONG_META = {
     "Rama",
     "Vishnu",
     "Visnu",
-    "Sunset Aarti"
+    "Sunset Aarti",
+    "Mohaniraj Pandit",
+    "Mohiniraj Pandit"
   ],
   "audioSources": [
     {
@@ -37,22 +40,28 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
+    },
+    {
       "sequenceIndex": 1,
       "title": "Āratī Sāī Bābā",
       "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": "Sunset ārati."
+      "note": "Adkar asks for rest in the dust of Sāī’s feet."
     },
     {
       "sequenceIndex": 36,
       "title": "Śirḍī Mājhe Paṇḍharpur",
       "poet": "Dās Gaṇū Mahārāj",
-      "note": "Sai devotional recasting of Paṇḍharpur and Viṭṭhala imagery."
+      "note": "For Dās Gaṇū, Śirḍī is Paṇḍharpur and pure devotion is its river, the Candrabhāgā."
     },
     {
       "sequenceIndex": 44,
       "title": "Ghālin Loṭāṅgaṇ",
       "poet": "Nāmadev",
-      "note": ""
+      "note": "Nāmadev’s Marathi verse ends with his name. The prayers that follow are in Sanskrit."
     },
     {
       "sequenceIndex": 46,
@@ -87,7 +96,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 55,
       "title": "Namaskārāṣṭaka · Anantā Tulā Te",
-      "poet": "Mohanirāj",
+      "poet": "Mohanirāj Paṇḍit",
       "note": ""
     },
     {
@@ -100,7 +109,7 @@ window.SONG_META = {
       "sequenceIndex": 108,
       "title": "Śrī Sāīnātha Mahimna Stotram",
       "poet": "Upāsanī Bābā Mahārāj",
-      "note": ""
+      "note": "The hymn recalls the neem tree under which Sāī lived. The bitter tree now drips nectar."
     },
     {
       "sequenceIndex": 144,
@@ -134,9 +143,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 193,
-      "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
+      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 195,
@@ -150,13 +159,14 @@ window.SONG_META = {
     105,
     192,
     194
-  ]
+  ],
+  "sourceNote": "In the sunset service, the Marathi prayer for the Guru’s favour comes between the Sanskrit hymn to Sāīnātha and the Vedic blessings."
 };
 
 window.SONG_LINES = {
   "line-000": {
     "source": "श्री सच्चिदानंद सद्गुरु साईंनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -2653,7 +2663,7 @@ window.SONG_LINES = {
   },
   "line-035": {
     "source": "त्वमेव माता च पिता त्वमेव त्वमेव बन्धुश्च सखा त्वमेव",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "त्वमेव",
@@ -2772,7 +2782,7 @@ window.SONG_LINES = {
   },
   "line-036": {
     "source": "त्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देवदेव",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "त्वमेव",
@@ -2879,7 +2889,7 @@ window.SONG_LINES = {
   },
   "line-037": {
     "source": "कायेन वाचा मनसेंद्रियैर्वा बुद्ध्यात्मना वा प्रकृतिस्वभावात्",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "कायेन",
@@ -3010,7 +3020,7 @@ window.SONG_LINES = {
   },
   "line-038": {
     "source": "करोमि यद्यत् सकलं परस्मै नारायणायेति समर्पयामि",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "करोमि",
@@ -3093,7 +3103,7 @@ window.SONG_LINES = {
   },
   "line-039": {
     "source": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम्",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "अच्युतं",
@@ -3200,7 +3210,7 @@ window.SONG_LINES = {
   },
   "line-040": {
     "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "श्रीधरं",
@@ -3307,7 +3317,7 @@ window.SONG_LINES = {
   },
   "line-041": {
     "source": "हरे राम हरे राम राम राम हरे हरे",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "हरे",
@@ -3414,7 +3424,7 @@ window.SONG_LINES = {
   },
   "line-042": {
     "source": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "हरे",
@@ -3521,7 +3531,7 @@ window.SONG_LINES = {
   },
   "line-043": {
     "source": "श्री गुरुदेव दत्त",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "श्री",
@@ -6676,7 +6686,7 @@ window.SONG_LINES = {
   },
   "line-087": {
     "source": "सदा सद्रूपं चिदानन्दकन्दं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सदा",
@@ -6759,7 +6769,7 @@ window.SONG_LINES = {
   },
   "line-088": {
     "source": "जगत्सम्भवस्थानसंहारहेतुम्",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "जग",
@@ -6830,7 +6840,7 @@ window.SONG_LINES = {
   },
   "line-089": {
     "source": "स्वभक्तेच्छया मानुषं दर्शयन्तं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "स्व",
@@ -6901,7 +6911,7 @@ window.SONG_LINES = {
   },
   "line-090": {
     "source": "नमामीश्वरं सद्गुरुं साईनाथम्",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "नमामीश्वरं",
@@ -6948,7 +6958,7 @@ window.SONG_LINES = {
   },
   "line-091": {
     "source": "भवध्वान्तविध्वंसमार्तण्डमीड्यं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "भव",
@@ -7019,7 +7029,7 @@ window.SONG_LINES = {
   },
   "line-092": {
     "source": "मनोवागतीतं मुनिर्ध्यानगम्यम्",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "मनो",
@@ -7102,7 +7112,7 @@ window.SONG_LINES = {
   },
   "line-093": {
     "source": "जगद्व्यापकं निर्मलं निर्गुणत्वां",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "जगद्व्यापकं",
@@ -7149,7 +7159,7 @@ window.SONG_LINES = {
   },
   "line-094": {
     "source": "भवाम्भोधिमग्नार्दितानां जनानां",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "भवा",
@@ -7220,7 +7230,7 @@ window.SONG_LINES = {
   },
   "line-095": {
     "source": "स्वपादाश्रितानां स्वभक्तिप्रियाणाम्",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "स्व",
@@ -7303,7 +7313,7 @@ window.SONG_LINES = {
   },
   "line-096": {
     "source": "समुद्धारणार्थं कलौ सम्भवन्तं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "समुद्धारणा",
@@ -7362,7 +7372,7 @@ window.SONG_LINES = {
   },
   "line-098": {
     "source": "सदा निम्बवृक्षस्य मूलाधिवासात् सुधास्राविणं तिक्तमप्यप्रियन्तम् । तरुं कल्पवृक्षाधिकं साधयन्तं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सदा",
@@ -7542,7 +7552,7 @@ window.SONG_LINES = {
   },
   "line-099": {
     "source": "सदा कल्पवृक्षस्य तस्याधिमूले भवद्भावबुद्ध्या सपर्यादिसेवाम् । नृणां कुर्वतां भुक्तिमुक्तिप्रदन्तं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सदा",
@@ -7733,7 +7743,7 @@ window.SONG_LINES = {
   },
   "line-100": {
     "source": "अनेकाश्रुतातर्क्यलीलाविलासैः समाविष्कृतेशानभास्वत्प्रभावम् । अहंभावहीनं प्रसन्नात्मभावं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "अनेका",
@@ -7912,7 +7922,7 @@ window.SONG_LINES = {
   },
   "line-101": {
     "source": "सतां विश्रामाराममेवाभिरामं सदा सज्जनैः संस्तुतं सन्नमद्भिः । जनामोददं भक्तभद्रप्रदन्तं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सतां",
@@ -8103,7 +8113,7 @@ window.SONG_LINES = {
   },
   "line-102": {
     "source": "अजन्माद्यमेकं परब्रह्म साक्षात् स्वयं सम्भवं राममेवावतीर्णम् । भवद्दर्शनात्संपुनीतः प्रभोऽहं",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "अजन्मा",
@@ -8306,7 +8316,7 @@ window.SONG_LINES = {
   },
   "line-103": {
     "source": "श्रीसाईश कृपानिधेऽखिलनृणां सर्वार्थसिद्धिप्रद युष्मत्पादरजःप्रभावमतुलं धातापि वक्ताऽक्षमः ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "श्री",
@@ -8557,7 +8567,7 @@ window.SONG_LINES = {
   },
   "line-104": {
     "source": "सद्भक्त्या शरणं कृताञ्जलिपुटः संप्रापितोऽस्मि प्रभो श्रीमत्साईपरेशपादकमलान्नान्यच्छरण्यं मम ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "स",
@@ -8772,7 +8782,7 @@ window.SONG_LINES = {
   },
   "line-105": {
     "source": "साईरूपधरराघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "साई",
@@ -8903,7 +8913,7 @@ window.SONG_LINES = {
   },
   "line-106": {
     "source": "माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "माययो",
@@ -9022,7 +9032,7 @@ window.SONG_LINES = {
   },
   "line-107": {
     "source": "शरत्सुधांशुप्रतिमं प्रकाशं कृपाऽऽतपत्रं तव साईनाथ ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "शर",
@@ -9129,7 +9139,7 @@ window.SONG_LINES = {
   },
   "line-108": {
     "source": "त्वदीयपादाब्जसमाश्रितानां स्वच्छायया तापमपाकरोतु ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "त्वदीय",
@@ -9236,7 +9246,7 @@ window.SONG_LINES = {
   },
   "line-109": {
     "source": "उपासनादैवत साईनाथ स्तवैर्मयोपासनिना स्तुतस्त्वम् ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "उपासना",
@@ -9343,7 +9353,7 @@ window.SONG_LINES = {
   },
   "line-110": {
     "source": "रमेन्मनो मे तव पादयुग्मे भृङ्गो यथाब्जे मकरन्दलुब्धः ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "रमे",
@@ -9486,7 +9496,7 @@ window.SONG_LINES = {
   },
   "line-111": {
     "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "अनेक",
@@ -9617,7 +9627,7 @@ window.SONG_LINES = {
   },
   "line-112": {
     "source": "क्षमस्व सर्वानपराधपुञ्जान् प्रसीद साईश सद्गुरो दयानिधे ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "क्षमस्व",
@@ -9748,7 +9758,7 @@ window.SONG_LINES = {
   },
   "line-113": {
     "source": "श्रीसाईनाथचरणामृतपूतचित्तास्तत्पादसेवनरताः सततं च भक्त्या ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "श्री",
@@ -9915,7 +9925,7 @@ window.SONG_LINES = {
   },
   "line-114": {
     "source": "संसारजन्यदुरितौघविनिर्गतास्ते कैवल्यधाम परमं समवाप्नुवन्ति ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "संसार",
@@ -10046,7 +10056,7 @@ window.SONG_LINES = {
   },
   "line-115": {
     "source": "स्तोत्रमेतत्पठेद्भक्त्या यो नरस्तन्मनाः सदा ।",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "स्तोत्र",
@@ -10165,7 +10175,7 @@ window.SONG_LINES = {
   },
   "line-116": {
     "source": "सद्गुरोः साईनाथस्य कृपापात्रं भवेद्ध्रुवम् ॥",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सद्गुरोः",
@@ -14705,7 +14715,7 @@ window.SONG_LINES = {
   },
   "line-160": {
     "source": "श्री नारायण वासुदेवाय सच्चिदानन्द सद्गुरु साईनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -15194,7 +15204,7 @@ window.SONG_LINES = {
   },
   "line-163": {
     "source": "श्री सच्चिदानन्द सद्गुरु साईनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -15289,7 +15299,7 @@ window.SONG_LINES = {
   },
   "line-164": {
     "source": "राजाधिराज योगिराज परब्रह्म साईनाथ महाराज",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "राजाधिराज",

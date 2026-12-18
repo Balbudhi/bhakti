@@ -151,7 +151,20 @@ window.SONG_META = {
     "line-109": "106",
     "line-110": "107",
     "line-111": "108"
-  }
+  },
+  "sourceNote": "The poet asks Gaṇapati to help him offer a bridal garland of words to Aruṇācala.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "Aruṇācala Śiva",
+      "note": "The chant recurs between groups of verses."
+    },
+    {
+      "sequenceIndex": 120,
+      "title": "Aruṇācalam Vāḻi",
+      "note": "The blessing embraces Aruṇācala, his devotees and the song itself."
+    }
+  ]
 };
 
 window.SONG_LINES = {

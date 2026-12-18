@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mujhe Apni Sharan Mein Le Lo Maa",
+  "title": "Mujhe Apanī Śaraṇ Mẽ Le Lo Mā̃",
   "subtitle": "Vaiṣṇo Devī",
   "credit": "Narendra Chanchal · Maninder Ji",
   "pageCredit": "Maninder Ji",
@@ -25,7 +25,8 @@ window.SONG_META = {
     "Sakti",
     "Mujhe Apni Sharan Mein Lelo Maa",
     "Mujhe Apni Sharan Mein Le Lo Maa Maninder Ji",
-    "Narendra Chanchal"
+    "Narendra Chanchal",
+    "Mujhe Apni Sharan Mein Le Lo Maa"
   ],
   "audioSources": [
     {
@@ -39,7 +40,33 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "The plea for refuge"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "From door to door"
+    },
+    {
+      "sequenceIndex": 28,
+      "title": "No one returns empty-handed"
+    },
+    {
+      "sequenceIndex": 40,
+      "title": "Jay Jay Mā̃"
+    },
+    {
+      "sequenceIndex": 44,
+      "title": "At Bhavānī’s feet"
+    },
+    {
+      "sequenceIndex": 68,
+      "title": "The gift of devotion"
+    }
+  ]
 };
 
 window.SONG_LINES = {

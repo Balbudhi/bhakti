@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sankat Mochan Naam Tiharo",
+  "title": "Saṅkaṭamocana Nāma Tihāro",
   "subtitle": "Hanumān",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Sankat Mochan Naam Tiharo"
   ],
   "audioSources": [
     {

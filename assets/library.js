@@ -346,9 +346,11 @@
     singersFor(song).forEach(name => add(name, "Singer"));
     add(song.vocalist, "Vocalist");
     add(song.ensemble, "Recital");
-    if (!people.size) {
-      add(song.composer, "Composer");
-      add(song.musicDirector, "Music direction");
+    add(song.composer, writersFor({writer: song.composer}).length > 1 ? "Composers" : "Composer");
+    add(song.musicDirector, "Music direction");
+    add(song.translator, song.translatorAttribution || "Translation");
+    for (const poet of new Set(song.sectionPoets || [])) {
+      if (!people.get(poet)?.some(role => role.startsWith("Poet"))) add(poet, "Poet (part)");
     }
     return [...people].map(([person, roles]) => `${roles.join(" · ")} ${person}`).join(" · ");
   };
@@ -793,6 +795,22 @@
     wirePreface(root);
     const controller = Object.freeze({
       render: searchChanged,
+      selectFilter(kind, tag) {
+        const button = [...filters.querySelectorAll(".tag-filter")].find(
+          b => b.dataset.kind === kind && b.dataset.tag === tag);
+        const facet = facets.find(item => item.kind === kind);
+        if (!button || !facet) return;
+        search.value = "";
+        for (const item of facets) item.selected.clear();
+        facet.selected.add(tag);
+        filters.hidden = false;
+        filterToggle?.setAttribute("aria-expanded", "true");
+        render();
+        button.focus({preventScroll: true});
+        const row = button.parentElement;
+        row.scrollLeft += button.getBoundingClientRect().left - row.getBoundingClientRect().left
+          - (row.clientWidth - button.offsetWidth) / 2;
+      },
       getVisibleSongs: () => [...visibleSongs],
     });
     controllers.set(root, controller);

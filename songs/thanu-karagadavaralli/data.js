@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Tanu Karagadavaralli Puṣpavanolle",
+  "title": "Tanu Karagadavaralli Majjanavanolleyayyā Nīnu",
   "subtitle": "A Vachana by Akkamahādevī",
   "writer": "Akkamahādevī",
   "singer": "Sangeeta Katti Kulkarni",
@@ -8,7 +8,8 @@ window.SONG_META = {
   "searchAliases": [
     "Thanu Karagadavaralli Pushpavanolleyayya Neenu",
     "Akkamahadevi",
-    "Sangeeta Katti Kulkarni"
+    "Sangeeta Katti Kulkarni",
+    "Tanu Karagadavaralli Puṣpavanolle"
   ],
   "languages": [
     "Kannada"

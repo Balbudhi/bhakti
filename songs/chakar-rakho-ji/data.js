@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chākar Rākho Jī",
+  "title": "Cākar Rākho Jī",
   "subtitle": "Kṛṣṇa",
   "credit": "Mīrābāī · Anuradha Paudwal",
   "pageCredit": "Anuradha Paudwal",
@@ -25,7 +25,8 @@ window.SONG_META = {
     "Shyam Mane Chakar Rakho Ji",
     "Meera",
     "Meera Bai",
-    "Mira Bai"
+    "Mira Bai",
+    "Chākar Rākho Jī"
   ],
   "audioSources": [
     {

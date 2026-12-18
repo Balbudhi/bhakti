@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "He Sadaguru Tume Mor Haatku Dhara",
+  "title": "He Sadaguru Tume Mora Hātaku Dhara",
   "subtitle": "Chala Patha Ra Geeta",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -13,7 +13,8 @@ window.SONG_META = {
     "Guru"
   ],
   "searchAliases": [
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "He Sadaguru Tume Mor Haatku Dhara"
   ],
   "audioSources": [
     {

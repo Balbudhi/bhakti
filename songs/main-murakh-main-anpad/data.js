@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Main Mūrakh Main Anpaṛh Bālak",
+  "title": "Maĩ Mūrakh Maĩ Anpaṛh Bālak",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
@@ -9,7 +9,8 @@ window.SONG_META = {
     "Main Murakh Main Anpad Balak",
     "Satpathy Baba",
     "Deepak Kumar",
-    "Shirdi Sai"
+    "Shirdi Sai",
+    "Main Mūrakh Main Anpaṛh Bālak"
   ],
   "languages": [
     "Hindi"

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Janena Mu Debata Ke Janena Mu Ishwara",
+  "title": "Jāṇenā Mũ Debatā Ki Jāṇenā Mũ Īśvara",
   "subtitle": "Guru",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Janena Mu Debata Ke Janena Mu Ishwara"
   ],
   "audioSources": [
     {

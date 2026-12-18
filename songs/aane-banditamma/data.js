@@ -2,9 +2,9 @@ window.SONG_META = {
   "title": "Āne Banditamma",
   "writer": "Purandaradāsa",
   "writerAttribution": "Poet",
-  "singer": "Sri Vidyabhushana",
+  "singer": "Dr. Vidyabhushana",
   "composer": "",
-  "credit": "Purandaradāsa · Sri Vidyabhushana",
+  "credit": "Purandaradāsa · Dr. Vidyabhushana",
   "languages": [
     "Kannada"
   ],
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Ane Banditamma",
     "Vidyabhushana Thirtha Swamiji",
     "Purandaradasa",
-    "Purandara Dasa"
+    "Purandara Dasa",
+    "Sri Vidyabhushana"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

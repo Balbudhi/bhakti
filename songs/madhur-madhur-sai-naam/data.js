@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Madhur Madhur Sai Naam",
+  "title": "Madhura Madhura Hari Nāma Sāī Nāma",
   "subtitle": "Śirḍī Sāī",
   "credit": "Pandurang Dixit · Sapna Mukherjee",
   "pageCredit": "Sapna Mukherjee",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Pandurang Dixit",
-    "Sapna Mukherjee"
+    "Sapna Mukherjee",
+    "Madhur Madhur Sai Naam"
   ],
   "audioSources": [
     {

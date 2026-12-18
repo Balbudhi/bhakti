@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Prabhu Kar Sab Dukh Door Hamare",
+  "title": "Prabhu Kara Saba Dukha Dūra Hamāre",
   "subtitle": "Rāma",
   "credit": "Brahmanand · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
@@ -11,7 +11,8 @@ window.SONG_META = {
   ],
   "subjectTags": [],
   "searchAliases": [
-    "Rama"
+    "Rama",
+    "Prabhu Kar Sab Dukh Door Hamare"
   ],
   "audioSources": [
     {

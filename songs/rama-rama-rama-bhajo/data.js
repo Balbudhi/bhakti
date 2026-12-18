@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Rama Rama Rama Bhajo",
+  "title": "Rāma Rāma Rāma Bhajo",
   "subtitle": "Rāma",
   "credit": "Hanuman Prasad Poddar · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
@@ -13,7 +13,8 @@ window.SONG_META = {
     "Rāma"
   ],
   "searchAliases": [
-    "Rama"
+    "Rama",
+    "Rama Rama Rama Bhajo"
   ],
   "audioSources": [
     {

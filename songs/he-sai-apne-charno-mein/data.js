@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "He Sai Apne Charno Mein",
+  "title": "He Sāī̃ Apne Caraṇõ Mẽ",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "He Sai Apne Charno Mein"
   ],
   "audioSources": [
     {

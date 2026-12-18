@@ -33,6 +33,19 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/rudrashtakam-rameshbhai-oza-9e85060f72434ca6d108a67d07f8fed5cdcbc41a7aea16e07c73b8aa78ea57c2.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 24,
+      "title": "The fruit of recitation",
+      "note": "A verse on the blessing of reciting the hymn follows the eight stanzas."
+    },
+    {
+      "sequenceIndex": 26,
+      "title": "Closing words",
+      "note": "The reciter names Tulsīdās."
+    }
   ]
 };
 

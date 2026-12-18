@@ -13,7 +13,7 @@ window.SONG_META = {
   "ensemble": "",
   "languages": [
     "Sanskrit",
-    "Awadhi"
+    "Braj"
   ],
   "subjectTags": [
     "Rāma"
@@ -196,7 +196,7 @@ window.SONG_LINES = {
   },
   "jagiye-raghunath-kunwar": {
     "source": "जागिये रघुनाथ कुँवर पंछी बन बोले",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जागिये",
@@ -280,7 +280,7 @@ window.SONG_LINES = {
   },
   "chanda-kirana-sitala": {
     "source": "चंद किरन सीतल भई चकइ पिया मिलन गई",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "चंद",
@@ -388,7 +388,7 @@ window.SONG_LINES = {
   },
   "trividha-manda-chalata": {
     "source": "त्रिविध मंद चलत पवन पल्लव द्रुम डोले",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "त्रिविध",
@@ -484,7 +484,7 @@ window.SONG_LINES = {
   },
   "prata-bhanu-pragata": {
     "source": "प्रात भानु प्रगट भयो रजनी को तिमिर गयो",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "प्रात",
@@ -592,7 +592,7 @@ window.SONG_LINES = {
   },
   "bhringa-karata-gunja": {
     "source": "भृंग करत गूंज गान कमलन दल खोले",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "भृंग",
@@ -688,7 +688,7 @@ window.SONG_LINES = {
   },
   "brahmadika-dharata-dhyana": {
     "source": "ब्रह्मादिक धरत ध्यान सुर नर मुनि करत गान",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ब्रह्मादिक",
@@ -796,7 +796,7 @@ window.SONG_LINES = {
   },
   "jagana-ki-bera-bhai": {
     "source": "जागन की बेर भई नयन पलक खोले",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जागन",
@@ -892,7 +892,7 @@ window.SONG_LINES = {
   },
   "tulasidasa-ati-ananda": {
     "source": "तुलसीदास अति अनंद निरखि के मुखारबिंद",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "तुलसीदास",
@@ -976,7 +976,7 @@ window.SONG_LINES = {
   },
   "dinana-ko-deta-dana": {
     "source": "दीनन को देत दान भूषन बहु मोले",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "दीनन",
@@ -1072,7 +1072,7 @@ window.SONG_LINES = {
   },
   "jagiye-raghunath-short": {
     "source": "जागिये रघुनाथ कुँवर",
-    "sourceLanguage": "sa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जागिये",

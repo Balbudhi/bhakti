@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Rajan Mishra & Sajan Mishra",
   "composer": "",
   "languages": [
-    "Braj"
+    "Braj",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Śiva",
@@ -42,6 +43,18 @@ window.SONG_META = {
       "title": "Śiva Āratī",
       "poet": "",
       "note": "The Braj hymn opens with Gaṅgā on Śiva’s head and Pārvatī as half his body."
+    },
+    {
+      "sequenceIndex": 8,
+      "title": "The song of the Gandharvas"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Voices in the forest"
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "The six seasons of Kailāsa"
     }
   ]
 };
@@ -49,7 +62,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "karpura-gauram": {
     "source": "कर्पूरगौरं करुणावतारम्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "कर्पूरगौरं",
@@ -84,7 +97,7 @@ window.SONG_LINES = {
   },
   "sansara-saram": {
     "source": "संसारसारं भुजगेन्द्रहारम्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "संसार",
@@ -155,7 +168,7 @@ window.SONG_LINES = {
   },
   "sada-vasantam": {
     "source": "सदावसन्तं हृदयारविन्दे",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सदावसन्तं",
@@ -190,7 +203,7 @@ window.SONG_LINES = {
   },
   "bhavam-bhavani": {
     "source": "भवं भवानीसहितं नमामि",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "भवं",

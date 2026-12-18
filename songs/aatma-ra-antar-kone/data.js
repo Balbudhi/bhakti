@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aatma Ra Antar Kone",
+  "title": "Ātmāra Antarakoṇe",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Aatma Ra Antar Kone"
   ],
   "audioSources": [
     {

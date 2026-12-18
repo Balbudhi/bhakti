@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Raghuvar Doori Jayi Mriga Maryo",
+  "title": "Raghuvara Dūrī Jāi Mṛga Māryo",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Raghuvar Doori Jayi Mriga Maryo"
   ],
   "audioSources": [
     {

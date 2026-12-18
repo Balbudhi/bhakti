@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Tero Chakar Kare Pukar",
+  "title": "Tero Cākar Kare Pukār",
   "subtitle": "Śakti",
   "credit": "Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
@@ -15,7 +15,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Shakti",
-    "Sakti"
+    "Sakti",
+    "Tero Chakar Kare Pukar"
   ],
   "audioSources": [
     {

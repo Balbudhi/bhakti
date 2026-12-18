@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Janena Mu Kiba Debi",
+  "title": "Jāṇenā Mũ Kibā Debi",
   "subtitle": "Baishi Pahacha",
   "credit": "Shri Chandra Bhanu Satpathy · Antara Chakraborty",
   "pageCredit": "Antara Chakraborty",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Jagannatha",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "Janena Mu Kiba Debi"
   ],
   "audioSources": [
     {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jhūṭhe Jag Ne Liyā Mainū Lūṭ Mā",
+  "title": "Jhūṭhe Jag Ne Liā Mainū̃ Luṭṭ Mā̃",
   "subtitle": "Jai Mātā Dī",
   "credit": "Maninder Ji · Shri Mata Vaishno Devi Bhawan",
   "writer": "",
@@ -9,7 +9,8 @@ window.SONG_META = {
     "Jhoothe Jag Ne Liya Mainu Loot Maa",
     "Maninder Ji",
     "Shri Mata Vaishno Devi Bhawan",
-    "Vaishno Devi"
+    "Vaishno Devi",
+    "Jhūṭhe Jag Ne Liyā Mainū Lūṭ Mā"
   ],
   "languages": [
     "Punjabi"

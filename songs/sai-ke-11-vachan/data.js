@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Sāī Ke Gyārah Vacan",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Pramod Medhi",
+  "credit": "Keśav Mohanirāj Paṇḍit · Pramod Medhi",
   "pageCredit": "Pramod Medhi",
-  "writer": "",
+  "writer": "Keśav Mohanirāj Paṇḍit",
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
@@ -16,7 +16,11 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Pramod Medhi",
-    "Sai Ke 11 Vachan"
+    "Sai Ke 11 Vachan",
+    "Mohaniraj Pandit",
+    "Eleven assurances",
+    "Akara Vachane",
+    "Keshav Mohaniraj Pandit"
   ],
   "audioSources": [
     {
@@ -31,7 +35,21 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "A Hindi rendering of the eleven Marathi assurances beginning Śirḍīsa Jyāce Lāgatīla Pāya."
+  "sourceNote": "A Hindi rendering of the eleven Marathi assurances beginning Śirḍīsa Jyāce Lāgatīla Pāya.",
+  "writerAttribution": "Poet (Marathi original)",
+  "lineLabels": {
+    "vachan-1": "1 / 11",
+    "vachan-2": "2 / 11",
+    "vachan-3": "3 / 11",
+    "vachan-4": "4 / 11",
+    "vachan-5": "5 / 11",
+    "vachan-6": "6 / 11",
+    "vachan-7": "7 / 11",
+    "vachan-8": "8 / 11",
+    "vachan-9": "9 / 11",
+    "vachan-10": "10 / 11",
+    "vachan-11": "11 / 11"
+  }
 };
 
 window.SONG_LINES = {

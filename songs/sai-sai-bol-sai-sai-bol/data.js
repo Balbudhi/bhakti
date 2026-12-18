@@ -33,7 +33,34 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The singers pair Sāī’s name with other sacred names. The same four pairs of lines recur, with the response folded into the chant.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 3,
+      "title": "Allāh and Govind"
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Rām, Kṛṣṇa and Viṭṭhal"
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "Yeśu and Nānak"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Hari, Śiv and Datta"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "The cycle of names returns"
+    },
+    {
+      "sequenceIndex": 64,
+      "title": "Sāī Sāī Bol"
+    }
+  ]
 };
 
 window.SONG_LINES = {

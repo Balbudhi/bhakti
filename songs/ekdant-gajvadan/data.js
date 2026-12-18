@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Ekdant Gajvadan",
+  "title": "Ekadanta Gajavadana",
   "subtitle": "Gaṇeśa",
   "credit": "Tānsen · Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Ganesa",
     "Tansen",
     "Umakant",
-    "Ramakant Gundecha"
+    "Ramakant Gundecha",
+    "Ekdant Gajvadan"
   ],
   "audioSources": [
     {

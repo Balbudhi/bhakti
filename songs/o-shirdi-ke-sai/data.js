@@ -34,7 +34,22 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The two poets put a question to Sāī. Why does wealth rob one person of sleep while another rejoices over dry bread?"
+  "sourceNote": "Each verse asks Sāī why the world he made is so full of contradictions.",
+  "writerAttribution": "Poet (joint)",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 5,
+      "title": "Devotion and self-interest"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Sleepless wealth and dry bread"
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "Money comes between people"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mohodadhi Kule",
+  "title": "Mahodadhi Kūḷe",
   "subtitle": "Jagannātha",
   "credit": "Shri Chandra Bhanu Satpathy · Karunakar Sethi",
   "pageCredit": "Karunakar Sethi",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Jagannatha",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Mohodadhi Kule"
   ],
   "audioSources": [
     {

@@ -43,8 +43,12 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Viṣṇu and Hari",
-      "note": "Two prayers for the removal of obstacles open this collection of Sanskrit verses."
+      "title": "Śuklāmbaradharaṃ Viṣṇum",
+      "note": "A prayer for the removal of obstacles."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Vande Vijayadaṃ Harim"
     },
     {
       "sequenceIndex": 3,
@@ -62,8 +66,24 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 10,
-      "title": "Salutations to the teachers",
-      "note": "The next five verses honour Jayatīrtha, Śrīpādarāja, Vyāsatīrtha, Vādirāja and the author of the Bhāvabodha."
+      "title": "Jayatīrtha",
+      "note": "The first of five salutations to teachers."
+    },
+    {
+      "sequenceIndex": 11,
+      "title": "Śrīpādarāja"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Vyāsatīrtha"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Vādirāja"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "The author of the Bhāvabodha"
     },
     {
       "sequenceIndex": 17,
@@ -75,8 +95,20 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 22,
-      "title": "Four Haridāsas",
-      "note": "The final verses honour Purandaradāsa, Vijayadāsa, Gopāladāsa and Jagannāthadāsa in turn."
+      "title": "Purandaradāsa",
+      "note": "The first of four salutations to the Haridāsas."
+    },
+    {
+      "sequenceIndex": 23,
+      "title": "Vijayadāsa"
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "Gopāladāsa"
+    },
+    {
+      "sequenceIndex": 26,
+      "title": "Jagannāthadāsa"
     }
   ]
 };

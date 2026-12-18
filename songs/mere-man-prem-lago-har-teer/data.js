@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Merai Mani Premu Lago Hari Tīru",
+  "title": "Mere Man Prem Lago Har Tīr",
   "subtitle": "Gurbāṇī",
   "credit": "Gurū Rām Dās · Jagjit Singh",
   "pageCredit": "Jagjit Singh",
@@ -27,7 +27,8 @@ window.SONG_META = {
     "Sikhi",
     "Guru Ramdas",
     "Ram Das",
-    "Ramdas"
+    "Ramdas",
+    "Merai Mani Premu Lago Hari Tīru"
   ],
   "audioSources": [
     {
@@ -41,7 +42,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 861–862 · Rāga Goṇḍ · Mahallā 4."
 };
 
 window.SONG_LINES = {

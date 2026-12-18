@@ -1,8 +1,8 @@
 window.SONG_META = {
-  "title": "Pittā Piṟai Cūṭī",
+  "title": "Pittāp Piṟai Cūṭī",
   "credit": "Cuntarar & Cēkkiḻār · Dharmapuram P. Swaminathan",
   "writer": "Cuntarar & Cēkkiḻār",
-  "writerAttribution": "Poet",
+  "writerAttribution": "Poet (part)",
   "singer": "Dharmapuram P. Swaminathan",
   "composer": "",
   "languages": [
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Piththa Pirai Soodi",
     "Pitha Pirai Soodi",
     "Sundarar",
-    "Sekkizhar"
+    "Sekkizhar",
+    "Pittā Piṟai Cūṭī"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

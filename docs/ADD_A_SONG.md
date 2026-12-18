@@ -269,6 +269,17 @@ reader and in search results. Check the playlist too.
   heading. Credit component poets locally. Their names also belong in search and
   the poet filter. Never infer authorship from a sung name alone.
 
+For a single āratī or jointly written bhajan, use short headings at meaningful
+turns in the prayer, even when the poet stays the same. Distinguish these from
+a switch to another work. For a continuous adaptation, identify what changed,
+where the verses begin and where an inserted or closing prayer takes over.
+Keep a brief name-call or uninterrupted list of names intact. Use the same
+reviewed spelling of a person across roles and recordings once identity is
+established. Keep alternate spellings searchable. Test both directions by
+opening the singer and poet filters from the reader and checking the results,
+including poets known only for a passage. Check language buttons against the
+sung language of each part, separately from the language of its source.
+
 In song.txt, put these fields above the first line. Supply notices as one JSON
 array on one line. For example, if the first added verse starts at displayed
 occurrence 36, write `sectionNotices: [{"sequenceIndex":35,"title":"Additional verses","note":"The last three verses are absent from the printed poem."}]`.
@@ -279,6 +290,32 @@ affected readers and run `python3 scripts/song.py credits`, then
 `python3 scripts/song.py check`. The first command rebuilds public headers and
 the catalogue from those readers without applying private drafts or reassessing
 music. It requires current shuffle assessments. It leaves review marks untouched.
+
+### Correcting a published language label
+
+Review the performed text and every transition. A translated hymn can change
+language without changing poet. A quotation can introduce a language absent
+from the rest of the song. Retain an ambiguous label when the evidence does
+not settle it.
+
+For corrections to already assessed readers, use
+`data/song-language-revisions.json`. Each row names both sets of languages,
+records the old and new zero-based runs of line codes, and explains the
+decision. All occurrences of a shared line must agree. The source hash binds
+the ordered sequence of line IDs and source text. The review hash also binds
+the original semantic assessment input and features. See
+`apply_reviewed_languages` and `_before_language_revision` in
+`scripts/bhakti_shuffle_profiles.py`. Both build paths use the same labels.
+A source or ordering change requires a fresh review. A new assessment on
+corrected labels retires the corresponding historical amendment.
+
+For a label-only amendment, check that the prior assessment still applies,
+including its vocabulary, language coverage, subject decisions and any text
+amendments. Never rewrite the assessment. The subject screen also binds
+each line’s language. Reconsider any stale decisions in context. Preserve
+existing translation review records. Check the language buttons and each
+source line’s language in the live reader. See the
+[worked examples](research/reader-credits-2026-12-18.md).
 
 ### Subject tags are a separate review
 

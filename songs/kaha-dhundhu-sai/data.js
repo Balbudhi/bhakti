@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Kaha Dhundhu Sai",
+  "title": "Kahā̃ Ḍhū̃ḍhū̃ Sāī̃",
   "subtitle": "Śirḍī Sāī",
   "credit": "Anant Thorat · Ashok Khare · Sandeep & Santosh",
   "pageCredit": "Ashok Khare",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Anant Thorat",
     "Ashok Khare",
     "Sandeep",
-    "Santosh"
+    "Santosh",
+    "Kaha Dhundhu Sai"
   ],
   "audioSources": [
     {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Āmhāṃ Gharī Dhan Śabdācīṃc Ratne",
+  "title": "Āmhā Gharī Dhan Śabdāñcīc Ratne",
   "subtitle": "",
   "credit": "Tukārām · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
@@ -25,7 +25,8 @@ window.SONG_META = {
     "आम्हा घरी धन शब्दांचीच रत्ने",
     "Aamha Ghari Dhan Shabdancheech Ratne",
     "Sant Tukaram",
-    "Tukaram Maharaj"
+    "Tukaram Maharaj",
+    "Āmhāṃ Gharī Dhan Śabdācīṃc Ratne"
   ],
   "audioSources": [
     {

@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Rachana & Jayshree Medhi · Soham Chakraborty & Sunny Nair · Sudhanshu",
   "pageCredit": "Soham Chakraborty & Sunny Nair",
   "writer": "Rachana & Jayshree Medhi",
-  "writerAttribution": "",
+  "writerAttribution": "Poet (joint)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Soham Chakraborty & Sunny Nair",
@@ -51,14 +51,13 @@ window.SONG_META = {
       "note": "The two singers take up the chant of Sāī’s names."
     },
     {
-      "sequenceIndex": 38,
+      "sequenceIndex": 40,
       "title": "Dayā Karo",
-      "note": "The call for mercy expands into a new cycle of responses."
+      "note": "The prayer for mercy opens a cycle of shorter, repeated responses."
     },
     {
       "sequenceIndex": 95,
-      "title": "The opening chant returns",
-      "note": ""
+      "title": "The opening chant returns"
     }
   ]
 };

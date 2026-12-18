@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Janani Main Na Jiyun Bin Rama",
+  "title": "Jananī Maiṃ Na Jīyū̃ Bina Rāma",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Janani Main Na Jiyun Bin Rama"
   ],
   "audioSources": [
     {

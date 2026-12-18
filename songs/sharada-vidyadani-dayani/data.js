@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sharada Vidyadani Dayani",
+  "title": "Śāradā Vidyādānī Dayānī",
   "subtitle": "Śakti",
   "credit": "Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",

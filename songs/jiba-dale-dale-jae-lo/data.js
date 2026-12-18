@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jiba Dale Dale Jae Lo",
+  "title": "Jība Ḍāḷe Ḍāḷe Yāe Lo",
   "subtitle": "Guru",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Jiba Dale Dale Jae Lo"
   ],
   "audioSources": [
     {
@@ -28,7 +29,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "The soul and Time",
+      "note": "As the soul goes from branch to branch, Time follows from leaf to leaf."
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {

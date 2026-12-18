@@ -59,7 +59,8 @@ window.SONG_META = {
       "poet": "Gurū Nānak",
       "note": "The bhajan that follows bears the signature “Nānak Śāh” in its last verse."
     }
-  ]
+  ],
+  "writerAttribution": "Poet (part)"
 };
 
 window.SONG_LINES = {

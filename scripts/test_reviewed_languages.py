@@ -169,6 +169,10 @@ class ReviewedLanguagesTests(unittest.TestCase):
           'grammar_note':'','uncertainty':''} for x,meaning in zip(self.lines,['mind','we'])]}}
         translations={'packet':{'translations':[{'id':x['id'],'literal_english':eng,
           'segments':[{'text':eng,'word_indices':[0]}],'uncertainty':''} for x,eng in zip(self.lines,['Mind.','We.'])]}}
+        # The legacy packet must match the saved translation at publication.
+        packet_dir = song / '.transcription/pipeline'
+        packet_dir.mkdir(parents=True)
+        (packet_dir / '05-translation.json').write_text(json.dumps(translations))
         timing={'sequence':[{'ref':'h','start':1.0,'end':2.0},{'ref':'p','start':2.0,'end':4.0}],'validation_errors':[]}
         return song,{'slug':'mixed','title':'Mixed','languages':['Marathi'],'subjectTags':[]},audited,timing,glosses,translations
 
@@ -191,6 +195,27 @@ class ReviewedLanguagesTests(unittest.TestCase):
         self.assertEqual([x['ref'] for x in binding(song/'data.js','SONG_SEQUENCE')],['h','p'])
         self.assertEqual(binding(self.root/'data/songs.js','BHAKTI_SONGS')[0]['languageTags'],['Hindi','Punjabi'])
         page=(song/'index.html').read_text();self.assertIn('language-tag">Punjabi</span>',page);self.assertNotIn('language-tag">Marathi</span>',page)
+
+    def test_reviewed_performance_boundaries_reach_reader_catalogue_and_private_report(self):
+        song, job, audited, timing, glosses, translations = self.setup_generator()
+        profiles = pipeline.bhakti_shuffle_profiles
+        row = {'priorLanguages': ['Marathi'], 'languages': ['Hindi', 'Punjabi'],
+               'priorStarts': [[0, 'mr']], 'starts': [[0, 'hi'], [1, 'pa']],
+               'sourceHash': profiles.digest([['h', 'मन'], ['p', 'असां']]),
+               'reason': 'Hindi address followed by a Punjabi response.'}
+        (self.root / profiles.LANGUAGE_REVISIONS).write_text(
+            json.dumps({'version': 1, 'songs': {'mixed': row}}))
+        with patch.object(pipeline, 'ROOT', self.root), patch.object(
+                pipeline, 'QUEUE_NUMBERS_PATH', self.root / 'data/queue_numbers.json'):
+            pipeline.generate(song, job, {}, audited, timing, glosses, translations)
+        lines = binding(song / 'data.js', 'SONG_LINES')
+        self.assertEqual({k: v['sourceLanguage'] for k, v in lines.items()}, {'h': 'hi', 'p': 'pa'})
+        self.assertEqual(binding(self.root / 'data/songs.js', 'BHAKTI_SONGS')[0]['languageTags'],
+                         ['Hindi', 'Punjabi'])
+        report = json.loads((song / '.transcription/language-review.json').read_text())
+        self.assertEqual(report['by_line_id'], {'h': 'hi', 'p': 'pa'})
+        self.assertEqual(report['song_languages'], ['Hindi', 'Punjabi'])
+        self.assertEqual(report['review_items'], [])
 
     def test_generation_keeps_ambiguous_language_evidence_private(self):
         song,job,aud,timing,g,t=self.setup_generator()

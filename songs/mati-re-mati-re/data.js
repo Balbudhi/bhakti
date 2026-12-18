@@ -25,7 +25,22 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Like the poet’s Odia song Māṭi Re, this Hindi song pictures earth calling us back. It adds a verse in which the Guru is the sky.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 10,
+      "title": "A return to earth"
+    },
+    {
+      "sequenceIndex": 23,
+      "title": "The Guru is the sky"
+    },
+    {
+      "sequenceIndex": 38,
+      "title": "What we leave behind"
+    }
+  ]
 };
 
 window.SONG_LINES = {

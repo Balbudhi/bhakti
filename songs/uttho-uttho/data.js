@@ -7,7 +7,7 @@ window.SONG_META = {
   "singer": "Anuradha Paudwal",
   "composer": "Sudhanshu & Shank–Neel",
   "languages": [
-    "Marathi"
+    "Hindi"
   ],
   "subjectTags": [
     "Gaṇeśa"
@@ -34,13 +34,28 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (Marathi original)",
-  "sourceNote": "This version of the Marathi dawn hymn Uṭhā Uṭhā Sakal Jan recasts the final prayer. It calls Gaṇeśa Vighneśvara in place of Moreśvara and leaves out the poet’s signature."
+  "sourceNote": "This Hindi dawn song follows Giridhar’s Marathi hymn Uṭhā Uṭhā Sakal Jan.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 5,
+      "title": "Meditation on Gaṇeśa"
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "Siddhi Vināyaka"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "The prayer to Vighneśvara",
+      "note": "The Hindi prayer calls Gaṇeśa Vighneśvara in place of Moreśvara and omits Giridhar’s signature."
+    }
+  ]
 };
 
 window.SONG_LINES = {
   "refrain-1": {
     "source": "उठो उठो सकल जना",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "उठो",
@@ -99,7 +114,7 @@ window.SONG_LINES = {
   },
   "refrain-2": {
     "source": "वाणी से सुमिरें गजानना",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "वाणी",
@@ -158,7 +173,7 @@ window.SONG_LINES = {
   },
   "refrain-3": {
     "source": "गिरिजा शिव का नंदना",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "गिरिजा",
@@ -217,7 +232,7 @@ window.SONG_LINES = {
   },
   "refrain-4": {
     "source": "गजवदना गणपति",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "गजवदना",
@@ -252,7 +267,7 @@ window.SONG_LINES = {
   },
   "verse-1-1": {
     "source": "ध्यान में धर के सुख मूर्ति",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ध्यान",
@@ -335,7 +350,7 @@ window.SONG_LINES = {
   },
   "verse-1-2": {
     "source": "एक चित्त करते हैं भक्ती",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "एक",
@@ -406,7 +421,7 @@ window.SONG_LINES = {
   },
   "verse-1-3": {
     "source": "अज्ञान हरते ज्ञान मूर्ति",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "अज्ञान",
@@ -465,7 +480,7 @@ window.SONG_LINES = {
   },
   "verse-1-4": {
     "source": "मोक्ष की हो प्राप्ती",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मोक्ष",
@@ -524,7 +539,7 @@ window.SONG_LINES = {
   },
   "verse-2-1": {
     "source": "सिद्धि विनायक सुखदाता",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सिद्धि",
@@ -571,7 +586,7 @@ window.SONG_LINES = {
   },
   "verse-2-2": {
     "source": "सकल सुर नर जब ध्याता",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सकल",
@@ -642,7 +657,7 @@ window.SONG_LINES = {
   },
   "verse-2-3": {
     "source": "उनकी मिटती भव भय चिंता",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "उनकी",
@@ -713,7 +728,7 @@ window.SONG_LINES = {
   },
   "verse-2-4": {
     "source": "विघ्न बाधा निवारता",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "विघ्न",
@@ -760,7 +775,7 @@ window.SONG_LINES = {
   },
   "verse-3-1": {
     "source": "सुख सिद्धि का सागर",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सुख",
@@ -819,7 +834,7 @@ window.SONG_LINES = {
   },
   "verse-3-2": {
     "source": "श्री गणराज विघ्नेश्वर",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -866,7 +881,7 @@ window.SONG_LINES = {
   },
   "verse-3-3": {
     "source": "भाव से लीजो वंदन कर",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "भाव",
@@ -937,7 +952,7 @@ window.SONG_LINES = {
   },
   "verse-3-4": {
     "source": "लेगा रे संकट हर",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "लेगा",

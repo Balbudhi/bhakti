@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Geet Jaisa Main Hun Nirashrit",
+  "title": "Gīt Jaisā Maĩ Hū̃ Nirāśrit",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Shilpa Rao",
   "pageCredit": "Shilpa Rao",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Shri Chandra Bhanu Satpathy"
+    "Shri Chandra Bhanu Satpathy",
+    "Geet Jaisa Main Hun Nirashrit"
   ],
   "audioSources": [
     {

@@ -40,23 +40,44 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Mā̃ Cāmuṇḍā",
-      "poet": "",
-      "note": "The Hindi song introduces the mantra and describes the power of reciting it."
+      "title": "Jaikārā Śerāvālī Dā"
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "The power of the mantra"
     },
     {
       "sequenceIndex": 6,
-      "title": "Navārṇa Mantra",
-      "poet": "",
-      "note": "The Sanskrit invocation to Cāmuṇḍā follows."
+      "title": "Navārṇa Mantra"
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "The song returns"
+    },
+    {
+      "sequenceIndex": 11,
+      "title": "Navārṇa Mantra"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "The final appeal"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Navārṇa Mantra"
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Jaikārā Śerāvālī Dā"
     }
-  ]
+  ],
+  "sourceNote": "The singers frame three rounds of the Hindi song and Sanskrit mantra with a Punjabi call and its Hindi response."
 };
 
 window.SONG_LINES = {
   "line_01": {
     "source": "जयकारा शेरावाली दा",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "जयकारा",
@@ -101,7 +122,7 @@ window.SONG_LINES = {
   },
   "line_02": {
     "source": "बोल सच्चे दरबार की जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "बोल",
@@ -168,7 +189,7 @@ window.SONG_LINES = {
   },
   "line_03": {
     "source": "ये मंत्र है माँ चामुंडा का इसमें महाशक्ति समाती है",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ये",
@@ -290,7 +311,7 @@ window.SONG_LINES = {
   },
   "line_04": {
     "source": "हर एक चिंता हर एक बाधा इसे जपने से मिट जाती है",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हर",
@@ -434,7 +455,7 @@ window.SONG_LINES = {
   },
   "line_05": {
     "source": "नहीं बाल भी बाँका हो सका",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "नहीं",
@@ -512,7 +533,7 @@ window.SONG_LINES = {
   },
   "line_06": {
     "source": "नहीं बाल भी बाँका हो सका जो सुमरे इसे मन से सच्चे",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "नहीं",
@@ -656,7 +677,7 @@ window.SONG_LINES = {
   },
   "line_07": {
     "source": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे",
-    "sourceLanguage": "",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "ॐ",

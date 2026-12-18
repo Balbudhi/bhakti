@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Gaiye Ganpati Jagvandan",
+  "title": "Gāiye Gaṇapati Jagavandana",
   "subtitle": "Gaṇeśa",
   "credit": "Tulsīdās · Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -26,7 +26,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Gaiye Ganpati Jagvandan"
   ],
   "audioSources": [
     {
@@ -36,7 +37,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The opening hymn of the Vinaya Patrikā. This rendition skips the couplet describing Gaṇeśa’s book and axe and goes straight to Tulsīdās’s closing prayer."
 };
 
 window.SONG_LINES = {

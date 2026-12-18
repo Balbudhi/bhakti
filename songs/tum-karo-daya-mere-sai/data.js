@@ -44,7 +44,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 673 · Rāga Dhanāsarī · Mahallā 5. The singers begin with the refrain. Here Sāī means Lord."
 };
 
 window.SONG_LINES = {

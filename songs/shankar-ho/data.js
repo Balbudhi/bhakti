@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shankar Ho",
+  "title": "Tum Śaṅkar Ho Avināśī",
   "subtitle": "Śiva",
   "credit": "Amin Sangeet · Anup Jalota",
   "pageCredit": "Anup Jalota",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Amin Sangeet",
-    "Anup Jalota"
+    "Anup Jalota",
+    "Shankar Ho"
   ],
   "audioSources": [
     {
@@ -28,7 +29,20 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Spoken introduction",
+      "note": "The narrator tells how even Brahmā and Viṣṇu meditate on Śiva."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Tum Śaṅkar Ho Avināśī",
+      "note": "The devotee addresses Śiva as the imperishable one."
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {

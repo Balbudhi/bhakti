@@ -1,10 +1,10 @@
 window.SONG_META = {
-  "title": "Neelkanth Mahadev Dayalu",
+  "title": "Nīlkaṇṭh Mahādev Dayālu",
   "subtitle": "Śiva",
   "credit": "Amin Sangeet · Anup Jalota",
   "pageCredit": "Anup Jalota",
   "writer": "Amin Sangeet",
-  "writerAttribution": "",
+  "writerAttribution": "Poet (song)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Anup Jalota",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Shiva",
     "Siva",
     "Amin Sangeet",
-    "Anup Jalota"
+    "Anup Jalota",
+    "Neelkanth Mahadev Dayalu"
   ],
   "audioSources": [
     {
@@ -31,7 +32,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Spoken introduction",
+      "note": "The narrator describes the fragrance that fills the air at the remembrance of Śiva’s name."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Nīlkaṇṭh Mahādev Dayālu",
+      "note": "The devotee asks for a ray of light from Śiva’s eyes."
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Darśan Denā Prāṇ Piyāre",
+  "title": "Darasana Denā Prāṇa Piyāre",
   "subtitle": "Rasik Khushal",
   "credit": "Rasik Khushal · Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Darshan Dena Pran Piyare",
     "Krishna",
-    "Sun Bhai Sadho"
+    "Sun Bhai Sadho",
+    "Darśan Denā Prāṇ Piyāre"
   ],
   "audioSources": [
     {

@@ -41,7 +41,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Śiva tells Pārvatī how this hymn serves as a key to the recitation of the Caṇḍī.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 11,
+      "title": "Cāmuṇḍā Mantra",
+      "note": "The mantra calls on the Goddess to kindle and blaze."
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "Salutations to the Goddess",
+      "note": "The verses identify the seed syllables with forms of the Goddess."
+    },
+    {
+      "sequenceIndex": 42,
+      "title": "Śiva’s parting words",
+      "note": "Śiva asks Pārvatī to guard the hymn."
+    }
+  ]
 };
 
 window.SONG_LINES = {

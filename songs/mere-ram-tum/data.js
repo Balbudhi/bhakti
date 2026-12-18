@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mere Ram Tum",
+  "title": "Mere Rām Tum",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
   "pageCredit": "Deepak Kumar",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Rama",
     "Shiva",
     "Siva",
-    "Satpathy Baba"
+    "Satpathy Baba",
+    "Mere Ram Tum"
   ],
   "audioSources": [
     {

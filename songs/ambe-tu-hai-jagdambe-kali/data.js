@@ -41,7 +41,23 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Arun Paudwal"
+  "musicDirector": "Arun Paudwal",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 6,
+      "title": "A call for help",
+      "note": "The devotees call on the ten-armed Mother to ride to their aid."
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "Mother and child",
+      "note": "The saying about a wayward child and a mother echoes the Devī Aparādha Kṣamāpana Stotram."
+    },
+    {
+      "sequenceIndex": 34,
+      "title": "A corner of the Mother’s heart"
+    }
+  ]
 };
 
 window.SONG_LINES = {

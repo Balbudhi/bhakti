@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Jai Ambe Gaurī",
+  "title": "Jay Ambe Gaurī",
   "subtitle": "Śakti",
-  "credit": "Śivānanda Svāmī · Lata Mangeshkar · Surendra Kohli",
+  "credit": "Balbir Nirdosh · Śivānanda Svāmī · Lata Mangeshkar · Surendra Kohli",
   "pageCredit": "Lata Mangeshkar",
-  "writer": "Śivānanda Svāmī",
+  "writer": "Balbir Nirdosh",
   "singer": "Lata Mangeshkar",
   "composer": "Surendra Kohli",
   "languages": [
@@ -22,7 +22,8 @@ window.SONG_META = {
     "Siva",
     "Jai Ambe Gauri",
     "Balbir Nirdosh",
-    "Shivanand Swami"
+    "Shivanand Swami",
+    "Jai Ambe Gaurī"
   ],
   "audioSources": [
     {
@@ -33,7 +34,50 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The last verse bears Śivānanda Svāmī’s signature. The release credits Balbir Nirdosh for the lyrics of this version."
+  "sourceNote": "The last verse retains Śivānanda Svāmī’s signature. The recording credits Balbir Nirdosh for this version.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "Homage to Gaurī",
+      "note": "The opening calls to Ambā and Durgā give way to the hymn."
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Vermilion and musk"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "The lion, sword and skull-cup"
+    },
+    {
+      "sequenceIndex": 21,
+      "title": "The defeat of the demons"
+    },
+    {
+      "sequenceIndex": 29,
+      "title": "The names of the Mother"
+    },
+    {
+      "sequenceIndex": 33,
+      "title": "The dance of Bhairava",
+      "note": "The sixty-four Yoginīs sing as Bhairava dances."
+    },
+    {
+      "sequenceIndex": 37,
+      "title": "Mother of the world"
+    },
+    {
+      "sequenceIndex": 45,
+      "title": "The golden tray"
+    },
+    {
+      "sequenceIndex": 49,
+      "title": "The closing blessing",
+      "poet": "Śivānanda Svāmī"
+    }
+  ],
+  "writerAttribution": "Poet (recorded version)",
+  "originalPoet": "Śivānanda Svāmī"
 };
 
 window.SONG_LINES = {

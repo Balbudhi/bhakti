@@ -211,3 +211,8 @@ The entries use the existing credited names for the body of each song. A source 
 - [Devīmāhātmyam](https://sanskritdocuments.org/doc_devii/durga700.html) chapters 5, 11 and 12 establish the quotations in `aisa-pyar-baha-de-maiya`, `ya-devi-sarvabhuteshu`, `narayani-stuti` and `devimahatmya-chapter-12`. Chapter 5 lists śakti, śraddhā, lakṣmī, dayā and mātṛ among the forms. Bhakti at 10 in `ya-devi-sarvabhuteshu` is additional to that text. `devi-dhyana` names its three deities at 1, 3 and 5. `devi-kshama-prarthana` shifts to acclamations at 17. In `yeh-mantra-hai-maa-chamunda-ka`, compare 6 with the [Navārṇa formula](https://www.uou.ac.in/sites/default/files/slm/BAKK-102.pdf#page=140).
 - Compare `om-namah-shivaya-damaru-paani-shool` 23–25 with [the eighth anuvāka of the Namakam](https://sanskritdocuments.org/doc_shiva/rudram.html), and `om-pandit-jasraj-mandukya` 0–18 with [Māṇḍūkya Upaniṣad 12](https://sanskritdocuments.org/doc_upanishhat/kaarikaa.html).
 - Compare `mana-masta-hua` 0–2 with [Kabīr’s rain couplet](https://www.ignca.gov.in/coilnet/kabir009.htm), and `hechi-dan-dega-deva` with [Tukārām’s abhaṅg](https://mr.wikisource.org/wiki/पान:तुकारामाचे_निवडक_अभंग.pdf/102). `patta-bola-vrksha-se` interweaves the leaf and tree dialogue with five further couplets and returns to the opening at 42. `bhagyada-lakshmi-baramma` begins with a prayer and spoken account before the song at 2. Compare `chala-patha-ra-geeta` 7–9 directly with `he-guru-gobinda-gosain` 5–7.
+
+## Further review
+
+See the [18 December reader and filter review](reader-credits-2026-12-18.md)
+for later title, poet, singer, language and performance-boundary decisions.

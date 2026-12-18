@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Deh Śivā Bar Mohi Ihai",
-  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh Ji (Srinagar Wale)",
+  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Gobind Siṅgh",
   "writerAttribution": "Poet",
-  "singer": "Bhai Harjinder Singh Ji (Srinagar Wale)",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "composer": "",
   "languages": [
     "Braj",
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Nishchay Kar Apni Jeet Karhun",
     "Guru Gobind Singh",
     "Guru Gobind",
-    "Guru Govind Singh"
+    "Guru Govind Singh",
+    "Bhai Harjinder Singh Ji (Srinagar Wale)"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
@@ -36,6 +37,14 @@ window.SONG_META = {
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deh-shiva-bar-mohe-hai-1f96af786274c07b8ff789939d6740a116c776fef39a05e27f5177561b995315.m4a",
       "type": "audio/mp4"
+    }
+  ],
+  "sourceNote": "Dasam Granth · Caṇḍī Caritra · Stanza 231.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 19,
+      "title": "Bole So Nihāl",
+      "note": "The congregation’s call and response follow the verse."
     }
   ]
 };

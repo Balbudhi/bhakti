@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Bārayya Bā Bā Bhakutara Priya",
+  "title": "Bārayya Bā Bā Bhakutara Priyā",
   "subtitle": "Viṣṇu",
   "credit": "Gopāladāsa · Raichur Sheshagiri Das",
   "pageCredit": "Raichur Sheshagiri Das",
@@ -24,7 +24,8 @@ window.SONG_META = {
     "Gopaladasa",
     "Krshna",
     "Krsna",
-    "Raichur Sheshagiri Das"
+    "Raichur Sheshagiri Das",
+    "Bārayya Bā Bā Bhakutara Priya"
   ],
   "audioSources": [
     {

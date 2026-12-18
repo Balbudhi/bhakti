@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jo Kachu Saṅkaṭ Hoye Hamāro",
+  "title": "Jo Kachu Saṅkaṭa Hoe Hamāro",
   "subtitle": "Hanumān",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -24,7 +24,8 @@ window.SONG_META = {
     "Tulasidas",
     "Tulsi Das",
     "Goswami Tulsidas",
-    "Jo Kachu Sankat Hoye Hamaro"
+    "Jo Kachu Sankat Hoye Hamaro",
+    "Jo Kachu Saṅkaṭ Hoye Hamāro"
   ],
   "audioSources": [
     {

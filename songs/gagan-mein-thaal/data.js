@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Gagana Mai Thālu",
   "subtitle": "",
-  "credit": "Gurū Nānak · Bhai Nirmal Singh · Uttam Singh",
-  "pageCredit": "Bhai Nirmal Singh",
+  "credit": "Gurū Nānak · Bhai Nirmal Singh Khalsa · Uttam Singh",
+  "pageCredit": "Bhai Nirmal Singh Khalsa",
   "writer": "Gurū Nānak",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Nirmal Singh",
+  "singer": "Bhai Nirmal Singh Khalsa",
   "vocalist": "",
   "composer": "Uttam Singh",
   "ensemble": "",
@@ -33,7 +33,8 @@ window.SONG_META = {
     "Nanak",
     "Nānak",
     "Guru Nanak Dev",
-    "Nanak Dev"
+    "Nanak Dev",
+    "Bhai Nirmal Singh"
   ],
   "audioSources": [
     {
@@ -48,7 +49,19 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 13 · Rāga Dhanāsarī · Excerpts also found at Aṅg 663."
+  "sourceNote": "Gurū Granth Sāhib · Rāga Dhanāsarī. The closing words of this selection follow Aṅg 663. Gurū Nānak’s āratī also appears on Aṅg 13.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "The light revealed by the Guru",
+      "note": "From the sky’s offering of lamps, the singers move to the last lines of the third stanza."
+    },
+    {
+      "sequenceIndex": 3,
+      "title": "The thirst for grace",
+      "note": "In the fourth stanza, Nānak likens himself to the pied cuckoo waiting for rain."
+    }
+  ]
 };
 
 window.SONG_LINES = {

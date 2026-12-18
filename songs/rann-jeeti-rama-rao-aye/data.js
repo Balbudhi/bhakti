@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Rann Jeeti Rama Rao Aye",
+  "title": "Rana Jīti Rāmarāu Āe",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Rann Jeeti Rama Rao Aye"
   ],
   "audioSources": [
     {

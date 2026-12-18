@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mahāvīr Hanumān Gosāī̃",
+  "title": "Mahāvīr Hanumān Gusāī̃",
   "subtitle": "Hanumān",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Rama",
     "Shiva",
     "Siva",
-    "Mahavir Hanuman Gosain"
+    "Mahavir Hanuman Gosain",
+    "Mahāvīr Hanumān Gosāī̃"
   ],
   "audioSources": [
     {

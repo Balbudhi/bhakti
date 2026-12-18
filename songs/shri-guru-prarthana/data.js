@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Shri Guru Prarthana",
+  "title": "Śrī Guru Prārthanā",
   "subtitle": "Guru",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Shri Guru Prarthana"
   ],
   "audioSources": [
     {
@@ -28,7 +29,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "Śrīgurudeba",
+      "note": "Oṃ opens the prayer and returns between its verses."
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {

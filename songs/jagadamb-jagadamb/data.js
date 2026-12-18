@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jagadamb Jagadamb",
+  "title": "Jagadamba Jagadamba",
   "subtitle": "Śakti",
   "credit": "Maharaja Jaiwant Singhji Vaghela · Pandit Jasraj · Pandit Maniram",
   "pageCredit": "Pandit Jasraj",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shakti",
     "Sakti",
     "Vishnu",
-    "Visnu"
+    "Visnu",
+    "Jagadamb Jagadamb"
   ],
   "audioSources": [
     {

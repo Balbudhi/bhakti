@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Ashwini Bhide",
   "composer": "",
   "languages": [
-    "Braj"
+    "Braj",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Kālī",

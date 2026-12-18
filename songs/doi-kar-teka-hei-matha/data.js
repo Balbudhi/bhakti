@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Kākaḍ Āratī · Doī Kara Jore",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev · Pramod Medhi",
+  "credit": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev; Sāvitrībāī Teṇḍulkar · Pramod Medhi",
   "pageCredit": "Pramod Medhi",
-  "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev",
+  "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev; Sāvitrībāī Teṇḍulkar",
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
@@ -30,7 +30,10 @@ window.SONG_META = {
     "Sant Namdev",
     "Namadeva",
     "Bhagat Namdev",
-    "Kakad Aarti Suryoday Purav"
+    "Kakad Aarti Suryoday Purav",
+    "Savitribai Tendulkar",
+    "Savitri Tendulkar",
+    "Raghunath Savitri Tendulkar"
   ],
   "audioSources": [
     {
@@ -42,6 +45,12 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
+    },
+    {
       "sequenceIndex": 1,
       "title": "Bhūpālī · Doī Kara Jore",
       "poet": "Tukārām",
@@ -51,37 +60,37 @@ window.SONG_META = {
       "sequenceIndex": 9,
       "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Prabhāta Samaya",
       "poet": "Janābāī",
-      "note": ""
+      "note": "Janābāī places herself behind Nāmadev as he sings before Pāṇḍuraṅga."
     },
     {
       "sequenceIndex": 17,
       "title": "Bhūpālī · Uṭho Uṭho Śrī Sāīnātha",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": ""
+      "note": "The call to wake turns to Sāīnātha."
     },
     {
       "sequenceIndex": 41,
       "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Aba To Darśana Do",
       "poet": "Nāmadev",
-      "note": ""
+      "note": "Nāmadev returns to Pāṇḍuraṅga and asks Rāī and Rakhumābāī to wake him."
     },
     {
       "sequenceIndex": 53,
       "title": "Pañcāratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": ""
+      "note": "The worshippers take up a lamp with five wicks."
     },
     {
       "sequenceIndex": 57,
       "title": "Kākaḍ Āratī",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": ""
+      "note": "Desire, anger, pride and envy form the wick. Detachment supplies the ghee."
     },
     {
       "sequenceIndex": 83,
       "title": "Āratī Utārūṁ",
       "poet": "Tukārām",
-      "note": "The answer to Paṇḍharīnātha’s name here is “Mere Sāīnāthā”."
+      "note": "The reply to Paṇḍharīnātha’s name is “Mere Sāīnāthā”. In the closing verse, Bābā stands on the brick."
     },
     {
       "sequenceIndex": 94,
@@ -92,8 +101,8 @@ window.SONG_META = {
     {
       "sequenceIndex": 106,
       "title": "Sāīnātha Guru Merī Māī",
-      "poet": "",
-      "note": "Hindi rendering of the Marathi liturgical refrain Sāīnātha Guru Mājhe Āī."
+      "poet": "Sāvitrībāī Teṇḍulkar",
+      "note": "The Hindi version of Sāīnātha Guru Mājhe Āī calls first Sāīnātha and then Dattarāja “my mother”."
     },
     {
       "sequenceIndex": 109,

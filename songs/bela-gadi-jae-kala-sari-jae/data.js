@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Bela Gadi Jae Kala Sari Jae",
+  "title": "Beḷa Gaṛi Jāe Kāḷa Sari Jāe",
   "subtitle": "Jagannātha",
   "credit": "Shri Chandra Bhanu Satpathy · Antara Chakraborty",
   "pageCredit": "Antara Chakraborty",
@@ -13,7 +13,8 @@ window.SONG_META = {
   "searchAliases": [
     "Jagannatha",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Bela Gadi Jae Kala Sari Jae"
   ],
   "audioSources": [
     {

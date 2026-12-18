@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Durga Chalisa",
+  "title": "Durgā Cālīsā",
   "subtitle": "Śakti",
   "credit": "Devidāsa · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Durga Chalisa"
   ],
   "audioSources": [
     {

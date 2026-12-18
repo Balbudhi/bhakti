@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Duniyā De Dukhāṅ Menū Baṛā Hī Satāyā Mā",
+  "title": "Duniyā De Dukkhā̃ Mainū̃ Baṛā Hī Satāyā Mā̃",
   "subtitle": "Jai Mātā Dī",
   "credit": "Suresh Ji · Shri Mata Vaishno Devi Bhawan",
   "writer": "",
@@ -9,7 +9,8 @@ window.SONG_META = {
     "Duniya De Dukhan Menu Bada Hi Sataya Maa",
     "Suresh Ji",
     "Shri Mata Vaishno Devi Bhawan",
-    "Vaishno Devi"
+    "Vaishno Devi",
+    "Duniyā De Dukhāṅ Menū Baṛā Hī Satāyā Mā"
   ],
   "languages": [
     "Punjabi"

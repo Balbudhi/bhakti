@@ -32,6 +32,18 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aao-bhakton-maa-ki-aaj-murat-saja-lo-482063a1539d271c128777c5e8a4d4d906ce072edb345a22672aecdebf8c6638.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 13,
+      "title": "An invitation to clap",
+      "note": "The singer addresses the congregation."
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "The bhajan resumes",
+      "note": "The singer compares the world to a dream."
+    }
   ]
 };
 

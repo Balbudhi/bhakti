@@ -72,7 +72,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "line-000": {
     "source": "सुनहु सखा निज कहउँ सुभाऊ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनहु",
@@ -143,7 +143,7 @@ window.SONG_LINES = {
   },
   "line-001": {
     "source": "जान भुसुंडि संभु गिरिजाऊ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जान",
@@ -202,7 +202,7 @@ window.SONG_LINES = {
   },
   "line-002": {
     "source": "जौ नर होइ चराचर द्रोही।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जौ",
@@ -273,7 +273,7 @@ window.SONG_LINES = {
   },
   "line-003": {
     "source": "आवै सभय सरन तकि मोही॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "आवै",
@@ -344,7 +344,7 @@ window.SONG_LINES = {
   },
   "line-004": {
     "source": "तजि मद मोह कपट छल नाना।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तजि",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
   },
   "line-005": {
     "source": "करउँ सद्य तेहि साधु समाना॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "करउँ",
@@ -498,7 +498,7 @@ window.SONG_LINES = {
   },
   "line-006": {
     "source": "जननी जनक बंधु सुत दारा।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जननी",
@@ -569,7 +569,7 @@ window.SONG_LINES = {
   },
   "line-007": {
     "source": "तनु धनु भवन सुह्रिद परिवारा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तनु",
@@ -640,7 +640,7 @@ window.SONG_LINES = {
   },
   "line-008": {
     "source": "सब कै ममता ताग बटोरी।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सब",
@@ -711,7 +711,7 @@ window.SONG_LINES = {
   },
   "line-009": {
     "source": "मम पद मनहि बाँध बरि डोरी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मम",
@@ -794,7 +794,7 @@ window.SONG_LINES = {
   },
   "line-010": {
     "source": "समदरसी इच्छा कछु नाहीं।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "समदरसी",
@@ -853,7 +853,7 @@ window.SONG_LINES = {
   },
   "line-011": {
     "source": "हरष सोक भय नहिं मन माहीं॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "हरष",
@@ -936,7 +936,7 @@ window.SONG_LINES = {
   },
   "line-012": {
     "source": "अस सज्जन मम उर बस कैसें।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अस",
@@ -1019,7 +1019,7 @@ window.SONG_LINES = {
   },
   "line-013": {
     "source": "लोभी हृदयँ बसइ धनु जैसें॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "लोभी",
@@ -1090,7 +1090,7 @@ window.SONG_LINES = {
   },
   "line-014": {
     "source": "तुम्ह सारिखे संत प्रिय मोरें।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तुम्ह",
@@ -1161,7 +1161,7 @@ window.SONG_LINES = {
   },
   "line-015": {
     "source": "धरउँ देह नहिं आन निहोरें॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "धरउँ",
@@ -1232,7 +1232,7 @@ window.SONG_LINES = {
   },
   "line-016": {
     "source": "सगुन उपासक परहित निरत नीति दृढ़ नेम।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सगुन",
@@ -1327,7 +1327,7 @@ window.SONG_LINES = {
   },
   "line-017": {
     "source": "ते नर प्रान समान मम जिन्ह कें द्विज पद प्रेम॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "ते",
@@ -1458,7 +1458,7 @@ window.SONG_LINES = {
   },
   "line-018": {
     "source": "सुनु लंकेस सकल गुन तोरें।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनु",
@@ -1529,7 +1529,7 @@ window.SONG_LINES = {
   },
   "line-019": {
     "source": "तातें तुम्ह अतिसय प्रिय मोरें॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तातें",
@@ -1600,7 +1600,7 @@ window.SONG_LINES = {
   },
   "line-020": {
     "source": "राम बचन सुनि बानर जूथा।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "राम",
@@ -1671,7 +1671,7 @@ window.SONG_LINES = {
   },
   "line-021": {
     "source": "सकल कहहिं जय कृपा बरूथा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सकल",
@@ -1742,7 +1742,7 @@ window.SONG_LINES = {
   },
   "line-022": {
     "source": "सुनत बिभीषनु प्रभु कै बानी।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनत",
@@ -1813,7 +1813,7 @@ window.SONG_LINES = {
   },
   "line-023": {
     "source": "नहिं अघात श्रवनामृत जानी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नहिं",
@@ -1872,7 +1872,7 @@ window.SONG_LINES = {
   },
   "line-024": {
     "source": "पद अंबुज गहि बारहिं बारा।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पद",
@@ -1943,7 +1943,7 @@ window.SONG_LINES = {
   },
   "line-025": {
     "source": "हृदयँ समात न प्रेमु अपारा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "हृदयँ",
@@ -2014,7 +2014,7 @@ window.SONG_LINES = {
   },
   "line-026": {
     "source": "सुनहु देव सचराचर स्वामी।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनहु",
@@ -2073,7 +2073,7 @@ window.SONG_LINES = {
   },
   "line-027": {
     "source": "प्रनतपाल उर अंतरजामी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रनतपाल",
@@ -2120,7 +2120,7 @@ window.SONG_LINES = {
   },
   "line-028": {
     "source": "उर कछु प्रथम बासना रही।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "उर",
@@ -2191,7 +2191,7 @@ window.SONG_LINES = {
   },
   "line-029": {
     "source": "प्रभु पद प्रीति सरित सो बही॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -2274,7 +2274,7 @@ window.SONG_LINES = {
   },
   "line-030": {
     "source": "अब कृपालु निज भगति पावनी।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अब",
@@ -2345,7 +2345,7 @@ window.SONG_LINES = {
   },
   "line-031": {
     "source": "देहु सदा सिव मन भावनी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "देहु",
@@ -2416,7 +2416,7 @@ window.SONG_LINES = {
   },
   "line-032": {
     "source": "एवमस्तु कहि प्रभु रनधीरा।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "एवमस्तु",
@@ -2475,7 +2475,7 @@ window.SONG_LINES = {
   },
   "line-033": {
     "source": "मागा तुरत सिंधु कर नीरा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मागा",
@@ -2546,7 +2546,7 @@ window.SONG_LINES = {
   },
   "line-034": {
     "source": "जदपि सखा तव इच्छा नाहीं।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जदपि",
@@ -2617,7 +2617,7 @@ window.SONG_LINES = {
   },
   "line-035": {
     "source": "मोर दरसु अमोघ जग माहीं॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मोर",
@@ -2688,7 +2688,7 @@ window.SONG_LINES = {
   },
   "line-036": {
     "source": "अस कहि राम तिलक तेहि सारा।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अस",
@@ -2771,7 +2771,7 @@ window.SONG_LINES = {
   },
   "line-037": {
     "source": "सुमन बृष्टि नभ भई अपारा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुमन",
@@ -2842,7 +2842,7 @@ window.SONG_LINES = {
   },
   "line-038": {
     "source": "रावन क्रोध अनल निज स्वास समीर प्रचंड",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रावन",
@@ -2937,7 +2937,7 @@ window.SONG_LINES = {
   },
   "line-039": {
     "source": "जरत बिभीषन राखेउ दीन्हेउ राज अखंड",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जरत",
@@ -3020,7 +3020,7 @@ window.SONG_LINES = {
   },
   "line-040": {
     "source": "जो संपति सिव रावनहि दीन्ह दिएँ दस माथ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जो",
@@ -3127,7 +3127,7 @@ window.SONG_LINES = {
   },
   "line-041": {
     "source": "सोइ संपदा बिभीषनहि सकुचि दीन्ह रघुनाथ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सोइ",
@@ -3210,7 +3210,7 @@ window.SONG_LINES = {
   },
   "line-042": {
     "source": "अस प्रभु छाड़ि भजहिं जे आना",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अस",
@@ -3293,7 +3293,7 @@ window.SONG_LINES = {
   },
   "line-043": {
     "source": "ते नर पसु बिनु पूँछ बिषाना",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "ते",
@@ -3376,7 +3376,7 @@ window.SONG_LINES = {
   },
   "line-044": {
     "source": "निज जन जानि ताहि अपनावा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "निज",
@@ -3447,7 +3447,7 @@ window.SONG_LINES = {
   },
   "line-045": {
     "source": "प्रभु सुभाउ कपि कुल मन भावा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -3530,7 +3530,7 @@ window.SONG_LINES = {
   },
   "line-046": {
     "source": "पुनि सर्बग्य सर्ब उर बासी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पुनि",
@@ -3601,7 +3601,7 @@ window.SONG_LINES = {
   },
   "line-047": {
     "source": "सर्बरूप सब रहित उदासी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सर्बरूप",
@@ -3660,7 +3660,7 @@ window.SONG_LINES = {
   },
   "line-048": {
     "source": "बोले बचन नीति प्रतिपालक",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बोले",
@@ -3719,7 +3719,7 @@ window.SONG_LINES = {
   },
   "line-049": {
     "source": "कारन मनुज दनुज कुल घालक",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कारन",
@@ -3790,7 +3790,7 @@ window.SONG_LINES = {
   },
   "line-050": {
     "source": "सुनु कपीस लंकापति बीरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनु",
@@ -3849,7 +3849,7 @@ window.SONG_LINES = {
   },
   "line-051": {
     "source": "केहि बिधि तरिअ जलधि गंभीरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "केहि",
@@ -3920,7 +3920,7 @@ window.SONG_LINES = {
   },
   "line-052": {
     "source": "संकुल मकर उरग झष जाती",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "संकुल",
@@ -3991,7 +3991,7 @@ window.SONG_LINES = {
   },
   "line-053": {
     "source": "अति अगाध दुस्तर सब भाँती",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अति",
@@ -4062,7 +4062,7 @@ window.SONG_LINES = {
   },
   "line-054": {
     "source": "कह लंकेस सुनहु रघुनायक",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कह",
@@ -4121,7 +4121,7 @@ window.SONG_LINES = {
   },
   "line-055": {
     "source": "कोटि सिंधु सोषक तव सायक",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कोटि",
@@ -4192,7 +4192,7 @@ window.SONG_LINES = {
   },
   "line-056": {
     "source": "जद्यपि तदपि नीति असि गाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जद्यपि",
@@ -4263,7 +4263,7 @@ window.SONG_LINES = {
   },
   "line-057": {
     "source": "बिनय करिअ सागर सन जाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिनय",
@@ -4334,7 +4334,7 @@ window.SONG_LINES = {
   },
   "line-058": {
     "source": "प्रभु तुम्हार कुल गुर जलधि कहिहि उपाय बिचारि",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -4441,7 +4441,7 @@ window.SONG_LINES = {
   },
   "line-059": {
     "source": "बिनु प्रयास सागर तरिहि सकल भालु कपि धारि",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिनु",
@@ -4548,7 +4548,7 @@ window.SONG_LINES = {
   },
   "line-060": {
     "source": "सखा कही तुम्ह नीकि उपाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सखा",
@@ -4619,7 +4619,7 @@ window.SONG_LINES = {
   },
   "line-061": {
     "source": "करिअ दैव जौं होइ सहाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "करिअ",
@@ -4690,7 +4690,7 @@ window.SONG_LINES = {
   },
   "line-062": {
     "source": "मंत्र न यह लछिमन मन भावा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मंत्र",
@@ -4773,7 +4773,7 @@ window.SONG_LINES = {
   },
   "line-063": {
     "source": "राम बचन सुनि अति दुख पावा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "राम",
@@ -4856,7 +4856,7 @@ window.SONG_LINES = {
   },
   "line-064": {
     "source": "नाथ दैव कर कवन भरोसा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नाथ",
@@ -4927,7 +4927,7 @@ window.SONG_LINES = {
   },
   "line-065": {
     "source": "सोखिअ सिंधु करिअ मन रोसा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सोखिअ",
@@ -4998,7 +4998,7 @@ window.SONG_LINES = {
   },
   "line-066": {
     "source": "कादर मन कहुँ एक अधारा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कादर",
@@ -5069,7 +5069,7 @@ window.SONG_LINES = {
   },
   "line-067": {
     "source": "दैव दैव आलसी पुकारा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "दैव",
@@ -5128,7 +5128,7 @@ window.SONG_LINES = {
   },
   "line-068": {
     "source": "सुनत बिहसि बोले रघुबीरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनत",
@@ -5187,7 +5187,7 @@ window.SONG_LINES = {
   },
   "line-069": {
     "source": "ऐसेहिं करब धरहु मन धीरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "ऐसेहिं",
@@ -5258,7 +5258,7 @@ window.SONG_LINES = {
   },
   "line-070": {
     "source": "अस कहि प्रभु अनुजहि समुझाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अस",
@@ -5329,7 +5329,7 @@ window.SONG_LINES = {
   },
   "line-071": {
     "source": "सिंधु समीप गए रघुराई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सिंधु",
@@ -5388,7 +5388,7 @@ window.SONG_LINES = {
   },
   "line-072": {
     "source": "प्रथम प्रनाम कीन्ह सिरु नाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रथम",
@@ -5459,7 +5459,7 @@ window.SONG_LINES = {
   },
   "line-073": {
     "source": "बैठे पुनि तट दर्भ डसाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बैठे",
@@ -5530,7 +5530,7 @@ window.SONG_LINES = {
   },
   "line-074": {
     "source": "जबहिं बिभीषन प्रभु पहिं आए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जबहिं",
@@ -5601,7 +5601,7 @@ window.SONG_LINES = {
   },
   "line-075": {
     "source": "पाछें रावन दूत पठाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पाछें",
@@ -5660,7 +5660,7 @@ window.SONG_LINES = {
   },
   "line-076": {
     "source": "सकल चरित तिन्ह देखे धरें कपट कपि देह",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सकल",
@@ -5767,7 +5767,7 @@ window.SONG_LINES = {
   },
   "line-077": {
     "source": "प्रभु गुन हृदय सराहहिं सरनागत पर नेह",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -5862,7 +5862,7 @@ window.SONG_LINES = {
   },
   "line-078": {
     "source": "प्रगट बखानहिं राम सुभाऊ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रगट",
@@ -5921,7 +5921,7 @@ window.SONG_LINES = {
   },
   "line-079": {
     "source": "अति सप्रेम गा बिसरि दुराऊ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अति",
@@ -5992,7 +5992,7 @@ window.SONG_LINES = {
   },
   "line-080": {
     "source": "रिपु के दूत कपिन्ह तब जाने",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रिपु",
@@ -6075,7 +6075,7 @@ window.SONG_LINES = {
   },
   "line-081": {
     "source": "सकल बाँधि कपीस पहिं आने",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सकल",
@@ -6146,7 +6146,7 @@ window.SONG_LINES = {
   },
   "line-082": {
     "source": "कह सुग्रीव सुनहु सब बानर",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कह",
@@ -6217,7 +6217,7 @@ window.SONG_LINES = {
   },
   "line-083": {
     "source": "अंग भंग करि पठवहु निसिचर",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अंग",
@@ -6288,7 +6288,7 @@ window.SONG_LINES = {
   },
   "line-084": {
     "source": "सुनि सुग्रीव बचन कपि धाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनि",
@@ -6359,7 +6359,7 @@ window.SONG_LINES = {
   },
   "line-085": {
     "source": "बाँधि कटक चहु पास फिराए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बाँधि",
@@ -6430,7 +6430,7 @@ window.SONG_LINES = {
   },
   "line-086": {
     "source": "बहु प्रकार मारन कपि लागे",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बहु",
@@ -6501,7 +6501,7 @@ window.SONG_LINES = {
   },
   "line-087": {
     "source": "दीन पुकारत तदपि न त्यागे",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "दीन",
@@ -6572,7 +6572,7 @@ window.SONG_LINES = {
   },
   "line-088": {
     "source": "जो हमार हर नासा काना",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जो",
@@ -6643,7 +6643,7 @@ window.SONG_LINES = {
   },
   "line-089": {
     "source": "तेहि कोसलाधीस कै आना",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तेहि",
@@ -6702,7 +6702,7 @@ window.SONG_LINES = {
   },
   "line-090": {
     "source": "सुनि लछिमन सब निकट बोलाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनि",
@@ -6773,7 +6773,7 @@ window.SONG_LINES = {
   },
   "line-091": {
     "source": "दया लागि हँसि तुरत छोड़ाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "दया",
@@ -6844,7 +6844,7 @@ window.SONG_LINES = {
   },
   "line-092": {
     "source": "रावन कर दीजहु यह पाती",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रावन",
@@ -6915,7 +6915,7 @@ window.SONG_LINES = {
   },
   "line-093": {
     "source": "लछिमन बचन बाचु कुलघाती",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "लछिमन",
@@ -6974,7 +6974,7 @@ window.SONG_LINES = {
   },
   "line-094": {
     "source": "कहेहु मुखागर मूढ़ सन मम संदेसु उदार",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कहेहु",
@@ -7069,7 +7069,7 @@ window.SONG_LINES = {
   },
   "line-095": {
     "source": "सीता देइ मिलहु न त आवा कालु तुम्हार",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सीता",
@@ -7176,7 +7176,7 @@ window.SONG_LINES = {
   },
   "line-096": {
     "source": "तुरत नाइ लछिमन पद माथा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तुरत",
@@ -7247,7 +7247,7 @@ window.SONG_LINES = {
   },
   "line-097": {
     "source": "चले दूत बरनत गुन गाथा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "चले",
@@ -7318,7 +7318,7 @@ window.SONG_LINES = {
   },
   "line-098": {
     "source": "कहत राम जसु लंकाँ आए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कहत",
@@ -7389,7 +7389,7 @@ window.SONG_LINES = {
   },
   "line-099": {
     "source": "रावन चरन सीस तिन्ह नाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रावन",
@@ -7460,7 +7460,7 @@ window.SONG_LINES = {
   },
   "line-100": {
     "source": "बिहसि दसानन पूँछी बाता",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिहसि",
@@ -7519,7 +7519,7 @@ window.SONG_LINES = {
   },
   "line-101": {
     "source": "कहसि न सुक आपनि कुसलाता",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कहसि",
@@ -7590,7 +7590,7 @@ window.SONG_LINES = {
   },
   "line-102": {
     "source": "पुनि कहु खबरि बिभीषन केरी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पुनि",
@@ -7661,7 +7661,7 @@ window.SONG_LINES = {
   },
   "line-103": {
     "source": "जाहि मृत्यु आई अति नेरी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जाहि",
@@ -7732,7 +7732,7 @@ window.SONG_LINES = {
   },
   "line-104": {
     "source": "करत राज लंका सठ त्यागी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "करत",
@@ -7803,7 +7803,7 @@ window.SONG_LINES = {
   },
   "line-105": {
     "source": "होइहि जब कर कीट अभागी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "होइहि",
@@ -7874,7 +7874,7 @@ window.SONG_LINES = {
   },
   "line-106": {
     "source": "पुनि कहु भालु कीस कटकाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पुनि",
@@ -7945,7 +7945,7 @@ window.SONG_LINES = {
   },
   "line-107": {
     "source": "कठिन काल प्रेरित चलि आई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कठिन",
@@ -8016,7 +8016,7 @@ window.SONG_LINES = {
   },
   "line-108": {
     "source": "जिन्ह के जीवन कर रखवारा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जिन्ह",
@@ -8087,7 +8087,7 @@ window.SONG_LINES = {
   },
   "line-109": {
     "source": "भयउ मृदुल चित सिंधु बिचारा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "भयउ",
@@ -8158,7 +8158,7 @@ window.SONG_LINES = {
   },
   "line-110": {
     "source": "कहु तपसिन्ह कै बात बहोरी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कहु",
@@ -8229,7 +8229,7 @@ window.SONG_LINES = {
   },
   "line-111": {
     "source": "जिन्ह के हृदयँ त्रास अति मोरी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जिन्ह",
@@ -8312,7 +8312,7 @@ window.SONG_LINES = {
   },
   "line-112": {
     "source": "की भइ भेंट कि फिरि गए श्रवन सुजसु सुनि मोर। कहसि न रिपु दल तेज बल बहुत चकित चित तोर॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "की",
@@ -8563,7 +8563,7 @@ window.SONG_LINES = {
   },
   "line-113": {
     "source": "नाथ कृपा करि पूँछेहु जैसे। मानहु कहा क्रोध तजि तैसे॥ मिला जाइ जब अनुज तुम्हारा। जातहिं राम तिलक तेहि सारा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नाथ",
@@ -8814,7 +8814,7 @@ window.SONG_LINES = {
   },
   "line-114": {
     "source": "रावन दूत हमहि सुनि काना। कपिन्ह बाँधि दीन्हे दुख नाना॥ श्रवन नासिका काटैं लागे। राम सपथ दीन्हे हम त्यागे॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रावन",
@@ -9053,7 +9053,7 @@ window.SONG_LINES = {
   },
   "line-115": {
     "source": "पूँछिहु नाथ राम कटकाई। बदन कोटि सत बरनि न जाई॥ नाना बरन भालु कपि भारी। बिकटानन बिसाल भयकारी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "पूँछिहु",
@@ -9280,7 +9280,7 @@ window.SONG_LINES = {
   },
   "line-116": {
     "source": "जेहिं पुर दहेउ हतेउ सुत तोरा। सकल कपिन्ह महँ तेहि बलु थोरा॥ अमित नाम भट कठिन कराला। अमित नाग बल बिपुल बिसाला॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जेहिं",
@@ -9555,7 +9555,7 @@ window.SONG_LINES = {
   },
   "line-117": {
     "source": "द्विबिद मयंद नील नल अंगद गद बिकटासि। दधिमुख केहरि निसठ सठ जामवंत बलरासि॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "द्विबिद",
@@ -9722,7 +9722,7 @@ window.SONG_LINES = {
   },
   "line-118": {
     "source": "ए कपि सब सुग्रीव समाना। इन्ह सम कोटिन्ह गनइ को नाना॥ राम कृपाँ अतुलित बल तिन्हहीं। तृन समान त्रैलोकहि गनहीं॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "ए",
@@ -9973,7 +9973,7 @@ window.SONG_LINES = {
   },
   "line-119": {
     "source": "अस मैं सुना श्रवन दसकंधर। पदुम अठारह जूथप बंदर॥ नाथ कटक महँ सो कपि नाहीं। जो न तुम्हहि जीतै रन माहीं॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अस",
@@ -10236,7 +10236,7 @@ window.SONG_LINES = {
   },
   "line-120": {
     "source": "परम क्रोध मीजहिं सब हाथा। आयसु पै न देहिं रघुनाथा॥ सोखहिं सिंधु सहित झष ब्याला। पूरहीं न त भरि भूधर बिसाला॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "परम",
@@ -10499,7 +10499,7 @@ window.SONG_LINES = {
   },
   "line-121": {
     "source": "मर्दि गर्दु मिलवहिं दससीसा। ऐसेइ बचन कहहिं सब कीसा॥ गरजहिं तरजहिं सहज असंका। मानहु ग्रसन चहत हहिं लंका॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मर्दि",
@@ -10726,7 +10726,7 @@ window.SONG_LINES = {
   },
   "line-122": {
     "source": "सहज सूर कपि भालु सब पुनि सिर पर प्रभु राम",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सहज",
@@ -10857,7 +10857,7 @@ window.SONG_LINES = {
   },
   "line-123": {
     "source": "रावन काल कोटि कहुँ जीति सकहिं संग्राम",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रावन",
@@ -10952,7 +10952,7 @@ window.SONG_LINES = {
   },
   "line-124": {
     "source": "राम तेज बल बुधि बिपुलाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "राम",
@@ -11023,7 +11023,7 @@ window.SONG_LINES = {
   },
   "line-125": {
     "source": "सेष सहस सत सकहिं न गाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सेष",
@@ -11106,7 +11106,7 @@ window.SONG_LINES = {
   },
   "line-126": {
     "source": "सक सर एक सोखि सत सागर",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सक",
@@ -11189,7 +11189,7 @@ window.SONG_LINES = {
   },
   "line-127": {
     "source": "तब भ्रातहि पूछेउ नय नागर",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तब",
@@ -11260,7 +11260,7 @@ window.SONG_LINES = {
   },
   "line-128": {
     "source": "तासु बचन सुनि सागर पाहीं",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तासु",
@@ -11331,7 +11331,7 @@ window.SONG_LINES = {
   },
   "line-129": {
     "source": "मागत पंथ कृपा मन माहीं",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मागत",
@@ -11402,7 +11402,7 @@ window.SONG_LINES = {
   },
   "line-130": {
     "source": "सुनत बचन बिहसा दससीसा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनत",
@@ -11461,7 +11461,7 @@ window.SONG_LINES = {
   },
   "line-131": {
     "source": "जौं असि मति सहाय कृत कीसा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जौं",
@@ -11544,7 +11544,7 @@ window.SONG_LINES = {
   },
   "line-132": {
     "source": "सहज भीरु कर बचन दृढ़ाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सहज",
@@ -11615,7 +11615,7 @@ window.SONG_LINES = {
   },
   "line-133": {
     "source": "सागर सन ठानी मछलाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सागर",
@@ -11674,7 +11674,7 @@ window.SONG_LINES = {
   },
   "line-134": {
     "source": "मूढ़ मृषा का करसि बड़ाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मूढ़",
@@ -11745,7 +11745,7 @@ window.SONG_LINES = {
   },
   "line-135": {
     "source": "रिपु बल बुधि थाह मैं पाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रिपु",
@@ -11828,7 +11828,7 @@ window.SONG_LINES = {
   },
   "line-136": {
     "source": "सचिव सभीत बिभीषन जाकें",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सचिव",
@@ -11887,7 +11887,7 @@ window.SONG_LINES = {
   },
   "line-137": {
     "source": "बिजय बिभूति कहाँ जग ताकें",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिजय",
@@ -11958,7 +11958,7 @@ window.SONG_LINES = {
   },
   "line-138": {
     "source": "सुनि खल बचन दूत रिस बाढ़ी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनि",
@@ -12041,7 +12041,7 @@ window.SONG_LINES = {
   },
   "line-139": {
     "source": "समय बिचार पत्रिका काढ़ी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "समय",
@@ -12100,7 +12100,7 @@ window.SONG_LINES = {
   },
   "line-140": {
     "source": "रामानुज दीन्ही यह पाती",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रामानुज",
@@ -12159,7 +12159,7 @@ window.SONG_LINES = {
   },
   "line-141": {
     "source": "नाथ बचाइ जुड़ावहु छाती",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नाथ",
@@ -12218,7 +12218,7 @@ window.SONG_LINES = {
   },
   "line-142": {
     "source": "बिहसि बाम कर लीन्ही रावन",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिहसि",
@@ -12289,7 +12289,7 @@ window.SONG_LINES = {
   },
   "line-143": {
     "source": "सचिव बोलि सठ लाग बचावन",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सचिव",
@@ -12360,7 +12360,7 @@ window.SONG_LINES = {
   },
   "line-144": {
     "source": "बातन्ह मनहि रिझाइ सठ जनि घालसि कुल खीस",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बातन्ह",
@@ -12467,7 +12467,7 @@ window.SONG_LINES = {
   },
   "line-145": {
     "source": "राम बिरोध न उबरसि सरन बिष्नु अज ईस",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "राम",
@@ -12574,7 +12574,7 @@ window.SONG_LINES = {
   },
   "line-146": {
     "source": "की तजि मान अनुज इव प्रभु पद पंकज भृंग",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "की",
@@ -12693,7 +12693,7 @@ window.SONG_LINES = {
   },
   "line-147": {
     "source": "होहि कि राम सरानल खल कुल सहित पतंग",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "होहि",
@@ -12800,7 +12800,7 @@ window.SONG_LINES = {
   },
   "line-148": {
     "source": "सुनत सभय मन मुख मुसुकाई। कहत दसानन सबहि सुनाई॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनत",
@@ -12919,7 +12919,7 @@ window.SONG_LINES = {
   },
   "line-149": {
     "source": "भूमि परा कर गहत अकासा। लघु तापस कर बाग बिलासा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "भूमि",
@@ -13050,7 +13050,7 @@ window.SONG_LINES = {
   },
   "line-150": {
     "source": "कह सुक नाथ सत्य सब बानी। समुझहु छाड़ि प्रकृति अभिमानी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कह",
@@ -13181,7 +13181,7 @@ window.SONG_LINES = {
   },
   "line-151": {
     "source": "सुनहु बचन मम परिहरि क्रोधा। नाथ राम सन तजहु विरोधा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनहु",
@@ -13312,7 +13312,7 @@ window.SONG_LINES = {
   },
   "line-152": {
     "source": "अति कोमल रघुबीर सुभाऊ। जद्यपि अखिल लोक कर राउ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अति",
@@ -13431,7 +13431,7 @@ window.SONG_LINES = {
   },
   "line-153": {
     "source": "मिलत कृपा तुम्ह पर प्रभु करिही। उर अपराध न एकउ धरिही॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मिलत",
@@ -13574,7 +13574,7 @@ window.SONG_LINES = {
   },
   "line-154": {
     "source": "जनकसुता रघुनाथहि दीजै। इतना कहा मोर प्रभु कीजै॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जनकसुता",
@@ -13681,7 +13681,7 @@ window.SONG_LINES = {
   },
   "line-155": {
     "source": "जब तेहिं कहा देन बैदेही। चरन प्रहार कीन्ह सठ तेही॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जब",
@@ -13812,7 +13812,7 @@ window.SONG_LINES = {
   },
   "line-156": {
     "source": "नाइ चरन सिरु चला सो तहां। कृपासिंधु रघुनायक जहां॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नाइ",
@@ -13931,7 +13931,7 @@ window.SONG_LINES = {
   },
   "line-157": {
     "source": "करि प्रनामु निज कथा सुनाई। राम कृपां आपनि गति पाई॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "करि",
@@ -14062,7 +14062,7 @@ window.SONG_LINES = {
   },
   "line-158": {
     "source": "रिषि अगस्ति कीं साप भवानी। राक्षसु भयउ रहा मुनि ग्यानी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "रिषि",
@@ -14193,7 +14193,7 @@ window.SONG_LINES = {
   },
   "line-159": {
     "source": "बंदि राम पद बारहिं बारा। मुनि निज आश्रम कहुं पगु धारा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बंदि",
@@ -14336,7 +14336,7 @@ window.SONG_LINES = {
   },
   "line-160": {
     "source": "बिनय न मानत जलधि जड़ गए तीनि दिन बीति।",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिनय",
@@ -14455,7 +14455,7 @@ window.SONG_LINES = {
   },
   "line-161": {
     "source": "बोले राम सकोप तब भय बिनु होइ न प्रीत॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बोले",
@@ -14574,7 +14574,7 @@ window.SONG_LINES = {
   },
   "line-162": {
     "source": "लछिमन बान सरासन आनू। सोषौं बारिधि बिसिख कृसानू॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "लछिमन",
@@ -14681,7 +14681,7 @@ window.SONG_LINES = {
   },
   "line-163": {
     "source": "सठ सन बिनय कुटिल सन प्रीती। सहज कृपन सन सुंदर नीती॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सठ",
@@ -14824,7 +14824,7 @@ window.SONG_LINES = {
   },
   "line-164": {
     "source": "ममता रत सन ग्यान कहानी। अति लोभी सन बिरति बखानी॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "ममता",
@@ -14955,7 +14955,7 @@ window.SONG_LINES = {
   },
   "line-165": {
     "source": "क्रोधी सम कामिहि हरि कथा। ऊसर बीज बए फल जथा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "क्रोधी",
@@ -15086,7 +15086,7 @@ window.SONG_LINES = {
   },
   "line-166": {
     "source": "अस कहि रघुपति चाप चढ़ावा। यह मत लछिमन के मन भावा॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "अस",
@@ -15229,7 +15229,7 @@ window.SONG_LINES = {
   },
   "line-167": {
     "source": "संधानेउ प्रभु बिसिख कराला। उठी उदधि उर अंतर ज्वाला॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "संधानेउ",
@@ -15348,7 +15348,7 @@ window.SONG_LINES = {
   },
   "line-168": {
     "source": "मकर उरग झष गन अकुलानें। जरत जंतु जलनिधि जब जानें॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मकर",
@@ -15479,7 +15479,7 @@ window.SONG_LINES = {
   },
   "line-169": {
     "source": "कनक थार भरि मनि गन नाना। बिप्र रूप आयउ तजि माना॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "कनक",
@@ -15622,7 +15622,7 @@ window.SONG_LINES = {
   },
   "line-170": {
     "source": "काटहिं पइ कदरी फरइ कोटि जतन कउ सींच",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "काटहिं",
@@ -15729,7 +15729,7 @@ window.SONG_LINES = {
   },
   "line-171": {
     "source": "बिनय न मान खगेस सुनु डाटहिं पइ नव नीच",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "बिनय",
@@ -15848,7 +15848,7 @@ window.SONG_LINES = {
   },
   "line-172": {
     "source": "सभय सिंधु गहि पद प्रभु केरे",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सभय",
@@ -15931,7 +15931,7 @@ window.SONG_LINES = {
   },
   "line-173": {
     "source": "छमहु नाथ सब अवगुन मेरे",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "छमहु",
@@ -16002,7 +16002,7 @@ window.SONG_LINES = {
   },
   "line-174": {
     "source": "गगन समीर अनल जल धरनी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "गगन",
@@ -16073,7 +16073,7 @@ window.SONG_LINES = {
   },
   "line-175": {
     "source": "इन्ह कइ नाथ सहज जड़ करनी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "इन्ह",
@@ -16156,7 +16156,7 @@ window.SONG_LINES = {
   },
   "line-176": {
     "source": "तव प्रेरित मायाँ उपजाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तव",
@@ -16215,7 +16215,7 @@ window.SONG_LINES = {
   },
   "line-177": {
     "source": "सृष्टि हेतु सब ग्रंथनि गाए",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सृष्टि",
@@ -16286,7 +16286,7 @@ window.SONG_LINES = {
   },
   "line-178": {
     "source": "प्रभु आयसु जेहि कहँ जस अहई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -16369,7 +16369,7 @@ window.SONG_LINES = {
   },
   "line-179": {
     "source": "सो तेहि भाँति रहें सुख लहई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सो",
@@ -16452,7 +16452,7 @@ window.SONG_LINES = {
   },
   "line-180": {
     "source": "प्रभु भल कीन्ह मोहि सिख दीन्ही",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -16535,7 +16535,7 @@ window.SONG_LINES = {
   },
   "line-181": {
     "source": "मरजादा पुनि तुम्हरी कीन्ही",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मरजादा",
@@ -16594,7 +16594,7 @@ window.SONG_LINES = {
   },
   "line-182": {
     "source": "ढोल गवाँर सूद्र पसु नारी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "ढोल",
@@ -16665,7 +16665,7 @@ window.SONG_LINES = {
   },
   "line-183": {
     "source": "सकल ताड़ना के अधिकारी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सकल",
@@ -16724,7 +16724,7 @@ window.SONG_LINES = {
   },
   "line-184": {
     "source": "प्रभु प्रताप मैं जाब सुखाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -16795,7 +16795,7 @@ window.SONG_LINES = {
   },
   "line-185": {
     "source": "उतरिहि कटकु न मोरि बड़ाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "उतरिहि",
@@ -16866,7 +16866,7 @@ window.SONG_LINES = {
   },
   "line-186": {
     "source": "प्रभु अग्या अपेल श्रुति गाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "प्रभु",
@@ -16937,7 +16937,7 @@ window.SONG_LINES = {
   },
   "line-187": {
     "source": "करौं सो बेगि जो तुम्हहि सोहाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "करौं",
@@ -17020,7 +17020,7 @@ window.SONG_LINES = {
   },
   "line-188": {
     "source": "सुनत बिनीत बचन अति कह कृपाल मुसुकाइ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनत",
@@ -17115,7 +17115,7 @@ window.SONG_LINES = {
   },
   "line-189": {
     "source": "जेहि बिधि उतरै कपि कटकु तात सो कहहु उपाइ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जेहि",
@@ -17234,7 +17234,7 @@ window.SONG_LINES = {
   },
   "line-190": {
     "source": "नाथ नील नल कपि द्वौ भाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नाथ",
@@ -17317,7 +17317,7 @@ window.SONG_LINES = {
   },
   "line-191": {
     "source": "लरिकाईं रिषि आसिष पाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "लरिकाईं",
@@ -17376,7 +17376,7 @@ window.SONG_LINES = {
   },
   "line-192": {
     "source": "तिन्ह कें परस किएँ गिरि भारे",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तिन्ह",
@@ -17459,7 +17459,7 @@ window.SONG_LINES = {
   },
   "line-193": {
     "source": "तरिहहिं जलधि प्रताप तुम्हारे",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तरिहहिं",
@@ -17518,7 +17518,7 @@ window.SONG_LINES = {
   },
   "line-194": {
     "source": "मैं पुनि उर धरि प्रभु प्रभुताई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "मैं",
@@ -17601,7 +17601,7 @@ window.SONG_LINES = {
   },
   "line-195": {
     "source": "करिहउँ बल अनुमान सहाई",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "करिहउँ",
@@ -17660,7 +17660,7 @@ window.SONG_LINES = {
   },
   "line-196": {
     "source": "एहि बिधि नाथ पयोधि बँधाइअ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "एहि",
@@ -17731,7 +17731,7 @@ window.SONG_LINES = {
   },
   "line-197": {
     "source": "जेहिं यह सुजसु लोक तिहुँ गाइअ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "जेहिं",
@@ -17814,7 +17814,7 @@ window.SONG_LINES = {
   },
   "line-198": {
     "source": "एहि सर मम उत्तर तट बासी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "एहि",
@@ -17897,7 +17897,7 @@ window.SONG_LINES = {
   },
   "line-199": {
     "source": "हतहु नाथ खल नर अघ रासी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "हतहु",
@@ -17980,7 +17980,7 @@ window.SONG_LINES = {
   },
   "line-200": {
     "source": "सुनि कृपाल सागर मन पीरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुनि",
@@ -18051,7 +18051,7 @@ window.SONG_LINES = {
   },
   "line-201": {
     "source": "तुरतहिं हरी राम रनधीरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तुरतहिं",
@@ -18110,7 +18110,7 @@ window.SONG_LINES = {
   },
   "line-202": {
     "source": "देखि राम बल पौरुस भारी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "देखि",
@@ -18181,7 +18181,7 @@ window.SONG_LINES = {
   },
   "line-203": {
     "source": "हरषि पयोनिधि भयउ सुखारी",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "हरषि",
@@ -18240,7 +18240,7 @@ window.SONG_LINES = {
   },
   "line-204": {
     "source": "सकल चरित कहि प्रभुहि सुनावा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सकल",
@@ -18311,7 +18311,7 @@ window.SONG_LINES = {
   },
   "line-205": {
     "source": "चरन बंदि पाथोधि सिधावा",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "चरन",
@@ -18370,7 +18370,7 @@ window.SONG_LINES = {
   },
   "line-206": {
     "source": "निज भवन गवनेउ सिंधु श्रीरघुपतिहि यह मत भायऊ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "निज",
@@ -18501,7 +18501,7 @@ window.SONG_LINES = {
   },
   "line-207": {
     "source": "यह चरित कलिमलहर जथामति दास तुलसी गायऊ",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "यह",
@@ -18596,7 +18596,7 @@ window.SONG_LINES = {
   },
   "line-208": {
     "source": "सुख भवन संसय समन दवन बिसाद रघुपति गुन गना",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सुख",
@@ -18715,7 +18715,7 @@ window.SONG_LINES = {
   },
   "line-209": {
     "source": "तजि सकल आस भरोस गावहिं सुनहिं संतत सठ मना",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "तजि",
@@ -18834,7 +18834,7 @@ window.SONG_LINES = {
   },
   "line-210": {
     "source": "सकल सुमंगल दायक रघुनायक गुन गान",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सकल",
@@ -18917,7 +18917,7 @@ window.SONG_LINES = {
   },
   "line-211": {
     "source": "सादर सुनहिं ते तरहिं भव सिंधु बिना जलजान",
-    "sourceLanguage": "",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "सादर",
@@ -19024,7 +19024,7 @@ window.SONG_LINES = {
   },
   "line-212": {
     "source": "बोलो पवनसुत हनुमान की",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "बोलो",
@@ -19083,7 +19083,7 @@ window.SONG_LINES = {
   },
   "line-213": {
     "source": "जय",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जय",
@@ -19106,7 +19106,7 @@ window.SONG_LINES = {
   },
   "line-214": {
     "source": "बोलो सियावर रामचंद्र की",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "बोलो",
@@ -19165,7 +19165,7 @@ window.SONG_LINES = {
   },
   "line-215": {
     "source": "दूर करो दुख दर्द सब",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "दूर",
@@ -19236,7 +19236,7 @@ window.SONG_LINES = {
   },
   "line-216": {
     "source": "दया करो भगवान",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "दया",
@@ -19283,7 +19283,7 @@ window.SONG_LINES = {
   },
   "line-217": {
     "source": "मन मंदिर में उज्ज्वल हो",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मन",
@@ -19354,7 +19354,7 @@ window.SONG_LINES = {
   },
   "line-218": {
     "source": "तेरा निर्मल ज्ञान",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "तेरा",
@@ -19401,7 +19401,7 @@ window.SONG_LINES = {
   },
   "line-219": {
     "source": "जिस घर सुंदरकांड का",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जिस",
@@ -19460,7 +19460,7 @@ window.SONG_LINES = {
   },
   "line-220": {
     "source": "होवे पाठ हमेशा",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "होवे",
@@ -19507,7 +19507,7 @@ window.SONG_LINES = {
   },
   "line-221": {
     "source": "तहाँ प्रभु वासा करें",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "तहाँ",
@@ -19566,7 +19566,7 @@ window.SONG_LINES = {
   },
   "line-222": {
     "source": "ब्रह्मा विष्णु महेश",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ब्रह्मा",
@@ -19613,7 +19613,7 @@ window.SONG_LINES = {
   },
   "line-223": {
     "source": "राम नाम संकीर्तन",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "राम",
@@ -19660,7 +19660,7 @@ window.SONG_LINES = {
   },
   "line-224": {
     "source": "जहाँ हो निशदिन गान",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जहाँ",
@@ -19719,7 +19719,7 @@ window.SONG_LINES = {
   },
   "line-225": {
     "source": "श्रवण करें नित प्रेम से",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्रवण",
@@ -19790,7 +19790,7 @@ window.SONG_LINES = {
   },
   "line-226": {
     "source": "पवनपुत्र हनुमान",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "पवनपुत्र",
@@ -19825,7 +19825,7 @@ window.SONG_LINES = {
   },
   "line-227": {
     "source": "चरण शरण में आ गिरे",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "चरण",
@@ -19896,7 +19896,7 @@ window.SONG_LINES = {
   },
   "line-228": {
     "source": "अब तो हे रघुनाथ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "अब",
@@ -19955,7 +19955,7 @@ window.SONG_LINES = {
   },
   "line-229": {
     "source": "भवसागर से तारिये",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "भवसागर",
@@ -20002,7 +20002,7 @@ window.SONG_LINES = {
   },
   "line-230": {
     "source": "नहीं छोड़ो प्रभु हाथ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "नहीं",

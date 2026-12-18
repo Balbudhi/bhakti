@@ -8,7 +8,8 @@ window.SONG_META = {
   "composer": "Milind Mohite",
   "languages": [
     "Marathi",
-    "Sanskrit"
+    "Sanskrit",
+    "Hindi"
   ],
   "subjectTags": [
     "Śirḍī Sāī",
@@ -37,6 +38,12 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
+    },
+    {
       "sequenceIndex": 1,
       "title": "Pāñcāhī Tattvāñcī Āratī",
       "poet": "Tukārām",
@@ -58,13 +65,13 @@ window.SONG_META = {
       "sequenceIndex": 63,
       "title": "Jaya Jaya Sāīnātha",
       "poet": "Kṛṣṇa Jogīśvara Bhīṣma",
-      "note": ""
+      "note": "The singers ask Sāī to lie down on a bed of flowers."
     },
     {
       "sequenceIndex": 89,
       "title": "Ātā Svāmī Sukhe",
       "poet": "Nirañjan Raghunāth",
-      "note": "The refrain of this Datta lullaby adds Sāīnātha’s name. Some Sāī service books attribute this version to Kṛṣṇa Jogīśvara Bhīṣma."
+      "note": "The refrain adds Sāīnātha to Nirañjan Raghunāth’s Datta lullaby. The Śirḍī order of worship credits Kṛṣṇa Jogīśvara Bhīṣma for this version."
     },
     {
       "sequenceIndex": 115,
@@ -76,13 +83,13 @@ window.SONG_META = {
       "sequenceIndex": 117,
       "title": "Pāhe Prasādācī Vāṭ",
       "poet": "Tukārām",
-      "note": ""
+      "note": "Tukārām waits to receive what remains of the Lord’s meal."
     },
     {
       "sequenceIndex": 123,
       "title": "Pāvalā Prasāda Ātā",
       "poet": "Tukārām",
-      "note": "The refrain here addresses both Gopāḷa and Sāī."
+      "note": "The worshipper has received prasād. The refrain now addresses both Gopāḷa and Sāī."
     },
     {
       "sequenceIndex": 135,
@@ -114,13 +121,14 @@ window.SONG_META = {
     127,
     129,
     133
-  ]
+  ],
+  "sourceNote": "The evening prayers honour Jñāneśvar and Tukārām before the worshippers put Sāī to bed. Two abhaṅgs about receiving prasād close the service."
 };
 
 window.SONG_LINES = {
   "line-000": {
     "source": "श्री सच्चिदानंद सद्गुरु साईनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "श्री",
@@ -5225,7 +5233,7 @@ window.SONG_LINES = {
   },
   "line-067": {
     "source": "सद्गुरु साईनाथ महाराज की जय",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सद्गुरु",
@@ -5296,7 +5304,7 @@ window.SONG_LINES = {
   },
   "line-068": {
     "source": "श्री गुरुदेव दत्त",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "श्री",
@@ -6387,7 +6395,7 @@ window.SONG_LINES = {
   },
   "line-081": {
     "source": "राजाधिराज योगिराज परब्रह्म साईनाथ महाराज",
-    "sourceLanguage": "mr",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "राजाधिराज",

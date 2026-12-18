@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aṇuraṇiyā Thokadā",
+  "title": "Aṇureṇiyā Thokaḍā",
   "subtitle": "Gajalele Abhang",
   "credit": "Tukārām · Bhimsen Joshi · Ram Pathak",
   "pageCredit": "Bhimsen Joshi",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Anuraniya Thokada with lyrics | Pt. Bhimsen Joshi | अणुरेणिया थोकडा | Marathi Bhajan |",
     "Anuraniya Thokda",
     "Sant Tukaram",
-    "Tukaram Maharaj"
+    "Tukaram Maharaj",
+    "Aṇuraṇiyā Thokadā"
   ],
   "audioSources": [
     {

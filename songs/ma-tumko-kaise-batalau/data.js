@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Maa Tumko Kaise Batlaun",
+  "title": "Mā̃ Tumako Kaise Batalāū̃",
   "subtitle": "Śrī Śāradā Devī",
   "credit": "Swami Srikantananda · Shurjo Bhattacharya",
   "pageCredit": "Shurjo Bhattacharya",
@@ -25,7 +25,8 @@ window.SONG_META = {
     "Ma Tumko Kaise Batlaun",
     "Holy Mother",
     "Swami Srikantananda",
-    "Shurjo Bhattacharya"
+    "Shurjo Bhattacharya",
+    "Maa Tumko Kaise Batlaun"
   ],
   "audioSources": [
     {

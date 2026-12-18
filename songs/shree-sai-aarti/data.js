@@ -34,22 +34,28 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sectionNotices": [
     {
-      "sequenceIndex": 1,
-      "title": "Hindi rendering of the Marathi āratī",
-      "poet": "Mādhavrao Vāmanrao Adkar",
+      "sequenceIndex": 0,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
       "note": ""
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Āratī Sāī Bābā · Hindi",
+      "poet": "Mādhavrao Vāmanrao Adkar",
+      "note": "The worshipper asks to rest in the dust of Sāī’s feet."
     },
     {
       "sequenceIndex": 27,
       "title": "Śrī Sāīnātha Mahimna Stotram",
       "poet": "Upāsanī Bābā Mahārāj",
-      "note": "Closing verses, beginning Śrī Sāīśa Kṛpānidhe."
+      "note": "The singer begins with the ninth verse, Śrī Sāīśa Kṛpānidhe."
     },
     {
       "sequenceIndex": 34,
-      "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
+      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+      "note": "The closing verse asks forgiveness. Here the worshippers hail Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 35,
@@ -61,7 +67,8 @@ window.SONG_META = {
   "adaptedSequenceIndices": [
     34
   ],
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "A Hindi rendering of Adkar’s Marathi āratī leads into the closing verses of a Sanskrit hymn and a prayer for forgiveness."
 };
 
 window.SONG_LINES = {

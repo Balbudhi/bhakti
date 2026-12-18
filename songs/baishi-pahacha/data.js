@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Baishi Pahacha",
+  "title": "Bāiśi Pāhāca",
   "subtitle": "Jagannātha",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Baishi Pahacha"
   ],
   "audioSources": [
     {
@@ -32,7 +33,14 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 29,
+      "title": "Jaya Jaya Jagannātha",
+      "note": "After the twenty-second step, the closing prayer echoes the opening of Jagannātha Jagannātha."
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Om",
+  "title": "Oṃ",
   "subtitle": "Oṃ",
   "credit": "Pandit Jasraj",
   "pageCredit": "Pandit Jasraj",
@@ -16,7 +16,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Pandit Jasraj Om extended",
-    "Om chant Pandit Jasraj"
+    "Om chant Pandit Jasraj",
+    "Om"
   ],
   "audioSources": [
     {

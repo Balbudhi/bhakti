@@ -38,7 +38,17 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sourceNote": "These Hindi lyrics draw on the Bengali Man Cal Nija Niketane. The mind sets out for home by the light of love.",
   "originalPoet": "Ayodhyānāth Pākṛāśi",
-  "writerAttribution": "Poet (Hindi version)"
+  "writerAttribution": "Poet (Hindi version)",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 5,
+      "title": "A dream that deceives the eye"
+    },
+    {
+      "sequenceIndex": 11,
+      "title": "The lamp of true love"
+    }
+  ]
 };
 
 window.SONG_LINES = {

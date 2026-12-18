@@ -42,7 +42,15 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 684 · Rāga Dhanāsarī · Mahallā 9.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 34,
+      "title": "Vāhigurū",
+      "note": "The singers close with a repetition of the divine name."
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Ghana Ghamand Nabh Garajat Ghora",
+  "title": "Ghana Ghamaṇḍa Nabha Garajata Ghorā",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Ghana Ghamand Nabh Garajat Ghora"
   ],
   "audioSources": [
     {

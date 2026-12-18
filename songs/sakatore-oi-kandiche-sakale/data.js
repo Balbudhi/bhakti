@@ -31,7 +31,22 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "Tagore set this Bengali prayer to a melody adapted from a Kannada bhajan.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "Fleeting hopes"
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "As evening falls"
+    },
+    {
+      "sequenceIndex": 8,
+      "title": "A plea for peace"
+    }
+  ]
 };
 
 window.SONG_LINES = {

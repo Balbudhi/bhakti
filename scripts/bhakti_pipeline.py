@@ -6429,6 +6429,13 @@ def _generate(song_dir: Path, job: dict[str, Any], source: dict[str, Any], audit
     else:
         reviewed_composite_metadata(source_reader_metadata, len(sequence))
         meta = copy.deepcopy(source_reader_metadata)
+    if bhakti_shuffle_profiles.apply_reviewed_languages(ROOT, song_dir.name, meta, line_data, sequence):
+        language_resolution = {
+            "song_languages": meta["languages"],
+            "by_line_id": {key: row["sourceLanguage"] for key, row in line_data.items()},
+            "review_items": [item for item in language_resolution["review_items"]
+                             if not line_data[item["id"]]["sourceLanguage"]],
+        }
     data = ("window.SONG_META = " + json.dumps(meta, ensure_ascii=False, indent=2) + ";\n\n" +
             "window.SONG_LINES = " + json.dumps(line_data, ensure_ascii=False, indent=2) + ";\n\n" +
             "window.SONG_SEQUENCE = " + json.dumps(sequence, ensure_ascii=False, indent=2) + ";\n\n" +

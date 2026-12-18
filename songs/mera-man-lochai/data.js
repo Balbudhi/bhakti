@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Gurū Arjan · Gurū Rām Dās · Kabīr · Bhai Nirmal Singh Khalsa",
   "pageCredit": "Bhai Nirmal Singh Khalsa",
   "writer": "Gurū Arjan · Gurū Rām Dās · Kabīr",
-  "writerAttribution": "",
+  "writerAttribution": "Poet (part)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Bhai Nirmal Singh Khalsa",

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chhoṭī Chhoṭī Gaiyā̃, Chhoṭe Chhoṭe Gwāl",
+  "title": "Choṭī Choṭī Gaiyā̃, Choṭe Choṭe Gvāl",
   "subtitle": "Kṛṣṇa",
   "credit": "Asif Jeriya & Ami Joshi · Manoj-Vimal",
   "pageCredit": "Asif Jeriya & Ami Joshi",
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Chhoti Chhoti Gaiyã, Chhote Chhote Gwal",
     "Krshna",
-    "Krsna"
+    "Krsna",
+    "Chhoṭī Chhoṭī Gaiyā̃, Chhoṭe Chhoṭe Gwāl"
   ],
   "audioSources": [
     {

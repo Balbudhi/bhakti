@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Śāona Gagane Ghora Ghanaghaṭā",
   "subtitle": "Kṛṣṇa",
-  "credit": "Rabindranath Tagore · Hemanta Mukhopadhyay · Prajna Dutta",
+  "credit": "Rabindranath Tagore · Hemanta Mukhopadhyay",
   "pageCredit": "Hemanta Mukhopadhyay",
   "writer": "Rabindranath Tagore",
   "singer": "Hemanta Mukhopadhyay",
   "vocalist": "",
-  "composer": "Prajna Dutta",
+  "composer": "",
   "ensemble": "",
   "languages": [
     "Bengali"
@@ -35,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "In this song from Bhānusiṃher Padābalī, the signature Bhānu recalls Tagore’s pen name, Bhānusiṃha."
 };
 
 window.SONG_LINES = {

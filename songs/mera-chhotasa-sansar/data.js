@@ -42,6 +42,18 @@ window.SONG_META = {
   ],
   "sectionNotices": [
     {
+      "sequenceIndex": 4,
+      "title": "A cry for help"
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "The sight granted to others"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Ages apart"
+    },
+    {
       "sequenceIndex": 22,
       "title": "Acclamation of Sāīnātha",
       "poet": "",

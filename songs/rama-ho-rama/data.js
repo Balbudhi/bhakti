@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Rama Ho Rama",
+  "title": "Rāmā Ho Rāmā",
   "subtitle": "Rāma",
   "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Rama Ho Rama"
   ],
   "audioSources": [
     {

@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Dhannu Dhannu Rāmadāsa Guru",
   "subtitle": "Gurbāṇī",
-  "credit": "Sattā · Balvaṇḍ · Bhai Harjinder Singh",
-  "pageCredit": "Bhai Harjinder Singh",
+  "credit": "Sattā · Balvaṇḍ · Bhai Harjinder Singh (Srinagar Wale)",
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Sattā · Balvaṇḍ",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Harjinder Singh",
+  "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -26,7 +26,8 @@ window.SONG_META = {
     "Dhan Dhan Ram Das Guru",
     "Sikh",
     "Sikhi",
-    "Guru Granth Sahib"
+    "Guru Granth Sahib",
+    "Bhai Harjinder Singh"
   ],
   "audioSources": [
     {
@@ -43,6 +44,18 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "dataAssetVersion": "gurbani-editorial-20261022-2",
   "sectionNotices": [
+    {
+      "sequenceIndex": 16,
+      "title": "Beyond measure"
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "Desire and anger cast out"
+    },
+    {
+      "sequenceIndex": 34,
+      "title": "Nānak, Lahaṇā and Amar Dās"
+    },
     {
       "sequenceIndex": 54,
       "title": "Vāhigurū",

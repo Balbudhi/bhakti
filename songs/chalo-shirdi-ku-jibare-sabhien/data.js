@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chalo Shirdi Ku Jibare Sabhien",
+  "title": "Cāla Śiriṛiku Jibā Re Sabhiẽ",
   "subtitle": "Śirḍī Sāī",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Chalo Shirdi Ku Jibare Sabhien"
   ],
   "audioSources": [
     {
@@ -30,7 +31,14 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 16,
+      "title": "Śrī Sāinātha Mahārāja Kī Jaya",
+      "note": "The Odia song ends with the acclamation of Sāinātha."
+    }
+  ]
 };
 
 window.SONG_LINES = {

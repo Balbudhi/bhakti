@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jayati, Jayati, Shri Ganesh",
+  "title": "Jayati Jayati Śrī Gaṇeśa",
   "subtitle": "Gaṇeśa",
   "credit": "Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
@@ -22,7 +22,8 @@ window.SONG_META = {
     "Ganesha",
     "Ganesa",
     "Umakant",
-    "Ramakant Gundecha"
+    "Ramakant Gundecha",
+    "Jayati, Jayati, Shri Ganesh"
   ],
   "audioSources": [
     {

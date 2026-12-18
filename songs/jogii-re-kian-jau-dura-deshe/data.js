@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jogii Re Kian Jau Dura Deshe",
+  "title": "Yogiā Re Kiā̃ Yāu Dūra Deśe",
   "subtitle": "Guru",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Jogii Re Kian Jau Dura Deshe"
   ],
   "audioSources": [
     {

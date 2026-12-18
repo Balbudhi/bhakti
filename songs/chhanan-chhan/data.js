@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chhanan Chhan",
+  "title": "Chan Na Na Chan",
   "subtitle": "Śirḍī Sāī",
   "credit": "Anant Thorat · Sadhana Sargam · Sandeep & Santosh",
   "pageCredit": "Sadhana Sargam",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Sadhna Sargam",
-    "Anant Thorat"
+    "Anant Thorat",
+    "Chhanan Chhan"
   ],
   "audioSources": [
     {
@@ -30,7 +31,26 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The refrain echoes two songs of Mīrābāī. The dancer ties bells to her feet and declares herself mad with love, here for Sāī.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "The dancer’s ankle bells"
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "A veil bearing Sāī’s name"
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Leaving the world behind"
+    },
+    {
+      "sequenceIndex": 28,
+      "title": "Sāī as Kṛṣṇa"
+    }
+  ]
 };
 
 window.SONG_LINES = {

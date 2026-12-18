@@ -31,6 +31,20 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shyamala-dandakam-3e33247d9a03dc6a83b173f1285038d1006b9067f5609332f445bdcee7efbb88.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "The emerald-dark Mother"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "The daṇḍaka begins"
+    },
+    {
+      "sequenceIndex": 112,
+      "title": "The plea for protection"
+    }
   ]
 };
 
