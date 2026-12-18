@@ -53,8 +53,24 @@ docs/                      Design and content standards
 ```
 
 Audio is not stored in the repository. Listener audio is published as GitHub release
-assets and referenced from `data/media.json` with a SHA-256 per file; the pages load it
-from there.
+assets. `data/media.json` identifies each original by SHA-256. Pages assembly maps
+the catalogue and direct player sources to level-matched copies by original hash.
+The reader data, original assets, source order, timing and native player stay intact.
+
+Each playback format gets one constant gain toward −19 LUFS integrated (gated
+EBU R128), bounded by −1.1 dB true peak with allowance for meter rounding.
+This target leaves room for the more dynamic recordings. Opus uses its decoder
+gain. AAC-LC and MP3 use the nearest safe 1.505 dB step. No compression, limiting
+or lossy re-encoding. A file already at the best available step keeps its URL.
+
+For new recordings the normal media publisher measures each new hash, verifies
+the entire decoded copy against the scaled original, uploads it to `playback-v1`
+and checks the remote digest before recording it in `data/playback-levels.json`.
+Keep that file with the media manifest when committing. Local publication needs
+FFmpeg, NumPy and `mp3rgain` (`cargo install mp3rgain --version 3.20.0 --locked`).
+Run `python3 scripts/test_playback_levels.py` to exercise all three codecs.
+The assembled site uses the matched versions. Serving the source tree directly
+plays the originals. Reverting the site leaves both sets of streams usable.
 
 ## How the song pages are produced
 

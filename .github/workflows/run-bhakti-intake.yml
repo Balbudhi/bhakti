@@ -54,6 +54,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
+          cargo install mp3rgain --version 3.20.0 --locked
           python -m pip install --upgrade pip
           python -m pip install --upgrade --pre "yt-dlp[default]"
           python -m pip install "indic-transliteration>=2.3,<3" "numpy>=1.26,<3"
@@ -129,7 +130,7 @@ jobs:
           import subprocess
 
           changed = subprocess.run(
-              ["git", "status", "--porcelain=v1", "--untracked-files=all", "--", "data/media.json", "data/songs.js", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json", "songs"],
+              ["git", "status", "--porcelain=v1", "--untracked-files=all", "--", "data/media.json", "data/playback-levels.json", "data/songs.js", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json", "songs"],
               check=True,
               capture_output=True,
               text=True,
@@ -137,7 +138,7 @@ jobs:
           allowed_names = {"data.js", "index.html"}
           for row in changed:
               path = row[3:]
-              if path in {"data/media.json", "data/songs.js", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json"} or (path.startswith("songs/") and path.rsplit("/", 1)[-1] in allowed_names):
+              if path in {"data/media.json", "data/playback-levels.json", "data/songs.js", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json"} or (path.startswith("songs/") and path.rsplit("/", 1)[-1] in allowed_names):
                   subprocess.run(["git", "add", "--", path], check=True)
           PY
           if git diff --cached --quiet; then

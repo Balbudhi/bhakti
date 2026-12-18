@@ -74,6 +74,7 @@ jobs:
           node scripts/test_shuffle_queue_integration.js
           node scripts/test_shuffle_app_integration.js
           node scripts/test_shuffle_assets.js
+          python3 scripts/test_playback_levels.py
           node scripts/test_release_integrity.js
           python3 scripts/audit_shuffle_profiles.py
           node scripts/test_playback.js
