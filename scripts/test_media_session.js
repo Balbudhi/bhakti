@@ -60,7 +60,7 @@ const path = require("node:path");
     app = setup({ unsupported: ["stop", "seekto"], positionMissing: true });
     app.handlers.play();
     assert.equal(app.calls.play, 1);
-    assert.deepEqual(app.calls.playArgs[0], [null, { retry: true }], "A user media-key play can retry a failed recording");
+    assert.deepEqual(app.calls.playArgs[0], [null, { retry: true, fromSystem: true }], "A user media-key play can retry a failed recording");
     assert.equal(app.handlers.seekforward, null);
     assert.equal(app.handlers.seekbackward, null);
     app.controller.destroy();

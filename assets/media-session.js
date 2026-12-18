@@ -42,7 +42,7 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     syncPosition();
   };
   const handlers = {
-    play: () => { if (getSong()) playback.play(null, { retry: true }); },
+    play: () => { if (getSong()) playback.play(null, { retry: true, fromSystem: true }); },
     pause: () => playback.pause(),
     stop: () => { playback.pause(); seek(0); },
     previoustrack: () => { if (getSong() && canPrevious()) previous(); },

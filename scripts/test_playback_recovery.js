@@ -236,5 +236,124 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.session.state = "active"; app.session.emit("statechange"); app.audio.currentTime++; app.tick(4000);
   assert.equal(app.requests.length, 1, "A healthy native resume needs no recovery");
   app.playback.pause();
+  // Drive the actual system adapter and controller together. OS Play may be
+  // delivered in the background without a foreground visibility transition.
+  const adapter = fs.readFileSync(require("node:path").join(__dirname, "../assets/media-session.js"), "utf8");
+  const { attach } = await import("data:text/javascript;base64," + Buffer.from(adapter).toString("base64"));
+  function pausedInBackground() {
+    const app = setup();
+    const actions = {};
+    const session = { setActionHandler(action, fn) { actions[action] = fn; } };
+    Object.defineProperty(globalThis, "navigator", { configurable: true, value: {mediaSession: session} });
+    attach({audio: app.audio, playback: app.playback, getSong: () => ({slug: "bhakti"}),
+      canNext: () => false, canPrevious: () => false});
+    app.start();
+    app.audio.currentTime = 83.25;
+    actions.pause();
+    app.visible(false);
+    app.tick(180000);
+    assert.equal(app.requests.length, 1, "Switching apps must not resume a pause");
+    return {...app, actions, media: session};
+  }
+  for (const path of ["handler", "native", "unsettled"]) {
+    app = pausedInBackground();
+    if (path === "native") app.audio.play();
+    else app.actions.play();
+    assert.equal(app.requests.length, 2, "Use the OS gesture immediately");
+    assert.equal(app.audio.loads, 0, "Try buffered audio first");
+    if (path !== "unsettled") {
+      app.audio.emit("playing");
+      app.requests[1].resolve(); await flush();
+    }
+    app.tick(4000);
+    assert.equal(app.audio.loads, 1, path + ": a frozen hidden resume must recover without reopening");
+    assert.equal(app.requests.length, 3);
+    app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+    assert.equal(app.audio.currentTime, 83.25);
+    app.audio.readyState = 4; app.audio.emit("seeked"); app.audio.emit("playing");
+    app.tick(4000);
+    assert.equal(app.media.playbackState, "paused");
+    assert.equal(app.problems.length, 1);
+    assert.equal(app.problems[0].advance, false);
+    app.tick(60000);
+    assert.equal(app.requests.length, 3, "Only one recovery per stuck resume");
+  }
+
+  for (const action of ["healthy", "pause", "nativePause", "interruption", "denied", "reset"]) {
+    app = pausedInBackground();
+    app.actions.play();
+    if (action === "healthy") {
+      app.audio.emit("playing");
+      app.audio.currentTime += 1;
+      app.audio.emit("timeupdate");
+    } else if (action === "pause") app.actions.pause();
+    else if (action === "nativePause") app.audio.pause();
+    else if (action === "reset") app.playback.reset();
+    else if (action === "denied") app.requests[1].reject({name:"NotAllowedError"});
+    else { app.session.state = "interrupted"; app.session.emit("statechange"); }
+    await flush();
+    app.tick(60000);
+    assert.equal(app.requests.length, 2, action);
+    assert.equal(app.timers.size, 0, action + ": no ongoing background polling");
+    assert.equal(app.audio.loads, 0);
+  }
+
+  app = pausedInBackground();
+  app.actions.seekto({seekTime: 102.5});
+  app.audio.emit("seeked");
+  app.audio.readyState = 0; app.audio.currentTime = 0; app.audio.emit("emptied");
+  app.actions.play();
+  assert.equal(app.audio.loads, 1, "Restart an evicted paused resource immediately");
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 102.5, "Use the most recent paused scrub position");
+  app.playback.reset();
+  app.audio.readyState = 0; app.audio.currentTime = 0;
+  app.actions.play();
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 0, "A different song never inherits the paused position");
+  app.playback.pause();
+
+  // Browser-initiated Play can bypass the adapter. It already owns the
+  // gesture, so restore the seek without making another play request.
+  app = pausedInBackground();
+  app.audio.readyState = 0; app.audio.currentTime = 0; app.audio.emit("emptied");
+  app.audio.play();
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 83.25);
+  assert.equal(app.requests.length, 2);
+  app.playback.pause();
+
+  app = pausedInBackground();
+  app.actions.play(); app.tick(4000); app.actions.pause();
+  app.audio.readyState = 4; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.paused, true);
+  app.actions.play();
+  assert.equal(app.audio.currentTime, 83.25, "Metadata can arrive between pause and resume");
+  app.playback.pause();
+
+  for (const beforeMetadata of [true, false]) {
+    app = pausedInBackground();
+    app.actions.play(); app.tick(4000);
+    assert.equal(app.audio.loads, 1);
+    if (!beforeMetadata) {
+      app.audio.readyState = 4; app.audio.emit("loadedmetadata"); app.audio.emit("playing");
+    }
+    app.actions.pause();
+    app.audio.networkState = 2; // The existing transfer may still be finishing.
+    app.actions.play();
+    if (beforeMetadata) {
+      app.audio.readyState = 4; app.audio.emit("loadedmetadata"); app.audio.emit("playing");
+    }
+    assert.equal(app.audio.currentTime, 83.25, "Pause mid-reconnect preserves the original checkpoint");
+    assert.equal(app.audio.loads, 1);
+    app.tick(4000);
+    assert.equal(app.audio.loads, 2, "A fresh Play after Pause gets its own recovery");
+    app.audio.readyState = 4; app.audio.emit("loadedmetadata"); app.audio.emit("playing");
+    app.actions.play();
+    app.tick(4000);
+    assert.equal(app.audio.loads, 2, "Repeated Play without Pause cannot replenish the budget");
+    app.playback.pause();
+  }
+
   console.log("Playback recovery: session setup, frozen/healthy/loading/seek states, lifecycle, native resume and cancellation passed");
 })().catch(error => { console.error(error); process.exitCode = 1; });

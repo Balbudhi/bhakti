@@ -8,6 +8,31 @@ seeking and update adoption must preserve the current listening session. Investi
 the reported iPhone Home Screen app cross-launch and floating player without
 claiming that a plausible cause is a reproduced device failure.
 
+### System Play after pausing in another app (2026-12-18)
+
+Keep the same native audio element. The Media Session Play handler must issue
+Play synchronously and retain the latest paused position if the browser evicted
+the resource. Also cover a native resume that bypasses the handler. A ready
+decoder can accept Play without moving, even when it emits playing. Check the
+clock after a resume while hidden. Stop checking after real progress. Allow
+one reconnect at the same position on a freeze. A second freeze waits for a
+new command. Do not poll healthy hidden playback, advance on a freeze, retry
+a denied gesture or override Pause, replacement or an interruption.
+
+Exercise the controller and actual adapter together first. Keep the timer,
+position and cancellation in song.js, then route system Play from media-session.js.
+Verify the assembled player and queue. A page cannot receive a command the OS
+never delivers, or execute recovery while the browser has suspended its process.
+
+The controller tests reproduced a ready, frozen hidden resume, both with a
+playing event and with an unresolved promise. They also cover native Play
+without the adapter, a pause during reconnect on either side of metadata arrival,
+duplicate Play, OS interruption, denial and source replacement. In a local
+in-app Browser harness, the registered handlers paused a hosted track, sought
+to 47 seconds, and resumed at that point after a forced media reload. The
+desktop and 390 px checks used muted playback. These checks do not establish
+command delivery or audible output on an actual phone or headphones.
+
 ### Buffering across app switches (2026-12-17)
 
 After Play or an automatic track change, keep the native request alive across
