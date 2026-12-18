@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import copy
 import hashlib
+from functools import cache
 import json
 import math
 import os
@@ -272,9 +273,9 @@ def reviewed_retag_semantic(root, slug, reader, record, *, prior_tags):
     return part
 
 
-def _text_repair_evidence(root, slug):
+def _text_repair_evidence(root, slug, registry_reader=read_json):
     try:
-        registry = read_json(Path(root) / TEXT_REPAIRS)
+        registry = registry_reader(Path(root) / TEXT_REPAIRS)
         if type(registry.get('version')) is not int or registry['version'] != 1:
             raise ValueError('unsupported text repair registry version')
         evidence = registry['songs'][slug]
@@ -283,7 +284,7 @@ def _text_repair_evidence(root, slug):
     return evidence
 
 
-def _editorial_text_revision(part, reader, taxonomy, *, root, slug):
+def _editorial_text_revision(part, reader, taxonomy, *, root, slug, registry_reader):
     """Validate a source review, never claim the model assessed corrected text.
 
     Hashes bind the receipt to actual text; they do not prove its review is true.
@@ -299,7 +300,7 @@ def _editorial_text_revision(part, reader, taxonomy, *, root, slug):
         raise ValueError('text revision requires its repository and supported binding')
     for key in ('originalInputHash', 'inputHash', 'evidenceHash', 'baseFeaturesHash'):
         require_hash(revision[key], f'text revision {key}')
-    evidence = _text_repair_evidence(root, slug)
+    evidence = _text_repair_evidence(root, slug, registry_reader)
     if not isinstance(evidence, dict) or digest(evidence) != revision['evidenceHash']:
         raise ValueError('text revision evidence changed; review required')
     review = evidence.get('reviewer')
@@ -389,10 +390,11 @@ def reviewed_editorial_text_revision(root, slug, reader, record):
     return revision
 
 
-def _semantic(part, reader, taxonomy, *, root=None, slug=None):
+def _semantic(part, reader, taxonomy, *, root=None, slug=None, registry_reader=read_json):
     text_dispositions = []
     if 'editorialTextRevision' in part:
-        text_dispositions = _editorial_text_revision(part, reader, taxonomy, root=root, slug=slug)
+        text_dispositions = _editorial_text_revision(part, reader, taxonomy, root=root, slug=slug,
+                                                    registry_reader=registry_reader)
     elif 'subjectTagRevision' in part:
         _subject_tag_revision(part, reader, taxonomy, root=root, slug=slug)
     elif part.get('inputHash') != semantic_input_hash(reader, taxonomy):
@@ -597,12 +599,13 @@ def _qualified(part, kind, reader, qualification):
                 rule.get('minDurationSeconds', 0.001), rule.get('maxDurationSeconds', 0))
 
 def project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record, *, required, qualification=None,
-                         root=None):
+                         root=None, registry_reader=read_json):
     """Reject incomplete new intake; unavailable legacy dimensions remain neutral."""
     if record and record.get('slug') != slug:
         raise ValueError(f'{slug}: profile belongs to another song')
     output = {}
-    for key, validator in [('semantic', lambda part: _semantic(part, reader, taxonomy, root=root, slug=slug)),
+    for key, validator in [('semantic', lambda part: _semantic(part, reader, taxonomy, root=root, slug=slug,
+                                                              registry_reader=registry_reader)),
                            ('audio', lambda part: _audio(part, media_hash))]:
         try:
             part = record.get(key) if isinstance(record, dict) else None
@@ -699,6 +702,9 @@ def build_public_profiles(root, catalogue):
     # Retained reviews for withdrawn songs are allowed but never projected.
     raw = {slug: (root / 'songs' / slug / 'data.js').read_bytes() for slug in slugs}
     readers = parse_javascript_sources({slug: value.decode('utf-8') for slug, value in raw.items()})
+    # A build validates every song against one immutable snapshot. Keep this
+    # cache local so that a subsequent build always checks the current file.
+    registry_reader = cache(read_json)
     projected, dependencies = {}, {}
     for row in catalogue:
         slug, queue_id = row['slug'], row['queueId']; reader = readers[slug]
@@ -709,7 +715,8 @@ def build_public_profiles(root, catalogue):
             if required: raise
             media_hash = None
         projected[queue_id] = project_song_profile(queue_id, slug, reader, taxonomy, media_hash,
-            reviews['profiles'].get(queue_id, {}), required=required, qualification=policy, root=root)
+            reviews['profiles'].get(queue_id, {}), required=required, qualification=policy, root=root,
+            registry_reader=registry_reader)
         dependencies[queue_id] = {'slug': slug, 'readerSha256': hashlib.sha256(raw[slug]).hexdigest(),
                                   'mediaSha256': media_hash}
     document = {'schemaVersion': 1, 'taxonomyVersion': taxonomy.get('vocabularyVersion'), 'profiles': projected}

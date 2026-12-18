@@ -60,9 +60,9 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 0,
-      "title": "Merā Manu Locai",
+      "title": "Rāga Mājha",
       "poet": "Gurū Arjan",
-      "note": "Gurū Granth Sāhib · Aṅg 96–97 · Rāga Mājha · Mahallā 5."
+      "note": "Gurū Granth Sāhib · Aṅg 96–97 · Mahallā 5."
     },
     {
       "sequenceIndex": 66,

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jo Kachu Sankat Hoye Hamaro",
+  "title": "Jo Kachu Saṅkaṭ Hoye Hamāro",
   "subtitle": "Hanumān",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Jo Kachu Sankat Hoye Hamaro"
   ],
   "audioSources": [
     {
@@ -33,7 +34,22 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Saṅkaṭamocana Hanumānāṣṭaka",
+      "poet": "Tulsīdās",
+      "note": "Two lines from the eighth stanza are sung in reverse order."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Jay Jay Jay Hanumān Gusāī̃",
+      "poet": "",
+      "note": "A separate song takes up the plea for Hanumān’s help."
+    }
+  ],
+  "writerAttribution": "Poet (opening verse)"
 };
 
 window.SONG_LINES = {

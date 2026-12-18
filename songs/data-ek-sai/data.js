@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Data Ek Sai",
+  "title": "Dātā Ek Sāī",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Shirdi Sai",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Data Ek Sai"
   ],
   "audioSources": [
     {
@@ -28,7 +29,48 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "writerAttribution": "Poet (adaptation)",
+  "sourceNote": "The refrain recasts Dātā Ek Rām for Sāī. The verses that follow are different.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 3,
+      "title": "The adapted refrain",
+      "poet": "Hari Om Sharan",
+      "note": "The refrain substitutes Sāī for Rāma."
+    },
+    {
+      "sequenceIndex": 7,
+      "title": "Verses to Sāī",
+      "poet": "Kishore Gagare & Jayshree Medhi",
+      "note": "The singer finds Sāī in the notes of the scale, from sā to nī."
+    },
+    {
+      "sequenceIndex": 28,
+      "title": "Merā Jīvan Tere Havāle",
+      "poet": "",
+      "note": "This stanza echoes the refrain of another Sāī bhajan."
+    },
+    {
+      "sequenceIndex": 33,
+      "title": "Sāī, the ocean",
+      "poet": "",
+      "note": ""
+    }
+  ],
+  "adaptedSequenceIndices": [
+    3,
+    4,
+    5,
+    6,
+    13,
+    20,
+    27,
+    34,
+    35,
+    36,
+    37
+  ]
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aarti Kunj Bihari Ki",
+  "title": "Āratī Kuñjabihārī Kī",
   "subtitle": "Kṛṣṇa",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Shiva",
     "Siva",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Aarti Kunj Bihari Ki"
   ],
   "audioSources": [
     {
@@ -30,7 +31,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Śrī Kṛṣṇāṣṭakam",
+      "poet": "",
+      "note": "The opening Sanskrit verse salutes Kṛṣṇa as the teacher of the world."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Āratī Kuñjabihārī Kī",
+      "poet": "",
+      "note": "The Braj hymn begins with the names Kuñjabihārī, Giridhara and Murārī."
+    }
+  ]
 };
 
 window.SONG_LINES = {

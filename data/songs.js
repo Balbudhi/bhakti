@@ -32,7 +32,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "bolo-lakshmi-maat-ki-jai",
     "queueId": "4d238066",
-    "title": "Bolo Lakṣmī Māt Kī Jay!",
+    "title": "Jay Lakṣmī Mātā",
     "credit": "Amit Kumar",
     "languageTags": [
       "Hindi"
@@ -48,7 +48,10 @@ window.BHAKTI_SONGS = [
       "Sakti",
       "Rama",
       "Vishnu",
-      "Visnu"
+      "Visnu",
+      "Bolo Lakṣmī Māt Kī Jay!",
+      "Jai Lakshmi Mata",
+      "Lakshmi Aarti"
     ],
     "writer": "",
     "singer": "Amit Kumar",
@@ -268,8 +271,8 @@ window.BHAKTI_SONGS = [
   {
     "slug": "jaya-jagdisha-hare",
     "queueId": "0eddb422",
-    "title": "Jaya Jagdisha Hare",
-    "credit": "Pandit Shardha Ram Phillauri · Anup Jalota",
+    "title": "Oṃ Jaya Jagadīśa Hare",
+    "credit": "Paṇḍit Śraddhārām Phillaurī · Anup Jalota",
     "languageTags": [
       "Hindi"
     ],
@@ -277,10 +280,12 @@ window.BHAKTI_SONGS = [
       "Viṣṇu"
     ],
     "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai"
+      "Om Jai Jagdish Hare",
+      "Pandit Shardha Ram Phillauri",
+      "Shraddha Ram Phillauri",
+      "Jaya Jagdisha Hare"
     ],
-    "writer": "Pandit Shardha Ram Phillauri",
+    "writer": "Paṇḍit Śraddhārām Phillaurī",
     "singer": "Anup Jalota",
     "composer": "",
     "audioSources": [
@@ -509,8 +514,8 @@ window.BHAKTI_SONGS = [
   {
     "slug": "uttho-uttho",
     "queueId": "8c323993",
-    "title": "Uttho Uttho",
-    "credit": "Anuradha Paudwal · Sudhanshu & Shank–Neel",
+    "title": "Uṭho Uṭho Sakal Janā",
+    "credit": "Giridhar · Anuradha Paudwal · Sudhanshu & Shank–Neel",
     "languageTags": [
       "Marathi"
     ],
@@ -518,8 +523,9 @@ window.BHAKTI_SONGS = [
       "Gaṇeśa"
     ],
     "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai",
+      "Uttho Uttho",
+      "Utho Utho He Sakaljan",
+      "Utha Utha Sakal Jan",
       "Shiva",
       "Siva",
       "Ganesha",
@@ -528,7 +534,7 @@ window.BHAKTI_SONGS = [
       "Sudhanshu",
       "Shank–Neel"
     ],
-    "writer": "",
+    "writer": "Giridhar",
     "singer": "Anuradha Paudwal",
     "composer": "Sudhanshu & Shank–Neel",
     "audioSources": [
@@ -537,13 +543,14 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (Marathi original)",
     "subtitle": "Gaṇeśa",
     "queueNumber": 222
   },
   {
     "slug": "jai-mahakali-aarti",
     "queueId": "e2616bc7",
-    "title": "Jai Mahakali Aarti",
+    "title": "Jai Mahākālī Āratī",
     "credit": "Anuradha Paudwal · Dhananjay Mishra",
     "languageTags": [
       "Hindi"
@@ -560,7 +567,8 @@ window.BHAKTI_SONGS = [
       "Shiva",
       "Siva",
       "Anuradha Paudwal",
-      "Dhananjay Mishra"
+      "Dhananjay Mishra",
+      "Jai Mahakali Aarti"
     ],
     "writer": "",
     "singer": "Anuradha Paudwal",
@@ -948,7 +956,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "om-jai-gangadhar-aarti",
     "queueId": "02354c80",
-    "title": "Om Jai Gangadhar Aarti",
+    "title": "Oṃ Jaya Gaṅgādhara",
     "credit": "Anuradha Paudwal · Dhananjay Mishra",
     "languageTags": [
       "Hindi"
@@ -962,7 +970,8 @@ window.BHAKTI_SONGS = [
       "Shiva",
       "Siva",
       "Anuradha Paudwal",
-      "Dhananjay Mishra"
+      "Dhananjay Mishra",
+      "Om Jai Gangadhar Aarti"
     ],
     "writer": "",
     "singer": "Anuradha Paudwal",
@@ -979,8 +988,8 @@ window.BHAKTI_SONGS = [
   {
     "slug": "ghana-shyama-sundara",
     "queueId": "f260a099",
-    "title": "Ghanashyāma Sundarā",
-    "credit": "Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
+    "title": "Ghanaśyāma Sundarā",
+    "credit": "Honājī Bāḷā · Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
     "languageTags": [
       "Hindi"
     ],
@@ -994,9 +1003,10 @@ window.BHAKTI_SONGS = [
       "Anuradha Paudwal",
       "Ravindra Sathe",
       "Sudhanshu",
-      "Shank–Neel"
+      "Shank–Neel",
+      "Ghanashyāma Sundarā"
     ],
-    "writer": "",
+    "writer": "Honājī Bāḷā",
     "singer": "Anuradha Paudwal & Ravindra Sathe",
     "composer": "Sudhanshu & Shank–Neel",
     "audioSources": [
@@ -1005,6 +1015,11 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Anuradha Paudwal",
+      "Ravindra Sathe"
+    ],
+    "writerAttribution": "Poet (Marathi original)",
     "subtitle": "Kṛṣṇa",
     "queueNumber": 53
   },
@@ -1012,7 +1027,7 @@ window.BHAKTI_SONGS = [
     "slug": "ghanshyam-sundara",
     "queueId": "f4f44a8b",
     "title": "Ghanaśyāma Sundarā",
-    "credit": "Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
+    "credit": "Honājī Bāḷā · Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
     "languageTags": [
       "Hindi"
     ],
@@ -1029,7 +1044,7 @@ window.BHAKTI_SONGS = [
       "Sudhanshu",
       "Shank–Neel"
     ],
-    "writer": "",
+    "writer": "Honājī Bāḷā",
     "singer": "Anuradha Paudwal & Ravindra Sathe",
     "composer": "Sudhanshu & Shank–Neel",
     "audioSources": [
@@ -1038,6 +1053,11 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Anuradha Paudwal",
+      "Ravindra Sathe"
+    ],
+    "writerAttribution": "Poet (Marathi original)",
     "subtitle": "Kṛṣṇa",
     "queueNumber": 54
   },
@@ -1204,6 +1224,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Ashit Desai",
+      "Hema Desai"
+    ],
     "subtitle": "Śakti",
     "queueNumber": 390
   },
@@ -1320,33 +1344,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 97
   },
   {
-    "slug": "jai-ganesh-gananath-dayanidhi",
-    "queueId": "958337ae",
-    "title": "Jai Ganesh Gananath Dayanidhi",
-    "credit": "Ashwini Bhide",
-    "languageTags": [
-      "Braj"
-    ],
-    "subjectTags": [
-      "Gaṇeśa"
-    ],
-    "searchAliases": [
-      "Ganesha",
-      "Ganesa"
-    ],
-    "writer": "",
-    "singer": "Ashwini Bhide",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jai-ganesh-gananath-dayanidhi.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Gaṇeśa",
-    "queueNumber": 80
-  },
-  {
     "slug": "jai-shri-shankar-sut-ganesh",
     "queueId": "af2352fd",
     "title": "Jai Shri Shankar Sut Ganesh",
@@ -1375,9 +1372,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 87
   },
   {
+    "slug": "jai-ganesh-gananath-dayanidhi",
+    "queueId": "958337ae",
+    "title": "Jaya Gaṇeśa Gaṇanātha Dayānidhi",
+    "credit": "Brahmanand · Ashwini Bhide",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganesha",
+      "Ganesa",
+      "Jai Ganesh Gananath Dayanidhi"
+    ],
+    "writer": "Brahmanand",
+    "singer": "Ashwini Bhide",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jai-ganesh-gananath-dayanidhi.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Brahmanand"
+    ],
+    "writerAttribution": "Poet (original)",
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 80
+  },
+  {
     "slug": "ganapat-vighna-haran",
     "queueId": "4e0f2a07",
-    "title": "Ganapat Vighna Haran",
+    "title": "Gaṇapat Vighna Haran",
     "credit": "Ashwini Bhide",
     "languageTags": [
       "Hindi",
@@ -1390,7 +1419,8 @@ window.BHAKTI_SONGS = [
     "searchAliases": [
       "Ganesha",
       "Ganesa",
-      "Ashwini Bhide"
+      "Ashwini Bhide",
+      "Ganapat Vighna Haran"
     ],
     "writer": "",
     "singer": "Ashwini Bhide",
@@ -1407,7 +1437,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "main-dharu-tiharo-dhyan",
     "queueId": "1c0cf168",
-    "title": "Main Dharu Tiharo Dhyan",
+    "title": "Maĩ Dharū̃ Tihāro Dhyān",
     "credit": "Kālīrām · Ashwini Bhide",
     "languageTags": [
       "Braj"
@@ -1420,7 +1450,8 @@ window.BHAKTI_SONGS = [
       "Shakti",
       "Sakti",
       "Kaliram · Ashwini Bhide",
-      "Kaliram"
+      "Kaliram",
+      "Main Dharu Tiharo Dhyan"
     ],
     "writer": "Kālīrām",
     "singer": "Ashwini Bhide",
@@ -1430,6 +1461,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/main-dharu-tiharo-dhyan.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Kālīrām"
     ],
     "subtitle": "Kālī",
     "queueNumber": 128
@@ -1526,6 +1560,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Asif Jeriya",
+      "Ami Joshi"
+    ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 33
   },
@@ -1570,6 +1608,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/re-man-aiso-kar-sanyasa-a253229d15355c69b913c96207cbf9e9c022eccfb3628066f20988e29827dc58.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Gurū Arjan",
+      "Gurū Gobind Siṅgh"
     ],
     "queueNumber": 296
   },
@@ -2366,6 +2408,11 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Gurū Arjan",
+      "Gurū Rām Dās",
+      "Kabīr"
+    ],
     "queueNumber": 255
   },
   {
@@ -2492,6 +2539,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Bhai Satvinder Singh (Delhi Wale)",
+      "Bhai Harvinder Singh Ji (Delhi Wale)"
+    ],
     "subtitle": "Gurbāṇī",
     "queueNumber": 367
   },
@@ -2534,6 +2585,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/har-jiyo-kirpa-karo.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Bhai Satwinder Singh",
+      "Bhai Harwinder Singh"
     ],
     "queueNumber": 245
   },
@@ -4119,6 +4174,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Cēkkiḻār",
+      "Cuntarar"
+    ],
     "queueNumber": 288
   },
   {
@@ -4294,6 +4353,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Dr. Vidyabhushana",
+      "Rathnamala Prakash"
+    ],
     "queueNumber": 305
   },
   {
@@ -4329,6 +4392,35 @@ window.BHAKTI_SONGS = [
     "ensemble": "Shri Mata Vaishno Devi Bhawan",
     "subtitle": "Śakti",
     "queueNumber": 374
+  },
+  {
+    "slug": "sai-ram-ram-jap-le",
+    "queueId": "65039a8e",
+    "title": "Sāī Rām Rām Jap Le",
+    "credit": "Dās",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Shirdi Sai",
+      "Sirdi Sai",
+      "Rama",
+      "Sai Ram Ram Jap Le"
+    ],
+    "writer": "Dās",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-ram-jap-le.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 185
   },
   {
     "slug": "ee-padame-kada",
@@ -4400,6 +4492,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4",
         "sha256": "dea337ceb29302a6ee93d4ac934462993100498e85709d7499e2434aa3cef32c"
       }
+    ],
+    "singers": [
+      "G. Gayathri Devi",
+      "Saindhavi"
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 239
@@ -4500,38 +4596,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 192
   },
   {
-    "slug": "aarti-kijiye-hanuman-lala-ki",
-    "queueId": "409794d6",
-    "title": "Aarti Kijiye Hanuman Lala Ki",
-    "credit": "Tulsīdās · Hari Om Sharan",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Hanumān"
-    ],
-    "searchAliases": [
-      "Hanuman",
-      "Tulsidas · Hari Om Sharan",
-      "Tulsidas",
-      "Tulasīdāsa",
-      "Tulasidas",
-      "Tulsi Das",
-      "Goswami Tulsidas"
-    ],
-    "writer": "Tulsīdās",
-    "singer": "Hari Om Sharan",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aarti-kijiye-hanuman-lala-ki.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Hanumān",
-    "queueNumber": 2
-  },
-  {
     "slug": "hanuman",
     "queueId": "a5146764",
     "title": "Hanuman",
@@ -4591,7 +4655,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "mahavir-hanuman-gosain",
     "queueId": "6cc87b66",
-    "title": "Mahavir Hanuman Gosain",
+    "title": "Mahāvīr Hanumān Gosāī̃",
     "credit": "Hari Om Sharan",
     "languageTags": [
       "Hindi"
@@ -4603,7 +4667,8 @@ window.BHAKTI_SONGS = [
       "Hanuman",
       "Rama",
       "Shiva",
-      "Siva"
+      "Siva",
+      "Mahavir Hanuman Gosain"
     ],
     "writer": "",
     "singer": "Hari Om Sharan",
@@ -4616,6 +4681,39 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Hanumān",
     "queueNumber": 126
+  },
+  {
+    "slug": "aarti-kijiye-hanuman-lala-ki",
+    "queueId": "409794d6",
+    "title": "Āratī Kījai Hanumān Lalā Kī",
+    "credit": "Tulsīdās · Hari Om Sharan",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Hanuman",
+      "Tulsidas · Hari Om Sharan",
+      "Tulsidas",
+      "Tulasīdāsa",
+      "Tulasidas",
+      "Tulsi Das",
+      "Goswami Tulsidas",
+      "Aarti Kijiye Hanuman Lala Ki"
+    ],
+    "writer": "Tulsīdās",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aarti-kijiye-hanuman-lala-ki.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 2
   },
   {
     "slug": "hanuman-chalisa",
@@ -4686,7 +4784,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "jo-kachu-sankat-hoye-hamaro",
     "queueId": "57e8dd36",
-    "title": "Jo Kachu Sankat Hoye Hamaro",
+    "title": "Jo Kachu Saṅkaṭ Hoye Hamāro",
     "credit": "Tulsīdās · Hari Om Sharan",
     "languageTags": [
       "Awadhi"
@@ -4705,7 +4803,8 @@ window.BHAKTI_SONGS = [
       "Tulasīdāsa",
       "Tulasidas",
       "Tulsi Das",
-      "Goswami Tulsidas"
+      "Goswami Tulsidas",
+      "Jo Kachu Sankat Hoye Hamaro"
     ],
     "writer": "Tulsīdās",
     "singer": "Hari Om Sharan",
@@ -4716,13 +4815,17 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "writerAttribution": "Poet (opening verse)",
     "subtitle": "Hanumān",
     "queueNumber": 101
   },
   {
     "slug": "sampurna-sundarakanda",
     "queueId": "e4bd6898",
-    "title": "Sampūrṇa Sundarakāṇḍa",
+    "title": "Sundarakāṇḍa · Dohās 1–47",
     "credit": "Tulsīdās · Hari Om Sharan",
     "languageTags": [
       "Awadhi"
@@ -4747,7 +4850,8 @@ window.BHAKTI_SONGS = [
       "Tulasīdāsa",
       "Tulasidas",
       "Tulsi Das",
-      "Goswami Tulsidas"
+      "Goswami Tulsidas",
+      "Sampūrṇa Sundarakāṇḍa"
     ],
     "writer": "Tulsīdās",
     "singer": "Hari Om Sharan",
@@ -4761,6 +4865,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sampurna-sundarakanda.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
     ],
     "subtitle": "Hanumān",
     "queueNumber": 235
@@ -4796,7 +4903,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "aarti-kunj-bihari-ki",
     "queueId": "9eb6e683",
-    "title": "Aarti Kunj Bihari Ki",
+    "title": "Āratī Kuñjabihārī Kī",
     "credit": "Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Braj"
@@ -4812,7 +4919,8 @@ window.BHAKTI_SONGS = [
       "Shiva",
       "Siva",
       "Hari Om Sharan",
-      "Murli Manohar Swarup"
+      "Murli Manohar Swarup",
+      "Aarti Kunj Bihari Ki"
     ],
     "writer": "",
     "singer": "Hari Om Sharan",
@@ -4829,7 +4937,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "shree-radhey-govinda",
     "queueId": "88b016b2",
-    "title": "Shree Radhey Govinda",
+    "title": "Śrī Rādhe Govindā",
     "credit": "Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Braj"
@@ -4847,7 +4955,8 @@ window.BHAKTI_SONGS = [
       "Ganesha",
       "Ganesa",
       "Hari Om Sharan",
-      "Murli Manohar Swarup"
+      "Murli Manohar Swarup",
+      "Shree Radhey Govinda"
     ],
     "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
@@ -4857,6 +4966,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shree-radhey-govinda.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Hari Om Sharan"
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 203
@@ -4890,7 +5002,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "hanuman-bhajan-hariharan",
     "queueId": "195decf1",
-    "title": "Sundarakāṇḍa (selections)",
+    "title": "Sundarakāṇḍa · Dohā 48 to the End",
     "credit": "Tulsīdās · Hari Om Sharan",
     "languageTags": [
       "Awadhi",
@@ -4918,7 +5030,8 @@ window.BHAKTI_SONGS = [
       "Tulasīdāsa",
       "Tulasidas",
       "Tulsi Das",
-      "Goswami Tulsidas"
+      "Goswami Tulsidas",
+      "Sundarakāṇḍa (selections)"
     ],
     "writer": "Tulsīdās",
     "singer": "Hari Om Sharan",
@@ -4929,13 +5042,17 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "writerAttribution": "Poet (Sundarakāṇḍa)",
     "subtitle": "Rāmcaritmānas · Sundarakāṇḍa",
     "queueNumber": 60
   },
   {
     "slug": "daata-ek-ram",
     "queueId": "f808b489",
-    "title": "Daata Ek Ram",
+    "title": "Dātā Ek Rām",
     "credit": "Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Hindi"
@@ -4948,7 +5065,8 @@ window.BHAKTI_SONGS = [
       "Vishnu",
       "Visnu",
       "Hari Om Sharan",
-      "Murli Manohar Swarup"
+      "Murli Manohar Swarup",
+      "Daata Ek Ram"
     ],
     "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
@@ -4965,7 +5083,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "tera-ram-ji-karenge-beda-paar",
     "queueId": "55d91291",
-    "title": "Tera Ram Ji Karenge Beda Paar",
+    "title": "Terā Rām Jī Kareṅge Beṛā Pār",
     "credit": "Hari Om Sharan",
     "languageTags": [
       "Hindi"
@@ -4977,7 +5095,8 @@ window.BHAKTI_SONGS = [
       "Rama",
       "Vishnu",
       "Visnu",
-      "Hari Om Sharan"
+      "Hari Om Sharan",
+      "Tera Ram Ji Karenge Beda Paar"
     ],
     "writer": "",
     "singer": "Hari Om Sharan",
@@ -5023,8 +5142,8 @@ window.BHAKTI_SONGS = [
   {
     "slug": "prem-sahit-sab-bolo-kirtan",
     "queueId": "eb2b5c37",
-    "title": "Prem Sahit Sab Bolo Kirtan",
-    "credit": "Sūrdās, Tulsīdās & others · Hari Om Sharan · Murli Manohar Swarup",
+    "title": "Prem Sahit Sab Bolo Kīrtan",
+    "credit": "Tulsīdās · Sūrdās · Mīrābāī · Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Hindi",
       "Awadhi",
@@ -5044,9 +5163,10 @@ window.BHAKTI_SONGS = [
       "Surdas",
       "Tulsidas",
       "Hari Om Sharan",
-      "Murli Manohar Swarup"
+      "Murli Manohar Swarup",
+      "Prem Sahit Sab Bolo Kirtan"
     ],
-    "writer": "Sūrdās, Tulsīdās & others",
+    "writer": "Tulsīdās · Sūrdās · Mīrābāī",
     "singer": "Hari Om Sharan",
     "composer": "Murli Manohar Swarup",
     "audioSources": [
@@ -5055,13 +5175,18 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tulsīdās",
+      "Sūrdās",
+      "Mīrābāī"
+    ],
     "subtitle": "Rāma",
     "queueNumber": 167
   },
   {
     "slug": "man-maila-aur-tan-ko-dhoye",
     "queueId": "3f907f6a",
-    "title": "Man Maila Aur Tan Ko Dhoye",
+    "title": "Man Mailā Aur Tan Ko Dhoe",
     "credit": "Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Hindi"
@@ -5073,7 +5198,8 @@ window.BHAKTI_SONGS = [
       "Vishnu",
       "Visnu",
       "Hari Om Sharan",
-      "Murli Manohar Swarup"
+      "Murli Manohar Swarup",
+      "Man Maila Aur Tan Ko Dhoye"
     ],
     "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
@@ -5083,6 +5209,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/man-maila-aur-tan-ko-dhoye.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Hari Om Sharan"
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 132
@@ -5209,6 +5338,11 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Vyāsa",
+      "Balbir Nirdosh"
+    ],
+    "writerAttribution": "Poet (bhajan)",
     "subtitle": "Durgā Vandanā",
     "queueNumber": 8
   },
@@ -5423,6 +5557,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Madan Dās",
+      "Caman"
+    ],
     "subtitle": "Śakti",
     "queueNumber": 382
   },
@@ -5463,7 +5601,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "chalo-man-jayen-ghar-apne",
     "queueId": "32e65e4f",
-    "title": "Chalo Man Jāyẽ Ghar Apne",
+    "title": "Calo Man Jāyẽ Ghar Apne",
     "credit": "Gulzar · K. J. Yesudas · Salil Chowdhury",
     "languageTags": [
       "Hindi"
@@ -5476,7 +5614,9 @@ window.BHAKTI_SONGS = [
       "Chalo Mann Jayen Ghar Apne",
       "Gulzar",
       "K. J. Yesudas",
-      "Salil Chowdhury"
+      "Salil Chowdhury",
+      "Chalo Man Jāyẽ Ghar Apne",
+      "Ayodhyānāth Pākṛāśi"
     ],
     "writer": "Gulzar",
     "singer": "K. J. Yesudas",
@@ -5491,6 +5631,8 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (Hindi version)",
+    "originalPoet": "Ayodhyānāth Pākṛāśi",
     "subtitle": "Rāmakṛṣṇa",
     "queueNumber": 230
   },
@@ -5856,8 +5998,8 @@ window.BHAKTI_SONGS = [
   {
     "slug": "jai-ambe-gauri",
     "queueId": "0f9bfd9f",
-    "title": "Jai Ambe Gauri",
-    "credit": "Balbir Nirdosh · Lata Mangeshkar · Surendra Kohli",
+    "title": "Jai Ambe Gaurī",
+    "credit": "Śivānanda Svāmī · Lata Mangeshkar · Surendra Kohli",
     "languageTags": [
       "Hindi"
     ],
@@ -5871,9 +6013,12 @@ window.BHAKTI_SONGS = [
       "Vishnu",
       "Visnu",
       "Shiva",
-      "Siva"
+      "Siva",
+      "Jai Ambe Gauri",
+      "Balbir Nirdosh",
+      "Shivanand Swami"
     ],
-    "writer": "Balbir Nirdosh",
+    "writer": "Śivānanda Svāmī",
     "singer": "Lata Mangeshkar",
     "composer": "Surendra Kohli",
     "audioSources": [
@@ -5917,6 +6062,11 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaun-tore-caran-kamala.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Lata Mangeshkar",
+      "Rajan Mishra",
+      "Sajan Mishra"
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 94
@@ -6472,6 +6622,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "M. S. Subbulakshmi",
+      "Gowri Ramanarayanan"
+    ],
     "queueNumber": 282
   },
   {
@@ -6509,6 +6663,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jagadoddharana-9daf4ab4a8128b458e971f3b4c81414c9a42c0f8fdbbafb8d7f84030355e2087.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "M. S. Subbulakshmi",
+      "Radha Viswanathan"
     ],
     "queueNumber": 284
   },
@@ -6548,6 +6706,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/nanati-baduku-a713efa4db5d967ced10a37f53b02d9f9cf2881fb0ef97a39042cd3287030ea0.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "M. S. Subbulakshmi",
+      "Radha Viswanathan"
     ],
     "queueNumber": 285
   },
@@ -6703,40 +6865,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 300
   },
   {
-    "slug": "sheronwali-kripa-kijiye",
-    "queueId": "c862251d",
-    "title": "Sheronwali Kripa Kijiye",
-    "credit": "Maninder Ji",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śakti",
-      "Vaiṣṇo Devī"
-    ],
-    "searchAliases": [
-      "Shakti",
-      "Sakti",
-      "Vaishno Devi",
-      "Vaisno Devi"
-    ],
-    "writer": "",
-    "singer": "Maninder Ji",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sheronwali-kripa-kijiye.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sheronwali-kripa-kijiye.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śakti",
-    "queueNumber": 199
-  },
-  {
     "slug": "aao-bhakton-maa-ki-aaj-murat-saja-lo",
     "queueId": "860365f7",
     "title": "Āo Bhakto Mā̃ Kī Āj Mūrat Sajā Lo",
@@ -6770,6 +6898,41 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 311
+  },
+  {
+    "slug": "sheronwali-kripa-kijiye",
+    "queueId": "c862251d",
+    "title": "Śeroṃvālī Kṛpā Kījie",
+    "credit": "Maninder Ji",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Shakti",
+      "Sakti",
+      "Vaishno Devi",
+      "Vaisno Devi",
+      "Sheronwali Kripa Kijiye"
+    ],
+    "writer": "",
+    "singer": "Maninder Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sheronwali-kripa-kijiye.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sheronwali-kripa-kijiye.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 199
   },
   {
     "slug": "tere-hawale-meri",
@@ -6920,7 +7083,7 @@ window.BHAKTI_SONGS = [
     "slug": "auga-na-jauga",
     "queueId": "81c0061f",
     "title": "Āū̃gā Nā Jāū̃gā",
-    "credit": "Kabīr and other poets · Maulvi Haider Hassan Vehranwale Qawwal and Party",
+    "credit": "Kabīr · Maulvi Haider Hassan Vehranwale Qawwal and Party",
     "languageTags": [
       "Urdu",
       "Punjabi",
@@ -6943,7 +7106,7 @@ window.BHAKTI_SONGS = [
       "Sant Kabir",
       "Bhagat Kabir"
     ],
-    "writer": "Kabīr and other poets",
+    "writer": "Kabīr",
     "singer": "Maulvi Haider Hassan Vehranwale Qawwal and Party",
     "composer": "",
     "audioSources": [
@@ -6956,6 +7119,13 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Shakeel Badayuni",
+      "Amīr Mīnāʻī",
+      "ʿAbd al-Quddūs Gangohī",
+      "Kabīr"
+    ],
+    "writerAttribution": "Poet (main song)",
     "subtitle": "Nirguṇa",
     "queueNumber": 13
   },
@@ -7096,6 +7266,13 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Mīrābāī",
+      "Tufail Hoshiarpuri",
+      "Kabīr",
+      "Sūrdās"
+    ],
+    "writerAttribution": "Poet (main poem)",
     "subtitle": "Rāma · Kṛṣṇa",
     "queueNumber": 312
   },
@@ -7129,7 +7306,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "om-pandit-jasraj-mandukya",
     "queueId": "137b38ea",
-    "title": "Oṃ",
+    "title": "Oṃ · Māṇḍūkya Upaniṣad",
     "credit": "Pandit Jasraj",
     "languageTags": [
       "Sanskrit"
@@ -7140,7 +7317,8 @@ window.BHAKTI_SONGS = [
     "searchAliases": [
       "Om",
       "Pandit Jasraj Om",
-      "Mandukya Upanishad Om"
+      "Mandukya Upanishad Om",
+      "Oṃ"
     ],
     "writer": "",
     "singer": "Pandit Jasraj",
@@ -7324,13 +7502,17 @@ window.BHAKTI_SONGS = [
         "type": "audio/mpeg"
       }
     ],
+    "sectionPoets": [
+      "Pedda Tirumalācārya",
+      "Rāmānuja"
+    ],
     "subtitle": "Viṣṇu",
     "queueNumber": 335
   },
   {
     "slug": "chal-der-na-ho-jaye",
     "queueId": "cac464ca",
-    "title": "Chal Der Na Ho Jaye",
+    "title": "Cal Der Ho Na Jāe",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7343,7 +7525,8 @@ window.BHAKTI_SONGS = [
       "Sirdi Sai",
       "Kishore Gagare & Jayshree Medhi",
       "Pramod Medhi",
-      "Suresh–Sanjay"
+      "Suresh–Sanjay",
+      "Chal Der Na Ho Jaye"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7364,7 +7547,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "data-ek-sai",
     "queueId": "4c4055bb",
-    "title": "Data Ek Sai",
+    "title": "Dātā Ek Sāī",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7374,7 +7557,8 @@ window.BHAKTI_SONGS = [
     ],
     "searchAliases": [
       "Shirdi Sai",
-      "Sirdi Sai"
+      "Sirdi Sai",
+      "Data Ek Sai"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7389,13 +7573,19 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Hari Om Sharan",
+      "Kishore Gagare",
+      "Jayshree Medhi"
+    ],
+    "writerAttribution": "Poet (adaptation)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 38
   },
   {
     "slug": "he-sai-shankar",
     "queueId": "21f364a4",
-    "title": "He Sai Shankar",
+    "title": "He Sāī Śaṅkar",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7410,7 +7600,9 @@ window.BHAKTI_SONGS = [
       "Siva",
       "Kishore Gagare & Jayshree Medhi",
       "Pramod Medhi",
-      "Suresh–Sanjay"
+      "Suresh–Sanjay",
+      "He Sai Shankar",
+      "Vasant Dev"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7425,6 +7617,8 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (adaptation)",
+    "originalPoet": "Vasant Dev",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 67
   },
@@ -7465,7 +7659,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "jeevan-ke-har-mode",
     "queueId": "f6c76af7",
-    "title": "Jeevan Ke Har Mode",
+    "title": "Jīvan Ke Har Moṛ",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7475,7 +7669,8 @@ window.BHAKTI_SONGS = [
     ],
     "searchAliases": [
       "Shirdi Sai",
-      "Sirdi Sai"
+      "Sirdi Sai",
+      "Jeevan Ke Har Mode"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7528,7 +7723,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "leke-bhesh-fakirika",
     "queueId": "bf55ac57",
-    "title": "Leke Bhesh Fakirika",
+    "title": "Leke Bheṣ Faqīrī Kā",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7542,7 +7737,8 @@ window.BHAKTI_SONGS = [
       "Rama",
       "Kishore Gagare & Jayshree Medhi",
       "Pramod Medhi",
-      "Suresh–Sanjay"
+      "Suresh–Sanjay",
+      "Leke Bhesh Fakirika"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7596,7 +7792,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "mera-jeevan-tere",
     "queueId": "5bbbd328",
-    "title": "Mera Jeevan Tere",
+    "title": "Merā Jīvan Tere Havāle",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7609,7 +7805,8 @@ window.BHAKTI_SONGS = [
       "Sirdi Sai",
       "Kishore Gagare & Jayshree Medhi",
       "Pramod Medhi",
-      "Suresh–Sanjay"
+      "Suresh–Sanjay",
+      "Mera Jeevan Tere"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7624,13 +7821,20 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Kabīr",
+      "Anup Jalota",
+      "Kishore Gagare",
+      "Jayshree Medhi"
+    ],
+    "writerAttribution": "Poet (adaptation)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 141
   },
   {
     "slug": "muha-fer-jidhar-dekhoon",
     "queueId": "db6ab1e0",
-    "title": "Muha Fer Jidhar Dekhoon",
+    "title": "Mũh Pher Jidhar Dekhū̃",
     "credit": "Gurdas Maan · Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
@@ -7642,7 +7846,8 @@ window.BHAKTI_SONGS = [
       "Shirdi Sai",
       "Sirdi Sai",
       "Gurdas Maan",
-      "Sudhanshu–Samir"
+      "Sudhanshu–Samir",
+      "Muha Fer Jidhar Dekhoon"
     ],
     "writer": "Gurdas Maan",
     "singer": "Pramod Medhi",
@@ -7657,6 +7862,7 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (original)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 150
   },
@@ -7696,7 +7902,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "o-shirdi-ke-sai",
     "queueId": "54f4f422",
-    "title": "O Shirdi Ke Sai",
+    "title": "O Śirḍī Ke Sāī",
     "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
     "languageTags": [
       "Hindi"
@@ -7710,7 +7916,8 @@ window.BHAKTI_SONGS = [
       "Rama",
       "Kishore Gagare & Jayshree Medhi",
       "Pramod Medhi",
-      "Suresh–Sanjay"
+      "Suresh–Sanjay",
+      "O Shirdi Ke Sai"
     ],
     "writer": "Kishore Gagare & Jayshree Medhi",
     "singer": "Pramod Medhi",
@@ -7729,9 +7936,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 157
   },
   {
+    "slug": "sukh-ka-dukh-ka",
+    "queueId": "3cada786",
+    "title": "Sukh Kā Dukh Kā",
+    "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Shirdi Sai",
+      "Sirdi Sai",
+      "Rama",
+      "Kishore Gagare & Jayshree Medhi",
+      "Pramod Medhi",
+      "Suresh–Sanjay",
+      "Sukh Ka Dukh Ka"
+    ],
+    "writer": "Kishore Gagare & Jayshree Medhi",
+    "singer": "Pramod Medhi",
+    "composer": "Suresh–Sanjay",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sukh-ka-dukh-ka.mp3",
+        "type": "audio/mpeg"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sukh-ka-dukh-ka.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 209
+  },
+  {
     "slug": "sai-ke-11-vachan",
     "queueId": "f8cb209d",
-    "title": "Sai Ke 11 Vachan",
+    "title": "Sāī Ke Gyārah Vacan",
     "credit": "Pramod Medhi",
     "languageTags": [
       "Hindi"
@@ -7742,7 +7985,8 @@ window.BHAKTI_SONGS = [
     "searchAliases": [
       "Shirdi Sai",
       "Sirdi Sai",
-      "Pramod Medhi"
+      "Pramod Medhi",
+      "Sai Ke 11 Vachan"
     ],
     "writer": "",
     "singer": "Pramod Medhi",
@@ -7763,7 +8007,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "sai-meri-raksha-karna",
     "queueId": "4a5e447c",
-    "title": "Sai Meri Raksha Karna",
+    "title": "Sāī Merī Rakṣā Karnā",
     "credit": "Anand Kumar · Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
@@ -7775,7 +8019,8 @@ window.BHAKTI_SONGS = [
       "Shirdi Sai",
       "Sirdi Sai",
       "Anand Kumar",
-      "Sudhanshu–Samir"
+      "Sudhanshu–Samir",
+      "Sai Meri Raksha Karna"
     ],
     "writer": "Anand Kumar",
     "singer": "Pramod Medhi",
@@ -7790,14 +8035,19 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Kabīr",
+      "Anand Kumar"
+    ],
+    "writerAttribution": "Poet (bhajan)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 184
   },
   {
     "slug": "sai-tere-charnon-ki",
     "queueId": "bf4231d1",
-    "title": "Sai Tere Charnon Ki",
-    "credit": "Pramod Medhi · Sudhanshu–Samir",
+    "title": "Sāī̃ Tere Caraṇõ Kī",
+    "credit": "Indra Prakash Mehta · Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
     ],
@@ -7807,9 +8057,12 @@ window.BHAKTI_SONGS = [
     "searchAliases": [
       "Shirdi Sai",
       "Sirdi Sai",
-      "Sudhanshu–Samir"
+      "Sudhanshu–Samir",
+      "Sāī Caraṇoṃ Kī Dhūli",
+      "Sai Tere Charno Ki",
+      "Sai Tere Charnon Ki"
     ],
-    "writer": "",
+    "writer": "Indra Prakash Mehta",
     "singer": "Pramod Medhi",
     "composer": "Sudhanshu–Samir",
     "audioSources": [
@@ -7822,43 +8075,12 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Indra Prakash Mehta"
+    ],
+    "writerAttribution": "Poet (original verses)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 186
-  },
-  {
-    "slug": "sukh-ka-dukh-ka",
-    "queueId": "3cada786",
-    "title": "Sukh Ka Dukh Ka",
-    "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī"
-    ],
-    "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Rama",
-      "Kishore Gagare & Jayshree Medhi",
-      "Pramod Medhi",
-      "Suresh–Sanjay"
-    ],
-    "writer": "Kishore Gagare & Jayshree Medhi",
-    "singer": "Pramod Medhi",
-    "composer": "Suresh–Sanjay",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sukh-ka-dukh-ka.mp3",
-        "type": "audio/mpeg"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sukh-ka-dukh-ka.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 209
   },
   {
     "slug": "thoda-dhyan-laga",
@@ -7899,7 +8121,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "vyartha-gavaya-is",
     "queueId": "e6cf7d6d",
-    "title": "Vyartha Gavāyā Ho...",
+    "title": "Vyartha Gavāyā Is Jīvan Ko",
     "credit": "S. B. Dubey · Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
@@ -7912,7 +8134,8 @@ window.BHAKTI_SONGS = [
       "Shirdi Sai",
       "Sirdi Sai",
       "S. B. Dubey",
-      "Sudhanshu–Samir"
+      "Sudhanshu–Samir",
+      "Vyartha Gavāyā Ho..."
     ],
     "writer": "S. B. Dubey",
     "singer": "Pramod Medhi",
@@ -7927,6 +8150,7 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (this version)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 225
   },
@@ -8033,6 +8257,11 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Mādhavrao Vāmanrao Adkar",
+      "Upāsanī Bābā Mahārāj",
+      "Ādi Śaṅkarācārya"
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 204
   },
@@ -8099,6 +8328,16 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Kṛṣṇa Jogīśvara Bhīṣma",
+      "Dās Gaṇū Mahārāj",
+      "Janābāī",
+      "Mādhavrao Vāmanrao Adkar",
+      "Nāmadev",
+      "Ādi Śaṅkarācārya",
+      "Mohanirāj",
+      "Upāsanī Bābā Mahārāj"
+    ],
     "queueNumber": 107
   },
   {
@@ -8135,6 +8374,15 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/madhyahna-aarti.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Kṛṣṇa Jogīśvara Bhīṣma",
+      "Mādhavrao Vāmanrao Adkar",
+      "Dās Gaṇū Mahārāj",
+      "Nāmadev",
+      "Ādi Śaṅkarācārya",
+      "Mohanirāj",
+      "Upāsanī Bābā Mahārāj"
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 124
@@ -8173,6 +8421,15 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Mādhavrao Vāmanrao Adkar",
+      "Dās Gaṇū Mahārāj",
+      "Nāmadev",
+      "Ādi Śaṅkarācārya",
+      "Mohanirāj",
+      "Upāsanī Bābā Mahārāj",
+      "B. V. Dev"
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 42
   },
@@ -8210,14 +8467,21 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tukārām",
+      "Rāma Janārdanī Svāmī",
+      "Rāmeśvar Bhaṭṭa",
+      "Kṛṣṇa Jogīśvara Bhīṣma",
+      "Nirañjan Raghunāth"
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 197
   },
   {
     "slug": "doi-kar-teka-hei-matha",
     "queueId": "68f11e59",
-    "title": "Kakad Aarti Suryoday Purav",
-    "credit": "Tukārām; Sant Janabai; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev · Pramod Medhi",
+    "title": "Kākaḍ Āratī · Doī Kara Jore",
+    "credit": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev · Pramod Medhi",
     "languageTags": [
       "Hindi"
     ],
@@ -8241,9 +8505,10 @@ window.BHAKTI_SONGS = [
       "Nāmdev",
       "Sant Namdev",
       "Namadeva",
-      "Bhagat Namdev"
+      "Bhagat Namdev",
+      "Kakad Aarti Suryoday Purav"
     ],
-    "writer": "Tukārām; Sant Janabai; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev",
+    "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev",
     "singer": "Pramod Medhi",
     "composer": "",
     "audioSources": [
@@ -8252,6 +8517,13 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tukārām",
+      "Janābāī",
+      "Kṛṣṇa Jogīśvara Bhīṣma",
+      "Nāmadev"
+    ],
+    "writerAttribution": "Poet (Marathi original)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 43
   },
@@ -8282,6 +8554,11 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-sai-bol-sai-sai-bol.mp3",
         "type": "audio/mpeg"
       }
+    ],
+    "singers": [
+      "Pramod Medhi",
+      "Sachidanand Appa",
+      "Anupama Deshpande"
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 301
@@ -8422,6 +8699,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhagyada-lakshmi-baramma.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Purandaradāsa"
     ],
     "subtitle": "Lakṣmī",
     "queueNumber": 22
@@ -8716,6 +8996,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 223
   },
@@ -8755,6 +9039,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 49
   },
@@ -8787,13 +9075,17 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
     "subtitle": "Rāma",
     "queueNumber": 90
   },
   {
     "slug": "jaagiye-raghunath-kunwar",
     "queueId": "c982912d",
-    "title": "Jaagiye Raghunath Kunwar",
+    "title": "Jāgiye Raghunātha Kũvara",
     "credit": "Tulsīdās · Rajan Mishra & Sajan Mishra",
     "languageTags": [
       "Sanskrit",
@@ -8805,7 +9097,8 @@ window.BHAKTI_SONGS = [
     "searchAliases": [
       "Tulsidas",
       "Rajan Mishra",
-      "Sajan Mishra"
+      "Sajan Mishra",
+      "Jaagiye Raghunath Kunwar"
     ],
     "writer": "Tulsīdās",
     "singer": "Rajan Mishra & Sajan Mishra",
@@ -8816,12 +9109,19 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
     "queueNumber": 243
   },
   {
     "slug": "shri-ramachandra-kripalu-bhajman",
     "queueId": "477088da",
-    "title": "Shri Ramachandra Kripalu Bhajman",
+    "title": "Śrī Rāmacandra Kṛpālu Bhaju Mana",
     "credit": "Tulsīdās · Rajan Mishra & Sajan Mishra",
     "languageTags": [
       "Sanskrit",
@@ -8835,7 +9135,8 @@ window.BHAKTI_SONGS = [
       "Rama",
       "Tulsidas",
       "Rajan Mishra",
-      "Sajan Mishra"
+      "Sajan Mishra",
+      "Shri Ramachandra Kripalu Bhajman"
     ],
     "writer": "Tulsīdās",
     "singer": "Rajan Mishra & Sajan Mishra",
@@ -8846,35 +9147,15 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
     "subtitle": "Rāma",
     "queueNumber": 241
-  },
-  {
-    "slug": "damaru-har-kar-baaje",
-    "queueId": "dfe9501f",
-    "title": "Damaru Har Kar Baaje",
-    "credit": "Rajan Mishra & Sajan Mishra",
-    "languageTags": [
-      "Braj"
-    ],
-    "subjectTags": [
-      "Śiva"
-    ],
-    "searchAliases": [
-      "Shiva",
-      "Siva"
-    ],
-    "writer": "",
-    "singer": "Rajan Mishra & Sajan Mishra",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/damaru-har-kar-baaje.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śiva",
-    "queueNumber": 36
   },
   {
     "slug": "jai-shiva-shankar-jai-gangadhar",
@@ -8900,8 +9181,47 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
     "subtitle": "Śiva",
     "queueNumber": 86
+  },
+  {
+    "slug": "damaru-har-kar-baaje",
+    "queueId": "dfe9501f",
+    "title": "Ḍamarū Har Kar Bāje",
+    "credit": "Rajan Mishra & Sajan Mishra",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva",
+      "Siva",
+      "Damaru Har Kar Baaje"
+    ],
+    "writer": "",
+    "singer": "Rajan Mishra & Sajan Mishra",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/damaru-har-kar-baaje.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 36
   },
   {
     "slug": "he-shivshankar-he-karunakar",
@@ -8935,13 +9255,17 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
     "subtitle": "Sur Sangam",
     "queueNumber": 68
   },
   {
     "slug": "sheesh-gang-ardhang-parvati",
     "queueId": "decf09b9",
-    "title": "Sheesh Gang Ardhang Parvati",
+    "title": "Śīśa Gaṅga Aradhaṅga Pārvatī",
     "credit": "Rajan Mishra & Sajan Mishra",
     "languageTags": [
       "Braj"
@@ -8955,7 +9279,8 @@ window.BHAKTI_SONGS = [
       "Shiva",
       "Siva",
       "Rajan Mishra",
-      "Sajan Mishra"
+      "Sajan Mishra",
+      "Sheesh Gang Ardhang Parvati"
     ],
     "writer": "",
     "singer": "Rajan Mishra & Sajan Mishra",
@@ -8965,6 +9290,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sheesh-gang-ardhang-parvati.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
     ],
     "subtitle": "Śiva",
     "queueNumber": 196
@@ -9229,6 +9558,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Budhakauśika",
+      "Sadhu Tiwari"
+    ],
     "musicDirector": "Sadhu Tiwari",
     "queueNumber": 294
   },
@@ -9354,34 +9687,6 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 188
-  },
-  {
-    "slug": "sai-ram-ram-jap-le",
-    "queueId": "65039a8e",
-    "title": "Sai Ram Ram Jap Le",
-    "credit": "",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī"
-    ],
-    "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Rama"
-    ],
-    "writer": "",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-ram-jap-le.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 185
   },
   {
     "slug": "thanu-karagadavaralli",
@@ -9595,6 +9900,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Ravindra Jain"
+    ],
+    "writerAttribution": "Poet (opening song)",
     "subtitle": "Śiva",
     "queueNumber": 234
   },
@@ -9686,6 +9995,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/siyavar-ramchandra-ki-jai-a1c394c0d2419d7c1100f738061b9a01f5256140b58d995dcc45646c13affac3.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Shantanu Sudame",
+      "Dhirendra Mulkalwar"
     ],
     "queueNumber": 279
   },
@@ -9786,35 +10099,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 51
   },
   {
-    "slug": "shirdi-wale-sai-baba",
-    "queueId": "5b289d2a",
-    "title": "Shirdi Wale Sai Baba",
-    "credit": "",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī"
-    ],
-    "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Shiva",
-      "Siva"
-    ],
-    "writer": "",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-wale-sai-baba.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 200
-  },
-  {
     "slug": "mo-kau-tar-le-rama",
     "queueId": "4a19444d",
     "title": "Mo Kau Tāri Le Rāmā",
@@ -9887,6 +10171,11 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jai-hanuman-hanuman-ansh-30173c35b833b2ab6629b0b81554eba2c57872f70f40cf2d4a0d084259f71511.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Shreyas Dharmadhikari",
+      "Rishi Pathak",
+      "Samarth Rāmdās"
     ],
     "queueNumber": 273
   },
@@ -10273,7 +10562,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "chala-patha-ra-geeta",
     "queueId": "269f7912",
-    "title": "Chala Patha Ra Geeta",
+    "title": "Calāpathara Gīta",
     "credit": "Shri Chandra Bhanu Satpathy",
     "languageTags": [
       "Odia"
@@ -10283,7 +10572,8 @@ window.BHAKTI_SONGS = [
     ],
     "searchAliases": [
       "Satpathy Baba",
-      "Chandra Bhanu Satpathy"
+      "Chandra Bhanu Satpathy",
+      "Chala Patha Ra Geeta"
     ],
     "writer": "Shri Chandra Bhanu Satpathy",
     "singer": "Shri Chandra Bhanu Satpathy",
@@ -10297,6 +10587,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/chala-patha-ra-geeta.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Shri Chandra Bhanu Satpathy"
     ],
     "subtitle": "Guru",
     "queueNumber": 29
@@ -10905,36 +11198,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 218
   },
   {
-    "slug": "aarti-gajvadan-vinayak-ki",
-    "queueId": "18e0c9b6",
-    "title": "Aarti Gajvadan Vinayak Ki",
-    "credit": "Shruti Sadolikar",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Gaṇeśa"
-    ],
-    "searchAliases": [
-      "Ganesha",
-      "Ganesa",
-      "Shiva",
-      "Siva",
-      "Shruti Sadolikar"
-    ],
-    "writer": "",
-    "singer": "Shruti Sadolikar",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aarti-gajvadan-vinayak-ki.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Gaṇeśa",
-    "queueNumber": 1
-  },
-  {
     "slug": "jai-ganesh-jai-ganesh-pyare",
     "queueId": "6c8d9d58",
     "title": "Jai Ganesh Jai Ganesh Pyare",
@@ -10962,6 +11225,37 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 81
+  },
+  {
+    "slug": "aarti-gajvadan-vinayak-ki",
+    "queueId": "18e0c9b6",
+    "title": "Āratī Gajavadana Vināyaka Kī",
+    "credit": "Shruti Sadolikar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganesha",
+      "Ganesa",
+      "Shiva",
+      "Siva",
+      "Shruti Sadolikar",
+      "Aarti Gajvadan Vinayak Ki"
+    ],
+    "writer": "",
+    "singer": "Shruti Sadolikar",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aarti-gajvadan-vinayak-ki.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 1
   },
   {
     "slug": "sumukh-pratham-he-svanam-gayak",
@@ -11113,13 +11407,17 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Shubhram Bahal",
+      "Pramod Medhi"
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 40
   },
   {
     "slug": "duniya-se-door",
     "queueId": "ec851c67",
-    "title": "Duniya Se Dil Lagakar",
+    "title": "Duniyā Se Dil Lagākar",
     "credit": "Shubhram Bahal · Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
@@ -11131,7 +11429,8 @@ window.BHAKTI_SONGS = [
       "Shirdi Sai",
       "Sirdi Sai",
       "Shubhram Bahal",
-      "Sudhanshu–Samir"
+      "Sudhanshu–Samir",
+      "Duniya Se Dil Lagakar"
     ],
     "writer": "Shubhram Bahal",
     "singer": "Shubhram Bahal & Pramod Medhi",
@@ -11146,13 +11445,21 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Shubhram Bahal",
+      "Pramod Medhi"
+    ],
+    "sectionPoets": [
+      "Shubhram Bahal"
+    ],
+    "writerAttribution": "Poet (adaptation)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 46
   },
   {
-    "slug": "mera-aap-ki-krupa-se",
-    "queueId": "5026652a",
-    "title": "Mera Aap Ki Krupa Se",
+    "slug": "mera-chhotasa-sansar",
+    "queueId": "0b9b4eae",
+    "title": "Merā Choṭā Sā Saṃsār",
     "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
     "languageTags": [
       "Hindi"
@@ -11164,41 +11471,7 @@ window.BHAKTI_SONGS = [
       "Shirdi Sai",
       "Sirdi Sai",
       "Sudhanshu–Samir",
-      "Shubhram Bahal",
-      "Pramod Medhi",
-      "Sudhanshu–Samir"
-    ],
-    "writer": "",
-    "singer": "Shubhram Bahal & Pramod Medhi",
-    "composer": "Sudhanshu–Samir",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-krupa-se.mp3",
-        "type": "audio/mpeg"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-krupa-se.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 139
-  },
-  {
-    "slug": "mera-chhotasa-sansar",
-    "queueId": "0b9b4eae",
-    "title": "Mera Chhotasa Sansar",
-    "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī"
-    ],
-    "searchAliases": [
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Sudhanshu–Samir"
+      "Mera Chhotasa Sansar"
     ],
     "writer": "",
     "singer": "Shubhram Bahal & Pramod Medhi",
@@ -11213,8 +11486,52 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Shubhram Bahal",
+      "Pramod Medhi"
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 140
+  },
+  {
+    "slug": "mera-aap-ki-krupa-se",
+    "queueId": "5026652a",
+    "title": "Merā Āpkī Kṛpā Se",
+    "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Shirdi Sai",
+      "Sirdi Sai",
+      "Sudhanshu–Samir",
+      "Shubhram Bahal",
+      "Pramod Medhi",
+      "Sudhanshu–Samir",
+      "Mera Aap Ki Krupa Se"
+    ],
+    "writer": "",
+    "singer": "Shubhram Bahal & Pramod Medhi",
+    "composer": "Sudhanshu–Samir",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-krupa-se.mp3",
+        "type": "audio/mpeg"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-krupa-se.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Shubhram Bahal",
+      "Pramod Medhi"
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 139
   },
   {
     "slug": "patta-bola-vrksha-se",
@@ -11249,6 +11566,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/patta-bola-vrksha-se.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Kabīr"
     ],
     "queueNumber": 162
   },
@@ -11443,6 +11763,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mpeg"
       }
     ],
+    "singers": [
+      "Soham Chakraborty",
+      "Sunny Nair"
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 302
   },
@@ -11589,6 +11913,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Kabīr"
+    ],
     "subtitle": "Viṣṇu",
     "queueNumber": 134
   },
@@ -11730,6 +12057,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/uyarvara-uyar-nalam-b69e007491f63df29640568ccd599c7eb7aa4d5bf1c5f013133823b123d28b18.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Nammāḻvār",
+      "Maṇavāḷa Māmuṉikaḷ"
     ],
     "queueNumber": 289
   },
@@ -12267,7 +12598,8 @@ window.BHAKTI_SONGS = [
       "Man Re Tu Cal Apne Niketan Mem",
       "MAAN RE TU CHAL APNE NIKETAN MAI Hindi Version) www.tricolourproductions.net",
       "Maan Re Tu Chal Apne Niketan Mai",
-      "Man Re Tu Chal Apne Niketan Mein"
+      "Man Re Tu Chal Apne Niketan Mein",
+      "Ayodhyānāth Pākṛāśi"
     ],
     "writer": "J. Misra",
     "singer": "Suresh Wadkar",
@@ -12282,6 +12614,8 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "writerAttribution": "Poet (Hindi version)",
+    "originalPoet": "Ayodhyānāth Pākṛāśi",
     "queueNumber": 133
   },
   {
@@ -12317,7 +12651,7 @@ window.BHAKTI_SONGS = [
     "slug": "duhkh-me-sumiran-sab-kare",
     "queueId": "12e5d2d2",
     "title": "Dukh Mẽ Sumiran Sab Kare",
-    "credit": "Kabīr, Gurū Nānak & others · Suresh Wadkar",
+    "credit": "Kabīr · Gurū Nānak · Suresh Wadkar",
     "languageTags": [
       "Hindi"
     ],
@@ -12343,7 +12677,7 @@ window.BHAKTI_SONGS = [
       "Guru Nanak Dev",
       "Nanak Dev"
     ],
-    "writer": "Kabīr, Gurū Nānak & others",
+    "writer": "Kabīr · Gurū Nānak",
     "singer": "Suresh Wadkar",
     "composer": "",
     "audioSources": [
@@ -12356,8 +12690,81 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Kabīr",
+      "Gurū Nānak"
+    ],
     "subtitle": "Nirguṇa",
     "queueNumber": 44
+  },
+  {
+    "slug": "ekdant-gajvadan",
+    "queueId": "9cdf86cd",
+    "title": "Ekdant Gajvadan",
+    "credit": "Tānsen · Umakant Gundecha & Ramakant Gundecha",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganesha",
+      "Ganesa",
+      "Tansen",
+      "Umakant",
+      "Ramakant Gundecha"
+    ],
+    "writer": "Tānsen",
+    "singer": "Umakant Gundecha & Ramakant Gundecha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ekdant-gajvadan-6111b0934db59bf980e93717d82f9828718f32b2d16c87b80c4e078914b92529.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 237
+  },
+  {
+    "slug": "jayati-jayati-shri-ganesh",
+    "queueId": "38af146f",
+    "title": "Jayati, Jayati, Shri Ganesh",
+    "credit": "Umakant Gundecha & Ramakant Gundecha",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganesha",
+      "Ganesa",
+      "Umakant",
+      "Ramakant Gundecha"
+    ],
+    "writer": "",
+    "singer": "Umakant Gundecha & Ramakant Gundecha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jayati-jayati-shri-ganesh-56492ee6b8139eb0b232a68799d17e9589a5ea21d9b5acdd97f95cbfba85741d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 238
   },
   {
     "slug": "raghuvar-doori-jayi-mriga-maryo",
@@ -12390,6 +12797,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
     "subtitle": "Rāma",
     "queueNumber": 169
   },
@@ -12421,6 +12832,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/rann-jeeti-rama-rao-aye.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
     ],
     "subtitle": "Rāma",
     "queueNumber": 175
@@ -12455,6 +12870,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/chitrakoot-ati-vichitra.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
     ],
     "subtitle": "Rāma",
     "queueNumber": 32
@@ -12491,6 +12910,10 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ghana-ghamand-nabh-garajat-ghora.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
     ],
     "subtitle": "Rāma",
     "queueNumber": 52
@@ -12530,69 +12953,12 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
     "subtitle": "Rāma",
     "queueNumber": 73
-  },
-  {
-    "slug": "ekdant-gajvadan",
-    "queueId": "9cdf86cd",
-    "title": "Ekdant Gajvadan",
-    "credit": "Tānsen · Umakant & Ramakant Gundecha",
-    "languageTags": [
-      "Hindi",
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Gaṇeśa"
-    ],
-    "searchAliases": [
-      "Ganesha",
-      "Ganesa",
-      "Tansen",
-      "Umakant",
-      "Ramakant Gundecha"
-    ],
-    "writer": "Tānsen",
-    "singer": "Umakant & Ramakant Gundecha",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ekdant-gajvadan-6111b0934db59bf980e93717d82f9828718f32b2d16c87b80c4e078914b92529.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Gaṇeśa",
-    "queueNumber": 237
-  },
-  {
-    "slug": "jayati-jayati-shri-ganesh",
-    "queueId": "38af146f",
-    "title": "Jayati, Jayati, Shri Ganesh",
-    "credit": "Umakant & Ramakant Gundecha",
-    "languageTags": [
-      "Hindi",
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Gaṇeśa"
-    ],
-    "searchAliases": [
-      "Ganesha",
-      "Ganesa",
-      "Umakant",
-      "Ramakant Gundecha"
-    ],
-    "writer": "",
-    "singer": "Umakant & Ramakant Gundecha",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jayati-jayati-shri-ganesh-56492ee6b8139eb0b232a68799d17e9589a5ea21d9b5acdd97f95cbfba85741d.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Gaṇeśa",
-    "queueNumber": 238
   },
   {
     "slug": "paluke-bangaramayena",
@@ -12897,7 +13263,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "kai-janmon-se-bula-rahi-hoon",
     "queueId": "6fd945f0",
-    "title": "Kai Janmon Se Bula Rahi Hoon",
+    "title": "Kaī Janmoṃ Se Bulā Rahī Hū̃",
     "credit": "Vijay Ji",
     "languageTags": [
       "Hindi"
@@ -12910,7 +13276,8 @@ window.BHAKTI_SONGS = [
       "Shakti",
       "Sakti",
       "Vaishno Devi",
-      "Vaisno Devi"
+      "Vaisno Devi",
+      "Kai Janmon Se Bula Rahi Hoon"
     ],
     "writer": "",
     "singer": "Vijay Ji",
@@ -13094,6 +13461,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Vyāsa"
+    ],
     "ensemble": "Shri Mata Vaishno Devi Bhawan",
     "subtitle": "Śakti",
     "queueNumber": 388
@@ -13129,6 +13499,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/devimahatmya-chapter-12-c1dae93db39074c0997cd420fdbdc73cfbd1f4268e9dfb11935c27c0631979a0.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Vyāsa"
     ],
     "ensemble": "Shri Mata Vaishno Devi Bhawan",
     "subtitle": "Śakti",
@@ -13171,6 +13544,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/narayani-stuti-0920349ba72210244e0adeccd30855679de227c69b9be260b8339da0580f0e3d.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Vyāsa"
     ],
     "ensemble": "Shri Mata Vaishno Devi Bhawan",
     "subtitle": "Śakti",
@@ -13318,6 +13694,36 @@ window.BHAKTI_SONGS = [
     "ensemble": "Shri Mata Vaishno Devi Bhawan",
     "subtitle": "Śakti",
     "queueNumber": 386
+  },
+  {
+    "slug": "shirdi-wale-sai-baba",
+    "queueId": "5b289d2a",
+    "title": "Śirḍī Vāle Sāī Bābā",
+    "credit": "",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Shirdi Sai",
+      "Sirdi Sai",
+      "Shiva",
+      "Siva",
+      "Shirdi Wale Sai Baba"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-wale-sai-baba.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "35d97e5320898d4c2b490b650314b6d35930081603812269a4dffa32895ce4d0";
+window.BHAKTI_SHUFFLE_REVISION = "dafbc5fe0e0e6a22a310ec212d785513d40c9d32d8e48e49045c452db7343e11";

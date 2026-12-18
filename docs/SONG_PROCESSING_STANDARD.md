@@ -276,7 +276,7 @@ does not say who it is. Attribution follows the tradition (owner rule,
 2026-11-23): credit the poet the tradition names, such as Vyāsa, Tulsīdās or Ādi
 Śaṅkarācārya, with no caveat. Never write "Traditional" as a credit or label,
 whatever a record company prints; when no poet is named, leave the role empty.
-The library row reads `By POET · sung by SINGER`. For example,
+The library and playlist identify each person by role, including Poet and Singer. For example,
 `Poet · Singer · Composer — Shri Chandra Bhanu Satpathy`. Never infer one role
 from another merely to fill the display.
 
@@ -305,10 +305,11 @@ so `Shirdi Sai`, `Akkamahadevi`, `Ishwar`, and source-preferred artist spellings
 find the reviewed display form. Aliases are search metadata and are never
 rendered as competing credits.
 
-For a source-backed composite liturgy, `SONG_META.sectionNotices` may add a
-small title and poet notice before the relevant sequence index without
-splitting the recording into separate song pages. This is a reviewed manual
-exception, not model-inferred structure. `adaptedSequenceIndices` may mark an
+Follow the [credit and component rules](ADD_A_SONG.md#titles-people-and-works-within-a-recording)
+for all recordings. Use `sourceNote` for a whole-song source or variant and
+`SONG_META.sectionNotices` at reviewed component boundaries. The catalogue
+projects individual singers and component poets for filtering. Review joint
+works as a unit and give each singer a separate role unless billed as a group. `adaptedSequenceIndices` may mark an
 exact displayed line as a Sai-specific adaptation when a source comparison
 establishes the substitution. The badge attributes only the adaptation; it
 must not imply that the original poet wrote the substituted divine name.

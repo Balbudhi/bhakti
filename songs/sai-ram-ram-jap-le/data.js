@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Sai Ram Ram Jap Le",
+  "title": "Sāī Rām Rām Jap Le",
   "subtitle": "Śirḍī Sāī",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
+  "credit": "Dās",
+  "pageCredit": "Dās",
+  "writer": "Dās",
   "singer": "",
   "composer": "",
   "languages": [
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shirdi Sai",
     "Sirdi Sai",
-    "Rama"
+    "Rama",
+    "Sai Ram Ram Jap Le"
   ],
   "audioSources": [
     {
@@ -25,7 +26,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "In the last verse the poet signs as Dās, playing on dās, “servant.”"
 };
 
 window.SONG_LINES = {

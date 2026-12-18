@@ -90,7 +90,7 @@ class SequenceMetadata(unittest.TestCase):
     def test_existing_composite_aartis_keep_all_metadata_on_identity_mapping(self):
         import audit_bhakti_contract as contract
         root=Path(__file__).resolve().parents[1]
-        for slug in ('shree-sai-aarti','shejarti'):
+        for slug in ('shree-sai-aarti','shej-aarti'):
             with self.subTest(slug=slug):
                 reader=contract.load_data(root/'songs'/slug/'data.js')
                 self.assertTrue(reader['SONG_META'].get('sectionNotices'))

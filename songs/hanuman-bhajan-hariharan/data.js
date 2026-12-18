@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sundarakāṇḍa (selections)",
+  "title": "Sundarakāṇḍa · Dohā 48 to the End",
   "subtitle": "Rāmcaritmānas · Sundarakāṇḍa",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -32,7 +32,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Sundarakāṇḍa (selections)"
   ],
   "sectionNotices": [
     {
@@ -45,13 +46,13 @@ window.SONG_META = {
       "sequenceIndex": 216,
       "title": "Acclamations",
       "poet": "",
-      "note": "The audible acclamations are not part of the preceding Rāmcaritmānas extract."
+      "note": "The listeners acclaim Rāma and Hanumān after the recitation."
     },
     {
       "sequenceIndex": 220,
       "title": "Hindi closing bhajan",
       "poet": "",
-      "note": "The recording’s closing Hindi verses; poet and composer have not been verified."
+      "note": "A Hindi prayer to Raghunātha follows the end of the canto."
     }
   ],
   "adaptedSequenceIndices": [],
@@ -64,7 +65,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "dataAssetVersion": "contract-20260831-1"
+  "dataAssetVersion": "contract-20260831-1",
+  "writerAttribution": "Poet (Sundarakāṇḍa)"
 };
 
 window.SONG_LINES = {

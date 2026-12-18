@@ -44,6 +44,15 @@ class SongText(unittest.TestCase):
             self.compile(text)
         return str(stop.exception)
 
+    def test_component_metadata_follows_displayed_order(self):
+        text = 'writerAttribution: Poet (original verses)\nsourceNote: A variant.\n' + GOOD
+        self.assertEqual(self.compile(text)[0]['sourceNote'], 'A variant.')
+        notice = 'sectionNotices: [{"sequenceIndex":1,"title":"Next work","poet":"Mīrābāī"}]\n'
+        self.assertIn('sectionNotices', self.rejected(notice + text))
+        meta = self.compile(notice + text.replace('r-1*2', 'r-1 r-1'))[0]
+        self.assertEqual(meta['sectionNotices'][0]['poet'], 'Mīrābāī')
+        self.assertEqual(meta['writerAttribution'], 'Poet (original verses)')
+
     def test_good(self):
         meta, lines, order = self.compile(GOOD)
         line = lines["r-1"]

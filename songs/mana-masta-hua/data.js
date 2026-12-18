@@ -36,7 +36,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Badarā Uṭhā Prem Kā",
+      "poet": "Kabīr",
+      "note": "The performance opens with a variant of Kabīr’s couplet about love’s rain. Here the soul rejoices where the older verse says it was drenched."
+    },
+    {
+      "sequenceIndex": 3,
+      "title": "Mana Masta Huā",
+      "poet": "Kabīr",
+      "note": "The rain gives way to the silence of the heart drunk on love."
+    }
+  ]
 };
 
 window.SONG_LINES = {

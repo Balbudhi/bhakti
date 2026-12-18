@@ -36,7 +36,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Kṣamā Prārthanā",
+      "poet": "",
+      "note": "The Sanskrit prayer asks forgiveness for omissions in worship."
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Jaikārā",
+      "poet": "",
+      "note": "The congregation answers each call in praise of the Mother."
+    }
+  ]
 };
 
 window.SONG_LINES = {

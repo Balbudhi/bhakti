@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Jai Ganesh Gananath Dayanidhi",
+  "title": "Jaya Gaṇeśa Gaṇanātha Dayānidhi",
   "subtitle": "Gaṇeśa",
-  "credit": "Ashwini Bhide",
+  "credit": "Brahmanand · Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
-  "writer": "",
+  "writer": "Brahmanand",
   "singer": "Ashwini Bhide",
   "composer": "",
   "languages": [
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Ganesha",
-    "Ganesa"
+    "Ganesa",
+    "Jai Ganesh Gananath Dayanidhi"
   ],
   "audioSources": [
     {
@@ -24,7 +25,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 17,
+      "title": "The closing petition",
+      "note": "Here the singer asks for help for Muktānanda. In Brahmanand’s version, the poet gives his own name."
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "Return to the opening prayer",
+      "poet": "Brahmanand"
+    }
+  ],
+  "writerAttribution": "Poet (original)",
+  "sourceNote": "The first four verses follow Brahmanand’s prayer to Gaṇeśa. The closing petition changes the name."
 };
 
 window.SONG_LINES = {

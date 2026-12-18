@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aarti Kijiye Hanuman Lala Ki",
+  "title": "Āratī Kījai Hanumān Lalā Kī",
   "subtitle": "Hanumān",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Aarti Kijiye Hanuman Lala Ki"
   ],
   "audioSources": [
     {

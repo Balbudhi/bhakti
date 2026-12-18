@@ -43,15 +43,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Jin Prem Kīo",
-      "poet": "Guru Gobind Singh",
-      "note": "Dasam Granth · Akāl Ustat · Tav-Prasād Savaiye · Stanza 9 (29)."
-    }
-  ],
-  "dataAssetVersion": "gurbani-editorial-20261025"
+  "dataAssetVersion": "gurbani-editorial-20261025",
+  "sourceNote": "Dasam Granth · Akāl Ustat · Tav-Prasād Savaiye · Stanza 9 (29)."
 };
 
 window.SONG_LINES = {

@@ -43,15 +43,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Bentī Caupaī",
-      "poet": "Guru Gobind Singh",
-      "note": "Dasam Granth · Caritropākhyān 404 · Bentī Caupaī, stanzas 377–401."
-    }
-  ],
-  "dataAssetVersion": "gurbani-editorial-20261025"
+  "dataAssetVersion": "gurbani-editorial-20261025",
+  "sourceNote": "Dasam Granth · Caritropākhyān 404 · Bentī Caupaī, stanzas 377–401."
 };
 
 window.SONG_LINES = {

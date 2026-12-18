@@ -31,7 +31,27 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aisa-pyar-baha-de-maiya.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Devīmāhātmyam · 5",
+      "poet": "Vyāsa",
+      "note": "A salutation to the Goddess as compassion in every being."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Durgā Durgati Dūr Kar",
+      "poet": "",
+      "note": "A Hindi couplet asks Durgā to brighten the temple of the mind."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Aisā Pyār Bahā De Maiyā",
+      "poet": "Balbir Nirdosh"
+    }
+  ],
+  "writerAttribution": "Poet (bhajan)"
 };
 
 window.SONG_LINES = {

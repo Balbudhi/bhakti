@@ -39,7 +39,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Kṣīrābdhiśayana",
+      "poet": "Pedda Tirumalācārya",
+      "note": "A Telugu prayer to Veṅkaṭeśvara."
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Śrībhāṣya Maṅgala",
+      "poet": "Rāmānuja",
+      "note": "The recitation closes with the Sanskrit verse that opens the Śrībhāṣya."
+    }
+  ]
 };
 
 window.SONG_LINES = {

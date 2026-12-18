@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "O Shirdi Ke Sai",
+  "title": "O Śirḍī Ke Sāī",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Rama",
     "Kishore Gagare & Jayshree Medhi",
     "Pramod Medhi",
-    "Suresh–Sanjay"
+    "Suresh–Sanjay",
+    "O Shirdi Ke Sai"
   ],
   "audioSources": [
     {
@@ -32,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The two poets put a question to Sāī. Why does wealth rob one person of sleep while another rejoices over dry bread?"
 };
 
 window.SONG_LINES = {

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Aarti Gajvadan Vinayak Ki",
+  "title": "Āratī Gajavadana Vināyaka Kī",
   "subtitle": "Gaṇeśa",
   "credit": "Shruti Sadolikar",
   "pageCredit": "Shruti Sadolikar",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Ganesa",
     "Shiva",
     "Siva",
-    "Shruti Sadolikar"
+    "Shruti Sadolikar",
+    "Aarti Gajvadan Vinayak Ki"
   ],
   "audioSources": [
     {

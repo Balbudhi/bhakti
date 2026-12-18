@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Bolo Lakṣmī Māt Kī Jay!",
+  "title": "Jay Lakṣmī Mātā",
   "subtitle": "Śakti",
   "credit": "Amit Kumar",
   "pageCredit": "Amit Kumar",
@@ -20,7 +20,10 @@ window.SONG_META = {
     "Sakti",
     "Rama",
     "Vishnu",
-    "Visnu"
+    "Visnu",
+    "Bolo Lakṣmī Māt Kī Jay!",
+    "Jai Lakshmi Mata",
+    "Lakshmi Aarti"
   ],
   "audioSources": [
     {
@@ -30,7 +33,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Bolo Lakṣmī Māt Kī Jay",
+      "poet": "",
+      "note": "The opening calls acclaim Lakṣmī and Mahālakṣmī."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Lakṣmī Āratī",
+      "poet": "",
+      "note": ""
+    }
+  ]
 };
 
 window.SONG_LINES = {

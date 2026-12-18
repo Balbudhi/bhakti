@@ -48,18 +48,13 @@ window.SONG_META = {
   "dataAssetVersion": "gurbani-editorial-20261022-2",
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
-      "title": "So Satiguru Piārā Merai Nāli Hai",
-      "poet": "Gurū Rām Dās",
-      "note": "Gurū Granth Sāhib · Aṅg 587–588 · Vaḍahaṃsa kī Vār · Mahallā 4 · Pauṛī 5."
-    },
-    {
       "sequenceIndex": 15,
       "title": "Vāhigurū",
       "poet": "",
       "note": "Closing invocation."
     }
-  ]
+  ],
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 587–588 · Vaḍahaṃsa kī Vār · Mahallā 4 · Pauṛī 5."
 };
 
 window.SONG_LINES = {

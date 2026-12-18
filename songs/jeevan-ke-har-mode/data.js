@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jeevan Ke Har Mode",
+  "title": "Jīvan Ke Har Moṛ",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Shirdi Sai",
-    "Sirdi Sai"
+    "Sirdi Sai",
+    "Jeevan Ke Har Mode"
   ],
   "audioSources": [
     {
@@ -28,7 +29,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "The two poets tell one story in the first person. At each turn the singer remembers Sāī coming to his aid."
 };
 
 window.SONG_LINES = {

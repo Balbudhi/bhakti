@@ -46,14 +46,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Gur Satigur Kā Jo Sikhu Akhāe",
-      "poet": "Gurū Rām Dās",
-      "note": "Gurū Granth Sāhib · Aṅg 305–306 · Gauṛī kī Vār · Salok, Mahallā 4."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 305–306 · Gauṛī kī Vār · Salok, Mahallā 4."
 };
 
 window.SONG_LINES = {

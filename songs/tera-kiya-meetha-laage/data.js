@@ -47,14 +47,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Terā Kīā Mīṭhā Lāgai",
-      "poet": "Gurū Arjan",
-      "note": "Gurū Granth Sāhib · Aṅg 394 · Rāga Āsā · Mahallā 5."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 394 · Rāga Āsā · Mahallā 5."
 };
 
 window.SONG_LINES = {

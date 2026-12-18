@@ -48,14 +48,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Tū̃ Ṭhākuru Tum Pehi Ardāsi",
-      "poet": "Gurū Arjan",
-      "note": "Gurū Granth Sāhib · Aṅg 268 · Sukhmanī Sāhib · Aṣṭapadī 4, stanza 8."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 268 · Sukhmanī Sāhib · Aṣṭapadī 4, stanza 8."
 };
 
 window.SONG_LINES = {

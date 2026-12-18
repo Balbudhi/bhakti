@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Kai Janmon Se Bula Rahi Hoon",
+  "title": "Kaī Janmoṃ Se Bulā Rahī Hū̃",
   "subtitle": "Śakti",
   "credit": "Vijay Ji",
   "pageCredit": "Vijay Ji",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Shakti",
     "Sakti",
     "Vaishno Devi",
-    "Vaisno Devi"
+    "Vaisno Devi",
+    "Kai Janmon Se Bula Rahi Hoon"
   ],
   "audioSources": [
     {
@@ -31,7 +32,20 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "This version of the bhajan addresses the Mother as Śeroṃvālī, the Rider of Lions.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 15,
+      "title": "Tumhīṃ Ho Merī Māṃ Śeroṃvālī",
+      "note": "Here the singer adds a stanza about taking refuge at the Mother’s feet."
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "Tumhīṃ To Merī Yeh Ātmā Ho",
+      "note": "The song returns to the verse about the self and the Supreme Self."
+    }
+  ]
 };
 
 window.SONG_LINES = {

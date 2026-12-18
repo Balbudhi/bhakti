@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Muha Fer Jidhar Dekhoon",
+  "title": "Mũh Pher Jidhar Dekhū̃",
   "subtitle": "Śirḍī Sāī",
   "credit": "Gurdas Maan · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Shirdi Sai",
     "Sirdi Sai",
     "Gurdas Maan",
-    "Sudhanshu–Samir"
+    "Sudhanshu–Samir",
+    "Muha Fer Jidhar Dekhoon"
   ],
   "audioSources": [
     {
@@ -31,14 +32,32 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Original lyrics",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Mũha Phera Jidhara Dekhū̃",
-      "poet": "Gurdas Maan",
-      "note": "Adapted from the Mātā song Muh Pher Jidhar Dekhun; Sāī and Bābā replace Mā̃."
-    }
+  "writerAttribution": "Poet (original)",
+  "sourceNote": "This version of the Mātā bhajan addresses Sāī and Bābā where the original calls on Mā̃.",
+  "adaptedSequenceIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    14,
+    16,
+    17,
+    24,
+    25,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
   ]
 };
 

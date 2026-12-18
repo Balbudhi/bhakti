@@ -46,14 +46,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Hari Jīu Kripā Karahu",
-      "poet": "Gurū Amar Dās",
-      "note": "Gurū Granth Sāhib · Aṅg 603–604 · Rāga Soraṭhi · Mahallā 3."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 603–604 · Rāga Soraṭhi · Mahallā 3."
 };
 
 window.SONG_LINES = {

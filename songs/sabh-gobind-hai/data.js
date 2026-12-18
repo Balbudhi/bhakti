@@ -50,18 +50,13 @@ window.SONG_META = {
   "dataAssetVersion": "gurbani-editorial-20261022-2",
   "sectionNotices": [
     {
-      "sequenceIndex": 0,
-      "title": "Sabhu Gobindu Hai",
-      "poet": "Nāmadev",
-      "note": "Gurū Granth Sāhib · Aṅg 485 · Rāga Āsā · Hymn 1."
-    },
-    {
       "sequenceIndex": 37,
       "title": "Vāhigurū",
       "poet": "",
       "note": "Closing invocation."
     }
-  ]
+  ],
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 485 · Rāga Āsā · Hymn 1."
 };
 
 window.SONG_LINES = {

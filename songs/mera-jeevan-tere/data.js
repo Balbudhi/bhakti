@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Mera Jeevan Tere",
+  "title": "Merā Jīvan Tere Havāle",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Sirdi Sai",
     "Kishore Gagare & Jayshree Medhi",
     "Pramod Medhi",
-    "Suresh–Sanjay"
+    "Suresh–Sanjay",
+    "Mera Jeevan Tere"
   ],
   "audioSources": [
     {
@@ -32,7 +33,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Adaptation",
+  "writerAttribution": "Poet (adaptation)",
   "sectionNotices": [
     {
       "sequenceIndex": 0,
@@ -49,8 +50,20 @@ window.SONG_META = {
     {
       "sequenceIndex": 4,
       "title": "Merā Jīvana Tere Havāle",
+      "poet": "Anup Jalota",
+      "note": "The refrain and two stanzas adapt the bhajan that the Universal recording credits to Anup Jalota."
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Additional stanza",
+      "poet": "Kishore Gagare & Jayshree Medhi",
+      "note": "This version adds a final appeal to the Lord of Śirḍī."
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Closing refrain",
       "poet": "",
-      "note": "The refrain and first two stanzas adapt the bhajan credited to Anup Jalota as composer and lyricist on the Universal recording; this performance adds a final stanza."
+      "note": ""
     }
   ]
 };

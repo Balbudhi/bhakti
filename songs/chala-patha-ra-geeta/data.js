@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chala Patha Ra Geeta",
+  "title": "Calāpathara Gīta",
   "subtitle": "Guru",
   "credit": "Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Satpathy Baba",
-    "Chandra Bhanu Satpathy"
+    "Chandra Bhanu Satpathy",
+    "Chala Patha Ra Geeta"
   ],
   "audioSources": [
     {
@@ -28,7 +29,16 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 7,
+      "title": "He Guru Gobinda Gosāī̃",
+      "poet": "Shri Chandra Bhanu Satpathy",
+      "note": "The recording closes with the opening prayer of this song."
+    }
+  ],
+  "sourceNote": "A spoken introduction traces the journey from birth to the Guru’s refuge."
 };
 
 window.SONG_LINES = {

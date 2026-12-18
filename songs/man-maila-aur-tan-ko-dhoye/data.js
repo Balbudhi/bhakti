@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Man Maila Aur Tan Ko Dhoye",
+  "title": "Man Mailā Aur Tan Ko Dhoe",
   "subtitle": "Viṣṇu",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
@@ -16,7 +16,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Hari Om Sharan",
-    "Murli Manohar Swarup"
+    "Murli Manohar Swarup",
+    "Man Maila Aur Tan Ko Dhoye"
   ],
   "audioSources": [
     {
@@ -26,7 +27,20 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Mailī Cādar Oṛh Ke",
+      "poet": "Hari Om Sharan",
+      "note": "The opening line comes from another of the poet’s songs."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Man Mailā Aur Tan Ko Dhoe",
+      "poet": "Hari Om Sharan"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -95,6 +95,12 @@ etymology. The passage determines the referent and sense. Dictionaries and legac
 term registries do not authorize global replacements. Existing owner-approved
 English remains locked. Do not import Vedanta's full indexing engine or grammar cards.
 
+Apply the [credit and component rules](docs/ADD_A_SONG.md#titles-people-and-works-within-a-recording).
+Use one performed title, explicit roles and individual singer credits and filters
+except for a billed group. Review every āratī, multi-poet performance and
+adaptation for source changes. Explain variants briefly and mark each work
+at its actual occurrence without assigning additions to the original poet.
+
 ## Subject-tag review
 
 Use the maintained [subject-tag procedure](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review),

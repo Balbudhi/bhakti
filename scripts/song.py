@@ -7,6 +7,7 @@
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.25)
+  credits                  refresh public titles and credits from existing readers
   retag SLUG [SLUG ...]     apply reviewed subject tags without paid assessment
   release SLUG [SLUG ...]  publish audio, rebuild catalogue, run all checks
   check                    the release checks alone
@@ -43,7 +44,7 @@ CODES = {"Hindi": "hi", "Marathi": "mr", "Punjabi": "pa", "Braj": "bra", "Kannad
          "Telugu": "te", "Tamil": "ta", "Odia": "or", "Gujarati": "gu", "Awadhi": "awa", "Bengali": "bn",
          "Rajasthani": "raj", "Urdu": "ur", "Maithili": "mai"}
 FIELDS = ("title", "subtitle", "writer", "singer", "composer", "musicDirector", "ensemble", "languages",
-          "subjects", "aliases", "source")
+          "subjects", "aliases", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
 SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
 READER = ('global.window={};eval(require("fs").readFileSync(process.argv[1],"utf8"));'
           'process.stdout.write(JSON.stringify([window.SONG_META,window.SONG_TIMINGS]))')
@@ -320,6 +321,21 @@ def compile_song(slug):
     for key, name in (("musicDirector", "musicDirector"), ("ensemble", "ensemble"), ("source", "sourceUrl")):
         if meta.get(key):
             full[name] = meta[key]
+    for key in ("sourceNote", "writerAttribution", "originalPoet"):
+        if meta.get(key):
+            full[key] = meta[key]
+    if "singerGroup" in meta:
+        if meta["singerGroup"] not in ("true", "false"):
+            fail("singerGroup must be true or false")
+        full["singerGroup"] = meta["singerGroup"] == "true"
+    if "sectionNotices" in meta:
+        from bhakti_pipeline import reviewed_composite_metadata
+        try:
+            notices, _ = reviewed_composite_metadata(
+                {"sectionNotices": json.loads(meta["sectionNotices"])}, len(sequence))
+        except (ValueError, RuntimeError) as exc:
+            fail(f"sectionNotices: {exc}")
+        full["sectionNotices"] = notices
     tag_taxonomy.apply_reviewed_subject_tags(full, slug, readers, sequence, root=ROOT)
     return full, readers, sequence
 
@@ -632,6 +648,38 @@ def retag(slugs):
         print('reviewed tags and public pairing are current:', ', '.join(slugs))
 
 
+def refresh_header(page, fresh_page):
+    """Update generated credit and title fields without touching playback or body."""
+    for pattern in (r'^      <div class="song-meta">.*$', r'^  <meta name="description".*$',
+                    r'^  <meta property="og:description".*$', r'^  <meta property="og:title".*$',
+                    r'^  <title>.*</title>$', r'^      <h1 class="song-title">.*</h1>$'):
+        old, now = (re.search(pattern, text, re.M) for text in (page, fresh_page))
+        if old and now:
+            page = page[:old.start()] + now[0] + page[old.end():]
+    return page
+
+
+def credits():
+    """Published readers only. Never rebuild from an unpublished song.txt draft."""
+    import bhakti_pipeline as pipeline
+    import bhakti_shuffle_profiles as profiles
+    sources = {p.parent.name: p.read_text() for p in (ROOT / "songs").glob("*/data.js")}
+    readers = profiles.parse_javascript_sources(sources)
+    pages = {}
+    for slug, reader in readers.items():
+        path = ROOT / "songs" / slug / "index.html"
+        page = path.read_text()
+        fresh = pipeline.page_html(reader["SONG_META"], slug)
+        updated = refresh_header(page, fresh)
+        if updated != page:
+            pages[path] = updated
+    # The publisher validates all existing semantic and recording identities.
+    pipeline.write_catalogue()
+    for path, page in pages.items():
+        profiles.atomic_text(path, page)
+    print(f"Refreshed {len(pages)} headers across {len(readers)} songs")
+
+
 def release(slugs):
     import bhakti_pipeline as pipeline
     known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
@@ -645,11 +693,7 @@ def release(slugs):
         else:  # edited by hand: refresh generated metadata and listener sources
             folder = ROOT / "songs" / slug
             page, fresh_page = (folder / "index.html").read_text(), pipeline.page_html(pipeline.load_song_meta(folder), slug)
-            for pattern in (r'^      <div class="song-meta">.*$', r'^  <meta name="description".*$',
-                            r'^  <meta property="og:description".*$'):
-                old, now = (re.search(pattern, text, re.M) for text in (page, fresh_page))
-                if old and now:
-                    page = page[:old.start()] + now[0] + page[old.end():]
+            page = refresh_header(page, fresh_page)
             audio_pattern = r'<audio\b(?=[^>]*\bid=[\"\']songAudio[\"\'])[^>]*>(.*?)</audio\s*>'
             old, now = (re.search(audio_pattern, text, re.S | re.I) for text in (page, fresh_page))
             if old and now:
@@ -725,6 +769,8 @@ def main(arguments):
     one = {"draft": draft, "align": align, "build": build, "assess": assess}
     if arguments[:1] == ["todo"]:
         todo()
+    elif arguments == ["credits"]:
+        credits()
     elif arguments[:1] == ["check"]:
         check()
     elif arguments[:1] == ["new"] and len(arguments) == 3:

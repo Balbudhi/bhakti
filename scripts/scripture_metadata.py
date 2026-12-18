@@ -29,4 +29,8 @@ def apply(meta: dict, slug: str, sequence: list[dict]) -> None:
         *meta.get("searchAliases", []), "Gurbani", "Sikh", "Sikhi", "Sikhī",
         "Guru Granth Sahib", record["writer"],
     ]))
-    meta["sectionNotices"] = notices
+    if len(notices) == 1 and notices[0]["title"] == meta["title"] and notices[0]["poet"] == meta["writer"]:
+        meta["sourceNote"] = notices[0]["note"]
+        meta.pop("sectionNotices", None)
+    else:
+        meta["sectionNotices"] = notices

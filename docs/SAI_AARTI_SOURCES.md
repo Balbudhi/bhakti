@@ -44,5 +44,6 @@ Attribution policy:
   claim.
 - Exact Sai-name substitutions in Tukārām-derived Śej components receive the
   line badge; the badge does not imply that Tukārām wrote the substituted name.
-- Conflicting or unsupported poet claims remain `Poet unresolved` rather than
-  being inferred from commercial release metadata.
+- Omit an uncertain poet from the public notice. Keep the competing claims
+  in the research notes. See the [component review](research/credit-research-2026-11-23.md#december-2026-performance-and-credit-review)
+  for the separate closing prayers and revised attribution boundaries.

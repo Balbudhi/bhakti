@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Leke Bhesh Fakirika",
+  "title": "Leke Bheṣ Faqīrī Kā",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Rama",
     "Kishore Gagare & Jayshree Medhi",
     "Pramod Medhi",
-    "Suresh–Sanjay"
+    "Suresh–Sanjay",
+    "Leke Bhesh Fakirika"
   ],
   "audioSources": [
     {
@@ -32,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "In this jointly written bhajan, Sāī goes from door to door asking for alms. In the last verse the singer becomes the beggar."
 };
 
 window.SONG_LINES = {

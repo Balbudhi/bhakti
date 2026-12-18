@@ -48,14 +48,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Gagana Mai Thālu",
-      "poet": "Gurū Nānak",
-      "note": "Gurū Granth Sāhib · Aṅg 13 · Rāga Dhanāsarī · Excerpts; also appears at aṅg 663."
-    }
-  ]
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 13 · Rāga Dhanāsarī · Excerpts also found at Aṅg 663."
 };
 
 window.SONG_LINES = {

@@ -44,15 +44,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "Mittar Piāre Nū̃",
-      "poet": "Guru Gobind Singh",
-      "note": "Dasam Granth · Khayāl Pātisāhī 10 · Śabad 6."
-    }
-  ],
-  "dataAssetVersion": "gurbani-editorial-20261025"
+  "dataAssetVersion": "gurbani-editorial-20261025",
+  "sourceNote": "Dasam Granth · Khayāl Pātisāhī 10 · Śabad 6."
 };
 
 window.SONG_LINES = {

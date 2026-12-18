@@ -42,6 +42,42 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/re-man-aiso-kar-sanyasa-a253229d15355c69b913c96207cbf9e9c022eccfb3628066f20988e29827dc58.m4a",
       "type": "audio/mp4"
     }
+  ],
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Gurū Garīb Nivāj",
+      "note": "The opening salutations lead into three verses from the Gurū Granth Sāhib."
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Ḍaṇḍaut Bandan Anik Bār",
+      "poet": "Gurū Arjan",
+      "note": "Gurū Granth Sāhib · Aṅg 256 · Rāga Gauṛī."
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Phirat Phirat Prabh Āiā",
+      "poet": "Gurū Arjan",
+      "note": "Gurū Granth Sāhib · Aṅg 289 · Sukhamanī."
+    },
+    {
+      "sequenceIndex": 21,
+      "title": "He Prān Nāth Gobindah",
+      "poet": "Gurū Arjan",
+      "note": "Gurū Granth Sāhib · Aṅg 1358 · Salok Sahaskritī 50."
+    },
+    {
+      "sequenceIndex": 29,
+      "title": "Gurū Garīb Nivāj",
+      "note": "The singer returns briefly to the opening salutation."
+    },
+    {
+      "sequenceIndex": 30,
+      "title": "Re Man Aiso Kari Sannyāsā",
+      "poet": "Gurū Gobind Siṅgh",
+      "note": "The singer announces Rāga Rāmakalī before the hymn from the Dasam Granth."
+    }
   ]
 };
 

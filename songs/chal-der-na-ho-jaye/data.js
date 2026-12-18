@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chal Der Na Ho Jaye",
+  "title": "Cal Der Ho Na Jāe",
   "subtitle": "Śirḍī Sāī",
   "credit": "Kishore Gagare & Jayshree Medhi · Pramod Medhi · Suresh–Sanjay",
   "pageCredit": "Pramod Medhi",
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Sirdi Sai",
     "Kishore Gagare & Jayshree Medhi",
     "Pramod Medhi",
-    "Suresh–Sanjay"
+    "Suresh–Sanjay",
+    "Chal Der Na Ho Jaye"
   ],
   "audioSources": [
     {
@@ -31,7 +32,19 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Kaun Kahtā Hai",
+      "note": "The opening lines rebuke those who make excuses when the call comes."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Sāī To Bulāe",
+      "note": "The refrain urges the listener to set out without delay."
+    }
+  ]
 };
 
 window.SONG_LINES = {

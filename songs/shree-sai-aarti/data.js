@@ -35,9 +35,9 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 1,
-      "title": "Āratī Sāī Bābā",
+      "title": "Hindi rendering of the Marathi āratī",
       "poet": "Mādhavrao Vāmanrao Adkar",
-      "note": "Hindi rendering of the Marathi original."
+      "note": ""
     },
     {
       "sequenceIndex": 27,
@@ -49,10 +49,18 @@ window.SONG_META = {
       "sequenceIndex": 34,
       "title": "Śivāparādha-kṣamāpaṇa · Prārthanā",
       "poet": "Ādi Śaṅkarācārya",
-      "note": "Sāī adaptation of the Śaiva forgiveness verse, replacing Śrī Mahādeva Śambho with Śrīprabho Sāīnātha."
+      "note": "The Śaiva prayer for forgiveness closes here with Śrīprabho Sāīnātha in place of Śrī Mahādeva Śambho."
+    },
+    {
+      "sequenceIndex": 35,
+      "title": "Sāīnātha Mahārāja Kī Jaya",
+      "poet": "",
+      "note": ""
     }
   ],
-  "adaptedSequenceIndices": [],
+  "adaptedSequenceIndices": [
+    34
+  ],
   "sourceStatus": "reviewed"
 };
 

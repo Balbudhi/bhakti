@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Ganapat Vighna Haran",
+  "title": "Gaṇapat Vighna Haran",
   "subtitle": "Gaṇeśa",
   "credit": "Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
@@ -17,7 +17,8 @@ window.SONG_META = {
   "searchAliases": [
     "Ganesha",
     "Ganesa",
-    "Ashwini Bhide"
+    "Ashwini Bhide",
+    "Ganapat Vighna Haran"
   ],
   "audioSources": [
     {
@@ -27,7 +28,27 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Śuklāmbaradharaṃ Viṣṇum",
+      "poet": "",
+      "note": "A Sanskrit meditation for the removal of obstacles."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Abhīpsitārthasiddhyartham",
+      "poet": "",
+      "note": "The second Sanskrit verse salutes Gaṇapati."
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Gaṇapat Vighna Haran",
+      "poet": "",
+      "note": "The song turns to the crescent moon on Gaṇapati’s brow."
+    }
+  ]
 };
 
 window.SONG_LINES = {

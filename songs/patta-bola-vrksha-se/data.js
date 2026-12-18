@@ -34,7 +34,46 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 8,
+      "title": "Vṛkṣa Bolā Patte Se",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Sā̃s Sā̃s Meṃ Nām Le",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "Burā Jo Dekhan Maĩ Calā",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "Mā̃gan Maraṇ Samān Hai",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 30,
+      "title": "Dukh Meṃ Sumiran Sab Kare",
+      "poet": "Kabīr",
+      "note": "The singer starts with the second half of the first line."
+    },
+    {
+      "sequenceIndex": 35,
+      "title": "Kāgā Kiskā Dhan Hare",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 42,
+      "title": "Pattā Bolā Vṛkṣa Se",
+      "poet": "Kabīr"
+    }
+  ],
+  "sourceNote": "The leaf speaks first. The tree replies, and the singer weaves in five more couplets before returning to the leaf."
 };
 
 window.SONG_LINES = {

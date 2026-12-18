@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Nusrat Fateh Ali Khan",
   "pageCredit": "Nusrat Fateh Ali Khan",
   "writer": "Tufail Hoshiarpuri",
-  "writerAttribution": "Poem",
+  "writerAttribution": "Poet (main poem)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Nusrat Fateh Ali Khan",
@@ -41,9 +41,117 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "structuralMarkers": {
-    "line-072": "Dohā"
-  }
+  "sourceNote": "The singers weave other verses into Tufail Hoshiarpuri’s poem, returning to its refrain and the image of being steeped in love.",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 14,
+      "title": "Bandagī and Pūjā",
+      "poet": "",
+      "note": "The added lines bring temple and mosque into the same prayer."
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "Papīhe O Papīhe",
+      "poet": "",
+      "note": "An Urdu address to the bird whose cry sounds like pī, “beloved”."
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "Kāṭūṅ Torī Coṅc",
+      "poet": "Mīrābāī",
+      "note": "A variant of the verse in which the lover threatens to cut off the bird’s beak."
+    },
+    {
+      "sequenceIndex": 26,
+      "title": "Sā̃soṃ Kī Mālā",
+      "poet": "Tufail Hoshiarpuri",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 27,
+      "title": "Verses to the Beloved",
+      "poet": "",
+      "note": "The singers insert vows and couplets between returns of the refrain."
+    },
+    {
+      "sequenceIndex": 40,
+      "title": "Sajanī Pātī Tab Likhūṅ",
+      "poet": "",
+      "note": "The question echoes Mīrābāī’s song about writing to a beloved who lives in one’s own heart."
+    },
+    {
+      "sequenceIndex": 44,
+      "title": "Har-Har Meṅ Hai Har",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 48,
+      "title": "Sā̃soṃ Kī Mālā",
+      "poet": "Tufail Hoshiarpuri",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 50,
+      "title": "Dīn Dharam Sab Choṛ Ke",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 56,
+      "title": "The refrain and the colour of love",
+      "poet": "Tufail Hoshiarpuri",
+      "note": "The singer repeats prem, “love”, where the printed poem names Śyām."
+    },
+    {
+      "sequenceIndex": 71,
+      "title": "Dohā · Piyā, In Nainan Meñ",
+      "poet": "Kabīr",
+      "note": "The singer rewords the couplet about closing the eyes around the Beloved."
+    },
+    {
+      "sequenceIndex": 72,
+      "title": "Aisī Ḍūbī",
+      "poet": "",
+      "note": "The singers answer each of the following couplets with the same phrase from the poem."
+    },
+    {
+      "sequenceIndex": 73,
+      "title": "Prītam Ham Tum Ek Haiñ",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 84,
+      "title": "Hāth Chhuṛāvat Jāt Ho",
+      "poet": "Sūrdās",
+      "note": "A couplet about Kṛṣṇa slipping out of the poet’s hand."
+    },
+    {
+      "sequenceIndex": 86,
+      "title": "Aisī Ḍūbī",
+      "poet": "Tufail Hoshiarpuri",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 94,
+      "title": "Haradam Dekhūṃ Morā Piyaharvā",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 97,
+      "title": "The wandering joganī",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 101,
+      "title": "Return to the poem",
+      "poet": "Tufail Hoshiarpuri",
+      "note": "The singers resume the verse about becoming one with Śyām and sing the remaining selections in a different order."
+    }
+  ]
 };
 
 window.SONG_LINES = {

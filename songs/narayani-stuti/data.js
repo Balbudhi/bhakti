@@ -43,7 +43,33 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Gaṇeśa Vandana",
+      "poet": "",
+      "note": "A prayer to Gaṇeśa to remove obstacles."
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Durgā Dhyāna",
+      "poet": "",
+      "note": "A salutation to Durgā leads into a meditation on her form."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Devīmāhātmyam · 11",
+      "poet": "Vyāsa",
+      "note": "The sage tells how the gods praised Nārāyaṇī."
+    },
+    {
+      "sequenceIndex": 40,
+      "title": "The Goddess and the gods",
+      "poet": "Vyāsa",
+      "note": "The same chapter continues with the Goddess offering a boon and promising to return."
+    }
+  ]
 };
 
 window.SONG_LINES = {

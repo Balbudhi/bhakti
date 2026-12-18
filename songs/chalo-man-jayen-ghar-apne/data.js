@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Chalo Man Jāyẽ Ghar Apne",
+  "title": "Calo Man Jāyẽ Ghar Apne",
   "subtitle": "Rāmakṛṣṇa",
   "credit": "Gulzar · K. J. Yesudas · Salil Chowdhury",
   "pageCredit": "K. J. Yesudas",
@@ -19,7 +19,9 @@ window.SONG_META = {
     "Chalo Mann Jayen Ghar Apne",
     "Gulzar",
     "K. J. Yesudas",
-    "Salil Chowdhury"
+    "Salil Chowdhury",
+    "Chalo Man Jāyẽ Ghar Apne",
+    "Ayodhyānāth Pākṛāśi"
   ],
   "audioSources": [
     {
@@ -33,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sourceNote": "These Hindi lyrics draw on the Bengali Man Cal Nija Niketane. The mind sets out for home by the light of love.",
+  "originalPoet": "Ayodhyānāth Pākṛāśi",
+  "writerAttribution": "Poet (Hindi version)"
 };
 
 window.SONG_LINES = {

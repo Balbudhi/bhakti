@@ -1,9 +1,9 @@
 window.SONG_META = {
-  "title": "Uttho Uttho",
+  "title": "Uṭho Uṭho Sakal Janā",
   "subtitle": "Gaṇeśa",
-  "credit": "Anuradha Paudwal · Sudhanshu & Shank–Neel",
+  "credit": "Giridhar · Anuradha Paudwal · Sudhanshu & Shank–Neel",
   "pageCredit": "Anuradha Paudwal",
-  "writer": "",
+  "writer": "Giridhar",
   "singer": "Anuradha Paudwal",
   "composer": "Sudhanshu & Shank–Neel",
   "languages": [
@@ -13,8 +13,9 @@ window.SONG_META = {
     "Gaṇeśa"
   ],
   "searchAliases": [
-    "Shirdi Sai",
-    "Sirdi Sai",
+    "Uttho Uttho",
+    "Utho Utho He Sakaljan",
+    "Utha Utha Sakal Jan",
     "Shiva",
     "Siva",
     "Ganesha",
@@ -31,7 +32,9 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "writerAttribution": "Poet (Marathi original)",
+  "sourceNote": "This version of the Marathi dawn hymn Uṭhā Uṭhā Sakal Jan recasts the final prayer. It calls Gaṇeśa Vighneśvara in place of Moreśvara and leaves out the poet’s signature."
 };
 
 window.SONG_LINES = {

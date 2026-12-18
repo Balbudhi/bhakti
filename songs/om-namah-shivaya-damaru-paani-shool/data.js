@@ -34,7 +34,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Ḍamarū Pāṇi Śūla Pāṇi",
+      "poet": "Ravindra Jain"
+    },
+    {
+      "sequenceIndex": 23,
+      "title": "Śrī Rudram · Namakam",
+      "poet": "",
+      "note": "The final three salutations come from the eighth anuvāka."
+    }
+  ],
+  "writerAttribution": "Poet (opening song)"
 };
 
 window.SONG_LINES = {

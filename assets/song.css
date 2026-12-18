@@ -284,7 +284,12 @@ html, body {
   padding-top: 24px;
   text-align: left;
 }
-.source-notice:first-child { margin-top: 0; }
+.song-root > .source-notice:first-child,
+.song-root > .lyric-chunk:first-child > .source-notice:first-child {
+  border-top: 0;
+  margin-top: 0;
+  padding-top: 0;
+}
 .source-notice h2 {
   color: var(--kh-ink);
   font-family: var(--kh-serif);
@@ -310,12 +315,24 @@ html, body {
   margin-right: 8px;
   text-transform: uppercase;
 }
+.song-source-note,
 .source-notice-detail {
   color: var(--kh-ink-soft);
   font-family: Inter, sans-serif;
   font-size: 11px;
   line-height: 1.45;
   margin: 8px 0 0;
+}
+
+.song-source-note {
+  max-width: 56ch;
+  font-size: clamp(12px, 1vw, 16px);
+  text-wrap: pretty;
+  margin: 0;
+}
+.song-title, .song-meta, .song-credits, .song-credit-entry, .source-notice {
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 /* ---------- Meter markers (textual structure, never lyric content) ---------- */

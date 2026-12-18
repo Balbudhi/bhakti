@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Damaru Har Kar Baaje",
+  "title": "Ḍamarū Har Kar Bāje",
   "subtitle": "Śiva",
   "credit": "Rajan Mishra & Sajan Mishra",
   "pageCredit": "Rajan Mishra & Sajan Mishra",
@@ -14,7 +14,8 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Shiva",
-    "Siva"
+    "Siva",
+    "Damaru Har Kar Baaje"
   ],
   "audioSources": [
     {
@@ -24,7 +25,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
+      "poet": "Tulsīdās",
+      "note": "The opening Sanskrit verse asks Śiva for protection."
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Ḍamarū Har Kar Bāje",
+      "poet": "",
+      "note": "The song takes up the sound of Śiva’s drum."
+    }
+  ]
 };
 
 window.SONG_LINES = {

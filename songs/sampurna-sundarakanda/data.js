@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sampūrṇa Sundarakāṇḍa",
+  "title": "Sundarakāṇḍa · Dohās 1–47",
   "subtitle": "Hanumān",
   "credit": "Tulsīdās · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
@@ -31,7 +31,8 @@ window.SONG_META = {
     "Tulasīdāsa",
     "Tulasidas",
     "Tulsi Das",
-    "Goswami Tulsidas"
+    "Goswami Tulsidas",
+    "Sampūrṇa Sundarakāṇḍa"
   ],
   "audioSources": [
     {
@@ -95,7 +96,27 @@ window.SONG_META = {
     "line-518": "Dohā 45",
     "line-528": "Dohā 46",
     "line-538": "Dohā 47"
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Rāmcaritmānas · Bālakāṇḍa",
+      "poet": "Tulsīdās",
+      "note": "A line from the childhood of Rāma opens the recitation."
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Sundarakāṇḍa · Prayers",
+      "poet": "Tulsīdās",
+      "note": "Three Sanskrit verses praise Rāma and Hanumān."
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Sundarakāṇḍa · Dohās 1–47",
+      "poet": "Tulsīdās",
+      "note": "The narrative begins with Hanumān preparing to leap across the ocean and ends here with Vibhīṣaṇa at Rāma’s feet."
+    }
+  ]
 };
 
 window.SONG_LINES = {

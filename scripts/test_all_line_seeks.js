@@ -19,7 +19,10 @@ assert.ok(songs.length > 0, "The published catalogue must not be empty");
 assert.equal(new Set(songs.map(song => song.slug)).size, songs.length, "Unique catalogue slugs");
 
 function setup(slug) {
-  const dom = new JSDOM('<main><div id="songRoot"></div></main><audio id="songAudio"><source src="https://example.test/audio.m4a"></audio>', {
+  const page = fs.readFileSync(path.join(root, "songs", slug, "index.html"), "utf8");
+  const hero = page.match(/<header class="song-hero">[\s\S]*?<\/header>/);
+  assert.ok(hero, slug);
+  const dom = new JSDOM('<main>' + hero[0] + '<div id="songRoot"></div></main><audio id="songAudio"><source src="https://example.test/audio.m4a"></audio>', {
     url: `https://bhakti.eeshan.xyz/songs/${slug}/`, runScripts: "outside-only", pretendToBeVisual: true,
   });
   const { window } = dom;
@@ -36,8 +39,43 @@ function setup(slug) {
   audio.pause = function () { this.paused = true; this.dispatchEvent(new window.Event("pause")); };
   audio.load = () => {};
   window.eval(fs.readFileSync(path.join(root, "songs", slug, "data.js"), "utf8"));
+  const credits = () => Array.from(window.document.querySelectorAll(".song-credit-entry"), row => {
+    const label = row.querySelector("dt");
+    assert.ok(label && !label.hidden && label.textContent.trim(), slug);
+    return [label.textContent, row.querySelector("dd").textContent];
+  });
+  const initial = credits();
+  const meta = window.SONG_META;
+  assert.equal(window.document.querySelector(".song-title").textContent, meta.title, slug);
+  assert.equal(window.document.querySelector(".song-source-note")?.textContent, meta.sourceNote, slug);
   window.eval(source);
   window.BHAKTI_READER.setSong(window.BHAKTI_READER.snapshotGlobals());
+  assert.deepEqual(credits(), initial, slug + ": static and live credits agree");
+  assert.equal(window.document.querySelector(".song-source-note")?.textContent, meta.sourceNote, slug);
+  const song = songs.find(entry => entry.slug === slug);
+  assert.equal(song.title, meta.title, slug);
+  const people = role => initial.filter(([roles]) => roles.split(" · ").includes(role)).map(([, name]) => name);
+  assert.deepEqual(people("Singer").sort(), [...(song.singers || (song.singer ? [song.singer] : []))].sort(), slug);
+  if (meta.writer) assert.ok(initial.some(([label]) => /^Poet\b/.test(label)), slug + ": poet role missing");
+  const notices = [...window.document.querySelectorAll(".source-notice")];
+  assert.equal(notices.length, (meta.sectionNotices || []).length, slug);
+  notices.forEach((node, i) => {
+    const expected = meta.sectionNotices[i];
+    const index = expected.sequenceIndex;
+    assert.equal(node.querySelector("h2").textContent, expected.title, slug);
+    let next = node.nextElementSibling;
+    if (next?.matches(".structural-marker")) next = next.nextElementSibling;
+    assert.equal(next?.id, `ln-${index}-${window.SONG_SEQUENCE[index].ref}`, slug + ": notice misplaced");
+    for (const poet of node.querySelectorAll(".source-notice-poet")) {
+      assert.equal(poet.firstElementChild.textContent, "Poet", slug);
+      assert.ok(song.sectionPoets.includes(poet.lastChild.textContent), slug);
+    }
+  });
+  if (slug === "sai-tere-charnon-ki") {
+    assert.equal(meta.title, "Sāī̃ Tere Caraṇõ Kī");
+    assert.deepEqual(initial[0], ["Poet (original verses)", "Indra Prakash Mehta"]);
+    assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["35", "58"]);
+  }
   return { dom, window, audio, playCalls: () => playCalls,
     playback: window.BHAKTI_READER.playback(audio) };
 }

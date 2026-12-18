@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Dukh Mẽ Sumiran Sab Kare",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr, Gurū Nānak & others · Suresh Wadkar",
+  "credit": "Kabīr · Gurū Nānak · Suresh Wadkar",
   "pageCredit": "Suresh Wadkar",
-  "writer": "Kabīr, Gurū Nānak & others",
+  "writer": "Kabīr · Gurū Nānak",
   "singer": "Suresh Wadkar",
   "vocalist": "",
   "composer": "",
@@ -45,7 +45,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Dukh Mẽ Sumiran",
+      "poet": "Kabīr",
+      "note": "A dohā on remembering God in joy as well as in sorrow opens the song."
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Sumiran Kar Le Mere Manā",
+      "poet": "Gurū Nānak",
+      "note": "The bhajan that follows bears the signature “Nānak Śāh” in its last verse."
+    }
+  ]
 };
 
 window.SONG_LINES = {
