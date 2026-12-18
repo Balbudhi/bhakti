@@ -1,15 +1,15 @@
 window.SONG_META = {
   "title": "Sāī Sāī Bol",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Pramod Medhi, Sachidanand Appa & Anupama Deshpande",
-  "pageCredit": "Pramod Medhi, Sachidanand Appa & Anupama Deshpande",
-  "writer": "",
-  "writerAttribution": "",
+  "credit": "Jayshree Medhi · Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat · Sudhanshu",
+  "pageCredit": "Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat",
+  "writer": "Jayshree Medhi",
+  "writerAttribution": "Poet",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Pramod Medhi, Sachidanand Appa & Anupama Deshpande",
+  "singer": "Pramod Medhi & Sachidanand Appa & Anupama Deshpande & Nitin Diskalkar & Swapnil Bandodkar & Vaishali Samant & Shrikant Narayan & Mohd. Salamat",
   "vocalist": "",
-  "composer": "",
+  "composer": "Sudhanshu",
   "ensemble": "",
   "languages": [
     "Hindi"
@@ -23,7 +23,11 @@ window.SONG_META = {
     "Sirdi Sai",
     "Rama",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Rachana - Jayshree Medhi",
+    "Rachana Jayshri Medhi",
+    "Jayshri Medhi",
+    "Mohammed Salamat"
   ],
   "audioSources": [
     {

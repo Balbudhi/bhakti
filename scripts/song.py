@@ -304,14 +304,18 @@ def compile_song(slug):
     if any("traditional" in p.lower() for p in people):
         fail("never credit 'Traditional': name the poet the tradition names, or leave it blank")
     import tag_taxonomy
-    subjects = tag_taxonomy.merge_subject_tags(
-        [x.strip() for x in meta["subjects"].split(",") if x.strip()], readers.values())
+    selected = [x.strip() for x in meta["subjects"].split(",") if x.strip()]
+    if meta["subjects"] == "[]":
+        selected = []
+    elif not selected or "[]" in selected:
+        fail("subjects: supply tags or [] alone after reviewing the performance")
+    subjects = tag_taxonomy.merge_subject_tags(selected, readers.values())
     plain = lambda t: unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
     aliases = [x.strip() for x in meta.get("aliases", "").split(",") if x.strip()]
     for extra in [meta["title"], meta.get("writer", "")] + subjects:
         if extra and plain(extra) != extra and plain(extra) not in aliases:
             aliases.append(plain(extra))
-    full = {"title": meta["title"], "subtitle": meta.get("subtitle", "") or subjects[0],
+    full = {"title": meta["title"], "subtitle": meta.get("subtitle", "") or (subjects[0] if subjects else ""),
             "credit": " · ".join(p for i, p in enumerate(people[:3])
                                   if p and not any(p in q for q in people[:i])) or meta.get("ensemble", ""),
             "pageCredit": meta.get("singer") or meta.get("writer") or meta.get("ensemble", ""),

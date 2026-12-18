@@ -5872,6 +5872,124 @@
         "inputHash": "7708eb02e4c9715a3ba5bcf89217d990f86829b1c76adb60c5b1214d1dc9309f",
         "reason": "The saving Rama name and invoked Bajrang are the two sustained subjects. Sita occurs only inside the Sitārām chant formula; no independent Sita portrait or prayer follows."
       }
+    },
+    "bhola-bhandari-sai": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "ddddd4c697997fec6d2056b9299c6550fcad93a9c2c2c9b314e2197cd3c3c2ad",
+        "reason": "Harihara takes Girijā’s form in the rescue from Bhasmāsura. This is a scene in a prayer to Śiva and Sāī, without a prayer to either Viṣṇu or Pārvatī."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "9d31a069b55f88325a02b14fc347cf128f663b6335a3df921cfbf48795d1a2da",
+        "reason": "Harihara takes Girijā’s form in the rescue from Bhasmāsura. This is a scene in a prayer to Śiva and Sāī, without a prayer to either Viṣṇu or Pārvatī."
+      }
+    },
+    "deepavali-manayi-suhani": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "6fdeb0b4662a079bab750440cbe28c468e7518d9c867e80dd8909b954975397f",
+        "reason": "The name Dvārakāmāī recalls Kṛṣṇa’s city in the popup. This is the lighting of the lamps at Bābā’s mosque."
+      }
+    },
+    "dukhiyon-ke-daata": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "0333dd89d84ce63d59488f064152678c7818c1257877d18efefeaabc38da6366",
+        "reason": "The arrow and the life-restoring herb recall Lakṣmaṇa’s rescue. The singer asks Sāī for help by comparing his ash to that remedy."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "112f6bc24ba2509ac5e789bce878b0e5fa92513540c042bc1946fe1c003c8072",
+        "reason": "The arrow and the life-restoring herb recall Lakṣmaṇa’s rescue. The singer asks Sāī for help by comparing his ash to that remedy."
+      }
+    },
+    "dum-dum-damaroo": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "cfb717fea79a5e39c33e9f558fd1065176622c1754df51e9fd185c22b03caedf",
+        "reason": "Gaurī identifies her Lord in a song that addresses Śiva and Sāī. No passage turns to Gaurī."
+      }
+    },
+    "sai-baba-bolo": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "15e628c27e657bed63b2cd0cc5cafaecc0d84c514db3094282915a81c681a61a",
+        "reason": "The singers call Sāī by names from several traditions while asking him to return. The brief Śiva call and names paired with Sāī belong to this litany. Śiva and Pārvatī also identify the parents of Subrahmaṇya."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "e0390eb2599d1413e974724c7bf8b1c8720c5adca46e154a0c58ceac4d5c84c0",
+        "reason": "The singers call Sāī by names from several traditions while asking him to return. The brief Śiva call and names paired with Sāī belong to this litany. Śiva and Pārvatī also identify the parents of Subrahmaṇya."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "64b3631725afaa6d41403d0cc6790c4c959c5555c5acd9a50c339d62081832db",
+        "reason": "The singers call Sāī by names from several traditions while asking him to return. The brief Śiva call and names paired with Sāī belong to this litany. Śiva and Pārvatī also identify the parents of Subrahmaṇya."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "b83b625128d7fd3a1fc8b037af929560ba4458689aec328e4bbb63e11a1b1b5f",
+        "reason": "The singers call Sāī by names from several traditions while asking him to return. The brief Śiva call and names paired with Sāī belong to this litany. Śiva and Pārvatī also identify the parents of Subrahmaṇya."
+      }
+    },
+    "sai-baba-bolo-opening": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "18e075b0b226410ad7316af883bedae3208185071e8e557b2082a10a5c25d05c",
+        "reason": "The chorus answers each call with Sāī’s name. The Rām, Śyām and Gobind pairs are part of the same sequence as Allāh, Maulā and Nānak."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "7207f5468535b8765070e5a8d78f1a00cb97a2e4ad2762df62858729d16f4c42",
+        "reason": "The chorus answers each call with Sāī’s name. The Rām, Śyām and Gobind pairs are part of the same sequence as Allāh, Maulā and Nānak."
+      }
+    },
+    "sai-ram-sai-shyam-1977": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "58c930d7543b818186b779058c311f77c43b245de03906b72921bd3301d2c9a3",
+        "reason": "The whole chant pairs names with Sāī. As in Sāī Sāī Bol, the pairs express the unity of divine names without a separate prayer to each."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "4583614ae1ea58e7086c9c0a204dd4135748ab42eb0ce07084ab20d89d97cc39",
+        "reason": "The whole chant pairs names with Sāī. As in Sāī Sāī Bol, the pairs express the unity of divine names without a separate prayer to each."
+      }
+    },
+    "sainath-tere-hazaron-haath": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "9ea6581ec8970044f0f205cf8b5263c6e4f2216db3ad2f42101447d1cc77f04a",
+        "reason": "Each comparison returns to the hands of Sāīnāth. Kanhaiyā, Durgā, Rāma and Śiva illustrate Sāī’s forms and qualities within that prayer."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "ba62a0921a92fc8aac26e6ed9bab8816a8c36a521dd89619a3e0fded1c3a4366",
+        "reason": "Each comparison returns to the hands of Sāīnāth. Kanhaiyā, Durgā, Rāma and Śiva illustrate Sāī’s forms and qualities within that prayer."
+      },
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "dfc79746f5af78fe4c2506eb939586b4dee88ef94fec20b6b1f7ce52ad736b94",
+        "reason": "Each comparison returns to the hands of Sāīnāth. Kanhaiyā, Durgā, Rāma and Śiva illustrate Sāī’s forms and qualities within that prayer."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "6487de3c8e9fc296d39115831229a7c6b383ac99df77b17316e741cfc4789d26",
+        "reason": "Each comparison returns to the hands of Sāīnāth. Kanhaiyā, Durgā, Rāma and Śiva illustrate Sāī’s forms and qualities within that prayer."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "54a58e679ad017f50b53596326033c61b8927c8a57c72ce8e597cd78cd619694",
+        "reason": "Each comparison returns to the hands of Sāīnāth. Kanhaiyā, Durgā, Rāma and Śiva illustrate Sāī’s forms and qualities within that prayer."
+      }
+    },
+    "sumar-manva": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "148aaed69493cf8c8c7be9aa7ca2a55387b6d2f262bac2fa3a7f8418a47f6fb5",
+        "reason": "A crescent and a star accompany other symbols of faith in a prayer to Sāī. The crescent here does not invoke Śiva."
+      }
     }
   }
 }

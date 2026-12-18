@@ -97,7 +97,22 @@ function setup(slug) {
   if (slug === "sai-tere-charnon-ki") {
     assert.equal(meta.title, "Sāī̃ Tere Caraṇõ Kī");
     assert.deepEqual(initial[0], ["Poet (original verses)", "Indra Prakash Mehta"]);
-    assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["35", "58"]);
+    assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["8", "35", "58"]);
+    assert.match(notices[0].textContent, /Rādhā/);
+  }
+  if (["sai-sai-bol-sai-sai-bol", "shrdi-sai-dwarka-maai"].includes(slug)) {
+    assert.deepEqual(people("Poet"), ["Jayshree Medhi"]);
+    assert.deepEqual(people("Singer"), ["Pramod Medhi", "Sachidanand Appa", "Anupama Deshpande",
+      "Nitin Diskalkar", "Swapnil Bandodkar", "Vaishali Samant", "Shrikant Narayan", "Mohd. Salamat"]);
+  }
+  if (slug === "sai-baba-bolo") {
+    assert.deepEqual(people("Singer"), ["Mohammed Rafi", "Jani Babu", "Anup Jalota", "Anuradha Paudwal"]);
+    assert.equal(notices[2].querySelector("[data-library-kind=poet]").dataset.tag, "Kabīr");
+    assert.equal(notices[3].querySelector("[data-library-kind=poet]").dataset.tag, "Manoj Kumar");
+  }
+  if (slug === "shirdi-ke-sai-baba-selections") {
+    assert.deepEqual(notices.map(n => n.querySelector("[data-library-kind=poet]")?.dataset.tag),
+      ["Vyāsa", "Hari Om Sharan", "Paṇḍit Śraddhārām Phillaurī", undefined]);
   }
   return { dom, window, audio, playCalls: () => playCalls,
     playback: window.BHAKTI_READER.playback(audio) };

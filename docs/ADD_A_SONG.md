@@ -468,6 +468,9 @@ src: विधेरज्ञानेन द्रविणविरहेण�
 order: v1-a v1-b refrain v2-a*2 refrain
 ```
 
+- Write `subjects: []` only after reviewing a performance with no qualifying
+  devotional subject. A blank field still means the review is missing. Keep
+  people mentioned in the words searchable even when they receive no tag.
 - One row per word: `roman | meaning | native piece`. `+` joins it to the row before.
 - `en:` every word number appears; each link is one word or one short unit, never four or
   more. The text inside the links, read in order, is the English line with its spaces.

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Merā Āpkī Kṛpā Se",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
+  "credit": "Vipin Raj · Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Shubhram Bahal & Pramod Medhi",
-  "writer": "",
+  "writer": "Vipin Raj",
   "singer": "Shubhram Bahal & Pramod Medhi",
   "composer": "Sudhanshu–Samir",
   "languages": [
@@ -33,7 +33,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "The singer addresses Bābā where the Kṛṣṇa version of the refrain names Kanhaiyā.",
+  "sourceNote": "Baldev Kishan Sehgal sings this refrain to Kanhaiyā. Here the singers call on Bābā. Both versions picture a boat sailing without an oar.",
   "adaptedSequenceIndices": [
     1,
     6,
@@ -59,7 +59,8 @@ window.SONG_META = {
       "poet": "",
       "note": ""
     }
-  ]
+  ],
+  "writerAttribution": "Poet (this recording)"
 };
 
 window.SONG_LINES = {

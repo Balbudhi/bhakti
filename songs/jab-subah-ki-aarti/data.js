@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jab Subah Kī Āratī",
   "subtitle": "Sai Teri Kripa Se",
-  "credit": "Pramod Medhi · Sudhanshu–Samir",
+  "credit": "Sanjayraj Gourinandan · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
-  "writer": "",
+  "writer": "Sanjayraj Gourinandan",
   "singer": "Pramod Medhi",
   "composer": "Sudhanshu–Samir",
   "languages": [
@@ -32,7 +32,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "In this bhajan the singer recalls what he saw in Śirḍī after the morning āratī.",
+  "sourceNote": "Manhar Udhas sang the same opening in 1999. Here the devotee watches Bābā’s morning bath after the āratī at Śirḍī.",
   "sectionNotices": [
     {
       "sequenceIndex": 4,
@@ -61,7 +61,8 @@ window.SONG_META = {
       "sequenceIndex": 23,
       "title": "Gifts beyond asking"
     }
-  ]
+  ],
+  "writerAttribution": "Poet (this recording)"
 };
 
 window.SONG_LINES = {

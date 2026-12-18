@@ -34,7 +34,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Another version calls on the Satguru to come running. This refrain names Sāī and asks the listener to open the eyes of the mind.",
+  "sourceNote": "Sudita Rai sings the same three verses to the Satguru. Here the refrain calls on Sāī, and the singer asks us to open the eyes of the mind.",
   "writerAttribution": "Poet (this version)",
   "sectionNotices": [
     {
@@ -49,6 +49,11 @@ window.SONG_META = {
       "sequenceIndex": 47,
       "title": "Guru and disciple"
     }
+  ],
+  "adaptedSequenceIndices": [
+    1,
+    16,
+    49
   ]
 };
 

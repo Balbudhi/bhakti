@@ -31,23 +31,30 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "This version of Merā Choṭā Sā Saṃsār, Hari Ā Jāo Ek Bār calls on Sāī in place of Hari.",
+  "sourceNote": "The refrain calls Sāī and Bābā where another version calls Hari. Both ask for the same crossing in the little boat.",
   "adaptedSequenceIndices": [
     0,
+    1,
     3,
     8,
+    10,
+    12,
     13,
+    17,
     18,
+    19,
     21
   ],
   "sectionNotices": [
     {
       "sequenceIndex": 4,
-      "title": "A cry for help"
+      "title": "A cry for help",
+      "note": "This plea for someone to turn to is absent from the version sung by Rinky Vishwakarma."
     },
     {
       "sequenceIndex": 9,
-      "title": "The sight granted to others"
+      "title": "The sight granted to others",
+      "note": "The two versions share this verse and the next. Here the singer pleads with Sāī for the sight granted to so many others."
     },
     {
       "sequenceIndex": 14,

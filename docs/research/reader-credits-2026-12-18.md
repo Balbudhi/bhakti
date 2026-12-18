@@ -164,3 +164,87 @@ Rechecking the earlier reasons against the same words confirmed the following.
   illustrative figures in the kīrtan and the final acclamations in Yā Devī
   all preserve the existing subject judgments. The exact rationales remain
   in [the subject registry](../../data/subject-tag-review.json).
+
+## Second pass on the six open Sāī credits
+
+These decisions follow the recording, even when the catalogues give two tracks
+the same title. A recording’s songwriter credit need not settle who wrote an
+earlier bhajan. Preview comparisons used short windows at separate offsets.
+The offsets locate matches inside the performance and do not set verse starts.
+
+| Reader | Finding |
+| --- | --- |
+| Jab Subah Kī Āratī | [Track 1](https://music.apple.com/in/song/1133131091) and [the reissue](https://music.apple.com/in/song/1757614534) credit Sanjayraj Gourinandan for the words and Sudhanshu–Samir for the music. Three preview windows matched at +40.748 seconds with correlations above 0.98. [Manhar Udhas](https://music.apple.com/in/song/704861071) already sang the same opening in 1999. |
+| Merā Āpkī Kṛpā Se | [Track 4](https://music.apple.com/in/song/1133132665) names Vipin Raj. Three windows matched at −0.075 seconds with correlations above 0.95. Restrict his credit to this recording. |
+| Sāī Sāī Bol | [Sāī](https://music.apple.com/in/song/1135878828), [Hari](https://music.apple.com/in/song/1135878698), [Rām](https://music.apple.com/in/song/1135878821) and [Allāh](https://music.apple.com/in/song/1135878690) match at 9.36, 233.22, 535.24 and 1096.97 seconds. The complete credits name Jayshree Medhi, Sudhanshu and eight performers. |
+| Merā Choṭā Sā Saṃsār | Five preview windows from [track 5](https://music.apple.com/in/song/1133132795) match at −2.421 seconds. The track names the composer but supplies no poet. Its neighboring track’s Vipin Raj credit cannot be transferred. |
+| Lalakārī | The [matched recording](https://music.apple.com/in/song/1188725358) pairs a victory cry with the [attendants’ proclamation of titles](https://www.saimandirvagalim.in/sainatharti.php) at the end of worship. No named author established. |
+| Śirḍī Vāle Sāī̃ Bābā Ke Jo Dar Pe Jāegā | Track 5 on six-track disc 450AB106, 8:03.788. Eight proposed preview matches failed, including [Ram Shankar](https://music.apple.com/in/song/1868999741) and [Sāī Bābā Bolo](https://music.apple.com/in/song/1443258394). The Dās signature occurs on track 3. Neither poet nor singer could be established for track 5. |
+
+For Śirḍī Sāī Dvārakāmāī, [part 1](https://music.apple.com/in/song/1543934074)
+and [part 2](https://music.apple.com/in/song/1543934290) match at 395.38 and
+435.72 seconds. A second window ten seconds later advanced by ten seconds in
+each case. The [Soham Chakraborty and Sunny Nair duet](https://music.apple.com/in/song/1174533682)
+fails both comparisons. The [28-minute recording](https://pendujatt.com.se/song/shirdi-sai-dwarkamai-shri-sai-mp3-song)
+and [Rām Sāī Bol](https://pendujatt.com.se/song/ram-sai-bol-krishna-mp3-song)
+list Jayshri or Jayshree Medhi alone. Read *racanā* as the writing credit.
+Retain spelling variants in search. On both chants the eight billed singers
+have separate filters. The short three-name byline omits five voices.
+
+## Listening list for related texts
+
+The links below identify performances to consider for the library. A later
+recording can preserve an older text. Its release date alone cannot establish
+the direction of borrowing.
+
+| Sāī performance | Recording to compare | What connects them |
+| --- | --- | --- |
+| Bholā Bhaṇḍārī | [Anandmurti Gurumaa](https://www.youtube.com/watch?v=T-dMrhD-Xz4) | [Brahmānand’s four Śiva stanzas](https://gurumaa.com/read/bhajan-lyrics/brahmanand/shiv-bhola-bhandari-sadho-shiv-bhola-bhandari) tell the Bhasmāsura story. The film adds Sāī to the refrain. |
+| Merā Jīvan Tere Havāle | [Anup Jalota, 1981](https://www.youtube.com/watch?v=T8Z3ZYwlH_M) | After two opening couplets the Sāī reader shares three verses with the [Prabhu text](https://wish4me.com/mera-jivan-tere-havale-parbhu/). At 13 Śirḍī Vāle stands where the other text calls to the flute player. Withdraw the earlier claim of a newly composed final stanza. |
+| Mũh Pher Jidhar Dekhū̃ | [Gurdas Maan, 1996](https://www.youtube.com/watch?v=9vsyoAbaC1Q) | The [Mātā bhajan](https://bhajanganga.com/mobile_bhajan/lyrics/id/27446/title/maa-tu-hee-nazar-aaye) matches the refrain and verses at 10, 18 and 26. The Sāī performance leaves out the sun and moon verse. |
+| Merā Āpkī Kṛpā Se | [Baldev Kishan Sehgal](https://www.youtube.com/watch?v=ZQAR3bgFmPA) | The Kanhaiyā refrain, oarless boat and the Lord’s company predate the Sāī duet. The older writer remains uncertain. |
+| Merā Choṭā Sā Saṃsār | [Rinky Vishwakarma](https://www.youtube.com/watch?v=O9wDQrInGts) | The [Hari version](https://shriramayanmandir.org/bhajan/meraa-chhotaa-saa-snsaara-hari-aa/) shares the crossing and verses about seeing the Lord and long separation. The first Sāī verse at 4 differs. |
+| Sāī̃ Tere Caraṇõ Kī | [Kumar Vishu](https://www.youtube.com/watch?v=ga5o7zaRgO8) and [JP Baba](https://www.youtube.com/watch?v=6EPeBFWLS-A) | Rādhā versions share the dust, changed fortune and shower of mercy. Retain Indra Prakash Mehta’s [printed Sāī verses](https://sai.org.in/sites/default/files/5.%20Eng%20Saileela%201982%20-%20May.pdf#page=63) without claiming that the Rādhā settings came first. |
+| Thoṛā Dhyān Lagā | [Sudita Rai](https://www.youtube.com/watch?v=6rB31wbQzlA) | All three stanzas and the refrain recur in the Satguru setting. |
+| Zarā To Itnā Batā Do | [Sarita Joshi](https://www.youtube.com/watch?v=vTIsOUsar20) | The [Bhagavān](https://bhajanganga.com/bhajan/lyrics/id/764/title/jara-to-itna-bata-do-bhagwan-lagi-yeh-kaisi-laga-rahe-ho) and [Prītam](https://gurumaa.com/read/bhajan-lyrics/gurumaa/jara-to-itna-bataa-do-pritam-lagi-ye-kaisi-laga-rahe-ho) texts share the question and both verses. Retain Satpathy for the Sāī version. |
+| Vyarth Gaṃvāyā | [Naresh Narsi](https://www.youtube.com/watch?v=qijZAvy3VDQ) | In the [Khāṭū Śyām text](https://bhajanganga.com/bhajan/lyrics/id/5599/title/vyarth-gawaya-is-jeewan-ko-pun-janam-main-paau) the bell, shrine and rosary appear in the same order. The Sāī stanza at 36 asks for strength instead of grace. |
+| Chhanan Chhan | Anuradha Paudwal’s [ankle bells](https://www.youtube.com/watch?v=NxCnb2Nc6m4) and [love’s madness](https://www.youtube.com/watch?v=OdVihdX6s2Q) | The two Mīrābāī openings echo in adjacent lines. The later Sāī verses are distinct. |
+| Kākaḍ and noon prayers | [Suresh Wadkar](https://www.youtube.com/watch?v=EBqHjJtzzaM) | The prayer beginning *Kara Caraṇa Kṛtam* ends in an address to Śiva. See the comparison above. |
+| Śej Āratī | [Mahesh Hiremath and Shubhangi Joshi](https://www.youtube.com/watch?v=e9HEa9xL9xE) | The lamps of knowledge and nine forms of devotion at 95–96 occur in the Datta setting with the response to Svāmī. |
+| Kākaḍ Āratī | [Baba Maharaj Satarkar](https://music.apple.com/in/song/6821996169) and [Dnyaneshwar Meshram](https://music.apple.com/in/song/1626278242) | Marathi previews match the Tukārām and Nāmadev passages behind the Hindi lines at 87–89 and 94–99 respectively. |
+
+## Shirdi Ke Sai Baba (1977)
+
+The [film](https://www.youtube.com/watch?v=wHzhtn1LVbA) governs the cuts,
+words, order and dialogue. Compare the [label album](https://music.amazon.in/albums/B073HWKJ8X)
+and [film credits](https://www.moviebuff.com/shirdi-ke-sai-baba). Use
+Pandurang Dixit throughout, with Pandurang Dikshit searchable. A film-wide
+list of singers does not identify each incidental performance. The original
+Opus stream is first and AAC is the playback alternative. The following
+times refer to the film, rounded down to the second.
+
+| Start | Performance | Editorial decision |
+| --- | --- | --- |
+| [0:50](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=50s) | Raham Nazar Karo | The two Dās Gaṇū prayers occur in the reverse of their order in our Kākaḍ reader. Sāī Raham Nazar Karnā begins at sequence index 22, counting instrumental passages. |
+| [5:39](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=339s) | Sāī Bābā Bolo, opening chant | A distinct take with a regular call and response. No individual vocalist established. |
+| [8:18](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=498s) | Sāī Rām Sāī Śyām | A continuous cycle of names, heard twelve times, with a wordless voice over the chorus. |
+| [39:16](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=2356s) | [Dīpāvalī Manāī Suhānī](https://www.youtube.com/watch?v=0GoyHbgSFSc) | Asha Bhosle, words and music by Pandurang Dixit. The lighting of lamps leads into the singing. |
+| [57:43](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3463s) | Dar Bhī Choṛā | Asha Bhosle sings Dev Kishan’s words. The dancer tries to tempt Bābā into dropping his supposed disguise. The audible *veś* and the dialogue support that reading. No devotional subject applies. |
+| [1:04:41](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3881s) | Śirḍī Merā Paṇḍharpur | Compare the [Gaṇū hymn](https://www.sai.org.in/sites/default/files/HE-2021%20jul-aug.pdf#page=14) and [spoken passage](https://www.filmyquotes.com/stars/491). The first sung *Viṭṭhal mere* is partly masked by speech. The matching musical phrase and clearer repetition support the reading. The closing title fades mid-line. |
+| [1:10:11](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4211s) | [Sumar Manuvā](https://www.youtube.com/watch?v=qGC-gzW6_aA) | Anup Jalota sings Pandurang Dixit’s [song](https://atulsongaday.me/2019/07/29/sumar-manwa-sumar-re-panchtatva-suvichaar/). The conversation interrupts a stanza. Retain only what is audible on the return. |
+| [1:22:01](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4921s) | [Sāī Bābā Bolo](https://www.youtube.com/watch?v=BwbiSzNXILs) | Mohammed Rafi, Jani Babu, Anup Jalota and Anuradha Paudwal. Manoj Kumar’s film song quotes [Kabīr, Gurū Granth Sāhib 1349](https://www.srigranth.org/servlet/gurbani.gurbani?Action=KeertanPage&K=1349&L=19&id=57706) at 28. The Punjabi prayer resumes the film lyric at 32. Keep the answering Sat Srī Akāl. |
+| [1:32:47](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=5567s) | [Ḍam Ḍam Ḍamarū](https://www.youtube.com/watch?v=vp7gYEQrB5c) | Anup Jalota sings the short Śiva scene. No named poet in the label credit. The closing question overlaps the last complete call. |
+| [1:41:01](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6061s) | [Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=KSOKfpgTzYQ) | Anup Jalota and Dilraj Kaur sing Brahmānand’s Śiva verses with a Sāī refrain. See the comparison above. |
+| [1:49:00](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6540s) | Dukhiyoṃ Ke Dātā | Asha Bhosle sings Dev Kishan’s words. The film ends the shorter performance with a Sāī acclamation. |
+| [2:02:53](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=7373s) | [Sāīnāth Tere Hazāroṃ Hāth](https://www.youtube.com/watch?v=B_VggIDc-hY) | Mohammed Rafi and Usha Mangeshkar sing Manoj Kumar’s lyric. The closing reprise at 2:19:18 repeats this recording. Twenty-four windows aligned with one continuous passage of the duet. |
+
+The thirteenth reader joins four short excerpts in film order. The heading
+of each excerpt links to its actual starting row. No added silence separates
+the clips. The excerpts remain identifiable through their titles and poets.
+
+| Index | Film passage | Credit |
+| --- | --- | --- |
+| 0 | [Vāsāṃsi Jīrṇāni](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3076s) | Vyāsa, Bhagavad Gītā 2.22. The two voices share a single verse. |
+| 4 | [Mailī Cādar](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3772s) | Hari Om Sharan. Compare the [full bhajan](https://bhakti.eeshan.xyz/songs/maili-chadar-odhe-ke/), lines 1, 2 and 7. |
+| 8 | [Oṃ Jaya Jagadīśa Hare](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=5766s) | Paṇḍit Śraddhārām Phillaurī. The film returns to the refrain earlier than the [full āratī](https://bhakti.eeshan.xyz/songs/jaya-jagdisha-hare/). |
+| 14 | [Citrakūṭ Ke Ghāṭ Par](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6300s) | The film interrupts the couplet about [Tulsīdās at Rāmghāṭ](https://chitrakoot.nic.in/backup_tourism_2/). Leave the poet open. |
