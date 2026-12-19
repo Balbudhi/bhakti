@@ -276,9 +276,10 @@ page, in the live reader and in search results. Check the playlist too.
   duet. Write full names separated by ` & `. If the release bills one ensemble
   under a name containing a separator, set `singerGroup: true`. Keep established
   groups such as Sharma Bandhu together. Combine roles held by one person.
-- Name the Poet explicitly. Use `writerAttribution` to qualify the scope where
-  needed, e.g. `Poet (original verses)` or `Poet (adaptation)`. Distinguish
-  the source poet from whoever wrote new words. Leave unsupported names out.
+- Credit a known writer as `Poet`. Omit an unknown writer. Keep film membership
+  in hidden search aliases. Never append “film song” to the role. Use
+  `writerAttribution` only when needed to distinguish the source poet from
+  whoever wrote new words. Credit distinct passages at their own headings.
 - If both an adapter and a different original poet are known, credit the adapter
   in `writer` with the appropriate qualification and the source poet in `originalPoet`.
 - Read the complete performance, including invocations, quoted couplets, returning

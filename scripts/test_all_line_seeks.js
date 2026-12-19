@@ -121,6 +121,14 @@ function setup(slug) {
     assert.deepEqual(people("Singer"), ["Pramod Medhi", "Sachidanand Appa", "Anupama Deshpande",
       "Nitin Diskalkar", "Swapnil Bandodkar", "Vaishali Samant", "Shrikant Narayan", "Mohd. Salamat"]);
   }
+  if (slug === "sai-baba-bolo" || slug === "sai-baba-bolo-opening") {
+    assert.deepEqual(initial[0], ["Poet", "Manoj Kumar"]);
+  }
+  if (slug === "sumar-manva") {
+    assert.equal(notices.length, 0);
+    assert.ok(window.SONG_LINES.deed.source.startsWith("कारण "));
+    assert.ok(window.SONG_SEQUENCE.every(row => window.SONG_LINES[row.ref].section !== "spoken"));
+  }
   if (slug === "sai-baba-bolo") {
     assert.deepEqual(people("Singer"), ["Mohammed Rafi", "Jani Babu", "Anup Jalota", "Anuradha Paudwal"]);
     assert.equal(window.document.querySelector("#part-28 [data-library-kind=poet]").dataset.tag, "Kabīr");

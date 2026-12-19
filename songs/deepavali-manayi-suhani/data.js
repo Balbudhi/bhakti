@@ -21,21 +21,21 @@ window.SONG_META = {
     "Pandurang Dikshit",
     "Shirdi Sai",
     "Sai Baba",
-    "Dipavali Manai Suhani",
-    "Sirdi Sai",
     "Shirdi Sai Baba movie songs",
     "Shirdi Sai movie songs",
     "Shirdi Sai Baba film songs",
-    "Shirdi Sai film songs"
+    "Shirdi Sai film songs",
+    "Dipavali Manai Suhani",
+    "Sirdi Sai"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=2356s",
+  "sourceUrl": "https://www.youtube.com/watch?v=k_ScWt_QA4o",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-dbf714c511d31bd11f70ddf9c4ea958fbd059363a3994755e67e249fb6ffcf3f.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-1133ba1776dd9f35c889485e85fbb3b575a313dea3f8b36343a5987fd9e9c209.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-576bd6b3d33415280b2bb2c1691269ebc78698837807b9263e13f0f91c5fd8b0.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-7587e8bdb4fb685cf71235f8302321afac050e490fdd9c392f255b9f63d2d594.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -908,83 +908,83 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 45.89,
-    "end": 54.05
+    "start": 36.1,
+    "end": 44.59
   },
   {
-    "start": 54.05,
-    "end": 58.88
+    "start": 44.59,
+    "end": 49.63
   },
   {
-    "start": 58.88,
-    "end": 66.89
+    "start": 49.63,
+    "end": 57.96
   },
   {
-    "start": 66.89,
-    "end": 71.74
+    "start": 57.96,
+    "end": 63.02
   },
   {
-    "start": 71.74,
-    "end": 91.13
+    "start": 63.02,
+    "end": 83.19
   },
   {
-    "start": 91.13,
-    "end": 102.41
+    "start": 83.19,
+    "end": 94.91
   },
   {
-    "start": 102.41,
-    "end": 110.71
+    "start": 94.91,
+    "end": 103.52
   },
   {
-    "start": 110.71,
-    "end": 118.83
+    "start": 103.52,
+    "end": 111.94
   },
   {
-    "start": 118.83,
-    "end": 123.67
+    "start": 111.94,
+    "end": 116.95
   },
   {
-    "start": 123.67,
-    "end": 127.86
+    "start": 116.95,
+    "end": 121.3
   },
   {
-    "start": 127.86,
-    "end": 157.45
+    "start": 121.3,
+    "end": 151.96
   },
   {
-    "start": 157.45,
-    "end": 166.14
+    "start": 151.96,
+    "end": 160.97
   },
   {
-    "start": 166.14,
-    "end": 174.69
+    "start": 160.97,
+    "end": 169.83
   },
   {
-    "start": 174.69,
-    "end": 179.72
+    "start": 169.83,
+    "end": 175.04
   },
   {
-    "start": 179.72,
-    "end": 183.73
+    "start": 175.04,
+    "end": 179.2
   },
   {
-    "start": 183.73,
-    "end": 191.85
+    "start": 179.2,
+    "end": 187.61
   },
   {
-    "start": 191.85,
-    "end": 196.65
+    "start": 187.61,
+    "end": 192.58
   },
   {
-    "start": 196.65,
-    "end": 204.59
+    "start": 192.58,
+    "end": 200.81
   },
   {
-    "start": 204.59,
-    "end": 209.35
+    "start": 200.81,
+    "end": 205.74
   },
   {
-    "start": 209.35,
-    "end": 216.801
+    "start": 205.74,
+    "end": 216.381
   }
 ];

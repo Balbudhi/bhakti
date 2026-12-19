@@ -21,33 +21,21 @@ window.SONG_META = {
     "Pandurang Dikshit",
     "Shirdi Ke Sai Baba",
     "Shirdi Ke Sai Baba 1977",
-    "Sumar Manuva",
-    "Sirdi Sai",
     "Shirdi Sai Baba movie songs",
     "Shirdi Sai movie songs",
     "Shirdi Sai Baba film songs",
-    "Shirdi Sai film songs"
+    "Shirdi Sai film songs",
+    "Sumar Manuva",
+    "Sirdi Sai"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4211s",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 13,
-      "title": "Gustākhī Māf Huzūr",
-      "poet": ""
-    },
-    {
-      "sequenceIndex": 20,
-      "title": "Sumar Manuvā",
-      "poet": ""
-    }
-  ],
+  "sourceUrl": "https://www.youtube.com/watch?v=qGC-gzW6_aA",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-bd432351d97a21632dd24c6b85d6175739a3cc8e298b30dc31b1d6259d858d61.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-15a8e30276e6ab4129841e92f48e08d6460e53ef1ac951d3d9506b92cfe4e5d8.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-69b2004f5b83dafd7ff6796e04f038b2924dec5f5883333b7c25c803b4eec2a5.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-4b3fd9f91b451358945653d6aeaa298bdc50c17212d45b914b397553617b36d9.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -561,624 +549,12 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "pardon": {
-    "source": "गुस्ताख़ी माफ़ हुज़ूर",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "गुस्ताख़ी",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "माफ़",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "हुज़ूर",
-        "wordIndices": [
-          2
-        ]
-      }
-    ],
-    "roman": "Gustākhī māf huzūr",
-    "english": "{1:Pardon }{0:my boldness, }{2:sir.}",
-    "words": [
-      {
-        "roman": "Gustākhī",
-        "gloss": "boldness in speaking out",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "māf",
-        "gloss": "forgive",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "huzūr",
-        "gloss": "sir; respectful address to a superior",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "officer": {
-    "source": "अगर कोई अंग्रेज़ अफ़सर आता है",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "अगर",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "कोई",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "अंग्रेज़",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "अफ़सर",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "आता",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "है",
-        "wordIndices": [
-          5
-        ]
-      }
-    ],
-    "roman": "Agar koī aṅgrez afsar ātā hai",
-    "english": "{0:If }{1:a }{2:British }{3:officer }{4,5:comes,}",
-    "words": [
-      {
-        "roman": "Agar",
-        "gloss": "if",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "koī",
-        "gloss": "some, an",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "aṅgrez",
-        "gloss": "British",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "afsar",
-        "gloss": "officer",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ātā",
-        "gloss": "comes",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai",
-        "gloss": "marks the present tense",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "miles": {
-    "source": "तो आप मीलों मील भागे चले जाते हैं उनको मिलने के लिए",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "तो",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "आप",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "मीलों",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "मील",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "भागे",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "चले",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "जाते",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "उनको",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "मिलने",
-        "wordIndices": [
-          9
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          10
-        ]
-      },
-      {
-        "text": "लिए",
-        "wordIndices": [
-          11
-        ]
-      }
-    ],
-    "roman": "to āp mīloṃ mīl bhāge cale jāte haĩ unko milne ke liye",
-    "english": "{0:then }{1:you }{6,7:go }{4,5:running off }{2,3:for miles and miles }{10,11:to }{9:meet }{8:him.}",
-    "words": [
-      {
-        "roman": "to",
-        "gloss": "then",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āp",
-        "gloss": "you, respectfully",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mīloṃ",
-        "gloss": "miles",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mīl",
-        "gloss": "mile after mile",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhāge",
-        "gloss": "running",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "cale",
-        "gloss": "off, on your way",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jāte",
-        "gloss": "go",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haĩ",
-        "gloss": "marks habitual action",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "unko",
-        "gloss": "him, respectfully",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "milne",
-        "gloss": "meet",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "links the act with its purpose",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "liye",
-        "gloss": "for, in order to",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "behind": {
-    "source": "आप आगे आगे और मैं पीछे",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "आप",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "आगे",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "आगे",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "और",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "मैं",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "पीछे",
-        "wordIndices": [
-          5
-        ]
-      }
-    ],
-    "roman": "Āp āge āge aur maiṃ pīche",
-    "english": "{0:You }{1,2:out in front }{3:and }{4:me }{5:behind.}",
-    "words": [
-      {
-        "roman": "Āp",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āge",
-        "gloss": "in front",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āge",
-        "gloss": "right out in front",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "aur",
-        "gloss": "and",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pīche",
-        "gloss": "behind",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "perhaps": {
-    "source": "कहीं ऐसा न हो",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "कहीं",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "ऐसा",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "हो",
-        "wordIndices": [
-          3
-        ]
-      }
-    ],
-    "roman": "Kahī̃ aisā na ho",
-    "english": "{0,2,3:Could it }{1:be}",
-    "words": [
-      {
-        "roman": "Kahī̃",
-        "gloss": "perhaps; introduces a possibility",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "aisā",
-        "gloss": "like this",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "not; with kahī̃, suggests what might happen",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ho",
-        "gloss": "may happen",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "baba": {
-    "source": "कि बाबा को मिलने के लिए",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "कि",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "बाबा",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "को",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "मिलने",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "लिए",
-        "wordIndices": [
-          5
-        ]
-      }
-    ],
-    "roman": "ki Bābā ko milne ke liye",
-    "english": "{0:that }{4,5:when we go to }{3:meet }{1,2:Bābā,}",
-    "words": [
-      {
-        "roman": "ki",
-        "gloss": "that; introduces the possibility",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Bābā",
-        "gloss": "Father; Sāī Bābā of Śirḍī",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ko",
-        "gloss": "marks Bābā as the one to be met",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "milne",
-        "gloss": "meet",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "links the meeting to the purpose",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "liye",
-        "gloss": "for, in order to",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "ahead": {
-    "source": "मैं आगे आगे और आप मेरे पीछे",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मैं",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "आगे",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "आगे",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "और",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "आप",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "मेरे",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "पीछे",
-        "wordIndices": [
-          6
-        ]
-      }
-    ],
-    "roman": "maiṃ āge āge aur āp mere pīche",
-    "english": "{0:I’ll be }{1,2:out in front }{3:and }{4:you’ll be }{6:behind }{5:me?}",
-    "words": [
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āge",
-        "gloss": "in front",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āge",
-        "gloss": "out ahead",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "aur",
-        "gloss": "and",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āp",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mere",
-        "gloss": "me; the person ahead",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pīche",
-        "gloss": "behind",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "deed": {
-    "source": "…ण और फल कर्म भाग्य का स्मर लो बारं बार",
+    "source": "कारण और फल कर्म भाग्य का स्मर लो बारं बार",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
-        "text": "…ण",
+        "text": "कारण",
         "wordIndices": [
           0
         ]
@@ -1238,12 +614,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "…ṇ aur phal karma bhāgya kā smar lo bāraṃ bār",
-    "english": "{0:… }{1:and }{2:the fruit }{5:of }{3:action }{4:and fate, }{6,7:remember it }{8:again }{9:and again.}",
+    "roman": "Kāraṇ aur phal karma bhāgya kā smar lo bāraṃ bār",
+    "english": "{6,7:Remember }{8:again }{9:and again }{0:the cause }{1:and }{2:the fruit }{5:of }{3:action }{4:and fate.}",
     "words": [
       {
-        "roman": "…ṇ",
-        "gloss": "final sound of a word cut short by the dialogue",
+        "roman": "Kāraṇ",
+        "gloss": "cause, reason",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2154,41 +1530,6 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "pardon",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "officer",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "miles",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "behind",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "perhaps",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "baba",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "ahead",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "deed",
     "section": "verse",
     "repeats": 1
@@ -2196,6 +1537,16 @@ window.SONG_SEQUENCE = [
   {
     "ref": "wheel",
     "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "sumar",
+    "section": "refrain",
+    "repeats": 2
+  },
+  {
+    "ref": "five",
+    "section": "refrain",
     "repeats": 1
   },
   {
@@ -2276,161 +1627,141 @@ window.SONG_SEQUENCE = [
   {
     "ref": "hail",
     "section": "closing",
-    "repeats": 9
+    "repeats": 7
   }
 ];
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.19,
-    "end": 23.02
+    "start": 5.32,
+    "end": 28.97
   },
   {
-    "start": 23.02,
-    "end": 26.71
+    "start": 28.97,
+    "end": 32.8
   },
   {
-    "start": 26.71,
-    "end": 30.42
+    "start": 32.8,
+    "end": 36.65
   },
   {
-    "start": 30.42,
-    "end": 35.19
+    "start": 36.65,
+    "end": 41.59
   },
   {
-    "start": 35.19,
-    "end": 41.53
+    "start": 41.59,
+    "end": 48.16
   },
   {
-    "start": 41.53,
-    "end": 44.92
+    "start": 48.16,
+    "end": 51.67
   },
   {
-    "start": 44.92,
-    "end": 48.58
+    "start": 51.67,
+    "end": 55.46
   },
   {
-    "start": 48.58,
-    "end": 60.77
+    "start": 55.46,
+    "end": 68.09
   },
   {
-    "start": 60.77,
-    "end": 64.22
+    "start": 68.09,
+    "end": 71.66
   },
   {
-    "start": 64.22,
-    "end": 67.84
+    "start": 71.66,
+    "end": 74.37
   },
   {
-    "start": 67.84,
-    "end": 71.11
+    "start": 74.37,
+    "end": 77.77
   },
   {
-    "start": 71.11,
-    "end": 74.69
+    "start": 77.77,
+    "end": 81.48
   },
   {
-    "start": 74.69,
-    "end": 79.28
+    "start": 81.48,
+    "end": 94.29
   },
   {
-    "start": 79.28,
-    "end": 81.16
+    "start": 94.29,
+    "end": 100.24
   },
   {
-    "start": 81.16,
-    "end": 82.96
+    "start": 100.24,
+    "end": 103.67
   },
   {
-    "start": 82.96,
-    "end": 86.22
+    "start": 103.67,
+    "end": 107.37
   },
   {
-    "start": 86.22,
-    "end": 88.7
+    "start": 107.37,
+    "end": 111.1
   },
   {
-    "start": 88.7,
-    "end": 89.89
+    "start": 111.1,
+    "end": 114.81
   },
   {
-    "start": 89.89,
-    "end": 91.32
+    "start": 114.81,
+    "end": 127.2
   },
   {
-    "start": 91.32,
-    "end": 93.94
+    "start": 127.2,
+    "end": 135.34
   },
   {
-    "start": 93.94,
-    "end": 99.38
+    "start": 135.34,
+    "end": 138.64
   },
   {
-    "start": 99.38,
-    "end": 102.69
+    "start": 138.64,
+    "end": 142.29
   },
   {
-    "start": 102.69,
-    "end": 106.27
+    "start": 142.29,
+    "end": 154.87
   },
   {
-    "start": 106.27,
-    "end": 118.24
+    "start": 154.87,
+    "end": 158.33
   },
   {
-    "start": 118.24,
-    "end": 126.1
+    "start": 158.33,
+    "end": 160.87
   },
   {
-    "start": 126.1,
-    "end": 129.29
+    "start": 160.87,
+    "end": 164.24
   },
   {
-    "start": 129.29,
-    "end": 132.81
+    "start": 164.24,
+    "end": 167.93
   },
   {
-    "start": 132.81,
-    "end": 144.96
+    "start": 167.93,
+    "end": 171.64
   },
   {
-    "start": 144.96,
-    "end": 148.3
+    "start": 171.64,
+    "end": 175.34
   },
   {
-    "start": 148.3,
-    "end": 150.75
+    "start": 175.34,
+    "end": 186.99
   },
   {
-    "start": 150.75,
-    "end": 154.0
+    "start": 186.99,
+    "end": 194.28
   },
   {
-    "start": 154.0,
-    "end": 157.57
+    "start": 194.28,
+    "end": 200.92
   },
   {
-    "start": 157.57,
-    "end": 161.15
-  },
-  {
-    "start": 161.15,
-    "end": 164.71
-  },
-  {
-    "start": 164.71,
-    "end": 175.96
-  },
-  {
-    "start": 175.96,
-    "end": 182.99
-  },
-  {
-    "start": 182.99,
-    "end": 189.4
-  },
-  {
-    "start": 189.4,
-    "end": 217.481
+    "start": 200.92,
+    "end": 224.821
   }
 ];

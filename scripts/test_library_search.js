@@ -209,7 +209,7 @@ const filmSearches = [
       "Sai film", "Shirdi Sai film", "Sai Baba movie songs", "Sai movie songs"],
     slugs: [
       "sainath-tere-hazaron-haath", "bhola-bhandari-sai", "deepavali-manayi-suhani",
-      "dukhiyon-ke-daata", "sai-baba-bolo", "dar-bhi-chhoda", "sumar-manva",
+      "dukhiyon-ke-daata", "sai-baba-bolo", "sumar-manva",
       "dum-dum-damaroo", "raham-nazar-karo-shirdi-1977", "sai-baba-bolo-opening",
       "sai-ram-sai-shyam-1977", "shirdi-mera-pandharpur-1977", "shirdi-ke-sai-baba-selections",
     ],
