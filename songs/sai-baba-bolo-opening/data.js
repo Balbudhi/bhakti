@@ -21,22 +21,21 @@ window.SONG_META = {
     "Sai Shyam Bolo",
     "Allah Sai Bolo",
     "Nanak Sai Bolo",
-    "Sai Baba Bolo  Opening Chant",
-    "Sirdi Sai",
     "Shirdi Sai Baba movie songs",
     "Shirdi Sai movie songs",
     "Shirdi Sai Baba film songs",
-    "Shirdi Sai film songs"
+    "Shirdi Sai film songs",
+    "Sai Baba Bolo  Opening Chant",
+    "Sirdi Sai"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=339s",
-  "writerAttribution": "Poet (film song)",
+  "sourceUrl": "https://www.youtube.com/watch?v=FVInutULq58&t=328s",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-92f98064404ad3f63cc930ef3a8188379c0cb56a85450d843ff52cec64164a6b.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-8cdb4d7a38a9700079558d5a87ea7e770071b9ef6cdc90ba8e221a24daffdf92.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-d6151c32d93ea9e672cdb7f3beed16beb54e37016b26af8b474175b4260af3db.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-be819916e1cb0cc9bdd9237fec66f1d1c6f599848bf60740c0effb1fb284a34d.m4a",
       "type": "audio/mp4"
     }
   ],

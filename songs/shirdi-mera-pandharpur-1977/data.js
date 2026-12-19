@@ -26,38 +26,41 @@ window.SONG_META = {
     "Ghanshyam",
     "Das Ganu",
     "Manmohan Krishna",
+    "Shirdi Sai Baba movie songs",
+    "Shirdi Sai movie songs",
+    "Shirdi Sai Baba film songs",
+    "Shirdi Sai film songs",
     "Sirdi Mera Pandharpur",
     "Das Ganu Maharaj",
     "Sirdi Sai",
     "Vitthala",
     "Visnu",
-    "Krsna",
-    "Shirdi Sai Baba movie songs",
-    "Shirdi Sai movie songs",
-    "Shirdi Sai Baba film songs",
-    "Shirdi Sai film songs"
+    "Krsna"
   ],
   "musicDirector": "Pandurang Dixit",
-  "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3881s",
+  "sourceUrl": "https://www.youtube.com/watch?v=FVInutULq58&t=3871s",
   "writerAttribution": "Poet (source hymn)",
   "sectionNotices": [
     {
       "sequenceIndex": 2,
       "title": "Śirḍī Merā Paṇḍharpur",
+      "poet": "",
       "note": "Gaṇū recites his prayer over the singing."
     },
     {
       "sequenceIndex": 12,
-      "title": "Śirḍī Merā Paṇḍharpur"
+      "title": "Śirḍī Merā Paṇḍharpur",
+      "poet": "",
+      "note": ""
     }
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-802a519d736fe7f2f4becdb40c3e18f4366e77428f12d5dd8f8bee54fc677587.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-fdcb6dc70a0f6c02727b2dd3b381ae6fb39478e7140375579c13413576f205cc.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-2bc781ac44e03495b5b0c52a93d9dbf46cf17571e4ea92dba7c903734d6eab77.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-3a34bc452c51ca1d25a97f9140b187188711a1bb0c04463ff02668d83c9e58de.m4a",
       "type": "audio/mp4"
     }
   ],

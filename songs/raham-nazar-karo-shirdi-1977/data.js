@@ -21,30 +21,31 @@ window.SONG_META = {
     "Shirdi Ke Sai Baba 1977",
     "Pandurang Dikshit",
     "Kakad Aarti",
-    "Raham Nazar Karo  Sai Raham Nazar Karna",
-    "Das Ganu Maharaj",
-    "Sirdi Sai",
     "Shirdi Sai Baba movie songs",
     "Shirdi Sai movie songs",
     "Shirdi Sai Baba film songs",
-    "Shirdi Sai film songs"
+    "Shirdi Sai film songs",
+    "Raham Nazar Karo  Sai Raham Nazar Karna",
+    "Das Ganu Maharaj",
+    "Sirdi Sai"
   ],
   "musicDirector": "Pandurang Dixit",
-  "sourceUrl": "https://www.youtube.com/watch?v=wHzhtn1LVbA&t=50s",
+  "sourceUrl": "https://www.youtube.com/watch?v=FVInutULq58&t=39s",
   "sectionNotices": [
     {
       "sequenceIndex": 22,
       "title": "Sāī̃ Raham Nazar Karnā",
-      "poet": "Dās Gaṇū Mahārāj"
+      "poet": "Dās Gaṇū Mahārāj",
+      "note": ""
     }
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-7e068b1bba3edd35eb7f3d8d5b90e3c1ffc64d5ff6f4a49847e6f4cb10af14ca.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-84025c6fa6c5cbe52085df0369fee9815ca162e1ae5d988c210d02170060506f.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-6fc223ad2312af89c994da0f013c7a56b715b2c8f06d7e3f63f88f55acfb6c70.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-6409c9b2c896c633416e78dac42e24f73ca68dc3c6fa31ded4f9c07960c3bfeb.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -558,17 +559,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāthī ākhir kā kiyā na koī",
-    "english": "{3:I made }{4,5:no }{0:companion }{2:for }{1:my final hour.}",
+    "english": "{3:I made }{4,5:no }{0:friend }{2:who would stay with me to }{1:the end.}",
     "words": [
       {
         "roman": "Sāthī",
-        "gloss": "companion; partner",
+        "gloss": "companion, friend who stands by you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākhir",
-        "gloss": "the end; final hour",
+        "gloss": "the end; here, the end of life",
         "concept_key": "",
         "preserve_in_english": false
       },

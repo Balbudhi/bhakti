@@ -3,8 +3,8 @@
 The initial review covered 387 published performances. It continued the
 [recording and source research](credit-research-2026-11-23.md). It left their
 sung texts, translations, timing maps, audio and prior translation reviews
-intact. The 13 film readers and ten related performances below bring the
-catalogue to 410. Positions count displayed occurrences from zero. The second
+intact. The 12 film readers and ten related performances below bring the
+catalogue to 409. Positions count displayed occurrences from zero. The second
 pass reviewed all 165 readers with notices. Inline headings identify distinct
 texts, quotations, prayers and returns by title or opening words. Ordinary
 stanzas stay together. A change of subject alone establishes no new attribution.
@@ -262,30 +262,35 @@ These performances remain useful textual comparisons.
 
 ## Shirdi Ke Sai Baba (1977)
 
-The [film](https://www.youtube.com/watch?v=wHzhtn1LVbA) governs the cuts,
-words, order and dialogue. Compare the [label album](https://music.amazon.in/albums/B073HWKJ8X)
+The times below refer to the original [scene reference](https://www.youtube.com/watch?v=wHzhtn1LVbA).
+The PlayMovies upload has repeated subscription sounds. Exclude that channel
+from recording intake. Check other uploads for the same effects, including
+inside instrumental passages. Use the [Ultra Bhakti film](https://www.youtube.com/watch?v=FVInutULq58)
+for the nine readers that retain film cuts. Its clock runs about ten seconds
+earlier. The other three use the linked label recordings, with their own
+timings and sung repetitions.
+
+Compare the [label album](https://music.amazon.in/albums/B073HWKJ8X)
 and [film credits](https://www.moviebuff.com/shirdi-ke-sai-baba). Use
 Pandurang Dixit throughout, with Pandurang Dikshit searchable. A film-wide
-list of singers does not identify each incidental performance. The original
-Opus stream is first and AAC is the playback alternative. The following
-times refer to the film, rounded down to the second.
+list of singers does not identify each incidental performance.
 
 | Start | Performance | Editorial decision |
 | --- | --- | --- |
 | [0:50](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=50s) | Raham Nazar Karo | The two Dās Gaṇū prayers occur in the reverse of their order in our Kākaḍ reader. Sāī Raham Nazar Karnā begins at sequence index 22, counting instrumental passages. |
 | [5:39](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=339s) | Sāī Bābā Bolo, opening chant | A distinct take with a regular call and response. No individual vocalist established. |
 | [8:18](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=498s) | Sāī Rām Sāī Śyām | A continuous cycle of names, heard twelve times, with a wordless voice over the chorus. |
-| [39:16](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=2356s) | [Dīpāvalī Manāī Suhānī](https://www.youtube.com/watch?v=0GoyHbgSFSc) | Asha Bhosle, words and music by Pandurang Dixit. The lighting of lamps leads into the singing. |
-| [57:43](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3463s) | Dar Bhī Choṛā | Asha Bhosle sings Dev Kishan’s words. The dancer tries to tempt Bābā into dropping his supposed disguise. The audible *veś* and the dialogue support that reading. No devotional subject applies. |
+| [39:16](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=2356s) | [Dīpāvalī Manāī Suhānī](https://www.youtube.com/watch?v=k_ScWt_QA4o) | Asha Bhosle, words and music by Pandurang Dixit. The soundtrack begins with the music, without the wind from the scene. |
+| [57:43](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3463s) | Dar Bhī Choṛā | Asha Bhosle sings Dev Kishan’s words. The dancer tries to tempt Bābā into dropping his supposed disguise. The audible *veś* and the dialogue support that reading. Excluded from the devotional library. |
 | [1:04:41](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=3881s) | Śirḍī Merā Paṇḍharpur | Compare the [Gaṇū hymn](https://www.sai.org.in/sites/default/files/HE-2021%20jul-aug.pdf#page=14) and [spoken passage](https://www.filmyquotes.com/stars/491). The first sung *Viṭṭhal mere* is partly masked by speech. The matching musical phrase and clearer repetition support the reading. The closing title fades mid-line. |
-| [1:10:11](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4211s) | [Sumar Manuvā](https://www.youtube.com/watch?v=qGC-gzW6_aA) | Anup Jalota sings Pandurang Dixit’s [song](https://atulsongaday.me/2019/07/29/sumar-manwa-sumar-re-panchtatva-suvichaar/). The conversation interrupts a stanza. Retain only what is audible on the return. |
+| [1:10:11](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4211s) | [Sumar Manuvā](https://www.youtube.com/watch?v=qGC-gzW6_aA) | Anup Jalota sings Pandurang Dixit’s [song](https://atulsongaday.me/2019/07/29/sumar-manwa-sumar-re-panchtatva-suvichaar/). The label recording keeps the instrumental passage, the complete kāraṇ line and the repeated refrain. |
 | [1:22:01](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=4921s) | [Sāī Bābā Bolo](https://www.youtube.com/watch?v=BwbiSzNXILs) | Mohammed Rafi, Jani Babu, Anup Jalota and Anuradha Paudwal. Manoj Kumar’s film song quotes [Kabīr, Gurū Granth Sāhib 1349](https://www.srigranth.org/servlet/gurbani.gurbani?Action=KeertanPage&K=1349&L=19&id=57706) at 28. The Punjabi prayer resumes the film lyric at 32. Keep the answering Sat Srī Akāl. |
 | [1:32:47](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=5567s) | [Ḍam Ḍam Ḍamarū](https://www.youtube.com/watch?v=vp7gYEQrB5c) | Anup Jalota sings the short Śiva scene. No named poet in the label credit. The closing question overlaps the last complete call. |
-| [1:41:01](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6061s) | [Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=KSOKfpgTzYQ) | Anup Jalota and Dilraj Kaur sing Brahmānand’s Śiva verses with a Sāī refrain. See the comparison above. |
+| [1:41:01](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6061s) | [Bholā Bhaṇḍārī](https://www.youtube.com/watch?v=c-GkUZstqMY) | Anup Jalota and Dilraj Kaur sing Brahmānand’s Śiva verses with a Sāī refrain. See the comparison above. |
 | [1:49:00](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=6540s) | Dukhiyoṃ Ke Dātā | Asha Bhosle sings Dev Kishan’s words. The film ends the shorter performance with a Sāī acclamation. |
 | [2:02:53](https://www.youtube.com/watch?v=wHzhtn1LVbA&t=7373s) | [Sāīnāth Tere Hazāroṃ Hāth](https://www.youtube.com/watch?v=B_VggIDc-hY) | Mohammed Rafi and Usha Mangeshkar sing Manoj Kumar’s lyric. The closing reprise at 2:19:18 repeats this recording. Twenty-four windows aligned with one continuous passage of the duet. |
 
-The thirteenth reader joins four short excerpts in film order. The heading
+The twelfth reader joins four short excerpts in film order. The heading
 of each excerpt appears above its first line. No added silence separates
 the clips. The excerpts remain identifiable through their titles and poets.
 

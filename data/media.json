@@ -456,14 +456,14 @@
     ],
     "bhola-bhandari-sai": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-11606cd863481284cb5f82b8023d2224271f6df7166ccb00e73507deff0a4936.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-8789693c40d1f0df25bf40ea2b0f77130fd500162de63f372360163d3073e164.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "11606cd863481284cb5f82b8023d2224271f6df7166ccb00e73507deff0a4936"
+        "sha256": "8789693c40d1f0df25bf40ea2b0f77130fd500162de63f372360163d3073e164"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-4e6a7c5025717858a87f50ce3db145f5f4070992f5a291c3018e5ace26a5ba29.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bhola-bhandari-sai-b56c1ea8c64f7db5903b482997a9041d8cf69b5cab83e27cbf5ff0553a4853a6.m4a",
         "type": "audio/mp4",
-        "sha256": "4e6a7c5025717858a87f50ce3db145f5f4070992f5a291c3018e5ace26a5ba29"
+        "sha256": "b56c1ea8c64f7db5903b482997a9041d8cf69b5cab83e27cbf5ff0553a4853a6"
       }
     ],
     "bhor-bhai-din-chadh-gaya": [
@@ -664,18 +664,6 @@
         "sha256": "0e8673ef37639f58807c42b866ee2bf0aa5964aa8412ca0ca8d9d3404c329c69"
       }
     ],
-    "dar-bhi-chhoda": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dar-bhi-chhoda-387bb89f4fa2280e739d0bb37bb2169f8e04345e1953aa2fcb7f74e6bc2826da.webm",
-        "type": "audio/webm; codecs=opus",
-        "sha256": "387bb89f4fa2280e739d0bb37bb2169f8e04345e1953aa2fcb7f74e6bc2826da"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dar-bhi-chhoda-47f83120ecae0f1ed63a7d7ff840c2da35f991d0904f66c3c941d45f53db61ee.m4a",
-        "type": "audio/mp4",
-        "sha256": "47f83120ecae0f1ed63a7d7ff840c2da35f991d0904f66c3c941d45f53db61ee"
-      }
-    ],
     "darsan-dena-pran-piyare": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/darsan-dena-pran-piyare.m4a",
@@ -721,14 +709,14 @@
     ],
     "deepavali-manayi-suhani": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-dbf714c511d31bd11f70ddf9c4ea958fbd059363a3994755e67e249fb6ffcf3f.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-1133ba1776dd9f35c889485e85fbb3b575a313dea3f8b36343a5987fd9e9c209.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "dbf714c511d31bd11f70ddf9c4ea958fbd059363a3994755e67e249fb6ffcf3f"
+        "sha256": "1133ba1776dd9f35c889485e85fbb3b575a313dea3f8b36343a5987fd9e9c209"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-576bd6b3d33415280b2bb2c1691269ebc78698837807b9263e13f0f91c5fd8b0.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/deepavali-manayi-suhani-7587e8bdb4fb685cf71235f8302321afac050e490fdd9c392f255b9f63d2d594.m4a",
         "type": "audio/mp4",
-        "sha256": "576bd6b3d33415280b2bb2c1691269ebc78698837807b9263e13f0f91c5fd8b0"
+        "sha256": "7587e8bdb4fb685cf71235f8302321afac050e490fdd9c392f255b9f63d2d594"
       }
     ],
     "deh-javo-athava-raho": [
@@ -864,26 +852,26 @@
     ],
     "dukhiyon-ke-daata": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dukhiyon-ke-daata-9f69acfaceab7a5bfb0b9f9817615ed278c6774594c29fb07c4f920ee42e1b64.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dukhiyon-ke-daata-5110d24ad4fa17c0017dbdb3799b7db06670c8d033badb99d7713cee38d231a3.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "9f69acfaceab7a5bfb0b9f9817615ed278c6774594c29fb07c4f920ee42e1b64"
+        "sha256": "5110d24ad4fa17c0017dbdb3799b7db06670c8d033badb99d7713cee38d231a3"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dukhiyon-ke-daata-7e1a9b6b5e7e999af604de2d691502ea2541c227a1a479f343611cc861bb8bad.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dukhiyon-ke-daata-2ec7c8d1792c45fbffbb0c3aa81d50633dadd06ac2bde11893d3a3a577fe0c7e.m4a",
         "type": "audio/mp4",
-        "sha256": "7e1a9b6b5e7e999af604de2d691502ea2541c227a1a479f343611cc861bb8bad"
+        "sha256": "2ec7c8d1792c45fbffbb0c3aa81d50633dadd06ac2bde11893d3a3a577fe0c7e"
       }
     ],
     "dum-dum-damaroo": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-6d9835dbd3a429096e76e4df1b173298543d12dd557e2d6a128eb982999190b0.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-e8b834d809daadbffe064390a4ba635eea16d6ade5ae96e93ced058ceb67eec2.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "6d9835dbd3a429096e76e4df1b173298543d12dd557e2d6a128eb982999190b0"
+        "sha256": "e8b834d809daadbffe064390a4ba635eea16d6ade5ae96e93ced058ceb67eec2"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-0048a47f2ad1afd0934b34b4b365ffea2a2da0c10c075180b48ab83d2e14f925.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-bc22a9b510e47ac49a42fdc1dad6c2896a05195eb9b8f7c9a7c072bf19aae1b4.m4a",
         "type": "audio/mp4",
-        "sha256": "0048a47f2ad1afd0934b34b4b365ffea2a2da0c10c075180b48ab83d2e14f925"
+        "sha256": "bc22a9b510e47ac49a42fdc1dad6c2896a05195eb9b8f7c9a7c072bf19aae1b4"
       }
     ],
     "duniya-de-dukhan": [
@@ -2928,14 +2916,14 @@
     ],
     "raham-nazar-karo-shirdi-1977": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-7e068b1bba3edd35eb7f3d8d5b90e3c1ffc64d5ff6f4a49847e6f4cb10af14ca.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-84025c6fa6c5cbe52085df0369fee9815ca162e1ae5d988c210d02170060506f.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "7e068b1bba3edd35eb7f3d8d5b90e3c1ffc64d5ff6f4a49847e6f4cb10af14ca"
+        "sha256": "84025c6fa6c5cbe52085df0369fee9815ca162e1ae5d988c210d02170060506f"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-6fc223ad2312af89c994da0f013c7a56b715b2c8f06d7e3f63f88f55acfb6c70.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raham-nazar-karo-shirdi-1977-6409c9b2c896c633416e78dac42e24f73ca68dc3c6fa31ded4f9c07960c3bfeb.m4a",
         "type": "audio/mp4",
-        "sha256": "6fc223ad2312af89c994da0f013c7a56b715b2c8f06d7e3f63f88f55acfb6c70"
+        "sha256": "6409c9b2c896c633416e78dac42e24f73ca68dc3c6fa31ded4f9c07960c3bfeb"
       }
     ],
     "rajabidiyolaginda-kasturi-ranga": [
@@ -3130,26 +3118,26 @@
     ],
     "sai-baba-bolo": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-11bc03f72d5273b9a0152a3343db9968e41faa2465f8fad451c72a8ee3d33562.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-2aa2a9a3dfcc4a6bae0a1f94c5821472b12a2ac1fb8f6946662be6374d536397.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "11bc03f72d5273b9a0152a3343db9968e41faa2465f8fad451c72a8ee3d33562"
+        "sha256": "2aa2a9a3dfcc4a6bae0a1f94c5821472b12a2ac1fb8f6946662be6374d536397"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-6946426c506d5cc3d110fabce0fbff9755e092a7d20d72afef85590f895653c1.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-d19b02212977c7f03fc16303b371b7f84f3054efafa2d71a047acdb61596ef4e.m4a",
         "type": "audio/mp4",
-        "sha256": "6946426c506d5cc3d110fabce0fbff9755e092a7d20d72afef85590f895653c1"
+        "sha256": "d19b02212977c7f03fc16303b371b7f84f3054efafa2d71a047acdb61596ef4e"
       }
     ],
     "sai-baba-bolo-opening": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-92f98064404ad3f63cc930ef3a8188379c0cb56a85450d843ff52cec64164a6b.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-8cdb4d7a38a9700079558d5a87ea7e770071b9ef6cdc90ba8e221a24daffdf92.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "92f98064404ad3f63cc930ef3a8188379c0cb56a85450d843ff52cec64164a6b"
+        "sha256": "8cdb4d7a38a9700079558d5a87ea7e770071b9ef6cdc90ba8e221a24daffdf92"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-d6151c32d93ea9e672cdb7f3beed16beb54e37016b26af8b474175b4260af3db.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-opening-be819916e1cb0cc9bdd9237fec66f1d1c6f599848bf60740c0effb1fb284a34d.m4a",
         "type": "audio/mp4",
-        "sha256": "d6151c32d93ea9e672cdb7f3beed16beb54e37016b26af8b474175b4260af3db"
+        "sha256": "be819916e1cb0cc9bdd9237fec66f1d1c6f599848bf60740c0effb1fb284a34d"
       }
     ],
     "sai-ke-11-vachan": [
@@ -3192,14 +3180,14 @@
     ],
     "sai-ram-sai-shyam-1977": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-223059a8ef8f4fad4c5971eb08278957a6cb6df0967be90b218d08136f11ddab.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-038a900afd1c539e3a3c5eafb56d4a3fa960d1275c38cbd5e174f4516a2ea103.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "223059a8ef8f4fad4c5971eb08278957a6cb6df0967be90b218d08136f11ddab"
+        "sha256": "038a900afd1c539e3a3c5eafb56d4a3fa960d1275c38cbd5e174f4516a2ea103"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-569fb750a7bee5e552fcc92e06c3a1282b90fb82c35e858b2551e84509c0eca8.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-sai-shyam-1977-0b986ce211a5fd10b2eeb03697723c5f5f87477cf37360bc9ce66cf4db4cc988.m4a",
         "type": "audio/mp4",
-        "sha256": "569fb750a7bee5e552fcc92e06c3a1282b90fb82c35e858b2551e84509c0eca8"
+        "sha256": "0b986ce211a5fd10b2eeb03697723c5f5f87477cf37360bc9ce66cf4db4cc988"
       }
     ],
     "sai-sai-bol-sai-sai-bol": [
@@ -3230,14 +3218,14 @@
     ],
     "sainath-tere-hazaron-haath": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-3bacb4e5d70cfcc47fb308f8103f15aa6badeef341de3957423c7a16c92d0f19.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-97da73fb00a6a46de061ea051bb2b834f4b0a55804caba1119b992319b1b6428.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "3bacb4e5d70cfcc47fb308f8103f15aa6badeef341de3957423c7a16c92d0f19"
+        "sha256": "97da73fb00a6a46de061ea051bb2b834f4b0a55804caba1119b992319b1b6428"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-a4bb0b056ac0a3956152a342ba2122bcba4c7633a67fe2734fc1730b8786900d.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sainath-tere-hazaron-haath-a4fc0de754e1b9c8cc6c107f74259f0d2d891113e06b70e6173e25f13eebc980.m4a",
         "type": "audio/mp4",
-        "sha256": "a4bb0b056ac0a3956152a342ba2122bcba4c7633a67fe2734fc1730b8786900d"
+        "sha256": "a4fc0de754e1b9c8cc6c107f74259f0d2d891113e06b70e6173e25f13eebc980"
       }
     ],
     "sakatore-oi-kandiche-sakale": [
@@ -3439,26 +3427,26 @@
     ],
     "shirdi-ke-sai-baba-selections": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-ke-sai-baba-selections-4a2f877e49448967097a379aff47f6928403e5745e847a0202a7ece7b5ff2001.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-ke-sai-baba-selections-f732c5d4de8805aa39e4e8ee036fa3d1782607f2be867e5075fcd502b8c7fbc8.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "4a2f877e49448967097a379aff47f6928403e5745e847a0202a7ece7b5ff2001"
+        "sha256": "f732c5d4de8805aa39e4e8ee036fa3d1782607f2be867e5075fcd502b8c7fbc8"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-ke-sai-baba-selections-0cc3fe00a5d73dff2f896bb151929cdd075baece50d1fbf3bd23a646d0c68777.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-ke-sai-baba-selections-26310bbdeb796cecd08f8c7501daa1107a89ad2e09e2fc84ebd22c78d7a7c8d8.m4a",
         "type": "audio/mp4",
-        "sha256": "0cc3fe00a5d73dff2f896bb151929cdd075baece50d1fbf3bd23a646d0c68777"
+        "sha256": "26310bbdeb796cecd08f8c7501daa1107a89ad2e09e2fc84ebd22c78d7a7c8d8"
       }
     ],
     "shirdi-mera-pandharpur-1977": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-802a519d736fe7f2f4becdb40c3e18f4366e77428f12d5dd8f8bee54fc677587.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-fdcb6dc70a0f6c02727b2dd3b381ae6fb39478e7140375579c13413576f205cc.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "802a519d736fe7f2f4becdb40c3e18f4366e77428f12d5dd8f8bee54fc677587"
+        "sha256": "fdcb6dc70a0f6c02727b2dd3b381ae6fb39478e7140375579c13413576f205cc"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-2bc781ac44e03495b5b0c52a93d9dbf46cf17571e4ea92dba7c903734d6eab77.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shirdi-mera-pandharpur-1977-3a34bc452c51ca1d25a97f9140b187188711a1bb0c04463ff02668d83c9e58de.m4a",
         "type": "audio/mp4",
-        "sha256": "2bc781ac44e03495b5b0c52a93d9dbf46cf17571e4ea92dba7c903734d6eab77"
+        "sha256": "3a34bc452c51ca1d25a97f9140b187188711a1bb0c04463ff02668d83c9e58de"
       }
     ],
     "shirdi-wale-sai-baba": [
@@ -3672,14 +3660,14 @@
     ],
     "sumar-manva": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-bd432351d97a21632dd24c6b85d6175739a3cc8e298b30dc31b1d6259d858d61.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-15a8e30276e6ab4129841e92f48e08d6460e53ef1ac951d3d9506b92cfe4e5d8.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "bd432351d97a21632dd24c6b85d6175739a3cc8e298b30dc31b1d6259d858d61"
+        "sha256": "15a8e30276e6ab4129841e92f48e08d6460e53ef1ac951d3d9506b92cfe4e5d8"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-69b2004f5b83dafd7ff6796e04f038b2924dec5f5883333b7c25c803b4eec2a5.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sumar-manva-4b3fd9f91b451358945653d6aeaa298bdc50c17212d45b914b397553617b36d9.m4a",
         "type": "audio/mp4",
-        "sha256": "69b2004f5b83dafd7ff6796e04f038b2924dec5f5883333b7c25c803b4eec2a5"
+        "sha256": "4b3fd9f91b451358945653d6aeaa298bdc50c17212d45b914b397553617b36d9"
       }
     ],
     "sumukh-pratham-he-svanam-gayak": [
