@@ -3218,65 +3218,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 281
   },
   {
-    "slug": "prabhu-kar-sab-dukh-door-hamare",
-    "queueId": "f1ce0198",
-    "title": "Prabhu Kara Saba Dukha Dūra Hamāre",
-    "credit": "Brahmanand · Bhimsen Joshi",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Rama",
-      "Prabhu Kar Sab Dukh Door Hamare"
-    ],
-    "writer": "Brahmanand",
-    "singer": "Bhimsen Joshi",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/prabhu-kar-sab-dukh-door-hamare.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Rāma",
-    "queueNumber": 165
-  },
-  {
-    "slug": "anuraniya-thokada",
-    "queueId": "aef9a379",
-    "title": "Aṇureṇiyā Thokaḍā",
-    "credit": "Tukārām · Bhimsen Joshi · Ram Pathak",
-    "languageTags": [
-      "Marathi"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Tukaram · Bhimsen Joshi · Ram Pathak",
-      "Tukaram",
-      "Anuraniya Thokada with lyrics | Pt. Bhimsen Joshi | अणुरेणिया थोकडा | Marathi Bhajan |",
-      "Anuraniya Thokda",
-      "Sant Tukaram",
-      "Tukaram Maharaj",
-      "Aṇuraṇiyā Thokadā"
-    ],
-    "writer": "Tukārām",
-    "singer": "Bhimsen Joshi",
-    "composer": "Ram Pathak",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/anuraniya-thokada.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/anuraniya-thokada.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Gajalele Abhang",
-    "queueNumber": 11
-  },
-  {
     "slug": "je-ka-ranjale-ganjale",
     "queueId": "d9cb45ed",
     "title": "Je Kā Rañjale Gāñjale",
@@ -3508,6 +3449,33 @@ window.BHAKTI_SONGS = [
     "queueNumber": 151
   },
   {
+    "slug": "prabhu-kar-sab-dukh-door-hamare",
+    "queueId": "f1ce0198",
+    "title": "Prabhu Kara Saba Dukha Dūra Hamāre",
+    "credit": "Brahmanand · Bhimsen Joshi",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Rama",
+      "Prabhu Kar Sab Dukh Door Hamare"
+    ],
+    "writer": "Brahmanand",
+    "singer": "Bhimsen Joshi",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/prabhu-kar-sab-dukh-door-hamare.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 165
+  },
+  {
     "slug": "sab-paise-ke-bhai",
     "queueId": "f4291178",
     "title": "Sab Paisā Ke Bhāī",
@@ -3541,6 +3509,42 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kabīr",
     "queueNumber": 178
+  },
+  {
+    "slug": "anuraniya-thokada",
+    "queueId": "aef9a379",
+    "title": "Aṇureṇiyā Thokaḍā",
+    "credit": "Tukārām · Bhimsen Joshi · Ram Pathak",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Tukaram · Bhimsen Joshi · Ram Pathak",
+      "Tukaram",
+      "Anuraniya Thokada with lyrics | Pt. Bhimsen Joshi | अणुरेणिया थोकडा | Marathi Bhajan |",
+      "Anuraniya Thokda",
+      "Sant Tukaram",
+      "Tukaram Maharaj",
+      "Aṇuraṇiyā Thokadā"
+    ],
+    "writer": "Tukārām",
+    "singer": "Bhimsen Joshi",
+    "composer": "Ram Pathak",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/anuraniya-thokada.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/anuraniya-thokada.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gajalele Abhang",
+    "queueNumber": 11
   },
   {
     "slug": "sangat-santan-ki-karle",
@@ -5169,8 +5173,7 @@ window.BHAKTI_SONGS = [
     "subjectTags": [
       "Śirḍī Sāī",
       "Viṭṭhala",
-      "Viṣṇu",
-      "Kṛṣṇa"
+      "Viṣṇu"
     ],
     "searchAliases": [
       "Shirdi Mera Pandharpur",
@@ -8030,7 +8033,9 @@ window.BHAKTI_SONGS = [
       "Braj",
       "Hindi"
     ],
-    "subjectTags": [],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
     "searchAliases": [
       "Balam Avo Hamare Geh Re",
       "Kabir · Manoj Mishra · Kashyap Vora",
@@ -10538,7 +10543,8 @@ window.BHAKTI_SONGS = [
     ],
     "subjectTags": [
       "Guru",
-      "Nirguṇa"
+      "Nirguṇa",
+      "Alakh Nirañjana"
     ],
     "searchAliases": [
       "Alakh Niranjan",
@@ -11595,7 +11601,8 @@ window.BHAKTI_SONGS = [
       "Odia"
     ],
     "subjectTags": [
-      "Alekha Nirañjana"
+      "Alakh Nirañjana",
+      "Nirguṇa"
     ],
     "searchAliases": [
       "Satpathy Baba",
@@ -15238,4 +15245,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "64a56e8234ce93810f4834f4316859ed6c27deca4ea0956003cdb0f370bc79e7";
+window.BHAKTI_SHUFFLE_REVISION = "ebe15fbf79d0e814681b47d7330b3c46f6b2ecc48060345922922a75e83cf3c0";

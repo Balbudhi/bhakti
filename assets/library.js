@@ -47,7 +47,8 @@
         [title], [writer, singer, composer, ensemble, credit, song.musicDirector, song.vocalist, song.translator, song.originalPoet,
           ...(song.sectionPoets || [])],
         [subtitle, slug, ...(song.searchAliases || [])],
-        [...(song.subjectTags || []), ...(song.languageTags || [])],
+        [...(song.subjectTags || []), ...(song.languageTags || []),
+          ...(song.subjectTags?.includes("Alakh Nirañjana") ? ["Alekha Niranjana", "Alak Niranjan"] : [])],
       ].map(values => values.filter(Boolean).flatMap(searchForms));
       songSearchFields.set(song, { fields, all: fields.flat(), tie: [
         sortKey(title), sortKey(singer || writer || credit || title || slug), sortKey(slug),

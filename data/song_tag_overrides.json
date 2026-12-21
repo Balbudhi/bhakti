@@ -31298,7 +31298,8 @@
     },
     "jogii-re-kian-jau-dura-deshe": {
       "addTags": [
-        "Alekha Nirañjana"
+        "Alakh Nirañjana",
+        "Nirguṇa"
       ],
       "evidence": [
         {
@@ -31317,10 +31318,31 @@
         },
         {
           "operation": "add",
-          "tag": "Alekha Nirañjana",
+          "tag": "Alakh Nirañjana",
           "lineId": "alekha-niranjana-namaku-sumari",
           "source": "ଅଲେଖ ନିରଞ୍ଜନ ନାମକୁ ସୁମରି",
-          "reason": "Alekha Nirañjana is explicitly remembered by name and the wandering ascetic entrusts himself to this Lord."
+          "reason": "The yogi remembers Alekha Nirañjana and entrusts himself to this Lord. Group the Odia name with the Kannada invocation for discovery while retaining each sung form. This does not identify the two ascetics or their lineages."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "alekha-niranjana-namaku-sumari",
+          "source": "ଅଲେଖ ନିରଞ୍ଜନ ନାମକୁ ସୁମରି",
+          "reason": "Remembering the unseen Lord, taking the path of an Alekha ascetic and entrusting himself to that Lord give the whole journey its devotional purpose."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "sansare-bolailu-alekha-jogai",
+          "source": "ସଂସାରେ ବୋଲାଇଲୁ ଅଲେଖ ଯୋଗାଇ",
+          "reason": "Remembering the unseen Lord, taking the path of an Alekha ascetic and entrusting himself to that Lord give the whole journey its devotional purpose."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "nijaku-teki-dei-prabhunka-hatare",
+          "source": "ନିଜକୁ ଟେକି ଦେଇ ପ୍ରଭୁଙ୍କ ହାତରେ",
+          "reason": "Remembering the unseen Lord, taking the path of an Alekha ascetic and entrusting himself to that Lord give the whole journey its devotional purpose."
         }
       ],
       "removeTags": [
@@ -32194,7 +32216,9 @@
       "performedSourcesSha256": "cbdda0657a838a94d1a7709c252d7756ddd5f5734da54119eaaa4a9dd12cd266"
     },
     "prabhu-kar-sab-dukh-door-hamare": {
-      "addTags": [],
+      "addTags": [
+        "Nirguṇa"
+      ],
       "evidence": [
         {
           "operation": "remove",
@@ -32230,6 +32254,20 @@
           "lineId": "verse-4-line-1",
           "source": "सच्चिदानंद रूप तुम्हारो",
           "reason": "The whole performed prayer addresses only Prabhu, creator/sustainer, inner ruler and Satcitānanda. It contains no Rāma name, identifying relationship, iconography or episode. The exact local recording receipt identifies only a Ram compilation and no source URL; that album category does not establish the narrower addressee. Bounded external checks found no performance-specific identity evidence sufficient to retain Rāma."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "verse-2-line-1",
+          "source": "सकल व्यापक अंतरयामी",
+          "reason": "The prayer describes the all-pervading indweller whose form is being, consciousness and bliss. These sustained descriptions of the Lord support Nirguṇa devotion without identifying the Lord from the album title."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "verse-4-line-1",
+          "source": "सच्चिदानंद रूप तुम्हारो",
+          "reason": "The prayer describes the all-pervading indweller whose form is being, consciousness and bliss. These sustained descriptions of the Lord support Nirguṇa devotion without identifying the Lord from the album title."
         }
       ],
       "removeTags": [
@@ -32958,6 +32996,137 @@
         }
       ],
       "performedSourcesSha256": "ff441d923d411acdb8d6496c99de77ca803a465be9696f76da2e624c2a23da35"
+    },
+    "alakh-niranjan": {
+      "addTags": [
+        "Alakh Nirañjana"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Alakh Nirañjana",
+          "lineId": "call",
+          "source": "ಅಲಖ್ ನಿರಂಜನ ಘಿಲ್ ಘಿಲ್ ಗುಂಜನ ಭವ ಭಯ ಭಂಜನ ಬೈರಾಗಿ",
+          "reason": "The yogi calls on the Unseen, Stainless One when he arrives, as his voice rings out and as he leaves. The invocation frames his gift of inward sight and closes the song. The name and the broader Nirguṇa theme both guide discovery."
+        },
+        {
+          "operation": "add",
+          "tag": "Alakh Nirañjana",
+          "lineId": "bronze",
+          "source": "ಹೇ ಅಲಖ್ ನಿರಂಜನ ಅಲಖ್ ನಿರಂಜನ ಕಂಚಿನ ಕಂಠವು ಮೊಳಗಿತ್ತು",
+          "reason": "The yogi calls on the Unseen, Stainless One when he arrives, as his voice rings out and as he leaves. The invocation frames his gift of inward sight and closes the song. The name and the broader Nirguṇa theme both guide discovery."
+        },
+        {
+          "operation": "add",
+          "tag": "Alakh Nirañjana",
+          "lineId": "depart",
+          "source": "ಅಲಖ್ ನಿರಂಜನ ಅಲಖ್ ನಿರಂಜನ ನಡೆದನು ನಿರ್ವ್ಯಥೆ ಆ ಜೋಗಿ",
+          "reason": "The yogi calls on the Unseen, Stainless One when he arrives, as his voice rings out and as he leaves. The invocation frames his gift of inward sight and closes the song. The name and the broader Nirguṇa theme both guide discovery."
+        },
+        {
+          "operation": "add",
+          "tag": "Alakh Nirañjana",
+          "lineId": "last-call",
+          "source": "ಅಲಖ್ ನಿರಂಜನ",
+          "reason": "The yogi calls on the Unseen, Stainless One when he arrives, as his voice rings out and as he leaves. The invocation frames his gift of inward sight and closes the song. The name and the broader Nirguṇa theme both guide discovery."
+        }
+      ],
+      "performedSourcesSha256": "338d99f2b337e13b81f4853447543cb744e59a000e5e94e6b18410f0fdee05b7"
+    },
+    "anuraniya-thokada": {
+      "addTags": [
+        "Nirguṇa"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "verse-1a",
+          "source": "गिळुनी सांडिलें कलेवर",
+          "reason": "Tukārām moves beyond bodily form and the division between knower, knowing and known. The lamp shines within. This abhaṅga centers on formless realization without naming a particular deity."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "verse-2a",
+          "source": "सांडिली त्रिपुटी",
+          "reason": "Tukārām moves beyond bodily form and the division between knower, knowing and known. The lamp shines within. This abhaṅga centers on formless realization without naming a particular deity."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "verse-2b",
+          "source": "दीप उजळला घटीं",
+          "reason": "Tukārām moves beyond bodily form and the division between knower, knowing and known. The lamp shines within. This abhaṅga centers on formless realization without naming a particular deity."
+        }
+      ],
+      "performedSourcesSha256": "d2cf4b59b45bf4e30e7617302a91604a502ea6853cb34a99129accabcc5bb0d3"
+    },
+    "balam-aao-hamare-geh-re": {
+      "addTags": [
+        "Nirguṇa"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "balam-aavo-hamare-geh-re",
+          "source": "बालम आवो हमारे गेह रे",
+          "reason": "The bride longs for heart-to-heart union with the unseen Beloved, from the plea to enter her home to the final longing for a glimpse. This is the inward bridal devotion of the Kabīr tradition. No particular embodied deity is identified."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "dil-se-nahi-dil-lagaya",
+          "source": "दिल से नहीं दिल लगाया",
+          "reason": "The bride longs for heart-to-heart union with the unseen Beloved, from the plea to enter her home to the final longing for a glimpse. This is the inward bridal devotion of the Kabīr tradition. No particular embodied deity is identified."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "ab-to-behal-kabir-bhayo-hai",
+          "source": "अब तो बेहाल कबीर भयो है",
+          "reason": "The bride longs for heart-to-heart union with the unseen Beloved, from the plea to enter her home to the final longing for a glimpse. This is the inward bridal devotion of the Kabīr tradition. No particular embodied deity is identified."
+        },
+        {
+          "operation": "add",
+          "tag": "Nirguṇa",
+          "lineId": "bin-dekhe-jiv-jay-re",
+          "source": "बिन देखे जीव जाय रे",
+          "reason": "The bride longs for heart-to-heart union with the unseen Beloved, from the plea to enter her home to the final longing for a glimpse. This is the inward bridal devotion of the Kabīr tradition. No particular embodied deity is identified."
+        }
+      ],
+      "performedSourcesSha256": "818434bd21f0bd8d7e3a72a12a4266312f37257eafaf74816b9babdbca49062b"
+    },
+    "shirdi-mera-pandharpur-1977": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "dark",
+          "source": "साँवरे घनश्याम",
+          "reason": "Ghanaśyām describes the Viṭṭhala who dwells here in Śirḍī. The refrain places Paṇḍharpur in Śirḍī and the closing prayer asks Sāīnāth to accept the salutation. The description supplies no separate Kṛṣṇa devotion."
+        },
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "here",
+          "source": "यहीं विराजे विठ्ठल मेरे",
+          "reason": "Ghanaśyām describes the Viṭṭhala who dwells here in Śirḍī. The refrain places Paṇḍharpur in Śirḍī and the closing prayer asks Sāīnāth to accept the salutation. The description supplies no separate Kṛṣṇa devotion."
+        },
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "god",
+          "source": "साईनाथ भगवान",
+          "reason": "Ghanaśyām describes the Viṭṭhala who dwells here in Śirḍī. The refrain places Paṇḍharpur in Śirḍī and the closing prayer asks Sāīnāth to accept the salutation. The description supplies no separate Kṛṣṇa devotion."
+        }
+      ],
+      "removeTags": [
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "57980afdb8ef8e7a7c120bdc3cb6996e268cf63976d4b8a8f6929327b998a0c6"
     }
   }
 }

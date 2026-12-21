@@ -141,6 +141,9 @@ class Signal:
 # be incidental; these signals may never be used as an automatic tag writer.
 SIGNALS = tuple(Signal(tag, "name", "Named form; establish its role in this passage.", aliases)
                 for tag, aliases in tag_taxonomy.TAG_ALIASES.items()) + (
+    Signal("Alakh Nirañjana", "name", "Check whether the invocation anchors the devotion.",
+           ("alak niranjan", "alak niranjana", "alakh niranjan", "alakh niranjana", "alekha niranjan", "alekha niranjana",
+            "ಅಲಖ್ ನಿರಂಜನ", "ଅଲେଖ ନିରଞ୍ଜନ", "अलख निरंजन", "अलख निरञ्जन")),
     Signal("Kṛṣṇa", "epithet", "Krishna/Vishnu epithet; determine the addressed form.",
            ("banvari", "banwari", "banavari", "banawari", "madhav", "murari", "murar",
             "mukand", "mukunda", "mukund", "shyam", "shyama", "syama", "kanha", "kanhaiya",

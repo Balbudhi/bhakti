@@ -9,7 +9,9 @@ window.SONG_META = {
   "languages": [
     "Hindi"
   ],
-  "subjectTags": [],
+  "subjectTags": [
+    "Nirguṇa"
+  ],
   "searchAliases": [
     "Rama",
     "Prabhu Kar Sab Dukh Door Hamare"
