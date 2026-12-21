@@ -117,6 +117,18 @@
         "sha256": "a1f41d915ac15885cd22b3fa02dea8588897042bd49b1458ad7386d57b0e9d8a"
       }
     ],
+    "aditya-hrudayam": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aditya-hrudayam-5dab977e1bc4aa81835af8f1b8714b5dde21758ccc413523dc419a60db66b0f9.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "5dab977e1bc4aa81835af8f1b8714b5dde21758ccc413523dc419a60db66b0f9"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aditya-hrudayam-f61881c2575bab71d67a8a3cd36404e619a9c9a56978419ab95bde57d67b32b8.m4a",
+        "type": "audio/mp4",
+        "sha256": "f61881c2575bab71d67a8a3cd36404e619a9c9a56978419ab95bde57d67b32b8"
+      }
+    ],
     "adiyogi-kailash-kher-live": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/adiyogi-kailash-kher-live-fe703b1f879ae5d2b06f8e87c62db0f41bbd061810073dd69724954e9aab50a6.m4a",
@@ -2659,6 +2671,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/o-bhagwan.m4a",
         "type": "audio/mp4",
         "sha256": "213de0d32889f6bb8395f858f7463c01803e55d47fe6196faf7fdea54b752df0"
+      }
+    ],
+    "o-paalanhaare": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/o-paalanhaare-3f9c12b3f1fc99dd69042f0dab1937ce024f3056449c4ec3bec7ea8664c34ceb.m4a",
+        "type": "audio/mp4",
+        "sha256": "3f9c12b3f1fc99dd69042f0dab1937ce024f3056449c4ec3bec7ea8664c34ceb"
       }
     ],
     "o-shirdi-ke-sai": [

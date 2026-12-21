@@ -6964,6 +6964,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 94
   },
   {
+    "slug": "o-paalanhaare",
+    "queueId": "f69a02e3",
+    "title": "O Pālanhāre",
+    "credit": "Javed Akhtar · Lata Mangeshkar & Udit Narayan · A.R. Rahman",
+    "languageTags": [
+      "Hindi",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "O Paalanhaare",
+      "O Palanhare",
+      "O Palan Hare",
+      "O Paalan Haare",
+      "Lagaan",
+      "Lagaan 2001",
+      "A R Rahman",
+      "Tumre Bin Hamra Kauno Nahin",
+      "Nirguna"
+    ],
+    "writer": "Javed Akhtar",
+    "singer": "Lata Mangeshkar & Udit Narayan",
+    "composer": "A.R. Rahman",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/o-paalanhaare-3f9c12b3f1fc99dd69042f0dab1937ce024f3056449c4ec3bec7ea8664c34ceb.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Lata Mangeshkar",
+      "Udit Narayan"
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 422
+  },
+  {
     "slug": "meruguvantidi-alamelumanga",
     "queueId": "22e1a9fc",
     "title": "Meruguvaṇṭidi Alamēlumaṅga",
@@ -13037,6 +13076,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 377
   },
   {
+    "slug": "aditya-hrudayam",
+    "queueId": "0db6f9e1",
+    "title": "Ādityahṛdayam",
+    "credit": "Vālmīki · Soolamangalam Sisters",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Sūrya"
+    ],
+    "searchAliases": [
+      "Aditya Hrudayam",
+      "Aditya Hridayam",
+      "Aditya Hrdaya",
+      "Aditya Hrudaya Stotram",
+      "Sulamangalam Sisters",
+      "Valmiki Ramayana",
+      "Yuddha Kanda",
+      "Surya",
+      "Adityahrdayam",
+      "Valmiki"
+    ],
+    "writer": "Vālmīki",
+    "singer": "Soolamangalam Sisters",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aditya-hrudayam-5dab977e1bc4aa81835af8f1b8714b5dde21758ccc413523dc419a60db66b0f9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aditya-hrudayam-f61881c2575bab71d67a8a3cd36404e619a9c9a56978419ab95bde57d67b32b8.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "writerAttribution": "Poet (Rāmāyaṇa verses)",
+    "subtitle": "Sūrya",
+    "queueNumber": 421
+  },
+  {
     "slug": "sivapuranam",
     "queueId": "1f79ece2",
     "title": "Civapurāṇam",
@@ -15159,4 +15238,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "88399b682e87df16f97d3f5e874792eb018698a0c1523a4f33f1ccef34623fc2";
+window.BHAKTI_SHUFFLE_REVISION = "64a56e8234ce93810f4834f4316859ed6c27deca4ea0956003cdb0f370bc79e7";

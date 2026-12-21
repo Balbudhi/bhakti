@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "scope": "Contextual dispositions of the finite subject signal screen; not an exhaustive certification of all possible references. Accepted additions are recorded with performed-source witnesses in song_tag_overrides.json.",
   "decisions": {
+    "aditya-hrudayam": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "39cb8690e7af7442d562d2fa939988f4a0a8c0792606ca90b601e601c833e0a6",
+        "reason": "Agastya teaches Rāma to worship the Sun. Rāma is the listener and worshipper in the narrative, including the repeated address in verse 3. Neither the hymn nor the separate closing prayer is offered to him."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "ce3b63165cf20850fd7f71db3f5445ef7d01dc6f8611e834d45683f27c61ce31",
+        "reason": "The divine roster in verse 8 identifies Sūrya with Viṣṇu. Verse 19 addresses the Sun as lord of Acyuta alongside Brahmā and Īśāna. Both lines praise Sūrya and give no independent prayer to Viṣṇu."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "18d91808da73fd6b293f731b2a2d4f9042c86b53417544a46055765c175ef87b",
+        "reason": "Verse 8 identifies Sūrya with Śiva among the gods who are his very self. Śambhu in verse 11 is a solar epithet. Verse 19 addresses the Sun as lord of Īśāna and invokes the Sun’s fierce form. These lines contain no separate Śiva devotion."
+      }
+    },
     "aisa-pyar-baha-de-maiya": {
       "Śiva": {
         "decision": "dismiss",
@@ -6020,8 +6037,18 @@
     "prakritim-paramam": {
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "8685757557dc144fd09c4f8c953d49463d2b5b31f3161c68e8dae40d34ad57dd",
+        "inputHash": "bc92d5350c01f33628bd759570e3a7f817dbe57a676a6b16b2074fa9339254dd",
         "reason": "The hymn asks Śāradā Devī for wisdom and describes her life as absorbed in Rāmakṛṣṇa. The final prayer names them both. Śāradā here identifies the Holy Mother, with no separate address to Sarasvatī."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "1b11cdfbe206993d6724faf8c65eed7aa9429876bae21fe5d982096567d834e5",
+        "reason": "The popup explains Rāma as part of the name of Śrī Rāmakṛṣṇa. The hymn praises Śāradā Devī and closes with homage to her and Rāmakṛṣṇa. It contains no independent address to Rāma."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "355273db0ce559f3095afadb676af976856ad1246d77381f9535aaec0d68a0ed",
+        "reason": "The popup explains Kṛṣṇa as part of the name of Śrī Rāmakṛṣṇa. The hymn praises Śāradā Devī and closes with homage to her and Rāmakṛṣṇa. It contains no independent address to Kṛṣṇa."
       }
     }
   }

@@ -82,19 +82,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivābhyāṃ",
-        "gloss": "to the two Auspicious Ones; Śiva and Pārvatī",
+        "gloss": "to you two Auspicious Ones; Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nava",
-        "gloss": "fresh, new",
+        "gloss": "fresh, just beginning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yauvanābhyām",
-        "gloss": "to the two in their youth",
+        "gloss": "youth, shared by you both",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parasparāśliṣṭavapurdharābhyām",
-    "english": "{2:your }{1:bodies }{0:locked in each other’s embrace,}",
+    "english": "{2:who bear }{1:two bodies }{0:clasped in each other’s embrace,}",
     "words": [
       {
         "roman": "parasparāśliṣṭa",
@@ -142,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharābhyām",
-        "gloss": "to you two who bear, who have",
+        "gloss": "who bear these bodies, the two of you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -174,23 +174,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nagendrakanyāvṛṣaketanābhyām",
-    "english": "{1:to the Daughter }{0:of the Mountain King }{2:and the Lord whose banner bears the bull.}",
+    "english": "{1:to the Daughter }{0:of the Mountain King }{2:and the One whose banner bears the bull.}",
     "words": [
       {
         "roman": "nagendra",
-        "gloss": "King of Mountains; Himālaya, Pārvatī’s Father",
+        "gloss": "King of Mountains; Himālaya, father of Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanyā",
-        "gloss": "Daughter of the Mountain King; Pārvatī",
+        "gloss": "daughter; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vṛṣaketanābhyām",
-        "gloss": "Bearer of the Bull Banner; Śiva, paired with Pārvatī",
+        "gloss": "the One with the bull on His banner; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -232,13 +232,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "namo",
-        "gloss": "I bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "I bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārvatībhyām",
-        "gloss": "Daughter of the Mountain; Śiva’s Consort; Pārvatī, named with Śaṅkara",
+        "gloss": "Daughter of the Mountain; Śiva’s Consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -292,13 +292,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivābhyāṃ",
-        "gloss": "to the two Auspicious Ones; Śiva and Pārvatī",
+        "gloss": "to you two Auspicious Ones; Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadīśvarābhyām",
-        "gloss": "to the two sovereigns of the world",
+        "gloss": "to you two who rule the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -336,7 +336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagatpatibhyāṃ jayavigrahābhyām",
-    "english": "{1:Lord and Lady }{0:of the world, }{2:victory }{3:in bodily form,}",
+    "english": "{1:Lord and Lady }{0:of the world, }{3:the very embodiment of }{2:victory,}",
     "words": [
       {
         "roman": "jagat",
@@ -346,7 +346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patibhyāṃ",
-        "gloss": "to the Lord and Lady",
+        "gloss": "to you two, Lord and Lady",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -358,7 +358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vigrahābhyām",
-        "gloss": "to the two who embody",
+        "gloss": "whose very forms embody it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jambhārimukhyair abhivanditābhyām",
-    "english": "{2:revered }{1:by the gods led by }{0:Jambhāri.}",
+    "english": "{2:before whom }{1:the gods led by }{0:Jambhāri }{2:bow in reverence.}",
     "words": [
       {
         "roman": "jambhāri",
@@ -400,7 +400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhyair",
-        "gloss": "by those headed by",
+        "gloss": "with him at their head, the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,7 +438,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śivābhyāṃ paramauṣadhābhyām",
-    "english": "{0:I bow }{1:to you two Auspicious Ones, }{2:the supreme remedy,}",
+    "english": "{0:I bow }{1:to you two Auspicious Ones, }{2:the supreme medicine,}",
     "words": [
       {
         "roman": "namaḥ",
@@ -448,13 +448,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivābhyāṃ",
-        "gloss": "to the two Auspicious Ones; Śiva and Pārvatī",
+        "gloss": "to you two Auspicious Ones; Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramauṣadhābhyām",
-        "gloss": "to you two who are the supreme remedy",
+        "gloss": "to you two, the highest medicine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -490,7 +490,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pañcākṣarī",
-        "gloss": "the five-syllable mantra, namaḥ śivāya, “I bow to Śiva”",
+        "gloss": "the five syllables of the mantra namaḥ śivāya, “I bow to Śiva”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -502,7 +502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rañjitābhyām",
-        "gloss": "to you two who delight in it",
+        "gloss": "to you two who take delight in it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -540,7 +540,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prapañcasṛṣṭisthitisaṃhṛtābhyām",
-    "english": "{1:who bring }{0:the universe into being, }{2:sustain it }{3:and draw it back into yourselves.}",
+    "english": "{0:through whom the universe }{1:comes into being, }{2:endures }{3:and is gathered back.}",
     "words": [
       {
         "roman": "prapañca",
@@ -550,7 +550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sṛṣṭi",
-        "gloss": "creation",
+        "gloss": "creation, bringing into being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -562,7 +562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃhṛtābhyām",
-        "gloss": "to the two who draw it back into themselves at dissolution",
+        "gloss": "gathered back, withdrawn at dissolution",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -610,13 +610,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivābhyām",
-        "gloss": "to the two Auspicious Ones; Śiva and Pārvatī",
+        "gloss": "to you two Auspicious Ones; Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly",
+        "gloss": "beyond measure",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -654,23 +654,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "atyantam āsaktahṛdambujābhyām",
-    "english": "{2:the lotuses of your hearts }{0:wholly }{1:given to each other,}",
+    "english": "{2:your lotus hearts }{0:wholly }{1:given to each other,}",
     "words": [
       {
         "roman": "atyantam",
-        "gloss": "utterly, to the utmost",
+        "gloss": "wholly, to the utmost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsakta",
-        "gloss": "devoted, deeply attached to one another",
+        "gloss": "drawn to one another, deeply attached",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛdambujābhyām",
-        "gloss": "to you two whose hearts are lotuses",
+        "gloss": "your two lotus hearts, each a flower born in water",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -702,7 +702,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aśeṣalokaikahitaṅkarābhyām",
-    "english": "{1:the sole }{2:benefactors }{0:of all }{1:the worlds.}",
+    "english": "{1:who alone }{2:bring good to }{0:all }{1:the worlds.}",
     "words": [
       {
         "roman": "aśeṣa",
@@ -712,13 +712,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lokaika",
-        "gloss": "unique among all the worlds",
+        "gloss": "worlds and the one pair alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hitaṅkarābhyām",
-        "gloss": "to the two who bring about good",
+        "gloss": "to you two who work for their good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -766,19 +766,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivābhyāṃ",
-        "gloss": "to the two Auspicious Ones; Śiva and Pārvatī",
+        "gloss": "to you two Auspicious Ones; Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "strife, the discord of the age of Kali",
+        "gloss": "strife; the age of Kali, marked by discord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāśanābhyām",
-        "gloss": "to the two who put an end to it",
+        "gloss": "to you two who put an end to it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -820,7 +820,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kaṅkāla",
-        "gloss": "a skeleton, a form of bare bones",
+        "gloss": "a skeleton, bare bones",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -880,7 +880,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kailāsa",
-        "gloss": "Kailāsa; mountain home of Śiva and Pārvatī",
+        "gloss": "mountain home of Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,13 +940,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivābhyāṃ",
-        "gloss": "to the two Auspicious Ones; Śiva and Pārvatī",
+        "gloss": "to you two Auspicious Ones; Śiva and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣamekṣaṇābhyām",
-        "gloss": "to the two whose eyes are odd in number, three apiece",
+        "gloss": "to you two with an odd number of eyes, three each",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1006,7 +1006,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mallikā",
-        "gloss": "jasmine",
+        "gloss": "jasmine blossoms",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1044,7 +1044,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śobhāvatī śāntavatīśvarābhyām",
-    "english": "{0:to the Radiant One, }{1:the Peaceful One, and her Lord.}",
+    "english": "{0:to the radiant }{1:and serene Goddess and her Lord.}",
     "words": [
       {
         "roman": "śobhāvatī",
@@ -1054,7 +1054,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāntavatīśvarābhyām",
-        "gloss": "to the Peaceful One and her Lord; Pārvatī and Śiva",
+        "gloss": "the Serene One and her Lord; Pārvatī and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
