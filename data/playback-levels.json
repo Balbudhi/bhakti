@@ -3819,5 +3819,35 @@
     "peak": -5.1,
     "steps": -1,
     "sha256": "5c788c63a66601f146beb75c96a8375737f1206da28e1feac1f92db94bf24536"
+  },
+  "fe703b1f879ae5d2b06f8e87c62db0f41bbd061810073dd69724954e9aab50a6": {
+    "lufs": -18.1,
+    "peak": -0.4,
+    "steps": -1,
+    "sha256": "b57ac5344170581ed1fdd6f7bc4df553542755b5e0ebd55153918a0ebfe3a5fa"
+  },
+  "57df4bc43ad7f6c40b32e3c580ae7e9456ed2c1ab8a82e0c102fb4bb248c2c1b": {
+    "lufs": -11.1,
+    "peak": 1.0,
+    "steps": -2022,
+    "sha256": "059982c5589a7eb013e925ac69ca1e2237b8dcea713994566d904da572b625f0"
+  },
+  "e27e70fa6e99050b525a168bd66214b0f953c325ca39222e19124746e1f725ad": {
+    "lufs": -11.1,
+    "peak": 1.2,
+    "steps": -5,
+    "sha256": "6467222b706fbe38bf0abf6658530cccd3dfbf8d7b6d2a79d37a5b5d831e51de"
+  },
+  "06ffd8aad0fa6db4da43b717954c48a2cfa52715dc2695e4fdc94d879e55f137": {
+    "lufs": -13.9,
+    "peak": -0.0,
+    "steps": -3,
+    "sha256": "baed10c6fcc4b6f8aaba99c3fc54915a0f1214c011c1e26a7d27edcf8e8b7ae9"
+  },
+  "e8ed6748d3da66174eec7356592316f46ad740c08beb71600eda5cda38d0d0a9": {
+    "lufs": -14.1,
+    "peak": 0.5,
+    "steps": -3,
+    "sha256": "d791d46c7e1a6f5afd5d4de88c62e707068993c4d19f1309ec543d6e25dd3833"
   }
 }
