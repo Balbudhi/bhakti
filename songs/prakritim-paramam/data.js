@@ -72,7 +72,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "prakṛtiṃ",
-        "gloss": "creative Nature, the power of manifestation",
+        "gloss": "creative Nature, the power that brings the world into being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -84,13 +84,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "abhayāṃ",
-        "gloss": "a refuge from fear",
+        "gloss": "shelter from fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varadāṃ",
-        "gloss": "giver of boons",
+        "gloss": "giver of boons, one who grants what is asked",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -156,7 +156,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharāṃ",
-        "gloss": "bearing, wearing",
+        "gloss": "wearing, taking on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -168,7 +168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāpa",
-        "gloss": "burning distress",
+        "gloss": "burning pain, anguish",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -187,48 +187,36 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "शरणा",
+        "text": "शरणागत",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "गत",
+        "text": "सेवक",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "सेवक",
+        "text": "तोष",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "तोष",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
         "text": "करीं",
         "wordIndices": [
-          4
+          3
         ]
       }
     ],
     "roman": "śaraṇāgatasevakatoṣakarīṃ",
-    "english": "{4:you who bring }{3:joy }{2:to the servants }{1:who come to you }{0:for refuge,}",
+    "english": "{3:you who bring }{2:joy }{1:to your servants }{0:who have come to you for refuge,}",
     "words": [
       {
-        "roman": "śaraṇā",
-        "gloss": "for refuge",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gata",
-        "gloss": "come",
+        "roman": "śaraṇāgata",
+        "gloss": "who have come (āgata) for refuge (śaraṇa)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -246,7 +234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karīṃ",
-        "gloss": "bringing about",
+        "gloss": "bringing, giving",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -300,7 +288,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jananīṃ",
-        "gloss": "Mother, she who gives birth",
+        "gloss": "Mother of all, she who gives birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -350,7 +338,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guṇahīnasutān aparādhayutān",
-    "english": "{2:Your children, }{1:bereft of }{0:virtue, }{4:laden with }{3:offences,}",
+    "english": "{2:Your children, }{1:bereft of }{0:virtue, }{4:burdened with }{3:offences,}",
     "words": [
       {
         "roman": "guṇa",
@@ -366,7 +354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sutān",
-        "gloss": "children",
+        "gloss": "your children",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -378,7 +366,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yutān",
-        "gloss": "laden with",
+        "gloss": "burdened with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -422,7 +410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛpayā’dya samuddhara mohagatān",
-    "english": "{4:lost in }{3:delusion, }{2:lift them up }{1:today }{0:in your mercy.}",
+    "english": "{4:fallen into }{3:delusion—}{0:in your mercy, }{2:lift them out }{1:today.}",
     "words": [
       {
         "roman": "kṛpayā",
@@ -432,13 +420,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "’dya",
-        "gloss": "today",
+        "gloss": "today, now (adya)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samuddhara",
-        "gloss": "lift up and rescue",
+        "gloss": "lift up, rescue from peril",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -494,7 +482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taraṇīṃ bhavasāgarapārakarīṃ",
-    "english": "{0:Boat }{4:that carries us }{3:to the far shore }{2:of the ocean }{1:of existence,}",
+    "english": "{0:Boat }{4:that carries us }{3:to the far shore }{2:of the ocean }{1:of becoming,}",
     "words": [
       {
         "roman": "taraṇīṃ",
@@ -504,7 +492,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence, repeated becoming",
+        "gloss": "worldly existence, the cycle of becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -522,7 +510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karīṃ",
-        "gloss": "bringing across",
+        "gloss": "carrying to the far shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -564,7 +552,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṣayaṃ",
-        "gloss": "what attracts the senses",
+        "gloss": "an object of the senses, a source of pleasure",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -576,13 +564,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parihṛtya",
-        "gloss": "having turned away from",
+        "gloss": "having left behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always",
+        "gloss": "for all time",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -595,54 +583,30 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "चरणा",
+        "text": "चरणाम्बुरुहामृत",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "म्बुरुहा",
+        "text": "शान्ति",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "मृत",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "शान्ति",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
         "text": "सुधाम्",
         "wordIndices": [
-          4
+          2
         ]
       }
     ],
     "roman": "caraṇāmburuhāmṛtaśāntisudhām",
-    "english": "{1:From her lotus }{0:feet }{2:flows the draught of immortality, }{4:the nectar }{3:of peace.}",
+    "english": "{0:The deathless nectar of her lotus feet, }{2:the nectar }{1:of peace—}",
     "words": [
       {
-        "roman": "caraṇā",
-        "gloss": "feet",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mburuhā",
-        "gloss": "lotus, born in water",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mṛta",
-        "gloss": "nectar of immortality",
+        "roman": "caraṇāmburuhāmṛta",
+        "gloss": "deathless nectar (amṛta) of the lotus (amburuha) of her feet (caraṇa)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -704,7 +668,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "piba bhṛṅgamano bhavarogaharāṃ",
-    "english": "{0:Drink it, }{1:O bee }{2:of my mind! }{5:It heals }{4:the sickness }{3:of worldly life.}",
+    "english": "{0:drink it, }{2:O mind, }{1:O honeybee! }{5:It cures }{4:the sickness }{3:of worldly existence.}",
     "words": [
       {
         "roman": "piba",
@@ -714,19 +678,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhṛṅga",
-        "gloss": "bee",
+        "gloss": "honeybee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mano",
-        "gloss": "O mind",
+        "gloss": "O mind, addressed as a bee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence, repeated becoming",
+        "gloss": "worldly existence, the cycle of becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -738,7 +702,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harāṃ",
-        "gloss": "taking away, curing",
+        "gloss": "that cures, takes away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -798,7 +762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devi",
-        "gloss": "O Goddess; Holy Mother; Śāradā Devī",
+        "gloss": "O Goddess; Śāradā Devī, the Holy Mother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -840,7 +804,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "praṇateṣu",
-        "gloss": "to those bowed before you",
+        "gloss": "to those who bow down before you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -859,36 +823,24 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "चरणा",
+        "text": "चरणाश्रय",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "श्रय",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
         "text": "दानेन",
         "wordIndices": [
-          2
+          1
         ]
       }
     ],
     "roman": "caraṇāśrayadānena",
-    "english": "{2:by giving them }{1:refuge }{0:at your feet.}",
+    "english": "{1:by giving them }{0:shelter at your feet.}",
     "words": [
       {
-        "roman": "caraṇā",
-        "gloss": "feet",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śraya",
-        "gloss": "refuge",
+        "roman": "caraṇāśraya",
+        "gloss": "shelter (āśraya) at your feet (caraṇa)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -948,7 +900,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mayi",
-        "gloss": "O one filled with",
+        "gloss": "O you who are full of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -960,7 +912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "’stu",
-        "gloss": "may there be",
+        "gloss": "may there be (astu)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -985,26 +937,20 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "पटा",
+        "text": "पटावृते",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "वृते",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
         "text": "नित्यं",
         "wordIndices": [
-          3
+          2
         ]
       }
     ],
     "roman": "lajjāpaṭāvṛte nityaṃ",
-    "english": "{3:Ever }{2:wrapped in }{1:the veil }{0:of modesty,}",
+    "english": "{2:Ever }{1:wrapped in the veil }{0:of modesty,}",
     "words": [
       {
         "roman": "lajjā",
@@ -1013,14 +959,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "paṭā",
-        "gloss": "cloth, veil",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vṛte",
-        "gloss": "O one covered",
+        "roman": "paṭāvṛte",
+        "gloss": "O you who are covered (āvṛta) by a cloth or veil (paṭa)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1062,7 +1002,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śārade",
-        "gloss": "Holy Mother; Śāradā Devī",
+        "gloss": "O Śāradā; the Holy Mother; Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1170,19 +1110,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmakṛṣṇa",
-        "gloss": "spiritual teacher and husband of Śāradā Devī; Śrī Rāmakṛṣṇa",
+        "gloss": "Rāma and Kṛṣṇa joined in one name; Śāradā Devī’s husband and spiritual teacher, Śrī Rāmakṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gata",
-        "gloss": "gone to, absorbed in",
+        "gloss": "gone to, wholly absorbed in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇāṃ",
-        "gloss": "she whose very life breath",
+        "gloss": "whose very life breath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1267,20 +1207,14 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "रञ्जिता",
+        "text": "रञ्जिताकारां",
         "wordIndices": [
           2
-        ]
-      },
-      {
-        "text": "कारां",
-        "wordIndices": [
-          3
         ]
       }
     ],
     "roman": "tadbhāvarañjitākārāṃ",
-    "english": "{3:whose form }{2:is dyed in }{0:his }{1:spirit,}",
+    "english": "{2:whose very form is dyed in }{0:his }{1:spirit,}",
     "words": [
       {
         "roman": "tad",
@@ -1290,19 +1224,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāva",
-        "gloss": "spirit, inner state",
+        "gloss": "inner state, spiritual feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "rañjitā",
-        "gloss": "dyed, imbued",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kārāṃ",
-        "gloss": "she whose form",
+        "roman": "rañjitākārāṃ",
+        "gloss": "whose form (ākāra) is dyed, suffused (rañjita)",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1382,7 +1310,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavitraṃ caritaṃ yasyāḥ",
-    "english": "{2:She whose }{1:deeds }{0:are pure,}",
+    "english": "{2:To her whose }{1:conduct }{0:is pure,}",
     "words": [
       {
         "roman": "pavitraṃ",
@@ -1392,7 +1320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caritaṃ",
-        "gloss": "conduct, deeds",
+        "gloss": "conduct, the way she lived",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1482,7 +1410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpiṇyai",
-        "gloss": "to her who embodies in her very form",
+        "gloss": "to her who embodies it in her very being",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1542,7 +1470,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "homage, repeated",
+        "gloss": "homage, a second bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1567,30 +1495,24 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "प्रणता",
+        "text": "प्रणतार्ति",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "र्ति",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
         "text": "हन्त्रीं",
         "wordIndices": [
-          4
+          3
         ]
       }
     ],
     "roman": "devīṃ prasannāṃ praṇatārtihantrīṃ",
-    "english": "{1:Gracious }{0:Goddess, }{4:you who end }{3:the distress }{2:of those who bow,}",
+    "english": "{1:Gracious }{0:Goddess, }{3:you who end }{2:the distress of those who bow,}",
     "words": [
       {
         "roman": "devīṃ",
-        "gloss": "Goddess; Holy Mother; Śāradā Devī",
+        "gloss": "Goddess; Śāradā Devī, the Holy Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1601,20 +1523,14 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "praṇatā",
-        "gloss": "those who bow",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rti",
-        "gloss": "distress",
+        "roman": "praṇatārti",
+        "gloss": "the distress (ārti) of those who bow down (praṇata)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hantrīṃ",
-        "gloss": "destroyer, she who ends",
+        "gloss": "she who destroys, puts an end to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1627,54 +1543,42 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "योगी",
+        "text": "योगीन्द्र",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "न्द्र",
+        "text": "पूज्यां",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "पूज्यां",
+        "text": "युग",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "युग",
+        "text": "धर्म",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "धर्म",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
         "text": "पात्रीम्",
         "wordIndices": [
-          5
+          4
         ]
       }
     ],
     "roman": "yogīndrapūjyāṃ yugadharmapātrīm",
-    "english": "{2:worthy of worship by }{1:the greatest }{0:of yogis, }{5:vessel }{4:of the spiritual law }{3:of this age,}",
+    "english": "{1:worthy of worship by }{0:the greatest of yogis, }{4:vessel }{3:of the spiritual law }{2:of this age,}",
     "words": [
       {
-        "roman": "yogī",
-        "gloss": "yogis, practitioners of yoga",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ndra",
-        "gloss": "foremost, masters",
+        "roman": "yogīndra",
+        "gloss": "foremost (indra) among practitioners of yoga (yogin)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1692,13 +1596,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "spiritual law, right way of life",
+        "gloss": "the spiritual law, the way of right living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātrīm",
-        "gloss": "vessel, bearer",
+        "gloss": "vessel, she who bears it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1758,13 +1662,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion",
+        "gloss": "loving devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vijñāna",
-        "gloss": "knowledge from direct experience",
+        "gloss": "spiritual knowledge born of direct experience",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1818,7 +1722,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpāṃ",
-        "gloss": "she whose very form is",
+        "gloss": "she whose very nature is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1868,11 +1772,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "snehena badhnāsi mano’smadīyaṃ",
-    "english": "{0:With affection }{1:you bind }{3:our }{2:hearts.}",
+    "english": "{1:You bind }{3:our }{2:mind }{0:with your love.}",
     "words": [
       {
         "roman": "snehena",
-        "gloss": "with affection",
+        "gloss": "with affection, with love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1884,13 +1788,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mano",
-        "gloss": "mind, heart",
+        "gloss": "mind, the seat of thought and feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "’smadīyaṃ",
-        "gloss": "our",
+        "gloss": "our own (asmadīya)",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1938,19 +1842,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aśeṣān",
-        "gloss": "all, without exception",
+        "gloss": "all, leaving none over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saguṇī",
-        "gloss": "endowed with good qualities",
+        "gloss": "into something good, endowed with virtue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karoṣi",
-        "gloss": "you make",
+        "gloss": "you make, you turn into",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1988,29 +1892,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ahetunā no dayase sadoṣān",
-    "english": "{0:For no reason at all }{2:you have compassion on }{1:us, }{3:faults and all,}",
+    "english": "{0:Freely }{2:you show compassion }{1:to us, }{3:faults and all,}",
     "words": [
       {
         "roman": "ahetunā",
-        "gloss": "without a cause or motive",
+        "gloss": "without any cause, freely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "no",
-        "gloss": "us",
+        "gloss": "on us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayase",
-        "gloss": "you have compassion on",
+        "gloss": "you have compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadoṣān",
-        "gloss": "full of faults",
+        "gloss": "faults and all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2023,60 +1927,48 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "स्वा",
+        "text": "स्वाङ्के",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "ङ्के",
+        "text": "गृहीत्वा",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "गृहीत्वा",
+        "text": "यदिदं",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "यदिदं",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
         "text": "विचित्रम्",
         "wordIndices": [
-          4
+          3
         ]
       }
     ],
     "roman": "svāṅke gṛhītvā yadidaṃ vicitram",
-    "english": "{2:taking us onto }{0:your own }{1:lap. }{4:What a wonder }{3:this is!}",
+    "english": "{1:taking us }{0:into your own lap. }{3:What a wonder }{2:this is!}",
     "words": [
       {
-        "roman": "svā",
-        "gloss": "your own",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ṅke",
-        "gloss": "on the lap",
+        "roman": "svāṅke",
+        "gloss": "on your own (sva) lap (aṅka)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gṛhītvā",
-        "gloss": "having taken",
+        "gloss": "having taken us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yadidaṃ",
-        "gloss": "this very thing, that you do so",
+        "gloss": "that (yad) you do this (idam)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2120,7 +2012,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prasīda mātar vinayena yāce",
-    "english": "{0:Be gracious, }{1:Mother, }{2:humbly }{3:I beg you.}",
+    "english": "{0:Be gracious, }{1:Mother. }{2:Humbly }{3:I beg you,}",
     "words": [
       {
         "roman": "prasīda",
@@ -2180,7 +2072,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nityaṃ bhava snehavatī suteṣu",
-    "english": "{1:Be }{0:ever }{2:tender }{3:to your children.}",
+    "english": "{1:be }{0:ever }{2:tender }{3:to your children.}",
     "words": [
       {
         "roman": "nityaṃ",
@@ -2196,7 +2088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "snehavatī",
-        "gloss": "full of affection",
+        "gloss": "affectionate, full of tenderness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2246,11 +2138,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "premaikabinduṃ ciradagdhacitte",
-    "english": "{0:A single }{1:drop }{0:of love }{4:on a heart }{2:so long }{3:scorched,}",
+    "english": "{0:A single }{1:drop }{0:of love }{4:on a heart }{2:so long }{3:scorched—}",
     "words": [
       {
         "roman": "premaika",
-        "gloss": "of love (prema), a single (eka)",
+        "gloss": "one (eka), of love (prema)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2274,7 +2166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "citte",
-        "gloss": "on the heart",
+        "gloss": "on the heart, the seat of feeling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2318,17 +2210,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṣiñca cittaṃ kuru naḥ suśāntam",
-    "english": "{0:sprinkle it there }{2:and bring }{3:our }{1:hearts }{4:to perfect peace.}",
+    "english": "{0:sprinkle it there }{2:and bring }{3:our }{1:heart }{4:to perfect peace.}",
     "words": [
       {
         "roman": "viṣiñca",
-        "gloss": "sprinkle, pour out",
+        "gloss": "sprinkle over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cittaṃ",
-        "gloss": "heart, mind",
+        "gloss": "heart, the seat of feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2346,7 +2238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suśāntam",
-        "gloss": "perfectly still, deeply at peace",
+        "gloss": "utterly peaceful, deeply still",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2378,11 +2270,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jananīṃ Śāradāṃ devīṃ",
-    "english": "{0:Mother }{1:Śāradā }{2:Devī,}",
+    "english": "{0:To Mother }{1:Śāradā }{2:Devī,}",
     "words": [
       {
         "roman": "jananīṃ",
-        "gloss": "Mother",
+        "gloss": "Mother, she who gives birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2394,7 +2286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devīṃ",
-        "gloss": "Goddess; Śāradā Devī",
+        "gloss": "Goddess; the Holy Mother, Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2426,11 +2318,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmakṛṣṇaṃ jagadgurum",
-    "english": "{0:Rāmakṛṣṇa, }{2:teacher }{1:of the world,}",
+    "english": "{0:and to Rāmakṛṣṇa, }{2:teacher }{1:of the world,}",
     "words": [
       {
         "roman": "Rāmakṛṣṇaṃ",
-        "gloss": "spiritual teacher and husband of Śāradā Devī; Śrī Rāmakṛṣṇa",
+        "gloss": "Rāma and Kṛṣṇa joined in one name; Śāradā Devī’s husband and spiritual teacher, Śrī Rāmakṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2480,7 +2372,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pādapadme tayoḥ śritvā",
-    "english": "{3:having taken refuge }{1:at the lotus }{0:feet }{2:of you both,}",
+    "english": "{3:having taken refuge }{1:at the lotus }{0:feet }{2:of them both,}",
     "words": [
       {
         "roman": "pāda",
@@ -2490,19 +2382,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "padme",
-        "gloss": "at the lotus",
+        "gloss": "two lotuses, the two feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tayoḥ",
-        "gloss": "of those two",
+        "gloss": "of the two of them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śritvā",
-        "gloss": "having taken refuge",
+        "gloss": "having sought shelter",
         "concept_key": "",
         "preserve_in_english": false
       }
