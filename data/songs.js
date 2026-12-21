@@ -6521,6 +6521,38 @@ window.BHAKTI_SONGS = [
     "queueNumber": 299
   },
   {
+    "slug": "adiyogi-kailash-kher-live",
+    "queueId": "4a85a499",
+    "title": "Ādiyogī",
+    "credit": "Prasoon Joshi · Kailash Kher",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Adiyogi",
+      "Aadiyogi",
+      "Adi Yogi",
+      "The Source of Yoga",
+      "Kailash Kher Live",
+      "Isha Mahashivratri 2017",
+      "Siva"
+    ],
+    "writer": "Prasoon Joshi",
+    "singer": "Kailash Kher",
+    "composer": "Kailash Kher",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/adiyogi-kailash-kher-live-fe703b1f879ae5d2b06f8e87c62db0f41bbd061810073dd69724954e9aab50a6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 417
+  },
+  {
     "slug": "guru-karo-aparadha-kshyama",
     "queueId": "83a04fd4",
     "title": "Guru Kara Aparādha Kṣamā",
@@ -10458,6 +10490,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 21
   },
   {
+    "slug": "alakh-niranjan",
+    "queueId": "8025764c",
+    "title": "Alakh Nirañjana",
+    "credit": "Paṇḍharīnāthācārya Galagali · Ram Miriyala · Sounds of Isha",
+    "languageTags": [
+      "Kannada"
+    ],
+    "subjectTags": [
+      "Guru",
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Alakh Niranjan",
+      "Alakh Niranjana",
+      "Pandharinathacharya Galagali",
+      "Ram Miriyala",
+      "Sounds of Isha",
+      "Pandharinathacarya Galagali",
+      "Nirguna"
+    ],
+    "writer": "Paṇḍharīnāthācārya Galagali",
+    "singer": "Ram Miriyala",
+    "composer": "Sounds of Isha",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/alakh-niranjan-57df4bc43ad7f6c40b32e3c580ae7e9456ed2c1ab8a82e0c102fb4bb248c2c1b.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/alakh-niranjan-e27e70fa6e99050b525a168bd66214b0f953c325ca39222e19124746e1f725ad.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Guru",
+    "queueNumber": 418
+  },
+  {
     "slug": "rudrashtakam-rameshbhai-oza",
     "queueId": "ef07b1c2",
     "title": "Rudrāṣṭakam",
@@ -13192,6 +13261,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 174
   },
   {
+    "slug": "uma-maheshwara-stotram",
+    "queueId": "3d9b54f9",
+    "title": "Umāmaheśvara Stotram",
+    "credit": "Ādi Śaṅkarācārya · Sounds of Isha · Bharadwaj Ravi",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "searchAliases": [
+      "Uma Maheshwara Stotram",
+      "Uma Maheswara Sthotram",
+      "Uma Maheshvara Stotra",
+      "Namah Shivabhyam",
+      "Damaru",
+      "Adiyogi Chants",
+      "Adi Shankara",
+      "Umamahesvara Stotram",
+      "Adi Sankaracarya",
+      "Siva",
+      "Sakti",
+      "Parvati"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Sounds of Isha",
+    "composer": "Bharadwaj Ravi",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/uma-maheshwara-stotram-e8ed6748d3da66174eec7356592316f46ad740c08beb71600eda5cda38d0d0a9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Sounds of Isha",
+    "subtitle": "Śiva",
+    "queueNumber": 420
+  },
+  {
     "slug": "uyarvara-uyar-nalam",
     "queueId": "d9a30547",
     "title": "Uyarvaṟa Uyar Nalam",
@@ -13910,6 +14019,46 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 409
+  },
+  {
+    "slug": "prakritim-paramam",
+    "queueId": "1a7c90c3",
+    "title": "Prakṛtiṃ Paramām",
+    "credit": "Svāmī Abhedānanda · Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Prakritim Paramam Stotram",
+      "Sri Sarada Devi Stotram",
+      "Shri Sharada Devi Stotram",
+      "Holy Mother",
+      "Ramakrishna Math Bangalore",
+      "Swami Abhedananda",
+      "Sarada Devi",
+      "Prakrtim Paramam",
+      "Svami Abhedananda",
+      "Sakti"
+    ],
+    "writer": "Svāmī Abhedānanda",
+    "singer": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/prakritim-paramam-06ffd8aad0fa6db4da43b717954c48a2cfa52715dc2695e4fdc94d879e55f137.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Swami Purushottamananda",
+      "Members of Swami Vivekananda Yuvaka Sangha"
+    ],
+    "subtitle": "Śāradā Devī",
+    "queueNumber": 419
   },
   {
     "slug": "sai-ram-sai-shyam-1977",
@@ -15010,4 +15159,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "65352b45c86c030e0569e866c94b40e43b66cb8333022afb039aad8b60bfa87e";
+window.BHAKTI_SHUFFLE_REVISION = "88399b682e87df16f97d3f5e874792eb018698a0c1523a4f33f1ccef34623fc2";

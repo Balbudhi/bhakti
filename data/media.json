@@ -117,6 +117,13 @@
         "sha256": "a1f41d915ac15885cd22b3fa02dea8588897042bd49b1458ad7386d57b0e9d8a"
       }
     ],
+    "adiyogi-kailash-kher-live": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/adiyogi-kailash-kher-live-fe703b1f879ae5d2b06f8e87c62db0f41bbd061810073dd69724954e9aab50a6.m4a",
+        "type": "audio/mp4",
+        "sha256": "fe703b1f879ae5d2b06f8e87c62db0f41bbd061810073dd69724954e9aab50a6"
+      }
+    ],
     "aga-karunakara": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aga-karunakara-0e09378e4022b0b7b0aa06fba58fd63df03cdc74f235645ca6f5bd05b9c157a3.webm",
@@ -163,6 +170,18 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/akashi-zep-ghe-re-pakhara.m4a",
         "type": "audio/mp4",
         "sha256": "fb83f0dc44e733634944d41fbd9ba534333a4c09b6b246ab94a426a95c4f7ee0"
+      }
+    ],
+    "alakh-niranjan": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/alakh-niranjan-57df4bc43ad7f6c40b32e3c580ae7e9456ed2c1ab8a82e0c102fb4bb248c2c1b.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "57df4bc43ad7f6c40b32e3c580ae7e9456ed2c1ab8a82e0c102fb4bb248c2c1b"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/alakh-niranjan-e27e70fa6e99050b525a168bd66214b0f953c325ca39222e19124746e1f725ad.m4a",
+        "type": "audio/mp4",
+        "sha256": "e27e70fa6e99050b525a168bd66214b0f953c325ca39222e19124746e1f725ad"
       }
     ],
     "ambe-tu-hai-jagdambe-kali": [
@@ -2876,6 +2895,13 @@
         "sha256": "cf7798b49aae3c73d949b52ce914788e48ff1e07916b1efc19c923c4161f4a13"
       }
     ],
+    "prakritim-paramam": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/prakritim-paramam-06ffd8aad0fa6db4da43b717954c48a2cfa52715dc2695e4fdc94d879e55f137.m4a",
+        "type": "audio/mp4",
+        "sha256": "06ffd8aad0fa6db4da43b717954c48a2cfa52715dc2695e4fdc94d879e55f137"
+      }
+    ],
     "prem-sahit-sab-bolo-kirtan": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/prem-sahit-sab-bolo-kirtan.m4a",
@@ -3873,6 +3899,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tumo-krupa-bina-prabhu.m4a",
         "type": "audio/mp4",
         "sha256": "c3daadd72ce7b7341746e5db43aa15a4bd1c78ecc7eb36b9f89d8f32b0d45be9"
+      }
+    ],
+    "uma-maheshwara-stotram": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/uma-maheshwara-stotram-e8ed6748d3da66174eec7356592316f46ad740c08beb71600eda5cda38d0d0a9.m4a",
+        "type": "audio/mp4",
+        "sha256": "e8ed6748d3da66174eec7356592316f46ad740c08beb71600eda5cda38d0d0a9"
       }
     ],
     "utha-utha-sadhu-sant-meshram": [
