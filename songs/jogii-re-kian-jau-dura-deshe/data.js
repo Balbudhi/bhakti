@@ -10,7 +10,8 @@ window.SONG_META = {
     "Odia"
   ],
   "subjectTags": [
-    "Alekha Nirañjana"
+    "Alakh Nirañjana",
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Satpathy Baba",

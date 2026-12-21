@@ -20,6 +20,20 @@ def reader(lines, tags=()):
 
 
 class SongSubjectSearchTests(unittest.TestCase):
+    def test_alakh_invocation_requires_review_across_languages(self):
+        for phrase in ("Alakh Nirañjana", "Alakh Niranjan", "Alak Niranjan", "Alekha Nirañjana",
+                       "ಅಲಖ್ ನಿರಂಜನ", "ଅଲେଖ ନିରଞ୍ଜନ"):
+            with self.subTest(phrase=phrase):
+                data = reader([{"source": phrase}], tags=["Nirguṇa"])
+                hits = search.screen_reader("song", data)
+                self.assertIn("Alakh Nirañjana", {h["candidateTag"] for h in hits})
+                self.assertEqual(data["SONG_META"]["subjectTags"], ["Nirguṇa"])
+                data["SONG_META"]["subjectTags"].append("Alakh Nirañjana")
+                self.assertEqual(search.screen_reader("song", data), [])
+        for phrase in ("Nirañjana", "Alakh", "nirguṇa"):
+            hits = search.screen_reader("song", reader([{"roman": phrase}]))
+            self.assertNotIn("Alakh Nirañjana", {h["candidateTag"] for h in hits})
+
     def test_search_all_lyric_fields_and_strip_english_links(self):
         data = reader([{"source": "ਬਨਵਾਰੀ", "roman": "Banvārī",
                         "english": "{0:the flute }{1:player}",

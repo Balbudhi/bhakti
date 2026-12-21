@@ -12,8 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Śirḍī Sāī",
     "Viṭṭhala",
-    "Viṣṇu",
-    "Kṛṣṇa"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Shirdi Mera Pandharpur",

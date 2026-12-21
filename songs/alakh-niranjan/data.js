@@ -11,7 +11,8 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Guru",
-    "Nirguṇa"
+    "Nirguṇa",
+    "Alakh Nirañjana"
   ],
   "searchAliases": [
     "Alakh Niranjan",

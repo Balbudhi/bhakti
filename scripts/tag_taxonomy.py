@@ -48,6 +48,9 @@ TAG_ALIASES: dict[str, tuple[str, ...]] = {
 }
 
 SUBJECT_TAG_ALIASES = {
+    **dict.fromkeys(("Alekha Nirañjana", "Alakh Niranjan", "Alakh Niranjana",
+                     "Alak Niranjan", "Alak Nirañjana", "Alak Niranjana",
+                     "Alekha Niranjan", "Alekha Niranjana"), "Alakh Nirañjana"),
     "Śrī Rāmakṛṣṇa": "Rāmakṛṣṇa Paramahaṃsa",
     "Rāmakṛṣṇa": "Rāmakṛṣṇa Paramahaṃsa",
     "Śrī Śāradā Devī": "Śāradā Devī",

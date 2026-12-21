@@ -15,7 +15,9 @@ window.SONG_META = {
     "Braj",
     "Hindi"
   ],
-  "subjectTags": [],
+  "subjectTags": [
+    "Nirguṇa"
+  ],
   "searchAliases": [
     "Balam Avo Hamare Geh Re",
     "Kabir · Manoj Mishra · Kashyap Vora",

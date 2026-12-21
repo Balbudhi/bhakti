@@ -11,7 +11,9 @@ window.SONG_META = {
   "languages": [
     "Marathi"
   ],
-  "subjectTags": [],
+  "subjectTags": [
+    "Nirguṇa"
+  ],
   "searchAliases": [
     "Tukaram · Bhimsen Joshi · Ram Pathak",
     "Tukaram",

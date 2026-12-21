@@ -39,6 +39,13 @@ assert.equal(matchesSearch(song, "Krishna"), false);
 assert.equal(matchesSearch({ ...song, subjectTags: ["Kṛṣṇa"] }, "Krishna"), true);
 assert.equal(matchesSearch({ ...song, subjectTags: ["Kṛṣṇa"] }, "Krsna"), true);
 
+// The Odia and Kannada singers use different forms of the same invocation.
+const invocation = { ...song, subjectTags: ["Alakh Nirañjana"] };
+for (const query of ["Alak Niranjan", "Alakh Niranjan", "Alekha Niranjana"]) {
+  assert.equal(matchesSearch(invocation, query), true, query);
+  assert.equal(matchesSearch({ ...song, subjectTags: ["Nirguṇa"] }, query), false, query);
+}
+
 // Query words may span fields and arrive in any order; all words must match.
 // Aliases supply evidenced spelling variants without broad phonetic conflation.
 const namdevSong = {

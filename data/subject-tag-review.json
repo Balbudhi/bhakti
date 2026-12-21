@@ -5473,6 +5473,11 @@
         "decision": "dismiss",
         "inputHash": "c1d925db68dd7b6978b0a9729887fbf14d44aad640d122b67646feb7cd93609c",
         "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+      },
+      "Alakh Nirañjana": {
+        "decision": "dismiss",
+        "inputHash": "9b74671a99aaf2692b6c525bc49164b03f96d0ed23e2a0786434012cd5f0d129",
+        "reason": "In alakh nirañjan śiv mōrē svāmī, the two adjectives qualify Śiva. The singer devotes the whole song to Śiva through his name, matted locks, drum and dance. There is no separate invocation of Alakh Nirañjana."
       }
     },
     "jo-achyutananda": {
@@ -6049,6 +6054,13 @@
         "decision": "dismiss",
         "inputHash": "355273db0ce559f3095afadb676af976856ad1246d77381f9535aaec0d68a0ed",
         "reason": "The popup explains Kṛṣṇa as part of the name of Śrī Rāmakṛṣṇa. The hymn praises Śāradā Devī and closes with homage to her and Rāmakṛṣṇa. It contains no independent address to Kṛṣṇa."
+      }
+    },
+    "shirdi-mera-pandharpur-1977": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "963f715401248d81a439e7a9a27d0648c63a5c9eabab670a21d167d908ea8921",
+        "reason": "Ghanaśyām describes the Viṭṭhala who dwells here in Śirḍī. The refrain places Paṇḍharpur in Śirḍī and the closing prayer asks Sāīnāth to accept the salutation. The description supplies no separate Kṛṣṇa devotion."
       }
     }
   }

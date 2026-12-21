@@ -6,6 +6,12 @@ import tag_taxonomy as tags
 
 
 class TagTaxonomyTests(unittest.TestCase):
+    def test_alakh_and_alekha_share_one_filter_distinct_from_nirguna(self):
+        self.assertEqual(tags.normalize_subject_tags(
+            ["Alekha Nirañjana", "Nirguṇa", "Alakh Niranjan", "Alak Niranjan", "Alakh Nirañjana"]),
+            ["Alakh Nirañjana", "Nirguṇa"])
+        self.assertEqual(tags.normalize_subject_tags(["Nirguṇa"]), ["Nirguṇa"])
+
     def test_umbrella_aliases_preserve_order_and_are_idempotent(self) -> None:
         values = [" Nirguṇa ", "Devī", "Devi", "Shakti", "Sakti", "Śakti",
                   "Gurū", "Satguru", "Sadguru", "Guru", ""]

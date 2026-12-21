@@ -1,0 +1,1601 @@
+{
+  "scope": "Screen of all 415 readers at 73bd97a9. Performed-line review focused on the invocation, Nirguṇa, untagged readers, rare categories, dense tag sets and recent additions. No translation or acoustic certification.",
+  "baseline": "73bd97a9",
+  "counts": {
+    "screened": 415,
+    "candidateGroups": 529,
+    "unresolved": 0,
+    "changed": 6,
+    "subjectCount": 42
+  },
+  "changes": {
+    "prabhu-kar-sab-dukh-door-hamare": {
+      "before": [],
+      "after": [
+        "Nirguṇa"
+      ]
+    },
+    "anuraniya-thokada": {
+      "before": [],
+      "after": [
+        "Nirguṇa"
+      ]
+    },
+    "shirdi-mera-pandharpur-1977": {
+      "before": [
+        "Śirḍī Sāī",
+        "Viṭṭhala",
+        "Viṣṇu",
+        "Kṛṣṇa"
+      ],
+      "after": [
+        "Śirḍī Sāī",
+        "Viṭṭhala",
+        "Viṣṇu"
+      ]
+    },
+    "balam-aao-hamare-geh-re": {
+      "before": [],
+      "after": [
+        "Nirguṇa"
+      ]
+    },
+    "alakh-niranjan": {
+      "before": [
+        "Guru",
+        "Nirguṇa"
+      ],
+      "after": [
+        "Guru",
+        "Nirguṇa",
+        "Alakh Nirañjana"
+      ]
+    },
+    "jogii-re-kian-jau-dura-deshe": {
+      "before": [
+        "Alekha Nirañjana"
+      ],
+      "after": [
+        "Alakh Nirañjana",
+        "Nirguṇa"
+      ]
+    }
+  },
+  "evidence": "data/song_tag_overrides.json contains the performed-line witnesses and explanations by slug. data/subject-tag-review.json records exclusions for the epithet of Śiva in janam-janam-ka-das-tumhara and the description of Viṭṭhala in shirdi-mera-pandharpur-1977.",
+  "decisions": [
+    "Preserve each sung form and use Alakh Nirañjana for discovery. The shared invocation does not assign an ascetic to a specific lineage. Retain Guru for the Kannada story because the ascetic opens the woman’s inner eye, and omit it for the Odia renunciant whose role is different.",
+    "Nirguṇa remains an independent devotional theme. An unspecified Lord or a poet’s usual affiliation alone cannot establish it. The added poems develop inward union, formless realization, the all-pervading indweller or surrender to the unseen One.",
+    "Keep amha-ghari-dhan open. The identification of words with God supports more than one reading, including praise of the power of poetry.",
+    "Rechecked the 18 categories with one or two readers and all 12 readers with four or more subjects. The counts only identify passages for review. The rare invocation now serves two readers. Other rare categories retain their established subjects. The prayer in gaiye-ganpati-jagvandan makes the indwelling of Rāma and Sītā its goal. In shirdi-mera-pandharpur-1977 the whole refrain identifies Viṭṭhala in Śirḍī and the prayer closes with Sāī. Keep Viṭṭhala and the established Viṣṇu grouping, without adding a separate devotion for Ghanaśyām."
+  ],
+  "rareCategoriesBefore": {
+    "Khaṇḍobā": [
+      "mhalasapati-re",
+      "mhalasapati-short"
+    ],
+    "Dhūmāvatī": [
+      "hi-shivaa"
+    ],
+    "Śyāmalā": [
+      "hi-shivaa",
+      "shyamala-dandakam"
+    ],
+    "Gurū Rām Dās": [
+      "dhan-dhan-ramdas-guru"
+    ],
+    "Vindhyeśvarī": [
+      "namo-namo-vindhyeshwari"
+    ],
+    "Ayyappa": [
+      "harivarasanam"
+    ],
+    "Nṛsiṃha": [
+      "nagumogamutodi-o-narakesari"
+    ],
+    "Jhaṇḍevālī": [
+      "jhoothe-jag-ne"
+    ],
+    "Jñāneśvar": [
+      "shej-aarti"
+    ],
+    "Tukārām": [
+      "shej-aarti"
+    ],
+    "Kārtikeya": [
+      "pradnya-vivardhan-stotra"
+    ],
+    "Alekha Nirañjana": [
+      "jogii-re-kian-jau-dura-deshe"
+    ],
+    "Rāmakṛṣṇa Paramahaṃsa": [
+      "kaise-lagaun-tumse-main-preet"
+    ],
+    "Śāradā Devī": [
+      "ma-tumko-kaise-batalau",
+      "prakritim-paramam"
+    ],
+    "Cāmuṇḍā": [
+      "siddha-kunjika-stotram",
+      "yeh-mantra-hai-maa-chamunda-ka"
+    ],
+    "Sūrya": [
+      "aditya-hrudayam"
+    ],
+    "Aruṇācala": [
+      "arunachala-akshara-mana-malai"
+    ],
+    "Vāyu": [
+      "pavamana-jagada-prana"
+    ]
+  },
+  "coverage": {
+    "aakha-jeeva-visrai-mar-jaau": [
+      "Gurbāṇī"
+    ],
+    "aane-banditamma": [
+      "Kṛṣṇa"
+    ],
+    "aao-aao-padharo-mere-guruwar": [
+      "Śirḍī Sāī"
+    ],
+    "aao-bhakton-maa-ki-aaj-murat-saja-lo": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "aarti-gajvadan-vinayak-ki": [
+      "Gaṇeśa"
+    ],
+    "aarti-kijiye-hanuman-lala-ki": [
+      "Hanumān"
+    ],
+    "aarti-kijiye-shailsuta-ki": [
+      "Śakti",
+      "Pārvatī"
+    ],
+    "aarti-kunj-bihari-ki": [
+      "Kṛṣṇa",
+      "Śakti",
+      "Rādhā"
+    ],
+    "aasa-sai-pashe-mora": [
+      "Śirḍī Sāī"
+    ],
+    "aatma-ra-antar-kone": [
+      "Śirḍī Sāī"
+    ],
+    "aavagaman": [
+      "Śiva"
+    ],
+    "ab-to-mujhko-bata-mere-sai": [
+      "Śirḍī Sāī"
+    ],
+    "aditya-hrudayam": [
+      "Sūrya"
+    ],
+    "adiyogi-kailash-kher-live": [
+      "Śiva"
+    ],
+    "aga-karunakara": [
+      "Viṣṇu"
+    ],
+    "ahe-nila-saila": [
+      "Jagannātha",
+      "Viṣṇu"
+    ],
+    "aisa-pyar-baha-de-maiya": [
+      "Śakti",
+      "Durgā"
+    ],
+    "akashi-zep-ghe-re-pakhara": [],
+    "alakh-niranjan": [
+      "Guru",
+      "Nirguṇa",
+      "Alakh Nirañjana"
+    ],
+    "ambe-tu-hai-jagdambe-kali": [
+      "Śakti",
+      "Kālī",
+      "Durgā"
+    ],
+    "amha-ghari-dhan": [],
+    "amrutahuni-god-nam-tujhe-deva": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "anandache-dohi": [],
+    "anuraniya-thokada": [
+      "Nirguṇa"
+    ],
+    "arunachala-akshara-mana-malai": [
+      "Aruṇācala",
+      "Śiva"
+    ],
+    "auga-na-jauga": [
+      "Nirguṇa"
+    ],
+    "ayarpadi-maligaiyil": [
+      "Kṛṣṇa"
+    ],
+    "aye-ri-main-to-prem-diwani-anuradha": [
+      "Kṛṣṇa"
+    ],
+    "baba-tum-antaryami": [
+      "Śirḍī Sāī"
+    ],
+    "baishi-pahacha": [
+      "Jagannātha",
+      "Viṣṇu"
+    ],
+    "baithe-hain-rama-lakhan": [
+      "Rāma"
+    ],
+    "bajrang-baanka": [
+      "Hanumān",
+      "Rāma"
+    ],
+    "balada-beka-re-lagila-ghanti": [],
+    "balam-aao-hamare-geh-re": [
+      "Nirguṇa"
+    ],
+    "barayya-ba-ba-bhakutara-priya": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "baso-mere-nainan-me-nandalal": [
+      "Kṛṣṇa"
+    ],
+    "beet-gaye-din-bhajan-bina-re": [
+      "Nirguṇa"
+    ],
+    "bela-gadi-jae-kala-sari-jae": [],
+    "benti-chaupai": [
+      "Nirguṇa",
+      "Gurbāṇī"
+    ],
+    "bhagavati-stotram": [
+      "Śakti",
+      "Durgā"
+    ],
+    "bhagyada-lakshmi-baramma": [
+      "Lakṣmī",
+      "Śakti"
+    ],
+    "bhaktichiya-poti-baba-maharaj-satarkar": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "bhaktikoladi-vade": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "bhanga-kudia-mu-sajai-rakhichi": [
+      "Śirḍī Sāī"
+    ],
+    "bhetilagi-jiva": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "bhiksha-de-de-maai": [
+      "Śirḍī Sāī"
+    ],
+    "bhola-bhandari-sai": [
+      "Śirḍī Sāī",
+      "Śiva"
+    ],
+    "bhor-bhai-din-chadh-gaya": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "biduvenenayya-hanuma": [
+      "Hanumān",
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "bolo-lakshmi-maat-ki-jai": [
+      "Śakti",
+      "Lakṣmī"
+    ],
+    "brahmam-okkate": [
+      "Nirguṇa",
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "candracuda-sivasankara": [
+      "Śiva"
+    ],
+    "chakar-rakho-ji": [
+      "Kṛṣṇa"
+    ],
+    "chal-der-na-ho-jaye": [
+      "Śirḍī Sāī"
+    ],
+    "chala-patha-ra-geeta": [
+      "Kṛṣṇa"
+    ],
+    "chalo-man-jayen-ghar-apne": [],
+    "chalo-shirdi-ku-jibare-sabhien": [
+      "Śirḍī Sāī"
+    ],
+    "chhanan-chhan": [
+      "Śirḍī Sāī"
+    ],
+    "chi-chi-naruladeti-jivanamu": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "chitrakoot-ati-vichitra": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "chittaja-guruda-neeku": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "choti-choti-gaiya-chote-chote-gwal": [
+      "Kṛṣṇa"
+    ],
+    "daari-yavudayya-vaikunthake": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "daata-ek-ram": [
+      "Rāma"
+    ],
+    "dake-aahe-jagannath": [
+      "Jagannātha"
+    ],
+    "damaru-har-kar-baaje": [
+      "Śiva"
+    ],
+    "darsan-dena-pran-piyare": [
+      "Kṛṣṇa"
+    ],
+    "dasana-madiko-enna": [
+      "Viṣṇu",
+      "Viṭṭhala",
+      "Veṅkaṭeśa"
+    ],
+    "data-ek-sai": [
+      "Śirḍī Sāī"
+    ],
+    "datta-brahmachari": [
+      "Dattātreya"
+    ],
+    "deepavali-manayi-suhani": [
+      "Śirḍī Sāī"
+    ],
+    "deh-javo-athava-raho": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "deh-shiva-bar-mohe-hai": [
+      "Gurbāṇī",
+      "Śakti",
+      "Durgā"
+    ],
+    "deha-re-mo-lagilani": [
+      "Śirḍī Sāī"
+    ],
+    "dekho-mand-mand": [
+      "Śirḍī Sāī"
+    ],
+    "dev-bade-data-bade": [
+      "Śiva"
+    ],
+    "devi-aparadha-kshamapana-stotram": [
+      "Śakti",
+      "Durgā",
+      "Pārvatī"
+    ],
+    "devi-dhyana": [
+      "Śakti",
+      "Kālī",
+      "Lakṣmī",
+      "Sarasvatī"
+    ],
+    "devi-kshama-prarthana": [
+      "Śakti"
+    ],
+    "devimahatmya-chapter-12": [
+      "Śakti",
+      "Durgā"
+    ],
+    "dhan-dhan-ramdas-guru": [
+      "Gurbāṇī",
+      "Gurū Rām Dās"
+    ],
+    "dhoop-aarti": [
+      "Śirḍī Sāī",
+      "Dattātreya"
+    ],
+    "doi-kar-teka-hei-matha": [
+      "Śirḍī Sāī",
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "duhkh-me-sumiran-sab-kare": [
+      "Nirguṇa",
+      "Viṣṇu"
+    ],
+    "dukhiyon-ke-daata": [
+      "Śiva",
+      "Śirḍī Sāī"
+    ],
+    "dum-dum-damaroo": [
+      "Śirḍī Sāī",
+      "Śiva"
+    ],
+    "duniya-de-dukhan": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "duniya-se-door": [
+      "Śirḍī Sāī"
+    ],
+    "durga-apaduddharashtakam": [
+      "Śakti",
+      "Durgā"
+    ],
+    "durga-chalisa": [
+      "Śakti",
+      "Durgā"
+    ],
+    "durge-palise-mate": [
+      "Durgā",
+      "Lakṣmī",
+      "Śakti",
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "e-barashe-aasi-achi": [
+      "Jagannātha",
+      "Viṣṇu"
+    ],
+    "ee-padame-kada": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "ekdant-gajvadan": [
+      "Gaṇeśa"
+    ],
+    "endaro-mahanubhavulu": [
+      "Rāma"
+    ],
+    "gagan-mein-thaal": [
+      "Gurbāṇī",
+      "Viṣṇu",
+      "Nirguṇa"
+    ],
+    "gaiye-ganpati-jagvandan": [
+      "Gaṇeśa",
+      "Rāma",
+      "Śakti",
+      "Sītā"
+    ],
+    "ganapat-vighna-haran": [
+      "Gaṇeśa"
+    ],
+    "geet-jaisa-main-hun-nirashrit": [
+      "Śirḍī Sāī"
+    ],
+    "ghana-ghamand-nabh-garajat-ghora": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "ghana-shyama-sundara": [
+      "Kṛṣṇa"
+    ],
+    "ghanshyam-sundara": [
+      "Kṛṣṇa"
+    ],
+    "ghatikachaladi-ninta-shri-hanumanta": [
+      "Hanumān"
+    ],
+    "gur-satgur-ka-jo-sikh-akhaye": [
+      "Gurbāṇī",
+      "Guru",
+      "Viṣṇu"
+    ],
+    "guru-charana-re-karo-dhyana": [
+      "Guru"
+    ],
+    "guru-he-mote-ete-para-kian-kala": [
+      "Śirḍī Sāī"
+    ],
+    "guru-karo-aparadha-kshyama": [
+      "Guru"
+    ],
+    "hamari-hai-jagdambe-maat": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "hanuman": [
+      "Hanumān"
+    ],
+    "hanuman-bahuk": [
+      "Hanumān",
+      "Rāma",
+      "Śiva"
+    ],
+    "hanuman-bhajan-hariharan": [
+      "Rāma"
+    ],
+    "hanuman-chalisa": [
+      "Hanumān",
+      "Rāma"
+    ],
+    "har-jiyo-kirpa-karo": [
+      "Gurbāṇī",
+      "Guru",
+      "Viṣṇu"
+    ],
+    "harivarasanam": [
+      "Ayyappa"
+    ],
+    "he-aanadamaya-prabhu": [
+      "Viṣṇu"
+    ],
+    "he-dukhbhanjan": [
+      "Hanumān"
+    ],
+    "he-guru-gobinda-gosain": [
+      "Kṛṣṇa"
+    ],
+    "he-sadaguru-tume-mor-haatku-dhara": [
+      "Guru"
+    ],
+    "he-sai-apne-charno-mein": [
+      "Śirḍī Sāī"
+    ],
+    "he-sai-shankar": [
+      "Śirḍī Sāī"
+    ],
+    "he-shivshankar-he-karunakar": [
+      "Śiva"
+    ],
+    "hechi-dan-dega-deva": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "hey-kharari": [
+      "Rāma"
+    ],
+    "hey-nath-ab-to-aisi-daya-h": [],
+    "hi-shivaa": [
+      "Śakti",
+      "Kālī",
+      "Dhūmāvatī",
+      "Śyāmalā"
+    ],
+    "hriday-mein-jinke-sitaram": [
+      "Sītā",
+      "Rāma",
+      "Śakti"
+    ],
+    "ishwar-se-kuch-mangna-ho-to": [
+      "Śirḍī Sāī"
+    ],
+    "istu-dina-ee-vaikuntha": [
+      "Viṣṇu"
+    ],
+    "jaagiye-raghunath-kunwar": [
+      "Rāma"
+    ],
+    "jaake-priya-na-rama": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "jab-dil-udaas-ho-to": [
+      "Śirḍī Sāī"
+    ],
+    "jab-hi-raghupati-sang-siya-chali": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "jab-karm-ka-khata-kholegi-maa": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "jab-subah-ki-aarti": [
+      "Śirḍī Sāī"
+    ],
+    "jagadamb-jagadamb": [
+      "Śakti"
+    ],
+    "jagadoddharana": [
+      "Kṛṣṇa",
+      "Viṭṭhala"
+    ],
+    "jagannath-jagannath": [
+      "Jagannātha"
+    ],
+    "jai-ambe-gauri": [
+      "Śakti",
+      "Durgā"
+    ],
+    "jai-bhole-nath": [
+      "Śiva"
+    ],
+    "jai-durge-durgati-pariharini": [
+      "Śakti",
+      "Durgā"
+    ],
+    "jai-ganesh-gananath-dayanidhi": [
+      "Gaṇeśa"
+    ],
+    "jai-ganesh-jai-ganesh-pyare": [
+      "Gaṇeśa"
+    ],
+    "jai-hanuman-hanuman-ansh": [
+      "Hanumān"
+    ],
+    "jai-jagdishwari-mata-saraswati": [
+      "Śakti",
+      "Sarasvatī"
+    ],
+    "jai-jai-durge-aad-bhavani": [
+      "Śakti",
+      "Vaiṣṇo Devī",
+      "Durgā"
+    ],
+    "jai-jai-jai-giriraj-kishori": [
+      "Śakti",
+      "Pārvatī"
+    ],
+    "jai-mahakali-aarti": [
+      "Kālī",
+      "Śakti"
+    ],
+    "jai-shankar-bhole": [
+      "Śiva"
+    ],
+    "jai-shiva-shankar-jai-gangadhar": [
+      "Śiva"
+    ],
+    "jai-shri-shankar-sut-ganesh": [
+      "Gaṇeśa"
+    ],
+    "jaise-suraj-ki-garmi-se": [
+      "Rāma"
+    ],
+    "janam-janam-ka-das-tumhara": [
+      "Śiva"
+    ],
+    "janani-main-na-jiyun-bin-rama": [
+      "Rāma"
+    ],
+    "janchiye-girijapati-kashi": [
+      "Śiva",
+      "Rāma"
+    ],
+    "janena-mu-debata-ke-janena-mu-ishwara": [
+      "Guru"
+    ],
+    "janena-mu-kiba-debi": [
+      "Jagannātha"
+    ],
+    "jaun-tore-caran-kamala": [
+      "Kṛṣṇa"
+    ],
+    "javvadi-mettinadi": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "jaya-jagdisha-hare": [
+      "Viṣṇu"
+    ],
+    "jayagalu-agali": [
+      "Viṣṇu",
+      "Kṛṣṇa",
+      "Viṭṭhala"
+    ],
+    "jayati-jayati-shri-ganesh": [
+      "Gaṇeśa"
+    ],
+    "je-ka-ranjale-ganjale": [],
+    "je-sau-chanda-ugveh": [
+      "Gurbāṇī",
+      "Guru"
+    ],
+    "jeevan-ke-har-mode": [
+      "Śirḍī Sāī"
+    ],
+    "jehi-sumirat-siddhi-hoi": [
+      "Gaṇeśa"
+    ],
+    "jethe-jato-tethe-tu-majha-sangati": [],
+    "jhare-tumo-krupa-ghana": [
+      "Śirḍī Sāī"
+    ],
+    "jhoothe-jag-ne": [
+      "Śakti",
+      "Jhaṇḍevālī"
+    ],
+    "jiba-dale-dale-jae-lo": [
+      "Guru"
+    ],
+    "jin-prem-kiyo": [
+      "Gurbāṇī"
+    ],
+    "jo-achyutananda": [
+      "Kṛṣṇa"
+    ],
+    "jo-kachu-sankat-hoye-hamaro": [
+      "Hanumān",
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "jo-nar-dukh-mein-dukh-nahin-jaane": [
+      "Gurbāṇī",
+      "Nirguṇa"
+    ],
+    "jogii-re-kian-jau-dura-deshe": [
+      "Alakh Nirañjana",
+      "Nirguṇa"
+    ],
+    "kade-sanu-bhi-maa-chithiya-paa": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "kadupenta-ta-guduchu": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "kaha-dhundhu-sai": [
+      "Śirḍī Sāī"
+    ],
+    "kahan-ke-pathik-kahan": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "kahe-re-ban-khojan-jai": [
+      "Gurbāṇī",
+      "Viṣṇu"
+    ],
+    "kai-janmon-se-bula-rahi-hoon": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "kaise-lagaun-tumse-main-preet": [
+      "Rāmakṛṣṇa Paramahaṃsa"
+    ],
+    "kakad-aarti": [
+      "Śirḍī Sāī",
+      "Dattātreya"
+    ],
+    "kanakadhara-stotram": [
+      "Lakṣmī",
+      "Śakti"
+    ],
+    "kanya-sasuryasi-jaye": [
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "kara-charana-kritam-suresh-wadkar": [
+      "Śiva"
+    ],
+    "kaya-nahin-teri-nahin-teri": [
+      "Nirguṇa"
+    ],
+    "kete-lagaichu-tu-naat-re": [
+      "Śirḍī Sāī"
+    ],
+    "khel-mandiyela": [
+      "Viṣṇu"
+    ],
+    "kie-se-aamaku-paliba-kuha": [
+      "Śirḍī Sāī"
+    ],
+    "koee-aan-milavai-mera-pritam-pyara": [
+      "Gurbāṇī",
+      "Viṣṇu"
+    ],
+    "koi-bhaje": [
+      "Rāma",
+      "Kṛṣṇa"
+    ],
+    "koi-hor-nahi": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "kolaru-pathigam": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "koodarai-vellum-seer-govinda": [
+      "Kṛṣṇa"
+    ],
+    "ksirabdhisayana-sribhasya-mangala": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "kurai-ondrum-illai": [
+      "Kṛṣṇa",
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "kya-tan-majhata": [
+      "Nirguṇa"
+    ],
+    "kyun-nahin-manegi-meri-maa": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "lalakari": [
+      "Śirḍī Sāī"
+    ],
+    "leke-bhesh-fakirika": [
+      "Śirḍī Sāī"
+    ],
+    "leke-chalo-palkhi": [
+      "Śirḍī Sāī"
+    ],
+    "luha-bohi-jae-tumo": [
+      "Śirḍī Sāī"
+    ],
+    "ma-karali-kali-ma": [
+      "Kālī",
+      "Śakti"
+    ],
+    "ma-tumko-kaise-batalau": [
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "maa-jag-janani-jai-jai": [
+      "Śakti",
+      "Kālī"
+    ],
+    "maa-ne-raunkan-lagaiyan-kamaal-ho-gaya": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "madhur-madhur-sai-naam": [
+      "Śirḍī Sāī"
+    ],
+    "madhyahna-aarti": [
+      "Śirḍī Sāī",
+      "Dattātreya"
+    ],
+    "mahadeva-vishambar": [
+      "Śiva"
+    ],
+    "maharaj-bhavani-brahmabhuvan-ki-rani": [
+      "Śakti",
+      "Śiva",
+      "Pārvatī"
+    ],
+    "mahavir-hanuman-gosain": [
+      "Hanumān"
+    ],
+    "maili-chadar-odhe-ke": [
+      "Viṣṇu",
+      "Śiva"
+    ],
+    "main-banjaran-ram-ki": [
+      "Gurbāṇī",
+      "Nirguṇa",
+      "Rāma"
+    ],
+    "main-dharu-tiharo-dhyan": [
+      "Kālī",
+      "Śakti"
+    ],
+    "main-kismat-ka-mara": [
+      "Śirḍī Sāī"
+    ],
+    "main-murakh-main-anpad": [
+      "Śirḍī Sāī"
+    ],
+    "maine-tere-hi-bharose": [
+      "Rāma",
+      "Hanumān"
+    ],
+    "maiya-ji-tum-badi-dayalu-ho": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "majha-bhav-tujhe-charani": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "man-ke-manjeere-se": [
+      "Śirḍī Sāī"
+    ],
+    "man-maila-aur-tan-ko-dhoye": [
+      "Viṣṇu"
+    ],
+    "man-re-tu-chal-apne-niketan-me": [],
+    "man-tu-jot-saroop-hai": [
+      "Gurbāṇī",
+      "Viṣṇu"
+    ],
+    "mana-masta-hua": [
+      "Nirguṇa"
+    ],
+    "mangala-slokagalu": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "mann-ke-pawan-mandir-main": [
+      "Śirḍī Sāī"
+    ],
+    "margazhi-thingal-madhi-niraindha": [
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "mat-kar-moh-too-hari-bhajan-ko-maan-re": [
+      "Nirguṇa",
+      "Viṣṇu"
+    ],
+    "mati-re-mati-re": [
+      "Śirḍī Sāī"
+    ],
+    "mati-re-mati-re-kete-dakuchi-re-tote": [],
+    "mera-aap-ki-kripa-se-baldev-kishan-sehgal": [
+      "Kṛṣṇa",
+      "Rādhā",
+      "Śakti"
+    ],
+    "mera-aap-ki-krupa-se": [
+      "Śirḍī Sāī"
+    ],
+    "mera-chhotasa-sansar": [
+      "Śirḍī Sāī"
+    ],
+    "mera-jeevan-tere": [
+      "Śirḍī Sāī"
+    ],
+    "mera-jivan-tere-hawale-anup-jalota": [
+      "Kṛṣṇa"
+    ],
+    "mera-man-lochai": [
+      "Gurbāṇī",
+      "Guru",
+      "Kṛṣṇa",
+      "Viṣṇu"
+    ],
+    "mere-man-prem-lago-har-teer": [
+      "Gurbāṇī",
+      "Viṣṇu"
+    ],
+    "mere-ram-tum": [
+      "Śirḍī Sāī"
+    ],
+    "mere-sai-ke-darbar-mein": [
+      "Śirḍī Sāī"
+    ],
+    "mere-to-giridhar-gopal": [
+      "Kṛṣṇa"
+    ],
+    "meri-dati-daya-har-ik-te-kardi-ae": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "meri-ek-antar-abhilash": [
+      "Śakti"
+    ],
+    "meri-maa-jagdambe-man-jaye": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "meri-vinti-yahi-hai-maa": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "mero-abgun-bisra-karo": [
+      "Śirḍī Sāī"
+    ],
+    "meruguvantidi-alamelumanga": [
+      "Lakṣmī",
+      "Viṣṇu",
+      "Veṅkaṭeśa",
+      "Śakti"
+    ],
+    "mhalasapati-re": [
+      "Khaṇḍobā"
+    ],
+    "mhalasapati-short": [
+      "Khaṇḍobā"
+    ],
+    "mhare-ghar-ao-pritam-pyara": [
+      "Kṛṣṇa"
+    ],
+    "mittar-pyare-nu": [
+      "Gurbāṇī"
+    ],
+    "mo-kau-tar-le-rama": [
+      "Gurbāṇī",
+      "Rāma",
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "modalondipe-ninage-gananatha": [
+      "Gaṇeśa"
+    ],
+    "mohodadhi-kule": [
+      "Jagannātha"
+    ],
+    "muh-pher-jidhar-dekhu-gurdas-maan": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "muha-fer-jidhar-dekhoon": [
+      "Śirḍī Sāī"
+    ],
+    "mujhe-apni-sharan-mein-le-lo-maa": [
+      "Vaiṣṇo Devī",
+      "Śakti"
+    ],
+    "naam-japan-kyon-chhod-diya": [
+      "Nirguṇa"
+    ],
+    "nagumogamutodi-o-narakesari": [
+      "Viṣṇu",
+      "Nṛsiṃha"
+    ],
+    "naiya-paar-karna": [
+      "Śirḍī Sāī"
+    ],
+    "namacha-gajar-garje-bhimatir": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "namah-parvatipati": [
+      "Śiva",
+      "Viṣṇu"
+    ],
+    "namaskar-mera": [
+      "Śirḍī Sāī"
+    ],
+    "namo-namo-vindhyeshwari": [
+      "Śakti",
+      "Vindhyeśvarī"
+    ],
+    "nanati-baduku": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "narayani-stuti": [
+      "Śakti",
+      "Durgā"
+    ],
+    "neelkanth-mahadev-dayalu": [
+      "Śiva"
+    ],
+    "nirguna-galiya": [
+      "Nirguṇa",
+      "Guru"
+    ],
+    "nodire-venkataramanana": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "o-bhagwan": [
+      "Śirḍī Sāī"
+    ],
+    "o-paalanhaare": [
+      "Nirguṇa"
+    ],
+    "o-shirdi-ke-sai": [
+      "Śirḍī Sāī"
+    ],
+    "o-shirdiwale-sai": [
+      "Śirḍī Sāī"
+    ],
+    "om-jai-gangadhar-aarti": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "om-namah-shivaya-damaru-paani-shool": [
+      "Śiva"
+    ],
+    "om-pandit-jasraj-extended": [
+      "Oṃ"
+    ],
+    "om-pandit-jasraj-mandukya": [
+      "Oṃ"
+    ],
+    "pag-ghungroo-bandh-meera-naachi-re-anuradha": [
+      "Kṛṣṇa"
+    ],
+    "paluke-bangaramayena": [
+      "Rāma"
+    ],
+    "pandharicha-vas-chandrabhage-snan": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "pandharinivasa-sakhya-panduranga": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "parvati-devi-mahamayavini": [
+      "Śakti",
+      "Pārvatī"
+    ],
+    "parvati-hanuman-ansh": [
+      "Śiva",
+      "Pārvatī",
+      "Śakti"
+    ],
+    "patita-pavan-jai-raam": [
+      "Śirḍī Sāī",
+      "Rāma"
+    ],
+    "patta-bola-vrksha-se": [
+      "Nirguṇa"
+    ],
+    "pavamana-jagada-prana": [
+      "Hanumān",
+      "Vāyu",
+      "Viṭṭhala"
+    ],
+    "piththa-pirai-soodi": [
+      "Śiva"
+    ],
+    "prabh-ju-to-kah-laj-hamari": [
+      "Gurbāṇī",
+      "Kṛṣṇa",
+      "Viṣṇu"
+    ],
+    "prabhu-ham-pe-kripa-karna": [
+      "Kṛṣṇa"
+    ],
+    "prabhu-ji-tuma-candana-hama-pani": [
+      "Rāma"
+    ],
+    "prabhu-kar-sab-dukh-door-hamare": [
+      "Nirguṇa"
+    ],
+    "prabhu-more-avagun-citta-na-dharo": [
+      "Kṛṣṇa"
+    ],
+    "pradnya-vivardhan-stotra": [
+      "Kārtikeya"
+    ],
+    "prakritim-paramam": [
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "prem-sahit-sab-bolo-kirtan": [
+      "Rāma",
+      "Kṛṣṇa",
+      "Sītā",
+      "Rādhā",
+      "Śakti"
+    ],
+    "raam-bhajan-ki-or": [
+      "Rāma"
+    ],
+    "raat-dhal-gayee": [
+      "Śirḍī Sāī"
+    ],
+    "raghuvar-doori-jayi-mriga-maryo": [
+      "Rāma"
+    ],
+    "raham-nazar-karo-shirdi-1977": [
+      "Śirḍī Sāī"
+    ],
+    "rajabidiyolaginda-kasturi-ranga": [
+      "Viṣṇu"
+    ],
+    "rajas-sukumar": [
+      "Viṣṇu"
+    ],
+    "ram-sumir-ke-raham-kare-na": [
+      "Rāma",
+      "Kṛṣṇa"
+    ],
+    "rama-ho-rama": [
+      "Rāma"
+    ],
+    "rama-rama-rama-bhajo": [
+      "Rāma"
+    ],
+    "rama-rama-ratte-ratte": [
+      "Rāma"
+    ],
+    "rama-rasa": [
+      "Rāma",
+      "Nirguṇa"
+    ],
+    "rann-jeeti-rama-rao-aye": [
+      "Rāma"
+    ],
+    "re-man-aiso-kar-sanyasa": [
+      "Gurbāṇī",
+      "Nirguṇa",
+      "Kṛṣṇa"
+    ],
+    "rehna-nahi-isa-desa": [
+      "Nirguṇa",
+      "Guru"
+    ],
+    "rom-rom-mein-basne-wale-ram": [
+      "Rāma"
+    ],
+    "rudrashtakam-rameshbhai-oza": [
+      "Śiva"
+    ],
+    "rudrashtakam-sharma-bandhu": [
+      "Śiva"
+    ],
+    "russiya-tu-sade-naal-kyon-meri-maaye": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "saasa-haale": [
+      "Guru"
+    ],
+    "sab-paise-ke-bhai": [
+      "Nirguṇa"
+    ],
+    "sabh-gobind-hai": [
+      "Gurbāṇī",
+      "Kṛṣṇa",
+      "Viṣṇu"
+    ],
+    "sadguru-mujhko-alag-na-kariyo": [
+      "Guru"
+    ],
+    "sadho-rama-anupam-bani": [
+      "Rāma"
+    ],
+    "sai-ba-prakash-hai": [
+      "Śirḍī Sāī"
+    ],
+    "sai-baba-bolo": [
+      "Śirḍī Sāī"
+    ],
+    "sai-baba-bolo-opening": [
+      "Śirḍī Sāī"
+    ],
+    "sai-ke-11-vachan": [
+      "Śirḍī Sāī"
+    ],
+    "sai-ki-palki": [
+      "Śirḍī Sāī"
+    ],
+    "sai-meri-raksha-karna": [
+      "Śirḍī Sāī"
+    ],
+    "sai-ram-ram-jap-le": [
+      "Śirḍī Sāī"
+    ],
+    "sai-ram-sai-shyam-1977": [
+      "Śirḍī Sāī"
+    ],
+    "sai-sai-bol-sai-sai-bol": [
+      "Śirḍī Sāī"
+    ],
+    "sai-tere-charnon-ki": [
+      "Śirḍī Sāī"
+    ],
+    "sai-tum-humse-jaldi-milo": [
+      "Śirḍī Sāī"
+    ],
+    "sainath-tere-hazaron-haath": [
+      "Śirḍī Sāī"
+    ],
+    "sakatore-oi-kandiche-sakale": [],
+    "samanyama": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "samapti": [
+      "Oṃ"
+    ],
+    "sampati-vandana": [
+      "Hanumān",
+      "Rāma"
+    ],
+    "sampurna-sundarakanda": [
+      "Hanumān",
+      "Rāma",
+      "Śakti",
+      "Sītā"
+    ],
+    "sangat-santan-ki-karle": [
+      "Nirguṇa",
+      "Guru"
+    ],
+    "sanjivana-giridhara": [
+      "Hanumān"
+    ],
+    "sankat-mochan-naam-tiharo": [
+      "Hanumān"
+    ],
+    "saranembe-vani": [
+      "Sarasvatī",
+      "Śakti",
+      "Viṣṇu"
+    ],
+    "saranu-siddhi-vinayaka": [
+      "Gaṇeśa"
+    ],
+    "saso-ki-mala-par-simaru-nisdina-pi-ka-nama": [
+      "Kṛṣṇa",
+      "Viṣṇu"
+    ],
+    "satgur-kai-bhane-chal": [
+      "Gurbāṇī",
+      "Nirguṇa",
+      "Guru"
+    ],
+    "savale-sundar-rup-manohar": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "sawan-gagane-ghor-ghanaghata": [
+      "Kṛṣṇa",
+      "Rādhā",
+      "Śakti"
+    ],
+    "sewa-sumiran-karke": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "shankar-ho": [
+      "Śiva"
+    ],
+    "sharada-vidyadani-dayani": [
+      "Śakti",
+      "Sarasvatī"
+    ],
+    "sheesh-gang-ardhang-parvati": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "shej-aarti": [
+      "Śirḍī Sāī",
+      "Jñāneśvar",
+      "Tukārām"
+    ],
+    "shejarti": [
+      "Śirḍī Sāī"
+    ],
+    "sheronwali-kripa-kijiye": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "shirdi-ke-sai-baba-selections": [
+      "Viṣṇu"
+    ],
+    "shirdi-mera-pandharpur-1977": [
+      "Śirḍī Sāī",
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "shirdi-wale-sai-baba": [
+      "Śirḍī Sāī"
+    ],
+    "shiv-bhola-bhandari-sadho-gurumaa": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "shiv-ka-naam-japo-sansari": [
+      "Śiva"
+    ],
+    "shiva-shiva-hoi-prasanna": [
+      "Śiva",
+      "Rāma"
+    ],
+    "shrdi-sai-dwarka-maai": [
+      "Śirḍī Sāī"
+    ],
+    "shree-radhey-govinda": [
+      "Kṛṣṇa",
+      "Śakti",
+      "Rādhā"
+    ],
+    "shree-sai-aarti": [
+      "Śirḍī Sāī"
+    ],
+    "shri-guru-prarthana": [
+      "Guru"
+    ],
+    "shri-kshetra-biharii": [
+      "Jagannātha",
+      "Viṣṇu"
+    ],
+    "shri-ramachandra-kripalu-bhajman": [
+      "Rāma"
+    ],
+    "shyamala-dandakam": [
+      "Śyāmalā",
+      "Śakti"
+    ],
+    "siddh-bhajo-omkar-avadho": [
+      "Oṃ",
+      "Nirguṇa"
+    ],
+    "siddha-kunjika-stotram": [
+      "Śakti",
+      "Durgā",
+      "Cāmuṇḍā"
+    ],
+    "siri-ram-kahe-samjhayi": [
+      "Rāma"
+    ],
+    "sivapuranam": [
+      "Śiva"
+    ],
+    "siyavar-ramchandra-ki-jai": [
+      "Rāma"
+    ],
+    "so-dar-keha-so-ghar-keha": [
+      "Gurbāṇī",
+      "Nirguṇa"
+    ],
+    "so-satgur-pyara-mere-naal-hai": [
+      "Gurbāṇī",
+      "Guru",
+      "Viṣṇu"
+    ],
+    "soyara-sukhacha": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "sri-mahalakumi-deviye": [
+      "Lakṣmī",
+      "Śakti",
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "sukh-ka-dukh-ka": [
+      "Śirḍī Sāī"
+    ],
+    "sumar-manva": [
+      "Śirḍī Sāī"
+    ],
+    "sumukh-pratham-he-svanam-gayak": [
+      "Gaṇeśa"
+    ],
+    "sun-sun-sadho-jee": [
+      "Nirguṇa",
+      "Rāma"
+    ],
+    "sundar-te-dhyan": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "sunta-hai": [
+      "Nirguṇa"
+    ],
+    "sweekaro-mere-pranam": [
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "tera-kiya-meetha-laage": [
+      "Gurbāṇī",
+      "Guru",
+      "Viṣṇu"
+    ],
+    "tera-ram-ji-karenge-beda-paar": [
+      "Rāma"
+    ],
+    "tere-dvar-khara-bhagvan": [
+      "Viṣṇu"
+    ],
+    "tere-hawale-meri": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "tero-chakar-kare-pukar": [
+      "Śakti",
+      "Pārvatī"
+    ],
+    "thanu-karagadavaralli": [
+      "Śiva"
+    ],
+    "thara-ku-thara-mu-adhia-paduchi": [
+      "Śirḍī Sāī"
+    ],
+    "thoda-dhyan-laga": [
+      "Śirḍī Sāī"
+    ],
+    "thodudaiya-seviyan": [
+      "Śiva"
+    ],
+    "tirtha-vitthal-kshetra-vitthal": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "tolu-tolu-tolu-ranga": [
+      "Kṛṣṇa",
+      "Viṭṭhala"
+    ],
+    "tu-thakur-tum-peh-ardas": [
+      "Gurbāṇī",
+      "Nirguṇa"
+    ],
+    "tum-karo-daya-mere-sai": [
+      "Gurbāṇī",
+      "Kṛṣṇa",
+      "Viṣṇu"
+    ],
+    "tumhi-mere-lagan-lagai-re": [
+      "Guru"
+    ],
+    "tumo-krupa-bina-prabhu": [],
+    "uma-maheshwara-stotram": [
+      "Śiva",
+      "Śakti",
+      "Pārvatī"
+    ],
+    "utha-utha-sadhu-sant-meshram": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "uttho-uttho": [
+      "Gaṇeśa"
+    ],
+    "uyarvara-uyar-nalam": [
+      "Viṣṇu"
+    ],
+    "vaishnav-jan-to": [
+      "Viṣṇu"
+    ],
+    "vaishnavaghari-sarvakal": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "venkatachala-nilayam": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "vighnaharan-gajvadan": [
+      "Gaṇeśa"
+    ],
+    "vinnapalu-vinavale": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "vishnu-sahasranama": [
+      "Viṣṇu"
+    ],
+    "vitthal-giti-gava": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "vrkshavalli-amha": [
+      "Viṣṇu"
+    ],
+    "vyartha-gavaya-is": [
+      "Śirḍī Sāī"
+    ],
+    "ya-devi-sarvabhuteshu": [
+      "Śakti"
+    ],
+    "yajasathi-kela-hota-attahas": [],
+    "ye-tanu-mundna-be-mundna": [
+      "Nirguṇa",
+      "Rāma"
+    ],
+    "yeh-garv-bhara-mastak": [],
+    "yeh-mantra-hai-maa-chamunda-ka": [
+      "Śakti",
+      "Cāmuṇḍā"
+    ],
+    "yei-ho-vitthale": [
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "zara-to-itana-bata-do-sai": [
+      "Śirḍī Sāī"
+    ],
+    "zara-to-itna-batao-pritam-gurumaa": [
+      "Nirguṇa"
+    ]
+  }
+}
