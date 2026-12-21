@@ -83,8 +83,10 @@ loads. At phone size use 9px type with 6px vertical and 9px horizontal padding
 inside a hairline border. Give the transparent button a 44px touch target.
 Keep the credit typography quiet at rest and show keyboard focus clearly.
 Keep both top controls on solid ground at least 16px below the safe area,
-including when an installed viewport reports a zero inset. Preserve that
-clearance during a swipe and reserve space for the title below the controls.
+including when an installed viewport reports a zero inset. In the installed
+iOS reader, place the rings 48px below the safe area so the status bar blur
+clears both icons and their focus outlines. Preserve the offset during swipes
+and keep the title and share confirmation spaced from the controls.
 
 ## Controls and icons
 

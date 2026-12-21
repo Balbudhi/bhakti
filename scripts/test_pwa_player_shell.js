@@ -80,6 +80,36 @@ for (const mode of [{ios:true},{ios:false,touchApp:true},{ios:false},{ios:false,
     } finally {app.dom.window.close();}
   });
 }
+test('installed iOS reader clears the status bar blur without changing browser spacing', async () => {
+  const {dom, d} = await boot();
+  try {
+    const css = d.createElement('style');
+    css.textContent = read('assets/song.css');
+    d.head.append(css);
+    const rules = [...css.sheet.cssRules];
+    const offset = rule => rule.style.getPropertyValue('--song-control-top');
+    const ios = rules.find(rule => rule.conditionText === '(-webkit-touch-callout: none)');
+    assert.ok(ios, 'iOS needs more than the browser 16px gap even with a zero safe inset');
+    const shell = [...ios.cssRules].find(rule => rule.selectorText === '.app-shell');
+    assert.ok(d.body.matches(shell.selectorText));
+    assert.equal(offset(shell), 'calc(env(safe-area-inset-top, 0px) + 48px)');
+    assert.equal(offset(rules.find(rule => rule.selectorText === ':root')),
+      'calc(env(safe-area-inset-top, 0px) + 16px)');
+    for (const id of ['songSync', 'songShare']) {
+      const button = d.getElementById(id);
+      const fixed = rules.find(r => r.style?.position === 'fixed' && button.matches(r.selectorText));
+      assert.equal(fixed.style.top, 'var(--song-control-top)');
+      assert.equal(offset(fixed), '', 'a local offset would override the installed spacing');
+    }
+    for (const rule of rules.flatMap(r => r.cssRules ? [...r.cssRules] : [r])) {
+      if (rule.selectorText === '.song-page' && rule.style.padding)
+        assert.match(rule.style.padding, /^calc\(var\(--song-control-top\) \+ /);
+      if (rule.selectorText === '.song-control-status' && rule.style.top)
+        assert.match(rule.style.top, /^calc\(var\(--song-control-top\) \+ /);
+    }
+  } finally { dom.window.close(); }
+});
+
 test('full song -> library -> same song keeps content/audio and restores inner scroll',async()=>{
   const app=await boot();const {w,d,audio}=app;
   try {

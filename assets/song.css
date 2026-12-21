@@ -16,6 +16,17 @@
      and under-marks optically consistent at large mobile sizes. */
   --kh-serif:   "Cormorant Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
   --kh-iast-serif: "EB Garamond", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+
+  /* Shared by the rings, swipe compensation, title and share confirmation. */
+  --song-control-top: calc(env(safe-area-inset-top, 0px) + 16px);
+}
+
+/* The iOS status bar blur reaches into the installed viewport even when
+   the safe inset is zero. Page stacking order cannot lift controls above it. */
+@supports (-webkit-touch-callout: none) {
+  .app-shell {
+    --song-control-top: calc(env(safe-area-inset-top, 0px) + 48px);
+  }
 }
 
 html, body {
@@ -27,7 +38,7 @@ html, body {
 .song-page {
   max-width: 760px;
   margin: 0 auto;
-  padding: calc(80px + env(safe-area-inset-top, 0px)) 36px 140px;
+  padding: calc(var(--song-control-top) + 64px) 36px 140px;
   color: var(--kh-ink);
   font-family: var(--kh-serif);
   padding-bottom: calc(156px + env(safe-area-inset-bottom));
@@ -61,9 +72,6 @@ html, body {
 #songShare,
 #songSync {
   position: fixed;
-  /* Clear the status bar even when the installed viewport is already inset.
-     The swipe layer in app.css adds its scroll offset to this position. */
-  --song-control-top: calc(env(safe-area-inset-top, 0px) + 16px);
   top: var(--song-control-top);
   width: 34px;
   height: 34px;
@@ -119,7 +127,7 @@ html, body {
    screen-wide banner. It exists only after a desktop copy attempt. */
 .song-control-status {
   position: fixed;
-  top: calc(68px + env(safe-area-inset-top, 0px));
+  top: calc(var(--song-control-top) + 52px);
   right: max(16px, calc(10px + env(safe-area-inset-right)));
   z-index: 46;
   margin: 0;
@@ -716,7 +724,7 @@ html, body {
 
 /* ---------- Mobile ---------- */
 @media (max-width: 720px) {
-  .song-page { padding: calc(76px + env(safe-area-inset-top, 0px)) 22px calc(186px + env(safe-area-inset-bottom)); }
+  .song-page { padding: calc(var(--song-control-top) + 60px) 22px calc(186px + env(safe-area-inset-bottom)); }
   .song-title { font-size: 40px; line-height: 1.15; }
   .song-attrib em { font-size: 19px; }
   .song-hero { margin-bottom: 56px; padding-bottom: 28px; }
@@ -753,7 +761,7 @@ html, body {
   #songSync { --song-control-left: max(14px, calc(8px + env(safe-area-inset-left))); }
   #songShare { --song-control-right: max(14px, calc(8px + env(safe-area-inset-right))); }
   .song-control-status {
-    top: calc(62px + env(safe-area-inset-top, 0px));
+    top: calc(var(--song-control-top) + 46px);
     right: max(12px, calc(8px + env(safe-area-inset-right)));
   }
   .ap-time { font-size: 14px; min-width: 74px; }
@@ -791,7 +799,7 @@ html, body {
 @media (min-width: 721px) and (max-width: 1100px) {
   .song-page {
     max-width: 860px;
-    padding: calc(78px + env(safe-area-inset-top, 0px)) 48px calc(174px + env(safe-area-inset-bottom));
+    padding: calc(var(--song-control-top) + 62px) 48px calc(174px + env(safe-area-inset-bottom));
   }
   .song-title { font-size: 60px; }
   .song-hero { margin-bottom: 66px; }
@@ -813,7 +821,7 @@ html, body {
 @media (min-width: 1101px) {
   .song-page {
     max-width: min(1040px, calc(100vw - 160px));
-    padding: calc(104px + env(safe-area-inset-top, 0px)) 58px 188px;
+    padding: calc(var(--song-control-top) + 88px) 58px 188px;
   }
   .song-title {
     font-size: clamp(60px, 4vw, 88px);
