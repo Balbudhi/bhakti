@@ -25,7 +25,8 @@
    the safe inset is zero. Page stacking order cannot lift controls above it. */
 @supports (-webkit-touch-callout: none) {
   .app-shell {
-    --song-control-top: calc(env(safe-area-inset-top, 0px) + 48px);
+    --song-control-top: calc(env(safe-area-inset-top, 0px) + 36px);
+    --song-focus-offset: -4px;
   }
 }
 
@@ -112,7 +113,7 @@ html, body {
 #songShare:active,
 #songSync:active { transform: scale(0.94); }
 #songShare:focus-visible,
-#songSync:focus-visible { outline: 2px solid var(--kh-ink); outline-offset: 3px; }
+#songSync:focus-visible { outline: 2px solid var(--kh-ink); outline-offset: var(--song-focus-offset, 3px); }
 #songShare svg,
 #songSync svg { width: 18px; height: 18px; }
 
