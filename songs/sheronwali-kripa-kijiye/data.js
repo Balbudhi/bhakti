@@ -43,11 +43,11 @@ window.SONG_META = {
       "title": "Ā̃cal Meṃ Chupā Lījie"
     },
     {
-      "sequenceIndex": 74,
+      "sequenceIndex": 82,
       "title": "Mā̃ Ke Pāgaloṃ Meṃ"
     },
     {
-      "sequenceIndex": 90,
+      "sequenceIndex": 98,
       "title": "Maiṃ To Ik Pāgal Hū̃"
     }
   ]
@@ -7651,6 +7651,338 @@ window.SONG_LINES = {
       }
     ],
     "grammarNote": "Traditional devotional closing jaikara combining genitive phrase 'jaykārā mā̃ śērōṁvālī kā' with the familiar imperative call 'bōl saccē darabār kī jay!'."
+  },
+  "verse2-vyarth-2": {
+    "source": "मैं तोड़ नहीं पाया मोह माया के बंधन",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "मैं",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "तोड़",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "नहीं",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "पाया",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "मोह",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "माया",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "के",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "बंधन",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "maiṁ tōṛ nahīṁ pāyā mōh māyā kē bandhan",
+    "english": "{0:I }{3:could }{2:not }{1:break }{7:the bonds }{6:of }{4:infatuation and }{5:worldly delusion}",
+    "words": [
+      {
+        "roman": "maiṁ",
+        "gloss": "I",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tōṛ",
+        "gloss": "break / sever",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nahīṁ",
+        "gloss": "not",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pāyā",
+        "gloss": "managed / was able to",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mōh",
+        "gloss": "infatuation / emotional attachment",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "māyā",
+        "gloss": "worldly delusion that binds one in attachment",
+        "concept_key": "maya",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kē",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bandhan",
+        "gloss": "bonds / ties / shackles",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "The compound verb tōṛ pānā means to be able to break; nahīṁ negates it. Moh and māyā name the infatuation and worldly delusion whose bonds the speaker could not break."
+  },
+  "verse4-pagal-3": {
+    "source": "हो तुम दिल पे मत लेना मेरी इन बातों को",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "हो",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "तुम",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "दिल",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "पे",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "मत",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "लेना",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "मेरी",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "इन",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "बातों",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "को",
+        "wordIndices": [
+          9
+        ]
+      }
+    ],
+    "roman": "hō tum dil pē mat lēnā mērī in bātōṁ kō",
+    "english": "{0:Oh, }{4:do not }{1,5:take }{7:these }{8,9:words }{6:of mine }{3:to }{2:heart}",
+    "words": [
+      {
+        "roman": "hō",
+        "gloss": "O [vocative/musical particle]",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tum",
+        "gloss": "you",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dil",
+        "gloss": "heart",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pē",
+        "gloss": "to / on",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mat",
+        "gloss": "do not [prohibitive]",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "lēnā",
+        "gloss": "take",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mērī",
+        "gloss": "my",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "in",
+        "gloss": "these",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bātōṁ",
+        "gloss": "words / utterances",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kō",
+        "gloss": "to / [accusative marker]",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Standard prohibitive clause with 'mat lēnā'."
+  },
+  "chants-kripa-haan": {
+    "source": "हाँ कृपा कीजिए",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "हाँ",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "कृपा",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "कीजिए",
+        "wordIndices": [
+          2
+        ]
+      }
+    ],
+    "roman": "hā̃ kṛpā kījiē",
+    "english": "{0:Yes, }{2:please bestow }{1:grace}",
+    "words": [
+      {
+        "roman": "hā̃",
+        "gloss": "yes / indeed",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpā",
+        "gloss": "grace / mercy",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kījiē",
+        "gloss": "please bestow [polite imperative]",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Chant variant with introductory affirmative particle 'hā̃'."
+  },
+  "chants-kripa-he": {
+    "source": "हे कृपा कीजिए",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "हे",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "कृपा",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "कीजिए",
+        "wordIndices": [
+          2
+        ]
+      }
+    ],
+    "roman": "hē kṛpā kījiē",
+    "english": "{0:O, }{2:please bestow }{1:grace}",
+    "words": [
+      {
+        "roman": "hē",
+        "gloss": "O [vocative particle]",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpā",
+        "gloss": "grace / mercy",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kījiē",
+        "gloss": "please bestow [polite imperative]",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Chant variant using the Sanskrit-derived vocative particle 'hē'."
   }
 };
 
@@ -7773,7 +8105,12 @@ window.SONG_SEQUENCE = [
   {
     "ref": "chants-kripa-kijie-2",
     "section": "refrain",
-    "repeats": 2
+    "repeats": 1
+  },
+  {
+    "ref": "chants-kripa-haan",
+    "section": "refrain",
+    "repeats": 1
   },
   {
     "ref": "chants-kripa-kijie-4",
@@ -7782,6 +8119,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "verse1-palkon-1",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse1-palkon-2",
     "section": "verse",
     "repeats": 1
   },
@@ -7803,7 +8145,7 @@ window.SONG_SEQUENCE = [
   {
     "ref": "verse1-palkon-2",
     "section": "verse",
-    "repeats": 2
+    "repeats": 3
   },
   {
     "ref": "verse1-aake-1",
@@ -7838,15 +8180,25 @@ window.SONG_SEQUENCE = [
   {
     "ref": "chants-kripa-kijie-2",
     "section": "refrain",
-    "repeats": 3
+    "repeats": 1
+  },
+  {
+    "ref": "chants-kripa-kijie-3",
+    "section": "refrain",
+    "repeats": 1
   },
   {
     "ref": "chants-kripa-kijie-4",
     "section": "refrain",
-    "repeats": 2
+    "repeats": 3
   },
   {
     "ref": "verse2-vyarth-1",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse2-vyarth-2",
     "section": "verse",
     "repeats": 1
   },
@@ -7862,6 +8214,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "verse2-vyarth-5",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse2-vyarth-2",
     "section": "verse",
     "repeats": 1
   },
@@ -7916,7 +8273,7 @@ window.SONG_SEQUENCE = [
     "repeats": 3
   },
   {
-    "ref": "chants-kripa-kijie-3",
+    "ref": "chants-kripa-he",
     "section": "refrain",
     "repeats": 1
   },
@@ -7927,6 +8284,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "verse3-paap-1",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse3-paap-2",
     "section": "verse",
     "repeats": 1
   },
@@ -7942,6 +8304,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "verse3-paap-4",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse3-paap-2",
     "section": "verse",
     "repeats": 1
   },
@@ -8001,7 +8368,7 @@ window.SONG_SEQUENCE = [
     "repeats": 2
   },
   {
-    "ref": "chants-kripa-kijie-3",
+    "ref": "chants-kripa-he",
     "section": "refrain",
     "repeats": 1
   },
@@ -8017,6 +8384,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "verse4-pagal-2",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse4-pagal-3",
     "section": "verse",
     "repeats": 1
   },
@@ -8116,6 +8488,11 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
+    "ref": "verse4-pagal-3",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
     "ref": "verse4-pagal-5",
     "section": "verse",
     "repeats": 1
@@ -8127,6 +8504,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "verse4-pagal-2",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "verse4-pagal-3",
     "section": "verse",
     "repeats": 1
   },
@@ -8229,459 +8611,499 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.25,
-    "end": 6.95
+    "start": 0.53,
+    "end": 7.19
   },
   {
-    "start": 6.95,
-    "end": 27.15
+    "start": 7.19,
+    "end": 27.2
   },
   {
-    "start": 27.15,
-    "end": 49.3
+    "start": 27.2,
+    "end": 49.36
   },
   {
-    "start": 49.3,
-    "end": 59
+    "start": 49.36,
+    "end": 59.14
   },
   {
-    "start": 59,
-    "end": 69.2
+    "start": 59.14,
+    "end": 69.55
   },
   {
-    "start": 69.2,
-    "end": 91.55
+    "start": 69.55,
+    "end": 91.7
   },
   {
-    "start": 91.55,
-    "end": 100.65
+    "start": 91.7,
+    "end": 101.15
   },
   {
-    "start": 100.65,
-    "end": 108.67
+    "start": 101.15,
+    "end": 108.64
   },
   {
-    "start": 108.67,
-    "end": 118.57
+    "start": 108.64,
+    "end": 118.76
   },
   {
-    "start": 118.57,
-    "end": 123.26
+    "start": 118.76,
+    "end": 123.28
   },
   {
-    "start": 123.26,
-    "end": 127.815
+    "start": 123.28,
+    "end": 127.73
   },
   {
-    "start": 127.815,
-    "end": 131.92
+    "start": 127.73,
+    "end": 131.46
   },
   {
-    "start": 131.92,
-    "end": 136.72
+    "start": 131.46,
+    "end": 136.64
   },
   {
-    "start": 136.72,
-    "end": 140.32
+    "start": 136.64,
+    "end": 139.99
   },
   {
-    "start": 140.32,
-    "end": 145.455
+    "start": 139.99,
+    "end": 145.47
   },
   {
-    "start": 145.455,
-    "end": 149.805
+    "start": 145.47,
+    "end": 150.02
   },
   {
-    "start": 149.805,
-    "end": 154.225
+    "start": 150.02,
+    "end": 154.17
   },
   {
-    "start": 154.225,
-    "end": 167.32
+    "start": 154.17,
+    "end": 166.84
   },
   {
-    "start": 167.32,
-    "end": 173.67
+    "start": 166.84,
+    "end": 173.45
   },
   {
-    "start": 173.67,
-    "end": 177.94
+    "start": 173.45,
+    "end": 177.76
   },
   {
-    "start": 177.94,
-    "end": 182.365
+    "start": 177.76,
+    "end": 182.15
   },
   {
-    "start": 182.365,
-    "end": 185.775
+    "start": 182.15,
+    "end": 185.55
   },
   {
-    "start": 185.775,
-    "end": 189.77
+    "start": 185.55,
+    "end": 189.61
   },
   {
-    "start": 189.77,
+    "start": 189.61,
+    "end": 193.73
+  },
+  {
+    "start": 193.73,
     "end": 197.91
   },
   {
     "start": 197.91,
-    "end": 209.725
+    "end": 209.63
   },
   {
-    "start": 209.59,
-    "end": 217.505
+    "start": 209.63,
+    "end": 213.81
   },
   {
-    "start": 217.505,
-    "end": 222.125
+    "start": 213.81,
+    "end": 217.54
   },
   {
-    "start": 222.125,
-    "end": 225.785
+    "start": 217.54,
+    "end": 221.99
   },
   {
-    "start": 225.785,
-    "end": 234.28
+    "start": 221.99,
+    "end": 225.73
   },
   {
-    "start": 234.28,
-    "end": 242.65
+    "start": 225.73,
+    "end": 230.29
   },
   {
-    "start": 242.65,
-    "end": 250.3
+    "start": 230.29,
+    "end": 242.3
   },
   {
-    "start": 250.3,
-    "end": 266.85
+    "start": 242.3,
+    "end": 250.23
   },
   {
-    "start": 266.85,
-    "end": 276.85
+    "start": 250.23,
+    "end": 266.19
   },
   {
-    "start": 276.85,
-    "end": 280.3
+    "start": 266.19,
+    "end": 276.61
   },
   {
-    "start": 280.3,
-    "end": 284.85
+    "start": 276.61,
+    "end": 279.65
   },
   {
-    "start": 284.85,
-    "end": 288.325
+    "start": 279.65,
+    "end": 284.56
   },
   {
-    "start": 288.325,
-    "end": 300.15
+    "start": 284.56,
+    "end": 287.73
   },
   {
-    "start": 300.15,
-    "end": 309
+    "start": 287.73,
+    "end": 291.7
   },
   {
-    "start": 309,
-    "end": 316.675
+    "start": 291.7,
+    "end": 295.61
   },
   {
-    "start": 316.675,
-    "end": 320.8
+    "start": 295.61,
+    "end": 308.91
   },
   {
-    "start": 320.8,
-    "end": 324.69
+    "start": 308.91,
+    "end": 312.94
   },
   {
-    "start": 324.69,
-    "end": 332.775
+    "start": 312.94,
+    "end": 316.61
   },
   {
-    "start": 332.775,
-    "end": 336.775
+    "start": 316.61,
+    "end": 320.55
   },
   {
-    "start": 336.775,
-    "end": 341.435
+    "start": 320.55,
+    "end": 324.58
   },
   {
-    "start": 341.435,
-    "end": 349.725
+    "start": 324.58,
+    "end": 329.07
   },
   {
-    "start": 349.725,
-    "end": 354.09
+    "start": 329.07,
+    "end": 332.6
   },
   {
-    "start": 354.09,
-    "end": 366.025
+    "start": 332.6,
+    "end": 336.51
   },
   {
-    "start": 366.025,
-    "end": 376.09
+    "start": 336.51,
+    "end": 340.94
   },
   {
-    "start": 376.09,
-    "end": 379.08
+    "start": 340.94,
+    "end": 349.88
   },
   {
-    "start": 379.08,
-    "end": 383.975
+    "start": 349.88,
+    "end": 353.9
   },
   {
-    "start": 383.975,
-    "end": 387.45
+    "start": 353.9,
+    "end": 365.83
   },
   {
-    "start": 387.45,
-    "end": 398.85
+    "start": 365.83,
+    "end": 375.8
   },
   {
-    "start": 398.85,
-    "end": 402.49
+    "start": 375.8,
+    "end": 378.71
   },
   {
-    "start": 402.49,
-    "end": 412.875
+    "start": 378.71,
+    "end": 383.8
   },
   {
-    "start": 412.875,
-    "end": 420.59
+    "start": 383.8,
+    "end": 386.81
   },
   {
-    "start": 420.59,
-    "end": 424.85
+    "start": 386.81,
+    "end": 398.49
   },
   {
-    "start": 424.85,
-    "end": 428.85
+    "start": 398.49,
+    "end": 402.28
   },
   {
-    "start": 428.85,
-    "end": 436.55
+    "start": 402.28,
+    "end": 412.83
   },
   {
-    "start": 436.55,
-    "end": 440.8
+    "start": 412.83,
+    "end": 416.86
   },
   {
-    "start": 440.8,
-    "end": 444.55
+    "start": 416.86,
+    "end": 420.3
   },
   {
-    "start": 444.55,
-    "end": 454.175
+    "start": 420.3,
+    "end": 424.72
   },
   {
-    "start": 454.175,
-    "end": 462.55
+    "start": 424.72,
+    "end": 428.4
   },
   {
-    "start": 462.55,
-    "end": 466.25
+    "start": 428.4,
+    "end": 432.72
   },
   {
-    "start": 466.25,
-    "end": 470.2
+    "start": 432.72,
+    "end": 436.16
   },
   {
-    "start": 470.2,
-    "end": 480.1
+    "start": 436.16,
+    "end": 440.52
   },
   {
-    "start": 480.1,
-    "end": 483
+    "start": 440.52,
+    "end": 444.24
   },
   {
-    "start": 483,
-    "end": 487.4
+    "start": 444.24,
+    "end": 454.06
   },
   {
-    "start": 487.4,
-    "end": 491.25
+    "start": 454.06,
+    "end": 461.94
   },
   {
-    "start": 491.25,
-    "end": 498.5
+    "start": 461.94,
+    "end": 465.66
   },
   {
-    "start": 498.5,
-    "end": 502.6
+    "start": 465.66,
+    "end": 469.66
   },
   {
-    "start": 502.6,
-    "end": 516
+    "start": 469.66,
+    "end": 479.63
   },
   {
-    "start": 516,
-    "end": 520.35
+    "start": 479.63,
+    "end": 482.35
   },
   {
-    "start": 520.35,
-    "end": 527.75
+    "start": 482.35,
+    "end": 487.22
   },
   {
-    "start": 527.75,
-    "end": 532.25
+    "start": 487.22,
+    "end": 490.36
   },
   {
-    "start": 532.25,
-    "end": 536.3
+    "start": 490.36,
+    "end": 498.16
   },
   {
-    "start": 536.3,
-    "end": 540.3
+    "start": 498.16,
+    "end": 502.34
   },
   {
-    "start": 540.3,
-    "end": 544.35
+    "start": 502.34,
+    "end": 516.13
   },
   {
-    "start": 544.35,
-    "end": 547.85
+    "start": 516.13,
+    "end": 520.09
   },
   {
-    "start": 547.85,
-    "end": 551.9
+    "start": 520.09,
+    "end": 523.71
   },
   {
-    "start": 551.9,
-    "end": 555.4
+    "start": 523.71,
+    "end": 527.33
   },
   {
-    "start": 555.4,
-    "end": 559.45
+    "start": 527.33,
+    "end": 531.68
   },
   {
-    "start": 559.45,
-    "end": 563.25
+    "start": 531.68,
+    "end": 535.73
   },
   {
-    "start": 563.25,
-    "end": 567.3
+    "start": 535.73,
+    "end": 539.57
   },
   {
-    "start": 567.3,
-    "end": 571.3
+    "start": 539.57,
+    "end": 543.53
   },
   {
-    "start": 571.3,
-    "end": 575.35
+    "start": 543.53,
+    "end": 547.3
   },
   {
-    "start": 575.35,
-    "end": 578.9
+    "start": 547.3,
+    "end": 551.32
   },
   {
-    "start": 578.9,
-    "end": 582.48
+    "start": 551.32,
+    "end": 554.75
   },
   {
-    "start": 582.48,
-    "end": 586.08
+    "start": 554.75,
+    "end": 558.98
   },
   {
-    "start": 586.08,
-    "end": 590.14
+    "start": 558.98,
+    "end": 562.62
   },
   {
-    "start": 590.14,
-    "end": 594.1
+    "start": 562.62,
+    "end": 566.91
   },
   {
-    "start": 594.1,
-    "end": 598.01
+    "start": 566.91,
+    "end": 570.44
   },
   {
-    "start": 598.01,
-    "end": 605.45
+    "start": 570.44,
+    "end": 574.33
   },
   {
-    "start": 605.45,
-    "end": 609.57
+    "start": 574.33,
+    "end": 578.05
   },
   {
-    "start": 609.57,
-    "end": 613.43
+    "start": 578.05,
+    "end": 582.02
   },
   {
-    "start": 613.43,
-    "end": 621.21
+    "start": 582.02,
+    "end": 585.74
   },
   {
-    "start": 621.21,
-    "end": 624.95
+    "start": 585.74,
+    "end": 589.68
   },
   {
-    "start": 624.95,
-    "end": 637
+    "start": 589.68,
+    "end": 593.55
   },
   {
-    "start": 637,
-    "end": 642.1
+    "start": 593.55,
+    "end": 597.69
   },
   {
-    "start": 642.1,
-    "end": 649.7
+    "start": 597.69,
+    "end": 601.32
   },
   {
-    "start": 649.7,
-    "end": 653.6
+    "start": 601.32,
+    "end": 605.09
   },
   {
-    "start": 653.6,
-    "end": 657.6
+    "start": 605.09,
+    "end": 608.98
   },
   {
-    "start": 657.6,
-    "end": 667.25
+    "start": 608.98,
+    "end": 613.27
   },
   {
-    "start": 667.25,
-    "end": 669.9
+    "start": 613.27,
+    "end": 616.91
   },
   {
-    "start": 669.9,
-    "end": 675.13
+    "start": 616.91,
+    "end": 620.58
   },
   {
-    "start": 675.13,
-    "end": 677.8
+    "start": 620.58,
+    "end": 624.68
   },
   {
-    "start": 677.8,
-    "end": 682.75
+    "start": 624.68,
+    "end": 636.72
   },
   {
-    "start": 682.75,
-    "end": 685.41
+    "start": 636.72,
+    "end": 641.59
   },
   {
-    "start": 685.41,
-    "end": 690.25
+    "start": 641.59,
+    "end": 649.29
   },
   {
-    "start": 690.25,
-    "end": 692.75
+    "start": 649.29,
+    "end": 653.39
   },
   {
-    "start": 692.75,
-    "end": 697.45
+    "start": 653.39,
+    "end": 657.21
   },
   {
-    "start": 697.45,
-    "end": 700.45
+    "start": 657.21,
+    "end": 667.11
   },
   {
-    "start": 700.45,
-    "end": 715.025
+    "start": 667.11,
+    "end": 669.79
   },
   {
-    "start": 715.025,
-    "end": 740.725
+    "start": 669.79,
+    "end": 674.84
   },
   {
-    "start": 740.725,
+    "start": 674.84,
+    "end": 677.67
+  },
+  {
+    "start": 677.67,
+    "end": 682.27
+  },
+  {
+    "start": 682.27,
+    "end": 685.13
+  },
+  {
+    "start": 685.13,
+    "end": 689.65
+  },
+  {
+    "start": 689.65,
+    "end": 692.44
+  },
+  {
+    "start": 692.44,
+    "end": 696.91
+  },
+  {
+    "start": 696.91,
+    "end": 699.61
+  },
+  {
+    "start": 699.61,
+    "end": 714.63
+  },
+  {
+    "start": 714.63,
+    "end": 741.04
+  },
+  {
+    "start": 741.04,
     "end": 746.551
   }
 ];

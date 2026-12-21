@@ -126757,6 +126757,69 @@
     },
     "c862251d": {
       "slug": "sheronwali-kripa-kijiye",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "622089e27fb979d207c49b1c29ff1641cb90ef33fb419aadc51d1074d14c20da",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "c1b6d6e528629165343ccebfd0307794df1ad3c5ebd3d21827370b4e1010a5bd",
+          "extractionRequestIds": [
+            "5d72695ca9cf4aaaa45be21e207e91fd"
+          ],
+          "reviewRequestIds": [
+            "c25d5929ff834bc1b7142939d38459de"
+          ],
+          "coveredLineCount": 73
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.grace",
+              "weight": 0.45454545454545453
+            },
+            {
+              "id": "theme.humility",
+              "weight": 0.18181818181818182
+            },
+            {
+              "id": "theme.refuge",
+              "weight": 0.18181818181818182
+            },
+            {
+              "id": "theme.surrender",
+              "weight": 0.18181818181818182
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.petition",
+              "weight": 0.7142857142857143
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.28571428571428575
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.devi",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
       "audio": {
         "inputHash": "6561f3861aefa4ff8a3518a4365669e5cc3a7c0a4c4153d1aa76b6f6a8826b95",
         "mediaSha256": "e7389aaa3141f2366b59e8b6172645a14175216b23a2228640efc86b658958db",
@@ -126805,132 +126868,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
-      },
-      "semantic": {
-        "assessment": "reviewed",
-        "outcome": "known",
-        "inputHash": "0d45f1a8881fee951e042e392411e8b70bb3121a653d22985598c6f39960da88",
-        "method": {
-          "id": "source-grounded-semantic-review",
-          "version": 4,
-          "model": "google/gemini-3.7-flash",
-          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
-          "projectionVersion": 3,
-          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
-        },
-        "review": {
-          "kind": "independent-model",
-          "recordHash": "69c68a39a7ee90450fcf1f9f59cc0106fba23b4a9cfae94fa7abdbaa3b68482c",
-          "extractionRequestIds": [
-            "4f00c69fc26945218fad9a326ce7eaaf"
-          ],
-          "reviewRequestIds": [
-            "6879cf38ee674ef7b930ccffec644940"
-          ],
-          "coveredLineCount": 69
-        },
-        "features": {
-          "themes": [
-            {
-              "id": "theme.grace",
-              "weight": 0.45454545454545453
-            },
-            {
-              "id": "theme.humility",
-              "weight": 0.18181818181818182
-            },
-            {
-              "id": "theme.refuge",
-              "weight": 0.18181818181818182
-            },
-            {
-              "id": "theme.surrender",
-              "weight": 0.18181818181818182
-            }
-          ],
-          "actions": [
-            {
-              "id": "action.petition",
-              "weight": 0.7142857142857143
-            },
-            {
-              "id": "action.praise",
-              "weight": 0.28571428571428575
-            }
-          ],
-          "subjects": [
-            {
-              "id": "subject.devi",
-              "weight": 1.0,
-              "role": "worship_focus"
-            }
-          ]
-        },
-        "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "editorialReview": {
-          "kind": "independent-assistant",
-          "inputHash": "0d45f1a8881fee951e042e392411e8b70bb3121a653d22985598c6f39960da88",
-          "baseFeaturesHash": "ad322617eac82e958d683b15717839b32889b85583802df86afad70ac4d1edbf",
-          "evidenceHash": "117e3bc8fb9806be4883aa162cfe2c2935282a754104c1338108476a911d9f9f"
-        },
-        "editorialAdjustments": [],
-        "editorialTextRevision": {
-          "version": 1,
-          "priorLines": {
-            "refrain-sherawali-kripa-1": {
-              "source": "शेरोंवाली कृपा कीजिए",
-              "sourceLanguage": "hi",
-              "sourceWords": [
-                {
-                  "text": "शेरोंवाली",
-                  "wordIndices": [
-                    0
-                  ]
-                },
-                {
-                  "text": "कृपा",
-                  "wordIndices": [
-                    1
-                  ]
-                },
-                {
-                  "text": "कीजिए",
-                  "wordIndices": [
-                    2
-                  ]
-                }
-              ],
-              "roman": "śērōṁvālī kṛpā kījiē",
-              "english": "{0:O Lion-Rider, }{2:please bestow }{1:grace}",
-              "words": [
-                {
-                  "roman": "śērōṁvālī",
-                  "gloss": "O One who rides the lion (title of the Goddess)",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                },
-                {
-                  "roman": "kṛpā",
-                  "gloss": "grace / mercy / compassionate favor",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                },
-                {
-                  "roman": "kījiē",
-                  "gloss": "please do / please bestow [polite imperative]",
-                  "concept_key": "",
-                  "preserve_in_english": false
-                }
-              ],
-              "grammarNote": "'Śērōṁvālī' is a vocative compound epithet (śēr + vālī) addressing the Goddess as the rider of lions."
-            }
-          },
-          "originalInputHash": "0d45f1a8881fee951e042e392411e8b70bb3121a653d22985598c6f39960da88",
-          "inputHash": "efd31c5b76ad7d10cbe0746f54354f2d6c598ecf6b8edc7d532cb665693f3b83",
-          "baseFeaturesHash": "ad322617eac82e958d683b15717839b32889b85583802df86afad70ac4d1edbf",
-          "evidenceHash": "86048bf13449dd8ec9a79b83098e14c00afaa8bcb31f6d89e34ac28b7395adf8"
-        }
       }
     },
     "71764ce6": {
