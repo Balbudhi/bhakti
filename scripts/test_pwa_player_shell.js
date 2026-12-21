@@ -92,7 +92,10 @@ test('installed iOS reader clears the status bar blur without changing browser s
     assert.ok(ios, 'iOS needs more than the browser 16px gap even with a zero safe inset');
     const shell = [...ios.cssRules].find(rule => rule.selectorText === '.app-shell');
     assert.ok(d.body.matches(shell.selectorText));
-    assert.equal(offset(shell), 'calc(env(safe-area-inset-top, 0px) + 48px)');
+    // The scroll indicator in the original 3x capture sharpens at y=294,
+    // 36 CSS pixels past the 62px status bar. Keep the ring at that edge.
+    assert.equal(offset(shell), 'calc(env(safe-area-inset-top, 0px) + 36px)');
+    assert.equal(shell.style.getPropertyValue('--song-focus-offset'), '-4px');
     assert.equal(offset(rules.find(rule => rule.selectorText === ':root')),
       'calc(env(safe-area-inset-top, 0px) + 16px)');
     for (const id of ['songSync', 'songShare']) {
@@ -101,6 +104,9 @@ test('installed iOS reader clears the status bar blur without changing browser s
       assert.equal(fixed.style.top, 'var(--song-control-top)');
       assert.equal(offset(fixed), '', 'a local offset would override the installed spacing');
     }
+    const focus = rules.find(r => r.selectorText?.includes('#songSync:focus-visible'));
+    assert.ok(focus.selectorText.includes('#songShare:focus-visible'));
+    assert.equal(focus.style.getPropertyValue('outline-offset'), 'var(--song-focus-offset, 3px)');
     for (const rule of rules.flatMap(r => r.cssRules ? [...r.cssRules] : [r])) {
       if (rule.selectorText === '.song-page' && rule.style.padding)
         assert.match(rule.style.padding, /^calc\(var\(--song-control-top\) \+ /);
