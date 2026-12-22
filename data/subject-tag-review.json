@@ -7512,6 +7512,30 @@
         "inputHash": "01b5332d78710d71f1ba53fa61a4f48f22d2874f07d523cbd6db3005ae25b0bb",
         "reason": "Mālōṉ identifies Vaḷḷi by her parentage. The prayer is to Murukaṉ."
       }
+    },
+    "jai-jai-ram-jai-shri-ram-rafi": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "ae9ce1dcf2c535dcda89c7b38006ab2bfc504456cfcc009124e933f3fdebcd08",
+        "reason": "Śiva owns the bow that Rāma breaks at Janaka’s court. This episode praises Rāma."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "7c37f94de8bbe586faabfa6bd55778ac480bd4c4953fd69db0e816eb60a044f4",
+        "reason": "The marriage to Sītā follows the breaking of the bow in the brief survey of Rāma’s deeds."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "7b069d0bc756dd660d6bf4d07b97fe08f3366f28e349230fe0de5393c60023df",
+        "reason": "The couplet on the defeat of Kaṃsa is one episode in the sequence of Viṣṇu’s ten manifestations. The refrain praises Rāma’s name."
+      }
+    },
+    "ma-tvam-hi-tara": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "71d264f31b761cb1f26258d1edf9e6a9631ea9570f5a0912e4cac5dda80a720a",
+        "reason": "The epithet describes the Mother as the one who steals Śiva’s heart. The singer addresses her throughout."
+      }
     }
   }
 }
