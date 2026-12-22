@@ -21661,6 +21661,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 392
   },
   {
+    "slug": "tera-shukriya-maa",
+    "queueId": "03eee789",
+    "title": "Terā Śukriyā Mā̃",
+    "credit": "Suresh Ji & Yashpal Ji",
+    "languageTags": [
+      "Hindi",
+      "Punjabi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Tera Shukriya Maa",
+      "Bin Mange Tumne Sab De Diya",
+      "Dharti Gagan Mein Hoti Hai Teri Jai Jaikar",
+      "Vaishno Devi",
+      "Yash Pal Ji",
+      "Tera Sukriya Ma",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Suresh Ji & Yashpal Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8ad7063cc53386982d196107d2a6c09490ae0065afeb567fa62991f5b20ae1c6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Suresh Ji",
+      "Yashpal Ji"
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 655
+  },
+  {
     "slug": "man-re-tu-chal-apne-niketan-me",
     "queueId": "c23bbd79",
     "title": "Man Re Tū Cal Apne Niketan Meṃ",
@@ -23738,4 +23777,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "7a2b89a800de1bf167b95596b6bd1bdd193aaa9f6c8113b4d7a09bbc4eb91a3a";
+window.BHAKTI_SHUFFLE_REVISION = "e4284e3dcafbea75acb13f3d9d182fb03c91372500c029427c2f2742f51b9fac";

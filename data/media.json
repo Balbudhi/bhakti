@@ -6547,6 +6547,14 @@
         "sha256": "fbeb759739cbb6f5b75e9c03f781d23f89c3642861e9f3e44f3ac42b8d976a43"
       }
     ],
+    "tera-shukriya-maa": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8ad7063cc53386982d196107d2a6c09490ae0065afeb567fa62991f5b20ae1c6.m4a",
+        "type": "audio/mp4",
+        "sha256": "8ad7063cc53386982d196107d2a6c09490ae0065afeb567fa62991f5b20ae1c6",
+        "masterSha256": "629fa01e1d36c69d4666d2ad08db9e1b3456e457f05f3efba81b72559a240134"
+      }
+    ],
     "tere-damru-ki-dhun-sunke": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/659babe9a26756b3f63a34192aef9d7dbd3cdb8ff23542dbb74c684a4c3eca56.webm",
