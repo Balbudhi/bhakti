@@ -1750,12 +1750,12 @@ window.SONG_SEQUENCE = [
   {
     "ref": "refrain",
     "section": "refrain",
-    "repeats": 6
+    "repeats": 4
   },
   {
     "ref": "closing",
     "section": "closing",
-    "repeats": 1
+    "repeats": 4
   }
 ];
 
