@@ -3,6 +3,20 @@
   "repository": "Balbudhi/bhakti",
   "releaseTag": "media-v2",
   "songs": {
+    "aaji-jhorer-raate-tomar": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5e00644ef85844da5fb3befef3c9034bbfd53cd26ca3c3082fe6090f35f50e7c.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "5e00644ef85844da5fb3befef3c9034bbfd53cd26ca3c3082fe6090f35f50e7c",
+        "masterSha256": "8cb16a3d1e117e30165d1d9ff397fbb5a427b29c73ae69a85454dee4eb1fef83"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/40c8ea14037ec0ec44ec2448c8a2735461fdd40d11d63acdc825827d369c93bb.m4a",
+        "type": "audio/mp4",
+        "sha256": "40c8ea14037ec0ec44ec2448c8a2735461fdd40d11d63acdc825827d369c93bb",
+        "masterSha256": "f749935d8444e7ed076c9695caadc99d4cf33a95c7f854a95183175040269155"
+      }
+    ],
     "aakha-jeeva-visrai-mar-jaau": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aakha-jeeva-visrai-mar-jaau-75e915035dd69be3ca6f2a4a9fa168af5aa96306271166041b1af9e10d6bf268.webm",
@@ -530,6 +544,20 @@
         "sha256": "d081bf7a2675957f3dde2db19ac06dd7804777814dd0f3a088ffd930b2d7a8e0"
       }
     ],
+    "bando-charan-kamal-raghunandan": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4d1085c04007d6fdb05553dd78f977afed409414a4d964ba9494a44b353b1930.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "4d1085c04007d6fdb05553dd78f977afed409414a4d964ba9494a44b353b1930",
+        "masterSha256": "beaebcc7e3c1e6ed4722ae9daa74fc26a902dcd2e6b1b5e3f1ec9957bc432d6d"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/357e086f2e848777ecbc1623c62ac86e6db31d5c945b7dd6a2f3e8d70937605a.m4a",
+        "type": "audio/mp4",
+        "sha256": "357e086f2e848777ecbc1623c62ac86e6db31d5c945b7dd6a2f3e8d70937605a",
+        "masterSha256": "d6605c7880c2290742cf023758a1dea31c9ea31efeb86a8a1460f39f71eaaaeb"
+      }
+    ],
     "barayya-ba-ba-bhakutara-priya": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/barayya-ba-ba-bhakutara-priya-11567d393b19fb1b079479365e124d3a56ff074b0a268631c8a8c1d8847fb21a.mp3",
@@ -561,6 +589,34 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/baso-mere-nainan-me-nandalal.m4a",
         "type": "audio/mp4",
         "sha256": "bd4d7e72754b94eaeb5ea183c146a0da6b8f70eb9a2ac105056ef9f4e1b4ff6e"
+      }
+    ],
+    "bayasi-bandudu": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/01ad5624572f2ab3c0687db15940bae95933057b39880c4effce71e558783a2c.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "01ad5624572f2ab3c0687db15940bae95933057b39880c4effce71e558783a2c",
+        "masterSha256": "52f68ad3d86e0491904e118653f7cb2815653d854bd1c89355ecaad726eb93f8"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/adc2e9b216576f93afdb974bbb71b6c5aca80f3bb8efcb7ba12ef5dc3f87eaaf.m4a",
+        "type": "audio/mp4",
+        "sha256": "adc2e9b216576f93afdb974bbb71b6c5aca80f3bb8efcb7ba12ef5dc3f87eaaf",
+        "masterSha256": "e496ca4bf38abb895b935a65a6c864dd5b4beee5c8d657fddbca11b8d181bf04"
+      }
+    ],
+    "beet-gaya-mera-aur-ek-din": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dbccedf0d500facd0cc9b52cd1ef0a7226198f279cc81298cb9a11b9a0b189e0.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "dbccedf0d500facd0cc9b52cd1ef0a7226198f279cc81298cb9a11b9a0b189e0",
+        "masterSha256": "121723970bee778a7e29fb62921c25b3014a6d8779b847d4783502e10fc8fdb2"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/18067345ab1e0a936a25ebe14afa1e95a16f3cacd6872b9cb350812bd3aba2ac.m4a",
+        "type": "audio/mp4",
+        "sha256": "18067345ab1e0a936a25ebe14afa1e95a16f3cacd6872b9cb350812bd3aba2ac",
+        "masterSha256": "519a53ef381d4916b624841025bbde2e48e4f6317042bbde7d48dbb6e689cc23"
       }
     ],
     "beet-gaye-din-bhajan-bina-re": [
@@ -818,6 +874,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/chala-patha-ra-geeta.m4a",
         "type": "audio/mp4",
         "sha256": "669da510dfa8b48242073aa10b0667cced9e98a7cfaef766ae46d0ea0d485d75"
+      }
+    ],
+    "chalakapur-hanuman-ashtak": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93324e4f32729167b4311692312534afb5bfb90b22bfa658b21b7fe637e2dcbf.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "93324e4f32729167b4311692312534afb5bfb90b22bfa658b21b7fe637e2dcbf",
+        "masterSha256": "a90b187be3010f95dee5f3e3b43a29ebe21d8ae663345ba4f0249880d078f276"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8487c6e94d0d548b15330877090b80dfe10d584d43b3e688a7f8254afc4a3602.m4a",
+        "type": "audio/mp4",
+        "sha256": "8487c6e94d0d548b15330877090b80dfe10d584d43b3e688a7f8254afc4a3602",
+        "masterSha256": "9cd6f3221cf7087c961aa5f297cace88066372674e83c267fd5199ce6d7c3c0e"
       }
     ],
     "chalo-man-jayen-ghar-apne": [
@@ -1253,6 +1323,34 @@
         "sha256": "8a0db2b67d2edc75f174dcc7264481a12f54c964f1bd39767519a286717fb4e7"
       }
     ],
+    "ei-je-tomar-prem": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9a74ce365e32bdca7a8e2e6289496588646c41989a246a3d5ab4881e4af88005.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "9a74ce365e32bdca7a8e2e6289496588646c41989a246a3d5ab4881e4af88005",
+        "masterSha256": "e352de3cbf9e817818d53c0e548a6a602a5a77d31aca7c36875ceb7d9e95faa7"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f2f4999ebcd20adcf25a0de11786ec325518774967d23a04e02625302be44881.m4a",
+        "type": "audio/mp4",
+        "sha256": "f2f4999ebcd20adcf25a0de11786ec325518774967d23a04e02625302be44881",
+        "masterSha256": "bc33e586c474ade7f19102b8bf02a2e71c6059b23e4b36e2555a588e64a4ad84"
+      }
+    ],
+    "ek-radha-ek-meera": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/65d203cd3cff32b837e270d5050450d4b968b71f99a4c6b9af6831386eb40d85.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "65d203cd3cff32b837e270d5050450d4b968b71f99a4c6b9af6831386eb40d85",
+        "masterSha256": "a2208d6b4d538bb3ebd2d3506b94dff87e6dfc2dc05baeef894a07a167ba01d6"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1258f93484d00efac85afd867db09d631f5bde5cf63ca5400d2c32ac0c46f863.m4a",
+        "type": "audio/mp4",
+        "sha256": "1258f93484d00efac85afd867db09d631f5bde5cf63ca5400d2c32ac0c46f863",
+        "masterSha256": "417c8443b9523efbd624329e1a39ed632c0998fe264299a0d23f2dd84f5deedf"
+      }
+    ],
     "ekdant-gajvadan": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ekdant-gajvadan-6111b0934db59bf980e93717d82f9828718f32b2d16c87b80c4e078914b92529.m4a",
@@ -1345,6 +1443,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ghatikachaladi-ninta-shri-hanumanta-687ddfe9d0ae9ebc6fbcc583dda41015d033467b346c765759f4e25a151a15b7.mp3",
         "type": "audio/mpeg",
         "sha256": "687ddfe9d0ae9ebc6fbcc583dda41015d033467b346c765759f4e25a151a15b7"
+      }
+    ],
+    "ghunghat-ke-pat-khol-hari-om-sharan": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4f919b11ac83eb3f42f68580b3e1129c4dd45f15015566492d96274160e0955a.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "4f919b11ac83eb3f42f68580b3e1129c4dd45f15015566492d96274160e0955a",
+        "masterSha256": "836d782610c0a45d4576a66ba11fd451cba1b2031f3da9d8c14cc7c6878cae9e"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/191ec4c3fc7cc57e6b37e125c7fb9132b3af940dce5d533c58ed774dd4546ee1.m4a",
+        "type": "audio/mp4",
+        "sha256": "191ec4c3fc7cc57e6b37e125c7fb9132b3af940dce5d533c58ed774dd4546ee1",
+        "masterSha256": "dd4a4cd23579ed1bfb4ca4de179105606ae6bddc6bab9064d2767f47b1b5c632"
       }
     ],
     "gur-satgur-ka-jo-sikh-akhaye": [
@@ -1478,6 +1590,34 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/hardam-lau-lagata-ja-634c534e071a2136b2d8ba77fd392ce70ad6490a7335c6330a4dd23c4cf33269.m4a",
         "type": "audio/mp4",
         "sha256": "634c534e071a2136b2d8ba77fd392ce70ad6490a7335c6330a4dd23c4cf33269"
+      }
+    ],
+    "hari-main-nayan-heen": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/956371e334bd503db330b17117962cc3731a6ee52d0424137868a2bc65776d18.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "956371e334bd503db330b17117962cc3731a6ee52d0424137868a2bc65776d18",
+        "masterSha256": "4bf8a5ad939f7a4080dca1cfd420f499a15b1f99c35d2e92786c355680d44c6f"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7e927c92825147e567d2d816b6a823fbc4135ab356d83645e88bf2cc25b141f3.m4a",
+        "type": "audio/mp4",
+        "sha256": "7e927c92825147e567d2d816b6a823fbc4135ab356d83645e88bf2cc25b141f3",
+        "masterSha256": "0f261af2e06c6d072bd3f7280723eee810558845646df016a594f4418d9191c0"
+      }
+    ],
+    "hari-nam-ko-aalas": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ee3ac2b430f3a77562e4286a96c3c6a5b6b7a1daae68bd2be53bb0e8ef97dc50.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "ee3ac2b430f3a77562e4286a96c3c6a5b6b7a1daae68bd2be53bb0e8ef97dc50",
+        "masterSha256": "c02ef69f5b21c2d0ddfddd0be1160aee74b6ddca4fb47552dc1c340d65066119"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7f04b006ae220407c76239fb1e8d653f1c7899db29136494897231139bddbe33.m4a",
+        "type": "audio/mp4",
+        "sha256": "7f04b006ae220407c76239fb1e8d653f1c7899db29136494897231139bddbe33",
+        "masterSha256": "23bb756b6f5ae3a438f6917494f27649d3f5c780ce2cbccd5f6500173dde2330"
       }
     ],
     "hari-tum-haro": [
@@ -1647,6 +1787,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/hi-shivaa-02af762693f3e443665cf836864e1025e9636b65aed0d0746a1e918d6e19f026.m4a",
         "type": "audio/mp4",
         "sha256": "02af762693f3e443665cf836864e1025e9636b65aed0d0746a1e918d6e19f026"
+      }
+    ],
+    "hirana-windfall-of-grace": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c93a174abf22a21a27f456505dd5c1af11f3eaa1b88c5429a0b4117c1d2e3c85.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "c93a174abf22a21a27f456505dd5c1af11f3eaa1b88c5429a0b4117c1d2e3c85",
+        "masterSha256": "bb668f04f07479f6900921ef20908428ea32b90f98881f696c7685a891580896"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/92422cd9a49726be16e5f049ca67d4654bdca3e733469c881887a1ad071edad2.m4a",
+        "type": "audio/mp4",
+        "sha256": "92422cd9a49726be16e5f049ca67d4654bdca3e733469c881887a1ad071edad2",
+        "masterSha256": "d207e5ac43035d3c186aa8125488b3c4d8d85412ada8f70d56637ae709ca5da3"
       }
     ],
     "ho-sadho": [
@@ -1927,6 +2081,20 @@
         "sha256": "1f0ef2ff2ba99e8ff30c95b082487a6ad2e7848801d78c12fe5b7bc387bd2e43"
       }
     ],
+    "jakhan-esechile-andhokare": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/defaebba437310ba8e27a2325de96d340b4d1ae3d0bca8d66a39b4a3c741ce5e.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "defaebba437310ba8e27a2325de96d340b4d1ae3d0bca8d66a39b4a3c741ce5e",
+        "masterSha256": "95a4c27576d1ce0681e33d0ec7fc5dde187b3a1387038d5e8c800f3bad874eba"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c67936b3e6254fe0d63ffe65db7e8334920305e2cc9e248fda41e5dad6538b3e.m4a",
+        "type": "audio/mp4",
+        "sha256": "c67936b3e6254fe0d63ffe65db7e8334920305e2cc9e248fda41e5dad6538b3e",
+        "masterSha256": "1c69b4a957da1e618c9edd1e8560704a13b72b03909f4f5ab54f3d6a37ac6bf8"
+      }
+    ],
     "janam-janam-ka-das-tumhara": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/janam-janam-ka-das-tumhara.m4a",
@@ -2017,6 +2185,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaya-jagdisha-hare.m4a",
         "type": "audio/mp4",
         "sha256": "4a2bdb02881296e0d306a748feeb2e4cb1847fd235d5a4e880b80eea6d8ca9c6"
+      }
+    ],
+    "jaya-jaya-janani-jaya-shri-saradamani": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7b524e864cdeca83c4ce1894db0cbf40bee9473f8ae8c1dd1a751e5d870ab1ae.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "7b524e864cdeca83c4ce1894db0cbf40bee9473f8ae8c1dd1a751e5d870ab1ae",
+        "masterSha256": "b0f9f30e48923b6e5019aaf3becd71cafcc1583ea92abf008b8f5da51d1e3d16"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a44f942b394f4f3211a410d079c29c3c439068f98c52617ec162e4d512beefc.m4a",
+        "type": "audio/mp4",
+        "sha256": "0a44f942b394f4f3211a410d079c29c3c439068f98c52617ec162e4d512beefc",
+        "masterSha256": "3dde3bf74e186fb4899382858e5c2281ec5b6caf829a62cff86edd4adebbced5"
       }
     ],
     "jayagalu-agali": [
@@ -2167,6 +2349,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jo-achyutananda.m4a",
         "type": "audio/mp4",
         "sha256": "121784b47005a0a27bd90c6997f35630490bf173de4cf45fda2e7d448f937fda"
+      }
+    ],
+    "jo-jo-sri-krishna-paramananda": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3855d4e87ebd6861f29ee31f469d0a628a73ff8127084cd8768ab847ea4efa56.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "3855d4e87ebd6861f29ee31f469d0a628a73ff8127084cd8768ab847ea4efa56",
+        "masterSha256": "ea76abf60b83629c15ca84eccaa8759afab27778b0e3bd502abdd33df0e99d62"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/53a063846b881b75bfa90bf441ca99431cf7f2101bfdccb3c7afa23fb6ba038b.m4a",
+        "type": "audio/mp4",
+        "sha256": "53a063846b881b75bfa90bf441ca99431cf7f2101bfdccb3c7afa23fb6ba038b",
+        "masterSha256": "48b668c03c52e3be77d55a62db186ca2746d36926c2bed0d3607dce719c9e829"
       }
     ],
     "jo-kachu-sankat-hoye-hamaro": [
@@ -2321,6 +2517,20 @@
         "sha256": "ae6c09aee6190308e748a0d79d44bddaaa3a1c19cbabd9f5641bedaafa99b868"
       }
     ],
+    "kar-milono-chao-birohi": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dda6bf14052b930af59bc4b656d2a42ce0773deac563f553dd684df9f26267b5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "dda6bf14052b930af59bc4b656d2a42ce0773deac563f553dd684df9f26267b5",
+        "masterSha256": "f349f07bc5a695d1befa773d27f6770ca508c7471959470c6242205a050369c9"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b49eb484543dc6cd83fad40a0848846d565981687e1611661341a81ad9be99fb.m4a",
+        "type": "audio/mp4",
+        "sha256": "b49eb484543dc6cd83fad40a0848846d565981687e1611661341a81ad9be99fb",
+        "masterSha256": "fefaa719f9104366c64c9b245c239c0e9dbbe9a826f9475a6391659b1f0e093c"
+      }
+    ],
     "kara-charana-kritam-suresh-wadkar": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kara-charana-kritam-suresh-wadkar-c6d370e2aa004d77564ae724eee72859b52a744300850fe9db93c3089581f557.m4a",
@@ -2347,6 +2557,20 @@
         "sha256": "0c3e368a4f9c3c91f1f8e011ac63ab023f5395dbf4ccfa0ee6637c332222ae7a"
       }
     ],
+    "khanderay-prempuri": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ae4180f313765b3bc7e9458e48a977a362b5a4cbac67025c35ec68dc65e18ab2.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "ae4180f313765b3bc7e9458e48a977a362b5a4cbac67025c35ec68dc65e18ab2",
+        "masterSha256": "bd11a2bd3e1464ee27d3d623ffe7590d25991f7fbf4ddb829a3326ea2f148a8e"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/19c46f12a7f071583012f14fab253b0f7dc941249db37a5dfbc9503ed11ba110.m4a",
+        "type": "audio/mp4",
+        "sha256": "19c46f12a7f071583012f14fab253b0f7dc941249db37a5dfbc9503ed11ba110",
+        "masterSha256": "02bda1fb9145a59603bb298b6d73d8ad8078101021a38b247cf430cb6b7651d3"
+      }
+    ],
     "khel-mandiyela": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/khel-mandiyela.webm",
@@ -2357,6 +2581,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/khel-mandiyela.m4a",
         "type": "audio/mp4",
         "sha256": "96db0db7fc51f22fe644a811f01689d93af290373eaf2eacb4bc72771936e941"
+      }
+    ],
+    "ki-gabo-aami-ki-shonabo": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8cab2d6b75b31f824fe96c80818384128fbbe7c4d9f923d59b16cf58fdc86fbb.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "8cab2d6b75b31f824fe96c80818384128fbbe7c4d9f923d59b16cf58fdc86fbb",
+        "masterSha256": "be888bbd2c744b6f396513571ca0bf8e1c4a74962293232d79c1dc41357eb6e9"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d17a0621e91315d73e18e23addf6e5671e7c4e8e8cb3c613c723c1d84b43cd83.m4a",
+        "type": "audio/mp4",
+        "sha256": "d17a0621e91315d73e18e23addf6e5671e7c4e8e8cb3c613c723c1d84b43cd83",
+        "masterSha256": "4ddfb67b4d5bb8a3201ceb0d32e7c55d2aab58c4cf68b785171caba43d52f575"
       }
     ],
     "kie-se-aamaku-paliba-kuha": [
@@ -2440,6 +2678,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kolaru-pathigam.m4a",
         "type": "audio/mp4",
         "sha256": "870671f6e323d74f49e880181524db6d1d41cc3ea9663a3558164ed92c6de311"
+      }
+    ],
+    "kole-tule-ne-ma-kali": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c158fde25080680ce4ea1fbf3c4d16d9fc6e2ec624725436505de95de92af045.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "c158fde25080680ce4ea1fbf3c4d16d9fc6e2ec624725436505de95de92af045",
+        "masterSha256": "4d059dad4db249d73b5ce182ae811abe42080efc8c482d8107f2ca21c5fec86e"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b4211b035c57d64b7c5f022b4b6926e8eb26b2eac0fecda017239d024fcc11bc.m4a",
+        "type": "audio/mp4",
+        "sha256": "b4211b035c57d64b7c5f022b4b6926e8eb26b2eac0fecda017239d024fcc11bc",
+        "masterSha256": "3fab8bee4c5c78327abf2404e8f1fcd6e6138c350b5d9cfcff3c9955a2cabb0e"
       }
     ],
     "koodarai-vellum-seer-govinda": [
@@ -2592,6 +2844,20 @@
         "sha256": "c5e81bc4d4b94c9a17708e3da2b0996f9b3bb6dd24a1450adc5a656ac67312d4"
       }
     ],
+    "ma-sadanandamoyi-kali": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6e32d21e321ae7b8dae36c6eb73e0fedf8df360bdd5f9f030f21c4abd1be115.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "e6e32d21e321ae7b8dae36c6eb73e0fedf8df360bdd5f9f030f21c4abd1be115",
+        "masterSha256": "fc9eede88e606725f7227f85f51e2d05149e194de6b7b21cf85bd8baff6286ec"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/56deeb6e06bc2254bd1113480ab44b55fdbd3b16ae679b776cfbb02589328dc5.m4a",
+        "type": "audio/mp4",
+        "sha256": "56deeb6e06bc2254bd1113480ab44b55fdbd3b16ae679b776cfbb02589328dc5",
+        "masterSha256": "204d8dc030f14f352abbb7f2f081fe77a23bba9dfc2ea0178ed114a0e5afd204"
+      }
+    ],
     "ma-tor-kato-ranga-dekhbo": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/90f305725ea04bc4a3f934541893684503ea93d5a11fa4f97f10b37ff94d1617.webm",
@@ -2687,6 +2953,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/maharaj-bhavani-brahmabhuvan-ki-rani.m4a",
         "type": "audio/mp4",
         "sha256": "46be4c0db1313ce4af8be964133118d7a1e7357d16e640f33d978b822e5c5b61"
+      }
+    ],
+    "maharaj-eki-saje": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8ebb15747126b186058718c2ebd608608b6163682bb523b7093bd50b54492192.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "8ebb15747126b186058718c2ebd608608b6163682bb523b7093bd50b54492192",
+        "masterSha256": "753981c4c23264b3fad970abaa80828d67baba532f766cdc4e22db0cc6373a1e"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c488ce2a3df3f262c35fb014a60426ecc663f1bc8320849a57a6c481d17cb87a.m4a",
+        "type": "audio/mp4",
+        "sha256": "c488ce2a3df3f262c35fb014a60426ecc663f1bc8320849a57a6c481d17cb87a",
+        "masterSha256": "e22d6f2c3399293e3cdbb6c02632312482b9e1941ef1e7b675163e3a4aae1692"
       }
     ],
     "mahavir-hanuman-gosain": [
@@ -2785,6 +3065,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/maiya-ji-tum-badi-dayalu-ho-3d0da0d70df5ee8a678d0823d89188fdcf23a1a5533694334a2ef7d7bfb89a65.m4a",
         "type": "audio/mp4",
         "sha256": "3d0da0d70df5ee8a678d0823d89188fdcf23a1a5533694334a2ef7d7bfb89a65"
+      }
+    ],
+    "maiya-main-teri-patang": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/896c455552b11b318314d5bb9af0710674316ebb4ac17f01b6dc57d9ef1dc829.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "896c455552b11b318314d5bb9af0710674316ebb4ac17f01b6dc57d9ef1dc829",
+        "masterSha256": "1fa3d16efd0ca704589febd6b6036cc1816c5e4d1810cce1719895db0ec70b93"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d33944bd6c724c162026656a05c23692e92f5e4625467eb7f73b4372ce72cca6.m4a",
+        "type": "audio/mp4",
+        "sha256": "d33944bd6c724c162026656a05c23692e92f5e4625467eb7f73b4372ce72cca6",
+        "masterSha256": "d719467d51fcf422e31c83774182038f080708776ef0a89d6b7d15b49a46c766"
       }
     ],
     "maiya-odh-chunariya-laal": [
@@ -2887,6 +3181,19 @@
         "type": "audio/mp4",
         "sha256": "a97c7185d8348ff8c18fbeb2a216bde8bea4a28cd01a5484e35b787fea865ba8",
         "masterSha256": "e168ecc66d5d560581747af0232b7fa00e377b68b298918d9635d2458f27103d"
+      }
+    ],
+    "mandirat-antarat-toch-nandat-aahe": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1a66050a5fa1b0d241ef6ff12ea594ae6c376290ef7b886311a5aecba43f751a.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "1a66050a5fa1b0d241ef6ff12ea594ae6c376290ef7b886311a5aecba43f751a",
+        "masterSha256": "3c62f92bb8ec77e3a31216856c4f4ce7d18387fc6d906b53c3bdea1f0e9663ad"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/85acee15eaa740612d9087203f91ba456af13e1b4e8612afbaac7b7a358ca0dd.m4a",
+        "type": "audio/mp4",
+        "sha256": "85acee15eaa740612d9087203f91ba456af13e1b4e8612afbaac7b7a358ca0dd"
       }
     ],
     "mangal-bhavan-amangal-hari-geet-gaata-chal": [
@@ -3400,6 +3707,20 @@
         "sha256": "6c05eb797e14385b378a3c6ab458dfef892519a6e0f3eb77df7f03188a2f83f0"
       }
     ],
+    "namo-namo-kedarnath": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ad6fdb7ed95b5c8d015c249ab905b7b852599792a3f6f345523e9a34f2e07c63.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "ad6fdb7ed95b5c8d015c249ab905b7b852599792a3f6f345523e9a34f2e07c63",
+        "masterSha256": "e71cd1329f0a5e1817b08df1157e174bbd2dcd27bc1fbb561973058eca961ede"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1dae044eabc8b3016e44898d7139eca822d77476f018cf05565b36d9da02375f.m4a",
+        "type": "audio/mp4",
+        "sha256": "1dae044eabc8b3016e44898d7139eca822d77476f018cf05565b36d9da02375f",
+        "masterSha256": "8a653550e11f620a98d084b5b2efcfc7ed520457ab00f3077f48ee141ae9ca1b"
+      }
+    ],
     "namo-namo-vindhyeshwari": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/namo-namo-vindhyeshwari.m4a",
@@ -3499,6 +3820,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/nodire-venkataramanana-2067cc430d0a834276533b95253be9d858c5053db1af05aa0a80bfbeba3a864b.mp3",
         "type": "audio/mpeg",
         "sha256": "2067cc430d0a834276533b95253be9d858c5053db1af05aa0a80bfbeba3a864b"
+      }
+    ],
+    "nuvvu-leka-anathalam": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/655fd6d69ab76775d31ebb977e27215e227b6b34ec64be138617a6f4b2c0729b.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "655fd6d69ab76775d31ebb977e27215e227b6b34ec64be138617a6f4b2c0729b",
+        "masterSha256": "bc7ed5011b9de397f51c2e2a16ee73c5e180629ee9a476533ad97972cbcff559"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a64d4b586a7027f106b28e814cc773a4250253b9222bc73695f4f6ec68622805.m4a",
+        "type": "audio/mp4",
+        "sha256": "a64d4b586a7027f106b28e814cc773a4250253b9222bc73695f4f6ec68622805",
+        "masterSha256": "78bcc44df0ffd3e63fe0efc4a0e0d2e79775b22e2745c7f143a94798d22eb4de"
       }
     ],
     "o-bhagwan": [
@@ -3915,6 +4250,20 @@
         "sha256": "118d39f4a10c1e5e6528fe3ffb7e1d2dd36e65c171f1c17e6906a41edb33f318"
       }
     ],
+    "rakh-laaj-meri-ganpati": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/44ccc17e7c592fe01c80a23633033166284462df69982f1ac6a383effe1c4ecb.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "44ccc17e7c592fe01c80a23633033166284462df69982f1ac6a383effe1c4ecb",
+        "masterSha256": "5cfd65d99512aef94228a01a2990d42f99e67ae3a1befc78553b3952e2e99f6d"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c09eee2150ddbadf42c3573512ec65cf62506130bef81b71fafdfc5960a85300.m4a",
+        "type": "audio/mp4",
+        "sha256": "c09eee2150ddbadf42c3573512ec65cf62506130bef81b71fafdfc5960a85300",
+        "masterSha256": "aaa54d65f472150644cf87d26947956a37f7a6bc85dc71272d92f831b3c0a95a"
+      }
+    ],
     "ram-bhakt-le-chala-re-ram-ki-nishani": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7dfcd36a1b4b148b04649206d1e9734787b040aea624924a2c9a0de9cc8eaf9.webm",
@@ -3956,6 +4305,20 @@
         "masterSha256": "eb5f94bdfe015067fee3b06e1a8bedf8e5f1375360788583b6700c8737f5518a"
       }
     ],
+    "ram-siya-ram-adipurush": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1056a2dc2badbfca0e388d3453b38bd02aeae091d97f390666581aba7e72dea5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "1056a2dc2badbfca0e388d3453b38bd02aeae091d97f390666581aba7e72dea5",
+        "masterSha256": "17d069cc237e1704f99ae6c89e3dd23dd43de2db5e483c879bb578402bdff095"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9c5c6f716442f5666ec3570f159d13d379276c43cb8fea79ea3615695faf6f7c.m4a",
+        "type": "audio/mp4",
+        "sha256": "9c5c6f716442f5666ec3570f159d13d379276c43cb8fea79ea3615695faf6f7c",
+        "masterSha256": "95c05520880223b29c73233ce51c7143fc252b7724a1c9c33123480dd1beaf37"
+      }
+    ],
     "ram-sumir-ke-raham-kare-na": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ram-sumir-ke-raham-kare-na.m4a",
@@ -3968,6 +4331,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/rama-ho-rama.m4a",
         "type": "audio/mp4",
         "sha256": "ab51c82996835c7adc9da3ffc4d8f4c0ad243448a1caa932a1b6a4dbdc502aca"
+      }
+    ],
+    "rama-rama-raghurama": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/886fa3645c842454d5688774e1f474b5d545eab406cda3f366cc695337959272.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "886fa3645c842454d5688774e1f474b5d545eab406cda3f366cc695337959272",
+        "masterSha256": "9c5fd8f17df44f4af51fd32e7d66e1be9204549bad2015a10559f2a8d4bd7d87"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8e9b1f82a824a7fb283a7e8f1c69704aa1bc9184cff4461b55fbf0f75cf733a8.m4a",
+        "type": "audio/mp4",
+        "sha256": "8e9b1f82a824a7fb283a7e8f1c69704aa1bc9184cff4461b55fbf0f75cf733a8",
+        "masterSha256": "3274b17563d003ececfed027140be384849b8a05f14211db097ae3404d9d38d4"
       }
     ],
     "rama-rama-rama-bhajo": [
@@ -4046,6 +4423,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/re-man-aiso-kar-sanyasa-a253229d15355c69b913c96207cbf9e9c022eccfb3628066f20988e29827dc58.m4a",
         "type": "audio/mp4",
         "sha256": "a253229d15355c69b913c96207cbf9e9c022eccfb3628066f20988e29827dc58"
+      }
+    ],
+    "re-man-krishna-naam": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ebc4eea35a7d3b24042e09ac0ee0375d3abfac58059f50ab3020a4eea3e04d2.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "6ebc4eea35a7d3b24042e09ac0ee0375d3abfac58059f50ab3020a4eea3e04d2",
+        "masterSha256": "7e6d9d271dbe914839533fc34c17f02f4d4c5e3e00f8d7974eff73a0aa0b6afd"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/94bedf35a86156264bd3521f93fc2e76629f7ea681e7b7ceea32f867f91814ef.m4a",
+        "type": "audio/mp4",
+        "sha256": "94bedf35a86156264bd3521f93fc2e76629f7ea681e7b7ceea32f867f91814ef",
+        "masterSha256": "804cb841830a7b0dd3df291b6a4f52daa523a5f5373f98301dc180870a86a490"
       }
     ],
     "reham-nazar-sai-mere-sai": [
@@ -4160,6 +4551,20 @@
         "type": "audio/mp4",
         "sha256": "26687f7106ec61e3bd730b5a2d21b7901db2b6e8f6e3ac38e159a28193eff73f",
         "masterSha256": "ee3aa51d551cbea5e834b4b4761db76e27726c4c8ce67bb8e3abc1ae536843b9"
+      }
+    ],
+    "sadashiv-mahakaal-jyotirmaye": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5a5feea53503b78f369f92445cbb699029b9c7bf03aa46a41f3c8001974a0ced.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "5a5feea53503b78f369f92445cbb699029b9c7bf03aa46a41f3c8001974a0ced",
+        "masterSha256": "fcd071cf1afb0fee1425b99d30aa316dc26639bd20f154626aa34f5ea7f95c3e"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ac3250469bba9c48f6a2343d7d9fb55bab43e41ffcf5c16595800fa3bae3ec64.m4a",
+        "type": "audio/mp4",
+        "sha256": "ac3250469bba9c48f6a2343d7d9fb55bab43e41ffcf5c16595800fa3bae3ec64",
+        "masterSha256": "f555c7b2a05febff473349f824a2ded5b17050db0bca91e1d740a4d106aa58dd"
       }
     ],
     "sadguru-mujhko-alag-na-kariyo": [
@@ -4424,6 +4829,19 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/13247cc6a7bdaf217e2253d6e51e17cef0435fe5fb1a2534cd5a72fdbcff3fd2.m4a",
         "type": "audio/mp4",
         "sha256": "13247cc6a7bdaf217e2253d6e51e17cef0435fe5fb1a2534cd5a72fdbcff3fd2"
+      }
+    ],
+    "sansar-samunde": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/691d6f9f45fb229219116fed636083f7a269b42aae44d8fcd0a1f3688b1ac2a5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "691d6f9f45fb229219116fed636083f7a269b42aae44d8fcd0a1f3688b1ac2a5",
+        "masterSha256": "0caacc5e3962b8d62038c9369a28858a08efa93261c986633ecafc1886bc8fc1"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/17114ee114f8e1f910c19b739733034e3bc6d2e83703af57107e537bd11f5122.m4a",
+        "type": "audio/mp4",
+        "sha256": "17114ee114f8e1f910c19b739733034e3bc6d2e83703af57107e537bd11f5122"
       }
     ],
     "saranembe-vani": [
@@ -4769,6 +5187,20 @@
         "masterSha256": "6ac96fbbe202ca0892f45aa545483b4ccf1c51eae00f57c1fddd9a26bf6b1afa"
       }
     ],
+    "sivanar-sid-sriram": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/77a099afab3e75b2aca6cead7a5e38fccaf85bccf51b7b99c86f9bd344d24e94.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "77a099afab3e75b2aca6cead7a5e38fccaf85bccf51b7b99c86f9bd344d24e94",
+        "masterSha256": "00c6381d7d27bc54311778881c6d4ffe93a6abb379a9816d29f785d8c7f7fbcf"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4f92222bfd1574a2f37e4b54b9b41295b39ebf6eec82b82c37fbab5be8cdeecf.m4a",
+        "type": "audio/mp4",
+        "sha256": "4f92222bfd1574a2f37e4b54b9b41295b39ebf6eec82b82c37fbab5be8cdeecf",
+        "masterSha256": "792fa27cbf78b55a2c25bdfafd005797cc30ae77172d6c9409185da0ffc0bbaf"
+      }
+    ],
     "sivapuranam": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sivapuranam-8a759f6e5e253b653a7a87d4387745b7a07a404148110a866686be9bdd9cd924.webm",
@@ -4964,6 +5396,20 @@
         "sha256": "1b9a702e6355fab8576af04f17c216fdcf53e3074fa91f96ef485706dba3e316"
       }
     ],
+    "sur-niragas-ho": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/11e651bbb517c931786356bcf1862ebbc568faedcc1e53a6708073b04e4015be.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "11e651bbb517c931786356bcf1862ebbc568faedcc1e53a6708073b04e4015be",
+        "masterSha256": "5d2af6cb1712e0b404b1c3bab0b4015aed45c495868fb002d88332ed5abced58"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ab64201c84db49f3f99534ae761fed1642df27fe04e491ed004aa3fc72593348.m4a",
+        "type": "audio/mp4",
+        "sha256": "ab64201c84db49f3f99534ae761fed1642df27fe04e491ed004aa3fc72593348",
+        "masterSha256": "42af99991bcb50fae099caff412d45a2bbb7f23d94bd68f95050701221c7ee9d"
+      }
+    ],
     "sweekaro-mere-pranam": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sweekaro-mere-pranam.m4a",
@@ -5026,6 +5472,20 @@
         "type": "audio/mp4",
         "sha256": "50a06fba01278ed1581960225306cc86a7cef35a22290ec1992f31c701d2b3e9",
         "masterSha256": "c1c59c07c3078a07d0b0b5f0f7d4e8f7088f5574c9ad6dc27896dd2c179c3a76"
+      }
+    ],
+    "teri-maya-ka": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4938432f0be8ae71b307f337c86619bab7a59c63382084cd41992dc68b51f57b.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "4938432f0be8ae71b307f337c86619bab7a59c63382084cd41992dc68b51f57b",
+        "masterSha256": "fe81e57c7a9cc2b2961f01e30d70ae015f60519b6500cf3f042ef57f9e889332"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/36215eb4915c8b63f1e06e027f6cb1a3b8acc5bd81bfca19591b101cbb027faa.m4a",
+        "type": "audio/mp4",
+        "sha256": "36215eb4915c8b63f1e06e027f6cb1a3b8acc5bd81bfca19591b101cbb027faa",
+        "masterSha256": "06692a1a0841d5a5fe4ff1155e21dae373e27cc0aa37c2c719fe7a1661bf63df"
       }
     ],
     "tero-chakar-kare-pukar": [
@@ -5100,6 +5560,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tolu-tolu-tolu-ranga-383659b6929a661de42f3c8b15dff501d03637414adb5d00a38c1e8da8c39906.mp3",
         "type": "audio/mpeg",
         "sha256": "383659b6929a661de42f3c8b15dff501d03637414adb5d00a38c1e8da8c39906"
+      }
+    ],
+    "tomay-gaan-shonabo": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2a601311ac8cb6d0a1c10aeb1bcfe2f86097205fc3b1eb27f870a4c81dd51911.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "2a601311ac8cb6d0a1c10aeb1bcfe2f86097205fc3b1eb27f870a4c81dd51911",
+        "masterSha256": "469b5994115beb6e9db126a59997d78363bcc9a0c44e2113603aabbb0ef350b8"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0baf552298295c8af8aa7f35bd74c35d007e712529dd75286961b8503e5916be.m4a",
+        "type": "audio/mp4",
+        "sha256": "0baf552298295c8af8aa7f35bd74c35d007e712529dd75286961b8503e5916be",
+        "masterSha256": "5e3dacd6c4509f3d6960ba8d04c6fdcccbb01ca4c5737e2866a81d36097c2e64"
       }
     ],
     "tor-mato-ma-eto-apan": [
@@ -5206,6 +5680,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/tumo-krupa-bina-prabhu.m4a",
         "type": "audio/mp4",
         "sha256": "c3daadd72ce7b7341746e5db43aa15a4bd1c78ecc7eb36b9f89d8f32b0d45be9"
+      }
+    ],
+    "ud-jayega-hans-akela": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ee1c1a4dcb8f31fd8bffe2bf5f424c3d122ca3e7dcf475d4361604ba47688a23.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "ee1c1a4dcb8f31fd8bffe2bf5f424c3d122ca3e7dcf475d4361604ba47688a23",
+        "masterSha256": "7281706ebc8c3f869e34d33b0479f10ed3d9f72e1eb7b5be53f75819db752066"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/da1d49794a6e0b5e6e651f81fb22e5c904a35904207490d6cc29e175ba4c5403.m4a",
+        "type": "audio/mp4",
+        "sha256": "da1d49794a6e0b5e6e651f81fb22e5c904a35904207490d6cc29e175ba4c5403",
+        "masterSha256": "61cd8910c682dff749557ecc19cb1fddf71480be0735034f3b74b9431769e907"
       }
     ],
     "uma-maheshwara-stotram": [
@@ -5381,6 +5869,20 @@
         "sha256": "dfb91d287fcf46e7081a57ac5098c815aad00d9ee7c2b4c2d919c8d9aacbf395"
       }
     ],
+    "ye-re-majhya-sheshachalvasi": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/02474857cdec6edba881fed234510926bdd8430fab42c18d12b7406e95ec0fa1.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "02474857cdec6edba881fed234510926bdd8430fab42c18d12b7406e95ec0fa1",
+        "masterSha256": "4a53d6dfc08245ff81016428e806428e4b2a5b3ae741347fe3bc3ab1b3049ada"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9f2a8f1fb2ab3141971db7bf3d273cbe82499ec4da9711fd7e4fbea6147c9661.m4a",
+        "type": "audio/mp4",
+        "sha256": "9f2a8f1fb2ab3141971db7bf3d273cbe82499ec4da9711fd7e4fbea6147c9661",
+        "masterSha256": "efdd757e858d771e816e0adcc438f33e3b1c7ad1453f24ba9d2f53ff9fb5cad8"
+      }
+    ],
     "ye-tanu-mundna-be-mundna": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ye-tanu-mundna-be-mundna.m4a",
@@ -5417,6 +5919,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/yei-ho-vitthale-c646dd590bbe1109f14ee0de7863568604d58cc05bf3182a84e047a8d387bb35.m4a",
         "type": "audio/mp4",
         "sha256": "c646dd590bbe1109f14ee0de7863568604d58cc05bf3182a84e047a8d387bb35"
+      }
+    ],
+    "yugan-yugan-ham-yogi": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6283c8df68b684fe373ee2ffb218a28a224488378443f41d650b48f9ed1a7af5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "6283c8df68b684fe373ee2ffb218a28a224488378443f41d650b48f9ed1a7af5",
+        "masterSha256": "22ff04701bd456b0f927c83ac27c619bfdd8ebdbba001d253009dde7782619f9"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e43096220e33bf0defce9eb6137f2777251a65f90c3f02bd52330e8cd2dc7312.m4a",
+        "type": "audio/mp4",
+        "sha256": "e43096220e33bf0defce9eb6137f2777251a65f90c3f02bd52330e8cd2dc7312",
+        "masterSha256": "402c6ade65bb34e7c500f4dc2f83a38574552662977714aee621d1bd320635aa"
       }
     ],
     "zara-to-itana-bata-do-sai": [
