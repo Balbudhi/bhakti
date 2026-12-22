@@ -399250,6 +399250,220 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "c702fb1d": {
+      "slug": "maay-bhavani",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "cc8a0389d4e4e1d76ec21aff10d3ca88959af422fd9fbddda3867799bf4e7adb",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "42084ef4e63307f34b402ca3e47a8369873650d9af883def2a7d89c73aab77cd",
+          "extractionRequestIds": [
+            "75294344ac3246c5babf60bab7243b69"
+          ],
+          "reviewRequestIds": [
+            "f1bc6382e3e0481a968e95fe32b11b37"
+          ],
+          "coveredLineCount": 19
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.grace",
+              "weight": 0.4
+            },
+            {
+              "id": "theme.gratitude",
+              "weight": 0.4
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.praise",
+              "weight": 0.4
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.durga",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "eaf9122b62db20c984777861e0bd175b70cc946f9bf1094e5f7b3c7b3cadd9c1",
+        "mediaSha256": "b59dc81ee5dd216e0d8b083507d6689f548c592d1594cc8b64857a7bd577df2a",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 258.786
+        },
+        "receiptHash": "f162739fc8d4053b0c2f9804d83a46e88f87e84ad65d7f03aed14567289a164d",
+        "physical": {
+          "whole": {
+            "integratedLufs": -9.0,
+            "truePeakDbfs": 1.2,
+            "rmsDbfs": -9.700956653080311,
+            "centroidHz": 1448.6734788006233
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -10.194723909890218,
+              "centroidHz": 1284.1614852923535
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 258.7946875,
+              "rmsDbfs": -9.700956653080311,
+              "centroidHz": 1448.6734788006233
+            },
+            "end": {
+              "startSeconds": 228.7946875,
+              "endSeconds": 258.7946875,
+              "rmsDbfs": -9.075617450338244,
+              "centroidHz": 1273.8156963594447
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
+    },
+    "85ddb94d": {
+      "slug": "mahadeva-deva",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "35427006ba9bfcf7b11a37f65368575e42c4d8b8dd483e1ccf81af116317a031",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "fab3144f497ef9f763fcb5bb75ea1a5d8baf8a84f0da618a73f3f23c2da5ff16",
+          "extractionRequestIds": [
+            "7c342ddd4b4746ddb33abc461616ac96"
+          ],
+          "reviewRequestIds": [
+            "dacbcf47643d4e04ab8e7bf3e70c9afb"
+          ],
+          "coveredLineCount": 15
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.beauty",
+              "weight": 0.3333333333333333
+            },
+            {
+              "id": "theme.compassion",
+              "weight": 0.3333333333333333
+            },
+            {
+              "id": "theme.creation",
+              "weight": 0.3333333333333333
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.petition",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.shiva",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "3b6d8d22ce2774cf8a143688e23b02b163a17ea90280b77a33a23c1e62385346",
+        "mediaSha256": "b5ec61ffb4a469d4178173bcc6b9080c20005040b72cf4355faee0ceca1adf36",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "9358f7da79303d946722ae879fd3006e3950d3d2ecd1ebd4dffec4e8f5ba8c12",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 44100,
+          "channels": 2,
+          "durationSeconds": 272.857687
+        },
+        "receiptHash": "4c873e08dcfd66494d319040c95828a37f5f8a80eb237c7463ea3e7b98d43555",
+        "physical": {
+          "whole": {
+            "integratedLufs": -20.4,
+            "truePeakDbfs": -3.6,
+            "rmsDbfs": -21.063568307480544,
+            "centroidHz": 1320.0804809574793
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -31.3077394077331,
+              "centroidHz": 999.8209254452638
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 272.8098125,
+              "rmsDbfs": -21.063568307480544,
+              "centroidHz": 1320.0804809574793
+            },
+            "end": {
+              "startSeconds": 242.80981250000002,
+              "endSeconds": 272.8098125,
+              "rmsDbfs": -20.831881784305338,
+              "centroidHz": 1323.8306288494048
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }

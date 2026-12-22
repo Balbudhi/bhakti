@@ -3508,6 +3508,14 @@
         "masterSha256": "f56cf79fa6b98086e9787f269431ca3b5fe1ea03d0f557b7270a6df4181e1afe"
       }
     ],
+    "maay-bhavani": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d5e2b97050906d181900ecf32bae183fa7f26ce3689bc61686305fa5b7914fc4.m4a",
+        "type": "audio/mp4",
+        "sha256": "d5e2b97050906d181900ecf32bae183fa7f26ce3689bc61686305fa5b7914fc4",
+        "masterSha256": "b59dc81ee5dd216e0d8b083507d6689f548c592d1594cc8b64857a7bd577df2a"
+      }
+    ],
     "madhur-madhur-sai-naam": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/madhur-madhur-sai-naam.mp3",
@@ -3542,6 +3550,14 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mago-anandamoyee-2b86bd070c056c1144e671ebe2c06feea95b16814588cf3ed77d1aded094460a.m4a",
         "type": "audio/mp4",
         "sha256": "2b86bd070c056c1144e671ebe2c06feea95b16814588cf3ed77d1aded094460a"
+      }
+    ],
+    "mahadeva-deva": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c766730f48beb89a940bf0ccc7b73ddc35fc5a10082d41267cdf38bb26b2d856.m4a",
+        "type": "audio/mp4",
+        "sha256": "c766730f48beb89a940bf0ccc7b73ddc35fc5a10082d41267cdf38bb26b2d856",
+        "masterSha256": "b5ec61ffb4a469d4178173bcc6b9080c20005040b72cf4355faee0ceca1adf36"
       }
     ],
     "mahadeva-vishambar": [

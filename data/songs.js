@@ -21177,6 +21177,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 183
   },
   {
+    "slug": "maay-bhavani",
+    "queueId": "c702fb1d",
+    "title": "Māy Bhavānī",
+    "credit": "Swanand Kirkire · Sukhwinder Singh & Shreya Ghoshal · Ajay-Atul",
+    "languageTags": [
+      "Hindi",
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā"
+    ],
+    "searchAliases": [
+      "Maay Bhavani",
+      "May Bhawani",
+      "Tanhaji",
+      "Tanaji",
+      "Tanhaji The Unsung Warrior",
+      "May Bhavani",
+      "Sakti",
+      "Durga"
+    ],
+    "writer": "Swanand Kirkire",
+    "singer": "Sukhwinder Singh & Shreya Ghoshal",
+    "composer": "Ajay-Atul",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d5e2b97050906d181900ecf32bae183fa7f26ce3689bc61686305fa5b7914fc4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Sukhwinder Singh",
+      "Shreya Ghoshal"
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 651
+  },
+  {
     "slug": "arunachala-akshara-mana-malai",
     "queueId": "927edb40",
     "title": "Aruṇācala Akṣaramaṇamālai",
@@ -22576,6 +22615,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 73
   },
   {
+    "slug": "mahadeva-deva",
+    "queueId": "85ddb94d",
+    "title": "Mahādeva Devana Pati",
+    "credit": "Tānasena · Umakant Gundecha & Ramakant Gundecha",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Mahadeva Deva",
+      "Mahadev Devan Pati",
+      "Tansen",
+      "Gundecha Brothers",
+      "Bhaktimala Shiva Vol 2",
+      "Mahadeva Devana Pati",
+      "Tanasena",
+      "Siva"
+    ],
+    "writer": "Tānasena",
+    "singer": "Umakant Gundecha & Ramakant Gundecha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c766730f48beb89a940bf0ccc7b73ddc35fc5a10082d41267cdf38bb26b2d856.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 652
+  },
+  {
     "slug": "mahakal-mahadeva",
     "queueId": "49315c4b",
     "title": "Mahākāla Mahādeva",
@@ -23586,4 +23662,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "96e5369056f238d1681088f9a79199304fc5c70563e7d2bcd45fc9e81e7ead4a";
+window.BHAKTI_SHUFFLE_REVISION = "cb20615cf67381384b6be71e1d215437b033b2097653df334b3b36941469efe4";
