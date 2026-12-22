@@ -2496,6 +2496,20 @@
         "sha256": "c1883ec940be49dc9fdb0f21607acd462797fecc98caf1f597c91bea9e434815"
       }
     ],
+    "jai-raghunandan-jai-sitaram": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a93e1673e98f9300dc386a46e0bd01faa64a4c986202f3c9f2684b680f1e9a08.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "a93e1673e98f9300dc386a46e0bd01faa64a4c986202f3c9f2684b680f1e9a08",
+        "masterSha256": "bb9a0697a0b9120ce18e545b7c69e9558a71b172057f03714c7ff728205d5a76"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/69400e0985723bb739b569ef02281093a5fcf9ece319fa15a027093cafeb298f.m4a",
+        "type": "audio/mp4",
+        "sha256": "69400e0985723bb739b569ef02281093a5fcf9ece319fa15a027093cafeb298f",
+        "masterSha256": "615e4c7a45aa4a809df66a0c9022364b4c907295767ffea943bf9f3695d5ce27"
+      }
+    ],
     "jai-shankar-bhole": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jai-shankar-bhole.m4a",
@@ -3486,6 +3500,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/leke-chalo-palkhi.m4a",
         "type": "audio/mp4",
         "sha256": "8ba2411bc71e31a8e57359e0da0882f245d4a65431924bfe763d15226d92c68b"
+      }
+    ],
+    "lena-hue-so": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/008454b84b1eb43562f734aee274c8b2be4063aa552c104d1616cbd4507503cf.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "008454b84b1eb43562f734aee274c8b2be4063aa552c104d1616cbd4507503cf",
+        "masterSha256": "503183c42a008bf9b852117dec98101ef8e0b342a5e5965f408e25d06daa7154"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c0494b242e7dcd0920f874f866effeb68e41cbe796b73c9e8b3c8c10c1123644.m4a",
+        "type": "audio/mp4",
+        "sha256": "c0494b242e7dcd0920f874f866effeb68e41cbe796b73c9e8b3c8c10c1123644",
+        "masterSha256": "dd5985f140cfccfeaddfa4bc75bdfc1754222916e5649c4e1e93e9998629e547"
       }
     ],
     "luha-bohi-jae-tumo": [
