@@ -6898,6 +6898,85 @@
         "inputHash": "784b861813c4fbceacc2fd7c2cc85a184aebf61ccd0ea89b6699da95c2733456",
         "reason": "The singer’s mind is the bee absorbed in the blue lotus of Mother Śyāmā’s feet. The refrain also names Kālī."
       }
+    },
+    "kabira-soya-kya-kare": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "cf3896ec635c037677b55c71e61dfb67e55886b18dfd334f6c04ae7ec6aa93d0",
+        "reason": "Kabīr weeps on receiving the summons. The verses call the sleeping mind to remembrance with every breath."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "a200a78333167a2a83cd13b217fd6bf3c636305d3e56906d27c262cedf2c6de7",
+        "reason": "The Lord whose remembrance goes beyond turning the rosary is the formless divine in these warnings to the mind."
+      }
+    },
+    "shri-guru-vandana": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "975183b86fa94ebe078405b90da25218ff91106ca86eb5801c6e9afc484ba2f2",
+        "reason": "The guru’s gift is attainment of Kṛṣṇa. The hymn praises the teacher who gave that vision, then closes with the distinct acclamation of Prabhupāda."
+      }
+    },
+    "jo-jan-lehi-khasam-ka-nau": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "9be57280e24188f251cdbe816933190a2c9972ac77d9bf8e51a22400e7814811",
+        "reason": "Hari names the stainless Lord whose virtues the devotees sing. Kabīr offers himself to those devotees and asks to become the dust of their feet."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "2d49d6b46e51f4b1c4417e0564369a7675ab9eee6a96c39617c68e9f862f1993",
+        "reason": "The Lord who fills the devotees’ hearts appears in the description of their virtues. The song honors those who take the Name."
+      }
+    },
+    "maya-maha-thagini": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "36dd29eb4253931c5f9802b709a3a7d81382b97dbbbf6a21f29fb0c8be8faf03",
+        "reason": "Keśava appears as the counterpart to Kamalā in Kabīr’s catalogue of the disguises of illusion."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "fea170b90df02bbd41180b64e5c81658af36e5add344cf1aa931ea1e605c6fbd",
+        "reason": "Keśava supplies the setting for one of illusion’s many guises alongside the king, ascetic and priest."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "855a16a73fcfe2be0dd8b462d03158d69372c070b4ba2863810586098f34d0c7",
+        "reason": "Kamalā is a guise assumed by illusion in the presence of Keśava. The warning about the deceiver governs the passage."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "305702d88abc6f0c6553f93507dc5344d617da56ed4a6eb2924168e590b41e0f",
+        "reason": "Śiva’s house is one of the settings where the deceiver takes a different form."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "e48869426ddb78acab0279ff48684ad17c2697e3b582395c22f4879c2e48c35d",
+        "reason": "Bhavānī appears in the list of disguises alongside the queen, the woman ascetic and Brahmāṇī."
+      }
+    },
+    "vasudeva-vasudeva": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "f2d5159b83bf90342ecb46814e238c8ee91311ddf3068c6db36795984a0fd451",
+        "reason": "The titles of the one who reclines on Śeṣa and upholds Mandara belong to the recurring plea to Kṛṣṇa and Gōpāla to take the devotee’s hand."
+      }
+    },
+    "shankar-panchabadan": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "3ced38e95ea5462c69e172c328bdb6a2d8366f6a295b69d077aff51f4f640618",
+        "reason": "Pārvatī’s beloved identifies five-faced Śiva as the one whose sight is auspicious and who is asked to purify the mind."
+      }
+    },
+    "meri-bigdi-banane-ko-meri-jagdambe-aayegi": {
+      "Kālī": {
+        "decision": "dismiss",
+        "inputHash": "a6b076ac597a9f77cdec300fed85429a9789a2bdf76d41a60bffded2d3c4d4d0",
+        "reason": "In Caman’s signature verse Mahākālī appears with Caṇḍī and Jvālā as identifications of Vaiṣṇo, the Mother who comes to the devotee’s aid."
+      }
     }
   }
 }
