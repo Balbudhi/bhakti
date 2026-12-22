@@ -399464,6 +399464,104 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "9ddae809": {
+      "slug": "bhulo-jaave-re",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "6fc6a7ee46ee68254ed18f7c861a99fcf9e2764c5fbcbe68ea6c595666f5ff4f",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "0876c98be805fd329720349e152bd29b82487276c09a21938d758303992e1f78",
+          "extractionRequestIds": [
+            "cb898fb2ba504364897d4d8cface8d0c"
+          ],
+          "reviewRequestIds": [
+            "39f92cbde8ef4d449ec875dfa989ef4c"
+          ],
+          "coveredLineCount": 10
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.ethical_conduct",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "theme.guidance",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "actions": [],
+          "subjects": [
+            {
+              "id": "subject.guru",
+              "weight": 1.0,
+              "role": "narrative_subject"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "7cb7b52181dcdd73e1e4bb0e144cc1f339344113d2e64be1f17cfaa36133b43a",
+        "mediaSha256": "3e3afea82b072f259750b12e2856ddfa41cfbe0ac2a4790bd8583be332b90b19",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "opus",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 192.461
+        },
+        "receiptHash": "7742dcd43c00f1286d312a91202c709a87a939519a14f6cdfba4d65956f6c210",
+        "physical": {
+          "whole": {
+            "integratedLufs": -11.6,
+            "truePeakDbfs": 0.5,
+            "rmsDbfs": -10.97835369270066,
+            "centroidHz": 1417.1421982176983
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -12.568437844154857,
+              "centroidHz": 1580.1058302177605
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 192.448,
+              "rmsDbfs": -10.97835369270066,
+              "centroidHz": 1417.1421982176983
+            },
+            "end": {
+              "startSeconds": 162.448,
+              "endSeconds": 192.448,
+              "rmsDbfs": -10.979913624084041,
+              "centroidHz": 1426.2126566342097
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }
