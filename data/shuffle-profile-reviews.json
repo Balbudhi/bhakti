@@ -399562,6 +399562,113 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "03b92f6e": {
+      "slug": "vithu-mauli-tu-mauli-jagachi",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "7e55263c83f27626705ac690e8cf4e1f0442889a550b50d64536f7cfe416f216",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "940dcb7e4eddbf64e81509bb3933171eb1332d89b9d84a654f7a9368d6d4aac7",
+          "extractionRequestIds": [
+            "e0e0369d285045a3a13ace94f1955abb"
+          ],
+          "reviewRequestIds": [
+            "104dee04e4ed49d99faeefb3e87f7d9b"
+          ],
+          "coveredLineCount": 16
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.beloved_relationship",
+              "weight": 0.7142857142857143
+            },
+            {
+              "id": "theme.gratitude",
+              "weight": 0.28571428571428575
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.offering",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.vitthala",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "0c159b00477b45af5f87a0fd56ec424824de6d1580624ceb7c277167fff470ca",
+        "mediaSha256": "c6a8ee49ab8ebf38190c6f09efb53114f33ccc50c80793332ae2d2a342f5c826",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "opus",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 300.281
+        },
+        "receiptHash": "0b4c2a66472e8ebeb11250c2a30ef9c2c77d0c24f059ceec76297a6312139cd7",
+        "physical": {
+          "whole": {
+            "integratedLufs": -5.3,
+            "truePeakDbfs": 1.5,
+            "rmsDbfs": -5.923429770735085,
+            "centroidHz": 1689.993306782493
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -7.079571958966824,
+              "centroidHz": 1707.5382490851698
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 300.25725,
+              "rmsDbfs": -5.923429770735085,
+              "centroidHz": 1689.993306782493
+            },
+            "end": {
+              "startSeconds": 270.25725,
+              "endSeconds": 300.25725,
+              "rmsDbfs": -6.207552573815884,
+              "centroidHz": 1643.1082330510205
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }

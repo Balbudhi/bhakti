@@ -6994,6 +6994,20 @@
         "sha256": "9e3b185314c009376eb1b6b07936b1077bc665a29f9bbdba52491b92a8c5f342"
       }
     ],
+    "vithu-mauli-tu-mauli-jagachi": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b13471bd64d56542abd1fa3d57db713c4face185bac9d3ac45c974eb7feb530b.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "b13471bd64d56542abd1fa3d57db713c4face185bac9d3ac45c974eb7feb530b",
+        "masterSha256": "c6a8ee49ab8ebf38190c6f09efb53114f33ccc50c80793332ae2d2a342f5c826"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1e706f3db1fb926d2c91f0fa0141ab3c3bd9f8fcf29b10bbbd5e60935fac2a75.m4a",
+        "type": "audio/mp4",
+        "sha256": "1e706f3db1fb926d2c91f0fa0141ab3c3bd9f8fcf29b10bbbd5e60935fac2a75",
+        "masterSha256": "724079dd4db3ee7e047e367705214eaab828ab19310889ca9456b9afe4ec9e8a"
+      }
+    ],
     "vitthal-giti-gava": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/vitthal-giti-gava-2aa0538de56ffb98124b8cdb0d6cb87139bf1500deb22e8f359fc663a1bd1671.webm",
