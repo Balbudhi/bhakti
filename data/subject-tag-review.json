@@ -6517,6 +6517,198 @@
         "inputHash": "b32007eda95afca36021fd8e94fa393076976cb4f9001ba220e0d30208fae7e1",
         "reason": "Narahari is the poet asking the Mother to take him to her heart in the signature verse."
       }
+    },
+    "beet-gaya-mera-aur-ek-din": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "7dbe8e21aa4400a14033fba8a5263c311e601648794b0260d798162b3a727404",
+        "reason": "The petitioner asks Rāmakṛṣṇa to end rebirth and steady the mind. His name names one teacher here."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "776facd53ad515d50597086330cec44cc0331440d915fb7986ff5b6dff7b0321",
+        "reason": "Rāmakṛṣṇa is the single addressee throughout the petition, with no separate prayer to Kṛṣṇa."
+      }
+    },
+    "jaya-jaya-janani-jaya-shri-saradamani": {
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "111cb32b6376ec161f654f6de789fde9661e62081f3e72af074b1c366897565d",
+        "reason": "Sāradāmaṇi and Sāradeśvarī refer to the mother Śāradā Devī celebrated throughout."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "993b48a624c2031d7e9737e4bf05a505678c100c227bf9e45bffc4f87c4586c5",
+        "reason": "The final salutation names forms of the Mother without beginning a Rāma devotion."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "1e63071f8eb9d6b65bf1180bf40ddcb26d7d74b734eb576e38d703d27821a6bb",
+        "reason": "The hymn continues to praise Śāradā Devī and contains no independent address to Kṛṣṇa."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "ad244aa45b16b9d70b3cc896de5e5269933d6888c48a67c439396ccb10ff3c63",
+        "reason": "Sītā appears among the women with whom the hymn identifies Śāradā Devī."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "96b3c69c64c507b96abf16a3b8309ce782779b7ee5758682e72eb155fb58396d",
+        "reason": "Rādhā belongs to the same identification of Śāradā Devī alongside Sītā, Mary and Yaśodharā."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "9e995e7155242f78bc41a18355f92e09a99ad11c31dd0f4e092e1e5694290d3b",
+        "reason": "Viṣṇupriyā and Nārāyaṇī are used in praise of the Mother throughout this close."
+      }
+    },
+    "jo-jo-sri-krishna-paramananda": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "9613fb1c3e2b33ce9c23c3f3a725643c56a42e072d9c30fa01ec252c666c2da9",
+        "reason": "Śrī is named to call the child her darling. He remains the child being rocked to sleep."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "2a217cdec0b1ec03c8635a2194e5ed635c8f88512a38542e19dcdf4a4388f75c",
+        "reason": "Resting on the serpent and riding Garuḍa describe Kṛṣṇa in his cradle throughout the lullaby."
+      },
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "2f4804358b42b2d9b63e2b38744b04c94c9434b9898157b1654ddf79c4f10fc5",
+        "reason": "The closing Purandara Viṭhala signature and Pāṇḍuraṅga name the same child in the last hush."
+      }
+    },
+    "sur-niragas-ho": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "2a8aeb65f562aa27562473ed18d1a7b9e31a417fa82887799e025ba116b77f7f",
+        "reason": "Gaurī identifies Gaṇapati as her child in this prayer to him for musical innocence."
+      }
+    },
+    "ye-re-majhya-sheshachalvasi": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "acc2cb0fff348ae79cec4b0ae4cc4feac8e05a5ab9dc8797166ed35bf6399a66",
+        "reason": "The plea addresses Śrīnivāsa as the husband of Lakṣmī."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "7ed1dfffd8dbb1c12afa2e7bd70a33b6c4b38dbf68ebaec8d9ba8dd00f2be7db",
+        "reason": "Govinda calls on the same Lord of Mount Śeṣa to come to his devotee."
+      }
+    },
+    "khanderay-prempuri": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "ab3ac8801e57476bff60989b9b898fd37c122550c252bf4c03e35a3f92eb8021",
+        "reason": "The darśan is specifically of Khaṇḍerāy with Mhāḷsā in Premapur. Nandī, matted locks and the trident describe that local form."
+      }
+    },
+    "mandirat-antarat-toch-nandat-aahe": {
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "6805ea6f77ce8b55258668e2a589212ff1e81710bcb8bdb8793b911dd9eb2adf",
+        "reason": "His glory is one of several forms through which the hymn recognizes the one indwelling God. The concluding call names Datta."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "c8a7453ca133847d62d6cec0097b61f13cde035c3a88442a85d392203f603570",
+        "reason": "The identification of Śyāma and Rāma illustrates divine unity in the song that closes with Datta."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "7227fbe787cc1e924d2aa610a4cab75d91782ce6523914a06d7aacf96f32556a",
+        "reason": "Śyāma is named alongside Rāma in identifying the single indwelling God addressed as Datta."
+      }
+    },
+    "nuvvu-leka-anathalam": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "6d53dd80de7b8b8ebbf7a6448a468c2e1e14ff61f03d2325a7c27ec73b2df246",
+        "reason": "Devotees tell Śirḍī Sāyi that they see Rāma and the other figures of many faiths in him."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "923a29b5c5ee618e3412a851f6c5e2ec3bd0de108d425ad5bf4e65df80ffc5cb",
+        "reason": "Both the profession of belief and the closing chant invoke Kṛṣṇa as a form of Sāyi."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "6157460db2d0cd84ced2358518c2d0de8d8257c67abe7ca2409ea9034073f000",
+        "reason": "The different divine forms and Dvārakā all express the worshippers’ faith in Śirḍī Sāyi alone."
+      }
+    },
+    "rama-rama-raghurama": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "b0d9c34cbaef5e60527a89a0e97a27b9e67ec6f5422772f056e19f9e7eed1582",
+        "reason": "The singer quotes the chant on Hanumān’s lips as part of an appeal to the village’s Āñjanēya."
+      }
+    },
+    "re-man-krishna-naam": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "25cd010b44d8c4e13da35f76cd567153026253346999a65722723a6b21ba845b",
+        "reason": "The recurring acclamation pairs Rādhā with Kṛṣṇa among the Gopāla calls that lead the mind into the practice of repeating Kṛṣṇa’s name."
+      }
+    },
+    "sadashiv-mahakaal-jyotirmaye": {
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "170289ac79ab170e32076407d65348994aa151561dc2f83274b46c7aa45b3bf9",
+        "reason": "The focus is Śiva, the lover of five-note melodies who won Bhavānī’s heart."
+      },
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "29137a324ecc48dbc815ad0a22370a64baaf11b5b029f2decbaa6f28f596efbc",
+        "reason": "Durgā is a five-note rāga, paired with Mālkauns."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "88215cc521126b6dc84bf7f61dcf1fa65e31e94d72de2201f1c21b937feb4549",
+        "reason": "Bhavānī is named in the story of how Śiva won her heart."
+      }
+    },
+    "sansar-samunde": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "59f5d8cd07d654be078437927bc326c26d25d341c6d45a10cf2fdd7546ec40c0",
+        "reason": "Gobinde addresses Bīṭhulā, the Father whom the singer begs to carry him across the sea. Viṭṭhala and Viṣṇu capture this prayer."
+      }
+    },
+    "teri-maya-ka": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "5db6b669ebef0f6803fba7bc6cdb6a94efc249c41ec2a6ba778bc1f01142b3f2",
+        "reason": "Viṣṇu taking earthly form introduces the birth of Kṛṣṇa. The devotional narrative follows the infant out of prison in the rain."
+      }
+    },
+    "ma-sadanandamoyi-kali": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "803577095843d654b029d8faba18df08fab4b0dcafd0e8dbc20070a68143cf93",
+        "reason": "It is Kālī’s power to captivate even Mahākāla that the singer celebrates."
+      }
+    },
+    "sivanar-sid-sriram": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "3e6e358a7377ab21d9d1088a76ca741cac2b82b500b5e3d741ce02fb68b0b8a9",
+        "reason": "Śiva receiving the mantra illustrates Murukā’s wisdom as his teacher. The prayer calls on Murukā."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "cddcaad2fd86c7097eec4da1bca4621ecbac2b1dcb817c1f27e894f1c223497d",
+        "reason": "Sundarī identifies Murukā by his mother in the appeal for his assurance."
+      }
+    },
+    "bando-charan-kamal-raghunandan": {
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "d653a894e4cb2341d4541b6088bee7da0b9f37cd2c70953ebfaa9163398b3ab5",
+        "reason": "Janaka’s daughter is beside Raghunandan in Avadhpurī. The singer bows before his feet and seeks his mercy."
+      }
     }
   }
 }
