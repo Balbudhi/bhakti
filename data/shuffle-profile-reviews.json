@@ -399669,6 +399669,113 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "03eee789": {
+      "slug": "tera-shukriya-maa",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "bd47b6605b14d77fca4a62e6c02854e912bf1733997d112d3b5cfac085a78db6",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "23ea067e69ee989cbb352f8eb7c5844379ab2b8f4488a06de3808755efdac8d1",
+          "extractionRequestIds": [
+            "f0cfe5b35f834382844b99d78667c58a"
+          ],
+          "reviewRequestIds": [
+            "9eddb46dd3b04fd69c977c1f0ee05e48"
+          ],
+          "coveredLineCount": 62
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.gratitude",
+              "weight": 0.7142857142857143
+            },
+            {
+              "id": "theme.refuge",
+              "weight": 0.28571428571428575
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.petition",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.devi",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "14a047a17f9930bffc7d8e14c6a115c080d8cc4b580dc2222496059c381f8a98",
+        "mediaSha256": "629fa01e1d36c69d4666d2ad08db9e1b3456e457f05f3efba81b72559a240134",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "9358f7da79303d946722ae879fd3006e3950d3d2ecd1ebd4dffec4e8f5ba8c12",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 44100,
+          "channels": 2,
+          "durationSeconds": 1233.90839
+        },
+        "receiptHash": "090551e2048dc6e518902d29388a45a73dc80c86ea37f44e715e5bcf62ebd762",
+        "physical": {
+          "whole": {
+            "integratedLufs": -18.1,
+            "truePeakDbfs": -9.6,
+            "rmsDbfs": -17.598895724669813,
+            "centroidHz": 1499.765180164683
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -21.5582766862429,
+              "centroidHz": 1464.362489523256
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 1233.908375,
+              "rmsDbfs": -17.598895724669813,
+              "centroidHz": 1499.765180164683
+            },
+            "end": {
+              "startSeconds": 1203.908375,
+              "endSeconds": 1233.908375,
+              "rmsDbfs": -18.192464031987,
+              "centroidHz": 1438.5157445584623
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }
