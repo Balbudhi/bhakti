@@ -7091,6 +7091,98 @@
         "inputHash": "df93078d6d65fa392ba29ec97100d9d413a6df402c4af3afb434d0f599c7f4bb",
         "reason": "Rām Dās is the teacher whose pool is praised. In the adjoining invocations the worshippers contemplate the one Lord."
       }
+    },
+    "mangalam-jaya-mangalam": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "343ef925ab75edcca3a6ed5aef743394dcff9bb57c1a2fb1f3af1b8b0708b2bd",
+        "reason": "The opening blessing pairs Rukmiṇī with Mādhava in a song for Mahālakṣmī and the women observing the Varalakṣmī vow."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "4955adbb5b5d9128eef7c82a5073043648b8a111548fa8d055694ae1050fbede",
+        "reason": "Śrī Hari is named within the blessing on the divine couple. The vow, the devotees and the closing blessings center on Mahālakṣmī."
+      }
+    },
+    "guru-meri-pooja": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "242cf85aca0a4124d130d636f4a864a2ee084d20373dcba1da9665575b88c3bb",
+        "reason": "The Guru is called Govinda and Gopāla in the same series that identifies the Guru as knowledge, meditation and the Almighty."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "63134a18f94bdd97eeae47dc8b6bf39f20a8b5990fab127a8142fe45630672e6",
+        "reason": "The divine titles establish the Guru as the one all-pervading refuge. The devotees serve, contemplate and take shelter in the Guru."
+      }
+    },
+    "siddha-chaupaiyan": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "db9374a791d36ff931038f8db5fb258295da3d56142147e281c7d49a9031366d",
+        "reason": "Śiva speaks the counsel to Umā about the reality of worship. He participates as the teacher of this verse."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "28664c774291c462e5b0d82af0ac3fd4f6c73985a48a88daae23a236d7755a73",
+        "reason": "Umā is the listener addressed in Śiva’s counsel about the worship of Hari."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "d746b445c317e7e0017ccfb4ed929616f2504d6aaf6049a46a65a7c9b306c277",
+        "reason": "The paired verses on Hari identify the pervading Lord who appears through love. The collection opens by naming Sītā and Rāma as those who pervade all and returns to the worship of Rāma."
+      }
+    },
+    "maa-durga-maa": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "2296cf3dfebf3a389265fec1654675fa153e070cb009990fb013302a14f54bd3",
+        "reason": "Umā is the homecoming name of Durgā at the farewell on the tenth day. The festival song follows Durgā’s arrival, worship and immersion throughout."
+      }
+    },
+    "japji-sahib": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "b342c101da3d427d5d77da65fdcd7942b45ef9a3872aaead711f3c85931466f6",
+        "reason": "Gorakh, read here in the triad with Śiva and Brahmā, is one of the identities ascribed to the Guru. The passage teaches the power of the Guru’s word."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "d0511042a7a1cdcf9d7ec31c5b7b97b309ef34765e346725ee81574ac3b27c31",
+        "reason": "Śiva figures among the identities of the Guru, among those known through listening, and among those who speak and sing of the One."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "29558d39538de8266c9ae718aa960a1726bd027dc2cc292432c872440d6f8ba7",
+        "reason": "The description of the Guru culminates in Mother Pārvatī. The identification serves the teaching on the Guru’s word."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "875d6e1ad7da98ba3376f807c3edf297e84a1450b2c1a9bf99d88f821ba63e6f",
+        "reason": "Govinda speaks among many voices. The later vision of countless Kṛṣṇas and Śivas conveys the measurelessness of creation."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "5f7bf35f3a86dffc550d8e414e2126f25c78f1ff3fe11b30d752895df757161d",
+        "reason": "In the account of the realm of grace Rāma pervades the hearts of its inhabitants. Here the name designates the indwelling One."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "9e21be24b484afbde6738471571ea2b5fe7e9319f55962ee484d546331b98258",
+        "reason": "The Punjabi ਸੀਤਾ describes being stitched through in the greatness of the One. It is a participle here."
+      }
+    },
+    "sri-ramana-sadguru-rayane": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "a1112176d17c776ff7fd88e12c8d858926c1931ef42d48e9fa611159f60f4cea",
+        "reason": "The bull rider and the Lord of Aruṇai describe Ramaṇa’s manifestation, teacher and realization. The later roster returns directly to praise of Ramaṇa. No separate Śiva prayer."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "052c2de1e21c240cea5a1c61b2d38c03ca48ec28001eb9de5d3dbbe4b5b27eed",
+        "reason": "The solar prince appears in a roster alongside the lotus dweller, trident bearer and Kumarēśa. Praise and petition remain directed to Ramaṇa."
+      }
     }
   }
 }
