@@ -9,11 +9,12 @@ import json
 from pathlib import Path
 
 import bhakti_model_routes as routes
+from reader_languages import LABELS
 
 PACKETS = ('source.json', 'intake-job.json', 'pipeline/02-transcript-audit.json',
            'pipeline/03-timing.json', 'pipeline/04-glosses.json')
 REVIEW = 'handoff-language-review.json'
-LANGUAGES = {'hi', 'mr', 'pa', 'bra', 'kn', 'sa', 'te', 'ta', 'or', 'gu', 'awa', 'bn', 'raj', 'ur', 'mai'}
+LANGUAGES = frozenset(LABELS)
 
 
 def handoff_input_paths(song_dir):

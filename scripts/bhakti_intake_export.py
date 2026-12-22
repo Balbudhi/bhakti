@@ -15,10 +15,8 @@ from typing import Any
 
 import source_word_map
 from bhakti_handoff_annotations import handoff_input_paths, project_audit
+from reader_languages import CODES as LANGUAGES, LABELS
 
-LANGUAGES = {"Hindi": "hi", "Marathi": "mr", "Punjabi": "pa", "Braj": "bra", "Kannada": "kn",
-             "Sanskrit": "sa", "Telugu": "te", "Tamil": "ta", "Odia": "or", "Gujarati": "gu",
-             "Awadhi": "awa", "Bengali": "bn", "Rajasthani": "raj", "Urdu": "ur", "Maithili": "mai"}
 SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
 
 
@@ -66,7 +64,7 @@ def _draft(source: dict, job: dict, audit: dict, timing: dict, gloss: dict, revi
     if set(lines) != set(glosses):
         raise ValueError('source and gloss line IDs differ')
     languages = _list(job.get('languages') or packet.get('metadata', {}).get('languages'), 'languages')
-    languages = [next((name for name, code in LANGUAGES.items() if lang == code), lang) for lang in languages]
+    languages = [LABELS.get(lang, lang) for lang in languages]
     if not languages or any(lang not in LANGUAGES for lang in languages):
         raise ValueError('languages require a supported reviewed language')
     title = _scalar(job.get('displayTitle') or job.get('title') or '', 'title')

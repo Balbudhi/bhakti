@@ -107,6 +107,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 568
   },
   {
+    "slug": "kinni-bari-main-dukhde-sunaye",
+    "queueId": "d65d096d",
+    "title": "Kinne Vārī Maiṃ Dukhṛe Saṇāe",
+    "credit": "Aman Ji",
+    "languageTags": [
+      "Dogri",
+      "Punjabi",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Kinni Bari Mai Dukhde Sunaye",
+      "Kinni Vaari Main Dukhre Sunaye",
+      "Mata Rani Migi",
+      "Vaishno Devi Bhajan",
+      "Kinne Vari Maim Dukhre Sanae",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Aman Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5f4527f70141582aa7618d9c0c06b1af73e77926caa1a89df5e5f8d99744e943.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/016b9c0c163b344ed10d2ba6e01200dfa1ce9ca3604fda8988515afb94c66d40.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 665
+  },
+  {
     "slug": "koi-hor-nahi",
     "queueId": "1b54ca76",
     "title": "Koī Hor Nahī̃ E Merā",
@@ -6992,6 +7031,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 412
   },
   {
+    "slug": "ek-ja-de-chingari",
+    "queueId": "7f00099f",
+    "title": "Ek Ja De Ciṅgārī",
+    "credit": "Harihar Bhaṭṭ · Gursharan Singh",
+    "languageTags": [
+      "Gujarati"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Ek Ja De Chingari",
+      "Ekaj De Chingari",
+      "Ek J De Chingari",
+      "Ek Ja De Chinagari",
+      "Harihar Bhatt",
+      "Windfall of Grace",
+      "Film Kirtan Album",
+      "Ek Ja De Cingari"
+    ],
+    "writer": "Harihar Bhaṭṭ",
+    "singer": "Gursharan Singh",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5aab66510075a4a280e566eb1cb4d961b333e52453aae0c9295dde0373e670bb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/311f4961841cabc803bef869aca1cda8114c2276255e3ee4edebcdd1ba9774f7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 664
+  },
+  {
     "slug": "durge-palise-mate",
     "queueId": "5da2bb53",
     "title": "Durge Pālise Māte",
@@ -11971,6 +12044,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 270
   },
   {
+    "slug": "mana-calo-nija-niketane",
+    "queueId": "3327d41e",
+    "title": "Man Cala Nija Niketane",
+    "credit": "Ayodhyānāth Pākaṛāśī · Manomay Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Mana Calo Nija Niketane",
+      "Mon Chalo Nijo Niketoney",
+      "Mano Chalo Nija Niketane",
+      "Ayodhyanath Pakrashi",
+      "Brahmo Sangeet",
+      "Man Cal Nija Niketane",
+      "Ayodhyānāth Pākṛāśi",
+      "Ayodhyanath Pakarasi"
+    ],
+    "writer": "Ayodhyānāth Pākaṛāśī",
+    "singer": "Manomay Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6f395723b12fff37df73dcdfd545898084cfe5982f7a220e711b67ac7b16231.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/838d28868fa34d85fbf67b4c74674c02564149a5da0c1f7f3bd986668a45d4c7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 666
+  },
+  {
     "slug": "auga-na-jauga",
     "queueId": "81c0061f",
     "title": "Āū̃gā Nā Jāū̃gā",
@@ -14268,6 +14375,45 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 630
+  },
+  {
+    "slug": "thara-rang-mahal-me",
+    "queueId": "2343adf5",
+    "title": "Thārā Raṅg Mahal Meṃ",
+    "credit": "Kabīr · Prahlad Singh Tipanya",
+    "languageTags": [
+      "Malvi",
+      "Hindi",
+      "English"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Thaara Rang Mahal Mein",
+      "Thara Rangmahal Mein",
+      "Ajab Shahar",
+      "Prahlad Singh Tipaniya",
+      "Kabir Project",
+      "Thara Rang Mahal Mem",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Prahlad Singh Tipanya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/15ac0d33cd28dbfb80a84a7ec8b571544cde0f0ce985137ac445cb2b896e2c01.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/de8be95fc07d09912046883089f5845d321ba83f671b6309b4dc5d5ffadff184.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 668
   },
   {
     "slug": "bhiksha-de-de-maai",
@@ -17661,6 +17807,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 236
   },
   {
+    "slug": "buddham-saranam-gacchami",
+    "queueId": "b405ab93",
+    "title": "Buddhaṃ Saraṇaṃ Gacchāmi",
+    "credit": "Sanjeev Chimmalgi · Kedar Pandit",
+    "languageTags": [
+      "Pāli"
+    ],
+    "subjectTags": [
+      "Buddha"
+    ],
+    "searchAliases": [
+      "Buddham Saranam Gacchami",
+      "Buddham Sharanam Gachchami",
+      "The Three Refuges",
+      "Tisaraṇa",
+      "Triratna",
+      "Pali"
+    ],
+    "writer": "",
+    "singer": "Sanjeev Chimmalgi",
+    "composer": "Kedar Pandit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/65c8ae28f5ea8c2c60bad35a8bc6f206a55454f60f28e1d82f2ad053555a06fa.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e067fe2e627135a85c8d93ea2c1f278cb262c29e30a2dd09f449ee46c5b16e06.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Buddha",
+    "queueNumber": 662
+  },
+  {
     "slug": "madhur-madhur-sai-naam",
     "queueId": "884d8105",
     "title": "Madhura Madhura Hari Nāma Sāī Nāma",
@@ -18362,6 +18543,37 @@ window.BHAKTI_SONGS = [
     ],
     "musicDirector": "Govind & Dinesh",
     "queueNumber": 287
+  },
+  {
+    "slug": "navkar-mahamantra",
+    "queueId": "ee312948",
+    "title": "Navakār Mahāmantra",
+    "credit": "Sheela Shethia",
+    "languageTags": [
+      "Prakrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Navkar Maha Mantra",
+      "Jain Namokar Mantra",
+      "Namaskar Mahamantra",
+      "Jain Prayer",
+      "Navakar Mahamantra"
+    ],
+    "writer": "",
+    "singer": "Sheela Shethia",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/48c553102e7cda65b0867b8711c9ecf6c7f75ed2a874133e3ed3eb6f9a03e24e.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f2cbb9d80fb4c9ce0dcfaa025edc0c28d08d9af1e007a5e7aa96f9f2eed81f0e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 667
   },
   {
     "slug": "geet-jaisa-main-hun-nirashrit",
@@ -21608,6 +21820,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 277
   },
   {
+    "slug": "dimik-dimik-damru-kar-baje",
+    "queueId": "f5fac4c5",
+    "title": "Ḍimik Ḍimik Ḍamarū Kar Bāje",
+    "credit": "Suranjan Bhanja Choudhury",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Dimik Dimik Damru Kar Baje",
+      "Prem Magan Nache Bhola",
+      "Nandikeshvara Kashika",
+      "Maheshvara Sutras",
+      "Dimik Dimik Damaru Kar Baje",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "Suranjan Bhanja Choudhury",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f7f1794c52e742e4bd56d0a93f01049e5846a0fd64db75fee5bc85a315417da9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/69ffadef908c3043b00a416951ac76b54522d5c770b66a0cf46d254718705def.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Nandikeśvara"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 663
+  },
+  {
     "slug": "dar-pe-tumhare-aaya",
     "queueId": "15c5f59a",
     "title": "Dar Pe Tumhāre Āyā",
@@ -24010,4 +24261,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "5169e8f1a97c6be51e6162b55a6cf3c0a84c8d23adf1174439318b584d7a81a6";
+window.BHAKTI_SHUFFLE_REVISION = "acc30155a110f3c229141f5644e9a030355edcd1f3c2282ab6acdce1d7abbd55";

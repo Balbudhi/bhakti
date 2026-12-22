@@ -219,6 +219,110 @@ class ProfileContractTests(unittest.TestCase):
             self.project()
         self.assertEqual(self.project(required=False)['semantic']['status'], 'unavailable')
 
+    def install_language_case(self):
+        # A mixed-language reader needs one joint review, never the union of two scopes.
+        self.reader['SONG_META']['languages'] = ['Hindi', 'Dogri']
+        semantic = self.record['semantic']
+        key = profiles.semantic_input_hash(self.reader, self.taxonomy)
+        semantic['inputHash'] = key
+        case = {
+            'slug': 'example', 'languages': ['Hindi', 'Dogri'],
+            'recordHash': semantic['review']['recordHash'],
+            'summaryHash': profiles.digest(semantic),
+            'review': {'kind': 'assistant-source-review', 'verdict': 'accept-exact-input',
+                       'reason': 'Fixture review of the central action in the complete mixed reader.'},
+        }
+        self.qualification['methods']['semantic']['languageSupplements'] = {key: case}
+        return case
+
+    def test_language_supplement_covers_only_the_reviewed_tuple(self):
+        case = self.install_language_case()
+        expected = self.project()
+        self.assertEqual(expected['semantic']['status'], 'accepted')
+        self.assertNotIn(case['summaryHash'], json.dumps(expected))
+        self.assertEqual(self.qualification['methods']['semantic']['languages'], ['Hindi'])
+        self.reader['SONG_TIMINGS'][0]['start'] = 0.2
+        self.assertEqual(self.project(), expected)
+        for mutate in [
+            lambda r: r['SONG_META'].update(languages=['Dogri']),
+            lambda r: r['SONG_META'].update(languages=['Hindi', 'Dogri', 'English']),
+            lambda r: r['SONG_LINES']['a'].update(english='heart'),
+            lambda r: r['SONG_SEQUENCE'][0].update(repeats=2),
+        ]:
+            reader = copy.deepcopy(self.reader)
+            mutate(reader)
+            record = copy.deepcopy(self.record)
+            record['semantic']['inputHash'] = profiles.semantic_input_hash(reader, self.taxonomy)
+            with self.subTest(reader=reader), self.assertRaisesRegex(ValueError, 'qualification'):
+                self.project(reader=reader, record=record)
+        for mutate in [
+            lambda p: p['features']['themes'][0].update(weight=0.5),
+            lambda p: p['review'].update(recordHash='c' * 64),
+            lambda p: p['review'].update(reviewRequestIds=['another-review']),
+            lambda p: p['method'].update(model='different-model'),
+        ]:
+            record = copy.deepcopy(self.record)
+            mutate(record['semantic'])
+            with self.subTest(record=record), self.assertRaisesRegex(ValueError, 'qualification'):
+                self.project(record=record)
+        other = dict(self.record, slug='other')
+        with self.assertRaisesRegex(ValueError, 'qualification'):
+            profiles.project_song_profile('87654321', 'other', self.reader, self.taxonomy,
+                self.media_hash, other, required=True, qualification=self.qualification)
+        self.qualification['methods']['semantic']['maxLines'] = 0
+        with self.assertRaisesRegex(ValueError, 'qualification line count'):
+            self.project()
+
+    def test_language_supplement_requires_real_review_and_exact_bindings(self):
+        case = self.install_language_case()
+        for mutate in [
+            lambda c: c.update(languages=['Dogri']),
+            lambda c: c.update(recordHash='d' * 64),
+            lambda c: c.update(summaryHash='d' * 64),
+            lambda c: c.pop('review'),
+            lambda c: c['review'].update(verdict='pending'),
+            lambda c: c['review'].update(reason=' '),
+        ]:
+            altered = copy.deepcopy(case)
+            mutate(altered)
+            rule = self.qualification['methods']['semantic']
+            rule['languageSupplements'][self.record['semantic']['inputHash']] = altered
+            with self.subTest(case=altered), self.assertRaisesRegex(ValueError, 'qualification'):
+                self.project()
+        self.assertEqual(self.project(required=False)['semantic']['status'], 'unavailable')
+
+    def test_supplement_cannot_recharge_a_missing_receipt(self):
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        import bhakti_shuffle_semantics as semantics
+        method = dict(id='source-grounded-semantic-review', version=semantics.METHOD_VERSION,
+                      model=semantics.MODEL, fingerprint=semantics.semantic_method_fingerprint(semantics.MODEL),
+                      projectionVersion=semantics.PROJECTION_VERSION,
+                      projectionFingerprint=semantics.projection_fingerprint())
+        self.qualification['methods']['semantic'].update(method)
+        self.record['semantic']['method'] = method
+        self.install_language_case()
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'data').mkdir()
+            for name, data in [(profiles.POLICY, {'schemaVersion': 1, 'legacySongs': {}, **self.qualification}),
+                               (profiles.TAXONOMY, self.taxonomy),
+                               (profiles.REVIEWS, {'schemaVersion': 1, 'profiles': {}})]:
+                (root / name).write_text(json.dumps(data))
+            with patch.object(semantics, 'assess_semantics', side_effect=RuntimeError('cache miss')) as assess, \
+                    patch('bhakti_shuffle_audio.analyze_audio', return_value={}), \
+                    patch('bhakti_shuffle_audio.audio_summary', return_value=self.record['audio']):
+                with self.assertRaisesRegex(RuntimeError, 'cache miss'):
+                    profiles.assess_song_profiles(root, 'example', self.reader, root / profiles.POLICY,
+                        SimpleNamespace(model=semantics.MODEL), None)
+                self.assertFalse(assess.call_args.kwargs['options'].allow_paid)
+                self.reader['SONG_LINES']['a']['english'] = 'changed sense'
+                with self.assertRaisesRegex(ValueError, 'qualification language'):
+                    profiles.assess_song_profiles(root, 'example', self.reader, root / profiles.POLICY,
+                        SimpleNamespace(model=semantics.MODEL), None)
+                self.assertEqual(assess.call_count, 1)
+            self.assertEqual(profiles.read_json(root / profiles.REVIEWS)['profiles'], {})
+
     def test_semantic_projection_contract_is_bound_independently_of_inference(self):
         fields = {'projectionVersion': 2, 'projectionFingerprint': '1' * 64}
         self.qualification['methods']['semantic'].update(fields)

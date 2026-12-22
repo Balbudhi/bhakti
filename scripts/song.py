@@ -7,6 +7,7 @@
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.25)
+  prepare-language SLUG    cache a new language case for private review (capped at $0.25)
   credits                  refresh public titles and credits from existing readers
   retag SLUG [SLUG ...]     apply reviewed subject tags without paid assessment
   release SLUG [SLUG ...]  publish audio, rebuild catalogue, run all checks
@@ -35,14 +36,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+from reader_languages import CODES
+
 MAIN = Path(subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--path-format=absolute", "--git-common-dir"],
                            capture_output=True, text=True).stdout.strip() or ROOT / ".git").parent
 WORK = MAIN / ".transcription" / "songs"
 MUSIC = Path.home() / "Music" / "Music" / "Media.localized"
 AUDIO = (".m4a", ".mp3", ".webm", ".opus", ".flac", ".wav", ".aac", ".ogg", ".aif", ".aiff")
-CODES = {"Hindi": "hi", "Marathi": "mr", "Punjabi": "pa", "Braj": "bra", "Kannada": "kn", "Sanskrit": "sa",
-         "Telugu": "te", "Tamil": "ta", "Odia": "or", "Gujarati": "gu", "Awadhi": "awa", "Bengali": "bn",
-         "Rajasthani": "raj", "Urdu": "ur", "Maithili": "mai"}
 FIELDS = ("title", "subtitle", "writer", "singer", "composer", "musicDirector", "ensemble", "languages",
           "subjects", "aliases", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
 SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
@@ -478,39 +478,81 @@ def build(slug):
 
 
 def assess(slug):
-    here = WORK / slug
-    os.environ.update(BHAKTI_GEMINI_PROVIDER="openrouter", BHAKTI_API_MAX_CONCURRENCY="1",
-                      BHAKTI_API_RUN_LEDGER=str(here / f"assess-{int(time.time())}.json"),
-                      BHAKTI_API_RUN_BUDGET_USD="0.25", BHAKTI_API_RUN_MAX_CALLS="4")
+    _assess(slug, prepare=False)
+
+
+def prepare_language(slug):
+    _assess(slug, prepare=True)
+
+
+def _assess(slug, *, prepare):
     import bhakti_shuffle_audio as audio
     import bhakti_shuffle_profiles as profiles
     import bhakti_shuffle_semantics as semantics
-    policy, _, taxonomy = profiles._configuration(ROOT)
+    if not slug or Path(slug).name != slug or slug == "..":
+        fail("expected a single song slug")
+    policy, reviews, taxonomy = profiles._configuration(ROOT)
     reader = profiles.parse_javascript_sources({slug: (ROOT / "songs" / slug / "data.js").read_text()})[slug]
     digest = profiles.recording_sha256(ROOT, slug, reader)
-    stored = profiles.read_json(ROOT / profiles.REVIEWS)["profiles"].get(
-        hashlib.blake2s(slug.encode(), digest_size=4).hexdigest(), {})
+    queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+    stored = reviews["profiles"].get(queue_id, {})
     semantic = stored.get("semantic", {})
-    if (semantic.get("inputHash") == profiles.semantic_input_hash(reader, taxonomy)
-            or "subjectTagRevision" in semantic or "editorialTextRevision" in semantic):
+    key = profiles.semantic_input_hash(reader, taxonomy)
+    if semantic.get("inputHash") == key or "subjectTagRevision" in semantic or "editorialTextRevision" in semantic:
+        if prepare:
+            fail("existing assessment requires review before any new preparation")
         try:
-            profiles.project_song_profile(hashlib.blake2s(slug.encode(), digest_size=4).hexdigest(),
-                slug, reader, taxonomy, digest, stored, required=True, qualification=policy, root=ROOT)
+            profiles.project_song_profile(queue_id, slug, reader, taxonomy, digest, stored,
+                                          required=True, qualification=policy, root=ROOT)
         except ValueError as exc:
             fail(f"stored assessment needs review: {exc}")
         print("assessment is current:", slug)
         return
-    here.mkdir(parents=True, exist_ok=True)
-    heard = stored.get("audio") or profiles.stamp_qualification(audio.audio_summary(
-        audio.analyze_audio(listener(slug), expected_sha256=digest, cache_path=here / "audio.json")), "audio", policy)
-    profiles._qualified(heard, "audio", reader, policy)
     ready = semantics.semantic_input_readiness(reader)
     if not ready["eligible"]:
         fail(f"not ready: {ready}")
-    raw = semantics.assess_semantics(reader, taxonomy, options=semantics.SemanticOptions(
-        allow_paid=True, deadline_at=time.time() + 900), cache_dir=here / "semantic")
-    part = profiles.stamp_qualification(semantics.semantic_summary(reader, taxonomy, raw), "semantic", policy)
-    profiles._qualified(part, "semantic", reader, policy)
+    here = WORK / slug
+    rule = policy["methods"]["semantic"]
+    cases = rule.get("languageSupplements", {})
+    if not isinstance(cases, dict) or not all(isinstance(case, dict) for case in cases.values()):
+        fail("invalid language supplement registry")
+    registered = key in cases or any(case.get("slug") == slug for case in cases.values())
+    method = profiles.anticipated_semantic(policy, semantics.MODEL)
+    try:
+        if prepare:
+            extra = set(reader["SONG_META"]["languages"]) - set(rule["languages"])
+            if registered or not extra or not extra.issubset(CODES):
+                fail("prepare-language requires an unregistered reader with a new recognized language")
+            profiles._method_domain(method, "semantic", reader, policy)
+            cached_only = False
+        else:
+            cached_only = profiles._qualified(method, "semantic", reader, policy, slug=slug,
+                                               taxonomy=taxonomy, preflight=True)
+            if registered and not cached_only:
+                fail("registered language case changed, review before reassessment")
+        here.mkdir(parents=True, exist_ok=True)
+        audio_path = here / "audio.json"
+        heard = stored.get("audio") if not (prepare or cached_only) else None
+        if not heard:
+            receipt = (profiles.read_json(audio_path) if cached_only else
+                       audio.analyze_audio(listener(slug), expected_sha256=digest, cache_path=audio_path))
+            heard = profiles.stamp_qualification(audio.audio_summary(receipt), "audio", policy)
+        profiles._qualified(heard, "audio", reader, policy)
+        profiles._audio(heard, digest)
+        if not cached_only:
+            os.environ.update(BHAKTI_GEMINI_PROVIDER="openrouter", BHAKTI_API_MAX_CONCURRENCY="1",
+                              BHAKTI_API_RUN_LEDGER=str(here / f"assess-{int(time.time())}.json"),
+                              BHAKTI_API_RUN_BUDGET_USD="0.25", BHAKTI_API_RUN_MAX_CALLS="4")
+        raw = semantics.assess_semantics(reader, taxonomy, options=semantics.SemanticOptions(
+            allow_paid=not cached_only, deadline_at=time.time() + 900), cache_dir=here / "semantic")
+        part = profiles.stamp_qualification(semantics.semantic_summary(reader, taxonomy, raw), "semantic", policy)
+        if prepare:
+            profiles._method_domain(part, "semantic", reader, policy)
+            print("private language review pending:", slug, key)
+            return
+        profiles._qualified(part, "semantic", reader, policy, slug=slug, taxonomy=taxonomy)
+    except (ValueError, RuntimeError, FileNotFoundError) as exc:
+        fail(f"assessment needs review: {exc}")
     profiles.store_reviewed_profile(ROOT, slug, reader, digest, {"slug": slug, "semantic": part, "audio": heard})
     print("assessed", slug)
 
@@ -774,7 +816,7 @@ def check():
 
 
 def main(arguments):
-    one = {"draft": draft, "align": align, "build": build, "assess": assess}
+    one = {"draft": draft, "align": align, "build": build, "assess": assess, "prepare-language": prepare_language}
     if arguments[:1] == ["todo"]:
         todo()
     elif arguments == ["credits"]:

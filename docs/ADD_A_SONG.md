@@ -516,17 +516,47 @@ order: v1-a v1-b refrain v2-a*2 refrain
   more. The text inside the links, read in order, is the English line with its spaces.
 - `src:`/`rom:` only when punctuation or spacing differs from the joined words.
 - Sections: invocation, refrain, verse, bridge, closing, spoken. `lang=xx` on a line head
-  for a line in another language (`hi sa mr pa bra kn te ta or gu awa bn raj ur mai`).
+  for a line in another language (`hi sa mr pa bra kn te ta or gu awa bn raj ur mai pi pra doi mup en bgc fa`).
+  The first `languages:` label supplies the default line code. Use Pāli (`pi`),
+  Prakrit (`pra`), Dogri (`doi`), Malvi (`mup`), English (`en`), Haryanvi
+  (`bgc`) and Persian (`fa`) when sung. Use Hindavi (`hi`) only for an identified historical
+  passage. A bare `hi` in intake metadata defaults to Hindi.
 - Cut spoken introductions and promotions from the audio before `new`.
 
 To revise a published song that has no song.txt, edit its `data.js` directly and run
 `release SLUG`; it keeps everything else.
 
+### Private shuffle review for a new language
+
+After `build`, ordinary `assess` stops before payment if the reader includes a
+language outside the general shuffle policy without a matching review. For an
+unregistered song in Pāli, Prakrit, Dogri, Malvi, English, Haryanvi, Maithili or
+historical Hindavi, including a mixed performance, run the following only with
+spending authorization.
+
+```sh
+python3 scripts/song.py prepare-language SLUG
+```
+
+This runs the usual bounded assessment and leaves `audio.json`, `semantic/` and
+any dispatch ledger under the main checkout’s private `.transcription/songs/SLUG/`.
+It grants no approval, stores no reviewed profile and publishes nothing. Check
+the entire performed text, glosses, English, both model requests and responses,
+and the proposed features against the current reader and taxonomy. Record an
+accepted case in `languageSupplements` only for that exact input, following
+`_language_case` in `scripts/bhakti_shuffle_profiles.py`. Leave doubts on hold.
+
+Then run `python3 scripts/song.py assess SLUG`. A registered case can reuse only
+the matching receipts or an already current profile. If a receipt is missing
+or the input changed, stop and reconcile the evidence before proceeding.
+Preparation cannot recharge a registered song. Release remains separate.
+
 ## 5. Effort, money and stopping
 
 - One agent per album, at most four at once. No reviews of reviews, no rerunning passing
   checks, no library-wide audits, no new documents. Fix what `build` names and go on.
-- Cost: `assess` about $0.03 a song, nothing else. The older paid pipeline
+- A fresh `assess` or `prepare-language` costs about $0.03 per song with a
+  $0.25 cap, four calls at most and one concurrent request. The older paid pipeline
   (`scripts/bhakti_pipeline.py`, `docs/TRANSLATION_WORKFLOW.md`) transcribes and drafts
   with a model at $0.10–0.50 a song. Use it for a passage or song whose words cannot be
   found any other way, with `--budget-usd`, and still write the translation yourself.
