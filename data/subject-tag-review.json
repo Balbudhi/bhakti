@@ -6709,6 +6709,195 @@
         "inputHash": "d653a894e4cb2341d4541b6088bee7da0b9f37cd2c70953ebfaa9163398b3ab5",
         "reason": "Janaka’s daughter is beside Raghunandan in Avadhpurī. The singer bows before his feet and seeks his mercy."
       }
+    },
+    "thaari-marji": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "b2a8c32a553e54383ff25a8e2f37f702ccf6324a9325baa63ec644f57254ecc0",
+        "reason": "Kānhā is asked to bring Rādhā and Rukmiṇī along. The singer watches the road for him."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "3c018a4ed7194a677955a2378cb2ae23c3673bef296d83d782ec1edb911293ba",
+        "reason": "The devotee asks the flute-playing cowherd to come. The sustained address is to Kṛṣṇa."
+      }
+    },
+    "kiba-jaya-jaya-gauracandra": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "b0b03ea112d7682c677a12fa86b9248be8a5a42c17b6786282a17c4b47ef973f",
+        "reason": "The attendants, singers and the response of Haribol all belong to the offering of lamps to Gauracandra. The close praises Gaur and Nitāi together."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "153629b67fedd0dfb96819368c11497384138c90c5018f9eaf183d9595ce6a82",
+        "reason": "Conch and the cry of Hari accompany the offering to Gauracandra and the Gaur and Nitāi refrain."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "c6843e4f42805289cc83810fdd17f2674fc5282afa5d9a6f5d18dcc081d9a8ae",
+        "reason": "Śiva joins Śuka and Nārada among the loving witnesses to the rite."
+      }
+    },
+    "dosh-karo-noy-go-ma": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "0db37708640664417ff471ee3d5158a79c323d20533b917a8553c8dbe9a32eb2",
+        "reason": "Śyāmā addresses Mother Kālī, from whom the singer seeks a glance of deliverance."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "0b6c0a97cc6871fdc044b330ff3fe9f6db4238a4513e538512ac6b31bd6d2efa",
+        "reason": "Kāla names the one whose heart the Mother delights. She remains the addressee."
+      }
+    },
+    "jo-mange-thakur-apne-te": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "8359992d973666fb65cc86b4d85dc347711f5219fedeb32ad66b060d5eadb913",
+        "reason": "The Guru as Govind guards the servants of Hari. This petition to the Lord and Guru does not develop a separate Kṛṣṇa devotion."
+      }
+    },
+    "manmohana-jodhaa-akbar": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "bc69933637ba56acefca54650005cfa265de68c55c596866db0a8c7d9925cf0d",
+        "reason": "Rādhā speaks as Kṛṣṇa’s handmaid. It is his protection and presence she seeks."
+      }
+    },
+    "na-main-dharmi-na-hi-adharmi": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "5bb3470591aa206c8a042e84d0d2ca62cd2591b914411d5c0256983f8ee488e2",
+        "reason": "Kailāsa is among the places ruled out in the song about finding the formless divine nearby."
+      }
+    },
+    "to-ha-ubha-balbhim": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "658270d7a20bc8aec39fa7a66d1fe1d1300f662e364d2bb3c97078c644cc840e",
+        "reason": "The brief Rāma invocation follows Māṇik bowing to Rāma’s servant and leads directly back to Hanumān. All the deeds and the vision celebrated are Hanumān’s."
+      }
+    },
+    "allah-sri-rama": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "493908120af6c06edc91e44e7ccc6d6749a9b8df02e9209865f6ea547f7dc757",
+        "reason": "The nectar the singer urges us to drink is the name of Śrī Rāma. Identifying his divine form does not add an independent address to Viṣṇu."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "6cd730d1625d53f8358ec5088ee3f03a7a1a94a6dbd71238c64b81e35d138fff",
+        "reason": "Sītārāma occurs among the names in the final Rāma chant without developing a prayer to Sītā."
+      }
+    },
+    "hrid-kaumolo-monche": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "f4eb5c917b244549c5ff703ae8cade5cb967b710ecc9d793a157570e2bf28fd4",
+        "reason": "Śyāmā is Mother Kālī swinging on the lotus of the heart."
+      }
+    },
+    "janam-tera-baton-hi-beet-gayo": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "6107fc159593b917abf40a415ec3a5f35c2ed1ddecc485484a5db34cebe95a01",
+        "reason": "Kabīr reproaches the mind for never saying the name. The verses trace a lifetime lost to talk and greed."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "27ed114867bbd9131709daf54134e52df2a58fea4725ce924f0872774b96bdc4",
+        "reason": "Kṛṣṇa’s name is the second instance of the remembrance neglected through a wasted life."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "bfaebc2b14e0fb2d0c34fd92db3c62e92b5afbbafbd9e54fdfe79de4831d4655",
+        "reason": "The speaker addresses the foolish mind about its failure to remember the divine. There is no prayer to Śiva."
+      }
+    },
+    "nammina-na-madhi": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "32eb9e946458e86b2e3c1bd36217826312b80a3cc1b769e49d74ac2a4f9c3ad2",
+        "reason": "The wish-granting tree of Śrī Kṛṣṇa is a praise of the Master Rāghavendra."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "51722fc296f61bf1578debdae0c2e3b3f4d95860985bd0397fdf3dacdcbae7e5",
+        "reason": "Singing Hari’s name characterizes the teacher whose feet are sought as refuge."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "9609ddf3a595e04d659ba145c10e44a3210722137b6fc8e8b43307bb063eb476",
+        "reason": "Rāghavendra is the revered teacher of Mantrālaya. The cry for protection addresses him throughout."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "ad61a08ca1ee55a52a53261b65203239e4ece6ba130187239b330521270eb870",
+        "reason": "The teacher is praised as filled with Hanumān’s power. The later call asks him to show this power again within the same appeal."
+      }
+    },
+    "jaikal-mahakal": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "6cb0a43f2e8df647cf06532f74ec6ae500766c19d54d2f61b718fa14d343e15e",
+        "reason": "Life and death, all creation and its guardianship are attributed to Mahākāl in this address to Śiva."
+      }
+    },
+    "khandana-bhava-bandhana": {
+      "Nirguṇa": {
+        "decision": "dismiss",
+        "inputHash": "eebea507542ea5f28b53b3874e4dc6e46ee44e632cad850ba605c8ad1b325a41",
+        "reason": "Beyond qualities and full of qualities describe the named Rāmakṛṣṇa in this offering of lamps."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "d06318b85138bcd1220d7c7456c26ae10996d79368d0c7f0403580f267169018",
+        "reason": "The Hara and Śiva acclamations are part of the same āratī of Rāmakṛṣṇa."
+      }
+    },
+    "yelli-mareyade-vittala": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "a33ec7d85cdaf4062ba6972614aefd6aebf59c34e58fbcaee7a9c63b528e0c2d",
+        "reason": "Raṅgā and Mādhava call out to Pāṇḍuraṅga whose disappearance is lamented throughout. The prayer is to Viṭṭhala."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "9c7b0bcdf83f720fc5c732d915123623769ec4c4ef2f5106de506e13d81c9926",
+        "reason": "The consort is implicit in the name Mādhava. The singer is asking where Viṭṭhala went."
+      }
+    },
+    "bajrang-baan": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "1d6c83870bccbca07b2037a9c3f9993cb2bb5f05166931124b4c6e73207b2279",
+        "reason": "The petitioner invokes Rāma’s authority to urge his messenger Hanumān to act. The prayer seeks protection from Hanumān throughout."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "6c74c747df9cd982284e214654e63b2d6c5adadfd5d7000ede85113bf1b4e0e4",
+        "reason": "Finding Sītā is one of Hanumān’s feats on the journey to Laṅkā."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "0848b21fd54fa7ed13f6eb9b7d1469a09e7220a427e634f55c6efcc2b697465e",
+        "reason": "Calling Hanumān the son of Śaṅkara identifies him in this appeal."
+      }
+    },
+    "jatane-hridaye-rekho": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "e682d61fd7c1ced48698220b87e644b43bcf5c89ff69137115703d2808c5e2e9",
+        "reason": "Śyāmā is Mother Kālī whom the singer bids the mind keep in the heart."
+      }
+    },
+    "mojlo-amar-mon-bhramara": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "784b861813c4fbceacc2fd7c2cc85a184aebf61ccd0ea89b6699da95c2733456",
+        "reason": "The singer’s mind is the bee absorbed in the blue lotus of Mother Śyāmā’s feet. The refrain also names Kālī."
+      }
     }
   }
 }
