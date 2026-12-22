@@ -184,6 +184,17 @@ class LanguagePreparation(unittest.TestCase):
         self.assertIn('review', self.invoke('prepare-language'))
         self.assertFalse(profiles.read_json(self.registry)['profiles'])
 
+    def test_bhojpuri_mixed_reader_requires_exact_review(self):
+        self.reader['SONG_META']['languages'] = ['Bhojpuri', 'Hindi', 'Sanskrit']
+        self.reader['SONG_LINES']['a']['sourceLanguage'] = 'bho'
+        with self.assertRaisesRegex(SystemExit, 'language'):
+            self.invoke('assess')
+        self.assertFalse(self.calls)
+        self.measure.assert_not_called()
+        self.assertIn('review', self.invoke('prepare-language'))
+        self.assertFalse(profiles.read_json(self.registry)['profiles'])
+        self.assertFalse(self.rule['languageSupplements'])
+
     def test_supported_assess_dispatches_and_stores_once(self):
         self.reader['SONG_META']['languages'] = ['Hindi']
         self.reader['SONG_LINES']['a']['sourceLanguage'] = 'hi'

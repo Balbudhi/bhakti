@@ -5,7 +5,7 @@ CODES = {
     "Sanskrit": "sa", "Telugu": "te", "Tamil": "ta", "Odia": "or", "Gujarati": "gu",
     "Awadhi": "awa", "Bengali": "bn", "Rajasthani": "raj", "Urdu": "ur", "Maithili": "mai",
     "Pāli": "pi", "Prakrit": "pra", "Dogri": "doi", "Malvi": "mup", "English": "en",
-    "Haryanvi": "bgc", "Hindavi": "hi", "Persian": "fa",
+    "Haryanvi": "bgc", "Bhojpuri": "bho", "Hindavi": "hi", "Persian": "fa",
 }
 
 # Hindavi requires an explicit historical identification. A bare hi still means Hindi.

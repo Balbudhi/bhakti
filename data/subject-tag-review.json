@@ -7706,6 +7706,75 @@
         "inputHash": "bd14da27d199876a928d8b6df7b293a37e2676a47894d5a98d7b880991ef1da6",
         "reason": "The paired refuge formula leads from the prayer about the three places to the common sun, sky and earth."
       }
+    },
+    "bam-lehri": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "26a73ade43b794123e78c83db4b48a55c3c95948810a0ce4648982f6d311cb71",
+        "reason": "The opening contrasts the names Rāma and Śiva sing in praise of one another. The ensuing devotion follows Śiva and Pārvatī."
+      },
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "63a898a2b68ae7f342ba658a01e36977e7c3c9bab38671caccd6203925eaab74",
+        "reason": "A brief acclaim of Gaṇeśa accompanies Mahādeva at the close of the performance."
+      }
+    },
+    "dhyana-mulam-jay-shri-gurudev": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "1340e732b64e44cd569400f96d3b0a3f07d1150acfa9b8cacc323857c57eb50b",
+        "reason": "The returning acclamation Sāī Rāma names Sāī in the Guru prayer."
+      }
+    },
+    "har-har-deva": {
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "938ad3315b511659d7dd5b1b5b3e6c7ef9e06563d3e2e3ba83ce8960b8d7fe7b",
+        "reason": "Lord of the Hosts addresses the three-eyed Hara in this refrain."
+      }
+    },
+    "kabir-ke-barah-dohe": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "30a3848fb5f36f7f2b28ff4155403d83e2848d08afd82713d1be380c8cef9109",
+        "reason": "The first couplet asks whose feet to touch and honors the teacher who revealed Gobind. The other couplets develop Kabīr’s spiritual instruction."
+      }
+    },
+    "narayana-mantram-bhakta-prahlada": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "026e4f1533189aa6e7cc914b8ac9025cad9f61c4717b66a5d80361a15835c8cb",
+        "reason": "Mādhava and Madhusūdana serve as names of Nārāyaṇa in the meditation on Viṣṇu."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "e452630f7ba2e24509e97e0e306924c0e37b1ce65fda9682ac9d5beba966a353",
+        "reason": "Śrī identifies the consort whose lord the singers invoke as Hari."
+      },
+      "Jagannātha": {
+        "decision": "dismiss",
+        "inputHash": "5d4c4b1a137c89ae6bf9276c2f2f99c7ec5eab837da274f24c983df10a62adf3",
+        "reason": "Lord of the world is an address to the same Hari in the closing series of names."
+      }
+    },
+    "shivji-bihane-chale": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "309e71d99366e72fe986333870d052e7527602a313c598a61ffc122fbcad3f59",
+        "reason": "Viṣṇu accompanies Śiva in the wedding party with Brahmā."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "66637d83a8ec29657f51ef7c7b832702c644adbb93cdf5d38922978c7338fff6",
+        "reason": "Gaurī is the bride who speaks to her mother. The procession and ceremonial homage center on Śiva."
+      }
+    },
+    "tu-spandan-hai-mere-ur-ka": {
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "465e8eeca21d511edbe7c2536d7c58b7716c8168f3c2edd99ecc01b3bd6a7659",
+        "reason": "The singer identifies with Sītā in addressing Raghunandana as the support of life."
+      }
     }
   }
 }
