@@ -15,6 +15,7 @@ const pages = ['index.html', ...fs.readdirSync(path.join(root, 'songs'))
 const media = JSON.parse(fs.readFileSync(path.join(root, 'data/media.json')));
 const levels = JSON.parse(fs.readFileSync(path.join(root, 'data/playback-levels.json')));
 const expected = new Map();
+const singleMp3 = new Set();
 const catalogue = fs.readFileSync(path.join(root, 'data/songs.js'), 'utf8');
 const start = catalogue.indexOf('[');
 const end = catalogue.lastIndexOf(']') + 1;
@@ -26,15 +27,27 @@ for (const song of songs) {
     const original = originals[index];
     assert.equal(source.src, original.src);
     assert.equal(source.type, original.type);
-    const level = levels[original.sha256];
+    const level = levels[original.masterSha256 ?? original.sha256];
     assert.ok(level, song.slug + ': missing playback assessment');
     const ext = path.extname(source.src);
     const gain = level.steps * (ext === '.webm' ? 1/256 : 5 * Math.log10(2));
     assert.ok(level.peak + gain <= -1.09999, song.slug + ': unsafe peak');
+    if (original.masterSha256) {
+      assert.ok(level.steps);
+      assert.notEqual(original.masterSha256, original.sha256);
+      assert.equal(level.sha256, original.sha256);
+      assert.equal(source.src, `https://github.com/${media.repository}/releases/download/media-v2/${level.sha256}${ext}`);
+      continue;
+    }
     if (!level.steps) continue;
     assert.match(level.sha256, /^[a-f0-9]{64}$/);
     source.src = `https://github.com/${media.repository}/releases/download/playback-v1/${level.sha256}${ext}`;
     if (source.sha256) source.sha256 = level.sha256;
+  }
+  if (originals.length === 2 && originals[0].type === 'audio/mpeg' && originals[1].type === 'audio/mp4') {
+    assert.ok(originals[0].src.endsWith('.mp3') && originals[1].src.endsWith('.m4a'));
+    singleMp3.add(song.slug);
+    song.audioSources.pop();
   }
   expected.set(song.slug, song.audioSources.map(source => [source.src, source.type]));
 }
@@ -68,7 +81,14 @@ for (const file of pages) {
     }
     if (file.startsWith('songs/')) {
       const data = path.join(path.dirname(file), 'data.js');
-      assert.deepEqual(fs.readFileSync(path.join(site, data)), fs.readFileSync(path.join(root, data)), data);
+      let input = fs.readFileSync(path.join(root, data), 'utf8');
+      if (singleMp3.has(slug)) {
+        const [url, type] = expected.get(slug)[0];
+        const local = /"audioSources": (\[[^\]]*\])/u.exec(input)[1];
+        assert.deepEqual(JSON.parse(local).map(s => s.src), media.songs[slug].map(s => s.src));
+        input = input.replace(local, JSON.stringify([{src: url, type}], null, 2));
+      }
+      assert.equal(fs.readFileSync(path.join(site, data), 'utf8'), input, data);
     }
   } finally { original.window.close(); deployed.window.close(); }
 }

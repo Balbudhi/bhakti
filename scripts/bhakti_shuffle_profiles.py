@@ -743,6 +743,9 @@ def recording_sha256(root, slug, reader):
     if len(matching) != 1:
         raise ValueError(f'{slug}: listener source lacks one exact media-manifest identity')
     fingerprint = matching[0].get('sha256'); require_hash(fingerprint, 'listener media hash')
+    if 'masterSha256' in matching[0]:
+        import playback_levels
+        fingerprint = playback_levels.master_digest(matching[0], read_json(root / playback_levels.MANIFEST))
     local = root / 'songs' / slug / ('audio' + Path(parsed.path).suffix)
     if local.is_file() and file_hash(local) != fingerprint:
         raise ValueError(f'{slug}: local listener bytes differ from published media identity')
