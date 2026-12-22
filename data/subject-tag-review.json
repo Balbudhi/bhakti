@@ -7488,6 +7488,30 @@
         "inputHash": "85ee8e098b76ec72caa73753b3311d16e542e0501830fa6207540af4c42acfa5",
         "reason": "Śrīdhara’s name identifies him as Lakṣmī’s consort."
       }
+    },
+    "shankara-re-shankara": {
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "f5fbcca9105caac6945cdaa563845c8eb9aed26e977e0de8740fb9a2e9b4a16e",
+        "reason": "The speaker names Bhavānī as his flame in the closing image of a lamp of blood. The refrain and invocation address Śaṅkara throughout."
+      },
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "a780655998900e63431cb663eaace772ae7481dcd1ed517d7a4bd16ed10723b3",
+        "reason": "Bhavānī is identified with the warrior’s flame at the end of the verse. The image completes the lamp metaphor within the song to Śaṅkara."
+      }
+    },
+    "kurvel-pazhitha-vizhiyale": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "1739246f6d17c7e5bc77b1d08c3113c66c1b487d3d34fe325ba9b9fbf52a3a94",
+        "reason": "The episode of teaching his father praises Murukaṉ as the teacher. Śiva receives that instruction."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "01b5332d78710d71f1ba53fa61a4f48f22d2874f07d523cbd6db3005ae25b0bb",
+        "reason": "Mālōṉ identifies Vaḷḷi by her parentage. The prayer is to Murukaṉ."
+      }
     }
   }
 }
