@@ -422,6 +422,20 @@
         "sha256": "06f55d8a74fdaa81ebac2c257d3e02ddcdc9d35193fda6127900182eeb0e412b"
       }
     ],
+    "anudini-anutape-ramaraya": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1d36d1811fdf1eb23bfebbbaca2a862526d7b101c13fd3e1ea0517b2c457c782.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "1d36d1811fdf1eb23bfebbbaca2a862526d7b101c13fd3e1ea0517b2c457c782",
+        "masterSha256": "3dd80febe7fd450db9241003b1955e1a1275ac837b7b35c09306df1c056b5901"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ff46dd0eac8355522ef77fc75de722f62b20a0a16934997784c34bd3dcfeb0b4.m4a",
+        "type": "audio/mp4",
+        "sha256": "ff46dd0eac8355522ef77fc75de722f62b20a0a16934997784c34bd3dcfeb0b4",
+        "masterSha256": "43611e1c3d98da75aa2f30d38fcd04c0bcc1dbba216e3577a7780ec02e97e3de"
+      }
+    ],
     "anuraniya-thokada": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/anuraniya-thokada.webm",
@@ -3863,6 +3877,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/margazhi-thingal-madhi-niraindha.m4a",
         "type": "audio/mp4",
         "sha256": "78e115bcb948e4cccf8fd2bbbe0a18c3a53defa4c007559a89b727c4bf413d7c"
+      }
+    ],
+    "martanda-mhalasa-sahit-tumhi": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/282d3f45b7fe14fda093031d8469a31d94bdb074c1671e1084249ebde3edb79d.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "282d3f45b7fe14fda093031d8469a31d94bdb074c1671e1084249ebde3edb79d",
+        "masterSha256": "bb065797bf36cda61ae257c48b685cb6a4f63542b4d412bf25572e1bdbb829c1"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6bbcaa11663bccec0d2bcf7f817580600330bece3f2bdeabb89fc6c74ac73438.m4a",
+        "type": "audio/mp4",
+        "sha256": "6bbcaa11663bccec0d2bcf7f817580600330bece3f2bdeabb89fc6c74ac73438",
+        "masterSha256": "a5d4db71e2ff39aa4e83733bbea9090eeeb204ae5227434a1e7363c65644d121"
       }
     ],
     "mat-kar-moh-too-hari-bhajan-ko-maan-re": [

@@ -642,6 +642,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 337
   },
   {
+    "slug": "martanda-mhalasa-sahit-tumhi",
+    "queueId": "b82326e3",
+    "title": "Mārtaṇḍā Mhāḷsā Sahit Tumhī",
+    "credit": "Māṇik Prabhu · Anandraj Manik Prabhu",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Khaṇḍobā"
+    ],
+    "searchAliases": [
+      "Martanda Mhalasa Sahit Tumhi",
+      "Martand Bhairav",
+      "Shejarti",
+      "Khandoba",
+      "Manik Prabhu Maharaj",
+      "Martanda Mhalsa Sahit Tumhi",
+      "Manik Prabhu"
+    ],
+    "writer": "Māṇik Prabhu",
+    "singer": "Anandraj Manik Prabhu",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/282d3f45b7fe14fda093031d8469a31d94bdb074c1671e1084249ebde3edb79d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6bbcaa11663bccec0d2bcf7f817580600330bece3f2bdeabb89fc6c74ac73438.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Khaṇḍobā",
+    "queueNumber": 645
+  },
+  {
     "slug": "ye-re-majhya-sheshachalvasi",
     "queueId": "f7c8cfa0",
     "title": "Ye Re Mājhyā Śeṣācalavāsī",
@@ -17158,6 +17194,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 562
   },
   {
+    "slug": "anudini-anutape-ramaraya",
+    "queueId": "61b9074a",
+    "title": "Anudinī Anutāpe Tāpalo Rāmarāyā",
+    "credit": "Samarth Rāmdās",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Anudini Anutape Tapalo Ramraya",
+      "Anudin Anutape",
+      "Karunashtake",
+      "Karunashtak",
+      "Samarth Ramdas Swami",
+      "Anudini Anutape Tapalo Ramaraya",
+      "Samarth Ramdas",
+      "Rama"
+    ],
+    "writer": "Samarth Rāmdās",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1d36d1811fdf1eb23bfebbbaca2a862526d7b101c13fd3e1ea0517b2c457c782.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ff46dd0eac8355522ef77fc75de722f62b20a0a16934997784c34bd3dcfeb0b4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 644
+  },
+  {
     "slug": "ennappan-allava",
     "queueId": "c982e891",
     "title": "Eṉṉappaṉ Allavā",
@@ -23332,4 +23405,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "2d691f13d0e66a783b5c1fedb2a7bbbc72f00a7cb061963ee29897fe730c6770";
+window.BHAKTI_SHUFFLE_REVISION = "26a5b4f6f2b3a34b13300ff329e39cd7109222c27c07f0c596ffc2f81e34e792";
