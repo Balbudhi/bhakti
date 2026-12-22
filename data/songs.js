@@ -398,6 +398,49 @@ window.BHAKTI_SONGS = [
     "queueNumber": 573
   },
   {
+    "slug": "deva-shree-ganesha",
+    "queueId": "b2c4278d",
+    "title": "Devā Śrī Gaṇeśā",
+    "credit": "Amitabh Bhattacharya · Ajay-Atul",
+    "languageTags": [
+      "Hindi",
+      "Marathi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa",
+      "Viṣṇu",
+      "Rāma",
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Deva Shree Ganesha",
+      "Agneepath",
+      "Ganpati Bappa Morya",
+      "Deva Sri Ganesa",
+      "Ganesa",
+      "Visnu",
+      "Rama",
+      "Krsna"
+    ],
+    "writer": "Amitabh Bhattacharya",
+    "singer": "",
+    "composer": "Ajay-Atul",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b0773c81a77f9834df46483e680253f91f2b8d6c3fddc58c9ebb302b49bf0ef8.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Nāmadev",
+      "Ādi Śaṅkarācārya"
+    ],
+    "writerAttribution": "Poet (Hindi verses)",
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 679
+  },
+  {
     "slug": "zara-to-itna-batao-pritam-gurumaa",
     "queueId": "0dd87400",
     "title": "Zarā To Itnā Batā Do Prītam",
@@ -11713,6 +11756,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 199
   },
   {
+    "slug": "aisa-kya-kaam-kiya",
+    "queueId": "4ecff494",
+    "title": "Aisā Kyā Kām Kiyā Maiṃne Maiyā",
+    "credit": "Maninder Ji",
+    "languageTags": [
+      "Hindi",
+      "Punjabi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Aisa Kya Kaam Kiya Maine Maiya",
+      "Aesa Kya Kam Kiya Mene Maiya",
+      "Aisa Kya Kaam Kiya Maine Tera",
+      "Jo Mera Hath Tune Tham Liya",
+      "Mannindar Ji",
+      "Aisa Kya Kam Kiya Maimne Maiya",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Maninder Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f2dc84b59c318f58fb0c1546d3bdf20bc3e811442eeea7f12e8bd668feb25b9a.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 678
+  },
+  {
     "slug": "dati-tera-mera-pyar",
     "queueId": "313c5fcc",
     "title": "Dātī Terā Merā Pyār",
@@ -13075,6 +13153,40 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Pārvatī",
     "queueNumber": 569
+  },
+  {
+    "slug": "paluku-kanda",
+    "queueId": "7f1ae5fd",
+    "title": "Paluku Kaṇḍa",
+    "credit": "Tyāgarāja · Nedunuri Krishnamurthy",
+    "languageTags": [
+      "Telugu"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Paluku Kanda",
+      "Paluku Kanda Chakkeranu",
+      "Paluku Kanda Chakkera",
+      "Navarasa Kaanada",
+      "Navarasakannada",
+      "Thyagaraja",
+      "For Tradition Turn to Nedunuri",
+      "Tyagaraja",
+      "Rama"
+    ],
+    "writer": "Tyāgarāja",
+    "singer": "Nedunuri Krishnamurthy",
+    "composer": "Tyāgarāja",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d1d01eadee9912cd3d36b9d7218db2452066ecb64dbb142d680e84620f1e2c5d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 680
   },
   {
     "slug": "raam-bhajan-ki-or",
@@ -17123,6 +17235,56 @@ window.BHAKTI_SONGS = [
     "queueNumber": 449
   },
   {
+    "slug": "shendur-laal-chadhayo-vaastav",
+    "queueId": "31af0d03",
+    "title": "Śendūr Lāl Caṛhāyo",
+    "credit": "Gosāvīnandan · Ravindra Sathe · Jatin-Lalit",
+    "languageTags": [
+      "Hindi",
+      "Marathi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa",
+      "Viṣṇu",
+      "Rāma",
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Shendur Laal Chadhayo (Aarti)",
+      "Shendur Lal Chadhayo",
+      "Vaastav",
+      "Vaastav The Reality",
+      "Ghalin Lotangan",
+      "Hare Rama Hare Krishna",
+      "Sendur Lal Carhayo",
+      "Gosavinandan",
+      "Ganesa",
+      "Visnu",
+      "Rama",
+      "Krsna"
+    ],
+    "writer": "Gosāvīnandan",
+    "singer": "Ravindra Sathe",
+    "composer": "Jatin-Lalit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0efa3f9680b55cc19f2374dc7e881928365ef3e9bb4b858b52755861e710a40a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b6026d8787bbf394be4bf200d70b8e6e58811c666c71d84c547c51f20b2614c5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Nāmadev",
+      "Ādi Śaṅkarācārya"
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 681
+  },
+  {
     "slug": "vaishnav-jan-to",
     "queueId": "07431dae",
     "title": "Vaiṣṇav Jan To",
@@ -17370,6 +17532,40 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 135
+  },
+  {
+    "slug": "utho-utho-nandalal",
+    "queueId": "aa931d86",
+    "title": "Uṭho Uṭho Nandalāl",
+    "credit": "Sadhu Charan Das",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Utho Utho Nandalal",
+      "Otho Otho Nandalal",
+      "Utho Utho Nanda Lal",
+      "Cheye Dekho Holo Sakal",
+      "Cheye Dekho Holo Shokal",
+      "Bhakta Sadhu Charan Das",
+      "Sadhucharan Das",
+      "ওঠো ওঠো নন্দলাল",
+      "Krsna"
+    ],
+    "writer": "",
+    "singer": "Sadhu Charan Das",
+    "composer": "Sadhu Charan Das",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1a6b0507640a815b667eab4f81496738295344faa8315a0e9d3357a3a1d7c9bb.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 683
   },
   {
     "slug": "saasa-haale",
@@ -24182,6 +24378,51 @@ window.BHAKTI_SONGS = [
     "queueNumber": 332
   },
   {
+    "slug": "sukhkarta-dukhharta",
+    "queueId": "a0f156a4",
+    "title": "Sukhakartā Dukhahartā",
+    "credit": "Vinay Mandke · Nandu Honap",
+    "languageTags": [
+      "Marathi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Sukhkarta Dukhharta Aarti",
+      "Sukh Karta Dukh Harta",
+      "Sukhakarta Duhkhaharta",
+      "Jai Dev Jai Dev Jai Mangal Murti",
+      "Jai Dev Jai Dev Jai Mangalmurti",
+      "Jai Deva Jai Deva",
+      "Ganpati Aarti",
+      "Ashtavinayak Darshan",
+      "Vakratunda Mahakaya",
+      "Samarth Ramdas",
+      "Sukhakarta Dukhaharta",
+      "Ganesa"
+    ],
+    "writer": "",
+    "singer": "Vinay Mandke",
+    "composer": "Nandu Honap",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6abba2c365040f2ee66990f225855953cdb78909a9c44ffa09e2031bb318064f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/062c959f8d84726de325143108ddb8f2a80c4da551d62d5a0b086845b968e22b.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Samarth Rāmdās"
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 682
+  },
+  {
     "slug": "hriday-mein-jinke-sitaram",
     "queueId": "5079a2ee",
     "title": "Hṛday Meṃ Jinke Sītārām",
@@ -24637,4 +24878,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "0e89d95dc3452ed644c03d1ead1bf1d61789a89ffeabfe0df47a23bf458c3db6";
+window.BHAKTI_SHUFFLE_REVISION = "0dee81fa1d6a52367c2d2ff03ba76c1f02103bfce7d9952283031a157047d0a2";
