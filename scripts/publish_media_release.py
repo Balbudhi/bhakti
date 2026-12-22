@@ -13,6 +13,7 @@ from contextlib import ExitStack
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -60,6 +61,66 @@ def release_assets(repository: str, tag: str) -> dict[str, int]:
     return {str(asset["name"]): int(asset["size"]) for asset in release.get("assets", [])}
 
 
+def remote_digests(repository: str, tag: str) -> dict[str, str]:
+    assets = json.loads(command('gh', 'release', 'view', tag, '--repo', repository,
+                                '--json', 'assets', capture=True))['assets']
+    return {asset['name']: asset['digest'] for asset in assets}
+
+
+def publish_compact(repository, frozen, staging, check_inputs, manifest_songs):
+    """New scoped releases store the actual listener bytes once, keeping originals private."""
+    tag = 'media-v2'
+    levels_path = ROOT / playback_levels.MANIFEST
+    before = levels_path.read_bytes()
+    previous = json.loads(before)
+    originals = {digest: path for _, path, _, digest in frozen}
+    # Recover after upload or a ledger write, even when the manifest write failed.
+    retained = {key: row for key, row in previous.items() if key not in originals}
+    levels, copies = playback_levels.prepare_copies(originals, retained, staging)
+    if any(previous[key] != levels[key] for key in originals.keys() & previous.keys()):
+        raise ValueError('Playback mapping changed during retry')
+    adjusted = {path.stem: path for path in copies}
+    files = {}
+    published = {}
+    for slug, path, mime, master in frozen:
+        row = levels[master]
+        digest = row.get('sha256', master)
+        if digest != master and digest not in adjusted:
+            raise ValueError(f'{slug}: pre-existing playback mapping requires explicit reuse')
+        source = adjusted.get(digest, path)
+        if sha256(source) != digest:
+            raise ValueError(f'{slug}: prepared audio changed')
+        dest = staging / (digest + source.suffix)
+        if dest != source and not dest.exists():
+            shutil.copy2(source, dest)
+        files[dest.name] = dest
+        url = f'https://github.com/{repository}/releases/download/{tag}/{dest.name}'
+        item = dict(src=url, type=mime, sha256=digest)
+        if digest != master:
+            item['masterSha256'] = master
+            playback_levels.master_digest(item, levels)
+        published.setdefault(slug, []).append(item)
+    for slug, entries in published.items():
+        if slug in manifest_songs and manifest_songs[slug] != entries:
+            raise ValueError(f'{slug}: compact publication would replace existing recording')
+    check_inputs()
+    release_assets(repository, tag)
+    existing = remote_digests(repository, tag)
+    pending = playback_levels.pending_uploads(list(files.values()), existing)
+    if len(existing) + len(pending) > 1000:
+        raise ValueError('Release capacity exceeded')
+    if pending:
+        command('gh', 'release', 'upload', tag, '--repo', repository, *map(str, pending))
+        if playback_levels.pending_uploads(list(files.values()), remote_digests(repository, tag)):
+            raise ValueError('Incomplete listener upload')
+    check_inputs()
+    if levels_path.read_bytes() != before:
+        raise RuntimeError('Playback levels changed during publication')
+    if levels != previous:
+        atomic_json(levels_path, levels)
+    return published, pending
+
+
 def local_audio(selected_slugs: set[str] | None = None) -> dict[str, list[tuple[Path, str, str]]]:
     songs: dict[str, list[tuple[Path, str, str]]] = {}
     for directory in sorted((ROOT / "songs").iterdir()):
@@ -95,7 +156,7 @@ def needs_upload(remote_size: int | None, local_size: int,
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--tag", default="media-v1")
+    parser.add_argument("--tag", default="media-v2" if os.environ.get("BHAKTI_COMPACT_MEDIA") == "1" else "media-v1")
     parser.add_argument("--repository", default="")
     parser.add_argument("--manifest-only", action="store_true")
     parser.add_argument("--song", action="append", default=[], metavar="SLUG",
@@ -144,6 +205,9 @@ def publish_locked(args, selected, directories) -> int:
     with tempfile.TemporaryDirectory(prefix='media-release-', dir=upload_root) as temporary:
         frozen = []
         for slug, sources in local.items():
+            if args.tag == 'media-v2':
+                rows = [{'src': path.name, 'type': mime} for path, _, mime in sources]
+                sources = sources[:len(playback_levels.listener_sources(rows))]
             for path, _, mime_type in sources:
                 staged = Path(temporary) / f'{slug}{path.suffix}'
                 # A hardlink would share an inode with an in-place edit. Copy
@@ -163,36 +227,51 @@ def publish_locked(args, selected, directories) -> int:
                 staged.replace(named)
                 frozen.append((slug, named, mime_type, fingerprint))
         check_inputs()
-        assets = {} if args.manifest_only else release_assets(repository, args.tag)
-        check_inputs()
-        pending = []
-        published = {slug: [] for slug in local}
-        for slug, staged, mime_type, fingerprint in frozen:
-            if sha256(staged) != fingerprint:
-                raise RuntimeError('immutable upload snapshot changed before publication')
-            published[slug].append({'src': f"{base}/{quote(staged.name, safe='')}",
-                'type': mime_type, 'sha256': fingerprint})
-            if not args.manifest_only:
-                remote_size = assets.get(staged.name)
-                if remote_size is None:
-                    pending.append(str(staged))
-                elif remote_size != staged.stat().st_size:
-                    raise RuntimeError(f'immutable media asset conflicts with local content: {staged.name}')
-        check_inputs()
-        if pending:
-            command('gh', 'release', 'upload', args.tag, '--repo', repository, *pending)
-        check_inputs()
-        levels_path = ROOT / playback_levels.MANIFEST
-        if not args.manifest_only and levels_path.is_file():
-            before = levels_path.read_bytes()
-            previous_levels = json.loads(before)
-            levels = playback_levels.publish_copies(repository,
-                {digest: path for _, path, _, digest in frozen}, previous_levels, Path(temporary))
+        if args.tag == 'media-v2':
+            if not selected or args.manifest_only:
+                raise ValueError('Compact publication requires selected new recordings')
+            published, pending = publish_compact(repository, frozen, Path(temporary), check_inputs, manifest_songs)
+        else:
+            # Legacy gain URLs point at playback-v1. A compact master may only
+            # have a media-v2 asset, even if another slug reuses the recording.
+            compact = {(slug, row.get('masterSha256', row.get('sha256')))
+                       for slug, entries in manifest_songs.items() for row in entries
+                       if '/releases/download/media-v2/' in row.get('src', '')}
+            compact_slugs = {slug for slug, _ in compact}
+            compact_hashes = {digest for _, digest in compact}
+            if any(slug in compact_slugs or digest in compact_hashes
+                   for slug, _, _, digest in frozen):
+                raise ValueError('Use compact publication for an existing compact recording')
+            assets = {} if args.manifest_only else release_assets(repository, args.tag)
             check_inputs()
-            if levels_path.read_bytes() != before:
-                raise RuntimeError('Playback levels changed during publication')
-            if levels != previous_levels:
-                atomic_json(levels_path, levels)
+            pending = []
+            published = {slug: [] for slug in local}
+            for slug, staged, mime_type, fingerprint in frozen:
+                if sha256(staged) != fingerprint:
+                    raise RuntimeError('immutable upload snapshot changed before publication')
+                published[slug].append({'src': f"{base}/{quote(staged.name, safe='')}",
+                    'type': mime_type, 'sha256': fingerprint})
+                if not args.manifest_only:
+                    remote_size = assets.get(staged.name)
+                    if remote_size is None:
+                        pending.append(str(staged))
+                    elif remote_size != staged.stat().st_size:
+                        raise RuntimeError(f'immutable media asset conflicts with local content: {staged.name}')
+            check_inputs()
+            if pending:
+                command('gh', 'release', 'upload', args.tag, '--repo', repository, *pending)
+            check_inputs()
+            levels_path = ROOT / playback_levels.MANIFEST
+            if not args.manifest_only and levels_path.is_file():
+                before = levels_path.read_bytes()
+                previous_levels = json.loads(before)
+                levels = playback_levels.publish_copies(repository,
+                    {digest: path for _, path, _, digest in frozen}, previous_levels, Path(temporary))
+                check_inputs()
+                if levels_path.read_bytes() != before:
+                    raise RuntimeError('Playback levels changed during publication')
+                if levels != previous_levels:
+                    atomic_json(levels_path, levels)
         if (MANIFEST.read_bytes() if MANIFEST.is_file() else None) != previous_bytes:
             raise RuntimeError('media manifest changed during publication')
         for slug, rows in published.items():

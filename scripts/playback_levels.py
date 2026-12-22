@@ -102,9 +102,8 @@ def pending_uploads(files: list[Path], assets: dict[str, str]) -> list[Path]:
     return pending
 
 
-def publish_copies(repository: str, originals: dict[str, Path], previous: dict,
-                   staging: Path) -> dict:
-    """Extend the hash-indexed ledger under the publisher's media lock."""
+def prepare_copies(originals: dict[str, Path], previous: dict, staging: Path) -> tuple[dict, list[Path]]:
+    """Prepare and verify gain changes without publishing any audio."""
     records = previous.copy()
     copies = []
     for digest, src in originals.items():
@@ -122,6 +121,14 @@ def publish_copies(repository: str, originals: dict[str, Path], previous: dict,
             copies.append(dest.rename(staging / (row['sha256'] + src.suffix)))
         records[digest] = row
 
+    return records, copies
+
+
+def publish_copies(repository: str, originals: dict[str, Path], previous: dict,
+                   staging: Path) -> dict:
+    """Extend the hash-indexed ledger under the publisher's media lock."""
+    records, copies = prepare_copies(originals, previous, staging)
+
     def missing():
         response = subprocess.check_output(['gh', 'release', 'view', TAG, '--repo', repository,
                                             '--json', 'assets'])
@@ -135,6 +142,28 @@ def publish_copies(repository: str, originals: dict[str, Path], previous: dict,
     return records
 
 
+def listener_sources(sources: list[dict]) -> list[dict]:
+    """Old local MP3 imports also carried a derivative AAC. Opus retains native AAC."""
+    if [(s['type'], Path(s['src']).suffix) for s in sources] == [
+            ('audio/mpeg', '.mp3'), ('audio/mp4', '.m4a')]:
+        return sources[:1]
+    return sources
+
+
+def master_digest(entry: dict, records: dict) -> str:
+    """Link a directly hosted gain-adjusted file to its verified original recording."""
+    digest = entry['sha256']
+    if 'masterSha256' not in entry:
+        return digest
+    master = entry['masterSha256']
+    row = records.get(master, {})
+    if (not re.fullmatch('[a-f0-9]{64}', master) or not re.fullmatch('[a-f0-9]{64}', digest)
+            or master == digest or not row.get('steps') or row.get('sha256') != digest
+            or Path(entry['src']).stem != digest or '/releases/download/media-v2/' not in entry['src']):
+        raise ValueError('Unverified listener master')
+    return master
+
+
 def apply_to_site(site: Path, media: dict, records: dict) -> None:
     """Resolve both native player paths in the validated copy before SRI hashing."""
     base = f"https://github.com/{media['repository']}/releases/download/{TAG}/"
@@ -146,16 +175,24 @@ def apply_to_site(site: Path, media: dict, records: dict) -> None:
         slug = song['slug']
         page = site / 'songs' / slug / 'index.html'
         html = page.read_text()
+        active = listener_sources(song['audioSources'])
         for source, original in zip(song['audioSources'], media['songs'][slug], strict=True):
             digest = original['sha256']
             if (source['src'] != original['src'] or source['type'] != original['type']
                     or source.get('sha256', digest) != digest):
                 raise ValueError(f'{slug}: stale audio source')
             ext = Path(original['src']).suffix
-            row = records.get(digest)
+            master = master_digest(original, records)
+            row = records.get(master)
             if not row or row['steps'] != steps(ext, row['lufs'], row['peak']):
                 raise ValueError(f'{slug}: missing or stale playback gain for {digest}')
-            if not row['steps']:
+            if source not in active:
+                fallback = f'<source src="{source["src"]}" type="{source["type"]}">'
+                if html.count(fallback) != 1:
+                    raise ValueError(f'{slug}: ambiguous compatibility source')
+                html = html.replace(fallback, '')
+                continue
+            if not row['steps'] or master != digest:
                 continue
             matched = row.get('sha256', '')
             if not re.fullmatch('[a-f0-9]{64}', matched) or matched == digest:
@@ -168,5 +205,14 @@ def apply_to_site(site: Path, media: dict, records: dict) -> None:
             source['src'] = url
             if 'sha256' in source:
                 source['sha256'] = matched
+        if len(active) != len(song['audioSources']):
+            song['audioSources'] = active
+            reader = page.with_name('data.js')
+            payload = reader.read_text()
+            offset = payload.index('[', payload.index('"audioSources"'))
+            local, stop = json.JSONDecoder().raw_decode(payload, offset)
+            if [s['src'] for s in local] != [s['src'] for s in media['songs'][slug]]:
+                raise ValueError(f'{slug}: mismatched reader sources')
+            reader.write_text(payload[:offset] + json.dumps(active, indent=2) + payload[stop:])
         page.write_text(html)
     catalogue.write_text(text[:start] + json.dumps(songs, indent=2, ensure_ascii=False) + text[end:])
