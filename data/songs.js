@@ -3479,7 +3479,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "manmohana-jodhaa-akbar",
     "queueId": "f752e5ff",
-    "title": "Manmohanā",
+    "title": "Manmohanā Kānhā Suno Nā",
     "credit": "Javed Akhtar · Bela Shende · A. R. Rahman",
     "languageTags": [
       "Hindi"
@@ -3492,7 +3492,9 @@ window.BHAKTI_SONGS = [
       "Manmohana",
       "Jodhaa Akbar",
       "Jodha Akbar",
-      "Krsna"
+      "Krsna",
+      "Manmohana Kanha Suno Na",
+      "Mann Mohana Kanha Suno Na"
     ],
     "writer": "Javed Akhtar",
     "singer": "Bela Shende",
@@ -9548,7 +9550,9 @@ window.BHAKTI_SONGS = [
       "The Source of Yoga",
       "Kailash Kher Live",
       "Isha Mahashivratri 2017",
-      "Siva"
+      "Siva",
+      "Door Us Aakash Ki Gehraiyon Mein",
+      "Dur Us Akash Ki Gahraiyon Mein"
     ],
     "writer": "Prasoon Joshi",
     "singer": "Kailash Kher",
@@ -11107,7 +11111,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "samanyama",
     "queueId": "aca0b0ba",
-    "title": "Sāmānyamā",
+    "title": "Sāmānyamā Pūrva Saṅgrahambagu Phalamu",
     "credit": "Annamācārya · M. Balamuralikrishna",
     "languageTags": [
       "Telugu"
@@ -11126,7 +11130,10 @@ window.BHAKTI_SONGS = [
       "Annamacharya",
       "Mangalampalli Balamuralikrishna",
       "Annamayya",
-      "Tallapaka Annamacharya"
+      "Tallapaka Annamacharya",
+      "Sāmānyamā",
+      "Saamanyamaa Poorva Sangraham",
+      "Samanyama Purva Sangrahambagu Phalamu"
     ],
     "writer": "Annamācārya",
     "singer": "M. Balamuralikrishna",
@@ -17919,7 +17926,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "antaryami-alasiti-solasiti",
     "queueId": "ba055b10",
-    "title": "Antaryāmi",
+    "title": "Antaryāmi Alasiti Solasiti",
     "credit": "Annamācārya · S. P. Balasubrahmanyam & S. P. Sailaja · M. M. Keeravani",
     "languageTags": [
       "Telugu"
@@ -18227,7 +18234,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "aavagaman",
     "queueId": "a335f68e",
-    "title": "Āvāgaman",
+    "title": "Āvāgaman Miṭā Do Bhole Śaṅkarā",
     "credit": "Sadhu Tiwari",
     "languageTags": [
       "Hindi"
@@ -18244,7 +18251,11 @@ window.BHAKTI_SONGS = [
       "Neem Karoli Baba movie songs",
       "Neem Karoli Baba film",
       "Neeb Karori Baba movie",
-      "Neem Karori Baba movie"
+      "Neem Karori Baba movie",
+      "Āvāgaman",
+      "Aavagaman Mita Do Bhole Shankara",
+      "Avagaman Mita Do Bhole Shankara",
+      "Har Har Mahadev Shiv Shambhu"
     ],
     "writer": "Sadhu Tiwari",
     "singer": "Sadhu Tiwari",
@@ -18283,7 +18294,10 @@ window.BHAKTI_SONGS = [
       "Neem Karoli Baba movie songs",
       "Neem Karoli Baba film",
       "Neeb Karori Baba movie",
-      "Neem Karori Baba movie"
+      "Neem Karori Baba movie",
+      "Jab Zid Pe Aa Gayi Parvati",
+      "Jab Zid Pe Aa Gai Parvati",
+      "Jab Jid Pe Aa Gayi Parvati"
     ],
     "writer": "Sadhu Tiwari",
     "singer": "Sadhu Tiwari",
@@ -19879,7 +19893,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "jai-hanuman-hanuman-ansh",
     "queueId": "5b911c1a",
-    "title": "Jai Hanumān",
+    "title": "Jai Hanumān · Maṅgal Kī Mūrat Ho Tum",
     "credit": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās · Shreyas Dharmadhikari",
     "languageTags": [
       "Hindi",
@@ -19897,7 +19911,9 @@ window.BHAKTI_SONGS = [
       "Neem Karoli Baba movie songs",
       "Neem Karoli Baba film",
       "Neeb Karori Baba movie",
-      "Neem Karori Baba movie"
+      "Neem Karori Baba movie",
+      "Mangal Ki Murat Ho Tum",
+      "Mangal Ki Moorat Ho Tum"
     ],
     "writer": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās",
     "singer": "Shreyas Dharmadhikari",
@@ -20190,7 +20206,10 @@ window.BHAKTI_SONGS = [
     "searchAliases": [
       "Satpathy Baba",
       "Chandra Bhanu Satpathy",
-      "Shri Guru Prarthana"
+      "Shri Guru Prarthana",
+      "Shri Gurudeba Gurudeba",
+      "Prana Mo Khoje Pada Taba",
+      "Sri Gurudeva Gurudeva"
     ],
     "writer": "Shri Chandra Bhanu Satpathy",
     "singer": "Shri Chandra Bhanu Satpathy",
@@ -21373,7 +21392,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "kabir-dohe-chunari-mein-par-gayo-dag-piya",
     "queueId": "fe7e1e2b",
-    "title": "Kabīr Dohe",
+    "title": "Kabīr Ke Dohe · Cunarī Meṃ Par Gayo Dāg Piyā",
     "credit": "Kabīr · Shujaat Khan",
     "languageTags": [
       "Hindi"
@@ -21389,7 +21408,10 @@ window.BHAKTI_SONGS = [
       "Mori Chunri Mein Pad Gayo Daag Piya",
       "Mangan Maran Saman Hai",
       "Kabir",
-      "Nirguna"
+      "Nirguna",
+      "Kabir Ke Dohe",
+      "Kabir Dohe Shujaat Khan",
+      "Chunari Mein Pad Gayo Daag Piya"
     ],
     "writer": "Kabīr",
     "singer": "Shujaat Khan",
@@ -21758,7 +21780,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "kya-karun",
     "queueId": "b3ec6bb6",
-    "title": "Kyā Karū̃",
+    "title": "Kyā Karū̃ Kyā Nā Karū̃",
     "credit": "Utkarsh Naithani · Sounds of Isha · Maa Janani",
     "languageTags": [
       "Hindi"
@@ -21771,7 +21793,10 @@ window.BHAKTI_SONGS = [
       "Kya Karoon",
       "Chandrajeevan",
       "A Seeker’s Dilemma",
-      "Kya Karu"
+      "Kya Karu",
+      "Kya Karun Kya Na Karun",
+      "Kya Karoon Kya Na Karoon",
+      "Ek Taraf Hai Ghar Mera"
     ],
     "writer": "Utkarsh Naithani",
     "singer": "Sounds of Isha",
@@ -21898,7 +21923,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "ho-sadho",
     "queueId": "e54a9b64",
-    "title": "Ho Sādho",
+    "title": "Ho Sādho · Yah Tan Ṭhāṭh Tambūre Kā",
     "credit": "Kabīr · Sounds of Isha",
     "languageTags": [
       "Hindi"
@@ -21912,7 +21937,8 @@ window.BHAKTI_SONGS = [
       "Yeh Tan Thath Tambure Ka",
       "Alaap Songs from Sadhguru Darshan",
       "Kabir",
-      "Nirguna"
+      "Nirguna",
+      "Ho Sadhu Yeh Tan Thath Tambure Ka"
     ],
     "writer": "Kabīr",
     "singer": "Sounds of Isha",
@@ -22042,7 +22068,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "sunta-hai",
     "queueId": "22a0cedd",
-    "title": "Suntā Hai",
+    "title": "Suntā Hai Guru Gyānī",
     "credit": "Kabīr · Sounds of Isha",
     "languageTags": [
       "Hindi"
@@ -22058,7 +22084,10 @@ window.BHAKTI_SONGS = [
       "Kabirdas",
       "Sant Kabir",
       "Bhagat Kabir",
-      "Sounds of Isha"
+      "Sounds of Isha",
+      "Suntā Hai",
+      "Sunta Hai Guru Giani",
+      "Gagan Mein Aawaz Ho Rahi"
     ],
     "writer": "Kabīr",
     "singer": "Sounds of Isha",
@@ -23730,7 +23759,7 @@ window.BHAKTI_SONGS = [
   {
     "slug": "shri-guru-vandana",
     "queueId": "ee0f9f6f",
-    "title": "Śrī Guru Vandanā",
+    "title": "Śrī Guru Vandanā · Śrīguru Caraṇa Padma",
     "credit": "Narottama Dāsa Ṭhākura · Swarupa Damodara Das",
     "languageTags": [
       "Bengali"
@@ -23748,7 +23777,11 @@ window.BHAKTI_SONGS = [
       "A C Bhaktivedanta Swami Prabhupada",
       "Narottama Dasa Thakura",
       "Lokanatha Gosvami",
-      "Prabhupada"
+      "Prabhupada",
+      "Shri Guru Vandana",
+      "Sri Guru Charana Padma",
+      "Sri Guru Charan Padma",
+      "Kevala Bhakati Sadma"
     ],
     "writer": "Narottama Dāsa Ṭhākura",
     "singer": "Swarupa Damodara Das",
@@ -25421,4 +25454,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "3c588568df6591209394e655978cce13ad2d08fd840254ef129ab6a5f9242c8c";
+window.BHAKTI_SHUFFLE_REVISION = "2273395699459b377757931453fc27e80bf81eb06bcd6aff249615d947baf315";

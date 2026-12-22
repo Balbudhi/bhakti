@@ -22,7 +22,10 @@ window.SONG_META = {
     "Neem Karoli Baba movie songs",
     "Neem Karoli Baba film",
     "Neeb Karori Baba movie",
-    "Neem Karori Baba movie"
+    "Neem Karori Baba movie",
+    "Jab Zid Pe Aa Gayi Parvati",
+    "Jab Zid Pe Aa Gai Parvati",
+    "Jab Jid Pe Aa Gayi Parvati"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

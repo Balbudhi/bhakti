@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Ho Sādho",
+  "title": "Ho Sādho · Yah Tan Ṭhāṭh Tambūre Kā",
   "subtitle": "Nirguṇa",
   "credit": "Kabīr · Sounds of Isha",
   "pageCredit": "Sounds of Isha",
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Yeh Tan Thath Tambure Ka",
     "Alaap Songs from Sadhguru Darshan",
     "Kabir",
-    "Nirguna"
+    "Nirguna",
+    "Ho Sadhu Yeh Tan Thath Tambure Ka"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=lTmCtuQvtNY",
   "singerGroup": true,

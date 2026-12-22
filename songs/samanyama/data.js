@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Sāmānyamā",
+  "title": "Sāmānyamā Pūrva Saṅgrahambagu Phalamu",
   "subtitle": "Viṣṇu",
   "credit": "Annamācārya · M. Balamuralikrishna",
   "pageCredit": "M. Balamuralikrishna",
@@ -28,7 +28,10 @@ window.SONG_META = {
     "Annamacharya",
     "Mangalampalli Balamuralikrishna",
     "Annamayya",
-    "Tallapaka Annamacharya"
+    "Tallapaka Annamacharya",
+    "Sāmānyamā",
+    "Saamanyamaa Poorva Sangraham",
+    "Samanyama Purva Sangrahambagu Phalamu"
   ],
   "audioSources": [
     {

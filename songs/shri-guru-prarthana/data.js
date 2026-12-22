@@ -15,7 +15,10 @@ window.SONG_META = {
   "searchAliases": [
     "Satpathy Baba",
     "Chandra Bhanu Satpathy",
-    "Shri Guru Prarthana"
+    "Shri Guru Prarthana",
+    "Shri Gurudeba Gurudeba",
+    "Prana Mo Khoje Pada Taba",
+    "Sri Gurudeva Gurudeva"
   ],
   "audioSources": [
     {

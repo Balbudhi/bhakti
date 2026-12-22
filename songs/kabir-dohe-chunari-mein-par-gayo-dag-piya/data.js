@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Kabīr Dohe",
+  "title": "Kabīr Ke Dohe · Cunarī Meṃ Par Gayo Dāg Piyā",
   "subtitle": "Nirguṇa",
   "credit": "Kabīr · Shujaat Khan",
   "pageCredit": "Shujaat Khan",
@@ -20,7 +20,10 @@ window.SONG_META = {
     "Mori Chunri Mein Pad Gayo Daag Piya",
     "Mangan Maran Saman Hai",
     "Kabir",
-    "Nirguna"
+    "Nirguna",
+    "Kabir Ke Dohe",
+    "Kabir Dohe Shujaat Khan",
+    "Chunari Mein Pad Gayo Daag Piya"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=nDNcIYsCA4E",
   "sectionNotices": [

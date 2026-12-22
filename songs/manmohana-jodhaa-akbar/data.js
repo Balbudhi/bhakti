@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Manmohanā",
+  "title": "Manmohanā Kānhā Suno Nā",
   "subtitle": "Kṛṣṇa",
   "credit": "Javed Akhtar · Bela Shende · A. R. Rahman",
   "pageCredit": "Bela Shende",
@@ -17,7 +17,9 @@ window.SONG_META = {
     "Manmohana",
     "Jodhaa Akbar",
     "Jodha Akbar",
-    "Krsna"
+    "Krsna",
+    "Manmohana Kanha Suno Na",
+    "Mann Mohana Kanha Suno Na"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=nJi6MmMeYp4",
   "audioSources": [
