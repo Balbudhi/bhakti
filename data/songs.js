@@ -11098,6 +11098,39 @@ window.BHAKTI_SONGS = [
     "queueNumber": 217
   },
   {
+    "slug": "nirankar-narayan",
+    "queueId": "9fd99bbe",
+    "title": "Niraṅkār Nārāyaṇ",
+    "credit": "Paṇḍit Motīrām · Sanjeev Abhyankar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Nirankar Narayan",
+      "Nirankar Narayan Sabke Aadhar",
+      "Sabke Aadhar",
+      "Vishnu Sahastranaam",
+      "Pandit Motiram",
+      "Pandit Moti Ram",
+      "Pandit Sanjeev Abhyankar",
+      "Visnu"
+    ],
+    "writer": "Paṇḍit Motīrām",
+    "singer": "Sanjeev Abhyankar",
+    "composer": "Paṇḍit Motīrām",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/nirankar-narayan-89fb25ac0f059a7f523762133d2b5ae412d3f18632aabca07adecc53d05382c1.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 427
+  },
+  {
     "slug": "vishnu-sahasranama",
     "queueId": "f4647a5c",
     "title": "Viṣṇu Sahasranāma",
@@ -12828,6 +12861,35 @@ window.BHAKTI_SONGS = [
     "queueNumber": 240
   },
   {
+    "slug": "shankara-jeevan-varada",
+    "queueId": "f2ff74c7",
+    "title": "Śaṅkarā Jīvana Varadā",
+    "credit": "Shruti Sadolikar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shankara Jeevan Varada",
+      "Bhaktimala Shiva Vol 1",
+      "Sankara Jivana Varada",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "Shruti Sadolikar",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shankara-jeevan-varada-48d595581041db018296048f09315e183090be1a164ca72473afde23bead80de.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 429
+  },
+  {
     "slug": "dekho-mand-mand",
     "queueId": "d06b0c77",
     "title": "Dekho Mand Mand Muskāe Re",
@@ -14289,6 +14351,36 @@ window.BHAKTI_SONGS = [
     "queueNumber": 402
   },
   {
+    "slug": "sai-ram-tera-sahara",
+    "queueId": "3114fc13",
+    "title": "Sāī̃ Rām Terā Sahārā",
+    "credit": "",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sai Ram Tera Sahara",
+      "Sai Baba",
+      "Shirdi Ke Sai Ram",
+      "Nahi Koi Apna Hamara",
+      "Sirdi Sai"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-tera-sahara-cdec02853eeccc1ae1b2d0428cef1cf83c47d1b9b3f0f03eaea7b0dfb8e311e1.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 428
+  },
+  {
     "slug": "ekdant-gajvadan",
     "queueId": "9cdf86cd",
     "title": "Ekadanta Gajavadana",
@@ -14557,6 +14649,79 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rāma",
     "queueNumber": 73
+  },
+  {
+    "slug": "mahakal-mahadeva",
+    "queueId": "49315c4b",
+    "title": "Mahākāla Mahādeva",
+    "credit": "Tānasena · Umakant Gundecha & Ramakant Gundecha",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Mahakal Mahadeva",
+      "Mahakala Mahadeva Dhurjati",
+      "Tansen",
+      "Gundecha Brothers",
+      "Bhaktimala Shiva Vol 2",
+      "Mahakala Mahadeva",
+      "Tanasena",
+      "Siva"
+    ],
+    "writer": "Tānasena",
+    "singer": "Umakant Gundecha & Ramakant Gundecha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mahakal-mahadeva-5d739a3c4ad0f1d839881e1a232413aced8e65e3d587522dc8a6da4e05df347a.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 426
+  },
+  {
+    "slug": "shiva-shiva-shiva",
+    "queueId": "e5b8260a",
+    "title": "Śiva Śiva Śiva",
+    "credit": "Umakant Gundecha & Ramakant Gundecha",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva Shiva Shiva",
+      "Gundecha Brothers",
+      "Bhaktimala Shiva Vol 2",
+      "Shankara Adideva",
+      "Shambhu Bholanath",
+      "Siva Siva Siva",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "Umakant Gundecha & Ramakant Gundecha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiva-shiva-shiva-523e68f0d657f08bec15f25dfdb57860d2d8a70ededd67ccd04ff996f52caa89.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Umakant Gundecha",
+      "Ramakant Gundecha"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 430
   },
   {
     "slug": "paluke-bangaramayena",
@@ -15343,6 +15508,43 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 200
+  },
+  {
+    "slug": "sri-ramakrishna-prema-suradhuni",
+    "queueId": "4ed53c19",
+    "title": "Śrī Rāmakṛṣṇa Prema Suradhunī",
+    "credit": "",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Sri Ramakrishna Prema Suradhuni",
+      "Sri Ramkrishna Prem Suradhuni",
+      "Karunarupini Ma Amar",
+      "Sarada Devi",
+      "Holy Mother",
+      "Sri Ramakrsna Prema Suradhuni",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sri-ramakrishna-prema-suradhuni-0e23459ef272194a0d1425b88d744baeddcd3fad20b9c37a5f143a91025b368b.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sri-ramakrishna-prema-suradhuni-bab436be3bbbcfa350e0d270632f8492060159e25f662511bca8656e8bce8622.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śāradā Devī",
+    "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "e5655619517cb7d4b4d44751d07a399f18a268fa59fc8b2e25e67125a54f4243";
+window.BHAKTI_SHUFFLE_REVISION = "800e33b6e80c520f87d17c9347b98e9b2ee9964d36289be7158295f669321cd9";
