@@ -53,6 +53,11 @@ window.SONG_META = {
       "sequenceIndex": 33,
       "title": "Sāī Ek Sāgar Hai",
       "poet": ""
+    },
+    {
+      "sequenceIndex": 35,
+      "title": "Dātā Ek Sāī",
+      "poet": "Hari Om Sharan"
     }
   ],
   "adaptedSequenceIndices": [

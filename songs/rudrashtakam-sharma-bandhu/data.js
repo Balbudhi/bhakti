@@ -47,7 +47,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 1,
       "title": "Rudrāṣṭakam",
-      "poet": "",
+      "poet": "Tulsīdās",
       "note": ""
     },
     {
@@ -57,6 +57,11 @@ window.SONG_META = {
     {
       "sequenceIndex": 21,
       "title": "Oṃ Namaḥ Śivāya"
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "Rudrāṣṭakam",
+      "poet": "Tulsīdās"
     }
   ]
 };

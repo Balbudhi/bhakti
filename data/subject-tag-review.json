@@ -7536,6 +7536,25 @@
         "inputHash": "71d264f31b761cb1f26258d1edf9e6a9631ea9570f5a0912e4cac5dda80a720a",
         "reason": "The epithet describes the Mother as the one who steals Śiva’s heart. The singer addresses her throughout."
       }
+    },
+    "jay-jay-kedara": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "902dcef0aaac3e9ee1f185ef28ff53731d99acd9601ff4a76701bd8740130005",
+        "reason": "Bhavānī accompanies Bhava in the closing line of the opening prayer. The praise of the Lord of Kedāra addresses Śiva throughout."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "ff3ab08369a5e27e4d2a9da4a222550a9472c15087e71f5175e26c488afa9c66",
+        "reason": "Ramā in bhasm ramā ke describes smearing ash on the body of Śiva."
+      }
+    },
+    "kahan-se-aaya-kahan-jaaoge": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "085a2e0ef8ef9560e1b49766f443c891d8ad2162a06a424ad193891eae6fbb43",
+        "reason": "The Gītā is the book invoked in a criticism of hollow religious observance. The popup identifies its teacher."
+      }
     }
   }
 }

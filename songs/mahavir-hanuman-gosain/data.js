@@ -37,7 +37,8 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 1,
-      "title": "Maṅgala Mūrati Māruta Nandana"
+      "title": "Maṅgala Mūrati Māruta Nandana",
+      "poet": "Tulsīdās"
     },
     {
       "sequenceIndex": 5,

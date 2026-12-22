@@ -31,7 +31,6 @@ window.SONG_META = {
     "Hanuman"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=Uu20BJCWZPQ",
-  "sourceNote": "Caupāīs from the Rāmacaritamānasa and the opening of the Hanumān hymn in Vinaya Patrikā 36.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5088e0de06aa494b7a9f5c3c1f6f1170ecfee6d9ae855108aa35512a1fb9f41e.webm",
@@ -44,7 +43,29 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Rāmacaritamānasa",
+      "poet": "Tulsīdās"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "Vinaya Patrikā · 36",
+      "poet": "Tulsīdās"
+    },
+    {
+      "sequenceIndex": 28,
+      "title": "Rāmacaritamānasa",
+      "poet": "Tulsīdās"
+    },
+    {
+      "sequenceIndex": 80,
+      "title": "Jaya Jaya Rāma Siyārāma",
+      "poet": ""
+    }
+  ]
 };
 
 window.SONG_LINES = {

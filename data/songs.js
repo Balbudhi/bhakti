@@ -111,6 +111,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Narottama Dāsa Ṭhākura"
+    ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 674
   },
@@ -145,6 +148,41 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Guru",
     "queueNumber": 568
+  },
+  {
+    "slug": "vaat-disu-de",
+    "queueId": "d1e1947e",
+    "title": "Vāṭ Disū De",
+    "credit": "Rooh · Ajay Gogavale & Yogita Godbole · Ajay–Atul",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Vaat Disu De",
+      "Vaat Disu De Ga Deva",
+      "Jaundya Na Balasaheb",
+      "Ajay Atul",
+      "Vat Disu De"
+    ],
+    "writer": "Rooh",
+    "singer": "Ajay Gogavale & Yogita Godbole",
+    "composer": "Ajay–Atul",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c9deb19a17ba85bc81757ef69641375d30f97c4bd82081f8fad9e022faf113db.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b19dbcfa92feffffa06fcbbe082d48351629ef668f2eb03b9415eaba43cab273.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Ajay Gogavale",
+      "Yogita Godbole"
+    ],
+    "queueNumber": 696
   },
   {
     "slug": "kinni-bari-main-dukhde-sunaye",
@@ -291,6 +329,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 594
   },
   {
+    "slug": "tere-bhagat-karan-ardasan",
+    "queueId": "22790f3a",
+    "title": "Tere Bhagat Karan Ardāsā̃",
+    "credit": "Aman Ji",
+    "languageTags": [
+      "Punjabi",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Tere Bhagat Karan Ardasan",
+      "Tere Bhakt Karan Ardaasan Jhandewaliye",
+      "Jyotan Waliye",
+      "Laatan Waliye",
+      "Vaishno Devi",
+      "Tere Bhagat Karan Ardasa",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Aman Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/436407b75e9b0d499bd3dbaf9bb266dba44ae90888ce39159f69bb99ab7ee228.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/52d8b33b438c2846b0fe84e858ab908591c497642189ad454fe779c17ecb6fde.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 695
+  },
+  {
     "slug": "bolo-lakshmi-maat-ki-jai",
     "queueId": "4d238066",
     "title": "Jay Lakṣmī Mātā",
@@ -396,6 +473,62 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 573
+  },
+  {
+    "slug": "jay-jay-kedara",
+    "queueId": "fbfa1c91",
+    "title": "Jay Jay Kedārā",
+    "credit": "Kailash Kher · Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandam Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Jai Jai Kedara",
+      "Kedarnath",
+      "Kailasa",
+      "Karpur Gauram",
+      "Prasoon Joshi",
+      "Sivamani",
+      "Jay Jay Kedara",
+      "Siva"
+    ],
+    "writer": "Kailash Kher",
+    "singer": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandam Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
+    "composer": "Kailash Kher",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/56976ed82679efcf58526396d390e9e41969af35b511611d9402bfb20f824c20.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d567f2040f6d7f89efde37c7ce168632aac0a5fed21a25c494f47c184e236967.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Amitabh Bachchan",
+      "Suresh Wadkar",
+      "Anup Jalota",
+      "Hema Malini",
+      "Sonu Nigam",
+      "Kailash Kher",
+      "Anandam Sivamani",
+      "Shankar Mahadevan",
+      "Prasoon Joshi",
+      "Shreya Ghoshal",
+      "Shaan",
+      "Babul Supriyo",
+      "Arijit Singh"
+    ],
+    "sectionPoets": [
+      "Kailash Kher"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 692
   },
   {
     "slug": "deva-shree-ganesha",
@@ -7510,6 +7643,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
     "subtitle": "Hanumān",
     "queueNumber": 126
   },
@@ -9827,7 +9963,7 @@ window.BHAKTI_SONGS = [
     "slug": "ham-katha-sunate",
     "queueId": "ecf3c7a3",
     "title": "Ham Kathā Sunāte",
-    "credit": "Ravindra Jain · Kavita Krishnamurthy & Hemlata & Ravindra Jain",
+    "credit": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
     "languageTags": [
       "Hindi",
       "Sanskrit"
@@ -9850,7 +9986,7 @@ window.BHAKTI_SONGS = [
       "Sita",
       "Sakti"
     ],
-    "writer": "Ravindra Jain",
+    "writer": "",
     "singer": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
     "composer": "Ravindra Jain",
     "audioSources": [
@@ -9866,6 +10002,9 @@ window.BHAKTI_SONGS = [
     "singers": [
       "Kavita Krishnamurthy",
       "Hemlata",
+      "Ravindra Jain"
+    ],
+    "sectionPoets": [
       "Ravindra Jain"
     ],
     "subtitle": "Rāma",
@@ -12782,6 +12921,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 456
   },
   {
+    "slug": "o-duniya-ke-rakhwale-navras",
+    "queueId": "f13894f1",
+    "title": "O Duniyā Ke Rakhvāle",
+    "credit": "Shakeel Badayuni · Mohammed Rafi · Naushad Ali",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "O Duniya Ke Rakhwale",
+      "O Duniya Ke Rakhawaale",
+      "O Duniya Ke Rakhvale",
+      "O Duniya Ke Rakhawale",
+      "Bhagwan O Duniya Ke Rakhwale",
+      "Baiju Bawra",
+      "Baiju Baawra",
+      "Baiju Bawra movie",
+      "Mohammad Rafi",
+      "Mohd Rafi",
+      "Naushad",
+      "Navras",
+      "Naushad Presents The Last Journey of Mohammed Rafi"
+    ],
+    "writer": "Shakeel Badayuni",
+    "singer": "Mohammed Rafi",
+    "composer": "Naushad Ali",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/77fb299ca347ab034b6ffcf881bc7c7413fdc34fedf17d240df610e41b21cb54.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 694
+  },
+  {
     "slug": "ramji-ki-nikli-savari",
     "queueId": "2f53e4d6",
     "title": "Rāmjī Kī Niklī Savārī",
@@ -15065,6 +15239,47 @@ window.BHAKTI_SONGS = [
     "queueNumber": 630
   },
   {
+    "slug": "kahan-se-aaya-kahan-jaaoge",
+    "queueId": "48f0f75a",
+    "title": "Kahā̃ Se Āyā Kahā̃ Jāoge",
+    "credit": "Kabīr · Prahlad Singh Tipanya",
+    "languageTags": [
+      "Malvi",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Kahan Se Aaya Kahan Jaaoge",
+      "Kahan Se Aaya Kahan Jaoge",
+      "Kahaan Se Aaya Kahaan Jaaoge",
+      "Khabar Karo Apne Tan Ki",
+      "Prahlad Singh Tipaniya",
+      "Prahlad Singh Tippaniya",
+      "Rang Mahal",
+      "Kabeer",
+      "Malwi",
+      "Kaha Se Aya Kaha Jaoge",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Prahlad Singh Tipanya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3bfba16622b30ab3e0e9a85722cf643973659ab9e02bf80a7ac061e841461c9f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Kabīr"
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 693
+  },
+  {
     "slug": "thara-rang-mahal-me",
     "queueId": "2343adf5",
     "title": "Thārā Raṅg Mahal Meṃ",
@@ -15100,6 +15315,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Kabīr"
+    ],
+    "writerAttribution": "Poet (verses)",
     "subtitle": "Nirguṇa",
     "queueNumber": 668
   },
@@ -19357,6 +19576,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
     "musicDirector": "Govind & Dinesh",
     "queueNumber": 287
   },
@@ -23260,6 +23482,9 @@ window.BHAKTI_SONGS = [
       "Suresh Wadkar",
       "Seema Mishra"
     ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
     "subtitle": "Rāma",
     "queueNumber": 642
   },
@@ -23299,8 +23524,8 @@ window.BHAKTI_SONGS = [
       }
     ],
     "sectionPoets": [
-      "Tulsīdās",
-      "Ravindra Jain"
+      "Ravindra Jain",
+      "Tulsīdās"
     ],
     "subtitle": "Rāma",
     "queueNumber": 660
@@ -25196,4 +25421,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "e835947d3dff6579d6febeb783ccef641dc128564ddfbbd6b8037264ad38a05d";
+window.BHAKTI_SHUFFLE_REVISION = "2cf87e247b53110387e27207793b0b459df0370e0cb9917b541f78c218933972";
