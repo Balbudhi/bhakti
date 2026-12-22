@@ -2070,6 +2070,49 @@ window.BHAKTI_SONGS = [
     "queueNumber": 211
   },
   {
+    "slug": "durga-amrit-bhakti",
+    "queueId": "6f9e38a5",
+    "title": "Durgā Amṛt Bhakti",
+    "credit": "Udit Narayan Tiwari · Anuradha Paudwal · Kedar Pandit",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Durga Amrit Bhakti",
+      "Jai Jai Durge",
+      "Jai Jai Ambe",
+      "Navadurga",
+      "Navratri",
+      "Vaishno Devi",
+      "Durga Saptashati",
+      "Durga Amrt Bhakti",
+      "Sakti",
+      "Durga",
+      "Vaisno Devi"
+    ],
+    "writer": "Udit Narayan Tiwari",
+    "singer": "Anuradha Paudwal",
+    "composer": "Kedar Pandit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/19fbbb871ee7bba3aaa0affeda9fc96fb07631c23fa100f5497d0d5f1a5c23b3.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d7d7264dc95900af7029a7f30808effdf4b5de2e26b8ed3975f67eadc5a4413d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 657
+  },
+  {
     "slug": "ambe-tu-hai-jagdambe-kali",
     "queueId": "5239a2c8",
     "title": "Ambe Tū Hai Jagadambe Kālī",
@@ -2449,6 +2492,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Neel Kamal",
     "queueNumber": 177
+  },
+  {
+    "slug": "sarva-mangal-narayani",
+    "queueId": "43afebb0",
+    "title": "Jay Jay Jagadambe Ambe Bhavānī",
+    "credit": "Asha Bhosle",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā"
+    ],
+    "searchAliases": [
+      "Ambe Mata Ki Aarti",
+      "Sarva Mangal Narayani",
+      "Jay Jagdambe Ambe Bhavani",
+      "Sarva Mangala Mangalye",
+      "Durga Chalisa",
+      "Jay Jay Jagadambe Ambe Bhavani",
+      "Sakti",
+      "Durga"
+    ],
+    "writer": "",
+    "singer": "Asha Bhosle",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6136f3c74f234dce76546e81c80bff379c8ab789378a0da4b47d9e1b36998efb.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Vyāsa"
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 661
   },
   {
     "slug": "deepavali-manayi-suhani",
@@ -6726,6 +6807,40 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 239
+  },
+  {
+    "slug": "o-banda-sri-guru-vivekananda",
+    "queueId": "6d5999da",
+    "title": "Ō Banda Śrī Guru Vivēkānanda",
+    "credit": "G. S. Shivarudrappa",
+    "languageTags": [
+      "Kannada",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Vivekānanda"
+    ],
+    "searchAliases": [
+      "O Banda Sri Guru Vivekananda",
+      "Swami Vivekananda",
+      "O Banda Shriguru Vivekananda",
+      "Vivekananda"
+    ],
+    "writer": "G. S. Shivarudrappa",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c75e83e75a0221d1ece4975f25e7ee3ca54ad76e11f754ca01cabbe7bb17df54.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/84eefd4aabf096b4ba2766576a52622dd8efdfd37db0fffc2a68f33750ce57f5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Vivekānanda",
+    "queueNumber": 659
   },
   {
     "slug": "sivasankari-sivanandalahari",
@@ -17771,6 +17886,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 591
   },
   {
+    "slug": "ghazal-gita",
+    "queueId": "360943f3",
+    "title": "Ġazal Gītā",
+    "credit": "Jayadayal Goyandka · Sarita Joshi · Abhishek Tiwari",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Ghazal Gita",
+      "Ghazal Geeta",
+      "Jayadayalji Goyandka",
+      "Bhakti Yoga",
+      "Shri Krishna Sharanam Mama",
+      "Gazal Gita",
+      "Krsna",
+      "Nirguna"
+    ],
+    "writer": "Jayadayal Goyandka",
+    "singer": "Sarita Joshi",
+    "composer": "Abhishek Tiwari",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/66f8012b49168587389861c486aea8d0c30d8805d811302ba65ffb4f23cd2334.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2bfb088f7a230cf0d6e21094807ba4c81db3aabac4bbffd633dfe1aeb00665d8.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 658
+  },
+  {
     "slug": "mera-nachne-nu-karda-ji",
     "queueId": "e5691edd",
     "title": "Merā Naccaṇe Nūṃ Kardā Jī",
@@ -21969,6 +22123,48 @@ window.BHAKTI_SONGS = [
     "queueNumber": 642
   },
   {
+    "slug": "ram-darbar-hai-jag-sara",
+    "queueId": "80c5945b",
+    "title": "Rām Darbār Hai Jag Sārā",
+    "credit": "Ravindra Jain · Sushil Kumar Sheel",
+    "languageTags": [
+      "Hindi",
+      "Awadhi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Ram Darbar Hai Jag Sara",
+      "Ramayan",
+      "Ramanand Sagar",
+      "Ramcharitmanas",
+      "Tulsidas",
+      "Ram Siya Ram",
+      "Rama"
+    ],
+    "writer": "Ravindra Jain",
+    "singer": "Sushil Kumar Sheel",
+    "composer": "Ravindra Jain",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a8521217742c67dc4c122a473e9a1bf6d993206d0b6baa7a335aeb91ea5b1aa7.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/febc83ecb235cf597abb71c476c4ff34965ca51f22d15643e126d74709833ddb.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās",
+      "Ravindra Jain"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 660
+  },
+  {
     "slug": "jaya-jaya-janani-jaya-shri-saradamani",
     "queueId": "54f5b93a",
     "title": "Jaẏ Jaẏ Jananī Jaẏ Śrī Sāradāmaṇi",
@@ -23814,4 +24010,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "6a155cedbc350f0d2a3e41f759adfcbb81de5005acda834d18efa67769378beb";
+window.BHAKTI_SHUFFLE_REVISION = "5169e8f1a97c6be51e6162b55a6cf3c0a84c8d23adf1174439318b584d7a81a6";
