@@ -208,6 +208,86 @@
             "verdict": "accept-exact-input",
             "reason": "The three opening Hindi sākhīs name a shared source and describe division along the way. The Malvi refrain turns the listener inward and assigns the true teacher the work of revealing the secret. Five stanzas expose the distance between public observance and inward conduct, from land seized by a judge to reading the Gītā without discernment. The closing signature returns to wandering in birth and death. All 31 distinct lines are accounted for."
           }
+        },
+        "4fcfd69f90c09e19fec505c8e212bce7b9de68c34295d0afd99b7c7fe94df9e3": {
+          "slug": "shivji-bihane-chale",
+          "languages": [
+            "Bhojpuri",
+            "Hindi",
+            "Sanskrit"
+          ],
+          "recordHash": "e05407363191d10ba0633aea26d36fda443b885180e2363e5fab07143a9136ce",
+          "summaryHash": "bcb9693eeb45555c2b87936929d4bed30699bd2e7dcf39103b8c85ecd965477c",
+          "verification": {
+            "readerSha256": "a2e8c03a543d60df86f123e09d1d484bfefb10d58b4e9307633e84ac9ac37c14",
+            "checks": "Full reader, extraction and review match the stored requests and responses. The review received the exact proposal.",
+            "extraction": {
+              "requestSha256": "de03ccc5e35251c0473d0293d41c790187fb8073432c687298526b8eddd12851",
+              "responseSha256": "d44ea25ecb9f27d2a246843f1aa213db5b4523d8d87a009c3e25594d1ebe3c38"
+            },
+            "review": {
+              "requestSha256": "1a98eb871bc3d2a0533586619d150cd91b74dc8e358297e41ecf76d5c2b824f7",
+              "responseSha256": "70fd1399d0e45b1fd7b6312a2df750900db3a4fff9b94f269350fcf132036929"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "Śiva is both the bridegroom throughout the Bhojpuri procession and the recipient of the Sanskrit offering and Hindi praise. Gaurī speaks in reply to her mother about her marriage. Viṣṇu accompanies the procession. The closing verse says no one reaches the far shore of the Lord’s glory, supporting the limits of knowing. All 31 definitions and both assessment exchanges were checked."
+          }
+        },
+        "8022af3aaef68fd6e0630c99a0be89c1ec4c01a0c330435d9d4622b558bb36a0": {
+          "slug": "main-nijam-se-naina",
+          "languages": [
+            "Hindavi",
+            "Urdu",
+            "Persian"
+          ],
+          "recordHash": "ed92e1d98365cdc4618c18eab1dfd68a9ef04023efe2971ede28a8bcf9e5a7b0",
+          "summaryHash": "9f7c90cb354e68dcc3aabc0f9843148605f2e31fdfd2faa83ae4fcaf55792068",
+          "verification": {
+            "readerSha256": "ee97b64a1bfff6bcaa192668eb52feffc4210162d9db203a0425d185cd1e45a2",
+            "checks": "Full reader, extraction and review match the stored requests and responses. The review received the exact proposal.",
+            "extraction": {
+              "requestSha256": "3fbf2c43a1123beb3324b86394f19789047405f42a006385b4b1994e610f1154",
+              "responseSha256": "32dad0f6d194f937ae0a99c310dccaf44d0cd5b78e251d59bac5b8f00286dd36"
+            },
+            "review": {
+              "requestSha256": "a2da8ee49f34211a18a5e063d55ae86ca4de23df71099d3264f03a2d09ee5c93",
+              "responseSha256": "e563a63f16a66a51e9b4ea78595161b8ccb2fe1d3a5197b3b2b4ddf367474c8a"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "Nizām is the spiritual teacher and beloved to whom the Hindavi singer offers herself. The Persian verse about the price of one hair and the Urdu explanation develop the beloved’s beauty. The philosopher’s fruitless debate supports the limits of knowing. The repeated self-offering supports surrender and the singer describes herself as sold for a priceless sum. Guru denotes the relationship for shuffle. Checked all 54 definitions and both exchanges."
+          }
+        },
+        "94160f7468cd8a2b59a5505c0ee4915138ebd44d51f30f7a6364996e5364c38b": {
+          "slug": "bam-lehri",
+          "languages": [
+            "Haryanvi",
+            "Hindi"
+          ],
+          "recordHash": "556ca958306f21af9636f42b59341c5fda20364a7dcb2405bfef1287b7d808fd",
+          "summaryHash": "e0edcdce64485e576e9745049a583959c6a46d43ad56f4a9f242fb01016bafa8",
+          "verification": {
+            "readerSha256": "98fcda53bb9d5b692f3d06f1323588b242faa2e44b43f06f1ec43a60b17d83de",
+            "checks": "Full reader, extraction and review match the stored requests and responses. The review received the exact proposal.",
+            "extraction": {
+              "requestSha256": "05fbecdb463a769ccffbd12c5ec065bb65cedc00ef9f30395ed66aac1268d29e",
+              "responseSha256": "ef43a18d994ceb41fa0d24db1b1f2ebe7a30c6b42712cf8548f88ece76a41d02"
+            },
+            "review": {
+              "requestSha256": "7129a397fc04bd30ab451fdea15486efe5c193a156afdb925002276acbe8ef8e",
+              "responseSha256": "8d31f06547e2120d6d0043effefb887126f38548da031da09a504320fa5d400f"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "In the Haryanvi and Hindi dialogue Śiva changes form and Pārvatī recognizes him. He is also the focus of worship and praise. Her vow to serve him birth after birth and her request for a saffron robe instead of the royal comforts he describes support service and detachment. The repeated Har Har responses and explicit call to remember Śiva support remembrance. Rāma and Gaṇeśa have brief supporting mentions. Checked 158 definitions, linked glosses, the two assessment exchanges and the projected roles."
+          }
         }
       },
       "supplementalEvidence": [

@@ -521,10 +521,10 @@ order: v1-a v1-b refrain v2-a*2 refrain
   more. The text inside the links, read in order, is the English line with its spaces.
 - `src:`/`rom:` only when punctuation or spacing differs from the joined words.
 - Sections: invocation, refrain, verse, bridge, closing, spoken. `lang=xx` on a line head
-  for a line in another language (`hi sa mr pa bra kn te ta or gu awa bn raj ur mai pi pra doi mup en bgc fa`).
+  for a line in another language (`hi sa mr pa bra kn te ta or gu awa bn raj ur mai pi pra doi mup en bgc bho fa`).
   The first `languages:` label supplies the default line code. Use Pāli (`pi`),
   Prakrit (`pra`), Dogri (`doi`), Malvi (`mup`), English (`en`), Haryanvi
-  (`bgc`) and Persian (`fa`) when sung. Use Hindavi (`hi`) only for an identified historical
+  (`bgc`), Bhojpuri (`bho`) and Persian (`fa`) when sung. Use Hindavi (`hi`) only for an identified historical
   passage. A bare `hi` in intake metadata defaults to Hindi.
 - Cut spoken introductions and promotions from the audio before `new`.
 
@@ -535,7 +535,7 @@ To revise a published song that has no song.txt, edit its `data.js` directly and
 
 After `build`, ordinary `assess` stops before payment if the reader includes a
 language outside the general shuffle policy without a matching review. For an
-unregistered song in Pāli, Prakrit, Dogri, Malvi, English, Haryanvi, Maithili or
+unregistered song in Pāli, Prakrit, Dogri, Malvi, English, Haryanvi, Bhojpuri, Maithili or
 historical Hindavi, including a mixed performance, run the following only with
 spending authorization.
 

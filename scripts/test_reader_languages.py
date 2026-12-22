@@ -12,7 +12,7 @@ import song
 
 LABELS = {
     "Pāli": "pi", "Prakrit": "pra", "Dogri": "doi", "Malvi": "mup",
-    "English": "en", "Haryanvi": "bgc", "Hindavi": "hi", "Persian": "fa", "Hindi": "hi",
+    "English": "en", "Haryanvi": "bgc", "Bhojpuri": "bho", "Hindavi": "hi", "Persian": "fa", "Hindi": "hi",
 }
 
 
@@ -60,8 +60,8 @@ order: a b c a
                 (private / name).write_text(json.dumps(packet))
             for slug, languages, expected in [
                 ("labels", list(LABELS), list(LABELS)),
-                ("codes", ["pi", "pra", "doi", "mup", "en", "bgc", "fa", "hi"],
-                 ["Pāli", "Prakrit", "Dogri", "Malvi", "English", "Haryanvi", "Persian", "Hindi"]),
+                ("codes", ["pi", "pra", "doi", "mup", "en", "bgc", "bho", "fa", "hi"],
+                 ["Pāli", "Prakrit", "Dogri", "Malvi", "English", "Haryanvi", "Bhojpuri", "Persian", "Hindi"]),
             ]:
                 with self.subTest(slug=slug):
                     (private / "intake-job.json").write_text(json.dumps({"languages": languages}))
