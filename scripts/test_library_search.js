@@ -126,10 +126,10 @@ assert.equal(matchesSearch(bySlug("nanati-baduku"), "Annamayya Bhimsen Baduku"),
 assert.equal(matchesSearch(bySlug("kahe-re-ban-khojan-jai"), "Tegh Bahadur Namdev"), false);
 
 // Broad keyword searches can match words in different credits. Poet filtering
-// must still unite the six recordings under one canonical person, including a
+// must still unite the seven recordings under one canonical person, including a
 // genuinely joint-poet recording, for both common English spellings.
 const gobindSlugs = [
-  "benti-chaupai", "deh-shiva-bar-mohe-hai", "jin-prem-kiyo",
+  "benti-chaupai", "bhagauti-astotar", "deh-shiva-bar-mohe-hai", "jin-prem-kiyo",
   "mittar-pyare-nu", "prabh-ju-to-kah-laj-hamari", "re-man-aiso-kar-sanyasa",
 ];
 for (const query of ["", "Guru Gobind Singh", "Guru Govind Singh"]) {
