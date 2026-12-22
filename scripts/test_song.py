@@ -183,6 +183,22 @@ class ReleaseReviewStatus(unittest.TestCase):
                         self.assertEqual((target / 'index.html').read_text(),
                                          page.replace(old_audio, expected_audio))
 
+    def test_release_uses_compact_media_only_for_new_recordings(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            (root / "data/media.json").write_text(json.dumps({"songs": {"existing": []}}))
+            # Stop at the upload boundary, before any network or assessment call.
+            with patch.object(song, "ROOT", root), patch.object(
+                song.subprocess, "run", side_effect=InterruptedError
+            ) as run:
+                with self.assertRaises(InterruptedError):
+                    song.release(["new", "existing", "another"])
+            run.assert_called_once_with(
+                [song.sys.executable, "scripts/publish_media_release.py", "--tag", "media-v2",
+                 "--song", "new", "--song", "another"], cwd=root, check=True
+            )
+
     def test_release_does_not_certify_or_rebind_translation_review(self):
         # Release mechanics cannot establish that changed English was reviewed.
         import bhakti_pipeline

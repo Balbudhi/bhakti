@@ -691,8 +691,10 @@ def release(slugs):
     known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
     fresh = [s for s in slugs if s not in known]
     if fresh:
-        subprocess.run([sys.executable, "scripts/publish_media_release.py"] + [x for s in fresh for x in ("--song", s)],
-                       cwd=ROOT, check=True)
+        # Store only the listener bytes for each required format. Existing
+        # readers keep their stable URLs, including legacy media releases.
+        command = [sys.executable, "scripts/publish_media_release.py", "--tag", "media-v2"]
+        subprocess.run(command + [x for s in fresh for x in ("--song", s)], cwd=ROOT, check=True)
     for slug in slugs:
         if (WORK / slug / "song.txt").is_file():
             build(slug)
