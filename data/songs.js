@@ -5774,6 +5774,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 125
   },
   {
+    "slug": "chadar-ho-gayi-bahut-purani",
+    "queueId": "d10d9f49",
+    "title": "Cādar Ho Gaī Bahut Purānī",
+    "credit": "Kabīr · Bhupinder Singh",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Chadar Hogai Bahut Purani",
+      "Chadar Ho Gayi Bahut Purani",
+      "Chaadar Ho Gayi Bahut Puraani",
+      "Chadar Ho Gai Bahut Purani",
+      "Ab To Soch Samajh Abhimani",
+      "Kabir Das",
+      "Bhupinder",
+      "Bhajan Manjari",
+      "Cadar Ho Gai Bahut Purani",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Bhupinder Singh",
+    "composer": "Bhupinder Singh",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/587adc346dc0f69883a2af610b7e48dde7834d30b9333b7976168aca88b1dd40.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 688
+  },
+  {
     "slug": "moko-kahan-dhoondhe-re-bande",
     "queueId": "d261a811",
     "title": "Moko Kahā̃ Ḍhū̃ḍhe Re Bande",
@@ -10281,6 +10317,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 508
   },
   {
+    "slug": "are-dil-mere-man",
+    "queueId": "fa2f5f26",
+    "title": "Are Dil Mere Man",
+    "credit": "Kabīr · Lata Mangeshkar · Hridaynath Mangeshkar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Arre Dil Mere Mann",
+      "Aa Re Dil Mere Man",
+      "Sun Mere Saajan Sun Mere Meeta",
+      "Prem Nagar Ka Ant Na Paya",
+      "Ghunghat Ke Pat Khol Re",
+      "Meera Soor Kabira",
+      "Kabir Das",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Lata Mangeshkar",
+    "composer": "Hridaynath Mangeshkar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/609bcb166d27f795283cb243b50640a38526b91e3e6f3400022f6611227ec26e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 687
+  },
+  {
     "slug": "ek-radha-ek-meera",
     "queueId": "0482d9be",
     "title": "Ek Rādhā Ek Mīrā",
@@ -12782,6 +12852,95 @@ window.BHAKTI_SONGS = [
     "queueNumber": 479
   },
   {
+    "slug": "jai-jai-ram-jai-shri-ram-rafi",
+    "queueId": "4c5d487e",
+    "title": "Jai Jai Rām Jai Śrī Rām",
+    "credit": "B. D. Mishra · Mohammed Rafi · Ajay Vishwanath",
+    "languageTags": [
+      "Hindi",
+      "Pāli"
+    ],
+    "subjectTags": [
+      "Rāma",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Jai Jai Ram Jai Shree Ram",
+      "Hanuman Vijay",
+      "Hanuman Vijay movie",
+      "Hanumaan Vijay",
+      "Mohd Rafi",
+      "B D Mishra",
+      "Ajay-Vishwanath",
+      "Dashavatar",
+      "Dashavatara",
+      "Three Refuges",
+      "Jai Jai Ram Jai Sri Ram",
+      "Rama",
+      "Visnu"
+    ],
+    "writer": "B. D. Mishra",
+    "singer": "Mohammed Rafi",
+    "composer": "Ajay Vishwanath",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bdfa4b98e1f0943bf09b901cc9222763cbaa26032f1edeb1cbf21434a5752321.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dd06fff55571f037281a35493682298f2c4f40bc00b424e017334e094a169a3f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "B. D. Mishra"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 689
+  },
+  {
+    "slug": "man-tadpat-hari-darshan-ko-aaj",
+    "queueId": "331bd2e9",
+    "title": "Man Taṛpat Hari Darśan Ko Āj",
+    "credit": "Shakeel Badayuni · Mohammed Rafi · Naushad Ali",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Man Tadpat Hari Darshan Ko Aaj",
+      "Man Tarpat Hari Darshan",
+      "Mann Tarpat Hari Darsan Ko Aaj",
+      "Man Taḍpat Hari Darśan Ko Āj",
+      "Baiju Bawra",
+      "Baiju Baawra",
+      "Naushad Presents The Last Journey of Mohammed Rafi",
+      "Mohammad Rafi",
+      "Shakeel Badayuni",
+      "Man Tarpat Hari Darsan Ko Aj",
+      "Visnu",
+      "Krsna"
+    ],
+    "writer": "Shakeel Badayuni",
+    "singer": "Mohammed Rafi",
+    "composer": "Naushad Ali",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/76f30ac42633ca1a758e72f64177a49010f8ea394ab16b5ffb6d58e11808827f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c5c005c2395397a5142e541cffb3a4cf15944d88f5714f25a619a6770ca1a2f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 691
+  },
+  {
     "slug": "sai-baba-bolo",
     "queueId": "53b991ff",
     "title": "Sāī̃ Bābā Bolo",
@@ -12964,6 +13123,45 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 605
+  },
+  {
+    "slug": "ma-tvam-hi-tara",
+    "queueId": "d8a13580",
+    "title": "Mā Tvaṃ Hi Tārā",
+    "credit": "",
+    "languageTags": [
+      "Bengali",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Tārā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Ma Twang Hi Tara",
+      "Amar Ma Twam Hi Tara",
+      "Maa Tvam Hi Tara",
+      "Ma Twong Hi Tara",
+      "Ma Tong Hi Tara",
+      "Sri Ramakrishna Prayer to Maa Kali",
+      "Ramakrishna Paramahamsa",
+      "Shyama Sangeet",
+      "আমার মা ত্বং হি তারা",
+      "Ma Tvam Hi Tara",
+      "Tara",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d658c023f2b51c47b8d0e17b956d073ce453ff03ca757010e9862d1e3f2dc76c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Tārā",
+    "queueNumber": 690
   },
   {
     "slug": "hrid-kaumolo-monche",
@@ -17498,6 +17696,50 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 548
+  },
+  {
+    "slug": "antaryami-alasiti-solasiti",
+    "queueId": "ba055b10",
+    "title": "Antaryāmi",
+    "credit": "Annamācārya · S. P. Balasubrahmanyam & S. P. Sailaja · M. M. Keeravani",
+    "languageTags": [
+      "Telugu"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Antharyami",
+      "Antaryami Alasiti Solasiti",
+      "Antharyami Alasithi Solasithi",
+      "Annamayya",
+      "Annamayya movie",
+      "Annamacharya",
+      "Annamayya Keerthana",
+      "SP Balu",
+      "SP Shailaja",
+      "అంతర్యామీ అలసితి సొలసితి",
+      "Antaryami",
+      "Annamacarya",
+      "Visnu",
+      "Venkatesa"
+    ],
+    "writer": "Annamācārya",
+    "singer": "S. P. Balasubrahmanyam & S. P. Sailaja",
+    "composer": "M. M. Keeravani",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ae61ed4ae72bc4bfb842359b8dfe3d1196b69059531b4e0f5d8e12906088ec8c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "S. P. Sailaja"
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 686
   },
   {
     "slug": "ram-siya-ram-adipurush",
@@ -24954,4 +25196,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "c9dfa1603c7d07efa94a79bdb5fafcf97c9eda0ddb0a534095027d616ea7bc29";
+window.BHAKTI_SHUFFLE_REVISION = "e835947d3dff6579d6febeb783ccef641dc128564ddfbbd6b8037264ad38a05d";

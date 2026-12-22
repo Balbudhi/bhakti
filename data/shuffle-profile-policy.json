@@ -156,6 +156,32 @@
             "verdict": "accept-exact-input",
             "reason": "All three Pāli lines and their 36 cycles share saraṇaṃ gacchāmi. They take the Buddha, the teaching and the community as refuges. Refuge is the central theme. The suggested subjects remain outside the shuffle vocabulary. The public Buddha tag is retained independently."
           }
+        },
+        "98b134086c62c960f2d1ad8d1f458f5c606a803853656bdd83d4b30c2f7514f2": {
+          "slug": "jai-jai-ram-jai-shri-ram-rafi",
+          "languages": [
+            "Hindi",
+            "Pāli"
+          ],
+          "recordHash": "54c4fb0d401631d76a573b44b068823575355d80e24269f5b291916fa61b3153",
+          "summaryHash": "e51b60dcaa1e99d25cece8db9909ae83dbaef3d475646b037fe5d2f5a3d7f71b",
+          "verification": {
+            "readerSha256": "2fc7647833712627e6aeacb34be321345a1bb6995ac460c216e848010269e0b4",
+            "checks": "The complete reader, extraction and review match the cached requests and responses. The second request includes the exact proposal.",
+            "extraction": {
+              "requestSha256": "6d7027bfda128b1b4ab597132c305e2b6b57efce514d63260da5a8cc6b75099f",
+              "responseSha256": "316c6b11fb01ba5575be294fe39a8d97dc4bce6c06b9f6455b1b5267b5ece6e8"
+            },
+            "review": {
+              "requestSha256": "079d549890138146380448d97466e1bfe9e1552b6c2d544f938c9922ad32560d",
+              "responseSha256": "e7647a6130fcf384067512e70a58a96949f00d969e58e8e9feca5c57d8b220c8"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "The Hindi refrain acclaims Rāma and the power of reciting his name. The verses narrate the incarnations of Viṣṇu, including Narasiṃha protecting Prahlāda and Kṛṣṇa slaying Kaṃsa. The three Pāli refuge responses belong to the Buddha episode, with a Hindi line on love and nonviolence overlapping them. They support the secondary refuge theme. The bow and marriage in Janaka’s court place Śiva and Sītā in that episode. All 28 distinct lines are accounted for."
+          }
         }
       },
       "supplementalEvidence": [
