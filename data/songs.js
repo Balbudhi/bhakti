@@ -1,5 +1,39 @@
 window.BHAKTI_SONGS = [
   {
+    "slug": "reham-nazar-sai-mere-sai",
+    "queueId": "ca715153",
+    "title": "Raham Nazar Sāīṃ",
+    "credit": "Sameer Samant · Adarsh Shinde · Kaushal Inamdar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Reham Nazar Sai",
+      "Raham Nazar Sai",
+      "Mere Sai",
+      "Raham Nazar Saim",
+      "Sirdi Sai"
+    ],
+    "writer": "Sameer Samant",
+    "singer": "Adarsh Shinde",
+    "composer": "Kaushal Inamdar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/842f26e0b5cbba1ae000859b3e51c2a40e3ad25431302f9388859dc812ae0fb9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7f20f36ebb91259c0a77264af032bbafd803d2cb57a010d144837fce5b6a6ae3.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 476
+  },
+  {
     "slug": "koi-hor-nahi",
     "queueId": "1b54ca76",
     "title": "Koī Hor Nahī̃ E Merā",
@@ -4448,6 +4482,76 @@ window.BHAKTI_SONGS = [
     "queueNumber": 125
   },
   {
+    "slug": "moko-kahan-dhoondhe-re-bande",
+    "queueId": "d261a811",
+    "title": "Moko Kahā̃ Ḍhū̃ḍhe Re Bande",
+    "credit": "Kabīr · Bhupinder Singh",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Moko Kahan Dhoondhe Re Bande",
+      "Moko Kahan Dhunde Re Bande",
+      "Mo Ko Kahan",
+      "Kabir",
+      "Kabeer",
+      "Bhupendra Singh",
+      "Moko Kaha Dhudhe Re Bande",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Bhupinder Singh",
+    "composer": "Bhupinder Singh",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3ad3d0945621917a87aae23f82d07538f0d4ad4ab7f07cb00824be13d9f2a1ad.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7eff39e15adcf33c4e7c0d4f18151792dd0f01ba653f803daee6a5a801f65c5d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 469
+  },
+  {
+    "slug": "main-aa-gaya-prabhu-ki-sharan",
+    "queueId": "753567c3",
+    "title": "Maiṃ Ā Gayā Prabhu Kī Śaraṇ",
+    "credit": "Chaitanyaraj Prabhu",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Māṇik Prabhu"
+    ],
+    "searchAliases": [
+      "Mai Aa Gaya Prabhu Ki Sharan",
+      "Main Aa Gaya Prabhu Ki Sharan",
+      "Hai Bada Saubhagya Mera",
+      "Manik Prabhu",
+      "Hameer",
+      "Hamir",
+      "Chaitanya Raj Prabhu",
+      "Maim A Gaya Prabhu Ki Saran"
+    ],
+    "writer": "Chaitanyaraj Prabhu",
+    "singer": "Chaitanyaraj Prabhu",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4a8f5a48b11554d041fecdfad33cd4933be35ce497676fee9894dcea5b38ee11.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Māṇik Prabhu",
+    "queueNumber": 465
+  },
+  {
     "slug": "shyamala-dandakam",
     "queueId": "9260062a",
     "title": "Śyāmalā Daṇḍakam",
@@ -5094,6 +5198,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 425
   },
   {
+    "slug": "maiya-duniya-ne-bahut-sataya",
+    "queueId": "2c1cf305",
+    "title": "Maiyā Duniyā Ne Bahut Satāyā",
+    "credit": "Dr. Mustafa Ali · Rohit Raj",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā"
+    ],
+    "searchAliases": [
+      "Maiya Duniya Ne Bahut Sataya",
+      "Maiya Duniya Ne Bahut Sataya Mustafa Ali",
+      "Sakti",
+      "Durga"
+    ],
+    "writer": "Dr. Mustafa Ali",
+    "singer": "Dr. Mustafa Ali",
+    "composer": "Rohit Raj",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/126c412f562add8af1ec0bb1b09b59f2e69532d8532e15d6703c95524f01e0b0.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a77c664ca9a98207b06926829004a5748a3425cbcfa1b4480c7cb9e43c45548e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 466
+  },
+  {
     "slug": "biduvenenayya-hanuma",
     "queueId": "19825bbe",
     "title": "Biḍuvenēnayya Hanuma",
@@ -5546,6 +5684,66 @@ window.BHAKTI_SONGS = [
     "queueNumber": 333
   },
   {
+    "slug": "ab-na-bani-to-phir-na-banegi",
+    "queueId": "886d7ee1",
+    "title": "Ab Nā Banī To Phir Nā Banegī",
+    "credit": "Hari Om Sharan",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Ab Na Bani To Phir Na Banegi",
+      "Nar Tan Bar Bar Nahin Milta",
+      "Aaya Saran Tihare"
+    ],
+    "writer": "",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/02901cbbb8d21fff4ae7c61c1c7890eb5ebc8a216e0a3cc4a4315c17e6e8c73e.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/268a8ce8346fda40d573c04befec87a2aec25528cf893896f7d02d3557923e07.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 451
+  },
+  {
+    "slug": "na-yeh-tera-na-yeh-mera",
+    "queueId": "4c261a83",
+    "title": "Nā Ye Terā Nā Ye Merā",
+    "credit": "Hari Om Sharan",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Na Yeh Tere Na Yeh Mera",
+      "Na Yeh Tera Na Yeh Mera",
+      "Mandir Hai Bhagwan Ka",
+      "Aaya Saran Tihare",
+      "Na Ye Tera Na Ye Mera"
+    ],
+    "writer": "",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c2e2ee6c6b3dfc6059a968493393fc32eeb30a96b94e13b114e162f14ff60dc6.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/de79f61347e5f59e206c53f3038dffd85c797a4b23ce4065e5fb0019da8a1973.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 471
+  },
+  {
     "slug": "yeh-garv-bhara-mastak",
     "queueId": "583abf72",
     "title": "Yeh Garv Bharā Mastak Merā",
@@ -5996,6 +6194,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 4
   },
   {
+    "slug": "nirgun-rangi-chadariya",
+    "queueId": "96278033",
+    "title": "Nirgun Raṅgī Cādariyā",
+    "credit": "Hari Om Sharan · Murli Manohar Swarup",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa",
+      "Guru"
+    ],
+    "searchAliases": [
+      "Nirgun Rangi Chadariya",
+      "Nirgun Rangi Chadar",
+      "Aaya Saran Tihare",
+      "Hariom Sharan",
+      "Nirgun Rangi Cadariya",
+      "Nirguna"
+    ],
+    "writer": "Hari Om Sharan",
+    "singer": "Hari Om Sharan",
+    "composer": "Murli Manohar Swarup",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f35fbcf7cead8d495b2b3bdc52fb68381346e150f458315e7eb3996d26f7c5d6.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e2619c7570b93193a435218c34154a3ea605683be4b65de5a7deead75d220b23.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 472
+  },
+  {
     "slug": "samapti",
     "queueId": "1fb896e3",
     "title": "Ādi Deva Oṅkāra Kā",
@@ -6132,6 +6366,79 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rāma",
     "queueNumber": 214
+  },
+  {
+    "slug": "teri-kripa-ko-main-ne-paya",
+    "queueId": "81c93e7d",
+    "title": "Terī Kṛpā Ko Maiṃne Pāyā",
+    "credit": "Hari Om Sharan",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Teri Kripa Ko Main Ne Paya",
+      "Teri Kripa Ko Maine Paya",
+      "Aaya Saran Tihare",
+      "Teri Krpa Ko Maimne Paya",
+      "Rama"
+    ],
+    "writer": "",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8de704910335fe8975f84948ed85e6cf313e6a7a236403e50a822f3d25c61e06.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/50a06fba01278ed1581960225306cc86a7cef35a22290ec1992f31c701d2b3e9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 481
+  },
+  {
+    "slug": "bhav-par-karo-bhagwan",
+    "queueId": "ab2eb824",
+    "title": "Bhav Pār Karo Bhagavān",
+    "credit": "Hari Om Sharan",
+    "languageTags": [
+      "Hindi",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Bhav Par Karo Bhagwan",
+      "Uddhar Karo Bhagwan",
+      "Aaya Saran Tihare",
+      "Ramcharitmanas",
+      "Bhav Par Karo Bhagavan",
+      "Rama"
+    ],
+    "writer": "",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/58b28b2cae4d677a389c73e2e95fad6a2ef28e443e1d087b4c16a65be05b2caa.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7d5ded9376daeb7e1f1bace34828847605df139ae406b6f4dfda7dd4f4c58979.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 457
   },
   {
     "slug": "ram-sumir-ke-raham-kare-na",
@@ -6520,6 +6827,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 355
   },
   {
+    "slug": "radhe-krishna-dhun-jagjit-singh",
+    "queueId": "e7beec06",
+    "title": "Rādhe Kṛṣṇa Rādhe Śyām",
+    "credit": "Jagjit Singh",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Rādhā",
+      "Kṛṣṇa",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Radhe Krishna Radhe Krishna Dhun",
+      "Radhe Krishna Radhe Shyam",
+      "Radhe Krsna Radhe Syam",
+      "Radha",
+      "Krsna",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Jagjit Singh",
+    "composer": "Jagjit Singh",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/eaa6e33db544be1c98a05f5e61d3d3324a4a9b0f9a84e4674cf2253d5953cf12.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/87192b151302b736bf19a79ae4d7af9838b0b96b44b1b3576c69e1dbe1c75a8c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rādhā",
+    "queueNumber": 473
+  },
+  {
     "slug": "russiya-tu-sade-naal-kyon-meri-maaye",
     "queueId": "e11eb675",
     "title": "Russī Ẽ Tū̃ Sāḍe Nāḷ Kiũ Merī Māe",
@@ -6632,6 +6976,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 120
   },
   {
+    "slug": "mere-ghar-ram-aaye-hain",
+    "queueId": "41394fd6",
+    "title": "Mere Ghar Rām Āe Haiṃ",
+    "credit": "Manoj Muntashir · Jubin Nautiyal · Payal Dev",
+    "languageTags": [
+      "Hindi",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Mere Ghar Ram Aaye Hain",
+      "Mere Ghar Ram Ae Haim",
+      "Rama"
+    ],
+    "writer": "Manoj Muntashir",
+    "singer": "Jubin Nautiyal",
+    "composer": "Payal Dev",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f144a815bea00c642886269f3b409d266515a3e1f21ce865255f6af585de78d5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a70687c49b383143b04040e92f16ba4483d2c25af528c9b9107eae79e4a7b04.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās",
+      "Manoj Muntashir"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 467
+  },
+  {
     "slug": "chalo-man-jayen-ghar-apne",
     "queueId": "32e65e4f",
     "title": "Calo Man Jāyẽ Ghar Apne",
@@ -6732,6 +7113,40 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 417
+  },
+  {
+    "slug": "duniya-ke-dukh-harnewale",
+    "queueId": "22708032",
+    "title": "Duniyā Ke Dukh Harnevāle",
+    "credit": "Kamlesh Barot · Shailesh Thakar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Duniya Ke Dukh Harnewale",
+      "Ram Dhun Lagi",
+      "Soor Mandir",
+      "Duniya Ke Dukh Harnevale",
+      "Krsna"
+    ],
+    "writer": "",
+    "singer": "Kamlesh Barot",
+    "composer": "Shailesh Thakar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7cb086391501f7af26d4342d34d014319c38db7fc3a6255aea9f224ade5471d0.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7c44fe5d3ec4daaeb46e2bb4e3e630b45af30c6b74896d70c21db6ab78d101c9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 459
   },
   {
     "slug": "guru-karo-aparadha-kshyama",
@@ -6938,6 +7353,49 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 166
+  },
+  {
+    "slug": "sumiran-kar-le-manwa",
+    "queueId": "aaa1a008",
+    "title": "Sumiran Kar Le Manvā",
+    "credit": "P. K. Mishra · Kavita Krishnamurthy",
+    "languageTags": [
+      "Hindi",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Sumiran Kar Le Manwa",
+      "Sumiran Karle Manva",
+      "Ramayana The Legend of Prince Rama",
+      "Ramayana",
+      "Ramayan",
+      "Shri Ram Ka Sukh Dham Ka",
+      "Sumiran Kar Le Manva",
+      "Rama"
+    ],
+    "writer": "P. K. Mishra",
+    "singer": "Kavita Krishnamurthy",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f71d411786df4fefd2ef2ba3ca1fa1838ef0d73b81f2ce2d2fe54d7bfdf6e849.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e2b2031d3f51570dafcceae11bc5dd3d0961a8e3f1262b11aa709dba42fd856f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās",
+      "P. K. Mishra"
+    ],
+    "musicDirector": "Vanraj Bhatia",
+    "subtitle": "Rāma",
+    "queueNumber": 480
   },
   {
     "slug": "he-re-kanhaiya",
@@ -7928,6 +8386,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 285
   },
   {
+    "slug": "haman-hai-ishq-mastana",
+    "queueId": "1b9c5e21",
+    "title": "Haman Hai Iśq Mastānā",
+    "credit": "Kabīr · Madhup Mudgal",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Haman Hai Ishq-e-Mastana",
+      "Haman Hain Ishq Mastana",
+      "Hum Hain Ishq Mastana",
+      "Haman Hai Isq Mastana",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Madhup Mudgal",
+    "composer": "Madhup Mudgal",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/333bb6adf29744fefd4b5d71ce76a06b0829c95f6d29f3a6054c140bbc7ea1c3.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/122825835b7a3ec37da56f8db6f0bc953129d521994ceb333870e94af173ed47.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 460
+  },
+  {
     "slug": "amrutahuni-god-nam-tujhe-deva",
     "queueId": "edb16ca4",
     "title": "Amṛtāhunī Goḍ Nām Tujhe Devā",
@@ -8567,6 +9060,70 @@ window.BHAKTI_SONGS = [
     "queueNumber": 158
   },
   {
+    "slug": "bhagvan-tera-insan",
+    "queueId": "ee187cc9",
+    "title": "Bhagvān Terā Insān",
+    "credit": "S. P. Kalla · Mohammed Rafi · Narayan",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Bhagwan Tera Insaan Dekh Le",
+      "Aastik",
+      "Astik 1956",
+      "Bhagvan Tera Insan"
+    ],
+    "writer": "S. P. Kalla",
+    "singer": "Mohammed Rafi",
+    "composer": "Narayan",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8d6b0d99ebfe6741f82fa2279feaa910abf120a522461e7f649238f0ae5455fd.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0e9487928e852cd61da62505cbe5d54345282f2512f4804da2fa5932e4a73cb2.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 456
+  },
+  {
+    "slug": "sukh-ke-sab-saathi",
+    "queueId": "bda1df18",
+    "title": "Sukh Ke Sab Sāthī",
+    "credit": "Rajendra Krishan · Mohammed Rafi · Kalyanji–Anandji",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Sukh Ke Sab Saathi",
+      "Dukh Mein Na Koi",
+      "Gopi",
+      "Sukh Ke Sab Sathi",
+      "Rama"
+    ],
+    "writer": "Rajendra Krishan",
+    "singer": "Mohammed Rafi",
+    "composer": "Kalyanji–Anandji",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b8fce855617510047f586b5e11bc9f02aaf659ada2aef3fc934b03f79e2a204c.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f5a286c2e19ebfaa88906f92e356a93c17c038ffe84df4728a2b9283ffc3252a.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 479
+  },
+  {
     "slug": "sai-baba-bolo",
     "queueId": "53b991ff",
     "title": "Sāī̃ Bābā Bolo",
@@ -8959,6 +9516,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 443
   },
   {
+    "slug": "basan-paro-ma-basan-paro",
+    "queueId": "1f934e26",
+    "title": "Basan Paro Mā Basan Paro",
+    "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Basan Paro Ma Basan Paro",
+      "Boson Poro Ma Boson Poro",
+      "Ramprasad Sen",
+      "Shyama Sangeet",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "Rāmprasād Sen",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8cbb85344ba2c3ac033bb2aea2244fd7c4f056cf9118d35998eb51f749c877eb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3cd6b1479722c1306d30e7f82556936c9a42a074d2b6ace48aa8f373ca8f715d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Nikhil Chatterjee",
+    "subtitle": "Kālī",
+    "queueNumber": 455
+  },
+  {
     "slug": "bhebe-dekh-mon-keu-karo-noy",
     "queueId": "4543b81e",
     "title": "Bhebe Dekh Man Keu Kāro Naẏ",
@@ -8994,6 +9588,81 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kālī",
     "queueNumber": 434
+  },
+  {
+    "slug": "moneri-basana-shyama",
+    "queueId": "f673bb9d",
+    "title": "Maneri Bāsanā Śyāmā",
+    "credit": "Dāśarathi Rāẏ · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Moneri Basana Shyama",
+      "Moneri Basona Shyama",
+      "Dasharathi Roy",
+      "Shyama Sangeet",
+      "Maneri Basana Syama",
+      "Dasarathi Ray",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "Dāśarathi Rāẏ",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2b23ef06b9dc5333e6f03bb768ad02baa1391899dbe7a43bc972110c19c99f60.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e0d884bc4ddaebc1572bd432469bb66b655825253ff6cb4b7e9d98843f7a0221.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Prafulla Bhattacharya",
+    "subtitle": "Kālī",
+    "queueNumber": 470
+  },
+  {
+    "slug": "ma-go-muchhiye-de-mor",
+    "queueId": "8b3b6cf4",
+    "title": "Mā Go Muchiẏe De Mor",
+    "credit": "Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Ma Go Muchhiye De Mor",
+      "Ma Go Muchiye De Mor",
+      "Ma Go Muchhiye De Mor E Duti Nayan",
+      "Shyama Sangeet",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e044cb72c46d59f0f95efa2045f8779746663c7a504e2cc41adcdad081f5528d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5b065c06faa7b2594c438c610b37bdd18b9fe6bf9c25eb68db97570dd9bea470.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kālī",
+    "queueNumber": 463
   },
   {
     "slug": "ma-go-samay-to-thakbe-na",
@@ -9034,6 +9703,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 442
   },
   {
+    "slug": "ma-tor-kato-ranga-dekhbo",
+    "queueId": "ea094860",
+    "title": "Mā Tor Kata Raṅga Dekhaba Bal",
+    "credit": "Surjyakumar Basu · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Ma Tor Kato Ranga Dekhbo",
+      "Maa Tor Kato Rango Dekhbo Bal",
+      "Ma Tor Koto Rongo Dekhbo Bol",
+      "Shyama Sangeet",
+      "Ma Tor Kata Ranga Dekhaba Bal",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "Surjyakumar Basu",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "Surjyakumar Basu",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/90f305725ea04bc4a3f934541893684503ea93d5a11fa4f97f10b37ff94d1617.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ad065c441cdecd05185c4ab00858dbd61345be72d7ad11682be513337aaca04b.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kālī",
+    "queueNumber": 464
+  },
+  {
     "slug": "tor-mato-ma-eto-apan",
     "queueId": "227889c1",
     "title": "Tor Mato Mā Eta Āpan",
@@ -9070,6 +9776,80 @@ window.BHAKTI_SONGS = [
     "musicDirector": "Sree Abhay",
     "subtitle": "Kālī",
     "queueNumber": 448
+  },
+  {
+    "slug": "ami-mantro-tantro-kichhui-janine-ma",
+    "queueId": "9d7541d3",
+    "title": "Āmi Mantra Tantra Kichui Jānine Mā",
+    "credit": "Dilip Kumar Roy · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Ami Mantro Tantro Kichhui Janine Ma",
+      "Ami Mantra Tantra Kichui Janine Ma",
+      "Shyama Sangeet",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "Dilip Kumar Roy",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a78d1fc188baa09d499097e83374ce7004eb82205e8f1bf5caea6f06c254fbb9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/23611353ae5e0132beeeeacf2a1923561be4da27aefef52985d87f1332211bbe.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Dilip Kumar Roy",
+    "subtitle": "Kālī",
+    "queueNumber": 453
+  },
+  {
+    "slug": "amar-sadh-na-mitilo",
+    "queueId": "17a8f3b0",
+    "title": "Āmār Sādh Nā Miṭila",
+    "credit": "Atul Kṛṣṇa Mitra · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Amar Sadh Na Mitilo",
+      "Amar Saadh Na Mitilo",
+      "Atul Krishna Mitra",
+      "Shyama Sangeet",
+      "Amar Sadh Na Mitila",
+      "Atul Krsna Mitra",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "Atul Kṛṣṇa Mitra",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4fe4ea2d7eacba7a6abbe50f9d73d8cfe8deb752e7e7d7ba3e5c9e94ff9dbe88.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a03b4c1ada838ea109503f9dedacfd2f5df5a2a4b294e4263e73379bf86d2d7f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kālī",
+    "queueNumber": 452
   },
   {
     "slug": "amay-de-ma-pagal-kore",
@@ -9113,6 +9893,82 @@ window.BHAKTI_SONGS = [
     "queueNumber": 433
   },
   {
+    "slug": "chintamoyee-tara-tumi",
+    "queueId": "7da856e2",
+    "title": "Cintāmaẏī Tārā Tumi",
+    "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Tārā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Chintamoyee Tara Tumi",
+      "Chintamayi Tara Tumi",
+      "Ramprasad Sen",
+      "Shyama Sangeet",
+      "Cintamayi Tara Tumi",
+      "Tara",
+      "Sakti"
+    ],
+    "writer": "Rāmprasād Sen",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/372fe66e08c8eba37e0a5808ca0afe6407cd64d558ee1086863514aaf9f959cb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0384bd09b784eb5d1f73153e05357ad3aba442e872a77095a98c545bf007a225.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Bishu Mukherjee",
+    "subtitle": "Tārā",
+    "queueNumber": 458
+  },
+  {
+    "slug": "jenechhi-jenechhi-tara",
+    "queueId": "de005085",
+    "title": "Jenechi Jenechi Tārā",
+    "credit": "Rāmdulāl Nandī · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Tārā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Jenechhi Jenechhi Tara",
+      "Jenechi Jenechi Tara",
+      "Ramdulal Nandy",
+      "Shyama Sangeet",
+      "Ramdulal Nandi",
+      "Tara",
+      "Sakti"
+    ],
+    "writer": "Rāmdulāl Nandī",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fd5af48d4b883101babf896dae5e987202659e0606f999650d31417ea1abd1ee.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ba074b6ea72ca3fabc7e4c16bc7c39f2e0ce51b462807153c4632321829eeb55.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Prafulla Bhattacharya",
+    "subtitle": "Tārā",
+    "queueNumber": 462
+  },
+  {
     "slug": "sakali-tomari-ichchha",
     "queueId": "37653d12",
     "title": "Sakali Tomāri Icchā",
@@ -9149,6 +10005,43 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Tārā",
     "queueNumber": 446
+  },
+  {
+    "slug": "shato-naame-kato-jane",
+    "queueId": "92ab86d9",
+    "title": "Śata Nāme Kata Jane",
+    "credit": "Shibdas Banerjee · Pannalal Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Tārā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Shato Naame Kato Jane",
+      "Shoto Name Koto Jone",
+      "Shyama Sangeet",
+      "Sata Name Kata Jane",
+      "Tara",
+      "Sakti"
+    ],
+    "writer": "Shibdas Banerjee",
+    "singer": "Pannalal Bhattacharya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3d4e5191664efa38b57bc7bead32bc0ced11d5984b1530ba7565c05850b74281.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5f9b552eca5e1b874ffbbb91f8dec2c04691eb134b67346917a83c2f7151a91c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Bholanath Biswas",
+    "subtitle": "Tārā",
+    "queueNumber": 477
   },
   {
     "slug": "mayer-payer-jaba-hoye",
@@ -11291,6 +12184,45 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rāma",
     "queueNumber": 440
+  },
+  {
+    "slug": "ram-bhakt-le-chala-re-ram-ki-nishani",
+    "queueId": "ca8cc638",
+    "title": "Rām Bhakt Le Calā Re Rām Kī Niśānī",
+    "credit": "Ravindra Jain",
+    "languageTags": [
+      "Hindi",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Ram Bhakt Le Chala Re Ram Ki Nishaani",
+      "Ramayan",
+      "Bharat",
+      "Ram Bhakt Le Cala Re Ram Ki Nisani",
+      "Rama"
+    ],
+    "writer": "Ravindra Jain",
+    "singer": "Ravindra Jain",
+    "composer": "Ravindra Jain",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7dfcd36a1b4b148b04649206d1e9734787b040aea624924a2c9a0de9cc8eaf9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0f6b040dd3c03ff313e16a0bbbf656f564a2d2031c4baec0bc22f7c64c06ced4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās",
+      "Ravindra Jain"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 474
   },
   {
     "slug": "tribhuvan-pati-ki-dekh-udarta",
@@ -13979,6 +14911,78 @@ window.BHAKTI_SONGS = [
     "queueNumber": 293
   },
   {
+    "slug": "mero-man-anat-kahan",
+    "queueId": "3a05ed42",
+    "title": "Mero Man Anat Kahā̃ Sukh Pāve",
+    "credit": "Sūrdās · Sounds of Isha",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Mero Mann",
+      "Mero Man Anat Kahan Sukh Pave",
+      "Mero Mann Live",
+      "Surdas",
+      "Alaap",
+      "Songs from Sadhguru Darshan",
+      "Mero Man Anat Kaha Sukh Pave",
+      "Krsna"
+    ],
+    "writer": "Sūrdās",
+    "singer": "Sounds of Isha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7e1055194ac3f8e23f2aad78672417360495fcdae2d49029e7c701d84d639231.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cc998fbbc262da4815ecad2ebbba38340c862b00e5f2d22126f0574213ecfe68.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 468
+  },
+  {
+    "slug": "ho-sadho",
+    "queueId": "e54a9b64",
+    "title": "Ho Sādho",
+    "credit": "Kabīr · Sounds of Isha",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Ho Sadho",
+      "Ho Sadhu",
+      "Yeh Tan Thath Tambure Ka",
+      "Alaap Songs from Sadhguru Darshan",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Sounds of Isha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ef45615bfaa692c4261ecf693920ce0bf17a89980b22fa2e838faccc34f090cb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/97a1eb15815556e2a023a893b25e3dd86fd7b881a5e66c384754beecc64a4847.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 461
+  },
+  {
     "slug": "kya-tan-majhata",
     "queueId": "3d42eea5",
     "title": "Kyā Tan Mā̃jhatā",
@@ -14051,6 +15055,41 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 212
+  },
+  {
+    "slug": "ya-ghat-bheetar",
+    "queueId": "be5338b1",
+    "title": "Yā Ghaṭ Bhītar",
+    "credit": "Kabīr · Sounds of Isha",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Ya Ghat Bheetar",
+      "Ya Ghat Bhitar",
+      "Alaap",
+      "Songs from Sadhguru Darshan",
+      "Kabir",
+      "Nirguna"
+    ],
+    "writer": "Kabīr",
+    "singer": "Sounds of Isha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6a66e5e2f4a9e232e9a6ca9054c153c48778d1689e6ea2d2453ac2bcb239ecce.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9f86ecc4d86ff863a779637f5743d675e5eba93b06da93860888b682351f81f0.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 482
   },
   {
     "slug": "mana-masta-hua",
@@ -14970,6 +16009,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 419
   },
   {
+    "slug": "arati-ram-tumhari",
+    "queueId": "eb822dbd",
+    "title": "Āratī Rām Tumhārī",
+    "credit": "Kabīr · Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Arati Rama Tumari",
+      "Arati Rama Tumhari",
+      "Aarti Ram Tumhari",
+      "Kabir Das",
+      "Arati Ram Tumhari",
+      "Kabir",
+      "Rama"
+    ],
+    "writer": "Kabīr",
+    "singer": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2c031b69813d42ee1086e737b6c1f3bfcda930f48dd869c4adb9ab9722a319e0.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4bbd1d10b22e936268c13490186098628ad059cd62528a7e8a744d1ea3a0ddb7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Swami Purushottamananda",
+      "Members of Vivekananda Yuvaka Sangha"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 454
+  },
+  {
     "slug": "sai-ram-sai-shyam-1977",
     "queueId": "a9465224",
     "title": "Sāī̃ Rām Sāī̃ Śyām",
@@ -15040,6 +16119,82 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 428
+  },
+  {
+    "slug": "sita-ram-kahiye",
+    "queueId": "02bd7303",
+    "title": "Sītārām Kahiye",
+    "credit": "Suhit Abhyankar",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Sita Ram Kahiye",
+      "Sitaram Sitaram Sitaram Kahiye",
+      "Jahi Vidhi Rakhe Ram",
+      "Swami Shri Padmanabh Sharan",
+      "Sitaram Kahiye",
+      "Rama",
+      "Sita",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Suhit Abhyankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/48fa2eef637a6c929347c53be6ec44cf28a8460100f3ac0d05071624d87b541e.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8955fd16c042a86db788edaf71be79dc6eaadf3aa37cb8e69d91b2743bb878cd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 478
+  },
+  {
+    "slug": "rama-stuti-by-shiva",
+    "queueId": "b2e00483",
+    "title": "Jay Rāma Ramāramanaṃ",
+    "credit": "Tulsīdās",
+    "languageTags": [
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Ram Stuti by Shiv",
+      "Jai Ram Rama Ramanam Shamanam",
+      "Shiva Stuti of Rama",
+      "Ramcharitmanas",
+      "Uttar Kand",
+      "Jay Rama Ramaramanam",
+      "Tulsidas",
+      "Rama"
+    ],
+    "writer": "Tulsīdās",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2da4f5258dd1bd11a3df38162a6c4d3e86b35febe1721692291270a25ec0e512.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/482cc889fe2a346c4245d4cdd159d3aaff38ce09520f1699b212660bc998aae6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 475
   },
   {
     "slug": "ekdant-gajvadan",
@@ -16249,4 +17404,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "ec94f0b5fb6d8cd67a3f86c06b1bd822a85a477a1374fde2b855d750850895ec";
+window.BHAKTI_SHUFFLE_REVISION = "f619c8391053a9698d906fe7daaf2697107f9869396e66cdbbd710b9ef7716ff";

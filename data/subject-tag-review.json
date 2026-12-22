@@ -6155,6 +6155,196 @@
         "inputHash": "c14004b2a048c45cb5819223c0c7e6cd50375aa1a2be5f7227f30993b47bdf91",
         "reason": "Lakṣmī speaks in astonishment and intervenes in the giving of the last gift. She participates in the episode about Kṛṣṇa and Sudāmā."
       }
+    },
+    "bhagvan-tera-insan": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "2f9d16764edb31be84c41b3379a9bba3d20141e6c4384ea999477b4bcab6cb31",
+        "reason": "Mīrā and Hari illustrate the believer’s suffering in a verse. The whole prayer asks Bhagvān about the plight of humankind."
+      }
+    },
+    "jenechhi-jenechhi-tara": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "a6d452befe889fa807823bf63e65aab97ebd0d3024448cc95110b79550aa43dc",
+        "reason": "The text describes the name by which Śiva’s worshippers recognize Tārā. The singer addresses her throughout."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "0bd5c7da0829b6f274ed1d54220b0f4b5294928e72ec9623ce0fdf2da96c41a8",
+        "reason": "Kṛṣṇa appears among the many identities of the one whom the singer calls Tārā. The closing declaration of one Brahman explains this sequence."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "427f94f358df3763b370c9619829d3ce610858f93df6842e921bbd7e248bc420",
+        "reason": "Rādhā is one identity of the Mother across different communities in this sustained address to Tārā."
+      },
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "8ad73114d9a39e3f80b4b94120f333319bb60bc3f0168f501f8e38477087eedd",
+        "reason": "The reference to Gaṇeśa’s worshippers describes their recognition of the same Tārā."
+      }
+    },
+    "nirgun-rangi-chadariya": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "979b1bd7877b993119df5a8f75b98ee117e1efea6a77e613c8cd98d236d706b5",
+        "reason": "The final instruction to recognize Hari Nārāyaṇ in all unites the formless and the manifest. It completes the image of the shawl woven of the Name and given by the Guru."
+      }
+    },
+    "arati-ram-tumhari": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "3d9afc03fa773f5314a9b7dffbd3f245d1751d2a552c0503c87d1340abe7fa78",
+        "reason": "The singer uses Murāri while offering the lamp to Raghunātha. Rāma remains the recipient."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "129bc0e6e104c3ae7726c8d6021ac76fb91ecc1e8ea69eeb7c7646838a6c9128",
+        "reason": "The garland is an attribute of the Rāma whom the singers worship."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "5cf7277cb02ce7fd81930aad8be547305c2ee8927d26af434261b3f47b408def",
+        "reason": "Hanumān takes shelter at the feet of Rāma, the recipient of the ārati."
+      }
+    },
+    "basan-paro-ma-basan-paro": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "e88d0dd4d62238d211b1f1ef2107cb94af985aecc1001bf5672c8d461fb74885",
+        "reason": "Śiva appears as the companion of the Mother whom the singer asks to put on her dress."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "82e7c0608ce612690703c5c708f2c667b3cae7e5dafbeed0b5f9354777274b9b",
+        "reason": "The singer recognizes Kṛṣṇa as a form of the Mother in the same appeal to Kālī."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "0121b461b01118ceb084df01874c9f7b0c9062a103c5070bc0766b48e5c15577",
+        "reason": "Rādhā is an identity of the Mother within this prayer to Kālī."
+      }
+    },
+    "bhav-par-karo-bhagwan": {
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "81b00f25dd46600aaa5429445044ce940e9ea692d6b67f60c7640de488870833",
+        "reason": "The opening sees Sītā and Rāma in the whole world. The plea for refuge develops around Rāma."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "2461827b0c863ef789840b9348da6f1d74546a1936e1a8c902f07cd421636b16",
+        "reason": "The singer identifies the one Lord with Kṛṣṇa within a prayer for deliverance."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "81b79c7e008ef7ca09d8df756596b5325989bae6d88cafb91df2b5d57a00fd8a",
+        "reason": "Śiva is one of the names identifying the same saving Lord in this appeal."
+      },
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "c7bdf68c7e1650d719e9381b7799c4392cbed62906fddbd0b9ea60c58a171706",
+        "reason": "Gaṇeśa appears in the inclusive identification of the one Lord."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "39d85d030df81a479e84f33fec0a1958304c539c1c7ed541592ea01438b859c0",
+        "reason": "Hanumān belongs to the sequence gathering divine forms into this appeal for refuge."
+      }
+    },
+    "maiya-duniya-ne-bahut-sataya": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "a328891a725ace4e71e63c7d980b063b61cf73ae2f1b62673844a3ecadee0bb5",
+        "reason": "Bhavānī identifies the Mother addressed throughout as Durgā."
+      }
+    },
+    "moko-kahan-dhoondhe-re-bande": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "33b90f563fecb058f12a5fe33886f9fd7647c79ccdbb7782ffd74cf066917e03",
+        "reason": "Kailāsa is one place where the seeker looks in vain. The speaker directs the seeker inward."
+      }
+    },
+    "moneri-basana-shyama": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "cdc5ef370b7c275d6972e4b9db1c653f8d58c7875794bec34f7b24b69e8004c3",
+        "reason": "Śyāmā here is Mother Kālī. Others chant Hare around the dying singer who longs for her."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "d593b3661ad69feb2f2f23afe0ecd45dc0e11d3f2f6b8b82f628d4cee8d1feff",
+        "reason": "The surrounding deathbed chant of Hare sets off the singer’s own longing for Kālī."
+      }
+    },
+    "na-yeh-tera-na-yeh-mera": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "9adb52c9465cd22d031aae7015cd2ac154b08f0908f6b455967e176965260739",
+        "reason": "The singer teaches recognition of the Lord in a poor man. The name illustrates that teaching."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "d274c7148ae12916084da5710d9553ed086db314cae7683d48c516418d68fdef",
+        "reason": "Bholā describes innocence in this lesson on the Lord appearing as a poor man."
+      }
+    },
+    "ram-bhakt-le-chala-re-ram-ki-nishani": {
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "0618482ed8ceb9b561e866a2d1a77b7e2f448436be029a579ea3d54e555693c6",
+        "reason": "The likeness of Sītā walking beside Rāma is part of the image of his sandals."
+      }
+    },
+    "rama-stuti-by-shiva": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "5e9df1835f2ba73dffca5b950075a5d3e283b658c0eb7c838c88f7c1739281f2",
+        "reason": "Ramā identifies her Beloved, the Rāma whom the prayer praises."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "ce65ff78ca54f996632ab2452b1ab714db24f9cfdff33e21b41d47746655bf0f",
+        "reason": "Śiva speaks the praise to Rāma. His return to Kailāsa frames the prayer."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "dbf9ead9c0db0ff504cbb52e08d744e87671a51a1b2a79261f3d3a02af4b7866",
+        "reason": "Umā identifies her husband as he returns to Kailāsa after praising Rāma."
+      }
+    },
+    "reham-nazar-sai-mere-sai": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "119e36d7dcde320cf8670205bceea945fdc66c12b885c8633c5ef58daacd23ef",
+        "reason": "Bholā describes innocence in this direct appeal to Sāī."
+      }
+    },
+    "shato-naame-kato-jane": {
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "84d35cf337d9428a1a4ec5e6f2e5859179fbc06042409474cfe4ba63ee60d39e",
+        "reason": "The singer describes recognition of Tārā under the name of Sarasvatī."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "f14b881eaba2942fc881f13687cf2836993a24a341ce4800260120d8b046b7ba",
+        "reason": "Lakṣmī is one form in the account of Tārā’s many names."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "b19057818d5e51277454aacb555081431590b169db51dea772cfdfa1ea41bed1",
+        "reason": "The relationship to Śiva identifies the Mother in a song of her many forms."
+      }
+    },
+    "sumiran-kar-le-manwa": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "6bd9ab186f258dc6f5a6e32b6ed111e44d5a85f498a5bb34136d1f0b8e29e49d",
+        "reason": "Śiva chants Rāma’s name and serves as an example to the mind addressed by the singer."
+      }
     }
   }
 }
