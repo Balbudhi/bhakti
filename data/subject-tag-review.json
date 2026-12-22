@@ -7555,6 +7555,157 @@
         "inputHash": "085a2e0ef8ef9560e1b49766f443c891d8ad2162a06a424ad193891eae6fbb43",
         "reason": "The Gītā is the book invoked in a criticism of hollow religious observance. The popup identifies its teacher."
       }
+    },
+    "bhagauti-astotar": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "c950a85ab0ab714b0d909c8b47ffee1960333279c6a0013325df21a6e868c9ba",
+        "reason": "The conch sounds among battlefield instruments in the prelude."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "5895d3fc91ccdd84eab03dfcba62f6205bed1fce2c8892937f0b2a1cc8992823",
+        "reason": "Gobind is part of the name Gurū Gobind Siṅgh in the spoken credit."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "5c73e0a5b737a08aa1d37a292312b97084a21cd55d5bf50c10db47632dd35f5c",
+        "reason": "The sword bears a terrifying form in battle. Rudra expresses wrath and blood in these lines."
+      }
+    },
+    "chale-bhole-baba": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "9ff5efdb51733e333d5bb5a6324b5983556e17b950728d194fcb478455f98643",
+        "reason": "The procession follows Śiva as bridegroom. Pārvatī prepares his welcome within the wedding story."
+      }
+    },
+    "chalo-bulawa-aaya-hai": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "19ea8678e971e56178c4cbad7218d2c4ca8e0b6289b82d77518062e1004ce0e4",
+        "reason": "The temple and summons belong to Vaiṣṇo Devī throughout the pilgrimage."
+      }
+    },
+    "dasarathi-karuna-payonidhi": {
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "3ba84b80d2b4fc4a7403bf281d7ba00a7607643d5ca46002a9162e2c032f4f41",
+        "reason": "Sītārāma addresses Daśaratha’s son in the prayer for his mercy."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "8d05d90a2daa743903cc1b9868990f5de6d161d7cfa285d07069990ecd147f47",
+        "reason": "Śyāma describes Rāma’s raincloud complexion."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "f8058d2b087fc876614807cdbaabc4b84cabbb6ccd788b90ffebd8db5c455793",
+        "reason": "The explanation of Garuḍa identifies his rider. The singer continues to implore Rāma of Bhadrādri."
+      }
+    },
+    "ek-bharoso-ek-bal": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "09e548a9e0da312672c87327832a11dd0beb623c742246c0a3d8e43826834709",
+        "reason": "Hari designates Rāma in the counsel on generosity and remembrance."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "4b471f202c8e80e79911b7f6a1af4f4ccd8434bd972128e678ddafe8dc314d53",
+        "reason": "The loss of the cowherd women under Arjuna’s guard illustrates the reversal of fortune."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "309b99314e2428281d34f26f3b48b9c5b20f8812e9a8748d4e81609571c84364",
+        "reason": "The contrast of leaping and building a bridge illustrates the power of the Name."
+      }
+    },
+    "jagat-janani-go-ma-tara": {
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "5767d238ffee3279ba937fb744459e3d68444d874eabfca53823c0875f37a22f",
+        "reason": "The swimmer calls out Śrī Durgā once in the extended boat metaphor addressed to Mother Tārā."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "ff54c8935c8a2bb931aa1dbd50461bf50208a7d1b0321c34962160e54818f3f1",
+        "reason": "Rāmprasād signs the verse about his exhaustion."
+      }
+    },
+    "mahabali-maharudra": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "5ff7ac37d6ea884c8a101c2f7e95c30bf87d41928b539b73c277aecee509c0d8",
+        "reason": "Rāma identifies the master of the messenger Hanumān."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "e3eb30157bd64a63b85ed627c2c637866b942027613646c66e7b7d006b14654b",
+        "reason": "Mahārudra praises Hanumān and Śaṅkara identifies his parentage."
+      }
+    },
+    "mama-mana-mandire": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "12d4310668814a207f39185ba3449c229788e1ada8f3222321a900ff28294ecb",
+        "reason": "The short Rādhe Govindā calls frame the Bengali petition to Murāri. They lead into and answer his refrain throughout this performance."
+      }
+    },
+    "manva-sai-ram": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "8295182629484063c27846671b3af57bebbb79be71afa1dd99bc5c70a4cf4e6d",
+        "reason": "The response echoes the ending of Sāī Rām. The singer asks the mind to sing the name of Śirḍī Sāī."
+      }
+    },
+    "mata-kalika-jasraj": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "85ae9ffa0e1ce9331efd42d7721414b8063e9721a110d2a5f4f8862156b557c9",
+        "reason": "Mahākāla identifies Kālikā as his queen within the praise of the Mother."
+      }
+    },
+    "mhane-ab-ki-bachay-de": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "319a2aa4e602dab8b591fc99fc68eb46cfc8b31107a28bf94bf1f559dcab5016",
+        "reason": "Hari introduces the messenger’s speech in the story of the old woman."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "61eceb45d88e23b721579504a25a6b3440ff75a39a1b0687622fc75dfd394930",
+        "reason": "Rāma gives the order reported by the messenger in the dialogue about death."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "e049c0b641f8b683c35d53debb16977366de50840bce21854dfb6c73dc6bb4a7",
+        "reason": "The instruction to worship Śyāma closes the lesson about wasted time. The sustained appeal is for deliverance from death."
+      }
+    },
+    "ram-bhajo-aaram-tajo": {
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "951d9638f6ed43b07186442b162af35d641c15d6948d413b72e18ea3d8f83eca",
+        "reason": "Rāma is praised as Hanumān’s very life breath, in parallel with Lakṣmaṇa’s goal."
+      }
+    },
+    "satyam-shivam-sundaram": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "e7a672bffc0c62b7493a6fd1f535eb1def74f3e24315abcb7458abd1ee4f4c06",
+        "reason": "Avadh is one of three places in the prayer to see the divine in every home."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "f5b53f7b2ce6cac88aa5c05f81cac9c5d7c14ad00508627362a6850911eaba25",
+        "reason": "Kānhā in Vṛndāvana and the brief refuge formula are part of the song’s inclusive appeal to unity."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "bd14da27d199876a928d8b6df7b293a37e2676a47894d5a98d7b880991ef1da6",
+        "reason": "The paired refuge formula leads from the prayer about the three places to the common sun, sky and earth."
+      }
     }
   }
 }
