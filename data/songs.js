@@ -384,6 +384,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 411
   },
   {
+    "slug": "jay-radha-raman-hari-bol",
+    "queueId": "cc85cd67",
+    "title": "Jay Rādhāramaṇ Hari Bol",
+    "credit": "Anup Jalota · Ashit Desai",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Rādhā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Jay Radha Raman Hari Bol",
+      "Jai Jai Radha Raman Hari Bol",
+      "Chants of India",
+      "Divine Chants of India",
+      "Anoop Jalota",
+      "Man Tera Bole Radhe Krishna",
+      "Jay Radharaman Hari Bol",
+      "Krsna",
+      "Radha",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Anup Jalota",
+    "composer": "Ashit Desai",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jay-radha-raman-hari-bol-bc6cfaa7a9783cf104d15e27b9d80cdcc0049d52fb6f365b34fe9555b4cfdbe7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 423
+  },
+  {
     "slug": "jaya-jagdisha-hare",
     "queueId": "0eddb422",
     "title": "Oṃ Jaya Jagadīśa Hare",
@@ -4916,6 +4953,38 @@ window.BHAKTI_SONGS = [
     "queueNumber": 415
   },
   {
+    "slug": "sai-sai-sai-ram-do-akshar",
+    "queueId": "4fd66437",
+    "title": "Do Akṣar Kā Pyārā Nām",
+    "credit": "",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Sai Sai Sai Ram",
+      "Do Akshar Ka Pyara Naam",
+      "Sai Ram",
+      "Sai Baba",
+      "Shirdi Sai",
+      "Do Aksar Ka Pyara Nam",
+      "Sirdi Sai"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-sai-sai-ram-do-akshar-3f0477d947d78b7c6cc459efdb1781218c5cbeea3abf668ac3fa45404e2f5e7f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 425
+  },
+  {
     "slug": "biduvenenayya-hanuma",
     "queueId": "19825bbe",
     "title": "Biḍuvenēnayya Hanuma",
@@ -8147,6 +8216,37 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 336
+  },
+  {
+    "slug": "om-sai-om",
+    "queueId": "7cf8c5af",
+    "title": "Mere Sāī̃ Bigṛī Banā De Bābā",
+    "credit": "",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Om Sai Om",
+      "Mere Sai Bigdi Bana De Baba",
+      "Om Sai",
+      "Shirdi Sai Baba",
+      "Mere Sai Bigri Bana De Baba",
+      "Sirdi Sai"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/om-sai-om-79dcf0e52fb4ca220b2c6ec05b846b459956efa22eaafdfed0e35f0123cc1d84.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 424
   },
   {
     "slug": "o-shirdiwale-sai",
@@ -15245,4 +15345,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 200
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "ebe15fbf79d0e814681b47d7330b3c46f6b2ecc48060345922922a75e83cf3c0";
+window.BHAKTI_SHUFFLE_REVISION = "e5655619517cb7d4b4d44751d07a399f18a268fa59fc8b2e25e67125a54f4243";

@@ -6062,6 +6062,23 @@
         "inputHash": "963f715401248d81a439e7a9a27d0648c63a5c9eabab670a21d167d908ea8921",
         "reason": "Ghanaśyām describes the Viṭṭhala who dwells here in Śirḍī. The refrain places Paṇḍharpur in Śirḍī and the closing prayer asks Sāīnāth to accept the salutation. The description supplies no separate Kṛṣṇa devotion."
       }
+    },
+    "sai-sai-sai-ram-do-akshar": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "5b35954cd179843de8870fe72f47a791da4519b67b706c5960cba510ec6b31ce",
+        "reason": "The refrain and the final call give Sāī̃ Rām as the name to remember. The verses address Sāī̃ throughout and do not turn to a separate devotion to Rāma."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "1852362a62b455c4a4266c2ee6204371923caae49ceec4e05525df31020f1260",
+        "reason": "The peacock joins the frog and cuckoo in singing the name of Sāī̃. Śyāma is one of two identities the singer attributes to Sāī̃ in the final verse."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "268245f90c0d6138f80652121ce80d4e88bcfd46408c07571d470e587c1f87d8",
+        "reason": "The last verse identifies the same Sāī̃ with Śiva and Śyāma before returning to his name. Neither receives an independent prayer."
+      }
     }
   }
 }
