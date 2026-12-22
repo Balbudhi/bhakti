@@ -145,7 +145,7 @@ function setup(slug) {
 let occurrences = 0;
 let returningOccurrences = 0;
 let chunkedSongs = 0;
-for (const { slug } of songs) {
+function checkSong(slug) {
   const app = setup(slug);
   try {
     const sequence = app.window.SONG_SEQUENCE;
@@ -201,4 +201,17 @@ for (const { slug } of songs) {
     assert.equal(app.playCalls(), before, `${slug}: ordinary lyric clicks do not seek`);
   } finally { app.dom.window.close(); }
 }
-console.log(`PASS: ${songs.length} songs, ${occurrences} occurrence buttons, ${returningOccurrences} returning-reference occurrences, ${chunkedSongs} chunked readers; ${occurrences * 2} exact ready/deferred DOM-click seeks. No acoustic or native Safari verification claimed.`);
+
+async function main() {
+  for (const { slug } of songs) {
+    checkSong(slug);
+    // Let jsdom drain queued work for the closed window before opening another.
+    await new Promise(resolve => setImmediate(resolve));
+  }
+  console.log(`PASS: ${songs.length} songs, ${occurrences} occurrence buttons, ${returningOccurrences} returning-reference occurrences, ${chunkedSongs} chunked readers; ${occurrences * 2} exact ready/deferred DOM-click seeks. No acoustic or native Safari verification claimed.`);
+}
+
+main().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});
