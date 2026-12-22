@@ -48,6 +48,116 @@
         "gloss-derived literal",
         "word-gloss-reviewed"
       ],
+      "languageSupplements": {
+        "7b8a99607a8b09d2dcaf9a3a20a3f91ce5719b4ba31962742dfacbf27a76877d": {
+          "slug": "navkar-mahamantra",
+          "languages": [
+            "Prakrit"
+          ],
+          "recordHash": "239460f2d3896895cef8c804db9030e8c12f90685320b6c34ab65c84d8a71995",
+          "summaryHash": "aa69c4f075c7feed2adc4d1590cb873a40fbe9f8f8761d19b0ce20439f8562e1",
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "All nine Prakrit lines were checked against their glosses and linked English. Lines l1–l5 bow to five classes of beings and l6 names that fivefold salutation. This supports central action.praise. Lines l7–l9 describe the benefits of the salutation. No individual deity or additional central theme is established. The proposed collective entity lies outside the vocabulary and remains unprojected."
+          },
+          "verification": {
+            "readerSha256": "db7182bbe349928b9159455a707d8b1706108acfa9a14cc5ee98c8d418bb8acd",
+            "lineCount": 9,
+            "canonicalTextBytes": 4312,
+            "methodVersion": 4,
+            "projectionVersion": 3,
+            "checks": "Both distinct completed requests contained the entire current payload. The review also contained the exact bound proposal. Both responses match the preserved packets.",
+            "extraction": {
+              "requestSha256": "9401e4f470040d2e13ed6fd8907ea157d52919a0e97c4301b2ee828946bb7037",
+              "responseSha256": "e9051bb5337464cba6f749769faa6785e47c063696de3aa8aa939da4cba2a52f"
+            },
+            "review": {
+              "requestSha256": "ebb1156910e09cad8bdf9fff38ae13266cfcd49f8f26875272f2490961ba3be9",
+              "responseSha256": "784797551bb9b1c347914270b038fa7a02f954d6b6dda841503597fdd62ac447"
+            }
+          }
+        },
+        "28735e42a6785649bfe47943f3028837a52e9e4700966058ebdf354442a65eff": {
+          "slug": "kinni-bari-main-dukhde-sunaye",
+          "languages": [
+            "Dogri",
+            "Punjabi",
+            "Hindi"
+          ],
+          "recordHash": "e5a4965a7f788221c7ed8c94982e3b3b51c7967056621aeede0734aa4305aecb",
+          "summaryHash": "4aee6f00740b88232ae344c7d4ff980b739e924eef387ec5fa250be73faaedec",
+          "verification": {
+            "readerSha256": "c51ee5aceefd82586968023cd0ec76f91db9aeae15fb76ca658877f2b926f2da",
+            "checks": "The complete reader, extraction and review match the cached requests and responses. The second request includes the exact proposal.",
+            "extraction": {
+              "requestSha256": "817b15c3b3d21118b737aa04069217d5c6481b1363564eb1ab978bc3ef831d35",
+              "responseSha256": "53a8f56da50918d26740d0dba179d8fdebe4404498b0ad64574f57cf82e2372d"
+            },
+            "review": {
+              "requestSha256": "c87287568ed28bdcb6c0e91b052ec4fc8a24c054105be9b0cd19def8adf05cdd",
+              "responseSha256": "d0a8598d56e864b28822b3c892fd2647796798ee74e6e8f1304401fde5c4742e"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "Across all 25 lines the speaker addresses the Mother of the mountain and Lion Rider. Her silence, the undyed robe and locked doors support longing and petition. The appeal asks for grace alone. The outer victory calls support praise. The clipped final syllable establishes no other subject."
+          }
+        },
+        "3006a9fe460cf20c555a18837ae544108bc746f1e3ba03fdb953aec1067c7694": {
+          "slug": "thara-rang-mahal-me",
+          "languages": [
+            "Malvi",
+            "Hindi",
+            "English"
+          ],
+          "recordHash": "bc4085145291ba99cc3b68813bab843085c0b1bb2f257a68bdbccaeb3344732f",
+          "summaryHash": "1cfd8041466df0a60dcab35ea940f978f3d8b4f4f338ac695516a0de9bc16774",
+          "verification": {
+            "readerSha256": "dde945af63103a4f2be500f311660d8eefb91dccf45564e43f9f7b30b09454a9",
+            "checks": "The complete reader, extraction and review match the cached requests and responses. The second request includes the exact proposal.",
+            "extraction": {
+              "requestSha256": "065ccc78701955926413f559dc330786b5e49414c91860ee946a4d3856831c8e",
+              "responseSha256": "245a8d8b958af19d2acdff811fea6fb20fbc6b74dc6989437d863f0d72efd6b2"
+            },
+            "review": {
+              "requestSha256": "a4a9f7fc1879e31b8646d57d5802505548408dbf50b981fe64871f1a8af68b1e",
+              "responseSha256": "9af78727898b8a14a03ad90d2e0167a8df5ccb308db097f0c8f6cdd1787dd239"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "The 61-line performance includes the spoken explanation of the common landing and human divisions. The empty palaces, the mirror within, the formless King and questions about ringing bells support the secondary themes. The swan is invited to enter. The signature belongs to the poet."
+          }
+        },
+        "1564b8a49472cff9a71f3613849d939b361c13b40449d16b91595a7a540f2b68": {
+          "slug": "buddham-saranam-gacchami",
+          "languages": [
+            "Pāli"
+          ],
+          "recordHash": "92672d8250032c8c265f46f1292f62b82612adbeff34394b9826cd98555c90c5",
+          "summaryHash": "49d6b64d8467956ecaedec31a6739c0ca803a32c91fddad38d7baf0b475dd021",
+          "verification": {
+            "readerSha256": "6c717b804694f5217b43476d72f4dfed1d23417fba2f143e0ffb18cdbe17495f",
+            "checks": "The complete reader, extraction and review match the cached requests and responses. The second request includes the exact proposal.",
+            "extraction": {
+              "requestSha256": "521eb6e9f45a0c33f743a431d440e2482b26053386796c830671567798daf1f7",
+              "responseSha256": "34e1e9428eaeed030f47d9c2ab13201a5af0770d80e6e918104e942660618e44"
+            },
+            "review": {
+              "requestSha256": "f60f29d78adc9cb7c136dcaa19e7d1da9d31d7f945d4a557cf9cc5d603a7905f",
+              "responseSha256": "e9b39c9d3a1c018f396a545fc7c1e992bfb6d1e5ed70426598a41476cd66e93d"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "All three Pāli lines and their 36 cycles share saraṇaṃ gacchāmi. They take the Buddha, the teaching and the community as refuges. Refuge is the central theme. The suggested subjects remain outside the shuffle vocabulary. The public Buddha tag is retained independently."
+          }
+        }
+      },
       "supplementalEvidence": [
         {
           "path": "docs/research/shuffle-qualification-2026-11-15/divine-name-size-supplement-2026-11-17.json",

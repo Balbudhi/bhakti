@@ -630,7 +630,49 @@ def semantic_text_bytes(reader):
                           ensure_ascii=False, separators=(',', ':')).encode())
 
 
-def _qualified(part, kind, reader, qualification):
+def _language_case(rule, languages, key, slug):
+    """Outside the general language domain, require a whole-input source review.
+
+    Store cases inline so retag and release snapshots carry the same evidence.
+    To qualify another mixed reader, review its complete cached assessment, then
+    add one languageSupplements[inputHash] entry like the Prakrit example. Use
+    the ordered language vector, raw recordHash and digest of the stamped summary.
+    A changed input needs a new case, even when just one language is unfamiliar.
+    """
+    cases = rule.get('languageSupplements', {})
+    require_hash(key, 'qualification language input')
+    case = cases.get(key) if isinstance(cases, dict) else None
+    if (not isinstance(case, dict) or not case.get('slug')
+            or (slug is not None and case['slug'] != slug)
+            or case.get('languages') != languages):
+        raise ValueError('qualification language outside supported domain')
+    review = case.get('review')
+    if (not isinstance(review, dict) or review.get('kind') != 'assistant-source-review'
+            or review.get('verdict') != 'accept-exact-input'
+            or not isinstance(review.get('reason'), str) or not review['reason'].strip()):
+        raise ValueError('qualification language case lacks an accepted source review')
+    for field in ('recordHash', 'summaryHash'):
+        require_hash(case.get(field), 'qualification language ' + field)
+    return case
+
+
+def _qualified(part, kind, reader, qualification, *, slug=None, taxonomy=None, preflight=False):
+    """A targeted preflight permits cache reuse only. Adoption binds the complete summary."""
+    targeted = _method_domain(part, kind, reader, qualification)
+    if targeted:
+        rule = qualification['methods'][kind]
+        key = semantic_input_hash(reader, taxonomy) if taxonomy is not None else part.get('inputHash')
+        case = _language_case(rule, reader['SONG_META']['languages'], key, slug)
+        review = part.get('review', {})
+        if not preflight and (part.get('inputHash') != key or review.get('kind') != 'independent-model'
+                              or review.get('recordHash') != case['recordHash']
+                              or digest(part) != case['summaryHash']):
+            raise ValueError('qualification language assessment differs from reviewed evidence')
+    return targeted
+
+
+def _method_domain(part, kind, reader, qualification):
+    """Check all non-language limits. True means an additional language review is required."""
     if not isinstance(qualification, dict):
         raise ValueError('qualification policy missing')
     if part.get('qualificationVersion') != qualification.get('qualificationVersion'):
@@ -641,7 +683,9 @@ def _qualified(part, kind, reader, qualification):
     if part.get('evidenceRevision') != rule['evidenceRevision']:
         raise ValueError('qualification evidence revision differs')
     review = part.get('review', {})
-    if (part.get('assessment') == 'reviewed' and part.get('outcome') in {'unknown', 'unmetered'}
+    languages = reader['SONG_META'].get('languages', []) if kind == 'semantic' else []
+    targeted = kind == 'semantic' and not set(languages).issubset(rule.get('languages', []))
+    if (not targeted and part.get('assessment') == 'reviewed' and part.get('outcome') in {'unknown', 'unmetered'}
             and review.get('kind') in qualification.get('fallbackKinds', [])):
         _review(review)
         return
@@ -660,8 +704,7 @@ def _qualified(part, kind, reader, qualification):
                     any(not rule.get(key) or method.get(key) != rule[key] for key in projection_fields)):
                 raise ValueError('qualification semantic projection contract differs')
             require_hash(method.get('projectionFingerprint'), 'qualification semantic projection fingerprint')
-        languages = reader['SONG_META'].get('languages', [])
-        if not languages or not set(languages).issubset(rule.get('languages', [])):
+        if not languages:
             raise ValueError('qualification language outside supported domain')
         if len({row['ref'] for row in reader['SONG_SEQUENCE']}) > rule.get('maxLines', 0):
             raise ValueError('qualification line count outside supported domain')
@@ -670,6 +713,7 @@ def _qualified(part, kind, reader, qualification):
         for field in ('sourceStatus', 'translationStatus'):
             if field in rule and reader['SONG_META'].get(field) not in rule[field]:
                 raise ValueError('qualification reviewed-text status outside supported domain')
+        return targeted
     else:
         if rule.get('fingerprint'):
             if method.get('fingerprint') != rule['fingerprint']:
@@ -696,11 +740,11 @@ def project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record, *
             part = record.get(key) if isinstance(record, dict) else None
             if not isinstance(part, dict):
                 raise ValueError(f'{key} profile missing')
-            _qualified(part, key, reader, qualification)
+            _qualified(part, key, reader, qualification, slug=slug, taxonomy=taxonomy)
             if key == 'semantic':
                 assessed = _before_language_revision(root, slug, reader, part, registry_reader)
                 if assessed is not reader:
-                    _qualified(part, key, assessed, qualification)
+                    _qualified(part, key, assessed, qualification, slug=slug, taxonomy=taxonomy)
                 output[key] = _semantic(part, assessed, taxonomy, root=root, slug=slug,
                                         registry_reader=registry_reader)
             else:
@@ -884,6 +928,16 @@ def store_reviewed_profile(root, slug, reader, media_hash, record):
         atomic_text(root / REVIEWS, json.dumps(reviews, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
 
 
+def anticipated_semantic(policy, model):
+    """Bind a preflight to the recipe that will actually run."""
+    import bhakti_shuffle_semantics as semantics
+    return stamp_qualification({'assessment': 'reviewed', 'outcome': 'known', 'method': {
+        'id': 'source-grounded-semantic-review', 'version': semantics.METHOD_VERSION,
+        'model': model, 'fingerprint': semantics.semantic_method_fingerprint(model),
+        'projectionVersion': semantics.PROJECTION_VERSION,
+        'projectionFingerprint': semantics.projection_fingerprint()}}, 'semantic', policy)
+
+
 def assess_song_profiles(root, slug, reader, audio_path, options, snapshot):
     """Run only the new assessment stages; caller provides a frozen input snapshot.
 
@@ -896,18 +950,15 @@ def assess_song_profiles(root, slug, reader, audio_path, options, snapshot):
     root = Path(root); song_dir = root / 'songs' / slug
     policy, _, taxonomy = _configuration(root)
     model = options.model
-    anticipated = stamp_qualification({'assessment': 'reviewed', 'outcome': 'known', 'method': {
-        'id': 'source-grounded-semantic-review', 'version': semantics.METHOD_VERSION,
-        'model': model, 'fingerprint': semantics.semantic_method_fingerprint(model),
-        'projectionVersion': semantics.PROJECTION_VERSION,
-        'projectionFingerprint': semantics.projection_fingerprint()}}, 'semantic', policy)
-    _qualified(anticipated, 'semantic', reader, policy)
+    anticipated = anticipated_semantic(policy, model)
+    cached_only = _qualified(anticipated, 'semantic', reader, policy, slug=slug,
+                             taxonomy=taxonomy, preflight=True)
     cache = song_dir / '.transcription/pipeline/shuffle'
     media_hash = file_hash(Path(audio_path))
     audio_receipt = audio.analyze_audio(Path(audio_path), expected_sha256=media_hash, cache_path=cache / 'audio.json')
     audio_part = stamp_qualification(audio.audio_summary(audio_receipt), 'audio', policy)
     _qualified(audio_part, 'audio', reader, policy)
-    semantic_options = semantics.SemanticOptions(model=model, allow_paid=True,
+    semantic_options = semantics.SemanticOptions(model=model, allow_paid=not cached_only,
         timeout=getattr(options, 'timeout', 300), deadline_at=getattr(options, 'unit_deadline_at', None))
     semantic_record = semantics.assess_semantics(reader, taxonomy, options=semantic_options, cache_dir=cache / 'semantic')
     semantic_part = stamp_qualification(semantics.semantic_summary(reader, taxonomy, semantic_record), 'semantic', policy)
