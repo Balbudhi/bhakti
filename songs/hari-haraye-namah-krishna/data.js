@@ -42,7 +42,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 37,
       "title": "Hari Haraye Namaḥ Kṛṣṇa",
-      "poet": "",
+      "poet": "Narottama Dāsa Ṭhākura",
       "note": ""
     }
   ],

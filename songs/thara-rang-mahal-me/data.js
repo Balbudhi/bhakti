@@ -37,7 +37,55 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "Haraday Māhīṃ Ārsī",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Ūṃce Mahal Cunāvate",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "Āyā Hai Sab Jāegā",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 15,
+      "title": "Sab Āyā Ekaī Ghāṭ Se",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 19,
+      "title": "Alag Alag Bāṭoṃ Meṃ",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 35,
+      "title": "Ghāṭe Pāṇī Sab Bhare",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 39,
+      "title": "Us Ghāṭ Ko Jab Bhī Ham Parakheṅge",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 41,
+      "title": "Jo Tū Sāṃcā Bāṇiyā",
+      "poet": "Kabīr"
+    },
+    {
+      "sequenceIndex": 45,
+      "title": "Thārā Raṅg Mahal Meṃ",
+      "poet": "Kabīr"
+    }
+  ],
+  "writerAttribution": "Poet (verses)"
 };
 
 window.SONG_LINES = {

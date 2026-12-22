@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Ham Kathā Sunāte",
   "subtitle": "Rāma",
-  "credit": "Ravindra Jain · Kavita Krishnamurthy & Hemlata & Ravindra Jain",
+  "credit": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
   "pageCredit": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
-  "writer": "Ravindra Jain",
+  "writer": "",
   "singer": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
   "composer": "Ravindra Jain",
   "languages": [
@@ -41,7 +41,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Oṃ Śrī Mahāgaṇādhipataye Namaḥ",
+      "poet": "",
+      "note": ""
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Ham Kathā Sunāte",
+      "poet": "Ravindra Jain",
+      "note": ""
+    }
+  ]
 };
 
 window.SONG_LINES = {

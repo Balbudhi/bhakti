@@ -2829,6 +2829,20 @@
         "sha256": "18696cfb738b7f9b90fd7cb6b548337e115e25c61a903c16f7eac47db59ace93"
       }
     ],
+    "jay-jay-kedara": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/56976ed82679efcf58526396d390e9e41969af35b511611d9402bfb20f824c20.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "56976ed82679efcf58526396d390e9e41969af35b511611d9402bfb20f824c20",
+        "masterSha256": "9df774624be8efe894f3d09b28e6c119aabc2b3ebb94bf645245677f0771e49e"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d567f2040f6d7f89efde37c7ce168632aac0a5fed21a25c494f47c184e236967.m4a",
+        "type": "audio/mp4",
+        "sha256": "d567f2040f6d7f89efde37c7ce168632aac0a5fed21a25c494f47c184e236967",
+        "masterSha256": "1b55dc4b09300922754c484a1fecd8463b0d8113299f5b925500e03ce045ee9b"
+      }
+    ],
     "jay-radha-raman-hari-bol": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jay-radha-raman-hari-bol-bc6cfaa7a9783cf104d15e27b9d80cdcc0049d52fb6f365b34fe9555b4cfdbe7.m4a",
@@ -3173,6 +3187,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kahan-ke-pathik-kahan.m4a",
         "type": "audio/mp4",
         "sha256": "75bc641be06587472dea8b2bc562c6160cdf12284a2c7531d02b1fcc7016e623"
+      }
+    ],
+    "kahan-se-aaya-kahan-jaaoge": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3bfba16622b30ab3e0e9a85722cf643973659ab9e02bf80a7ac061e841461c9f.m4a",
+        "type": "audio/mp4",
+        "sha256": "3bfba16622b30ab3e0e9a85722cf643973659ab9e02bf80a7ac061e841461c9f"
       }
     ],
     "kahe-re-ban-khojan-jai": [
@@ -5041,6 +5062,14 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/o-bhagwan.m4a",
         "type": "audio/mp4",
         "sha256": "213de0d32889f6bb8395f858f7463c01803e55d47fe6196faf7fdea54b752df0"
+      }
+    ],
+    "o-duniya-ke-rakhwale-navras": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/77fb299ca347ab034b6ffcf881bc7c7413fdc34fedf17d240df610e41b21cb54.m4a",
+        "type": "audio/mp4",
+        "sha256": "77fb299ca347ab034b6ffcf881bc7c7413fdc34fedf17d240df610e41b21cb54",
+        "masterSha256": "e8f2af20e541f3865e9949228305dd080f0b72f2e4e72c64ba092faaa6a49d8d"
       }
     ],
     "o-jag-ke-palanhare": [
@@ -6965,6 +6994,20 @@
         "masterSha256": "629fa01e1d36c69d4666d2ad08db9e1b3456e457f05f3efba81b72559a240134"
       }
     ],
+    "tere-bhagat-karan-ardasan": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/436407b75e9b0d499bd3dbaf9bb266dba44ae90888ce39159f69bb99ab7ee228.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "436407b75e9b0d499bd3dbaf9bb266dba44ae90888ce39159f69bb99ab7ee228",
+        "masterSha256": "f7e8eb749b118bf30df7e033125d9b3f6ae4c311ffcff321944eeb51bd50acb0"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/52d8b33b438c2846b0fe84e858ab908591c497642189ad454fe779c17ecb6fde.m4a",
+        "type": "audio/mp4",
+        "sha256": "52d8b33b438c2846b0fe84e858ab908591c497642189ad454fe779c17ecb6fde",
+        "masterSha256": "993484193377d0a2005c366dff35c82cd572529d5f90a0fa1207dd452271ecfd"
+      }
+    ],
     "tere-damru-ki-dhun-sunke": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/659babe9a26756b3f63a34192aef9d7dbd3cdb8ff23542dbb74c684a4c3eca56.webm",
@@ -7347,6 +7390,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/uyarvara-uyar-nalam-b69e007491f63df29640568ccd599c7eb7aa4d5bf1c5f013133823b123d28b18.m4a",
         "type": "audio/mp4",
         "sha256": "b69e007491f63df29640568ccd599c7eb7aa4d5bf1c5f013133823b123d28b18"
+      }
+    ],
+    "vaat-disu-de": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c9deb19a17ba85bc81757ef69641375d30f97c4bd82081f8fad9e022faf113db.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "c9deb19a17ba85bc81757ef69641375d30f97c4bd82081f8fad9e022faf113db",
+        "masterSha256": "b5f23e7f61f7d66acfba6bb01129a6b6b7458ca8e81042f42c51695018314e03"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b19dbcfa92feffffa06fcbbe082d48351629ef668f2eb03b9415eaba43cab273.m4a",
+        "type": "audio/mp4",
+        "sha256": "b19dbcfa92feffffa06fcbbe082d48351629ef668f2eb03b9415eaba43cab273",
+        "masterSha256": "aca11bee4cf43310901fcc9fa54a311677d57684d455c55b7048d6b6b01c47b0"
       }
     ],
     "vaishnav-jan-to": [

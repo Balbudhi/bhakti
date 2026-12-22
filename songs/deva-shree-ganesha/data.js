@@ -31,7 +31,7 @@ window.SONG_META = {
   "sectionNotices": [
     {
       "sequenceIndex": 42,
-      "title": "Ghālin Loṭāṅgaṇ",
+      "title": "Ghālīn Loṭāṅgaṇ",
       "poet": "Nāmadev",
       "note": ""
     },

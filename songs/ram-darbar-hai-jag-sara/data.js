@@ -26,6 +26,16 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=pVMggSqddFY",
   "sectionNotices": [
     {
+      "sequenceIndex": 0,
+      "title": "Taittirīya Upaniṣad · 1.11",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 2,
+      "title": "Rām Darbār Hai Jag Sārā",
+      "poet": "Ravindra Jain"
+    },
+    {
       "sequenceIndex": 11,
       "title": "Rāmacaritamānasa · Uttarakāṇḍa",
       "poet": "Tulsīdās",

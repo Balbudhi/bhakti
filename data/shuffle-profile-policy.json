@@ -182,6 +182,32 @@
             "verdict": "accept-exact-input",
             "reason": "The Hindi refrain acclaims Rāma and the power of reciting his name. The verses narrate the incarnations of Viṣṇu, including Narasiṃha protecting Prahlāda and Kṛṣṇa slaying Kaṃsa. The three Pāli refuge responses belong to the Buddha episode, with a Hindi line on love and nonviolence overlapping them. They support the secondary refuge theme. The bow and marriage in Janaka’s court place Śiva and Sītā in that episode. All 28 distinct lines are accounted for."
           }
+        },
+        "7b8b0accbcf430586732940c1c95de16019507be284a87c695568d98e3dc4a48": {
+          "slug": "kahan-se-aaya-kahan-jaaoge",
+          "languages": [
+            "Malvi",
+            "Hindi"
+          ],
+          "recordHash": "9fd10f66a67d7d98750ed5dc423ec81119fca26748e824c68386cbe2ac7372b7",
+          "summaryHash": "04e5f45d25fc3aae4766aa346cf1e8ff7fa3f8c328ea2035009a3ebc058d1dfa",
+          "verification": {
+            "readerSha256": "4448690fa74f8d7c42c94844fb7dc440a18a0e30adfbd4bd0c0bf61173781246",
+            "checks": "The complete reader, extraction and review match the cached requests and responses. The second request includes the exact proposal.",
+            "extraction": {
+              "requestSha256": "5645f74135e15fbbb5c36b1f0ae5a7c63ce81e877b931f79f61ed5582d38359b",
+              "responseSha256": "c23d33c8b25fc3abeb67359246bf7bd74135a16571ea6719dbd940977bb4bab1"
+            },
+            "review": {
+              "requestSha256": "42bfbcb27c9d0d13c00e9dac0d279704c6134d1c6e46ab2c01196a894dec7bff",
+              "responseSha256": "272821e1536c034322e8d2394cf2191774556fb0216518b5ab64c4abfbc63a81"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "The three opening Hindi sākhīs name a shared source and describe division along the way. The Malvi refrain turns the listener inward and assigns the true teacher the work of revealing the secret. Five stanzas expose the distance between public observance and inward conduct, from land seized by a judge to reading the Gītā without discernment. The closing signature returns to wandering in birth and death. All 31 distinct lines are accounted for."
+          }
         }
       },
       "supplementalEvidence": [
