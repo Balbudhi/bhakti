@@ -21144,6 +21144,48 @@ window.BHAKTI_SONGS = [
     "queueNumber": 9
   },
   {
+    "slug": "vithu-mauli-tu-mauli-jagachi",
+    "queueId": "03b92f6e",
+    "title": "Viṭhū Māūlī Tū Māūlī Jagācī",
+    "credit": "Jagdish Khebudkar · Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Vithu Mauli Tu Mauli Jagachi",
+      "Are Sansar Sansar",
+      "Are Sansaar Sansaar",
+      "Vithu Mauli Tu Mauli Jagaci",
+      "Vitthala",
+      "Visnu"
+    ],
+    "writer": "Jagdish Khebudkar",
+    "singer": "Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b13471bd64d56542abd1fa3d57db713c4face185bac9d3ac45c974eb7feb530b.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1e706f3db1fb926d2c91f0fa0141ab3c3bd9f8fcf29b10bbbd5e60935fac2a75.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Sudhir Phadke",
+      "Jaywant Kulkarni",
+      "Suresh Wadkar"
+    ],
+    "musicDirector": "Anil-Arun",
+    "subtitle": "Viṭṭhala",
+    "queueNumber": 654
+  },
+  {
     "slug": "raat-dhal-gayee",
     "queueId": "13b7a5a5",
     "title": "Rāt Ḍhal Gaī",
@@ -23696,4 +23738,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "1700946573076a02bc67b27f378cee5e0d16d3d54f7d8af17321b4ff0a7b7459";
+window.BHAKTI_SHUFFLE_REVISION = "7a2b89a800de1bf167b95596b6bd1bdd193aaa9f6c8113b4d7a09bbc4eb91a3a";
