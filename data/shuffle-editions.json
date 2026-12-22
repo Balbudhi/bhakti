@@ -125,6 +125,11 @@
       "id": 25,
       "inputDigest": "2ab2fa8ee8e5a9a0e3332f264316fe99256c01aa0e4629a4604204eeaee113ab",
       "archiveSha256": "3dc0a1a29f298d5f7d88de57fb1fe21c92e1dd21305491265724febb0966b601"
+    },
+    {
+      "id": 26,
+      "inputDigest": "b817da80450a60441edfb571750abbd7fcffa63b2a2a19391099e36b8c95ab47",
+      "archiveSha256": "013cd43102fee8f8651cc270b3966b3ce201416e15e9be34c1431ff9afe56743"
     }
   ]
 }

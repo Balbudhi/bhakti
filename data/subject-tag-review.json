@@ -6103,6 +6103,58 @@
         "inputHash": "e787dad48060bc5e1516c0cefd3a77ffdd3d6cd5c87e7c61b700c163782db42f",
         "reason": "The Mother associated with Śrī Rāmakṛṣṇa is Śāradā Devī of the Ramakrishna tradition. The poem uses the river Gaṅgā as her image and makes no appeal to Sarasvatī."
       }
+    },
+    "amay-de-ma-pagal-kore": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "44d3ffadf3cbd792026b217d0a336ff20b777cebad70f97c9f68684540ec1e34",
+        "reason": "The poet asks the Mother to make him mad with love. Kṛṣṇa figures in the explanation of Caitanya among the examples of people intoxicated by that love."
+      }
+    },
+    "har-har-mahadev-shambhu": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "28bf1b73be8f6a618249219ba25ac50321e1082a9d157f4b27ad4f61e3696bc1",
+        "reason": "The verse calls Śiva Pārvatī’s husband as it praises his unthinking generosity. The prayer and repeated call are to Śiva."
+      }
+    },
+    "ma-go-samay-to-thakbe-na": {
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "2ceab81976acec7db4e075a49fab1858663043658d31692a7618265d05b730c6",
+        "reason": "The plea asks whether the Mother’s saving name Durgā will prove an empty name, then asks what disgrace this would bring upon Śyāmā. Both lines form a single appeal to Kālī."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "39d1200bcedeb1ac99e432bd1647ae120006239fe1fe7442d06efd02c836eb25",
+        "reason": "The singer addresses Śyāmā as his Mother. Her dark name refers to Kālī throughout."
+      }
+    },
+    "mago-anandamoyee": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "499825ac04d36c55be73e1c2f3ec9a03b51153f899a5418380ecb6dd200cd447",
+        "reason": "Harasundarī identifies the beautiful consort of Hara. The singer fears that no one will call upon Durgā if he dies. This appeal is to her."
+      }
+    },
+    "tor-mato-ma-eto-apan": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "617bc3ecf7fff5d0acd946b447dd70a50a7321ea2d9cf15d8acb6422aead2d8f",
+        "reason": "The singer asks Mother Śyāmā who else could be so close to him. Śyāmā is the Goddess Kālī in this prayer."
+      }
+    },
+    "tribhuvan-pati-ki-dekh-udarta": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "d39fab031da54d1db2eae313f2643a7ea58a70599698718906362bbced6af210",
+        "reason": "Vaikuṇṭha is the home at stake in the account of Kṛṣṇa’s gifts to Sudāmā. The action being celebrated is Kṛṣṇa’s generosity."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "c14004b2a048c45cb5819223c0c7e6cd50375aa1a2be5f7227f30993b47bdf91",
+        "reason": "Lakṣmī speaks in astonishment and intervenes in the giving of the last gift. She participates in the episode about Kṛṣṇa and Sudāmā."
+      }
     }
   }
 }
