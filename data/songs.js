@@ -9351,6 +9351,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 480
   },
   {
+    "slug": "jeevan-jyot-jale",
+    "queueId": "cc9bec5e",
+    "title": "Jīvan Jot Jale",
+    "credit": "Kavita Krishnamurti Subramaniam",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Jeevan Jyot Jale",
+      "Jeevan Jot Jale",
+      "Jivan Jyot Jale",
+      "जीवन ज्योत जले",
+      "Aaye Ram Sita Ke Sang",
+      "Jivan Jot Jale",
+      "Rama",
+      "Sita",
+      "Sakti"
+    ],
+    "writer": "Kavita Krishnamurti Subramaniam",
+    "singer": "Kavita Krishnamurti Subramaniam",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f1284ad8b98c8c871da62c19623a1b3e89b373c12946c3bba230a281fc5c6c8f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 648
+  },
+  {
     "slug": "jauban-dhan",
     "queueId": "01d01836",
     "title": "Jobaṇ Dhan",
@@ -10585,6 +10621,39 @@ window.BHAKTI_SONGS = [
     "queueNumber": 295
   },
   {
+    "slug": "srimannarayana-annamacharya",
+    "queueId": "9e8adf5b",
+    "title": "Śrīmannārāyaṇa",
+    "credit": "Annamācārya · M. S. Subbulakshmi",
+    "languageTags": [
+      "Telugu"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Shreeman Narayana",
+      "Sriman Narayana",
+      "Srimannarayana",
+      "Annamayya",
+      "Annamacarya",
+      "Visnu",
+      "Venkatesa"
+    ],
+    "writer": "Annamācārya",
+    "singer": "M. S. Subbulakshmi",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9cfefe77ad090c2f01ce898789b1a7d29bad56b961d6984f62973a344e850979.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 649
+  },
+  {
     "slug": "dasana-madiko-enna",
     "queueId": "53243293",
     "title": "Dāsana Māḍiko Enna",
@@ -11226,6 +11295,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 571
+  },
+  {
+    "slug": "jagat-mein-unki-miti-hai-chinta",
+    "queueId": "da4ea1f7",
+    "title": "Jagat Meṃ Unkī Miṭī Hai Ciṃtā",
+    "credit": "Maninder Ji",
+    "languageTags": [
+      "Hindi",
+      "Punjabi"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Jagat Me Unki Miti Hai Chinta",
+      "Jagat Mein Unki Miti Hai Chinta",
+      "Jo Tere Charno Mein Aa Gire Hain",
+      "Vaishno Devi",
+      "Jagat Mem Unki Miti Hai Cimta",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Maninder Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/54cf0a8dcd8a5540ceb56b46b7352fba73ee3b7497de992d71cb6727414bf9b0.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b781262c64cc5ad772e72a5906edd3f90f14bda8e6d0e18365a4e9610872b962.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 647
   },
   {
     "slug": "maiya-tumhi-daya-karo",
@@ -15292,6 +15399,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 22
   },
   {
+    "slug": "itni-shakti-hamen-dena-data",
+    "queueId": "0dfd4d96",
+    "title": "Itnī Śakti Hameṃ Denā Dātā",
+    "credit": "Abhilash · Pushpa Pagdhare & Sushma Shrestha",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Itni Shakti Hame Dena Data",
+      "Ankush",
+      "Abhilaash",
+      "Sushma Shresht",
+      "Itni Sakti Hamem Dena Data"
+    ],
+    "writer": "Abhilash",
+    "singer": "Pushpa Pagdhare & Sushma Shrestha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c63dd7f9793576c61bcb391d20c886d34c494ca731ed3c3480807349c81fa36b.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3f40689645df6ac531a6fa02f8b0ca51108612bff3d8e4023a5638c50e5efe58.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Pushpa Pagdhare",
+      "Sushma Shrestha"
+    ],
+    "musicDirector": "Kuldeep Singh",
+    "queueNumber": 646
+  },
+  {
     "slug": "mangalam-jaya-mangalam",
     "queueId": "d12c17d8",
     "title": "Maṅgaḷam Jaya Maṅgaḷam",
@@ -17517,6 +17660,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Hanumān",
     "queueNumber": 59
+  },
+  {
+    "slug": "vo-vali-sare-jag-da",
+    "queueId": "5ff83baf",
+    "title": "Vo Vālī Sāre Jag Dā",
+    "credit": "Sarita Joshi",
+    "languageTags": [
+      "Punjabi",
+      "Hindi",
+      "Braj"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Vo Vaali Saare Jag Da",
+      "Vo Kinna Sohna Lagda",
+      "Vo Aaya Nandlal",
+      "Nand Ghar Anand Bhayo",
+      "Sumiran The Inner Peace",
+      "Vo Vali Sare Jag Da",
+      "Krsna"
+    ],
+    "writer": "",
+    "singer": "Sarita Joshi",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e50fc1433c83a6e3bf10cd7b821e3ff3a7ff6196aac9e995a931d312633df105.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/288409475b6487f4b5c43fcd8bdd0c6ca7e5b44ccd87a9d2243bea3afdf727f2.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 650
   },
   {
     "slug": "thaari-marji",
@@ -23405,4 +23586,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "26a5b4f6f2b3a34b13300ff329e39cd7109222c27c07f0c596ffc2f81e34e792";
+window.BHAKTI_SHUFFLE_REVISION = "96e5369056f238d1681088f9a79199304fc5c70563e7d2bcd45fc9e81e7ead4a";
