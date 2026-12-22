@@ -210,6 +210,11 @@
       "id": 42,
       "inputDigest": "5ba4ea08ed388bf9d7dc0e33aad11ae3ceca1d1186a0786b2fc879bc57f48d60",
       "archiveSha256": "366442c194f1025ada542aa2f39310fd4d4ca93028d34f66752cbd0950847eff"
+    },
+    {
+      "id": 43,
+      "inputDigest": "06b77dd9a1e2d6b4d508b922338468a3cc6d35cfc240eea8d76db92c3b540d0c",
+      "archiveSha256": "e2861939f9f542d069e440f0c48bf528369e2b62ac15d22f77bff5ae135c32ea"
     }
   ]
 }

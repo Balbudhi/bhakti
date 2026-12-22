@@ -2656,6 +2656,56 @@ window.BHAKTI_SONGS = [
     "queueNumber": 397
   },
   {
+    "slug": "jai-raghunandan-jai-sitaram",
+    "queueId": "7a201228",
+    "title": "Jay Raghunandan Jay Siyārām",
+    "credit": "Asha Bhosle & Mohammed Rafi · Ravi",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Jai Raghunandan Jai Sitaram",
+      "Jai Raghunandan Jai Siyaram",
+      "Jai Raghunandan Jai Siya Ram",
+      "Gharana",
+      "Gharana 1961",
+      "Gharana movie",
+      "जय रघुनंदन जय सीताराम",
+      "Jay Raghunandan Jay Siyaram",
+      "Rama",
+      "Sita",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Asha Bhosle & Mohammed Rafi",
+    "composer": "Ravi",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a93e1673e98f9300dc386a46e0bd01faa64a4c986202f3c9f2684b680f1e9a08.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/69400e0985723bb739b569ef02281093a5fcf9ece319fa15a027093cafeb298f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Asha Bhosle",
+      "Mohammed Rafi"
+    ],
+    "sectionPoets": [
+      "Shakeel Badayuni"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 669
+  },
+  {
     "slug": "hardam-lau-lagata-ja",
     "queueId": "8b02292e",
     "title": "Agar Hai Śauq Milne Kā",
@@ -21149,6 +21199,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 134
   },
   {
+    "slug": "lena-hue-so",
+    "queueId": "6c8468fe",
+    "title": "Lenā Hue So",
+    "credit": "Rohal Faqir · Sounds of Isha",
+    "languageTags": [
+      "Rajasthani"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Lena Hue So",
+      "Lena Hue So Leeje Mhara Bhaida Re",
+      "Rohal Fakir",
+      "Royal",
+      "Alaap",
+      "Nirguna"
+    ],
+    "writer": "Rohal Faqir",
+    "singer": "Sounds of Isha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/008454b84b1eb43562f734aee274c8b2be4063aa552c104d1616cbd4507503cf.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c0494b242e7dcd0920f874f866effeb68e41cbe796b73c9e8b3c8c10c1123644.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 670
+  },
+  {
     "slug": "nirguna-galiya",
     "queueId": "41165975",
     "title": "Nirguṇa Galiyā̃",
@@ -24261,4 +24346,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "acc30155a110f3c229141f5644e9a030355edcd1f3c2282ab6acdce1d7abbd55";
+window.BHAKTI_SHUFFLE_REVISION = "187b2658f80380c07857485e67eace647119f83a66b25d653912dd06e945654c";
