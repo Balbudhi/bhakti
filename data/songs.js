@@ -20350,6 +20350,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 636
   },
   {
+    "slug": "bhulo-jaave-re",
+    "queueId": "9ddae809",
+    "title": "Bhūlo Jāve Re",
+    "credit": "Jiyā Rām · Sounds of Isha",
+    "languageTags": [
+      "Rajasthani"
+    ],
+    "subjectTags": [
+      "Guru"
+    ],
+    "searchAliases": [
+      "Bhulo Jaave Re",
+      "Bhulo Jave Re",
+      "Alaap",
+      "Songs from Sadhguru Darshan",
+      "Jiya Ram"
+    ],
+    "writer": "Jiyā Rām",
+    "singer": "Sounds of Isha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93f5e0abe61bc8cd9251f09230554cd1cc69621e203761f30a591d3c07c533de.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4180f842c42a971fb42a3f5b3df046830ae1f1904db9e3eee3845908f2ce5f7b.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Guru",
+    "queueNumber": 653
+  },
+  {
     "slug": "mero-man-anat-kahan",
     "queueId": "3a05ed42",
     "title": "Mero Man Anat Kahā̃ Sukh Pāve",
@@ -23662,4 +23696,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "cb20615cf67381384b6be71e1d215437b033b2097653df334b3b36941469efe4";
+window.BHAKTI_SHUFFLE_REVISION = "1700946573076a02bc67b27f378cee5e0d16d3d54f7d8af17321b4ff0a7b7459";
