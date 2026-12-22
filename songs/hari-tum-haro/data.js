@@ -753,10 +753,10 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 9.18,
-    "end": 49.74
+    "end": 37.08
   },
   {
-    "start": 49.74,
+    "start": 37.08,
     "end": 59.46
   },
   {

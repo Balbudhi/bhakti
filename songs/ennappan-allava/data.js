@@ -860,7 +860,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 42.78,
+    "start": 45.36,
     "end": 81.46
   },
   {
@@ -869,10 +869,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 84.66,
-    "end": 93.16
+    "end": 109.32
   },
   {
-    "start": 93.16,
+    "start": 109.32,
     "end": 118.24
   },
   {
@@ -905,10 +905,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 170.64,
-    "end": 204.98
+    "end": 179.1
   },
   {
-    "start": 204.98,
+    "start": 179.1,
     "end": 205.04
   },
   {
@@ -945,34 +945,34 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 255.02,
-    "end": 272.34
+    "end": 262.0
   },
   {
-    "start": 272.34,
-    "end": 277.1
+    "start": 262.0,
+    "end": 366.44
   },
   {
-    "start": 277.1,
-    "end": 282.28
+    "start": 366.44,
+    "end": 373.1
   },
   {
-    "start": 282.28,
-    "end": 286.94
+    "start": 373.1,
+    "end": 379.62
   },
   {
-    "start": 286.94,
-    "end": 287.82
+    "start": 379.62,
+    "end": 382.72
   },
   {
-    "start": 287.82,
-    "end": 319.66
+    "start": 382.72,
+    "end": 385.9
   },
   {
-    "start": 319.66,
-    "end": 389.08
+    "start": 385.9,
+    "end": 395.38
   },
   {
-    "start": 389.08,
+    "start": 395.38,
     "end": 398.46
   },
   {

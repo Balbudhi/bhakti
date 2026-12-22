@@ -1990,10 +1990,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 86.26,
-    "end": 92.04
+    "end": 91.5
   },
   {
-    "start": 92.04,
+    "start": 91.5,
     "end": 92.62
   },
   {

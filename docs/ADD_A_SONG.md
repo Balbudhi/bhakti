@@ -77,6 +77,11 @@ full service together when that is the requested work.
   Check those lines only. If a line still cannot be made out after a second source and a
   second listen, use the paid audio model once for that passage (section 5), then leave
   the song unpublished with a note if it is still unclear. Never guess a line.
+- For an assembled reader in the catalogue, run `python3 scripts/audit_lyric_pacing.py SLUG`
+  to flag lines that flash past or run unusually fast. Omit the slug to screen the
+  whole catalogue. Compare the flagged line and both neighbors with the recording,
+  the actual repeat count and other returns. Keep genuine vocal overlaps. Move a
+  cue only when evidence locates the first syllable, never from speed alone.
 
 ## 2. The translation
 

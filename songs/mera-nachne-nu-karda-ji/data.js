@@ -3841,10 +3841,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 381.18,
-    "end": 382.28
+    "end": 382.94
   },
   {
-    "start": 382.28,
+    "start": 382.94,
     "end": 386.56
   },
   {
