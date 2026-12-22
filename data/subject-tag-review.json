@@ -6079,6 +6079,30 @@
         "inputHash": "268245f90c0d6138f80652121ce80d4e88bcfd46408c07571d470e587c1f87d8",
         "reason": "The last verse identifies the same Sāī̃ with Śiva and Śyāma before returning to his name. Neither receives an independent prayer."
       }
+    },
+    "sai-ram-tera-sahara": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "e4e045ff85d6e171201e2e8dd4896523c03a99ff85fa634ac86a75e7654b9ba4",
+        "reason": "The opening call and the return to Śirḍī address Sāī̃ Rām. The singer asks that his name come with every breath. The boat, the feet and the plea for refuge all belong to this same prayer to Sāī̃."
+      }
+    },
+    "sri-ramakrishna-prema-suradhuni": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "036a9928f10c195c084ee2b4749577c52b6297f4d9b6d5f26e8999fd8edfaacf",
+        "reason": "Rāma occurs as part of the name Śrī Rāmakṛṣṇa. It is his love that the Mother embodies as a heavenly river. The prayer addresses her."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "efd9cf9635dc55c8c5bee0637a6e7791ef0d0b1cbade479c49bab75be20533a7",
+        "reason": "Kṛṣṇa belongs to Śrī Rāmakṛṣṇa’s name. The verses celebrate Śāradā Devī taking human form and soothing every heart."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "e787dad48060bc5e1516c0cefd3a77ffdd3d6cd5c87e7c61b700c163782db42f",
+        "reason": "The Mother associated with Śrī Rāmakṛṣṇa is Śāradā Devī of the Ramakrishna tradition. The poem uses the river Gaṅgā as her image and makes no appeal to Sarasvatī."
+      }
     }
   }
 }

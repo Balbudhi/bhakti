@@ -2088,6 +2088,13 @@
         "sha256": "e9b858cf727b1a432dd18092ba64fe5f616a85ebc184c17fcc18f089c0eacae3"
       }
     ],
+    "mahakal-mahadeva": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mahakal-mahadeva-5d739a3c4ad0f1d839881e1a232413aced8e65e3d587522dc8a6da4e05df347a.m4a",
+        "type": "audio/mp4",
+        "sha256": "5d739a3c4ad0f1d839881e1a232413aced8e65e3d587522dc8a6da4e05df347a"
+      }
+    ],
     "maharaj-bhavani-brahmabhuvan-ki-rani": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/maharaj-bhavani-brahmabhuvan-ki-rani.m4a",
@@ -2652,6 +2659,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/neelkanth-mahadev-dayalu-13a017d27a2e4556b25388f0d02cf2d3faadfdd756629c3ee9d40b65593a3825.m4a",
         "type": "audio/mp4",
         "sha256": "13a017d27a2e4556b25388f0d02cf2d3faadfdd756629c3ee9d40b65593a3825"
+      }
+    ],
+    "nirankar-narayan": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/nirankar-narayan-89fb25ac0f059a7f523762133d2b5ae412d3f18632aabca07adecc53d05382c1.m4a",
+        "type": "audio/mp4",
+        "sha256": "89fb25ac0f059a7f523762133d2b5ae412d3f18632aabca07adecc53d05382c1"
       }
     ],
     "nirguna-galiya": [
@@ -3249,6 +3263,13 @@
         "sha256": "0b986ce211a5fd10b2eeb03697723c5f5f87477cf37360bc9ce66cf4db4cc988"
       }
     ],
+    "sai-ram-tera-sahara": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-ram-tera-sahara-cdec02853eeccc1ae1b2d0428cef1cf83c47d1b9b3f0f03eaea7b0dfb8e311e1.m4a",
+        "type": "audio/mp4",
+        "sha256": "cdec02853eeccc1ae1b2d0428cef1cf83c47d1b9b3f0f03eaea7b0dfb8e311e1"
+      }
+    ],
     "sai-sai-bol-sai-sai-bol": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-sai-bol-sai-sai-bol.mp3",
@@ -3441,6 +3462,13 @@
         "sha256": "8f7c4a17ceab405716a98ada5238768293440236b75db2b1f4cfec3a3c3a3e65"
       }
     ],
+    "shankara-jeevan-varada": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shankara-jeevan-varada-48d595581041db018296048f09315e183090be1a164ca72473afde23bead80de.m4a",
+        "type": "audio/mp4",
+        "sha256": "48d595581041db018296048f09315e183090be1a164ca72473afde23bead80de"
+      }
+    ],
     "sharada-vidyadani-dayani": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sharada-vidyadani-dayani.m4a",
@@ -3541,6 +3569,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiva-shiva-hoi-prasanna.m4a",
         "type": "audio/mp4",
         "sha256": "bc486226bf7f0b17564ec1fbb4f51231b2f7e3bd24cf3f7abfc0e3fe6b8b4a1b"
+      }
+    ],
+    "shiva-shiva-shiva": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shiva-shiva-shiva-523e68f0d657f08bec15f25dfdb57860d2d8a70ededd67ccd04ff996f52caa89.m4a",
+        "type": "audio/mp4",
+        "sha256": "523e68f0d657f08bec15f25dfdb57860d2d8a70ededd67ccd04ff996f52caa89"
       }
     ],
     "shrdi-sai-dwarka-maai": [
@@ -3710,6 +3745,18 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sri-mahalakumi-deviye-ef7d4ffb675d14a9964232921e04bea4ae213304cf6a0fa4a1ef8664af07002c.mp3",
         "type": "audio/mpeg",
         "sha256": "ef7d4ffb675d14a9964232921e04bea4ae213304cf6a0fa4a1ef8664af07002c"
+      }
+    ],
+    "sri-ramakrishna-prema-suradhuni": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sri-ramakrishna-prema-suradhuni-0e23459ef272194a0d1425b88d744baeddcd3fad20b9c37a5f143a91025b368b.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "0e23459ef272194a0d1425b88d744baeddcd3fad20b9c37a5f143a91025b368b"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sri-ramakrishna-prema-suradhuni-bab436be3bbbcfa350e0d270632f8492060159e25f662511bca8656e8bce8622.m4a",
+        "type": "audio/mp4",
+        "sha256": "bab436be3bbbcfa350e0d270632f8492060159e25f662511bca8656e8bce8622"
       }
     ],
     "sukh-ka-dukh-ka": [
