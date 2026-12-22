@@ -6345,6 +6345,178 @@
         "inputHash": "6bd9ab186f258dc6f5a6e32b6ed111e44d5a85f498a5bb34136d1f0b8e29e49d",
         "reason": "Śiva chants Rāma’s name and serves as an example to the mind addressed by the singer."
       }
+    },
+    "he-maruti-sari-ram-katha-ka-sar": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "0eba6a4c3c1cd51b7da83b385dc05494893daa1eafc357a55a7deaebc9121fad",
+        "reason": "The song finds Rāma’s story in Māruti’s eyes. Even the diamond of Rāma’s name describes the treasure Hanumān offers. The praise throughout is of Hanumān."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "747147f833ef8e5751ccb6d8b54da2813f91a9cff0e1aa1bd3700024b1cb95ae",
+        "reason": "The singer traces the love in Hanumān’s eyes to Sītā within his praise of Māruti."
+      }
+    },
+    "jai-ganesh-deva": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "078e66ffabea0015a014ab2de1550abebba85171575fe012047464d9affdb132",
+        "reason": "Mahādeva identifies Gaṇeśa’s father in the ārati offered to the son."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "7e9bade3f096f381174e4e287c10eb44e911fe1ef32f0e024504bf10987729b0",
+        "reason": "Pārvatī is named as Gaṇeśa’s mother in the refrain praising the son."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "6fba7bee37a5145fb33a6a5dead5b77f9ce859145320feaad883b8d9727f991d",
+        "reason": "Sūr Śyām is the supplicant in the signature at the close of this Gaṇeśa ārati."
+      }
+    },
+    "janani-sivakamini": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "e762816e12fac8fdff7de2921ff0f20c3f3c76e332a3f1cbc5f92dbd7ae7b815",
+        "reason": "Śivakāminī addresses the Mother through her relationship to Śiva. The singers appeal to her for protection."
+      }
+    },
+    "mangal-bhavan-amangal-hari-geet-gaata-chal": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "813c7866786041389e397f1b29b86d93d6b3c98901f1dcfe277aa1ff24fc6224",
+        "reason": "Hari here continues the story of Rāma framed by the repeated Sītā Rāma chant."
+      }
+    },
+    "oi-shyama-bama-ke": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "101fa1209b1046136b5f79b59f97ed9bbd4a5c3694a85382693ba0f95a81449a",
+        "reason": "Śyāmā is the dark Mother Kālī who stands over Śiva."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "a3d47925ff699b894f75de823a7c180d086fa330031b1ddc9da8be6faf0c6adc",
+        "reason": "The conqueror of desire beneath the Mother’s feet helps the singer describe the sight of Kālī."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "a99636754bf88ff15f36e742a8fe6601463feebce731fdb459818966751ec86e",
+        "reason": "Rāma occurs in the poet’s signature Rāmprasād, who describes the Mother."
+      }
+    },
+    "ram-jai-jai-ram-main-to-ram-hi-ram-pukarun": {
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "59a4bdca850c040c08522f1ccd5929668662ce925b8564fd5ea2f8cd85f71ea4",
+        "reason": "Hanumān is the traveller drawn into the deception in the spoken episode. The sung refrain calls on Rāma."
+      }
+    },
+    "shyam-teri-bansi-pukare": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "fae830e3c47b1fa5e366639f14a8f0e5d8d56e24da8351ffe63d9e8aaf2ffacd",
+        "reason": "The flute calling Rādhā’s name introduces the comparison with Mīrā. The singer asks whom Kṛṣṇa does not belong to, extending the same love to all of Braj."
+      }
+    },
+    "jai-jai-suranayak-jan-sukhadayak": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "f4b19b6b5a308e427d513b5102d404bd4c7fa0aa8d9ac374507730e6b7db74f6",
+        "reason": "The daughter of the ocean identifies her beloved husband Viṣṇu, to whom the gods pray."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "8ecf9b88aae3a988383512a1a5f1a3aae97b61bf7a1b9aff500e96ed853d27db",
+        "reason": "Mukunda and the other names praise Viṣṇu as the gods seek his help in the Bālakāṇḍa."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "87f47bd6a02aaed75e8da1cb5c807fed14f457d2e958d39ff8e3d1c553bdbe55",
+        "reason": "Sāradā joins the Vedas, Śeṣa and the seers among those who cannot know Viṣṇu completely."
+      }
+    },
+    "kachi-che-kaya-thari": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "12ce822c0ac58996c4c053a06d2eff3d6c240191b4a9cf1f1c931e4fae1ca9b4",
+        "reason": "Rāma punctuates the admonition about the body’s frailty and the inward pilgrimage. The verses teach the seeker to find the sacred ford within the body."
+      }
+    },
+    "namo-narasimha-bhakta-prahlada": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "be98b01c7861c40d2f0aa0b2462eb4a50e54c924aae264ef308eb8813c8effb3",
+        "reason": "The abode of Śrī identifies the Nṛsiṃha whose peaceful form the singer seeks."
+      },
+      "Jagannātha": {
+        "decision": "dismiss",
+        "inputHash": "922f48e8b48299dba17dfe50a4c47b613434871ae3d2eef8e7f6682e76ba071f",
+        "reason": "Lord of the worlds names Nṛsiṃha in this appeal to Viṣṇu in his man-lion form."
+      }
+    },
+    "sabson-unchi-prem-sagai": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "f99e5f8aa1c3dfbad6d9ad5b9d4f0daa5756ef38a1fdd49b141dc996a96e67a4",
+        "reason": "Śabarī’s hospitality illustrates the power of love alongside other examples of devotion."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "21c794a8ca44abe706fe325dee09f0c149f8f46458e62639733737d710ef2ef6",
+        "reason": "Hari appears in the example of divine service to a devotee. The climactic Vṛndāvana scene locates the song’s praise in Kṛṣṇa."
+      }
+    },
+    "shyama-maa-ki-aamar-kalo": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "0f86d95d22e53af567fd3fe49621981386b9b67a2e8b2970c2ec7c4238705291",
+        "reason": "Śyāmā is explicitly Mother Kālī throughout the meditation on her colour."
+      }
+    },
+    "koi-lakh-kare-chaturai": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "d9852118ef82c11f131c228e8409cfe05e94aa87a86fca43634af5a76a87e833",
+        "reason": "The forest exile illustrates a claim about destiny. The verses exhort the listener to reflect on the consequences of action."
+      }
+    },
+    "mala-he-dattaguru-disale": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "de0653a5a191bd140370422de6189618e4b62909071c697667973d009db6b980",
+        "reason": "The singer recognizes the three gods seated together in the single vision of Dattaguru."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "e1fd9164880e562df2234ba842ae7ac5d0ef588969bc357b71db04ff08f5dadd",
+        "reason": "Maheśvara appears within the threefold form in which Dattaguru reveals himself."
+      }
+    },
+    "ramji-ki-nikli-savari": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "5199f813682d01bf3103ddc50c94fdb99eaaf88c3ee516ccf088fbe3f8e51077",
+        "reason": "The invocation identifies Rāma as the incarnation of Viṣṇu. The procession and the longing to see Rāma carry the song."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "2785628bc072019ab6cd8363760f919ae7720a9d61bd4d31194f61989084da7f",
+        "reason": "Sītā accompanies Rāma in the procession and later figures in the account of his exile and her abduction."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "c6fb8c394ad0d3c61781374d214cbbf427dbc7cbff1f5313330680bd093512c9",
+        "reason": "The innocent one is the charioteer being asked to slow down for the crowd. The word describes his guilelessness."
+      }
+    },
+    "tripurasundari-ga-may": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "b32007eda95afca36021fd8e94fa393076976cb4f9001ba220e0d30208fae7e1",
+        "reason": "Narahari is the poet asking the Mother to take him to her heart in the signature verse."
+      }
     }
   }
 }
