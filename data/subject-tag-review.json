@@ -7432,6 +7432,62 @@
         "inputHash": "e062ef42b19ba65b1a96fdefc300a3b18a392cb4f966d4cdc8cf6439ba4aec37",
         "reason": "The poet praises the Gosvāmīs for revealing the eternal play of Rādhā and Kṛṣṇa. The possible vocative Harā in the mantra is ambiguous."
       }
+    },
+    "sukhkarta-dukhharta": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "814913667e9ed370b3baa155f0834283882866e9be27d468effbf0c9e7964be6",
+        "reason": "Gaurī identifies Gaṇeśa through his mother in the appeal to her son."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "e95ef26558fba868f6526717f3f9418b404ea7d0ab2065ba3c4615ba253c5754",
+        "reason": "The signature names the speaker as Rāma’s servant. He awaits Gaṇeśa."
+      }
+    },
+    "deva-shree-ganesha": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "803c58fc0b8db245644300853afbe5e6f81c1923542b8c8053474188e487903f",
+        "reason": "The explanation of Gaṇeśa names his father."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "766ab33fa38907dea2d10de967695b459dc35aa3893259818878341a3e610c5c",
+        "reason": "The explanation of Gaṇeśa names his mother."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "3480883e558f06c863cec08fe5d696f93ecaabf9a9ed5b0b7521def24edeb428",
+        "reason": "The closing hymn identifies Rāmacandra as Jānakī’s lord."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "fe9d432003b77d91e72086e3a10dacbba09740f11637e3278cb32e86cbb96973",
+        "reason": "The relationship to Lakṣmī identifies Śrīdhara and Mādhava in the closing prayer."
+      }
+    },
+    "shendur-laal-chadhayo-vaastav": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "ba3568730b4508e0897f719580373c734b000575bb23346159c470f04c23bcbd",
+        "reason": "The opening praise describes Gaṇeśa as Hara’s son."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "b732519b26152daea44c8148d05e25aa5bcdd840b3367f3056da7cb0344e119d",
+        "reason": "The opening praise describes Gaṇeśa as Gaurī’s son."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "9488f1582dbed52909452065efb9ba91ed355bfd59e98d1a9a3107feb5d8abc2",
+        "reason": "The closing prayer addresses Jānakī’s lord Rāmacandra."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "85ee8e098b76ec72caa73753b3311d16e542e0501830fa6207540af4c42acfa5",
+        "reason": "Śrīdhara’s name identifies him as Lakṣmī’s consort."
+      }
     }
   }
 }

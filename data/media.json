@@ -242,6 +242,14 @@
         "sha256": "80b1a46232af1241c90e7481eab62115b7c1ffb455da9b1a3f010c6f1d45e109"
       }
     ],
+    "aisa-kya-kaam-kiya": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f2dc84b59c318f58fb0c1546d3bdf20bc3e811442eeea7f12e8bd668feb25b9a.m4a",
+        "type": "audio/mp4",
+        "sha256": "f2dc84b59c318f58fb0c1546d3bdf20bc3e811442eeea7f12e8bd668feb25b9a",
+        "masterSha256": "859799142aa0939e6e99bc3489884d5d6937f79c540683d54c33f7cbfe58667a"
+      }
+    ],
     "aisa-pyar-baha-de-maiya": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aisa-pyar-baha-de-maiya.webm",
@@ -1341,6 +1349,14 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dev-bade-data-bade.m4a",
         "type": "audio/mp4",
         "sha256": "b90d4ffce5454d56c370b7a314da151a95533408bc4a78feae6d3ae205b91b45"
+      }
+    ],
+    "deva-shree-ganesha": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b0773c81a77f9834df46483e680253f91f2b8d6c3fddc58c9ebb302b49bf0ef8.m4a",
+        "type": "audio/mp4",
+        "sha256": "b0773c81a77f9834df46483e680253f91f2b8d6c3fddc58c9ebb302b49bf0ef8",
+        "masterSha256": "598e27dc5339a2b78bc532ed9fe825f65f15de4ce9d286acc3dfaab4a521b6fa"
       }
     ],
     "devi-aparadha-kshamapana-stotram": [
@@ -5128,6 +5144,14 @@
         "sha256": "333e390121f0067c3dbec55b4c3940f93b148f3ef7ebadec79e68f416dce963d"
       }
     ],
+    "paluku-kanda": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d1d01eadee9912cd3d36b9d7218db2452066ecb64dbb142d680e84620f1e2c5d.m4a",
+        "type": "audio/mp4",
+        "sha256": "d1d01eadee9912cd3d36b9d7218db2452066ecb64dbb142d680e84620f1e2c5d",
+        "masterSha256": "0ec5111c40a6e1c3fcbb1eaab4b4a3a4410c85beb79ef2341f6de2611c938fce"
+      }
+    ],
     "pandharicha-vas-chandrabhage-snan": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pandharicha-vas-chandrabhage-snan-d98bb8a2f8047b4d939634c09dd1439cf50e46389da018bb29a2882c357a5a20.webm",
@@ -6263,6 +6287,20 @@
         "sha256": "f552e0c57e0306a8a5a42b39148b94e0e5fb1fdf6b10b58fa5c9c3009ab6414c"
       }
     ],
+    "shendur-laal-chadhayo-vaastav": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0efa3f9680b55cc19f2374dc7e881928365ef3e9bb4b858b52755861e710a40a.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "0efa3f9680b55cc19f2374dc7e881928365ef3e9bb4b858b52755861e710a40a",
+        "masterSha256": "b9237dd12c1a601f5bdc623093599bf541a409def9908113eafee31b24a2b694"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b6026d8787bbf394be4bf200d70b8e6e58811c666c71d84c547c51f20b2614c5.m4a",
+        "type": "audio/mp4",
+        "sha256": "b6026d8787bbf394be4bf200d70b8e6e58811c666c71d84c547c51f20b2614c5",
+        "masterSha256": "1cce2eb67fdbcc72e42da00c76e63d768c96b97712aa542ec0e61f2c9fa8a70a"
+      }
+    ],
     "sheronwali-kripa-kijiye": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sheronwali-kripa-kijiye.webm",
@@ -6723,6 +6761,20 @@
         "type": "audio/mp4",
         "sha256": "f5a286c2e19ebfaa88906f92e356a93c17c038ffe84df4728a2b9283ffc3252a",
         "masterSha256": "8bd70a509135d3110510b02e02643219a00dceb4a2f343ca6bb88159852662d4"
+      }
+    ],
+    "sukhkarta-dukhharta": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6abba2c365040f2ee66990f225855953cdb78909a9c44ffa09e2031bb318064f.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "6abba2c365040f2ee66990f225855953cdb78909a9c44ffa09e2031bb318064f",
+        "masterSha256": "20fead9fe3cf8ac91cdc6f33c27fac685a83d2362a17c644bbad1643316caa1d"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/062c959f8d84726de325143108ddb8f2a80c4da551d62d5a0b086845b968e22b.m4a",
+        "type": "audio/mp4",
+        "sha256": "062c959f8d84726de325143108ddb8f2a80c4da551d62d5a0b086845b968e22b",
+        "masterSha256": "8c41d0100d5a3601f892317c682947fba200a68e541fc8e6f0321506e98bc1a9"
       }
     ],
     "sumar-manva": [
@@ -7192,6 +7244,14 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/utha-utha-sadhu-sant-meshram-c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1.m4a",
         "type": "audio/mp4",
         "sha256": "c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1"
+      }
+    ],
+    "utho-utho-nandalal": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1a6b0507640a815b667eab4f81496738295344faa8315a0e9d3357a3a1d7c9bb.m4a",
+        "type": "audio/mp4",
+        "sha256": "1a6b0507640a815b667eab4f81496738295344faa8315a0e9d3357a3a1d7c9bb",
+        "masterSha256": "826d102a7229397c2ef7f44a6e3a3ac9aae75cf5125f89e62c9dac7d0b1a2ac2"
       }
     ],
     "uttho-uttho": [
