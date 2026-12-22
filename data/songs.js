@@ -8888,6 +8888,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 299
   },
   {
+    "slug": "bina-prem-dhiraj-nahin",
+    "queueId": "44fef8a6",
+    "title": "Binā Prem Dhīraj Nahī̃",
+    "credit": "Kabīr · K. J. Yesudas · Salil Chowdhury",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa",
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Bina Prem Dheeraj Nahin",
+      "Swami Vivekananda",
+      "Virah Bina Bairag",
+      "Bina Prem Dhiraj Nahi",
+      "Kabir",
+      "Nirguna",
+      "Rama"
+    ],
+    "writer": "Kabīr",
+    "singer": "K. J. Yesudas",
+    "composer": "Salil Chowdhury",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a51396e8c81f2d06aa7270331823e9f00eb8fffa2a80cd3d3ac9b5436aa2c639.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4c8332d4879278391aa296c975211f7f576e6142aa134bb919aa9827651bd27d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Nirguṇa",
+    "queueNumber": 656
+  },
+  {
     "slug": "sai-saranam-baba-saranam",
     "queueId": "c40bef65",
     "title": "Sāyi Śaraṇaṃ Bābā Śaraṇaṃ",
@@ -23777,4 +23814,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "e4284e3dcafbea75acb13f3d9d182fb03c91372500c029427c2f2742f51b9fac";
+window.BHAKTI_SHUFFLE_REVISION = "6a155cedbc350f0d2a3e41f759adfcbb81de5005acda834d18efa67769378beb";

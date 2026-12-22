@@ -6547,5 +6547,17 @@
     "peak": -9.6,
     "steps": -1,
     "sha256": "8ad7063cc53386982d196107d2a6c09490ae0065afeb567fa62991f5b20ae1c6"
+  },
+  "08cea97c866d48a8099a048323fc57de68d351a9009b161918d2c57349ef9924": {
+    "lufs": -13.6,
+    "peak": 0.5,
+    "steps": -1382,
+    "sha256": "a51396e8c81f2d06aa7270331823e9f00eb8fffa2a80cd3d3ac9b5436aa2c639"
+  },
+  "b0a9aa3477a6afe4c67e2d280de7fb301e3d207b9772c119ed3f6edcccf2b114": {
+    "lufs": -13.6,
+    "peak": 0.2,
+    "steps": -4,
+    "sha256": "4c8332d4879278391aa296c975211f7f576e6142aa134bb919aa9827651bd27d"
   }
 }
