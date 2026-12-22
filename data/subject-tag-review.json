@@ -7197,6 +7197,20 @@
         "inputHash": "67801c1675f86e81b5f95fb8ae020d2492c1d17962cb57accc1706981f2fcc44",
         "reason": "Kamalā is the bride whose lotus face the sun of Nārāyaṇa lights. Her name belongs to the image praising him. The petition seeks refuge at his foot throughout."
       }
+    },
+    "maay-bhavani": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "5f3c7cc5bd78144a85828fa8bb6d0df83183d5bd69be68dc852144c1b47b3661",
+        "reason": "The singers address Bhavānī as Mother, Ambe and Jagadambe. Their swords, oath and resolve are offered to her. Śiva appears only in an explanatory gloss identifying Bhavānī."
+      }
+    },
+    "mahadeva-deva": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "19f3455062eeeab215f608012233c00522f035ded0c29e9c679d9d8d49067303",
+        "reason": "Pāravatī identifies Śiva as her husband. The praise and the plea for mercy are directed to Śiva throughout."
+      }
     }
   }
 }
