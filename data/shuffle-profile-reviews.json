@@ -399776,6 +399776,117 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "44fef8a6": {
+      "slug": "bina-prem-dhiraj-nahin",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "4e867bd10329eb55d98ced4185dee985ba2aeaf3196a52b4d3c322b5429782d6",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "eff4a46783917e539235fa2d0d9309d6a2138d4256d9d715f038c49558311903",
+          "extractionRequestIds": [
+            "32e8185ec66f4cd1beb4f2b04a6a20c2"
+          ],
+          "reviewRequestIds": [
+            "bf0b04517ea94e06af19b4db96071aa3"
+          ],
+          "coveredLineCount": 14
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.beloved_relationship",
+              "weight": 0.35714285714285715
+            },
+            {
+              "id": "theme.detachment",
+              "weight": 0.14285714285714288
+            },
+            {
+              "id": "theme.longing",
+              "weight": 0.35714285714285715
+            },
+            {
+              "id": "theme.meeting",
+              "weight": 0.14285714285714288
+            }
+          ],
+          "actions": [],
+          "subjects": [
+            {
+              "id": "subject.guru",
+              "weight": 0.4,
+              "role": "narrative_subject"
+            },
+            {
+              "id": "subject.rama",
+              "weight": 0.4,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "f4c78b8f941af393485025ee3889c43a72e3042686530039d265a6c1f26daf8d",
+        "mediaSha256": "08cea97c866d48a8099a048323fc57de68d351a9009b161918d2c57349ef9924",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "opus",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 263.461
+        },
+        "receiptHash": "f4d53eaac8dd735ca445f8ae24e8d4cf3f0f57fbc4a0e4b86d6a9df8f971bd7a",
+        "physical": {
+          "whole": {
+            "integratedLufs": -13.6,
+            "truePeakDbfs": 0.5,
+            "rmsDbfs": -14.215699314331365,
+            "centroidHz": 1952.5101126083932
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -14.420977878171383,
+              "centroidHz": 1896.4677302336704
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 263.44,
+              "rmsDbfs": -14.215699314331365,
+              "centroidHz": 1952.5101126083932
+            },
+            "end": {
+              "startSeconds": 233.44,
+              "endSeconds": 263.44,
+              "rmsDbfs": -17.24279538095932,
+              "centroidHz": 1935.144857094098
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }

@@ -907,6 +907,20 @@
         "sha256": "8141e9cbaef34fb932e41cc8083cc4e4cc10892e6b0dab673fb9bf6d84d64ab0"
       }
     ],
+    "bina-prem-dhiraj-nahin": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a51396e8c81f2d06aa7270331823e9f00eb8fffa2a80cd3d3ac9b5436aa2c639.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "a51396e8c81f2d06aa7270331823e9f00eb8fffa2a80cd3d3ac9b5436aa2c639",
+        "masterSha256": "08cea97c866d48a8099a048323fc57de68d351a9009b161918d2c57349ef9924"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4c8332d4879278391aa296c975211f7f576e6142aa134bb919aa9827651bd27d.m4a",
+        "type": "audio/mp4",
+        "sha256": "4c8332d4879278391aa296c975211f7f576e6142aa134bb919aa9827651bd27d",
+        "masterSha256": "b0a9aa3477a6afe4c67e2d280de7fb301e3d207b9772c119ed3f6edcccf2b114"
+      }
+    ],
     "bolo-lakshmi-maat-ki-jai": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bolo-lakshmi-maat-ki-jai.m4a",
