@@ -7240,6 +7240,82 @@
         "inputHash": "bc0b7fbea457112942f2b7dff6a432d4d4b10f3eec07ffa039c645ee1c0efbe0",
         "reason": "Viṣṇu bows his head before the Mother with Brahmā and Maheśa. The prayer concerns her power and grace."
       }
+    },
+    "durga-amrit-bhakti": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "d01ac773fdaa0238129b3c619919150a6b0a771a4758e4f0cecaf171fd18c565",
+        "reason": "Nandī carries Mahāgaurī in the Navadurgā sequence. His association with Śiva explains the image."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "bf99416bbcc07ad47fb97531f8b34205f7f52642eda37c1e05a6f57c04e2c70b",
+        "reason": "Vaiṣṇo Devī is the Mother worshipped at Trikūṭa. The name explains her association with Viṣṇu."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "f37e97450c4c00ef08c96512a832aaf13522f10afeb719a1b7b1e9667edb82f5",
+        "reason": "The three names together describe the forms of Durgā in a single line."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "ec7ab365b741d1f242c1c9d363df5cef87bfbc81bd1f058f1771e58b82ece2a0",
+        "reason": "Lakṣmī appears in the identification of three forms of Mother Durgā."
+      },
+      "Kālī": {
+        "decision": "dismiss",
+        "inputHash": "18802996dbec8709dbaae9501c24173061dbc937629ffa6a57c8bfbf4953f3be",
+        "reason": "The hymn identifies Kālī among three forms of Durgā and Mahākālī with Kālarātri in its Navadurgā sequence."
+      }
+    },
+    "ram-darbar-hai-jag-sara": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "a13942905ac33877600a3137f28910faadcd395abb85d528f21be93164b67a0e",
+        "reason": "The invocations call Rāma the beloved and Lord of Ramā. They praise him through the relationship."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "c3ca32ddd514744c99a54d0cb5fdfbad5a83d7cb420102c556712a0302adfd1c",
+        "reason": "Śambhu holds Rāma’s name in his heart and is the voice of a praise of Rāma."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "020c8463665ab2af9f7f7d30987324f04b649fab43da87128876c264d37f4a4d",
+        "reason": "The title Umāpati identifies Śambhu in the verse about mutual remembrance."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "d7acc3a9b7d9e009289e6e228019b3fc672ca992fb9016f2c8046c9ece6b41e5",
+        "reason": "Sītā accompanies Rāma in the response and in the image of the cosmic Lord fitting inside Hanumān’s heart. The song develops Rāma’s omnipresence."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "e5c487d209bf0cf28b1204c6c7c74619d4eea0d6c897fb1ead139776f0743619",
+        "reason": "His heart is the small dwelling of the Lord who fills the worlds."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "dc2c8faf382a6489f1b9554b165d7969fd581766af45b1e32c933fcc39763fa5",
+        "reason": "Hari in the concluding couplet continues the account of the limitless Rāma."
+      }
+    },
+    "sarva-mangal-narayani": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "6cb42ddad1d4f125efd1f7419aaafde51002851d11789acfa7395e995b553a8c",
+        "reason": "Śivā and Śivānī address the Goddess receiving the offering of light."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "edccb245b0b42180c39aefbadd10d897232690f13eaa8e88b479dccd376454dd",
+        "reason": "Gaurī, Śivānī and Bhavānī invoke the same Mother praised here for destroying Caṇḍa and Muṇḍa and dwelling in the fortress."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "de965b5900c61ee43f6953399976219d5f652403c6b0dbc7437966d96908f4a3",
+        "reason": "Nārāyaṇī is an address to the Goddess who grants refuge."
+      }
     }
   }
 }

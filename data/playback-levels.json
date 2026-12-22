@@ -6559,5 +6559,59 @@
     "peak": 0.2,
     "steps": -4,
     "sha256": "4c8332d4879278391aa296c975211f7f576e6142aa134bb919aa9827651bd27d"
+  },
+  "d29aa6e57209ddd708ef454e99f902890ca11d3a504144a44709ebfa71a16362": {
+    "lufs": -8.4,
+    "peak": 1.8,
+    "steps": -2714,
+    "sha256": "19fbbb871ee7bba3aaa0affeda9fc96fb07631c23fa100f5497d0d5f1a5c23b3"
+  },
+  "543453242ee1168ef28b58bb7e4d254c03559427ea69cdd60347ed1a428726f1": {
+    "lufs": -8.4,
+    "peak": 1.3,
+    "steps": -7,
+    "sha256": "d7d7264dc95900af7029a7f30808effdf4b5de2e26b8ed3975f67eadc5a4413d"
+  },
+  "4c91a5f508c62e7e23079baf838ca1217c8a553e1c4dcc5a2a9d55720f424a99": {
+    "lufs": -19.8,
+    "peak": -5.0,
+    "steps": 205,
+    "sha256": "66f8012b49168587389861c486aea8d0c30d8805d811302ba65ffb4f23cd2334"
+  },
+  "e887a640e9a0a5680258f5000481c34652b17b24b2e1ec72c53233790aa75d27": {
+    "lufs": -19.8,
+    "peak": -5.0,
+    "steps": 1,
+    "sha256": "2bfb088f7a230cf0d6e21094807ba4c81db3aabac4bbffd633dfe1aeb00665d8"
+  },
+  "45238a09c3a085ea0766b8ac993ec28486f03d176f67590eae77e51875e35b31": {
+    "lufs": -10.6,
+    "peak": 2.1,
+    "steps": -2150,
+    "sha256": "c75e83e75a0221d1ece4975f25e7ee3ca54ad76e11f754ca01cabbe7bb17df54"
+  },
+  "26150d7d2101384728e40cf4ae01703c6dec1c0249dac3ef8c73ababdc36874b": {
+    "lufs": -10.6,
+    "peak": 1.7,
+    "steps": -6,
+    "sha256": "84eefd4aabf096b4ba2766576a52622dd8efdfd37db0fffc2a68f33750ce57f5"
+  },
+  "595ea163116ec5a0d65cc4dacc0fd09a97f8cefb36677f477afd3f9d23a90391": {
+    "lufs": -24.7,
+    "peak": -11.5,
+    "steps": 1459,
+    "sha256": "a8521217742c67dc4c122a473e9a1bf6d993206d0b6baa7a335aeb91ea5b1aa7"
+  },
+  "231dc192c5e99ffb5f5f5dfdde6133cd1728f0ffce68bd8d942dded173992d3f": {
+    "lufs": -24.8,
+    "peak": -11.9,
+    "steps": 4,
+    "sha256": "febc83ecb235cf597abb71c476c4ff34965ca51f22d15643e126d74709833ddb"
+  },
+  "0f37eb6afcb8b6971b03d10a5de14d181ad0f2db089e49d514fa67352ad0edfa": {
+    "lufs": -9.4,
+    "peak": 0.7,
+    "steps": -6,
+    "sha256": "6136f3c74f234dce76546e81c80bff379c8ab789378a0da4b47d9e1b36998efb"
   }
 }
