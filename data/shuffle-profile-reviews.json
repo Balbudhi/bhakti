@@ -402814,6 +402814,193 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "714816e9": {
+      "slug": "shankara-re-shankara",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "unknown",
+        "inputHash": "ed386608c5b30823fbe5d32841b70341239e853047e985e5d03b7b6b510e0604",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "2e2e44cc4ea60d045b1c05b34c1d76f34cf84305674554cfe667dbe067e229c8",
+          "extractionRequestIds": [
+            "2573ec3505324d8e9a56d074414bfd4b"
+          ],
+          "reviewRequestIds": [
+            "3996051a906a44478293ccde6b589a2d"
+          ],
+          "coveredLineCount": 25
+        },
+        "features": {
+          "themes": [],
+          "actions": [],
+          "subjects": []
+        },
+        "reason": "Direct vocative address to Śaṅkara.; Incidental reference to Bhavānī.; The text is primarily a dramatic theatrical/warrior song (nauṭaṅkī, Māvaḷ warrior capturing Koṇḍāṇā fort) without standard devotional or philosophical themes.",
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "966c71351423ce3398c46164867188a2c012b49e42904ddd0e30cf236fc6a4a2",
+        "mediaSha256": "00607256d0d009daea268cb0970588b3da107a55e516e57ad13c544bd5ac6550",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 211.859
+        },
+        "receiptHash": "d5600c84807b1685b72288e3421d4bd2ee31fe8117b995ce3b77b9883db39836",
+        "physical": {
+          "whole": {
+            "integratedLufs": -7.1,
+            "truePeakDbfs": 3.3,
+            "rmsDbfs": -8.782634440130222,
+            "centroidHz": 2012.6815800836187
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -11.890485682278893,
+              "centroidHz": 2091.714331871988
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 211.8613125,
+              "rmsDbfs": -8.782634440130222,
+              "centroidHz": 2012.6815800836187
+            },
+            "end": {
+              "startSeconds": 181.8613125,
+              "endSeconds": 211.8613125,
+              "rmsDbfs": -8.452057655195354,
+              "centroidHz": 1758.4332791693612
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
+    },
+    "43257364": {
+      "slug": "kurvel-pazhitha-vizhiyale",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "e50c60ce409edbe8d38987265b1a87525f12ca9ef0e481701e3e709d51ddd096",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "5d0ce1e708be301ef1bf6893b07bd7d6f409c6e8e16782d18e563b74dcf4dbad",
+          "extractionRequestIds": [
+            "983408e452d8495cac6f1ff816e870bb"
+          ],
+          "reviewRequestIds": [
+            "79dbb4cbec074a0b90a6ac31ee392787"
+          ],
+          "coveredLineCount": 8
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.guidance",
+              "weight": 0.4
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.petition",
+              "weight": 0.4
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.4
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.kartikeya",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "158728623f4e6f3e603428bae5581c4b37f0d854442b7c5dc56e9d1fe1093a9e",
+        "mediaSha256": "9f9cf633ac99e3a4be97f79caa03f3b38e89c1de918ca82b08866f51dfdd40e2",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "9358f7da79303d946722ae879fd3006e3950d3d2ecd1ebd4dffec4e8f5ba8c12",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "aac",
+          "sampleRate": 44100,
+          "channels": 2,
+          "durationSeconds": 98.684807
+        },
+        "receiptHash": "6807c27c852e2a1917f06cc44e27c703220667c822c381eae9246207e2efda2a",
+        "physical": {
+          "whole": {
+            "integratedLufs": -19.6,
+            "truePeakDbfs": 0.2,
+            "rmsDbfs": -20.58246940339629,
+            "centroidHz": 2175.3684854952385
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -22.03821764132237,
+              "centroidHz": 2110.2885820112942
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 98.6848125,
+              "rmsDbfs": -20.58246940339629,
+              "centroidHz": 2175.3684854952385
+            },
+            "end": {
+              "startSeconds": 68.6848125,
+              "endSeconds": 98.6848125,
+              "rmsDbfs": -21.467181932172462,
+              "centroidHz": 2198.4739354286785
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }

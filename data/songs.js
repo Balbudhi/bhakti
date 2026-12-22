@@ -12545,6 +12545,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 336
   },
   {
+    "slug": "shankara-re-shankara",
+    "queueId": "714816e9",
+    "title": "Śaṅkarā Re Śaṅkarā",
+    "credit": "Anil Verma · Mehul Vyas & Adarsh Shinde",
+    "languageTags": [
+      "Hindi",
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shankara Re Shankara",
+      "Tanhaji",
+      "Tanaji",
+      "Tanhaji The Unsung Warrior",
+      "Sankara Re Sankara",
+      "Siva"
+    ],
+    "writer": "Anil Verma",
+    "singer": "Mehul Vyas & Adarsh Shinde",
+    "composer": "Mehul Vyas",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1f9500efd9751a65bc269e08936fb96ecdf822e79512117517d77221d627eea3.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Mehul Vyas",
+      "Adarsh Shinde"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 685
+  },
+  {
     "slug": "mere-sar-pe-tum-haath",
     "queueId": "96eaf903",
     "title": "Mere Sar Pe Tum Hāth Rakho Bābā",
@@ -13187,6 +13223,46 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rāma",
     "queueNumber": 680
+  },
+  {
+    "slug": "kurvel-pazhitha-vizhiyale",
+    "queueId": "43257364",
+    "title": "Kūrvēl Paḻitta Viḻiyālē",
+    "credit": "Aruṇakirinātar · Neha Murthy",
+    "languageTags": [
+      "Tamil"
+    ],
+    "subjectTags": [
+      "Kārtikeya"
+    ],
+    "searchAliases": [
+      "Kurvel Pazhitha Vizhiyale",
+      "Koorvel Pazhiththa",
+      "Koor Vel Pazhitha",
+      "கூர்வேல் பழித்த",
+      "Tiruppukaḻ 267",
+      "Thiruppugazh 267",
+      "Tiruppugazh",
+      "Tiruttani",
+      "Thiruthanigai",
+      "Murugan",
+      "Arunagirinathar",
+      "Madhyamavathi",
+      "Kurvel Palitta Viliyale",
+      "Arunakirinatar",
+      "Kartikeya"
+    ],
+    "writer": "Aruṇakirinātar",
+    "singer": "Neha Murthy",
+    "composer": "Aruṇakirinātar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/49e75820cb3b0b4d1b58875e11417c0d33310d73be4d07a319ccde9a80f96000.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kārtikeya",
+    "queueNumber": 684
   },
   {
     "slug": "raam-bhajan-ki-or",
@@ -24878,4 +24954,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "0dee81fa1d6a52367c2d2ff03ba76c1f02103bfce7d9952283031a157047d0a2";
+window.BHAKTI_SHUFFLE_REVISION = "c9dfa1603c7d07efa94a79bdb5fafcf97c9eda0ddb0a534095027d616ea7bc29";

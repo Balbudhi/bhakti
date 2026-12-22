@@ -3500,6 +3500,14 @@
         "sha256": "dea337ceb29302a6ee93d4ac934462993100498e85709d7499e2434aa3cef32c"
       }
     ],
+    "kurvel-pazhitha-vizhiyale": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/49e75820cb3b0b4d1b58875e11417c0d33310d73be4d07a319ccde9a80f96000.m4a",
+        "type": "audio/mp4",
+        "sha256": "49e75820cb3b0b4d1b58875e11417c0d33310d73be4d07a319ccde9a80f96000",
+        "masterSha256": "9f9cf633ac99e3a4be97f79caa03f3b38e89c1de918ca82b08866f51dfdd40e2"
+      }
+    ],
     "kya-karun": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/58fd089f1a7d83e95000605070368e4d70dd3ee232deb429c9537b2374467d0c.webm",
@@ -6233,6 +6241,14 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shankara-jeevan-varada-48d595581041db018296048f09315e183090be1a164ca72473afde23bead80de.m4a",
         "type": "audio/mp4",
         "sha256": "48d595581041db018296048f09315e183090be1a164ca72473afde23bead80de"
+      }
+    ],
+    "shankara-re-shankara": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1f9500efd9751a65bc269e08936fb96ecdf822e79512117517d77221d627eea3.m4a",
+        "type": "audio/mp4",
+        "sha256": "1f9500efd9751a65bc269e08936fb96ecdf822e79512117517d77221d627eea3",
+        "masterSha256": "00607256d0d009daea268cb0970588b3da107a55e516e57ad13c544bd5ac6550"
       }
     ],
     "sharada-vidyadani-dayani": [
