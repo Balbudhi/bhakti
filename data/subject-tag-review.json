@@ -6977,6 +6977,120 @@
         "inputHash": "a6b076ac597a9f77cdec300fed85429a9789a2bdf76d41a60bffded2d3c4d4d0",
         "reason": "In Caman’s signature verse Mahākālī appears with Caṇḍī and Jvālā as identifications of Vaiṣṇo, the Mother who comes to the devotee’s aid."
       }
+    },
+    "ram-niranjan-nyara-re": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "dfe0250cb3b9698ea60f26e4e435bf59eca955803ab1c15fad737f2f61e1493c",
+        "reason": "Kabīr counts Śaṅkara with Brahmā and Indra among the appearances of illusion. The refrain turns to the unstained Rāma."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "b86b8e299dc4eb82885e52e013556acd3996a6b58c33cfd39321a9739d8cec9e",
+        "reason": "The example of Govinda with the cowherd women belongs to the catalogue of illusion. The appeal is to hold fast to the Infinite."
+      }
+    },
+    "sai-saranam-baba-saranam": {
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "6a1d276b7ef4eea540e2b214c1d500b96ad044251443e9e4c5f6e4e1d4bd133b",
+        "reason": "The opening invocation to Pāṇḍuraṅga and the Lord of Paṇḍarī leads directly into the identification of that compassionate Lord with Sāyi. The refrain seeks refuge in Bābā throughout."
+      },
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "505df819b46d4caa5dc3016f7dddee3b74b517abb50093edf7af7220a9b73777",
+        "reason": "The child seeking knowledge sees Sāyi appear as Vighnēśvara. The incident illustrates how he meets each devotee."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "1ffd0d4184679b85e5d0fac3aeb2387bb14af4b8e7ce1c8ed3363d70d78db4f3",
+        "reason": "The account of the hand mill presents Viṣṇu as the form in which Sāyi arrests disease, one episode in the praise of Sāyi."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "1e3ed4ec0ea7595daee44d35edd193f9e462a27ed80ff3701012596b687a5ac2",
+        "reason": "Māruti is the form in which Mahalsā and Śyāmā see Sāyi. Others see Dattātrēya in the same passage."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "ab1a32b329aa3b77320403295f8aafd849b3b49db8ea168419e371f824ab1e38",
+        "reason": "The names Pāṇḍuraṅga and Paṇḍarīnātha introduce the identification with Sāyi. The hymn has no separate prayer to Kṛṣṇa."
+      }
+    },
+    "sivasankari-sivanandalahari": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "48157b2b3320af1741c10493fd778b3d500eea670f52f25ed7ca02aea3783e89",
+        "reason": "The singer calls the Goddess a wave of Śiva’s bliss and asks her to show compassion. The divine name describes her relationship to Śiva."
+      }
+    },
+    "sankat-sabke-door-karo-prabhu": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "c86918129437e15ada05dd2f788e1ab06daf56c51023bfbf89c66c1578bddece",
+        "reason": "The example of bearing the burden of protection as Giridhar in Dvāpara recalls one of the forms the singers ascribe to Māṇik Prabhu across the ages."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "733407c6fff810fa8c3aad9d3cab06f2801eb9952768958d0ba9d754b7f0aaa3",
+        "reason": "The bow Kodaṇḍa evokes the Tretā incarnation as a precedent for the protection the singers ask of Māṇik Prabhu today."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "9f24477a8db756149daea05a285e0c6880da2a8b3de76da3e5d302df58b64bd6",
+        "reason": "Drinking the poison as Śaṅkar supplies the comparison for the present plague. The singers ask the same Lord Māṇik why he is silent in this crisis."
+      }
+    },
+    "humka-odhave-chadariya": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "cdd69eaaeb00731debfbfc47b8e30e50bb6de8304b07e51a7ce89c51008b49d9",
+        "reason": "The utterance of Rāma’s Name marks the moment of departure alongside the rolling eyes. The song follows the dying speaker to the funeral pyre."
+      }
+    },
+    "jagdambike-jai-jai": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "43a42061012bd5ff80646caab3a8d9dc4719a7925a7e45bd2b1bd0d57dcd47f7",
+        "reason": "Rāma opens the verse identifying the universal Mother with several forms of divinity."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "3e4e3feadce4f3a1beb4553f842bf3a3ad5f99201335c4c4c8acf2acd33300f2",
+        "reason": "Kṛṣṇa follows Rāma among the identities of the universal Mother. The refrain worships Jagadambikā throughout."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "6acd220ecd1607d682fda6f1332abc5c62ce28fe10c5a512f1aa4c214465b4a4",
+        "reason": "Rādhā completes the list of the Mother’s identities in the verse on her universal radiance."
+      },
+      "Durgā": {
+        "decision": "dismiss",
+        "inputHash": "a4db91db7dfc7b45e069a58cb5f675e5faf23713540e93045285a7f6c5f6d4fe",
+        "reason": "Durgā occurs alongside Kālī and Rādhā in an inclusive identification. The Mother praised throughout is the primordial Śakti."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "5fc3eaaf5274feff1f229405d199686cde6dff2a517cb68262aae8177d7695da",
+        "reason": "Viṣṇu is among the three in whom the worshipped Mother’s light dwells."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "88b0048799ee105594186f6135eaa53e4cc0b4706e6006aa19181656c3ca9983",
+        "reason": "Brahmā, Viṣṇu and Śiva bear the one radiance of the Mother to whom the singer bows."
+      }
+    },
+    "vich-karta-purakh-khaloa": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "078cdefda29fb706091119a69848ff4dd8ce687cb8a36dd13d41cca8bc5e8d09",
+        "reason": "The recurrent Hari names the all-pervading Creator remembered by the worshippers at the pool."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "df93078d6d65fa392ba29ec97100d9d413a6df402c4af3afb434d0f599c7f4bb",
+        "reason": "Rām Dās is the teacher whose pool is praised. In the adjoining invocations the worshippers contemplate the one Lord."
+      }
     }
   }
 }
