@@ -648,11 +648,13 @@ transcription, the pipeline retries that exact request once with a temporary
 metadata-free mono MP3. This is a transport fallback only, never a substitute
 for the preserved listener source or a reason to relax the JSON gate.
 
-High-quality listener audio is published as stable assets on the repository's
-`media-v1` GitHub Release, not committed to Git and not included in the Pages
-artifact. `data/media.json` is the public URL map; song-page generation prefers
-that map and falls back to local files only for development. Run
-`python3 scripts/publish_media_release.py` before the final song page rebuild.
+For new readers, `scripts/song.py release` publishes the actual playback
+bytes once per required format on the `media-v2` GitHub Release. A native
+MP3 or AAC can stand alone. Keep the native AAC alternative alongside
+WebM/Opus for players without WebM support. Preserve input masters and their
+receipts privately. Keep historical `media-v1` and `playback-v1` links valid.
+Audio stays out of Git and the Pages artifact. Page generation uses the public
+URL map in `data/media.json` and falls back to local files for development.
 This separation is required because GitHub Pages caps the published site at
 1 GiB, while the growing audio library is larger and must retain its original
 quality. The owner-only intake workflow uploads or replaces release assets,
