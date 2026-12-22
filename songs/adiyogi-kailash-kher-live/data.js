@@ -19,7 +19,9 @@ window.SONG_META = {
     "The Source of Yoga",
     "Kailash Kher Live",
     "Isha Mahashivratri 2017",
-    "Siva"
+    "Siva",
+    "Door Us Aakash Ki Gehraiyon Mein",
+    "Dur Us Akash Ki Gahraiyon Mein"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=aVkIkORA0tQ",
   "audioSources": [

@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Kyā Karū̃",
+  "title": "Kyā Karū̃ Kyā Nā Karū̃",
   "subtitle": "Guru",
   "credit": "Utkarsh Naithani · Sounds of Isha · Maa Janani",
   "pageCredit": "Sounds of Isha",
@@ -17,7 +17,10 @@ window.SONG_META = {
     "Kya Karoon",
     "Chandrajeevan",
     "A Seeker’s Dilemma",
-    "Kya Karu"
+    "Kya Karu",
+    "Kya Karun Kya Na Karun",
+    "Kya Karoon Kya Na Karoon",
+    "Ek Taraf Hai Ghar Mera"
   ],
   "musicDirector": "Sounds of Isha",
   "sourceUrl": "https://www.youtube.com/watch?v=41cn42LltI4",

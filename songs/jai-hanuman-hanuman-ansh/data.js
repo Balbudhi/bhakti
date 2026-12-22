@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Jai Hanumān",
+  "title": "Jai Hanumān · Maṅgal Kī Mūrat Ho Tum",
   "credit": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās · Shreyas Dharmadhikari",
   "writer": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās",
   "writerAttribution": "Poet (part)",
@@ -21,7 +21,9 @@ window.SONG_META = {
     "Neem Karoli Baba movie songs",
     "Neem Karoli Baba film",
     "Neeb Karori Baba movie",
-    "Neem Karori Baba movie"
+    "Neem Karori Baba movie",
+    "Mangal Ki Murat Ho Tum",
+    "Mangal Ki Moorat Ho Tum"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

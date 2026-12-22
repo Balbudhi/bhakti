@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Āvāgaman",
+  "title": "Āvāgaman Miṭā Do Bhole Śaṅkarā",
   "credit": "Sadhu Tiwari",
   "writer": "Sadhu Tiwari",
   "writerAttribution": "Poet",
@@ -20,7 +20,11 @@ window.SONG_META = {
     "Neem Karoli Baba movie songs",
     "Neem Karoli Baba film",
     "Neeb Karori Baba movie",
-    "Neem Karori Baba movie"
+    "Neem Karori Baba movie",
+    "Āvāgaman",
+    "Aavagaman Mita Do Bhole Shankara",
+    "Avagaman Mita Do Bhole Shankara",
+    "Har Har Mahadev Shiv Shambhu"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",

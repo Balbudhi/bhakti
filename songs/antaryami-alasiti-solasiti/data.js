@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Antaryāmi",
+  "title": "Antaryāmi Alasiti Solasiti",
   "subtitle": "Viṣṇu",
   "credit": "Annamācārya · S. P. Balasubrahmanyam & S. P. Sailaja · M. M. Keeravani",
   "pageCredit": "S. P. Balasubrahmanyam & S. P. Sailaja",

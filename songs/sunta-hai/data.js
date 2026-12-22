@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Suntā Hai",
+  "title": "Suntā Hai Guru Gyānī",
   "subtitle": "",
   "credit": "Kabīr · Sounds of Isha",
   "pageCredit": "Sounds of Isha",
@@ -20,7 +20,10 @@ window.SONG_META = {
     "Kabirdas",
     "Sant Kabir",
     "Bhagat Kabir",
-    "Sounds of Isha"
+    "Sounds of Isha",
+    "Suntā Hai",
+    "Sunta Hai Guru Giani",
+    "Gagan Mein Aawaz Ho Rahi"
   ],
   "audioSources": [
     {

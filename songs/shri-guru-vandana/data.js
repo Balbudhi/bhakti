@@ -1,5 +1,5 @@
 window.SONG_META = {
-  "title": "Śrī Guru Vandanā",
+  "title": "Śrī Guru Vandanā · Śrīguru Caraṇa Padma",
   "subtitle": "Lokanātha Gosvāmī",
   "credit": "Narottama Dāsa Ṭhākura · Swarupa Damodara Das",
   "pageCredit": "Swarupa Damodara Das",
@@ -22,7 +22,11 @@ window.SONG_META = {
     "A C Bhaktivedanta Swami Prabhupada",
     "Narottama Dasa Thakura",
     "Lokanatha Gosvami",
-    "Prabhupada"
+    "Prabhupada",
+    "Shri Guru Vandana",
+    "Sri Guru Charana Padma",
+    "Sri Guru Charan Padma",
+    "Kevala Bhakati Sadma"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=JAEDDy_DTlQ",
   "sectionNotices": [
