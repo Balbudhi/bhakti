@@ -1564,6 +1564,13 @@
         "sha256": "18696cfb738b7f9b90fd7cb6b548337e115e25c61a903c16f7eac47db59ace93"
       }
     ],
+    "jay-radha-raman-hari-bol": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jay-radha-raman-hari-bol-bc6cfaa7a9783cf104d15e27b9d80cdcc0049d52fb6f365b34fe9555b4cfdbe7.m4a",
+        "type": "audio/mp4",
+        "sha256": "bc6cfaa7a9783cf104d15e27b9d80cdcc0049d52fb6f365b34fe9555b4cfdbe7"
+      }
+    ],
     "jaya-jagdisha-hare": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaya-jagdisha-hare.m4a",
@@ -2742,6 +2749,13 @@
         "sha256": "cd06fbe28fd5df349ef0a348efd075d7115a989664a493de9509a267dbad9de7"
       }
     ],
+    "om-sai-om": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/om-sai-om-79dcf0e52fb4ca220b2c6ec05b846b459956efa22eaafdfed0e35f0123cc1d84.m4a",
+        "type": "audio/mp4",
+        "sha256": "79dcf0e52fb4ca220b2c6ec05b846b459956efa22eaafdfed0e35f0123cc1d84"
+      }
+    ],
     "pag-ghungroo-bandh-meera-naachi-re-anuradha": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/pag-ghungroo-bandh-meera-naachi-re-anuradha-f2720f794f274792a929d23be549906dc4e8b1640de8cb701e573b7ce2161290.webm",
@@ -3240,6 +3254,13 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-sai-bol-sai-sai-bol.mp3",
         "type": "audio/mpeg",
         "sha256": "1c4b68a04cddb2dbc8a562aee575ed2ca6bc0d5cafbb7f534cf610b6c1f6f30b"
+      }
+    ],
+    "sai-sai-sai-ram-do-akshar": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-sai-sai-ram-do-akshar-3f0477d947d78b7c6cc459efdb1781218c5cbeea3abf668ac3fa45404e2f5e7f.m4a",
+        "type": "audio/mp4",
+        "sha256": "3f0477d947d78b7c6cc459efdb1781218c5cbeea3abf668ac3fa45404e2f5e7f"
       }
     ],
     "sai-tere-charnon-ki": [
