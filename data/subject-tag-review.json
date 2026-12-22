@@ -7323,6 +7323,115 @@
         "inputHash": "43bfc069dc346d834de17921e7a649ddeaf5529e5cc78f4b700b82f798f5db54",
         "reason": "The reference to Viṣṇu explains Rāmacandra’s identity. The invocation and petition address Rāma, and the returning refrain praises Siyā and Rāma together."
       }
+    },
+    "akhan-kholan-te-muhon-bolan": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "f4250500659f718e83fb0353e78cc4e4316c41c8a03b38f335a17655961f9698",
+        "reason": "Bhavānī addresses the Mother. The reference to Śiva explains that name."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "e2fccca530b2e3a32a8b2dca2ec14a631f689902f82211dee91d3cb824637247",
+        "reason": "Vaiṣṇo Devī is the Mother addressed. The relationship to Viṣṇu explains her title."
+      }
+    },
+    "ham-katha-sunate": {
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "234737f56f81f97e581faea0d2e4e20574030a07dd2734f88f349c67885f572e",
+        "reason": "An opening salutation seeks an auspicious start for the telling of Rāma’s story."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "d3fa37f32eb21130f4a19c7124e7ace324078853984fe192de7931b147f71784",
+        "reason": "The opening greets Umā and Maheśvara together. Śiva’s bow figures in Sītā’s choice of a husband."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "02fa621ffcd3020771dc711476e338939e8f714fadcb4299a135334b1e4eb575",
+        "reason": "Umā is named in the introductory salutation before the narration begins."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "c8f6614cedd4d680d0454a161617fb67102784ea56b0a23ce97e48def8d4638b",
+        "reason": "The narrators briefly ask for help in telling the story during their opening salutations."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "0ee1cac78a4a0d1573f56c1500491070cd501116c26a8fd2289f5665b8bf622d",
+        "reason": "The meeting with Hanumān is one event in the spoken synopsis."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "215313883b91dd8c27fec6d63d2b19ae13f4eae3a6654c2ffc6092d7904620b4",
+        "reason": "Rāma is the subject of the story. His link with Viṣṇu explains his identity."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "7f9388c7b1345b534b4c131f589eb405d2ae0b8a321f05a541ecf1bf2beaa997",
+        "reason": "The comparison to Lakṣmī evokes Sītā’s dignity while she labors in exile."
+      }
+    },
+    "he-ram-he-ram": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "e3c8edfbc7749cc951458f54840b88f09af4bdea70b01e39af071aa99c53b4cd",
+        "reason": "The singers praise Rāma by identifying him with Rādhā’s Śyāma."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "ab4e4add453b639f5ac2f17c0b48dddcb6322149879dc4c1aeef5fae7ca0cab4",
+        "reason": "Her relationship identifies Śyāma in a praise of Rāma."
+      }
+    },
+    "shriman-narayan-hariharan": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "86f31fb95a1939b9e6dc9687bd1282be415ef5c99a0deab640592b75a4bac285",
+        "reason": "The identification with Mahādeva is one aspect of the praise of Nārāyaṇa."
+      }
+    },
+    "dil-wali-palki-vich": {
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "09ccd4ce5804d2ac8087aa02e9c8c30dfe818e19e73ef4def194aa69833d83bf",
+        "reason": "The meditation seeks refuge in the single twofold form of the Goddess at the close of the song for Vaiṣṇo Devī. Śiva identifies one half of that form."
+      }
+    },
+    "rama-neela-megha-syama": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "c57f26248461ac036a34bcc50f971145856521343fafbef508f0bc48472c5b1c",
+        "reason": "Śyāma describes Rāma’s dark rain-cloud complexion in the address to him."
+      }
+    },
+    "hari-haraye-namah-krishna": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "0c99ad15ab2bb8735cd7fde1c8850b03341e91f9221908af8410005d30a63cca",
+        "reason": "Mā in the explanation of Mādhava identifies the Lord addressed."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "4ee37920e5e1e27f1b3f914c4eb5ef101371e6256f18fa4685c592c175eb6baa",
+        "reason": "Rāma appears among the opening names and in the alternating halves of the Gauḍīya mahāmantra. The chant returns to Kṛṣṇa and the Six Gosvāmīs without a distinct devotion to Rāma of Ayodhyā."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "3096361c711fae1bae86b67aa9bf1d3ff965e6dd25bd6c714088620654e89598",
+        "reason": "Vaiṣṇava names the community of devotees at whose feet the poet takes refuge."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "77cd9c9bca23b50b9582a4a134841bc5aa1265413babc1788d09b69189986bd6",
+        "reason": "Sītā Ṭhākurāṇī is named with Advaita Ācārya in the opening salutations."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "e062ef42b19ba65b1a96fdefc300a3b18a392cb4f966d4cdc8cf6439ba4aec37",
+        "reason": "The poet praises the Gosvāmīs for revealing the eternal play of Rādhā and Kṛṣṇa. The possible vocative Harā in the mantra is ambiguous."
+      }
     }
   }
 }

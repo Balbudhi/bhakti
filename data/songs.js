@@ -75,6 +75,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 476
   },
   {
+    "slug": "hari-haraye-namah-krishna",
+    "queueId": "7c38c19d",
+    "title": "Hari Haraye Namaḥ Kṛṣṇa",
+    "credit": "Narottama Dāsa Ṭhākura · Agnideva Dasa",
+    "languageTags": [
+      "Bengali",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Six Gosvāmīs of Vṛndāvana"
+    ],
+    "searchAliases": [
+      "Hari Haraye Namaḥ Kṛṣṇa",
+      "Hari Haraye Namah Krishna Yadavaya Namah",
+      "Narottam Das Thakur",
+      "Hari Haraye Namah Krsna",
+      "Hari Haraye Namah Krishna",
+      "Six Goswamis of Vrindavan",
+      "Narottama Dasa Thakura",
+      "Krsna",
+      "Six Gosvamis of Vrndavana"
+    ],
+    "writer": "Narottama Dāsa Ṭhākura",
+    "singer": "Agnideva Dasa",
+    "composer": "Narottama Dāsa Ṭhākura",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a7ad8a53e71f8330a32595f8a4aaac3715525507e9d061dfa19a4055287cf85f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7c005633563e75e9c33f612f362cff780d4d06174e663a38b6fa3d45466c6699.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 674
+  },
+  {
     "slug": "ek-nazar-dekha-tujhe",
     "queueId": "812c645c",
     "title": "Ek Nazar Dekhā Tujhe",
@@ -8566,6 +8606,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 517
   },
   {
+    "slug": "shriman-narayan-hariharan",
+    "queueId": "1bbe0e04",
+    "title": "Śrīman Nārāyaṇ",
+    "credit": "Hariharan · Ashit Desai",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Lakṣmī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Shriman Narayan",
+      "Shreeman Narayan",
+      "Shreeman Narayan Narayan Narayan",
+      "Lakshmi Narayan",
+      "Chants of India",
+      "Divine Chants of India",
+      "Sriman Narayan",
+      "Visnu",
+      "Laksmi",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Hariharan",
+    "composer": "Ashit Desai",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b250d880329b1fec7bf415859c19b8436ad8e3377a66ae6e0bec6d906a184217.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 677
+  },
+  {
     "slug": "koi-lakh-kare-chaturai",
     "queueId": "b7400969",
     "title": "Koī Lākh Kare Caturāī",
@@ -9307,6 +9384,48 @@ window.BHAKTI_SONGS = [
     "queueNumber": 497
   },
   {
+    "slug": "rama-neela-megha-syama",
+    "queueId": "f8ed341e",
+    "title": "Rāma Nīla Mēgha Śyāma",
+    "credit": "Kalyanam Raghuramaiah · K. V. Mahadevan",
+    "languageTags": [
+      "Telugu",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Rama Neela Megha Syama",
+      "Rama Neela Megha Shyama",
+      "Rama Neela Megha Syama Bajana",
+      "Sri Ramanjaneya Yuddham",
+      "Sri Ramanjaneya Yudham",
+      "K. Raghuramaiah",
+      "Eelapata Raghuramaiah",
+      "Rama Nila Megha Syama",
+      "Rama"
+    ],
+    "writer": "",
+    "singer": "Kalyanam Raghuramaiah",
+    "composer": "K. V. Mahadevan",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/638e9721f874d83ddb8a71ac4962b8d332cc5b016fa846a6ccafea0a081d116a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3a7a1f27fe38b48af969699fbf391bc70da027912995070e800281417f43c039.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Gabbita Venkata Rao"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 676
+  },
+  {
     "slug": "duniya-ke-dukh-harnewale",
     "queueId": "22708032",
     "title": "Duniyā Ke Dukh Harnevāle",
@@ -9626,6 +9745,54 @@ window.BHAKTI_SONGS = [
     "queueNumber": 480
   },
   {
+    "slug": "ham-katha-sunate",
+    "queueId": "ecf3c7a3",
+    "title": "Ham Kathā Sunāte",
+    "credit": "Ravindra Jain · Kavita Krishnamurthy & Hemlata & Ravindra Jain",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Hum Katha Sunate",
+      "Hum Katha Sunaate Ram Sakal Gun Dham Ki",
+      "Luv Kush",
+      "Uttar Ramayan",
+      "Ramayan",
+      "Tilak Bhajanavali",
+      "Hum Katha Sunate Ram Sakal Gun Dhaam Ki",
+      "Ham Katha Sunate",
+      "Rama",
+      "Sita",
+      "Sakti"
+    ],
+    "writer": "Ravindra Jain",
+    "singer": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
+    "composer": "Ravindra Jain",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5006b05223731ade7948f749e96756f1d406f97294b7eaf04adc2d1bb9e9bb10.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f0bce51263bc6f7ded9109e944d0f72dd0445a459789e3a89358f235d88f1a45.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Kavita Krishnamurthy",
+      "Hemlata",
+      "Ravindra Jain"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 673
+  },
+  {
     "slug": "jeevan-jyot-jale",
     "queueId": "cc9bec5e",
     "title": "Jīvan Jot Jale",
@@ -9923,6 +10090,53 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Nirguṇa",
     "queueNumber": 641
+  },
+  {
+    "slug": "akhan-kholan-te-muhon-bolan",
+    "queueId": "9b6f9cf4",
+    "title": "Akkhā̃ Kholhā̃ Te Mū̃hõ Bolā̃",
+    "credit": "Lalit Sonwal",
+    "languageTags": [
+      "Punjabi",
+      "Hindi",
+      "Urdu"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī",
+      "Durgā"
+    ],
+    "searchAliases": [
+      "Akhaan Kholan Te Muhon Bolan",
+      "Akhan Kholan Te Muhon Bolan",
+      "Jai Maa",
+      "Maa Vaishno Devi Darbar",
+      "Aa Ni Maa Dove Gallan Kariye",
+      "Sade Dukhde",
+      "Bhukhe Tere Pyar De",
+      "Shraddha MH One",
+      "Jagdambe",
+      "Sheranwali",
+      "Akkha Kholha Te Muho Bola",
+      "Sakti",
+      "Vaisno Devi",
+      "Durga"
+    ],
+    "writer": "",
+    "singer": "Lalit Sonwal",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a43af4db48528cad1179e902b2e9c52beef7a410a6fc06360f84b09efb8fbd4c.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/727f793cc55f9050d502814fc5f55c3ddb7161006ffcf52bd877c19d972f32bd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 671
   },
   {
     "slug": "ai-malik-tere-bande-ham",
@@ -11898,6 +12112,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 581
+  },
+  {
+    "slug": "dil-wali-palki-vich",
+    "queueId": "ac6e5334",
+    "title": "Dil Vālī Pālkī Vic",
+    "credit": "Maninder Ji",
+    "languageTags": [
+      "Punjabi",
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Vaiṣṇo Devī"
+    ],
+    "searchAliases": [
+      "Dil Wali Palki Wich Tenu Maa Bithana Hai",
+      "Vaishno Devi Aarti",
+      "Durga Saptashati Chapter 9",
+      "Dil Vali Palki Vic",
+      "Sakti",
+      "Vaisno Devi"
+    ],
+    "writer": "",
+    "singer": "Maninder Ji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b27a93a3030b4e8befdfc0c7256b993a17d1a4313c5cab24dd328f8f6d1f4105.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d409950d86554d92c217b4f2f39b1a28df0fd7329f30f34b94dd75b1a7d51f1e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 672
   },
   {
     "slug": "bhor-bhai-din-chadh-gaya",
@@ -21459,6 +21711,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 289
   },
   {
+    "slug": "he-ram-he-ram",
+    "queueId": "f7341fb4",
+    "title": "He Rām He Rām",
+    "credit": "Sudarshan Faakir",
+    "languageTags": [
+      "Hindi",
+      "Braj"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Hey Ram Hey Ram",
+      "He Ram He Ram",
+      "Hey Raam Hey Raam",
+      "Jag Mein Sacho Tero Naam",
+      "Tu Hi Mata Tu Hi Pita Hai",
+      "Tum Hi Mata Tum Hi Pita Ho",
+      "Radha Ka Shyam",
+      "Sudarshan Fakir",
+      "Rama"
+    ],
+    "writer": "Sudarshan Faakir",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f1c2ef5c7ecd4b0e044632e7d002aa947824aded51b828e7da710b4d0136ea48.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/58295867d1ae838cf0a843be5b3df19537e799f0cec1cff203f662e96ef49105.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 675
+  },
+  {
     "slug": "dake-aahe-jagannath",
     "queueId": "5809bc7f",
     "title": "Ḍāke Āhe Jagannātha",
@@ -24346,4 +24637,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "187b2658f80380c07857485e67eace647119f83a66b25d653912dd06e945654c";
+window.BHAKTI_SHUFFLE_REVISION = "0e89d95dc3452ed644c03d1ead1bf1d61789a89ffeabfe0df47a23bf458c3db6";
