@@ -1487,10 +1487,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 212.48,
-    "end": 213.56
+    "end": 216.36
   },
   {
-    "start": 213.56,
+    "start": 216.36,
     "end": 218.9
   },
   {

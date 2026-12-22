@@ -612,14 +612,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 33.36,
-    "end": 61.76
+    "end": 78.74
   },
   {
-    "start": 61.76,
-    "end": 83.24
+    "start": 78.74,
+    "end": 87.84
   },
   {
-    "start": 83.24,
+    "start": 87.84,
     "end": 96.8
   },
   {

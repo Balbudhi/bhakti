@@ -2286,10 +2286,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 21.36,
-    "end": 28.96
+    "end": 44.3
   },
   {
-    "start": 28.96,
+    "start": 44.3,
     "end": 68.04
   },
   {

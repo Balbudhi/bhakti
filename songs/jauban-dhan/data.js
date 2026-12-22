@@ -1876,10 +1876,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 47.4,
-    "end": 58.34
+    "end": 54.62
   },
   {
-    "start": 58.34,
+    "start": 54.62,
     "end": 58.6
   },
   {
@@ -1916,10 +1916,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 145.34,
-    "end": 156.4
+    "end": 151.02
   },
   {
-    "start": 156.4,
+    "start": 151.02,
     "end": 156.44
   },
   {
@@ -1932,10 +1932,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 171.26,
-    "end": 182.42
+    "end": 178.76
   },
   {
-    "start": 182.42,
+    "start": 178.76,
     "end": 182.54
   },
   {

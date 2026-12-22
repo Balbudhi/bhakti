@@ -2415,7 +2415,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 5.8,
+    "start": 0.12,
     "end": 14.78
   },
   {
@@ -2436,10 +2436,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 36.98,
-    "end": 53.1
+    "end": 48.14
   },
   {
-    "start": 53.1,
+    "start": 48.14,
     "end": 53.68
   },
   {
