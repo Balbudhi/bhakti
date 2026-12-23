@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mere Sar Pe Tum Hāth Rakho Bābā",
   "subtitle": "Śirḍī Sāī",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
+  "credit": "Shri Chandra Bhanu Satpathy",
+  "pageCredit": "Shri Chandra Bhanu Satpathy",
+  "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "",
-  "composer": "",
+  "composer": "Shri Chandra Bhanu Satpathy",
   "languages": [
     "Hindi"
   ],

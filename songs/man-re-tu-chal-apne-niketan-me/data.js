@@ -18,7 +18,8 @@ window.SONG_META = {
     "Maan Re Tu Chal Apne Niketan Mai",
     "Man Re Tu Chal Apne Niketan Mein",
     "Ayodhyānāth Pākṛāśi",
-    "Man Re Tū Cal Apne Niketan Meṁ"
+    "Man Re Tū Cal Apne Niketan Meṁ",
+    "Ayodhyanath Pakrashi"
   ],
   "audioSources": [
     {
@@ -34,7 +35,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "Hindi adaptation of Man Cal Nija Niketane.",
-  "originalPoet": "Ayodhyānāth Pākṛāśi",
+  "originalPoet": "Ayodhyānāth Pākaṛāśī",
   "writerAttribution": "Poet (Hindi version)"
 };
 

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Cāḷakāpur Hanumān Aṣṭak",
   "subtitle": "Hanumān",
-  "credit": "Anandraj Manik Prabhu",
+  "credit": "Māṇikadās · Anandraj Manik Prabhu",
   "pageCredit": "Anandraj Manik Prabhu",
-  "writer": "",
+  "writer": "Māṇikadās",
   "singer": "Anandraj Manik Prabhu",
   "composer": "",
   "languages": [

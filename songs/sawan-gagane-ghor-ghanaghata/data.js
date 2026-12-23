@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śāona Gagane Ghora Ghanaghaṭā",
   "subtitle": "Kṛṣṇa",
-  "credit": "Rabindranath Tagore · Hemanta Mukhopadhyay",
-  "pageCredit": "Hemanta Mukhopadhyay",
+  "credit": "Rabindranath Tagore · Hemant Kumar",
+  "pageCredit": "Hemant Kumar",
   "writer": "Rabindranath Tagore",
-  "singer": "Hemanta Mukhopadhyay",
+  "singer": "Hemant Kumar",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Saona Gagane Ghora Ghanaghata",
     "Krshna",
     "Krsna",
-    "Hemanta Mukherjee"
+    "Hemanta Mukherjee",
+    "Hemanta Mukhopadhyay"
   ],
   "audioSources": [
     {

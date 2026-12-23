@@ -1,6 +1,6 @@
 window.SONG_META = {
   "title": "Siyāvar Rāmcandra Kī Jay",
-  "credit": "Shantanu Sudame · Shantanu Sudame & Dhirendra Mulkalwar",
+  "credit": "Shantanu Sudame & Dhirendra Mulkalwar",
   "writer": "Shantanu Sudame",
   "writerAttribution": "Poet",
   "singer": "Shantanu Sudame & Dhirendra Mulkalwar",
@@ -36,7 +36,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/siyavar-ramchandra-ki-jai-a1c394c0d2419d7c1100f738061b9a01f5256140b58d995dcc45646c13affac3.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Dhirendra Mulkalwar"
 };
 
 window.SONG_LINES = {

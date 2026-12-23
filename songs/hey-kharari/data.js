@@ -35,7 +35,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/hey-kharari-2182dae124eda43dfe8f02266a7352885e78826b22dae191320eb5e0b3cda4ce.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Sadhu Tiwari"
 };
 
 window.SONG_LINES = {

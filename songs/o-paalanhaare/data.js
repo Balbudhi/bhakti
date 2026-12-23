@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "O Pālanhāre",
   "subtitle": "Nirguṇa",
-  "credit": "Javed Akhtar · Lata Mangeshkar & Udit Narayan · A.R. Rahman",
+  "credit": "Javed Akhtar · Lata Mangeshkar & Udit Narayan · A. R. Rahman",
   "pageCredit": "Lata Mangeshkar & Udit Narayan",
   "writer": "Javed Akhtar",
   "singer": "Lata Mangeshkar & Udit Narayan",
-  "composer": "A.R. Rahman",
+  "composer": "A. R. Rahman",
   "languages": [
     "Hindi",
     "Awadhi"

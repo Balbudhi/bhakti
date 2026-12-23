@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Tū Pyār Kā Sāgar Hai",
   "subtitle": "",
-  "credit": "Shailendra · Manna Dey & Chorus · Shankar-Jaikishan",
-  "pageCredit": "Manna Dey & Chorus",
+  "credit": "Shailendra · Manna Dey · Shankar-Jaikishan",
+  "pageCredit": "Manna Dey",
   "writer": "Shailendra",
-  "singer": "Manna Dey & Chorus",
+  "singer": "Manna Dey",
   "composer": "Shankar-Jaikishan",
   "languages": [
     "Hindi"

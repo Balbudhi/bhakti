@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Sounds of Isha",
   "writer": "Gopalakrishna Bharati",
   "singer": "Sounds of Isha",
-  "composer": "",
+  "composer": "Gopalakrishna Bharati",
   "languages": [
     "Tamil"
   ],

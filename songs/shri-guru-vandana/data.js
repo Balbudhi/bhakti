@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śrī Guru Vandanā · Śrīguru Caraṇa Padma",
   "subtitle": "Lokanātha Gosvāmī",
-  "credit": "Narottama Dāsa Ṭhākura · Swarupa Damodara Das",
-  "pageCredit": "Swarupa Damodara Das",
+  "credit": "Narottama Dāsa Ṭhākura · Swarupa Damodara Dasa",
+  "pageCredit": "Swarupa Damodara Dasa",
   "writer": "Narottama Dāsa Ṭhākura",
-  "singer": "Swarupa Damodara Das",
+  "singer": "Swarupa Damodara Dasa",
   "composer": "",
   "languages": [
     "Bengali"
@@ -26,7 +26,8 @@ window.SONG_META = {
     "Shri Guru Vandana",
     "Sri Guru Charana Padma",
     "Sri Guru Charan Padma",
-    "Kevala Bhakati Sadma"
+    "Kevala Bhakati Sadma",
+    "Swarupa Damodara Das"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=JAEDDy_DTlQ",
   "sectionNotices": [

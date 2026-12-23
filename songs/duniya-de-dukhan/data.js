@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Duniyā De Dukkhā̃ Mainū̃ Baṛā Hī Satāyā Mā̃",
   "subtitle": "Jai Mātā Dī",
-  "credit": "Suresh Ji · Shri Mata Vaishno Devi Bhawan",
+  "credit": "Suresh Ji",
   "writer": "",
   "singer": "Suresh Ji",
   "composer": "",

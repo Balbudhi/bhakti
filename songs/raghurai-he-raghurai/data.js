@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Raghurāī He Raghurāī",
   "subtitle": "Rāma",
-  "credit": "Ravindra Jain · Ravindra Jain & Arun Dangle",
+  "credit": "Ravindra Jain & Arun Dangle",
   "pageCredit": "Ravindra Jain & Arun Dangle",
   "writer": "Ravindra Jain",
   "singer": "Ravindra Jain & Arun Dangle",

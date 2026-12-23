@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Mā̃ Karālī Kālī Mā̃",
   "subtitle": "Kālī",
-  "credit": "J. Misra · Javed Ali",
+  "credit": "J. Misra · Javed Ali · Nachiketa Chakraborty",
   "pageCredit": "Javed Ali",
   "writer": "J. Misra",
   "singer": "Javed Ali",
   "vocalist": "",
-  "composer": "",
+  "composer": "Nachiketa Chakraborty",
   "ensemble": "",
   "languages": [
     "Hindi"
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Kali",
     "MAA KARALI KALI (Hindi Version) www.tricolourproductions.net",
     "Maa Karali Kali",
-    "Maa Karali Kali Maa"
+    "Maa Karali Kali Maa",
+    "The Light Swami Vivekananda"
   ],
   "audioSources": [
     {

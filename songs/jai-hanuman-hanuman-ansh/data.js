@@ -1,6 +1,6 @@
 window.SONG_META = {
   "title": "Jai Hanumān · Maṅgal Kī Mūrat Ho Tum",
-  "credit": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās · Shreyas Dharmadhikari",
+  "credit": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās",
   "writer": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās",
   "writerAttribution": "Poet (part)",
   "singer": "Shreyas Dharmadhikari",
@@ -51,7 +51,8 @@ window.SONG_META = {
       "poet": "Samarth Rāmdās",
       "note": "Only the opening verse is sung here."
     }
-  ]
+  ],
+  "musicDirector": "Shreyas Dharmadhikari"
 };
 
 window.SONG_LINES = {

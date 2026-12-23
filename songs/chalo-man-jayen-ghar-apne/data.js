@@ -21,7 +21,8 @@ window.SONG_META = {
     "K. J. Yesudas",
     "Salil Chowdhury",
     "Chalo Man Jāyẽ Ghar Apne",
-    "Ayodhyānāth Pākṛāśi"
+    "Ayodhyānāth Pākṛāśi",
+    "Ayodhyanath Pakrashi"
   ],
   "audioSources": [
     {
@@ -37,7 +38,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "Hindi adaptation of Man Cal Nija Niketane.",
-  "originalPoet": "Ayodhyānāth Pākṛāśi",
+  "originalPoet": "Ayodhyānāth Pākaṛāśī",
   "writerAttribution": "Poet (Hindi version)"
 };
 

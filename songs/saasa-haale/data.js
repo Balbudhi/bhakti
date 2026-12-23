@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Sāṃsā Hāle",
-  "credit": "Guru Gorakṣanāth · Sadhu Tiwari",
-  "writer": "Guru Gorakṣanāth",
+  "credit": "Gorakhnāth · Sadhu Tiwari",
+  "writer": "Gorakhnāth",
   "writerAttribution": "Poet",
   "singer": "Sadhu Tiwari",
   "composer": "Sadhu Tiwari",
@@ -20,7 +20,11 @@ window.SONG_META = {
     "Neem Karoli Baba movie songs",
     "Neem Karoli Baba film",
     "Neeb Karori Baba movie",
-    "Neem Karori Baba movie"
+    "Neem Karori Baba movie",
+    "Guru Gorakṣanāth",
+    "Guru Goraksh Nath",
+    "Gorakshanath",
+    "Gorakh Nath"
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
@@ -35,7 +39,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/saasa-haale-0bee667a8bab65d514c32953eeae9a2b70d09c3fb1d6fd907f1847e97c3450f1.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Sadhu Tiwari"
 };
 
 window.SONG_LINES = {

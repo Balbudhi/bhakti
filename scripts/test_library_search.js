@@ -86,6 +86,34 @@ assert.equal(filterSongs([namdevSong, gobindSong], {
 }).length, 0);
 
 const bySlug = slug => context.window.BHAKTI_SONGS.find(entry => entry.slug === slug);
+
+// The same producer can be a genuine performing group on a different track.
+// Search may match its name without conferring authorship or a singer facet.
+const catalogue = context.window.BHAKTI_SONGS;
+const ekNazar = bySlug("ek-nazar-dekha-tujhe");
+assert.deepEqual([ekNazar.writer, ekNazar.singer, ekNazar.composer],
+  ["Maa Janani", "Aishwarya Nigam", "Sekar Venkatraman"]);
+assert.ok(matchesSearch(ekNazar, "Sounds of Isha"));
+for (const track of catalogue) {
+  assert.notEqual(track.writer, "Sounds of Isha", track.slug);
+  assert.notEqual(track.composer, "Sounds of Isha", track.slug);
+}
+assert.ok(filterSongs(catalogue, {singers: ["Sounds of Isha"]}).includes(bySlug("naiharwa")));
+assert.equal(filterSongs(catalogue, {singers: ["Chorus"]}).length, 0);
+for (const [poet, slugs] of [
+  ["Maa Janani", ["ek-nazar-dekha-tujhe"]],
+  ["Gorakhnāth", ["kachi-che-kaya-thari", "shunya-gadh-shahar", "saasa-haale"]],
+  ["Ayodhyānāth Pākaṛāśī", ["mana-calo-nija-niketane", "chalo-man-jayen-ghar-apne", "man-re-tu-chal-apne-niketan-me"]],
+  ["Tānsen", ["ekdant-gajvadan", "mahadeva-deva", "mahakal-mahadeva"]],
+  ["Naqsh Layalpuri", ["tera-shukriya-maa"]],
+]) {
+  const results = filterSongs(catalogue, {poets: [poet]});
+  for (const slug of slugs) assert.ok(results.includes(bySlug(slug)), slug);
+}
+assert.equal(bySlug("tera-shukriya-maa").writer, "", "only the inserted hymn is attributed");
+assert.equal(bySlug("prabhujee-daya-karo").singer, "Ravi Shankar");
+assert.equal(bySlug("deva-shree-ganesha").singer, "Ajay Gogavale");
+
 assert.equal(matchesSearch(bySlug("ishwar-se-kuch-mangna-ho-to"), "Shirdi Sai"), true);
 assert.equal(matchesSearch(bySlug("ishwar-se-kuch-mangna-ho-to"), "Ishwar"), true);
 assert.equal(matchesSearch(bySlug("thanu-karagadavaralli"), "Akkamahadevi"), true);

@@ -22,14 +22,15 @@ window.SONG_META = {
     "Yash Pal Ji",
     "Tera Sukriya Ma",
     "Sakti",
-    "Vaisno Devi"
+    "Vaisno Devi",
+    "Naqsh Lyallpuri"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=zMB_3vguce4",
   "sectionNotices": [
     {
       "sequenceIndex": 88,
       "title": "Dhartī Gagan Meṃ Hotī Hai Terī Jay Jaykār",
-      "poet": "",
+      "poet": "Naqsh Layalpuri",
       "note": ""
     }
   ],

@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Satyam Śivam Sundaram",
   "subtitle": "Śiva",
-  "credit": "Narendra Sharma · Lata Mangeshkar · Laxmikant-Pyarelal",
+  "credit": "Narendra Sharma · Lata Mangeshkar · Laxmikant–Pyarelal",
   "pageCredit": "Lata Mangeshkar",
   "writer": "Narendra Sharma",
   "singer": "Lata Mangeshkar",
-  "composer": "Laxmikant-Pyarelal",
+  "composer": "Laxmikant–Pyarelal",
   "languages": [
     "Hindi",
     "Sanskrit"

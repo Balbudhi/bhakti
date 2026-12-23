@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Mahākāla Mahādeva",
   "subtitle": "Śiva",
-  "credit": "Tānasena · Umakant Gundecha & Ramakant Gundecha",
+  "credit": "Tānsen · Umakant Gundecha & Ramakant Gundecha",
   "pageCredit": "Umakant Gundecha & Ramakant Gundecha",
-  "writer": "Tānasena",
+  "writer": "Tānsen",
   "singer": "Umakant Gundecha & Ramakant Gundecha",
   "composer": "",
   "languages": [
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Bhaktimala Shiva Vol 2",
     "Mahakala Mahadeva",
     "Tanasena",
-    "Siva"
+    "Siva",
+    "Tānasena"
   ],
   "audioSources": [
     {

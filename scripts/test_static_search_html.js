@@ -40,7 +40,7 @@ try {
     {runScripts:'outside-only',url:'https://bhakti.eeshan.xyz/',pretendToBeVisual:true});
   assert.equal(home.window.document.querySelectorAll('#songList a[href="/songs/example/"]').length,1,'raw HTML must link every public song');
   assert.equal(home.window.document.querySelector('[data-song-slug="example"] .library-song-title').textContent,'Example <song>');
-  assert.match(home.window.document.querySelector('[data-song-slug="example"] .credit').textContent,/Poet Kabīr · Singer Singer/);
+  assert.equal(home.window.document.querySelector('[data-song-slug="example"] .credit').textContent, "Kabīr · Singer");
   const html=fs.readFileSync(path.join(fixture,'_site/songs/example/index.html'),'utf8');
   song=new JSDOM(html,{runScripts:'outside-only',url:'https://bhakti.eeshan.xyz/songs/example/'});
   // Hydrate the actual prerendered catalogue, then drive real filters, search

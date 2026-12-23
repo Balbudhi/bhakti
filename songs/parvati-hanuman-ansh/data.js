@@ -40,7 +40,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/parvati-hanuman-ansh-55f541388881c6a65721e811501d9c41c2c832d0e95f5299498125f5fb40d30c.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Sadhu Tiwari"
 };
 
 window.SONG_LINES = {

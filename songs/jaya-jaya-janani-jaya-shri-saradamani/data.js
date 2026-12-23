@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jaẏ Jaẏ Jananī Jaẏ Śrī Sāradāmaṇi",
   "subtitle": "Śāradā Devī",
-  "credit": "Svāmī Caṇḍikānanda",
-  "pageCredit": "Svāmī Caṇḍikānanda",
+  "credit": "Svāmī Caṇḍikānanda · Swami Narendrananda",
+  "pageCredit": "Swami Narendrananda",
   "writer": "Svāmī Caṇḍikānanda",
-  "singer": "",
+  "singer": "Swami Narendrananda",
   "composer": "",
   "languages": [
     "Bengali"

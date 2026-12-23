@@ -39,7 +39,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aavagaman-829e8bf1487724b0d3b2846e9b2b9872fa1c15c215397b885b47f612caa67215.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Sadhu Tiwari"
 };
 
 window.SONG_LINES = {

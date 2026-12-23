@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Eṉṉappaṉ Allavā",
   "subtitle": "Śiva",
-  "credit": "Gopalakrishna Bharati · Sandeep Narayan",
+  "credit": "Pāpanācam Civaṉ · Sandeep Narayan",
   "pageCredit": "Sandeep Narayan",
-  "writer": "Gopalakrishna Bharati",
+  "writer": "Pāpanācam Civaṉ",
   "singer": "Sandeep Narayan",
   "composer": "",
   "languages": [
@@ -16,9 +16,9 @@ window.SONG_META = {
     "Ennappan Allava",
     "En Appan Allava",
     "Yennappan Allava",
-    "Gopalakrishna Bharathi",
-    "Nandanar Charitram",
-    "Siva"
+    "Siva",
+    "Papanasam Sivan",
+    "Nandanar"
   ],
   "ensemble": "Sounds of Isha",
   "sourceUrl": "https://www.youtube.com/watch?v=fRh3wIagoGw",

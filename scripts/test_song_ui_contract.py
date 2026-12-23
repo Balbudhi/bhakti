@@ -97,7 +97,8 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('<p>These pages are produced by an AI-based transcription, timing, and translation pipeline. Any errors belong to the pipeline, not to the poet, singer, or musician.</p>', page)
         self.assertNotIn('please forgive', page.casefold())
         self.assertNotIn('corrections are welcome', page.casefold())
-        self.assertIn('creditLine(song) ? `<span class="credit">${escapeHtml(creditLine(song))}', script)
+        self.assertIn('${catalogueCredit(song)}', script)
+        self.assertIn('names ? `<span class="credit">${escapeHtml(names)}</span>` : ""', script)
         self.assertIn('"all-subjects"', script)
         self.assertIn('"all-languages"', script)
 

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Rām Jay Jay Rām, Maiṃ To Rām Hī Rām Pukārūṃ",
   "subtitle": "Rāma",
-  "credit": "Ravindra Jain · Satish Dehra & Ravindra Jain",
+  "credit": "Satish Dehra & Ravindra Jain",
   "pageCredit": "Satish Dehra & Ravindra Jain",
   "writer": "Ravindra Jain",
   "singer": "Satish Dehra & Ravindra Jain",
