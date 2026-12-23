@@ -31,7 +31,8 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     } catch (_) { /* A partially implemented platform must not stop playback. */ }
   };
   const syncPlayback = () => {
-    session.playbackState = !getSong() ? "none" : playback.isPlaying() ? "playing" : "paused";
+    const state = !getSong() ? "none" : playback.isPlaying() ? "playing" : "paused";
+    try { session.playbackState = state; } catch (_) { /* Optional native state. */ }
     syncPosition();
   };
   const seek = (time, fast = false) => {
@@ -60,19 +61,21 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     const song = getSong();
     const key = song ? JSON.stringify([song.slug, song.title, song.credit]) : null;
     if (key !== metadataKey) {
-      metadataKey = key;
-      if (!song) session.metadata = null;
-      else if (typeof globalThis.MediaMetadata === "function") {
-        session.metadata = new MediaMetadata({
-          title: song.title || "",
-          artist: song.credit || "",
-          album: "Bhakti",
-          artwork: [
-            { src: "/assets/icon-192.png", sizes: "192x192", type: "image/png" },
-            { src: "/assets/favicon.png", sizes: "512x512", type: "image/png" },
-          ],
-        });
-      }
+      try {
+        if (!song) session.metadata = null;
+        else if (typeof globalThis.MediaMetadata === "function") {
+          session.metadata = new MediaMetadata({
+            title: song.title || "",
+            artist: song.credit || "",
+            album: "Bhakti",
+            artwork: [
+              { src: "/assets/icon-192.png", sizes: "192x192", type: "image/png" },
+              { src: "/assets/favicon.png", sizes: "512x512", type: "image/png" },
+            ],
+          });
+        }
+        metadataKey = key;
+      } catch (_) { /* Unsupported metadata must not prevent transport registration. */ }
     }
     for (const [action, handler] of Object.entries(handlers)) {
       const enabled = Boolean(song) && (action !== "previoustrack" || canPrevious())
@@ -95,8 +98,8 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
       for (const event of stateEvents) audio.removeEventListener(event, syncPlayback);
       for (const event of positionEvents) audio.removeEventListener(event, syncPosition);
       for (const action of registered.keys()) listen(action, null);
-      session.metadata = null;
-      session.playbackState = "none";
+      try { session.metadata = null; } catch (_) {}
+      try { session.playbackState = "none"; } catch (_) {}
       try { session.setPositionState?.(); } catch (_) {}
     },
   });

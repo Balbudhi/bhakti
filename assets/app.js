@@ -420,7 +420,13 @@
     if (queueState) nextState.bhaktiSessionId = queueState.sessionId;
     else delete nextState.bhaktiSessionId;
     nextState.bhaktiView = view;
-    history.replaceState(nextState, "", playlistUrl(location.pathname));
+    const url = playlistUrl(location.pathname);
+    try { history.replaceState(nextState, "", url); }
+    catch (error) {
+      // A background document or rate-limited History API can reject the
+      // URL write. Keep the saved queue playable until the next route update.
+      if (error.name !== "SecurityError") throw error;
+    }
   };
 
   const setQueueState = state => {
@@ -1069,6 +1075,9 @@
     renderQueuePill();
     updateViewToggle();
     replaceHistoryMarker();
+    // The adapter may have attached while a shared queue was decoding.
+    // Matching reader sources intentionally skip selectAudioSong above.
+    systemMedia?.refresh();
     requestAnimationFrame(setPlayerHeight);
     if ((sharedLoaded || alignCurrentSong) && view === "song" && initialSlug !== currentSong.slug) {
       void showSong(currentSong.slug, {historyMode:"replace"});
@@ -1401,14 +1410,30 @@
     if (!draggedRow || dragInputType !== "touch" || !touchById(event.changedTouches)) return;
     cancelDragGesture();
   });
+  const canPrevious = () => Boolean(queueState && queueState.currentIndex > 0);
+  const canNext = () => Boolean(queueState && (queueState.repeat === "all"
+    || queueState.currentIndex + 1 < queueState.items.length));
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") {
       if (!queueSheet.hidden) closeQueue({ returnFocus: true });
       return;
     }
+    // macOS may deliver a system action, a media key, or a function key.
+    // Only consume keys with an available action in this listening session.
+    if (event.defaultPrevented || event.repeat || event.isComposing
+      || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+      || event.target?.isContentEditable || event.target?.closest?.("input, textarea, select, [role=textbox]")) return;
+    const key = !event.key || event.key === "Unidentified" ? event.code : event.key;
+    if ((key === "F7" || key === "MediaTrackPrevious") && canPrevious()) {
+      event.preventDefault();
+      previousQueue();
+    } else if ((key === "F9" || key === "MediaTrackNext") && canNext()) {
+      event.preventDefault();
+      advanceQueue();
+    }
   });
   audio.addEventListener("bhakti:playback-state", updateQueuePlayback);
-  audio.addEventListener("ended", () => advanceQueue({ reason: "ended" }));
+  audio.addEventListener("bhakti:playback-ended", () => advanceQueue({ reason: "ended" }));
   audio.addEventListener("bhakti:playback-problem", event => {
     event.preventDefault();
     showStatus(event.detail.message);
@@ -1452,9 +1477,8 @@
         audio,
         playback,
         getSong: () => currentSong && { ...currentSong, credit: bySlug.get(currentSong.slug)?.singer || creditFor(currentSong) },
-        canPrevious: () => Boolean(queueState && queueState.currentIndex > 0),
-        canNext: () => Boolean(queueState && (queueState.repeat === "all"
-          || queueState.currentIndex + 1 < queueState.items.length)),
+        canPrevious,
+        canNext,
         previous: previousQueue,
         next: () => advanceQueue(),
       });

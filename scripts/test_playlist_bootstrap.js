@@ -48,6 +48,14 @@ function installNavigation(test) {
  ok.resolve({plan:{},replayed:{}});await loading;
  assert.equal(ok.context.queueState,sharedState,'shared order/cursor wins over mismatched pathname');
  assert.equal(ok.selected.at(-1).slug,'a');assert.equal(ok.shown.at(-1),'a');
+ // The adapter can attach without a queue while shared replay is pending.
+ const matching=setup({sourceAudio:true}),loadingMatching=matching.start();
+ matching.context.Queue.fromRecipe=()=>({...sharedState,currentIndex:0});
+ let refreshed;
+ matching.context.systemMedia={refresh(){refreshed=matching.context.currentSong?.slug;}};
+ matching.resolve({plan:{},replayed:{}});await loadingMatching;
+ assert.deepEqual(matching.selected,[]);
+ assert.equal(refreshed,'c','Native actions must be refreshed even if audio is already selected');
  const stale=setup(),waiting=stale.start();
  const newer=RealQueue.standalone(songs[1],'new');stale.context.queueState=newer;
  stale.resolve({plan:{},replayed:{}});await waiting;

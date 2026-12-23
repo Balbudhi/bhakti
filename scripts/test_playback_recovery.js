@@ -128,6 +128,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.audio.readyState = 1; app.audio.emit("loadedmetadata");
   assert.equal(app.audio.currentTime, 71);
   app.audio.readyState = 4; app.audio.emit("playing");
+  app.audio.currentTime += 1; app.audio.emit("timeupdate");
   app.tick(60000); assert.equal(app.timers.size, 0);
   assert.equal(app.playback.isPlaying(), true);
   app.playback.pause();
@@ -236,6 +237,35 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.session.state = "active"; app.session.emit("statechange"); app.audio.currentTime++; app.tick(4000);
   assert.equal(app.requests.length, 1, "A healthy native resume needs no recovery");
   app.playback.pause();
+  app = setup();
+  app.audio.readyState = 0; app.audio.currentTime = 0;
+  app.playback.play(112, {retry: true});
+  app.visible(false); app.visible(true); app.playback.pause();
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 0, "Cancel discards an unplayed lyric seek across app switches");
+
+  // The decoder may become ready while hidden, then stall even after
+  // playing. A repeat seek to zero is not evidence the clock advanced.
+  for (const path of ["rollover", "repeat", "hideDuringStart", "unsettled"]) {
+    app = setup();
+    if (path !== "hideDuringStart") app.visible(false);
+    app.playback.play(path === "repeat" ? 0 : null);
+    if (path === "hideDuringStart") app.visible(false);
+    if (path !== "unsettled") {
+      app.audio.emit("playing");
+      app.requests[0].resolve(); await flush();
+    }
+    app.tick(4000);
+    assert.equal(app.audio.loads, 1, path + ": reconnect a ready hidden startup with no clock movement");
+    app.audio.readyState = 4; app.audio.emit("loadedmetadata");
+    assert.equal(app.audio.currentTime, path === "repeat" ? 0 : 42);
+    app.audio.emit("seeked"); app.audio.emit("playing");
+    app.audio.currentTime += 0.5; app.audio.emit("timeupdate");
+    app.tick(60000);
+    assert.equal(app.requests.length, 2);
+    assert.equal(app.timers.size, 0, "Recovered hidden song needs no ongoing checks");
+    app.playback.pause();
+  }
   // Drive the actual system adapter and controller together. OS Play may be
   // delivered in the background without a foreground visibility transition.
   const adapter = fs.readFileSync(require("node:path").join(__dirname, "../assets/media-session.js"), "utf8");

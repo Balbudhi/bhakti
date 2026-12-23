@@ -16,7 +16,7 @@ const b = {slug: "b", queueId: "b"};
 function setup(items, currentIndex, repeat, { failSelection = false } = {}) {
   const listeners = new Map();
   const audio = {
-    paused: true, ended: false, readyState: 4, currentTime: 75,
+    paused: false, ended: false, readyState: 4, currentTime: 75,
     error: null, dataset: {songSlug: items[currentIndex].slug},
     sources: [{}], plays: 0,
     addEventListener(type, callback) {
@@ -74,6 +74,10 @@ for (const items of [[a], [a, b]]) {
   assert.deepEqual(test.selected, [], "Repeat-one must reuse the loaded recording");
   assert.deepEqual(test.navigated, [], "Repeat-one must preserve the reading view");
 }
+const cancelled = setup([a, b], 0, "off");
+vm.runInContext("playback.pause()", cancelled.context);
+cancelled.end();
+assert.equal(cancelled.selected.length, 0, "A late completion cannot undo Pause");
 const all = setup([a, b], 1, "all");
 all.end();
 assert.equal(all.context.queueState.currentIndex, 0);

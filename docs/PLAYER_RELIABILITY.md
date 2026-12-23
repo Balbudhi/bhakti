@@ -8,6 +8,45 @@ seeking and update adoption must preserve the current listening session. Investi
 the reported iPhone Home Screen app cross-launch and floating player without
 claiming that a plausible cause is a reproduced device failure.
 
+### Background track changes, resumed sound and Mac transport keys (2026-12-23)
+
+Start the next queue occurrence on the same audio node at natural completion.
+Accept a terminal pause with native `ended` already true if
+the final event is delayed. Never infer completion from proximity to the end,
+an ordinary pause or a stall. A late event for the old resource cannot skip
+or cancel its replacement. Browser history and optional system integrations
+must not interrupt a track change.
+
+Check clock motion through the first seconds of a hidden start, including repeat
+and a request hidden during startup. Keep the slow-load allowance while seeking
+or waiting for data. A ready but frozen clock gets one same-position reconnect.
+Stop background checks on forward motion. Respect Pause, replacement, platform
+denial and interruption. On explicit Play after an app switch, seek the ready
+paused recording to its current point in the gesture, as a lyric tap would.
+Preserve paused scrubs, deferred lyrics, replay from the end and user volume.
+
+Refresh native actions when asynchronous playlist restoration finishes.
+Route unmodified F7/F9 and previous/next media key events delivered to the page
+through the existing queue actions. Respect boundaries and repeat, handled
+keys, editing and key repeats. Never invent a next song for a standalone reader.
+
+Exercise the existing DOM, controller, bootstrap and adapter tests first.
+Change the controller before its queue callers, harden the adapter independently,
+then check their integration on the assembled site. Test native decoding and
+desktop and 390 px controls in the in-app Browser. A moving clock cannot prove
+sound reached a speaker. Physical key delivery and suspended execution require
+device checks.
+
+The assembled player ran three muted hosted recordings in the in-app Browser.
+With simulated hidden visibility it advanced before the reader returned and
+repeated the same occurrence at zero. On return, Play sought to the paused
+position before resuming. Browser F9 moved to the third track and F7 back to
+the second. The player stayed at the bottom with no horizontal overflow at
+390, 768, 1440 and 1920 px. Controlled tests also exercised an unavailable
+history API, late completion, a cancelled deferred lyric seek, shared playlist
+startup and frozen clocks. All 60,712 ready and deferred line seeks matched
+the stored starts in 725 readers. Physical output and OS routing remain untested.
+
 ### System Play after pausing in another app (2026-12-18)
 
 Keep the same native audio element. The Media Session Play handler must issue
