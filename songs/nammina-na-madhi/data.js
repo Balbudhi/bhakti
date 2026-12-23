@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Nammina Nā Madi",
   "subtitle": "Rāghavendra",
-  "credit": "Veturi · Shreya Ghoshal, Kalpana Raghavendar · Mani Sharma",
-  "pageCredit": "Shreya Ghoshal, Kalpana Raghavendar",
+  "credit": "Veturi · Shreya Ghoshal & Kalpana Raghavendar · Mani Sharma",
+  "pageCredit": "Shreya Ghoshal & Kalpana Raghavendar",
   "writer": "Veturi",
-  "singer": "Shreya Ghoshal, Kalpana Raghavendar",
+  "singer": "Shreya Ghoshal & Kalpana Raghavendar",
   "composer": "Mani Sharma",
   "languages": [
     "Telugu"

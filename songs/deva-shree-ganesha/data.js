@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Devā Śrī Gaṇeśā",
   "subtitle": "Gaṇeśa",
-  "credit": "Amitabh Bhattacharya · Ajay-Atul",
-  "pageCredit": "Amitabh Bhattacharya",
+  "credit": "Amitabh Bhattacharya · Ajay Gogavale · Ajay-Atul",
+  "pageCredit": "Ajay Gogavale",
   "writer": "Amitabh Bhattacharya",
-  "singer": "",
+  "singer": "Ajay Gogavale",
   "composer": "Ajay-Atul",
   "languages": [
     "Hindi",

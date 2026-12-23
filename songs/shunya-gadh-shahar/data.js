@@ -24,7 +24,10 @@ window.SONG_META = {
     "Nirgun Bhajan",
     "Sunya Garh Sahar",
     "Gorakhnath",
-    "Nirguna"
+    "Nirguna",
+    "Guru Gorakṣanāth",
+    "Guru Goraksh Nath",
+    "Gorakshanath"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=wwgOnaoyArw",
   "audioSources": [

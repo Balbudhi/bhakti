@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hari Maiṃ Nainahīn Tum Nainā",
   "subtitle": "Kṛṣṇa",
-  "credit": "Anup Jalota",
+  "credit": "Ravindra Jain · Anup Jalota",
   "pageCredit": "Anup Jalota",
-  "writer": "",
+  "writer": "Ravindra Jain",
   "singer": "Anup Jalota",
-  "composer": "",
+  "composer": "Ravindra Jain",
   "languages": [
     "Hindi",
     "Braj"
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "writerAttribution": "Poet (film lyrics)"
 };
 
 window.SONG_LINES = {

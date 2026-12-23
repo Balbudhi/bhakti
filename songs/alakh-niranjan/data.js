@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Alakh Nirañjana",
   "subtitle": "Guru",
-  "credit": "Paṇḍharīnāthācārya Galagali · Ram Miriyala · Sounds of Isha",
+  "credit": "Paṇḍharīnāthācārya Galagali · Ram Miriyala",
   "pageCredit": "Ram Miriyala",
   "writer": "Paṇḍharīnāthācārya Galagali",
   "singer": "Ram Miriyala",
-  "composer": "Sounds of Isha",
+  "composer": "",
   "languages": [
     "Kannada"
   ],
@@ -36,7 +36,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

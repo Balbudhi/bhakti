@@ -35,7 +35,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/vaishnav-jan-to-265693036b6474680d6d149007925e93801d68d4fcde2b182a42aef6d3054b4e.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Rishi Pathak"
 };
 
 window.SONG_LINES = {

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Sītārām Kahiye",
   "subtitle": "Rāma",
-  "credit": "Suhit Abhyankar",
-  "pageCredit": "",
+  "credit": "Swami Shri Padmanabh Sharan & Suhit Abhyankar",
+  "pageCredit": "Swami Shri Padmanabh Sharan & Suhit Abhyankar",
   "writer": "",
-  "singer": "",
+  "singer": "Swami Shri Padmanabh Sharan & Suhit Abhyankar",
   "composer": "Suhit Abhyankar",
   "languages": [
     "Hindi"
@@ -22,7 +22,8 @@ window.SONG_META = {
     "Sitaram Kahiye",
     "Rama",
     "Sita",
-    "Sakti"
+    "Sakti",
+    "Swami Shri Padmanabh Sharan Devacharya"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=0B_5moouO_U",
   "audioSources": [

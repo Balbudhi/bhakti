@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jaya Jagadīśvarī Māta Sarasvatī",
   "subtitle": "Sarasvatī",
-  "credit": "Swami Brahmanand · Bhimsen Joshi",
+  "credit": "Svāmī Brahmānand · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
-  "writer": "Swami Brahmanand",
+  "writer": "Svāmī Brahmānand",
   "singer": "Bhimsen Joshi",
   "composer": "",
   "languages": [
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Shakti",
     "Sakti",
-    "Jai Jagdishwari Mata Saraswati"
+    "Jai Jagdishwari Mata Saraswati",
+    "Swami Brahmanand"
   ],
   "audioSources": [
     {

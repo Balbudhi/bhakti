@@ -2,9 +2,9 @@ window.SONG_META = {
   "title": "Prabhu Jī Dayā Karo",
   "subtitle": "",
   "credit": "Ravi Shankar",
-  "pageCredit": "",
-  "writer": "",
-  "singer": "",
+  "pageCredit": "Ravi Shankar",
+  "writer": "Ravi Shankar",
+  "singer": "Ravi Shankar",
   "composer": "Ravi Shankar",
   "languages": [
     "Hindi"

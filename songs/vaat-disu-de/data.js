@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Vāṭ Disū De",
   "subtitle": "",
-  "credit": "Rooh · Ajay Gogavale & Yogita Godbole · Ajay–Atul",
+  "credit": "Rooh · Ajay Gogavale & Yogita Godbole · Ajay-Atul",
   "pageCredit": "Ajay Gogavale & Yogita Godbole",
   "writer": "Rooh",
   "singer": "Ajay Gogavale & Yogita Godbole",
-  "composer": "Ajay–Atul",
+  "composer": "Ajay-Atul",
   "languages": [
     "Marathi"
   ],

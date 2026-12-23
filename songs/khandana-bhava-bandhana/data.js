@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Khaṇḍana Bhaba Bandhana",
   "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
-  "credit": "Svāmī Vivekānanda · Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
-  "pageCredit": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+  "credit": "Svāmī Vivekānanda · Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
+  "pageCredit": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
   "writer": "Svāmī Vivekānanda",
-  "singer": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+  "singer": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
   "composer": "",
   "languages": [
     "Bengali",
@@ -21,7 +21,8 @@ window.SONG_META = {
     "Khandanabhava Bandhana",
     "Khandana Bhaba Bandhana",
     "Svami Vivekananda",
-    "Ramakrsna Paramahamsa"
+    "Ramakrsna Paramahamsa",
+    "Members of Swami Vivekananda Yuvaka Sangha"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=bdUZBTWg-Fc",
   "audioSources": [

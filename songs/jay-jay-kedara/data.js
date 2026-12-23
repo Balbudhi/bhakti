@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jay Jay Kedārā",
   "subtitle": "Śiva",
-  "credit": "Kailash Kher · Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandam Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
-  "pageCredit": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandam Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
+  "credit": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
+  "pageCredit": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
   "writer": "Kailash Kher",
-  "singer": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandam Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
+  "singer": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
   "composer": "Kailash Kher",
   "languages": [
     "Hindi",
@@ -21,7 +21,9 @@ window.SONG_META = {
     "Prasoon Joshi",
     "Sivamani",
     "Jay Jay Kedara",
-    "Siva"
+    "Siva",
+    "Anandam Sivamani",
+    "Sivamani Anandan"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=QcnteFMkF58",
   "sectionNotices": [

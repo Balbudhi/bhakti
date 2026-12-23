@@ -268,8 +268,12 @@ move on: five minutes of searching per song, no more. Tags are subjects, not alb
 ### Titles, people and works within a recording
 
 Use one reviewed IAST title for the performed song. Keep the release spelling and
-other titles in search aliases. Keep the same title and role labels on the static
-page, in the live reader and in search results. Check the playlist too.
+other titles in search aliases. Keep the title consistent throughout. Label roles
+on the static song page, in the live reader and in the playlist. Catalogue rows
+show each name once
+with middle dots between names. Check both prerendered and filtered rows.
+For a collective or label, check the release’s individual writing and music
+credits. Production or artist billing alone establishes neither role.
 
 - Use hidden `searchAliases` for film titles, common spellings and likely searches.
   Apply them to every verified recording from that film, including short excerpts.

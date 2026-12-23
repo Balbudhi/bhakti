@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Mā̃ O Mā̃ Tujhe Ḍhū̃ḍhū̃ Āj Kahā̃",
   "subtitle": "Śakti",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Maninder Ji",
+  "pageCredit": "Maninder Ji",
   "writer": "",
-  "singer": "",
+  "singer": "Maninder Ji",
   "composer": "",
   "languages": [
     "Hindi"

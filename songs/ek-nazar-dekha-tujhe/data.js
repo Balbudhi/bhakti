@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Ek Nazar Dekhā Tujhe",
   "subtitle": "Guru",
-  "credit": "Sounds of Isha · Aishwarya Nigam",
+  "credit": "Maa Janani · Aishwarya Nigam · Sekar Venkatraman",
   "pageCredit": "Aishwarya Nigam",
-  "writer": "Sounds of Isha",
+  "writer": "Maa Janani",
   "singer": "Aishwarya Nigam",
-  "composer": "Sounds of Isha",
+  "composer": "Sekar Venkatraman",
   "languages": [
     "Hindi"
   ],
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Ek Nazar Dekha Tujhe",
     "Full Moon Flirtations",
-    "Sadhguru"
+    "Sadhguru",
+    "Sounds of Isha"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=l8C0Ld1fSSs",
   "audioSources": [

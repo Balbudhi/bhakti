@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Rāma Kahai Samajhāī",
   "subtitle": "Rāma",
-  "credit": "Brahmanand · Bhimsen Joshi",
+  "credit": "Brahmānand · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
-  "writer": "Brahmanand",
+  "writer": "Brahmānand",
   "singer": "Bhimsen Joshi",
   "composer": "",
   "languages": [

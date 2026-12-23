@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Jhūṭhe Jag Ne Liā Mainū̃ Luṭṭ Mā̃",
   "subtitle": "Jai Mātā Dī",
-  "credit": "Maninder Ji · Shri Mata Vaishno Devi Bhawan",
+  "credit": "Maninder Ji",
   "writer": "",
   "singer": "Maninder Ji",
   "composer": "",

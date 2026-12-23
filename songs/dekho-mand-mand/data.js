@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Dekho Mand Mand Muskāe Re",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Shubhram Bahal · Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
+  "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Shubhram Bahal & Pramod Medhi",
   "writer": "Shubhram Bahal",
   "singer": "Shubhram Bahal & Pramod Medhi",

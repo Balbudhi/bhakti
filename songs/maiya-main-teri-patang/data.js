@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Maīā Maiṃ Terī Pataṅg",
   "subtitle": "Śakti",
-  "credit": "Jaipal",
-  "pageCredit": "Jaipal",
+  "credit": "Jaipal Ji",
+  "pageCredit": "Jaipal Ji",
   "writer": "",
-  "singer": "Jaipal",
+  "singer": "Jaipal Ji",
   "composer": "",
   "languages": [
     "Punjabi",
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Vaishno Devi Aarti",
     "Maia Maim Teri Patang",
     "Sakti",
-    "Vaisno Devi"
+    "Vaisno Devi",
+    "Jaipal"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=ljZqZj7bxsI",
   "audioSources": [

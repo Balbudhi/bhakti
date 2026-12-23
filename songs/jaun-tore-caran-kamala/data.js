@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jāū̃ Tore Caran Kamal Par Vārī",
   "subtitle": "Kṛṣṇa",
-  "credit": "Vasant Dev · Lata Mangeshkar, Rajan Mishra and Sajan Mishra · Laxmikant–Pyarelal",
-  "pageCredit": "Lata Mangeshkar, Rajan Mishra and Sajan Mishra",
+  "credit": "Vasant Dev · Lata Mangeshkar & Rajan Mishra & Sajan Mishra · Laxmikant–Pyarelal",
+  "pageCredit": "Lata Mangeshkar & Rajan Mishra & Sajan Mishra",
   "writer": "Vasant Dev",
-  "singer": "Lata Mangeshkar, Rajan Mishra and Sajan Mishra",
+  "singer": "Lata Mangeshkar & Rajan Mishra & Sajan Mishra",
   "vocalist": "",
   "composer": "Laxmikant–Pyarelal",
   "ensemble": "",

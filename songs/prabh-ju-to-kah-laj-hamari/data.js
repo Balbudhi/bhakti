@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Prabh Jīu To Kai Lāj Hamārī",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh (Srinagar Wale) · Bhai Harjinder Singh",
+  "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh (Srinagar Wale)",
   "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Gurū Gobind Siṅgh",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
-  "composer": "Bhai Harjinder Singh",
+  "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "ensemble": "",
   "languages": [
     "Braj",

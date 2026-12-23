@@ -38,7 +38,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/maine-tere-hi-bharose-de17b6b6ea26aa95cfd4052c9d3b3a10e9576439cbfa47c93a7bbe28c0251500.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Suneel Lodhi"
 };
 
 window.SONG_LINES = {

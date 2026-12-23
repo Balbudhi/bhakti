@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jaya Gaṇeśa Gaṇanātha Dayānidhi",
   "subtitle": "Gaṇeśa",
-  "credit": "Brahmanand · Ashwini Bhide",
+  "credit": "Svāmī Brahmānand · Ashwini Bhide",
   "pageCredit": "Ashwini Bhide",
-  "writer": "Brahmanand",
+  "writer": "Svāmī Brahmānand",
   "singer": "Ashwini Bhide",
   "composer": "",
   "languages": [
@@ -15,7 +15,8 @@ window.SONG_META = {
   "searchAliases": [
     "Ganesha",
     "Ganesa",
-    "Jai Ganesh Gananath Dayanidhi"
+    "Jai Ganesh Gananath Dayanidhi",
+    "Swami Brahmanand"
   ],
   "audioSources": [
     {
@@ -35,7 +36,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 19,
       "title": "Jaya Gaṇeśa Gaṇanāthā Dayānidhi",
-      "poet": "Brahmanand"
+      "poet": "Svāmī Brahmānand"
     }
   ],
   "writerAttribution": "Poet (original)"

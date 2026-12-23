@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Allā Śrīrāmā",
   "subtitle": "Rāma",
-  "credit": "Veda Vyas · Shankar Mahadevan, Vijay Yesudas · M. M. Keeravani",
-  "pageCredit": "Shankar Mahadevan, Vijay Yesudas",
+  "credit": "Veda Vyas · Shankar Mahadevan & Vijay Yesudas · M. M. Keeravani",
+  "pageCredit": "Shankar Mahadevan & Vijay Yesudas",
   "writer": "Veda Vyas",
-  "singer": "Shankar Mahadevan, Vijay Yesudas",
+  "singer": "Shankar Mahadevan & Vijay Yesudas",
   "composer": "M. M. Keeravani",
   "languages": [
     "Telugu"

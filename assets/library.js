@@ -328,16 +328,17 @@
   };
 
   // Split explicit joint credits only; retain each credited spelling as supplied.
-  const writersFor = song => typeof song.writer === "string" ? song.writer
+  const splitNames = value => typeof value === "string" ? value
     .split(/\s*(?:·|;|&|,|\band\b)\s*/iu)
     .map(name => name.trim())
     .filter(name => name && !/^(?:others?|other poets|traditional)$/i.test(name)) : [];
 
+  const writersFor = song => splitNames(song.writer);
   const poetsFor = song => [...writersFor(song), song.originalPoet, ...(song.sectionPoets || [])].filter(Boolean);
   const singersFor = song => song.singers || (song.singer ? [song.singer] : []);
 
   // Section poets belong to their passages. Never promote them to whole-song authors.
-  const creditLine = song => {
+  const creditPeople = (song, namesOnly = false) => {
     const people = new Map();
     const add = (name, role) => {
       if (name) people.set(name, [...(people.get(name) || []), role]);
@@ -347,13 +348,25 @@
     singersFor(song).forEach(name => add(name, "Singer"));
     add(song.vocalist, "Vocalist");
     add(song.ensemble, "Recital");
-    add(song.composer, writersFor({writer: song.composer}).length > 1 ? "Composers" : "Composer");
-    add(song.musicDirector, "Music direction");
+    const composers = splitNames(song.composer);
+    if (namesOnly) {
+      composers.forEach(name => add(name, "Composer"));
+      splitNames(song.musicDirector).forEach(name => add(name, "Music direction"));
+    } else {
+      add(song.composer, composers.length > 1 ? "Composers" : "Composer");
+      add(song.musicDirector, "Music direction");
+    }
     add(song.translator, song.translatorAttribution || "Translation");
     for (const poet of new Set(song.sectionPoets || [])) {
       if (!people.get(poet)?.some(role => role.startsWith("Poet"))) add(poet, "Poet (part)");
     }
-    return [...people].map(([person, roles]) => `${roles.join(" · ")} ${person}`).join(" · ");
+    return people;
+  };
+  const creditLine = song => [...creditPeople(song)]
+    .map(([person, roles]) => `${roles.join(" · ")} ${person}`).join(" · ");
+  const catalogueCredit = song => {
+    const names = [...creditPeople(song, true).keys()].join(" · ");
+    return names ? `<span class="credit">${escapeHtml(names)}</span>` : "";
   };
 
   const filterSongs = (songs, { languages = [], subjects = [], poets = [], singers = [], query = "", lyricIndex = null } = {}) => {
@@ -595,7 +608,7 @@
           <a class="song-card-link" href="/songs/${encodeURIComponent(song.slug)}/" aria-label="Open ${escapeHtml(song.title)}">
             <span class="song-copy">
               <span class="library-song-title">${escapeHtml(song.title)}</span>
-              ${creditLine(song) ? `<span class="credit">${escapeHtml(creditLine(song))}</span>` : ""}
+              ${catalogueCredit(song)}
             </span>
             <span class="tags" aria-label="${escapeHtml([...(song.subjectTags || []), ...(song.languageTags || [])].join(", "))}">
               ${(song.subjectTags || []).map(tag => `<span class="subject-tag">${escapeHtml(tag)}</span>`).join("")}

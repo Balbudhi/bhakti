@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "He Māruti Sārī Rām Kathā Kā Sār",
   "subtitle": "Hanumān",
-  "credit": "Kavi Pradeep · Mahendra Kapoor & Aziz Nazan · Kalyanji-Anandji",
+  "credit": "Kavi Pradeep · Mahendra Kapoor & Aziz Nazan · Kalyanji–Anandji",
   "pageCredit": "Mahendra Kapoor & Aziz Nazan",
   "writer": "Kavi Pradeep",
   "singer": "Mahendra Kapoor & Aziz Nazan",
-  "composer": "Kalyanji-Anandji",
+  "composer": "Kalyanji–Anandji",
   "languages": [
     "Hindi"
   ],

@@ -18,7 +18,9 @@ window.SONG_META = {
     "Narsi Bhagat",
     "Narsi Bhagat 1957",
     "Darsan Do Ghanasyam Nath",
-    "Krsna"
+    "Krsna",
+    "Hemanta Mukhopadhyay",
+    "Hemanta Mukherjee"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=atvMDVIb9a4",
   "audioSources": [

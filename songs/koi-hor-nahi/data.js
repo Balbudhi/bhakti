@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Koī Hor Nahī̃ E Merā",
   "subtitle": "Jai Mātā Dī",
-  "credit": "Aman Ji · Shri Mata Vaishno Devi Bhawan",
+  "credit": "Aman Ji",
   "writer": "",
   "singer": "Aman Ji",
   "composer": "",

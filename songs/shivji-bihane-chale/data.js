@@ -23,7 +23,9 @@ window.SONG_META = {
     "शिवजी बिहाने चले पालकी सजा के",
     "Shiv Ji Bihane Chale",
     "Sivji Bihane Cale",
-    "Siva"
+    "Siva",
+    "Hemanta Mukhopadhyay",
+    "Hemanta Mukherjee"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=WIz-VySM1KI",
   "writerAttribution": "Poet (film lyrics)",

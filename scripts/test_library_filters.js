@@ -73,7 +73,18 @@ function mount(catalogue = songs, geometry = {}) {
     documentEvents, windowEvents, getFocused: () => document.activeElement, api: window.BHAKTI_SEARCH };
 }
 
-test('a library row says who wrote and who sang', () => {
+test('catalogue shows distinct names, preserving groups and separate playlist roles', () => {
+  const app = mount([
+    {...songs[0], writer:'Ravindra Jain', singer:'Aarti Mukherji & Jaspal Singh',
+      singers:['Aarti Mukherji','Jaspal Singh'], composer:'Ravindra Jain'},
+    {...songs[1], writer:'A & B', singer:'C & Party', composer:'B & D', sectionPoets:['A','E']},
+    {...songs[2], writer:'', singer:'', credit:'unverified legacy text'},
+  ]);
+  const line = slug => app.list.querySelector(`[data-song-slug="${slug}"] .credit`)?.textContent;
+  assert.equal(line('one'), 'Ravindra Jain · Aarti Mukherji · Jaspal Singh');
+  assert.equal(line('two'), 'A · B · C & Party · D · E');
+  assert.equal(line('three'), undefined);
+
   const { creditLine } = mount().api;
   assert.equal(creditLine({writer: 'Tulsīdās', singer: 'Hari Om Sharan'}), 'Poet Tulsīdās · Singer Hari Om Sharan');
   assert.equal(creditLine({writer: '', singer: 'Maninder Ji'}), 'Singer Maninder Ji');
@@ -331,9 +342,9 @@ test('individual singer and source poet facets reach the performance without spl
   app.click('singer','B');
   app.click('poet','Mīrābāī');
   assert.deepEqual(visible(app), ['one']);
-  assert.match(app.list.html,/Poet \(adaptation\) Kabīr/);
-  assert.match(app.list.html,/Singer A · Singer B/);
-  assert.match(app.list.html,/Poet \(part\) Mīrābāī/);
+  assert.equal(app.list.querySelector('[data-song-slug="one"] .credit').textContent, 'Kabīr · A · B · Mīrābāī');
+  assert.equal(app.api.creditLine(app.controller.getVisibleSongs()[0]),
+    'Poet (adaptation) Kabīr · Singer A · Singer B · Poet (part) Mīrābāī');
   app.search.value = 'mirabai';
   app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
   assert.deepEqual(visible(app), ['one']);

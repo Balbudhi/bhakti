@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jīvan Jot Jale",
   "subtitle": "Rāma",
-  "credit": "Kavita Krishnamurti Subramaniam",
-  "pageCredit": "Kavita Krishnamurti Subramaniam",
-  "writer": "Kavita Krishnamurti Subramaniam",
-  "singer": "Kavita Krishnamurti Subramaniam",
+  "credit": "Kavita Krishnamurthy",
+  "pageCredit": "Kavita Krishnamurthy",
+  "writer": "Kavita Krishnamurthy",
+  "singer": "Kavita Krishnamurthy",
   "composer": "",
   "languages": [
     "Hindi"
@@ -23,7 +23,8 @@ window.SONG_META = {
     "Jivan Jot Jale",
     "Rama",
     "Sita",
-    "Sakti"
+    "Sakti",
+    "Kavita Krishnamurti Subramaniam"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=KCvIL53FV7U",
   "audioSources": [

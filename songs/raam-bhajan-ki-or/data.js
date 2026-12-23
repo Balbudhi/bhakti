@@ -35,7 +35,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/raam-bhajan-ki-or-627069ba8679b2de9b31272fa9231c938303829bb2a3bbe9b2a6e266d130bcb5.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Rishi Pathak"
 };
 
 window.SONG_LINES = {

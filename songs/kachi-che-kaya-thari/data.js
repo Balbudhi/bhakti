@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Kācī Che Kāyā Thārī",
   "subtitle": "Nirguṇa",
-  "credit": "Gorakhnāth · Kalpana Gandharv · Sounds of Isha",
+  "credit": "Gorakhnāth · Kalpana Gandharv",
   "pageCredit": "Kalpana Gandharv",
   "writer": "Gorakhnāth",
   "singer": "Kalpana Gandharv",
-  "composer": "Sounds of Isha",
+  "composer": "",
   "languages": [
     "Rajasthani"
   ],
@@ -19,7 +19,11 @@ window.SONG_META = {
     "Alaap",
     "Songs from Sadhguru Darshan",
     "Kaci Che Kaya Thari",
-    "Nirguna"
+    "Nirguna",
+    "Guru Gorakṣanāth",
+    "Guru Goraksh Nath",
+    "Gorakshanath",
+    "Gorakh Nath"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=879IkA_kAgQ",
   "audioSources": [
@@ -34,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

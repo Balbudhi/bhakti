@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Sabhu Gobindu Hai",
   "subtitle": "Gurbāṇī",
-  "credit": "Nāmadev · Bhai Harjinder Singh (Srinagar Wale) · Bhai Harjinder Singh",
+  "credit": "Nāmadev · Bhai Harjinder Singh (Srinagar Wale)",
   "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Nāmadev",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
-  "composer": "Bhai Harjinder Singh",
+  "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "ensemble": "",
   "languages": [
     "Punjabi"

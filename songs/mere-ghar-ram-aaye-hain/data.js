@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Mere Ghar Rām Āe Haiṃ",
   "subtitle": "Rāma",
-  "credit": "Manoj Muntashir · Jubin Nautiyal · Payal Dev",
+  "credit": "Manoj Muntashir Shukla · Jubin Nautiyal · Payal Dev",
   "pageCredit": "Jubin Nautiyal",
-  "writer": "Manoj Muntashir",
+  "writer": "Manoj Muntashir Shukla",
   "singer": "Jubin Nautiyal",
   "composer": "Payal Dev",
   "languages": [
@@ -16,7 +16,8 @@ window.SONG_META = {
   "searchAliases": [
     "Mere Ghar Ram Aaye Hain",
     "Mere Ghar Ram Ae Haim",
-    "Rama"
+    "Rama",
+    "Manoj Muntashir"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=kVW5SVfoRt8",
   "sectionNotices": [
@@ -29,7 +30,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 29,
       "title": "Mere Ghar Rām Āe Haiṃ",
-      "poet": "Manoj Muntashir",
+      "poet": "Manoj Muntashir Shukla",
       "note": ""
     },
     {
@@ -41,7 +42,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 33,
       "title": "Mere Ghar Rām Āe Haiṃ",
-      "poet": "Manoj Muntashir",
+      "poet": "Manoj Muntashir Shukla",
       "note": ""
     }
   ],

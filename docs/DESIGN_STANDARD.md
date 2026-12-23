@@ -71,7 +71,10 @@ descriptive paragraphs by default. At a change of work use a quiet left-aligned
 heading and local Poet credit when known. Keep a necessary source clarification
 in one place, next to the credit it qualifies. Use one hairline between regions.
 Omit a second rule immediately below the header and keep notices outside
-timed lyrics. The catalogue and playlist use explicit role labels too.
+timed lyrics. Keep explicit role labels in the playlist and reader.
+On the homepage and in filtered results, list each credited name once in
+billing order, separated by a middle dot. Omit role labels and unused credit
+lines. Keep billed groups intact and include poets of individual parts.
 Distinguish poets of individual parts from joint authors. In the reader, names and tags open the matching library
 filter. When a name has both roles, make each role independently selectable.
 Show each component title and its poets inline at the first sung line, as for

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jaya Durge Durgati Parihāriṇī",
   "subtitle": "Śakti",
-  "credit": "Swami Brahmanand · Bhimsen Joshi",
+  "credit": "Svāmī Brahmānand · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
-  "writer": "Swami Brahmanand",
+  "writer": "Svāmī Brahmānand",
   "singer": "Bhimsen Joshi",
   "composer": "",
   "languages": [
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Vishnu",
     "Visnu",
     "Shiva",
-    "Siva"
+    "Siva",
+    "Swami Brahmanand"
   ],
   "audioSources": [
     {

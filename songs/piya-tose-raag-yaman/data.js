@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Piyā Tose",
   "subtitle": "Kṛṣṇa",
-  "credit": "Shouweick Dey · Mou Roy, Ipsita Saha & Manideepa Dutta",
-  "pageCredit": "Mou Roy, Ipsita Saha & Manideepa Dutta",
+  "credit": "Shouweick Dey · Mou Roy & Ipsita Saha & Manideepa Dutta",
+  "pageCredit": "Mou Roy & Ipsita Saha & Manideepa Dutta",
   "writer": "Shouweick Dey",
-  "singer": "Mou Roy, Ipsita Saha & Manideepa Dutta",
+  "singer": "Mou Roy & Ipsita Saha & Manideepa Dutta",
   "composer": "Shouweick Dey",
   "languages": [
     "Hindi",

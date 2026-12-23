@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mā Durgā Mā",
   "subtitle": "Durgā",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
-  "singer": "",
-  "composer": "",
+  "credit": "Shouweick Dey & Triya",
+  "pageCredit": "Shouweick Dey & Triya",
+  "writer": "Shouweick Dey",
+  "singer": "Shouweick Dey & Triya",
+  "composer": "Shouweick Dey",
   "languages": [
     "Bengali",
     "Hindi"

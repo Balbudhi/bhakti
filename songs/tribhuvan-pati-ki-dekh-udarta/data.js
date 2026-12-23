@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Tribhuvan Pati Kī Dekh Udāratā",
   "subtitle": "Kṛṣṇa",
-  "credit": "Ravindra Jain · Ravindra Jain & Satish Dehra",
+  "credit": "Ravindra Jain & Satish Dehra",
   "pageCredit": "Ravindra Jain & Satish Dehra",
   "writer": "Ravindra Jain",
   "singer": "Ravindra Jain & Satish Dehra",

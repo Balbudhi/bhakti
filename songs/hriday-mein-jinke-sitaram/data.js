@@ -37,7 +37,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/hriday-mein-jinke-sitaram-ecacbce4cff1dfcfba8bc99ea1cf6ad970468c6f955c375fcfd8355c26a6c8e9.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "musicDirector": "Vishal Chaturvedi"
 };
 
 window.SONG_LINES = {
