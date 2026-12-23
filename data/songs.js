@@ -20762,45 +20762,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 556
   },
   {
-    "slug": "allah-sri-rama",
-    "queueId": "ee63dcb2",
-    "title": "Allā Śrīrāmā",
-    "credit": "Veda Vyas · Shankar Mahadevan & Vijay Yesudas · M. M. Keeravani",
-    "languageTags": [
-      "Telugu"
-    ],
-    "subjectTags": [
-      "Rāma"
-    ],
-    "searchAliases": [
-      "Allah Sri Rama",
-      "Allah Srirama",
-      "Sri Ramadasu",
-      "Thagara Sri Rama Namamrutham",
-      "Alla Srirama",
-      "Rama"
-    ],
-    "writer": "Veda Vyas",
-    "singer": "Shankar Mahadevan & Vijay Yesudas",
-    "composer": "M. M. Keeravani",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d72425532a551401b94b27a4bef0206783a81bc53b62bf85c90c90cd611218c8.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f7ca17e59d05862d2f5c734b3100d20cbcb3572d369597e131175e1051d1529d.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Shankar Mahadevan",
-      "Vijay Yesudas"
-    ],
-    "subtitle": "Rāma",
-    "queueNumber": 564
-  },
-  {
     "slug": "siyavar-ramchandra-ki-jai",
     "queueId": "33f327e1",
     "title": "Siyāvar Rāmcandra Kī Jay",
@@ -27026,4 +26987,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "1240c5a07ee7fdb92539d12e154bf0c78ba691a1bd6192fb9b9bcbf1d433466a";
+window.BHAKTI_SHUFFLE_REVISION = "a0ac17b6ccf572d9b709b0a7bbee408221f19cdadb48c0f76b8b161476b3aa81";
