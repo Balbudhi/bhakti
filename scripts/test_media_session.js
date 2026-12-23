@@ -65,6 +65,16 @@ const path = require("node:path");
     assert.equal(app.handlers.seekbackward, null);
     app.controller.destroy();
 
+    app = setup();
+    for (const key of ["metadata", "playbackState"]) {
+      Object.defineProperty(app.session, key, { set() { throw new Error("unsupported property"); } });
+    }
+    app.setQueue(true, true);
+    app.setSong({slug: "replacement", title: "Replacement"});
+    app.handlers.previoustrack();
+    assert.equal(app.calls.previous, 1, "Optional setters cannot break queue navigation");
+    app.controller.destroy();
+
     // Metadata uses evidenced credit; source/queue updates replace prior title.
     app = setup();
     assert.equal(app.session.metadata.title, "First title");

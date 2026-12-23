@@ -300,6 +300,8 @@ test('hidden queue handoff requests audio immediately and loads only the current
       audio.dispatchEvent(new w.Event('play'));
       return new Promise(()=>{});
     };
+    d.getElementById('apPlayPause').click();
+    assert.equal(starts.shift(),'paluke-bangaramayena');
     visibility('hidden');
     for(const song of songs){
       audio.ended=true;audio.paused=true;
@@ -342,4 +344,100 @@ test('a library Play that starts while hidden opens the playing reader on return
     assert.ok(d.querySelector('.song-page'));
     assert.equal(audio.paused,false);
   } finally {app.dom.window.close();}
+});
+
+test('main Play on return wakes the ready recording at the current scrub position', async () => {
+  const {dom,w,d,audio,loads}=await boot();
+  try {
+    const button=d.getElementById('apPlayPause');
+    audio.readyState=4;
+    button.click();
+    audio.dispatchEvent(new w.Event('playing'));
+    Object.defineProperty(d,'visibilityState',{configurable:true,value:'hidden'});
+    d.dispatchEvent(new w.Event('visibilitychange'));
+    audio.currentTime=78;
+    audio.paused=true;
+    audio.dispatchEvent(new w.Event('pause'));
+    Object.defineProperty(d,'visibilityState',{configurable:true,value:'visible'});
+    d.dispatchEvent(new w.Event('visibilitychange'));
+    assert.equal(button.getAttribute('aria-label'),'Play');
+    audio.currentTime=92.625;
+    audio.dispatchEvent(new w.Event('seeked'));
+    const before=loads(), actions=[];
+    let position=audio.currentTime;
+    Object.defineProperty(audio,'currentTime',{get:()=>position,set:t=>{position=t;actions.push(t);}});
+    const start=audio.play;
+    audio.play=()=>{actions.push('play');return start();};
+    button.click();
+    assert.deepEqual(actions,[92.625,'play'],'the gesture seeks before native play, without jumping to a line');
+    assert.equal(loads(),before);
+    assert.equal(audio.paused,false);
+    button.click();
+    button.click();
+    assert.deepEqual(actions,[92.625,'play','play'],'ordinary foreground resumes retain their buffer');
+  } finally {dom.window.close();}
+});
+
+test('track keys use the live queue and leave editing, modifiers and boundaries alone', async () => {
+  const {dom,w,d,audio}=await boot({ios:false});
+  try {
+    const key=(key,options={},target=d.body)=>!target.dispatchEvent(new w.KeyboardEvent('keydown',
+      {key,bubbles:true,cancelable:true,...options}));
+    const add=song=>d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song,position:'end'}}));
+    const index=()=>w.BHAKTI_APP.getQueue().currentIndex;
+    assert.equal(key('F9'),false);
+    for(const song of w.BHAKTI_SONGS.slice(0,2)) add(song);
+    assert.equal(key('F7'),false);
+    for(const option of ['altKey','shiftKey','metaKey','ctrlKey','repeat','isComposing'])
+      assert.equal(key('F9',{[option]:true}),false);
+    const input=d.createElement('input');d.body.append(input);
+    assert.equal(key('F9',{},input),false);
+    input.addEventListener('keydown',e=>e.preventDefault());
+    key('F9',{},input);
+    assert.equal(index(),0);
+    assert.equal(key('F9'),true);
+    assert.equal(index(),1);
+    assert.equal(audio.dataset.songSlug,w.BHAKTI_SONGS[0].slug);
+    assert.equal(audio.paused,false);
+    assert.equal(key('MediaTrackNext'),true);
+    assert.equal(index(),2);
+    assert.equal(key('F9'),false);
+    assert.equal(key('MediaTrackPrevious'),true);
+    assert.equal(index(),1);
+    assert.equal(key('Unidentified',{code:'F7'}),true);
+    assert.equal(index(),0);
+    await new Promise(resolve=>setImmediate(resolve));
+  } finally {dom.window.close();}
+});
+
+test('hidden terminal pause hands off once even if history is unavailable and ended is delayed', async () => {
+  const {dom,w,d,audio}=await boot();
+  try {
+    for (const song of w.BHAKTI_SONGS.slice(0,2))
+      d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song,position:'end'}}));
+    const button=d.getElementById('apPlayPause');
+    audio.readyState=4;
+    button.click();
+    audio.dispatchEvent(new w.Event('playing'));
+    Object.defineProperty(d,'visibilityState',{configurable:true,value:'hidden'});
+    d.dispatchEvent(new w.Event('visibilitychange'));
+    audio.currentTime=audio.duration-0.01;
+    audio.paused=true;
+    audio.dispatchEvent(new w.Event('pause'));
+    assert.equal(w.BHAKTI_APP.getQueue().currentIndex,0,'a real pause near the end stays paused');
+    button.click();
+    w.history.replaceState=()=>{throw new w.DOMException('inactive document','SecurityError');};
+    audio.load=()=>{audio.ended=false;audio.currentTime=0;};
+    audio.ended=true; audio.paused=true;
+    audio.dispatchEvent(new w.Event('pause'));
+    assert.equal(audio.dataset.songSlug,w.BHAKTI_SONGS[0].slug);
+    audio.dispatchEvent(new w.Event('ended'));
+    audio.dispatchEvent(new w.Event('playing'));
+    assert.equal(w.BHAKTI_APP.getQueue().currentIndex,1);
+    assert.equal(button.getAttribute('aria-label'),'Pause');
+    assert.equal(audio.paused,false);
+    audio.ended=true; audio.paused=true;
+    audio.dispatchEvent(new w.Event('ended'));
+    assert.equal(audio.dataset.songSlug,w.BHAKTI_SONGS[1].slug);
+  } finally {dom.window.close();}
 });
