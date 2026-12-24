@@ -6,6 +6,17 @@ self.window = self; // Public profile bundle uses the browser's window namespace
 let current = null;
 let archive = null;
 let archivedEngine = null;
+// Ranking and replay use the very same immutable input. A page may outlive
+// a release even when no service worker controls its lazy asset requests.
+const loadEdition = (id, base) => {
+  if (!Number.isSafeInteger(id) || id < 1 || id > 65535) throw new Error('Invalid edition');
+  if (archive?.id !== id) {
+    importScripts(new URL(`${id}.js`, base).href);
+    archive = self.BHAKTI_SHUFFLE_ARCHIVE;
+    archivedEngine = self.BHAKTI_SHUFFLE;
+  }
+  if (archive?.id !== id || !archive.profiles) throw new Error('Playlist edition unavailable');
+};
 self.onmessage = event => {
   const request = event.data;
   const id = request?.id;
@@ -15,34 +26,39 @@ self.onmessage = event => {
       if (!self.BHAKTI_QUEUE) importScripts(request.queueUrl);
       const plan = self.BHAKTI_QUEUE.parseRecipe(request.payload);
       if (!plan) throw new Error('Invalid playlist recipe');
-      if (archive?.id !== plan.editionId) {
-        // parseRecipe validates the numeric ID; the path never comes from link text.
-        importScripts(new URL(`${plan.editionId}.js`, request.editionBase).href);
-        archive = self.BHAKTI_SHUFFLE_ARCHIVE;
-        archivedEngine = self.BHAKTI_SHUFFLE;
-      }
-      if (archive?.id !== plan.editionId || !archive.profiles) throw new Error('Playlist edition unavailable');
+      loadEdition(plan.editionId, request.editionBase);
       const replayed = self.BHAKTI_QUEUE.replayRecipe(plan, archive, (items, options) =>
         archivedEngine.order(items, {...options, profiles:archive.profiles}).items);
       if (!replayed) throw new Error('Invalid playlist order');
       self.postMessage({id, plan, replayed});
       return;
     }
-    if (!current) {
-      importScripts(request.engineUrl, request.profilesUrl);
-      current = {engine:self.BHAKTI_SHUFFLE, bundle:self.BHAKTI_SHUFFLE_PROFILES};
-    }
-    const bundle = current.bundle;
-    if (bundle?.schemaVersion !== 1 || bundle.taxonomyVersion !== 1
-      || typeof request.revision !== 'string' || !request.revision || bundle.revision !== request.revision
-      || !bundle.profiles || typeof bundle.profiles !== 'object') {
-      throw new Error('Shuffle profile revision or schema mismatch');
+    let engine, profiles;
+    if (request.editionId !== undefined) {
+      loadEdition(request.editionId, request.editionBase);
+      engine = archivedEngine;
+      profiles = archive.profiles;
+      if (request.items.some(item => !Object.hasOwn(profiles, item.queueId))) throw new Error('Song outside edition');
+    } else {
+      // Legacy clients have no edition field.
+      if (!current) {
+        importScripts(request.engineUrl, request.profilesUrl);
+        current = {engine:self.BHAKTI_SHUFFLE, bundle:self.BHAKTI_SHUFFLE_PROFILES};
+      }
+      const bundle = current.bundle;
+      if (bundle?.schemaVersion !== 1 || bundle.taxonomyVersion !== 1
+        || typeof request.revision !== 'string' || !request.revision || bundle.revision !== request.revision
+        || !bundle.profiles || typeof bundle.profiles !== 'object') {
+        throw new Error('Shuffle profile revision or schema mismatch');
+      }
+      engine = current.engine;
+      profiles = bundle.profiles;
     }
     const items = request.items;
-    const result = current.engine.order(items, {fixedPrefix:request.fixedPrefix,
-      seed:request.seed, profiles:bundle.profiles});
+    const result = engine.order(items, {fixedPrefix:request.fixedPrefix,
+      seed:request.seed, profiles});
     const positions = new Map(items.map((item,index) => [item,index]));
-    self.postMessage({id, indices:result.items.map(item => positions.get(item))});
+    self.postMessage({id, editionId:request.editionId, indices:result.items.map(item => positions.get(item))});
   } catch (error) {
     self.postMessage({id, error:error?.message || 'Shuffle worker failed'});
   }

@@ -3,6 +3,11 @@
 
 Archives and registry entries are append-only. The small current manifest is a
 mutable pointer. Build explicitly after catalogue publication; check at release.
+
+Freeze the library's distinct facet memberships with the engine and profiles.
+The archive and manifest must agree on every position. Existing archives without
+facets retain their original digest. Check old and new archives, changed tags,
+malformed positions and the full supported catalogue boundary before publication.
 """
 from __future__ import annotations
 
@@ -13,6 +18,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,7 +45,7 @@ def assignment(path, name):
 
 
 def identities(numbers, queue_ids):
-    if (not isinstance(numbers, list) or not numbers or len(numbers) > 4096
+    if (not isinstance(numbers, list) or not numbers or len(numbers) > 16384
             or any(type(n) is not int or not 0 <= n <= 0xffffffff for n in numbers)
             or len(set(numbers)) != len(numbers)):
         raise ValueError('invalid shuffle edition numbers')
@@ -49,13 +55,47 @@ def identities(numbers, queue_ids):
         raise ValueError('invalid shuffle edition identities')
 
 
-def input_digest(engine, numbers, queue_ids, profiles):
+def shuffle_facets(root, songs):
+    # Use the same role parsing as the filter buttons. Some staged catalogue
+    # builds have data and the engine only, so use the publisher's library then.
+    library = root / 'assets/library.js'
+    if not library.exists():
+        library = ROOT / 'assets/library.js'
+    script = """
+const fs = require('node:fs'), vm = require('node:vm');
+const runtime = {window: {}, document: {}};
+vm.runInNewContext(fs.readFileSync(process.argv[1], 'utf8'), runtime);
+const songs = JSON.parse(fs.readFileSync(0, 'utf8'));
+process.stdout.write(JSON.stringify(runtime.window.BHAKTI_SEARCH.shuffleFacets(songs).facets));
+"""
+    result = subprocess.run(['node', '-e', script, str(library)], input=canonical(songs),
+                            text=True, capture_output=True, check=True)
+    return json.loads(result.stdout)
+
+
+def input_digest(engine, numbers, queue_ids, profiles, facets=None):
     identities(numbers, queue_ids)
     if not isinstance(profiles, dict) or set(profiles) != set(queue_ids):
         raise ValueError('shuffle edition profiles must match catalogue identities')
+    data = {'numbers': numbers, 'queueIds': queue_ids, 'profiles': profiles}
+    # Only pre-facet archives omit the key. Validate canonical membership order
+    # as well as bounds so a selector number can mean exactly one set.
+    if facets is not None:
+        previous = None
+        if not isinstance(facets, list):
+            raise ValueError('invalid shuffle facets')
+        for row in facets:
+            if (not isinstance(row, list) or not row
+                    or any(type(i) is not int or not 0 <= i < len(numbers) for i in row)
+                    or any(a >= b for a, b in zip(row, row[1:]))):
+                raise ValueError('invalid shuffle facet membership')
+            key = (-len(row), row)
+            if previous is not None and previous >= key:
+                raise ValueError('invalid shuffle facet order')
+            previous = key
+        data['facets'] = facets
     # Length framing avoids treating an engine suffix as JSON input bytes.
-    return digest(len(engine).to_bytes(8, 'big') + engine + canonical(
-        {'numbers': numbers, 'queueIds': queue_ids, 'profiles': profiles}).encode())
+    return digest(len(engine).to_bytes(8, 'big') + engine + canonical(data).encode())
 
 
 def inputs(root):
@@ -69,13 +109,15 @@ def inputs(root):
     queue_ids = [s.get('queueId') for s in songs]
     profiles = bundle.get('profiles')
     engine = (root / 'assets/shuffle.js').read_bytes()
-    fingerprint = input_digest(engine, numbers, queue_ids, profiles)
-    return engine, numbers, queue_ids, profiles, fingerprint
+    facets = shuffle_facets(root, songs)
+    fingerprint = input_digest(engine, numbers, queue_ids, profiles, facets)
+    return engine, numbers, queue_ids, profiles, facets, fingerprint
 
 
-def archive_bytes(engine, identifier, numbers, queue_ids, profiles):
-    return engine + MARKER.encode() + canonical({'id': identifier, 'numbers': numbers,
-        'queueIds': queue_ids, 'profiles': profiles}).encode() + b';\n'
+def archive_bytes(engine, identifier, numbers, queue_ids, profiles, facets):
+    data = manifest(identifier, numbers, queue_ids, facets)
+    data['profiles'] = profiles
+    return engine + MARKER.encode() + canonical(data).encode() + b';\n'
 
 
 def registry(root):
@@ -115,9 +157,15 @@ def registry(root):
             if not marker or not payload.endswith(b';\n'):
                 raise ValueError()
             archived = json.loads(payload[:-2])
-            if archived['id'] != entry['id'] or set(archived) != {'id', 'numbers', 'queueIds', 'profiles'}:
+            keys = {'id', 'numbers', 'queueIds', 'profiles'}
+            if 'facets' in archived:
+                keys.add('facets')
+                if not isinstance(archived['facets'], list):
+                    raise ValueError()
+            if archived['id'] != entry['id'] or set(archived) != keys:
                 raise ValueError()
-            actual_digest = input_digest(engine, archived['numbers'], archived['queueIds'], archived['profiles'])
+            actual_digest = input_digest(engine, archived['numbers'], archived['queueIds'],
+                                         archived['profiles'], archived.get('facets'))
             if actual_digest != entry['inputDigest']:
                 raise ValueError()
         except (ValueError, TypeError, KeyError) as error:
@@ -125,8 +173,8 @@ def registry(root):
     return result
 
 
-def manifest(identifier, numbers, queue_ids):
-    return {'id': identifier, 'numbers': numbers, 'queueIds': queue_ids}
+def manifest(identifier, numbers, queue_ids, facets):
+    return {'id': identifier, 'numbers': numbers, 'queueIds': queue_ids, 'facets': facets}
 
 
 def manifest_bytes(value):
@@ -158,11 +206,11 @@ def check(root=ROOT):
         entries = registry(root)['editions']
         if not entries or not (root / MANIFEST).is_file():
             raise ValueError('missing current shuffle edition; run build_shuffle_editions.py')
-        _, numbers, queue_ids, _, fingerprint = inputs(root)
+        _, numbers, queue_ids, _, facets, fingerprint = inputs(root)
         entry = next((e for e in entries if e['inputDigest'] == fingerprint), None)
         if entry is None:
             raise ValueError('stale shuffle edition; run build_shuffle_editions.py')
-        expected = manifest(entry['id'], numbers, queue_ids)
+        expected = manifest(entry['id'], numbers, queue_ids, facets)
         if (root / MANIFEST).read_bytes() != manifest_bytes(expected):
             raise ValueError('shuffle edition manifest is stale or invalid')
         return expected
@@ -172,13 +220,13 @@ def build(root=ROOT):
     root = Path(root)
     with locked(root):
         records = registry(root)
-        engine, numbers, queue_ids, profiles, fingerprint = inputs(root)
+        engine, numbers, queue_ids, profiles, facets, fingerprint = inputs(root)
         entry = next((e for e in records['editions'] if e['inputDigest'] == fingerprint), None)
         if entry is None:
             identifier = len(records['editions']) + 1
             if identifier > 65535:
                 raise ValueError('shuffle edition number space exhausted')
-            content = archive_bytes(engine, identifier, numbers, queue_ids, profiles)
+            content = archive_bytes(engine, identifier, numbers, queue_ids, profiles, facets)
             archive = root / ARCHIVES / f'{identifier}.js'
             archive.parent.mkdir(parents=True, exist_ok=True)
             # Exclusive creation never overwrites a previously shared input set.
@@ -187,7 +235,7 @@ def build(root=ROOT):
             entry = {'id': identifier, 'inputDigest': fingerprint, 'archiveSha256': digest(content)}
             records['editions'].append(entry)
             replace(root / REGISTRY, (json.dumps(records, indent=2) + '\n').encode())
-        result = manifest(entry['id'], numbers, queue_ids)
+        result = manifest(entry['id'], numbers, queue_ids, facets)
         replace(root / MANIFEST, manifest_bytes(result))
         return result
 

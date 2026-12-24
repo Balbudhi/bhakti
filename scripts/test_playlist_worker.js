@@ -22,7 +22,7 @@ class Bridge {
       vm.runInThisContext(fs.readFileSync(path.join(workerData.root,'assets/shuffle-worker.js'),'utf8'));
       parentPort.on('message',data=>globalThis.onmessage({data}));`, {eval:true,workerData:{root,archiveFixture:
       'globalThis.BHAKTI_SHUFFLE={order(items){return {items:items.slice().reverse()};}};window.BHAKTI_SHUFFLE_ARCHIVE='+
-      JSON.stringify({id:65535,numbers:songs.slice(0,5).map(x=>x.queueNumber),queueIds:songs.slice(0,5).map(x=>x.queueId),profiles:{}})+';'}});
+      JSON.stringify({id:65535,numbers:songs.slice(0,5).map(x=>x.queueNumber),queueIds:songs.slice(0,5).map(x=>x.queueId),profiles:Object.fromEntries(songs.slice(0,5).map(x=>[x.queueId,{}]))})+';'}});
     this.thread.on('message',data=>this.onmessage?.({data}));
     this.thread.on('error',error=>this.onerror?.({message:error.message,preventDefault(){}}));
   }
@@ -52,10 +52,28 @@ vm.runInNewContext(fs.readFileSync(path.join(root,'assets/shuffle-client.js'),'u
    const historic=Buffer.from([5,255,255,0,0,0,1]).toString('base64url');
    const older=await client.replay(historic);
    assert.deepEqual(Array.from(older.replayed.numbers),songs.slice(0,5).reverse().map(x=>x.queueNumber),'old engine differs deliberately from current edition');
-   const after=await client.order(songs,{seed:42,fixedPrefix:1,revision:data.window.BHAKTI_SHUFFLE_REVISION});
+   const pinned=await client.order(songs.slice(0,5),{seed:42,editionId:65535,revision:data.window.BHAKTI_SHUFFLE_REVISION});
+   assert.deepEqual(Array.from(pinned,x=>x.queueId),songs.slice(0,5).reverse().map(x=>x.queueId),
+     'an open tab uses its own immutable engine even after an engine-only release');
+   const after=await client.order(songs,{editionId:edition.id,seed:42,fixedPrefix:1,revision:data.window.BHAKTI_SHUFFLE_REVISION});
    assert.deepEqual(Array.from(after,x=>x.queueId),engine.order(songs,{seed:42,fixedPrefix:1,profiles:data.window.BHAKTI_SHUFFLE_PROFILES.profiles}).items.map(x=>x.queueId),'replay then current ordering must use correct engine/profile pair');
    const again=await client.replay(token);
    assert.deepEqual(Array.from(again.replayed.numbers),restored.items.map(x=>songs.find(s=>s.queueId===x.queueId).queueNumber));
+   // Compare the actual library selection, worker indices, and cold archived replay.
+   vm.runInNewContext(fs.readFileSync(path.join(root,'assets/library.js'),'utf8'),{window:data.window,document:{}});
+   const input=data.window.BHAKTI_SEARCH.filterSongs(songs,{languages:['Sanskrit']});
+   const smart=await client.order(input,{editionId:edition.id,seed,revision:data.window.BHAKTI_SHUFFLE_REVISION});
+   for(const baseline of [false,true]) {
+     const items=baseline ? engine.order(input,{seed,algorithm:'random'}).items : smart;
+     const source=Queue.create({mode:'shuffle',items,currentIndex:Math.min(18,items.length-1),sessionId:'filter'});
+     const url=Queue.encode(Queue.recordShuffle(source,{input,seed,edition,baseline}));
+     assert.ok(url.length<=18,'single language with cursor stays compact');
+     client.dispose();
+     const result=await client.replay(url);
+     const played=Queue.fromRecipe(result.plan,result.replayed,songs,'new');
+     assert.deepEqual(played.items.map(x=>x.queueId),Array.from(items,x=>x.queueId));
+     assert.equal(played.currentIndex,source.currentIndex);
+   }
    await assert.rejects(client.replay('not-a-recipe'));
    const abort=new AbortController();abort.abort();
    await assert.rejects(client.replay(token,{signal:abort.signal}),error=>error.name==='AbortError');

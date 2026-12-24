@@ -100,16 +100,20 @@
   const validate = (items, options) => {
     if (!Array.isArray(items)) throw new TypeError('shuffle items must be an array');
     for (const item of items) if (!item || typeof item !== 'object') throw new TypeError('shuffle occurrence must be an object');
+    const fixedPrefix = integer(options.fixedPrefix ?? 0, 0, items.length, 'prefix');
+    const movable = items.length - Math.max(items.length ? 1 : 0, fixedPrefix);
+    // Budget by the work left to do, independently of the MMAS matrix limit.
+    const proposals = (options.algorithm ?? 'ils') === 'ils' ? clamp(2 * movable, 256, 20000) : 256;
     const config = {
       ...options,
       seed: integer(options.seed ?? 0, 0, 0xffffffff, 'seed'),
-      fixedPrefix: integer(options.fixedPrefix ?? 0, 0, items.length, 'prefix'),
+      fixedPrefix,
       windowSize: integer(options.windowSize ?? 4, 0, 16, 'window size'),
       archiveSize: integer(options.archiveSize ?? 8, 1, 32, 'archive size'),
       qualitySlack: options.qualitySlack ?? 0.02,
       algorithm: options.algorithm ?? 'ils',
       constructions: integer(options.budget?.constructions ?? 8, 0, 64, 'construction budget'),
-      proposals: integer(options.budget?.localProposals ?? 256, 0, 20000, 'local budget'),
+      proposals: integer(options.budget?.localProposals ?? proposals, 0, 20000, 'local budget'),
     };
     if (!Number.isFinite(config.qualitySlack) || config.qualitySlack < 0 || config.qualitySlack > 1) throw new RangeError('invalid shuffle quality slack');
     if (!['random', 'ils', 'mmas'].includes(config.algorithm)) throw new TypeError('invalid shuffle algorithm');
@@ -120,11 +124,11 @@
     const n = items.length;
     const features = items.map(item => project(config.profiles?.[item.queueId]));
     const informative = Boolean(config.transitionCost || config.windowCost || features.some(f => f.known));
-    // Small fixed-size cache only. Large queues use bounded linear scans.
-    const cache = n <= MAX_MATRIX_SIZE ? new Float64Array(n * n).fill(NaN) : null;
+    // Cache only visited edges and cap entries even for custom search budgets.
+    const cache = new Map();
     const pair = (a, b) => {
       const key = a * n + b;
-      if (cache && !Number.isNaN(cache[key])) return cache[key];
+      if (cache.has(key)) return cache.get(key);
       stats.pairEvaluations++;
       let cost;
       if (config.transitionCost) cost = finite(config.transitionCost(items[a], items[b]));
@@ -137,7 +141,7 @@
         }
         cost += 0.1 * physicalCost(left.body, right.body) + 0.2 * physicalCost(left.end, right.beginning);
       }
-      if (cache) cache[key] = cost;
+      if (cache.size < 65536) cache.set(key, cost);
       return cost;
     };
     const window = (order, position, next) => {
@@ -148,18 +152,36 @@
       for (let index = start; index < position; index++) {
         const previous = order[index];
         if (features[previous].known && items[previous].queueId === items[next].queueId) repeats++;
-        if ((overlap(features[previous].themes, features[next].themes) || 0) > 0) related++;
+        // Positive weights only. The window needs existence, not the ratio.
+        for (const theme of features[previous].themes.keys()) {
+          if (features[next].themes.has(theme)) { related++; break; }
+        }
       }
       return 0.4 * repeats + 0.25 * Math.max(0, related - 1);
     };
     const extension = (order, next) => (order.length ? pair(order[order.length - 1], next) : 0) + window(order, order.length, next);
+    const contribution = (order, i) => (i ? pair(order[i - 1], order[i]) : 0) + window(order, i, order[i]);
+    // Each destination sees at most w predecessors. A swap changes both
+    // endpoints and their w successors. A relocation changes the source and
+    // its w successors, plus only w at the insertion gap. The shifted interior
+    // keeps its history. Reverse source/target to score after the move.
+    const w = Math.max(1, config.windowSize);
+    const affected = (order, from, to, swap) => {
+      const lo = Math.min(from, to), hi = Math.max(from, to);
+      const end = Math.min(n, lo + w + (swap || lo === from ? 1 : 0));
+      const start = Math.max(end, hi + (!swap && hi === to ? 1 : 0));
+      let total = 0;
+      for (let i = lo; i < end; i++) total += contribution(order, i);
+      for (let i = start; i < Math.min(n, hi + w + 1); i++) total += contribution(order, i);
+      return finite(total);
+    };
     const evaluate = order => {
       stats.fullEvaluations++;
       let total = 0;
-      for (let i = config.fixedPrefix; i < order.length; i++) total += (i ? pair(order[i - 1], order[i]) : 0) + window(order, i, order[i]);
+      for (let i = config.fixedPrefix; i < order.length; i++) total += contribution(order, i);
       return finite(total);
     };
-    return {informative, evaluate, extension};
+    return {informative, evaluate, extension, affected};
   };
   const newStats = () => ({constructions:0, extensionEvaluations:0, pairEvaluations:0, fullEvaluations:0, localProposals:0, acceptedMoves:0, archiveSize:0, bestScore:0, fallback:null});
   const score = (items, options = {}) => {
@@ -191,37 +213,44 @@
       archive.sort((a, b) => a.score - b.score);
       archive = archive.slice(0, config.archiveSize);
     };
-    const mutate = candidate => {
-      const changed = candidate.slice();
-      if (movable < 2) return changed;
+    const move = (candidate, a, b, swap) => {
+      if (swap) [candidate[a], candidate[b]] = [candidate[b], candidate[a]];
+      else candidate.splice(b, 0, candidate.splice(a, 1)[0]);
+    };
+    const mutate = (candidate, improving) => {
       const a = prefix + Math.floor(random() * movable);
       let b = prefix + Math.floor(random() * (movable - 1));
       if (b >= a) b++;
-      if (random() < 0.5) [changed[a], changed[b]] = [changed[b], changed[a]];
-      else changed.splice(b, 0, changed.splice(a, 1)[0]);
-      return changed;
+      const swap = random() < 0.5;
+      const before = improving && ctx.affected(candidate, a, b, swap);
+      move(candidate, a, b, swap);
+      if (!improving) return;
+      if (ctx.affected(candidate, b, a, swap) < before - 1e-12) stats.acceptedMoves++;
+      else move(candidate, b, a, swap);
     };
     const improve = (candidate, allowance) => {
-      let current = {order:candidate, score:ctx.evaluate(candidate)};
+      // Mutate only this candidate. Baseline, best and archive stay immutable.
+      const changed = candidate.slice();
       for (let trial = 0; trial < allowance && movable > 1; trial++) {
         stats.localProposals++;
-        const changed = mutate(current.order);
-        const value = ctx.evaluate(changed);
-        if (value < current.score - 1e-12) {
-          current = {order:changed, score:value};
-          stats.acceptedMoves++;
-        }
+        mutate(changed, true);
       }
-      return current;
+      return {order:changed, score:ctx.evaluate(changed)};
     };
-    if (items.length > MAX_MATRIX_SIZE && config.algorithm !== 'random') {
-      stats.fallback = config.algorithm === 'mmas' ? 'mmas-to-local-budget' : 'large-local-budget';
+    if (items.length > MAX_MATRIX_SIZE && config.algorithm === 'mmas') {
+      stats.fallback = 'mmas-to-local-budget';
       if (ctx.informative && config.constructions > 0) remember(improve(baseline, Math.min(config.proposals, 16)));
     } else if (config.algorithm !== 'random' && ctx.informative && movable > 1 && config.constructions > 0) {
       const allowance = slot => Math.floor((config.proposals - stats.localProposals) / (config.constructions - slot));
       if (config.algorithm === 'ils') {
         for (let slot = 0; slot < config.constructions; slot++) {
-          const candidate = slot === 0 ? baseline : (slot % 4 === 0 ? shuffleSuffix(baseline, prefix, random) : mutate(mutate(best.order)));
+          let candidate = baseline;
+          if (slot && slot % 4 === 0) candidate = shuffleSuffix(baseline, prefix, random);
+          else if (slot) {
+            candidate = best.order.slice();
+            mutate(candidate, false);
+            mutate(candidate, false);
+          }
           stats.constructions++;
           remember(improve(candidate, allowance(slot)));
         }

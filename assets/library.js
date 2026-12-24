@@ -337,6 +337,42 @@
   const poetsFor = song => [...writersFor(song), song.originalPoet, ...(song.sectionPoets || [])].filter(Boolean);
   const singersFor = song => song.singers || (song.singer ? [song.singer] : []);
 
+  // shuffleFacets(songs) supplies the edition builder and library with the same
+  // numeric dictionary. Each row is a distinct nonempty set of catalogue positions
+  // in increasing order, largest sets first, independent of labels and display sort.
+  // The shuffle event carries OR groups of these indices, intersected across rows.
+  // The actual visible songs remain authoritative, including after text search.
+  // Test the event against reader credits, combinations, duplicate tags and search.
+  const shuffleFacets = songs => {
+    const byKind = {};
+    const unique = new Map();
+    const selectors = {
+      language: song => song.languageTags || [], subject: song => song.subjectTags || [],
+      singer: singersFor, poet: poetsFor,
+    };
+    for (const [kind, tagsFor] of Object.entries(selectors)) {
+      const tags = new Map();
+      songs.forEach((song, position) => {
+        for (const tag of new Set(tagsFor(song))) {
+          if (!tags.has(tag)) tags.set(tag, []);
+          tags.get(tag).push(position);
+        }
+      });
+      for (const positions of tags.values()) unique.set(positions.join(","), positions);
+      byKind[kind] = tags;
+    }
+    const facets = [...unique.values()].sort((a, b) => {
+      if (a.length !== b.length) return b.length - a.length;
+      for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i];
+      return 0;
+    });
+    const indices = new Map(facets.map((positions, i) => [positions.join(","), i]));
+    for (const tags of Object.values(byKind)) {
+      for (const [tag, positions] of tags) tags.set(tag, indices.get(positions.join(",")));
+    }
+    return { facets, byKind };
+  };
+
   // Section poets belong to their passages. Never promote them to whole-song authors.
   const creditGroups = song => {
     const poetRole = /^Poet(?: \([^)]+\))?$/.test(song.writerAttribution) ? song.writerAttribution : "Poet";
@@ -573,11 +609,12 @@
     const selectedSubjects = new Set();
     const selectedSingers = new Set();
     const selectedPoets = new Set();
-    const languages = [...new Set(songs.flatMap(song => song.languageTags || []).sort())];
-    const subjects = [...new Set(songs.flatMap(song => song.subjectTags || []).sort())];
-    const singers = [...new Set(songs.flatMap(singersFor))]
+    const { byKind } = shuffleFacets(songs);
+    const languages = [...byKind.language.keys()].sort();
+    const subjects = [...byKind.subject.keys()].sort();
+    const singers = [...byKind.singer.keys()]
       .sort((left, right) => sortKey(left).localeCompare(sortKey(right)));
-    const poets = [...new Set(songs.flatMap(poetsFor))]
+    const poets = [...byKind.poet.keys()]
       .sort((left, right) => sortKey(left).localeCompare(sortKey(right)));
     const orderedSongs = sortSongs(songs);
     const shuffleButton = root.querySelector("#shuffleVisible");
@@ -721,7 +758,11 @@
     });
     shuffleButton?.addEventListener("click", () => root.dispatchEvent(new CustomEvent("bhakti:shuffle-request", {
       bubbles: true,
-      detail: { songs: [...visibleSongs] },
+      detail: {
+        songs: [...visibleSongs],
+        groups: facets.filter(row => row.selected.size).map(({kind, selected}) =>
+          [...new Set([...selected].map(tag => byKind[kind].get(tag)))].sort((a, b) => a - b)),
+      },
     })));
     const closeQueueChoices = ({ returnFocus = false } = {}) => {
       const trigger = menuTrigger;
@@ -828,7 +869,7 @@
     return controller;
   };
 
-  window.BHAKTI_SEARCH = Object.freeze({ searchForms, matchesSearch, filterSongs, creditLine });
+  window.BHAKTI_SEARCH = Object.freeze({ searchForms, matchesSearch, filterSongs, creditLine, shuffleFacets });
   window.BHAKTI_LIBRARY = Object.freeze({ mount });
 
   const autoMount = () => {

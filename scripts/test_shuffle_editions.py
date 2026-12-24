@@ -32,6 +32,55 @@ class ShuffleEditionTests(unittest.TestCase):
     def archive(self, identifier):
         return self.root / f'assets/shuffle-editions/{identifier}.js'
 
+    def test_frozen_facet_positions_track_membership_and_reuse_shared_labels(self):
+        self.songs[0].update(languageTags=['Sanskrit'], writer='A & B', sectionPoets=['B'])
+        self.songs[1].update(singers=['C', 'D'], writer='B')
+        self.write_inputs()
+        first = editions.build(self.root)
+        self.assertEqual(first['facets'], [[0, 1], [0], [1]])
+        old = self.archive(1).read_bytes()
+        archived = json.loads(old.split(editions.MARKER.encode())[1][:-2])
+        self.assertEqual(archived['facets'], first['facets'])
+        self.songs[0]['languageTags'] = ['Hindi']
+        self.write_inputs()
+        self.assertEqual(editions.check(self.root), first)
+        self.songs[1]['writer'] = 'C'
+        self.write_inputs()
+        with self.assertRaisesRegex(ValueError, 'stale'):
+            editions.check(self.root)
+        second = editions.build(self.root)
+        self.assertEqual(second['id'], 2)
+        self.assertEqual(second['facets'], [[0], [1]])
+        self.assertEqual(self.archive(1).read_bytes(), old)
+
+    def test_legacy_edition_keeps_original_digest_after_upgrade(self):
+        engine = (self.root / 'assets/shuffle.js').read_bytes()
+        value = {'numbers': [3, 7], 'queueIds': ['12345678', 'abcdef12'], 'profiles': self.profiles['profiles']}
+        old = engine + editions.MARKER.encode() + editions.canonical(dict(value, id=1)).encode() + b';\n'
+        self.archive(1).parent.mkdir()
+        self.archive(1).write_bytes(old)
+        fingerprint = editions.digest(len(engine).to_bytes(8, 'big') + engine + editions.canonical(value).encode())
+        record = {'id': 1, 'inputDigest': fingerprint, 'archiveSha256': editions.digest(old)}
+        (self.root / editions.REGISTRY).write_text(json.dumps({'schemaVersion': 1, 'editions': [record]}))
+        self.assertEqual(editions.build(self.root)['id'], 2)
+        self.assertEqual(editions.check(self.root)['facets'], [])
+        self.assertEqual(self.archive(1).read_bytes(), old)
+
+    def test_facet_bounds_and_canonical_order(self):
+        for invalid in [[[2]], [[-1]], [[True]], [[]], [[0, 0]], [[1, 0]], [[0], [0]],
+                        [[1], [0]], [[0], [0, 1]]]:
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, 'facet'):
+                editions.input_digest(b'engine', [3, 7], ['12345678', 'abcdef12'],
+                                      self.profiles['profiles'], invalid)
+
+    def test_large_catalogue_boundary(self):
+        self.songs = [{'queueId': f'{i:08x}', 'queueNumber': i, 'subjectTags': ['A']} for i in range(16384)]
+        self.profiles['profiles'] = {s['queueId']: {} for s in self.songs}
+        self.write_inputs()
+        self.assertEqual(editions.build(self.root)['facets'], [list(range(16384))])
+        with self.assertRaisesRegex(ValueError, 'numbers'):
+            editions.identities(list(range(16385)), [f'{i:08x}' for i in range(16385)])
+
     def test_editorial_revision_and_presentation_reuse_shared_edition(self):
         first = editions.build(self.root)
         self.assertEqual(first['id'], 1)
@@ -178,7 +227,7 @@ class ShuffleEditionTests(unittest.TestCase):
         # validation, publication, real file enumeration, hashing and copy all run.
         with patch.object(assembly.shuffle_profiles, 'enabled', side_effect=publish_after_initial_check), \
              patch.object(assembly.shuffle_profiles, 'validate_public_profiles'), \
-             patch.object(assembly, 'build_search_index'), patch.object(assembly.subprocess, 'run'):
+             patch.object(assembly, 'build_search_index'), patch.object(assembly, 'subprocess'):
             with self.assertRaisesRegex((ValueError, RuntimeError), 'stale|changed'):
                 assembly.assemble_public_site(self.root)
         self.assertEqual(previous.read_text(), 'previous accepted site')

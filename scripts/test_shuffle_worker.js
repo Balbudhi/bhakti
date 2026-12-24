@@ -82,6 +82,10 @@ async function fakeTests() {
     await assert.rejects(promise); await assert.rejects(other);
     assert.equal(current.terminated,true);
   }
+  const pinned=test.api.order(items,{...options,editionId:42});
+  const mismatched=FakeWorker.created.at(-1);
+  mismatched.respond({id:mismatched.messages.at(-1).id,indices:forward,editionId:43});
+  await assert.rejects(pinned,/edition mismatch/);
   const timed=test.api.order(items,options);
   const timeoutWorker=FakeWorker.created.at(-1);
   const timeout=[...test.timers.values()].find(timer=>timer.ms===15000);

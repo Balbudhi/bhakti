@@ -105,6 +105,31 @@ function installNavigation(test) {
  valid.context.location.href='https://example.org/songs/c/';
  await valid.start();
  assert.deepEqual(valid.selected,[],'Matching initial sources preserve native preload/playback');
+ // Only a matching tab and link may reuse local playback state. Reloading
+ // must not need network access or silently discard the local repeat preference.
+ const reload=setup();
+ const saved=RealQueue.cycleRepeat(sharedState);
+ reload.context.history={state:{bhaktiSessionId:saved.sessionId}};
+ reload.context.Queue.restore=()=>saved;
+ reload.context.Queue.encode=()=> 'BQABB1vNFQ';
+ reload.context.window.BHAKTI_SHUFFLE_CLIENT.replay=()=>{throw Error('offline');};
+ await reload.start();
+ assert.equal(reload.context.queueState,saved);
+ assert.equal(reload.context.queueState.repeat,'one');
+ const incoming=setup();
+ incoming.context.history={state:{}};
+ incoming.context.Queue.restore=()=>saved;
+ incoming.context.Queue.encode=()=> 'BQABB1vNFQ';
+ incoming.resolve({plan:{},replayed:{}});
+ await incoming.start();
+ assert.equal(incoming.context.queueState,sharedState,'an incoming link cannot inherit repeat');
+ const changed=setup();
+ changed.context.history={state:{bhaktiSessionId:saved.sessionId}};
+ changed.context.Queue.restore=()=>saved;
+ changed.context.Queue.encode=()=> 'different';
+ changed.resolve({plan:{},replayed:{}});
+ await changed.start();
+ assert.equal(changed.context.queueState,sharedState,'a changed URL wins even in the same session');
  // Back/Forward retains the listening session, so its old URL must be updated
  // to that session's actual queue without adding another history entry.
  const historyWrites=[];
@@ -118,16 +143,48 @@ function installNavigation(test) {
  vm.runInContext(source.slice(source.indexOf('  const route ='),source.indexOf('  const showLibrary =')),historyContext);
  vm.runInContext('route("song","a","none")',historyContext);
  assert.deepEqual(historyWrites,[['replace','/songs/a/?queue=current-order']]);
+ // Long links never send unbounded query strings to the static host.
+ const long='a'.repeat(2400);
+ historyContext.Queue.encode=()=>long;
+ vm.runInContext('route("song","a","none")',historyContext);
+ const href='https://example.org'+historyWrites.at(-1)[1];
+ assert.equal(new URL(href).search,'');
+ assert.equal(new URL(href).hash,'#queue='+long);
+ const hash=setup();
+ hash.context.location.href=href;
+ let captured;
+ hash.context.window.BHAKTI_SHUFFLE_CLIENT.replay=async token=>{captured=token;return {plan:{},replayed:{}};};
+ await hash.start();
+ assert.equal(captured,long);
+ const reader=fs.readFileSync(require.resolve('../assets/song.js'),'utf8');
+ const canonical=reader.slice(reader.indexOf('function canonicalSongUrl()'),reader.indexOf('let controlStatusTimer'));
+ const copy=url=>vm.runInNewContext(canonical+';canonicalSongUrl()',{
+   window:{location:new URL(url)},URL,PAGE_META:{slug:'a'}});
+ assert.equal(copy(href),href);
+ assert.equal(copy('https://example.org/?unrelated=x&queue=abc#other'),'https://example.org/songs/a/?queue=abc');
+ // History can reject writes during frequent navigation. Share the current
+ // snapshot even when the last address bar write was rate-limited.
+ assert.equal(vm.runInNewContext(canonical+';canonicalSongUrl()',{
+   window:{location:new URL(href),BHAKTI_APP:{playlistUrl:path=>path+'?queue=fresh'}},
+   URL,PAGE_META:{slug:'a'}}),'https://example.org/songs/a/?queue=fresh');
+ // A freshly pasted fragment on the same pathname must run bootstrap. The
+ // existing Back/Forward entries above keep local ownership.
+ const pop=source.slice(source.indexOf('  window.addEventListener("popstate"'),source.indexOf('  document.addEventListener("visibilitychange"',source.indexOf('  window.addEventListener("popstate"')));
+ let handler,loads=0,routes=0;
+ vm.runInNewContext(pop,{window:{addEventListener:(name,fn)=>{handler=fn;}},
+   location:{hash:'#queue='+long,reload:()=>loads++},pathSlug:()=> 'a',showSong:()=>routes++});
+ handler({state:null});handler({state:{bhaktiSessionId:'local'}});
+ assert.equal(loads,1);assert.equal(routes,1);
  // A full playlist refuses additions before storage, URL or playback changes.
  const full=setup();
- full.context.queueState=RealQueue.create({mode:'custom',items:Array.from({length:4096},()=>songs[0]),currentIndex:0,sessionId:'full'});
+ full.context.queueState=RealQueue.create({mode:'custom',items:Array.from({length:RealQueue.MAX_SHARE_ENTRIES},()=>songs[0]),currentIndex:0,sessionId:'full'});
  const beforeFull=full.context.queueState;
  vm.runInContext(source.slice(source.indexOf('  const addSongToPlaylist ='),source.indexOf('  const playIcon =')),full.context);
  full.context.extra=songs[1];
  vm.runInContext('addSongToPlaylist(extra)',full.context);
  assert.equal(full.context.queueState,beforeFull);
  assert.equal(full.urls.length,0);
- assert.ok(full.messages.at(-1).includes('4,096'));
+ assert.ok(full.messages.at(-1).includes('16,384'));
  const restoredFull=setup();
  restoredFull.context.location.href='https://example.org/songs/c/';
  restoredFull.context.Queue.restore=()=>beforeFull;

@@ -125,38 +125,20 @@
     shuffleRequest?.abort();
     shuffleRequest = null;
   };
-  const runShuffle = (operation, ...args) => {
-    // Search/display sorting is not part of a new shuffle. Start in edition
-    // order so every full-library shuffle needs only its seed; filters retain
-    // their exact membership without encoding the display's locale ordering.
-    if (operation === Queue.shuffle && window.BHAKTI_SHUFFLE_EDITION) {
-      const positions = new Map(window.BHAKTI_SHUFFLE_EDITION.queueIds.map((id, i) => [id, i]));
-      if (args[0].every(item => positions.has(item.queueId))) {
-        args[0] = [...args[0]].sort((a, b) => positions.get(a.queueId) - positions.get(b.queueId));
-      }
-    }
-    // Match the existing engine's seeded Fisher-Yates baseline exactly. Its
-    // first occurrence is fixed, so playback can start in the original gesture.
+  const runShuffle = (operation, args, groups) => {
     const seed = Math.floor(args[1]() * 0x100000000) >>> 0;
-    let randomState = seed;
-    const random = () => {
-      randomState = (randomState + 0x6d2b79f5) >>> 0;
-      let mixed = randomState;
-      mixed = Math.imul(mixed ^ (mixed >>> 15), mixed | 1);
-      mixed ^= mixed + Math.imul(mixed ^ (mixed >>> 7), mixed | 61);
-      return ((mixed ^ (mixed >>> 14)) >>> 0) / 0x100000000;
-    };
-    let occurrences, prefix;
-    const baseline = operation(...args, (items, fixedPrefix) => {
-      occurrences = items;
+    const edition = window.BHAKTI_SHUFFLE_EDITION;
+    const previous = operation === Queue.shuffleRemaining ? args[0] : null;
+    let input, prefix;
+    // The first occurrence is fixed during ranking. The synchronous order
+    // gets its own exact seed description, even if the worker never answers.
+    let baseline = operation(...args, (items, fixedPrefix) => {
       prefix = fixedPrefix;
-      const ordered = items.slice();
-      for (let index = ordered.length - 1; index > fixedPrefix; index--) {
-        const other = fixedPrefix + Math.floor(random() * (index - fixedPrefix + 1));
-        [ordered[index], ordered[other]] = [ordered[other], ordered[index]];
-      }
-      return ordered;
+      input = edition ? Queue.canonicalTail(items, prefix, edition) : items;
+      return Queue.baselineOrder(input, seed, prefix);
     });
+    const source = {previous, input, seed, fixedPrefix:prefix, edition, groups, canonical:!!previous};
+    if (edition) baseline = Queue.recordShuffle(baseline, {...source, baseline:true});
     // The caller installs the baseline synchronously. A later queue edit (even
     // repeat changes) invalidates this request and cancels its worker work.
     Promise.resolve().then(async () => {
@@ -165,8 +147,8 @@
       const request = new AbortController();
       shuffleRequest = request;
       try {
-        const ordered = await window.BHAKTI_SHUFFLE_CLIENT.order(occurrences, {
-          seed, fixedPrefix: prefix, revision: window.BHAKTI_SHUFFLE_REVISION, signal: request.signal,
+        const ordered = await window.BHAKTI_SHUFFLE_CLIENT.order(input, {
+          seed, fixedPrefix: prefix, editionId:edition?.id, revision: window.BHAKTI_SHUFFLE_REVISION, signal: request.signal,
         });
         if (request.signal.aborted || queueState !== baseline) return;
         const fixedCount = baseline.currentIndex + 1;
@@ -177,10 +159,7 @@
         // Queue validates exact unique upcoming membership. Rebuild from its
         // existing items; never replace audio or adopt worker-cloned metadata.
         let next = Queue.reorderUpcoming(baseline, ordered.slice(fixedCount).map(item => item.entryId));
-        if (window.BHAKTI_SHUFFLE_EDITION) next = Queue.recordShuffle(next, {
-          previous: operation === Queue.shuffleRemaining ? args[0] : null,
-          input: occurrences, seed, fixedPrefix: prefix, edition: window.BHAKTI_SHUFFLE_EDITION,
-        });
+        if (edition) next = Queue.recordShuffle(next, source);
         shuffleRequest = null;
         setQueueState(next);
       } catch (error) {
@@ -403,16 +382,18 @@
 
   const persistQueue = () => {
     try {
-      if (queueState) sessionStorage.setItem(SESSION_KEY, JSON.stringify(queueState));
+      if (queueState) sessionStorage.setItem(SESSION_KEY, Queue.serialize(queueState));
       else sessionStorage.removeItem(SESSION_KEY);
     } catch (_) { /* Private-mode storage failures do not disable listening. */ }
   };
 
   const playlistUrl = path => {
     const url = new URL(path, location.origin);
-    if (unresolvedPlaylist) url.searchParams.set("queue", unresolvedPlaylist);
-    else if (queueIsVisible(queueState)) url.searchParams.set("queue", Queue.encode(queueState));
-    return `${url.pathname}${url.search}`;
+    const token = unresolvedPlaylist || (queueIsVisible(queueState) && Queue.encode(queueState));
+    // A long literal order must not inflate the HTTP request to the static host.
+    if (token && token.length > 1800) url.hash = "queue=" + token;
+    else if (token) url.searchParams.set("queue", token);
+    return `${url.pathname}${url.search}${url.hash}`;
   };
 
   const replaceHistoryMarker = () => {
@@ -702,7 +683,7 @@
       const selectedEntry = queueState.items.slice(queueState.currentIndex + 1)
         .find(item => item.slug === slug) || bySlug.get(slug);
       if (!selectedEntry.entryId && queueState.items.length >= Queue.MAX_SHARE_ENTRIES) {
-        showStatus("This playlist holds up to 4,096 songs. Remove one to add another.");
+        showStatus("This playlist holds up to 16,384 songs. Remove one to add another.");
         return;
       }
       const next = Queue.playNow(queueState, selectedEntry);
@@ -758,7 +739,7 @@
 
   const addSongToPlaylist = (song, position = "end") => {
     if (queueState?.items.length >= Queue.MAX_SHARE_ENTRIES) {
-      showStatus("This playlist holds up to 4,096 songs. Remove one to add another.");
+      showStatus("This playlist holds up to 16,384 songs. Remove one to add another.");
       return;
     }
     const sessionId = queueState?.sessionId || newSessionId();
@@ -1007,13 +988,18 @@
     }
     let restored = null;
     try { restored = Queue.restore(sessionStorage.getItem(SESSION_KEY), byQueueId); } catch (_) {}
-    const shared = new URL(location.href).searchParams.get("queue");
+    const url = new URL(location.href);
+    const shared = url.searchParams.get("queue") || (url.hash.startsWith("#queue=") && url.hash.slice(7));
     let sharedLoaded = false;
     if (shared) {
       unresolvedPlaylist = shared;
       let decoded = null;
       const plan = Queue.parseRecipe(shared);
-      if (plan) {
+      // A reload of this exact history entry already has the accepted order.
+      // A copied link has no claim on the previous tab's repeat preference.
+      if (restored && history.state?.bhaktiSessionId === restored.sessionId && Queue.encode(restored) === shared) {
+        decoded = restored;
+      } else if (plan) {
         const originalState = queueState;
         const request = new AbortController();
         sharedReplayRequest = request;
@@ -1030,8 +1016,7 @@
           if (sharedReplayRequest === request) sharedReplayRequest = null;
         }
       } else {
-        decoded = restored && Queue.encode(restored) === shared
-          ? restored : Queue.decode(shared, byQueueId, newSessionId());
+        decoded = Queue.decode(shared, byQueueId, newSessionId());
       }
       if (decoded) {
         sharedLoaded = true;
@@ -1053,7 +1038,7 @@
       const selectedEntry = queueState.items.slice(queueState.currentIndex + 1)
         .find(item => item.slug === initialSlug) || bySlug.get(initialSlug);
       if (!selectedEntry.entryId && queueState.items.length >= Queue.MAX_SHARE_ENTRIES) {
-        showStatus("This playlist holds up to 4,096 songs. Remove one to add another.");
+        showStatus("This playlist holds up to 16,384 songs. Remove one to add another.");
         alignCurrentSong = true;
       } else queueState = Queue.playNow(queueState, selectedEntry);
       currentSong = queueState.items[queueState.currentIndex];
@@ -1088,7 +1073,7 @@
   document.addEventListener("bhakti:shuffle-request", event => {
     const songs = event.detail?.songs || [];
     if (!songs.length) return;
-    const next = runShuffle(Queue.shuffle, songs, Math.random, newSessionId());
+    const next = runShuffle(Queue.shuffle, [songs, Math.random, newSessionId()], event.detail.groups);
     setQueueState(next);
     selectAudioSong(currentSong, { force: true });
     attemptPlay();
@@ -1166,7 +1151,7 @@
       selectAudioSong(currentSong, { autoplay: true, force: true });
       if (currentSong) void showSong(currentSong.slug, { historyMode: "replace" });
     } else if (action === "shuffle") {
-      setQueueState(runShuffle(Queue.shuffleRemaining, queueState, Math.random));
+      setQueueState(runShuffle(Queue.shuffleRemaining, [queueState, Math.random]));
       if (view === "library" && currentSong) void showSong(currentSong.slug, { historyMode: "replace" });
     }
     else if (action === "clear") clearQueue();
@@ -1453,7 +1438,13 @@
     }
     if (view === "library" && currentSong) void showSong(currentSong.slug);
   });
-  window.addEventListener("popstate", () => {
+  window.addEventListener("popstate", event => {
+    // Pasting a new long link at the same pathname can navigate only the
+    // fragment. Unlike our marked history entries it owns a different queue.
+    if (!event.state?.bhaktiSessionId && location.hash.startsWith("#queue=")) {
+      location.reload();
+      return;
+    }
     const slug = pathSlug();
     if (slug) showSong(slug, { historyMode: "none" });
     else showLibrary({ historyMode: "none" });
@@ -1489,5 +1480,6 @@
     showLibrary,
     showSong,
     getQueue: () => queueState,
+    playlistUrl,
   });
 })();

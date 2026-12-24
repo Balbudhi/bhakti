@@ -122,6 +122,23 @@ assert.ok(improvements.mmas>=4,'ant plus local search should improve a majority 
 // The full prefix is held, so no suffix cost exists even with directed history.
 assert.equal(Shuffle.score(fixture,{...cfg,fixedPrefix:fixture.length}),0);
 assert.ok(Math.abs(Shuffle.score(fixture,{...cfg,fixedPrefix:0})-reference(fixture,0))<1e-10);
+// Edition 56 fully rescored every move. With an identical proposal stream and
+// integer costs it is an independent oracle for accepting swaps and relocations,
+// including distant cuts, overlapping history and clipped suffixes.
+const archived={window:{}};
+require('node:vm').runInNewContext(require('node:fs').readFileSync(
+  require.resolve('../assets/shuffle-editions/56.js'),'utf8'),archived);
+const fullScorer=archived.BHAKTI_SHUFFLE;
+const probe=Array.from({length:33},(_,i)=>item(String(i),String(i%7)));
+for(const fixedPrefix of [0,3,29]) for(const windowSize of [0,1,4,16]) for(let seed=0;seed<8;seed++) {
+  const rules={seed,fixedPrefix,windowSize,budget:{constructions:1,localProposals:80},
+    transitionCost:(a,b)=>(7*Number(a.entryId)+Number(b.entryId))%11,
+    windowCost:(recent,b)=>recent.reduce((sum,a,i)=>sum+(i+1)*((Number(a.queueId)+3*Number(b.queueId))%5),0)};
+  const expected=fullScorer.order(probe,rules), actual=Shuffle.order(probe,rules);
+  assert.equal(actual.stats.acceptedMoves,expected.stats.acceptedMoves);
+  assert.equal(ids(actual.items),ids(expected.items));
+  assert.equal(actual.score,Shuffle.score(actual.items,rules));
+}
 // Large supported queues must retain every occurrence with a bounded fallback.
 const large=Array.from({length:4096},(_,i)=>item(`large-${i}`,String(i%337)));
 const bounded=Shuffle.order(large,{...options,algorithm:'mmas',fixedPrefix:7});
@@ -131,6 +148,27 @@ assert.ok(bounded.stats.localProposals<=16);
 assert.ok(bounded.score<=bounded.baselineScore+1e-9);
 assert.equal(bounded.stats.constructions,0);
 const largeProfiles=Object.fromEntries(Array.from({length:337},(_,i)=>[String(i),semantic(`theme-${i%7}`)]));
+// The matrix limit must not decide whether normal Smart Shuffle is performed.
+// Similar-sized suffixes receive comparable attention despite different histories.
+for(const [size,fixedPrefix] of [[512,0],[513,0],[726,0],[4096,7],[4096,4000]]) {
+  const sample=large.slice(0,size);
+  const rules={profiles:largeProfiles,fixedPrefix,seed:31};
+  const result=Shuffle.order(sample,rules);
+  conserved(sample,result.items,fixedPrefix);
+  const base=Shuffle.order(sample,{...rules,algorithm:'random'});
+  assert.equal(result.items[0],base.items[0]);
+  assert.equal(result.baselineScore,base.score);
+  assert.equal(result.stats.fallback,null);
+  assert.ok(result.stats.localProposals>=size-Math.max(1,fixedPrefix),'budget covers movable suffix');
+  assert.ok(result.stats.fullEvaluations<=1+result.stats.constructions,'no per-trial full rescans');
+  assert.equal(result.score,Shuffle.score(result.items,rules));
+  assert.ok(result.score<result.baselineScore,'use evidence even above 512');
+  assert.deepEqual(result,Shuffle.order(sample,rules));
+}
+const shortSuffix=Shuffle.order(large,{seed:31,profiles:largeProfiles,fixedPrefix:4000});
+assert.ok(shortSuffix.stats.localProposals<=256,'long history is not movable work');
+const limited=Shuffle.order(large,{profiles:largeProfiles,budget:{localProposals:37}});
+assert.equal(limited.stats.localProposals,37,'explicit budget survives catalogue growth');
 for(const fixedPrefix of [7,4000]) {
   const run=Shuffle.order(large,{...options,profiles:largeProfiles,algorithm:'mmas',fixedPrefix});
   conserved(large,run.items,fixedPrefix);

@@ -44,9 +44,13 @@
       }
       if (request.kind === 'replay') {
         if (!data.plan || !Array.isArray(data.replayed?.numbers) || !data.replayed.numbers.length
-          || data.replayed.numbers.length > 4096) {
+          || data.replayed.numbers.length > (window.BHAKTI_QUEUE?.MAX_SHARE_ENTRIES ?? 16384)) {
           finish(data.id, new Error('invalid playlist replay'));
         } else finish(data.id, null, {plan:data.plan, replayed:data.replayed});
+        return;
+      }
+      if (request.editionId !== data.editionId) {
+        finish(data.id, new Error('Shuffle edition mismatch'));
         return;
       }
       const indices = data.indices;
@@ -73,7 +77,7 @@
   };
   // Resolve to original occurrence references, preserving duplicates and prefix.
   // An AbortSignal cancels adoption; when nothing remains, terminate computation.
-  const order = (items, {fixedPrefix = 0, seed = 0, revision, signal} = {}) => new Promise((resolve, reject) => {
+  const order = (items, {fixedPrefix = 0, seed = 0, revision, editionId, signal} = {}) => new Promise((resolve, reject) => {
     if (signal?.aborted) { reject(abortError()); return; }
     if (!Array.isArray(items) || items.some(item => !item || typeof item !== 'object')) {
       reject(new TypeError('shuffle items must be occurrence objects')); return;
@@ -84,7 +88,7 @@
     }
     if (typeof revision !== 'string' || !revision) { reject(new Error('missing shuffle revision')); return; }
     const id = ++nextId;
-    const request = {resolve, reject, items:items.slice(), fixedPrefix, signal, timer:null, abort:null};
+    const request = {resolve, reject, editionId, items:items.slice(), fixedPrefix, signal, timer:null, abort:null};
     request.abort = () => {
       finish(id, abortError());
       if (!pending.size) release();
@@ -99,6 +103,7 @@
       // Only queue identity affects the engine. Titles/media/glosses never cross
       // the thread boundary, avoiding large structured clones or media access.
       instance.postMessage({id, items:items.map(item => ({queueId:item.queueId})), fixedPrefix, seed, revision,
+        editionId, editionBase:new URL('/assets/shuffle-editions/', window.location.href).href,
         engineUrl:asset('/assets/shuffle.js'), profilesUrl:asset('/data/shuffle-profiles.js')});
     } catch (error) {
       if (pending.has(id)) finish(id, error);
@@ -109,7 +114,7 @@
   // Reconstruct in the worker: the UI remains responsive during old-link replay.
   const replay = (payload, {signal} = {}) => new Promise((resolve, reject) => {
     if (signal?.aborted) { reject(abortError()); return; }
-    if (typeof payload !== 'string' || payload.length > 32768 || !/^[A-Za-z0-9_-]+$/.test(payload)) {
+    if (typeof payload !== 'string' || payload.length > (window.BHAKTI_QUEUE?.MAX_PAYLOAD_CHARACTERS ?? 90000) || !/^[A-Za-z0-9_-]+$/.test(payload)) {
       reject(new TypeError('invalid playlist recipe')); return;
     }
     const id = ++nextId;

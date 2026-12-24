@@ -46,6 +46,7 @@ function setup({available=true,revision='r1'}={}) {
   await flush();assert.equal(fresh.calls.length,1);
   const request=fresh.calls[0];
   assert.equal(request.options.fixedPrefix,0);
+  assert.equal(request.options.editionId,1,'order and replay must select the same immutable engine');
   assert.deepEqual(Array.from(request.items,x=>x.queueId),songs.map(x=>x.queueId),'visible library sorting must not expand full-library seed inputs');
   const exact=engine.order(request.items,{seed:request.options.seed,profiles:{}}).items;
   assert.equal(baseline.items[0].entryId,exact[0].entryId,'immediate starter matches exact seeded engine');
@@ -53,7 +54,8 @@ function setup({available=true,revision='r1'}={}) {
   assert.deepEqual(Array.from(fresh.context.queueState.items,x=>x.entryId),Array.from(exact,x=>x.entryId));
   assert.equal(fresh.context.queueState.sessionId,'new');
   assert.equal(fresh.context.queueState.recipe.plan.seed,request.options.seed,'actual app must retain accepted Smart Shuffle seed');
-  assert.equal(baseline.recipe,null,'unaccepted baseline must not claim optimized order');
+  assert.equal(baseline.recipe?.plan.baseline,true,'initial link must name the actual random baseline');
+  assert.ok(!fresh.context.queueState.recipe.plan.baseline,'accepted order must use Smart Shuffle');
   assert.equal(fresh.selected.filter(x=>x==='play').length,1,'worker completion must not replay or replace media');
   for(const mode of ['pause','repeat','edit','new-shuffle','bad-starter','invalid','failure']) {
     const test=setup();test.action('shuffle');await flush();
