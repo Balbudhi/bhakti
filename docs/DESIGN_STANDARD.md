@@ -66,8 +66,11 @@ The current measures and breakpoints live in `assets/site.css:26-39,365-408` and
 ### Song titles and attribution
 
 Use one centered title. Keep every name with its visible role even when it is
-the only credit. A duet gets two Singer entries, a named group gets one. Omit
-descriptive paragraphs by default. At a change of work use a quiet left-aligned
+the only credit. A duet gets two Singer entries, a named group gets one.
+Use only Poet, Singer and Composer roles, with a scope qualifier when needed
+to distinguish passages. Keep music direction and unverified ensemble names
+out of public credits. Omit descriptive paragraphs by default.
+At a change of work use a quiet left-aligned
 heading and local Poet credit when known. Keep a necessary source clarification
 in one place, next to the credit it qualifies. Use one hairline between regions.
 Omit a second rule immediately below the header and keep notices outside

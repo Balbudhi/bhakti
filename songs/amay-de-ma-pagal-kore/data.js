@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Āmāẏ De Mā Pāgal Kare",
   "subtitle": "Kālī",
-  "credit": "Trailokyanāth Sānyāl · Pannalal Bhattacharya",
+  "credit": "Trailokyanāth Sānyāl · Pannalal Bhattacharya · Prafulla Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Trailokyanāth Sānyāl",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prafulla Bhattacharya",
   "languages": [
     "Bengali"
   ],

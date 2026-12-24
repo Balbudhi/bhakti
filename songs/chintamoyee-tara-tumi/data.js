@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Cintāmaẏī Tārā Tumi",
   "subtitle": "Tārā",
-  "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya · Bishu Mukherjee",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Bishu Mukherjee",
   "languages": [
     "Bengali"
   ],

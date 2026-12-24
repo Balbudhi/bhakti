@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Yā Ghaṭ Bhītar",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Kabīr",
+  "pageCredit": "Kabīr",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
+  "singer": "",
   "composer": "",
   "languages": [
     "Hindi"
@@ -18,10 +18,10 @@ window.SONG_META = {
     "Alaap",
     "Songs from Sadhguru Darshan",
     "Kabir",
-    "Nirguna"
+    "Nirguna",
+    "Sounds of Isha"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=yw9xi1bb9YQ",
-  "singerGroup": true,
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6a66e5e2f4a9e232e9a6ca9054c153c48778d1689e6ea2d2453ac2bcb239ecce.webm",

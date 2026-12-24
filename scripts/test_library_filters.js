@@ -95,7 +95,7 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
     {...songs[0], writer:'Ravindra Jain', singer:'Aarti Mukherji & Jaspal Singh',
       singers:['Aarti Mukherji','Jaspal Singh'], composer:'Ravindra Jain'},
     {...songs[1], writer:'A & B', singer:'C & Party', composer:'B & D', sectionPoets:['A','E']},
-    {...songs[2], writer:'', singer:'', credit:'unverified legacy text'},
+    {...songs[2], writer:'', singer:'', credit:'unverified legacy text', musicDirector:'Label', vocalist:'Legacy', translator:'Other'},
   ]);
   const line = slug => app.list.querySelector(`[data-song-slug="${slug}"] .credit`)?.textContent;
   assert.equal(line('one'), 'Ravindra Jain · Aarti Mukherji · Jaspal Singh');
@@ -110,6 +110,9 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
   assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'Poet Vyāsa');
   assert.equal(creditLine({ensemble: 'Bhawan'}), '');
   assert.equal(creditLine({credit: ''}), '');
+  const sourceOnly = {musicDirector:'Label', vocalist:'Unconfirmed', translator:'Other'};
+  assert.equal(creditLine(sourceOnly), '');
+  assert.equal(creditLine({...sourceOnly, singer:'Label'}), 'Singer Label');
 });
 const visible = app => Array.from(app.controller.getVisibleSongs(), s => s.slug).sort();
 test('compact filter toggle preserves controls and selection while closing and reopening', () => {
@@ -367,7 +370,9 @@ test('individual singer and source poet facets reach the performance without spl
   assert.deepEqual(visible(app), ['one']);
   assert.equal(app.api.creditLine({credit:'Bare name'}), '');
   assert.equal(app.api.creditLine({composer:'X'}), 'Composer X');
+  assert.equal(app.api.creditLine({writer:'A', writerAttribution:'Recital'}), 'Poet A');
   assert.equal(app.api.creditLine({composer:'A & B'}), 'Composers A & B');
+  assert.equal(app.api.creditLine({singer:'A', composer:'A & B'}), 'Singer · Composer A · Composer B');
 });
 
 test('following a reader credit selects that role alone and reveals the actual button', () => {

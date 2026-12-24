@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śata Nāme Kata Jane",
   "subtitle": "Tārā",
-  "credit": "Shibdas Banerjee · Pannalal Bhattacharya",
+  "credit": "Shibdas Banerjee · Pannalal Bhattacharya · Bholanath Biswas",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Shibdas Banerjee",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Bholanath Biswas",
   "languages": [
     "Bengali"
   ],

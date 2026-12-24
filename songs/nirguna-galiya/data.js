@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Nirguṇa Galiyā̃",
   "subtitle": "",
-  "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Kabīr",
+  "pageCredit": "Kabīr",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
+  "singer": "",
   "composer": "",
   "languages": [
     "Rajasthani"

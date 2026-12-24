@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "O Jag Ke Pālanhāre",
   "subtitle": "Kṛṣṇa",
-  "credit": "Asad Bhopali · Lata Mangeshkar",
+  "credit": "Asad Bhopali · Lata Mangeshkar · Ravi",
   "pageCredit": "Lata Mangeshkar",
   "writer": "Asad Bhopali",
   "singer": "Lata Mangeshkar",
-  "composer": "",
+  "composer": "Ravi",
   "languages": [
     "Hindi"
   ],

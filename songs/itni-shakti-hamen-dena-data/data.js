@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Itnī Śakti Hameṃ Denā Dātā",
   "subtitle": "",
-  "credit": "Abhilash · Pushpa Pagdhare & Sushma Shrestha",
+  "credit": "Abhilash · Pushpa Pagdhare & Sushma Shrestha · Kuldeep Singh",
   "pageCredit": "Pushpa Pagdhare & Sushma Shrestha",
   "writer": "Abhilash",
   "singer": "Pushpa Pagdhare & Sushma Shrestha",
-  "composer": "",
+  "composer": "Kuldeep Singh",
   "languages": [
     "Hindi"
   ],

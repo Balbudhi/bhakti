@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Sōjugāda Sūju Mallige",
   "subtitle": "Śiva",
-  "credit": "Ananya Bhat",
-  "pageCredit": "Ananya Bhat",
+  "credit": "Ananya Bhat & Bharath Naik & Girish K.P",
+  "pageCredit": "Ananya Bhat & Bharath Naik & Girish K.P",
   "writer": "",
-  "singer": "Ananya Bhat",
-  "composer": "",
+  "singer": "Ananya Bhat & Bharath Naik & Girish K.P",
+  "composer": "Ananya Bhat",
   "languages": [
     "Kannada"
   ],

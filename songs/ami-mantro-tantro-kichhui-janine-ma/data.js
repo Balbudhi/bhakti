@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Dilip Kumar Roy",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Dilip Kumar Roy",
   "languages": [
     "Bengali"
   ],

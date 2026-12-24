@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Umāmaheśvara Stotram",
   "subtitle": "Śiva",
-  "credit": "Ādi Śaṅkarācārya · Sounds of Isha · Bharadwaj Ravi",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Ādi Śaṅkarācārya · Bharadwaj Ravi",
+  "pageCredit": "Ādi Śaṅkarācārya",
   "writer": "Ādi Śaṅkarācārya",
-  "singer": "Sounds of Isha",
+  "singer": "",
   "composer": "Bharadwaj Ravi",
   "languages": [
     "Sanskrit"
@@ -26,7 +26,8 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva",
     "Sakti",
-    "Parvati"
+    "Parvati",
+    "Sounds of Isha"
   ],
   "musicDirector": "Sounds of Isha",
   "sourceUrl": "https://www.youtube.com/watch?v=9dbE-u3FlUo",

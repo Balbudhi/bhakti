@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Ambe Tū Hai Jagadambe Kālī",
   "subtitle": "Śakti",
-  "credit": "Anuradha Paudwal",
+  "credit": "Anuradha Paudwal · Arun Paudwal",
   "pageCredit": "Anuradha Paudwal",
   "writer": "",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Anuradha Paudwal",
   "vocalist": "",
-  "composer": "",
+  "composer": "Arun Paudwal",
   "ensemble": "",
   "languages": [
     "Hindi"

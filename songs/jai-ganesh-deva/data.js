@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jai Gaṇeś Devā",
   "subtitle": "Gaṇeśa",
-  "credit": "Anuradha Paudwal",
+  "credit": "Anuradha Paudwal · Arun Paudwal",
   "pageCredit": "Anuradha Paudwal",
   "writer": "",
   "singer": "Anuradha Paudwal",
-  "composer": "",
+  "composer": "Arun Paudwal",
   "languages": [
     "Hindi"
   ],

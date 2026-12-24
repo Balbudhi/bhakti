@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Calo Bulāvā Āyā Hai",
   "subtitle": "Śakti",
-  "credit": "Anand Bakshi · Mahendra Kapoor & Asha Bhosle & Narendra Chanchal",
+  "credit": "Anand Bakshi · Mahendra Kapoor & Asha Bhosle & Narendra Chanchal · Laxmikant–Pyarelal",
   "pageCredit": "Mahendra Kapoor & Asha Bhosle & Narendra Chanchal",
   "writer": "Anand Bakshi",
   "singer": "Mahendra Kapoor & Asha Bhosle & Narendra Chanchal",
-  "composer": "",
+  "composer": "Laxmikant–Pyarelal",
   "languages": [
     "Hindi"
   ],

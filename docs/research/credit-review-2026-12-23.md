@@ -40,8 +40,8 @@ signature. The fourth row required the correction below.
   [Alakh Nirañjana](https://www.youtube.com/watch?v=luwe3NKvxos) names
   Paṇḍharīnāthācārya Galagali and Ram Miriyala. The latter caption explicitly
   credits composition to the group, while the [distributor](https://www.qobuz.com/us-en/album/alakh-niranjan-feat-ram-miriyala-sounds-of-isha/a0757b2k5nwdc)
-  also lists Miriyala. Preserve the musical collective in the existing
-  ensemble field on both. Leave the individual composer open.
+  also lists Miriyala. The [7:16 release](https://music.apple.com/us/song/1769645884)
+  matches this edition. Credit both Miriyala and the group for composition.
 - **Eṉṉappaṉ Allavā.** [Isha](https://www.youtube.com/watch?v=UE8n5NA_DyQ)
   and the [signed Tamil attribution and verses](https://www.youtube.com/watch?v=3rjTNyDTuDk)
   identify Pāpanācam Civaṉ (Papanasam Sivan). Compare the dream and the closing
@@ -51,6 +51,32 @@ signature. The fourth row required the correction below.
   and [Carnatic catalogue](https://dl.karnatik.com/c1181.shtml).
 - Keep the group's genuine performance credits. The [Jāgo Bhairavī caption](https://www.youtube.com/watch?v=qlW7iuZrks0)
   leaves the author unidentified.
+
+### Recording credits checked on 24 December
+
+- [Kyā Karū̃](https://www.youtube.com/watch?v=nKFkKNku6HE) identifies
+  Utkarsh Naithani and Maa Janani. [Umā Maheśvara Stotram](https://www.youtube.com/watch?v=8QmkfXPSz3g)
+  identifies Ādi Śaṅkarācārya and Bharadwaj Ravi. In each case the first
+  wrote the text and the second composed the setting. Neither release
+  identifies a singer. Production and direction stay off the page.
+- [Sojugada at Mahashivratri 2020](https://music.apple.com/us/song/1545473944)
+  and the [reissue](https://music.apple.com/us/song/6765697887) credit Ananya
+  Bhat, Bharath Naik and Girish K.P for vocals. Bhat composed this setting.
+  The words are folk poetry. [Eṉṉappaṉ Allavā at the 2021 concert](https://music.apple.com/us/song/6774613215)
+  credits M. T. Parthasarathy and S. Rajeswara Rao as composers.
+- [Alaap III](https://www.qobuz.com/us-en/album/alaap-songs-from-sadhguru-darshan-vol-iii-sounds-of-isha/qfc47d0urnq9a)
+  separates composition by Sounds of Isha from the poets on tracks 1–4 and
+  6. Credit [Kalpana Gandharv](https://www.youtube.com/watch?v=879IkA_kAgQ)
+  on track 1 and [Kavita Seth](https://www.youtube.com/watch?v=rjNTzlcxcG4)
+  on track 4. No separate vocal credit established for the other three.
+- The [2021 Naiharwa](https://music.apple.com/us/song/1578151911),
+  [Nirgun Galiyan](https://music.apple.com/us/song/1551532524),
+  [Ya Ghat Bheetar](https://music.apple.com/us/song/1551534196) and
+  [Marathi Gondhal](https://music.apple.com/us/song/1545474078)
+  lack a reliable vocal credit. Retain the collective for search. In contrast,
+  [Enneramum](https://www.youtube.com/watch?v=MiDyX5dtd7M) identifies the
+  performing group and [Viṭṭhala Salaho](https://www.youtube.com/watch?v=6yi_AHPZz-A)
+  specifically identifies Isha Samskriti.
 
 ## Individual works and performances
 

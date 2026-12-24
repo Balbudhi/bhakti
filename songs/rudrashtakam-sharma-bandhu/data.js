@@ -1,6 +1,6 @@
 window.SONG_META = {
   "title": "Rudrāṣṭakam",
-  "credit": "Tulsīdās · Sharma Bandhu · Govind & Dinesh",
+  "credit": "Tulsīdās · Sharma Bandhu",
   "writer": "Tulsīdās",
   "writerAttribution": "Poet",
   "singer": "Sharma Bandhu",

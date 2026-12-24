@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jenechi Jenechi Tārā",
   "subtitle": "Tārā",
-  "credit": "Rāmdulāl Nandī · Pannalal Bhattacharya",
+  "credit": "Rāmdulāl Nandī · Pannalal Bhattacharya · Prafulla Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmdulāl Nandī",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prafulla Bhattacharya",
   "languages": [
     "Bengali"
   ],

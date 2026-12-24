@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Oi Śyāmā Bāmā Ke",
   "subtitle": "Kālī",
-  "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya · Bholanath Biswas",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Bholanath Biswas",
   "languages": [
     "Bengali"
   ],

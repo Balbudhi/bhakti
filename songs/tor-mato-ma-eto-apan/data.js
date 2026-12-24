@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Sree Abhay",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Sree Abhay",
   "languages": [
     "Bengali"
   ],

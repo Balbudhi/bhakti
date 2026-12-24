@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śyāmā Mā Ki Āmār Kālo",
   "subtitle": "Kālī",
-  "credit": "Kamalākānta Bhaṭṭācārya · Pannalal Bhattacharya",
+  "credit": "Kamalākānta Bhaṭṭācārya · Pannalal Bhattacharya · Chitta Roy",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Kamalākānta Bhaṭṭācārya",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Chitta Roy",
   "languages": [
     "Bengali"
   ],

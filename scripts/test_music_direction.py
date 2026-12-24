@@ -56,27 +56,19 @@ class MusicDirectionTests(unittest.TestCase):
         javascript=Credits(js_markup(meta)).rows
         self.assertEqual(python,javascript,'server and live reader credit roles agree')
         return python
-    def test_actual_renderers_preserve_roles_and_fixed_label(self):
-        meta={'title':'Fixture','writer':'Tulasīdāsa','singer':'Sharma Bandhu','musicDirector':'Govind & Dinesh'}
-        self.assertEqual(self.rows(meta),[
+    def test_source_roles_do_not_become_public_credits(self):
+        extra = {'musicDirector':'Govind & Dinesh','ensemble':'Label',
+                 'vocalist':'Legacy', 'translator':'Other', 'translatorAttribution':'New role'}
+        base = {'title':'Fixture','writer':'Tulasīdāsa','singer':'Sharma Bandhu'}
+        self.assertEqual(self.rows({**base, **extra}), [
             {'role':'Poet','person':'Tulasīdāsa','hidden':False},
-            {'role':'Singer','person':'Sharma Bandhu','hidden':False},
-            {'role':'Music direction','person':'Govind & Dinesh','hidden':False}])
-        rows=self.rows({**meta,'composer':'Composer Person'})
-        self.assertEqual([(r['role'],r['person']) for r in rows[-2:]],
-            [('Composer','Composer Person'),('Music direction','Govind & Dinesh')])
-    def test_grouping_compact_absent_and_escaping(self):
-        base={'title':'Fixture','singer':'One Person'}
-        expected=[{'role':'Singer','person':'One Person','hidden':False}]
-        self.assertEqual(self.rows(base),expected)
-        self.assertEqual(bp.page_html(base,'fixture'),bp.page_html({**base,'musicDirector':''},'fixture'))
-        self.assertEqual(js_markup(base),js_markup({**base,'musicDirector':''}))
-        self.assertEqual(self.rows({'title':'Fixture','composer':'Govind & Dinesh','musicDirector':'Govind & Dinesh'}),
-            [{'role':'Composers · Music direction','person':'Govind & Dinesh','hidden':False}])
-        self.assertEqual(self.rows({'title':'Fixture','musicDirector':'A <B> & C'}),
-            [{'role':'Music direction','person':'A <B> & C','hidden':False}])
-        self.assertEqual(self.rows({'title':'Fixture','musicDirector':'One Person'}),
-            [{'role':'Music direction','person':'One Person','hidden':False}])
+            {'role':'Singer','person':'Sharma Bandhu','hidden':False}])
+        self.assertEqual(self.rows({'title':'Fixture', **extra}), [])
+        self.assertEqual(self.rows({'title':'Fixture', 'musicDirector':'A <B> & C'}), [])
+        self.assertEqual(self.rows({'title':'Fixture','composer':'Govind & Dinesh',**extra}),
+            [{'role':'Composers','person':'Govind & Dinesh','hidden':False}])
+        self.assertEqual(self.rows({**base,'musicDirector':'Sharma Bandhu'}), self.rows(base))
+
     def test_individuals_and_groups(self):
         meta = {'title': 'Fixture', 'writer': 'One & Two', 'singer': 'Two, Three and Four', 'composer': 'Four'}
         self.assertEqual([(r['role'], r['person']) for r in self.rows(meta)],
@@ -84,6 +76,15 @@ class MusicDirectionTests(unittest.TestCase):
                           ('Singer · Composer', 'Four')])
         group = {'title': 'Fixture', 'singer': 'One & Party', 'singerGroup': True}
         self.assertEqual(self.rows(group), [{'role':'Singer','person':'One & Party','hidden':False}])
+
+    def test_unapproved_writer_role(self):
+        self.assertEqual(self.rows({'title':'Fixture', 'writer':'A', 'writerAttribution':'Recital'}),
+                         [{'role':'Poet','person':'A','hidden':False}])
+
+    def test_joint_composer_already_credited_as_singer(self):
+        self.assertEqual(self.rows({'title':'Fixture', 'singer':'A', 'composer':'A & B'}), [
+            {'role':'Singer · Composer','person':'A','hidden':False},
+            {'role':'Composer','person':'B','hidden':False}])
 
     def test_optional_song_script_version_reaches_actual_script_tag(self):
         base={'title':'Fixture'}
@@ -109,6 +110,11 @@ class MusicDirectionTests(unittest.TestCase):
         self.assertEqual((job['musicDirector'],job['composer']),('Reviewed Person','Actual Composer'))
         for label in ('Composer','Composed','Music'):
             self.assertEqual(self.normalise(label+': Existing Music Credit')['composer'],'Existing Music Credit')
+    def test_explicit_singer_beats_artist_and_producer(self):
+        self.assertEqual(self.normalise('Artist: Label\nSinger: Voice')['singer'], 'Voice')
+        self.assertEqual(self.normalise('Artist: Label\nProducer: Label')['singer'], '')
+        self.assertEqual(self.normalise('Vocals: Lead')['singer'], 'Lead')
+
     def test_optional_catalogue_field(self):
         base={'title':'Fixture','credit':'Singer','singer':'Singer'}
         before=bp.catalogue_entry(Path('fixture'),base)
@@ -138,8 +144,8 @@ class MusicDirectionTests(unittest.TestCase):
             meta,_,page=generate({'musicDirector':'Govind & Dinesh'})
             self.assertEqual(meta['musicDirector'],'Govind & Dinesh')
             self.assertEqual(meta['composer'],'')
-            self.assertIn('Govind & Dinesh',meta['credit'])
-            self.assertEqual(Credits(page).rows[-1],{'role':'Music direction','person':'Govind & Dinesh','hidden':False})
+            self.assertNotIn('Govind & Dinesh',meta['credit'])
+            self.assertEqual(Credits(page).rows, Credits(baseline[2]).rows)
             variant,_,_=generate({'musicDirector':'Surjoo Bhattacharya'})
             self.assertEqual(variant['musicDirector'],'Shurjo Bhattacharya')
             self.assertIn('Surjoo Bhattacharya',variant['searchAliases'])

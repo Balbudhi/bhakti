@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Kothā Bhabatārā Durgatiharā",
   "subtitle": "Tārā",
-  "credit": "Pannalal Bhattacharya",
+  "credit": "Pannalal Bhattacharya · Prafulla Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prafulla Bhattacharya",
   "languages": [
     "Bengali"
   ],
