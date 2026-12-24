@@ -24626,51 +24626,65 @@
         {
           "operation": "remove",
           "tag": "Pārvatī",
+          "lineId": "spoken-intro",
+          "source": "पार्वती जी ने घोर तपस्या करके जिन त्रिलोचनी भगवान शिव को पाया, सारे गण, यक्ष, भूत, प्रेत जिनके इशारों पर नाचते हैं, वो त्रिशूल और डमरूधारी भगवान शिव अपनी जटाओं में गंगा को धारण किए हुए हैं और अपने भक्तों पर सदा अमृत बरसाते रहते हैं।",
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
           "lineId": "jai-bhole-nath",
           "source": "जय भोले नाथ जय महादेव",
-          "reason": "The invocation, Gaṅgā image and repeated Oṃ Namaḥ Śivāya address Śiva alone. No separate prayer to Pārvatī or another Goddess remains."
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
         },
         {
           "operation": "remove",
           "tag": "Pārvatī",
           "lineId": "ganga-ban-ke",
           "source": "गंगा बनके जटा में रहूँ",
-          "reason": "The invocation, Gaṅgā image and repeated Oṃ Namaḥ Śivāya address Śiva alone. No separate prayer to Pārvatī or another Goddess remains."
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
         },
         {
           "operation": "remove",
           "tag": "Pārvatī",
           "lineId": "om-namah-shivaya",
           "source": "ॐ नमः शिवाय",
-          "reason": "The invocation, Gaṅgā image and repeated Oṃ Namaḥ Śivāya address Śiva alone. No separate prayer to Pārvatī or another Goddess remains."
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "spoken-intro",
+          "source": "पार्वती जी ने घोर तपस्या करके जिन त्रिलोचनी भगवान शिव को पाया, सारे गण, यक्ष, भूत, प्रेत जिनके इशारों पर नाचते हैं, वो त्रिशूल और डमरूधारी भगवान शिव अपनी जटाओं में गंगा को धारण किए हुए हैं और अपने भक्तों पर सदा अमृत बरसाते रहते हैं।",
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
         },
         {
           "operation": "remove",
           "tag": "Śakti",
           "lineId": "jai-bhole-nath",
           "source": "जय भोले नाथ जय महादेव",
-          "reason": "The invocation, Gaṅgā image and repeated Oṃ Namaḥ Śivāya address Śiva alone. No separate prayer to Pārvatī or another Goddess remains."
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
         },
         {
           "operation": "remove",
           "tag": "Śakti",
           "lineId": "ganga-ban-ke",
           "source": "गंगा बनके जटा में रहूँ",
-          "reason": "The invocation, Gaṅgā image and repeated Oṃ Namaḥ Śivāya address Śiva alone. No separate prayer to Pārvatī or another Goddess remains."
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
         },
         {
           "operation": "remove",
           "tag": "Śakti",
           "lineId": "om-namah-shivaya",
           "source": "ॐ नमः शिवाय",
-          "reason": "The invocation, Gaṅgā image and repeated Oṃ Namaḥ Śivāya address Śiva alone. No separate prayer to Pārvatī or another Goddess remains."
+          "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
         }
       ],
       "removeTags": [
         "Pārvatī",
         "Śakti"
       ],
-      "performedSourcesSha256": "aeb93dbb2fd46a77e4d31db3519ae9a1f8dc8a49c6db13bd5adcdfa073d6c846"
+      "performedSourcesSha256": "c49de07389c3260384e7e17bb1fc040d78d2aa08920d31c6bd8e58a3d052cf4f"
     },
     "jai-mahakali-aarti": {
       "addTags": [
@@ -24972,6 +24986,80 @@
         "Śakti"
       ],
       "performedSourcesSha256": "a1be154b8ae14774f7ae4b5ef258e00c1f3c1433b18f7595efa02b29a3169795"
+    },
+    "janam-janam-ka-das-tumhara": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Gaṇeśa",
+          "lineId": "spoken-intro-1",
+          "source": "इस संसार में ही नहीं, तीनों लोकों में भगवान शिव की पूजा होती है।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Gaṇeśa",
+          "lineId": "spoken-intro-2",
+          "source": "भक्त उनकी तपस्या में सदा लीन रहते हैं।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Gaṇeśa",
+          "lineId": "spoken-intro-3",
+          "source": "भगवान शिव के भक्त पर पार्वती जी की भी कृपा होती है, और विघ्नविनाशक गणेश जी की भी।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "spoken-intro-1",
+          "source": "इस संसार में ही नहीं, तीनों लोकों में भगवान शिव की पूजा होती है।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "spoken-intro-2",
+          "source": "भक्त उनकी तपस्या में सदा लीन रहते हैं।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "spoken-intro-3",
+          "source": "भगवान शिव के भक्त पर पार्वती जी की भी कृपा होती है, और विघ्नविनाशक गणेश जी की भी।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "spoken-intro-1",
+          "source": "इस संसार में ही नहीं, तीनों लोकों में भगवान शिव की पूजा होती है।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "spoken-intro-2",
+          "source": "भक्त उनकी तपस्या में सदा लीन रहते हैं।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "spoken-intro-3",
+          "source": "भगवान शिव के भक्त पर पार्वती जी की भी कृपा होती है, और विघ्नविनाशक गणेश जी की भी।",
+          "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+        }
+      ],
+      "removeTags": [
+        "Gaṇeśa",
+        "Pārvatī",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "8820bf198707df927038b233dbf186127316a7b91d028385951fa5d88263091b"
     },
     "jayati-jayati-shri-ganesh": {
       "addTags": [],
@@ -28943,7 +29031,7 @@
       "removeTags": [
         "Guru"
       ],
-      "performedSourcesSha256": "13b47745861260b6533d4ec56f724e5ed54b0d1b84277f82c0c5d5c2d5984811"
+      "performedSourcesSha256": "de95bad36bec937a4e627a0831d23450962fd216fd87de3828baf734dfaa448a"
     },
     "chitrakoot-ati-vichitra": {
       "addTags": [
@@ -31688,7 +31776,7 @@
         "Viṣṇu",
         "Brahmā"
       ],
-      "performedSourcesSha256": "e0f33d157a84a3211c0f79b7bbac7103be0ab74ff19ebd0cac5755262f4022a0"
+      "performedSourcesSha256": "99e3479e400847bf7aca97afa64bdff111c16d1b99b66762432f75d3bdec8172"
     },
     "shri-guru-prarthana": {
       "addTags": [],
@@ -31718,7 +31806,7 @@
       "removeTags": [
         "Oṃ"
       ],
-      "performedSourcesSha256": "12c782c4b11aa0617271220171ccba663a73602d31d86dc9cd418df968a179c3"
+      "performedSourcesSha256": "08c08a91f02b6f9b9e5f47befef7b9fa6f2906cd40594a3e136b4355c34828fb"
     },
     "mujhe-apni-sharan-mein-le-lo-maa": {
       "addTags": [],
@@ -32802,17 +32890,24 @@
           "tag": "Rāma",
           "lineId": "refrain-main",
           "source": "जय शिव शंकर जय शिव शंकर जय शंकर भोले\nसब देवों में देव निराले जय बम बम भोले",
-          "reason": "The sung invocation and verses address Śaṅkara. No prayer to Rāma remains."
+          "reason": "Repeated Shiva praise and poison-bearing story; Rama only validates Shiva’s greatness in spoken introduction, not an independently prayed-to focus."
         },
         {
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "verse-1-part-1",
           "source": "महादेव तूने ही तो सब देवों का संताप हरा\nसागर मंथन में निकला विष तूने अपने कंठ धरा",
-          "reason": "The sung invocation and verses address Śaṅkara. No prayer to Rāma remains."
+          "reason": "Repeated Shiva praise and poison-bearing story; Rama only validates Shiva’s greatness in spoken introduction, not an independently prayed-to focus."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "spoken-intro",
+          "source": "भगवान शिव शंकर सारे देवों में निराले हैं। सागर मंथन में जब विष निकला, तो सभी देव और दानव घबरा गए थे। परंतु भोलेनाथ ने स्वयं विषपान करके सब को चिंतामुक्त कर दिया था। भगवान श्री राम ने भी सागर तट पर जिनकी पूजा अर्चना की, वो नीलकंठ भगवान शिव ही तो हैं।",
+          "reason": "Repeated Shiva praise and poison-bearing story; Rama only validates Shiva’s greatness in spoken introduction, not an independently prayed-to focus."
         }
       ],
-      "performedSourcesSha256": "d68ee2a9dd581fcc3de610e01c694027ee815b87d41483d406555184b316079e"
+      "performedSourcesSha256": "533dd092d25628b99a652474f0ba307cf74f69dd0a11a8c9b6d679505dbcebd7"
     },
     "jo-achyutananda": {
       "addTags": [],
@@ -33257,7 +33352,7 @@
         "Rādhā",
         "Śakti"
       ],
-      "performedSourcesSha256": "9fe78155bc6e97ba78864380ac78478769990f9fbb812881d1b377de378593fb"
+      "performedSourcesSha256": "4284e31ae2919806fa00761303f4ae3c578143565562ae047c3e86f988af1e12"
     },
     "mera-man-lochai": {
       "addTags": [],

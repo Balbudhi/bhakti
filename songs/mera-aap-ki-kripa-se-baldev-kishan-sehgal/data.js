@@ -39,30 +39,45 @@ window.SONG_META = {
       "note": "Three couplets adapted from Kausar Barelvi’s Urdu naʿt."
     },
     {
-      "sequenceIndex": 50,
+      "sequenceIndex": 51,
+      "title": "Saṃsār Meṃ Aisā Koī Bhī Prāṇī Nahī̃",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 57,
       "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
       "poet": "Kausar Barelvi"
     },
     {
-      "sequenceIndex": 60,
+      "sequenceIndex": 59,
+      "title": "Zarā Ākar Batāẽ To Sahī",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 61,
+      "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
+      "poet": "Kausar Barelvi"
+    },
+    {
+      "sequenceIndex": 69,
       "title": "Ġaur To Kar Śyām Kī Tujh Par",
       "poet": "Kausar Barelvi",
       "note": "The singer substitutes dās for the poet’s signature."
     },
     {
-      "sequenceIndex": 68,
+      "sequenceIndex": 77,
       "title": "Maĩ To Nahī̃ Hū̃ Qābil",
       "poet": ""
     },
     {
-      "sequenceIndex": 81,
+      "sequenceIndex": 90,
       "title": "Rādhe Rādhe Govind Govind Rādhe",
       "poet": ""
     }
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/59feee45cb9d7349c1dbecd316bb5967e4709ac4874e85e7931174a523fd9756.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/mera-aap-ki-kripa-se-baldev-kishan-sehgal-877c477f6227fd6b68b129c113e5caa33a4ac040e87fd407392b5cf17488c1e6.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -4128,6 +4143,558 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
+  "creature": {
+    "source": "संसार में ऐसा कोई भी प्राणी नहीं",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "संसार",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "ऐसा",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "कोई",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "भी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "प्राणी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "नहीं",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "saṃsār meṃ aisā koī bhī prāṇī nahī̃",
+    "english": "{6:There isn’t }{2,3,4:a single }{5:living being }{1:in }{0:the world}",
+    "words": [
+      {
+        "roman": "saṃsār",
+        "gloss": "world",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aisā",
+        "gloss": "such, of this kind",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "koī",
+        "gloss": "any",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī",
+        "gloss": "even, at all",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "prāṇī",
+        "gloss": "living being",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nahī̃",
+        "gloss": "none",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "lord": {
+    "source": "जिसके ऊपर मेरे ठाकुर की कृपा नहीं",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जिसके",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "ऊपर",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "मेरे",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "ठाकुर",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "कृपा",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "नहीं",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "jiske ūpar mere Ṭhākur kī kṛpā nahī̃",
+    "english": "{0,1:on whom }{2:my }{3,4:Lord’s }{5:grace }{6:does not rest.}",
+    "words": [
+      {
+        "roman": "jiske",
+        "gloss": "whose, on whom",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ūpar",
+        "gloss": "upon",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mere",
+        "gloss": "my",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "Ṭhākur",
+        "gloss": "Lord; Kṛṣṇa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpā",
+        "gloss": "grace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nahī̃",
+        "gloss": "not",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "graceall": {
+    "source": "सब कुछ उन्हीं की कृपा से हो रहा है",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "सब",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "कुछ",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "उन्हीं",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "कृपा",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "से",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "हो",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "रहा",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "है",
+        "wordIndices": [
+          8
+        ]
+      }
+    ],
+    "roman": "sab kuch unhī̃ kī kṛpā se ho rahā hai",
+    "english": "{0,1:Everything }{6,7,8:happens }{5:through }{2,3:His }{4:grace alone.}",
+    "words": [
+      {
+        "roman": "sab",
+        "gloss": "all",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kuch",
+        "gloss": "things",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "unhī̃",
+        "gloss": "His alone",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpā",
+        "gloss": "grace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "se",
+        "gloss": "through",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ho",
+        "gloss": "happen",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rahā",
+        "gloss": "marks an action in progress",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai",
+        "gloss": "is",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "giving": {
+    "source": "और सबको वही दे रहे हैं",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "और",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "सबको",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "वही",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "दे",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "रहे",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "हैं",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "aur sabko vahī de rahe haiṃ",
+    "english": "{0:And }{2:He alone }{3,4,5:gives }{1:to everyone.}",
+    "words": [
+      {
+        "roman": "aur",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sabko",
+        "gloss": "to everyone",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vahī",
+        "gloss": "He alone",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "de",
+        "gloss": "give",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rahe",
+        "gloss": "marks ongoing action, with respect",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṃ",
+        "gloss": "is, said respectfully",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "refuse": {
+    "source": "जो इस बात से मुन्कर हैं",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जो",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "इस",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "बात",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "से",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "मुन्कर",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "हैं",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "jo is bāt se munkar haiṃ",
+    "english": "{0:Those who }{3,4,5:deny }{1:this }{2:truth,}",
+    "words": [
+      {
+        "roman": "jo",
+        "gloss": "those who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "is",
+        "gloss": "this",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bāt",
+        "gloss": "matter, truth",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "se",
+        "gloss": "with respect to",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "munkar",
+        "gloss": "denying, refusing to acknowledge",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṃ",
+        "gloss": "are",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "reject": {
+    "source": "इस बात को नहीं मानते",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "इस",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "बात",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "को",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "नहीं",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "मानते",
+        "wordIndices": [
+          4
+        ]
+      }
+    ],
+    "roman": "is bāt ko nahī̃ mānte",
+    "english": "{3,4:who do not accept }{0,1,2:it…}",
+    "words": [
+      {
+        "roman": "is",
+        "gloss": "this",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bāt",
+        "gloss": "matter, truth",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ko",
+        "gloss": "marks what is accepted",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nahī̃",
+        "gloss": "not",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mānte",
+        "gloss": "accept, believe",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
   "say": {
     "source": "वो ये बात बताएँ तो",
     "sourceLanguage": "ur",
@@ -4193,6 +4760,162 @@ window.SONG_LINES = {
       {
         "roman": "to",
         "gloss": "then, a challenge",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "please": {
+    "source": "ज़रा आकर बताएँ तो सही",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "ज़रा",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "आकर",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "बताएँ",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "तो",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "सही",
+        "wordIndices": [
+          4
+        ]
+      }
+    ],
+    "roman": "zarā ākar batāẽ to sahī",
+    "english": "{0:Please, }{1:come }{3,4:and at least }{2:tell me!}",
+    "words": [
+      {
+        "roman": "zarā",
+        "gloss": "just, please",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ākar",
+        "gloss": "having come",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "batāẽ",
+        "gloss": "tell me, said respectfully",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "to",
+        "gloss": "at least",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sahī",
+        "gloss": "indeed, for emphasis",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "where": {
+    "source": "कहाँ से लिया तुमने ये सब",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "कहाँ",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "से",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "लिया",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "तुमने",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "ये",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "सब",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "kahā̃ se liyā tumne ye sab",
+    "english": "{0,1:Where }{3:did you }{2:get }{5:all }{4:this?}",
+    "words": [
+      {
+        "roman": "kahā̃",
+        "gloss": "where",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "se",
+        "gloss": "from",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "liyā",
+        "gloss": "obtained",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tumne",
+        "gloss": "you, the one who received",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ye",
+        "gloss": "this",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sab",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5428,11 +6151,56 @@ window.SONG_SEQUENCE = [
   {
     "ref": "denier",
     "section": "verse",
-    "repeats": 2
+    "repeats": 1
+  },
+  {
+    "ref": "creature",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "lord",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "graceall",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "giving",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "refuse",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "reject",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "denier",
+    "section": "verse",
+    "repeats": 1
   },
   {
     "ref": "say",
     "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "please",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "where",
+    "section": "spoken",
     "repeats": 1
   },
   {
@@ -5795,134 +6563,170 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 614.14,
-    "end": 630.62
+    "end": 622.35
   },
   {
-    "start": 630.62,
-    "end": 635.42
+    "start": 622.35,
+    "end": 628.19
   },
   {
-    "start": 635.42,
-    "end": 642.79
+    "start": 628.19,
+    "end": 634.0
   },
   {
-    "start": 642.79,
-    "end": 648.18
+    "start": 634.0,
+    "end": 636.38
   },
   {
-    "start": 648.18,
-    "end": 653.14
+    "start": 636.38,
+    "end": 640.28
   },
   {
-    "start": 653.14,
-    "end": 658.44
+    "start": 640.28,
+    "end": 641.98
   },
   {
-    "start": 658.44,
-    "end": 662.93
+    "start": 641.98,
+    "end": 646.54
   },
   {
-    "start": 662.93,
-    "end": 666.4
+    "start": 646.54,
+    "end": 654.9
   },
   {
-    "start": 666.4,
-    "end": 669.3
+    "start": 654.9,
+    "end": 659.58
   },
   {
-    "start": 669.3,
-    "end": 674.74
+    "start": 659.58,
+    "end": 662.21
   },
   {
-    "start": 674.74,
-    "end": 679.15
+    "start": 662.21,
+    "end": 665.56
   },
   {
-    "start": 679.15,
-    "end": 685.43
+    "start": 665.56,
+    "end": 672.93
   },
   {
-    "start": 685.43,
-    "end": 688.9
+    "start": 672.93,
+    "end": 678.32
   },
   {
-    "start": 688.9,
-    "end": 694.72
+    "start": 678.32,
+    "end": 683.28
   },
   {
-    "start": 694.72,
-    "end": 698.35
+    "start": 683.28,
+    "end": 688.58
   },
   {
-    "start": 698.35,
-    "end": 704.74
+    "start": 688.58,
+    "end": 693.07
   },
   {
-    "start": 704.74,
-    "end": 714.09
+    "start": 693.07,
+    "end": 696.54
   },
   {
-    "start": 714.09,
-    "end": 719.19
+    "start": 696.54,
+    "end": 699.44
   },
   {
-    "start": 719.19,
-    "end": 734.49
+    "start": 699.44,
+    "end": 704.88
   },
   {
-    "start": 734.49,
-    "end": 742.28
+    "start": 704.88,
+    "end": 709.29
   },
   {
-    "start": 742.28,
-    "end": 749.57
+    "start": 709.29,
+    "end": 715.57
   },
   {
-    "start": 749.57,
-    "end": 757.55
+    "start": 715.57,
+    "end": 719.04
   },
   {
-    "start": 757.55,
-    "end": 764.94
+    "start": 719.04,
+    "end": 724.86
   },
   {
-    "start": 764.94,
-    "end": 769.23
+    "start": 724.86,
+    "end": 728.49
   },
   {
-    "start": 769.23,
-    "end": 784.08
+    "start": 728.49,
+    "end": 734.88
   },
   {
-    "start": 784.08,
-    "end": 791.86
+    "start": 734.88,
+    "end": 744.23
   },
   {
-    "start": 791.86,
-    "end": 799.65
+    "start": 744.23,
+    "end": 749.33
   },
   {
-    "start": 799.65,
-    "end": 807.3
+    "start": 749.33,
+    "end": 764.63
   },
   {
-    "start": 807.3,
-    "end": 811.17
+    "start": 764.63,
+    "end": 772.42
   },
   {
-    "start": 811.17,
-    "end": 825.98
+    "start": 772.42,
+    "end": 779.71
   },
   {
-    "start": 825.98,
-    "end": 840.84
+    "start": 779.71,
+    "end": 787.69
   },
   {
-    "start": 840.84,
-    "end": 888.51
+    "start": 787.69,
+    "end": 795.08
   },
   {
-    "start": 888.51,
-    "end": 892.212993
+    "start": 795.08,
+    "end": 799.37
+  },
+  {
+    "start": 799.37,
+    "end": 814.22
+  },
+  {
+    "start": 814.22,
+    "end": 822.0
+  },
+  {
+    "start": 822.0,
+    "end": 829.79
+  },
+  {
+    "start": 829.79,
+    "end": 837.44
+  },
+  {
+    "start": 837.44,
+    "end": 841.31
+  },
+  {
+    "start": 841.31,
+    "end": 856.12
+  },
+  {
+    "start": 856.12,
+    "end": 870.98
+  },
+  {
+    "start": 870.98,
+    "end": 918.65
+  },
+  {
+    "start": 918.65,
+    "end": 922.338
   }
 ];

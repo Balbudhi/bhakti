@@ -1,7 +1,32 @@
 # Which spoken passages belong to a bhajan?
 
 Editorial review of commit `dd6ca7ac` against its parent `70055a5a`, 24 December 2026.
-These are recommendations. No recording, cue or approval was changed by this review.
+
+## Restoration decision
+
+After the review, the owner asked to restore the passages that belong to
+the performances and retain the current singers. Eleven readers return to
+their complete recordings from `70055a5a`, with their original timing,
+translations, credits and shuffle assessments.
+
+- Restore all eight openings in the table below and the closing meditation
+  in Jaya Śaṅkara Bhole. The opening in Maiṃ To Janam-Janam Kā
+  Dās Terā belongs to the same sequence of Śiva meditations.
+- Restore the handoff to Yashpal in Terā Śukriyā Mā̃, the spoken question
+  about grace in Merā Āpkī Kṛpā Se Sab Kām Ho Rahā Hai and the explanation
+  in Thārā Raṅg Mahal Meṃ. In the last performance the speaker links
+  human divisions to Kabīr’s image of a shared river landing and the singer
+  takes up the image again.
+- Retain the other twelve edits, including the requested dialogue cuts in
+  Rām Jay Jay Rām and the end of Jay Jay Kedārā. Preserve the earlier
+  [decision on He Sadaguru](library-repair-2026-11-23.md).
+  The other historical records outside this batch do not establish enough
+  about the missing words to justify a change.
+
+The notes below describe the edits as they stood at `dd6ca7ac`.
+Links open the current readers.
+
+## Why restore Jay Bhole Nāth?
 
 **Keep the passages that the music answers.** In [Jay Bhole Nāth](https://bhakti.eeshan.xyz/songs/jai-bhole-nath/)
 the speaker first describes Śiva. He holds the drum and trident. His attendants
@@ -12,16 +37,14 @@ gives the opening its point. I would restore it.
 
 The technical cut was clean. The original drops to about −55 dBFS just before
 the instruments enter. The first sung cue moved from 52.025 to 27.924 seconds.
-Nearly 28 seconds of instrumental introduction still play. The five cuts on
+The cut retained nearly 28 seconds of instrumental introduction. The five cuts on
 Anup Jalota's *Shiva* also share a pattern across tracks 2, 4, 5, 6 and 7.
 That supports hearing them as an album sequence. It does not establish who
 spoke or whether any passage is prescribed by ritual.
 
 ## All eight opening cuts
 
-Times are seconds from the original start, rounded to two decimals. Links play
-the current editions. The previous reader at the same slug in `70055a5a`
-preserves the earlier wording.
+Times are seconds from the original start, rounded to two decimals.
 
 | Recording | Removed | Recommendation and reason |
 |---|---:|---|
@@ -90,6 +113,6 @@ The two soundtrack replacements were compared separately. The judgments
 use the words, sequence, album metadata and signal measurements. They do not
 include a fresh listening pass. The earlier local records cover only the
 available review packets. [Spoken passages](../../data/spoken-passages.json)
-records why speech remains in 46 readers at this revision. It is not a cut list.
+explains the retained speech in 46 readers at `dd6ca7ac` and 56 after restoration.
 Use the [recording boundary procedure](../ADD_A_SONG.md#recording-boundaries)
 before releasing any replacement.

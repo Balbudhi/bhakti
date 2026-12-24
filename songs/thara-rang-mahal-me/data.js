@@ -8,7 +8,8 @@ window.SONG_META = {
   "composer": "",
   "languages": [
     "Malvi",
-    "Hindi"
+    "Hindi",
+    "English"
   ],
   "subjectTags": [
     "Nirguṇa"
@@ -26,11 +27,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=cApx92qpFks",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2bb73f13cc4db639d77757b2f3215ca91e80018ccb6781a3c3861e224a5e378c.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/15ac0d33cd28dbfb80a84a7ec8b571544cde0f0ce985137ac445cb2b896e2c01.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/59c0999d697aa68f68cb9c81699b1230fcdd177d783c2e04d813635c0ff6bec3.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/de8be95fc07d09912046883089f5845d321ba83f671b6309b4dc5d5ffadff184.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -60,16 +61,26 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 19,
+      "title": "Alag Alag Bāṭoṃ Meṃ",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 35,
       "title": "Ghāṭe Pāṇī Sab Bhare",
       "poet": "Kabīr"
     },
     {
-      "sequenceIndex": 23,
+      "sequenceIndex": 39,
+      "title": "Us Ghāṭ Ko Jab Bhī Ham Parakheṅge",
+      "poet": ""
+    },
+    {
+      "sequenceIndex": 41,
       "title": "Jo Tū Sāṃcā Bāṇiyā",
       "poet": "Kabīr"
     },
     {
-      "sequenceIndex": 27,
+      "sequenceIndex": 45,
       "title": "Thārā Raṅg Mahal Meṃ",
       "poet": "Kabīr"
     }
@@ -1338,6 +1349,1338 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
+  "l12a": {
+    "source": "अलग अलग बाटों में विभाजित हो गए",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "अलग",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "अलग",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "बाटों",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "विभाजित",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "हो",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "गए",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "alag alag bāṭoṃ meṃ vibhājit ho gae",
+    "english": "{4,5,6:We split up }{3:onto }{0,1:all these different }{2:roads.}",
+    "words": [
+      {
+        "roman": "alag",
+        "gloss": "separate",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "alag",
+        "gloss": "distinct",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bāṭoṃ",
+        "gloss": "roads",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "among",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vibhājit",
+        "gloss": "divided",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ho",
+        "gloss": "became",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gae",
+        "gloss": "went",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l12b": {
+    "source": "जाति में धर्म में मजहब में",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जाति",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "धर्म",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "मजहब",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "jāti meṃ dharm meṃ majhab meṃ",
+    "english": "{1:By }{0:caste, }{3:by }{2:religion, }{5:by }{4:faith,}",
+    "words": [
+      {
+        "roman": "jāti",
+        "gloss": "caste",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dharm",
+        "gloss": "religion",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "majhab",
+        "gloss": "faith",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l12c": {
+    "source": "मत में पंथ में संप्रदाय में",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "मत",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "पंथ",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "संप्रदाय",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "mat meṃ panth meṃ sampradāy meṃ",
+    "english": "{1:by }{0:belief, }{3:by }{2:path, }{5:by }{4:religious community.}",
+    "words": [
+      {
+        "roman": "mat",
+        "gloss": "belief",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "panth",
+        "gloss": "path",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sampradāy",
+        "gloss": "religious community",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṃ",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l13a": {
+    "source": "We divide ourselves up in so many ways",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "We",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "divide",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "ourselves",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "up",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "in",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "so",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "many",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "ways",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "we divide ourselves up in so many ways",
+    "english": "{0:We }{1:divide }{2:ourselves }{3:up }{4:in }{5:so }{6:many }{7:ways,}",
+    "words": [
+      {
+        "roman": "we",
+        "gloss": "people including the speaker",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "divide",
+        "gloss": "split",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ourselves",
+        "gloss": "our own selves",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "up",
+        "gloss": "apart",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "in",
+        "gloss": "according to",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "so",
+        "gloss": "to such a degree",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "many",
+        "gloss": "numerous",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ways",
+        "gloss": "forms of distinction",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l13b": {
+    "source": "religion sect caste class",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "religion",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "sect",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "caste",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "class",
+        "wordIndices": [
+          3
+        ]
+      }
+    ],
+    "roman": "religion sect caste class",
+    "english": "{0:religion, }{1:sect, }{2:caste, }{3:class…}",
+    "words": [
+      {
+        "roman": "religion",
+        "gloss": "a faith tradition",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sect",
+        "gloss": "religious group",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "caste",
+        "gloss": "hereditary social group",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "class",
+        "gloss": "social rank",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l13c": {
+    "source": "yeah he gave a whole list",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "yeah",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "he",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "gave",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "a",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "whole",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "list",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "yeah he gave a whole list",
+    "english": "{0:yeah, }{1:he }{2:gave }{3:a }{4:whole }{5:list.}",
+    "words": [
+      {
+        "roman": "yeah",
+        "gloss": "yes",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "he",
+        "gloss": "the speaker",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gave",
+        "gloss": "recited",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "a",
+        "gloss": "a single",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "whole",
+        "gloss": "complete",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "list",
+        "gloss": "series of examples",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l14a": {
+    "source": "जबकि एक ही घाट से आए हैं",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जबकि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "एक",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "ही",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "घाट",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "से",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "आए",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "हैं",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "jabki ek hī ghāṭ se āe haiṃ",
+    "english": "{0:And yet }{6,5:we came }{4:from }{1,2:the very same }{3:river landing.}",
+    "words": [
+      {
+        "roman": "jabki",
+        "gloss": "and yet",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ek",
+        "gloss": "one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hī",
+        "gloss": "same",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghāṭ",
+        "gloss": "river landing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "se",
+        "gloss": "from",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āe",
+        "gloss": "come",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṃ",
+        "gloss": "we have",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l14b": {
+    "source": "जबकि एक ही घाट",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जबकि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "एक",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "ही",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "घाट",
+        "wordIndices": [
+          3
+        ]
+      }
+    ],
+    "roman": "jabki ek hī ghāṭ",
+    "english": "{0:And yet }{1,2:the very same }{3:landing…}",
+    "words": [
+      {
+        "roman": "jabki",
+        "gloss": "and yet",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ek",
+        "gloss": "one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hī",
+        "gloss": "same",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghāṭ",
+        "gloss": "river landing",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l15a": {
+    "source": "We all came from one ghat",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "We",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "all",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "came",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "from",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "one",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "ghat",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "we all came from one ghat",
+    "english": "{0:We }{1:all }{2:came }{3:from }{4:one }{5:ghat.}",
+    "words": [
+      {
+        "roman": "we",
+        "gloss": "people including the speaker",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "all",
+        "gloss": "every one of us",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "came",
+        "gloss": "originated",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "from",
+        "gloss": "with origins in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "one",
+        "gloss": "a single shared",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghat",
+        "gloss": "landing at a river",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l15b": {
+    "source": "It's that place on the river where you",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "It's",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "that",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "place",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "on",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "the",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "river",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "where",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "you",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "it's that place on the river where you",
+    "english": "{0:It’s }{1:that }{2:place }{3:on }{4:the }{5:river }{6:where }{7:you…}",
+    "words": [
+      {
+        "roman": "it's",
+        "gloss": "it is",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "that",
+        "gloss": "the very",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "place",
+        "gloss": "site",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "on",
+        "gloss": "along",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "the",
+        "gloss": "this particular",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "river",
+        "gloss": "flowing watercourse",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "where",
+        "gloss": "at which",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "you",
+        "gloss": "the listener",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l15c": {
+    "source": "where the water is met by the person",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "where",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "the",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "water",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "is",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "met",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "by",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "the",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "person",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "where the water is met by the person",
+    "english": "{0:where }{1:the }{2:water }{3:is }{4:met }{5:by }{6:the }{7:person}",
+    "words": [
+      {
+        "roman": "where",
+        "gloss": "at which",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "the",
+        "gloss": "this particular",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "water",
+        "gloss": "flowing river",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "is",
+        "gloss": "is being",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "met",
+        "gloss": "encountered",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "by",
+        "gloss": "through the agency of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "the",
+        "gloss": "that particular",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "person",
+        "gloss": "individual",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l15d": {
+    "source": "who goes down to the river",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "who",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "goes",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "down",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "to",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "the",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "river",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "who goes down to the river",
+    "english": "{0:who }{1:goes }{2:down }{3:to }{4:the }{5:river.}",
+    "words": [
+      {
+        "roman": "who",
+        "gloss": "the one who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "goes",
+        "gloss": "walks",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "down",
+        "gloss": "downward",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "to",
+        "gloss": "toward",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "the",
+        "gloss": "the same",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "river",
+        "gloss": "flowing watercourse",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l16": {
+    "source": "और वो घाट कबीर का घाट है",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "और",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "वो",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "घाट",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "कबीर",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "का",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "घाट",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "है",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "aur vo ghāṭ kabīr kā ghāṭ hai",
+    "english": "{0:And }{1:that }{2:landing }{6:is }{3,4:Kabīr’s }{5:landing.}",
+    "words": [
+      {
+        "roman": "aur",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vo",
+        "gloss": "that",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghāṭ",
+        "gloss": "river landing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kabīr",
+        "gloss": "great one; poet Kabīr",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kā",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghāṭ",
+        "gloss": "river landing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai",
+        "gloss": "is",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l17a": {
+    "source": "And that's Kabir's ghat",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "And",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "that's",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "Kabir's",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "ghat",
+        "wordIndices": [
+          3
+        ]
+      }
+    ],
+    "roman": "and that's kabir's ghat",
+    "english": "{0:And }{1:that’s }{2:Kabīr’s }{3:ghat.}",
+    "words": [
+      {
+        "roman": "and",
+        "gloss": "in addition",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "that's",
+        "gloss": "that is",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kabir's",
+        "gloss": "belonging to the poet Kabīr",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghat",
+        "gloss": "landing at a river",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l17b": {
+    "source": "He came from that ghat where it's all one",
+    "sourceLanguage": "en",
+    "sourceWords": [
+      {
+        "text": "He",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "came",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "from",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "that",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "ghat",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "where",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "it's",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "all",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "one",
+        "wordIndices": [
+          8
+        ]
+      }
+    ],
+    "roman": "he came from that ghat where it's all one",
+    "english": "{0:He }{1:came }{2:from }{3:that }{4:ghat }{5:where }{6:it’s }{7:all }{8:one.}",
+    "words": [
+      {
+        "roman": "he",
+        "gloss": "the poet Kabīr",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "came",
+        "gloss": "originated",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "from",
+        "gloss": "with origins in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "that",
+        "gloss": "the same",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghat",
+        "gloss": "landing at a river",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "where",
+        "gloss": "at which",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "it's",
+        "gloss": "it is",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "all",
+        "gloss": "everything together",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "one",
+        "gloss": "undivided",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
   "l18": {
     "source": "ए जी घाटे पाणी सब भरे",
     "sourceLanguage": "hi",
@@ -1631,6 +2974,162 @@ window.SONG_LINES = {
       {
         "roman": "hoy",
         "gloss": "becomes",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l22a": {
+    "source": "उस घाट को जब भी हम परखेंगे",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "उस",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "घाट",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "को",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "जब",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "भी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "हम",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "परखेंगे",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "us ghāṭ ko jab bhī ham parakheṅge",
+    "english": "{3,4:Whenever }{5:we }{6:put }{0:that }{1,2:landing to the test,}",
+    "words": [
+      {
+        "roman": "us",
+        "gloss": "that",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghāṭ",
+        "gloss": "landing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ko",
+        "gloss": "marks what is tested",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jab",
+        "gloss": "when",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī",
+        "gloss": "ever",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ham",
+        "gloss": "we",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "parakheṅge",
+        "gloss": "will test",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "l22b": {
+    "source": "जब सच्चे बणी बने",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जब",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "सच्चे",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "बणी",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "बने",
+        "wordIndices": [
+          3
+        ]
+      }
+    ],
+    "roman": "jab sacce baṇī bane",
+    "english": "{0:when }{3:we become }{1:honest }{2:traders.}",
+    "words": [
+      {
+        "roman": "jab",
+        "gloss": "when",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sacce",
+        "gloss": "honest",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "baṇī",
+        "gloss": "traders",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bane",
+        "gloss": "we become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3417,6 +4916,86 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
+    "ref": "l12a",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l12b",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l12c",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l13a",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l13b",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l13c",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l14a",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l14b",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l15a",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l15b",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l15c",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l15d",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l16",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l17a",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l17b",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l0",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
     "ref": "l18",
     "section": "verse",
     "repeats": 1
@@ -3434,6 +5013,16 @@ window.SONG_SEQUENCE = [
   {
     "ref": "l21",
     "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "l22a",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "l22b",
+    "section": "spoken",
     "repeats": 1
   },
   {
@@ -3743,206 +5332,278 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 95.48,
-    "end": 104.33
+    "end": 99.6
   },
   {
-    "start": 104.33,
-    "end": 114.29
+    "start": 99.6,
+    "end": 102.46
   },
   {
-    "start": 114.29,
-    "end": 121.43
+    "start": 102.46,
+    "end": 104.18
   },
   {
-    "start": 121.43,
-    "end": 127.45
+    "start": 104.18,
+    "end": 107.54
   },
   {
-    "start": 127.45,
-    "end": 133.74
+    "start": 107.54,
+    "end": 109.86
   },
   {
-    "start": 133.74,
-    "end": 138.64
+    "start": 109.86,
+    "end": 113.84
   },
   {
-    "start": 138.64,
-    "end": 144.2
+    "start": 113.84,
+    "end": 115.08
   },
   {
-    "start": 144.2,
-    "end": 150.54
+    "start": 115.08,
+    "end": 116.82
   },
   {
-    "start": 150.54,
-    "end": 178.02
+    "start": 116.82,
+    "end": 117.26
   },
   {
-    "start": 178.02,
-    "end": 182.56
+    "start": 117.26,
+    "end": 119.72
   },
   {
-    "start": 182.56,
-    "end": 184.32
+    "start": 119.72,
+    "end": 121.44
   },
   {
-    "start": 184.32,
-    "end": 189.34
+    "start": 121.44,
+    "end": 123.56
   },
   {
-    "start": 189.34,
-    "end": 197.62
+    "start": 123.56,
+    "end": 125.28
   },
   {
-    "start": 197.62,
-    "end": 201.64
+    "start": 125.28,
+    "end": 127.78
   },
   {
-    "start": 201.64,
-    "end": 203.38
+    "start": 127.78,
+    "end": 129.22
   },
   {
-    "start": 203.38,
-    "end": 209.18
+    "start": 129.22,
+    "end": 132.04
   },
   {
-    "start": 209.18,
-    "end": 215.86
+    "start": 132.04,
+    "end": 138.66
   },
   {
-    "start": 215.86,
-    "end": 224.44
+    "start": 138.66,
+    "end": 148.62
   },
   {
-    "start": 224.44,
-    "end": 230.88
+    "start": 148.62,
+    "end": 155.76
   },
   {
-    "start": 230.88,
-    "end": 239.26
+    "start": 155.76,
+    "end": 161.78
   },
   {
-    "start": 239.26,
-    "end": 244.38
+    "start": 161.78,
+    "end": 166.82
   },
   {
-    "start": 244.38,
-    "end": 248.18
+    "start": 166.82,
+    "end": 168.18
   },
   {
-    "start": 248.18,
-    "end": 249.96
+    "start": 168.18,
+    "end": 171.52
   },
   {
-    "start": 249.96,
-    "end": 254.4
+    "start": 171.52,
+    "end": 176.42
   },
   {
-    "start": 254.4,
-    "end": 266.06
+    "start": 176.42,
+    "end": 181.98
   },
   {
-    "start": 266.06,
-    "end": 274.68
+    "start": 181.98,
+    "end": 188.32
   },
   {
-    "start": 274.68,
-    "end": 279.16
+    "start": 188.32,
+    "end": 215.8
   },
   {
-    "start": 279.16,
-    "end": 287.7
+    "start": 215.8,
+    "end": 220.34
   },
   {
-    "start": 287.7,
-    "end": 292.02
+    "start": 220.34,
+    "end": 222.1
   },
   {
-    "start": 292.02,
-    "end": 296.52
+    "start": 222.1,
+    "end": 227.12
   },
   {
-    "start": 296.52,
-    "end": 297.82
+    "start": 227.12,
+    "end": 235.4
   },
   {
-    "start": 297.82,
-    "end": 303.14
+    "start": 235.4,
+    "end": 239.42
   },
   {
-    "start": 303.14,
-    "end": 316.1
+    "start": 239.42,
+    "end": 241.16
   },
   {
-    "start": 316.1,
-    "end": 324.42
+    "start": 241.16,
+    "end": 246.96
   },
   {
-    "start": 324.42,
-    "end": 330.66
+    "start": 246.96,
+    "end": 253.64
   },
   {
-    "start": 330.66,
-    "end": 339.08
+    "start": 253.64,
+    "end": 262.22
   },
   {
-    "start": 339.08,
-    "end": 343.84
+    "start": 262.22,
+    "end": 268.66
   },
   {
-    "start": 343.84,
-    "end": 347.8
+    "start": 268.66,
+    "end": 277.04
   },
   {
-    "start": 347.8,
-    "end": 349.08
+    "start": 277.04,
+    "end": 282.16
   },
   {
-    "start": 349.08,
-    "end": 354.26
+    "start": 282.16,
+    "end": 285.96
   },
   {
-    "start": 354.26,
-    "end": 364.02
+    "start": 285.96,
+    "end": 287.74
   },
   {
-    "start": 364.02,
-    "end": 366.94
+    "start": 287.74,
+    "end": 292.18
   },
   {
-    "start": 366.94,
-    "end": 375.24
+    "start": 292.18,
+    "end": 303.84
   },
   {
-    "start": 375.24,
-    "end": 379.6
+    "start": 303.84,
+    "end": 312.46
   },
   {
-    "start": 379.6,
-    "end": 387.9
+    "start": 312.46,
+    "end": 316.94
   },
   {
-    "start": 387.9,
-    "end": 393.32
+    "start": 316.94,
+    "end": 325.48
   },
   {
-    "start": 393.32,
-    "end": 396.58
+    "start": 325.48,
+    "end": 329.8
   },
   {
-    "start": 396.58,
-    "end": 397.88
+    "start": 329.8,
+    "end": 334.3
   },
   {
-    "start": 397.88,
-    "end": 402.96
+    "start": 334.3,
+    "end": 335.6
   },
   {
-    "start": 402.96,
-    "end": 406.56
+    "start": 335.6,
+    "end": 340.92
   },
   {
-    "start": 406.56,
-    "end": 420.926
+    "start": 340.92,
+    "end": 353.88
+  },
+  {
+    "start": 353.88,
+    "end": 362.2
+  },
+  {
+    "start": 362.2,
+    "end": 368.44
+  },
+  {
+    "start": 368.44,
+    "end": 376.86
+  },
+  {
+    "start": 376.86,
+    "end": 381.62
+  },
+  {
+    "start": 381.62,
+    "end": 385.58
+  },
+  {
+    "start": 385.58,
+    "end": 386.86
+  },
+  {
+    "start": 386.86,
+    "end": 392.04
+  },
+  {
+    "start": 392.04,
+    "end": 401.8
+  },
+  {
+    "start": 401.8,
+    "end": 404.72
+  },
+  {
+    "start": 404.72,
+    "end": 413.02
+  },
+  {
+    "start": 413.02,
+    "end": 417.38
+  },
+  {
+    "start": 417.38,
+    "end": 425.68
+  },
+  {
+    "start": 425.68,
+    "end": 431.1
+  },
+  {
+    "start": 431.1,
+    "end": 434.36
+  },
+  {
+    "start": 434.36,
+    "end": 435.66
+  },
+  {
+    "start": 435.66,
+    "end": 440.74
+  },
+  {
+    "start": 440.74,
+    "end": 444.34
+  },
+  {
+    "start": 444.34,
+    "end": 458.721
   }
 ];

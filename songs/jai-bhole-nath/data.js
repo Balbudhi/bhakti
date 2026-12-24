@@ -22,7 +22,7 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/29b050ea500cfed7c79511ff83c8b94387d4b8fa36249a49af28741555a1bcf0.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jai-bhole-nath.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -31,13 +31,585 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sectionNotices": [
     {
-      "sequenceIndex": 32,
+      "sequenceIndex": 0,
+      "title": "Pārvatī Jī Ne Ghor Tapasyā Karake"
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Ḍamarū Kā Rūp Maiṃ Dharūṃ"
+    },
+    {
+      "sequenceIndex": 33,
       "title": "Oṃ Namaḥ Śivāya"
     }
-  ]
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {
+  "spoken-intro": {
+    "source": "पार्वती जी ने घोर तपस्या करके जिन त्रिलोचनी भगवान शिव को पाया, सारे गण, यक्ष, भूत, प्रेत जिनके इशारों पर नाचते हैं, वो त्रिशूल और डमरूधारी भगवान शिव अपनी जटाओं में गंगा को धारण किए हुए हैं और अपने भक्तों पर सदा अमृत बरसाते रहते हैं।",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "पार्वती",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "जी",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "ने",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "घोर",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "तपस्या",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "करके",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "जिन",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "त्रिलोचनी",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "भगवान",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "शिव",
+        "wordIndices": [
+          9
+        ]
+      },
+      {
+        "text": "को",
+        "wordIndices": [
+          10
+        ]
+      },
+      {
+        "text": "पाया,",
+        "wordIndices": [
+          11
+        ]
+      },
+      {
+        "text": "सारे",
+        "wordIndices": [
+          12
+        ]
+      },
+      {
+        "text": "गण,",
+        "wordIndices": [
+          13
+        ]
+      },
+      {
+        "text": "यक्ष,",
+        "wordIndices": [
+          14
+        ]
+      },
+      {
+        "text": "भूत,",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "प्रेत",
+        "wordIndices": [
+          16
+        ]
+      },
+      {
+        "text": "जिनके",
+        "wordIndices": [
+          17
+        ]
+      },
+      {
+        "text": "इशारों",
+        "wordIndices": [
+          18
+        ]
+      },
+      {
+        "text": "पर",
+        "wordIndices": [
+          19
+        ]
+      },
+      {
+        "text": "नाचते",
+        "wordIndices": [
+          20
+        ]
+      },
+      {
+        "text": "हैं,",
+        "wordIndices": [
+          21
+        ]
+      },
+      {
+        "text": "वो",
+        "wordIndices": [
+          22
+        ]
+      },
+      {
+        "text": "त्रिशूल",
+        "wordIndices": [
+          23
+        ]
+      },
+      {
+        "text": "और",
+        "wordIndices": [
+          24
+        ]
+      },
+      {
+        "text": "डमरूधारी",
+        "wordIndices": [
+          25
+        ]
+      },
+      {
+        "text": "भगवान",
+        "wordIndices": [
+          26
+        ]
+      },
+      {
+        "text": "शिव",
+        "wordIndices": [
+          27
+        ]
+      },
+      {
+        "text": "अपनी",
+        "wordIndices": [
+          28
+        ]
+      },
+      {
+        "text": "जटाओं",
+        "wordIndices": [
+          29
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          30
+        ]
+      },
+      {
+        "text": "गंगा",
+        "wordIndices": [
+          31
+        ]
+      },
+      {
+        "text": "को",
+        "wordIndices": [
+          32
+        ]
+      },
+      {
+        "text": "धारण",
+        "wordIndices": [
+          33
+        ]
+      },
+      {
+        "text": "किए",
+        "wordIndices": [
+          34
+        ]
+      },
+      {
+        "text": "हुए",
+        "wordIndices": [
+          35
+        ]
+      },
+      {
+        "text": "हैं",
+        "wordIndices": [
+          36
+        ]
+      },
+      {
+        "text": "और",
+        "wordIndices": [
+          37
+        ]
+      },
+      {
+        "text": "अपने",
+        "wordIndices": [
+          38
+        ]
+      },
+      {
+        "text": "भक्तों",
+        "wordIndices": [
+          39
+        ]
+      },
+      {
+        "text": "पर",
+        "wordIndices": [
+          40
+        ]
+      },
+      {
+        "text": "सदा",
+        "wordIndices": [
+          41
+        ]
+      },
+      {
+        "text": "अमृत",
+        "wordIndices": [
+          42
+        ]
+      },
+      {
+        "text": "बरसाते",
+        "wordIndices": [
+          43
+        ]
+      },
+      {
+        "text": "रहते",
+        "wordIndices": [
+          44
+        ]
+      },
+      {
+        "text": "हैं।",
+        "wordIndices": [
+          45
+        ]
+      }
+    ],
+    "roman": "pārvatī jī ne ghor tapasyā karake jin trilocanī bhagavān śiv ko pāyā, sāre gaṇ, yakṣ, bhūt, pret jinake iśāroṁ par nācate haiṁ, vo triśūl aur ḍamarūdhārī bhagavān śiv apanī jaṭāoṁ meṁ gaṅgā ko dhāraṇ kie hue haiṁ aur apane bhaktoṁ par sadā amṛt barasāte rahate haiṁ.",
+    "english": "{7:The three-eyed }{8,9,10:Lord Shiva }{6:whom }{0,1,2:Parvati Ji }{11:attained }{5:having performed }{3:severe }{4:penance, }{19:at }{17:whose }{18:gestures }{12:all }{13:the ganas, }{14:yakshas, }{15:spirits, }{16:and phantoms }{20,21:dance, }{22:that }{23:trident- }{24:and }{25:damaru-bearing }{26,27:Lord Shiva }{33,34,35:holds }{31,32,36:the Ganga }{30:in }{28,29:his matted locks }{37:and }{41,44:perpetually }{43,45:showers }{42:nectar }{40:upon }{38:his }{39:devotees.}",
+    "words": [
+      {
+        "roman": "pārvatī",
+        "gloss": "mountain-born one; Śiva’s consort; Pārvatī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jī",
+        "gloss": "honorific particle",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ne",
+        "gloss": "ergative case marker",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ghor",
+        "gloss": "intense; severe; rigorous",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tapasyā",
+        "gloss": "austere penance; ascetic discipline",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karake",
+        "gloss": "having performed",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jin",
+        "gloss": "which; whom (relative pronoun oblique plural/honorific)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "trilocanī",
+        "gloss": "three-eyed",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhagavān",
+        "gloss": "Blessed Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiv",
+        "gloss": "the auspicious one; deity of transformation",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ko",
+        "gloss": "accusative postposition (object marker)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pāyā,",
+        "gloss": "attained; obtained,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sāre",
+        "gloss": "all",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gaṇ,",
+        "gloss": "attendant spirits; ganas,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "yakṣ,",
+        "gloss": "nature spirits; yakshas,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhūt,",
+        "gloss": "spirits; ghosts,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pret",
+        "gloss": "disembodied spirits; phantoms",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jinake",
+        "gloss": "whose; at whose (relative possessive oblique honorific)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "iśāroṁ",
+        "gloss": "gestures; signals; beckoning cues",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "par",
+        "gloss": "upon; at",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nācate",
+        "gloss": "dancing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ,",
+        "gloss": "are,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vo",
+        "gloss": "that; that very",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "triśūl",
+        "gloss": "trident",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aur",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ḍamarūdhārī",
+        "gloss": "bearer of the pellet drum (damaru)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhagavān",
+        "gloss": "Blessed Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiv",
+        "gloss": "the auspicious one; deity of transformation",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "apanī",
+        "gloss": "his own (reflexive possessive feminine)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jaṭāoṁ",
+        "gloss": "matted locks of hair (oblique plural)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "meṁ",
+        "gloss": "in; within",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gaṅgā",
+        "gloss": "the sacred Ganges river, personified as a goddess",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ko",
+        "gloss": "accusative postposition",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dhāraṇ",
+        "gloss": "holding; bearing; carrying",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kie",
+        "gloss": "having done / placed (perfect participle)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hue",
+        "gloss": "being (participial auxiliary)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ",
+        "gloss": "are / is (honorific present)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aur",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "apane",
+        "gloss": "his own (reflexive possessive oblique masculine plural)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhaktoṁ",
+        "gloss": "devotees (oblique plural)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "par",
+        "gloss": "upon",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sadā",
+        "gloss": "always; perpetually",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "amṛt",
+        "gloss": "nectar of immortality; life-giving grace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "barasāte",
+        "gloss": "raining down; showering",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rahate",
+        "gloss": "continuing to remain (frequentative/continuous aspect)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ.",
+        "gloss": "are / is (honorific present).",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "A complex period composed of relative correlative clauses ('jin trilocanī bhagavān śiv ko...', 'jinake iśāroṁ par...') resolving into the main demonstrative subject 'vo... bhagavān śiv' with coordinate compound predicates ('dhāraṇ kie hue haiṁ' and 'barasāte rahate haiṁ')."
+  },
   "damru-ka-roop": {
     "source": "डमरू का रूप मैं धरूँ",
     "sourceLanguage": "hi",
@@ -1415,6 +1987,11 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
+    "ref": "spoken-intro",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
     "ref": "damru-ka-roop",
     "section": "verse",
     "repeats": 1
@@ -1583,135 +2160,139 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 27.9241,
-    "end": 32.0241
+    "start": 0.04,
+    "end": 52.025
   },
   {
-    "start": 32.0241,
-    "end": 36.4741
+    "start": 52.025,
+    "end": 56.125
   },
   {
-    "start": 36.4741,
-    "end": 40.6741
+    "start": 56.125,
+    "end": 60.575
   },
   {
-    "start": 40.6741,
-    "end": 44.7741
+    "start": 60.575,
+    "end": 64.775
   },
   {
-    "start": 44.7741,
-    "end": 55.4991
+    "start": 64.775,
+    "end": 68.875
   },
   {
-    "start": 55.4991,
-    "end": 66.1491
+    "start": 68.875,
+    "end": 79.6
   },
   {
-    "start": 66.1491,
-    "end": 76.9491
+    "start": 79.6,
+    "end": 90.25
   },
   {
-    "start": 76.9491,
-    "end": 116.0791
+    "start": 90.25,
+    "end": 101.05
   },
   {
-    "start": 116.0791,
-    "end": 120.3291
+    "start": 101.05,
+    "end": 140.18
   },
   {
-    "start": 120.3291,
-    "end": 124.6291
+    "start": 140.18,
+    "end": 144.43
   },
   {
-    "start": 124.6291,
-    "end": 128.9791
+    "start": 144.43,
+    "end": 148.73
   },
   {
-    "start": 128.9791,
-    "end": 133.2291
+    "start": 148.73,
+    "end": 153.08
   },
   {
-    "start": 133.2291,
-    "end": 144.0291
+    "start": 153.08,
+    "end": 157.33
   },
   {
-    "start": 144.0291,
-    "end": 154.6891
+    "start": 157.33,
+    "end": 168.13
   },
   {
-    "start": 154.6891,
-    "end": 165.4091
+    "start": 168.13,
+    "end": 178.79
   },
   {
-    "start": 165.4091,
-    "end": 194.0791
+    "start": 178.79,
+    "end": 189.51
   },
   {
-    "start": 194.0791,
-    "end": 198.3291
+    "start": 189.51,
+    "end": 218.18
   },
   {
-    "start": 198.3291,
-    "end": 202.6291
+    "start": 218.18,
+    "end": 222.43
   },
   {
-    "start": 202.6291,
-    "end": 206.9291
+    "start": 222.43,
+    "end": 226.73
   },
   {
-    "start": 206.9291,
-    "end": 211.1791
+    "start": 226.73,
+    "end": 231.03
   },
   {
-    "start": 211.1791,
-    "end": 221.5991
+    "start": 231.03,
+    "end": 235.28
   },
   {
-    "start": 221.5991,
-    "end": 232.1991
+    "start": 235.28,
+    "end": 245.7
   },
   {
-    "start": 232.1991,
-    "end": 242.9991
+    "start": 245.7,
+    "end": 256.3
   },
   {
-    "start": 242.9991,
-    "end": 281.9991
+    "start": 256.3,
+    "end": 267.1
   },
   {
-    "start": 281.9991,
-    "end": 286.2991
+    "start": 267.1,
+    "end": 306.1
   },
   {
-    "start": 286.2991,
-    "end": 290.5991
+    "start": 306.1,
+    "end": 310.4
   },
   {
-    "start": 290.5991,
-    "end": 294.8491
+    "start": 310.4,
+    "end": 314.7
   },
   {
-    "start": 294.8491,
-    "end": 298.9991
+    "start": 314.7,
+    "end": 318.95
   },
   {
-    "start": 298.9991,
-    "end": 309.7991
+    "start": 318.95,
+    "end": 323.1
   },
   {
-    "start": 309.7991,
-    "end": 320.4991
+    "start": 323.1,
+    "end": 333.9
   },
   {
-    "start": 320.4991,
-    "end": 331.1991
+    "start": 333.9,
+    "end": 344.6
   },
   {
-    "start": 331.1991,
-    "end": 342.6591
+    "start": 344.6,
+    "end": 355.3
   },
   {
-    "start": 342.6591,
-    "end": 371.379955
+    "start": 355.3,
+    "end": 366.76
+  },
+  {
+    "start": 366.76,
+    "end": 395.529
   }
 ];
