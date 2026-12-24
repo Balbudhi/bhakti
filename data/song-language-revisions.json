@@ -382,6 +382,25 @@
       "sourceHash": "57622e25064c5c29f9579df850f51c718e174bd47c80b639106469a6350c82e6",
       "reviewHash": "331762d0c180ab728f63df9e12ab3f43c5e905a22e831572f8a36595b922ced3"
     },
+    "jai-bhole-nath": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [33, "sa"]
+      ],
+      "reason": "The spoken opening and the song are Hindi. The separate final Sanskrit formula Oṃ namaḥ śivāya repeats the same devotion to Śiva.",
+      "sourceHash": "64d10bc8ab0f1b5862509fe03dfec62df8fefd957496a18c543db0af96988b4b",
+      "reviewHash": "ccbd4af92564b157f262e89bfbc1a6ac85e64e0f4924f908f27b8ce53e827538"
+    },
     "hanuman-bhajan-hariharan": {
       "priorLanguages": [
         "Awadhi",

@@ -23,16 +23,755 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d6cc200fa27d641e85a1a35f02b02305d87a5ed488ac0ad251b767294a3f039b.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/janam-janam-ka-das-tumhara.m4a",
       "type": "audio/mp4"
     }
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Is Sansār Meṃ Hī Nahīṃ"
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "He Śiv Śaṅkar Naṭarājā"
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {
+  "spoken-intro-1": {
+    "source": "इस संसार में ही नहीं, तीनों लोकों में भगवान शिव की पूजा होती है।",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "इस",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "संसार",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "ही",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "नहीं,",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "तीनों",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "लोकों",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "भगवान",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "शिव",
+        "wordIndices": [
+          9
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          10
+        ]
+      },
+      {
+        "text": "पूजा",
+        "wordIndices": [
+          11
+        ]
+      },
+      {
+        "text": "होती",
+        "wordIndices": [
+          12
+        ]
+      },
+      {
+        "text": "है।",
+        "wordIndices": [
+          13
+        ]
+      }
+    ],
+    "roman": "is sansār mēṁ hī nahīṁ, tīnōṁ lōkōṁ mēṁ bhagvān śiv kī pūjā hōtī hai.",
+    "english": "{8:Lord }{9:Shiva }{12,13:is }{10,11:worshipped }{4:not }{3:only }{2:in }{0:this }{1:world, but }{7:in }{5:all three }{6:worlds.}",
+    "words": [
+      {
+        "roman": "is",
+        "gloss": "this",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sansār",
+        "gloss": "world; earthly world",
+        "concept_key": "samsara",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mēṁ",
+        "gloss": "in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hī",
+        "gloss": "only / alone",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nahīṁ,",
+        "gloss": "not,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tīnōṁ",
+        "gloss": "all three",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "lōkōṁ",
+        "gloss": "worlds / realms",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mēṁ",
+        "gloss": "in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhagvān",
+        "gloss": "Lord / Bhagavan",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiv",
+        "gloss": "auspicious one; Śiva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pūjā",
+        "gloss": "worship",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hōtī",
+        "gloss": "occurring / taking place",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai.",
+        "gloss": "is.",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Passive/impersonal present habitual construction with 'hōtī hai' agreeing with feminine noun 'pūjā'; 'is sansār mēṁ hī nahīṁ' introduces a correlative contrast with 'tīnōṁ lōkōṁ mēṁ'."
+  },
+  "spoken-intro-2": {
+    "source": "भक्त उनकी तपस्या में सदा लीन रहते हैं।",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "भक्त",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "उनकी",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "तपस्या",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "सदा",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "लीन",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "रहते",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "हैं।",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "bhakt unkī tapasyā mēṁ sadā līn rahtē haiṁ.",
+    "english": "{0:Devotees }{4:always }{6,7:remain }{5:absorbed }{3:in }{1:his }{2:austere contemplation.}",
+    "words": [
+      {
+        "roman": "bhakt",
+        "gloss": "devotees",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "unkī",
+        "gloss": "his",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tapasyā",
+        "gloss": "austere contemplation / tapasya",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mēṁ",
+        "gloss": "in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sadā",
+        "gloss": "always / perpetually",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "līn",
+        "gloss": "absorbed / immersed",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rahtē",
+        "gloss": "remain / stay",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ.",
+        "gloss": "are.",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Plural subject 'bhakt' taking present habitual compound verb 'līn rahtē haiṁ'; 'unkī' refers honorifically to Lord Shiva."
+  },
+  "spoken-intro-3": {
+    "source": "भगवान शिव के भक्त पर पार्वती जी की भी कृपा होती है, और विघ्नविनाशक गणेश जी की भी।",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "भगवान",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "शिव",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "के",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "भक्त",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "पर",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "पार्वती",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "जी",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "भी",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "कृपा",
+        "wordIndices": [
+          9
+        ]
+      },
+      {
+        "text": "होती",
+        "wordIndices": [
+          10
+        ]
+      },
+      {
+        "text": "है,",
+        "wordIndices": [
+          11
+        ]
+      },
+      {
+        "text": "और",
+        "wordIndices": [
+          12
+        ]
+      },
+      {
+        "text": "विघ्नविनाशक",
+        "wordIndices": [
+          13
+        ]
+      },
+      {
+        "text": "गणेश",
+        "wordIndices": [
+          14
+        ]
+      },
+      {
+        "text": "जी",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          16
+        ]
+      },
+      {
+        "text": "भी।",
+        "wordIndices": [
+          17
+        ]
+      }
+    ],
+    "roman": "bhagvān śiv kē bhakt par pārvatī jī kī bhī kṛpā hōtī hai, aur vighnavināśak gaṇēś jī kī bhī.",
+    "english": "{4:Upon }{3:the devotee }{2:of }{0:Lord }{1:Shiva, }{9:the grace }{7:of }{5,6:Parvati-ji }{8:also }{10,11:descends, }{12:and }{16:that of }{13:obstacle-destroying }{14,15:Ganesha-ji }{17:as well.}",
+    "words": [
+      {
+        "roman": "bhagvān",
+        "gloss": "Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiv",
+        "gloss": "auspicious one; Śiva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kē",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhakt",
+        "gloss": "devotee",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "par",
+        "gloss": "upon / on",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pārvatī",
+        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jī",
+        "gloss": "(honorific particle)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī",
+        "gloss": "also / as well",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpā",
+        "gloss": "grace / favor",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hōtī",
+        "gloss": "occurs / takes place",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai,",
+        "gloss": "is,",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aur",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vighnavināśak",
+        "gloss": "obstacle-destroying / obstacle-destroyer",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gaṇēś",
+        "gloss": "Lord of the divine attendants; remover of obstacles invoked at beginnings; Gaṇeśa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jī",
+        "gloss": "(honorific particle)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī.",
+        "gloss": "also.",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "The second coordinate clause 'aur vighnavināśak gaṇēś jī kī bhī' is elliptical, sharing the verb 'kṛpā hōtī hai' from the first clause."
+  },
+  "spoken-intro-4": {
+    "source": "वास्तव में सारे देवी-देवताओं की कृपा प्राप्त करने का एक सरल उपाय है: भगवान शिव की आराधना।",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "वास्तव",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "में",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "सारे",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "देवी-देवताओं",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "कृपा",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "प्राप्त",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "करने",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "का",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "एक",
+        "wordIndices": [
+          9
+        ]
+      },
+      {
+        "text": "सरल",
+        "wordIndices": [
+          10
+        ]
+      },
+      {
+        "text": "उपाय",
+        "wordIndices": [
+          11
+        ]
+      },
+      {
+        "text": "है:",
+        "wordIndices": [
+          12
+        ]
+      },
+      {
+        "text": "भगवान",
+        "wordIndices": [
+          13
+        ]
+      },
+      {
+        "text": "शिव",
+        "wordIndices": [
+          14
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "आराधना।",
+        "wordIndices": [
+          16
+        ]
+      }
+    ],
+    "roman": "vāstav mēṁ sārē dēvī-dēvtāōṁ kī kṛpā prāpt karnē kā ēk saral upāy hai: bhagvān śiv kī ārādhanā.",
+    "english": "{1:In }{0:reality, }{9:one }{10:simple }{11:means }{6,7,8:to attain }{5:the grace }{4:of }{2:all }{3:deities }{12:is: }{16:worship }{15:of }{13:Lord }{14:Shiva.}",
+    "words": [
+      {
+        "roman": "vāstav",
+        "gloss": "reality / truth",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mēṁ",
+        "gloss": "in",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sārē",
+        "gloss": "all",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dēvī-dēvtāōṁ",
+        "gloss": "goddesses and gods / deities",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpā",
+        "gloss": "grace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "prāpt",
+        "gloss": "obtained / received",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karnē",
+        "gloss": "doing / attaining",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kā",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ēk",
+        "gloss": "one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "saral",
+        "gloss": "simple / direct",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "upāy",
+        "gloss": "means / method",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai:",
+        "gloss": "is:",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhagvān",
+        "gloss": "Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiv",
+        "gloss": "auspicious one; Śiva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ārādhanā.",
+        "gloss": "adoration / worship.",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Equative clause with infinitive modifier 'prāpt karnē kā' modifying masculine noun 'upāy'; colon introduces the appositive definition 'bhagvān śiv kī ārādhanā'."
+  },
   "refrain-1": {
     "source": "हे शिव शंकर नटराजा",
     "sourceLanguage": "hi",
@@ -1719,6 +2458,26 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
+    "ref": "spoken-intro-1",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "spoken-intro-2",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "spoken-intro-3",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
+    "ref": "spoken-intro-4",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
     "ref": "refrain-1",
     "section": "refrain",
     "repeats": 1
@@ -1952,187 +2711,203 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 31.777,
-    "end": 36.217
+    "start": 0.64,
+    "end": 6.33
   },
   {
-    "start": 36.217,
-    "end": 47.677
+    "start": 6.33,
+    "end": 11.23
   },
   {
-    "start": 47.677,
-    "end": 52.137
+    "start": 11.23,
+    "end": 19.34
   },
   {
-    "start": 52.137,
-    "end": 89.757
+    "start": 19.34,
+    "end": 60.22
   },
   {
-    "start": 89.757,
-    "end": 95.167
+    "start": 60.22,
+    "end": 64.66
   },
   {
-    "start": 95.167,
-    "end": 105.897
+    "start": 64.66,
+    "end": 76.12
   },
   {
-    "start": 105.897,
-    "end": 111.087
+    "start": 76.12,
+    "end": 80.58
   },
   {
-    "start": 111.087,
-    "end": 116.537
+    "start": 80.58,
+    "end": 118.2
   },
   {
-    "start": 116.537,
-    "end": 121.927
+    "start": 118.2,
+    "end": 123.61
   },
   {
-    "start": 121.927,
-    "end": 127.382
+    "start": 123.61,
+    "end": 134.34
   },
   {
-    "start": 127.382,
-    "end": 131.812
+    "start": 134.34,
+    "end": 139.53
   },
   {
-    "start": 131.812,
-    "end": 168.922
+    "start": 139.53,
+    "end": 144.98
   },
   {
-    "start": 168.922,
-    "end": 174.322
+    "start": 144.98,
+    "end": 150.37
   },
   {
-    "start": 174.322,
-    "end": 184.732
+    "start": 150.37,
+    "end": 155.825
   },
   {
-    "start": 184.732,
-    "end": 189.967
+    "start": 155.825,
+    "end": 160.255
   },
   {
-    "start": 189.967,
-    "end": 195.327
+    "start": 160.255,
+    "end": 197.365
   },
   {
-    "start": 195.327,
-    "end": 200.667
+    "start": 197.365,
+    "end": 202.765
   },
   {
-    "start": 200.667,
-    "end": 206.157
+    "start": 202.765,
+    "end": 213.175
   },
   {
-    "start": 206.157,
-    "end": 210.602
+    "start": 213.175,
+    "end": 218.41
   },
   {
-    "start": 210.602,
-    "end": 247.097
+    "start": 218.41,
+    "end": 223.77
   },
   {
-    "start": 247.097,
-    "end": 252.487
+    "start": 223.77,
+    "end": 229.11
   },
   {
-    "start": 252.487,
-    "end": 262.917
+    "start": 229.11,
+    "end": 234.6
   },
   {
-    "start": 262.917,
-    "end": 268.187
+    "start": 234.6,
+    "end": 239.045
   },
   {
-    "start": 268.187,
-    "end": 273.657
+    "start": 239.045,
+    "end": 275.54
   },
   {
-    "start": 273.657,
-    "end": 279.037
+    "start": 275.54,
+    "end": 280.93
   },
   {
-    "start": 279.037,
-    "end": 284.462
+    "start": 280.93,
+    "end": 291.36
   },
   {
-    "start": 284.462,
-    "end": 288.872
+    "start": 291.36,
+    "end": 296.63
   },
   {
-    "start": 288.872,
-    "end": 325.757
+    "start": 296.63,
+    "end": 302.1
   },
   {
-    "start": 325.757,
-    "end": 331.157
+    "start": 302.1,
+    "end": 307.48
   },
   {
-    "start": 331.157,
-    "end": 341.297
+    "start": 307.48,
+    "end": 312.905
   },
   {
-    "start": 341.297,
-    "end": 346.717
+    "start": 312.905,
+    "end": 317.315
   },
   {
-    "start": 346.717,
-    "end": 352.057
+    "start": 317.315,
+    "end": 354.2
   },
   {
-    "start": 352.057,
-    "end": 357.407
+    "start": 354.2,
+    "end": 359.6
   },
   {
-    "start": 357.407,
-    "end": 362.837
+    "start": 359.6,
+    "end": 369.74
   },
   {
-    "start": 362.837,
-    "end": 366.092
+    "start": 369.74,
+    "end": 375.16
   },
   {
-    "start": 366.092,
-    "end": 403.957
+    "start": 375.16,
+    "end": 380.5
   },
   {
-    "start": 403.957,
-    "end": 409.307
+    "start": 380.5,
+    "end": 385.85
   },
   {
-    "start": 409.307,
-    "end": 419.657
+    "start": 385.85,
+    "end": 391.28
   },
   {
-    "start": 419.657,
-    "end": 425.007
+    "start": 391.28,
+    "end": 394.535
   },
   {
-    "start": 425.007,
-    "end": 430.307
+    "start": 394.535,
+    "end": 432.4
   },
   {
-    "start": 430.307,
-    "end": 435.672
+    "start": 432.4,
+    "end": 437.75
   },
   {
-    "start": 435.672,
-    "end": 441.042
+    "start": 437.75,
+    "end": 448.1
   },
   {
-    "start": 441.042,
-    "end": 444.237
+    "start": 448.1,
+    "end": 453.45
   },
   {
-    "start": 444.237,
-    "end": 455.922
+    "start": 453.45,
+    "end": 458.75
   },
   {
-    "start": 455.922,
-    "end": 460.292
+    "start": 458.75,
+    "end": 464.115
   },
   {
-    "start": 460.292,
-    "end": 474.267574
+    "start": 464.115,
+    "end": 469.485
+  },
+  {
+    "start": 469.485,
+    "end": 472.68
+  },
+  {
+    "start": 472.68,
+    "end": 484.365
+  },
+  {
+    "start": 484.365,
+    "end": 488.735
+  },
+  {
+    "start": 488.735,
+    "end": 502.758
   }
 ];

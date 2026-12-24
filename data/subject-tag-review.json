@@ -489,6 +489,23 @@
         "reason": "The Gods serve or praise Mother in her court, rather than receive the song’s devotion."
       }
     },
+    "jai-shankar-bhole": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "0a82e363bb4a90499839d3963802c9a593e85752f509d60ef3e527ca34016450",
+        "reason": "The screened Vishnu name is explanatory theology in the gloss of Rama or his devotee, not an additional performed name or narrative; no automatic incarnation-parent expansion."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "cb74731784090771da3078f8bfb021532e1e64c10b84e4d40043c233dd547e30",
+        "reason": "The screened Sita name occurs in an explanatory gloss for Rama; the performed line does not itself name or narratively identify Sita. Do not derive family tags from an encyclopedic gloss."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "0df5ef810e14a7be419c2b4dcc08c6e85d55e2eacaded78b7ea1dfaff87a1a14",
+        "reason": "Repeated Shiva praise and poison-bearing story; Rama only validates Shiva’s greatness in spoken introduction, not an independently prayed-to focus."
+      }
+    },
     "jaise-suraj-ki-garmi-se": {
       "Viṣṇu": {
         "decision": "dismiss",
@@ -1182,6 +1199,13 @@
         "decision": "dismiss",
         "inputHash": "8508d8d00d707ac4e5e36bb56431ff39723e0f15cafea1ca67a3a6cb297e1637",
         "reason": "The repeated victory, obstacle-removal and aid petitions address Ganesh. Riddhi/Siddhi wave flywhisks and Brahma meditates upon him; these attendants do not create separate devotional focuses or a Śakti focus."
+      }
+    },
+    "jiba-dale-dale-jae-lo": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "02a65ade38a1643eb2f74121e260f30d1b20b520835b08bd65e068d1604f6794",
+        "reason": "Śeṣa means the end of life, not the serpent Śeṣa or Vishnu."
       }
     },
     "ksirabdhisayana-sribhasya-mangala": {
@@ -4077,6 +4101,13 @@
         "reason": "The teacher/addressee is the specifically identified Sāī (and, where sung, Datta), not an abstract or unspecified Guru. Preserve named devotional identity; remove the former automatic Guru umbrella."
       }
     },
+    "chala-patha-ra-geeta": {
+      "Guru": {
+        "decision": "dismiss",
+        "inputHash": "3a84076936c586e24f614c564b82a3e72b6dc46b969875953f2c687cd4bc91d7",
+        "reason": "The devotional address resolves the teacher as Govinda/Kṛṣṇa in the reviewed word map. Under the new policy, a specific deity in a teacher role receives its own identity tag, not generic Guru."
+      }
+    },
     "chhanan-chhan": {
       "Guru": {
         "decision": "dismiss",
@@ -5406,6 +5437,18 @@
         "reason": "Two introductory solar salutations precede a complete Rama awakening song. The later sun is the dawn setting; choosing Surya would return Rama worship with a short preface, not a Surya-focused song."
       }
     },
+    "jai-bhole-nath": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "818b498e5fecd9767ac832db2750964ea4a31242957e924f97904a72c755746e",
+        "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "1b5bf7b13ea36c9b5733fdd4aae0be3466297c4f5038580edd9617c4bb1f86dd",
+        "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
+      }
+    },
     "jai-durge-durgati-pariharini": {
       "Viṣṇu": {
         "decision": "dismiss",
@@ -5466,9 +5509,24 @@
       }
     },
     "janam-janam-ka-das-tumhara": {
+      "Gaṇeśa": {
+        "decision": "dismiss",
+        "inputHash": "c5386f01be61418401ac82f7c7350501d875ca119830b4a27dd25d90c536e428",
+        "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "dcee4e0f8ce73348e807a5a1a724688c8cc40edbe1b2e399414c022ca993aa5f",
+        "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "c1d925db68dd7b6978b0a9729887fbf14d44aad640d122b67646feb7cd93609c",
+        "reason": "The introductory blessings name Śiva’s household while the performed song is continuous servant-devotion to Śiva; incidental family salutations should not create separate subject filters."
+      },
       "Alakh Nirañjana": {
         "decision": "dismiss",
-        "inputHash": "19e2829bf4c25fbb8f891570c13c1f9bf2825184f50864a066ebb70bdaae9548",
+        "inputHash": "9b74671a99aaf2692b6c525bc49164b03f96d0ed23e2a0786434012cd5f0d129",
         "reason": "In alakh nirañjan śiv mōrē svāmī, the two adjectives qualify Śiva. The singer devotes the whole song to Śiva through his name, matted locks, drum and dance. There is no separate invocation of Alakh Nirañjana."
       }
     },
@@ -5640,7 +5698,12 @@
     "shankar-ho": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "70e0f31915471984a0658db5be2430062c3d370f8d9203061fa3d04a0e22e70c",
+        "inputHash": "c521a3ec2b19d5c4c9c714f499f580a9a2702ccfb5c6a12b5ce7ddbb73c81708",
+        "reason": "Shiva alone is praised and petitioned throughout; Brahma/Vishnu meditate on him as a supporting example of his greatness."
+      },
+      "Brahmā": {
+        "decision": "dismiss",
+        "inputHash": "bf5bf781f321a3da160489540c1b15035016b7980070076c8880ec1a070a8662",
         "reason": "Shiva alone is praised and petitioned throughout; Brahma/Vishnu meditate on him as a supporting example of his greatness."
       }
     },
@@ -5659,6 +5722,13 @@
         "decision": "dismiss",
         "inputHash": "afcbf0b93038566eb9635c06b6aee5dc1e643a32bcb7f58ed8d028b3a4efd992",
         "reason": "The opening bows to Bhava accompanied by Bhavānī. Pārvatī as his other half belongs to the portrait of Śiva seated on Kailāsa."
+      }
+    },
+    "shri-guru-prarthana": {
+      "Oṃ": {
+        "decision": "dismiss",
+        "inputHash": "45715f588eec5b387588cde622f6de983067fccbc4ac0eed1a49b2ee4a361491",
+        "reason": "The whole song praises and petitions the unspecified Guru. An opening Oṃ chant is preparation, not a separate Oṃ meditation or devotional focus."
       }
     },
     "so-dar-keha-so-ghar-keha": {
@@ -7222,22 +7292,22 @@
     "tera-shukriya-maa": {
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "3161a5ef04ec1cca748cc2fb94ce146d35c6ffac41f7301da8a9dcdee576b176",
+        "inputHash": "e82f9d01508bae4559d074911708f8b0141d3ba319aaf2608d4ecd04167e3c62",
         "reason": "Sarasvatī is one of the three to whom the Mother in the cave is dear. The song praises the Mother throughout this stanza."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "36f6b6acdc471a9ae0c1536f010aba3372baf478f8bbca33fe4ebe72a29a332a",
+        "inputHash": "e58b2f4eba6134730c0af91b43ec83e74b95ea72e215c2e8a7a25973732ae7ae",
         "reason": "Mahālakṣmī belongs to the same three who hold Vaiṣṇo Devī dear. The singers direct their appeal to Vaiṣṇo Devī."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "13bf6c6b6cd2a67d9d4cf3e574a48ff603a2bcd723ab246708b5db11c2c96b5d",
+        "inputHash": "667a7ff5f9851a4d26d81699073e3b89f27128d57b348fb1a22170018d05d50d",
         "reason": "The verse traces Gaṅgā from Śiva’s locks to the shelter of the Mother. Maheśa also bows before her with the other gods."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "731ac9dc6d58c498989a01f7dce8520f9ba43a472f28a4146818222177d6e2b9",
+        "inputHash": "bc0b7fbea457112942f2b7dff6a432d4d4b10f3eec07ffa039c645ee1c0efbe0",
         "reason": "Viṣṇu bows his head before the Mother with Brahmā and Maheśa. The prayer concerns her power and grace."
       }
     },
@@ -7840,7 +7910,7 @@
     "mera-aap-ki-kripa-se-baldev-kishan-sehgal": {
       "Rādhā": {
         "decision": "dismiss",
-        "inputHash": "912e6497e2146ea32d578a2e352a9538369a8312bbef259735cf26593893bc0d",
+        "inputHash": "747abb511630d1b12bd2e29ce1d933744489b9271fe67383938e21fb18ebe10f",
         "reason": "The singer thanks Kanhaiyā for all he has done. Rādhā enters only in the brief Rādhe–Govind chant that breaks off at the end."
       }
     },

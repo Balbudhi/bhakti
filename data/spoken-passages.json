@@ -36,6 +36,10 @@
       "reason": "The recited verses address or praise the object of worship.",
       "sha256": "d4578bbef0b628270302c910eeee87efa41e15e5a2e9161da8011ccbe68de6b0"
     },
+    "chala-patha-ra-geeta": {
+      "reason": "The journey from birth to death ends with the weary traveller seeking the guru. The prayer that follows answers that need.",
+      "sha256": "a39b8c2ac855c71b9a5b40e5a72aa7b1921ee6bc0d520351bdc5b13d1291fc03"
+    },
     "dar-pe-tumhare-aaya": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "953830d4ef3f89050c56e70dd6624d4be74fc873e129bf33823692d1e25d8a8e"
@@ -64,6 +68,10 @@
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "df4054de5c266069232f893c1e583d86f0f28bd0c709407ef4227dd7e351b805"
     },
+    "jai-bhole-nath": {
+      "reason": "Śiva holds the drum and trident and bears Gaṅgā in His hair. The singer then longs to become those very things.",
+      "sha256": "d0afb56f0983ecf9579498296be353a700d157d9385dbbe64945535c0916fcb5"
+    },
     "jai-jai-durge-aad-bhavani": {
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
       "sha256": "17a970dc17ee920639bf870041913cd9b3faf35b0fa2b6161e51ce22f636c06b"
@@ -72,9 +80,21 @@
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "3bb0cc2be2163e968924e83a3fd19223c24b73cf66f2cca43fd7a98295d5cee9"
     },
+    "jai-shankar-bhole": {
+      "reason": "The opening anticipates the verse on drinking poison. After the chant, a closing meditation asks how the ascetic Śiva gives His devotees so much.",
+      "sha256": "0138a544c625334361ec4ecde9b5971d87e937ec0b121c5aa5e68d46c4d86e87"
+    },
+    "janam-janam-ka-das-tumhara": {
+      "reason": "The four opening lines explain worship of Śiva and the grace of Pārvatī and Gaṇeśa before the singer pledges lifelong service.",
+      "sha256": "5e15c73f804a0ced3a266b77caf66a13f5d3e8afc776ba8c92789a24e2800010"
+    },
     "je-sau-chanda-ugveh": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
       "sha256": "cabfa7a5dbca90ef21c796c74782debaa89793b8c586d21230efe7b39b73cdcf"
+    },
+    "jiba-dale-dale-jae-lo": {
+      "reason": "The poet introduces the relationship between life and time with his own verse before the images of branch and leaf.",
+      "sha256": "8414618004a8365ab221a96ce88b7e9fa6d2269ae467067494515ea4bdb74fc6"
     },
     "kai-janmon-se-bula-rahi-hoon": {
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
@@ -104,6 +124,10 @@
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "430d37feb1b188fe6a340a4de2165fb228f490bad5d936d0314a0782a998212b"
     },
+    "mera-aap-ki-kripa-se-baldev-kishan-sehgal": {
+      "reason": "The speaker asks those who deny the Lord’s grace where everything came from. The sung question about receiving His gifts takes up the challenge.",
+      "sha256": "2cd4f9d797e105f82be86a180415c433daea8330e022b95b0c5400b312afaad1"
+    },
     "mere-matthe-pe-likh-de-naam-apna": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "e8de9dd5f920810ba7a14c763f467142f0639d9647a9c3be36a0652017f15024"
@@ -131,6 +155,10 @@
     "narayani-stuti": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
       "sha256": "33273908c1625a78f3b73f86b5b5ef478364c1029a299cdeafbc19ad1d97db7e"
+    },
+    "neelkanth-mahadev-dayalu": {
+      "reason": "The spoken portrait introduces the image of an ocean of beauty taken up in the sung praise of Nīlkaṇṭha.",
+      "sha256": "396ea3a164406053b60ff9d01d0932e9c5405dce1edb183408e60f1311d8dee7"
     },
     "pakad-lo-banh-ab-maiya": {
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
@@ -168,21 +196,33 @@
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
       "sha256": "01eb61fb81707f619c6b58ccd398a0d492af4b41fb64bbf1fc395d8dca4877c5"
     },
+    "shankar-ho": {
+      "reason": "The opening promises the fruit of wholehearted devotion to Śiva, a promise repeated in the verses.",
+      "sha256": "8e750a2dee114cc8734401ce3a597f1c7eba34bb6ddfc849c4b6b8a7ce30cf7d"
+    },
     "shirdi-mera-pandharpur-1977": {
       "reason": "The recited verses address or praise the object of worship.",
       "sha256": "3cd101b362f6633f72317f92ccd0a92f4d4b82fb5db94bd5232d7033bd7281d3"
     },
+    "shri-guru-prarthana": {
+      "reason": "The speaker names the bond of guru and disciple as the inner theme of the prayer over its continuing music.",
+      "sha256": "5b6fcb3b4f1c461054c23918fd982abba8f132f766375e46e84e8b9ed57016de"
+    },
     "siddha-kunjika-stotram": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
       "sha256": "52b974e6d8d635cddbb0bedfc5bc7d6814037f91ab9cf6b3012109553c985949"
+    },
+    "tera-shukriya-maa": {
+      "reason": "The live introduction of Yashpal hands the next offering to its singer and leads straight into the invocation.",
+      "sha256": "84f5d204d2962bef7bccb5cde376dda95cfecfe10a8281d782039c10a0264147"
     },
     "tere-damru-ki-dhun-sunke": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "1cc49a57b767206d6f9a24d9d41ea7aabd403d0a97abac8d04ac1b9e89553590"
     },
     "thara-rang-mahal-me": {
-      "reason": "The three brief verse cues introduce or contrast Kabīr’s words. The separate bilingual explanation has been removed.",
-      "sha256": "a5382bfc8dab8d8604ab8e4c97aabb3c37feb0f393483b7ebd89291a8aa6f668"
+      "reason": "The prompts and the Hindi and English account of a shared ghāṭ connect Kabīr’s verses on human divisions to the singer’s return to the image of one landing.",
+      "sha256": "9489c1d9295561e3d0b5da38655667dbd1c93238f0c81698570170c21488baae"
     }
   }
 }

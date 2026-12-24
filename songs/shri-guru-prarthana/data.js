@@ -22,20 +22,554 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/38a7d32b5b1576cac404e64d1fb9651b7fd7ea44ff14f005f671ed4c3b63a228.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shri-guru-prarthana.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fcbf98394f46a63914f66e9af5e50f7c5cab27883cd31cd65652a130d599cd4d.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shri-guru-prarthana.m4a",
       "type": "audio/mp4"
     }
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "Śrīgurudeba"
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {
+  "spoken-intro": {
+    "source": "ଗୁରୁଭକ୍ତିର ଏକ ଉଚ୍ଚସ୍ଥିତି ଏବଂ ଅତ୍ୟାନ୍ତିକ ଭାବରେ ଉପନୀତ ହେବା ପରେ ଭକ୍ତ ଗୁରୁପ୍ରାଣଗତ ହୋଇଯାଏ। ସେ କେବଳ ଗୁରୁଙ୍କର କୃପାର ଛାୟା ତଳେ ହିଁ ବଞ୍ଚି ରହିବାକୁ ଚାହେଁ। ସାଥିରେ ଗୁରୁକୃପାର ଅମୃତ ଆନନ୍ଦକୁ ମଧ୍ୟ ଅନୁଭବ କରିବାକୁ ବ୍ୟାକୁଳିତ ହୁଏ। ଗୁରୁ ଏବଂ ଶିଷ୍ୟଙ୍କ ମଧ୍ୟରେ ଥିବା ଏହି ତାଦାତ୍ମ୍ୟ ଭାବର ବିଳାସ ଏଇ ଗୀତର ଅନ୍ତଃସ୍ୱର।",
+    "sourceLanguage": "",
+    "sourceWords": [
+      {
+        "text": "ଗୁରୁଭକ୍ତିର",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "ଏକ",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "ଉଚ୍ଚସ୍ଥିତି",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "ଏବଂ",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "ଅତ୍ୟାନ୍ତିକ",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "ଭାବରେ",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "ଉପନୀତ",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "ହେବା",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "ପରେ",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "ଭକ୍ତ",
+        "wordIndices": [
+          9
+        ]
+      },
+      {
+        "text": "ଗୁରୁପ୍ରାଣଗତ",
+        "wordIndices": [
+          10
+        ]
+      },
+      {
+        "text": "ହୋଇଯାଏ।",
+        "wordIndices": [
+          11
+        ]
+      },
+      {
+        "text": "ସେ",
+        "wordIndices": [
+          12
+        ]
+      },
+      {
+        "text": "କେବଳ",
+        "wordIndices": [
+          13
+        ]
+      },
+      {
+        "text": "ଗୁରୁଙ୍କର",
+        "wordIndices": [
+          14
+        ]
+      },
+      {
+        "text": "କୃପାର",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "ଛାୟା",
+        "wordIndices": [
+          16
+        ]
+      },
+      {
+        "text": "ତଳେ",
+        "wordIndices": [
+          17
+        ]
+      },
+      {
+        "text": "ହିଁ",
+        "wordIndices": [
+          18
+        ]
+      },
+      {
+        "text": "ବଞ୍ଚି",
+        "wordIndices": [
+          19
+        ]
+      },
+      {
+        "text": "ରହିବାକୁ",
+        "wordIndices": [
+          20
+        ]
+      },
+      {
+        "text": "ଚାହେଁ।",
+        "wordIndices": [
+          21
+        ]
+      },
+      {
+        "text": "ସାଥିରେ",
+        "wordIndices": [
+          22
+        ]
+      },
+      {
+        "text": "ଗୁରୁକୃପାର",
+        "wordIndices": [
+          23
+        ]
+      },
+      {
+        "text": "ଅମୃତ",
+        "wordIndices": [
+          24
+        ]
+      },
+      {
+        "text": "ଆନନ୍ଦକୁ",
+        "wordIndices": [
+          25
+        ]
+      },
+      {
+        "text": "ମଧ୍ୟ",
+        "wordIndices": [
+          26
+        ]
+      },
+      {
+        "text": "ଅନୁଭବ",
+        "wordIndices": [
+          27
+        ]
+      },
+      {
+        "text": "କରିବାକୁ",
+        "wordIndices": [
+          28
+        ]
+      },
+      {
+        "text": "ବ୍ୟାକୁଳିତ",
+        "wordIndices": [
+          29
+        ]
+      },
+      {
+        "text": "ହୁଏ।",
+        "wordIndices": [
+          30
+        ]
+      },
+      {
+        "text": "ଗୁରୁ",
+        "wordIndices": [
+          31
+        ]
+      },
+      {
+        "text": "ଏବଂ",
+        "wordIndices": [
+          32
+        ]
+      },
+      {
+        "text": "ଶିଷ୍ୟଙ୍କ",
+        "wordIndices": [
+          33
+        ]
+      },
+      {
+        "text": "ମଧ୍ୟରେ",
+        "wordIndices": [
+          34
+        ]
+      },
+      {
+        "text": "ଥିବା",
+        "wordIndices": [
+          35
+        ]
+      },
+      {
+        "text": "ଏହି",
+        "wordIndices": [
+          36
+        ]
+      },
+      {
+        "text": "ତାଦାତ୍ମ୍ୟ",
+        "wordIndices": [
+          37
+        ]
+      },
+      {
+        "text": "ଭାବର",
+        "wordIndices": [
+          38
+        ]
+      },
+      {
+        "text": "ବିଳାସ",
+        "wordIndices": [
+          39
+        ]
+      },
+      {
+        "text": "ଏଇ",
+        "wordIndices": [
+          40
+        ]
+      },
+      {
+        "text": "ଗୀତର",
+        "wordIndices": [
+          41
+        ]
+      },
+      {
+        "text": "ଅନ୍ତଃସ୍ୱର।",
+        "wordIndices": [
+          42
+        ]
+      }
+    ],
+    "roman": "Gurubhaktira eka uccasthiti ebaṁ atyāntika bhābare upanīta hebā pare bhakta guruprāṇagata hoiyāe. Se kebaḷa guruṅkara kṛpāra chāyā taḷe hĩ bañci rahibāku cāhẽ. Sāthire gurukṛpāra amṛta ānandaku madhya anubhaba karibāku byākuḷita hue. Guru ebaṁ śiṣyaṅka madhyare thibā ehi tādātmya bhābara biḷāsa ei gītara antaḥswara.",
+    "english": "{8:After }{6,7:arriving at }{1:an }{2:exalted station }{3:and }{4:consummate }{5:state }{0:of devotion to the Guru, }{9:the devotee }{11:becomes }{10:dedicated life and soul to the Guru. }{12:He }{21:longs }{19,20:to live }{13,18:solely }{17:beneath }{16:the shade }{14:of the Guru's }{15:grace. }{22:Along with that, }{30:he becomes }{29:deeply eager }{28:to }{26:also }{27:experience }{24:the ambrosial }{25:bliss }{23:of the Guru's grace. }{39:The play }{36:of this }{37,38:feeling of oneness }{35:existing }{34:between }{31:the Guru }{32:and }{33:the disciple }{42:is the inner voice }{40:of this }{41:song.}",
+    "words": [
+      {
+        "roman": "Gurubhaktira",
+        "gloss": "of devotion to the spiritual teacher",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "eka",
+        "gloss": "a; one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "uccasthiti",
+        "gloss": "exalted station; high state",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ebaṁ",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "atyāntika",
+        "gloss": "ultimate; consummate",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhābare",
+        "gloss": "in feeling; in devotional state",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "upanīta",
+        "gloss": "arrived; led into",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hebā",
+        "gloss": "becoming; being",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pare",
+        "gloss": "after",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhakta",
+        "gloss": "the devotee",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "guruprāṇagata",
+        "gloss": "dedicated life-and-soul to the guru",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hoiyāe.",
+        "gloss": "becomes.",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "Se",
+        "gloss": "he; that devotee",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kebaḷa",
+        "gloss": "only; solely",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "guruṅkara",
+        "gloss": "of the guru",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpāra",
+        "gloss": "of grace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "chāyā",
+        "gloss": "shade; shelter",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "taḷe",
+        "gloss": "beneath; under",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hĩ",
+        "gloss": "only; indeed",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bañci",
+        "gloss": "living; surviving",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rahibāku",
+        "gloss": "to remain; to live",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "cāhẽ.",
+        "gloss": "wishes; longs.",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "Sāthire",
+        "gloss": "along with that; at the same time",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gurukṛpāra",
+        "gloss": "of the guru's grace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "amṛta",
+        "gloss": "nectar-like; ambrosial",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ānandaku",
+        "gloss": "bliss; joy (accusative)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "madhya",
+        "gloss": "also; as well",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "anubhaba",
+        "gloss": "experience; perception",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karibāku",
+        "gloss": "to do; to experience",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "byākuḷita",
+        "gloss": "yearning; deeply eager",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hue.",
+        "gloss": "becomes.",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "Guru",
+        "gloss": "the guru",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ebaṁ",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiṣyaṅka",
+        "gloss": "of the disciple",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "madhyare",
+        "gloss": "between; amidst",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "thibā",
+        "gloss": "existing; being",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ehi",
+        "gloss": "this",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tādātmya",
+        "gloss": "oneness; complete identity",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhābara",
+        "gloss": "of the devotional state; of the mood",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "biḷāsa",
+        "gloss": "manifestation; playful expression",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ei",
+        "gloss": "this",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gītara",
+        "gloss": "of the song",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "antaḥswara.",
+        "gloss": "inner voice; underlying resonance.",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Prose sentences with standard Odia verbal nouns in locative temporal constructions (upanīta hebā pare), infinitives of purpose (rahibāku, karibāku), and genitive-modified compounds (Gurubhaktira, guruprāṇagata)."
+  },
   "om-chant": {
     "source": "ଓଁ",
     "sourceLanguage": "",
@@ -1647,6 +2181,11 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
+    "ref": "spoken-intro",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
     "ref": "om-chant",
     "section": "invocation",
     "repeats": 2
@@ -1835,151 +2374,155 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 1.64,
-    "end": 10.39
+    "start": 0.94,
+    "end": 35.04
   },
   {
-    "start": 10.39,
-    "end": 19.91
+    "start": 35.04,
+    "end": 43.79
   },
   {
-    "start": 19.91,
-    "end": 28.905
+    "start": 43.79,
+    "end": 53.31
   },
   {
-    "start": 28.905,
-    "end": 36.625
+    "start": 53.31,
+    "end": 62.305
   },
   {
-    "start": 36.625,
-    "end": 38.04
+    "start": 62.305,
+    "end": 70.025
   },
   {
-    "start": 38.04,
-    "end": 56.91
+    "start": 70.025,
+    "end": 71.44
   },
   {
-    "start": 56.91,
-    "end": 65.79
+    "start": 71.44,
+    "end": 90.31
   },
   {
-    "start": 65.79,
-    "end": 73.61
+    "start": 90.31,
+    "end": 99.19
   },
   {
-    "start": 73.61,
-    "end": 75.58
+    "start": 99.19,
+    "end": 107.01
   },
   {
-    "start": 75.58,
-    "end": 93.05
+    "start": 107.01,
+    "end": 108.98
   },
   {
-    "start": 93.05,
-    "end": 101.7
+    "start": 108.98,
+    "end": 126.45
   },
   {
-    "start": 101.7,
-    "end": 108.95
+    "start": 126.45,
+    "end": 135.1
   },
   {
-    "start": 108.95,
-    "end": 110.8
+    "start": 135.1,
+    "end": 142.35
   },
   {
-    "start": 110.8,
-    "end": 128.7
+    "start": 142.35,
+    "end": 144.2
   },
   {
-    "start": 128.7,
-    "end": 137.5
+    "start": 144.2,
+    "end": 162.1
   },
   {
-    "start": 137.5,
-    "end": 144.6
+    "start": 162.1,
+    "end": 170.9
   },
   {
-    "start": 144.6,
-    "end": 146.4
+    "start": 170.9,
+    "end": 178
   },
   {
-    "start": 146.4,
-    "end": 164.3
+    "start": 178,
+    "end": 179.8
   },
   {
-    "start": 164.3,
-    "end": 173.05
+    "start": 179.8,
+    "end": 197.7
   },
   {
-    "start": 173.05,
-    "end": 180.2
+    "start": 197.7,
+    "end": 206.45
   },
   {
-    "start": 180.2,
-    "end": 182.05
+    "start": 206.45,
+    "end": 213.6
   },
   {
-    "start": 182.05,
-    "end": 199.85
+    "start": 213.6,
+    "end": 215.45
   },
   {
-    "start": 199.85,
-    "end": 204.84
+    "start": 215.45,
+    "end": 233.25
   },
   {
-    "start": 204.84,
-    "end": 211.825
+    "start": 233.25,
+    "end": 238.24
   },
   {
-    "start": 211.825,
-    "end": 213.795
+    "start": 238.24,
+    "end": 245.225
   },
   {
-    "start": 213.795,
-    "end": 229.2
+    "start": 245.225,
+    "end": 247.195
   },
   {
-    "start": 229.2,
-    "end": 236.775
+    "start": 247.195,
+    "end": 262.6
   },
   {
-    "start": 236.775,
-    "end": 244.14
+    "start": 262.6,
+    "end": 270.175
   },
   {
-    "start": 244.14,
-    "end": 247.025
+    "start": 270.175,
+    "end": 277.54
   },
   {
-    "start": 247.025,
-    "end": 262.64
+    "start": 277.54,
+    "end": 280.425
   },
   {
-    "start": 262.64,
-    "end": 270.79
+    "start": 280.425,
+    "end": 296.04
   },
   {
-    "start": 270.79,
-    "end": 278.225
+    "start": 296.04,
+    "end": 304.19
   },
   {
-    "start": 278.225,
-    "end": 279.875
+    "start": 304.19,
+    "end": 311.625
   },
   {
-    "start": 279.875,
-    "end": 289.125
+    "start": 311.625,
+    "end": 313.275
   },
   {
-    "start": 289.125,
-    "end": 298.0
+    "start": 313.275,
+    "end": 322.525
   },
   {
-    "start": 298.0,
-    "end": 305.9
+    "start": 322.525,
+    "end": 331.4
   },
   {
-    "start": 305.9,
-    "end": 320.098
+    "start": 331.4,
+    "end": 339.3
+  },
+  {
+    "start": 339.3,
+    "end": 353.501
   }
 ];

@@ -36,7 +36,7 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b674ea984c50e870afb6ca05f7dbc968ea25b0663a09f49d6b1a8f52cdbbd61c.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8ad7063cc53386982d196107d2a6c09490ae0065afeb567fa62991f5b20ae1c6.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -3147,6 +3147,114 @@ window.SONG_LINES = {
       {
         "roman": "merī",
         "gloss": "my",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "announcement": {
+    "source": "एक भेंट प्रस्तुत कर रहे हैं श्री यशपाल",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "एक",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "भेंट",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "प्रस्तुत",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "कर",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "रहे",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "हैं",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "श्री",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "यशपाल",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "ek bheṃṭ prastut kar rahe haiṃ śrī yaśpāl",
+    "english": "{6:Śrī }{7:Yashpal }{3,4,5:is }{2:presenting }{0:a }{1:song as an offering.}",
+    "words": [
+      {
+        "roman": "ek",
+        "gloss": "one, a",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bheṃṭ",
+        "gloss": "devotional song offered to the Goddess",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "prastut",
+        "gloss": "presented",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kar",
+        "gloss": "do",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rahe",
+        "gloss": "in progress",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṃ",
+        "gloss": "is, respectfully",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śrī",
+        "gloss": "honorific of respect",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "yaśpāl",
+        "gloss": "Yashpal Ji, singer of the next offering",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6538,6 +6646,11 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
+    "ref": "announcement",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
     "ref": "cry",
     "section": "invocation",
     "repeats": 1
@@ -7235,282 +7348,286 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 790.95,
-    "end": 794.97
+    "end": 794.85
   },
   {
-    "start": 794.97,
-    "end": 796.85
+    "start": 794.85,
+    "end": 798.81
   },
   {
-    "start": 796.85,
-    "end": 802.57
+    "start": 798.81,
+    "end": 800.69
   },
   {
-    "start": 802.57,
-    "end": 808.89
+    "start": 800.69,
+    "end": 806.41
   },
   {
-    "start": 808.89,
-    "end": 814.51
+    "start": 806.41,
+    "end": 812.73
   },
   {
-    "start": 814.51,
-    "end": 821.25
+    "start": 812.73,
+    "end": 818.35
   },
   {
-    "start": 821.25,
-    "end": 828.27
+    "start": 818.35,
+    "end": 825.09
   },
   {
-    "start": 828.27,
-    "end": 834.53
+    "start": 825.09,
+    "end": 832.11
   },
   {
-    "start": 834.53,
-    "end": 841.11
+    "start": 832.11,
+    "end": 838.37
   },
   {
-    "start": 841.11,
-    "end": 843.81
+    "start": 838.37,
+    "end": 844.95
   },
   {
-    "start": 843.81,
-    "end": 847.13
+    "start": 844.95,
+    "end": 847.65
   },
   {
-    "start": 847.13,
-    "end": 850.85
+    "start": 847.65,
+    "end": 850.97
   },
   {
-    "start": 850.85,
-    "end": 856.93
+    "start": 850.97,
+    "end": 854.69
   },
   {
-    "start": 856.93,
-    "end": 863.89
+    "start": 854.69,
+    "end": 860.77
   },
   {
-    "start": 863.89,
-    "end": 870.31
+    "start": 860.77,
+    "end": 867.73
   },
   {
-    "start": 870.31,
-    "end": 895.69
+    "start": 867.73,
+    "end": 874.15
   },
   {
-    "start": 895.69,
-    "end": 902.19
+    "start": 874.15,
+    "end": 899.53
   },
   {
-    "start": 902.19,
-    "end": 908.49
+    "start": 899.53,
+    "end": 906.03
   },
   {
-    "start": 908.49,
-    "end": 914.81
+    "start": 906.03,
+    "end": 912.33
   },
   {
-    "start": 914.81,
-    "end": 921.05
+    "start": 912.33,
+    "end": 918.65
   },
   {
-    "start": 921.05,
-    "end": 927.67
+    "start": 918.65,
+    "end": 924.89
   },
   {
-    "start": 927.67,
-    "end": 933.33
+    "start": 924.89,
+    "end": 931.51
   },
   {
-    "start": 933.33,
-    "end": 940.25
+    "start": 931.51,
+    "end": 937.17
   },
   {
-    "start": 940.25,
-    "end": 946.25
+    "start": 937.17,
+    "end": 944.09
   },
   {
-    "start": 946.25,
-    "end": 952.75
+    "start": 944.09,
+    "end": 950.09
   },
   {
-    "start": 952.75,
-    "end": 959.01
+    "start": 950.09,
+    "end": 956.59
   },
   {
-    "start": 959.01,
-    "end": 971.55
+    "start": 956.59,
+    "end": 962.85
   },
   {
-    "start": 971.55,
-    "end": 977.75
+    "start": 962.85,
+    "end": 975.39
   },
   {
-    "start": 977.75,
-    "end": 983.95
+    "start": 975.39,
+    "end": 981.59
   },
   {
-    "start": 983.95,
-    "end": 986.61
+    "start": 981.59,
+    "end": 987.79
   },
   {
-    "start": 986.61,
-    "end": 989.79
+    "start": 987.79,
+    "end": 990.45
   },
   {
-    "start": 989.79,
-    "end": 993.37
+    "start": 990.45,
+    "end": 993.63
   },
   {
-    "start": 993.37,
-    "end": 999.45
+    "start": 993.63,
+    "end": 997.21
   },
   {
-    "start": 999.45,
-    "end": 1006.03
+    "start": 997.21,
+    "end": 1003.29
   },
   {
-    "start": 1006.03,
-    "end": 1012.25
+    "start": 1003.29,
+    "end": 1009.87
   },
   {
-    "start": 1012.25,
-    "end": 1045.17
+    "start": 1009.87,
+    "end": 1016.09
   },
   {
-    "start": 1045.17,
-    "end": 1051.45
+    "start": 1016.09,
+    "end": 1049.01
   },
   {
-    "start": 1051.45,
-    "end": 1057.49
+    "start": 1049.01,
+    "end": 1055.29
   },
   {
-    "start": 1057.49,
-    "end": 1063.99
+    "start": 1055.29,
+    "end": 1061.33
   },
   {
-    "start": 1063.99,
-    "end": 1069.81
+    "start": 1061.33,
+    "end": 1067.83
   },
   {
-    "start": 1069.81,
-    "end": 1076.11
+    "start": 1067.83,
+    "end": 1073.65
   },
   {
-    "start": 1076.11,
-    "end": 1082.33
+    "start": 1073.65,
+    "end": 1079.95
   },
   {
-    "start": 1082.33,
-    "end": 1088.93
+    "start": 1079.95,
+    "end": 1086.17
   },
   {
-    "start": 1088.93,
-    "end": 1095.07
+    "start": 1086.17,
+    "end": 1092.77
   },
   {
-    "start": 1095.07,
-    "end": 1101.41
+    "start": 1092.77,
+    "end": 1098.91
   },
   {
-    "start": 1101.41,
-    "end": 1107.69
+    "start": 1098.91,
+    "end": 1105.25
   },
   {
-    "start": 1107.69,
-    "end": 1113.73
+    "start": 1105.25,
+    "end": 1111.53
   },
   {
-    "start": 1113.73,
-    "end": 1119.49
+    "start": 1111.53,
+    "end": 1117.57
   },
   {
-    "start": 1119.49,
-    "end": 1126.43
+    "start": 1117.57,
+    "end": 1123.33
   },
   {
-    "start": 1126.43,
-    "end": 1132.61
+    "start": 1123.33,
+    "end": 1130.27
   },
   {
-    "start": 1132.61,
-    "end": 1135.29
+    "start": 1130.27,
+    "end": 1136.45
   },
   {
-    "start": 1135.29,
-    "end": 1138.36
+    "start": 1136.45,
+    "end": 1139.13
   },
   {
-    "start": 1138.36,
-    "end": 1142.05
+    "start": 1139.13,
+    "end": 1142.2
   },
   {
-    "start": 1142.05,
-    "end": 1148.05
+    "start": 1142.2,
+    "end": 1145.89
   },
   {
-    "start": 1148.05,
-    "end": 1154.45
+    "start": 1145.89,
+    "end": 1151.89
   },
   {
-    "start": 1154.45,
-    "end": 1160.31
+    "start": 1151.89,
+    "end": 1158.29
   },
   {
-    "start": 1160.31,
-    "end": 1166.25
+    "start": 1158.29,
+    "end": 1164.15
   },
   {
-    "start": 1166.25,
-    "end": 1172.11
+    "start": 1164.15,
+    "end": 1170.09
   },
   {
-    "start": 1172.11,
-    "end": 1178.39
+    "start": 1170.09,
+    "end": 1175.95
   },
   {
-    "start": 1178.39,
-    "end": 1184.25
+    "start": 1175.95,
+    "end": 1182.23
   },
   {
-    "start": 1184.25,
-    "end": 1190.21
+    "start": 1182.23,
+    "end": 1188.09
   },
   {
-    "start": 1190.21,
-    "end": 1192.79
+    "start": 1188.09,
+    "end": 1194.05
   },
   {
-    "start": 1192.79,
-    "end": 1195.49
+    "start": 1194.05,
+    "end": 1196.63
   },
   {
-    "start": 1195.49,
-    "end": 1199.23
+    "start": 1196.63,
+    "end": 1199.33
   },
   {
-    "start": 1199.23,
-    "end": 1204.93
+    "start": 1199.33,
+    "end": 1203.07
   },
   {
-    "start": 1204.93,
-    "end": 1211.35
+    "start": 1203.07,
+    "end": 1208.77
   },
   {
-    "start": 1211.35,
-    "end": 1217.19
+    "start": 1208.77,
+    "end": 1215.19
   },
   {
-    "start": 1217.19,
-    "end": 1225.17
+    "start": 1215.19,
+    "end": 1221.03
   },
   {
-    "start": 1225.17,
-    "end": 1226.93
+    "start": 1221.03,
+    "end": 1229.01
   },
   {
-    "start": 1226.93,
-    "end": 1230.068005
+    "start": 1229.01,
+    "end": 1230.77
+  },
+  {
+    "start": 1230.77,
+    "end": 1233.908
   }
 ];

@@ -23,16 +23,626 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/049c0824e8e95c4f52091b06aaf01226c5447a795c29f5bc2b279f53b2b7ed00.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/shankar-ho.m4a",
       "type": "audio/mp4"
     }
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Jo Bhī Prāṇī"
+    },
+    {
+      "sequenceIndex": 1,
+      "title": "Tum Śaṅkar Ho Avināśī"
+    }
+  ],
+  "writerAttribution": "Poet (song)"
 };
 
 window.SONG_LINES = {
+  "spoken-intro": {
+    "source": "जो भी प्राणी भगवान शिव की भक्ति सच्चे मन से करता है, उसकी सारी इच्छाएं पूरी हो जाती हैं। वो मनवांछित फल पाता है। ब्रह्मा और विष्णु भी जिनका ध्यान लगाते हैं, वो महातपस्वी भवभंजन स्वयं भवसागर पार कराएंगे। वो बड़े भोले हैं, बड़े दयालु हैं, बड़े कृपालु हैं।",
+    "sourceLanguage": "hi",
+    "sourceWords": [
+      {
+        "text": "जो",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "भी",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "प्राणी",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "भगवान",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "शिव",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "की",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "भक्ति",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "सच्चे",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "मन",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "से",
+        "wordIndices": [
+          9
+        ]
+      },
+      {
+        "text": "करता",
+        "wordIndices": [
+          10
+        ]
+      },
+      {
+        "text": "है,",
+        "wordIndices": [
+          11
+        ]
+      },
+      {
+        "text": "उसकी",
+        "wordIndices": [
+          12
+        ]
+      },
+      {
+        "text": "सारी",
+        "wordIndices": [
+          13
+        ]
+      },
+      {
+        "text": "इच्छाएं",
+        "wordIndices": [
+          14
+        ]
+      },
+      {
+        "text": "पूरी",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "हो",
+        "wordIndices": [
+          16
+        ]
+      },
+      {
+        "text": "जाती",
+        "wordIndices": [
+          17
+        ]
+      },
+      {
+        "text": "हैं।",
+        "wordIndices": [
+          18
+        ]
+      },
+      {
+        "text": "वो",
+        "wordIndices": [
+          19
+        ]
+      },
+      {
+        "text": "मनवांछित",
+        "wordIndices": [
+          20
+        ]
+      },
+      {
+        "text": "फल",
+        "wordIndices": [
+          21
+        ]
+      },
+      {
+        "text": "पाता",
+        "wordIndices": [
+          22
+        ]
+      },
+      {
+        "text": "है।",
+        "wordIndices": [
+          23
+        ]
+      },
+      {
+        "text": "ब्रह्मा",
+        "wordIndices": [
+          24
+        ]
+      },
+      {
+        "text": "और",
+        "wordIndices": [
+          25
+        ]
+      },
+      {
+        "text": "विष्णु",
+        "wordIndices": [
+          26
+        ]
+      },
+      {
+        "text": "भी",
+        "wordIndices": [
+          27
+        ]
+      },
+      {
+        "text": "जिनका",
+        "wordIndices": [
+          28
+        ]
+      },
+      {
+        "text": "ध्यान",
+        "wordIndices": [
+          29
+        ]
+      },
+      {
+        "text": "लगाते",
+        "wordIndices": [
+          30
+        ]
+      },
+      {
+        "text": "हैं,",
+        "wordIndices": [
+          31
+        ]
+      },
+      {
+        "text": "वो",
+        "wordIndices": [
+          32
+        ]
+      },
+      {
+        "text": "महातपस्वी",
+        "wordIndices": [
+          33
+        ]
+      },
+      {
+        "text": "भवभंजन",
+        "wordIndices": [
+          34
+        ]
+      },
+      {
+        "text": "स्वयं",
+        "wordIndices": [
+          35
+        ]
+      },
+      {
+        "text": "भवसागर",
+        "wordIndices": [
+          36
+        ]
+      },
+      {
+        "text": "पार",
+        "wordIndices": [
+          37
+        ]
+      },
+      {
+        "text": "कराएंगे।",
+        "wordIndices": [
+          38
+        ]
+      },
+      {
+        "text": "वो",
+        "wordIndices": [
+          39
+        ]
+      },
+      {
+        "text": "बड़े",
+        "wordIndices": [
+          40
+        ]
+      },
+      {
+        "text": "भोले",
+        "wordIndices": [
+          41
+        ]
+      },
+      {
+        "text": "हैं,",
+        "wordIndices": [
+          42
+        ]
+      },
+      {
+        "text": "बड़े",
+        "wordIndices": [
+          43
+        ]
+      },
+      {
+        "text": "दयालु",
+        "wordIndices": [
+          44
+        ]
+      },
+      {
+        "text": "हैं,",
+        "wordIndices": [
+          45
+        ]
+      },
+      {
+        "text": "बड़े",
+        "wordIndices": [
+          46
+        ]
+      },
+      {
+        "text": "कृपालु",
+        "wordIndices": [
+          47
+        ]
+      },
+      {
+        "text": "हैं।",
+        "wordIndices": [
+          48
+        ]
+      }
+    ],
+    "roman": "jo bhī prāṇī bhagavān śiv kī bhakti sacce man se kartā hai, uskī sārī icchāeṁ pūrī ho jātī haiṁ. vo manvāñchit phal pātā hai. brahmā aur viṣṇu bhī jinkā dhyān lagāte haiṁ, vo mahātapasvī bhav-bhañjan svayaṁ bhav-sāgar pār karāeṅge. vo baṛe bhole haiṁ, baṛe dayālu haiṁ, baṛe kṛpālu haiṁ.",
+    "english": "{0,1,2:Whoever}{6,10,11: worships}{3,4,5: Lord Śiva}{9: with}{7: a sincere}{8: heart}{12,18: has}{13: every}{14: wish}{15,16,17: fulfilled.}{19,22,23: They receive}{20,21: the fruit their heart desires.}{28: He is the one on whom}{27: even}{24,25,26: Brahmā and Viṣṇu}{29,30,31: meditate;}{32,33: that great ascetic,}{34: destroyer of worldly bondage,}{35: will himself}{37,38: ferry them across}{36: the ocean of worldly existence.}{39: He }{42:is}{40: utterly}{41: simple-hearted,}{43: deeply}{44,45: compassionate,}{46: and abundantly}{47,48: gracious.}",
+    "words": [
+      {
+        "roman": "jo",
+        "gloss": "whichever / whoever",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī",
+        "gloss": "even / also",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "prāṇī",
+        "gloss": "living being / creature",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhagavān",
+        "gloss": "Blessed Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śiv",
+        "gloss": "the auspicious one; deity of transformation",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhakti",
+        "gloss": "devotion / worship",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sacce",
+        "gloss": "true / sincere",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "man",
+        "gloss": "heart / mind",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "se",
+        "gloss": "with / from",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kartā",
+        "gloss": "does / performs",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai,",
+        "gloss": "is (auxiliary: performs)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "uskī",
+        "gloss": "his / their",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sārī",
+        "gloss": "all",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "icchāeṁ",
+        "gloss": "wishes / desires",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pūrī",
+        "gloss": "fulfilled / complete",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ho",
+        "gloss": "become",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jātī",
+        "gloss": "go (auxiliary: become completely)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ.",
+        "gloss": "are",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vo",
+        "gloss": "that person / he",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "manvāñchit",
+        "gloss": "heart-desired / wished-for",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "phal",
+        "gloss": "fruit / reward",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pātā",
+        "gloss": "receives / obtains",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai.",
+        "gloss": "is (auxiliary: obtains)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "brahmā",
+        "gloss": "creator deity of the cosmic triad",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aur",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "viṣṇu",
+        "gloss": "deity who preserves cosmic order",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī",
+        "gloss": "even / also",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jinkā",
+        "gloss": "upon whom / whose",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dhyān",
+        "gloss": "meditation / deep contemplation",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "lagāte",
+        "gloss": "fix / place",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ,",
+        "gloss": "do (auxiliary: meditate upon)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vo",
+        "gloss": "that / he",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mahātapasvī",
+        "gloss": "great ascetic",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhav-bhañjan",
+        "gloss": "destroyer of worldly bondage",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "svayaṁ",
+        "gloss": "himself / in person",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhav-sāgar",
+        "gloss": "ocean of worldly existence",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pār",
+        "gloss": "across",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karāeṅge.",
+        "gloss": "will cause to cross / will ferry across",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vo",
+        "gloss": "he",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "baṛe",
+        "gloss": "exceedingly / very",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhole",
+        "gloss": "innocent / simple-hearted",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ,",
+        "gloss": "is (honorific)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "baṛe",
+        "gloss": "exceedingly / very",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dayālu",
+        "gloss": "merciful / compassionate",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ,",
+        "gloss": "is (honorific)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "baṛe",
+        "gloss": "exceedingly / very",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛpālu",
+        "gloss": "gracious / benevolent",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haiṁ.",
+        "gloss": "is (honorific)",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "grammarNote": "Multi-clause spoken discourse featuring standard Hindi correlative construction (`jo bhī... uskī... vo...`), followed by relative-correlative structure (`jinkā... vo...`), using honorific plural agreement `haiṁ`."
+  },
   "tum-shankar-ho-avinashi": {
     "source": "तुम शंकर हो अविनाशी",
     "sourceLanguage": "hi",
@@ -1338,6 +1948,11 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
+    "ref": "spoken-intro",
+    "section": "spoken",
+    "repeats": 1
+  },
+  {
     "ref": "tum-shankar-ho-avinashi",
     "section": "refrain",
     "repeats": 2
@@ -1476,111 +2091,115 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 22.6543,
-    "end": 36.2792
+    "start": 3.41,
+    "end": 54.975
   },
   {
-    "start": 36.2792,
-    "end": 48.7543
+    "start": 54.975,
+    "end": 68.6
   },
   {
-    "start": 48.7543,
-    "end": 54.1793
+    "start": 68.6,
+    "end": 81.075
   },
   {
-    "start": 54.1793,
-    "end": 58.0793
+    "start": 81.075,
+    "end": 86.5
   },
   {
-    "start": 58.0793,
-    "end": 84.0793
+    "start": 86.5,
+    "end": 90.4
   },
   {
-    "start": 84.0793,
-    "end": 98.9942
+    "start": 90.4,
+    "end": 116.4
   },
   {
-    "start": 98.9942,
-    "end": 104.8992
+    "start": 116.4,
+    "end": 131.315
   },
   {
-    "start": 104.8992,
-    "end": 110.9592
+    "start": 131.315,
+    "end": 137.22
   },
   {
-    "start": 110.9592,
-    "end": 116.9692
+    "start": 137.22,
+    "end": 143.28
   },
   {
-    "start": 116.9692,
-    "end": 122.9042
+    "start": 143.28,
+    "end": 149.29
   },
   {
-    "start": 122.9042,
-    "end": 146.7043
+    "start": 149.29,
+    "end": 155.225
   },
   {
-    "start": 146.7043,
-    "end": 161.6792
+    "start": 155.225,
+    "end": 179.025
   },
   {
-    "start": 161.6792,
-    "end": 167.5292
+    "start": 179.025,
+    "end": 194
   },
   {
-    "start": 167.5292,
-    "end": 173.6542
+    "start": 194,
+    "end": 199.85
   },
   {
-    "start": 173.6542,
-    "end": 179.6542
+    "start": 199.85,
+    "end": 205.975
   },
   {
-    "start": 179.6542,
-    "end": 185.6043
+    "start": 205.975,
+    "end": 211.975
   },
   {
-    "start": 185.6043,
-    "end": 209.1743
+    "start": 211.975,
+    "end": 217.925
   },
   {
-    "start": 209.1743,
-    "end": 224.2893
+    "start": 217.925,
+    "end": 241.495
   },
   {
-    "start": 224.2893,
-    "end": 230.1192
+    "start": 241.495,
+    "end": 256.61
   },
   {
-    "start": 230.1192,
-    "end": 236.2392
+    "start": 256.61,
+    "end": 262.44
   },
   {
-    "start": 236.2392,
-    "end": 242.2193
+    "start": 262.44,
+    "end": 268.56
   },
   {
-    "start": 242.2193,
-    "end": 248.3042
+    "start": 268.56,
+    "end": 274.54
   },
   {
-    "start": 248.3042,
-    "end": 254.3892
+    "start": 274.54,
+    "end": 280.625
   },
   {
-    "start": 254.3892,
-    "end": 265.9393
+    "start": 280.625,
+    "end": 286.71
   },
   {
-    "start": 265.9393,
-    "end": 271.0393
+    "start": 286.71,
+    "end": 298.26
   },
   {
-    "start": 271.0393,
-    "end": 276.2843
+    "start": 298.26,
+    "end": 303.36
   },
   {
-    "start": 276.2843,
-    "end": 291.085351
+    "start": 303.36,
+    "end": 308.605
+  },
+  {
+    "start": 308.605,
+    "end": 323.454
   }
 ];
