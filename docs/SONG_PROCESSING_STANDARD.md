@@ -630,9 +630,10 @@ watch/share URL directly; yt-dlp resolves it to the canonical `youtube.com/watch
 URL before download, and the intake keeps the best original listener audio
 stream plus an `audio.m4a` compatibility copy. Do not manually rewrite the URL
 to some other host just to make it work. Apply the [recording boundary review](ADD_A_SONG.md#recording-boundaries)
-to introductions, interludes and endings. Keep musical passages and prayers.
-Remove confirmed non-song material, including film dialogue, commentary and
-spoken farewells, from every format and the timed text. Record the decision
+to introductions, interludes and endings. Keep musical passages, prayers,
+spoken passages that frame the verses and intentional live exchanges.
+Preserve uncertain passages pending review. Remove confirmed non-song
+material from every format and the timed text. Record the decision
 and cut points privately before publication. On the local `Morning
 Aarti` benchmark, `silencedetect` finds only opening and closing silence.
 Half-second RMS valleys instead route six overlapping 4–6 minute segments;

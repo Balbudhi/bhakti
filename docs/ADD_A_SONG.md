@@ -202,8 +202,9 @@ Sanskrit derivation alone does not establish a Hindi, Punjabi or other-language 
 language-scoped candidates. [`data/preserved_terms.json`](../data/preserved_terms.json)
 is legacy metadata, not a mandate for opaque English or global substitutions.
 Record exact sources and consequential alternatives privately; public popups stay
-short. The [English craft reference](../../vedanta-timeline/docs/gita_briefs/ENGLISH_CRAFT.md)
-supports this work without importing grammar cards or a full Sanskrit analysis interface.
+short. The companion Vedānta repository's `docs/gita_briefs/ENGLISH_CRAFT.md`
+offers additional guidance on English style. Keep grammar cards and full
+Sanskrit analysis out of this reader.
 
 Do not narrow a layered term to its most familiar social meaning. In the Datta
 address retain **Brahmacārī**: its popup explains life in Brahman (the absolute
@@ -576,18 +577,27 @@ after the last sung word, even if the final cue spans the gap. Use existing
 timestamps and signal evidence first. Investigate only flagged intervals.
 A silence, a repeated line or a long instrumental passage cannot decide a cut.
 
-Remove introductions, artist or label announcements, promotion, sign-offs,
-audience thanks, personal best wishes, stage directions to technicians,
-spoken explanations and film dialogue. A presenter calling a farewell a
-prayer does not make it part of the hymn. In Jay Jay Kedārā the musical
-refrain ends before the address to pilgrims. Keep the complete refrain.
-Keep invocations, devotional prayers, sung responses, scriptural recitation,
-liturgical headings, integral storytelling and congregational participation
-such as raising hands. Preserve genuine musical introductions and endings.
-Distinguish a substantive spoken interruption from a brief cue integral
-to the performed verse.
+Judge speech by what it does in this performance. Read across the boundary.
+Does the next verse answer a question, take up a specific image or complete
+a story? Does the congregation or another singer respond? Keep such passages,
+including spoken invocations, prayers, scriptural recitation, liturgical
+headings, storytelling and live exchanges.
+Preserve intentional calls, clapping cues, responses and handoffs in live
+bhajans, including Vaiṣṇo Devī performances. Keep musical introductions and
+endings. In Jay Bhole Nāth the speaker describes Śiva holding the drum and
+trident, then the singer asks to become each of them.
 
-If speech overlaps singing, prefer an authorized clean version of the same
+Remove clear production material such as promotions, label announcements,
+technical requests and unrelated film dialogue where it can be separated.
+An event sign-off, audience thanks or personal best wishes can follow a
+complete song. In Jay Jay Kedārā keep the entire musical refrain and omit
+the subsequent address to pilgrims. A devotional subject alone cannot settle
+the question. If a passage might belong, preserve it and flag the boundary
+for an editorial decision before cutting. See the
+[review of earlier edits](research/recording-boundaries-2026-12-24.md).
+This guidance alone does not authorize replacing a released recording.
+
+If unrelated speech overlaps singing, prefer an authorized clean version of the same
 performance. Recheck its credits, full sequence, pickup times and boundaries.
 Do not transplant the film edit’s timestamps. If the only edit would lose
 a sung line, stop for a recording decision. Keep the original and receipts
