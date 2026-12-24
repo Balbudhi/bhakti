@@ -1,4 +1,4 @@
-"""Executable design tests; production HEAD is deliberately not implemented yet.
+"""Regression tests for automatic semantic repair.
 
 Only provider/time replaced. Real schema validators, private files, hashes, and
 stage review/cache paths must run. Fictional provider output tests orchestration,

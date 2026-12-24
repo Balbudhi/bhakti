@@ -5,8 +5,11 @@ lyrics in their original script, an IAST transliteration, a literal English
 translation, and a hover-or-tap gloss for each individual word — all synchronised to
 the recording, so the line you are reading is the line being sung.
 
-**Live site: [bhakti.eeshan.xyz](https://bhakti.eeshan.xyz)** — no build step, no
-framework, no tracking.
+**Live site: [bhakti.eeshan.xyz](https://bhakti.eeshan.xyz)**
+
+The public player uses plain JavaScript. A [visitor counter](docs/OWNER_INTAKE.md#visitor-counts)
+estimates daily devices and approximate location. It stores a date receipt on
+the device and uses no tracking cookie or persistent visitor ID.
 
 ## What a song page shows
 
@@ -30,8 +33,9 @@ framework, no tracking.
 
 - Search across titles, credits, languages, and subject tags. Diacritics are folded,
   so `Vaishno Devi` finds `Vaiṣṇo Devī`.
-- A play queue with drag reordering, shuffle, and shareable queue links — the whole
-  queue is encoded in the URL, so a link restores someone else's exact listening order.
+- Drag to reorder a queue or shuffle the remaining songs. Links restore the
+  exact order and current song. For common shuffles, the URL stores a short
+  recipe that replays against the original catalogue edition.
 - Installable as a web app. On iPhone or iPad use Safari's **Share → Add to Home
   Screen**; the manifest then opens Bhakti standalone.
 - A service worker caches the app shell for offline browsing and reading. It picks up a
@@ -124,64 +128,43 @@ reference; it does not replace the current editorial procedure.
 
 ## Running the site locally
 
-The site is entirely static. Serve the repository root over HTTP — opening
-`index.html` from the filesystem will not work, because the pages use absolute
-`/assets/...` paths and a service worker.
+Use Python 3.12 and Node.js 22 with npm, as in the Pages workflow. Run these
+commands from a checkout with Git available. Serve only the assembled directory.
+The source tree can include private review materials.
 
 ```bash
-python3 -m http.server 8000
+python3 -m venv venv
+source venv/bin/activate
+python -m pip install 'PyYAML>=6,<7' 'numpy>=1.26,<3'
+npm ci --ignore-scripts --no-audit --no-fund
+python3 scripts/assemble_public_site.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
 
-Then open `http://localhost:8000`. Audio streams from the public release, so playback
-needs a network connection; everything else works offline once cached.
+Open <http://127.0.0.1:8000/>. Reassemble after changes. Streaming a recording
+requires network access. The service worker can reopen cached pages offline.
 
 ## Tests
 
-Python tests use `unittest`, and the client-side tests run under Node with no
-dependencies.
+Run `python3 scripts/song.py check` for the local release checks. It assembles
+the site and runs the Pages checks plus local audits without publishing or
+calling a paid model. Install the media tools listed above for the real codec
+tests. A fresh checkout has no private trim receipts to inspect.
 
-```bash
-python3 -m unittest discover -s scripts -p 'test_*.py'
-```
-
-```bash
-node scripts/test_queue.js && node scripts/test_library_search.js
-```
-
-Before a content release, the repository's own audits should pass:
-
-```bash
-python3 scripts/audit_bhakti_contract.py && python3 scripts/audit_audio_quality.py
-```
+For quick playlist checks run `node scripts/test_queue.js` and
+`node scripts/test_playlist_scaling.js`. When the catalogue or shuffle rules
+change, follow [playlist sharing](docs/PLAYLIST_SHARING.md). Keep permanent
+queue numbers, the edition registry, manifest and new archive together.
+Never overwrite a published edition.
 
 ## Generating a new song page
 
-Generation calls a paid model API and requires your own key. Nothing in this repository
-contains or requires a maintainer's credentials.
-
-Provide a key through the environment (preferred) or through an owner-only file with
-mode `0600`:
-
-```bash
-export OPENROUTER_API_KEY='your-key'
-```
-
-```bash
-python3 scripts/bhakti_pipeline.py --workers 7 --publish \
-  --song song-slug='https://example.com/recording.m4a'
-```
-
-Useful variants:
-
-- `--batch intake.json` processes a manifest of songs, running independent songs
-  concurrently.
-- `--economy` routes the text-only stages through batch pricing while audio stages stay
-  synchronous; identical model, prompts, and gates.
-- `--generate-only` rebuilds pages and the catalogue from already-reviewed artifacts
-  with no API calls and no cost.
-
-`ffmpeg` and `yt-dlp` must be on `PATH` for audio intake. Review artifacts are written
-under an ignored `.transcription/` directory and are never published.
+Follow [Add a song](docs/ADD_A_SONG.md) and the [intake guide](docs/BHAKTI_INTAKE.md).
+Review the exact paths printed by `python3 scripts/song.py release SLUG`
+and inspect the staged diff before committing. Keep working audio and review
+packets private. Scripts and tests must work outside the maintainer's home
+directory. Use the checkout for project data and explicit options such as
+`--source-root` for external collections.
 
 ## Deployment
 
@@ -191,11 +174,12 @@ reader pages, assets, and catalogue — rather than the whole repository, so the
 engineering docs and pipeline scripts stay in the repository and off the website.
 A file added here is not served unless the allowlist names it.
 
-A second workflow, `Intake Bhakti Songs`, runs the same pipeline on a hosted runner.
-It is `workflow_dispatch`-only, restricted to the repository owner, and accepts only
-public HTTPS media URLs. It has no public form, issue, comment, or webhook trigger,
-and reads its API key from an encrypted repository secret — a visitor can read the
-repository but cannot dispatch a billable run.
+The owner can dispatch `Intake Bhakti Songs` on `main` with public HTTPS
+media URLs and a positive `budget_usd`. Use only URLs suitable for workflow
+metadata. The hosted runner writes the encrypted repository secret to a
+temporary owner-only file and supplies its path as `OPENROUTER_API_KEY_FILE`.
+The older model pipeline requires an explicit `--budget-usd`. The workflow
+checks a clean checkout of the generated commit before pushing and deploying.
 
 ## Contributing
 
@@ -204,14 +188,13 @@ start, a translation that flattens an image, or a wrong credit — please open a
 with the song slug and the specific line.
 
 If you are changing the site's UI, read `docs/DESIGN_STANDARD.md` first; if you are
-changing content or the pipeline, read `docs/SONG_PROCESSING_STANDARD.md`. Song pages
-under `songs/` are generated output — fix the generator or the reviewed source data
-rather than editing a page by hand.
+changing content, follow `docs/ADD_A_SONG.md`, including its procedure for
+legacy readers. For pipeline changes consult `docs/SONG_PROCESSING_STANDARD.md`.
 
 ## License and attribution
 
-The code in this repository — everything under `scripts/` and `assets/`, and the page
-templates — is released under the [MIT License](LICENSE).
+The original software is released under the [MIT License](LICENSE). Bundled
+fonts retain their own [Open Font Licenses](assets/fonts/).
 
 The MIT License does not extend to the devotional material. The songs, their recordings,
 and any supplied human translations belong to their poets, composers, performers, and
