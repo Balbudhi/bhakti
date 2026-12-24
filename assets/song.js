@@ -579,24 +579,29 @@ function renderSongMeta() {
   if (meta.title) document.title = meta.title;
 
   hero.querySelectorAll(".song-attrib, .song-credit").forEach(element => element.remove());
-  const people = new Map();
+  const rows = new Map();
   const poetRole = /^Poet(?: \([^)]+\))?$/.test(meta.writerAttribution) ? meta.writerAttribution : "Poet";
-  [["writer", poetRole], ["originalPoet", "Poet (original)"], ["singer", "Singer"], ["composer", "Composer"]].forEach(([field, role]) => {
-    const group = field === "composer" ? !creditNames(meta.composer || "").some(name => people.has(name))
-      : field === "originalPoet" || (field === "singer" && meta.singerGroup);
-    for (const person of creditNames(String(meta[field] || ""), group)) {
-      const label = field === "composer" && creditNames(person).length > 1 ? "Composers" : role;
-      people.set(person, [...(people.get(person) || []), label]);
-    }
-  });
-  const credits = [...people].map(([person, roles]) => {
+  for (const [field, role] of [["writer", poetRole], ["originalPoet", "Poet (original)"],
+                               ["singer", "Singer"], ["composer", "Composer"]]) {
+    const group = field === "originalPoet" || (field === "singer" && meta.singerGroup);
+    const names = creditNames(meta[field] || "", group);
+    if (!names.length) continue;
+    const key = names.length === 1 ? names[0] : names;
+    if (!rows.has(key)) rows.set(key, { names, roles: [] });
+    rows.get(key).roles.push(role);
+  }
+  const credits = [...rows.values()].map(({ names, roles }) => {
     const kind = role => role.startsWith("Poet") ? "poet" : role === "Singer" ? "singer" : "";
     const choices = roles.map(kind).filter(Boolean);
-    // For a singer-poet, the two role labels lead to distinct sets of songs.
-    const labels = roles.map(role => choices.length > 1 && kind(role)
-      ? libraryButton(kind(role), person, role) : escapeHtml(role)).join(" · ");
-    const name = choices.length === 1 ? libraryButton(choices[0], person) : escapeHtml(person);
-    return `<div class="song-credit-entry"><dt>${labels}</dt><dd>${name}</dd></div>`;
+    // Only a solo billing can combine roles. A shared list links each name separately.
+    const labels = roles.map(role => {
+      if (names.length > 1) return escapeHtml(role.replace(/^\w+/, "$&s"));
+      return choices.length > 1 && kind(role) ? libraryButton(kind(role), names[0], role) : escapeHtml(role);
+    }).join(" · ");
+    const links = names.map(name => choices.length === 1 ? libraryButton(choices[0], name) : escapeHtml(name));
+    const text = links.length === 1 ? links[0] : links.slice(0, -1).join(", ")
+      + (links.length > 2 ? ", and " : " and ") + links.at(-1);
+    return `<div class="song-credit-entry"><dt>${labels}</dt><dd>${text}</dd></div>`;
   }).join("");
   const tags = [
     ...(meta.subjectTags || []).map(tag => libraryButton("subject", tag)),

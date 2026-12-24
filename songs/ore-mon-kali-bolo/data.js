@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Naren K. Schreiner",
   "writer": "Rāmprasād Sen",
   "singer": "Naren K. Schreiner",
-  "composer": "",
+  "composer": "Naren K. Schreiner",
   "languages": [
     "Bengali"
   ],

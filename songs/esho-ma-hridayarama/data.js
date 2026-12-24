@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Eso Mā Eso Mā Hṛdaẏaramā",
   "subtitle": "Pārvatī",
-  "credit": "Naren K. Schreiner",
+  "credit": "Puṇḍarīkākṣa Mukhopādhyāẏ · Naren K. Schreiner",
   "pageCredit": "Naren K. Schreiner",
-  "writer": "",
+  "writer": "Puṇḍarīkākṣa Mukhopādhyāẏ",
   "singer": "Naren K. Schreiner",
   "composer": "",
   "languages": [
@@ -20,7 +20,9 @@ window.SONG_META = {
     "Shyama Sangeet",
     "Eso Ma Eso Ma Hrdayarama",
     "Parvati",
-    "Sakti"
+    "Sakti",
+    "Pundarikaksha Mukhopadhyay",
+    "Pundarikaksha Mukhopadhaya"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=0otWU4pE6SQ",
   "audioSources": [

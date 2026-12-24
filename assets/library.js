@@ -338,30 +338,30 @@
   const singersFor = song => song.singers || (song.singer ? [song.singer] : []);
 
   // Section poets belong to their passages. Never promote them to whole-song authors.
-  const creditPeople = (song, namesOnly = false) => {
-    const people = new Map();
-    const add = (name, role) => {
-      if (name) people.set(name, [...(people.get(name) || []), role]);
-    };
+  const creditGroups = song => {
     const poetRole = /^Poet(?: \([^)]+\))?$/.test(song.writerAttribution) ? song.writerAttribution : "Poet";
-    writersFor(song).forEach(name => add(name, poetRole));
-    add(song.originalPoet, "Poet (original)");
-    singersFor(song).forEach(name => add(name, "Singer"));
-    const composers = splitNames(song.composer);
-    if (namesOnly || composers.some(name => people.has(name))) {
-      composers.forEach(name => add(name, "Composer"));
-    } else {
-      add(song.composer, composers.length > 1 ? "Composers" : "Composer");
-    }
-    for (const poet of new Set(song.sectionPoets || [])) {
-      if (!people.get(poet)?.some(role => role.startsWith("Poet"))) add(poet, "Poet (part)");
-    }
-    return people;
+    const main = writersFor(song);
+    const source = song.originalPoet ? [song.originalPoet] : [];
+    const parts = [...new Set(song.sectionPoets || [])].filter(name => !main.includes(name) && !source.includes(name));
+    return [[poetRole, main], ["Poet (original)", source], ["Singer", singersFor(song)],
+      ["Composer", splitNames(song.composer)], ["Poet (part)", parts]];
   };
-  const creditLine = song => [...creditPeople(song)]
-    .map(([person, roles]) => `${roles.join(" · ")} ${person}`).join(" · ");
+  const creditLine = song => {
+    const rows = new Map();
+    for (const [role, names] of creditGroups(song)) {
+      if (!names.length) continue;
+      if (names.length > 1) {
+        const list = names.slice(0, -1).join(", ") + (names.length > 2 ? ", and " : " and ") + names.at(-1);
+        rows.set(names, { label: role.replace(/^\w+/, "$&s"), text: list });
+      } else {
+        const previous = rows.get(names[0]);
+        rows.set(names[0], { label: previous ? previous.label + " · " + role : role, text: names[0] });
+      }
+    }
+    return [...rows.values()].map(({ label, text }) => `${label} ${text}`).join(" · ");
+  };
   const catalogueCredit = song => {
-    const names = [...creditPeople(song, true).keys()].join(" · ");
+    const names = [...new Set(creditGroups(song).flatMap(([, group]) => group))].join(" · ");
     return names ? `<span class="credit">${escapeHtml(names)}</span>` : "";
   };
 

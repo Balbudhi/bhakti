@@ -555,6 +555,16 @@
         "decision": "dismiss",
         "inputHash": "79091463200df6c4c2fd7eaa3a5e34261f1b1405548f59989892edada7305652",
         "reason": "Lakṣmaṇa appears only in the trio pleased with Hanumān; unlike Rāma-Sītā’s revealed devotional image and conveyed prayer, he is not a prayer target."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "c896e198070f9a59fdf76c8ef03aabe4d13e9e0d9afada32b213fbecdf611bf9",
+        "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "9fb85ae9824f26cd19434407a8296db8bc2aa9bcceb7b743fa6698c3cbe6e90b",
+        "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
       }
     },
     "kahe-re-ban-khojan-jai": {
@@ -7944,6 +7954,13 @@
         "decision": "dismiss",
         "inputHash": "cfb0ac482b78cc1f34d2f4fc5dc13e36814232cc06ec3c3a43dccc4f27910651",
         "reason": "The Marathi refrain syllable raṃ (रं) is a vocative call. The chant praises Mahādeva, invokes the Goddess and identifies the singers as Gondhalis of Śambhu. No prayer to Rāma occurs."
+      }
+    },
+    "ye-tanu-mundna-be-mundna": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "248792a9d8a38446915d24ad409c5b0525e20f6395e7719fb7730dc4d1bd6318",
+        "reason": "Kabīr’s verses and returning refrain concern mortality and the futility of outward appearances. The advice to chant Rāma’s name concludes that teaching. There is no separate Rāma prayer or sustained name chant. Keep the teaching under Nirguṇa."
       }
     }
   }

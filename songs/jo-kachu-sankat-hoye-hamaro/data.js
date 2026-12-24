@@ -10,10 +10,7 @@ window.SONG_META = {
     "Awadhi"
   ],
   "subjectTags": [
-    "Hanumān",
-    "Rāma",
-    "Sītā",
-    "Śakti"
+    "Hanumān"
   ],
   "searchAliases": [
     "Hanuman",
@@ -25,7 +22,13 @@ window.SONG_META = {
     "Tulsi Das",
     "Goswami Tulsidas",
     "Jo Kachu Sankat Hoye Hamaro",
-    "Jo Kachu Saṅkaṭ Hoye Hamāro"
+    "Jo Kachu Saṅkaṭ Hoye Hamāro",
+    "Sita",
+    "Vaidehi",
+    "Sita Ram",
+    "Rama and Sita",
+    "Shakti",
+    "Sakti"
   ],
   "audioSources": [
     {

@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Yatane Hṛdaẏe Rekho",
   "subtitle": "Kālī",
-  "credit": "Kamalākānta Bhaṭṭācārya · Naren K. Schreiner",
+  "credit": "Kamalākānta Bhaṭṭācārya · Naren K. Schreiner · Ajoy Chakrabarty",
   "pageCredit": "Naren K. Schreiner",
   "writer": "Kamalākānta Bhaṭṭācārya",
   "singer": "Naren K. Schreiner",
-  "composer": "",
+  "composer": "Ajoy Chakrabarty",
   "languages": [
     "Bengali"
   ],

@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Dnyaneshwar Meshram",
   "writer": "Nāmadev",
   "singer": "Dnyaneshwar Meshram",
-  "composer": "",
+  "composer": "Dnyaneshwar Meshram",
   "languages": [
     "Marathi"
   ],

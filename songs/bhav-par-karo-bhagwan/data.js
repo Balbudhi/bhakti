@@ -32,7 +32,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 6,
       "title": "Bhav Pār Karo Bhagavān",
-      "poet": "",
+      "poet": "Hari Om Sharan",
       "note": ""
     }
   ],

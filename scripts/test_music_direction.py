@@ -66,16 +66,22 @@ class MusicDirectionTests(unittest.TestCase):
         self.assertEqual(self.rows({'title':'Fixture', **extra}), [])
         self.assertEqual(self.rows({'title':'Fixture', 'musicDirector':'A <B> & C'}), [])
         self.assertEqual(self.rows({'title':'Fixture','composer':'Govind & Dinesh',**extra}),
-            [{'role':'Composers','person':'Govind & Dinesh','hidden':False}])
+            [{'role':'Composers','person':'Govind and Dinesh','hidden':False}])
         self.assertEqual(self.rows({**base,'musicDirector':'Sharma Bandhu'}), self.rows(base))
 
     def test_individuals_and_groups(self):
         meta = {'title': 'Fixture', 'writer': 'One & Two', 'singer': 'Two, Three and Four', 'composer': 'Four'}
         self.assertEqual([(r['role'], r['person']) for r in self.rows(meta)],
-                         [('Poet', 'One'), ('Poet · Singer', 'Two'), ('Singer', 'Three'),
-                          ('Singer · Composer', 'Four')])
+                         [('Poets', 'One and Two'), ('Singers', 'Two, Three, and Four'),
+                          ('Composer', 'Four')])
         group = {'title': 'Fixture', 'singer': 'One & Party', 'singerGroup': True}
         self.assertEqual(self.rows(group), [{'role':'Singer','person':'One & Party','hidden':False}])
+
+    def test_joint_singers_and_solo_roles(self):
+        meta = {'title':'Fixture','writer':'A','singer':'B & A & C & D','composer':'A'}
+        self.assertEqual([(r['role'], r['person']) for r in self.rows(meta)],
+                         [('Poet · Composer', 'A'), ('Singers', 'B, A, C, and D')])
+        self.assertEqual(self.rows({'title':'Duet','singer':'A & B'})[0]['person'], 'A and B')
 
     def test_unapproved_writer_role(self):
         self.assertEqual(self.rows({'title':'Fixture', 'writer':'A', 'writerAttribution':'Recital'}),
@@ -83,8 +89,8 @@ class MusicDirectionTests(unittest.TestCase):
 
     def test_joint_composer_already_credited_as_singer(self):
         self.assertEqual(self.rows({'title':'Fixture', 'singer':'A', 'composer':'A & B'}), [
-            {'role':'Singer · Composer','person':'A','hidden':False},
-            {'role':'Composer','person':'B','hidden':False}])
+            {'role':'Singer','person':'A','hidden':False},
+            {'role':'Composers','person':'A and B','hidden':False}])
 
     def test_optional_song_script_version_reaches_actual_script_tag(self):
         base={'title':'Fixture'}

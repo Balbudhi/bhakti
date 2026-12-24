@@ -3,7 +3,7 @@ window.SONG_META = {
   "subtitle": "",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
-  "writer": "",
+  "writer": "Hari Om Sharan",
   "singer": "Hari Om Sharan",
   "composer": "",
   "languages": [

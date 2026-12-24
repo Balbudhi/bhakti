@@ -5930,23 +5930,30 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
                       if bhakti_shuffle_profiles.enabled(ROOT) else '')
     escape = lambda text: (str(text).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
                            .replace('"', "&quot;").replace("'", "&#39;"))
-    people: dict[str, list[str]] = {}
+    rows: list[tuple[list[str], str]] = []
+    solo: dict[str, list[str]] = {}
     poet_role = str(meta.get("writerAttribution") or "Poet")
     if not re.fullmatch(r"Poet(?: \([^)]+\))?", poet_role):
         poet_role = "Poet"
-    for field, label in (("writer", poet_role),
-                         ("originalPoet", "Poet (original)"),
-                         ("singer", "Singer"), ("composer", "Composer")):
-        value = str(meta.get(field) or "").strip()
-        group = (field == "originalPoet" or (field == "singer" and meta.get("singerGroup"))
-                 or (field == "composer" and not any(name in people for name in credit_names(value))))
-        for person in credit_names(value, group):
-            if field == "composer" and len(credit_names(person)) > 1:
-                label = "Composers"
-            people.setdefault(person, []).append(label)
+    for field, role in (("writer", poet_role), ("originalPoet", "Poet (original)"),
+                        ("singer", "Singer"), ("composer", "Composer")):
+        group = field == "originalPoet" or (field == "singer" and meta.get("singerGroup"))
+        names = credit_names(str(meta.get(field) or ""), group)
+        if not names:
+            continue
+        if len(names) > 1:
+            role = re.sub(r"^\w+", lambda match: match.group() + "s", role)
+            text = ", ".join(names[:-1]) + (", and " if len(names) > 2 else " and ") + names[-1]
+            rows.append(([role], text))
+        else:
+            name = names[0]
+            if name not in solo:
+                solo[name] = []
+                rows.append((solo[name], name))
+            solo[name].append(role)
     credits = "".join(
-        f'<div class="song-credit-entry"><dt>{escape(" · ".join(roles))}</dt><dd>{escape(person)}</dd></div>'
-        for person, roles in people.items()
+        f'<div class="song-credit-entry"><dt>{escape(" · ".join(roles))}</dt><dd>{escape(text)}</dd></div>'
+        for roles, text in rows
     )
     tags = "".join(
         f'<span class="song-tag subject-tag">{escape(tag)}</span>' for tag in meta.get("subjectTags", [])

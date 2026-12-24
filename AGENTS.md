@@ -107,8 +107,10 @@ term registries do not authorize global replacements. Existing owner-approved
 English remains locked. Do not import Vedanta's full indexing engine or grammar cards.
 
 Apply the [credit and component rules](docs/ADD_A_SONG.md#titles-people-and-works-within-a-recording).
-Use one performed title, explicit roles and individual singer credits and filters
-except for a billed group. Review every āratī, multi-poet performance and
+Use one performed title and explicit roles. Group a shared role under one
+label with commas and a final “and”. Each singer keeps an individual link
+and filter unless billed as a group. Check both static and interactive
+readers and the playlist, including a duet and a longer list. Review every āratī, multi-poet performance and
 adaptation for source changes. Explain variants briefly and mark each work
 at its actual occurrence without assigning additions to the original poet.
 In a single āratī or a jointly written bhajan, mark meaningful turns in the
@@ -125,8 +127,11 @@ a category for each name. Correct name identity, direct salutation, joint invita
 cosmic-choir role, comparison, plot participation or parent/spouse identifier alone
 is insufficient. Allāh and Jesus are outside the owner's current category scope;
 preserve their performed names and explanations.
-Review rare categories and heavily tagged songs contextually; no frequency cutoff
-or tag-count cap decides eligibility. `Guru` means abstract or unspecified guru
+Before creating or retaining a subject filter, identify what a listener
+would browse for. Prefer hidden aliases for a passage within a different
+devotion, a short closing acclamation or a narrative image. Review rare
+categories and heavily tagged songs contextually. A dedicated hymn can
+stand alone. Neither a frequency cutoff nor a tag-count cap decides eligibility. `Guru` means abstract or unspecified guru
 devotion; named gurus receive their own tags when devotionally relevant, without
 a `Guru` umbrella.
 Every qualifying Goddess devotion retains `Śakti`. Apply the same contextual

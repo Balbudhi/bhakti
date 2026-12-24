@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Kole Tule Ne Mā Kālī",
   "subtitle": "Kālī",
-  "credit": "Atul Kṛṣṇa Mitra · Naren K. Schreiner",
+  "credit": "Atul Kṛṣṇa Mitra · Naren K. Schreiner · Paramahansa Yogananda",
   "pageCredit": "Naren K. Schreiner",
   "writer": "Atul Kṛṣṇa Mitra",
   "singer": "Naren K. Schreiner",
-  "composer": "",
+  "composer": "Paramahansa Yogananda",
   "languages": [
     "Bengali"
   ],

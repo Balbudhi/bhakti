@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Nirguṇa",
-    "Rāma"
+    "Nirguṇa"
   ],
   "searchAliases": [
     "Ye Tanu Mundana Be Mundana",
@@ -22,7 +21,10 @@ window.SONG_META = {
     "Kabir Das",
     "Kabirdas",
     "Sant Kabir",
-    "Bhagat Kabir"
+    "Bhagat Kabir",
+    "Ram Naam",
+    "Rama",
+    "Ram Nam"
   ],
   "audioSources": [
     {

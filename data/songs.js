@@ -84,8 +84,7 @@ window.BHAKTI_SONGS = [
       "Sanskrit"
     ],
     "subjectTags": [
-      "Kṛṣṇa",
-      "Six Gosvāmīs of Vṛndāvana"
+      "Kṛṣṇa"
     ],
     "searchAliases": [
       "Hari Haraye Namaḥ Kṛṣṇa",
@@ -5320,6 +5319,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 191
   },
   {
+    "slug": "ye-tanu-mundna-be-mundna",
+    "queueId": "f99c7178",
+    "title": "Ye Tanu Muṇḍanā Be Muṇḍanā",
+    "credit": "Kabīr · Bhimsen Joshi · Shrinivas Khale",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Nirguṇa"
+    ],
+    "searchAliases": [
+      "Ye Tanu Mundana Be Mundana",
+      "Kabir",
+      "Kabir · Bhimsen Joshi · Shrinivas Khale",
+      "Nirguna",
+      "Sun Bhai Sadho",
+      "Kabir Das",
+      "Kabirdas",
+      "Sant Kabir",
+      "Bhagat Kabir",
+      "Ram Naam",
+      "Rama",
+      "Ram Nam"
+    ],
+    "writer": "Kabīr",
+    "singer": "Bhimsen Joshi",
+    "composer": "Shrinivas Khale",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ye-tanu-mundna-be-mundna.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kabīr",
+    "queueNumber": 226
+  },
+  {
     "slug": "anuraniya-thokada",
     "queueId": "aef9a379",
     "title": "Aṇureṇiyā Thokaḍā",
@@ -5389,41 +5425,6 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kabīr",
     "queueNumber": 210
-  },
-  {
-    "slug": "ye-tanu-mundna-be-mundna",
-    "queueId": "f99c7178",
-    "title": "Ye Tanu Muṇḍanā Be Muṇḍanā",
-    "credit": "Kabīr · Bhimsen Joshi · Shrinivas Khale",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Nirguṇa",
-      "Rāma"
-    ],
-    "searchAliases": [
-      "Ye Tanu Mundana Be Mundana",
-      "Kabir",
-      "Kabir · Bhimsen Joshi · Shrinivas Khale",
-      "Nirguna",
-      "Sun Bhai Sadho",
-      "Kabir Das",
-      "Kabirdas",
-      "Sant Kabir",
-      "Bhagat Kabir"
-    ],
-    "writer": "Kabīr",
-    "singer": "Bhimsen Joshi",
-    "composer": "Shrinivas Khale",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ye-tanu-mundna-be-mundna.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Kabīr",
-    "queueNumber": 226
   },
   {
     "slug": "mat-kar-moh-too-hari-bhajan-ko-maan-re",
@@ -6189,41 +6190,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 469
   },
   {
-    "slug": "charan-tumhare-kashi-meri",
-    "queueId": "1a8dcadd",
-    "title": "Caraṇ Tumhāre Kāśī Merī",
-    "credit": "",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śirḍī Sāī"
-    ],
-    "searchAliases": [
-      "Charan Tumhare Kashi Meri",
-      "Charan Tumhari Kashi Meri",
-      "Mere Sai Baba",
-      "Mere Sai",
-      "Caran Tumhare Kasi Meri",
-      "Sirdi Sai"
-    ],
-    "writer": "",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a7627c6c8f44b2caebb9db2fe8baf43c4e4688518bd9abb96fdc5e00d7a41ca2.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/59b5a0c21ecac2330a5082d3848b24389c2c6f3bdd51e36c2d9092a4cc5fc97d.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śirḍī Sāī",
-    "queueNumber": 724
-  },
-  {
     "slug": "bayasi-bandudu",
     "queueId": "2fba9523",
     "title": "Bayasi Bandudu",
@@ -6975,7 +6941,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Nāmadev",
     "singer": "Dnyaneshwar Meshram",
-    "composer": "",
+    "composer": "Dnyaneshwar Meshram",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/utha-utha-sadhu-sant-meshram-c030f2efd4258a22a0cf95d80593d134633407e4f3fee3ea8f1dd004259c12d1.m4a",
@@ -7781,7 +7747,7 @@ window.BHAKTI_SONGS = [
       "Nar Tan Bar Bar Nahin Milta",
       "Aaya Saran Tihare"
     ],
-    "writer": "",
+    "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
     "composer": "",
     "audioSources": [
@@ -7842,9 +7808,9 @@ window.BHAKTI_SONGS = [
       "Aaya Saran Tihare",
       "Na Ye Tera Na Ye Mera"
     ],
-    "writer": "",
+    "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
-    "composer": "",
+    "composer": "Hari Om Sharan",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c2e2ee6c6b3dfc6059a968493393fc32eeb30a96b94e13b114e162f14ff60dc6.webm",
@@ -7919,6 +7885,51 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 549
+  },
+  {
+    "slug": "jo-kachu-sankat-hoye-hamaro",
+    "queueId": "57e8dd36",
+    "title": "Jo Kachu Saṅkaṭa Hoe Hamāro",
+    "credit": "Tulsīdās · Hari Om Sharan",
+    "languageTags": [
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Hanuman",
+      "Tulsidas · Hari Om Sharan",
+      "Tulsidas",
+      "Rama",
+      "Tulasīdāsa",
+      "Tulasidas",
+      "Tulsi Das",
+      "Goswami Tulsidas",
+      "Jo Kachu Sankat Hoye Hamaro",
+      "Jo Kachu Saṅkaṭ Hoye Hamāro",
+      "Sita",
+      "Vaidehi",
+      "Sita Ram",
+      "Rama and Sita",
+      "Shakti",
+      "Sakti"
+    ],
+    "writer": "Tulsīdās",
+    "singer": "Hari Om Sharan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jo-kachu-sankat-hoye-hamaro.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "writerAttribution": "Poet (opening verse)",
+    "subtitle": "Hanumān",
+    "queueNumber": 101
   },
   {
     "slug": "sankat-mochan-naam-tiharo",
@@ -8146,48 +8157,6 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Hanumān",
     "queueNumber": 190
-  },
-  {
-    "slug": "jo-kachu-sankat-hoye-hamaro",
-    "queueId": "57e8dd36",
-    "title": "Jo Kachu Saṅkaṭa Hoe Hamāro",
-    "credit": "Tulsīdās · Hari Om Sharan",
-    "languageTags": [
-      "Awadhi"
-    ],
-    "subjectTags": [
-      "Hanumān",
-      "Rāma",
-      "Sītā",
-      "Śakti"
-    ],
-    "searchAliases": [
-      "Hanuman",
-      "Tulsidas · Hari Om Sharan",
-      "Tulsidas",
-      "Rama",
-      "Tulasīdāsa",
-      "Tulasidas",
-      "Tulsi Das",
-      "Goswami Tulsidas",
-      "Jo Kachu Sankat Hoye Hamaro",
-      "Jo Kachu Saṅkaṭ Hoye Hamāro"
-    ],
-    "writer": "Tulsīdās",
-    "singer": "Hari Om Sharan",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jo-kachu-sankat-hoye-hamaro.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "sectionPoets": [
-      "Tulsīdās"
-    ],
-    "writerAttribution": "Poet (opening verse)",
-    "subtitle": "Hanumān",
-    "queueNumber": 101
   },
   {
     "slug": "sampurna-sundarakanda",
@@ -8712,9 +8681,9 @@ window.BHAKTI_SONGS = [
       "Teri Krpa Ko Maimne Paya",
       "Rama"
     ],
-    "writer": "",
+    "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
-    "composer": "",
+    "composer": "Hari Om Sharan",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8de704910335fe8975f84948ed85e6cf313e6a7a236403e50a822f3d25c61e06.webm",
@@ -8762,7 +8731,8 @@ window.BHAKTI_SONGS = [
       }
     ],
     "sectionPoets": [
-      "Tulsīdās"
+      "Tulsīdās",
+      "Hari Om Sharan"
     ],
     "subtitle": "Rāma",
     "queueNumber": 457
@@ -9720,6 +9690,41 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kālī",
     "queueNumber": 120
+  },
+  {
+    "slug": "charan-tumhare-kashi-meri",
+    "queueId": "1a8dcadd",
+    "title": "Caraṇ Tumhāre Kāśī Merī",
+    "credit": "Mukund Bhalerao · Jaydeep Vaidya · Devendra Bhome",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śirḍī Sāī"
+    ],
+    "searchAliases": [
+      "Charan Tumhare Kashi Meri",
+      "Charan Tumhari Kashi Meri",
+      "Mere Sai Baba",
+      "Mere Sai",
+      "Caran Tumhare Kasi Meri",
+      "Sirdi Sai"
+    ],
+    "writer": "Mukund Bhalerao",
+    "singer": "Jaydeep Vaidya",
+    "composer": "Devendra Bhome",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a7627c6c8f44b2caebb9db2fe8baf43c4e4688518bd9abb96fdc5e00d7a41ca2.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/59b5a0c21ecac2330a5082d3848b24389c2c6f3bdd51e36c2d9092a4cc5fc97d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śirḍī Sāī",
+    "queueNumber": 724
   },
   {
     "slug": "kabir-ke-barah-dohe",
@@ -14497,7 +14502,7 @@ window.BHAKTI_SONGS = [
     "slug": "hrid-kaumolo-monche",
     "queueId": "01890db3",
     "title": "Hṛdkamala Mañce Dole Karālabadanī Śyāmā",
-    "credit": "Rāmprasād Sen · Naren K. Schreiner",
+    "credit": "Rāmprasād Sen · Naren K. Schreiner · Ajoy Chakrabarty",
     "languageTags": [
       "Bengali"
     ],
@@ -14516,7 +14521,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Rāmprasād Sen",
     "singer": "Naren K. Schreiner",
-    "composer": "",
+    "composer": "Ajoy Chakrabarty",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c018820dbed750febda6bf9f0667590c415b5a042be5de5f1659eb169a1017b5.webm",
@@ -14534,7 +14539,7 @@ window.BHAKTI_SONGS = [
     "slug": "kole-tule-ne-ma-kali",
     "queueId": "ae187db2",
     "title": "Kole Tule Ne Mā Kālī",
-    "credit": "Atul Kṛṣṇa Mitra · Naren K. Schreiner",
+    "credit": "Atul Kṛṣṇa Mitra · Naren K. Schreiner · Paramahansa Yogananda",
     "languageTags": [
       "Bengali"
     ],
@@ -14553,7 +14558,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Atul Kṛṣṇa Mitra",
     "singer": "Naren K. Schreiner",
-    "composer": "",
+    "composer": "Paramahansa Yogananda",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c158fde25080680ce4ea1fbf3c4d16d9fc6e2ec624725436505de95de92af045.webm",
@@ -14628,7 +14633,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Rāmprasād Sen",
     "singer": "Naren K. Schreiner",
-    "composer": "",
+    "composer": "Naren K. Schreiner",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/129482699a1009b9c11cb26f545bcc9f031a0505aaee678bd6273cd54a314c85.webm",
@@ -14646,7 +14651,7 @@ window.BHAKTI_SONGS = [
     "slug": "jatane-hridaye-rekho",
     "queueId": "8b018525",
     "title": "Yatane Hṛdaẏe Rekho",
-    "credit": "Kamalākānta Bhaṭṭācārya · Naren K. Schreiner",
+    "credit": "Kamalākānta Bhaṭṭācārya · Naren K. Schreiner · Ajoy Chakrabarty",
     "languageTags": [
       "Bengali"
     ],
@@ -14667,7 +14672,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Kamalākānta Bhaṭṭācārya",
     "singer": "Naren K. Schreiner",
-    "composer": "",
+    "composer": "Ajoy Chakrabarty",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dd0a1b23f3618e79bac21eae4955b5e1eb0f03a9b5ad20646acf12fe969b1d1e.webm",
@@ -14685,7 +14690,7 @@ window.BHAKTI_SONGS = [
     "slug": "esho-ma-hridayarama",
     "queueId": "a11534b4",
     "title": "Eso Mā Eso Mā Hṛdaẏaramā",
-    "credit": "Naren K. Schreiner",
+    "credit": "Puṇḍarīkākṣa Mukhopādhyāẏ · Naren K. Schreiner",
     "languageTags": [
       "Bengali"
     ],
@@ -14700,9 +14705,11 @@ window.BHAKTI_SONGS = [
       "Shyama Sangeet",
       "Eso Ma Eso Ma Hrdayarama",
       "Parvati",
-      "Sakti"
+      "Sakti",
+      "Pundarikaksha Mukhopadhyay",
+      "Pundarikaksha Mukhopadhaya"
     ],
-    "writer": "",
+    "writer": "Puṇḍarīkākṣa Mukhopādhyāẏ",
     "singer": "Naren K. Schreiner",
     "composer": "",
     "audioSources": [
@@ -24050,7 +24057,7 @@ window.BHAKTI_SONGS = [
     "slug": "vithu-mauli-tu-mauli-jagachi",
     "queueId": "03b92f6e",
     "title": "Viṭhū Māūlī Tū Māūlī Jagācī",
-    "credit": "Jagdish Khebudkar · Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
+    "credit": "Jagdish Khebudkar · Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar · Anil-Arun",
     "languageTags": [
       "Marathi"
     ],
@@ -24068,7 +24075,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Jagdish Khebudkar",
     "singer": "Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
-    "composer": "",
+    "composer": "Anil-Arun",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b13471bd64d56542abd1fa3d57db713c4face185bac9d3ac45c974eb7feb530b.webm",
@@ -25106,7 +25113,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Svāmī Vivekānanda",
     "singer": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
-    "composer": "",
+    "composer": "Svāmī Vivekānanda",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/69ec422c1ac2e36d073cfc513a788ea9f2e1984207fc3c65b24906bb3e3c7bb6.webm",
@@ -25218,8 +25225,7 @@ window.BHAKTI_SONGS = [
       "Bengali"
     ],
     "subjectTags": [
-      "Lokanātha Gosvāmī",
-      "Prabhupāda"
+      "Lokanātha Gosvāmī"
     ],
     "searchAliases": [
       "Sri Guru Vandana",
@@ -26995,4 +27001,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "6e57f40426f3423d889b2ab5b789818a6d786568f6767658701634abf4d417be";
+window.BHAKTI_SHUFFLE_REVISION = "84e7c50fa6128469b5727dc408020e638ed5fcc8cf1ca7cde568d50e12897ef6";

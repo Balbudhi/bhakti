@@ -106,6 +106,8 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
   assert.equal(creditLine({writer: 'Tulsīdās', singer: 'Hari Om Sharan'}), 'Poet Tulsīdās · Singer Hari Om Sharan');
   assert.equal(creditLine({writer: '', singer: 'Maninder Ji'}), 'Singer Maninder Ji');
   assert.equal(creditLine({writer: 'Kabīr', singer: ''}), 'Poet Kabīr');
+  assert.equal(creditLine({writer: 'A', singer:'B & A & C', singers:['B','A','C'], composer:'A'}),
+    'Poet · Composer A · Singers B, A, and C');
   assert.equal(creditLine({writer: 'X', singer: 'X'}), 'Poet · Singer X');
   assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'Poet Vyāsa');
   assert.equal(creditLine({ensemble: 'Bhawan'}), '');
@@ -364,15 +366,15 @@ test('individual singer and source poet facets reach the performance without spl
   assert.deepEqual(visible(app), ['one']);
   assert.equal(app.list.querySelector('[data-song-slug="one"] .credit').textContent, 'Kabīr · A · B · Mīrābāī');
   assert.equal(app.api.creditLine(app.controller.getVisibleSongs()[0]),
-    'Poet (adaptation) Kabīr · Singer A · Singer B · Poet (part) Mīrābāī');
+    'Poet (adaptation) Kabīr · Singers A and B · Poet (part) Mīrābāī');
   app.search.value = 'mirabai';
   app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
   assert.deepEqual(visible(app), ['one']);
   assert.equal(app.api.creditLine({credit:'Bare name'}), '');
   assert.equal(app.api.creditLine({composer:'X'}), 'Composer X');
   assert.equal(app.api.creditLine({writer:'A', writerAttribution:'Recital'}), 'Poet A');
-  assert.equal(app.api.creditLine({composer:'A & B'}), 'Composers A & B');
-  assert.equal(app.api.creditLine({singer:'A', composer:'A & B'}), 'Singer · Composer A · Composer B');
+  assert.equal(app.api.creditLine({composer:'A & B'}), 'Composers A and B');
+  assert.equal(app.api.creditLine({singer:'A', composer:'A & B'}), 'Singer A · Composers A and B');
 });
 
 test('following a reader credit selects that role alone and reveals the actual button', () => {
