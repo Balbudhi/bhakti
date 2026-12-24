@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Mā Go Muchiẏe De Mor",
   "subtitle": "Kālī",
-  "credit": "Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
-  "writer": "",
+  "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
   "composer": "",
   "languages": [

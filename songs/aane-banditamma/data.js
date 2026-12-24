@@ -3,7 +3,7 @@ window.SONG_META = {
   "writer": "Purandaradāsa",
   "writerAttribution": "Poet",
   "singer": "Dr. Vidyabhushana",
-  "composer": "",
+  "composer": "Purandaradāsa",
   "credit": "Purandaradāsa · Dr. Vidyabhushana",
   "languages": [
     "Kannada"

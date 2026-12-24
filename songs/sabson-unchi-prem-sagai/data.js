@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Sabsoṃ Ū̃cī Prem Sagāī",
   "subtitle": "Kṛṣṇa",
-  "credit": "Sūrdās",
-  "pageCredit": "Sūrdās",
+  "credit": "Sūrdās · Raj Kamal",
+  "pageCredit": "Raj Kamal",
   "writer": "Sūrdās",
-  "singer": "",
-  "composer": "",
+  "singer": "Raj Kamal",
+  "composer": "Raj Kamal",
   "languages": [
     "Braj"
   ],
@@ -16,6 +16,10 @@ window.SONG_META = {
     "Sabsau Unchi Prem Sagai",
     "Sabse Unchi Prem Sagai",
     "Sabsom Uci Prem Sagai",
+    "Sabso Oonchi Prem Sagai",
+    "B. R. Chopra Mahabharat",
+    "Mahabharat",
+    "Rajkamal",
     "Surdas",
     "Krsna"
   ],
