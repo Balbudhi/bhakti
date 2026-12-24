@@ -8,7 +8,7 @@ seeking and update adoption must preserve the current listening session. Investi
 the reported iPhone Home Screen app cross-launch and floating player without
 claiming that a plausible cause is a reproduced device failure.
 
-### Background track changes, resumed sound and Mac transport keys (2026-12-23)
+### Background track changes, resumed sound and cross-platform media controls (2026-12-23)
 
 Start the next queue occurrence on the same audio node at natural completion.
 Accept a terminal pause with native `ended` already true if
@@ -26,9 +26,11 @@ paused recording to its current point in the gesture, as a lyric tap would.
 Preserve paused scrubs, deferred lyrics, replay from the end and user volume.
 
 Refresh native actions when asynchronous playlist restoration finishes.
-Route unmodified F7/F9 and previous/next media key events delivered to the page
-through the existing queue actions. Respect boundaries and repeat, handled
-keys, editing and key repeats. Never invent a next song for a standalone reader.
+Use Media Session previous/next actions and standard MediaTrackPrevious and
+MediaTrackNext events delivered to the page. Leave all numbered function keys
+to the browser and operating system, even when both queue actions are available.
+Respect boundaries, repeat, handled keys and editing. Never invent a next song
+for a standalone reader.
 
 Exercise the existing DOM, controller, bootstrap and adapter tests first.
 Change the controller before its queue callers, harden the adapter independently,
@@ -40,8 +42,7 @@ device checks.
 The assembled player ran three muted hosted recordings in the in-app Browser.
 With simulated hidden visibility it advanced before the reader returned and
 repeated the same occurrence at zero. On return, Play sought to the paused
-position before resuming. Browser F9 moved to the third track and F7 back to
-the second. The player stayed at the bottom with no horizontal overflow at
+position before resuming. The player stayed at the bottom with no horizontal overflow at
 390, 768, 1440 and 1920 px. Controlled tests also exercised an unavailable
 history API, late completion, a cancelled deferred lyric seek, shared playlist
 startup and frozen clocks. All 60,712 ready and deferred line seeks matched

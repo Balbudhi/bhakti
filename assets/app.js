@@ -1418,16 +1418,17 @@
       if (!queueSheet.hidden) closeQueue({ returnFocus: true });
       return;
     }
-    // macOS may deliver a system action, a media key, or a function key.
-    // Only consume keys with an available action in this listening session.
+    // Some browsers deliver a track command as a key event instead of
+    // a Media Session action. Leave the hardware layout to the OS.
+    const key = !event.key || event.key === "Unidentified" ? event.code : event.key;
+    if (key !== "MediaTrackPrevious" && key !== "MediaTrackNext") return;
     if (event.defaultPrevented || event.repeat || event.isComposing
       || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
       || event.target?.isContentEditable || event.target?.closest?.("input, textarea, select, [role=textbox]")) return;
-    const key = !event.key || event.key === "Unidentified" ? event.code : event.key;
-    if ((key === "F7" || key === "MediaTrackPrevious") && canPrevious()) {
+    if (key === "MediaTrackPrevious" && canPrevious()) {
       event.preventDefault();
       previousQueue();
-    } else if ((key === "F9" || key === "MediaTrackNext") && canNext()) {
+    } else if (key === "MediaTrackNext" && canNext()) {
       event.preventDefault();
       advanceQueue();
     }
