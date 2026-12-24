@@ -22,11 +22,22 @@ window.SONG_META = {
     "Yuddha Kanda",
     "Surya",
     "Adityahrdayam",
-    "Valmiki"
+    "Valmiki",
+    "Agastya"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=6oIrgLehqKA",
   "writerAttribution": "Poet (Rāmāyaṇa verses)",
   "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "Rāma Rāma Mahābāho",
+      "note": "Agastya, the hymn’s seer (ṛṣi), teaches it to Rāma."
+    },
+    {
+      "sequenceIndex": 53,
+      "title": "Evam Uktvā",
+      "poet": "Vālmīki"
+    },
     {
       "sequenceIndex": 64,
       "title": "Sūrya Prārthanā",
