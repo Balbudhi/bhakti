@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Rāmjī Kī Niklī Savārī",
   "subtitle": "Rāma",
-  "credit": "Anand Bakshi · Mohammed Rafi",
+  "credit": "Anand Bakshi · Mohammed Rafi · Laxmikant–Pyarelal",
   "pageCredit": "Mohammed Rafi",
   "writer": "Anand Bakshi",
   "singer": "Mohammed Rafi",
-  "composer": "",
+  "composer": "Laxmikant–Pyarelal",
   "languages": [
     "Hindi"
   ],

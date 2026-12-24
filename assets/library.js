@@ -343,19 +343,16 @@
     const add = (name, role) => {
       if (name) people.set(name, [...(people.get(name) || []), role]);
     };
-    writersFor(song).forEach(name => add(name, song.writerAttribution || "Poet"));
+    const poetRole = /^Poet(?: \([^)]+\))?$/.test(song.writerAttribution) ? song.writerAttribution : "Poet";
+    writersFor(song).forEach(name => add(name, poetRole));
     add(song.originalPoet, "Poet (original)");
     singersFor(song).forEach(name => add(name, "Singer"));
-    add(song.vocalist, "Vocalist");
     const composers = splitNames(song.composer);
-    if (namesOnly) {
+    if (namesOnly || composers.some(name => people.has(name))) {
       composers.forEach(name => add(name, "Composer"));
-      splitNames(song.musicDirector).forEach(name => add(name, "Music direction"));
     } else {
       add(song.composer, composers.length > 1 ? "Composers" : "Composer");
-      add(song.musicDirector, "Music direction");
     }
-    add(song.translator, song.translatorAttribution || "Translation");
     for (const poet of new Set(song.sectionPoets || [])) {
       if (!people.get(poet)?.some(role => role.startsWith("Poet"))) add(poet, "Poet (part)");
     }

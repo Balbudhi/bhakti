@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Sumiran Kar Le Manvā",
   "subtitle": "Rāma",
-  "credit": "P. K. Mishra · Kavita Krishnamurthy",
+  "credit": "P. K. Mishra · Kavita Krishnamurthy · Vanraj Bhatia",
   "pageCredit": "Kavita Krishnamurthy",
   "writer": "P. K. Mishra",
   "singer": "Kavita Krishnamurthy",
-  "composer": "",
+  "composer": "Vanraj Bhatia",
   "languages": [
     "Hindi",
     "Awadhi"

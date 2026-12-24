@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Maṃdirāt Aṃtarāt Toc Nāṃdat Āhe",
   "subtitle": "Dattātreya",
-  "credit": "Sudhir Moghe",
+  "credit": "Sudhir Moghe · Sudhir Phadke",
   "pageCredit": "Sudhir Moghe",
   "writer": "Sudhir Moghe",
   "singer": "",
-  "composer": "",
+  "composer": "Sudhir Phadke",
   "languages": [
     "Marathi"
   ],

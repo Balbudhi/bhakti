@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Maneri Bāsanā Śyāmā",
   "subtitle": "Kālī",
-  "credit": "Dāśarathi Rāẏ · Pannalal Bhattacharya",
+  "credit": "Dāśarathi Rāẏ · Pannalal Bhattacharya · Prafulla Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Dāśarathi Rāẏ",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prafulla Bhattacharya",
   "languages": [
     "Bengali"
   ],

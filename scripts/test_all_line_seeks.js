@@ -44,7 +44,11 @@ function setup(slug) {
     return [label.textContent, row.querySelector("dd").textContent];
   });
   const initial = credits();
-  assert.ok(!initial.some(([role]) => role.split(" · ").includes("Recital")), slug + ": ensemble is search metadata");
+  for (const [roles] of initial) {
+    for (const role of roles.split(" · ")) {
+      assert.match(role, /^(?:Poet(?: \([^)]+\))?|Singer|Composers?)$/, slug);
+    }
+  }
   const meta = window.SONG_META;
   assert.equal(window.document.querySelector(".song-title").textContent, meta.title, slug);
   assert.equal(window.document.querySelector(".song-source-note")?.textContent, meta.sourceNote, slug);

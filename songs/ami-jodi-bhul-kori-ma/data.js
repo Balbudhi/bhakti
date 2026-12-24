@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Prakashkali Ghoshal",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prakashkali Ghoshal",
   "languages": [
     "Bengali"
   ],

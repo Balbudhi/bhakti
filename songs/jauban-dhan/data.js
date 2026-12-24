@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jobaṇ Dhan",
   "subtitle": "",
-  "credit": "Kabīr · Kavita Seth",
+  "credit": "Kabīr · Kavita Seth · Sounds of Isha",
   "pageCredit": "Kavita Seth",
   "writer": "Kabīr",
   "singer": "Kavita Seth",
-  "composer": "",
+  "composer": "Sounds of Isha",
   "languages": [
     "Rajasthani"
   ],

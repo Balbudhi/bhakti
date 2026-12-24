@@ -272,8 +272,13 @@ other titles in search aliases. Keep the title consistent throughout. Label role
 on the static song page, in the live reader and in the playlist. Catalogue rows
 show each name once
 with middle dots between names. Check both prerendered and filtered rows.
-For a collective or label, check the release’s individual writing and music
-credits. Production or artist billing alone establishes neither role.
+Use Poet, Singer and Composer for public credits. Check the exact recording’s
+description and role-specific release credits. Name the individual singers,
+writers and composers where known. Keep a real performing group billed as
+such when individual voices are unidentified. A channel, uploader, artist
+listing, label, producer or director alone cannot establish who sang or
+composed. Keep such names searchable through aliases. Music direction is
+source metadata only. Omit unsupported roles, even if no visible credit remains.
 
 - Use hidden `searchAliases` for film titles, common spellings and likely searches.
   Apply them to every verified recording from that film, including short excerpts.

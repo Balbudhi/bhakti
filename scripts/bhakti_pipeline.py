@@ -500,12 +500,11 @@ def normalise_jobs(options: argparse.Namespace) -> list[dict[str, Any]]:
         override = supplied_override or source_credit_override(metadata)
         title = (override.get("title") or fields.get("song")
                  or re.sub(r"\s+with lyrics\b.*$", "", raw_title.split("|")[0], flags=re.I).strip())
-        source_artist = str(metadata.get("uploader") or metadata.get("channel") or "").strip()
-        title_artist = source_artist if (source_artist and naming.compact(source_artist) in naming.compact(raw_title)) else ""
         writer = (override.get("writer") or fields.get("lyricist") or fields.get("lyrics")
                   or fields.get("poet") or fields.get("author") or fields.get("written by") or "")
-        singer = (override.get("singer") or fields.get("artist") or fields.get("singer")
-                  or fields.get("sung by") or fields.get("vocalist") or title_artist)
+        # A label can be the channel, artist and producer without singing.
+        singer = override.get("singer", fields.get("singer") or fields.get("singers")
+                              or fields.get("sung by") or fields.get("vocals") or fields.get("vocalist") or "")
         composer = (override.get("composer") or fields.get("composer")
                     or fields.get("composed") or fields.get("music") or "")
         music_director = (override.get("musicDirector") or fields.get("music director")
@@ -5932,13 +5931,15 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
     escape = lambda text: (str(text).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
                            .replace('"', "&quot;").replace("'", "&#39;"))
     people: dict[str, list[str]] = {}
-    for field, label in (("writer", str(meta.get("writerAttribution") or "Poet")),
+    poet_role = str(meta.get("writerAttribution") or "Poet")
+    if not re.fullmatch(r"Poet(?: \([^)]+\))?", poet_role):
+        poet_role = "Poet"
+    for field, label in (("writer", poet_role),
                          ("originalPoet", "Poet (original)"),
-                         ("translator", str(meta.get("translatorAttribution") or "Translation")),
-                         ("singer", "Singer"), ("vocalist", "Vocalist"),
-                         ("composer", "Composer"), ("musicDirector", "Music direction")):
+                         ("singer", "Singer"), ("composer", "Composer")):
         value = str(meta.get(field) or "").strip()
-        group = field != "writer" and (field != "singer" or meta.get("singerGroup"))
+        group = (field == "originalPoet" or (field == "singer" and meta.get("singerGroup"))
+                 or (field == "composer" and not any(name in people for name in credit_names(value))))
         for person in credit_names(value, group):
             if field == "composer" and len(credit_names(person)) > 1:
                 label = "Composers"
@@ -5962,7 +5963,7 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
     canonical = f"{SITE_ORIGIN}/songs/{slug}/"
     subtitle = str(meta.get("subtitle") or "").strip()
     heading = f"{title} — {subtitle}" if subtitle else title
-    performer = str(meta.get("singer") or meta.get("vocalist") or "").strip()
+    performer = str(meta.get("singer") or "").strip()
     song_asset_version = str(meta.get("songAssetVersion") or "touch-20261023")
     data_asset_version = str(meta.get("dataAssetVersion") or "contract-20260827-8")
     description = (f"{heading}: synchronised devotional lyrics with IAST transliteration, "
@@ -6297,12 +6298,12 @@ def _generate(song_dir: Path, job: dict[str, Any], source: dict[str, Any], audit
     translator = naming.canonical_person(job.get("translator", ""))
     translator_attribution = str(job.get("translatorAttribution", "")).strip()
     writer_attribution = str(job.get("writerAttribution", "")).strip()
-    singer = naming.canonical_person(job.get("singer") or source.get("artist") or "")
+    singer = naming.canonical_person(job.get("singer") or job.get("vocalist") or "")
     vocalist = naming.canonical_person(job.get("vocalist", ""))
     composer = naming.canonical_person(job.get("composer") or source.get("composer") or "")
     music_director = naming.canonical_person(job.get("musicDirector", ""))
     ensemble = str(job.get("ensemble") or "").strip()
-    distinct_people = list(dict.fromkeys(person for person in (writer, translator, singer, composer, music_director) if person))
+    distinct_people = list(dict.fromkeys(person for person in (writer, singer, composer) if person))
     credit = str(job.get("credit", "")).strip() or " · ".join(distinct_people)
     page_credit = str(job.get("pageCredit", "")).strip() or singer or credit
     subjects = tag_taxonomy.merge_subject_tags(job.get("subjectTags", []), lines)
@@ -6313,7 +6314,7 @@ def _generate(song_dir: Path, job: dict[str, Any], source: dict[str, Any], audit
     )
     languages = language_resolution["song_languages"]
     aliases = naming.search_aliases(
-        [job["slug"].replace("-", " "), title, subtitle, credit, page_credit,
+        [job["slug"].replace("-", " "), title, subtitle, credit, page_credit, source.get("artist") or "",
          writer, translator, singer, vocalist, composer, music_director, ensemble, *subjects, *languages],
         [*naming.person_search_aliases((job.get("writer"), job.get("translator"), job.get("singer"), job.get("vocalist"), job.get("composer"), job.get("musicDirector"), writer, translator, singer, vocalist, composer, music_director)),
          *(job.get("searchAliases") or [])],

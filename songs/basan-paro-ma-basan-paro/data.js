@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Basan Paro Mā Basan Paro",
   "subtitle": "Kālī",
-  "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya · Nikhil Chatterjee",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Nikhil Chatterjee",
   "languages": [
     "Bengali"
   ],

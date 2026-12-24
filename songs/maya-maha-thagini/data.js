@@ -2,10 +2,10 @@ window.SONG_META = {
   "title": "Māyā Mahā Ṭhaganī",
   "subtitle": "Nirguṇa",
   "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "pageCredit": "Kabīr",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
-  "composer": "",
+  "singer": "",
+  "composer": "Sounds of Isha",
   "languages": [
     "Hindi"
   ],
@@ -19,7 +19,8 @@ window.SONG_META = {
     "Alaap",
     "Maya Maha Thagani",
     "Kabir",
-    "Nirguna"
+    "Nirguna",
+    "Sounds of Isha"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=KVCFLGPcLdk",
   "audioSources": [

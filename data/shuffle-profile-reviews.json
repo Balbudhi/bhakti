@@ -408342,6 +408342,109 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "546d6533": {
+      "slug": "ji-ji-ra-gondhal",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "70a54477409a8351f5a48105019c21a7a6b518d86ebfecdcd2d0ea273107a5ef",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "993dc09eea4f9c1486f40b17c83eb6a1a6666602d55e55fee3e8a53bb405f3ca",
+          "extractionRequestIds": [
+            "32c8050be1e149e6be9a17de60a7e820"
+          ],
+          "reviewRequestIds": [
+            "9e0bf971307b4aca9a462409bc36da79"
+          ],
+          "coveredLineCount": 27
+        },
+        "features": {
+          "themes": [],
+          "actions": [
+            {
+              "id": "action.pilgrimage",
+              "weight": 0.28571428571428575
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.7142857142857143
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.shakti",
+              "weight": 0.28571428571428575,
+              "role": "worship_focus"
+            },
+            {
+              "id": "subject.shiva",
+              "weight": 0.7142857142857143,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "639b30fdffaf7259e8772dd7d2c159798b3ccbd318236ff955e328e5351b2262",
+        "mediaSha256": "0113394e51664d565e2a72affc8d59a51d1b9d343036f51d26d965eb8cdac559",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "opus",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 908.501
+        },
+        "receiptHash": "2e458b9f4fcda6e87a1d6adf9e6039208d1e47837c4eb6d9af07a66f097e4648",
+        "physical": {
+          "whole": {
+            "integratedLufs": -11.2,
+            "truePeakDbfs": 1.1,
+            "rmsDbfs": -10.558831300786412,
+            "centroidHz": 1531.1873455349678
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -11.471250625284595,
+              "centroidHz": 1160.1593494871945
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 908.492375,
+              "rmsDbfs": -10.558831300786412,
+              "centroidHz": 1531.1873455349678
+            },
+            "end": {
+              "startSeconds": 878.492375,
+              "endSeconds": 908.492375,
+              "rmsDbfs": -15.001869649698424,
+              "centroidHz": 1282.7260496450024
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }

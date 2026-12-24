@@ -3158,6 +3158,20 @@
         "sha256": "ac97cee5f28c821c6a13a1baf48b90ab77d779939422ae59e8bfb7742b6929da"
       }
     ],
+    "ji-ji-ra-gondhal": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/803191417b68c7ed15918757b369fae69dd52d905ed9b8d21a773b7dd35fb334.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "803191417b68c7ed15918757b369fae69dd52d905ed9b8d21a773b7dd35fb334",
+        "masterSha256": "0113394e51664d565e2a72affc8d59a51d1b9d343036f51d26d965eb8cdac559"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/56a7258c15a47616884b9abfa9ee9b3acb9c6225c122f1c4a31349ecf980b1ee.m4a",
+        "type": "audio/mp4",
+        "sha256": "56a7258c15a47616884b9abfa9ee9b3acb9c6225c122f1c4a31349ecf980b1ee",
+        "masterSha256": "c18c7f544e3f1b23e2884bd2141d33077e78e7156ee106a42b4590421eedfb9e"
+      }
+    ],
     "jiba-dale-dale-jae-lo": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jiba-dale-dale-jae-lo.webm",

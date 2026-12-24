@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Naiharvā Hamkā Na Bhāve",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Kabīr",
+  "pageCredit": "Kabīr",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
+  "singer": "",
   "composer": "",
   "languages": [
     "Hindi"
@@ -18,7 +18,8 @@ window.SONG_META = {
     "Naiharwa Humka Na Bhaave",
     "Naiharva Hamka Na Bhave",
     "Kabir",
-    "Nirguna"
+    "Nirguna",
+    "Sounds of Isha"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=5h2566_fTDw",
   "audioSources": [

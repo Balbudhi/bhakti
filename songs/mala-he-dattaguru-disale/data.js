@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Malā He Dattagurū Disale",
   "subtitle": "Dattātreya",
-  "credit": "Jagdish Khebudkar · Asha Bhosle",
+  "credit": "Jagdish Khebudkar · Asha Bhosle · Sudhir Phadke",
   "pageCredit": "Asha Bhosle",
   "writer": "Jagdish Khebudkar",
   "singer": "Asha Bhosle",
-  "composer": "",
+  "composer": "Sudhir Phadke",
   "languages": [
     "Marathi"
   ],

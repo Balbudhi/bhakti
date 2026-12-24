@@ -2,10 +2,10 @@ window.SONG_META = {
   "title": "Rāma Rasa",
   "subtitle": "Rāma",
   "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "pageCredit": "Kabīr",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
-  "composer": "",
+  "singer": "",
+  "composer": "Sounds of Isha",
   "languages": [
     "Rajasthani",
     "Hindi"

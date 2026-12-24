@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Shobha Joshi & Hemlata",
   "writer": "Ravindra Jain",
   "singer": "Shobha Joshi & Hemlata",
-  "composer": "",
+  "composer": "Ravindra Jain",
   "languages": [
     "Hindi",
     "Awadhi",

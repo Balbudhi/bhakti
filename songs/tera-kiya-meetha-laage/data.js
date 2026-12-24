@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Terā Kīā Mīṭhā Lāgai",
   "subtitle": "",
-  "credit": "Gurū Arjan · Bhai Lakhwinder Singh",
+  "credit": "Gurū Arjan · Bhai Lakhwinder Singh · N & J",
   "pageCredit": "Bhai Lakhwinder Singh",
   "writer": "Gurū Arjan",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Lakhwinder Singh",
   "vocalist": "",
-  "composer": "",
+  "composer": "N & J",
   "ensemble": "",
   "languages": [
     "Punjabi"

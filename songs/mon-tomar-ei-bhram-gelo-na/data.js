@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Man Tomār Ei Bhram Gela Nā",
   "subtitle": "Kālī",
-  "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya · Sushil Banerjee",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Sushil Banerjee",
   "languages": [
     "Bengali"
   ],

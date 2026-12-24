@@ -103,11 +103,20 @@ const ekNazar = bySlug("ek-nazar-dekha-tujhe");
 assert.deepEqual([ekNazar.writer, ekNazar.singer, ekNazar.composer],
   ["Maa Janani", "Aishwarya Nigam", "Sekar Venkatraman"]);
 assert.ok(matchesSearch(ekNazar, "Sounds of Isha"));
-for (const track of catalogue) {
-  assert.notEqual(track.writer, "Sounds of Isha", track.slug);
-  assert.notEqual(track.composer, "Sounds of Isha", track.slug);
+const ishaSingers = filterSongs(catalogue, {singers: ["Sounds of Isha"]});
+assert.ok(ishaSingers.includes(bySlug("bhulo-jaave-re")));
+for (const slug of ["kya-karun", "uma-maheshwara-stotram", "naiharwa", "nirguna-galiya",
+                    "ya-ghat-bheetar", "ji-ji-ra-gondhal"]) {
+  const recording = bySlug(slug);
+  assert.ok(matchesSearch(recording, "Sounds of Isha"), slug);
+  assert.ok(!ishaSingers.includes(recording), slug);
+  assert.ok(!recording.singer, slug);
 }
-assert.ok(filterSongs(catalogue, {singers: ["Sounds of Isha"]}).includes(bySlug("naiharwa")));
+for (const track of catalogue) assert.notEqual(track.writer, "Sounds of Isha", track.slug);
+assert.equal(bySlug("alakh-niranjan").composer, "Ram Miriyala & Sounds of Isha");
+assert.equal(bySlug("jauban-dhan").composer, "Sounds of Isha");
+assert.deepEqual(Array.from(bySlug("sojugada-suju-mallige").singers),
+  ["Ananya Bhat", "Bharath Naik", "Girish K.P"]);
 assert.equal(filterSongs(catalogue, {singers: ["Chorus"]}).length, 0);
 for (const [poet, slugs] of [
   ["Maa Janani", ["ek-nazar-dekha-tujhe"]],

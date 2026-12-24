@@ -580,8 +580,10 @@ function renderSongMeta() {
 
   hero.querySelectorAll(".song-attrib, .song-credit").forEach(element => element.remove());
   const people = new Map();
-  [["writer", meta.writerAttribution || "Poet"], ["originalPoet", "Poet (original)"], ["translator", meta.translatorAttribution || "Translation"], ["singer", "Singer"], ["vocalist", "Vocalist"], ["composer", "Composer"], ["musicDirector", "Music direction"]].forEach(([field, role]) => {
-    const group = field !== "writer" && (field !== "singer" || meta.singerGroup);
+  const poetRole = /^Poet(?: \([^)]+\))?$/.test(meta.writerAttribution) ? meta.writerAttribution : "Poet";
+  [["writer", poetRole], ["originalPoet", "Poet (original)"], ["singer", "Singer"], ["composer", "Composer"]].forEach(([field, role]) => {
+    const group = field === "composer" ? !creditNames(meta.composer || "").some(name => people.has(name))
+      : field === "originalPoet" || (field === "singer" && meta.singerGroup);
     for (const person of creditNames(String(meta[field] || ""), group)) {
       const label = field === "composer" && creditNames(person).length > 1 ? "Composers" : role;
       people.set(person, [...(people.get(person) || []), label]);

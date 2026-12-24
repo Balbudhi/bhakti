@@ -2,10 +2,10 @@ window.SONG_META = {
   "title": "Avadhūtā Gagan Ghaṭā Gaharānī",
   "subtitle": "Nirguṇa",
   "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "pageCredit": "Kabīr",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
-  "composer": "",
+  "singer": "",
+  "composer": "Sounds of Isha",
   "languages": [
     "Hindi"
   ],
@@ -17,7 +17,8 @@ window.SONG_META = {
     "Avadhuta Gagan Ghata Gehrani",
     "Avadhuta Gagan Ghata Gaharani",
     "Kabir",
-    "Nirguna"
+    "Nirguna",
+    "Sounds of Isha"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=2HUw-FcZq5c",
   "audioSources": [

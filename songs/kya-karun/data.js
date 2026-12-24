@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Kyā Karū̃ Kyā Nā Karū̃",
   "subtitle": "Guru",
-  "credit": "Utkarsh Naithani · Sounds of Isha · Maa Janani",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Utkarsh Naithani · Maa Janani",
+  "pageCredit": "Utkarsh Naithani",
   "writer": "Utkarsh Naithani",
-  "singer": "Sounds of Isha",
+  "singer": "",
   "composer": "Maa Janani",
   "languages": [
     "Hindi"
@@ -20,7 +20,8 @@ window.SONG_META = {
     "Kya Karu",
     "Kya Karun Kya Na Karun",
     "Kya Karoon Kya Na Karoon",
-    "Ek Taraf Hai Ghar Mera"
+    "Ek Taraf Hai Ghar Mera",
+    "Sounds of Isha"
   ],
   "musicDirector": "Sounds of Isha",
   "sourceUrl": "https://www.youtube.com/watch?v=41cn42LltI4",

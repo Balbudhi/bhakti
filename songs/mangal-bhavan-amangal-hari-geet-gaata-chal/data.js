@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Jaspal Singh",
   "writer": "Ravindra Jain",
   "singer": "Jaspal Singh",
-  "composer": "",
+  "composer": "Ravindra Jain",
   "languages": [
     "Awadhi",
     "Hindi"

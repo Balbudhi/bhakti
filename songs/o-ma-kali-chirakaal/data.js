@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "O Mā Kālī Cirakāli",
   "subtitle": "Kālī",
-  "credit": "Mahendranāth Bhaṭṭācārya · Pannalal Bhattacharya",
+  "credit": "Mahendranāth Bhaṭṭācārya · Pannalal Bhattacharya · Prafulla Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Mahendranāth Bhaṭṭācārya",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prafulla Bhattacharya",
   "languages": [
     "Bengali"
   ],

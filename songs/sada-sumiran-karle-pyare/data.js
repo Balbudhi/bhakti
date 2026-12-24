@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Sadā Sumiran Kar Le Pyāre",
   "subtitle": "Viṣṇu",
-  "credit": "Sandeep Khare · Sanjeev Abhyankar",
+  "credit": "Sandeep Khare · Sanjeev Abhyankar · Anand Kurhekar",
   "pageCredit": "Sanjeev Abhyankar",
   "writer": "Sandeep Khare",
   "singer": "Sanjeev Abhyankar",
-  "composer": "",
+  "composer": "Anand Kurhekar",
   "languages": [
     "Hindi",
     "Sanskrit"

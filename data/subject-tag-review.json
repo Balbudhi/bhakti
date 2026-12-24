@@ -7938,6 +7938,13 @@
         "inputHash": "9629081f5dcbf486574e601aa02e2e1515856f10e5115e3420d372930ebba11d",
         "reason": "The stanza defines a Vaiṣṇava by compassion and humility. It describes the devotee and does not address or praise Viṣṇu."
       }
+    },
+    "ji-ji-ra-gondhal": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "cfb0ac482b78cc1f34d2f4fc5dc13e36814232cc06ec3c3a43dccc4f27910651",
+        "reason": "The Marathi refrain syllable raṃ (रं) is a vocative call. The chant praises Mahādeva, invokes the Goddess and identifies the singers as Gondhalis of Śambhu. No prayer to Rāma occurs."
+      }
     }
   }
 }
