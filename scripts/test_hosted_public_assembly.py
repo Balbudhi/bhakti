@@ -6,7 +6,9 @@ import json
 import re
 import os
 from pathlib import Path
+import subprocess
 import tempfile
+from unittest import mock
 import unittest
 import yaml
 
@@ -23,7 +25,8 @@ class HostedPublicAssembly(unittest.TestCase):
                 self.assertEqual(len(uploads),1)
                 index,upload=uploads[0]
                 self.assertEqual(upload.get('with',{}).get('path','_site'),'_site')
-                self.assertTrue(any('python3 scripts/assemble_public_site.py' in step.get('run','') for step in steps[:index]),
+                self.assertTrue(any(command in step.get('run','') for step in steps[:index]
+                                    for command in ('python3 scripts/assemble_public_site.py', 'python3 scripts/song.py check')),
                     'all deploy paths must use the same maintained allowlist assembler')
 
     def test_actual_assembler_excludes_all_private_state_and_removes_stale_output(self):
@@ -140,3 +143,99 @@ class ReleaseAssembly(unittest.TestCase):
             self.assertIn(config['paths']['/assets/release-map.js'], config['shell'])
             self.assertNotIn('/sw.js', config['paths'])
             self.assertEqual(config['documents']['/index.html'], hashlib.sha256((root/'index.html').read_bytes()).hexdigest())
+
+
+class IntakePublication(unittest.TestCase):
+    """Publish only selected readers and their complete, reproducible shuffle inputs."""
+
+    def setUp(self):
+        workflow = yaml.safe_load((ROOT / '.github/workflows/run-bhakti-intake.yml').read_text())
+        self.inputs = workflow[True]['workflow_dispatch']['inputs']  # PyYAML reads "on" as True.
+        self.steps = workflow['jobs']['intake']['steps']
+
+    def test_release_paths_include_new_editions_and_exclude_private_or_unrelated_files(self):
+        from song import release_paths
+        shared = {'data/media.json', 'data/playback-levels.json', 'data/songs.js',
+                  'data/queue_numbers.json', 'data/shuffle-profiles.js', 'data/shuffle-profile-reviews.json',
+                  'data/shuffle-editions.json', 'assets/shuffle-edition.js', 'assets/shuffle-editions/23.js',
+                  'sitemap.xml'}
+        selected = {'songs/new-song/data.js', 'songs/new-song/index.html'}
+        other = {'songs/other/data.js'}
+        excluded = {'data/translation-review-status.json', 'songs/new-song/audio.mp3',
+                    'songs/new-song/.transcription/data.js', 'assets/shuffle-editions/notes.js'}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+            for name in shared | selected | other | excluded:
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(name)
+            self.assertEqual(set(release_paths(root, ['new-song'])), shared | selected)
+            paths = release_paths(root)
+            subprocess.run(['git', 'add', '--', *paths], cwd=root, check=True)
+            staged = subprocess.check_output(['git', 'ls-files'], cwd=root, text=True).splitlines()
+            self.assertEqual(set(staged), shared | selected | other)
+
+    def test_existing_archive_cannot_be_replaced_or_removed(self):
+        from song import release_paths
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            archive = root / 'assets/shuffle-editions/1.js'
+            archive.parent.mkdir(parents=True)
+            archive.write_text('published')
+            subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+            subprocess.run(['git', 'add', '--', str(archive)], cwd=root, check=True)
+            subprocess.run(['git', '-c', 'user.name=Test', '-c', 'user.email=test@example.org',
+                            'commit', '-qm', 'Initial edition', '--no-gpg-sign'], cwd=root, check=True)
+            archive.write_text('replacement')
+            with self.assertRaisesRegex(ValueError, 'published shuffle archive'):
+                release_paths(root)
+            archive.unlink()
+            with self.assertRaisesRegex(ValueError, 'published shuffle archive'):
+                release_paths(root)
+
+    def test_hosted_pipeline_requires_explicit_budget_and_keeps_inputs_out_of_logs(self):
+        import contextlib
+        import io
+        self.assertTrue(self.inputs['budget_usd']['required'])
+        self.assertNotIn('default', self.inputs['budget_usd'])
+        step = next(s for s in self.steps if 'scripts/bhakti_pipeline.py' in s.get('run', ''))
+        self.assertNotIn('OPENROUTER_API_KEY', step['env'])
+        self.assertIn('OPENROUTER_API_KEY_FILE', step['run'])
+        self.assertNotIn('BHAKTI_WORKFLOW_SONGS', step['env'])
+        source = step['run'].split("<<'PY'\n", 1)[1].split('\nPY', 1)[0]
+        url = 'https://example.org/private-query'
+        fixture = tempfile.TemporaryDirectory()
+        self.addCleanup(fixture.cleanup)
+        event = Path(fixture.name) / 'event.json'
+        event.write_text(json.dumps({'inputs': {'songs': url}}))
+        for amount in ['0', '-3', 'nan', 'inf', '1.25']:
+            env = dict(BHAKTI_WORKFLOW_BUDGET=amount, GITHUB_EVENT_PATH=str(event), BHAKTI_WORKFLOW_WORKERS='2')
+            output = io.StringIO()
+            with self.subTest(amount=amount), mock.patch.dict(os.environ, env, clear=True), \
+                    mock.patch('socket.getaddrinfo', return_value=[(0, 0, 0, '', ('8.8.8.8', 443))]), \
+                    mock.patch('subprocess.call', return_value=0) as launch, \
+                    contextlib.redirect_stdout(output), self.assertRaises(SystemExit) as result:
+                exec(source, {})
+            self.assertNotIn(url, output.getvalue())
+            if amount == '1.25':
+                self.assertEqual(result.exception.code, 0)
+                self.assertEqual(launch.call_args.kwargs['stdout'], subprocess.DEVNULL)
+                self.assertEqual(launch.call_args.kwargs['stderr'], subprocess.DEVNULL)
+                args = launch.call_args.args[0]
+                self.assertEqual(args[args.index('--budget-usd') + 1], amount)
+                self.assertEqual(args[args.index('--url') + 1], url)
+            else:
+                launch.assert_not_called()
+
+    def test_clean_candidate_checked_before_push_and_upload(self):
+        steps = '\n'.join(s.get('run', s.get('uses', '')) for s in self.steps)
+        sequence = ['scripts/build_shuffle_editions.py', 'release_paths(ROOT)', 'git diff --cached --check',
+                    'git commit', 'git worktree add --detach', 'npm ci', 'python3 scripts/song.py check',
+                    'git diff --quiet HEAD', 'git push', 'actions/upload-pages-artifact']
+        positions = [steps.index(command) for command in sequence]
+        self.assertEqual(positions, sorted(positions))
+
+
+if __name__ == '__main__':
+    unittest.main()

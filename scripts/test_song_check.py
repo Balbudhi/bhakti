@@ -1,4 +1,5 @@
 """The local release runner executes the same explicit argv as the workflow."""
+import re
 import tempfile
 from pathlib import Path
 from types import SimpleNamespace
@@ -8,6 +9,12 @@ import song
 
 
 class SongCheckTests(unittest.TestCase):
+    def test_scripts_do_not_depend_on_a_specific_developers_home(self):
+        home = re.compile(r"/(?:Users|home)/[a-zA-Z0-9_.-]+/")
+        offenders = [path.name for path in sorted((song.ROOT / "scripts").glob("*.py"))
+                     if home.search(path.read_text(encoding="utf-8"))]
+        self.assertEqual(offenders, [])
+
     def test_real_workflow_keeps_subject_audit_flag_exactly_once(self):
         commands=song.check_commands((song.ROOT/'.github/workflows/deploy-pages.yml').read_text())
         subject=[c for c in commands if len(c)>1 and c[1]=='scripts/search_song_subjects.py']

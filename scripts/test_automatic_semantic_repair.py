@@ -1,4 +1,4 @@
-"""Executable design tests; production HEAD is deliberately not implemented yet.
+"""Regression tests for automatic semantic repair.
 
 Only provider/time replaced. Real schema validators, private files, hashes, and
 stage review/cache paths must run. Fictional provider output tests orchestration,
@@ -18,7 +18,7 @@ from unittest.mock import patch
 import bhakti_pipeline as pipeline
 from test_sense_decisions import decisions_for
 
-REAL_ROOT = Path('/Users/eeshan/Dev/bhakti')
+REAL_ROOT = Path(__file__).resolve().parents[1]
 
 
 def digest(obj):

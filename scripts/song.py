@@ -730,6 +730,32 @@ def credits():
     print(f"Refreshed {len(pages)} headers across {len(readers)} songs")
 
 
+def release_paths(root, slugs=None):
+    """List changed release files. Only a clean hosted intake selects all readers."""
+    from build_shuffle_editions import ARCHIVES, MANIFEST, REGISTRY
+    shared = {"data/media.json", "data/playback-levels.json", "data/songs.js",
+              "data/queue_numbers.json", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json",
+              "sitemap.xml", MANIFEST, REGISTRY}
+    status = subprocess.check_output(
+        ["git", "status", "--porcelain=v1", "-z", "--no-renames", "--untracked-files=all",
+         "--", *sorted(shared), ARCHIVES, "songs"], cwd=root)
+    paths = []
+    for row in status.split(b"\0"):
+        if not row:
+            continue
+        path = os.fsdecode(row[3:])
+        reader = re.fullmatch(r"songs/([a-z0-9][a-z0-9-]*)/(?:data\.js|index\.html)", path)
+        if re.fullmatch(rf"{re.escape(ARCHIVES)}/[1-9][0-9]*\.js", path):
+            if row[:2] not in (b"??", b"A "):
+                raise ValueError(f"Cannot change a published shuffle archive: {path}")
+        elif path not in shared and not (reader and (slugs is None or reader[1] in slugs)):
+            continue
+        if not (root / path).is_file() or (root / path).is_symlink():
+            raise ValueError(f"Expected a regular release file: {path}")
+        paths.append(path)
+    return paths
+
+
 def release(slugs):
     import bhakti_pipeline as pipeline
     known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
@@ -766,8 +792,14 @@ def release(slugs):
     # Publication mechanics do not establish or renew a translation review.
     # Keep its reviewed hash intact so changed text remains visibly unreviewed.
     check()
-    print("\nReady. Commit and push:\n  git add data sitemap.xml " + " ".join(f"songs/{s}" for s in slugs)
-          + "\n  git commit && git push origin HEAD:main")
+    if (ROOT / ".git").exists():
+        import shlex
+        files = shlex.join(release_paths(ROOT, slugs))
+        if files:
+            print(f"\nReview before publishing:\n  git add -- {files}\n  git diff --cached"
+                  f"\n  git commit -- {files} && git push origin HEAD:main")
+        else:
+            print("No release files changed.")
 
 
 def check_commands(workflow):

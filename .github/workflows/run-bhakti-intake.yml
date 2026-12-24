@@ -6,6 +6,10 @@ on:
       songs:
         description: "One publicly downloadable HTTPS media URL per line."
         required: true
+      budget_usd:
+        description: "Maximum authorized spend in USD for the entire run."
+        required: true
+        type: number
       workers:
         description: "Independent song workers."
         required: true
@@ -31,7 +35,7 @@ concurrency:
 
 jobs:
   intake:
-    if: github.actor == github.repository_owner
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     environment:
@@ -57,7 +61,7 @@ jobs:
           cargo install mp3rgain --version 3.20.0 --locked
           python -m pip install --upgrade pip
           python -m pip install --upgrade --pre "yt-dlp[default]"
-          python -m pip install "indic-transliteration>=2.3,<3" "numpy>=1.26,<3"
+          python -m pip install "indic-transliteration>=2.3,<3" "numpy>=1.26,<3" "PyYAML>=6,<7"
           install -d /home/runner/.config/yt-dlp
           printf '%s\n' '--js-runtimes node' '--extractor-args youtube:player_client=web_embedded' > /home/runner/.config/yt-dlp/config
           node --version
@@ -68,49 +72,69 @@ jobs:
 
       - name: Run production intake pipeline
         env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          BHAKTI_RUNNER_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           BHAKTI_GEMINI_PROVIDER: openrouter
           BHAKTI_API_MAX_CONCURRENCY: "3"
-          BHAKTI_WORKFLOW_SONGS: ${{ inputs.songs }}
+          BHAKTI_WORKFLOW_BUDGET: ${{ inputs.budget_usd }}
           BHAKTI_WORKFLOW_WORKERS: ${{ inputs.workers }}
         run: |
+          umask 077
+          test -n "$BHAKTI_RUNNER_KEY" || { echo "Missing intake credential"; exit 1; }
+          OPENROUTER_API_KEY_FILE=$(mktemp "$RUNNER_TEMP/bhakti-key.XXXXXXXX")
+          trap 'rm -f -- "$OPENROUTER_API_KEY_FILE"' EXIT
+          printf '%s' "$BHAKTI_RUNNER_KEY" > "$OPENROUTER_API_KEY_FILE"
+          unset BHAKTI_RUNNER_KEY
+          export OPENROUTER_API_KEY_FILE
           python3 - <<'PY'
-          import os
           import ipaddress
-          import shlex
+          import json
+          import math
+          import os
           import socket
           import subprocess
-          import sys
           from urllib.parse import urlparse
 
-          lines = [line.strip() for line in os.environ["BHAKTI_WORKFLOW_SONGS"].splitlines() if line.strip()]
+          # Step environment variables are shown in Actions logs.
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as event:
+              songs = json.load(event)["inputs"]["songs"]
+          lines = [line.strip() for line in songs.splitlines() if line.strip()]
           if not lines:
               raise SystemExit("workflow input 'songs' is empty")
           if len(lines) > 50:
               raise SystemExit("a hosted intake run is limited to 50 songs")
+          budget = os.environ["BHAKTI_WORKFLOW_BUDGET"]
+          if not math.isfinite(float(budget)) or float(budget) <= 0:
+              raise SystemExit("budget_usd must be positive and finite")
           workers = int(os.environ["BHAKTI_WORKFLOW_WORKERS"])
           if not 1 <= workers <= 7:
               raise SystemExit("workers must be between 1 and 7")
           for line in lines:
-              parsed = urlparse(line)
-              if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
-                  raise SystemExit(f"only public HTTPS media URLs without embedded credentials are accepted: {line}")
-              if len(line) > 4096 or parsed.hostname.casefold() == "localhost" or parsed.hostname.casefold().endswith(".local"):
-                  raise SystemExit(f"local or malformed media URL is not accepted: {line}")
-              addresses = socket.getaddrinfo(parsed.hostname, parsed.port or 443, type=socket.SOCK_STREAM)
+              try:
+                  parsed = urlparse(line)
+                  if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+                      raise SystemExit("only public HTTPS media URLs without embedded credentials are accepted")
+                  if len(line) > 4096 or parsed.hostname.casefold() == "localhost" or parsed.hostname.casefold().endswith(".local"):
+                      raise SystemExit("local or malformed media URL is not accepted")
+                  addresses = socket.getaddrinfo(parsed.hostname, parsed.port or 443, type=socket.SOCK_STREAM)
+              except (ValueError, OSError):
+                  raise SystemExit("invalid or unresolvable media URL") from None
               if not addresses or any(not ipaddress.ip_address(address[4][0].split("%", 1)[0]).is_global for address in addresses):
-                  raise SystemExit(f"media URL must resolve only to public internet addresses: {line}")
+                  raise SystemExit("media URL must resolve only to public internet addresses")
           command = [
               "python3",
               "scripts/bhakti_pipeline.py",
               "--publish",
+              "--budget-usd",
+              budget,
               "--workers",
               str(workers),
           ]
           for line in lines:
               command.extend(["--url", line])
-          print("Running:", " ".join(shlex.quote(part) for part in command))
-          raise SystemExit(subprocess.call(command))
+          # The pipeline and download tools can echo source URLs on failure.
+          if subprocess.call(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL):
+              raise SystemExit("Intake failed. Source details withheld from workflow logs.")
+          raise SystemExit(0)
           PY
 
       - name: Publish high-quality listener audio
@@ -119,42 +143,53 @@ jobs:
         run: |
           python3 scripts/publish_media_release.py
           python3 scripts/rebuild_public_readers.py
+          python3 scripts/build_shuffle_editions.py
           python3 scripts/audit_shuffle_profiles.py
+          python3 scripts/audit_youtube_trims.py
 
       - name: Commit generated readers
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet
           python3 - <<'PY'
           import subprocess
+          from scripts.song import ROOT, release_paths
 
-          changed = subprocess.run(
-              ["git", "status", "--porcelain=v1", "--untracked-files=all", "--", "data/media.json", "data/playback-levels.json", "data/songs.js", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json", "songs"],
-              check=True,
-              capture_output=True,
-              text=True,
-          ).stdout.splitlines()
-          allowed_names = {"data.js", "index.html"}
-          for row in changed:
-              path = row[3:]
-              if path in {"data/media.json", "data/playback-levels.json", "data/songs.js", "data/shuffle-profiles.js", "data/shuffle-profile-reviews.json"} or (path.startswith("songs/") and path.rsplit("/", 1)[-1] in allowed_names):
-                  subprocess.run(["git", "add", "--", path], check=True)
+          paths = release_paths(ROOT)
+          if paths:
+              subprocess.run(["git", "add", "--", *paths], check=True)
           PY
+          git diff --quiet
+          git diff --cached --stat
+          git diff --cached --check
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git commit -m "Bhakti: publish workflow-ingested readers" \
-            -m "Workflow-dispatched intake publishes and deploys without relying on a laptop."
-          git push
+          git commit -m "Bhakti: publish workflow-ingested readers"
           echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Check and assemble only the candidate commit
+        run: |
+          candidate="$RUNNER_TEMP/bhakti-candidate"
+          git worktree add --detach "$candidate" HEAD
+          (
+            cd "$candidate"
+            npm ci --ignore-scripts --no-audit --no-fund
+            python3 scripts/song.py check
+            git diff --quiet HEAD
+          )
+          test ! -e _site
+          mv "$candidate/_site" _site
+
+      - name: Push the checked commit
+        if: steps.commit.outputs.changed == 'true'
+        run: git push origin HEAD:main
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
-
-      - name: Assemble the published site
-        run: python3 scripts/assemble_public_site.py
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

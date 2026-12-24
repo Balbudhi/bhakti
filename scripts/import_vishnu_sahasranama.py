@@ -20,7 +20,7 @@ import source_word_map
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_SOURCE_ROOT = Path("/Users/eeshan/Dev/vedanta-timeline")
+DEFAULT_SOURCE_ROOT = Path.home() / "Dev" / "vedanta-timeline"
 SLUG = "vishnu-sahasranama"
 
 

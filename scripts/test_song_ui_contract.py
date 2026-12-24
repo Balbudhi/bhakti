@@ -102,14 +102,17 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('"all-subjects"', script)
         self.assertIn('"all-languages"', script)
 
-    def test_singers_have_individual_roles_unless_billed_as_a_group(self) -> None:
+    def test_shared_singer_credit_and_billed_ensemble(self) -> None:
         import re
-        for slug, expected in [
-            ("sai-baba-bolo", ["Mohammed Rafi", "Jani Babu", "Anup Jalota", "Anuradha Paudwal"]),
-            ("auga-na-jauga", ["Maulvi Haider Hassan Vehranwale Qawwal and Party"]),
+
+        for slug, label, names in [
+            ("sai-baba-bolo", "Singers", "Mohammed Rafi, Jani Babu, Anup Jalota, and Anuradha Paudwal"),
+            ("auga-na-jauga", "Singer", "Maulvi Haider Hassan Vehranwale Qawwal and Party"),
         ]:
-            page = (ROOT / "songs" / slug / "index.html").read_text(encoding="utf-8")
-            self.assertEqual(re.findall(r"<dt>Singer</dt><dd>([^<]+)</dd>", page), expected)
+            with self.subTest(slug=slug):
+                page = (ROOT / "songs" / slug / "index.html").read_text(encoding="utf-8")
+                credits = re.findall(r"<dt>(Singers?)</dt><dd>([^<]+)</dd>", page)
+                self.assertEqual(credits, [(label, names)])
 
     def test_every_text_layer_uses_the_same_interactive_word_mapping(self) -> None:
         script = (ROOT / "assets" / "song.js").read_text(encoding="utf-8")
@@ -151,7 +154,7 @@ class SongUiContractTests(unittest.TestCase):
         )
         self.assertEqual(
             ksetrajna["gloss"],
-            "The knower of the body and all experiences arising within it",
+            "Knower of the body, the field of experience",
         )
 
     def test_the_generator_still_reproduces_every_committed_song_page(self) -> None:
@@ -402,10 +405,10 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('parsed.username or parsed.password', workflow)
         self.assertIn("BHAKTI_GEMINI_PROVIDER: openrouter", workflow)
         self.assertIn("scripts/publish_media_release.py", workflow)
-        self.assertIn('default: "economy"', workflow)
-        self.assertIn('command.append("--economy")', workflow)
-        self.assertIn('BHAKTI_API_MAX_CONCURRENCY: "4"', workflow)
-        self.assertIn('path in {"data/media.json", "data/songs.js"}', workflow)
+        self.assertIn('"--budget-usd"', workflow)
+        self.assertIn('OPENROUTER_API_KEY_FILE', workflow)
+        self.assertIn('BHAKTI_API_MAX_CONCURRENCY: "3"', workflow)
+        self.assertIn('release_paths(ROOT)', workflow)
         self.assertNotIn('"audio.m4a", "audio.mp3"', workflow)
         self.assertNotIn("pull_request:", workflow)
         self.assertNotIn("repository_dispatch:", workflow)
