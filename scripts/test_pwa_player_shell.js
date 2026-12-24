@@ -385,26 +385,29 @@ test('track keys use the live queue and leave editing, modifiers and boundaries 
       {key,bubbles:true,cancelable:true,...options}));
     const add=song=>d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song,position:'end'}}));
     const index=()=>w.BHAKTI_APP.getQueue().currentIndex;
-    assert.equal(key('F9'),false);
+    assert.equal(key('MediaTrackNext'),false);
     for(const song of w.BHAKTI_SONGS.slice(0,2)) add(song);
-    assert.equal(key('F7'),false);
+    assert.equal(key('MediaTrackPrevious'),false);
     for(const option of ['altKey','shiftKey','metaKey','ctrlKey','repeat','isComposing'])
-      assert.equal(key('F9',{[option]:true}),false);
+      assert.equal(key('MediaTrackNext',{[option]:true}),false);
     const input=d.createElement('input');d.body.append(input);
-    assert.equal(key('F9',{},input),false);
-    input.addEventListener('keydown',e=>e.preventDefault());
-    key('F9',{},input);
+    assert.equal(key('MediaTrackNext',{},input),false);
+    d.body.addEventListener('keydown',e=>e.preventDefault(),{once:true});
+    key('MediaTrackNext');
     assert.equal(index(),0);
-    assert.equal(key('F9'),true);
+    assert.equal(key('MediaTrackNext'),true);
     assert.equal(index(),1);
     assert.equal(audio.dataset.songSlug,w.BHAKTI_SONGS[0].slug);
     assert.equal(audio.paused,false);
+    assert.equal(key('F7'),false);
+    assert.equal(key('Unidentified',{code:'F9'}),false);
+    assert.equal(index(),1);
     assert.equal(key('MediaTrackNext'),true);
     assert.equal(index(),2);
-    assert.equal(key('F9'),false);
+    assert.equal(key('MediaTrackNext'),false);
     assert.equal(key('MediaTrackPrevious'),true);
     assert.equal(index(),1);
-    assert.equal(key('Unidentified',{code:'F7'}),true);
+    assert.equal(key('Unidentified',{code:'MediaTrackPrevious'}),true);
     assert.equal(index(),0);
     await new Promise(resolve=>setImmediate(resolve));
   } finally {dom.window.close();}
