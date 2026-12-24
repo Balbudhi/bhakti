@@ -12,6 +12,9 @@ const vm = require("node:vm");
 const { JSDOM } = require("jsdom");
 const root = path.resolve(process.argv[2] || path.join(__dirname, ".."));
 const source = fs.readFileSync(path.join(root, "assets/song.js"), "utf8");
+const { createHash } = require("node:crypto");
+const spokenReviews = JSON.parse(fs.readFileSync(
+  path.join(__dirname, "..", "data", "spoken-passages.json"), "utf8")).songs;
 const catalogue = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, "data/songs.js"), "utf8"), catalogue);
 const songs = catalogue.window.BHAKTI_SONGS;
@@ -48,6 +51,19 @@ function setup(slug) {
     for (const role of roles.split(" · ")) {
       assert.match(role, /^(?:Poets?(?: \([^)]+\))?|Singers?|Composers?)$/, slug);
     }
+  }
+  // A spoken cue can be a prayer or unrelated dialogue. Require a contextual
+  // decision for the actual words in performance order, independent of timing.
+  const spoken = window.SONG_SEQUENCE.filter(entry => entry.section === "spoken").map(entry => {
+    const line = window.SONG_LINES[entry.ref];
+    return [entry.ref, entry.repeats || 1, line.source, line.english];
+  });
+  if (spoken.length) {
+    const fingerprint = createHash("sha256").update(JSON.stringify(spoken)).digest("hex");
+    assert.ok(spokenReviews[slug]?.reason?.trim() && spokenReviews[slug].sha256 === fingerprint,
+      slug + ": review spoken material against the recording boundary rules " + fingerprint);
+  } else {
+    assert.ok(!spokenReviews[slug], slug + ": retire obsolete spoken passage decision");
   }
   const meta = window.SONG_META;
   assert.equal(window.document.querySelector(".song-title").textContent, meta.title, slug);

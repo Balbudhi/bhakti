@@ -18,14 +18,14 @@ window.SONG_META = {
     "Itni Sakti Hamem Dena Data"
   ],
   "musicDirector": "Kuldeep Singh",
-  "sourceUrl": "https://www.youtube.com/watch?v=Stcctl8mFvA",
+  "sourceUrl": "https://www.youtube.com/watch?v=0ib8EMKJ1aA",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c63dd7f9793576c61bcb391d20c886d34c494ca731ed3c3480807349c81fa36b.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f11140b82a12750cf0b4acedf21e3ca72aad9dca3487459fffc6aecb26ae2484.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3f40689645df6ac531a6fa02f8b0ca51108612bff3d8e4023a5638c50e5efe58.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/62f0e88004353161b7f2aaa3713f7ace0568d8b89631fccb6e9fa2e176bf7e6a.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -184,318 +184,6 @@ window.SONG_LINES = {
       {
         "roman": "nā",
         "gloss": "may it not",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "prayer": {
-    "source": "प्रार्थना है",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "प्रार्थना",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "है",
-        "wordIndices": [
-          1
-        ]
-      }
-    ],
-    "roman": "prārthanā hai",
-    "english": "{1:It’s }{0:a prayer.}",
-    "words": [
-      {
-        "roman": "prārthanā",
-        "gloss": "prayer",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai",
-        "gloss": "is",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "evening": {
-    "source": "हर रोज़ शाम को घर में दिया जलने के वक्त हम गाते हैं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "हर",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "रोज़",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "शाम",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "को",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "घर",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "में",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "दिया",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "जलने",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "वक्त",
-        "wordIndices": [
-          9
-        ]
-      },
-      {
-        "text": "हम",
-        "wordIndices": [
-          10
-        ]
-      },
-      {
-        "text": "गाते",
-        "wordIndices": [
-          11
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          12
-        ]
-      }
-    ],
-    "roman": "har roz śām ko ghar meṃ diyā jalne ke vakt ham gāte haiṃ",
-    "english": "{10:We }{11,12:sing it }{5:at }{4:home }{0,1:every }{2,3:evening, }{8,9:when }{6:the lamp }{7:is lit.}",
-    "words": [
-      {
-        "roman": "har",
-        "gloss": "every",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "roz",
-        "gloss": "day",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śām",
-        "gloss": "evening",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ko",
-        "gloss": "in, at",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ghar",
-        "gloss": "home",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "meṃ",
-        "gloss": "at",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "diyā",
-        "gloss": "oil lamp",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jalne",
-        "gloss": "being lit",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vakt",
-        "gloss": "time",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ham",
-        "gloss": "we",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gāte",
-        "gloss": "sing",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "do, habitual action",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "mai": {
-    "source": "माई तो बचपन से गाती आ रही हैं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "माई",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "तो",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "बचपन",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "से",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "गाती",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "आ",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "रही",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          7
-        ]
-      }
-    ],
-    "roman": "māī to bacpan se gātī ā rahī haiṃ",
-    "english": "{1:As for }{0:Māī, }{5,6,7:she’s been }{4:singing it }{3:since }{2:childhood.}",
-    "words": [
-      {
-        "roman": "māī",
-        "gloss": "Mother, familiar address",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "to",
-        "gloss": "as for",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bacpan",
-        "gloss": "childhood",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "se",
-        "gloss": "since",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gātī",
-        "gloss": "singing",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ā",
-        "gloss": "coming, continuing",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rahī",
-        "gloss": "been",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "has, honorific",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1187,90 +875,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "lentils": {
-    "source": "दाल चढ़ा दी अनु",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "दाल",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "चढ़ा",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "दी",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "अनु",
-        "wordIndices": [
-          3
-        ]
-      }
-    ],
-    "roman": "dāl caṛhā dī anu",
-    "english": "{3:Anu, }{1,2:did you put }{0:the lentils }{1:on?}",
-    "words": [
-      {
-        "roman": "dāl",
-        "gloss": "lentils",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "caṛhā",
-        "gloss": "put on the stove",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dī",
-        "gloss": "done, finished",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "anu",
-        "gloss": "Anu, person addressed",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "yes": {
-    "source": "हूँ",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "हूँ",
-        "wordIndices": [
-          0
-        ]
-      }
-    ],
-    "roman": "hūṃ",
-    "english": "{0:Mm-hm.}",
-    "words": [
-      {
-        "roman": "hūṃ",
-        "gloss": "murmured assent",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "receive": {
     "source": "हम ना सोचें हमें क्या मिला है",
     "sourceLanguage": "hi",
@@ -1632,55 +1236,67 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "water": {
-    "source": "अपनी करुणा का जल तू बहा के",
+    "source": "ओ अपनी करुणा का जल तू बहा के",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
-        "text": "अपनी",
+        "text": "ओ",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "करुणा",
+        "text": "अपनी",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "का",
+        "text": "करुणा",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "जल",
+        "text": "का",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "तू",
+        "text": "जल",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "बहा",
+        "text": "तू",
         "wordIndices": [
           5
         ]
       },
       {
-        "text": "के",
+        "text": "बहा",
         "wordIndices": [
           6
         ]
+      },
+      {
+        "text": "के",
+        "wordIndices": [
+          7
+        ]
       }
     ],
-    "roman": "apnī karuṇā kā jal tū bahā ke",
-    "english": "{4,5,6:Let }{3:the water }{2:of }{0:your }{1:compassion }{5:flow}",
+    "roman": "o apnī karuṇā kā jal tū bahā ke",
+    "english": "{0:O, }{5,6,7:let }{4:the water }{3:of }{1:your }{2:compassion }{6:flow}",
     "words": [
+      {
+        "roman": "o",
+        "gloss": "O, a sung exclamation",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
       {
         "roman": "apnī",
         "gloss": "your own",
@@ -1835,54 +1451,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "leave": {
-    "source": "मैं चलता हूँ",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मैं",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "चलता",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "हूँ",
-        "wordIndices": [
-          2
-        ]
-      }
-    ],
-    "roman": "maiṃ caltā hūṃ",
-    "english": "{0,2:I’m }{1:off.}",
-    "words": [
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "caltā",
-        "gloss": "take leave",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hūṃ",
-        "gloss": "am",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "vowel": {
     "source": "आ",
     "sourceLanguage": "hi",
@@ -1923,21 +1491,6 @@ window.SONG_SEQUENCE = [
   {
     "ref": "giver",
     "section": "refrain",
-    "repeats": 1
-  },
-  {
-    "ref": "prayer",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "evening",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "mai",
-    "section": "spoken",
     "repeats": 1
   },
   {
@@ -2036,16 +1589,6 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "lentils",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "yes",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "receive",
     "section": "verse",
     "repeats": 1
@@ -2096,11 +1639,6 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "leave",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "vowel",
     "section": "closing",
     "repeats": 1
@@ -2109,159 +1647,135 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 5.54,
-    "end": 11.02
+    "start": 30.78,
+    "end": 36.58
   },
   {
-    "start": 11.02,
-    "end": 16.52
+    "start": 36.58,
+    "end": 42.38
   },
   {
-    "start": 16.52,
-    "end": 19.68
+    "start": 42.38,
+    "end": 48.02
   },
   {
-    "start": 19.68,
-    "end": 21.28
+    "start": 48.02,
+    "end": 53.64
   },
   {
-    "start": 21.28,
-    "end": 24.54
+    "start": 53.64,
+    "end": 59.32
   },
   {
-    "start": 24.54,
-    "end": 25.52
+    "start": 59.32,
+    "end": 65.1
   },
   {
-    "start": 25.52,
-    "end": 27.2
+    "start": 65.1,
+    "end": 70.76
   },
   {
-    "start": 27.2,
-    "end": 32.58
+    "start": 70.76,
+    "end": 76.44
   },
   {
-    "start": 32.58,
-    "end": 38.06
+    "start": 76.44,
+    "end": 82.06
   },
   {
-    "start": 38.06,
-    "end": 43.4
+    "start": 82.06,
+    "end": 87.86
   },
   {
-    "start": 43.4,
-    "end": 48.8
+    "start": 87.86,
+    "end": 93.46
   },
   {
-    "start": 48.8,
-    "end": 54.12
+    "start": 93.46,
+    "end": 113.38
   },
   {
-    "start": 54.12,
-    "end": 59.62
+    "start": 113.38,
+    "end": 119.08
   },
   {
-    "start": 59.62,
-    "end": 64.92
+    "start": 119.08,
+    "end": 124.76
   },
   {
-    "start": 64.92,
-    "end": 83.8
+    "start": 124.76,
+    "end": 130.46
   },
   {
-    "start": 83.8,
-    "end": 89.2
+    "start": 130.46,
+    "end": 136.16
   },
   {
-    "start": 89.2,
-    "end": 94.58
+    "start": 136.16,
+    "end": 141.84
   },
   {
-    "start": 94.58,
-    "end": 100.0
+    "start": 141.84,
+    "end": 147.54
   },
   {
-    "start": 100.0,
-    "end": 105.38
+    "start": 147.54,
+    "end": 153.24
   },
   {
-    "start": 105.38,
-    "end": 110.78
+    "start": 153.24,
+    "end": 158.96
   },
   {
-    "start": 110.78,
-    "end": 116.18
+    "start": 158.96,
+    "end": 164.72
   },
   {
-    "start": 116.18,
-    "end": 121.6
+    "start": 164.72,
+    "end": 184.46
   },
   {
-    "start": 121.6,
-    "end": 127.0
+    "start": 184.46,
+    "end": 190.2
   },
   {
-    "start": 127.0,
-    "end": 132.4
+    "start": 190.2,
+    "end": 195.9
   },
   {
-    "start": 132.4,
-    "end": 147.68
+    "start": 195.9,
+    "end": 201.58
   },
   {
-    "start": 147.68,
-    "end": 149.66
+    "start": 201.58,
+    "end": 206.18
   },
   {
-    "start": 149.66,
-    "end": 151.16
+    "start": 206.18,
+    "end": 212.9
   },
   {
-    "start": 151.16,
-    "end": 156.6
+    "start": 212.9,
+    "end": 218.62
   },
   {
-    "start": 156.6,
-    "end": 162.0
+    "start": 218.62,
+    "end": 224.36
   },
   {
-    "start": 162.0,
-    "end": 167.38
+    "start": 224.36,
+    "end": 230.08
   },
   {
-    "start": 167.38,
-    "end": 172.84
+    "start": 230.08,
+    "end": 235.84
   },
   {
-    "start": 172.84,
-    "end": 178.12
+    "start": 235.84,
+    "end": 252.66
   },
   {
-    "start": 178.12,
-    "end": 183.52
-  },
-  {
-    "start": 183.52,
-    "end": 188.98
-  },
-  {
-    "start": 188.98,
-    "end": 194.36
-  },
-  {
-    "start": 194.36,
-    "end": 199.82
-  },
-  {
-    "start": 199.82,
-    "end": 205.9
-  },
-  {
-    "start": 205.9,
-    "end": 280.38
-  },
-  {
-    "start": 280.38,
-    "end": 290.101
+    "start": 252.66,
+    "end": 297.121
   }
 ];

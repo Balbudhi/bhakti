@@ -1,0 +1,188 @@
+{
+  "songs": {
+    "aankhon-ko-intazar-hai": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "3414eabc287a3a653f7b69567b035b71b97bc182e1eee0ae66f6648774020b29"
+    },
+    "aansuon-se-bhiga-daman-mera": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "4fc45c27af53fc43127d5af5e1274a509f77e1f90788e6a6535e3c61c559486b"
+    },
+    "aao-bhakton-maa-ki-aaj-murat-saja-lo": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "ec7446b7d75299536ecd34cc52d6151b771dc4f4fe14c5bd5a3ab3c105eba2a6"
+    },
+    "aaye-hain-sharan-teri-maiya-ji": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "b3fbb5196281ce6310f4b61f1ce559273c3909b8e5482f234a9da2c10c16dcc4"
+    },
+    "akhan-kholan-te-muhon-bolan": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "5120d28a7f51733858d2fd78c1ae574bacfd4ee6cfc6258c3a540765a2380737"
+    },
+    "auga-na-jauga": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "961a2bb2e0c0631205cf53994674ea02643164c38172a4d917bf4a70030c6600"
+    },
+    "bhagauti-astotar": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "084159f24738b0647438f53bbfa19e47f9a2b1e039ea77ab3156b662dfe96dad"
+    },
+    "bhagavati-stotram": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "9bb613724d6a2e46da7217cb69298c386ffdbffd11821f8730cd08ccd220e0a8"
+    },
+    "bhagyada-lakshmi-baramma": {
+      "reason": "The recited verses address or praise the object of worship.",
+      "sha256": "d4578bbef0b628270302c910eeee87efa41e15e5a2e9161da8011ccbe68de6b0"
+    },
+    "dar-pe-tumhare-aaya": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "953830d4ef3f89050c56e70dd6624d4be74fc873e129bf33823692d1e25d8a8e"
+    },
+    "de-de-thoda-pyar-maiya": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "9d3f701cc2bc1a4589425a383d0f4ab82cbc2cc8cca873c57ff2c76d63a6a40f"
+    },
+    "devi-kshama-prarthana": {
+      "reason": "The recited verses address or praise the object of worship.",
+      "sha256": "ec194339aff49d8f623d18b4f1abe08206b918082f361758d9bfa4ba87d0d9e5"
+    },
+    "devimahatmya-chapter-12": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "bafc37428d89e3291d8cffccb44f5df61fa012315d32dabb509d979608846cfd"
+    },
+    "durga-apaduddharashtakam": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "99eef3a3be46f275421670ebcb981778d84cff91e4a705c5d312c888e90ae125"
+    },
+    "ham-katha-sunate": {
+      "reason": "The reciters tell the story of the exile and Sītā’s work. These episodes belong to the performed kathā.",
+      "sha256": "7f9cf4155c8a9a63a55a7543ebd7dfc1f4685c22b27e1a5e46e16020a0479511"
+    },
+    "jai-ambe-gauri": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "df4054de5c266069232f893c1e583d86f0f28bd0c709407ef4227dd7e351b805"
+    },
+    "jai-jai-durge-aad-bhavani": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "17a970dc17ee920639bf870041913cd9b3faf35b0fa2b6161e51ce22f636c06b"
+    },
+    "jai-jai-ram-jai-shri-ram-rafi": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "3bb0cc2be2163e968924e83a3fd19223c24b73cf66f2cca43fd7a98295d5cee9"
+    },
+    "je-sau-chanda-ugveh": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "cabfa7a5dbca90ef21c796c74782debaa89793b8c586d21230efe7b39b73cdcf"
+    },
+    "kai-janmon-se-bula-rahi-hoon": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "5ba5be509d8a88a411f349f20e95de53756354ea52965031a98e74c264702a7d"
+    },
+    "ksirabdhisayana-sribhasya-mangala": {
+      "reason": "The recited verses address or praise the object of worship.",
+      "sha256": "742d3fb3f98626b952ad8a0d6869402d69340c0f3943638c9e79d44d1d9a3d62"
+    },
+    "kyun-nahin-manegi-meri-maa": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "f14be8f0cec76bebe02e8de1264447938fdccd67f3b8c396b1c0b257a89a54a6"
+    },
+    "maa-jag-janani-jai-jai": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "5ffdf689711ceac5abbd5151c5b070e257673677cb6f6414f8d8ceecfe67248e"
+    },
+    "maa-o-maa-tumhe-dhoondhoon-aaj-kahan": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "6aee3353e0cb8c6dbc96ee081f92e2ac401ca186730debe2e5ca0bfe16734a20"
+    },
+    "main-nijam-se-naina": {
+      "reason": "The singer voices Khusrau’s couplet and rejoinders within the qawwali. The exclamations answer the refrain.",
+      "sha256": "3a8e72ab654a7c626a396af0762ebc5eb79e2c5a6a3db907e9189d723b9fd2fd"
+    },
+    "maye-ni-mere-bhaag-jaga": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "430d37feb1b188fe6a340a4de2165fb228f490bad5d936d0314a0782a998212b"
+    },
+    "mere-matthe-pe-likh-de-naam-apna": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "e8de9dd5f920810ba7a14c763f467142f0639d9647a9c3be36a0652017f15024"
+    },
+    "meri-bigdi-banane-ko-meri-jagdambe-aayegi": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "1770beef9cce3b6b8ba1389f26bf58fcabc71c1b73db5c09a40e94248d0f27c9"
+    },
+    "meri-maa-jagdambe-man-jaye": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "2c702fdce4ecfbc8307368e3ecd794ee7d51859996556dfa02fbb4d469d95fc0"
+    },
+    "meri-vinti-yahi-hai-maa": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "bb2fbc56ba3013668cd9911c61bece47cd8d0e4539e3d4a47c7b982f26551c2b"
+    },
+    "mo-kau-tar-le-rama": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "17e52d74a92458129a5790af1a3973023a71018a9177b09d82d7b54a34b4480e"
+    },
+    "namaskar-mera": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "9e9c2e6b1aa9ad28682d7242035e3acdfabc6966cb9eba79f3e32ac02075fb13"
+    },
+    "narayani-stuti": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "33273908c1625a78f3b73f86b5b5ef478364c1029a299cdeafbc19ad1d97db7e"
+    },
+    "pakad-lo-banh-ab-maiya": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "8178cc9334adc3e493cf051a4d0082aafbd72cc97e5d31129134d5128debdef4"
+    },
+    "prabh-ju-to-kah-laj-hamari": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "e50657e84c73ccc4ba1a9f7142a3bfb86d3ac84591e174450ac57001a25b5828"
+    },
+    "re-man-aiso-kar-sanyasa": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "74337206e4c871d8daf01fd98c970a41010c1e2e9c9ab1096e5d4c68af2cd2c7"
+    },
+    "rudrashtakam-rameshbhai-oza": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "d9e359f1f15eb1f09b2105fa5136c704b16e21bcdf928b84bd54b046c8824642"
+    },
+    "sabh-gobind-hai": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "b91f0bc9d5a5bbe1892b4b93a8a92d8598e0be89b6cb6b6d18bb8052a0063e0b"
+    },
+    "sada-sumiran-karle-pyare": {
+      "reason": "These are rhythmic drum syllables.",
+      "sha256": "f984d3736aca983ade06008b993fb2e06f130d9e87125912e9cdf75c48b6f086"
+    },
+    "sai-baba-bolo": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "cb712f8fe10dff8ac4c382ee496ade2aa38ac7123b59d04e68f79e3074d9c733"
+    },
+    "sampati-vandana": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "7bf621cde95e59f4bde6bf1fa4cce768616a9b2dffdee8f8b25be3ead8f84b69"
+    },
+    "sewa-sumiran-karke": {
+      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
+      "sha256": "01eb61fb81707f619c6b58ccd398a0d492af4b41fb64bbf1fc395d8dca4877c5"
+    },
+    "shirdi-mera-pandharpur-1977": {
+      "reason": "The recited verses address or praise the object of worship.",
+      "sha256": "3cd101b362f6633f72317f92ccd0a92f4d4b82fb5db94bd5232d7033bd7281d3"
+    },
+    "siddha-kunjika-stotram": {
+      "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
+      "sha256": "52b974e6d8d635cddbb0bedfc5bc7d6814037f91ab9cf6b3012109553c985949"
+    },
+    "tere-damru-ki-dhun-sunke": {
+      "reason": "Responsive victory calls and invocations belong to the worship itself.",
+      "sha256": "1cc49a57b767206d6f9a24d9d41ea7aabd403d0a97abac8d04ac1b9e89553590"
+    },
+    "thara-rang-mahal-me": {
+      "reason": "The three brief verse cues introduce or contrast Kabīr’s words. The separate bilingual explanation has been removed.",
+      "sha256": "a5382bfc8dab8d8604ab8e4c97aabb3c37feb0f393483b7ebd89291a8aa6f668"
+    }
+  }
+}

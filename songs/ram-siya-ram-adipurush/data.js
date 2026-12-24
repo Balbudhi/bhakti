@@ -26,25 +26,25 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=GXWfue9VhTY",
   "sectionNotices": [
     {
-      "sequenceIndex": 11,
+      "sequenceIndex": 7,
       "title": "Hari Anant Hari Kathā Anantā",
       "poet": "Tulsīdās",
       "note": ""
     },
     {
-      "sequenceIndex": 13,
+      "sequenceIndex": 9,
       "title": "Rām Ratan Dhan",
       "poet": "Manoj Muntashir Shukla",
       "note": ""
     },
     {
-      "sequenceIndex": 15,
+      "sequenceIndex": 11,
       "title": "Maṅgal Bhavan Amaṅgal Hārī",
       "poet": "Tulsīdās",
       "note": ""
     },
     {
-      "sequenceIndex": 17,
+      "sequenceIndex": 13,
       "title": "Rām Siyā Rām",
       "poet": "",
       "note": ""
@@ -52,11 +52,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1056a2dc2badbfca0e388d3453b38bd02aeae091d97f390666581aba7e72dea5.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/daef4054b4c66453dfccf93011f4b0d61c27f0160c67fcb634a7b1ebec8260bd.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9c5c6f716442f5666ec3570f159d13d379276c43cb8fea79ea3615695faf6f7c.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d97710f63461e93ccb948eda4129be63f34d71ecdd833c9368fbc1bd2df914e0.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -666,318 +666,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "janaki": {
-    "source": "जानकी राघव की है",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "जानकी",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "राघव",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "की",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "है",
-        "wordIndices": [
-          3
-        ]
-      }
-    ],
-    "roman": "jānakī rāghav kī hai",
-    "english": "{0:Jānakī }{3:belongs }{2:to }{1:Rāghava}",
-    "words": [
-      {
-        "roman": "jānakī",
-        "gloss": "Daughter of Janaka; Sītā",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rāghav",
-        "gloss": "Descendant of Raghu; Rāma",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kī",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai",
-        "gloss": "is",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "forever": {
-    "source": "और राघव की ही रहेगी",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "और",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "राघव",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "की",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "ही",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "रहेगी",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "aur rāghav kī hī rahegī",
-    "english": "{0:and }{4:will always belong }{2:to }{1:Rāghava }{3:alone.}",
-    "words": [
-      {
-        "roman": "aur",
-        "gloss": "and",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rāghav",
-        "gloss": "Descendant of Raghu; Rāma",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kī",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hī",
-        "gloss": "alone",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rahegī",
-        "gloss": "she will remain",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "ask": {
-    "source": "मेरे राघव का परिचय उन्हीं से पूछ लेना",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मेरे",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "राघव",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "का",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "परिचय",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "उन्हीं",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "से",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "पूछ",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "लेना",
-        "wordIndices": [
-          7
-        ]
-      }
-    ],
-    "roman": "mere rāghav kā paricay unhīṃ se pūch lenā",
-    "english": "{6,7:Ask }{0:my }{1:Rāghava }{4,5:himself }{2,3:who he is}",
-    "words": [
-      {
-        "roman": "mere",
-        "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rāghav",
-        "gloss": "Descendant of Raghu; Rāma",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kā",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "paricay",
-        "gloss": "identity",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "unhīṃ",
-        "gloss": "him himself",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "se",
-        "gloss": "from",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pūch",
-        "gloss": "ask",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "lenā",
-        "gloss": "go ahead, do",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "comes": {
-    "source": "जब वो मुझे लेने आएँगे",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "जब",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "वो",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "लेने",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "आएँगे",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "jab vo mujhe lene āeṅge",
-    "english": "{0:when }{1:he }{4:comes }{3:to take }{2:me.}",
-    "words": [
-      {
-        "roman": "jab",
-        "gloss": "when",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vo",
-        "gloss": "he",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "lene",
-        "gloss": "to take",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āeṅge",
-        "gloss": "will come",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "infinite": {
     "source": "हरि अनंत हरि कथा अनंता",
     "sourceLanguage": "awa",
@@ -1425,26 +1113,6 @@ window.SONG_SEQUENCE = [
     "repeats": 4
   },
   {
-    "ref": "janaki",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "forever",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "ask",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "comes",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "infinite",
     "section": "verse",
     "repeats": 1
@@ -1508,50 +1176,34 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 41.02,
-    "end": 64.7
+    "end": 64.72
   },
   {
-    "start": 64.7,
-    "end": 68.06
+    "start": 64.72,
+    "end": 70.72
   },
   {
-    "start": 68.06,
-    "end": 71.78
+    "start": 70.72,
+    "end": 76.4
   },
   {
-    "start": 71.78,
-    "end": 74.54
+    "start": 76.4,
+    "end": 82.4
   },
   {
-    "start": 74.54,
-    "end": 80.52
+    "start": 82.4,
+    "end": 88.26
   },
   {
-    "start": 80.52,
-    "end": 86.52
+    "start": 88.26,
+    "end": 96.94
   },
   {
-    "start": 86.52,
-    "end": 92.2
+    "start": 96.94,
+    "end": 102.36
   },
   {
-    "start": 92.2,
-    "end": 98.2
-  },
-  {
-    "start": 98.2,
-    "end": 104.06
-  },
-  {
-    "start": 104.06,
-    "end": 112.74
-  },
-  {
-    "start": 112.74,
-    "end": 118.16
-  },
-  {
-    "start": 118.16,
-    "end": 150.38
+    "start": 102.36,
+    "end": 134.567
   }
 ];

@@ -35,13 +35,13 @@ window.SONG_META = {
       "note": ""
     },
     {
-      "sequenceIndex": 27,
+      "sequenceIndex": 25,
       "title": "Rāmacaritamānasa · Ayodhyākāṇḍa",
       "poet": "Tulsīdās",
       "note": ""
     },
     {
-      "sequenceIndex": 29,
+      "sequenceIndex": 27,
       "title": "Bhāvnā Meṃ Bah Cale",
       "poet": "Ravindra Jain",
       "note": ""
@@ -49,11 +49,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7dfcd36a1b4b148b04649206d1e9734787b040aea624924a2c9a0de9cc8eaf9.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aa83ed5623daaf2abbded95ad68a0ef683c72aaf8d443d310d05f0ece6234107.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0f6b040dd3c03ff313e16a0bbbf656f564a2d2031c4baec0bc22f7c64c06ced4.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a663b093f5cedc06418f6115983004eb19d88b18e70ddffc8de55be07d10aa11.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -656,210 +656,6 @@ window.SONG_LINES = {
       {
         "roman": "rājdhānī",
         "gloss": "the capital city",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "then": {
-    "source": "एक दिन तू मुझे छोड़कर चली गई थी",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "एक",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "दिन",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "तू",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "छोड़कर",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "चली",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "गई",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "थी",
-        "wordIndices": [
-          7
-        ]
-      }
-    ],
-    "roman": "Ek din tū mujhe choṛkar calī gaī thī",
-    "english": "{0:One }{1:day }{2:you }{4:left }{3:me }{5,6,7:and went away.}",
-    "words": [
-      {
-        "roman": "Ek",
-        "gloss": "one",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "din",
-        "gloss": "day",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "tū",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "choṛkar",
-        "gloss": "leaving",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "calī",
-        "gloss": "went",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gaī",
-        "gloss": "away",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "thī",
-        "gloss": "past tense",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "today": {
-    "source": "आज मैं तुझे छोड़कर जा रहा हूँ",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "आज",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "मैं",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "तुझे",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "छोड़कर",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "जा",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "रहा",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "हूँ",
-        "wordIndices": [
-          6
-        ]
-      }
-    ],
-    "roman": "Āj maiṃ tujhe choṛkar jā rahā hū̃",
-    "english": "{0:Today }{1:I }{4,5,6:am going away }{3:and leaving }{2:you.}",
-    "words": [
-      {
-        "roman": "Āj",
-        "gloss": "today",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "tujhe",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "choṛkar",
-        "gloss": "leaving",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jā",
-        "gloss": "going",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rahā",
-        "gloss": "in the act of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hū̃",
-        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1836,16 +1632,6 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "then",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "today",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "moments",
     "section": "verse",
     "repeats": 1
@@ -1998,94 +1784,86 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 92.62,
-    "end": 101.64
+    "end": 101.36
   },
   {
-    "start": 101.64,
-    "end": 107.16
+    "start": 101.36,
+    "end": 107.5
   },
   {
-    "start": 107.16,
-    "end": 111.7
+    "start": 107.5,
+    "end": 116.7
   },
   {
-    "start": 111.7,
-    "end": 117.84
+    "start": 116.7,
+    "end": 122.82
   },
   {
-    "start": 117.84,
-    "end": 127.04
+    "start": 122.82,
+    "end": 128.92
   },
   {
-    "start": 127.04,
-    "end": 133.16
+    "start": 128.92,
+    "end": 135.12
   },
   {
-    "start": 133.16,
-    "end": 139.26
+    "start": 135.12,
+    "end": 144.3
   },
   {
-    "start": 139.26,
-    "end": 145.46
+    "start": 144.3,
+    "end": 150.4
   },
   {
-    "start": 145.46,
-    "end": 154.64
+    "start": 150.4,
+    "end": 155.92
   },
   {
-    "start": 154.64,
-    "end": 160.74
+    "start": 155.92,
+    "end": 162.12
   },
   {
-    "start": 160.74,
-    "end": 166.26
+    "start": 162.12,
+    "end": 167.76
   },
   {
-    "start": 166.26,
-    "end": 172.46
+    "start": 167.76,
+    "end": 168.56
   },
   {
-    "start": 172.46,
-    "end": 178.1
+    "start": 168.56,
+    "end": 183.94
   },
   {
-    "start": 178.1,
-    "end": 178.9
+    "start": 183.94,
+    "end": 189.92
   },
   {
-    "start": 178.9,
-    "end": 194.28
+    "start": 189.92,
+    "end": 195.28
   },
   {
-    "start": 194.28,
-    "end": 200.26
+    "start": 195.28,
+    "end": 201.42
   },
   {
-    "start": 200.26,
-    "end": 205.62
+    "start": 201.42,
+    "end": 213.52
   },
   {
-    "start": 205.62,
-    "end": 211.76
+    "start": 213.52,
+    "end": 219.76
   },
   {
-    "start": 211.76,
-    "end": 223.86
+    "start": 219.76,
+    "end": 224.74
   },
   {
-    "start": 223.86,
-    "end": 230.1
+    "start": 224.74,
+    "end": 225.88
   },
   {
-    "start": 230.1,
-    "end": 235.08
-  },
-  {
-    "start": 235.08,
-    "end": 236.22
-  },
-  {
-    "start": 236.22,
-    "end": 245.661
+    "start": 225.88,
+    "end": 235.311
   }
 ];
