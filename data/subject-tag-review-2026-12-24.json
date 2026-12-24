@@ -1,0 +1,4666 @@
+{
+  "baseline": "d0133b76",
+  "scope": "Screened the 726 published titles and all 56 subject filters, reusing unchanged 23 December decisions. Checked rare filters, overlapping subjects and suspect passages against the performed text. This record covers browsing only.",
+  "previous": "subject-tag-review-2026-12-23.json",
+  "songs": {
+    "shyam-teri-bansi-pukare": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "reham-nazar-sai-mere-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "hari-haraye-namah-krishna": {
+      "retained": [
+        "Kṛṣṇa"
+      ],
+      "removed": [
+        "Six Gosvāmīs of Vṛndāvana"
+      ],
+      "searchAliases": [
+        "Hari Haraye Namaḥ Kṛṣṇa",
+        "Hari Haraye Namah Krishna Yadavaya Namah",
+        "Narottam Das Thakur",
+        "Hari Haraye Namah Krsna",
+        "Hari Haraye Namah Krishna",
+        "Six Goswamis of Vrindavan",
+        "Narottama Dasa Thakura",
+        "Krsna",
+        "Six Gosvamis of Vrndavana"
+      ],
+      "lines": [
+        "jaya-rupa-sanatana",
+        "ei-chay-gosai-kari",
+        "radha-krsna-nitya-lila",
+        "hare-krsna-mantra"
+      ],
+      "reason": "The prayer to the six teachers develops service to Rādhā and Kṛṣṇa within a Kṛṣṇa kīrtan. The group search leads to this passage. A separate filter would offer no dedicated hymn to the six."
+    },
+    "ek-nazar-dekha-tujhe": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "deva-shree-ganesha": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "vaat-disu-de": {
+      "retained": []
+    },
+    "kinni-bari-main-dukhde-sunaye": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "de-de-thoda-pyar-maiya": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "koi-hor-nahi": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "mandra-de-kone-ch": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "wajan-mariyan-bulaya-lakh-vari": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "tere-bhagat-karan-ardasan": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "bolo-lakshmi-maat-ki-jai": {
+      "retained": [
+        "Śakti",
+        "Lakṣmī"
+      ]
+    },
+    "namo-namo-kedarnath": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "jaikal-mahakal": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "jay-jay-kedara": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "zara-to-itna-batao-pritam-gurumaa": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "shiv-bhola-bhandari-sadho-gurumaa": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "datta-brahmachari": {
+      "retained": [
+        "Dattātreya"
+      ]
+    },
+    "chalakapur-hanuman-ashtak": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "to-ha-ubha-balbhim": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "kashti-jhala-jeev": {
+      "retained": [
+        "Hanumān",
+        "Rāma"
+      ]
+    },
+    "khanderay-prempuri": {
+      "retained": [
+        "Khaṇḍobā"
+      ]
+    },
+    "mhalasapati-re": {
+      "retained": [
+        "Khaṇḍobā"
+      ]
+    },
+    "mhalasapati-short": {
+      "retained": [
+        "Khaṇḍobā"
+      ]
+    },
+    "martanda-mhalasa-sahit-tumhi": {
+      "retained": [
+        "Khaṇḍobā"
+      ]
+    },
+    "ye-re-majhya-sheshachalvasi": {
+      "retained": [
+        "Veṅkaṭeśa",
+        "Viṣṇu"
+      ]
+    },
+    "hi-shivaa": {
+      "retained": [
+        "Śakti",
+        "Kālī",
+        "Dhūmāvatī",
+        "Śyāmalā"
+      ],
+      "lines": [
+        "l008",
+        "l009",
+        "l012",
+        "l029",
+        "l030"
+      ],
+      "reason": "The throne, widowhood and crow banner develop Dhūmāvatī. The recording title identifies Madhumatī Śyāmalā and the closing explicitly celebrates Mahākālī. Retain these forms under Śakti."
+    },
+    "tripurasundari-ga-may": {
+      "retained": [
+        "Śakti",
+        "Tripurasundarī"
+      ],
+      "lines": [
+        "mother",
+        "call",
+        "lift"
+      ],
+      "reason": "The singer asks Mother Tripurasundarī herself for rescue."
+    },
+    "sojugada-suju-mallige": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "guru-meri-pooja": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru"
+      ]
+    },
+    "bela-gadi-jae-kala-sari-jae": {
+      "retained": []
+    },
+    "janena-mu-kiba-debi": {
+      "retained": [
+        "Jagannātha"
+      ]
+    },
+    "re-man-krishna-naam": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "mera-jivan-tere-hawale-anup-jalota": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "hari-main-nayan-heen": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "jay-radha-raman-hari-bol": {
+      "retained": [
+        "Kṛṣṇa",
+        "Rādhā",
+        "Śakti"
+      ],
+      "lines": [
+        "mind",
+        "birds",
+        "barsana",
+        "world"
+      ],
+      "reason": "The whole world joins in the repeated paired call to Rādhā and Kṛṣṇa."
+    },
+    "jaya-jagdisha-hare": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "sumar-manva": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "dum-dum-damaroo": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Śiva"
+      ]
+    },
+    "jai-shankar-bhole": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "janam-janam-ka-das-tumhara": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "neelkanth-mahadev-dayalu": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "har-har-mahadev-shambhu": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "shankar-ho": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "shiv-ka-naam-japo-sansari": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "jai-bhole-nath": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "bhola-bhandari-sai": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Śiva"
+      ]
+    },
+    "khel-mandiyela": {
+      "retained": []
+    },
+    "vrkshavalli-amha": {
+      "retained": []
+    },
+    "anandache-dohi": {
+      "retained": []
+    },
+    "jai-ganesh-deva": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "uttho-uttho": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "jai-mahakali-aarti": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "baso-mere-nainan-me-nandalal": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "mere-to-giridhar-gopal": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "pag-ghungroo-bandh-meera-naachi-re-anuradha": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "chakar-rakho-ji": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "aye-ri-main-to-prem-diwani-anuradha": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "mhare-ghar-ao-pritam-pyara": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "prabhu-ji-tuma-candana-hama-pani": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "kab-darshan-denge-ram": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "bhetilagi-jiva": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "sundar-te-dhyan": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "durga-amrit-bhakti": {
+      "retained": [
+        "Śakti",
+        "Durgā",
+        "Vaiṣṇo Devī"
+      ],
+      "lines": [
+        "durga",
+        "mountain",
+        "cave",
+        "bhairav",
+        "cry"
+      ],
+      "reason": "The Durgā hymn develops the mountain cave, Bhairav and the devotees’ acclamation at the shrine of Vaiṣṇo Devī."
+    },
+    "ambe-tu-hai-jagdambe-kali": {
+      "retained": [
+        "Śakti",
+        "Kālī",
+        "Durgā"
+      ],
+      "lines": [
+        "refrain-ambe-tu-hai",
+        "refrain-o-maiya-ham-sab"
+      ],
+      "reason": "The central offering of light repeatedly addresses the Mother as Kālī and Durgā."
+    },
+    "om-jai-gangadhar-aarti": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "ghana-shyama-sundara": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ghanshyam-sundara": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "sankat-sabke-door-karo-prabhu": {
+      "retained": [
+        "Māṇik Prabhu"
+      ],
+      "lines": [
+        "danger",
+        "sick",
+        "manik",
+        "life"
+      ],
+      "reason": "The plea for relief from an epidemic explicitly names Māṇik Prabhu as the refuge sought."
+    },
+    "koi-bhaje": {
+      "retained": [
+        "Rāma",
+        "Kṛṣṇa"
+      ]
+    },
+    "yei-ho-vitthale": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "ik-onkar-mul-mantar": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa"
+      ]
+    },
+    "mala-he-dattaguru-disale": {
+      "retained": [
+        "Dattātreya"
+      ]
+    },
+    "rom-rom-mein-basne-wale-ram": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "sarva-mangal-narayani": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "deepavali-manayi-suhani": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "dukhiyon-ke-daata": {
+      "retained": [
+        "Śiva",
+        "Śirḍī Sāī"
+      ]
+    },
+    "jai-raghunandan-jai-sitaram": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "ref-1",
+        "ref-2",
+        "v1-2"
+      ],
+      "reason": "The recurring acclamation and bow to Siyā and Rāma frame a prayer that includes the love between man and woman."
+    },
+    "hardam-lau-lagata-ja": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "devi-aparadha-kshamapana-stotram": {
+      "retained": [
+        "Śakti",
+        "Durgā",
+        "Pārvatī"
+      ],
+      "lines": [
+        "v7-d",
+        "v8-d",
+        "v10-b"
+      ],
+      "reason": "The supplicant seeks the Mother’s forgiveness as Durgā and dwells on Bhavānī’s marriage and the recitation of her names."
+    },
+    "kaha-dhundhu-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "namaskar-mera": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jehi-sumirat-siddhi-hoi": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "jai-ganesh-gananath-dayanidhi": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "jai-shri-shankar-sut-ganesh": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "ganapat-vighna-haran": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "main-dharu-tiharo-dhyan": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "jai-jai-jai-giriraj-kishori": {
+      "retained": [
+        "Śakti",
+        "Pārvatī"
+      ]
+    },
+    "tero-chakar-kare-pukar": {
+      "retained": [
+        "Śakti",
+        "Pārvatī"
+      ]
+    },
+    "choti-choti-gaiya-chote-chote-gwal": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "hechi-yel-deva-naka": {
+      "retained": [
+        "Viṭṭhala",
+        "Viṣṇu"
+      ]
+    },
+    "bhaktichiya-poti-baba-maharaj-satarkar": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "mera-aap-ki-kripa-se-baldev-kishan-sehgal": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "bando-charan-kamal-raghunandan": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "bam-lehri": {
+      "retained": [
+        "Śiva",
+        "Pārvatī",
+        "Śakti"
+      ],
+      "lines": [
+        "v2-nari-kaho-tere",
+        "v3-chandramukhi-lead",
+        "v5-rang-mein-rang-lead",
+        "v6-tumhen-varungi-lead"
+      ],
+      "reason": "The sustained dialogue gives both Pārvatī and Śiva central voices and develops their relationship throughout the song."
+    },
+    "manmohana-jodhaa-akbar": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "deen-dayal-sharan-mein-teri": {
+      "retained": []
+    },
+    "bhagauti-astotar": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "re-man-aiso-kar-sanyasa": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa",
+        "Kṛṣṇa"
+      ],
+      "lines": [
+        "l019",
+        "l020",
+        "l022",
+        "l026",
+        "l031",
+        "l047",
+        "l049"
+      ],
+      "reason": "The main teaching of inward renunciation follows a self-contained Gobind prayer for mercy that ends naming Dāmodara and Mādhava."
+    },
+    "mo-kau-tar-le-rama": {
+      "retained": [
+        "Gurbāṇī",
+        "Rāma",
+        "Viṭṭhala",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "g004",
+        "g023",
+        "g026",
+        "g034"
+      ],
+      "reason": "The recurring appeal for rescue calls on Rāma and asks Father Bīṭhulā to reach out his arm."
+    },
+    "jin-prem-kiyo": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "jo-jan-lehi-khasam-ka-nau": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "mittar-pyare-nu": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "aakha-jeeva-visrai-mar-jaau": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "gur-satgur-ka-jo-sikh-akhaye": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "refrain-1",
+        "refrain-2",
+        "verse-1c",
+        "verse-2b",
+        "verse-2c",
+        "verse-3b"
+      ],
+      "reason": "This portrait of the True Guru’s disciple centers on the teacher’s direction and chanting Hari’s name throughout the day."
+    },
+    "dhan-dhan-ramdas-guru": {
+      "retained": [
+        "Gurbāṇī",
+        "Gurū Rām Dās"
+      ],
+      "lines": [
+        "dhan-dhan-ramdas-gur",
+        "sikhi-atai-sangti-parbrahm-kar-namaskari-a",
+        "jini-tu-sevi-a-bhao-kar-se-tudh-paar-utari-a",
+        "nanak-tu-lehna-tuhai-gur-amar-tu-veechari-a"
+      ],
+      "reason": "The song blesses Gurū Rām Dās and identifies the earlier teachers with him."
+    },
+    "prabh-ju-to-kah-laj-hamari": {
+      "retained": [
+        "Gurbāṇī",
+        "Kṛṣṇa",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "g003",
+        "g004",
+        "g007",
+        "g008",
+        "g015"
+      ],
+      "reason": "Nārāyaṇa, Banvārī, Mādhav and Murārī anchor a sustained address to the refuge-giving Lord."
+    },
+    "sabh-gobind-hai": {
+      "retained": [
+        "Gurbāṇī",
+        "Kṛṣṇa",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "sabh-gobind-hai",
+        "gobind-bin-nahi-koi",
+        "kahat-namdeu-har-ki-rachna",
+        "keval-ek-murari"
+      ],
+      "reason": "The whole hymn contemplates Gobind as all there is, explicitly identifying the indwelling Murārī and Hari’s creation."
+    },
+    "tu-thakur-tum-peh-ardas": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa"
+      ]
+    },
+    "satgur-kai-bhane-chal": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa",
+        "Guru"
+      ],
+      "lines": [
+        "line-001",
+        "line-011",
+        "line-012",
+        "line-017",
+        "line-022"
+      ],
+      "reason": "Following the True Guru’s will leads the disciple to union with the formless True One."
+    },
+    "koee-aan-milavai-mera-pritam-pyara": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu"
+      ]
+    },
+    "kahe-re-ban-khojan-jai": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu"
+      ]
+    },
+    "man-tu-jot-saroop-hai": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu"
+      ]
+    },
+    "deh-shiva-bar-mohe-hai": {
+      "retained": [
+        "Gurbāṇī",
+        "Śakti",
+        "Durgā"
+      ],
+      "lines": [
+        "l001",
+        "l002",
+        "l005"
+      ],
+      "reason": "The boon is sought from Śivā throughout the Caṇḍī-caritra prayer, following the documented contextual identification."
+    },
+    "man-na-rahe": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu"
+      ]
+    },
+    "je-sau-chanda-ugveh": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru"
+      ]
+    },
+    "vich-karta-purakh-khaloa": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "so-satgur-pyara-mere-naal-hai": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "so-satgur-pyara",
+        "tis-gur-kau-hau-varia",
+        "jin-har-seva-banat-banai",
+        "tis-gur-kau-sabas-hai",
+        "nanak-gur-vitahu-varia"
+      ],
+      "reason": "The beloved True Guru gives the singer the knowledge of Hari and the Name."
+    },
+    "tera-kiya-meetha-laage": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "tera-kiya-meetha-laage",
+        "har-naam-padarath-nanak-mange",
+        "har-ka-naam-ridhai-nit-dhiaai",
+        "gur-merai-sang-sada-hai-naale",
+        "simar-simar-tis-sada-samhale"
+      ],
+      "reason": "The request for Hari’s Name leads to a separate profession of the Guru’s abiding companionship and remembrance."
+    },
+    "mera-man-lochai": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "line-011",
+        "line-000",
+        "line-007",
+        "line-009",
+        "line-019",
+        "line-020",
+        "line-042",
+        "line-045",
+        "line-046"
+      ],
+      "reason": "The singer longs for the Guru and union with Hari, using Murāri as a name for the beloved Guru without developing a distinct Kṛṣṇa prayer."
+    },
+    "jo-nar-dukh-mein-dukh-nahin-jaane": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa"
+      ]
+    },
+    "so-dar-keha-so-ghar-keha": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa"
+      ]
+    },
+    "main-banjaran-ram-ki": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa",
+        "Rāma"
+      ],
+      "lines": [
+        "l001",
+        "l020"
+      ],
+      "reason": "Rām frames the whole speaker’s identification as the wandering trader and lover of the divine."
+    },
+    "gagan-mein-thaal": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu",
+        "Nirguṇa"
+      ],
+      "lines": [
+        "gagan-mai-thaal",
+        "gur-saakhi-jot",
+        "har-charan-kamal",
+        "hoi-ja-te"
+      ],
+      "reason": "The cosmic offering to divine light leads directly to longing for Hari’s lotus feet and name."
+    },
+    "kar-kirpa-tere-gun-gavan": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru"
+      ]
+    },
+    "har-jiyo-kirpa-karo": {
+      "retained": [
+        "Gurbāṇī",
+        "Guru",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "refrain-1",
+        "rahao-1",
+        "rahao-2",
+        "v1-1"
+      ],
+      "reason": "The speaker appeals to Hari for the gift of meeting the Guru."
+    },
+    "tum-karo-daya-mere-sai": {
+      "retained": [
+        "Gurbāṇī",
+        "Kṛṣṇa",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "g001",
+        "g003",
+        "g005",
+        "g006",
+        "g011",
+        "g025"
+      ],
+      "reason": "Singing Govind’s praise and remembering his name with every breath are the explicit aims of this prayer to the all-pervading Lord."
+    },
+    "ahe-nila-saila": {
+      "retained": [
+        "Jagannātha",
+        "Viṣṇu"
+      ]
+    },
+    "je-ka-ranjale-ganjale": {
+      "retained": []
+    },
+    "yajasathi-kela-hota-attahas": {
+      "retained": []
+    },
+    "amha-ghari-dhan": {
+      "retained": []
+    },
+    "darsan-dena-pran-piyare": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "beet-gaye-din-bhajan-bina-re": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "kaya-nahin-teri-nahin-teri": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "naam-japan-kyon-chhod-diya": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "prabhu-kar-sab-dukh-door-hamare": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "sab-paise-ke-bhai": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "sangat-santan-ki-karle": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "anuraniya-thokada": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "sun-sun-sadho-jee": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "ye-tanu-mundna-be-mundna": {
+      "retained": [
+        "Nirguṇa"
+      ],
+      "removed": [
+        "Rāma"
+      ],
+      "searchAliases": [
+        "Ye Tanu Mundana Be Mundana",
+        "Kabir",
+        "Kabir · Bhimsen Joshi · Shrinivas Khale",
+        "Nirguna",
+        "Sun Bhai Sadho",
+        "Kabir Das",
+        "Kabirdas",
+        "Sant Kabir",
+        "Bhagat Kabir",
+        "Ram Naam",
+        "Rama",
+        "Ram Nam"
+      ],
+      "lines": [
+        "refrain-1",
+        "v3-l3",
+        "v3-l4",
+        "refrain-2"
+      ],
+      "reason": "Kabīr’s verses and returning refrain concern mortality and the futility of outward appearances. The advice to chant Rāma’s name concludes that teaching. There is no separate Rāma prayer or sustained name chant. Keep the teaching under Nirguṇa."
+    },
+    "mat-kar-moh-too-hari-bhajan-ko-maan-re": {
+      "retained": [
+        "Nirguṇa",
+        "Viṣṇu"
+      ]
+    },
+    "rama-rama-rama-bhajo": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "sadho-rama-anupam-bani": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "siri-ram-kahe-samjhayi": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "raghuvar-tum-to-meri-laaj": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "rajas-sukumar": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "majha-bhav-tujhe-charani": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "namacha-gajar-garje-bhimatir": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "pandharicha-vas-chandrabhage-snan": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "pandharinivasa-sakhya-panduranga": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "savale-sundar-rup-manohar": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "tirtha-vitthal-kshetra-vitthal": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "vaishnavaghari-sarvakal": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "vitthal-giti-gava": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "jai-durge-durgati-pariharini": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "jai-jagdishwari-mata-saraswati": {
+      "retained": [
+        "Śakti",
+        "Sarasvatī"
+      ]
+    },
+    "sharada-vidyadani-dayani": {
+      "retained": [
+        "Śakti",
+        "Sarasvatī"
+      ]
+    },
+    "maharaj-bhavani-brahmabhuvan-ki-rani": {
+      "retained": [
+        "Śakti",
+        "Śiva",
+        "Pārvatī"
+      ],
+      "lines": [
+        "refrain-1",
+        "verse-1",
+        "verse-4"
+      ],
+      "reason": "The refrain praises Queen Bhavānī while the verses contemplate Śaṅkara dancing before her."
+    },
+    "chadar-ho-gayi-bahut-purani": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "moko-kahan-dhoondhe-re-bande": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "charan-tumhare-kashi-meri": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "bayasi-bandudu": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "main-aa-gaya-prabhu-ki-sharan": {
+      "retained": [
+        "Māṇik Prabhu"
+      ],
+      "lines": [
+        "fortune",
+        "cymbals",
+        "grace",
+        "meeting"
+      ],
+      "reason": "The singer names Māṇik as the Lord whose feet provide refuge."
+    },
+    "shyamala-dandakam": {
+      "retained": [
+        "Śyāmalā",
+        "Śakti"
+      ],
+      "lines": [
+        "l001",
+        "l003",
+        "l026",
+        "l059",
+        "l114",
+        "l115"
+      ],
+      "reason": "The vīṇā-playing Goddess is named Śyāmalā and asked for protection."
+    },
+    "japji-sahib": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa"
+      ]
+    },
+    "hey-nath-ab-to-aisi-daya-h": {
+      "retained": []
+    },
+    "tumhi-mere-lagan-lagai-re": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "ab-to-mujhko-bata-mere-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "baba-tum-antaryami": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "he-sai-apne-charno-mein": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "man-ke-manjeere-se": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "main-murakh-main-anpad": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mere-ram-tum": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mere-sai-ke-darbar-mein": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "o-bhagwan": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "zara-to-itana-bata-do-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jab-karm-ka-khata-kholegi-maa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "devi-dhyana": {
+      "retained": [
+        "Śakti",
+        "Kālī",
+        "Lakṣmī",
+        "Sarasvatī"
+      ],
+      "lines": [
+        "line_02",
+        "line_04",
+        "line_06"
+      ],
+      "reason": "Three distinct meditations give individual worship to Mahākālikā, Mahālakṣmī and Mahāsarasvatī."
+    },
+    "devi-kshama-prarthana": {
+      "retained": [
+        "Śakti"
+      ]
+    },
+    "kolaru-pathigam": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "piththa-pirai-soodi": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "thodudaiya-seviyan": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "dhyana-mulam-jay-shri-gurudev": {
+      "retained": [
+        "Guru",
+        "Śirḍī Sāī"
+      ]
+    },
+    "utha-utha-sadhu-sant-meshram": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "sai-sai-sai-ram-do-akshar": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "maiya-duniya-ne-bahut-sataya": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "biduvenenayya-hanuma": {
+      "retained": [
+        "Hanumān",
+        "Viṣṇu",
+        "Viṭṭhala"
+      ],
+      "lines": [
+        "l002",
+        "l011",
+        "l014",
+        "l015",
+        "l019"
+      ],
+      "reason": "Hanumān is implored to reveal Viṭṭhala. The repeated desire for that vision distinguishes the name here from a poet’s signature alone."
+    },
+    "aane-banditamma": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "istu-dina-ee-vaikuntha": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "daari-yavudayya-vaikunthake": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "durga-apaduddharashtakam": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "sai-ram-ram-jap-le": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "raham-nazar-karo-shirdi-1977": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "shirdi-mera-pandharpur-1977": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Viṭṭhala",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "shirdi",
+        "vitthal",
+        "here",
+        "bow",
+        "god"
+      ],
+      "reason": "The refrain locates Viṭṭhala in Śirḍī as Paṇḍharpur and the bow is offered to Sāīnāth."
+    },
+    "main-nijam-se-naina": {
+      "retained": [
+        "Nizāmuddīn Auliyā"
+      ],
+      "lines": [
+        "v2",
+        "v13",
+        "v39",
+        "v42",
+        "v52"
+      ],
+      "reason": "Khusrau’s refrain about meeting Nizām’s eyes culminates in surrender to Nizām."
+    },
+    "ee-padame-kada": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "kurai-ondrum-illai": {
+      "retained": [
+        "Kṛṣṇa",
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ],
+      "lines": [
+        "kurai-ondrum-illai-maraimoorthi",
+        "kurai-ondrum-illai-govinda",
+        "vendiyadhai-thandhida",
+        "manivanna-malaiyappa-govinda",
+        "kundrin-mel-kallagi",
+        "nilayagak-koyilil",
+        "manivanna-malaiyappa"
+      ],
+      "reason": "Kaṇṇā is called throughout and the Lord of the Hill receives an extended temple meditation as Veṅkaṭēśa."
+    },
+    "o-banda-sri-guru-vivekananda": {
+      "retained": [
+        "Vivekānanda"
+      ],
+      "lines": [
+        "line-1",
+        "line-3",
+        "line-10",
+        "line-15",
+        "line-19",
+        "line-22"
+      ],
+      "reason": "The salute and portrait of Vivekānanda celebrate his coming and the power of his words."
+    },
+    "mama-mana-mandire": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "sivasankari-sivanandalahari": {
+      "retained": [
+        "Śakti",
+        "Pārvatī"
+      ]
+    },
+    "mahesa-papavinasa": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "neelakandhara-deva": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "muh-pher-jidhar-dekhu-gurdas-maan": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "ek-ja-de-chingari": {
+      "retained": []
+    },
+    "durge-palise-mate": {
+      "retained": [
+        "Durgā",
+        "Lakṣmī",
+        "Śakti",
+        "Viṣṇu",
+        "Viṭṭhala"
+      ],
+      "lines": [
+        "l001",
+        "l004",
+        "l012",
+        "l013",
+        "l020",
+        "l019"
+      ],
+      "reason": "The prayer addresses Durgā as Bhārgavī and Indirā, and explicitly asks for devotion at the feet of Mukunda and Gopāla Viṭṭhala."
+    },
+    "ab-na-bani-to-phir-na-banegi": {
+      "retained": []
+    },
+    "koi-mere-pranon-mein": {
+      "retained": []
+    },
+    "na-yeh-tera-na-yeh-mera": {
+      "retained": []
+    },
+    "yeh-garv-bhara-mastak": {
+      "retained": []
+    },
+    "rakh-laaj-meri-ganpati": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "sankat-mochan-naam-tiharo": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "he-dukhbhanjan": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "mahavir-hanuman-gosain": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "hanuman": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "aarti-kijiye-hanuman-lala-ki": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "hanuman-chalisa": {
+      "retained": [
+        "Hanumān",
+        "Rāma"
+      ]
+    },
+    "sampati-vandana": {
+      "retained": [
+        "Hanumān",
+        "Rāma"
+      ]
+    },
+    "jo-kachu-sankat-hoye-hamaro": {
+      "retained": [
+        "Hanumān"
+      ],
+      "removed": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "searchAliases": [
+        "Hanuman",
+        "Tulsidas · Hari Om Sharan",
+        "Tulsidas",
+        "Rama",
+        "Tulasīdāsa",
+        "Tulasidas",
+        "Tulsi Das",
+        "Goswami Tulsidas",
+        "Jo Kachu Sankat Hoye Hamaro",
+        "Jo Kachu Saṅkaṭ Hoye Hamāro",
+        "Sita",
+        "Vaidehi",
+        "Sita Ram",
+        "Rama and Sita",
+        "Shakti",
+        "Sakti"
+      ],
+      "lines": [
+        "refrain-jai-jai",
+        "hriday-cheer-ke",
+        "dou-kar-jod",
+        "hanumat-kahiyo"
+      ],
+      "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+    },
+    "sampurna-sundarakanda": {
+      "retained": [
+        "Hanumān",
+        "Rāma",
+        "Śakti",
+        "Sītā"
+      ],
+      "lines": [
+        "line-003",
+        "line-104",
+        "line-110",
+        "line-312"
+      ],
+      "reason": "The search for Mother Jānakī, the meeting and the token to carry to Rāma sustain the devotion of Hanumān to both throughout the narrative."
+    },
+    "prabhu-ham-pe-kripa-karna": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "shree-radhey-govinda": {
+      "retained": [
+        "Kṛṣṇa",
+        "Śakti",
+        "Rādhā"
+      ],
+      "lines": [
+        "shree-radhe-govinda",
+        "aaradhan-kar-radhe-radhe"
+      ],
+      "reason": "The singer calls for worship through Rādhā’s name and makes her power the way to Kṛṣṇa."
+    },
+    "aarti-kunj-bihari-ki": {
+      "retained": [
+        "Kṛṣṇa",
+        "Śakti",
+        "Rādhā"
+      ],
+      "lines": [
+        "verse2-2",
+        "verse2-5"
+      ],
+      "reason": "The second stanza explicitly offers the light to the lovely form of beloved Śyāmā alongside Kṛṣṇa."
+    },
+    "janam-tera-baton-hi-beet-gayo": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "kabira-soya-kya-kare": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "ghunghat-ke-pat-khol-hari-om-sharan": {
+      "retained": [
+        "Nirguṇa",
+        "Guru"
+      ]
+    },
+    "nirgun-rangi-chadariya": {
+      "retained": [
+        "Nirguṇa",
+        "Guru"
+      ]
+    },
+    "neend-se-ab-jaag-bande": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "ram-rahima-ek-hai-re": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "samapti": {
+      "retained": [
+        "Oṃ"
+      ]
+    },
+    "hanuman-bhajan-hariharan": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "daata-ek-ram": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "tera-ram-ji-karenge-beda-paar": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "teri-kripa-ko-main-ne-paya": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "bhav-par-karo-bhagwan": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "ram-sumir-ke-raham-kare-na": {
+      "retained": [
+        "Rāma",
+        "Kṛṣṇa"
+      ]
+    },
+    "prem-sahit-sab-bolo-kirtan": {
+      "retained": [
+        "Rāma",
+        "Kṛṣṇa",
+        "Sītā",
+        "Rādhā",
+        "Śakti"
+      ],
+      "lines": [
+        "jai-siya-ram-1",
+        "murali-manohar-1",
+        "shri-ram-jai-ram-1"
+      ],
+      "reason": "Paired invocations of Siyā–Rāma and Rādhe–Śyāma form recurring units of the kīrtan."
+    },
+    "man-maila-aur-tan-ko-dhoye": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "sansar-ne-jab-thukraya": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "sweekaro-mere-pranam": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "maili-chadar-odhe-ke": {
+      "retained": [
+        "Viṣṇu",
+        "Śiva"
+      ]
+    },
+    "jagdambike-jai-jai": {
+      "retained": [
+        "Śakti"
+      ]
+    },
+    "durga-chalisa": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "aisa-pyar-baha-de-maiya": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "maa-jag-janani-jai-jai": {
+      "retained": [
+        "Śakti",
+        "Kālī"
+      ]
+    },
+    "namo-namo-vindhyeshwari": {
+      "retained": [
+        "Śakti",
+        "Vindhyeśvarī"
+      ],
+      "lines": [
+        "invocation-1",
+        "refrain-1",
+        "verse-18",
+        "verse-20",
+        "verse-35",
+        "verse-37"
+      ],
+      "reason": "Vindhyeśvarī receives the opening salutation and closing plea for grace through the many names of the Mother."
+    },
+    "sai-teri-yaad-maha-sukhdai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "shriman-narayan-hariharan": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "koi-lakh-kare-chaturai": {
+      "retained": []
+    },
+    "sawan-gagane-ghor-ghanaghata": {
+      "retained": [
+        "Kṛṣṇa",
+        "Rādhā",
+        "Śakti"
+      ],
+      "lines": [
+        "line-3",
+        "line-14",
+        "line-16",
+        "line-21"
+      ],
+      "reason": "The poem contemplates Rādhā’s desire and fear throughout the storm as Kṛṣṇa calls her name on his flute."
+    },
+    "shivji-bihane-chale": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "vitthala-salaho-swami": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "ehi-naam-hai-adhara": {
+      "retained": [
+        "Gurbāṇī"
+      ]
+    },
+    "mere-man-prem-lago-har-teer": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu"
+      ]
+    },
+    "radhe-krishna-dhun-jagjit-singh": {
+      "retained": [
+        "Rādhā",
+        "Kṛṣṇa",
+        "Śakti"
+      ],
+      "lines": [
+        "k",
+        "s"
+      ],
+      "reason": "The entire chant alternates Rādhā and Kṛṣṇa."
+    },
+    "maiya-main-teri-patang": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "russiya-tu-sade-naal-kyon-meri-maaye": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "meri-bigdi-banane-ko-meri-jagdambe-aayegi": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Durgā"
+      ],
+      "lines": [
+        "refrain",
+        "mercy",
+        "caves",
+        "caman"
+      ],
+      "reason": "Repeated appeals to Jagadambā and Bhavānī culminate at the mountain cave of Vaiṣṇo Devī."
+    },
+    "jai-jai-durge-aad-bhavani": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Durgā"
+      ],
+      "lines": [
+        "jaikara-1",
+        "v1-tu-sherawali",
+        "jai-jai-durge"
+      ],
+      "reason": "The mountain queen Śerāvālī receives the temple acclamation and the repeated prayer for deliverance as Durgā."
+    },
+    "mangal-bhavan-amangal-hari-geet-gaata-chal": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "abode",
+        "courtyard",
+        "refrain"
+      ],
+      "reason": "The recurring congregational refrain chants the paired name of Sītā and Rāma between the verses."
+    },
+    "ma-karali-kali-ma": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "kabir-ke-barah-dohe": {
+      "retained": [
+        "Nirguṇa",
+        "Guru"
+      ]
+    },
+    "mere-ghar-ram-aaye-hain": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "ji-ji-ra-gondhal": {
+      "retained": [
+        "Śiva",
+        "Śakti"
+      ],
+      "lines": [
+        "line-1",
+        "line-4"
+      ],
+      "reason": "The folk prayer addresses Mahādeva and invokes the Goddess. The refrain syllable raṃ does not introduce a Rāma devotion."
+    },
+    "chalo-man-jayen-ghar-apne": {
+      "retained": []
+    },
+    "harivarasanam": {
+      "retained": [
+        "Ayyappa"
+      ],
+      "lines": [
+        "l001",
+        "l005",
+        "l010",
+        "l024",
+        "l027"
+      ],
+      "reason": "Ayyappa is invoked for refuge throughout, and Hari and Hara identify his parentage."
+    },
+    "bina-prem-dhiraj-nahin": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "maa-paapalu": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-saranam-baba-saranam": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "aval-allah-nur-upaya": {
+      "retained": [
+        "Gurbāṇī",
+        "Nirguṇa"
+      ]
+    },
+    "avadhuta-gagan-ghata": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "maya-maha-thagini": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "naiharwa": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "ya-ghat-bheetar": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "nirguna-galiya": {
+      "retained": [
+        "Nirguṇa",
+        "Guru"
+      ]
+    },
+    "rama-rasa": {
+      "retained": [
+        "Rāma",
+        "Nirguṇa"
+      ]
+    },
+    "adiyogi-kailash-kher-live": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "kachi-che-kaya-thari": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "rama-neela-megha-syama": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "duniya-ke-dukh-harnewale": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "guru-karo-aparadha-kshyama": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "jagannath-jagannath": {
+      "retained": [
+        "Jagannātha"
+      ]
+    },
+    "mohodadhi-kule": {
+      "retained": [
+        "Jagannātha"
+      ]
+    },
+    "tum-aa-jana-bhagwan": {
+      "retained": []
+    },
+    "prem-mudit-man-se-kaho-ram": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "tu-spandan-hai-mere-ur-ka": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "dusron-ka-dukhda-door-karne-wale": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "tere-dvar-khara-bhagvan": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "prabhu-more-avagun-citta-na-dharo": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "sumiran-kar-le-manwa": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jeevan-jyot-jale": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "arrival",
+        "city",
+        "hail"
+      ],
+      "reason": "Rāma and Sītā’s homecoming and the joint acclamation of Ayodhyā frame the song."
+    },
+    "ham-katha-sunate": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "v3-sita-ki-samata",
+        "v4-nishkalank-sita",
+        "closing-sita-man-ki"
+      ],
+      "reason": "The story dwells on Sītā’s matchless worth, innocence and motherhood as well as the life of Rāma."
+    },
+    "jauban-dhan": {
+      "retained": []
+    },
+    "he-re-kanhaiya": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ghat-ghat-mein-panchi-bolta": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "soyara-sukhacha": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "ud-jayega-hans-akela": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "ram-niranjan-nyara-re": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "shunya-gadh-shahar": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "akhan-kholan-te-muhon-bolan": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī",
+        "Durgā"
+      ],
+      "lines": [
+        "primeval",
+        "lion",
+        "without",
+        "always"
+      ],
+      "reason": "The singer addresses the primordial Mother, celebrates Śerāṃvālī and professes constant contemplation of Vaiṣṇo Rāṇī."
+    },
+    "ai-malik-tere-bande-ham": {
+      "retained": []
+    },
+    "jethe-jato-tethe-tu-majha-sangati": {
+      "retained": []
+    },
+    "o-jag-ke-palanhare": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "are-dil-mere-man": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "ek-radha-ek-meera": {
+      "retained": [
+        "Rādhā",
+        "Mīrā",
+        "Kṛṣṇa",
+        "Śakti"
+      ],
+      "lines": [
+        "v0",
+        "v4",
+        "v5",
+        "v14"
+      ],
+      "reason": "Both women are the sustained subject of the title, refrain and each verse. A listener seeking a song about Mīrā’s devotion gets an entire portrait here. This is distinct from the separate poet filter."
+    },
+    "aga-karunakara": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "kanya-sasuryasi-jaye": {
+      "retained": [
+        "Viṣṇu",
+        "Kṛṣṇa"
+      ]
+    },
+    "jai-ambe-gauri": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "satyam-shivam-sundaram": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "jaun-tore-caran-kamala": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "na-main-dharmi-na-hi-adharmi": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "o-paalanhaare": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "laj-bachao-krishna-murari": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "meruguvantidi-alamelumanga": {
+      "retained": [
+        "Lakṣmī",
+        "Viṣṇu",
+        "Veṅkaṭeśa",
+        "Śakti"
+      ],
+      "lines": [
+        "l005",
+        "l007",
+        "l013"
+      ],
+      "reason": "The portrait of Alamēlumaṅga addresses Veṅkaṭeśa throughout and culminates in their union."
+    },
+    "endaro-mahanubhavulu": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "nagumogamutodi-o-narakesari": {
+      "retained": [
+        "Viṣṇu",
+        "Nṛsiṃha"
+      ],
+      "lines": [
+        "l005",
+        "l006",
+        "l011",
+        "l012",
+        "l014",
+        "l015"
+      ],
+      "reason": "Narakēsarī receives the salutations throughout and is explicitly identified as Hari and Narasiṃha."
+    },
+    "bhaktikoladi-vade": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "chi-chi-naruladeti-jivanamu": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "chittaja-guruda-neeku": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "javvadi-mettinadi": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "kadupenta-ta-guduchu": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "samanyama": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "vinnapalu-vinavale": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "saranu-siddhi-vinayaka": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "koodarai-vellum-seer-govinda": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "margazhi-thingal-madhi-niraindha": {
+      "retained": [
+        "Viṣṇu",
+        "Kṛṣṇa"
+      ]
+    },
+    "hari-tum-haro": {
+      "retained": [
+        "Kṛṣṇa",
+        "Viṣṇu"
+      ]
+    },
+    "kanakadhara-stotram": {
+      "retained": [
+        "Lakṣmī",
+        "Śakti"
+      ]
+    },
+    "srimannarayana-annamacharya": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "dasana-madiko-enna": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "jagadoddharana": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "vasudeva-vasudeva": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "nanati-baduku": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "haman-hai-ishq-mastana": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "ram-ram-rom-rom": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jo-jo-sri-krishna-paramananda": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "chalo-bulawa-aaya-hai": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "he-maruti-sari-ram-katha-ka-sar": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "rama-rama-raghurama": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "amrutahuni-god-nam-tujhe-deva": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "mujhe-apni-sharan-mein-le-lo-maa": {
+      "retained": [
+        "Vaiṣṇo Devī",
+        "Śakti"
+      ]
+    },
+    "meri-ambe-maa-jagdambe": {
+      "retained": [
+        "Śakti",
+        "Durgā",
+        "Vaiṣṇo Devī"
+      ],
+      "lines": [
+        "lion",
+        "court",
+        "plea",
+        "battle"
+      ],
+      "reason": "The performance opens with the court acclamation to Śerā̃vālī, addresses Jagadambā and recalls her deeds as Raṇacaṇḍī."
+    },
+    "jhoothe-jag-ne": {
+      "retained": [
+        "Śakti",
+        "Jhaṇḍevālī"
+      ],
+      "lines": [
+        "invocation",
+        "refrain",
+        "v1c",
+        "v4c",
+        "closing"
+      ],
+      "reason": "The closing address identifies Jhaṇḍevālī as the same Mother whose help is sought in every refrain. It does not introduce a new recipient."
+    },
+    "meri-vinti-yahi-hai-maa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "maa-o-maa-tumhe-dhoondhoon-aaj-kahan": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "pakad-lo-banh-ab-maiya": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "aao-bhakton-maa-ki-aaj-murat-saja-lo": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "sheronwali-kripa-kijiye": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "aisa-kya-kaam-kiya": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "dati-tera-mera-pyar": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "hriday-lagao-maa-dera": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "jagat-mein-unki-miti-hai-chinta": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "maiya-tumhi-daya-karo": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "tere-hawale-meri": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "tere-pujan-ko-he-maa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "aankhon-ko-intazar-hai": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "aansuon-se-bhiga-daman-mera": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "aaye-hain-sharan-teri-maiya-ji": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "kade-sanu-bhi-maa-chithiya-paa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "mere-matthe-pe-likh-de-naam-apna": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "maye-ni-mere-bhaag-jaga": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "dil-wali-palki-vich": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "bhor-bhai-din-chadh-gaya": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "tu-pyar-ka-sagar-hai": {
+      "retained": []
+    },
+    "darshan-do-ghanshyam-nath": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "sai-baba-bolo-opening": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "balam-aao-hamare-geh-re": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "mana-calo-nija-niketane": {
+      "retained": []
+    },
+    "manva-sai-ram": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "auga-na-jauga": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "mangala-slokagalu": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "shankara-re-shankara": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "om-sai-om": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "o-shirdiwale-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "bhagvan-tera-insan": {
+      "retained": []
+    },
+    "o-duniya-ke-rakhwale-navras": {
+      "retained": []
+    },
+    "ramji-ki-nikli-savari": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "sukh-ke-sab-saathi": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jai-jai-ram-jai-shri-ram-rafi": {
+      "retained": [
+        "Rāma",
+        "Viṣṇu"
+      ]
+    },
+    "man-tadpat-hari-darshan-ko-aaj": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "chale-bhole-baba": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "sai-baba-bolo": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sainath-tere-hazaron-haath": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mharo-charkho-bole-ram-naam": {
+      "retained": [
+        "Nirguṇa",
+        "Rāma"
+      ]
+    },
+    "piya-tose-raag-yaman": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ma-tvam-hi-tara": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "hrid-kaumolo-monche": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "kole-tule-ne-ma-kali": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "mojlo-amar-mon-bhramara": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ore-mon-kali-bolo": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "jatane-hridaye-rekho": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "esho-ma-hridayarama": {
+      "retained": [
+        "Pārvatī",
+        "Śakti"
+      ]
+    },
+    "jagat-janani-go-ma-tara": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "paluku-kanda": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "toli-ne-jesina": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "kurvel-pazhitha-vizhiyale": {
+      "retained": [
+        "Kārtikeya"
+      ]
+    },
+    "raam-bhajan-ki-or": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "saso-ki-mala-par-simaru-nisdina-pi-ka-nama": {
+      "retained": [
+        "Kṛṣṇa",
+        "Viṣṇu"
+      ]
+    },
+    "yelli-mareyade-vittala": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "manava-dehavu": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "narayana-mantram-bhakta-prahlada": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "namo-narasimha-bhakta-prahlada": {
+      "retained": [
+        "Viṣṇu",
+        "Nṛsiṃha"
+      ],
+      "lines": [
+        "line-4",
+        "line-5",
+        "line-7",
+        "line-9",
+        "line-14",
+        "line-15",
+        "line-16"
+      ],
+      "reason": "The account of Viṣṇu’s successive forms culminates in the prayer to Nārasiṃha to reveal his serene form."
+    },
+    "janani-sivakamini": {
+      "retained": [
+        "Śakti",
+        "Pārvatī"
+      ]
+    },
+    "mhane-ab-ki-bachay-de": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "om-pandit-jasraj-extended": {
+      "retained": [
+        "Oṃ"
+      ]
+    },
+    "om-pandit-jasraj-mandukya": {
+      "retained": [
+        "Oṃ"
+      ]
+    },
+    "ram-bhajo-aaram-tajo": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jagadamb-jagadamb": {
+      "retained": [
+        "Śakti"
+      ]
+    },
+    "meri-ek-antar-abhilash": {
+      "retained": [
+        "Śakti"
+      ]
+    },
+    "mata-kalika-jasraj": {
+      "retained": [
+        "Śakti",
+        "Kālī"
+      ]
+    },
+    "hechi-dan-dega-deva": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "mago-anandamoyee": {
+      "retained": [
+        "Durgā",
+        "Śakti"
+      ]
+    },
+    "basan-paro-ma-basan-paro": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "bhebe-dekh-mon-keu-karo-noy": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "chai-naa-mago-raja-hote": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "dosh-karo-noy-go-ma": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "mon-tomar-ei-bhram-gelo-na": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "moneri-basana-shyama": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ma-go-muchhiye-de-mor": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ma-go-samay-to-thakbe-na": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ma-tor-kato-ranga-dekhbo": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "o-ma-kali-chirakaal": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "oi-shyama-bama-ke": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ma-sadanandamoyi-kali": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "tor-mato-ma-eto-apan": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "tui-naki-ma-dayamoyi": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ami-mantro-tantro-kichhui-janine-ma": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ami-sab-chhere-ma": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "ami-jodi-bhul-kori-ma": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "amar-sadh-na-mitilo": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "amay-de-ma-pagal-kore": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "shyama-maa-ki-aamar-kalo": {
+      "retained": [
+        "Kālī",
+        "Śakti"
+      ]
+    },
+    "chintamoyee-tara-tumi": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "jenechhi-jenechhi-tara": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "kotha-bhabadara": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "sakali-tomari-ichchha": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "shato-naame-kato-jane": {
+      "retained": [
+        "Tārā",
+        "Śakti"
+      ]
+    },
+    "mayer-payer-jaba-hoye": {
+      "retained": [
+        "Śakti",
+        "Kālī"
+      ]
+    },
+    "rama-rama-ratte-ratte": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "sanware-aye-jaiyo": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ksirabdhisayana-sribhasya-mangala": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "prabhuji-karo-sahay": {
+      "retained": [
+        "Rāma",
+        "Śirḍī Sāī"
+      ]
+    },
+    "tere-damru-ki-dhun-sunke": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "kahan-se-aaya-kahan-jaaoge": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "thara-rang-mahal-me": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "bhiksha-de-de-maai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "chal-der-na-ho-jaye": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "data-ek-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "he-sai-shankar": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jab-subah-ki-aarti": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jeevan-ke-har-mode": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "lalakari": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "leke-bhesh-fakirika": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "leke-chalo-palkhi": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "main-kismat-ka-mara": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mera-jeevan-tere": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "muha-fer-jidhar-dekhoon": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "naiya-paar-karna": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "o-shirdi-ke-sai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sukh-ka-dukh-ka": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-ke-11-vachan": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-meri-raksha-karna": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-tere-charnon-ki": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "thoda-dhyan-laga": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "vyartha-gavaya-is": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "shree-sai-aarti": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "shejarti": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "kakad-aarti": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Dattātreya"
+      ]
+    },
+    "madhyahna-aarti": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Dattātreya"
+      ]
+    },
+    "dhoop-aarti": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Dattātreya"
+      ]
+    },
+    "shej-aarti": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Jñāneśvar",
+        "Tukārām"
+      ],
+      "lines": [
+        "line-001",
+        "line-013",
+        "line-018",
+        "line-019",
+        "line-024",
+        "line-033",
+        "line-081"
+      ],
+      "reason": "Each named saint receives a complete, distinct offering of lamps with its own verses. Each is a worthwhile choice even within the larger Sāī service."
+    },
+    "doi-kar-teka-hei-matha": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Viṣṇu",
+        "Viṭṭhala"
+      ],
+      "lines": [
+        "line-03-sun-lije-arji",
+        "line-10-utho-panduranga",
+        "line-37-utho-panduranga-ab-to",
+        "line-52-krishnanatha-datta-sai",
+        "line-66-saguna-darshana-pane",
+        "line-72-arati-utaru-mere",
+        "line-94-dattaraja-guru-meri-mai"
+      ],
+      "reason": "Developed awakening and worship of Paṇḍharīnātha accompany the Śirḍī Sāī prayers."
+    },
+    "sai-sai-bol-sai-sai-bol": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "shrdi-sai-dwarka-maai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jo-achyutananda": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ghatikachaladi-ninta-shri-hanumanta": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "tolu-tolu-tolu-ranga": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "bhagyada-lakshmi-baramma": {
+      "retained": [
+        "Lakṣmī",
+        "Śakti"
+      ]
+    },
+    "itni-shakti-hamen-dena-data": {
+      "retained": []
+    },
+    "mangalam-jaya-mangalam": {
+      "retained": [
+        "Śakti",
+        "Lakṣmī"
+      ]
+    },
+    "venkatachala-nilayam": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "modalondipe-ninage-gananatha": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "sanjivana-giridhara": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "saranembe-vani": {
+      "retained": [
+        "Sarasvatī",
+        "Śakti",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "l001",
+        "l005",
+        "l006"
+      ],
+      "reason": "The prayer to Vāṇī asks her to show the singer Hari."
+    },
+    "rajabidiyolaginda-kasturi-ranga": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "jayagalu-agali": {
+      "retained": [
+        "Viṣṇu",
+        "Kṛṣṇa"
+      ]
+    },
+    "barayya-ba-ba-bhakutara-priya": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "nodire-venkataramanana": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "vighnaharan-gajvadan": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "gaiye-ganpati-jagvandan": {
+      "retained": [
+        "Gaṇeśa",
+        "Rāma",
+        "Śakti",
+        "Sītā"
+      ],
+      "lines": [
+        "refrain-gaiye",
+        "verse-4-line-2"
+      ],
+      "reason": "The petition to Gaṇapati seeks the indwelling of both Rāma and Sītā."
+    },
+    "janani-main-na-jiyun-bin-rama": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "shri-ramachandra-kripalu-bhajman": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jaagiye-raghunath-kunwar": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jai-shiva-shankar-jai-gangadhar": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "damaru-har-kar-baaje": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "sheesh-gang-ardhang-parvati": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "he-shivshankar-he-karunakar": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "benti-chaupai": {
+      "retained": [
+        "Nirguṇa",
+        "Gurbāṇī"
+      ]
+    },
+    "beet-gaya-mera-aur-ek-din": {
+      "retained": [
+        "Rāmakṛṣṇa Paramahaṃsa"
+      ]
+    },
+    "alakh-niranjan": {
+      "retained": [
+        "Nirguṇa",
+        "Alakh Nirañjana"
+      ],
+      "lines": [
+        "eyes",
+        "call",
+        "bronze",
+        "return",
+        "depart",
+        "inner",
+        "cry",
+        "last-call"
+      ],
+      "reason": "The yogi’s cry of Alakh Nirañjana frames the story of how he opened the woman’s inner eye, with no prayer to the yogi as Guru."
+    },
+    "shri-ram-jai-ram-jai-jai-ram": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "rudrashtakam-rameshbhai-oza": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "ram-ram-jai-raja-ram": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "king",
+        "couple",
+        "shri"
+      ],
+      "reason": "Acclamation of the pair is a main movement of the short name chant."
+    },
+    "hirana-windfall-of-grace": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "aaj-nij-ghat-beech": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "prabhujee-daya-karo": {
+      "retained": []
+    },
+    "teri-maya-ka": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "jin-par-kripa-ram-kare": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "ram-bhakt-le-chala-re-ram-ki-nishani": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "raghurai-he-raghurai": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "tribhuvan-pati-ki-dekh-udarta": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "shendur-laal-chadhayo-vaastav": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "vaishnav-jan-to": {
+      "retained": []
+    },
+    "ayarpadi-maligaiyil": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "baba-sai-baba": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "nuvvu-leka-anathalam": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "dasarathi-karuna-payonidhi": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "antaryami-alasiti-solasiti": {
+      "retained": [
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ]
+    },
+    "ram-siya-ram-adipurush": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "story",
+        "wood",
+        "glory",
+        "janaki"
+      ],
+      "reason": "The song develops the joint story of Rāma and Sītā and their inseparable bond."
+    },
+    "chhanan-chhan": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mann-ke-pawan-mandir-main": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "utho-utho-nandalal": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "saasa-haale": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "bajrang-baanka": {
+      "retained": [
+        "Hanumān",
+        "Rāma"
+      ]
+    },
+    "hey-kharari": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "aavagaman": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "parvati-hanuman-ansh": {
+      "retained": [
+        "Śiva",
+        "Pārvatī",
+        "Śakti"
+      ],
+      "lines": [
+        "l04",
+        "l06",
+        "l18",
+        "l25",
+        "l28"
+      ],
+      "reason": "The entire performance turns on Pārvatī’s unshakable resolve to win Śiva and addresses her about that choice."
+    },
+    "ei-je-tomar-prem": {
+      "retained": []
+    },
+    "kar-milono-chao-birohi": {
+      "retained": []
+    },
+    "ki-gabo-aami-ki-shonabo": {
+      "retained": []
+    },
+    "maharaj-eki-saje": {
+      "retained": []
+    },
+    "o-je-mane-na-mana": {
+      "retained": []
+    },
+    "sakatore-oi-kandiche-sakale": {
+      "retained": []
+    },
+    "tomra-ja-bolo-tai-balo": {
+      "retained": []
+    },
+    "tomay-gaan-shonabo": {
+      "retained": []
+    },
+    "jakhan-esechile-andhokare": {
+      "retained": []
+    },
+    "aaji-jhorer-raate-tomar": {
+      "retained": []
+    },
+    "ami-bahu-basanay": {
+      "retained": []
+    },
+    "aami-kaan-pete-roi": {
+      "retained": []
+    },
+    "anudini-anutape-ramaraya": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "ennappan-allava": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "thanu-karagadavaralli": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "nirankar-narayan": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "sada-sumiran-karle-pyare": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "vishnu-sahasranama": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "buddham-saranam-gacchami": {
+      "retained": [
+        "Buddha"
+      ],
+      "lines": [
+        "buddha",
+        "dhamma",
+        "sangha"
+      ],
+      "reason": "The Buddha is the first refuge of the threefold pledge."
+    },
+    "madhur-madhur-sai-naam": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "patita-pavan-jai-raam": {
+      "retained": [
+        "Śirḍī Sāī",
+        "Rāma"
+      ]
+    },
+    "koi-shishya-guru-charanon-mein": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "hanuman-bahuk": {
+      "retained": [
+        "Hanumān",
+        "Rāma"
+      ]
+    },
+    "vo-vali-sare-jag-da": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "thaari-marji": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ghazal-gita": {
+      "retained": [
+        "Kṛṣṇa",
+        "Nirguṇa"
+      ]
+    },
+    "mera-nachne-nu-karda-ji": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "om-namah-shivaya-damaru-paani-shool": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "ram-jai-jai-ram-main-to-ram-hi-ram-pukarun": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "sri-ramana-sadguru-rayane": {
+      "retained": [
+        "Ramaṇa Maharṣi"
+      ],
+      "lines": [
+        "line-0",
+        "line-2",
+        "line-6",
+        "line-16",
+        "line-40",
+        "line-48",
+        "line-50"
+      ],
+      "reason": "The hymn celebrates Ramaṇa’s life, teaching and power to free his devotees, ending with surrender at his feet."
+    },
+    "sansar-hai-vishay-nagari": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "pradnya-vivardhan-stotra": {
+      "retained": [
+        "Kārtikeya"
+      ]
+    },
+    "mati-re-mati-re": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sur-niragas-ho": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "siyavar-ramchandra-ki-jai": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jaise-suraj-ki-garmi-se": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "rudrashtakam-sharma-bandhu": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "navkar-mahamantra": {
+      "retained": []
+    },
+    "geet-jaisa-main-hun-nirashrit": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "shirdi-ke-sai-baba-selections": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "jo-mange-thakur-apne-te": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṣṇu",
+        "Guru"
+      ],
+      "lines": [
+        "l1a",
+        "l1b",
+        "l5b",
+        "l6",
+        "l7",
+        "l8a",
+        "l8b"
+      ],
+      "reason": "The Master who answers prayer and forgives is praised as Guru Govind protecting Hari’s servants."
+    },
+    "sansar-samunde": {
+      "retained": [
+        "Gurbāṇī",
+        "Viṭṭhala",
+        "Viṣṇu"
+      ],
+      "lines": [
+        "l1",
+        "l3",
+        "l8",
+        "l10",
+        "l14"
+      ],
+      "reason": "The repeated plea asks Bīṭhulā to take the singer’s arm and carry him across the ocean of existence."
+    },
+    "siya-raghuvar-ji-ke-sang": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "begin",
+        "couple",
+        "beauty"
+      ],
+      "reason": "The wedding hymn contemplates the beauty of both partners throughout the rounds."
+    },
+    "maa-durga-maa": {
+      "retained": [
+        "Durgā",
+        "Śakti"
+      ]
+    },
+    "nammina-na-madhi": {
+      "retained": [
+        "Rāghavendra"
+      ],
+      "lines": [
+        "line-0",
+        "line-1",
+        "line-9",
+        "line-16",
+        "line-21",
+        "line-23",
+        "line-36"
+      ],
+      "reason": "The singer addresses the Master of Mantrālaya, Rāghavendra, requesting protection and refuge at his feet."
+    },
+    "jai-hanuman-hanuman-ansh": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "balada-beka-re-lagila-ghanti": {
+      "retained": []
+    },
+    "mati-re-mati-re-kete-dakuchi-re-tote": {
+      "retained": []
+    },
+    "tumo-krupa-bina-prabhu": {
+      "retained": []
+    },
+    "jogii-re-kian-jau-dura-deshe": {
+      "retained": [
+        "Alakh Nirañjana",
+        "Nirguṇa"
+      ],
+      "lines": [
+        "kian-jau-dura-deshe-1",
+        "alekha-niranjana-namaku-sumari",
+        "parohite-nija-sukha-theli-dei",
+        "sansare-bolailu-alekha-jogai",
+        "nijaku-teki-dei-prabhunka-hatare",
+        "nirmohi-atura-helure"
+      ],
+      "reason": "The song explores the ascetic’s renunciation in devotion to Alekha Nirañjana through remembrance of the Name and service to others."
+    },
+    "guru-charana-re-karo-dhyana": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "he-sadaguru-tume-mor-haatku-dhara": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "janena-mu-debata-ke-janena-mu-ishwara": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "jiba-dale-dale-jae-lo": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "shri-guru-prarthana": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "baishi-pahacha": {
+      "retained": [
+        "Jagannātha",
+        "Viṣṇu"
+      ]
+    },
+    "e-barashe-aasi-achi": {
+      "retained": [
+        "Jagannātha",
+        "Viṣṇu"
+      ]
+    },
+    "shri-kshetra-biharii": {
+      "retained": [
+        "Jagannātha",
+        "Viṣṇu"
+      ]
+    },
+    "chala-patha-ra-geeta": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "he-guru-gobinda-gosain": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "he-aanadamaya-prabhu": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "jab-dil-udaas-ho-to": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-ba-prakash-hai": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mere-sar-pe-tum-haath": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mero-abgun-bisra-karo": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-tum-humse-jaldi-milo": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "aao-aao-padharo-mere-guruwar": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "ishwar-se-kuch-mangna-ho-to": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "bhanga-kudia-mu-sajai-rakhichi": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "chalo-shirdi-ku-jibare-sabhien": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "deha-re-mo-lagilani": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "guru-he-mote-ete-para-kian-kala": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jhare-tumo-krupa-ghana": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "kete-lagaichu-tu-naat-re": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "kie-se-aamaku-paliba-kuha": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "luha-bohi-jae-tumo": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "thara-ku-thara-mu-adhia-paduchi": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "aasa-sai-pashe-mora": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "aatma-ra-antar-kone": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "jai-ganesh-jai-ganesh-pyare": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "aarti-gajvadan-vinayak-ki": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "sumukh-pratham-he-svanam-gayak": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "parvati-devi-mahamayavini": {
+      "retained": [
+        "Śakti",
+        "Pārvatī"
+      ]
+    },
+    "aarti-kijiye-shailsuta-ki": {
+      "retained": [
+        "Śakti",
+        "Pārvatī"
+      ]
+    },
+    "har-har-deva": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "mahadeva-vishambar": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "shankara-jeevan-varada": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "dekho-mand-mand": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "duniya-se-door": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mera-chhotasa-sansar": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "mera-aap-ki-krupa-se": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "humka-odhave-chadariya": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "kabir-dohe-chunari-mein-par-gayo-dag-piya": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "patta-bola-vrksha-se": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "rehna-nahi-isa-desa": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "kaise-lagaun-tumse-main-preet": {
+      "retained": [
+        "Rāmakṛṣṇa Paramahaṃsa"
+      ]
+    },
+    "ma-tumko-kaise-batalau": {
+      "retained": [
+        "Śāradā Devī",
+        "Śakti"
+      ]
+    },
+    "sivanar-sid-sriram": {
+      "retained": [
+        "Kārtikeya"
+      ]
+    },
+    "siddha-kunjika-stotram": {
+      "retained": [
+        "Śakti",
+        "Durgā",
+        "Cāmuṇḍā"
+      ],
+      "lines": [
+        "yena-mantra-prabhavena",
+        "om-aim-hrim-klim-camundayai-vicce",
+        "camunda-candaghati-ca"
+      ],
+      "reason": "The key to the recitation of Caṇḍī contains the central mantra and direct praise of Cāmuṇḍā."
+    },
+    "ashutosh-shashank-shekhar": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "aditya-hrudayam": {
+      "retained": [
+        "Sūrya"
+      ],
+      "lines": [
+        "v01a",
+        "v08a",
+        "v10a",
+        "v19a",
+        "pray-a",
+        "pray-b"
+      ],
+      "reason": "The battlefield narrative frames a hymn of salutation and a final prayer to the Sun."
+    },
+    "sivapuranam": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "bhulo-jaave-re": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "mero-man-anat-kahan": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "ho-sadho": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "kya-tan-majhata": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "sunta-hai": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "yugan-yugan-ham-yogi": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "mana-masta-hua": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "lena-hue-so": {
+      "retained": [
+        "Nirguṇa"
+      ]
+    },
+    "jago-bhairavi": {
+      "retained": [
+        "Śakti",
+        "Bhairavī"
+      ],
+      "lines": [
+        "v1",
+        "v2",
+        "v3",
+        "v8",
+        "v11",
+        "v13"
+      ],
+      "reason": "The singer asks Mother Bhairavī to awaken within, take the singer across and give refuge."
+    },
+    "enneramum-undhan": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "uyarvara-uyar-nalam": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "he-ram-he-ram": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "dake-aahe-jagannath": {
+      "retained": [
+        "Jagannātha"
+      ]
+    },
+    "brahmam-okkate": {
+      "retained": [
+        "Nirguṇa",
+        "Viṣṇu",
+        "Veṅkaṭeśa"
+      ],
+      "lines": [
+        "l001",
+        "l009",
+        "l011",
+        "l022",
+        "l027"
+      ],
+      "reason": "One Brahman and Hari indwelling all lead into sustained praise of the saving name of Veṅkaṭeśa."
+    },
+    "candracuda-sivasankara": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "mandirat-antarat-toch-nandat-aahe": {
+      "retained": [
+        "Dattātreya"
+      ]
+    },
+    "akashi-zep-ghe-re-pakhara": {
+      "retained": []
+    },
+    "tujhe-rup-chitti-raho": {
+      "retained": [
+        "Viṭṭhala",
+        "Viṣṇu"
+      ]
+    },
+    "vithu-mauli-tu-mauli-jagachi": {
+      "retained": [
+        "Viṭṭhala",
+        "Viṣṇu"
+      ]
+    },
+    "raat-dhal-gayee": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-ki-palki": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "maay-bhavani": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "arunachala-akshara-mana-malai": {
+      "retained": [
+        "Aruṇācala",
+        "Śiva"
+      ],
+      "lines": [
+        "line-000",
+        "line-002",
+        "line-039",
+        "line-112",
+        "line-114"
+      ],
+      "reason": "The bridegroom of the entire garland of verses is repeatedly invoked as Aruṇācala Śiva."
+    },
+    "deh-javo-athava-raho": {
+      "retained": [
+        "Viṣṇu",
+        "Viṭṭhala"
+      ]
+    },
+    "maine-tere-hi-bharose": {
+      "retained": [
+        "Rāma",
+        "Hanumān"
+      ]
+    },
+    "dimik-dimik-damru-kar-baje": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "dar-pe-tumhare-aaya": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "hamari-hai-jagdambe-maat": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "kyun-nahin-manegi-meri-maa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "maiya-ji-tum-badi-dayalu-ho": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "duniya-de-dukhan": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "meri-maa-jagdambe-man-jaye": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "sewa-sumiran-karke": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "tera-shukriya-maa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "man-re-tu-chal-apne-niketan-me": {
+      "retained": []
+    },
+    "sadguru-mujhko-alag-na-kariyo": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "duhkh-me-sumiran-sab-kare": {
+      "retained": [
+        "Nirguṇa",
+        "Viṣṇu"
+      ]
+    },
+    "sadashiv-mahakaal-jyotirmaye": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "kara-charana-kritam-suresh-wadkar": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "siddha-chaupaiyan": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "wind",
+        "dust",
+        "whole",
+        "feet",
+        "uproot",
+        "fragrant",
+        "close"
+      ],
+      "reason": "The collection centers on Sītā and Rāma. The couplets praising the son of the Wind and saluting the guru’s foot dust are brief units in that sequence."
+    },
+    "ek-bharoso-ek-bal": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "hail",
+        "name",
+        "glory"
+      ],
+      "reason": "The sustained name chant of Siyā and Rāma returns between the couplets."
+    },
+    "ram-darbar-hai-jag-sara": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "hari-nam-ko-aalas": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "jaya-jaya-janani-jaya-shri-saradamani": {
+      "retained": [
+        "Śāradā Devī",
+        "Śakti"
+      ]
+    },
+    "arati-ram-tumhari": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "khandana-bhava-bandhana": {
+      "retained": [
+        "Rāmakṛṣṇa Paramahaṃsa"
+      ]
+    },
+    "prakritim-paramam": {
+      "retained": [
+        "Śāradā Devī",
+        "Śakti"
+      ]
+    },
+    "sita-ram-kahiye": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "sita",
+        "way"
+      ],
+      "reason": "The central instruction and refrain are to chant the combined name of Sītā and Rāma."
+    },
+    "shri-guru-vandana": {
+      "retained": [
+        "Lokanātha Gosvāmī"
+      ],
+      "removed": [
+        "Prabhupāda"
+      ],
+      "searchAliases": [
+        "Sri Guru Vandana",
+        "Narottam Das Thakur",
+        "Lokanath Goswami",
+        "Swarupa Damodar Prabhu",
+        "Srila Prabhupada",
+        "A C Bhaktivedanta Swami Prabhupada",
+        "Narottama Dasa Thakura",
+        "Lokanatha Gosvami",
+        "Prabhupada",
+        "Shri Guru Vandana",
+        "Sri Guru Charana Padma",
+        "Sri Guru Charan Padma",
+        "Kevala Bhakati Sadma",
+        "Swarupa Damodara Das"
+      ],
+      "lines": [
+        "l14",
+        "l15",
+        "l17",
+        "l19",
+        "l24"
+      ],
+      "reason": "The main prayer seeks shelter at Lokanātha’s feet. Prabhupāda is hailed in a short closing response before the final calls to Gurudeva, Nitāi and Gaura. Keep the response title and name search without presenting the recording as a Prabhupāda hymn."
+    },
+    "kiba-jaya-jaya-gauracandra": {
+      "retained": [
+        "Śrī Caitanya"
+      ],
+      "lines": [
+        "right",
+        "victory",
+        "pair",
+        "last",
+        "glory",
+        "throne",
+        "chorus"
+      ],
+      "reason": "The lamps are offered to Gauracandra. Nitāi stands beside him and shares the closing acclamation, which continues this celebration without developing a prayer to Nitāi in his own right."
+    },
+    "sai-ram-sai-shyam-1977": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sai-ram-tera-sahara": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sabson-unchi-prem-sagai": {
+      "retained": [
+        "Kṛṣṇa"
+      ]
+    },
+    "bajrang-baan": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "rama-stuti-by-shiva": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jai-jai-suranayak-jan-sukhadayak": {
+      "retained": [
+        "Viṣṇu"
+      ]
+    },
+    "ekdant-gajvadan": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "jayati-jayati-shri-ganesh": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "ghana-ghamand-nabh-garajat-ghora": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "raghuvar-doori-jayi-mriga-maryo": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "rann-jeeti-rama-rao-aye": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "chitrakoot-ati-vichitra": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "antar-1",
+        "antar-2",
+        "antar-3-sub-2"
+      ],
+      "reason": "The song contemplates the pair together and expressly acclaims Janaka’s daughter with Raghunandana."
+    },
+    "jab-hi-raghupati-sang-siya-chali": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "jabahi-raghupati-sang-siya-chali",
+        "bikala-biyoga-loga",
+        "siya-chali"
+      ],
+      "reason": "The lament is expressly for Sītā setting out with Rāma and her loss to the people of the city."
+    },
+    "mahadeva-deva": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "mahakal-mahadeva": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "shankar-panchabadan": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "shiva-shiva-shiva": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "paluke-bangaramayena": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "kya-karun": {
+      "retained": [
+        "Guru"
+      ]
+    },
+    "siddh-bhajo-omkar-avadho": {
+      "retained": [
+        "Oṃ",
+        "Nirguṇa"
+      ]
+    },
+    "rama-ho-rama": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "baithe-hain-rama-lakhan": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "kahan-ke-pathik-kahan": {
+      "retained": [
+        "Rāma"
+      ]
+    },
+    "jaake-priya-na-rama": {
+      "retained": [
+        "Rāma",
+        "Sītā",
+        "Śakti"
+      ],
+      "lines": [
+        "refrain-1",
+        "verse-1-line-1"
+      ],
+      "reason": "Love of both Rāma and Vaidehī is the test for every human bond in the refrain."
+    },
+    "dev-bade-data-bade": {
+      "retained": [
+        "Śiva"
+      ]
+    },
+    "shiva-shiva-hoi-prasanna": {
+      "retained": [
+        "Śiva",
+        "Rāma"
+      ]
+    },
+    "janchiye-girijapati-kashi": {
+      "retained": [
+        "Śiva",
+        "Rāma"
+      ]
+    },
+    "kai-janmon-se-bula-rahi-hoon": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "maa-ne-raunkan-lagaiyan-kamaal-ho-gaya": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "mahabali-maharudra": {
+      "retained": [
+        "Hanumān"
+      ]
+    },
+    "pavamana-jagada-prana": {
+      "retained": [
+        "Hanumān",
+        "Vāyu",
+        "Viṭṭhala"
+      ],
+      "lines": [
+        "l001",
+        "l002",
+        "l005",
+        "l008",
+        "l017",
+        "l020",
+        "l021",
+        "l025",
+        "l026"
+      ],
+      "reason": "The opening repeatedly addresses the cosmic Breath. The five breaths and appeal to Vāyu develop that specific identity alongside Hanumān. Seeing Viṭṭhala is the final request."
+    },
+    "sri-mahalakumi-deviye": {
+      "retained": [
+        "Lakṣmī",
+        "Śakti",
+        "Viṣṇu",
+        "Viṭṭhala"
+      ],
+      "lines": [
+        "l002",
+        "l009",
+        "l013",
+        "l014"
+      ],
+      "reason": "The prayer to Mahālakṣmī asks for the company of devotees of her husband and the presence of Vijaya Viṭṭhala."
+    },
+    "sukhkarta-dukhharta": {
+      "retained": [
+        "Gaṇeśa"
+      ]
+    },
+    "hriday-mein-jinke-sitaram": {
+      "retained": [
+        "Sītā",
+        "Rāma",
+        "Śakti"
+      ],
+      "lines": [
+        "l01",
+        "l02"
+      ],
+      "reason": "The entire chant centers on the presence and joint acclamation of Sītā and Rāma."
+    },
+    "ya-devi-sarvabhuteshu": {
+      "retained": [
+        "Śakti"
+      ]
+    },
+    "devimahatmya-chapter-12": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "narayani-stuti": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "bhagavati-stotram": {
+      "retained": [
+        "Śakti",
+        "Durgā"
+      ]
+    },
+    "namah-parvatipati": {
+      "retained": [
+        "Śiva",
+        "Viṣṇu"
+      ]
+    },
+    "mujhe-tera-hi-sahara-sheranwali-maa": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "dar-te-aavan-haal-sunavan": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "meri-dati-daya-har-ik-te-kardi-ae": {
+      "retained": [
+        "Śakti",
+        "Vaiṣṇo Devī"
+      ]
+    },
+    "yeh-mantra-hai-maa-chamunda-ka": {
+      "retained": [
+        "Śakti",
+        "Cāmuṇḍā"
+      ],
+      "lines": [
+        "line_01",
+        "line_03",
+        "line_04",
+        "line_06",
+        "line_07"
+      ],
+      "reason": "Mother Cāmuṇḍā’s mantra, its protective power and its chanting form the entire song."
+    },
+    "uma-maheshwara-stotram": {
+      "retained": [
+        "Śiva",
+        "Śakti",
+        "Pārvatī"
+      ],
+      "lines": [
+        "young",
+        "bow",
+        "victory"
+      ],
+      "reason": "The repeated dual homage addresses Śaṅkara and Pārvatī as joint rulers of the world."
+    },
+    "shirdi-wale-sai-baba": {
+      "retained": [
+        "Śirḍī Sāī"
+      ]
+    },
+    "sri-ramakrishna-prema-suradhuni": {
+      "retained": [
+        "Śāradā Devī",
+        "Śakti"
+      ]
+    }
+  }
+}

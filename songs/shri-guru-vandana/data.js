@@ -10,8 +10,7 @@ window.SONG_META = {
     "Bengali"
   ],
   "subjectTags": [
-    "Lokanātha Gosvāmī",
-    "Prabhupāda"
+    "Lokanātha Gosvāmī"
   ],
   "searchAliases": [
     "Sri Guru Vandana",

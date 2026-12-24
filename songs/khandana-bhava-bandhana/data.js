@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
   "writer": "Svāmī Vivekānanda",
   "singer": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
-  "composer": "",
+  "composer": "Svāmī Vivekānanda",
   "languages": [
     "Bengali",
     "Hindi"

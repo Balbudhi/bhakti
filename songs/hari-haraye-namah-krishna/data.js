@@ -11,8 +11,7 @@ window.SONG_META = {
     "Sanskrit"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Six Gosvāmīs of Vṛndāvana"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Hari Haraye Namaḥ Kṛṣṇa",

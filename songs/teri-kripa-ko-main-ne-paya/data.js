@@ -3,9 +3,9 @@ window.SONG_META = {
   "subtitle": "Rāma",
   "credit": "Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
-  "writer": "",
+  "writer": "Hari Om Sharan",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Hari Om Sharan",
   "languages": [
     "Hindi"
   ],

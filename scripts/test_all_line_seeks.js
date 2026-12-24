@@ -46,7 +46,7 @@ function setup(slug) {
   const initial = credits();
   for (const [roles] of initial) {
     for (const role of roles.split(" · ")) {
-      assert.match(role, /^(?:Poet(?: \([^)]+\))?|Singer|Composers?)$/, slug);
+      assert.match(role, /^(?:Poets?(?: \([^)]+\))?|Singers?|Composers?)$/, slug);
     }
   }
   const meta = window.SONG_META;
@@ -58,15 +58,21 @@ function setup(slug) {
   assert.equal(window.document.querySelector(".song-source-note")?.textContent, meta.sourceNote, slug);
   const song = songs.find(entry => entry.slug === slug);
   assert.equal(song.title, meta.title, slug);
-  const people = role => initial.filter(([roles]) => roles.split(" · ").includes(role)).map(([, name]) => name);
-  assert.deepEqual(people("Singer").sort(), [...(song.singers || (song.singer ? [song.singer] : []))].sort(), slug);
-  if (meta.writer) assert.ok(initial.some(([label]) => /^Poet\b/.test(label)), slug + ": poet role missing");
-  for (const [roles, name] of initial) {
-    for (const kind of ["poet", "singer"]) {
-      if (!roles.toLowerCase().split(" · ").some(label => label.split(" ")[0] === kind)) continue;
-      assert.ok([...window.document.querySelectorAll(".song-credits [data-library-kind]")].some(button =>
-        button.dataset.libraryKind === kind && button.dataset.tag === name), slug + " " + kind + " " + name);
-    }
+  const people = role => Array.from(window.document.querySelectorAll(
+    `.song-credits button[data-library-kind="${role.toLowerCase()}"]`), button => button.dataset.tag);
+  const singers = [...(song.singers || (song.singer ? [song.singer] : []))];
+  assert.deepEqual(people("Singer"), singers, slug);
+  const writers = (meta.writer || "").split(/\s*(?:·|;|&|,|\band\b)\s*/iu).filter(Boolean);
+  if (meta.originalPoet) writers.push(meta.originalPoet);
+  assert.deepEqual(people("Poet"), [...new Set(writers)], slug);
+  const singerRows = initial.filter(([roles]) => /\bSingers?\b/.test(roles));
+  assert.equal(singerRows.length, singers.length ? 1 : 0, slug);
+  if (singers.length > 1) {
+    assert.deepEqual(singerRows[0], ["Singers", new Intl.ListFormat("en-US").format(singers)], slug);
+  }
+  if (slug === "jay-jay-kedara") {
+    assert.equal(singers.length, 13);
+    assert.deepEqual(initial[0], ["Poet · Composer", "Kailash Kher"]);
   }
   const notices = [...window.document.querySelectorAll(".source-notice")];
   assert.equal(window.document.querySelector(".song-hero details, [data-part]"), null, slug);

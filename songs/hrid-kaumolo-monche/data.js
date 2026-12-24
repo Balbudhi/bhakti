@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hṛdkamala Mañce Dole Karālabadanī Śyāmā",
   "subtitle": "Kālī",
-  "credit": "Rāmprasād Sen · Naren K. Schreiner",
+  "credit": "Rāmprasād Sen · Naren K. Schreiner · Ajoy Chakrabarty",
   "pageCredit": "Naren K. Schreiner",
   "writer": "Rāmprasād Sen",
   "singer": "Naren K. Schreiner",
-  "composer": "",
+  "composer": "Ajoy Chakrabarty",
   "languages": [
     "Bengali"
   ],

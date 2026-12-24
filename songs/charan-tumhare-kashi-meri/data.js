@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Caraṇ Tumhāre Kāśī Merī",
   "subtitle": "Śirḍī Sāī",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
-  "singer": "",
-  "composer": "",
+  "credit": "Mukund Bhalerao · Jaydeep Vaidya · Devendra Bhome",
+  "pageCredit": "Jaydeep Vaidya",
+  "writer": "Mukund Bhalerao",
+  "singer": "Jaydeep Vaidya",
+  "composer": "Devendra Bhome",
   "languages": [
     "Hindi"
   ],

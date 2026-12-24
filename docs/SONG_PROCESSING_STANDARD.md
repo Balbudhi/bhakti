@@ -309,7 +309,9 @@ Follow the [credit and component rules](ADD_A_SONG.md#titles-people-and-works-wi
 for all recordings. Use `sourceNote` for a whole-song source or variant and
 `SONG_META.sectionNotices` at reviewed component boundaries. The catalogue
 projects individual singers and component poets for filtering. Review joint
-works as a unit and give each singer a separate role unless billed as a group. `adaptedSequenceIndices` may mark an
+works as a unit. Show one Singers label for a shared billing and keep
+each singer individually selectable. Preserve a named performing group
+as one credit. `adaptedSequenceIndices` may mark an
 exact displayed line as a Sai-specific adaptation when a source comparison
 establishes the substitution. The badge attributes only the adaptation; it
 must not imply that the original poet wrote the substituted divine name.

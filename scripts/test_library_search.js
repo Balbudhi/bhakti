@@ -88,6 +88,20 @@ assert.equal(filterSongs([namdevSong, gobindSong], {
 const bySlug = slug => context.window.BHAKTI_SONGS.find(entry => entry.slug === slug);
 // The worship filter is narrower than text search. A joint ending, a
 // devotee speaking, and a poet's signature do not give a second subject.
+// Secondary passages remain searchable without claiming worship filters.
+for (const [slug, subjects, searches] of [
+  ["hari-haraye-namah-krishna", ["Kṛṣṇa"], ["Six Gosvāmīs of Vṛndāvana", "Six Goswamis of Vrindavan"]],
+  ["shri-guru-vandana", ["Lokanātha Gosvāmī"], ["Prabhupāda", "Srila Prabhupada"]],
+  ["jo-kachu-sankat-hoye-hamaro", ["Hanumān"], ["Rama", "Sita", "Vaidehi"]],
+  ["ye-tanu-mundna-be-mundna", ["Nirguṇa"], ["Ram Naam", "Rāma"]],
+  ["shej-aarti", ["Śirḍī Sāī", "Jñāneśvar", "Tukārām"], []],
+  ["harivarasanam", ["Ayyappa"], []],
+  ["pavamana-jagada-prana", ["Hanumān", "Vāyu", "Viṭṭhala"], []],
+]) {
+  const recording = bySlug(slug);
+  assert.deepEqual(Array.from(recording.subjectTags), subjects, slug);
+  for (const search of searches) assert.ok(matchesSearch(recording, search), slug + " " + search);
+}
 const gaura = bySlug("kiba-jaya-jaya-gauracandra");
 assert.equal(matchesSearch(gaura, "Nityananda"), true);
 assert.deepEqual(Array.from(gaura.subjectTags), ["Śrī Caitanya"]);

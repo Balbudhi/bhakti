@@ -66,7 +66,11 @@ The current measures and breakpoints live in `assets/site.css:26-39,365-408` and
 ### Song titles and attribution
 
 Use one centered title. Keep every name with its visible role even when it is
-the only credit. A duet gets two Singer entries, a named group gets one.
+the only credit. Group a shared role under one plural label. Join two
+names with “and” and longer lists with commas and a final “, and”. Keep each
+singer and poet individually selectable. Keep a billed ensemble intact.
+Combine a single person’s solo roles, preserving full membership and billing
+order in every shared list. Catalogue names remain distinct with middle dots.
 Use only Poet, Singer and Composer roles, with a scope qualifier when needed
 to distinguish passages. Keep music direction and unverified ensemble names
 out of public credits. Omit descriptive paragraphs by default.

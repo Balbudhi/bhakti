@@ -27710,9 +27710,19 @@
             }
           },
           "originalInputHash": "45c98d3632cb5b7af6e7e804293781f0af97837df1d75c1b114328d11b4530f7",
-          "inputHash": "eedd7d36c455a3a12caead92ab5c933cf1876b79ece29ad7a2d61a39e9ec2f0b",
+          "inputHash": "157d77d5a3fd4c11f5de6c64ac2efc93b4328c68d4b4fc6a91078b9b869186b5",
           "baseFeaturesHash": "38049cc6c938de6c2ef795db2764c6c94e5c04bf4c2110894e6ae44e94392337",
           "evidenceHash": "a61f13ba14fb1735196c36a357bf3636d0badc314ec8f7c9882b7b056dc43a68"
+        },
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Nirguṇa",
+            "Rāma"
+          ],
+          "originalInputHash": "45c98d3632cb5b7af6e7e804293781f0af97837df1d75c1b114328d11b4530f7",
+          "inputHash": "cdaf9c61a5f3337527698a976047374f0b00aa81830ca0880a8cde0e8c2e1953",
+          "evidenceHash": "a0b77d4eed1292ed9d010fdf1e5c3fd635206b582c25862502e5525492c7766e"
         }
       }
     },
@@ -43421,8 +43431,8 @@
             "Rāma"
           ],
           "originalInputHash": "b95ed989b29936bf77afcb79bef69ee7c9e06314d29aa8e3c32e106386f4848d",
-          "inputHash": "2b900e4fbf9a310914b259b24850cdecba83c341935cea811238012d22394e6d",
-          "evidenceHash": "65c8192bf76e3b32dc2dc7e5030967f9567377ab22e5cefa1d73145484bba5f1"
+          "inputHash": "3dbacd2dbf84716540fece263e3056b0efd68964258be173b85226a7b9819541",
+          "evidenceHash": "de7503253a7c018e84578711fa2a51efe724c3b740923703e075c22917d64374"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -44558,7 +44568,7 @@
             }
           },
           "originalInputHash": "b95ed989b29936bf77afcb79bef69ee7c9e06314d29aa8e3c32e106386f4848d",
-          "inputHash": "04fcce3957a4ffddbeecdbb91796fda71f78a779905199450dff8a9b3d4084db",
+          "inputHash": "468891e4ec8e310affdad62d98071dc2b1b1c20e2f274abfa05dba6409deaf01",
           "baseFeaturesHash": "fbf660aaefb633f9782885c715bd981347e118f9b1c9994c5f2a4a6f1c790e55",
           "evidenceHash": "1d8d8d3aad8725d3907854c9de5638af6bcb288d555e0293901c2ddb286f64a5"
         }
@@ -393680,7 +393690,17 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Lokanātha Gosvāmī",
+            "Prabhupāda"
+          ],
+          "originalInputHash": "0fc92c37eadb86c871b24ff0f7f341b752a708535ce56fdc85cfd2898372401f",
+          "inputHash": "cd3642af150c2afce07e182d0b9e71fec64ab0ce44885c157fce9c18670bf0fb",
+          "evidenceHash": "cf3a3eac963319b25e942d2877cb9ec5da36f8f367959bfac33ef76e852a1cf4"
+        }
       },
       "audio": {
         "inputHash": "0232d97bb1604a7eed8317c50e111f77191a1e759a46f2259ec749659a87758d",
@@ -402179,7 +402199,17 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "subjectTagRevision": {
+          "version": 1,
+          "priorTags": [
+            "Kṛṣṇa",
+            "Six Gosvāmīs of Vṛndāvana"
+          ],
+          "originalInputHash": "8f96267c015b43756be0aab7094dc2941940953d86c772411cdb581b65c63bce",
+          "inputHash": "a79c9ccedc5f296e5bc018cb1299d49da98e83e65bcf77f0ee6266015b75ce61",
+          "evidenceHash": "2d82fc56e730680a51e710ae36264cddf12c3872e696d5ce4a2bdf6ba96854e7"
+        }
       },
       "audio": {
         "inputHash": "978ed5ebf2073eb3706e958674e8d24a149bb5c111531755e7d7ded74d3f69f8",

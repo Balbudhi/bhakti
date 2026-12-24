@@ -279,6 +279,10 @@ such when individual voices are unidentified. A channel, uploader, artist
 listing, label, producer or director alone cannot establish who sang or
 composed. Keep such names searchable through aliases. Music direction is
 source metadata only. Omit unsupported roles, even if no visible credit remains.
+For corrections, use Git history to identify the affected recordings and
+reuse earlier evidence for unchanged credits. Check gaps and conflicts against
+the exact track. An appearance in a video or a film-wide roster cannot establish
+vocals. Record track-specific evidence before changing names.
 
 - Use hidden `searchAliases` for film titles, common spellings and likely searches.
   Apply them to every verified recording from that film, including short excerpts.
@@ -286,10 +290,14 @@ source metadata only. Omit unsupported roles, even if no visible credit remains.
   Ansh include “Hanuman Ansh” and “Neem Karoli movie”. Check the results against
   the soundtrack list and exclude unrelated renditions. Film membership alone
   never adds a visible subject, badge, credit or explanatory paragraph.
-- Give each named singer a separate Singer credit and filter choice, even in a
-  duet. Write full names separated by ` & `. If the release bills one ensemble
+- Keep every singer individually searchable and selectable. Store full names
+  separated by ` & `. On song pages and in playlists show all singers under
+  one label, in billing order. Use “A and B” or “A, B, and C” for any shared
+  role. Combine roles when one person holds both alone. If a solo composer
+  sings in a duet, include that name in the duet as well. Preserve named
+  groups as one entity. If the release bills one ensemble
   under a name containing a separator, set `singerGroup: true`. Keep established
-  groups such as Sharma Bandhu together. Combine roles held by one person.
+  groups such as Sharma Bandhu together.
   The separate `ensemble` field is searchable only. It supplies no public role.
   Keep a group actually billed as the singer under `singer`.
 - Credit a known writer as `Poet`. Omit an unknown writer. Keep film membership
@@ -430,6 +438,18 @@ Use these distinctions:
   alone make the performance a devotion to each companion. A figure briefly
   rescued in an episode likewise need not receive a tag.
 
+Decide separately whether a subject deserves a **visible filter**. Inspect
+the actual results and ask which performances a listener would choose for
+that devotion. A meaningful passage can deserve a search result without
+deserving its own category. Use a hidden alias when a narrow subject leads
+back to a passage of one broader song. For example, keep the Six Gosvāmīs
+searchable in Hari Haraye and Prabhupāda in Śrī Guru Vandanā. The former
+is a prayer within the Kṛṣṇa kīrtan and the latter a closing acclamation.
+A section heading or a long repeated response alone does not establish a
+browsing category. A complete constituent ārati such as Tukārām’s in Shej
+Āratī is a useful choice on its own. Revisit these decisions if a dedicated
+recording arrives.
+
 Rare tags and heavily tagged songs need particular scrutiny. Review every result
 under a category occurring once or twice: is it a worthwhile devotional choice,
 or only a list entry, comparison or incidental reference? Check whether an
@@ -502,8 +522,11 @@ before running the release checks.
 
 The public search index includes performed source, IAST, English and word meanings
 independently of subject tags. Removing a tag preserves search for that name.
-Check both the resulting filter choices and representative name searches after
-release. This distinction keeps devotional browsing useful without hiding the text.
+For each removal, record why the performance belongs elsewhere. Check
+the filter and search separately for the exact name and ordinary spellings
+before and after release. Supply missing spellings in hidden searchAliases.
+Keep named groups, authorship and language decisions separate from subjects.
+See the [24 December decisions](../data/subject-tag-review-2026-12-24.json). This distinction keeps devotional browsing useful without hiding the text.
 
 ## 4. song.txt
 

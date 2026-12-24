@@ -23284,16 +23284,8 @@
       "performedSourcesSha256": "c5e2db57ad0212dd256da9de372830180dcfe63948d51cf1c062f9ab72bb8554"
     },
     "jo-kachu-sankat-hoye-hamaro": {
-      "addTags": [
-        "Sītā"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Sītā",
-          "lineId": "ram-lakhan",
-          "source": "राम लखन वैदेही तुम पर सदा रहे हरषाये",
-          "reason": "The performed lyric names Sītā (including Siyā, Sīya, Jānakī or Vaidehī), directly or in Rama’s consort relationship. Preserve the specific named goddess alongside the Śakti umbrella."
-        },
         {
           "operation": "remove",
           "tag": "Lakṣmaṇa",
@@ -23314,10 +23306,97 @@
           "lineId": "dou-kar-jod",
           "source": "दोउ कर जोड़ अरज हनुमंता कहियो प्रभु से आज",
           "reason": "Lakṣmaṇa appears only in the trio pleased with Hanumān; unlike Rāma-Sītā’s revealed devotional image and conveyed prayer, he is not a prayer target."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "refrain-jai-jai",
+          "source": "जय जय जय हनुमान गुसाईं कृपा करो महाराज",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "hriday-cheer-ke",
+          "source": "हृदय चीर के राम सिया का हृदय चीर के राम सिया का दर्शन दिया कराय",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "dou-kar-jod",
+          "source": "दोउ कर जोड़ अरज हनुमंता कहियो प्रभु से आज",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "hanumat-kahiyo",
+          "source": "हनुमत कहियो प्रभु से आज हनुमत",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "refrain-jai-jai",
+          "source": "जय जय जय हनुमान गुसाईं कृपा करो महाराज",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "hriday-cheer-ke",
+          "source": "हृदय चीर के राम सिया का हृदय चीर के राम सिया का दर्शन दिया कराय",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "dou-kar-jod",
+          "source": "दोउ कर जोड़ अरज हनुमंता कहियो प्रभु से आज",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "hanumat-kahiyo",
+          "source": "हनुमत कहियो प्रभु से आज हनुमत",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "refrain-jai-jai",
+          "source": "जय जय जय हनुमान गुसाईं कृपा करो महाराज",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "hriday-cheer-ke",
+          "source": "हृदय चीर के राम सिया का हृदय चीर के राम सिया का दर्शन दिया कराय",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "dou-kar-jod",
+          "source": "दोउ कर जोड़ अरज हनुमंता कहियो प्रभु से आज",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "hanumat-kahiyo",
+          "source": "हनुमत कहियो प्रभु से आज हनुमत",
+          "reason": "The singer asks Hanumān for help and intercession. Rāma and Sītā appear in the image of his opened heart, illustrating his devotion. The singer neither asks for a vision of the pair nor offers them a separate prayer. No other Goddess devotion remains for Śakti."
         }
       ],
       "removeTags": [
-        "Lakṣmaṇa"
+        "Lakṣmaṇa",
+        "Rāma",
+        "Sītā",
+        "Śakti"
       ],
       "performedSourcesSha256": "aeb3032c8a9b148a9ab19905fb1c6e43e0649e9e07f36795de03a5afa13b959c"
     },
@@ -33489,6 +33568,124 @@
         "Nityānanda"
       ],
       "performedSourcesSha256": "16d825e1a759608a2bcaa3a2dfed95b403fbadc5108948ecb1691f7777df778c"
+    },
+    "hari-haraye-namah-krishna": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Six Gosvāmīs of Vṛndāvana",
+          "lineId": "jaya-rupa-sanatana",
+          "source": "জয় রূপ সনাতন ভট্ট রঘুনাথ",
+          "reason": "The prayer to the six teachers develops service to Rādhā and Kṛṣṇa within a Kṛṣṇa kīrtan. The group search leads to this passage. A separate filter would offer no dedicated hymn to the six."
+        },
+        {
+          "operation": "remove",
+          "tag": "Six Gosvāmīs of Vṛndāvana",
+          "lineId": "ei-chay-gosai-kari",
+          "source": "এই ছয় গোসাঁই করি চরণ বন্দন",
+          "reason": "The prayer to the six teachers develops service to Rādhā and Kṛṣṇa within a Kṛṣṇa kīrtan. The group search leads to this passage. A separate filter would offer no dedicated hymn to the six."
+        },
+        {
+          "operation": "remove",
+          "tag": "Six Gosvāmīs of Vṛndāvana",
+          "lineId": "radha-krsna-nitya-lila",
+          "source": "রাধাকৃষ্ণ-নিত্যলীলা করিল প্রকাশ",
+          "reason": "The prayer to the six teachers develops service to Rādhā and Kṛṣṇa within a Kṛṣṇa kīrtan. The group search leads to this passage. A separate filter would offer no dedicated hymn to the six."
+        },
+        {
+          "operation": "remove",
+          "tag": "Six Gosvāmīs of Vṛndāvana",
+          "lineId": "hare-krsna-mantra",
+          "source": "হরে কৃষ্ণ হরে কৃষ্ণ কৃষ্ণ কৃষ্ণ হরে হরে",
+          "reason": "The prayer to the six teachers develops service to Rādhā and Kṛṣṇa within a Kṛṣṇa kīrtan. The group search leads to this passage. A separate filter would offer no dedicated hymn to the six."
+        }
+      ],
+      "removeTags": [
+        "Six Gosvāmīs of Vṛndāvana"
+      ],
+      "performedSourcesSha256": "7204b58bfd00bf9aee06218f766c044c022908d6e171aa60461350d0df67265c"
+    },
+    "shri-guru-vandana": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Prabhupāda",
+          "lineId": "l14",
+          "source": "লোকনাথ লোকের জীবন",
+          "reason": "The main prayer seeks shelter at Lokanātha’s feet. Prabhupāda is hailed in a short closing response before the final calls to Gurudeva, Nitāi and Gaura. Keep the response title and name search without presenting the recording as a Prabhupāda hymn."
+        },
+        {
+          "operation": "remove",
+          "tag": "Prabhupāda",
+          "lineId": "l15",
+          "source": "হা হা প্রভু কর দয়া দেহ মোরে পদ ছায়া",
+          "reason": "The main prayer seeks shelter at Lokanātha’s feet. Prabhupāda is hailed in a short closing response before the final calls to Gurudeva, Nitāi and Gaura. Keep the response title and name search without presenting the recording as a Prabhupāda hymn."
+        },
+        {
+          "operation": "remove",
+          "tag": "Prabhupāda",
+          "lineId": "l17",
+          "source": "শ্রীল প্রভুপাদ পতিতপাবন",
+          "reason": "The main prayer seeks shelter at Lokanātha’s feet. Prabhupāda is hailed in a short closing response before the final calls to Gurudeva, Nitāi and Gaura. Keep the response title and name search without presenting the recording as a Prabhupāda hymn."
+        },
+        {
+          "operation": "remove",
+          "tag": "Prabhupāda",
+          "lineId": "l19",
+          "source": "জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ জয় প্রভুপাদ",
+          "reason": "The main prayer seeks shelter at Lokanātha’s feet. Prabhupāda is hailed in a short closing response before the final calls to Gurudeva, Nitāi and Gaura. Keep the response title and name search without presenting the recording as a Prabhupāda hymn."
+        },
+        {
+          "operation": "remove",
+          "tag": "Prabhupāda",
+          "lineId": "l24",
+          "source": "নিতাই গৌর হরিবোল হরিবোল হরিবোল হরিবোল",
+          "reason": "The main prayer seeks shelter at Lokanātha’s feet. Prabhupāda is hailed in a short closing response before the final calls to Gurudeva, Nitāi and Gaura. Keep the response title and name search without presenting the recording as a Prabhupāda hymn."
+        }
+      ],
+      "removeTags": [
+        "Prabhupāda"
+      ],
+      "performedSourcesSha256": "5e6011c5b4ead9228ea6b8cbf0ede0eec82c41c2078674a4c814b27a96800501"
+    },
+    "ye-tanu-mundna-be-mundna": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "refrain-1",
+          "source": "ये तनु मुँडना बे मुँडना",
+          "reason": "Kabīr’s verses and returning refrain concern mortality and the futility of outward appearances. The advice to chant Rāma’s name concludes that teaching. There is no separate Rāma prayer or sustained name chant. Keep the teaching under Nirguṇa."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "v3-l3",
+          "source": "भाव भगत से पार उतारो",
+          "reason": "Kabīr’s verses and returning refrain concern mortality and the futility of outward appearances. The advice to chant Rāma’s name concludes that teaching. There is no separate Rāma prayer or sustained name chant. Keep the teaching under Nirguṇa."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "v3-l4",
+          "source": "राम नाम जप करना",
+          "reason": "Kabīr’s verses and returning refrain concern mortality and the futility of outward appearances. The advice to chant Rāma’s name concludes that teaching. There is no separate Rāma prayer or sustained name chant. Keep the teaching under Nirguṇa."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "refrain-2",
+          "source": "आख़िर मिट्टी में मिल जाना",
+          "reason": "Kabīr’s verses and returning refrain concern mortality and the futility of outward appearances. The advice to chant Rāma’s name concludes that teaching. There is no separate Rāma prayer or sustained name chant. Keep the teaching under Nirguṇa."
+        }
+      ],
+      "removeTags": [
+        "Rāma"
+      ],
+      "performedSourcesSha256": "0d03ef439c62f09560b2b92eef245b883596bf0f4a16ba0fb86e575add130a8e"
     }
   }
 }

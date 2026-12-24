@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Viṭhū Māūlī Tū Māūlī Jagācī",
   "subtitle": "Viṭṭhala",
-  "credit": "Jagdish Khebudkar · Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
+  "credit": "Jagdish Khebudkar · Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar · Anil-Arun",
   "pageCredit": "Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
   "writer": "Jagdish Khebudkar",
   "singer": "Sudhir Phadke & Jaywant Kulkarni & Suresh Wadkar",
-  "composer": "",
+  "composer": "Anil-Arun",
   "languages": [
     "Marathi"
   ],
