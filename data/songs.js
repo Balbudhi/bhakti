@@ -23067,7 +23067,8 @@ window.BHAKTI_SONGS = [
       "Yuddha Kanda",
       "Surya",
       "Adityahrdayam",
-      "Valmiki"
+      "Valmiki",
+      "Agastya"
     ],
     "writer": "Vālmīki",
     "singer": "Soolamangalam Sisters",
@@ -23081,6 +23082,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aditya-hrudayam-f61881c2575bab71d67a8a3cd36404e619a9c9a56978419ab95bde57d67b32b8.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Vālmīki"
     ],
     "writerAttribution": "Poet (Rāmāyaṇa verses)",
     "subtitle": "Sūrya",
@@ -26937,4 +26941,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "37c7beed8eba4502d6de3bc169a2d8a323ed0104e43045674648a59c2c561aba";
+window.BHAKTI_SHUFFLE_REVISION = "a77dc24db1cf2e1678195f73db7d094330ac29b3281620b89b81a7c50168fce5";
