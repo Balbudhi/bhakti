@@ -4,8 +4,7 @@ window.SONG_META = {
   "singer": "Dr. Vidyabhushana & Rathnamala Prakash",
   "composer": "C. Ashwath",
   "subjectTags": [
-    "Viṣṇu",
-    "Viṭṭhala"
+    "Viṣṇu"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=uUQEXieL6iM",
   "searchAliases": [

@@ -12,9 +12,7 @@ window.SONG_META = {
   "subjectTags": [
     "Rāma",
     "Sītā",
-    "Śakti",
-    "Hanumān",
-    "Guru"
+    "Śakti"
   ],
   "searchAliases": [
     "Siddh Choupaiyan",

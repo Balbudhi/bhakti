@@ -73,6 +73,23 @@ function mount(catalogue = songs, geometry = {}) {
     documentEvents, windowEvents, getFocused: () => document.activeElement, api: window.BHAKTI_SEARCH };
 }
 
+test('group metadata remains searchable without creating another credit', () => {
+  const tracks = [
+    {...songs[0], singer:'Ram Miriyala', ensemble:'Sounds of Isha'},
+    {...songs[1], singer:'', writer:'', ensemble:'Shri Mata Vaishno Devi Bhawan'},
+    {...songs[2], singer:'Sounds of Isha'},
+  ];
+  const {list, api} = mount(tracks);
+  const line = slug => list.querySelector(`[data-song-slug="${slug}"] .credit`)?.textContent;
+  assert.equal(line('one'), 'Kabīr · Ram Miriyala');
+  assert.equal(line('two'), undefined);
+  assert.equal(line('three'), 'Kabīr · Sounds of Isha');
+  assert.equal(api.creditLine(tracks[0]), 'Poet Kabīr · Singer Ram Miriyala');
+  assert.equal(api.creditLine(tracks[2]), 'Poet Kabīr · Singer Sounds of Isha');
+  assert.deepEqual(Array.from(api.filterSongs(tracks, {query:'Sounds of Isha'}), s => s.slug).sort(), ['one','three']);
+  assert.deepEqual(Array.from(api.filterSongs(tracks, {query:'Bhawan'}), s => s.slug), ['two']);
+});
+
 test('catalogue shows distinct names, preserving groups and separate playlist roles', () => {
   const app = mount([
     {...songs[0], writer:'Ravindra Jain', singer:'Aarti Mukherji & Jaspal Singh',
@@ -90,8 +107,8 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
   assert.equal(creditLine({writer: '', singer: 'Maninder Ji'}), 'Singer Maninder Ji');
   assert.equal(creditLine({writer: 'Kabīr', singer: ''}), 'Poet Kabīr');
   assert.equal(creditLine({writer: 'X', singer: 'X'}), 'Poet · Singer X');
-  assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'Poet Vyāsa · Recital Bhawan');
-  assert.equal(creditLine({ensemble: 'Bhawan'}), 'Recital Bhawan');
+  assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'Poet Vyāsa');
+  assert.equal(creditLine({ensemble: 'Bhawan'}), '');
   assert.equal(creditLine({credit: ''}), '');
 });
 const visible = app => Array.from(app.controller.getVisibleSongs(), s => s.slug).sort();

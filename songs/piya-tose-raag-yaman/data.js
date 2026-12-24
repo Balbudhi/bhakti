@@ -11,8 +11,7 @@ window.SONG_META = {
     "Braj"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Mīrā"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Piya Tose Raag Yaman",

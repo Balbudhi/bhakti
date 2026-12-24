@@ -285,6 +285,8 @@ credits. Production or artist billing alone establishes neither role.
   duet. Write full names separated by ` & `. If the release bills one ensemble
   under a name containing a separator, set `singerGroup: true`. Keep established
   groups such as Sharma Bandhu together. Combine roles held by one person.
+  The separate `ensemble` field is searchable only. It supplies no public role.
+  Keep a group actually billed as the singer under `singer`.
 - Credit a known writer as `Poet`. Omit an unknown writer. Keep film membership
   in hidden search aliases. Never append “film song” to the role. Use
   `writerAttribution` only when needed to distinguish the source poet from
@@ -479,13 +481,19 @@ supersedes its listed decisions in the
 Earlier assembly, manifestation and brief-salutation examples are historical;
 they do not override this procedure. The earlier permissive Namaskār Merā example
 is replaced by the owner's latest request for whole-performance discovery.
+The [23 December review](../data/subject-tag-review-2026-12-23.json) records
+later corrections. In Gaura Ārati, the lamps are offered to Śrī Caitanya. Nitāi
+stands beside him and shares the closing chant. A listener seeking a devotion
+to Nitāi specifically would find him in the text without a separate worship tag.
 Tag review does not certify translation, transcription or timing.
 
 For an existing reader, after recording the decision, run
 `python3 scripts/song.py retag SLUG`. This updates reader/page metadata and the
 catalogue together, preserving lyrics, timings, audio and the original shuffle
 assessment. The tag correction is recorded separately. Do not rebuild an existing
-reader from an older intake file just to change tags.
+reader from an older intake file just to change tags. If the shuffle inputs
+changed, refresh the edition with `python3 scripts/build_shuffle_editions.py`
+before running the release checks.
 
 The public search index includes performed source, IAST, English and word meanings
 independently of subject tags. Removing a tag preserves search for that name.

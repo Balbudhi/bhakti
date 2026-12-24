@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Śiva",
-    "Śakti",
-    "Pārvatī"
+    "Śiva"
   ],
   "searchAliases": [
     "Shiv Bhola Bhandari Sadho",

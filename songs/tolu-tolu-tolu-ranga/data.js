@@ -15,8 +15,7 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Viṭṭhala"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Tōlu Tōlu Tōlu Ranga",

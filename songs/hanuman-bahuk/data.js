@@ -12,8 +12,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Hanumān",
-    "Rāma",
-    "Śiva"
+    "Rāma"
   ],
   "searchAliases": [
     "Hanuman",

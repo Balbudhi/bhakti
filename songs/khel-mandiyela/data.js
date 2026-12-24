@@ -11,9 +11,7 @@ window.SONG_META = {
   "languages": [
     "Marathi"
   ],
-  "subjectTags": [
-    "Viṣṇu"
-  ],
+  "subjectTags": [],
   "searchAliases": [
     "Tukaram · Anuradha Paudwal",
     "Tukaram",

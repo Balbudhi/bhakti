@@ -208,6 +208,23 @@ class SubjectMetadataRefreshTests(unittest.TestCase):
         pipeline.write_catalogue()
         return song
 
+    def test_retag_stages_playback_manifest_for_catalogue_validation(self):
+        import bhakti_pipeline as pipeline
+        import playback_levels
+        song = self.retag_fixture()
+        levels = {"a" * 64: {"sha256": "b" * 64}}
+        self.save(playback_levels.MANIFEST, levels)
+        publish = pipeline.write_catalogue
+
+        def checked_publish():
+            self.assertNotEqual(pipeline.ROOT, self.root)
+            self.assertEqual(profiles.read_json(pipeline.ROOT / playback_levels.MANIFEST), levels)
+            return publish()
+
+        with patch.object(pipeline, "write_catalogue", side_effect=checked_publish) as staged:
+            song.retag(["example"])
+            staged.assert_called_once()
+
     def test_retag_preserves_other_bytes_and_reviews_and_is_idempotent(self):
         import bhakti_shuffle_semantics as semantics
         song = self.retag_fixture()

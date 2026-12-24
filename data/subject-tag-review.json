@@ -1840,6 +1840,11 @@
         "decision": "dismiss",
         "inputHash": "23d9ab46ce5357d7c3ad969c0954e0b6c395709a001c49d6eb396f123fcd5b20",
         "reason": "Brahmā briefly performs the lamps and Vedic recitation in Śiva’s āratī; his service is subsidiary, not a separate devotional focus."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "8f17ea7d888d11c2b9b15eee042b8f08281eeea9765d833033836af2f88fa605",
+        "reason": "The hymn asks Śiva for protection. Girijā identifies her Lord and appears at his side, including in the closing bow to Bhava with Bhavānī."
       }
     },
     "pandharicha-vas-chandrabhage-snan": {
@@ -2966,6 +2971,11 @@
         "decision": "dismiss",
         "inputHash": "b2fecd117d4fd35b032733411a6442fe7bafed25f131188f7916b8f7fbc4928b",
         "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+      },
+      "Śiva": {
+        "decision": "dismiss",
+        "inputHash": "aeb1d60f7fe0b04f0dc9c84b87abbfca0dafe9e43e174efeddccb014edabb332",
+        "reason": "The plea for relief is to Hanumān, with sustained reliance on Rāma. A comparison, a witness to Hanumān’s praise and the closing joint appeal to Śaṅkara do not make this a Śiva bhajan."
       }
     },
     "bhor-bhai-din-chadh-gaya": {
@@ -3105,6 +3115,11 @@
         "decision": "dismiss",
         "inputHash": "1fbbf9e0ec877a5759f8821b334ecd7c76db88966505eef31294ebe131575c53",
         "reason": "The wish that Vijayarāya’s renown shine is a lineage acknowledgment; the devotional declarations and culminating prayer address Hari, Mohanaviṭṭhala, Raṅga and Kṛṣṇa. This is not a dedicated Vijayadāsa song destination."
+      },
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "de68abcb6fc878b89f61be4f132f2fa1b322d83801865577d443e2b1a7acd843",
+        "reason": "Hari’s supremacy and the extended Raṅga and Kṛṣṇa dance refrain are distinct centers. The Mohanaviṭṭhala signature closes the stanza to the Garuḍa-rider without a further Viṭṭhala devotion."
       }
     },
     "rudrashtakam-rameshbhai-oza": {
@@ -3311,6 +3326,11 @@
         "decision": "dismiss",
         "inputHash": "ba3f1fbea9725a9b546b0024c2969521664a55844e96aa2d223887636a5ed433",
         "reason": "The lullaby praises child Kṛṣṇa/Purandara Viṭṭhala. Clawing Hiraṇyaka and protecting Prahlāda are two remembered deeds among many; they do not make this a separate Nṛsiṃha-focused song."
+      },
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "63b66c2d84a138a2cc9e3b76a4333deee2d645de73e271cd0aa90ee8766b9ecf",
+        "reason": "The arm-waving song recounts Kṛṣṇa’s deeds. The final Purandara Viṭṭhala signature repeats the same gesture to the child, as in Āne Banditamma."
       }
     },
     "aarti-kunj-bihari-ki": {
@@ -3527,6 +3547,11 @@
         "decision": "dismiss",
         "inputHash": "12d48c0cbb34c9bce82c0a302ad716cf2f63b27bf6e3a7580086c82d32ba11ac",
         "reason": "Śrīpati identifies the worshipped Nārāyaṇa as Śrī’s husband; no separate goddess devotion warrants Lakṣmī or her umbrella. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere."
+      },
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "9a4a88e00ec25a2b8269ea1741d809492540ad85dad1d1c2d2f3a3b387dfbf85",
+        "reason": "The singer asks Nārāyaṇa for the road to Vaikuṇṭha and freedom from rebirth. Purandara Viṭṭhala is his signature-name between two petitions to Nārāyaṇa, like the ending of Veṅkaṭācala Nilayam."
       }
     },
     "e-barashe-aasi-achi": {
@@ -4979,6 +5004,16 @@
         "decision": "dismiss",
         "inputHash": "7dde4390a1e80484ae4963cacf037415ed1ef776e164ef50bbc216127e02b33f",
         "reason": "The planets are potentially harmful forces rendered harmless by Shiva entering the heart, not recipients of worship. The song is a Shiva protection hymn, not Navagraha devotion. Shiva and Uma repeatedly appear together throughout, so retain Parvati/Shakti."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "798ea95283c5ce056a866b082c01e0a5cdc7d875d2f6f4f7f04146d385bfd6e6",
+        "reason": "Umā rides with Śiva and is his other half. The goddesses in the third stanza join the wider list of powers made auspicious by Śiva entering the heart."
+      },
+      "Śakti": {
+        "decision": "dismiss",
+        "inputHash": "0887a81cbc6fb6f4b2e1552795a4314b884dcaff63a40dcf52c2dc554c23cd7b",
+        "reason": "Umā rides with Śiva and is his other half. The goddesses in the third stanza join the wider list of powers made auspicious by Śiva entering the heart."
       }
     },
     "siddha-kunjika-stotram": {
@@ -5332,6 +5367,11 @@
         "decision": "dismiss",
         "inputHash": "871b1d6329a8ea509ff28bf7d560ce582d3cccdf6b43afded2e352a697e2bc95",
         "reason": "Hari appears in a simile about devotees, not as a separately invoked subject; the dramatic devotional focus is Rāma’s longing for Sītā."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "1edd244bbcd6f3d174dbe6c5bf10743f734745a6d0b59d7c1805b67cf6544bb9",
+        "reason": "Rāma voices his fear without his beloved. Her absence sets the scene for his monsoon reflections, which contain no separate prayer or praise of Sītā."
       }
     },
     "hechi-dan-dega-deva": {
@@ -5497,6 +5537,11 @@
         "decision": "dismiss",
         "inputHash": "baf907a5b4fda27145111c2252d302d5a2ec1c89712f0792457567b09a7759cc",
         "reason": "The village dialogue centers on Sītā identifying her beloved and the singer’s devotion to Rāma. Lakṣmaṇa is the accompanying brother used in that identification, not a separate devotional focus."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "74ba7e87e1ab8aaf9ab91187c83367eec703480be8fba479d736fcc0d1c28647",
+        "reason": "Sītā answers the villagers’ question about the two brothers. The closing longing for the Lord’s feet is directed to Jānakī’s beloved."
       }
     },
     "koodarai-vellum-seer-govinda": {
@@ -5662,6 +5707,11 @@
         "decision": "dismiss",
         "inputHash": "c43490d2362fd8e8033e3f2b4bacf199f1ad3bcbc4bc44477c02f1300f8a29d2",
         "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "afcbf0b93038566eb9635c06b6aee5dc1e643a32bcb7f58ed8d028b3a4efd992",
+        "reason": "The opening bows to Bhava accompanied by Bhavānī. Pārvatī as his other half belongs to the portrait of Śiva seated on Kailāsa."
       }
     },
     "shri-guru-prarthana": {
@@ -5834,6 +5884,11 @@
         "decision": "dismiss",
         "inputHash": "a18dfd7da90f82ba8d4e978f4cf32dfcd68f98e472cca9408761dd295e5b6044",
         "reason": "Yashoda’s maternal play is repeated throughout, so this is not an incidental-name error. Nevertheless every stanza’s devotional wonder praises the world-uplifter/immeasurable Supreme as the child she plays with; the song is child-Krishna/Vitthala devotion, not worship or praise of Yashoda as a distinct devotional object. Recommend removing her standalone browsing category under the narrowed devoted-song test."
+      },
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "567824649ff8eafd5f3e878d3d80608e212db36d20360c0eadb5d0d25ab47798",
+        "reason": "Yaśodā plays with the child Kṛṣṇa throughout. Purandara Viṭṭhala signs the last description of this child, as in Āne Banditamma."
       }
     },
     "deh-javo-athava-raho": {
@@ -7131,6 +7186,11 @@
         "decision": "dismiss",
         "inputHash": "d746b445c317e7e0017ccfb4ed929616f2504d6aaf6049a46a65a7c9b306c277",
         "reason": "The paired verses on Hari identify the pervading Lord who appears through love. The collection opens by naming Sītā and Rāma as those who pervade all and returns to the worship of Rāma."
+      },
+      "Hanumān": {
+        "decision": "dismiss",
+        "inputHash": "c84aec9dc154ae7f5ac990755b1996f110f0cacac4a441b1858369df60b1e80e",
+        "reason": "The collection centers on Sītā and Rāma. The couplets praising the son of the Wind and saluting the guru’s foot dust are brief units in that sequence."
       }
     },
     "maa-durga-maa": {
@@ -7390,6 +7450,11 @@
         "decision": "dismiss",
         "inputHash": "86f31fb95a1939b9e6dc9687bd1282be415ef5c99a0deab640592b75a4bac285",
         "reason": "The identification with Mahādeva is one aspect of the praise of Nārāyaṇa."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "8882553a02b40a25ab9c2e5f9971e8c51b96970dc4e2989dc78cbc0f6bc4aa1f",
+        "reason": "The opening and closing pair Lakṣmī with Nārāyaṇa. All the intervening praise and homage address Nārāyaṇa as the single sustainer."
       }
     },
     "dil-wali-palki-vich": {
@@ -7465,6 +7530,21 @@
         "decision": "dismiss",
         "inputHash": "fe9d432003b77d91e72086e3a10dacbba09740f11637e3278cb32e86cbb96973",
         "reason": "The relationship to Lakṣmī identifies Śrīdhara and Mādhava in the closing prayer."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "681e2bfa4d3b46836cc82d3654ff62afe9991d8957a7da89627ac4ebdef55b7d",
+        "reason": "Gaṇeśa worship leads into the conventional Ghālīn Loṭāṅgaṇ conclusion. The brief Nārāyaṇa dedication, Acyutaṃ Keśavaṃ list and two mantra rounds serve that ritual close, as in the Sāī āratis."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "30dbf95589030863a46315b8c5d0f5fbe3c42472678ef90fed355add08d68c20",
+        "reason": "Gaṇeśa worship leads into the conventional Ghālīn Loṭāṅgaṇ conclusion. The brief Nārāyaṇa dedication, Acyutaṃ Keśavaṃ list and two mantra rounds serve that ritual close, as in the Sāī āratis."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "60b8de5164bc8916dbd5e63962e91add5a72c45849c16a8c2b3a325093499115",
+        "reason": "Gaṇeśa worship leads into the conventional Ghālīn Loṭāṅgaṇ conclusion. The brief Nārāyaṇa dedication, Acyutaṃ Keśavaṃ list and two mantra rounds serve that ritual close, as in the Sāī āratis."
       }
     },
     "shendur-laal-chadhayo-vaastav": {
@@ -7487,6 +7567,21 @@
         "decision": "dismiss",
         "inputHash": "85ee8e098b76ec72caa73753b3311d16e542e0501830fa6207540af4c42acfa5",
         "reason": "Śrīdhara’s name identifies him as Lakṣmī’s consort."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "981f2baab4cfa3a417017e12e72973a1a94ab4043d54cf9487617e051c5fae8f",
+        "reason": "The Nārāyaṇa dedication, list of names and alternating Hare Rāma and Hare Kṛṣṇa rounds complete the customary ending of the Gaṇeśa ārati. Even with the repetitions they do not give a listener a separate hymn to any of the three."
+      },
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "87ec0a39d001c5d1f40613f5a5922b7326510d6f0d643c152d7cb96a0cae07b2",
+        "reason": "The Nārāyaṇa dedication, list of names and alternating Hare Rāma and Hare Kṛṣṇa rounds complete the customary ending of the Gaṇeśa ārati. Even with the repetitions they do not give a listener a separate hymn to any of the three."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "efbbbe442ad8a9a62d9fe23b1e70bc23a27da63c04804cabbb89a0ec289dc123",
+        "reason": "The Nārāyaṇa dedication, list of names and alternating Hare Rāma and Hare Kṛṣṇa rounds complete the customary ending of the Gaṇeśa ārati. Even with the repetitions they do not give a listener a separate hymn to any of the three."
       }
     },
     "shankara-re-shankara": {
@@ -7688,6 +7783,11 @@
         "decision": "dismiss",
         "inputHash": "951d9638f6ed43b07186442b162af35d641c15d6948d413b72e18ea3d8f83eca",
         "reason": "Rāma is praised as Hanumān’s very life breath, in parallel with Lakṣmaṇa’s goal."
+      },
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "b4bb8c5aadef9f419fb049ec7959d873cc399672995fabfbe9db51bb85473dc2",
+        "reason": "The refrain urges worship of Rāma alone. Siyā occurs in the closing string of Rāma acclamations and as the consort who identifies him."
       }
     },
     "satyam-shivam-sundaram": {
@@ -7774,6 +7874,69 @@
         "decision": "dismiss",
         "inputHash": "465e8eeca21d511edbe7c2536d7c58b7716c8168f3c2edd99ecc01b3bd6a7659",
         "reason": "The singer identifies with Sītā in addressing Raghunandana as the support of life."
+      }
+    },
+    "dasana-madiko-enna": {
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "2b5fdcebb01e051c0ffca2fc053d6e58468bb6e26acae170323efb32f0ec097c",
+        "reason": "The entire application for service belongs to Veṅkaṭaramaṇa. Purandara Viṭṭhala signs the final request for protection addressed to that same Lord, as in Veṅkaṭācala Nilayam."
+      }
+    },
+    "khel-mandiyela": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "39407ecfce0bed4707c2be3fe9ff105f6086981b140285f5e2d01254d13ff8ca",
+        "reason": "The poem celebrates Vaiṣṇava devotees dancing and bowing to one another. Their community is the subject, without a distinct prayer to Viṣṇu."
+      }
+    },
+    "man-tadpat-hari-darshan-ko-aaj": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "ca091250ca1ff52c5fd332b03f98bec91049f86692b7c8be648ba661e76a53b6",
+        "reason": "The singer seeks Hari’s sight and the gift of singing his virtues. The performed name Hari supports Viṣṇu without a distinct Kṛṣṇa identification."
+      }
+    },
+    "mera-aap-ki-kripa-se-baldev-kishan-sehgal": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "747abb511630d1b12bd2e29ce1d933744489b9271fe67383938e21fb18ebe10f",
+        "reason": "The singer thanks Kanhaiyā for all he has done. Rādhā enters only in the brief Rādhe–Govind chant that breaks off at the end."
+      }
+    },
+    "mera-man-lochai": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "f25b460f827dbe5c34f665210ac3d4bfdd97c5a7f61b5a641ddb2be5c42abf5e",
+        "reason": "The singer longs for the Guru and union with Hari, using Murāri as a name for the beloved Guru without developing a distinct Kṛṣṇa prayer."
+      }
+    },
+    "sanware-aye-jaiyo": {
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "b1db6d2786f815e8b8679439d91b5f6339638db1dd4f6bf11e36e9584eda97dd",
+        "reason": "Rādhā identifies herself as the singer who invites Ghanaśyāma to come and receive her worship. The invitation and every offering are directed to Kṛṣṇa."
+      }
+    },
+    "shiv-bhola-bhandari-sadho-gurumaa": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "621b1367981a80c77735a828495c7955eb90ae7fa5d152f9d2572076aa266493",
+        "reason": "Gaurā vows to marry Śambhu and undertakes austerities. Her answered wish illustrates the generosity of Śiva, whom the refrain celebrates."
+      }
+    },
+    "sweekaro-mere-pranam": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "f196561fe7c0f816f837f5d4bf22f72fe0a50f82ac2bc3c32c7fde70a0f8b3af",
+        "reason": "The prayer repeatedly asks Nārāyaṇa to accept homage. Śyāma Hari is one closing epithet in the same plea without a separate Kṛṣṇa passage."
+      }
+    },
+    "vaishnav-jan-to": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "9629081f5dcbf486574e601aa02e2e1515856f10e5115e3420d372930ebba11d",
+        "reason": "The stanza defines a Vaiṣṇava by compassion and humility. It describes the devotee and does not address or praise Viṣṇu."
       }
     }
   }

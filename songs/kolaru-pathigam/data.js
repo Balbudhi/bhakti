@@ -15,9 +15,7 @@ window.SONG_META = {
     "Tamil"
   ],
   "subjectTags": [
-    "Śiva",
-    "Śakti",
-    "Pārvatī"
+    "Śiva"
   ],
   "searchAliases": [
     "Kōlaṟu Patikam",

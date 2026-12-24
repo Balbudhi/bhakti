@@ -44,6 +44,7 @@ function setup(slug) {
     return [label.textContent, row.querySelector("dd").textContent];
   });
   const initial = credits();
+  assert.ok(!initial.some(([role]) => role.split(" · ").includes("Recital")), slug + ": ensemble is search metadata");
   const meta = window.SONG_META;
   assert.equal(window.document.querySelector(".song-title").textContent, meta.title, slug);
   assert.equal(window.document.querySelector(".song-source-note")?.textContent, meta.sourceNote, slug);

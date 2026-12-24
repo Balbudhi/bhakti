@@ -563,6 +563,7 @@ def retag(slugs):
     import tempfile
     import bhakti_pipeline as pipeline
     import bhakti_shuffle_profiles as profiles
+    import playback_levels
     from bhakti_boundary_timebase import boundary_transaction
     from tag_taxonomy import apply_reviewed_subject_tags
 
@@ -579,7 +580,8 @@ def retag(slugs):
         return value
 
     for name in (profiles.POLICY, profiles.TAXONOMY, profiles.REVIEWS,
-                 'data/song_tag_overrides.json', 'data/media.json', profiles.TEXT_REPAIRS, profiles.LANGUAGE_REVISIONS):
+                 'data/song_tag_overrides.json', 'data/media.json', playback_levels.MANIFEST,
+                 profiles.TEXT_REPAIRS, profiles.LANGUAGE_REVISIONS):
         snapshot(ROOT / name)
     policy, reviews, taxonomy = profiles._configuration(ROOT)
     updated_reviews = copy.deepcopy(reviews)

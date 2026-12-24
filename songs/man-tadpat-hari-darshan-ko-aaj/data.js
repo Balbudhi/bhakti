@@ -10,8 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Viṣṇu",
-    "Kṛṣṇa"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Man Tadpat Hari Darshan Ko Aaj",

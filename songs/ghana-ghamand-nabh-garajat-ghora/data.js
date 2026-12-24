@@ -10,9 +10,7 @@ window.SONG_META = {
     "Awadhi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Sītā",
-    "Śakti"
+    "Rāma"
   ],
   "searchAliases": [
     "Rama",

@@ -347,7 +347,6 @@
     add(song.originalPoet, "Poet (original)");
     singersFor(song).forEach(name => add(name, "Singer"));
     add(song.vocalist, "Vocalist");
-    add(song.ensemble, "Recital");
     const composers = splitNames(song.composer);
     if (namesOnly) {
       composers.forEach(name => add(name, "Composer"));

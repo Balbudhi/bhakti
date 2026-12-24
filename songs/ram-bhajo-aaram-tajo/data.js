@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Rāma",
-    "Sītā",
-    "Śakti"
+    "Rāma"
   ],
   "searchAliases": [
     "Raam Bhajo Aaraam Tajo",

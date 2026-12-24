@@ -10,7 +10,6 @@ window.SONG_META = {
     "Kannada"
   ],
   "subjectTags": [
-    "Guru",
     "Nirguṇa",
     "Alakh Nirañjana"
   ],

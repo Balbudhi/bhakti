@@ -10,8 +10,7 @@ window.SONG_META = {
     "Bengali"
   ],
   "subjectTags": [
-    "Śrī Caitanya",
-    "Nityānanda"
+    "Śrī Caitanya"
   ],
   "searchAliases": [
     "Kibā Jaya Jaya Gauracandra",
