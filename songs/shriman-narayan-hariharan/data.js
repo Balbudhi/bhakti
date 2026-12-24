@@ -10,9 +10,7 @@ window.SONG_META = {
     "Hindi"
   ],
   "subjectTags": [
-    "Viṣṇu",
-    "Lakṣmī",
-    "Śakti"
+    "Viṣṇu"
   ],
   "searchAliases": [
     "Shriman Narayan",

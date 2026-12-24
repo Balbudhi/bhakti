@@ -8,9 +8,7 @@ window.SONG_META = {
   "languages": [
     "Gujarati"
   ],
-  "subjectTags": [
-    "Viṣṇu"
-  ],
+  "subjectTags": [],
   "searchAliases": [
     "Vaishnav Jan To",
     "Hanuman Ansh",

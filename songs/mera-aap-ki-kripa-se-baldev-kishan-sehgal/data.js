@@ -11,9 +11,7 @@ window.SONG_META = {
     "Urdu"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Rādhā",
-    "Śakti"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Mera Aap Ki Kripa Se Sab Kaam Ho Raha Hai",

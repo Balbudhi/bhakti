@@ -17,7 +17,6 @@ window.SONG_META = {
   "subjectTags": [
     "Gurbāṇī",
     "Guru",
-    "Kṛṣṇa",
     "Viṣṇu"
   ],
   "searchAliases": [

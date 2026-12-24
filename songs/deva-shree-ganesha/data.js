@@ -12,10 +12,7 @@ window.SONG_META = {
     "Sanskrit"
   ],
   "subjectTags": [
-    "Gaṇeśa",
-    "Viṣṇu",
-    "Rāma",
-    "Kṛṣṇa"
+    "Gaṇeśa"
   ],
   "searchAliases": [
     "Deva Shree Ganesha",

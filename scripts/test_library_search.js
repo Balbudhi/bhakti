@@ -86,6 +86,15 @@ assert.equal(filterSongs([namdevSong, gobindSong], {
 }).length, 0);
 
 const bySlug = slug => context.window.BHAKTI_SONGS.find(entry => entry.slug === slug);
+// The worship filter is narrower than text search. A joint ending, a
+// devotee speaking, and a poet's signature do not give a second subject.
+const gaura = bySlug("kiba-jaya-jaya-gauracandra");
+assert.equal(matchesSearch(gaura, "Nityananda"), true);
+assert.deepEqual(Array.from(gaura.subjectTags), ["Śrī Caitanya"]);
+assert.deepEqual(Array.from(bySlug("piya-tose-raag-yaman").subjectTags), ["Kṛṣṇa"]);
+assert.deepEqual(Array.from(bySlug("jagadoddharana").subjectTags), ["Kṛṣṇa"]);
+assert.deepEqual(Array.from(bySlug("om-jai-gangadhar-aarti").subjectTags), ["Śiva"]);
+
 
 // The same producer can be a genuine performing group on a different track.
 // Search may match its name without conferring authorship or a singer facet.

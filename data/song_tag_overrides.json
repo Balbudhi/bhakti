@@ -110,30 +110,36 @@
       "performedSourcesSha256": "0cdec946081eab5d57784da17feae0c740a341e8fa1efde0661717d25d642153"
     },
     "rehna-nahi-isa-desa": {
-      "addTags": [
-        "Guru"
-      ],
+      "addTags": [],
       "evidence": [
         {
+          "operation": "remove",
           "tag": "Guru",
           "lineId": "verse-3-line-2",
           "source": "सतगुरु नाम ठिकाना है",
-          "reason": "The performed lyric explicitly refers to the spiritual teacher through the Word, teaching, feet, refuge or sought country."
+          "reason": "The Guru’s Name appears in one closing maxim about refuge within a meditation on the world’s impermanence."
         }
-      ]
-    },
-    "sangat-santan-ki-karle": {
-      "addTags": [
+      ],
+      "removeTags": [
         "Guru"
       ],
+      "performedSourcesSha256": "ff6a9dadd91fb65fc18354bd52aeda521b068500663b6c84ceeb4ec289ab9c83"
+    },
+    "sangat-santan-ki-karle": {
+      "addTags": [],
       "evidence": [
         {
+          "operation": "remove",
           "tag": "Guru",
           "lineId": "verse1-line3",
           "source": "सद्गुरु चरण लाग बावा",
-          "reason": "The performed lyric explicitly refers to the spiritual teacher through the Word, teaching, feet, refuge or sought country."
+          "reason": "Clinging to the Guru’s feet is one counsel in a meditation on human birth, family ties and mortality in the company of saints."
         }
-      ]
+      ],
+      "removeTags": [
+        "Guru"
+      ],
+      "performedSourcesSha256": "914dd358d603dabaf54d2e0c65d72bdc2d44fca237972cf2f3f049486e641ec3"
     },
     "sunta-hai": {
       "addTags": [],
@@ -7857,18 +7863,20 @@
       "performedSourcesSha256": "dae93b6e7128e8eb1abe667ade7cc4d84b73cdfe7dc1460bc228066bb5310c81"
     },
     "vrkshavalli-amha": {
-      "addTags": [
-        "Viṣṇu"
-      ],
+      "addTags": [],
       "evidence": [
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "verse-3-harikatha",
           "source": "हरिकथा भोजन परवडी विस्तार",
-          "reason": "Explicit devotional Hari/Hare or Nārāyaṇa invocation, under owner Hari→Viṣṇu name-reference policy. Does not rewrite contextual translation or impose an incarnation narrative."
+          "reason": "Hari’s stories figure as a feast in a meditation on the joys of solitude, nature and conversation with oneself."
         }
-      ]
+      ],
+      "removeTags": [
+        "Viṣṇu"
+      ],
+      "performedSourcesSha256": "9d6569df0f55c2af360dbb8afcd4909bb4b5c3980130d80666e5c56c38a835a1"
     },
     "aarti-kijiye-hanuman-lala-ki": {
       "addTags": [],
@@ -8302,24 +8310,8 @@
       ]
     },
     "om-jai-gangadhar-aarti": {
-      "addTags": [
-        "Śakti",
-        "Pārvatī"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "operation": "add",
-          "tag": "Śakti",
-          "lineId": "closing-shloka-2",
-          "source": "सदावसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि",
-          "reason": "Explicit Bhavānī/Pārvatī accompanying Śiva and receiving homage; a deity reference, not a dark-colour adjective."
-        },
-        {
-          "tag": "Pārvatī",
-          "lineId": "refrain-1",
-          "source": "ॐ जय गङ्गाधर हर जय गिरिजाधीशा",
-          "reason": "The performed lyric identifies Pārvatī through her explicit name, Umā/Gaurī/Girijā name, mountain-daughter identity, or Śiva/Gaṇeśa family relationship. Preserve the named goddess alongside Śakti."
-        },
         {
           "operation": "remove",
           "tag": "Indra",
@@ -8347,93 +8339,109 @@
           "lineId": "verse-11-4",
           "source": "वेदर्चां पठते",
           "reason": "Brahmā briefly performs the lamps and Vedic recitation in Śiva’s āratī; his service is subsidiary, not a separate devotional focus."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "verse-9-3",
+          "source": "वामविभागे गिरिजा",
+          "reason": "The hymn asks Śiva for protection. Girijā identifies her Lord and appears at his side, including in the closing bow to Bhava with Bhavānī."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "verse-9-3",
+          "source": "वामविभागे गिरिजा",
+          "reason": "The hymn asks Śiva for protection. Girijā identifies her Lord and appears at his side, including in the closing bow to Bhava with Bhavānī."
         }
       ],
       "removeTags": [
         "Indra",
-        "Brahmā"
+        "Brahmā",
+        "Pārvatī",
+        "Śakti"
       ],
       "performedSourcesSha256": "d4289130970f3a3bb71cf3e24aebcf16a1a188cf3a03d65768e22906908314a6"
     },
     "sheesh-gang-ardhang-parvati": {
-      "addTags": [
-        "Śakti",
-        "Pārvatī"
-      ],
+      "addTags": [],
       "evidence": [
         {
-          "operation": "add",
-          "tag": "Śakti",
-          "lineId": "sheesh-gang-1",
-          "source": "शीश गंग अरधंग पार्वती सदा विराजत कैलासी",
-          "reason": "Explicit Bhavānī/Pārvatī accompanying Śiva and receiving homage; a deity reference, not a dark-colour adjective."
+          "operation": "remove",
+          "tag": "Nandī",
+          "lineId": "bhavam-bhavani",
+          "source": "भवं भवानीसहितं नमामि",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
         },
         {
+          "operation": "remove",
+          "tag": "Nandī",
+          "lineId": "sheesh-gang-1",
+          "source": "शीश गंग अरधंग पार्वती सदा विराजत कैलासी",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
+          "tag": "Nandī",
+          "lineId": "nandi-bhringi",
+          "source": "नंदी भृंगी नृत्य करत हैं धरत ध्यान सुर सुखरासी",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
+          "tag": "Nandī",
+          "lineId": "sheesh-gang-parvati-fade",
+          "source": "शीश गंग अरधंग पार्वती",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
+          "tag": "Bhṛṅgī",
+          "lineId": "bhavam-bhavani",
+          "source": "भवं भवानीसहितं नमामि",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
+          "tag": "Bhṛṅgī",
+          "lineId": "sheesh-gang-1",
+          "source": "शीश गंग अरधंग पार्वती सदा विराजत कैलासी",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
+          "tag": "Bhṛṅgī",
+          "lineId": "nandi-bhringi",
+          "source": "नंदी भृंगी नृत्य करत हैं धरत ध्यान सुर सुखरासी",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
+          "tag": "Bhṛṅgī",
+          "lineId": "sheesh-gang-parvati-fade",
+          "source": "शीश गंग अरधंग पार्वती",
+          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+        },
+        {
+          "operation": "remove",
           "tag": "Pārvatī",
           "lineId": "bhavam-bhavani",
           "source": "भवं भवानीसहितं नमामि",
-          "reason": "The performed lyric identifies Pārvatī through her explicit name, Umā/Gaurī/Girijā name, mountain-daughter identity, or Śiva/Gaṇeśa family relationship. Preserve the named goddess alongside Śakti."
+          "reason": "The opening bows to Bhava accompanied by Bhavānī. Pārvatī as his other half belongs to the portrait of Śiva seated on Kailāsa."
         },
         {
           "operation": "remove",
-          "tag": "Nandī",
+          "tag": "Śakti",
           "lineId": "bhavam-bhavani",
           "source": "भवं भवानीसहितं नमामि",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Nandī",
-          "lineId": "sheesh-gang-1",
-          "source": "शीश गंग अरधंग पार्वती सदा विराजत कैलासी",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Nandī",
-          "lineId": "nandi-bhringi",
-          "source": "नंदी भृंगी नृत्य करत हैं धरत ध्यान सुर सुखरासी",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Nandī",
-          "lineId": "sheesh-gang-parvati-fade",
-          "source": "शीश गंग अरधंग पार्वती",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Bhṛṅgī",
-          "lineId": "bhavam-bhavani",
-          "source": "भवं भवानीसहितं नमामि",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Bhṛṅgī",
-          "lineId": "sheesh-gang-1",
-          "source": "शीश गंग अरधंग पार्वती सदा विराजत कैलासी",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Bhṛṅgī",
-          "lineId": "nandi-bhringi",
-          "source": "नंदी भृंगी नृत्य करत हैं धरत ध्यान सुर सुखरासी",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
-        },
-        {
-          "operation": "remove",
-          "tag": "Bhṛṅgī",
-          "lineId": "sheesh-gang-parvati-fade",
-          "source": "शीश गंग अरधंग पार्वती",
-          "reason": "Shiva accompanied by Bhavani is worshipped at the outset, and the repeated refrain centers the half-body Parvati form. Nandi/Bhringi dancing are a single scenic detail, not independent focuses."
+          "reason": "The opening bows to Bhava accompanied by Bhavānī. Pārvatī as his other half belongs to the portrait of Śiva seated on Kailāsa."
         }
       ],
       "removeTags": [
         "Nandī",
-        "Bhṛṅgī"
+        "Bhṛṅgī",
+        "Pārvatī",
+        "Śakti"
       ],
       "performedSourcesSha256": "495dc4f344eeb689d498230f39696ebec6b8bcb2557dacb9e27a850370c48b37"
     },
@@ -9839,18 +9847,20 @@
       "performedSourcesSha256": "a09054c70b1bb463a801428b41d16ca084b804643218864d60225d2c2933fae6"
     },
     "khel-mandiyela": {
-      "addTags": [
-        "Viṣṇu"
-      ],
+      "addTags": [],
       "evidence": [
         {
-          "operation": "add",
+          "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "nachati-vaishnav-bhai",
           "source": "नाचती वैष्णव भाई रे",
-          "reason": "Whole poem depicts Vaiṣṇava devotees dancing with gopīcandana and tulasī garlands; a clear devotional tradition reference, not a cognate or author-name inference."
+          "reason": "The poem celebrates Vaiṣṇava devotees dancing and bowing to one another. Their community is the subject, without a distinct prayer to Viṣṇu."
         }
-      ]
+      ],
+      "removeTags": [
+        "Viṣṇu"
+      ],
+      "performedSourcesSha256": "5f3945adbcf095e0e9e009197a76a7f906205acd8b72b0e41ed61d605161342b"
     },
     "hey-nath-ab-to-aisi-daya-h": {
       "addTags": [],
@@ -15189,16 +15199,8 @@
       "performedSourcesSha256": "bab8aeeafada550db3bef7e995cc7a4988505f94328997d83e0435371f1f877f"
     },
     "hanuman-bahuk": {
-      "addTags": [
-        "Śiva"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Śiva",
-          "lineId": "line-192",
-          "source": "सीतापती साहेब सहाय हनुमान नित हित उपदेस को महेस मानो गुर कै",
-          "reason": "Maheśa is explicitly cited as teacher in the performed lyric."
-        },
         {
           "operation": "remove",
           "tag": "Kṛṣṇa",
@@ -15716,6 +15718,13 @@
           "lineId": "line-196",
           "source": "कहो हनुमान सो सुजान रामराय सो कृपानिधान संकर सो सावधान सुनिए",
           "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śiva",
+          "lineId": "line-196",
+          "source": "कहो हनुमान सो सुजान रामराय सो कृपानिधान संकर सो सावधान सुनिए",
+          "reason": "The plea for relief is to Hanumān, with sustained reliance on Rāma. A comparison, a witness to Hanumān’s praise and the closing joint appeal to Śaṅkara do not make this a Śiva bhajan."
         }
       ],
       "removeTags": [
@@ -15731,7 +15740,8 @@
         "Pārvatī",
         "Brahmā",
         "Indra",
-        "Lakṣmaṇa"
+        "Lakṣmaṇa",
+        "Śiva"
       ],
       "performedSourcesSha256": "b028420f307675d81247618b290f4ea478fc454e7a60c725763ae432862fa10e"
     },
@@ -18010,8 +18020,7 @@
     },
     "jayagalu-agali": {
       "addTags": [
-        "Kṛṣṇa",
-        "Viṭṭhala"
+        "Kṛṣṇa"
       ],
       "evidence": [
         {
@@ -18019,12 +18028,6 @@
           "lineId": "l014",
           "source": "ಕೋಲು ಕೋಲೇ ಕೃಷ್ಣ ಕೋಲು ಕೋಲೇ",
           "reason": "Explicit performed Kṛṣṇa name in the refrain."
-        },
-        {
-          "tag": "Viṭṭhala",
-          "lineId": "l012",
-          "source": "ಮೋಹನವಿಠಲ ಕರುಣಿಸು ಕೋಲೆ",
-          "reason": "The performed lyric names Viṭṭhala/Pāṇḍuraṅga or directly invokes the Lord of Pandhari; keep this specific deity form searchable."
         },
         {
           "operation": "remove",
@@ -18109,13 +18112,21 @@
           "lineId": "l014",
           "source": "ಕೋಲು ಕೋಲೇ ಕೃಷ್ಣ ಕೋಲು ಕೋಲೇ",
           "reason": "The wish that Vijayarāya’s renown shine is a lineage acknowledgment; the devotional declarations and culminating prayer address Hari, Mohanaviṭṭhala, Raṅga and Kṛṣṇa. This is not a dedicated Vijayadāsa song destination."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l012",
+          "source": "ಮೋಹನವಿಠಲ ಕರುಣಿಸು ಕೋಲೆ",
+          "reason": "Hari’s supremacy and the extended Raṅga and Kṛṣṇa dance refrain are distinct centers. The Mohanaviṭṭhala signature closes the stanza to the Garuḍa-rider without a further Viṭṭhala devotion."
         }
       ],
       "removeTags": [
         "Lakṣmī",
         "Śakti",
         "Guru",
-        "Vijayadāsa"
+        "Vijayadāsa",
+        "Viṭṭhala"
       ],
       "performedSourcesSha256": "f05e68e336cfd8bb429a1deb94e41d07e3087a4cb36abcbdc65323777fe5e844"
     },
@@ -18188,16 +18199,8 @@
       "performedSourcesSha256": "0c23130ba383bb74618c7b76ce48e500d3e4707602a5d6e8709aae20d205b612"
     },
     "tolu-tolu-tolu-ranga": {
-      "addTags": [
-        "Viṭṭhala"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Viṭṭhala",
-          "lineId": "l019",
-          "source": "ಸ್ವಾಮಿ ಸುಖತೀರ್ಥರ ಪತಿ ಪುರಂದರವಿಠಲ ತೋಳನ್ನಾಡೆ",
-          "reason": "Purandara Viṭṭhala is explicitly addressed and asked to move his arms."
-        },
         {
           "operation": "remove",
           "tag": "Guru",
@@ -18232,11 +18235,19 @@
           "lineId": "l019",
           "source": "ಸ್ವಾಮಿ ಸುಖತೀರ್ಥರ ಪತಿ ಪುರಂದರವಿಠಲ ತೋಳನ್ನಾಡೆ",
           "reason": "The lullaby praises child Kṛṣṇa/Purandara Viṭṭhala. Clawing Hiraṇyaka and protecting Prahlāda are two remembered deeds among many; they do not make this a separate Nṛsiṃha-focused song."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l019",
+          "source": "ಸ್ವಾಮಿ ಸುಖತೀರ್ಥರ ಪತಿ ಪುರಂದರವಿಠಲ ತೋಳನ್ನಾಡೆ",
+          "reason": "The arm-waving song recounts Kṛṣṇa’s deeds. The final Purandara Viṭṭhala signature repeats the same gesture to the child, as in Āne Banditamma."
         }
       ],
       "removeTags": [
         "Guru",
-        "Nṛsiṃha"
+        "Nṛsiṃha",
+        "Viṭṭhala"
       ],
       "performedSourcesSha256": "2e47b51b75751187a8ac679ddc80ee03688b398ffefcf7abd80fe2a15ec8c856"
     },
@@ -19352,17 +19363,20 @@
       "performedSourcesSha256": "d3d8e7849937a9428258536e433ac7ac5d99b975976718586cb0b8d052196863"
     },
     "sweekaro-mere-pranam": {
-      "addTags": [
-        "Kṛṣṇa"
-      ],
+      "addTags": [],
       "evidence": [
         {
+          "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "line-14",
           "source": "शरणागत के श्याम हरि हे नाथ मुझे तुम लेना थाम",
-          "reason": "Śyāma Hari is directly addressed as the refuge-giving Lord, a Krishna name-reference in context."
+          "reason": "The prayer repeatedly asks Nārāyaṇa to accept homage. Śyāma Hari is one closing epithet in the same plea without a separate Kṛṣṇa passage."
         }
-      ]
+      ],
+      "removeTags": [
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "3f6680fea4d512ea1f768e7d561d23361c97ad86b23e4663028c8e63fbae1fc7"
     },
     "venkatachala-nilayam": {
       "addTags": [
@@ -23308,16 +23322,8 @@
       "performedSourcesSha256": "aeb3032c8a9b148a9ab19905fb1c6e43e0649e9e07f36795de03a5afa13b959c"
     },
     "kahan-ke-pathik-kahan": {
-      "addTags": [
-        "Sītā"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Sītā",
-          "lineId": "v2-gram-badhu",
-          "source": "ग्रामबधू पूछें सिया से",
-          "reason": "The performed lyric names Sītā (including Siyā, Sīya, Jānakī or Vaidehī), directly or in Rama’s consort relationship. Preserve the specific named goddess alongside the Śakti umbrella."
-        },
         {
           "operation": "remove",
           "tag": "Lakṣmaṇa",
@@ -23345,10 +23351,26 @@
           "lineId": "v3-mero-man-har",
           "source": "मेरो मन हर लीन्हो जानकी रमनवाँ",
           "reason": "The village dialogue centers on Sītā identifying her beloved and the singer’s devotion to Rāma. Lakṣmaṇa is the accompanying brother used in that identification, not a separate devotional focus."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "v2-siya-muskayi",
+          "source": "सिया मुसकाई बोलत मृदु बानी",
+          "reason": "Sītā answers the villagers’ question about the two brothers. The closing longing for the Lord’s feet is directed to Jānakī’s beloved."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "v2-siya-muskayi",
+          "source": "सिया मुसकाई बोलत मृदु बानी",
+          "reason": "Sītā answers the villagers’ question about the two brothers. The closing longing for the Lord’s feet is directed to Jānakī’s beloved."
         }
       ],
       "removeTags": [
-        "Lakṣmaṇa"
+        "Lakṣmaṇa",
+        "Sītā",
+        "Śakti"
       ],
       "performedSourcesSha256": "0f43f801c728ca68ec6ff0a79415b6dcf1752d43b0df848bbb29055fa6f97a80"
     },
@@ -27790,23 +27812,8 @@
       "performedSourcesSha256": "60992d1e291f053b0a16a2a0b6d6eecf042d7914f5a3815254ac86de4f19f0ac"
     },
     "kolaru-pathigam": {
-      "addTags": [
-        "Śakti",
-        "Pārvatī"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Śakti",
-          "lineId": "v3-l3",
-          "source": "திருமகள் கலையதூர்தி செயமாது பூமி திசை தெய்வமான பலவும்",
-          "reason": "The stag-mounted goddess of victory identifies Durga, alongside Lakshmi and Earth Goddess."
-        },
-        {
-          "tag": "Pārvatī",
-          "lineId": "v3-l1",
-          "source": "உருவளர் பவளமேனி ஒளிநீறணிந்து உமையோடும் வெள்ளை விடைமேல்",
-          "reason": "The performed lyric identifies Pārvatī through Bhavānī/Umā, the mountain-daughter epithet, or her explicit relationship as Shiva’s consort/body-half or Skanda’s mother. This names the goddess form rather than deriving it from a credit."
-        },
         {
           "operation": "remove",
           "tag": "Yama",
@@ -27904,6 +27911,20 @@
           "lineId": "v11-l3",
           "source": "தானுறு கோளும் நாளும் அடியாரை வந்து நலியாத வண்ணம் உரைசெய்",
           "reason": "The planets are potentially harmful forces rendered harmless by Shiva entering the heart, not recipients of worship. The song is a Shiva protection hymn, not Navagraha devotion. Shiva and Uma repeatedly appear together throughout, so retain Parvati/Shakti."
+        },
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "v1-l1",
+          "source": "வேயுறு தோளி பங்கன் விடமுண்ட கண்டன் மிகநல்ல வீணை தடவி",
+          "reason": "Umā rides with Śiva and is his other half. The goddesses in the third stanza join the wider list of powers made auspicious by Śiva entering the heart."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "v1-l1",
+          "source": "வேயுறு தோளி பங்கன் விடமுண்ட கண்டன் மிகநல்ல வீணை தடவி",
+          "reason": "Umā rides with Śiva and is his other half. The goddesses in the third stanza join the wider list of powers made auspicious by Śiva entering the heart."
         }
       ],
       "removeTags": [
@@ -27912,7 +27933,9 @@
         "Brahmā",
         "Lakṣmī",
         "Durgā",
-        "Navagraha"
+        "Navagraha",
+        "Pārvatī",
+        "Śakti"
       ],
       "performedSourcesSha256": "ba6ffe48840f119861aa7183a841ecdc99b649017118c1a00d5f2aeefd015496"
     },
@@ -29025,16 +29048,8 @@
       "performedSourcesSha256": "78447a082a608865dc95a5a7d7cb7fb5fcf9bc8cac5a576421af0a45111f4534"
     },
     "daari-yavudayya-vaikunthake": {
-      "addTags": [
-        "Viṭṭhala"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Viṭṭhala",
-          "lineId": "l011",
-          "source": "ಪನ್ನಗಶಯನ ಶ್ರೀ ಪುರಂದರ ವಿಠ್ಠಲ",
-          "reason": "The performed lyric names Viṭṭhala/Pāṇḍuraṅga or directly invokes the Lord of Pandhari; keep this specific deity form searchable."
-        },
         {
           "operation": "remove",
           "tag": "Lakṣmī",
@@ -29048,11 +29063,19 @@
           "source": "ಶ್ರೀಪತಿ ಸಲಹೆನ್ನ ಭೂಪ ನಾರಾಯಣ",
           "reason": "Śrīpati identifies the worshipped Nārāyaṇa as Śrī’s husband; no separate goddess devotion warrants Lakṣmī or her umbrella. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere.",
           "lineId": "l009"
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l011",
+          "source": "ಪನ್ನಗಶಯನ ಶ್ರೀ ಪುರಂದರ ವಿಠ್ಠಲ",
+          "reason": "The singer asks Nārāyaṇa for the road to Vaikuṇṭha and freedom from rebirth. Purandara Viṭṭhala is his signature-name between two petitions to Nārāyaṇa, like the ending of Veṅkaṭācala Nilayam."
         }
       ],
       "removeTags": [
         "Lakṣmī",
-        "Śakti"
+        "Śakti",
+        "Viṭṭhala"
       ],
       "performedSourcesSha256": "42d6d63160be22d929a5194999f34842e2c503b30556edc099ade71a59fabf2e"
     },
@@ -29261,26 +29284,34 @@
       "performedSourcesSha256": "949e5f0064dfad293c11e5a3e069c6821c788e1130624ba368e2762e9e77203d"
     },
     "ghana-ghamand-nabh-garajat-ghora": {
-      "addTags": [
-        "Sītā"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Sītā",
-          "lineId": "sthayi-2",
-          "source": "प्रिया हीन डरपत मन मोरा",
-          "reason": "Rama’s absent beloved in this named Ramayana monsoon scene is Sita; the pronoun/image has a specific narrative referent."
-        },
         {
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "antara-7b",
           "source": "होइ अचल जिमि जिव हरि पाई",
           "reason": "Hari appears in a simile about devotees, not as a separately invoked subject; the dramatic devotional focus is Rāma’s longing for Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "sthayi-2",
+          "source": "प्रिया हीन डरपत मन मोरा",
+          "reason": "Rāma voices his fear without his beloved. Her absence sets the scene for his monsoon reflections, which contain no separate prayer or praise of Sītā."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "sthayi-2",
+          "source": "प्रिया हीन डरपत मन मोरा",
+          "reason": "Rāma voices his fear without his beloved. Her absence sets the scene for his monsoon reflections, which contain no separate prayer or praise of Sītā."
         }
       ],
       "removeTags": [
-        "Viṣṇu"
+        "Viṣṇu",
+        "Sītā",
+        "Śakti"
       ],
       "performedSourcesSha256": "09f87078921135a7615e18ce5384a954d26e222c4bc1213fae8b86ed86a2517a"
     },
@@ -29520,38 +29551,32 @@
     },
     "dasana-madiko-enna": {
       "addTags": [
-        "Viṭṭhala",
         "Veṅkaṭeśa"
       ],
       "evidence": [
-        {
-          "tag": "Viṭṭhala",
-          "lineId": "l015",
-          "source": "ಸಿರಿ ಪುರಂದರವಿಠ್ಠಲ ಎನ್ನನು ಪೊರೆದು",
-          "reason": "The performed lyric names Viṭṭhala/Pāṇḍuraṅga or directly invokes the Lord of Pandhari; keep this specific deity form searchable."
-        },
         {
           "operation": "add",
           "tag": "Veṅkaṭeśa",
           "source": "ಸ್ವಾಮಿ ಸಾಸಿರನಾಮದ ವೆಂಕಟರಮಣ",
           "reason": "The central Lord Veṅkaṭaramaṇa is directly addressed as bearer of a thousand names; retain the specific form with Viṣṇu and the independently invoked Viṭṭhala.",
           "lineId": "l003"
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l015",
+          "source": "ಸಿರಿ ಪುರಂದರವಿಠ್ಠಲ ಎನ್ನನು ಪೊರೆದು",
+          "reason": "The entire application for service belongs to Veṅkaṭaramaṇa. Purandara Viṭṭhala signs the final request for protection addressed to that same Lord, as in Veṅkaṭācala Nilayam."
         }
       ],
-      "removeTags": [],
+      "removeTags": [
+        "Viṭṭhala"
+      ],
       "performedSourcesSha256": "6a56ba854e19db35fb5ce1a10c6a5101f3143339d05a92ef45a69d039b1773a3"
     },
     "jagadoddharana": {
-      "addTags": [
-        "Viṭṭhala"
-      ],
+      "addTags": [],
       "evidence": [
-        {
-          "tag": "Viṭṭhala",
-          "lineId": "l008",
-          "source": "ಪುರಂದರ ವಿಠ್ಠಲನ ಆಡಿಸಿದಳೆಶೋದಾ",
-          "reason": "The performed lyric names Viṭṭhala/Pāṇḍuraṅga or directly invokes the Lord of Pandhari; keep this specific deity form searchable."
-        },
         {
           "operation": "remove",
           "tag": "Yaśodā",
@@ -29607,11 +29632,19 @@
           "lineId": "l008",
           "source": "ಪುರಂದರ ವಿಠ್ಠಲನ ಆಡಿಸಿದಳೆಶೋದಾ",
           "reason": "Yashoda’s maternal play is repeated throughout, so this is not an incidental-name error. Nevertheless every stanza’s devotional wonder praises the world-uplifter/immeasurable Supreme as the child she plays with; the song is child-Krishna/Vitthala devotion, not worship or praise of Yashoda as a distinct devotional object. Recommend removing her standalone browsing category under the narrowed devoted-song test."
+        },
+        {
+          "operation": "remove",
+          "tag": "Viṭṭhala",
+          "lineId": "l008",
+          "source": "ಪುರಂದರ ವಿಠ್ಠಲನ ಆಡಿಸಿದಳೆಶೋದಾ",
+          "reason": "Yaśodā plays with the child Kṛṣṇa throughout. Purandara Viṭṭhala signs the last description of this child, as in Āne Banditamma."
         }
       ],
       "performedSourcesSha256": "8b110c6b8e5ee6437239a6aeef2d583b5222c6b52273a2a957850e63345e62ff",
       "removeTags": [
-        "Yaśodā"
+        "Yaśodā",
+        "Viṭṭhala"
       ]
     },
     "maili-chadar-odhe-ke": {
@@ -33029,9 +33062,19 @@
           "lineId": "last-call",
           "source": "ಅಲಖ್ ನಿರಂಜನ",
           "reason": "The yogi calls on the Unseen, Stainless One when he arrives, as his voice rings out and as he leaves. The invocation frames his gift of inward sight and closes the song. The name and the broader Nirguṇa theme both guide discovery."
+        },
+        {
+          "operation": "remove",
+          "tag": "Guru",
+          "lineId": "eyes",
+          "source": "ಥಾಳಿಯ ತಳದಲಿ ಥಳ ಥಳ ಹೊಳೆಯುವ ಕಣ್ಣುಗಳೆರಡನು ಇಟ್ಟಿದ್ದ",
+          "reason": "The yogi’s cry of Alakh Nirañjana frames the story of how he opened the woman’s inner eye, with no prayer to the yogi as Guru."
         }
       ],
-      "performedSourcesSha256": "338d99f2b337e13b81f4853447543cb744e59a000e5e94e6b18410f0fdee05b7"
+      "performedSourcesSha256": "338d99f2b337e13b81f4853447543cb744e59a000e5e94e6b18410f0fdee05b7",
+      "removeTags": [
+        "Guru"
+      ]
     },
     "anuraniya-thokada": {
       "addTags": [
@@ -33127,6 +33170,325 @@
         "Kṛṣṇa"
       ],
       "performedSourcesSha256": "57980afdb8ef8e7a7c120bdc3cb6996e268cf63976d4b8a8f6929327b998a0c6"
+    },
+    "deva-shree-ganesha": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "p38",
+          "source": "करोमि यद्यत् सकलं परस्मै नारायणायेति समर्पयामि",
+          "reason": "Gaṇeśa worship leads into the conventional Ghālīn Loṭāṅgaṇ conclusion. The brief Nārāyaṇa dedication, Acyutaṃ Keśavaṃ list and two mantra rounds serve that ritual close, as in the Sāī āratis."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "p41",
+          "source": "हरे राम हरे राम राम राम हरे हरे",
+          "reason": "Gaṇeśa worship leads into the conventional Ghālīn Loṭāṅgaṇ conclusion. The brief Nārāyaṇa dedication, Acyutaṃ Keśavaṃ list and two mantra rounds serve that ritual close, as in the Sāī āratis."
+        },
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "p42",
+          "source": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
+          "reason": "Gaṇeśa worship leads into the conventional Ghālīn Loṭāṅgaṇ conclusion. The brief Nārāyaṇa dedication, Acyutaṃ Keśavaṃ list and two mantra rounds serve that ritual close, as in the Sāī āratis."
+        }
+      ],
+      "removeTags": [
+        "Viṣṇu",
+        "Rāma",
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "3d199092498f8e956f686dd1d91341b758c61a3e9851d5de608e6ee5fb400560"
+    },
+    "shiv-bhola-bhandari-sadho-gurumaa": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Pārvatī",
+          "lineId": "hope",
+          "source": "गौरा की मन आस पुजाई आस पुजाई",
+          "reason": "Gaurā vows to marry Śambhu and undertakes austerities. Her answered wish illustrates the generosity of Śiva, whom the refrain celebrates."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "hope",
+          "source": "गौरा की मन आस पुजाई आस पुजाई",
+          "reason": "Gaurā vows to marry Śambhu and undertakes austerities. Her answered wish illustrates the generosity of Śiva, whom the refrain celebrates."
+        }
+      ],
+      "removeTags": [
+        "Pārvatī",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "4add26aea58e7512e48ddbc177971e2c92d0f0e6f570e7dd42377d849bc0e99a"
+    },
+    "har-har-mahadev-shambhu": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Gaṅgā",
+          "lineId": "city",
+          "source": "काशी विश्वनाथ गंगे",
+          "reason": "The calls to Gaṅgā recur, but the refrain tells the mind to worship Śiva. The crowd hails the river in the story of his bringing her to earth, and her water is offered in his worship."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "city",
+          "source": "काशी विश्वनाथ गंगे",
+          "reason": "The calls to Gaṅgā recur, but the refrain tells the mind to worship Śiva. The crowd hails the river in the story of his bringing her to earth, and her water is offered in his worship."
+        }
+      ],
+      "removeTags": [
+        "Gaṅgā",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "0b04ed250e4754ad44b91a960734617de65ecb77b9f5eff4218c71a3a57ed085"
+    },
+    "mera-aap-ki-kripa-se-baldev-kishan-sehgal": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Rādhā",
+          "lineId": "radhe",
+          "source": "राधे राधे गोविंद गोविंद राधे",
+          "reason": "The singer thanks Kanhaiyā for all he has done. Rādhā enters only in the brief Rādhe–Govind chant that breaks off at the end."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "radhe",
+          "source": "राधे राधे गोविंद गोविंद राधे",
+          "reason": "The singer thanks Kanhaiyā for all he has done. Rādhā enters only in the brief Rādhe–Govind chant that breaks off at the end."
+        }
+      ],
+      "removeTags": [
+        "Rādhā",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "4284e31ae2919806fa00761303f4ae3c578143565562ae047c3e86f988af1e12"
+    },
+    "mera-man-lochai": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "line-011",
+          "source": "ਗੁਰ ਸਜਣ ਮੀਤ ਮੁਰਾਰੇ ਜੀਉ ॥",
+          "reason": "The singer longs for the Guru and union with Hari, using Murāri as a name for the beloved Guru without developing a distinct Kṛṣṇa prayer."
+        }
+      ],
+      "removeTags": [
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "3429586e953042fb55fbb92520349c4a7101af158ce64b6d9e58fd4c447ed3d9"
+    },
+    "shriman-narayan-hariharan": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Lakṣmī",
+          "lineId": "pair",
+          "source": "लक्ष्मी नारायण नारायण नारायण",
+          "reason": "The opening and closing pair Lakṣmī with Nārāyaṇa. All the intervening praise and homage address Nārāyaṇa as the single sustainer."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "pair",
+          "source": "लक्ष्मी नारायण नारायण नारायण",
+          "reason": "The opening and closing pair Lakṣmī with Nārāyaṇa. All the intervening praise and homage address Nārāyaṇa as the single sustainer."
+        }
+      ],
+      "removeTags": [
+        "Lakṣmī",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "7eeca1661aeede90cefc4244c8c8ad4a4add775f9b669875aea35d89c3825007"
+    },
+    "man-tadpat-hari-darshan-ko-aaj": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "refrain-man-tadpat",
+          "source": "मन तड़पत हरि दर्शन को आज",
+          "reason": "The singer seeks Hari’s sight and the gift of singing his virtues. The performed name Hari supports Viṣṇu without a distinct Kṛṣṇa identification."
+        }
+      ],
+      "removeTags": [
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "bbf43f868904509028cba247ff3e76f72b2bbf454cd010dd4b05e67d4ab2a75a"
+    },
+    "piya-tose-raag-yaman": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Mīrā",
+          "lineId": "v11",
+          "source": "राह तके तेरी मीरा यही है",
+          "reason": "Mīrā is the devotee waiting for a glimpse of Kānhā and calling Giridhara to her door, with every prayer directed to Kṛṣṇa."
+        }
+      ],
+      "removeTags": [
+        "Mīrā"
+      ],
+      "performedSourcesSha256": "a8fd23c245eb0e732534c2119cd11d328412475a6af8b8c7e068d55b81632866"
+    },
+    "ram-bhajo-aaram-tajo": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Sītā",
+          "lineId": "siya",
+          "source": "राम सिया राम",
+          "reason": "The refrain urges worship of Rāma alone. Siyā occurs in the closing string of Rāma acclamations and as the consort who identifies him."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "siya",
+          "source": "राम सिया राम",
+          "reason": "The refrain urges worship of Rāma alone. Siyā occurs in the closing string of Rāma acclamations and as the consort who identifies him."
+        }
+      ],
+      "removeTags": [
+        "Sītā",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "aa2083f3ac32d85e77774732f4428099fcadc73c8b1c9c0d518e53467b85c9de"
+    },
+    "sanware-aye-jaiyo": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Rādhā",
+          "lineId": "v7",
+          "source": "राधा किशोरी मेरो नाम ओ",
+          "reason": "Rādhā identifies herself as the singer who invites Ghanaśyāma to come and receive her worship. The invitation and every offering are directed to Kṛṣṇa."
+        },
+        {
+          "operation": "remove",
+          "tag": "Śakti",
+          "lineId": "v7",
+          "source": "राधा किशोरी मेरो नाम ओ",
+          "reason": "Rādhā identifies herself as the singer who invites Ghanaśyāma to come and receive her worship. The invitation and every offering are directed to Kṛṣṇa."
+        }
+      ],
+      "removeTags": [
+        "Rādhā",
+        "Śakti"
+      ],
+      "performedSourcesSha256": "bf92f7aa8c26e4b430c00bfa52078a72ef9eac4a6852065678a30e69ec39259c"
+    },
+    "shendur-laal-chadhayo-vaastav": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "offer",
+          "source": "नारायणायेति समर्पयामि",
+          "reason": "The Nārāyaṇa dedication, list of names and alternating Hare Rāma and Hare Kṛṣṇa rounds complete the customary ending of the Gaṇeśa ārati. Even with the repetitions they do not give a listener a separate hymn to any of the three."
+        },
+        {
+          "operation": "remove",
+          "tag": "Rāma",
+          "lineId": "rama",
+          "source": "हरे राम हरे राम राम राम हरे हरे",
+          "reason": "The Nārāyaṇa dedication, list of names and alternating Hare Rāma and Hare Kṛṣṇa rounds complete the customary ending of the Gaṇeśa ārati. Even with the repetitions they do not give a listener a separate hymn to any of the three."
+        },
+        {
+          "operation": "remove",
+          "tag": "Kṛṣṇa",
+          "lineId": "krishna",
+          "source": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
+          "reason": "The Nārāyaṇa dedication, list of names and alternating Hare Rāma and Hare Kṛṣṇa rounds complete the customary ending of the Gaṇeśa ārati. Even with the repetitions they do not give a listener a separate hymn to any of the three."
+        }
+      ],
+      "removeTags": [
+        "Viṣṇu",
+        "Rāma",
+        "Kṛṣṇa"
+      ],
+      "performedSourcesSha256": "be18363a58ab4f75074b7021ce75a4ab105a579b84baabaf2acf4ad35f664bff"
+    },
+    "vaishnav-jan-to": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Viṣṇu",
+          "lineId": "l01",
+          "source": "વૈષ્ણવ જન તો તેને કહીએ જે",
+          "reason": "The stanza defines a Vaiṣṇava by compassion and humility. It describes the devotee and does not address or praise Viṣṇu."
+        }
+      ],
+      "removeTags": [
+        "Viṣṇu"
+      ],
+      "performedSourcesSha256": "41ed6c2538902fe757e97a9ada342789ccf4cd1c03a980a23c95dd47dee453d6"
+    },
+    "siddha-chaupaiyan": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Hanumān",
+          "lineId": "wind",
+          "source": "मंगल मूरति मारुत नंदन",
+          "reason": "The collection centers on Sītā and Rāma. The couplets praising the son of the Wind and saluting the guru’s foot dust are brief units in that sequence."
+        },
+        {
+          "operation": "remove",
+          "tag": "Guru",
+          "lineId": "dust",
+          "source": "वंदउँ गुरु पद पदुम परागा",
+          "reason": "The collection centers on Sītā and Rāma. The couplets praising the son of the Wind and saluting the guru’s foot dust are brief units in that sequence."
+        }
+      ],
+      "removeTags": [
+        "Hanumān",
+        "Guru"
+      ],
+      "performedSourcesSha256": "d564987a4c29efa17f746906205710eeb16f87aab15aaf2c98f8cd786f37c777"
+    },
+    "kiba-jaya-jaya-gauracandra": {
+      "addTags": [],
+      "evidence": [
+        {
+          "operation": "remove",
+          "tag": "Nityānanda",
+          "lineId": "right",
+          "source": "কিবা দক্ষিণে নিতাইচাঁদ বামে গদাধর",
+          "reason": "The lamps are offered to Gauracandra. Nitāi stands beside him and shares the closing acclamation, which continues this celebration without developing a prayer to Nitāi in his own right."
+        },
+        {
+          "operation": "remove",
+          "tag": "Nityānanda",
+          "lineId": "victory",
+          "source": "জয় গৌর নিতাই গৌর নিতাই গৌর নিতাই জয় গৌর নিতাই",
+          "reason": "The lamps are offered to Gauracandra. Nitāi stands beside him and shares the closing acclamation, which continues this celebration without developing a prayer to Nitāi in his own right."
+        }
+      ],
+      "removeTags": [
+        "Nityānanda"
+      ],
+      "performedSourcesSha256": "16d825e1a759608a2bcaa3a2dfed95b403fbadc5108948ecb1691f7777df778c"
     }
   }
 }

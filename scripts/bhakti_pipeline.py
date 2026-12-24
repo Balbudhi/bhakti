@@ -5936,8 +5936,7 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
                          ("originalPoet", "Poet (original)"),
                          ("translator", str(meta.get("translatorAttribution") or "Translation")),
                          ("singer", "Singer"), ("vocalist", "Vocalist"),
-                         ("composer", "Composer"), ("musicDirector", "Music direction"),
-                         ("ensemble", "Recital")):
+                         ("composer", "Composer"), ("musicDirector", "Music direction")):
         value = str(meta.get(field) or "").strip()
         group = field != "writer" and (field != "singer" or meta.get("singerGroup"))
         for person in credit_names(value, group):

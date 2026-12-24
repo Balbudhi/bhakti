@@ -12,9 +12,7 @@ window.SONG_META = {
     "Rajasthani"
   ],
   "subjectTags": [
-    "Kṛṣṇa",
-    "Rādhā",
-    "Śakti"
+    "Kṛṣṇa"
   ],
   "searchAliases": [
     "Sanware Aye Jaiyo",
