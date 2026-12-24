@@ -16,7 +16,7 @@ function mount(catalogue = songs, geometry = {}) {
   const { JSDOM } = require('jsdom');
   const dom = new JSDOM(`<main><button id="filterToggle" aria-expanded="false"></button>
     <span id="filterCount"></span><div id="tagFilters" hidden></div>
-    <input id="songSearch"><div id="songList"></div></main>`, {runScripts: 'outside-only'});
+    <input id="songSearch"><button id="shuffleVisible"></button><div id="songList"></div></main>`, {runScripts: 'outside-only'});
   const { window } = dom;
   const { document } = window;
   window.BHAKTI_SONGS = catalogue;
@@ -72,6 +72,35 @@ function mount(catalogue = songs, geometry = {}) {
   return { filters, search, controller, button, click, list, root, filterToggle, filterCount,
     documentEvents, windowEvents, getFocused: () => document.activeElement, api: window.BHAKTI_SEARCH };
 }
+
+function shuffleRequest(app) {
+  app.root.querySelector('#shuffleVisible').click();
+  const event = app.root.events.at(-1);
+  assert.equal(event.type, 'bhakti:shuffle-request');
+  return JSON.parse(JSON.stringify(event.detail));
+}
+
+test('shuffle preserves exact visible results and groups numeric facet hints by filter row', () => {
+  const catalogue = songs.map(song => ({...song, sectionPoets:[song.writer]}));
+  const app = mount(catalogue);
+  assert.deepEqual(shuffleRequest(app).groups, []);
+  const { facets } = app.api.shuffleFacets(catalogue);
+  assert.deepEqual(JSON.parse(JSON.stringify(facets)), [[0,1,3],[1,2,3],[0,2],[0],[1],[2],[3]]);
+  app.click('subject','Śiva');
+  app.click('language','Punjabi');
+  app.click('language','Hindi');
+  const detail = shuffleRequest(app);
+  assert.deepEqual(detail.groups, [[1],[0,5]], 'OR in a row, AND across rows, canonical indices');
+  assert.deepEqual(detail.songs.map(song => song.slug).sort(), ['four','three','two']);
+  app.search.value = 'Three'; app.search.listeners.input();
+  const searched = shuffleRequest(app);
+  assert.deepEqual(searched.songs.map(song => song.slug), ['three']);
+  assert.equal(Object.hasOwn(searched,'query'),false);
+  app.controller.selectFilter('poet', 'Kabīr');
+  assert.deepEqual(shuffleRequest(app).groups, [[2]]);
+  app.controller.selectFilter('singer', 'Singer A');
+  assert.deepEqual(shuffleRequest(app).groups, [[2]], 'identical sets need only one dictionary entry');
+});
 
 test('group metadata remains searchable without creating another credit', () => {
   const tracks = [
@@ -424,6 +453,7 @@ test('every published filter has exactly the performances credited in the reader
     include('subject', m.subjectTags, slug);
   }
   const app = mount(catalogue.BHAKTI_SONGS);
+  const { facets } = app.api.shuffleFacets(catalogue.BHAKTI_SONGS);
   const buttons = app.filters.buttons.filter(b => !b.dataset.kind.startsWith('all-'));
   assert.equal(buttons.length, expected.size);
   for (const button of buttons) {
@@ -431,6 +461,11 @@ test('every published filter has exactly the performances credited in the reader
     const key = kind + '|' + tag;
     button.click();
     assert.deepEqual(new Set(visible(app)), expected.get(key), key);
+    const { groups } = shuffleRequest(app);
+    assert.equal(groups.length, 1, key);
+    assert.equal(groups[0].length, 1, key);
+    const positions = facets[groups[0][0]];
+    assert.deepEqual(new Set(positions.map(i => catalogue.BHAKTI_SONGS[i].slug)), expected.get(key), key);
     expected.delete(key);
     button.click();
   }

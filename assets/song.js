@@ -1267,10 +1267,15 @@ function canonicalSongUrl() {
   const canonical = PAGE_META?.slug
     ? new URL(`/songs/${encodeURIComponent(PAGE_META.slug)}/`, window.location.origin)
     : new URL(document.querySelector('link[rel="canonical"]')?.href || current.href);
+  // History writes may be rate-limited. Share the current playlist directly.
+  if (window.BHAKTI_APP?.playlistUrl) {
+    return new URL(window.BHAKTI_APP.playlistUrl(canonical.pathname), canonical.origin).href;
+  }
   const url = new URL(canonical);
   url.search = "";
   url.hash = "";
   if (queue) url.searchParams.set("queue", queue);
+  else if (/^#queue=[A-Za-z0-9_-]+$/.test(current.hash)) url.hash = current.hash;
   return url.href;
 }
 

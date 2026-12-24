@@ -48,7 +48,10 @@ const fullCatalogue=Array.from(live.window.BHAKTI_SONGS);
 global.window.BHAKTI_SONGS=fullCatalogue;
 const full=Queue.shuffle(fullCatalogue,()=>0.25,'full',reverseTail);
 const payload=Queue.encode(full);
-assert.ok(payload && payload.length<=4096,'Full-catalogue explicit order remains shareable');
+const width=Math.max(1,Math.ceil(Math.log2(1+Math.max(...fullCatalogue.map(s=>s.queueNumber)))));
+const packedLimit=Math.ceil((7+Math.ceil(fullCatalogue.length*width/8))*4/3);
+assert.ok(payload && payload.length<=packedLimit && payload.length<=Queue.MAX_PAYLOAD_CHARACTERS,
+  'Full-catalogue explicit order remains within the packed representation and decoder limit');
 const fullDecoded=Queue.decode(payload,new Map(fullCatalogue.map(s=>[s.queueId,s])),'full-recipient');
 assert.deepEqual(Array.from(fullDecoded.items,s=>s.queueId),Array.from(full.items,s=>s.queueId));
 console.log('shuffle queue integration: passed');

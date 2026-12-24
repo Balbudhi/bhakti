@@ -42,6 +42,28 @@ for(const [from,to] of [[5,300],[300,5]]) {
   assert.equal(Queue.encode(Queue.move(changed,to,from)),Queue.encode(base),'undo drops net edits');
 }
 assert.equal(JSON.stringify(base),baseBytes,'operations do not mutate provenance');
+// Net changes live in the URL. Two drags in opposite directions must cost
+// about two moves, even when their paths cross hundreds of untouched rows.
+// Match retained occurrences by number, preserve a longest increasing
+// subsequence of base positions and describe only the other occurrences.
+// Dense changes can always use the explicit packed checkpoint.
+const crossed=Queue.move(Queue.move(base,5,300),350,20);
+assert.ok(Queue.encode(crossed).length<=28,'two crossing drags stay compact');
+received(crossed);
+assert.equal(Queue.encode(Queue.move(Queue.move(crossed,20,350),300,5)),Queue.encode(base),
+  'undo both drags returns the original recipe');
+let withCopies=crossed;
+for(let i=0;i<12;i++) withCopies=Queue.append(withCopies,base.items[5]);
+const copyWidth=Math.max(1,Math.ceil(Math.log2(byId.get(base.items[5].queueId).queueNumber+1)));
+const packedCopyChars=Math.ceil(4*Math.ceil(12*copyWidth/8)/3);
+assert.ok(Queue.encode(withCopies).length<=36+packedCopyChars,'contiguous repeated inserts remain compact');
+received(withCopies);
+const afterDuplicates=Queue.move(Queue.remove(Queue.remove(withCopies,22),22),withCopies.items.length-3,10);
+received(afterDuplicates);
+const dense=Queue.reorder(base,base.items.map(item=>item.entryId).reverse());
+assert.ok(Queue.encode(dense).length<=Queue.encode(Queue.create({...dense,recipe:null})).length,
+  'dense reversal is no larger than explicit order');
+received(dense);
 const advanced=Queue.advance(base).state;
 received(advanced);
 assert.ok(Queue.encode(advanced).length<=14,'cursor does not expand the playlist');
@@ -101,15 +123,17 @@ assert.equal(Queue.decode(outOfRange.toString('base64url'),songs,'cursor'),null,
 const noSeed=Buffer.from([6,3,0,0,0,0,17]).toString('base64url');
 assert.equal(Queue.decode(noSeed,songs,'seed'),null,'strict explicit format has no mutable seed shortcut');
 // Maximum-size duplicate playlist remains shareable in the explicit checkpoint form.
-const large=Queue.create({mode:'custom',items:Array.from({length:4096},(_,i)=>songs[i%songs.length]),currentIndex:4095,sessionId:'large'});
+const capacity=Queue.MAX_SHARE_ENTRIES;
+const large=Queue.create({mode:'custom',items:Array.from({length:capacity},(_,i)=>songs[i%songs.length]),currentIndex:capacity-1,sessionId:'large'});
 received(large);
-assert.throws(()=>Queue.append(large,songs[0]),/4096/);
-assert.throws(()=>Queue.playNext(large,songs[0]),/4096/);
-assert.throws(()=>Queue.playNow(large,songs[0]),/4096/);
-assert.equal(Queue.playNow(large,large.items[0]).items.length,4096,'moving an existing occurrence remains allowed at capacity');
+assert.throws(()=>Queue.append(large,songs[0]),new RegExp(String(capacity)));
+assert.throws(()=>Queue.playNext(large,songs[0]),new RegExp(String(capacity)));
+const otherSong=songs.find(song=>song.slug!==large.items[large.currentIndex].slug);
+assert.throws(()=>Queue.playNow(large,otherSong),new RegExp(String(capacity)));
+assert.equal(Queue.playNow(large,large.items[0]).items.length,capacity,'moving an existing occurrence remains allowed at capacity');
 
-const huge=Queue.create({mode:'custom',items:Array.from({length:4097},()=>songs[0]),currentIndex:0,sessionId:'huge'});
-assert.throws(()=>Queue.encode(huge),/limit|4096|entries/);
+const huge=Queue.create({mode:'custom',items:Array.from({length:capacity+1},()=>songs[0]),currentIndex:0,sessionId:'huge'});
+assert.throws(()=>Queue.encode(huge),/limit|entries/);
 assert.equal(Queue.restore(JSON.stringify(huge),byId),null,'oversize session rejected before adoption');
 // Public decoder never executes callbacks for malformed input and bounds instruction work.
 const bytes=Buffer.from(Queue.encode(base),'base64url');
@@ -118,7 +142,7 @@ for(const invalid of ['', '!', 'A'.repeat(32769), Buffer.concat([bytes,Buffer.fr
   Buffer.from([5,0,0,0,0,0,0]).toString('base64url'), Buffer.concat([bytes,Buffer.from([1,0x80])]).toString('base64url')]) {
   assert.equal(Queue.parseRecipe(invalid),null);
 }
-assert.equal(Queue.replayRecipe({...parsed,currentIndex:4096},edition,order),null);
+assert.equal(Queue.replayRecipe({...parsed,currentIndex:capacity},edition,order),null);
 assert.equal(Queue.replayRecipe({...parsed,steps:Array(100).fill({edits:[],seed:1,fixedPrefix:0})},edition,order),null);
 assert.equal(Queue.replayRecipe(parsed,edition,items=>items.slice(1)),null,'engine output must preserve occurrences');
 assert.equal(Queue.replayRecipe(parsed,edition,items=>items.map(s=>({...s}))),null,'engine callback cannot substitute occurrence identity');
@@ -126,9 +150,9 @@ assert.equal(Queue.replayRecipe({...parsed,fixedPrefix:3},edition,items=>items.s
 let invalidCalls=0;
 const forbiddenOrder=()=>{invalidCalls++;throw new Error('malformed recipe reached ordering');};
 for(const invalidPlan of [
-  {...parsed,edits:[[0,4096,0]]}, {...parsed,edits:[[1,0,4096]]},
-  {...parsed,edits:[[2,4096,1]]}, {...parsed,input:Array(4097).fill(1)},
-  {...parsed,edits:[[2,0,...Array(4096).fill(1)]]},
+  {...parsed,edits:[[0,capacity,0]]}, {...parsed,edits:[[1,0,capacity]]},
+  {...parsed,edits:[[2,capacity,1]]}, {...parsed,input:Array(capacity+1).fill(1)},
+  {...parsed,edits:[[2,0,...Array(capacity).fill(1)]]},
   {...parsed,steps:[{edits:[],seed:-1,fixedPrefix:0}]},
 ]) assert.equal(Queue.replayRecipe(invalidPlan,edition,forbiddenOrder),null);
 assert.equal(invalidCalls,0,'invalid indices, counts and values are rejected before engine work');
@@ -152,12 +176,14 @@ for(let i=0;i<60;i++) {
   received(edited);
 }
 // Replacing at the maximum size cannot temporarily exceed its replay limit.
-const wideSongs=Array.from({length:4096},(_,i)=>({...songs[0],slug:`limit-${i}`,queueId:`limit-${i}`,queueNumber:i}));
+const wideSongs=Array.from({length:capacity},(_,i)=>({...songs[0],slug:`limit-${i}`,queueId:`limit-${i}`,queueNumber:i}));
 const wideEdition={id:2,numbers:wideSongs.map(s=>s.queueNumber),queueIds:wideSongs.map(s=>s.queueId)};
 global.window.BHAKTI_SONGS=wideSongs;
 const wideInput=Queue.shuffle(wideSongs,()=>0,'wide',(items,fixedPrefix)=>order(items,{seed:22,fixedPrefix}));
 let wideState=Queue.recordShuffle(wideInput,{input:wideSongs,seed:22,fixedPrefix:0,edition:wideEdition});
 wideState=Queue.append(Queue.remove(wideState,1),wideSongs[0]);
+wideState=Queue.move(Queue.move(wideState,5,capacity-5),capacity-3,20);
+assert.ok(Queue.encode(wideState).length<=52,'distance does not inflate a sparse edit at capacity');
 const widePlan=Queue.parseRecipe(Queue.encode(wideState));
 assert.ok(widePlan,'small maximum-size edit stays compact');
 const wideReplay=Queue.fromRecipe(widePlan,Queue.replayRecipe(widePlan,wideEdition,order),wideSongs,'wide-received');
@@ -167,4 +193,4 @@ global.window.BHAKTI_SONGS=songs;
 const corrupt=JSON.parse(JSON.stringify(base));
 corrupt.recipe={};
 assert.ok(Queue.restore(JSON.stringify(corrupt),byId),'bad provenance can fall back to exact stored items');
-process.stdout.write(`playlist recipes: exact seed, edits, editions, history, chains and 4096 entries ok (${songs.length} real songs)\n`);
+process.stdout.write(`playlist recipes: exact seed, edits, editions, history, chains and ${capacity} entries ok (${songs.length} real songs)\n`);

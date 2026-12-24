@@ -7,10 +7,10 @@
   const PACKED_VERSION = 4;
   const EXACT_VERSION = 6;
   const SHUFFLE_ALL_CODE = 3;
-  const MAX_PAYLOAD_CHARACTERS = 32768;
+  const MAX_PAYLOAD_CHARACTERS = 90000;
   // Occurrences include repeats and history, so this limit is independent of
   // the number of distinct songs in the catalogue.
-  const MAX_SHARE_ENTRIES = 4096;
+  const MAX_SHARE_ENTRIES = 16384;
   const MODES = new Set(["standalone", "custom", "shuffle"]);
   const MODE_TO_CODE = Object.freeze({
     standalone: 0,
@@ -116,7 +116,7 @@
     if (item.entryId && state.items[state.currentIndex].entryId === item.entryId) return state;
     if (!item.entryId && state.items[state.currentIndex].slug === item.slug) return state;
     const next = removeExistingEntry(state, item);
-    if (next.index < 0 && next.items.length >= MAX_SHARE_ENTRIES) throw new RangeError("Playlist holds up to 4096 songs");
+    if (next.index < 0 && next.items.length >= MAX_SHARE_ENTRIES) throw new RangeError("Playlist holds up to 16384 songs");
     const insertionIndex = next.currentIndex + 1;
     next.items.splice(insertionIndex, 0, item);
     return rebuild(state, next.items, insertionIndex, state.mode === "standalone" ? "custom" : state.mode, state.shuffleAll);
@@ -124,13 +124,13 @@
 
   const append = (state, item, sessionId) => {
     if (!state) return create({ mode: "custom", items: [item], currentIndex: 0, sessionId });
-    if (state.items.length >= MAX_SHARE_ENTRIES) throw new RangeError("Playlist holds up to 4096 songs");
+    if (state.items.length >= MAX_SHARE_ENTRIES) throw new RangeError("Playlist holds up to 16384 songs");
     return rebuild(state, [...state.items, {...item, entryId: ""}], state.currentIndex, "custom");
   };
 
   const playNext = (state, item, sessionId) => {
     if (!state) return append(null, item, sessionId);
-    if (state.items.length >= MAX_SHARE_ENTRIES) throw new RangeError("Playlist holds up to 4096 songs");
+    if (state.items.length >= MAX_SHARE_ENTRIES) throw new RangeError("Playlist holds up to 16384 songs");
     const items = [...state.items];
     items.splice(state.currentIndex + 1, 0, {...item, entryId: ""});
     return rebuild(state, items, state.currentIndex, "custom");
@@ -491,7 +491,10 @@
   // original engine inputs. Net edits are calculated from the last generated
   // order, so moving a song back removes its instructions entirely.
   const RECIPE_VERSION = 5;
+  const EXTENDED_VERSION = 7;
   const MAX_RECIPE_STEPS = 8;
+  // Preserve the historical worst case of nine orders of 4096 occurrences.
+  const MAX_REPLAY_WORK = 36864;
   const MAX_RECIPE_EDITS = MAX_SHARE_ENTRIES * 2;
   const uint = (value, maximum = 0xffffffff) => Number.isInteger(value) && value >= 0 && value <= maximum;
   const sameNumbers = (left, right) => left.length === right.length && left.every((value, i) => value === right[i]);
@@ -516,7 +519,7 @@
     const bits = Math.max(1, Math.ceil(Math.log2(maximum + 1)));
     bytes.push(bits);
     writeVarint(numbers.length, bytes);
-    bytes.push(...packBits(numbers, bits));
+    for (const byte of packBits(numbers, bits)) bytes.push(byte);
   };
   const readRecipeInteger = (bytes, offset, maximum = 0xffffffff) => {
     let value = 0;
@@ -577,65 +580,86 @@
   };
   const editBytes = edits => { const result = []; writeEdits(edits, result); return result; };
 
-  // Greedy scans from both ends keep a single long-distance drag to one move
-  // in either direction. Each scan is O(n^2), bounded at 4096 occurrences;
-  // common unchanged orders take O(n). Duplicate values retain their counts.
+  // Pair equal numbers in occurrence order. An increasing subsequence of
+  // source positions is exactly a set we can keep in place relative to one
+  // another. A longest one minimizes moves for that pairing (duplicates can
+  // have other pairings). No drag history or session IDs enter the link.
   const netEdits = (base, wanted) => {
     if (sameNumbers(base, wanted)) return [];
-    const retained = [...base];
-    const removals = [];
-    const allowance = new Map();
-    wanted.forEach(number => allowance.set(number, (allowance.get(number) || 0) + 1));
-    const excess = new Map();
-    base.forEach(number => excess.set(number, (excess.get(number) || 0) + 1));
-    for (let i = retained.length - 1; i >= 0; i -= 1) {
-      const number = retained[i];
-      if (excess.get(number) <= (allowance.get(number) || 0)) continue;
-      retained.splice(i, 1);
-      excess.set(number, excess.get(number) - 1);
-      const previous = removals[removals.length - 1];
-      if (previous && previous[1] === i + 1) { previous[1] = i; previous[2] += 1; }
-      else removals.push([1, i, 1]);
+    let start = 0, end = base.length, stop = wanted.length;
+    while (start < end && base[start] === wanted[start]) start++;
+    while (end > start && stop > start && base[end - 1] === wanted[stop - 1]) { end--; stop--; }
+    const before = base.slice(start, end), after = wanted.slice(start, stop);
+    const replacement = [];
+    if (before.length) replacement.push([1, start, before.length]);
+    if (after.length) replacement.push([2, start, ...after]);
+    if (replacement.length === 1) return replacement;
+
+    const positions = new Map();
+    for (let i = before.length - 1; i >= 0; i--) {
+      if (!positions.has(before[i])) positions.set(before[i], []);
+      positions.get(before[i]).push(i);
     }
-    const scan = reverse => {
-      const working = [...retained];
-      const edits = removals.map(edit => [...edit]);
-      if (!reverse) {
-        for (let i = 0; i < wanted.length; i += 1) {
-          if (working[i] === wanted[i]) continue;
-          const from = working.indexOf(wanted[i], i + 1);
-          if (from >= 0) {
-            working.splice(i, 0, working.splice(from, 1)[0]);
-            edits.push([0, from, i]);
-          } else {
-            working.splice(i, 0, wanted[i]);
-            edits.push([2, i, wanted[i]]);
-          }
-        }
-        if (working.length > wanted.length) edits.push([1, wanted.length, working.length - wanted.length]);
-      } else {
-        // Anchor matching suffixes while the unprocessed prefix may grow or
-        // shrink. This makes moving an early item far later one instruction.
-        let end = working.length - 1;
-        for (let i = wanted.length - 1; i >= 0; i -= 1) {
-          if (working[end] === wanted[i]) { end -= 1; continue; }
-          const from = end > 0 ? working.lastIndexOf(wanted[i], end - 1) : -1;
-          if (from >= 0) {
-            working.splice(end, 0, working.splice(from, 1)[0]);
-            edits.push([0, from, end]);
-            end -= 1;
-          } else {
-            working.splice(end + 1, 0, wanted[i]);
-            edits.push([2, end + 1, wanted[i]]);
-          }
-        }
-        if (end >= 0) edits.push([1, 0, end + 1]);
+    const source = after.map(number => positions.get(number)?.pop() ?? -1);
+    const retained = new Uint8Array(before.length);
+    const previous = new Int32Array(after.length), tails = [];
+    for (let i = 0; i < source.length; i++) {
+      if (source[i] < 0) continue;
+      retained[source[i]] = 1;
+      let low = 0, high = tails.length;
+      while (low < high) {
+        const mid = (low + high) >>> 1;
+        if (source[tails[mid]] < source[i]) low = mid + 1;
+        else high = mid;
       }
-      return edits;
+      previous[i] = low ? tails[low - 1] : -1;
+      tails[low] = i;
+    }
+    if (!tails.length) return replacement;
+
+    // A Fenwick tree counts occurrences by original position. Moving an item
+    // immediately before the processed suffix puts it in the bucket of the
+    // next retained anchor. The final bucket (before.length) needs no update.
+    // This gives current splice indices in O(log n) per edit without rescans.
+    const tree = new Int32Array(before.length + 1);
+    const add = (index, delta) => {
+      for (let i = index + 1; i < tree.length; i += i & -i) tree[i] += delta;
     };
-    const forward = scan(false);
-    const backward = scan(true);
-    return editBytes(backward).length < editBytes(forward).length ? backward : forward;
+    const rank = index => {
+      let at = start;
+      for (let i = index; i > 0; i -= i & -i) at += tree[i];
+      return at;
+    };
+    const edits = [];
+    // Remove excess occurrences first, even at queue capacity.
+    for (let i = before.length - 1; i >= 0; i--) {
+      if (retained[i]) { add(i, 1); continue; }
+      const last = i;
+      while (i > 0 && !retained[i - 1]) i--;
+      edits.push([1, start + i, last - i + 1]);
+    }
+    let anchor = tails[tails.length - 1], next = before.length;
+    for (let i = source.length - 1; i >= 0; i--) {
+      if (i === anchor) {
+        next = source[i];
+        anchor = previous[i];
+      } else if (source[i] < 0) {
+        const last = i;
+        while (i > 0 && source[i - 1] < 0) i--;
+        edits.push([2, rank(next), ...after.slice(i, last + 1)]);
+        add(next, last - i + 1);
+      } else {
+        const from = rank(source[i]);
+        add(source[i], -1);
+        edits.push([0, from, rank(next)]);
+        add(next, 1);
+      }
+    }
+    // Dense changes can be cheaper as one replacement of the changed span.
+    // Two headers plus count and at least one bit per inserted number.
+    const size = editBytes(edits).length;
+    if (size <= 8 + Math.ceil(after.length / 8)) return edits;
+    return size <= editBytes(replacement).length ? edits : replacement;
   };
   const applyEdits = (numbers, edits) => {
     const result = [...numbers];
@@ -655,18 +679,130 @@
     return result;
   };
 
+  // A facet names an immutable set of edition positions. Combining hints is
+  // optional. The encoder proves equality with the actual input before use.
+  const extended = selection => ['facets', 'gaps'].includes(selection?.kind);
+  const validGroups = groups => Array.isArray(groups) && groups.length > 0 && groups.length <= 16
+    && groups.every(row => Array.isArray(row) && row.length > 0 && row.length <= 256
+      && row.every((v,i) => uint(v) && (!i || v > row[i-1])));
+  const facetPositions = (groups, edition) => {
+    let result;
+    for (const group of groups) {
+      const positions = new Set();
+      for (const id of group) {
+        const members = edition.facets?.[id];
+        if (!Array.isArray(members)) return [];
+        for (const pos of members) positions.add(pos);
+      }
+      result = result ? result.filter(i => positions.has(i)) : [...positions].sort((a,b) => a-b);
+    }
+    return result;
+  };
+
+  // Rice-code the gaps between successive selected positions. The quotient
+  // is unary, the remainder has a fixed width. Bound each scan by the maximum
+  // catalogue size and reject truncated or nonzero padding bits.
+  const writeGaps = ({indices, width}, bytes) => {
+    if (!uint(width,14)) throw new RangeError('invalid membership width');
+    bytes.push(width);
+    writeVarint(indices.length, bytes);
+    let previous = -1, held = 0, byte = 0;
+    const bit = value => {
+      byte = (byte << 1) | value;
+      if (++held === 8) { bytes.push(byte); byte = held = 0; }
+    };
+    for (const index of indices) {
+      if (!uint(index,MAX_SHARE_ENTRIES-1) || index <= previous) throw new RangeError('invalid membership gap');
+      const gap = index - previous - 1;
+      for (let n = gap >>> width; n > 0; n--) bit(1);
+      bit(0);
+      for (let i = width - 1; i >= 0; i--) bit((gap >>> i) & 1);
+      previous = index;
+    }
+    if (held) bytes.push(byte << (8-held));
+  };
+  const readGaps = (bytes, offset) => {
+    const width = bytes[offset.index++];
+    const count = readRecipeInteger(bytes, offset, MAX_SHARE_ENTRIES);
+    if (!count || !uint(width,14)) throw new RangeError('invalid gap header');
+    let remaining = 0, index = -1;
+    const bit = () => {
+      if (!remaining) {
+        if (offset.index >= bytes.length) throw new RangeError('truncated membership');
+        offset.index++;
+        remaining = 8;
+      }
+      return (bytes[offset.index-1] >>> --remaining) & 1;
+    };
+    const indices = [];
+    for (let i = 0; i < count; i++) {
+      let gap = 0;
+      while (bit()) if (++gap >= MAX_SHARE_ENTRIES) throw new RangeError('gap outside catalogue');
+      for (let j = 0; j < width; j++) gap = gap * 2 + bit();
+      index += gap + 1;
+      if (index >= MAX_SHARE_ENTRIES) throw new RangeError('position outside catalogue');
+      indices.push(index);
+    }
+    if (bytes[offset.index-1] & ((1 << remaining)-1)) throw new RangeError('invalid membership padding');
+    return {kind:'gaps',indices,width};
+  };
+
+  const writeSelection = (selection, bytes) => {
+    if (selection.kind === 'gaps') {
+      bytes.push(4);
+      writeGaps(selection, bytes);
+    } else {
+      const {groups} = selection;
+      if (groups.length === 1 && groups[0].length === 1 && groups[0][0] <= 250) {
+        bytes.push(5 + groups[0][0]);
+      } else {
+        bytes.push(3, groups.length);
+        for (const group of groups) {
+          writeVarint(group.length, bytes);
+          for (const id of group) writeVarint(id, bytes);
+        }
+      }
+    }
+  };
+  const readSelection = (kind, bytes, offset) => {
+    if (kind === 4) return readGaps(bytes, offset);
+    if (kind >= 5) return {kind:'facets',groups:[[kind-5]]};
+    const count = readRecipeInteger(bytes, offset, 16);
+    const groups = [];
+    for (let i=0; i<count; i++) {
+      const size = readRecipeInteger(bytes, offset, 256);
+      groups.push(Array.from({length:size}, () => readRecipeInteger(bytes, offset)));
+    }
+    if (!validGroups(groups)) throw new RangeError('invalid playlist filters');
+    return {kind:'facets',groups};
+  };
+
+  // A reshuffle depends on the fixed prefix and remaining occurrences, never
+  // the accidental order in which those remaining occurrences used to play.
+  const canonicalTail = (items, prefix, edition) => {
+    const positions = new Map(edition.queueIds.map((id,i) => [id,i]));
+    if (!items.every(item => positions.has(item.queueId))) return items;
+    return items.slice(0,prefix).concat(items.slice(prefix).sort((a,b) =>
+      positions.get(a.queueId) - positions.get(b.queueId)));
+  };
+  const baselineOrder = (items, seed, prefix) =>
+    items.slice(0,prefix).concat(fisherYates(items.slice(prefix), seededRandom(seed)));
+
   const recipeBytes = plan => {
-    const bytes = [RECIPE_VERSION, plan.editionId >>> 8, plan.editionId & 255];
+    const version = plan.pinned || plan.baseline || extended(plan.selection) || plan.steps.some(step => step.baseline || step.canonical)
+      ? EXTENDED_VERSION : RECIPE_VERSION;
+    const bytes = [version, plan.editionId >>> 8, plan.editionId & 255];
     writeUint32(plan.seed, bytes);
     const hasInput = plan.input !== null || !!plan.selection;
     const flags = (plan.currentIndex ? 1 : 0) | (hasInput ? 2 : 0) | (plan.steps.length ? 4 : 0)
       | (plan.edits.length ? 8 : 0) | (plan.mode === 'custom' ? 16 : 0)
-      | (plan.fixedPrefix ? 32 : 0) | (plan.mode === 'standalone' ? 64 : 0);
+      | (plan.fixedPrefix ? 32 : 0) | (plan.mode === 'standalone' ? 64 : 0) | (plan.baseline ? 128 : 0);
     if (!flags) return bytes;
     bytes.push(flags);
     if (flags & 1) writeVarint(plan.currentIndex, bytes);
     if (flags & 2) {
       if (!plan.selection) { bytes.push(0); writeNumbers(plan.input, bytes); }
+      else if (extended(plan.selection)) writeSelection(plan.selection, bytes);
       else if (plan.selection.kind === 'except') { bytes.push(1); writeNumbers(plan.selection.indices, bytes); }
       else {
         bytes.push(2);
@@ -674,12 +810,17 @@
         bytes.push(...plan.selection.mask);
       }
     }
-    if (flags & 32) writeVarint(plan.fixedPrefix, bytes);
+    if (flags & 32) {
+      writeVarint(version === RECIPE_VERSION ? plan.fixedPrefix : 2 * plan.fixedPrefix + (plan.pinned ? 1 : 0), bytes);
+      if (plan.pinned) writeNumbers(plan.pinned, bytes);
+    }
     if (flags & 4) {
       writeVarint(plan.steps.length, bytes);
       for (const step of plan.steps) {
         writeEdits(step.edits, bytes);
-        writeVarint(step.fixedPrefix, bytes);
+        const code = version === RECIPE_VERSION ? step.fixedPrefix
+          : 4 * step.fixedPrefix + (step.baseline ? 1 : 0) + (step.canonical ? 2 : 0);
+        writeVarint(code, bytes);
         writeUint32(step.seed, bytes);
       }
     }
@@ -690,14 +831,17 @@
     if (typeof payload !== 'string' || !payload.length || payload.length > MAX_PAYLOAD_CHARACTERS) return null;
     try {
       const bytes = base64UrlDecodeBytes(payload);
-      if (bytes.length < 7 || bytes[0] !== RECIPE_VERSION || base64UrlEncodeBytes(bytes) !== payload) return null;
+      if (bytes.length < 7 || ![RECIPE_VERSION,EXTENDED_VERSION].includes(bytes[0]) || base64UrlEncodeBytes(bytes) !== payload) return null;
       const offset = {index:3};
-      const plan = {version:RECIPE_VERSION,editionId:(bytes[1] << 8) | bytes[2],seed:readUint32(bytes, offset),
+      const v7 = bytes[0] === EXTENDED_VERSION;
+      if (v7 && bytes.length === 7) return null;
+      const plan = {version:bytes[0],editionId:(bytes[1] << 8) | bytes[2],seed:readUint32(bytes, offset),
         input:null,selection:null,fixedPrefix:0,steps:[],edits:[],currentIndex:0,mode:'shuffle'};
       if (!plan.editionId) return null;
       if (bytes.length > 7) {
         const flags = bytes[offset.index++];
-        if (!flags || flags & 128 || ((flags & 16) && (flags & 64))) return null;
+        if (!flags || (!v7 && (flags & 128)) || ((flags & 16) && (flags & 64))) return null;
+        if (flags & 128) plan.baseline = true;
         if (flags & 1) plan.currentIndex = readRecipeInteger(bytes, offset, MAX_SHARE_ENTRIES - 1);
         if (flags & 2) {
           const kind = bytes[offset.index++];
@@ -716,18 +860,27 @@
             if (size % 8 && (mask[mask.length - 1] >>> (size % 8))) return null;
             plan.selection = {kind:'members',size,mask};
             offset.index = end;
-          } else return null;
+          } else if (v7 && kind >= 3) plan.selection = readSelection(kind, bytes, offset);
+          else return null;
         }
-        if (flags & 32) plan.fixedPrefix = readRecipeInteger(bytes, offset, MAX_SHARE_ENTRIES);
+        if (flags & 32) {
+          const code = readRecipeInteger(bytes, offset, v7 ? MAX_SHARE_ENTRIES * 2 + 1 : MAX_SHARE_ENTRIES);
+          plan.fixedPrefix = v7 ? code >>> 1 : code;
+          if (v7 && (code & 1)) {
+            plan.pinned = readNumbers(bytes, offset);
+            if (!plan.fixedPrefix || plan.pinned.length !== plan.fixedPrefix) return null;
+          }
+        }
         const budget = {edits:0,inserted:0};
         if (flags & 4) {
           const count = readRecipeInteger(bytes, offset, MAX_RECIPE_STEPS);
           if (!count) return null;
           for (let i = 0; i < count; i += 1) {
             const edits = readEdits(bytes, offset, budget);
-            const fixedPrefix = readRecipeInteger(bytes, offset, MAX_SHARE_ENTRIES);
+            const code = readRecipeInteger(bytes, offset, v7 ? MAX_SHARE_ENTRIES * 4 + 3 : MAX_SHARE_ENTRIES);
+            const fixedPrefix = v7 ? code >>> 2 : code;
             const seed = readUint32(bytes, offset);
-            plan.steps.push({edits,fixedPrefix,seed});
+            plan.steps.push({edits,fixedPrefix,seed,baseline:v7 && !!(code & 1),canonical:v7 && !!(code & 2)});
           }
         }
         if (flags & 8) plan.edits = readEdits(bytes, offset, budget);
@@ -737,9 +890,14 @@
       return offset.index === bytes.length ? freezeTree(plan) : null;
     } catch (_) { return null; }
   };
-  const selectInput = (plan, edition) => {
+  const selectMembers = (plan, edition) => {
     if (plan.input) return [...plan.input];
     if (!plan.selection) return [...edition.numbers];
+    if (extended(plan.selection)) {
+      const positions = plan.selection.kind === 'facets'
+        ? facetPositions(plan.selection.groups, edition) : plan.selection.indices;
+      return positions.map(index => edition.numbers[index]);
+    }
     if (plan.selection.kind === 'except') {
       if (plan.selection.indices.some(index => index >= edition.numbers.length)) throw new RangeError('invalid edition selection');
       const excluded = new Set(plan.selection.indices);
@@ -748,18 +906,45 @@
     if (plan.selection.size !== edition.numbers.length) throw new RangeError('edition membership mismatch');
     return edition.numbers.filter((_, i) => plan.selection.mask[i >>> 3] & (1 << (i & 7)));
   };
+  const selectInput = (plan, edition) => {
+    const members = selectMembers(plan, edition);
+    if (!plan.pinned) return members;
+    const head = new Set(plan.pinned);
+    const rest = members.filter(number => !head.has(number));
+    if (head.size !== plan.fixedPrefix || new Set(members).size !== members.length
+      || rest.length + head.size !== members.length) throw new RangeError('invalid playlist prefix');
+    return plan.pinned.concat(rest);
+  };
+  const withinReplayBudget = (plan, length) => {
+    let work = length;
+    for (const step of plan.steps) {
+      for (const edit of step.edits) {
+        if (edit[0] === 1) length -= edit[2];
+        if (edit[0] === 2) length += edit.length - 2;
+      }
+      work += length;
+    }
+    return work <= MAX_REPLAY_WORK;
+  };
   const replayRecipe = (plan, edition, order) => {
     try {
       // Roundtrip validates callers as strictly as URL parsing, before running
       // any engine work; a worker message is still untrusted external data.
-      if (!plan || plan.version !== RECIPE_VERSION || !validEdition(edition)
+      if (!plan || ![RECIPE_VERSION,EXTENDED_VERSION].includes(plan.version) || !validEdition(edition)
         || plan.editionId !== edition.id || !uint(plan.seed) || typeof order !== 'function'
         || !Array.isArray(plan.steps) || plan.steps.length > MAX_RECIPE_STEPS
         || !Array.isArray(plan.edits) || !uint(plan.currentIndex, MAX_SHARE_ENTRIES - 1)
         || !uint(plan.fixedPrefix, MAX_SHARE_ENTRIES) || !MODES.has(plan.mode)) return null;
+      if (plan.pinned && (!Array.isArray(plan.pinned) || plan.pinned.length !== plan.fixedPrefix
+        || !plan.pinned.every(number => uint(number)))) return null;
       if (plan.input !== null && (!Array.isArray(plan.input) || !plan.input.length
         || plan.input.length > MAX_SHARE_ENTRIES || !plan.input.every(number => uint(number)))) return null;
-      if (plan.selection && (plan.input !== null || !['except','members'].includes(plan.selection.kind))) return null;
+      if (plan.selection && (plan.input !== null || !['except','members','facets','gaps'].includes(plan.selection.kind))) return null;
+      if (plan.selection?.kind === 'facets' && !validGroups(plan.selection.groups)) return null;
+      if (plan.selection?.kind === 'gaps' && (!uint(plan.selection.width,14)
+        || !Array.isArray(plan.selection.indices) || !plan.selection.indices.length
+        || plan.selection.indices.length > MAX_SHARE_ENTRIES
+        || !plan.selection.indices.every((v,i,a) => uint(v,MAX_SHARE_ENTRIES-1) && (!i || v > a[i-1])))) return null;
       if (plan.selection?.kind === 'except' && (!Array.isArray(plan.selection.indices)
         || plan.selection.indices.length > MAX_SHARE_ENTRIES
         || !plan.selection.indices.every(index => uint(index, MAX_SHARE_ENTRIES - 1)))) return null;
@@ -784,7 +969,9 @@
       const byNumber = new Map(edition.numbers.map((number, i) => [number, edition.queueIds[i]]));
       // Validate edits and sizes against positional placeholders before any
       // expensive shuffle callback. Shuffling cannot change these lengths.
-      let shape = selectInput(checked, edition);
+      const initial = selectInput(checked, edition);
+      if (!withinReplayBudget(checked, initial.length)) return null;
+      let shape = initial;
       if (!shape.length || shape.length > MAX_SHARE_ENTRIES || checked.fixedPrefix > shape.length
         || shape.some(number => !byNumber.has(number))) return null;
       for (const step of checked.steps) {
@@ -793,12 +980,14 @@
       }
       shape = applyEdits(shape, checked.edits);
       if (!shape.length || checked.currentIndex >= shape.length || (checked.mode === 'standalone' && shape.length !== 1)) return null;
-      const generate = (numbers, seed, fixedPrefix) => {
+      const generate = (numbers, {seed, fixedPrefix, baseline, canonical}) => {
         const items = numbers.map(number => ({queueNumber:number,queueId:byNumber.get(number)}));
-        return applyShuffleOrder(items, fixedPrefix, (input, prefix) => order(input, {seed,fixedPrefix:prefix})).map(item => item.queueNumber);
+        const input = canonical ? canonicalTail(items, fixedPrefix, edition) : items;
+        return applyShuffleOrder(input, fixedPrefix, list => baseline
+          ? baselineOrder(list, seed, fixedPrefix) : order(list, {seed,fixedPrefix})).map(item => item.queueNumber);
       };
-      let numbers = generate(selectInput(checked, edition), checked.seed, checked.fixedPrefix);
-      for (const step of checked.steps) numbers = generate(applyEdits(numbers, step.edits), step.seed, step.fixedPrefix);
+      let numbers = generate(initial, checked);
+      for (const step of checked.steps) numbers = generate(applyEdits(numbers, step.edits), step);
       const base = [...numbers];
       numbers = applyEdits(numbers, checked.edits);
       const provenance = freezeTree({edition:{id:edition.id,numbers:[...edition.numbers],queueIds:[...edition.queueIds]},
@@ -816,12 +1005,20 @@
       return create({mode:plan.mode,items,currentIndex:plan.currentIndex,sessionId,recipe:freezeTree(replayed.provenance)});
     } catch (_) { return null; }
   };
-  const inputPlan = (numbers, edition) => {
+  const inputPlan = (numbers, edition, groups) => {
     if (sameNumbers(numbers, edition.numbers)) return {input:null,selection:null};
     const candidates = [{input:numbers,selection:null}];
     const present = new Set(numbers);
     const selected = edition.numbers.filter(number => present.has(number));
     if (sameNumbers(selected, numbers)) {
+      const positions = edition.numbers.flatMap((number,i) => present.has(number) ? [i] : []);
+      const single = edition.facets?.findIndex(row => sameNumbers(row, positions)) ?? -1;
+      if (single >= 0) return {input:null,selection:{kind:'facets',groups:[[single]]}};
+      if (validGroups(groups) && sameNumbers(positions, facetPositions(groups,edition))) {
+        candidates.push({input:null,selection:{kind:'facets',groups:groups.map(row=>row.slice())}});
+      }
+      const width = Math.max(0, Math.floor(Math.log2(edition.numbers.length / positions.length)));
+      candidates.push({input:null,selection:{kind:'gaps',indices:positions,width}});
       const indices = edition.numbers.flatMap((number, i) => present.has(number) ? [] : [i]);
       const mask = Array(Math.ceil(edition.numbers.length / 8)).fill(0);
       edition.numbers.forEach((number, i) => { if (present.has(number)) mask[i >>> 3] |= 1 << (i & 7); });
@@ -831,7 +1028,7 @@
     const skeleton = {editionId:edition.id,seed:0,currentIndex:0,mode:'shuffle',steps:[],edits:[],fixedPrefix:0};
     return candidates.sort((a,b) => recipeBytes({...skeleton,...a}).length - recipeBytes({...skeleton,...b}).length)[0];
   };
-  const recordShuffle = (state, {previous = null,input,seed,fixedPrefix = 0,edition} = {}) => {
+  const recordShuffle = (state, {previous = null,input,seed,fixedPrefix = 0,edition,groups,baseline = false,canonical = false} = {}) => {
     if (!validEdition(edition) || !uint(seed) || !Array.isArray(input)
       || !input.length || input.length > MAX_SHARE_ENTRIES || !uint(fixedPrefix, input.length)
       || state.items.length !== input.length) return state;
@@ -843,18 +1040,40 @@
     numbers.forEach(number => counts.set(number, (counts.get(number) || 0) + 1));
     output.forEach(number => counts.set(number, (counts.get(number) || 0) - 1));
     if ([...counts.values()].some(count => count !== 0) || numbers.slice(0, fixedPrefix).some((number,i) => number !== output[i])) return state;
+    const prior = previous?.recipe;
     let plan;
-    if (previous?.recipe?.edition.id === edition.id && previous.recipe.plan.steps.length < MAX_RECIPE_STEPS
-      && fixedPrefix > 0) {
-      plan = {...previous.recipe.plan,steps:[...previous.recipe.plan.steps,
-        {edits:netEdits(previous.recipe.base,numbers),seed,fixedPrefix}],edits:[],currentIndex:0,mode:state.mode};
-    } else {
-      plan = {version:RECIPE_VERSION,editionId:edition.id,seed,...inputPlan(numbers,edition),fixedPrefix,
-        steps:[],edits:[],currentIndex:0,mode:state.mode};
+    if (prior?.edition.id === edition.id && fixedPrefix > 0) {
+      const original = previous.items.map(item => byId.get(item.queueId));
+      const steps = prior.plan.steps.slice();
+      const last = steps.at(-1);
+      // A fresh seed supersedes any earlier shuffle of the very same suffix.
+      // Keep edits that preceded it. A moved cursor or intervening edit starts
+      // a new step, preserving the history the listener actually heard.
+      const replace = canonical && last?.canonical && last.fixedPrefix === fixedPrefix
+        && sameNumbers(original, prior.base);
+      if (replace || steps.length < MAX_RECIPE_STEPS) {
+        const edits = replace ? steps.pop().edits : netEdits(prior.base,original);
+        steps.push({edits,seed,fixedPrefix,baseline,canonical});
+        plan = {...prior.plan,steps,edits:[],currentIndex:0,mode:state.mode};
+      }
     }
+    const root = {editionId:edition.id,seed,fixedPrefix,baseline,steps:[],edits:[],currentIndex:0,mode:state.mode};
+    if (plan && !withinReplayBudget(plan, selectMembers(plan,edition).length)) plan = null;
+    // A literal order, old edition or expensive replay chain can start again
+    // from membership plus only the part whose order is already fixed.
+    if (canonical && fixedPrefix && new Set(numbers).size === numbers.length) {
+      const present = new Set(numbers);
+      const selected = edition.numbers.filter(n => present.has(n));
+      const hint = prior?.plan.selection?.groups;
+      const checkpoint = {...root,...inputPlan(selected,edition,hint),pinned:numbers.slice(0,fixedPrefix)};
+      if (sameNumbers(selectInput(checkpoint,edition),numbers)
+        && (!plan || recipeBytes(checkpoint).length < recipeBytes(plan).length)) plan = checkpoint;
+    }
+    if (!plan) plan = {...root,...inputPlan(numbers,edition,groups)};
     // Do not attach an oversized/unreadable provenance chain. Exact explicit
     // state remains available to encode; later shuffles can start a checkpoint.
-    if (!parseRecipe(base64UrlEncodeBytes(recipeBytes(plan)))) return state;
+    plan = parseRecipe(base64UrlEncodeBytes(recipeBytes(plan)));
+    if (!plan) return state;
     const recipe = freezeTree({edition:{id:edition.id,numbers:[...edition.numbers],queueIds:[...edition.queueIds]},plan,base:output});
     return create({...state,recipe});
   };
@@ -890,7 +1109,7 @@
     const bits = bitsFor(highest);
     payload.push(bits);
     writeVarint(numbers.length, payload);
-    payload.push(...packBits(numbers, bits));
+    for (const byte of packBits(numbers, bits)) payload.push(byte);
     return base64UrlEncodeBytes(payload);
   };
 
@@ -947,7 +1166,7 @@
   };
 
   const encode = state => {
-    if (state.items.length > MAX_SHARE_ENTRIES) throw new RangeError("playlist exceeds 4096 entries");
+    if (state.items.length > MAX_SHARE_ENTRIES) throw new RangeError("playlist exceeds 16384 entries");
     const songs = activeCatalogue();
     const numberByQueueId = queueIdToNumber(songs);
     /* Every song carries a permanent number, so emit exact v6 or a smaller
@@ -1098,6 +1317,10 @@
     }
   };
 
+  // Restore already resolves titles, credits and media from the receiving
+  // catalogue. Persist only occurrence identities, not thousands of URLs.
+  const serialize = state => JSON.stringify({...state,
+    items:state.items.map(({queueId,entryId}) => ({queueId,entryId}))});
   const restore = (serialized, catalogue) => {
     try {
       const value = JSON.parse(serialized);
@@ -1126,6 +1349,9 @@
   const api = Object.freeze({
     VERSION,
     MAX_SHARE_ENTRIES,
+    MAX_PAYLOAD_CHARACTERS,
+    canonicalTail,
+    baselineOrder,
     MAX_RECIPE_STEPS,
     recordShuffle,
     parseRecipe,
@@ -1149,6 +1375,7 @@
     shuffleRemaining,
     encode,
     decode,
+    serialize,
     restore,
   });
 

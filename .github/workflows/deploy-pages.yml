@@ -38,6 +38,7 @@ jobs:
           node scripts/test_search_ranking.js
           node scripts/test_queue.js
           node scripts/test_playlist_recipes.js
+          node scripts/test_playlist_scaling.js
           node scripts/test_playlist_worker.js
           node scripts/test_playlist_bootstrap.js
           node scripts/test_shuffle_portability.js
