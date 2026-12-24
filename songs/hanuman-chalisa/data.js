@@ -28,12 +28,12 @@ window.SONG_META = {
   ],
   "editionNote": {
     "title": "Text note",
-    "summary": "Choose the critical edition or the common printed/recording wording. Your choice stays on this device.",
-    "detail": "The Rāmabhadrācārya critical edition is selected by default. The recording’s common sung wording remains available because it is the wording heard in Hari Om Sharan’s performance.",
+    "summary": "Choose the common reading or the Rāmabhadrācārya edition. Your choice stays on this device.",
+    "detail": "The common reading follows Hari Om Sharan’s performance and is selected by default.",
     "sourceLabel": "Official critical-edition PDF",
     "sourceUrl": "https://jagadgururambhadracharya.org/wp-content/uploads/2016/10/hanuman-chalisa.pdf"
   },
-  "editionDefault": "rambhadracharya",
+  "editionDefault": "common",
   "editionVariants": {
     "common": {
       "label": "Common reading",
