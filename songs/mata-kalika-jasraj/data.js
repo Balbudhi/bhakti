@@ -34,7 +34,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 31,
       "title": "Yā Devī Sarvabhūteṣu",
-      "poet": "",
+      "poet": "Vyāsa",
       "note": "Devīmāhātmya, chapter 5"
     }
   ],

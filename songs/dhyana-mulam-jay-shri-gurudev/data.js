@@ -31,7 +31,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 0,
       "title": "Dhyānamūlaṃ Gururmūrtiḥ",
-      "poet": "",
+      "poet": "Vyāsa",
       "note": "A sung version of Guru Gītā 86."
     },
     {

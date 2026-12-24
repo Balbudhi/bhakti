@@ -6909,6 +6909,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Vyāsa"
+    ],
     "subtitle": "Guru",
     "queueNumber": 725
   },
@@ -7071,7 +7074,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Purandaradāsa",
     "singer": "Dr. Vidyabhushana",
-    "composer": "",
+    "composer": "Purandaradāsa",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aane-banditamma-5c2139716d2455cd16a2b8600bd441b161be7b8e32915442ae5ba7c0220f3bb8.webm",
@@ -15391,7 +15394,8 @@ window.BHAKTI_SONGS = [
       "Tripti Mukherjee"
     ],
     "sectionPoets": [
-      "Maharana Jayvantsinghji Ranamalsinghji"
+      "Maharana Jayvantsinghji Ranamalsinghji",
+      "Vyāsa"
     ],
     "subtitle": "Śakti",
     "queueNumber": 711
@@ -15708,7 +15712,7 @@ window.BHAKTI_SONGS = [
     "slug": "ma-go-muchhiye-de-mor",
     "queueId": "8b3b6cf4",
     "title": "Mā Go Muchiẏe De Mor",
-    "credit": "Pannalal Bhattacharya",
+    "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
     "languageTags": [
       "Bengali"
     ],
@@ -15724,7 +15728,7 @@ window.BHAKTI_SONGS = [
       "Kali",
       "Sakti"
     ],
-    "writer": "",
+    "writer": "Rāmprasād Sen",
     "singer": "Pannalal Bhattacharya",
     "composer": "",
     "audioSources": [
@@ -18344,6 +18348,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 329
+  },
+  {
+    "slug": "sabson-unchi-prem-sagai",
+    "queueId": "e1ef8d40",
+    "title": "Sabsoṃ Ū̃cī Prem Sagāī",
+    "credit": "Sūrdās · Raj Kamal",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Sabsau Unchi Prem Sagai",
+      "Sabse Unchi Prem Sagai",
+      "Sabsom Uci Prem Sagai",
+      "Sabso Oonchi Prem Sagai",
+      "B. R. Chopra Mahabharat",
+      "Mahabharat",
+      "Rajkamal",
+      "Surdas",
+      "Krsna"
+    ],
+    "writer": "Sūrdās",
+    "singer": "Raj Kamal",
+    "composer": "Raj Kamal",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/facb3da9dab5a4f2d512e6aa459b90f076847dccf59245da35bd15a1885862d2.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/26687f7106ec61e3bd730b5a2d21b7901db2b6e8f6e3ac38e159a28193eff73f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 516
   },
   {
     "slug": "vighnaharan-gajvadan",
@@ -25369,40 +25411,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 428
   },
   {
-    "slug": "sabson-unchi-prem-sagai",
-    "queueId": "e1ef8d40",
-    "title": "Sabsoṃ Ū̃cī Prem Sagāī",
-    "credit": "Sūrdās",
-    "languageTags": [
-      "Braj"
-    ],
-    "subjectTags": [
-      "Kṛṣṇa"
-    ],
-    "searchAliases": [
-      "Sabsau Unchi Prem Sagai",
-      "Sabse Unchi Prem Sagai",
-      "Sabsom Uci Prem Sagai",
-      "Surdas",
-      "Krsna"
-    ],
-    "writer": "Sūrdās",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/facb3da9dab5a4f2d512e6aa459b90f076847dccf59245da35bd15a1885862d2.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/26687f7106ec61e3bd730b5a2d21b7901db2b6e8f6e3ac38e159a28193eff73f.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Kṛṣṇa",
-    "queueNumber": 516
-  },
-  {
     "slug": "bajrang-baan",
     "queueId": "4b94ab8a",
     "title": "Bajraṅg Bāṇ",
@@ -26005,7 +26013,7 @@ window.BHAKTI_SONGS = [
     "slug": "siddh-bhajo-omkar-avadho",
     "queueId": "06871d8d",
     "title": "Siddha Bhajo Oṅkāra Avadho",
-    "credit": "Veena Sahasrabuddhe",
+    "credit": "Veena Sahasrabuddhe · Kashinath Shankar Bodas",
     "languageTags": [
       "Hindi"
     ],
@@ -26021,14 +26029,14 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "",
     "singer": "Veena Sahasrabuddhe",
-    "composer": "",
+    "composer": "Kashinath Shankar Bodas",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/siddh-bhajo-omkar-avadho.m4a",
         "type": "audio/mp4"
       }
     ],
-    "subtitle": "Gaṇeśa",
+    "subtitle": "Oṃ · Nirguṇa",
     "queueNumber": 207
   },
   {
@@ -27001,4 +27009,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "95353fd48e73ccbe146cdd9187477cc533824e2e1a0f5ac1a76d2a6680212a7e";
+window.BHAKTI_SHUFFLE_REVISION = "228d4bde056f0dacfa873494352388b13ea58546e134e223bc79b1a914a1efb0";

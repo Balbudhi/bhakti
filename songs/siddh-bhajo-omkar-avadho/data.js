@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Siddha Bhajo Oṅkāra Avadho",
-  "subtitle": "Gaṇeśa",
-  "credit": "Veena Sahasrabuddhe",
+  "subtitle": "Oṃ · Nirguṇa",
+  "credit": "Veena Sahasrabuddhe · Kashinath Shankar Bodas",
   "pageCredit": "Veena Sahasrabuddhe",
   "writer": "",
   "singer": "Veena Sahasrabuddhe",
-  "composer": "",
+  "composer": "Kashinath Shankar Bodas",
   "languages": [
     "Hindi"
   ],

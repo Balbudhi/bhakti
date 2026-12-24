@@ -1,6 +1,17 @@
 {
   "version": 1,
   "sources": {
+    "-CvTMSlsUdY": {
+      "keepOriginal": true,
+      "title": "Sabsoṃ Ū̃cī Prem Sagāī",
+      "writer": "Sūrdās",
+      "singer": "Raj Kamal",
+      "composer": "Raj Kamal",
+      "languages": ["Braj"],
+      "subjectTags": ["Kṛṣṇa"],
+      "searchAliases": ["Sabsau Unchi Prem Sagai", "Sabse Unchi Prem Sagai", "Sabsom Uci Prem Sagai", "Sabso Oonchi Prem Sagai", "B. R. Chopra Mahabharat", "Mahabharat", "Rajkamal", "Surdas", "Krsna"],
+      "creditEvidence": "Pen Bhakti, Mahabharat episode 65, M_AQv15oD1c. See the recording comparison in docs/research/credit-review-2026-12-24.md."
+    },
     "d4yKGNg6PzE": {
       "keepOriginal": true,
       "sourceFirstWitness": true,
