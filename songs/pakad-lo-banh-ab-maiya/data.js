@@ -25,11 +25,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=NH0IYcrkUc8",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cb6345573c851307169ef5e9ed76e411eaf87b603ea4924d2925377acf00a26c.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f6dee1a7793e2548976867887c27347328d87e9d500e603b84b75acfc63997f4.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7905881c8ede11a9c1afab99c3cdf3ed540c73ce60a064a6c813f7d4b288ec13.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/897c8d8b0f4dcbeb2b19d0f94a0874ab7b719fedef03113963fb41ee6aeb51df.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1599,42 +1599,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "cut": {
-    "source": "एक घं…",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "एक",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "घं…",
-        "wordIndices": [
-          1
-        ]
-      }
-    ],
-    "roman": "ek ghaṃ",
-    "english": "{0:One }{1:ghaṃ…}",
-    "words": [
-      {
-        "roman": "ek",
-        "gloss": "one",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ghaṃ",
-        "gloss": "first sound of a word cut short",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "call": {
     "source": "और ऊँचा बोलेंगे मिलकर",
     "sourceLanguage": "hi",
@@ -2818,11 +2782,6 @@ window.SONG_SEQUENCE = [
     "ref": "court",
     "section": "invocation",
     "repeats": 1
-  },
-  {
-    "ref": "cut",
-    "section": "spoken",
-    "repeats": 1
   }
 ];
 
@@ -3021,10 +2980,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 556.88,
-    "end": 560.36
-  },
-  {
-    "start": 560.36,
-    "end": 568.261
+    "end": 560.308
   }
 ];

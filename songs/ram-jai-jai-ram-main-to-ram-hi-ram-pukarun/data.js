@@ -24,11 +24,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=oxJT-eWYCSc",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/037a4fb291dcd9856cb4102af81c50ab68e350231a767799e1f1ccae72cfb3fd.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e7ffa6420b469879592912fa57679563ef3b33b2c095e2d7a41fa07b44461aef.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/973493381fce8862badc8680ced1e4dc1ba52f5091d83aa84128633ec7c6bc18.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f7801621f477b20156eb156cad56a9436bd34d1cd78ee4f52542bbb71780d119.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -914,402 +914,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "greet": {
-    "source": "जय श्री राम",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "जय",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "श्री",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "राम",
-        "wordIndices": [
-          2
-        ]
-      }
-    ],
-    "roman": "jay śrī rām",
-    "english": "{0:Hail }{1:Śrī }{2:Rām!}",
-    "words": [
-      {
-        "roman": "jay",
-        "gloss": "hail",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śrī",
-        "gloss": "glorious",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rām",
-        "gloss": "delightful one; Lord of Hanumān; Rāma",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "welcome": {
-    "source": "आयुष्मान आओ हनुमान",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "आयुष्मान",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "आओ",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "हनुमान",
-        "wordIndices": [
-          2
-        ]
-      }
-    ],
-    "roman": "āyuṣmān āo hanumān",
-    "english": "{0:May you live long! }{1:Come, }{2:Hanumān.}",
-    "words": [
-      {
-        "roman": "āyuṣmān",
-        "gloss": "long-lived one",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āo",
-        "gloss": "come",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hanumān",
-        "gloss": "strong-jawed one; devoted servant of Rāma; Hanumān",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "know": {
-    "source": "महात्मन आप मुझे पहचानते हैं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "महात्मन",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "आप",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "पहचानते",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "mahātman āp mujhe pahcānte haiṃ",
-    "english": "{0:Holy sir, }{4:do }{1:you }{3:recognize }{2:me?}",
-    "words": [
-      {
-        "roman": "mahātman",
-        "gloss": "great soul; reverent address to a holy man",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āp",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pahcānte",
-        "gloss": "recognize",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "do",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "seer": {
-    "source": "हम त्रिकालदर्शी हैं हम सब कुछ जानते हैं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "हम",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "त्रि",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "काल",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "दर्शी",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "हम",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "सब",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "कुछ",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "जानते",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          9
-        ]
-      }
-    ],
-    "roman": "ham trikāldarśī haiṃ ham sab kuch jānte haiṃ",
-    "english": "{0,4:I am }{3:a seer of }{1,2:past, present and future. }{5:I }{8,9:know }{6,7:everything.}",
-    "words": [
-      {
-        "roman": "ham",
-        "gloss": "I, speaking formally",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "tri",
-        "gloss": "three",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kāl",
-        "gloss": "times",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "darśī",
-        "gloss": "one who sees",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "am",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ham",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sab",
-        "gloss": "all",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kuch",
-        "gloss": "things",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jānte",
-        "gloss": "know",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "do",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "really": {
-    "source": "अच्छा",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "अच्छा",
-        "wordIndices": [
-          0
-        ]
-      }
-    ],
-    "roman": "acchā",
-    "english": "{0:Really?}",
-    "words": [
-      {
-        "roman": "acchā",
-        "gloss": "is that so",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "yesalso": {
-    "source": "हां ये भी जानते हैं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "हां",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "ये",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "भी",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "जानते",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "hāṃ ye bhī jānte haiṃ",
-    "english": "{0:Yes, }{3,4:and I know }{1:this }{2:too.}",
-    "words": [
-      {
-        "roman": "hāṃ",
-        "gloss": "yes",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ye",
-        "gloss": "this",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhī",
-        "gloss": "also",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jānte",
-        "gloss": "know",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "I do",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "dart": {
     "source": "मेघनाद ने शक्ति मारी है",
     "sourceLanguage": "hi",
@@ -1634,90 +1238,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "more": {
-    "source": "और",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "और",
-        "wordIndices": [
-          0
-        ]
-      }
-    ],
-    "roman": "aur",
-    "english": "{0:What else?}",
-    "words": [
-      {
-        "roman": "aur",
-        "gloss": "what else",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "all": {
-    "source": "हम सब जानते हैं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "हम",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "सब",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "जानते",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          3
-        ]
-      }
-    ],
-    "roman": "ham sab jānte haiṃ",
-    "english": "{0:I }{2,3:know }{1:everything.}",
-    "words": [
-      {
-        "roman": "ham",
-        "gloss": "I, speaking formally",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sab",
-        "gloss": "everything",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jānte",
-        "gloss": "know",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "do",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "where": {
     "source": "किते से आवे किते को जावे",
     "sourceLanguage": "hi",
@@ -2011,162 +1531,6 @@ window.SONG_LINES = {
       {
         "roman": "re",
         "gloss": "affectionate call",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "night": {
-    "source": "रैन बसेरा",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "रैन",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "बसेरा",
-        "wordIndices": [
-          1
-        ]
-      }
-    ],
-    "roman": "rain baserā",
-    "english": "{1:Stay }{0:the night?}",
-    "words": [
-      {
-        "roman": "rain",
-        "gloss": "night",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "baserā",
-        "gloss": "lodging",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "duty": {
-    "source": "नहीं महाराज सेवक को विश्राम का अवकाश नहीं होता",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "नहीं",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "महाराज",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "सेवक",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "को",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "विश्राम",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "का",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "अवकाश",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "नहीं",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "होता",
-        "wordIndices": [
-          8
-        ]
-      }
-    ],
-    "roman": "nahīṃ mahārāj sevak ko viśrām kā avakāś nahīṃ hotā",
-    "english": "{0:No, }{1:revered sir. }{2,3:A servant }{8,7:has no }{6:time }{5,4:for rest.}",
-    "words": [
-      {
-        "roman": "nahīṃ",
-        "gloss": "no",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mahārāj",
-        "gloss": "revered sir",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sevak",
-        "gloss": "servant",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ko",
-        "gloss": "for",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "viśrām",
-        "gloss": "rest",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kā",
-        "gloss": "for",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "avakāś",
-        "gloss": "time or leisure",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nahīṃ",
-        "gloss": "no",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hotā",
-        "gloss": "there is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2666,450 +2030,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "mercy": {
-    "source": "मुझे क्षमा करें भगवन",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "क्षमा",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "करें",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "भगवन",
-        "wordIndices": [
-          3
-        ]
-      }
-    ],
-    "roman": "mujhe kṣamā kareṃ bhagavan",
-    "english": "{1,2:Forgive }{0:me, }{3:holy sir.}",
-    "words": [
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kṣamā",
-        "gloss": "forgiveness",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kareṃ",
-        "gloss": "grant",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhagavan",
-        "gloss": "holy sir",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "ordergiven": {
-    "source": "मेरे स्वामी की आज्ञा है",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मेरे",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "स्वामी",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "की",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "आज्ञा",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "है",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "mere svāmī kī ājñā hai",
-    "english": "{0:My }{1,2:master }{3,4:has ordered}",
-    "words": [
-      {
-        "roman": "mere",
-        "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "svāmī",
-        "gloss": "master",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kī",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ājñā",
-        "gloss": "order",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai",
-        "gloss": "is",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "return": {
-    "source": "कि मैं रात ही रात में बूटी लेकर पहुंच जाऊं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "कि",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "मैं",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "रात",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "ही",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "रात",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "में",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "बूटी",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "लेकर",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "पहुंच",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "जाऊं",
-        "wordIndices": [
-          9
-        ]
-      }
-    ],
-    "roman": "ki maiṃ rāt hī rāt meṃ būṭī lekar pahuṃc jāūṃ",
-    "english": "{0,1:that I }{8,9:return }{7,6:with the herb }{2,3:this very night, }{4,5:before it is over.}",
-    "words": [
-      {
-        "roman": "ki",
-        "gloss": "that",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rāt",
-        "gloss": "night",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hī",
-        "gloss": "within this very",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rāt",
-        "gloss": "night",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "meṃ",
-        "gloss": "in",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "būṭī",
-        "gloss": "medicinal herb",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "lekar",
-        "gloss": "carrying",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pahuṃc",
-        "gloss": "reach",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jāūṃ",
-        "gloss": "should get back",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "hut": {
-    "source": "मैं तो एक राम भक्त की कुटिया देखकर",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मैं",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "तो",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "एक",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "राम",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "भक्त",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "की",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "कुटिया",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "देखकर",
-        "wordIndices": [
-          7
-        ]
-      }
-    ],
-    "roman": "maiṃ to ek rām bhakt kī kuṭiyā dekhkar",
-    "english": "{7,0,1:When I saw }{6:the hut }{5,2:of a }{4:devotee }{3:of Rām,}",
-    "words": [
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "to",
-        "gloss": "for my part",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ek",
-        "gloss": "a",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rām",
-        "gloss": "delightful one; Lord of Hanumān; Rāma",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhakt",
-        "gloss": "devotee",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kī",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kuṭiyā",
-        "gloss": "hut",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dekhkar",
-        "gloss": "on seeing",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "thirst": {
-    "source": "केवल प्यास बुझाने उतरा था",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "केवल",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "प्यास",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "बुझाने",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "उतरा",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "था",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "keval pyās bujhāne utarā thā",
-    "english": "{4,3:I came down }{0:only }{2:to quench }{1:my thirst.}",
-    "words": [
-      {
-        "roman": "keval",
-        "gloss": "only",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pyās",
-        "gloss": "thirst",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bujhāne",
-        "gloss": "to quench",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "utarā",
-        "gloss": "descended",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "thā",
-        "gloss": "had",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "spell": {
     "source": "तुझे भूख प्यास नहीं लागे मैं ऐसा मंत्र बता दूंगा",
     "sourceLanguage": "hi",
@@ -3386,66 +2306,6 @@ window.SONG_LINES = {
     "nameTable": false,
     "grammarNote": ""
   },
-  "true": {
-    "source": "सच महात्मन",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "सच",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "महात्मन",
-        "wordIndices": [
-          1
-        ]
-      }
-    ],
-    "roman": "sac mahātman",
-    "english": "{0:Truly, }{1:holy sir?}",
-    "words": [
-      {
-        "roman": "sac",
-        "gloss": "truly",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mahātman",
-        "gloss": "great soul; reverent address to a holy man",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "yes": {
-    "source": "हां",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "हां",
-        "wordIndices": [
-          0
-        ]
-      }
-    ],
-    "roman": "hāṃ",
-    "english": "{0:Yes.}",
-    "words": [
-      {
-        "roman": "hāṃ",
-        "gloss": "yes",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "wash": {
     "source": "स्नान ध्यान करके तू आजा",
     "sourceLanguage": "hi",
@@ -3595,162 +2455,6 @@ window.SONG_LINES = {
       {
         "roman": "re",
         "gloss": "affectionate call",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "grateful": {
-    "source": "जी बहुत कृपा है आपकी",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "जी",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "बहुत",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "कृपा",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "है",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "आपकी",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "jī bahut kṛpā hai āpkī",
-    "english": "{0:Yes, sir. }{4,3:You are }{1:very }{2:kind.}",
-    "words": [
-      {
-        "roman": "jī",
-        "gloss": "yes, respectfully",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bahut",
-        "gloss": "very",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kṛpā",
-        "gloss": "kindness",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai",
-        "gloss": "is",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āpkī",
-        "gloss": "yours",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "back": {
-    "source": "मैं अभी स्नान करके आता हूं",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मैं",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "अभी",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "स्नान",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "करके",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "आता",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "हूं",
-        "wordIndices": [
-          5
-        ]
-      }
-    ],
-    "roman": "maiṃ abhī snān karke ātā hūṃ",
-    "english": "{0:I }{5,4:will be back }{1:right away }{3,2:after my bath.}",
-    "words": [
-      {
-        "roman": "maiṃ",
-        "gloss": "I",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "abhī",
-        "gloss": "right away",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "snān",
-        "gloss": "bath",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "karke",
-        "gloss": "after taking",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ātā",
-        "gloss": "come back",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hūṃ",
-        "gloss": "will",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4183,36 +2887,6 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "greet",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "welcome",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "know",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "seer",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "really",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "yesalso",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "dart",
     "section": "verse",
     "repeats": 1
@@ -4230,16 +2904,6 @@ window.SONG_SEQUENCE = [
   {
     "ref": "herb",
     "section": "verse",
-    "repeats": 1
-  },
-  {
-    "ref": "more",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "all",
-    "section": "spoken",
     "repeats": 1
   },
   {
@@ -4270,16 +2934,6 @@ window.SONG_SEQUENCE = [
   {
     "ref": "stay",
     "section": "refrain",
-    "repeats": 1
-  },
-  {
-    "ref": "night",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "duty",
-    "section": "spoken",
     "repeats": 1
   },
   {
@@ -4328,53 +2982,13 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "mercy",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "ordergiven",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "return",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "hut",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "thirst",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "spell",
     "section": "verse",
     "repeats": 1
   },
   {
-    "ref": "really",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "peak",
     "section": "verse",
-    "repeats": 1
-  },
-  {
-    "ref": "true",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "yes",
-    "section": "spoken",
     "repeats": 1
   },
   {
@@ -4405,16 +3019,6 @@ window.SONG_SEQUENCE = [
   {
     "ref": "stay",
     "section": "refrain",
-    "repeats": 1
-  },
-  {
-    "ref": "grateful",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "back",
-    "section": "spoken",
     "repeats": 1
   },
   {
@@ -4516,218 +3120,138 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 75.26,
-    "end": 82.78
+    "end": 82.84
   },
   {
-    "start": 82.78,
-    "end": 84.78
+    "start": 82.84,
+    "end": 88.26
   },
   {
-    "start": 84.78,
-    "end": 87.78
+    "start": 88.26,
+    "end": 93.64
   },
   {
-    "start": 87.78,
-    "end": 91.12
+    "start": 93.64,
+    "end": 100.06
   },
   {
-    "start": 91.12,
-    "end": 95.66
+    "start": 100.06,
+    "end": 106.88
   },
   {
-    "start": 95.66,
-    "end": 96.72
+    "start": 106.88,
+    "end": 116.04
   },
   {
-    "start": 96.72,
-    "end": 99.62
+    "start": 116.04,
+    "end": 119.08
   },
   {
-    "start": 99.62,
-    "end": 105.04
+    "start": 119.08,
+    "end": 122.04
   },
   {
-    "start": 105.04,
-    "end": 110.42
+    "start": 122.04,
+    "end": 125.04
   },
   {
-    "start": 110.42,
-    "end": 116.84
+    "start": 125.04,
+    "end": 128.08
   },
   {
-    "start": 116.84,
-    "end": 122.32
+    "start": 128.08,
+    "end": 133.08
   },
   {
-    "start": 122.32,
-    "end": 123.02
+    "start": 133.08,
+    "end": 142.2
   },
   {
-    "start": 123.02,
-    "end": 126.78
+    "start": 142.2,
+    "end": 145.28
   },
   {
-    "start": 126.78,
-    "end": 135.94
+    "start": 145.28,
+    "end": 151.76
   },
   {
-    "start": 135.94,
-    "end": 138.98
+    "start": 151.76,
+    "end": 157.68
   },
   {
-    "start": 138.98,
-    "end": 141.94
+    "start": 157.68,
+    "end": 163.92
   },
   {
-    "start": 141.94,
-    "end": 144.94
+    "start": 163.92,
+    "end": 166.9
   },
   {
-    "start": 144.94,
-    "end": 147.98
+    "start": 166.9,
+    "end": 169.9
   },
   {
-    "start": 147.98,
-    "end": 151.54
+    "start": 169.9,
+    "end": 172.9
   },
   {
-    "start": 151.54,
-    "end": 153.02
+    "start": 172.9,
+    "end": 176.28
   },
   {
-    "start": 153.02,
-    "end": 158.34
+    "start": 176.28,
+    "end": 184.32
   },
   {
-    "start": 158.34,
-    "end": 167.46
+    "start": 184.32,
+    "end": 191.16
   },
   {
-    "start": 167.46,
-    "end": 170.54
+    "start": 191.16,
+    "end": 200.52
   },
   {
-    "start": 170.54,
-    "end": 177.02
+    "start": 200.52,
+    "end": 203.52
   },
   {
-    "start": 177.02,
-    "end": 182.94
+    "start": 203.52,
+    "end": 206.48
   },
   {
-    "start": 182.94,
-    "end": 189.18
+    "start": 206.48,
+    "end": 209.48
   },
   {
-    "start": 189.18,
-    "end": 192.16
+    "start": 209.48,
+    "end": 212.48
   },
   {
-    "start": 192.16,
-    "end": 195.16
+    "start": 212.48,
+    "end": 215.19
   },
   {
-    "start": 195.16,
-    "end": 198.16
+    "start": 215.19,
+    "end": 217.33
   },
   {
-    "start": 198.16,
-    "end": 201.8
+    "start": 217.33,
+    "end": 221.05
   },
   {
-    "start": 201.8,
-    "end": 203.78
+    "start": 221.05,
+    "end": 226.93
   },
   {
-    "start": 203.78,
-    "end": 205.0
+    "start": 226.93,
+    "end": 232.79
   },
   {
-    "start": 205.0,
-    "end": 208.42
+    "start": 232.79,
+    "end": 238.81
   },
   {
-    "start": 208.42,
-    "end": 210.64
-  },
-  {
-    "start": 210.64,
-    "end": 212.82
-  },
-  {
-    "start": 212.82,
-    "end": 219.88
-  },
-  {
-    "start": 219.88,
-    "end": 221.96
-  },
-  {
-    "start": 221.96,
-    "end": 228.42
-  },
-  {
-    "start": 228.42,
-    "end": 229.46
-  },
-  {
-    "start": 229.46,
-    "end": 231.28
-  },
-  {
-    "start": 231.28,
-    "end": 240.64
-  },
-  {
-    "start": 240.64,
-    "end": 243.64
-  },
-  {
-    "start": 243.64,
-    "end": 246.6
-  },
-  {
-    "start": 246.6,
-    "end": 249.6
-  },
-  {
-    "start": 249.6,
-    "end": 252.6
-  },
-  {
-    "start": 252.6,
-    "end": 255.78
-  },
-  {
-    "start": 255.78,
-    "end": 257.5
-  },
-  {
-    "start": 257.5,
-    "end": 258.82
-  },
-  {
-    "start": 258.82,
-    "end": 260.96
-  },
-  {
-    "start": 260.96,
-    "end": 264.68
-  },
-  {
-    "start": 264.68,
-    "end": 270.56
-  },
-  {
-    "start": 270.56,
-    "end": 276.42
-  },
-  {
-    "start": 276.42,
-    "end": 282.44
-  },
-  {
-    "start": 282.44,
-    "end": 288.821
+    "start": 238.81,
+    "end": 245.187
   }
 ];

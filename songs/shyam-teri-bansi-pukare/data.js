@@ -22,14 +22,14 @@ window.SONG_META = {
     "Syam Teri Bamsi Pukare",
     "Krsna"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=XJqKbDxAa3U",
+  "sourceUrl": "https://www.youtube.com/watch?v=UHfoSYeAszw",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bc0ae83a87a5c7936406a3655c2a2c2a772ddfbfadbe8c31b46459eb79b19d3e.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cc122331dee1d5ec22f3199fdb808d103bb56d15e0d99b89d5c277fc2ef42dca.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d890b9b1f2eead562622d5afb95c218a364c21fe830a23ba5cb2695ef7dd80ba.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/923a5dd914c22830d0e57161b1e810582007314b9f2ac47cf6601c9913d1fd2f.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1418,138 +1418,6 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
-  },
-  "line-22": {
-    "source": "मीरा",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मीरा",
-        "wordIndices": [
-          0
-        ]
-      }
-    ],
-    "roman": "mīrā",
-    "english": "{0:Mīrā!}",
-    "words": [
-      {
-        "roman": "mīrā",
-        "gloss": "woman addressed in the closing exchange",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "line-23": {
-    "source": "राधा",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "राधा",
-        "wordIndices": [
-          0
-        ]
-      }
-    ],
-    "roman": "rādhā",
-    "english": "{0:Rādhā!}",
-    "words": [
-      {
-        "roman": "rādhā",
-        "gloss": "woman addressed in the closing exchange",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "line-24": {
-    "source": "मीरा मुझे माफ़ कर दो मीरा",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मीरा",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "माफ़",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "कर",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "दो",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "मीरा",
-        "wordIndices": [
-          5
-        ]
-      }
-    ],
-    "roman": "mīrā mujhe māf kar do mīrā",
-    "english": "{0:Mīrā, }{2,3,4:forgive }{1:me, }{5:Mīrā!}",
-    "words": [
-      {
-        "roman": "mīrā",
-        "gloss": "woman addressed in the closing exchange",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "māf",
-        "gloss": "forgiven",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kar",
-        "gloss": "make",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "do",
-        "gloss": "please do",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mīrā",
-        "gloss": "woman addressed in the closing exchange",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
   }
 };
 
@@ -1657,7 +1525,7 @@ window.SONG_SEQUENCE = [
   {
     "ref": "line-5",
     "section": "refrain",
-    "repeats": 1
+    "repeats": 2
   },
   {
     "ref": "line-1",
@@ -1675,147 +1543,111 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "line-22",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "line-23",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "line-22",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "line-24",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "line-22",
-    "section": "spoken",
-    "repeats": 1
+    "ref": "line-5",
+    "section": "refrain",
+    "repeats": 2
   }
 ];
 
 window.SONG_TIMINGS = [
   {
-    "start": 26.04,
-    "end": 77.72
+    "start": 28.86,
+    "end": 82.52
   },
   {
-    "start": 77.72,
-    "end": 89.2
+    "start": 82.52,
+    "end": 94.46
   },
   {
-    "start": 89.2,
-    "end": 100.72
+    "start": 94.46,
+    "end": 106.42
   },
   {
-    "start": 100.72,
-    "end": 112.04
+    "start": 106.42,
+    "end": 118.18
   },
   {
-    "start": 112.04,
-    "end": 123.52
+    "start": 118.18,
+    "end": 130.1
   },
   {
-    "start": 123.52,
-    "end": 149.98
+    "start": 130.1,
+    "end": 159.78
   },
   {
-    "start": 149.98,
-    "end": 160.42
+    "start": 159.78,
+    "end": 168.6
   },
   {
-    "start": 160.42,
-    "end": 168.8
+    "start": 168.6,
+    "end": 177.5
   },
   {
-    "start": 168.8,
-    "end": 174.48
+    "start": 177.5,
+    "end": 183.4
   },
   {
-    "start": 174.48,
-    "end": 179.68
+    "start": 183.4,
+    "end": 189.48
   },
   {
-    "start": 179.68,
-    "end": 191.6
+    "start": 189.48,
+    "end": 201.12
   },
   {
-    "start": 191.6,
-    "end": 197.22
+    "start": 201.12,
+    "end": 207.02
   },
   {
-    "start": 197.22,
-    "end": 208.82
+    "start": 207.02,
+    "end": 219.06
   },
   {
-    "start": 208.82,
-    "end": 219.84
+    "start": 219.06,
+    "end": 248.6
   },
   {
-    "start": 219.84,
-    "end": 245.78
+    "start": 248.6,
+    "end": 257.44
   },
   {
-    "start": 245.78,
-    "end": 254.18
+    "start": 257.44,
+    "end": 266.2
   },
   {
-    "start": 254.18,
-    "end": 259.82
+    "start": 266.2,
+    "end": 272.04
   },
   {
-    "start": 259.82,
-    "end": 265.52
+    "start": 272.04,
+    "end": 277.96
   },
   {
-    "start": 265.52,
-    "end": 268.34
+    "start": 277.96,
+    "end": 280.88
   },
   {
-    "start": 268.34,
-    "end": 273.98
+    "start": 280.88,
+    "end": 286.78
   },
   {
-    "start": 273.98,
-    "end": 279.56
+    "start": 286.78,
+    "end": 298.42
   },
   {
-    "start": 279.56,
-    "end": 296.46
+    "start": 298.42,
+    "end": 315.96
   },
   {
-    "start": 296.46,
-    "end": 304.9
+    "start": 315.96,
+    "end": 324.78
   },
   {
-    "start": 304.9,
-    "end": 308.94
+    "start": 324.78,
+    "end": 330.5
   },
   {
-    "start": 308.94,
-    "end": 309.4
-  },
-  {
-    "start": 309.4,
-    "end": 310.02
-  },
-  {
-    "start": 310.02,
-    "end": 310.44
-  },
-  {
-    "start": 310.44,
-    "end": 317.34
-  },
-  {
-    "start": 317.34,
-    "end": 323.441
+    "start": 330.5,
+    "end": 381.501
   }
 ];

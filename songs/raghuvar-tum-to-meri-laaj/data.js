@@ -23,7 +23,7 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=wZd1emGajmw",
   "sectionNotices": [
     {
-      "sequenceIndex": 6,
+      "sequenceIndex": 1,
       "title": "Raghuvar Tumko Merī Lāj",
       "poet": "Tulsīdās",
       "note": ""
@@ -31,11 +31,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6dd9c6f7cb20b3e0cc65cee03b1b64064c9b9ffeabdc982523061136dca2e9e8.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93caf2e75348f5a25ca33a08bd8509ea7967eba2a48d4cfb3c7a2c123da46173.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b23a26a6d75d25e28c2c4f19045c7ef9c0b88335425160c313b8db727fbec5cf.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6589083038c01d9fa53e61b12d6337a37f629d83beda4e0367fd96ebb1e0cc1.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -362,618 +362,6 @@ window.SONG_LINES = {
       {
         "roman": "nā",
         "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "v1": {
-    "source": "अरे बचवा तूने तो मुझे सचमुच ससुर बना दिया रे",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "अरे",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "बचवा",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "तूने",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "तो",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "सचमुच",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "ससुर",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "बना",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "दिया",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "रे",
-        "wordIndices": [
-          9
-        ]
-      }
-    ],
-    "roman": "are bacvā tūne to mujhe sacmuc sasur banā diyā re",
-    "english": "{0:Oh, }{1:my boy, }{2:you }{3,5:really have }{7,8:made }{4:me }{6:a father-in-law, }{9:you have!}",
-    "words": [
-      {
-        "roman": "are",
-        "gloss": "hey",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bacvā",
-        "gloss": "my boy",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "tūne",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "to",
-        "gloss": "then",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sacmuc",
-        "gloss": "truly",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sasur",
-        "gloss": "father-in-law",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "banā",
-        "gloss": "made",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "diyā",
-        "gloss": "brought about",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "re",
-        "gloss": "O, a call",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "v2": {
-    "source": "मेरे सुर मुझे मिल गए",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मेरे",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "सुर",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "मुझे",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "मिल",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "गए",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "mere sur mujhe mil gae",
-    "english": "{2:I’ve }{3,4:got }{0:my }{1:notes back!}",
-    "words": [
-      {
-        "roman": "mere",
-        "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sur",
-        "gloss": "musical notes",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mujhe",
-        "gloss": "me",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mil",
-        "gloss": "found, regained",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gae",
-        "gloss": "have been",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "v3": {
-    "source": "देख कैसे बरस रहे हैं मेरे गले में",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "देख",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "कैसे",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "बरस",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "रहे",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "मेरे",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "गले",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "में",
-        "wordIndices": [
-          7
-        ]
-      }
-    ],
-    "roman": "dekh kaise baras rahe haiṃ mere gale meṃ",
-    "english": "{0:Look }{1:how }{4:they are }{2,3:raining down }{7:in }{5:my }{6:throat,}",
-    "words": [
-      {
-        "roman": "dekh",
-        "gloss": "look",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kaise",
-        "gloss": "how",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "baras",
-        "gloss": "raining",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rahe",
-        "gloss": "continuing",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haiṃ",
-        "gloss": "are",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mere",
-        "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gale",
-        "gloss": "throat",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "meṃ",
-        "gloss": "in",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "v4": {
-    "source": "जैसे अकाल से सूखी ज़मीन पर पानी बरस रहा हो",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "जैसे",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "अकाल",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "से",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "सूखी",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "ज़मीन",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "पर",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "पानी",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "बरस",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "रहा",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "हो",
-        "wordIndices": [
-          9
-        ]
-      }
-    ],
-    "roman": "jaise akāl se sūkhī zamīn par pānī baras rahā ho",
-    "english": "{0:like }{6:water }{7,8,9:raining }{5:on }{4:ground }{3:parched }{2:by }{1:drought.}",
-    "words": [
-      {
-        "roman": "jaise",
-        "gloss": "as",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "akāl",
-        "gloss": "drought",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "se",
-        "gloss": "from",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sūkhī",
-        "gloss": "parched",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "zamīn",
-        "gloss": "ground",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "par",
-        "gloss": "on",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pānī",
-        "gloss": "water",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "baras",
-        "gloss": "raining",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rahā",
-        "gloss": "kept on",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ho",
-        "gloss": "are",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "v5": {
-    "source": "मेरी छाती से पत्थर हट गया रे देख कैसा झरना फूटा देख देख",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "मेरी",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "छाती",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "से",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "पत्थर",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "हट",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "गया",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "रे",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "देख",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "कैसा",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "झरना",
-        "wordIndices": [
-          9
-        ]
-      },
-      {
-        "text": "फूटा",
-        "wordIndices": [
-          10
-        ]
-      },
-      {
-        "text": "देख",
-        "wordIndices": [
-          11
-        ]
-      },
-      {
-        "text": "देख",
-        "wordIndices": [
-          12
-        ]
-      }
-    ],
-    "roman": "merī chātī se patthar haṭ gayā re dekh kaisā jharnā phūṭā dekh dekh",
-    "english": "{3:A stone }{4,5:has lifted }{2:from }{0:my }{1:chest! }{6:Oh, }{7:look, }{8:what a }{9:spring }{10:has burst forth! }{11:Look, }{12:look!}",
-    "words": [
-      {
-        "roman": "merī",
-        "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "chātī",
-        "gloss": "chest",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "se",
-        "gloss": "from",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "patthar",
-        "gloss": "stone",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "haṭ",
-        "gloss": "moved away",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gayā",
-        "gloss": "went",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "re",
-        "gloss": "O, a call",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dekh",
-        "gloss": "look",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kaisā",
-        "gloss": "what a",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jharnā",
-        "gloss": "spring of water",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "phūṭā",
-        "gloss": "burst forth",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dekh",
-        "gloss": "look",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dekh",
-        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2094,31 +1482,6 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "v1",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "v2",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "v3",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "v4",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
-    "ref": "v5",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "v7",
     "section": "refrain",
     "repeats": 2
@@ -2278,150 +1641,130 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 2.16,
-    "end": 67.08
+    "end": 71.2
   },
   {
-    "start": 67.08,
-    "end": 73.36
+    "start": 71.2,
+    "end": 82.16
   },
   {
-    "start": 73.36,
-    "end": 76.98
+    "start": 82.16,
+    "end": 92.18
   },
   {
-    "start": 76.98,
-    "end": 82.12
+    "start": 92.18,
+    "end": 95.84
   },
   {
-    "start": 82.12,
-    "end": 87.94
+    "start": 95.84,
+    "end": 100.74
   },
   {
-    "start": 87.94,
-    "end": 100.9
+    "start": 100.74,
+    "end": 126.26
   },
   {
-    "start": 100.9,
-    "end": 111.86
+    "start": 126.26,
+    "end": 135.96
   },
   {
-    "start": 111.86,
-    "end": 121.88
+    "start": 135.96,
+    "end": 143.28
   },
   {
-    "start": 121.88,
-    "end": 125.54
+    "start": 143.28,
+    "end": 148.14
   },
   {
-    "start": 125.54,
-    "end": 130.44
+    "start": 148.14,
+    "end": 153.08
   },
   {
-    "start": 130.44,
-    "end": 155.96
+    "start": 153.08,
+    "end": 162.82
   },
   {
-    "start": 155.96,
-    "end": 165.66
+    "start": 162.82,
+    "end": 166.36
   },
   {
-    "start": 165.66,
-    "end": 172.98
+    "start": 166.36,
+    "end": 171.2
   },
   {
-    "start": 172.98,
-    "end": 177.84
+    "start": 171.2,
+    "end": 202.38
   },
   {
-    "start": 177.84,
-    "end": 182.78
+    "start": 202.38,
+    "end": 212.06
   },
   {
-    "start": 182.78,
-    "end": 192.52
+    "start": 212.06,
+    "end": 215.68
   },
   {
-    "start": 192.52,
-    "end": 196.06
+    "start": 215.68,
+    "end": 221.72
   },
   {
-    "start": 196.06,
-    "end": 200.9
+    "start": 221.72,
+    "end": 226.58
   },
   {
-    "start": 200.9,
-    "end": 232.08
+    "start": 226.58,
+    "end": 229.96
   },
   {
-    "start": 232.08,
-    "end": 241.76
+    "start": 229.96,
+    "end": 236.14
   },
   {
-    "start": 241.76,
-    "end": 245.38
+    "start": 236.14,
+    "end": 248.56
   },
   {
-    "start": 245.38,
-    "end": 251.42
+    "start": 248.56,
+    "end": 253.12
   },
   {
-    "start": 251.42,
-    "end": 256.28
+    "start": 253.12,
+    "end": 266.44
   },
   {
-    "start": 256.28,
-    "end": 259.66
+    "start": 266.44,
+    "end": 270.06
   },
   {
-    "start": 259.66,
-    "end": 265.84
+    "start": 270.06,
+    "end": 274.98
   },
   {
-    "start": 265.84,
-    "end": 278.26
+    "start": 274.98,
+    "end": 278.44
   },
   {
-    "start": 278.26,
-    "end": 282.82
+    "start": 278.44,
+    "end": 283.18
   },
   {
-    "start": 282.82,
-    "end": 296.14
+    "start": 283.18,
+    "end": 293.74
   },
   {
-    "start": 296.14,
-    "end": 299.76
+    "start": 293.74,
+    "end": 308.16
   },
   {
-    "start": 299.76,
-    "end": 304.68
+    "start": 308.16,
+    "end": 311.78
   },
   {
-    "start": 304.68,
-    "end": 308.14
+    "start": 311.78,
+    "end": 316.58
   },
   {
-    "start": 308.14,
-    "end": 312.88
-  },
-  {
-    "start": 312.88,
-    "end": 323.44
-  },
-  {
-    "start": 323.44,
-    "end": 337.86
-  },
-  {
-    "start": 337.86,
-    "end": 341.48
-  },
-  {
-    "start": 341.48,
-    "end": 346.28
-  },
-  {
-    "start": 346.28,
-    "end": 380.901
+    "start": 316.58,
+    "end": 351.184
   }
 ];

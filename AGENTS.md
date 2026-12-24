@@ -143,11 +143,12 @@ standard across traditions.
   scripts/*.py`, and `git diff --check`. Existing migration-needed song pages are
   an explicit content task, never an excuse to omit required fields from a new
   song.
-- Run `python3 scripts/audit_youtube_trims.py` before release. A high-confidence
-  verified platform/spoken/promotion intro without an applied trim is a release
-  failure. New intake trims before any transcript or timing stage; historical
-  repairs remove the spoken occurrence and shift retained timestamps by the
-  reviewed offset.
+- Apply the [recording boundary review](docs/ADD_A_SONG.md#recording-boundaries)
+  before publication. Check the opening, interruptions and end through the
+  final audio packet. Remove non-song speech from playback and the reader.
+  Review retained spoken cues in context. Run
+  `python3 scripts/audit_youtube_trims.py` and the all-line test. Neither
+  proves that untranscribed material is absent.
 - Run `python3 scripts/search_song_subjects.py --check` before release; unresolved
   or stale candidate decisions require contextual review, not automatic tagging.
 - Run `python3 scripts/audit_shuffle_profiles.py` before release. It checks the

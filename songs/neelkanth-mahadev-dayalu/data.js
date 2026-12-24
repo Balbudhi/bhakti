@@ -4,7 +4,6 @@ window.SONG_META = {
   "credit": "Amin Sangeet · Anup Jalota",
   "pageCredit": "Anup Jalota",
   "writer": "Amin Sangeet",
-  "writerAttribution": "Poet (song)",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Anup Jalota",
@@ -26,530 +25,16 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/neelkanth-mahadev-dayalu-13a017d27a2e4556b25388f0d02cf2d3faadfdd756629c3ee9d40b65593a3825.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/32813e21e516dc0b4303e7826cd70fda8cd686ca6a2082daa21937d9f6e20a49.m4a",
       "type": "audio/mp4"
     }
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 0,
-      "title": "Dukhiyoṃ Par Kṛpā Karne Vāle"
-    },
-    {
-      "sequenceIndex": 1,
-      "title": "Nīlkaṇṭh Mahādev Dayālu"
-    }
-  ]
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {
-  "spoken-intro": {
-    "source": "दुखियों पर कृपा करने वाले भोलेनाथ के नाम के सुमिरन से ही सारा वातावरण सुगंधित हो जाता है। सुंदरता के अपार सागर हैं भगवान शंकर, सृष्टि के पालनहार हैं भगवान शंकर, सिद्ध तपस्वी और महान योगी हैं नीलकंठ महादेव भगवान शंकर।",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "दुखियों",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "पर",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "कृपा",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "करने",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "वाले",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "भोलेनाथ",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "नाम",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "सुमिरन",
-        "wordIndices": [
-          9
-        ]
-      },
-      {
-        "text": "से",
-        "wordIndices": [
-          10
-        ]
-      },
-      {
-        "text": "ही",
-        "wordIndices": [
-          11
-        ]
-      },
-      {
-        "text": "सारा",
-        "wordIndices": [
-          12
-        ]
-      },
-      {
-        "text": "वातावरण",
-        "wordIndices": [
-          13
-        ]
-      },
-      {
-        "text": "सुगंधित",
-        "wordIndices": [
-          14
-        ]
-      },
-      {
-        "text": "हो",
-        "wordIndices": [
-          15
-        ]
-      },
-      {
-        "text": "जाता",
-        "wordIndices": [
-          16
-        ]
-      },
-      {
-        "text": "है।",
-        "wordIndices": [
-          17
-        ]
-      },
-      {
-        "text": "सुंदरता",
-        "wordIndices": [
-          18
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          19
-        ]
-      },
-      {
-        "text": "अपार",
-        "wordIndices": [
-          20
-        ]
-      },
-      {
-        "text": "सागर",
-        "wordIndices": [
-          21
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          22
-        ]
-      },
-      {
-        "text": "भगवान",
-        "wordIndices": [
-          23
-        ]
-      },
-      {
-        "text": "शंकर,",
-        "wordIndices": [
-          24
-        ]
-      },
-      {
-        "text": "सृष्टि",
-        "wordIndices": [
-          25
-        ]
-      },
-      {
-        "text": "के",
-        "wordIndices": [
-          26
-        ]
-      },
-      {
-        "text": "पालनहार",
-        "wordIndices": [
-          27
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          28
-        ]
-      },
-      {
-        "text": "भगवान",
-        "wordIndices": [
-          29
-        ]
-      },
-      {
-        "text": "शंकर,",
-        "wordIndices": [
-          30
-        ]
-      },
-      {
-        "text": "सिद्ध",
-        "wordIndices": [
-          31
-        ]
-      },
-      {
-        "text": "तपस्वी",
-        "wordIndices": [
-          32
-        ]
-      },
-      {
-        "text": "और",
-        "wordIndices": [
-          33
-        ]
-      },
-      {
-        "text": "महान",
-        "wordIndices": [
-          34
-        ]
-      },
-      {
-        "text": "योगी",
-        "wordIndices": [
-          35
-        ]
-      },
-      {
-        "text": "हैं",
-        "wordIndices": [
-          36
-        ]
-      },
-      {
-        "text": "नीलकंठ",
-        "wordIndices": [
-          37
-        ]
-      },
-      {
-        "text": "महादेव",
-        "wordIndices": [
-          38
-        ]
-      },
-      {
-        "text": "भगवान",
-        "wordIndices": [
-          39
-        ]
-      },
-      {
-        "text": "शंकर।",
-        "wordIndices": [
-          40
-        ]
-      }
-    ],
-    "roman": "dukhiyõ par kṛpā karne vāle bholenāth ke nām ke sumiran se hī sārā vātāvaraṇ sugandhit ho jātā hai. sundartā ke apār sāgar ha͠i bhagvān śaṅkar, sṛṣṭi ke pālanhār ha͠i bhagvān śaṅkar, siddh tapasvī aur mahān yogī ha͠i nīlkaṇṭh mahādev bhagvān śaṅkar.",
-    "english": "{10:By}{11: the mere}{9: remembrance}{7,8: of the name}{5,6: of Bholenath,}{2,3,4: who extends grace}{0,1: upon the suffering,}{12,13: the entire atmosphere}{15,16,17: becomes}{14: fragrant.}{23,24: Lord Shankar}{22: is}{20: a boundless}{21: ocean}{19: of }{18:beauty,}{29,30: Lord Shankar}{27,28: is the sustainer}{26: of }{25:creation,}{37: Neelkanth}{38: Mahadev}{39,40: Lord Shankar}{36: is}{31: a perfected}{32: ascetic}{33,34,35: and great yogi.}",
-    "words": [
-      {
-        "roman": "dukhiyõ",
-        "gloss": "suffering ones; distressed people",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "par",
-        "gloss": "upon; on",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kṛpā",
-        "gloss": "grace; compassion; mercy",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "karne",
-        "gloss": "doing; extending",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vāle",
-        "gloss": "one who does [inflected agentive participle]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bholenāth",
-        "gloss": "innocent Protector; Śiva",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "of [possessive postposition]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nām",
-        "gloss": "divine name",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "of [possessive postposition]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sumiran",
-        "gloss": "remembrance; mindful recitation",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "se",
-        "gloss": "by; through; from",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hī",
-        "gloss": "only; alone; merely [emphatic]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sārā",
-        "gloss": "all; entire; whole",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vātāvaraṇ",
-        "gloss": "atmosphere; ambient environment",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sugandhit",
-        "gloss": "fragrant; perfumed",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ho",
-        "gloss": "become",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jātā",
-        "gloss": "goes [aspectual auxiliary: becomes completely]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai.",
-        "gloss": "is [present tense copula]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sundartā",
-        "gloss": "beauty; loveliness",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "of [possessive postposition]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "apār",
-        "gloss": "boundless; shoreless; fathomless",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sāgar",
-        "gloss": "ocean; sea",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ha͠i",
-        "gloss": "is [honorific present copula]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhagvān",
-        "gloss": "Blessed Lord",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śaṅkar,",
-        "gloss": "giver of well-being; Śiva",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sṛṣṭi",
-        "gloss": "creation; manifested world",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "of [possessive postposition]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pālanhār",
-        "gloss": "sustainer; nourisher; protector",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ha͠i",
-        "gloss": "is [honorific present copula]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhagvān",
-        "gloss": "Blessed Lord",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śaṅkar,",
-        "gloss": "giver of well-being; Śiva",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "siddh",
-        "gloss": "perfected; accomplished",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "tapasvī",
-        "gloss": "ascetic; practitioner of austerities",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "aur",
-        "gloss": "and",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mahān",
-        "gloss": "great; supreme",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "yogī",
-        "gloss": "practitioner of yoga; ascetic adept",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ha͠i",
-        "gloss": "is [honorific present copula]",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nīlkaṇṭh",
-        "gloss": "blue-throated one; Śiva",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mahādev",
-        "gloss": "Great God; Śiva",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhagvān",
-        "gloss": "Blessed Lord",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śaṅkar.",
-        "gloss": "giver of well-being; Śiva",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": "Multi-clause spoken prose sentence with inverted predicate-subject structure in the second half ('sundartā ke apār sāgar ha͠i bhagvān śaṅkar' where the honorific plural copula 'ha͠i' agrees with the honorific singular subject 'bhagvān śaṅkar')."
-  },
   "neelkanth-mahadev-dayalu": {
     "source": "नीलकंठ महादेव दयालु",
     "sourceLanguage": "hi",
@@ -1874,11 +1359,6 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
-    "ref": "spoken-intro",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "neelkanth-mahadev-dayalu",
     "section": "refrain",
     "repeats": 2
@@ -2102,183 +1582,179 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 5.2,
-    "end": 54.4
+    "start": 25.423,
+    "end": 35.973
   },
   {
-    "start": 54.4,
-    "end": 64.95
+    "start": 35.973,
+    "end": 46.323
   },
   {
-    "start": 64.95,
-    "end": 75.3
+    "start": 46.323,
+    "end": 50.923
   },
   {
-    "start": 75.3,
-    "end": 79.9
+    "start": 50.923,
+    "end": 55.623
   },
   {
-    "start": 79.9,
-    "end": 84.6
+    "start": 55.623,
+    "end": 60.573
   },
   {
-    "start": 84.6,
-    "end": 89.55
+    "start": 60.573,
+    "end": 65.573
   },
   {
-    "start": 89.55,
-    "end": 94.55
+    "start": 65.573,
+    "end": 70.523
   },
   {
-    "start": 94.55,
-    "end": 99.5
+    "start": 70.523,
+    "end": 91.498
   },
   {
-    "start": 99.5,
-    "end": 120.475
+    "start": 91.498,
+    "end": 103.948
   },
   {
-    "start": 120.475,
-    "end": 132.925
+    "start": 103.948,
+    "end": 108.798
   },
   {
-    "start": 132.925,
-    "end": 137.775
+    "start": 108.798,
+    "end": 113.698
   },
   {
-    "start": 137.775,
-    "end": 142.675
+    "start": 113.698,
+    "end": 118.423
   },
   {
-    "start": 142.675,
-    "end": 147.4
+    "start": 118.423,
+    "end": 123.348
   },
   {
-    "start": 147.4,
-    "end": 152.325
+    "start": 123.348,
+    "end": 128.323
   },
   {
-    "start": 152.325,
-    "end": 157.3
+    "start": 128.323,
+    "end": 133.248
   },
   {
-    "start": 157.3,
-    "end": 162.225
+    "start": 133.248,
+    "end": 153.673
   },
   {
-    "start": 162.225,
-    "end": 182.65
+    "start": 153.673,
+    "end": 166.323
   },
   {
-    "start": 182.65,
-    "end": 195.3
+    "start": 166.323,
+    "end": 171.273
   },
   {
-    "start": 195.3,
-    "end": 200.25
+    "start": 171.273,
+    "end": 176.223
   },
   {
-    "start": 200.25,
-    "end": 205.2
+    "start": 176.223,
+    "end": 180.823
   },
   {
-    "start": 205.2,
-    "end": 209.8
+    "start": 180.823,
+    "end": 185.823
   },
   {
-    "start": 209.8,
-    "end": 214.8
+    "start": 185.823,
+    "end": 190.773
   },
   {
-    "start": 214.8,
-    "end": 219.75
+    "start": 190.773,
+    "end": 195.773
   },
   {
-    "start": 219.75,
-    "end": 224.75
+    "start": 195.773,
+    "end": 215.843
   },
   {
-    "start": 224.75,
-    "end": 244.82
+    "start": 215.843,
+    "end": 228.383
   },
   {
-    "start": 244.82,
-    "end": 257.36
+    "start": 228.383,
+    "end": 233.303
   },
   {
-    "start": 257.36,
-    "end": 262.28
+    "start": 233.303,
+    "end": 238.193
   },
   {
-    "start": 262.28,
-    "end": 267.17
+    "start": 238.193,
+    "end": 242.923
   },
   {
-    "start": 267.17,
-    "end": 271.9
+    "start": 242.923,
+    "end": 247.843
   },
   {
-    "start": 271.9,
-    "end": 276.82
+    "start": 247.843,
+    "end": 252.773
   },
   {
-    "start": 276.82,
-    "end": 281.75
+    "start": 252.773,
+    "end": 257.703
   },
   {
-    "start": 281.75,
-    "end": 286.68
+    "start": 257.703,
+    "end": 262.598
   },
   {
-    "start": 286.68,
-    "end": 291.575
+    "start": 262.598,
+    "end": 264.863
   },
   {
-    "start": 291.575,
-    "end": 293.84
+    "start": 264.863,
+    "end": 267.333
   },
   {
-    "start": 293.84,
-    "end": 296.31
+    "start": 267.333,
+    "end": 269.548
   },
   {
-    "start": 296.31,
-    "end": 298.525
+    "start": 269.548,
+    "end": 272.198
   },
   {
-    "start": 298.525,
-    "end": 301.175
+    "start": 272.198,
+    "end": 275.248
   },
   {
-    "start": 301.175,
-    "end": 304.225
+    "start": 275.248,
+    "end": 277.973
   },
   {
-    "start": 304.225,
-    "end": 306.95
+    "start": 277.973,
+    "end": 281.363
   },
   {
-    "start": 306.95,
-    "end": 310.34
+    "start": 281.363,
+    "end": 283.483
   },
   {
-    "start": 310.34,
-    "end": 312.46
+    "start": 283.483,
+    "end": 287.333
   },
   {
-    "start": 312.46,
-    "end": 316.31
+    "start": 287.333,
+    "end": 289.473
   },
   {
-    "start": 316.31,
-    "end": 318.45
+    "start": 289.473,
+    "end": 291.873
   },
   {
-    "start": 318.45,
-    "end": 320.85
-  },
-  {
-    "start": 320.85,
-    "end": 328.168
+    "start": 291.873,
+    "end": 299.142676
   }
 ];

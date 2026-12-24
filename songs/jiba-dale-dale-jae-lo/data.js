@@ -19,698 +19,20 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jiba-dale-dale-jae-lo.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bf9a3cbb0efa1b20e1e7d8f8de48549f52c56e192733684b967da87c5405003a.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jiba-dale-dale-jae-lo.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ba190f0aaf2744e3bbd6363ac004f7c7b68015aa5feef7827be93cb20f280ab1.m4a",
       "type": "audio/mp4"
     }
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 1,
-      "title": "Jība Ḍāḷe Ḍāḷe Yāe Lo"
-    }
-  ],
-  "writerAttribution": "Poet (song)"
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {
-  "spoken-intro": {
-    "source": "କାଳର ଅନନ୍ତ ସତ୍ତା ଭିତରେ ପାଣି ଫୋଟକା ଭଳି ମଣିଷ ଜୀବନ ଅତ୍ୟନ୍ତ ଅଳୀକ । ସଦୈବ ଜୀବର ବିହିତ କର୍ମ ସରିବାର ମୁହୂର୍ତ୍ତକୁ କାଳ ଚାହିଁ ବସିଥାଏ । କିନ୍ତୁ କୌଣସି ମଣିଷ କାଳର ଗର୍ଭରେ ବିଲୁପ୍ତ ହେବାକୁ ଚାହେଁ ନାହିଁ । କାଳ ଓ ଜୀବର ଏହି ଜଟିଳ ସମ୍ବନ୍ଧ ବିଷୟରେ ମୋ ଦ୍ଵାରା ରଚିତ ଗୋପ୍ୟରୁ ଅଗୋପ୍ୟ ରେ କୁହାଯାଇଛି : ଚାହାନ୍ତି ସଭିଏଁ କାଳ ନ ସରୁ ଜୀବନେ, ଶେଷ ଯାଏଁ ବଞ୍ଚିବାର ଆଶା ଥାଏ ମନେ ।",
-    "sourceLanguage": "",
-    "sourceWords": [
-      {
-        "text": "କାଳର",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "ଅନନ୍ତ",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "ସତ୍ତା",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "ଭିତରେ",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "ପାଣି",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "ଫୋଟକା",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "ଭଳି",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "ମଣିଷ",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "ଜୀବନ",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "ଅତ୍ୟନ୍ତ",
-        "wordIndices": [
-          9
-        ]
-      },
-      {
-        "text": "ଅଳୀକ",
-        "wordIndices": [
-          10
-        ]
-      },
-      {
-        "text": "ସଦୈବ",
-        "wordIndices": [
-          11
-        ]
-      },
-      {
-        "text": "ଜୀବର",
-        "wordIndices": [
-          12
-        ]
-      },
-      {
-        "text": "ବିହିତ",
-        "wordIndices": [
-          13
-        ]
-      },
-      {
-        "text": "କର୍ମ",
-        "wordIndices": [
-          14
-        ]
-      },
-      {
-        "text": "ସରିବାର",
-        "wordIndices": [
-          15
-        ]
-      },
-      {
-        "text": "ମୁହୂର୍ତ୍ତକୁ",
-        "wordIndices": [
-          16
-        ]
-      },
-      {
-        "text": "କାଳ",
-        "wordIndices": [
-          17
-        ]
-      },
-      {
-        "text": "ଚାହିଁ",
-        "wordIndices": [
-          18
-        ]
-      },
-      {
-        "text": "ବସିଥାଏ",
-        "wordIndices": [
-          19
-        ]
-      },
-      {
-        "text": "କିନ୍ତୁ",
-        "wordIndices": [
-          20
-        ]
-      },
-      {
-        "text": "କୌଣସି",
-        "wordIndices": [
-          21
-        ]
-      },
-      {
-        "text": "ମଣିଷ",
-        "wordIndices": [
-          22
-        ]
-      },
-      {
-        "text": "କାଳର",
-        "wordIndices": [
-          23
-        ]
-      },
-      {
-        "text": "ଗର୍ଭରେ",
-        "wordIndices": [
-          24
-        ]
-      },
-      {
-        "text": "ବିଲୁପ୍ତ",
-        "wordIndices": [
-          25
-        ]
-      },
-      {
-        "text": "ହେବାକୁ",
-        "wordIndices": [
-          26
-        ]
-      },
-      {
-        "text": "ଚାହେଁ",
-        "wordIndices": [
-          27
-        ]
-      },
-      {
-        "text": "ନାହିଁ",
-        "wordIndices": [
-          28
-        ]
-      },
-      {
-        "text": "କାଳ",
-        "wordIndices": [
-          29
-        ]
-      },
-      {
-        "text": "ଓ",
-        "wordIndices": [
-          30
-        ]
-      },
-      {
-        "text": "ଜୀବର",
-        "wordIndices": [
-          31
-        ]
-      },
-      {
-        "text": "ଏହି",
-        "wordIndices": [
-          32
-        ]
-      },
-      {
-        "text": "ଜଟିଳ",
-        "wordIndices": [
-          33
-        ]
-      },
-      {
-        "text": "ସମ୍ବନ୍ଧ",
-        "wordIndices": [
-          34
-        ]
-      },
-      {
-        "text": "ବିଷୟରେ",
-        "wordIndices": [
-          35
-        ]
-      },
-      {
-        "text": "ମୋ",
-        "wordIndices": [
-          36
-        ]
-      },
-      {
-        "text": "ଦ୍ଵାରା",
-        "wordIndices": [
-          37
-        ]
-      },
-      {
-        "text": "ରଚିତ",
-        "wordIndices": [
-          38
-        ]
-      },
-      {
-        "text": "ଗୋପ୍ୟରୁ",
-        "wordIndices": [
-          39
-        ]
-      },
-      {
-        "text": "ଅଗୋପ୍ୟ",
-        "wordIndices": [
-          40
-        ]
-      },
-      {
-        "text": "ରେ",
-        "wordIndices": [
-          41
-        ]
-      },
-      {
-        "text": "କୁହାଯାଇଛି",
-        "wordIndices": [
-          42
-        ]
-      },
-      {
-        "text": "ଚାହାନ୍ତି",
-        "wordIndices": [
-          43
-        ]
-      },
-      {
-        "text": "ସଭିଏଁ",
-        "wordIndices": [
-          44
-        ]
-      },
-      {
-        "text": "କାଳ",
-        "wordIndices": [
-          45
-        ]
-      },
-      {
-        "text": "ନ",
-        "wordIndices": [
-          46
-        ]
-      },
-      {
-        "text": "ସରୁ",
-        "wordIndices": [
-          47
-        ]
-      },
-      {
-        "text": "ଜୀବନେ,",
-        "wordIndices": [
-          48
-        ]
-      },
-      {
-        "text": "ଶେଷ",
-        "wordIndices": [
-          49
-        ]
-      },
-      {
-        "text": "ଯାଏଁ",
-        "wordIndices": [
-          50
-        ]
-      },
-      {
-        "text": "ବଞ୍ଚିବାର",
-        "wordIndices": [
-          51
-        ]
-      },
-      {
-        "text": "ଆଶା",
-        "wordIndices": [
-          52
-        ]
-      },
-      {
-        "text": "ଥାଏ",
-        "wordIndices": [
-          53
-        ]
-      },
-      {
-        "text": "ମନେ",
-        "wordIndices": [
-          54
-        ]
-      }
-    ],
-    "roman": "Kāḷara ananta sattā bhitare pāṇi phoṭakā bhaḷi maṇiṣa jībana atyanta aḷīka. Sadaiba jībara bihita karma saribāra muhūrttaku kāḷa chāhī̃ basithāe. Kintu kauṇasi maṇiṣa kāḷara garbhare bilupta hebāku chāhēm̐ nāhī̃. Kāḷa o jībara ehi jaṭiḷa sambandha biṣayare mo dwārā rachita Gopyaru Agopya re kuhāyāichhi: Chāhānti sabhiēm̐ kāḷa na saru jībane, śeṣa yāēm̐ bañchibāra āśā thāe mane.",
-    "english": "{3:Within}{1: the infinite}{2: existence}{0: of Time,}{6: like}{4: a water}{5: bubble,}{7: human}{8: life}{9: is utterly}{10: fleeting.}{11: Constantly,}{17: Time}{19: sits }{18:watching}{16: for the moment}{12: the embodied soul's}{13: ordained}{14: karma}{15: ends.}{20: But}{21,28: no}{22: human being}{27: desires}{25,26: to vanish}{24: into the womb}{23: of Time.}{35: Regarding}{32: this}{33: intricate}{34: relationship}{29: between Time}{30: and}{31: the embodied soul,}{42: it has been stated}{41: in}{39: Gopyaru}{40: Agopya}{38: composed}{37: by}{36: me:}{44: Everyone}{43: wishes}{45: time}{46: may not}{47: end}{48: in life,}{50: until}{49: the end}{52: the hope}{51: of living}{53: remains}{54: in the mind.}",
-    "words": [
-      {
-        "roman": "Kāḷara",
-        "gloss": "of Time / Death",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ananta",
-        "gloss": "infinite / endless",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sattā",
-        "gloss": "existence / being",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhitare",
-        "gloss": "within / inside",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "pāṇi",
-        "gloss": "water",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "phoṭakā",
-        "gloss": "bubble",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bhaḷi",
-        "gloss": "like / resembling",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "maṇiṣa",
-        "gloss": "human",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jībana",
-        "gloss": "life",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "atyanta",
-        "gloss": "utterly / exceedingly",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "aḷīka.",
-        "gloss": "fleeting / transient / unreal.",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Sadaiba",
-        "gloss": "Always / constantly",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jībara",
-        "gloss": "of the embodied soul",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bihita",
-        "gloss": "allotted / ordained",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "karma",
-        "gloss": "action and its consequences",
-        "concept_key": "karma",
-        "preserve_in_english": true
-      },
-      {
-        "roman": "saribāra",
-        "gloss": "of ending / expiring",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "muhūrttaku",
-        "gloss": "for the moment",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kāḷa",
-        "gloss": "Time / Death",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "chāhī̃",
-        "gloss": "watching / awaiting",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "basithāe.",
-        "gloss": "sits waiting / remains expectant.",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Kintu",
-        "gloss": "But",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kauṇasi",
-        "gloss": "any",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "maṇiṣa",
-        "gloss": "human being",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kāḷara",
-        "gloss": "of Time / Death",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "garbhare",
-        "gloss": "in the womb / maw / depths",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bilupta",
-        "gloss": "vanished / dissolved / extinct",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hebāku",
-        "gloss": "to become",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "chāhēm̐",
-        "gloss": "wants / desires",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nāhī̃.",
-        "gloss": "not.",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Kāḷa",
-        "gloss": "Time / Death",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "o",
-        "gloss": "and",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jībara",
-        "gloss": "of the embodied soul",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ehi",
-        "gloss": "this",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jaṭiḷa",
-        "gloss": "intricate / complex",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sambandha",
-        "gloss": "relationship / nexus",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "biṣayare",
-        "gloss": "regarding / concerning",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mo",
-        "gloss": "my",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dwārā",
-        "gloss": "by",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rachita",
-        "gloss": "composed / authored",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Gopyaru",
-        "gloss": "from the Hidden (book title)",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Agopya",
-        "gloss": "to the Revealed (book title)",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "re",
-        "gloss": "in",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kuhāyāichhi:",
-        "gloss": "it has been stated:",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Chāhānti",
-        "gloss": "desire / wish",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sabhiēm̐",
-        "gloss": "all / everyone",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kāḷa",
-        "gloss": "time / death",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "not",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "saru",
-        "gloss": "may run out / may end",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "jībane,",
-        "gloss": "in life,",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śeṣa",
-        "gloss": "the end",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "yāēm̐",
-        "gloss": "until / up to",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bañchibāra",
-        "gloss": "of surviving / living",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "āśā",
-        "gloss": "hope / longing",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "thāe",
-        "gloss": "remains / abides",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "mane.",
-        "gloss": "in the mind.",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "grammarNote": "Spoken prose in literary Odia. Contains locative noun forms in -re ('bhitare', 'garbhare', 'biṣayare', 'jībane', 'mane'), genitives in -ra ('kāḷara', 'jībara', 'saribāra', 'bañchibāra'), and the compound habitual verb 'chāhī̃ basithāe'. Ends in a rhymed couplet quote."
-  },
   "refrain-lead-1": {
     "source": "ଜୀବ ଡାଳେ ଡାଳେ ଯାଏ ଲୋ...",
     "sourceLanguage": "",
@@ -2285,11 +1607,6 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
-    "ref": "spoken-intro",
-    "section": "spoken",
-    "repeats": 1
-  },
-  {
     "ref": "refrain-lead-1",
     "section": "refrain",
     "repeats": 1
@@ -2423,111 +1740,107 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 3.42,
-    "end": 63.375
+    "start": 16.215,
+    "end": 26.09
   },
   {
-    "start": 63.375,
-    "end": 73.25
+    "start": 26.09,
+    "end": 52.015
   },
   {
-    "start": 73.25,
-    "end": 99.175
+    "start": 52.015,
+    "end": 61.415
   },
   {
-    "start": 99.175,
-    "end": 108.575
+    "start": 61.415,
+    "end": 70.94
   },
   {
-    "start": 108.575,
-    "end": 118.1
+    "start": 70.94,
+    "end": 85.08
   },
   {
-    "start": 118.1,
-    "end": 132.24
+    "start": 85.08,
+    "end": 92.91
   },
   {
-    "start": 132.24,
-    "end": 140.07
+    "start": 92.91,
+    "end": 102.125
   },
   {
-    "start": 140.07,
-    "end": 149.285
+    "start": 102.125,
+    "end": 111.79
   },
   {
-    "start": 149.285,
-    "end": 158.95
+    "start": 111.79,
+    "end": 126.04
   },
   {
-    "start": 158.95,
-    "end": 173.2
+    "start": 126.04,
+    "end": 164.815
   },
   {
-    "start": 173.2,
-    "end": 211.975
+    "start": 164.815,
+    "end": 187.59
   },
   {
-    "start": 211.975,
-    "end": 234.75
+    "start": 187.59,
+    "end": 198.22
   },
   {
-    "start": 234.75,
-    "end": 245.38
+    "start": 198.22,
+    "end": 212.3
   },
   {
-    "start": 245.38,
-    "end": 259.46
+    "start": 212.3,
+    "end": 239.58
   },
   {
-    "start": 259.46,
-    "end": 286.74
+    "start": 239.58,
+    "end": 263.04
   },
   {
-    "start": 286.74,
-    "end": 310.2
+    "start": 263.04,
+    "end": 273.165
   },
   {
-    "start": 310.2,
-    "end": 320.325
+    "start": 273.165,
+    "end": 287.24
   },
   {
-    "start": 320.325,
-    "end": 334.4
+    "start": 287.24,
+    "end": 327.925
   },
   {
-    "start": 334.4,
-    "end": 375.085
+    "start": 327.925,
+    "end": 351.83
   },
   {
-    "start": 375.085,
-    "end": 398.99
+    "start": 351.83,
+    "end": 361.68
   },
   {
-    "start": 398.99,
-    "end": 408.84
+    "start": 361.68,
+    "end": 375.525
   },
   {
-    "start": 408.84,
-    "end": 422.685
+    "start": 375.525,
+    "end": 383.3
   },
   {
-    "start": 422.685,
-    "end": 430.46
+    "start": 383.3,
+    "end": 392.755
   },
   {
-    "start": 430.46,
-    "end": 439.915
+    "start": 392.755,
+    "end": 402.605
   },
   {
-    "start": 439.915,
-    "end": 449.765
+    "start": 402.605,
+    "end": 416.57
   },
   {
-    "start": 449.765,
-    "end": 463.73
-  },
-  {
-    "start": 463.73,
-    "end": 475.601
+    "start": 416.57,
+    "end": 428.451
   }
 ];

@@ -566,7 +566,45 @@ order: v1-a v1-b refrain v2-a*2 refrain
   Prakrit (`pra`), Dogri (`doi`), Malvi (`mup`), English (`en`), Haryanvi
   (`bgc`), Bhojpuri (`bho`) and Persian (`fa`) when sung. Use Hindavi (`hi`) only for an identified historical
   passage. A bare `hi` in intake metadata defaults to Hindi.
-- Cut spoken introductions and promotions from the audio before `new`.
+### Recording boundaries
+
+Before `new`, check the supplied recording and any existing transcript or
+trim evidence. Remove known non-song material before alignment. After intake
+and before publication, inspect both ends through the actual media duration,
+every spoken cue and transitions between works. Check unexplained long gaps
+after the last sung word, even if the final cue spans the gap. Use existing
+timestamps and signal evidence first. Investigate only flagged intervals.
+A silence, a repeated line or a long instrumental passage cannot decide a cut.
+
+Remove introductions, artist or label announcements, promotion, sign-offs,
+audience thanks, personal best wishes, stage directions to technicians,
+spoken explanations and film dialogue. A presenter calling a farewell a
+prayer does not make it part of the hymn. In Jay Jay Kedārā the musical
+refrain ends before the address to pilgrims. Keep the complete refrain.
+Keep invocations, devotional prayers, sung responses, scriptural recitation,
+liturgical headings, integral storytelling and congregational participation
+such as raising hands. Preserve genuine musical introductions and endings.
+Distinguish a substantive spoken interruption from a brief cue integral
+to the performed verse.
+
+If speech overlaps singing, prefer an authorized clean version of the same
+performance. Recheck its credits, full sequence, pickup times and boundaries.
+Do not transplant the film edit’s timestamps. If the only edit would lose
+a sung line, stop for a recording decision. Keep the original and receipts
+privately. Record exact cuts, crossfades and any shortened musical tails.
+Edit every playable format, preserving packets where possible. Check the
+joins, offsets and final duration. Do not hide an interruption by deleting
+only its words or changing a section label. Remove obsolete lines and
+notices, adjust subsequent cues and headings, and recheck roles, languages
+and subject evidence. A different recording requires fresh assessments and
+immutable media URLs before publication.
+
+Review each retained spoken passage in its actual context. In
+`data/spoken-passages.json` record why it belongs and the fingerprint of
+the ordered spoken lines from the all-line check. Never approve a batch by
+copying hashes without reading those passages. This check covers declared
+speech. The private trim audit covers available trim receipts. Neither
+substitutes for checking the end of the audio.
 
 To revise a published song that has no song.txt, edit its `data.js` directly and run
 `release SLUG`; it keeps everything else.

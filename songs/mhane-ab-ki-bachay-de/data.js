@@ -47,11 +47,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1851d3952aad564a8fbe3a06fa0f2f58d4be60c50273b40e6047ddef480db5be.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/caec19ae2a307ccb6182b6ec7a32050c41fdc32ef0dd7b92f648ad9f82647c01.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f82f8ff346af52072e4b3bf47b58742a7a4d9d16240962d480eb32cb3c430aa4.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b85586c396bd364beb850b447ce5b9bdf460e90698477de9485ea60374243d3d.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -5088,78 +5088,6 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
-  },
-  "v61": {
-    "source": "क्या बात है वाह वाह",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "क्या",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "बात",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "है",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "वाह",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "वाह",
-        "wordIndices": [
-          4
-        ]
-      }
-    ],
-    "roman": "kyā bāt hai vāh vāh",
-    "english": "{0,1,2:What a performance! }{3:Bravo, }{4:bravo!}",
-    "words": [
-      {
-        "roman": "kyā",
-        "gloss": "what",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bāt",
-        "gloss": "a thing",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai",
-        "gloss": "it is",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vāh",
-        "gloss": "bravo",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "vāh",
-        "gloss": "bravo",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
   }
 };
 
@@ -5638,11 +5566,6 @@ window.SONG_SEQUENCE = [
     "ref": "v9",
     "section": "refrain",
     "repeats": 1
-  },
-  {
-    "ref": "v61",
-    "section": "spoken",
-    "repeats": 1
   }
 ];
 
@@ -6025,10 +5948,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 567.62,
-    "end": 572.38
-  },
-  {
-    "start": 572.38,
-    "end": 576.061
+    "end": 572.368
   }
 ];

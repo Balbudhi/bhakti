@@ -24,11 +24,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=fRh3wIagoGw",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/580c716affc50accfe103e0dea17b86da991890a87d3ec47220decea5f2e146c.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ec85be8db6f77bedc4c21fdb0392750520a32caad98db48730e21b6e5b62be0.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d12ce357599d2e799d69dcb7be640ad3eb0e2b0174542697209fccdc0351c77b.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bb4471e770020ead3399f47af85c4197fd0ce3bafc9e5323a1e82fb89714a6c3.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -661,42 +661,6 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
-  },
-  "line-15": {
-    "source": "Thank you.",
-    "sourceLanguage": "ta",
-    "sourceWords": [
-      {
-        "text": "Thank",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "you.",
-        "wordIndices": [
-          1
-        ]
-      }
-    ],
-    "roman": "thank you",
-    "english": "{0:Thank }{1:you.}",
-    "words": [
-      {
-        "roman": "thank",
-        "gloss": "expression of gratitude",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "you",
-        "gloss": "person addressed",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
   }
 };
 
@@ -850,11 +814,6 @@ window.SONG_SEQUENCE = [
     "ref": "line-9",
     "section": "bridge",
     "repeats": 1
-  },
-  {
-    "ref": "line-15",
-    "section": "spoken",
-    "repeats": 1
   }
 ];
 
@@ -977,10 +936,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 398.46,
-    "end": 419.86
-  },
-  {
-    "start": 419.86,
-    "end": 424.041
+    "end": 418.961
   }
 ];

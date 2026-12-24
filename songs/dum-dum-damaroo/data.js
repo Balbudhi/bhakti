@@ -29,21 +29,13 @@ window.SONG_META = {
     "Siva"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=FVInutULq58&t=5557s",
-  "sectionNotices": [
-    {
-      "sequenceIndex": 26,
-      "title": "Dekhā Gurudev",
-      "poet": "",
-      "note": ""
-    }
-  ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-e8b834d809daadbffe064390a4ba635eea16d6ade5ae96e93ced058ceb67eec2.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7a30dcb03b83a3077eb943a88981c280ae986ac097d1f810a8e27b7825d61945.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/dum-dum-damaroo-bc22a9b510e47ac49a42fdc1dad6c2896a05195eb9b8f7c9a7c072bf19aae1b4.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/79730d9acca566782b21493ac7cbf81e1ab661cde38f25a21c9ae5cf3ce26e8e.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -640,42 +632,6 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
-  },
-  "spoken": {
-    "source": "देखा गुरुदेव",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "देखा",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "गुरुदेव",
-        "wordIndices": [
-          1
-        ]
-      }
-    ],
-    "roman": "dekhā gurudev",
-    "english": "{0:Did you see, }{1:revered teacher?}",
-    "words": [
-      {
-        "roman": "dekhā",
-        "gloss": "did you see?",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "gurudev",
-        "gloss": "revered teacher; a guru addressed with divine honor",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
   }
 };
 
@@ -809,11 +765,6 @@ window.SONG_SEQUENCE = [
     "ref": "call",
     "section": "closing",
     "repeats": 1
-  },
-  {
-    "ref": "spoken",
-    "section": "spoken",
-    "repeats": 1
   }
 ];
 
@@ -920,10 +871,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 108.54,
-    "end": 109.51
-  },
-  {
-    "start": 109.51,
-    "end": 111.381
+    "end": 109.498
   }
 ];
