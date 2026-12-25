@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import difflib
 import hashlib
+import song_moves
 import json
 import os
 import re
@@ -641,7 +642,7 @@ def _assess(slug, *, prepare, store=True):
     policy, reviews, taxonomy = profiles._configuration(ROOT)
     reader = profiles.parse_javascript_sources({slug: (ROOT / "songs" / slug / "data.js").read_text()})[slug]
     digest = profiles.recording_sha256(ROOT, slug, reader)
-    queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+    queue_id = song_moves.queue_id(slug)
     stored = reviews["profiles"].get(queue_id, {})
     semantic = stored.get("semantic", {})
     key = profiles.semantic_input_hash(reader, taxonomy)
@@ -744,7 +745,7 @@ def retag(slugs):
         source, page = source_bytes.decode('utf-8'), page_bytes.decode('utf-8')
         reader = profiles.parse_javascript_sources({slug: source})[slug]
         prior_meta = copy.deepcopy(reader['SONG_META'])
-        queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+        queue_id = song_moves.queue_id(slug)
         stored = reviews['profiles'].get(queue_id, {})
         record = copy.deepcopy(stored)
         semantic = record.get('semantic', {})

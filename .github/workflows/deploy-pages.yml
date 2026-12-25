@@ -65,6 +65,7 @@ jobs:
           python3 scripts/test_shuffle_profile_integration.py
           python3 scripts/test_hosted_public_assembly.py
           python3 scripts/test_song.py
+          python3 scripts/test_song_moves.py
           python3 scripts/test_song_check.py
           python3 scripts/test_song_ui_contract.py
           python3 scripts/test_automatic_semantic_repair.py

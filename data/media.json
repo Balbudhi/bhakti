@@ -2343,7 +2343,7 @@
         "masterSha256": "f32ca02443b0ebc99d0143fd0ca20587e1cee95b3a5f86aaf75e4978dd13eb90"
       }
     ],
-    "ganesha-vandana-21-brahmins": [
+    "ganapati-atharvashirsha-ganesh-vandana": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf.webm",
         "type": "audio/webm; codecs=opus",
@@ -2385,7 +2385,7 @@
         "masterSha256": "9a8f19eac90d1251801c6b470d55ec31a81d40698e0865850a27de616d662681"
       }
     ],
-    "gauranga-sounds-of-isha": [
+    "gauranga-ardhanga": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/86ea93215a18ff9b1fc93dadaeee092a5325ba079f8755b00c5d7e4e57af2390.webm",
         "type": "audio/webm; codecs=opus",
@@ -6434,7 +6434,7 @@
         "sha256": "e63d2950f863e8fb83668f4e4d5db8e491ced70764ad47c198e545a3b30e45d6"
       }
     ],
-    "nirvana-shatkam-sounds-of-isha": [
+    "nirvana-shatkam": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d0e32b25c720682d8a160fb09cd73681db52df57f3d6d7bab9311d657fc22fff.webm",
         "type": "audio/webm; codecs=opus",

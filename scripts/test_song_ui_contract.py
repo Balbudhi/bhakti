@@ -111,7 +111,8 @@ class SongUiContractTests(unittest.TestCase):
         ]:
             with self.subTest(slug=slug):
                 page = (ROOT / "songs" / slug / "index.html").read_text(encoding="utf-8")
-                credits = re.findall(r"<dt>(Singers?)</dt><dd>([^<]+)</dd>", page)
+                credits = [(role, re.sub(r"<[^>]+>", "", people))
+                           for role, people in re.findall(r"<dt>(Singers?)</dt><dd>(.+?)</dd>", page)]
                 self.assertEqual(credits, [(label, names)])
 
     def test_every_text_layer_uses_the_same_interactive_word_mapping(self) -> None:

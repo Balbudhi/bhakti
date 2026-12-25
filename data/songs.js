@@ -1,93 +1,5 @@
 window.BHAKTI_SONGS = [
   {
-    "slug": "ganesha-vandana-21-brahmins",
-    "queueId": "0fb59c76",
-    "title": "Gaṇapati Atharvaśīrṣa",
-    "credit": "21 Brahmins",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Gaṇeśa"
-    ],
-    "searchAliases": [
-      "Ganapati Atharvashirsha",
-      "Ganesh Atharvashirsha",
-      "Ganapati Atharvasirsha Upanishad",
-      "Ganapathi Atharvashirsham",
-      "Ganapati Upanishad",
-      "Om Namaste Ganapataye",
-      "Tvameva Pratyaksham Tattvamasi",
-      "Bhadram Karnebhih",
-      "Ekadantaya Vidmahe",
-      "Ganesh Vandana",
-      "Ganesha Vandana",
-      "Ganesh Vandana by 21 Brahmins",
-      "Gananam Tva Ganapatim Havamahe",
-      "Vedic Chants",
-      "Ganapati Atharvasirsa",
-      "Ganesa"
-    ],
-    "writer": "",
-    "singer": "21 Brahmins",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Gaṇeśa",
-    "queueNumber": 844
-  },
-  {
-    "slug": "rudri-patha-extended",
-    "queueId": "a1a33c0c",
-    "title": "Rudrī Pāṭha: Śrī Rudram",
-    "credit": "21 Brahmins",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Śiva"
-    ],
-    "searchAliases": [
-      "Rudri Path",
-      "Rudri Paath",
-      "Rudri Patha",
-      "Sri Rudram",
-      "Shri Rudram",
-      "Rudram Chamakam",
-      "Namakam Chamakam",
-      "Rudra Prashna",
-      "Shatarudriya",
-      "Laghunyasam",
-      "Namaste Rudra Manyava",
-      "Rudri Path by 21 Brahmins",
-      "Rudri Patha: Sri Rudram",
-      "Siva"
-    ],
-    "writer": "",
-    "singer": "21 Brahmins",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1136a75e8e12acbf9828bd71513a20bc937d4e4debbc3d56d37584cfd4b16ee9.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/398d66b055830d7ac1eaaca73709e5be0ae7f05eac8586ace065af55e9d4749f.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śiva",
-    "queueNumber": 914
-  },
-  {
     "slug": "shyam-teri-bansi-pukare",
     "queueId": "7f54deb3",
     "title": "Śyām Terī Baṃsī Pukāre",
@@ -9391,6 +9303,51 @@ window.BHAKTI_SONGS = [
     "queueNumber": 748
   },
   {
+    "slug": "ganapati-atharvashirsha-ganesh-vandana",
+    "queueId": "0fb59c76",
+    "title": "Gaṇapati Atharvaśīrṣa",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganapati Atharvashirsha",
+      "Ganesh Atharvashirsha",
+      "Ganapati Atharvasirsha Upanishad",
+      "Ganapathi Atharvashirsham",
+      "Ganapati Upanishad",
+      "Om Namaste Ganapataye",
+      "Tvameva Pratyaksham Tattvamasi",
+      "Bhadram Karnebhih",
+      "Ekadantaya Vidmahe",
+      "Ganesh Vandana",
+      "Ganesha Vandana",
+      "Ganesh Vandana by 21 Brahmins",
+      "Gananam Tva Ganapatim Havamahe",
+      "Vedic Chants",
+      "Ganapati Atharvasirsa",
+      "Ganesa"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 844
+  },
+  {
     "slug": "sivasankari-sivanandalahari",
     "queueId": "6f77e9b2",
     "title": "Śivaśaṅkarī Śivānandalaharī",
@@ -12206,7 +12163,7 @@ window.BHAKTI_SONGS = [
     "queueNumber": 835
   },
   {
-    "slug": "gauranga-sounds-of-isha",
+    "slug": "gauranga-ardhanga",
     "queueId": "efdda477",
     "title": "Gaurāṅga Ardhāṅga",
     "credit": "Isha Samskriti",
@@ -12244,7 +12201,7 @@ window.BHAKTI_SONGS = [
     "queueNumber": 909
   },
   {
-    "slug": "nirvana-shatkam-sounds-of-isha",
+    "slug": "nirvana-shatkam",
     "queueId": "960e03a1",
     "title": "Nirvāṇa Ṣaṭkam",
     "credit": "Ādi Śaṅkarācārya · Isha Samskriti",
@@ -23321,6 +23278,49 @@ window.BHAKTI_SONGS = [
     ],
     "musicDirector": "Rishi Pathak",
     "queueNumber": 275
+  },
+  {
+    "slug": "rudri-patha-extended",
+    "queueId": "a1a33c0c",
+    "title": "Rudrī Pāṭha: Śrī Rudram",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Rudri Path",
+      "Rudri Paath",
+      "Rudri Patha",
+      "Sri Rudram",
+      "Shri Rudram",
+      "Rudram Chamakam",
+      "Namakam Chamakam",
+      "Rudra Prashna",
+      "Shatarudriya",
+      "Laghunyasam",
+      "Namaste Rudra Manyava",
+      "Rudri Path by 21 Brahmins",
+      "Rudri Patha: Sri Rudram",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1136a75e8e12acbf9828bd71513a20bc937d4e4debbc3d56d37584cfd4b16ee9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/398d66b055830d7ac1eaaca73709e5be0ae7f05eac8586ace065af55e9d4749f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 914
   },
   {
     "slug": "ayarpadi-maligaiyil",
@@ -34425,4 +34425,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "cb18334d96a029a70b0b27379c2aeea0aa3d1ddad73e19e19143345f79e05e01";
+window.BHAKTI_SHUFFLE_REVISION = "1002d023a5d1feed22803edbe21caf532e1002fe85dc2fadfe593e65373883c4";

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "reviewed": "2026-12-24",
+ "reviewed": "2026-12-25",
  "scope": "Internal mark for the poet, singer and composer of every song; never shown on the site. done: reviewed; nothing more to look for unless new evidence appears. unknown: roles nobody could be found for, with what was checked. open: not yet reviewed. lessCertain: roles whose evidence is weaker.",
  "songs": {
   "aaj-nij-ghat-beech": {
@@ -1104,6 +1104,15 @@
    ],
    "checked": "The release page and the published texts of the hymn were read; roles left blank are not named there."
   },
+  "ganapati-atharvashirsha-ganesh-vandana": {
+   "status": "done",
+   "unknown": [
+    "poet",
+    "singer",
+    "composer"
+   ],
+   "checked": "The release page and the published texts of the hymn were read; roles left blank are not named there. The album (Moksha, Mystica Music) names no chanter; it describes twenty-one unnamed South Indian priests."
+  },
   "ganapati-stavah": {
    "status": "done"
   },
@@ -1132,14 +1141,6 @@
    ],
    "checked": "Prayer verses transmitted without an author, or gathered from several works; no single poet. Audio matches the official release Sacred Chants Vol. 5 (https://music.apple.com/in/song/1704834366)."
   },
-  "ganesha-vandana-21-brahmins": {
-   "status": "done",
-   "unknown": [
-    "poet",
-    "composer"
-   ],
-   "checked": "The release page and the published texts of the hymn were read; roles left blank are not named there."
-  },
   "ganga-stotram": {
    "status": "done",
    "unknown": [
@@ -1151,7 +1152,7 @@
    "status": "done",
    "checked": "The release page and the published texts of the hymn were read; roles left blank are not named there."
   },
-  "gauranga-sounds-of-isha": {
+  "gauranga-ardhanga": {
    "status": "done",
    "unknown": [
     "poet",
@@ -3099,7 +3100,7 @@
    ],
    "checked": "The official track https://www.youtube.com/watch?v=0ChRYZ381Q4 and https://music.apple.com/in/song/1551532524 bill Sounds of Isha as artist. The release bills only the producing organisation, which is not credited; the named people are. No individual singer is named; Isha Samskriti is credited by the owner's decision of 24 December 2026."
   },
-  "nirvana-shatkam-sounds-of-isha": {
+  "nirvana-shatkam": {
    "status": "done",
    "unknown": [
     "composer"
@@ -3658,12 +3659,13 @@
   "rudri-patha-extended": {
    "status": "done",
    "unknown": [
+    "singer",
     "composer"
    ],
    "notApplicable": [
     "poet"
    ],
-   "checked": "The release page and the published texts of the hymn were read; roles left blank are not named there."
+   "checked": "The release page and the published texts of the hymn were read; roles left blank are not named there. The album (Moksha, Mystica Music) names no chanter; it describes twenty-one unnamed South Indian priests."
   },
   "russiya-tu-sade-naal-kyon-meri-maaye": {
    "status": "done",

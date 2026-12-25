@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Gaṇapati Atharvaśīrṣa",
   "subtitle": "Gaṇeśa",
-  "credit": "21 Brahmins",
-  "pageCredit": "21 Brahmins",
+  "credit": "",
+  "pageCredit": "",
   "writer": "",
-  "singer": "21 Brahmins",
+  "singer": "",
   "composer": "",
   "languages": [
     "Sanskrit"

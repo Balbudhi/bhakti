@@ -17,6 +17,7 @@ import bhakti_shuffle_profiles as shuffle_profiles
 import build_shuffle_editions as shuffle_editions
 from build_search_index import build_search_index
 import notify_search
+import song_moves
 
 from bhakti_boundary_timebase import (boundary_transaction, boundary_snapshot,
     require_boundary_snapshot, require_completed_boundary_transaction)
@@ -125,6 +126,11 @@ def prepare_release(staged: Path) -> None:
         # hash-shaped query parameters alone do not authenticate server bytes.
         html = re.sub(r'<(?:script|link)\b[^>]*>', integrity_tag, html)
         page.write_text(html)
+
+    for old, slug in song_moves.moves().items():
+        if (staged / 'songs' / slug / 'index.html').is_file():
+            (staged / 'songs' / old).mkdir()
+            (staged / 'songs' / old / 'index.html').write_text(song_moves.redirect_page(slug))
 
     documents = {'/' + path.relative_to(staged).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
                  for path in [staged / 'index.html', *sorted((staged / 'songs').glob('*/index.html'))]}
