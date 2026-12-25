@@ -532,6 +532,11 @@ actual duration, every spoken cue, the joins between works and any long gap afte
 word. Use existing timestamps and signal evidence first and listen only to flagged intervals. A
 silence, a repeated line or a long instrumental passage cannot decide a cut.
 
+**Only speech may be cut.** Never remove an ālāp, a chant, an instrumental or any other sung or
+played passage. Before replacing a recording with another release, list every passage only the
+old one has, and join each onto the new one: match its speed, pitch and level, and join in a
+pause or on the beat.
+
 Judge speech by what it does in this performance. Does the next verse answer a question, take
 up an image or complete a story? Does the congregation or another singer respond?
 
@@ -547,7 +552,7 @@ up an image or complete a story? Does the congregation or another singer respond
   released recording. See the [earlier edits](research/recording-boundaries-2026-12-24.md).
 
 If unrelated speech overlaps the singing, prefer an authorized clean version of the same
-performance and recheck its credits, sequence, timings and boundaries; do not transplant
+performance, keep any music only the old copy has, and recheck its credits, sequence, timings and boundaries; do not transplant
 timestamps. If the only edit would lose a sung line, stop and ask.
 
 Keep the original and record exact cuts, crossfades and shortened tails. Edit every playable
@@ -555,6 +560,10 @@ format, preserving packets where possible, and check joins, offsets and duration
 interruption by deleting only its words or relabelling a section. Then remove obsolete lines and
 notices, shift later cues and recheck roles, languages and tags. A different recording needs new
 assessments and new media URLs.
+
+To take a song off the site but keep it, `git mv songs/SLUG archive/SLUG`, leave its audio,
+queue number and reviews in place, and run `python3 scripts/song.py credits`. Move the folder
+back to restore it.
 
 `build` ends by naming the subject and spoken-passage decisions still to record. For each spoken
 passage you keep, record in `data/spoken-passages.json` why it belongs and that fingerprint,

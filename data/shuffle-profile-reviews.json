@@ -415447,7 +415447,7 @@
       "semantic": {
         "assessment": "reviewed",
         "outcome": "known",
-        "inputHash": "e01108c7181164f9f502d84f75707e45f10df11264c9dfbee4750ee07ae0008b",
+        "inputHash": "41ad8b87d9c9da0e79da42c386bf1b1a37eefdcee4c49f76270db0594c133c4e",
         "method": {
           "id": "source-grounded-semantic-review",
           "version": 4,
@@ -415458,14 +415458,14 @@
         },
         "review": {
           "kind": "independent-model",
-          "recordHash": "7b51f5198674e4ca4cd28f1e4c731a6713bb95350208e3c734dd2de3c380c6f7",
+          "recordHash": "8d04c9e00d6d74ba9f0a2ea4dd6714b9e4cd337a905383d38d45084cf42eb517",
           "extractionRequestIds": [
-            "ab651d7be6f74ab591a4c0f1eba6830a"
+            "71c2b74288b94ef4bd57bf26ddf926f7"
           ],
           "reviewRequestIds": [
-            "dc2ef533799a4317a34f9f5388d85d54"
+            "881a6c182aab446581aca70f55970dc5"
           ],
-          "coveredLineCount": 23
+          "coveredLineCount": 24
         },
         "features": {
           "themes": [
@@ -415480,12 +415480,16 @@
           ],
           "actions": [
             {
-              "id": "action.invitation",
-              "weight": 0.4
+              "id": "action.petition",
+              "weight": 0.3333333333333333
             },
             {
               "id": "action.praise",
-              "weight": 0.4
+              "weight": 0.3333333333333333
+            },
+            {
+              "id": "action.remembrance",
+              "weight": 0.3333333333333333
             }
           ],
           "subjects": [
@@ -415500,8 +415504,8 @@
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       },
       "audio": {
-        "inputHash": "fccbfbb2b3910f105dcaa634acdf3b605fa86e487b72ef25d26b8b73d85613df",
-        "mediaSha256": "64868b5368032441798f4498399967048586acf61088464ec06672efb166197b",
+        "inputHash": "82d429db05894e88e651315d6ba754036016f19859a096e8bb143538f9914352",
+        "mediaSha256": "2bf204d95381761ea88a392e091302d66dec0e58f2f93e47b5e8afbef7ee770d",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -415514,34 +415518,34 @@
           "codec": "opus",
           "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 355.821
+          "durationSeconds": 385.334
         },
-        "receiptHash": "06c22fedfc2e9290285d3eff5ef7a0dc726eff56560cdcc9ce60082c16f10faa",
+        "receiptHash": "6f0fff2cb8a8e6c177e88ab481321439da6f58176ba32b5ad365ab580815f7ed",
         "physical": {
           "whole": {
-            "integratedLufs": -4.9,
-            "truePeakDbfs": 2.1,
-            "rmsDbfs": -7.464716530175075,
-            "centroidHz": 2175.605182839823
+            "integratedLufs": -10.4,
+            "truePeakDbfs": -1.0,
+            "rmsDbfs": -12.945325289347885,
+            "centroidHz": 2138.3510006780684
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -8.826178526308599,
-              "centroidHz": 1981.889782722002
+              "rmsDbfs": -14.28714996113831,
+              "centroidHz": 1978.3374928817689
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 355.7935,
-              "rmsDbfs": -7.464716530175075,
-              "centroidHz": 2175.605182839823
+              "endSeconds": 385.32675,
+              "rmsDbfs": -12.945325289347885,
+              "centroidHz": 2138.3510006780684
             },
             "end": {
-              "startSeconds": 325.7935,
-              "endSeconds": 355.7935,
-              "rmsDbfs": -6.370554730852382,
-              "centroidHz": 2440.519620602818
+              "startSeconds": 355.32675,
+              "endSeconds": 385.32675,
+              "rmsDbfs": -11.581563508012092,
+              "centroidHz": 2321.3760904138267
             }
           }
         },
@@ -417217,7 +417221,7 @@
       "semantic": {
         "assessment": "reviewed",
         "outcome": "known",
-        "inputHash": "ab4b5552ffda9148c680bf1742bd4e0444bef47b6a828ee2b6fa335e8f933a53",
+        "inputHash": "07d372875378232709ad46b08f0c4e2f3d211f996482d47f25ed39c6e4caa613",
         "method": {
           "id": "source-grounded-semantic-review",
           "version": 4,
@@ -417228,14 +417232,14 @@
         },
         "review": {
           "kind": "independent-model",
-          "recordHash": "0c1d62eca3c4cc4ac4ed6f1de3cf4157334b09ecad7f84ad8ee6cd5470bbdd3c",
+          "recordHash": "0fa60d9d2a0deb33281b3096556ef1172e631b22685b3783e6ff3824d9d4f460",
           "extractionRequestIds": [
-            "4da7cfd057c34bd89a1ecf0124069bec"
+            "54d09ec0bbc24b45b97c867531be7577"
           ],
           "reviewRequestIds": [
-            "1881f144685a4c328a48305ca3b0e804"
+            "6808321ee9044f7183ca187f67ecc368"
           ],
-          "coveredLineCount": 18
+          "coveredLineCount": 19
         },
         "features": {
           "themes": [
@@ -417274,8 +417278,8 @@
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       },
       "audio": {
-        "inputHash": "b976ddea641f86ac63d80550f8ddba6239df9320ffac06a9aba12378f15ff2fa",
-        "mediaSha256": "46704c8b83ee8e50e5667c24944699ad558a10cd18198e9bd685468cab550416",
+        "inputHash": "d651110223ac5c14f21d2b79935de73ebb160ba93955c7d053d813493bfdf339",
+        "mediaSha256": "557e1bf16c01c6345a3c57edd7b527f98a40cb9169d5652203df76275915f42a",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -417288,34 +417292,34 @@
           "codec": "opus",
           "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 337.621
+          "durationSeconds": 406.369
         },
-        "receiptHash": "d1689fa147cf9deeba15e0855fd2a2936b753e8c9a8871ee01582eca8bf8a121",
+        "receiptHash": "0ba7caf94c9e65fc4a0941f4d27ea856c13d092e0c870f859dfbae05c3615f5a",
         "physical": {
           "whole": {
-            "integratedLufs": -15.1,
-            "truePeakDbfs": 0.4,
-            "rmsDbfs": -16.99194850304628,
-            "centroidHz": 1779.5933757386351
+            "integratedLufs": -16.5,
+            "truePeakDbfs": -1.0,
+            "rmsDbfs": -18.378786664937905,
+            "centroidHz": 1729.8536890448177
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -22.24975559374093,
-              "centroidHz": 1119.391085004604
+              "rmsDbfs": -19.160245936788108,
+              "centroidHz": 1648.7296009480385
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 337.6,
-              "rmsDbfs": -16.99194850304628,
-              "centroidHz": 1779.5933757386351
+              "endSeconds": 406.361,
+              "rmsDbfs": -18.378786664937905,
+              "centroidHz": 1729.8536890448177
             },
             "end": {
-              "startSeconds": 307.6,
-              "endSeconds": 337.6,
-              "rmsDbfs": -16.922280550297884,
-              "centroidHz": 1756.4643645886674
+              "startSeconds": 376.361,
+              "endSeconds": 406.361,
+              "rmsDbfs": -18.281460231644,
+              "centroidHz": 1727.0230033119624
             }
           }
         },

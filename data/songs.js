@@ -6215,11 +6215,11 @@ window.BHAKTI_SONGS = [
     "composer": "Jaidev",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e2d2f8c3184f8f2f4a8db45106f17fcafa54f945310c8d5a72fed17cb05c113f.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7386adf3a047abd67f25830f3b7978e456a3d61304b5608d155707095ec6839d.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/31ba34e78dfc35546e5bd96db9f61342898f256023665a18b570e25742bf33b5.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/baf56e4fdd91c33cc5fe30f85d63d3d62f375098fccb274578684e5b30661754.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -23373,11 +23373,11 @@ window.BHAKTI_SONGS = [
     "composer": "Ilaiyaraaja",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d4d1b160fce2d89f78ed525faaa5a0533f3da4aa1712982f1d56903ee789c7ba.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a64fb355dd6be95935b419355f7ac9d0124ff3b70de16aa0dd754c28f7db0fd7.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/779ef89616e3fbe467708853ba2961e2dd9e5e11e581b16f1041a78ac24c2052.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0597d8b6ec9ee234926f3f7a6febf33a52d4692310024fc118d0b19724209545.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -23569,52 +23569,6 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 868
-  },
-  {
-    "slug": "ram-siya-ram-adipurush",
-    "queueId": "f5d16fda",
-    "title": "Rām Siyā Rām",
-    "credit": "Manoj Muntashir Shukla · Sachet Tandon & Parampara Tandon · Sachet-Parampara",
-    "languageTags": [
-      "Hindi",
-      "Awadhi"
-    ],
-    "subjectTags": [
-      "Rāma",
-      "Sītā",
-      "Śakti"
-    ],
-    "searchAliases": [
-      "Ram Siya Ram",
-      "Adipurush",
-      "Ram Siya Ram Adipurush",
-      "Rama",
-      "Sita",
-      "Sakti"
-    ],
-    "writer": "Manoj Muntashir Shukla",
-    "singer": "Sachet Tandon & Parampara Tandon",
-    "composer": "Sachet-Parampara",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0d66257b4745df68373b538543398994e8d160dfb63ab3656f2e30861bd0d348.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/720ab7ee08c80a0732615992fab3bf7b7721b582d19c39ea5765fd6904a8d9b1.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Sachet Tandon",
-      "Parampara Tandon"
-    ],
-    "sectionPoets": [
-      "Tulsīdās",
-      "Manoj Muntashir Shukla"
-    ],
-    "subtitle": "Rāma",
-    "queueNumber": 550
   },
   {
     "slug": "chhanan-chhan",
@@ -34478,4 +34432,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "f051f0a8f0580b7a42c8144132da984c6d2892ef30bff7470baa13fd98dd08d3";
+window.BHAKTI_SHUFFLE_REVISION = "b7211876081d129e63844e6cee046a8446719467a88590129321cd2c3b4c4bf7";

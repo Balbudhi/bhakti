@@ -24,11 +24,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=xBow9NtFJH4",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d4d1b160fce2d89f78ed525faaa5a0533f3da4aa1712982f1d56903ee789c7ba.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a64fb355dd6be95935b419355f7ac9d0124ff3b70de16aa0dd754c28f7db0fd7.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/779ef89616e3fbe467708853ba2961e2dd9e5e11e581b16f1041a78ac24c2052.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0597d8b6ec9ee234926f3f7a6febf33a52d4692310024fc118d0b19724209545.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1741,6 +1741,112 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
+  },
+  "line-24": {
+    "source": "జై శ్రీ షిర్డీ నాథా సాయి దేవా ప్రభో",
+    "sourceLanguage": "te",
+    "sourceWords": [
+      {
+        "text": "జై",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "శ్రీ",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "షిర్డీ",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "నాథా",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "సాయి",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "దేవా",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "ప్రభో",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "jai śrī śirḍī nāthā sāyi dēvā prabhō",
+    "english": "{0:Victory to }{1:the glorious }{3:Lord of }{2:Śirḍī, }{4:Sāyi, }{5:O God, }{6:O Master!}",
+    "words": [
+      {
+        "roman": "jai",
+        "gloss": "victory to",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śrī",
+        "gloss": "glorious",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śirḍī",
+        "gloss": "town where Sāī Bābā lived",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nāthā",
+        "gloss": "O Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sāyi",
+        "gloss": "revered saint of Śirḍī; Sāī Bābā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dēvā",
+        "gloss": "O God",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "prabhō",
+        "gloss": "O Master",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "wordless": {
+    "source": "",
+    "sourceLanguage": "und",
+    "sourceWords": [],
+    "roman": "",
+    "english": "",
+    "words": [],
+    "nameTable": false,
+    "grammarNote": ""
   }
 };
 
@@ -1916,6 +2022,11 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
+    "ref": "wordless",
+    "section": "instrumental",
+    "repeats": 1
+  },
+  {
     "ref": "line-19",
     "section": "bridge",
     "repeats": 2
@@ -1937,6 +2048,11 @@ window.SONG_SEQUENCE = [
   },
   {
     "ref": "line-23",
+    "section": "closing",
+    "repeats": 1
+  },
+  {
+    "ref": "line-24",
     "section": "closing",
     "repeats": 1
   }
@@ -2077,26 +2193,34 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 298.67,
-    "end": 304.13
+    "end": 304.3
   },
   {
-    "start": 304.13,
-    "end": 313.98
+    "start": 304.3,
+    "end": 324.0
   },
   {
-    "start": 313.98,
-    "end": 323.38
+    "start": 324.0,
+    "end": 333.85
   },
   {
-    "start": 323.38,
-    "end": 337.43
+    "start": 333.85,
+    "end": 343.25
   },
   {
-    "start": 337.43,
-    "end": 351.38
+    "start": 343.25,
+    "end": 357.3
   },
   {
-    "start": 351.38,
-    "end": 355.801
+    "start": 357.3,
+    "end": 371.25
+  },
+  {
+    "start": 371.25,
+    "end": 375.48
+  },
+  {
+    "start": 375.48,
+    "end": 385.33
   }
 ];
