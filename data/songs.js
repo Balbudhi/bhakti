@@ -16161,6 +16161,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 492
   },
   {
+    "slug": "chintaya-mama-manasa-hari",
+    "queueId": "6f03eeea",
+    "title": "Cintaya Mama Mānasa Hari",
+    "credit": "Trailokyanāth Sānyāl · Mahesh Ranjan Shome",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Chintaya Mama Manasa Hari",
+      "Chintoyo Momo Manoso Hori",
+      "Kathamriter Gan Volume 2",
+      "Mahesh Ranjan Som",
+      "Trailokyanath Sanyal",
+      "Cintaya Mama Manasa Hari",
+      "Visnu"
+    ],
+    "writer": "Trailokyanāth Sānyāl",
+    "singer": "Mahesh Ranjan Shome",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7ffa4a4a52b3d75d4173e18f467580fefa8daf8793de08a96c17f8f7e6489255.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c1b1c1bf7612c0b2e4cc2c335665c50188ade2eb565469ef30d17edaf245130.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 922
+  },
+  {
     "slug": "rama-rama-raghurama",
     "queueId": "e81cccd8",
     "title": "Rāma Rāma Raghurāma",
@@ -34443,4 +34479,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "ebb0d0fbc35faae1625ffeb274a249671ba8b5b595d780e9a96d6ef8286a5d54";
+window.BHAKTI_SHUFFLE_REVISION = "b9c8577814f87cea379e0524c8bb69a6fb2c00de1a59380c997d80c07dbdf0c7";
