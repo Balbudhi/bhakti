@@ -7038,16 +7038,14 @@
     ],
     "prem-mudit-man-se-kaho-ram": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0aa0d8a7b6e13876fea5e2da5f2431dd3e19a206bd4759fd957c317f97b95de7.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/49bf8d3e77b205f9f06651672ffd3e4feedd13ddf459b226a5d7f3d5d97bd24a.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "0aa0d8a7b6e13876fea5e2da5f2431dd3e19a206bd4759fd957c317f97b95de7",
-        "masterSha256": "142858bbb1c3172446532854208595718f6ac1777d8acd8da1ccbc15aacffaba"
+        "sha256": "49bf8d3e77b205f9f06651672ffd3e4feedd13ddf459b226a5d7f3d5d97bd24a"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9fe4a3c1d141ee0dbc49bc655fdd77bef01b4d1dc71ab6868988920e1735a5e2.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aba415f0b874a69add7062a38d8a402fcdb5e2b718c384a6a84ad5df91b19d0c.m4a",
         "type": "audio/mp4",
-        "sha256": "9fe4a3c1d141ee0dbc49bc655fdd77bef01b4d1dc71ab6868988920e1735a5e2",
-        "masterSha256": "af3820e5e2e33cdde7368b049ed40bfecc270c3106670bf1f0b447fa9244aabf"
+        "sha256": "aba415f0b874a69add7062a38d8a402fcdb5e2b718c384a6a84ad5df91b19d0c"
       }
     ],
     "prem-sahit-sab-bolo-kirtan": [
@@ -7140,16 +7138,16 @@
     ],
     "raghuvar-tum-to-meri-laaj": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93caf2e75348f5a25ca33a08bd8509ea7967eba2a48d4cfb3c7a2c123da46173.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e2d2f8c3184f8f2f4a8db45106f17fcafa54f945310c8d5a72fed17cb05c113f.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "93caf2e75348f5a25ca33a08bd8509ea7967eba2a48d4cfb3c7a2c123da46173",
-        "masterSha256": "b4fb9ccb3baf1f4ed1196b20797ea2cefbc1a90848038aaed25d93282f82dad7"
+        "sha256": "e2d2f8c3184f8f2f4a8db45106f17fcafa54f945310c8d5a72fed17cb05c113f",
+        "masterSha256": "46704c8b83ee8e50e5667c24944699ad558a10cd18198e9bd685468cab550416"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6589083038c01d9fa53e61b12d6337a37f629d83beda4e0367fd96ebb1e0cc1.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/31ba34e78dfc35546e5bd96db9f61342898f256023665a18b570e25742bf33b5.m4a",
         "type": "audio/mp4",
-        "sha256": "e6589083038c01d9fa53e61b12d6337a37f629d83beda4e0367fd96ebb1e0cc1",
-        "masterSha256": "206ef78aea77ecc40536c53d84e4d77dabb9ebb356063c2fab51154dc7f1ea30"
+        "sha256": "31ba34e78dfc35546e5bd96db9f61342898f256023665a18b570e25742bf33b5",
+        "masterSha256": "89eefa6da941d0997a09b9e8dcf426df2aead1d9c4924a4c692f129321bd62d3"
       }
     ],
     "raham-nazar-karo-shirdi-1977": [
@@ -7221,15 +7219,14 @@
     ],
     "ram-bhakt-le-chala-re-ram-ki-nishani": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aa83ed5623daaf2abbded95ad68a0ef683c72aaf8d443d310d05f0ece6234107.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e4b0c43c8d8e8d08e8a36601629f365800287abcf395be4ad16168e5830e9cd5.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "aa83ed5623daaf2abbded95ad68a0ef683c72aaf8d443d310d05f0ece6234107",
-        "masterSha256": "90bdd3e0c8292038e05882a265cb241d334dd3b7b28ffb89c0e804aabdee0f8a"
+        "sha256": "e4b0c43c8d8e8d08e8a36601629f365800287abcf395be4ad16168e5830e9cd5"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a663b093f5cedc06418f6115983004eb19d88b18e70ddffc8de55be07d10aa11.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e9ef2467f42370748ec997b6179392267aa4fffb48944139abd14102753cc7f.m4a",
         "type": "audio/mp4",
-        "sha256": "a663b093f5cedc06418f6115983004eb19d88b18e70ddffc8de55be07d10aa11"
+        "sha256": "4e9ef2467f42370748ec997b6179392267aa4fffb48944139abd14102753cc7f"
       }
     ],
     "ram-darbar-hai-jag-sara": [
@@ -7248,16 +7245,15 @@
     ],
     "ram-jai-jai-ram-main-to-ram-hi-ram-pukarun": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e7ffa6420b469879592912fa57679563ef3b33b2c095e2d7a41fa07b44461aef.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f23172480463a062fa7eebbf768bb7157c68af7bd507be636c620b2315075073.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "e7ffa6420b469879592912fa57679563ef3b33b2c095e2d7a41fa07b44461aef",
-        "masterSha256": "c2641a8e777efef8ec4da690f985bd6b47b1fad425704ab6fed36fb3f98daaf8"
+        "sha256": "f23172480463a062fa7eebbf768bb7157c68af7bd507be636c620b2315075073",
+        "masterSha256": "35ed72657cf74c57885dfd4ca7bd7980f842efc875909b08b336f756c8442543"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f7801621f477b20156eb156cad56a9436bd34d1cd78ee4f52542bbb71780d119.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/41004bd04122a9e54a18d17a5c9ee13fafc1d6b10b5aaf8cd4d0174a6bedb97c.m4a",
         "type": "audio/mp4",
-        "sha256": "f7801621f477b20156eb156cad56a9436bd34d1cd78ee4f52542bbb71780d119",
-        "masterSha256": "a91fff15222cd7aa60680888fe3d76a38c9b5ea62855217d7d3c7f7fec5628a7"
+        "sha256": "41004bd04122a9e54a18d17a5c9ee13fafc1d6b10b5aaf8cd4d0174a6bedb97c"
       }
     ],
     "ram-niranjan-nyara-re": [
@@ -7312,16 +7308,16 @@
     ],
     "ram-siya-ram-adipurush": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/daef4054b4c66453dfccf93011f4b0d61c27f0160c67fcb634a7b1ebec8260bd.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0d66257b4745df68373b538543398994e8d160dfb63ab3656f2e30861bd0d348.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "daef4054b4c66453dfccf93011f4b0d61c27f0160c67fcb634a7b1ebec8260bd",
-        "masterSha256": "caa00ad2deb51e8b6a1e3beeb795c21ab400af1a7534f1fc1f1a5b9ea7ecdd60"
+        "sha256": "0d66257b4745df68373b538543398994e8d160dfb63ab3656f2e30861bd0d348",
+        "masterSha256": "97bc20608e3f78fc7d499de19b9760c19e3a3ca0d94c2c75cd1b7081c93b2dd7"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d97710f63461e93ccb948eda4129be63f34d71ecdd833c9368fbc1bd2df914e0.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/720ab7ee08c80a0732615992fab3bf7b7721b582d19c39ea5765fd6904a8d9b1.m4a",
         "type": "audio/mp4",
-        "sha256": "d97710f63461e93ccb948eda4129be63f34d71ecdd833c9368fbc1bd2df914e0",
-        "masterSha256": "f6615b35b6153e439b4637c9070ecf90dafad3fbe453976d2dfbd6494f94353e"
+        "sha256": "720ab7ee08c80a0732615992fab3bf7b7721b582d19c39ea5765fd6904a8d9b1",
+        "masterSha256": "c0612017f582a8f547bdeb3f6ecc7a6fe623bc8d2d27563bcbf0f9e7bd660ba4"
       }
     ],
     "ram-sumir-ke-raham-kare-na": [

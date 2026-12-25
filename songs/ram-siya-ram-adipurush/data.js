@@ -23,28 +23,28 @@ window.SONG_META = {
     "Sita",
     "Sakti"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=GXWfue9VhTY",
+  "sourceUrl": "https://www.youtube.com/watch?v=u_HxDGOv_gM",
   "sectionNotices": [
     {
-      "sequenceIndex": 7,
+      "sequenceIndex": 8,
       "title": "Hari Anant Hari Kathā Anantā",
       "poet": "Tulsīdās",
       "note": ""
     },
     {
-      "sequenceIndex": 9,
+      "sequenceIndex": 10,
       "title": "Rām Ratan Dhan",
       "poet": "Manoj Muntashir Shukla",
       "note": ""
     },
     {
-      "sequenceIndex": 11,
+      "sequenceIndex": 12,
       "title": "Maṅgal Bhavan Amaṅgal Hārī",
       "poet": "Tulsīdās",
       "note": ""
     },
     {
-      "sequenceIndex": 13,
+      "sequenceIndex": 14,
       "title": "Rām Siyā Rām",
       "poet": "",
       "note": ""
@@ -52,11 +52,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/daef4054b4c66453dfccf93011f4b0d61c27f0160c67fcb634a7b1ebec8260bd.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0d66257b4745df68373b538543398994e8d160dfb63ab3656f2e30861bd0d348.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d97710f63461e93ccb948eda4129be63f34d71ecdd833c9368fbc1bd2df914e0.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/720ab7ee08c80a0732615992fab3bf7b7721b582d19c39ea5765fd6904a8d9b1.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1073,6 +1073,16 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
+  },
+  "wordless": {
+    "source": "",
+    "sourceLanguage": "und",
+    "sourceWords": [],
+    "roman": "",
+    "english": "",
+    "words": [],
+    "nameTable": false,
+    "grammarNote": ""
   }
 };
 
@@ -1113,6 +1123,11 @@ window.SONG_SEQUENCE = [
     "repeats": 4
   },
   {
+    "ref": "wordless",
+    "section": "instrumental",
+    "repeats": 1
+  },
+  {
     "ref": "infinite",
     "section": "verse",
     "repeats": 1
@@ -1146,64 +1161,86 @@ window.SONG_SEQUENCE = [
     "ref": "glory",
     "section": "refrain",
     "repeats": 4
+  },
+  {
+    "ref": "wordless",
+    "section": "instrumental",
+    "repeats": 1
+  },
+  {
+    "ref": "glory",
+    "section": "refrain",
+    "repeats": 2
   }
 ];
 
 window.SONG_TIMINGS = [
   {
-    "start": 2.26,
-    "end": 9.36
+    "start": 31.95,
+    "end": 39.06
   },
   {
-    "start": 9.36,
-    "end": 15.22
+    "start": 39.06,
+    "end": 44.92
   },
   {
-    "start": 15.22,
-    "end": 20.96
+    "start": 44.92,
+    "end": 50.66
   },
   {
-    "start": 20.96,
-    "end": 26.94
+    "start": 50.66,
+    "end": 56.64
   },
   {
-    "start": 26.94,
-    "end": 35.64
+    "start": 56.64,
+    "end": 65.34
   },
   {
-    "start": 35.64,
-    "end": 41.02
-  },
-  {
-    "start": 41.02,
-    "end": 64.72
-  },
-  {
-    "start": 64.72,
+    "start": 65.34,
     "end": 70.72
   },
   {
     "start": 70.72,
-    "end": 76.4
+    "end": 94.42
   },
   {
-    "start": 76.4,
-    "end": 82.4
+    "start": 94.42,
+    "end": 120.9
   },
   {
-    "start": 82.4,
-    "end": 88.26
+    "start": 120.9,
+    "end": 126.9
   },
   {
-    "start": 88.26,
-    "end": 96.94
+    "start": 126.9,
+    "end": 132.58
   },
   {
-    "start": 96.94,
-    "end": 102.36
+    "start": 132.58,
+    "end": 138.58
   },
   {
-    "start": 102.36,
-    "end": 134.567
+    "start": 138.58,
+    "end": 144.44
+  },
+  {
+    "start": 144.44,
+    "end": 153.12
+  },
+  {
+    "start": 153.12,
+    "end": 158.54
+  },
+  {
+    "start": 158.54,
+    "end": 182.1
+  },
+  {
+    "start": 182.1,
+    "end": 206.34
+  },
+  {
+    "start": 206.34,
+    "end": 230.101
   }
 ];

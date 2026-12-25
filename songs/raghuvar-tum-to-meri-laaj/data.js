@@ -20,10 +20,10 @@ window.SONG_META = {
     "Raghuvar Tumko Meri Laj",
     "Rama"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=wZd1emGajmw",
+  "sourceUrl": "https://www.youtube.com/watch?v=JM8uR7ro3sU",
   "sectionNotices": [
     {
-      "sequenceIndex": 1,
+      "sequenceIndex": 0,
       "title": "Raghuvar Tumko Merī Lāj",
       "poet": "Tulsīdās",
       "note": ""
@@ -31,11 +31,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93caf2e75348f5a25ca33a08bd8509ea7967eba2a48d4cfb3c7a2c123da46173.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e2d2f8c3184f8f2f4a8db45106f17fcafa54f945310c8d5a72fed17cb05c113f.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6589083038c01d9fa53e61b12d6337a37f629d83beda4e0367fd96ebb1e0cc1.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/31ba34e78dfc35546e5bd96db9f61342898f256023665a18b570e25742bf33b5.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -45,330 +45,6 @@ window.SONG_META = {
 };
 
 window.SONG_LINES = {
-  "v0": {
-    "source": "आ आ ना र द ना र न न न आ ना र न न न ना ना आ ना र न ना र द ना",
-    "sourceLanguage": "hi",
-    "sourceWords": [
-      {
-        "text": "आ",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "आ",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "र",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "द",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "र",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          7
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          8
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          9
-        ]
-      },
-      {
-        "text": "आ",
-        "wordIndices": [
-          10
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          11
-        ]
-      },
-      {
-        "text": "र",
-        "wordIndices": [
-          12
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          13
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          14
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          15
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          16
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          17
-        ]
-      },
-      {
-        "text": "आ",
-        "wordIndices": [
-          18
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          19
-        ]
-      },
-      {
-        "text": "र",
-        "wordIndices": [
-          20
-        ]
-      },
-      {
-        "text": "न",
-        "wordIndices": [
-          21
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          22
-        ]
-      },
-      {
-        "text": "र",
-        "wordIndices": [
-          23
-        ]
-      },
-      {
-        "text": "द",
-        "wordIndices": [
-          24
-        ]
-      },
-      {
-        "text": "ना",
-        "wordIndices": [
-          25
-        ]
-      }
-    ],
-    "roman": "ā ā nā ra da nā ra na na na ā nā ra na na na nā nā ā nā ra na nā ra da nā",
-    "english": "{0:Ā, }{1:ā, }{2:nā }{3:ra }{4:da, }{5:nā }{6:ra }{7:na }{8:na }{9:na, }{10:ā, }{11:nā }{12:ra }{13:na }{14:na }{15:na }{16:nā, }{17:nā }{18:ā }{19:nā }{20:ra }{21:na }{22:nā }{23:ra }{24:da }{25:nā.}",
-    "words": [
-      {
-        "roman": "ā",
-        "gloss": "sustained sung vowel",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ā",
-        "gloss": "sustained sung vowel",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ra",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "da",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ra",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ā",
-        "gloss": "sustained sung vowel",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ra",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ā",
-        "gloss": "sustained sung vowel",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ra",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ra",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "da",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nā",
-        "gloss": "sung syllable",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
   "v7": {
     "source": "रघुवर तुमको मेरी लाज",
     "sourceLanguage": "bra",
@@ -1477,11 +1153,6 @@ window.SONG_LINES = {
 
 window.SONG_SEQUENCE = [
   {
-    "ref": "v0",
-    "section": "invocation",
-    "repeats": 1
-  },
-  {
     "ref": "v7",
     "section": "refrain",
     "repeats": 2
@@ -1545,6 +1216,16 @@ window.SONG_SEQUENCE = [
     "ref": "v7",
     "section": "refrain",
     "repeats": 2
+  },
+  {
+    "ref": "v18",
+    "section": "verse",
+    "repeats": 2
+  },
+  {
+    "ref": "v19",
+    "section": "verse",
+    "repeats": 1
   },
   {
     "ref": "v18",
@@ -1640,131 +1321,135 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 2.16,
-    "end": 71.2
+    "start": 23.3,
+    "end": 34.83
   },
   {
-    "start": 71.2,
-    "end": 82.16
+    "start": 34.83,
+    "end": 45.38
   },
   {
-    "start": 82.16,
-    "end": 92.18
+    "start": 45.38,
+    "end": 49.24
   },
   {
-    "start": 92.18,
-    "end": 95.84
+    "start": 49.24,
+    "end": 54.4
   },
   {
-    "start": 95.84,
-    "end": 100.74
+    "start": 54.4,
+    "end": 81.26
   },
   {
-    "start": 100.74,
-    "end": 126.26
+    "start": 81.26,
+    "end": 91.47
   },
   {
-    "start": 126.26,
-    "end": 135.96
+    "start": 91.47,
+    "end": 99.18
   },
   {
-    "start": 135.96,
-    "end": 143.28
+    "start": 99.18,
+    "end": 104.31
   },
   {
-    "start": 143.28,
-    "end": 148.14
+    "start": 104.31,
+    "end": 109.51
   },
   {
-    "start": 148.14,
-    "end": 153.08
+    "start": 109.51,
+    "end": 119.77
   },
   {
-    "start": 153.08,
-    "end": 162.82
+    "start": 119.77,
+    "end": 123.5
   },
   {
-    "start": 162.82,
-    "end": 166.36
+    "start": 123.5,
+    "end": 128.59
   },
   {
-    "start": 166.36,
-    "end": 171.2
+    "start": 128.59,
+    "end": 162.61
   },
   {
-    "start": 171.2,
-    "end": 202.38
+    "start": 162.61,
+    "end": 172.8
   },
   {
-    "start": 202.38,
-    "end": 212.06
+    "start": 172.8,
+    "end": 177.8
   },
   {
-    "start": 212.06,
-    "end": 215.68
+    "start": 177.8,
+    "end": 187.87
   },
   {
-    "start": 215.68,
-    "end": 221.72
+    "start": 187.87,
+    "end": 191.66
   },
   {
-    "start": 221.72,
-    "end": 226.58
+    "start": 191.66,
+    "end": 197.98
   },
   {
-    "start": 226.58,
-    "end": 229.96
+    "start": 197.98,
+    "end": 203.07
   },
   {
-    "start": 229.96,
-    "end": 236.14
+    "start": 203.07,
+    "end": 206.61
   },
   {
-    "start": 236.14,
+    "start": 206.61,
+    "end": 213.07
+  },
+  {
+    "start": 213.07,
+    "end": 226.07
+  },
+  {
+    "start": 226.07,
+    "end": 230.84
+  },
+  {
+    "start": 230.84,
+    "end": 244.78
+  },
+  {
+    "start": 244.78,
     "end": 248.56
   },
   {
     "start": 248.56,
-    "end": 253.12
+    "end": 253.7
   },
   {
-    "start": 253.12,
-    "end": 266.44
+    "start": 253.7,
+    "end": 257.33
   },
   {
-    "start": 266.44,
-    "end": 270.06
+    "start": 257.33,
+    "end": 262.28
   },
   {
-    "start": 270.06,
-    "end": 274.98
+    "start": 262.28,
+    "end": 273.32
   },
   {
-    "start": 274.98,
-    "end": 278.44
+    "start": 273.32,
+    "end": 288.38
   },
   {
-    "start": 278.44,
-    "end": 283.18
+    "start": 288.38,
+    "end": 292.16
   },
   {
-    "start": 283.18,
-    "end": 293.74
+    "start": 292.16,
+    "end": 297.19
   },
   {
-    "start": 293.74,
-    "end": 308.16
-  },
-  {
-    "start": 308.16,
-    "end": 311.78
-  },
-  {
-    "start": 311.78,
-    "end": 316.58
-  },
-  {
-    "start": 316.58,
-    "end": 351.184
+    "start": 297.19,
+    "end": 337.6
   }
 ];
