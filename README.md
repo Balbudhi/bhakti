@@ -5,7 +5,11 @@ lyrics in their original script, an IAST transliteration, a literal English
 translation, and a hover-or-tap gloss for each individual word — all synchronised to
 the recording, so the line you are reading is the line being sung.
 
-**Live site: [bhakti.eeshan.xyz](https://bhakti.eeshan.xyz)**
+**Read and listen at [bhakti.eeshan.xyz](https://bhakti.eeshan.xyz)**
+
+For example: [Vaiṣṇav Jan To](https://bhakti.eeshan.xyz/songs/vaishnav-jan-to/) ·
+[Hanumān Cālīsā](https://bhakti.eeshan.xyz/songs/hanuman-chalisa/) ·
+[Rudrāṣṭakam](https://bhakti.eeshan.xyz/songs/rudrashtakam-rameshbhai-oza/)
 
 The public player uses plain JavaScript. A [visitor counter](docs/OWNER_INTAKE.md#visitor-counts)
 estimates daily devices and approximate location. It stores a date receipt on
@@ -41,6 +45,14 @@ the device and uses no tracking cookie or persistent visitor ID.
 - A service worker caches the app shell for offline browsing and reading. It picks up a
   newly deployed release when the app is opened or resumed, and reloads only once the
   new version takes control — never mid-playback.
+
+## Finding a song from a search engine
+
+Each song has its own page with the complete lyrics and translation in the HTML. The
+heading keeps reviewed IAST, while the webpage title uses the spelling people type:
+“Vaishnav Jan To – Lyrics, Meaning & Translation”. The sitemap lists every song, and each
+deployment tells search engines through [IndexNow](https://www.indexnow.org/) which songs changed.
+[How it works for new songs](docs/ADD_A_SONG.md#how-the-song-appears-in-google-and-other-search-engines).
 
 ## Repository layout
 
