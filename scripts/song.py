@@ -47,8 +47,8 @@ AUDIO = (".m4a", ".mp3", ".webm", ".opus", ".flac", ".wav", ".aac", ".ogg", ".ai
 FIELDS = ("title", "subtitle", "writer", "singer", "composer", "musicDirector", "ensemble", "languages",
           "subjects", "aliases", "searchTitle", "titleScript", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
 SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
-READER = ('global.window={};eval(require("fs").readFileSync(process.argv[1],"utf8"));'
-          'process.stdout.write(JSON.stringify([window.SONG_META,window.SONG_TIMINGS]))')
+READER = ('process.stdout.write(JSON.stringify(process.argv.slice(1).map(path => {global.window={};'
+          'eval(require("fs").readFileSync(path,"utf8"));return [window.SONG_META,window.SONG_TIMINGS]})))')
 
 
 def fail(message):
@@ -71,15 +71,17 @@ def fold(text):
 
 def library():
     """slug, names, known lengths for every published song."""
-    def one(path):
-        meta, timings = json.loads(subprocess.run(["node", "-e", READER, str(path)], capture_output=True,
-                                                  text=True, check=True).stdout)
-        names = [meta["title"], path.parent.name] + list(meta.get("searchAliases") or [])
-        lengths = {float(timings[-1]["end"])} if timings else set()
-        lengths |= {probe(p)[0] for p in (MAIN / "songs" / path.parent.name).glob("audio.*")}
-        return path.parent.name, {fold(n) for n in names} - {""}, lengths
+    paths = sorted((ROOT / "songs").glob("*/data.js"))
+    readers = json.loads(subprocess.run(["node", "-e", READER, *map(str, paths)], capture_output=True,
+                                        text=True, check=True).stdout)
+    slugs = [path.parent.name for path in paths]
+    audio = [p for slug in slugs for p in (MAIN / "songs" / slug).glob("audio.*")]
+    lengths = {slug: {float(timings[-1]["end"])} if timings else set() for slug, (_, timings) in zip(slugs, readers)}
     with ThreadPoolExecutor(8) as pool:
-        return list(pool.map(one, sorted((ROOT / "songs").glob("*/data.js"))))
+        for path, (seconds, _) in zip(audio, pool.map(probe, audio)):
+            lengths[path.parent.name].add(seconds)
+    return [(slug, {fold(n) for n in [meta["title"], slug, *(meta.get("searchAliases") or [])]} - {""}, lengths[slug])
+            for slug, (meta, _) in zip(slugs, readers)]
 
 
 def closest(title, seconds, songs):
