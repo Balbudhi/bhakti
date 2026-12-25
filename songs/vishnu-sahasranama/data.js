@@ -179,7 +179,7 @@ window.SONG_META = {
     "stanza-106": "Names 985–992",
     "stanza-107": "Names 993–1000"
   },
-  "sourceNote": "Meanings after Swami Chinmayananda."
+  "sourceNote": "Meanings adapted from Swami Chinmayananda’s commentary."
 };
 
 window.SONG_LINES = {
