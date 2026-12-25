@@ -58,7 +58,7 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('LYRICS_FOLLOW_STORAGE_KEY = "bhakti:lyrics-follow-playback"', script)
         self.assertIn('localStorage.getItem(LYRICS_FOLLOW_STORAGE_KEY)', script)
         self.assertIn('localStorage.setItem(LYRICS_FOLLOW_STORAGE_KEY', script)
-        self.assertIn('navigator.share({ title: document.title, url })', script)
+        self.assertIn('navigator.share({ title: PAGE_META?.title || document.title, url })', script)
         self.assertIn('navigator.clipboard?.writeText', script)
         self.assertIn('"Link copied"', script)
         self.assertIn('"bhakti:lyrics-follow-change"', script)

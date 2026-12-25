@@ -196,6 +196,13 @@ jobs:
         with:
           path: _site
 
+      - name: Remember which songs are live
+        run: curl -fsS --retry 2 https://bhakti.eeshan.xyz/sw.js -o "$RUNNER_TEMP/live-sw.js" || true
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Tell search engines which songs changed
+        continue-on-error: true
+        run: python3 scripts/notify_search.py --before "$RUNNER_TEMP/live-sw.js"

@@ -54,13 +54,17 @@ for (const song of songs) {
 assert.equal(fs.readFileSync(path.join(site,'data/songs.js'), 'utf8'),
   catalogue.slice(0, start) + JSON.stringify(songs, null, 2) + catalogue.slice(end),
   'Only verified playback sources change in the deployed catalogue');
+const searchHeads = require('./search_titles.js').readLibrary(root);
 let checked = 0;
 for (const file of pages) {
   const original = new JSDOM(fs.readFileSync(path.join(root, file), 'utf8'));
   const deployed = new JSDOM(fs.readFileSync(path.join(site, file), 'utf8'));
   try {
     const source = original.window.document, doc = deployed.window.document;
-    assert.equal(doc.title, source.title, `${file}: preserve title`);
+    const heading = document => document.querySelector('h1')?.textContent;
+    assert.equal(heading(doc), heading(source), `${file}: preserve the visible heading`);
+    const pageSlug = file.split('/')[1];
+    assert.equal(doc.title, pageSlug ? searchHeads.get(pageSlug).title : source.title, `${file}: serve the search title`);
     const sources = document => [...document.querySelectorAll('audio source')]
       .map(node => [node.getAttribute('src'), node.getAttribute('type')]);
     const slug = file.split('/')[1];
