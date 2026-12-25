@@ -420515,7 +420515,7 @@
           ],
           "originalInputHash": "14f78a7d494e8be04395c46a17f26468214e89ce00e1a5de7176a1d1ed22402e",
           "inputHash": "b3668adf1a4ed74cff1095346b8cd7c09ccd9e0f87d2b7c372aac38cda9787a9",
-          "evidenceHash": "fe6d16be840d14831fcddd5e4df33fc47927b654c49ebdb1690c1aa56dee2bc3"
+          "evidenceHash": "f805ae39193ddc427a5980674a32ba70bd195dcaa22ae99df69c25295ce8835f"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -441216,12 +441216,1202 @@
               ],
               "nameTable": true,
               "grammarNote": ""
+            },
+            "stanza-2": {
+              "source": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः ।\nअव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "पूतात्मा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "परमात्मा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "च",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मुक्तानां",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "परमा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "गतिः",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "अव्ययः",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "पुरुषः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "साक्षी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "क्षेत्रज्ञोऽक्षर",
+                  "wordIndices": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "text": "एव",
+                  "wordIndices": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "text": "च",
+                  "wordIndices": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "roman": "pūtātmā paramātmā muktānāṃ paramā gatiḥ avyayaḥ puruṣaḥ sākṣī kṣetrajño akṣara",
+              "english": "{0:The pure Self} · {1:The supreme Self} · {2:The highest goal of the liberated} · {3:The imperishable one} · {4:The indwelling Person} · {5:The witness} · {6:Knower of the body, the field of experience} · {7:The indestructible one}",
+              "words": [
+                {
+                  "roman": "pūtātmā",
+                  "citationRoman": "pūtātmā",
+                  "deva": "पूतात्मा",
+                  "gloss": "The pure Self",
+                  "analysis": "pūta — purified · ātman — self · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "paramātmā",
+                  "citationRoman": "paramātmā",
+                  "deva": "परमात्मा",
+                  "gloss": "The supreme Self",
+                  "analysis": "parama — highest; supreme · ātman — self · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "muktānāṃ paramā gatiḥ",
+                  "citationRoman": "muktānāṃ paramā gatiḥ",
+                  "deva": "मुक्तानां परमा गतिः",
+                  "gloss": "The highest goal of the liberated",
+                  "analysis": "√muc (tudādi 6U) — to release, free · kta — past participle: liberated · parama — supreme, highest · √gam (bhvādi 1P) — to go · ktin — action/result noun: going, destination, goal · genitive plural masculine dependent + nominative singular feminine adjective and head",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "avyayaḥ",
+                  "citationRoman": "avyayaḥ",
+                  "deva": "अव्ययः",
+                  "gloss": "The imperishable one",
+                  "analysis": "avyayaḥ — The imperishable one",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "puruṣaḥ",
+                  "citationRoman": "puruṣaḥ",
+                  "deva": "पुरुषः",
+                  "gloss": "The indwelling Person",
+                  "analysis": "puruṣa — person; spirit · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sākṣī",
+                  "citationRoman": "sākṣī",
+                  "deva": "साक्षी",
+                  "gloss": "The witness",
+                  "analysis": "sākṣī — witness · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kṣetrajño",
+                  "citationRoman": "kṣetrajñaḥ",
+                  "deva": "क्षेत्रज्ञः",
+                  "gloss": "Knower of the body, the field of experience",
+                  "analysis": "kṣetra — field · jña — knowing; knower · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "akṣara",
+                  "citationRoman": "akṣaraḥ",
+                  "deva": "अक्षरः",
+                  "gloss": "The indestructible one",
+                  "analysis": "a — not · kṣara — perishing; mutable · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-23": {
+              "source": "गुरुर्गुरुतमो धाम सत्यः सत्यपराक्रमः ।\nनिमिषोऽनिमिषः स्रग्वी वाचस्पतिरुदारधीः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "गुरुर्गुरुतमो",
+                  "wordIndices": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "text": "धाम",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "सत्यः",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "सत्यपराक्रमः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "निमिषोऽनिमिषः",
+                  "wordIndices": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "text": "स्रग्वी",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "वाचस्पतिरुदारधीः",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "gurur gurutamo dhāma satyaḥ satyaparākramaḥ nimiṣo nimiṣaḥ sragvī vācaspatirudāradhīḥ",
+              "english": "{0:The teacher} · {1:The highest teacher} · {2:Radiance and refuge} · {3:Truth} · {4:He of unfailing valour} · {5:He whose eyes close in yogic sleep} · {6:The unwinking one} · {7:Wearer of the Vaijayantī garland} · {8:Lord of speech, of vast understanding}",
+              "words": [
+                {
+                  "roman": "gurur",
+                  "citationRoman": "guruḥ",
+                  "deva": "गुरुः",
+                  "gloss": "The teacher",
+                  "analysis": "guru — teacher; weighty one · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gurutamo",
+                  "citationRoman": "gurutamaḥ",
+                  "deva": "गुरुतमः",
+                  "gloss": "The highest teacher",
+                  "analysis": "guru — teacher; weighty one · tama — superlative suffix: greatest; highest · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dhāma",
+                  "citationRoman": "dhāma",
+                  "deva": "धाम",
+                  "gloss": "Radiance and refuge",
+                  "analysis": "dhāman — abode, domain, destination · √dhā — put, place, support · nominative singular neuter",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "satyaḥ",
+                  "citationRoman": "satyaḥ",
+                  "deva": "सत्यः",
+                  "gloss": "Truth",
+                  "analysis": "satya — true; real · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "satyaparākramaḥ",
+                  "citationRoman": "satyaparākramaḥ",
+                  "deva": "सत्यपराक्रमः",
+                  "gloss": "He of unfailing valour",
+                  "analysis": "satya — true; unfailing · parākrama — heroic power; valour · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nimiṣo",
+                  "citationRoman": "nimiṣaḥ",
+                  "deva": "निमिषः",
+                  "gloss": "He whose eyes close in yogic sleep",
+                  "analysis": "nimiṣa — The condition of \"the eyelids closed\" is called nimiṣaḥ · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nimiṣaḥ",
+                  "citationRoman": "animiṣaḥ",
+                  "deva": "अनिमिषः",
+                  "gloss": "One who remains unwinking",
+                  "analysis": "an-imiṣa — unblinking; unwinking · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sragvī",
+                  "citationRoman": "sragvī",
+                  "deva": "स्रग्वी",
+                  "gloss": "Wearer of the Vaijayantī garland",
+                  "analysis": "srag — garland · vin — possessing; endowed with · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vācaspatirudāradhīḥ",
+                  "citationRoman": "vācaspatir-udāradhīḥ",
+                  "deva": "वाचस्पतिर्-उदारधीः",
+                  "gloss": "Lord of speech, of vast understanding",
+                  "analysis": "vācaspati — lord of speech · udāra-dhī — having noble understanding · two nominative singular masculine epithets",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-63": {
+              "source": "शुभाङ्गः शान्तिदः स्रष्टा कुमुदः कुवलेशयः ।\nगोहितो गोपतिर्गोप्ता वृषभाक्षो वृषप्रियः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "शुभाङ्गः",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "शान्तिदः",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "स्रष्टा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "कुमुदः",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "कुवलेशयः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "गोहितो",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "गोपतिर्गोप्ता",
+                  "wordIndices": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "text": "वृषभाक्षो",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "वृषप्रियः",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "śubhāṅgaḥ śāntidaḥ sraṣṭā kumudaḥ kuvaleśayaḥ gohito gopatir goptā vṛṣabhākṣo vṛṣapriyaḥ",
+              "english": "{0:He of beautiful limbs} · {1:Giver of peace} · {2:The creator} · {3:He who delights in the earth} · {4:He who reclines upon the waters} · {5:Benefactor of the cows and the earth} · {6:Lord of the earth} · {7:The protector} · {8:He whose eyes shower blessings} · {9:Lover of righteousness}",
+              "words": [
+                {
+                  "roman": "śubhāṅgaḥ",
+                  "citationRoman": "śubhāṅgaḥ",
+                  "deva": "शुभाङ्गः",
+                  "gloss": "He of beautiful limbs",
+                  "analysis": "śubhāṅga — of auspicious limbs · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śāntidaḥ",
+                  "citationRoman": "śāntidaḥ",
+                  "deva": "शान्तिदः",
+                  "gloss": "Giver of peace",
+                  "analysis": "śānti — peace; tranquillity · da — giving; giver · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sraṣṭā",
+                  "citationRoman": "sraṣṭā",
+                  "deva": "स्रष्टा",
+                  "gloss": "The creator",
+                  "analysis": "sraṣṭā — The Creator of all beings · √sṛj — release; create · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kumudaḥ",
+                  "citationRoman": "kumudaḥ",
+                  "deva": "कुमुदः",
+                  "gloss": "He who delights in the earth",
+                  "analysis": "ku — the earth, Āryabh · muda — joy; delight · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kuvaleśayaḥ",
+                  "citationRoman": "kuvaleśayaḥ",
+                  "deva": "कुवलेशयः",
+                  "gloss": "He who reclines upon the waters",
+                  "analysis": "kuvaleśaya — here, reclining upon the waters · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gohito",
+                  "citationRoman": "gohitaḥ",
+                  "deva": "गोहितः",
+                  "gloss": "Benefactor of the cows and the earth",
+                  "analysis": "go — cow; earth · hita — anything useful or salutary or suitable or proper, benefit, advantage, profit, service, good, welfar · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gopatir",
+                  "citationRoman": "gopatiḥ",
+                  "deva": "गोपतिः",
+                  "gloss": "Lord of the earth",
+                  "analysis": "go — cow; earth · pati — lord; master · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "goptā",
+                  "citationRoman": "goptā",
+                  "deva": "गोप्ता",
+                  "gloss": "The protector",
+                  "analysis": "goptā — protector; concealer · √gup — protect; to hide; to conceal · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vṛṣabhākṣo",
+                  "citationRoman": "vṛṣabhākṣaḥ",
+                  "deva": "वृषभाक्षः",
+                  "gloss": "He whose eyes shower blessings",
+                  "analysis": "vṛṣabhākṣa — here, whose eyes shower blessings · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vṛṣapriyaḥ",
+                  "citationRoman": "vṛṣapriyaḥ",
+                  "deva": "वृषप्रियः",
+                  "gloss": "Lover of righteousness",
+                  "analysis": "vṛṣa — dharma; righteousness · priya — dear; beloved · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-77": {
+              "source": "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान् ।\nअनेकमूर्तिरव्यक्तः शतमूर्तिः शताननः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान्",
+                  "wordIndices": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "text": "अनेकमूर्तिरव्यक्तः",
+                  "wordIndices": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "text": "शतमूर्तिः",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "शताननः",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "viśvamūrtir mahāmūrtir dīptamūrtir amūrtimān anekamūrtir avyaktaḥ śatamūrtiḥ śatānanaḥ",
+              "english": "{0:He whose form is the universe} · {1:He of the great form} · {2:He of the radiant form} · {3:He without embodied form} · {4:He of manifold forms} · {5:The unmanifest one} · {6:He of a hundred forms} · {7:He of a hundred faces}",
+              "words": [
+                {
+                  "roman": "viśvamūrtir",
+                  "citationRoman": "viśvamūrtiḥ",
+                  "deva": "विश्वमूर्तिः",
+                  "gloss": "He whose form is the universe",
+                  "analysis": "viśva — all; the universe · mūrti — form; embodiment · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahāmūrtir",
+                  "citationRoman": "mahāmūrtiḥ",
+                  "deva": "महामूर्तिः",
+                  "gloss": "He of the great form",
+                  "analysis": "mahā — great · mūrti — form; embodiment · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dīptamūrtir",
+                  "citationRoman": "dīptamūrtiḥ",
+                  "deva": "दीप्तमूर्तिः",
+                  "gloss": "He of the radiant form",
+                  "analysis": "dīptamūrti — “Of the Resplendent Form.” · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "amūrtimān",
+                  "citationRoman": "amūrtimān",
+                  "deva": "अमूर्तिमान्",
+                  "gloss": "He without embodied form",
+                  "analysis": "a-mūrti — without material form · mat — possessing; endowed with · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "anekamūrtir",
+                  "citationRoman": "anekamūrtiḥ",
+                  "deva": "अनेकमूर्तिः",
+                  "gloss": "He of manifold forms",
+                  "analysis": "anekamūrti — many-formed · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "avyaktaḥ",
+                  "citationRoman": "avyaktaḥ",
+                  "deva": "अव्यक्तः",
+                  "gloss": "The unmanifest one",
+                  "analysis": "avyakta — Unmanifest · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śatamūrtiḥ",
+                  "citationRoman": "śatamūrtiḥ",
+                  "deva": "शतमूर्तिः",
+                  "gloss": "He of a hundred forms",
+                  "analysis": "śatamūrti — hundred-formed · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śatānanaḥ",
+                  "citationRoman": "śatānanaḥ",
+                  "deva": "शताननः",
+                  "gloss": "He of a hundred faces",
+                  "analysis": "śatānana — Many — Faced\": because He is of the Universal — Form, all faces are His only · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-82": {
+              "source": "चतुर्मूर्तिश्चतुर्बाहुश्चतुर्व्यूहश्चतुर्गतिः ।\nचतुरात्मा चतुर्भावश्चतुर्वेदविदेकपात् ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "चतुर्मूर्तिश्चतुर्बाहुश्चतुर्व्यूहश्चतुर्गतिः",
+                  "wordIndices": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "text": "चतुरात्मा",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "चतुर्भावश्चतुर्वेदविदेकपात्",
+                  "wordIndices": [
+                    5,
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "roman": "caturmūrtiś caturbāhuś caturvyūhaś caturgatiḥ caturātmā caturbhāvaś caturvedavid ekapāt",
+              "english": "{0:He of four forms} · {1:The four-armed one} · {2:He of four divine manifestations} · {3:The goal of the four paths of life} · {4:He whose inner being is fourfold} · {5:Source of the four aims of life} · {6:Knower of the four Vedas} · {7:He whose one foot is all creation}",
+              "words": [
+                {
+                  "roman": "caturmūrtiś",
+                  "citationRoman": "caturmūrtiḥ",
+                  "deva": "चतुर्मूर्तिः",
+                  "gloss": "He of four forms",
+                  "analysis": "catur — four · mūrti — form; embodiment · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caturbāhuś",
+                  "citationRoman": "caturbāhuḥ",
+                  "deva": "चतुर्बाहुः",
+                  "gloss": "The four-armed one",
+                  "analysis": "catur — four · bāhu — arm · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caturvyūhaś",
+                  "citationRoman": "caturvyūhaḥ",
+                  "deva": "चतुर्व्यूहः",
+                  "gloss": "He of four manifestations: Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha",
+                  "analysis": "catur — four · vyūha — arrangement; ordered manifestation · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caturgatiḥ",
+                  "citationRoman": "caturgatiḥ",
+                  "deva": "चतुर्गतिः",
+                  "gloss": "The goal of the four paths of life",
+                  "analysis": "catur — four · gati — going; destination; goal · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caturātmā",
+                  "citationRoman": "caturātmā",
+                  "deva": "चतुरात्मा",
+                  "gloss": "He whose inner being is fourfold",
+                  "analysis": "catur — four · ātman — self · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caturbhāvaś",
+                  "citationRoman": "caturbhāvaḥ",
+                  "deva": "चतुर्भावः",
+                  "gloss": "Source of the four aims of life",
+                  "analysis": "caturbhāva — \"The Source of the four.\" · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caturvedavid",
+                  "citationRoman": "caturvedavit",
+                  "deva": "चतुर्वेदवित्",
+                  "gloss": "Knower of the four Vedas",
+                  "analysis": "caturvedavit — \"Knower of all the four Vedas.\" · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ekapāt",
+                  "citationRoman": "ekapāt",
+                  "deva": "एकपात्",
+                  "gloss": "He whose one foot or quarter is all creation; the other three are immortal beyond it",
+                  "analysis": "ekapāt — \"The one-footed.\" · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-86": {
+              "source": "सुवर्णबिन्दुरक्षोभ्यः सर्ववागीश्वरेश्वरः ।\nमहाह्रदो महागर्तो महाभूतो महानिधिः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "सुवर्णबिन्दुरक्षोभ्यः",
+                  "wordIndices": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "text": "सर्ववागीश्वरेश्वरः",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "महाह्रदो",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "महागर्तो",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "महाभूतो",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "महानिधिः",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "suvarṇabindur akṣobhyaḥ sarvavāgīśvareśvaraḥ mahāhrado mahāgarto mahābhūto mahānidhiḥ",
+              "english": "{0:He whose limbs gleam like gold} · {1:The unshakable one} · {2:Lord of all the lords of speech} · {3:The great lake} · {4:The great abyss} · {5:The great Being} · {6:The great treasury}",
+              "words": [
+                {
+                  "roman": "suvarṇabindur",
+                  "citationRoman": "suvarṇabinduḥ",
+                  "deva": "सुवर्णबिन्दुः",
+                  "gloss": "He whose limbs gleam like gold",
+                  "analysis": "suvarṇabindu — here, whose limbs gleam like gold · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "akṣobhyaḥ",
+                  "citationRoman": "akṣobhyaḥ",
+                  "deva": "अक्षोभ्यः",
+                  "gloss": "The unshakable one",
+                  "analysis": "akṣobhya — unruffled · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sarvavāgīśvareśvaraḥ",
+                  "citationRoman": "sarva-vāgīśvareśvaraḥ",
+                  "deva": "सर्व-वागीश्वरेश्वरः",
+                  "gloss": "Lord of all the lords of speech",
+                  "analysis": "sarva — all; every · vāg-īśvareśvara — lord of the lords of speech · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahāhrado",
+                  "citationRoman": "mahāhradaḥ",
+                  "deva": "महाह्रदः",
+                  "gloss": "The great lake of bliss into which yogis enter and find rest",
+                  "analysis": "mahā — great · hrada — a deep pool; lake; pond · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahāgarto",
+                  "citationRoman": "mahāgartaḥ",
+                  "deva": "महागर्तः",
+                  "gloss": "The great abyss: the unfathomable depth of his divine power",
+                  "analysis": "mahā — great · garta — pit; abyss · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahābhūto",
+                  "citationRoman": "mahābhūtaḥ",
+                  "deva": "महाभूतः",
+                  "gloss": "The great Being",
+                  "analysis": "mahā — great · bhūta — being; creature · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahānidhiḥ",
+                  "citationRoman": "mahānidhiḥ",
+                  "deva": "महानिधिः",
+                  "gloss": "The great treasury in whom all beings are stored",
+                  "analysis": "mahā — great · nidhi — store; treasury; receptacle · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-95": {
+              "source": "अनन्तो हुतभुग्भोक्ता सुखदो नैकजोऽग्रजः ।\nअनिर्विण्णः सदामर्षी लोकाधिष्ठानमद्भुतः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "अनन्तो",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "हुतभुग्भोक्ता",
+                  "wordIndices": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "text": "सुखदो",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "नैकजोऽग्रजः",
+                  "wordIndices": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "text": "अनिर्विण्णः",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "सदामर्षी",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "लोकाधिष्ठानमद्भुतः",
+                  "wordIndices": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "roman": "ananto hutabhug bhoktā sukhado naikajo 'grajaḥ anirviṇṇaḥ sadāmarṣī lokādhiṣṭhānam adbhutaḥ",
+              "english": "{0:The endless one} · {1:Enjoyer of the offerings} · {2:Enjoyer of all} · {3:Giver of happiness} · {4:He of many births} · {5:The first-born} · {6:He who never despairs} · {7:The ever-forbearing one} · {8:Foundation of the worlds} · {9:The wondrous one}",
+              "words": [
+                {
+                  "roman": "ananto",
+                  "citationRoman": "anantaḥ",
+                  "deva": "अनन्तः",
+                  "gloss": "The endless one",
+                  "analysis": "ananta — endless; infinite · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hutabhug",
+                  "citationRoman": "hutabhuk",
+                  "deva": "हुतभुक्",
+                  "gloss": "Enjoyer of the offerings",
+                  "analysis": "huta — offered in fire; poured out as oblation; sacrificed · bhuj — eating; enjoying; experiencing · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhoktā",
+                  "citationRoman": "bhoktā",
+                  "deva": "भोक्ता",
+                  "gloss": "Enjoyer of all",
+                  "analysis": "bhoktā — enjoyer, eater, experiencer · √bhuj — enjoy; experience · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sukhado",
+                  "citationRoman": "sukhadaḥ",
+                  "deva": "सुखदः",
+                  "gloss": "Giver of happiness",
+                  "analysis": "sukha — pleasure; ease · da — giving; giver · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "naikajo",
+                  "citationRoman": "naikajaḥ",
+                  "deva": "नैकजः",
+                  "gloss": "He of many births",
+                  "analysis": "na + eka + ja — not born only once; -ja denotes birth from jan (जनीँ प्रादुर्भावे) · nominative singular masculine; na + eka → naika",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "'grajaḥ",
+                  "citationRoman": "agrajaḥ",
+                  "deva": "अग्रजः",
+                  "gloss": "The first-born, Hiraṇyagarbha, who arose before the rest of creation",
+                  "analysis": "agra — (fr. √ aNg, Uṇ.), foremost, anterior, first, prominent, projecting, chief, best, L · ja — born or produced · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "anirviṇṇaḥ",
+                  "citationRoman": "anirviṇṇaḥ",
+                  "deva": "अनिर्विण्णः",
+                  "gloss": "He who never despairs",
+                  "analysis": "anirviṇṇa — un-disappointed · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sadāmarṣī",
+                  "citationRoman": "sadāmarṣī",
+                  "deva": "सदामर्षी",
+                  "gloss": "The ever-forbearing one",
+                  "analysis": "sadāmarṣī — \"One Who ever forgives the trespasses of all His devotees\"—One Who is infinitely merciful and kind · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lokādhiṣṭhānam",
+                  "citationRoman": "lokādhiṣṭhānam",
+                  "deva": "लोकाधिष्ठानम्",
+                  "gloss": "Foundation of the worlds",
+                  "analysis": "loka — world · adhiṣṭhāna — basis; substratum · nominative singular neuter",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "adbhutaḥ",
+                  "citationRoman": "adbhutaḥ",
+                  "deva": "अद्भुतः",
+                  "gloss": "The wondrous one",
+                  "analysis": "adbhuta — Wonder is He · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-101": {
+              "source": "अनादिर्भूर्भुवो लक्ष्मीः सुवीरो रुचिराङ्गदः ।\nजननो जनजन्मादिर्भीमो भीमपराक्रमः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "अनादिर्भूर्भुवो",
+                  "wordIndices": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "text": "लक्ष्मीः",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "सुवीरो",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "रुचिराङ्गदः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जननो",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "जनजन्मादिर्भीमो",
+                  "wordIndices": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "text": "भीमपराक्रमः",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "anādir bhūrbhuvo lakṣmīḥ suvīro rucirāṅgadaḥ janano janajanmādir bhīmo bhīmaparākramaḥ",
+              "english": "{0:He without beginning} · {1:Support of the earth} · {2:The splendour of the world} · {3:The mighty hero} · {4:He of gleaming armlets} · {5:He who brings beings to birth} · {6:Source of every birth} · {7:The awe-inspiring one} · {8:He of fearsome valour}",
+              "words": [
+                {
+                  "roman": "anādir",
+                  "citationRoman": "anādiḥ",
+                  "deva": "अनादिः",
+                  "gloss": "He without beginning",
+                  "analysis": "anādi — beginningless; uncaused · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhūrbhuvo",
+                  "citationRoman": "bhūrbhuvaḥ",
+                  "deva": "भूर्भुवः",
+                  "gloss": "Support of the earth",
+                  "analysis": "bhūḥ — support; bhuvaḥ — of the earth; the support of the earth",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lakṣmīḥ",
+                  "citationRoman": "lakṣmīḥ",
+                  "deva": "लक्ष्मीः",
+                  "gloss": "Splendour and good fortune, embodied in Lakṣmī; here the Lord as the splendour of the world",
+                  "analysis": "lakṣmī — splendour; prosperity; good fortune · nominative singular feminine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "suvīro",
+                  "citationRoman": "suvīraḥ",
+                  "deva": "सुवीरः",
+                  "gloss": "The mighty hero",
+                  "analysis": "su — good; well · vīra — hero; valiant one · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rucirāṅgadaḥ",
+                  "citationRoman": "rucirāṅgadaḥ",
+                  "deva": "रुचिराङ्गदः",
+                  "gloss": "He of gleaming armlets",
+                  "analysis": "rucira — beautiful; radiant · aṅgada — armlet · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "janano",
+                  "citationRoman": "jananaḥ",
+                  "deva": "जननः",
+                  "gloss": "He who brings beings to birth",
+                  "analysis": "janana — begetter; producer of beings · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "janajanmādir",
+                  "citationRoman": "jana-janmādiḥ",
+                  "deva": "जन-जन्मादिः",
+                  "gloss": "Source of every birth",
+                  "analysis": "janajanmādi — the source of the birth of living beings · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhīmo",
+                  "citationRoman": "bhīmaḥ",
+                  "deva": "भीमः",
+                  "gloss": "The awe-inspiring one",
+                  "analysis": "bhīma — terrible; formidable · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhīmaparākramaḥ",
+                  "citationRoman": "bhīma-parākramaḥ",
+                  "deva": "भीम-पराक्रमः",
+                  "gloss": "He of fearsome valour",
+                  "analysis": "bhīma — terrible; formidable · parākrama — heroic power; valour · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
+            },
+            "stanza-107": {
+              "source": "शङ्खभृन्नन्दकी चक्री शार्ङ्गधन्वा गदाधरः ।\nरथाङ्गपाणिरक्षोभ्यः सर्वप्रहरणायुधः ॥",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "शङ्खभृन्नन्दकी",
+                  "wordIndices": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "text": "चक्री",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "शार्ङ्गधन्वा",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "गदाधरः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "रथाङ्गपाणिरक्षोभ्यः",
+                  "wordIndices": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "text": "सर्वप्रहरणायुधः",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "śaṅkhabhṛn nandakī cakrī śārṅgadhanvā gadādharaḥ rathāṅgapāṇir akṣobhyaḥ sarvapraharaṇāyudhaḥ",
+              "english": "{0:Bearer of the conch} · {1:Bearer of the sword Nandaka} · {2:Bearer of the discus} · {3:Bearer of the bow Śārṅga} · {4:Bearer of the mace} · {5:He with the chariot-wheel in his hand} · {6:The unshakable one} · {7:He for whom every implement is a weapon}",
+              "words": [
+                {
+                  "roman": "śaṅkhabhṛn",
+                  "citationRoman": "śaṅkhabhṛt",
+                  "deva": "शङ्खभृत्",
+                  "gloss": "Bearer of the conch Pāñcajanya",
+                  "analysis": "śaṅkha — conch · bhṛt — bearer; holder · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nandakī",
+                  "citationRoman": "nandakī",
+                  "deva": "नन्दकी",
+                  "gloss": "Bearer of the sword Nandaka",
+                  "analysis": "nandakī — The Lord's sword is called Nandaka · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cakrī",
+                  "citationRoman": "cakrī",
+                  "deva": "चक्री",
+                  "gloss": "Bearer of the discus Sudarśana",
+                  "analysis": "cakrī — discus-bearing · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śārṅgadhanvā",
+                  "citationRoman": "śārṅga-dhanvā",
+                  "deva": "शार्ङ्ग-धन्वा",
+                  "gloss": "Bearer of the bow Śārṅga",
+                  "analysis": "śārṅga — Śārṅga, Viṣṇu's bow · dhanvan — bow · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gadādharaḥ",
+                  "citationRoman": "gadādharaḥ",
+                  "deva": "गदाधरः",
+                  "gloss": "Bearer of the mace Kaumodakī",
+                  "analysis": "gadā — a mace; club; bludgeon · dhara — bearing; supporting · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rathāṅgapāṇir",
+                  "citationRoman": "rathāṅga-pāṇiḥ",
+                  "deva": "रथाङ्ग-पाणिः",
+                  "gloss": "He with the chariot-wheel in his hand",
+                  "analysis": "rathāṅga — chariot wheel, discus · pāṇi — hand · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "akṣobhyaḥ",
+                  "citationRoman": "akṣobhyaḥ",
+                  "deva": "अक्षोभ्यः",
+                  "gloss": "The unshakable one",
+                  "analysis": "akṣobhya — unflappable · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sarvapraharaṇāyudhaḥ",
+                  "citationRoman": "sarvapraharaṇāyudhaḥ",
+                  "deva": "सर्वप्रहरणायुधः",
+                  "gloss": "He for whom every implement is a weapon",
+                  "analysis": "sarva — all, every · praharaṇa — weapon, implement of attack · āyudha — weapon · nominative singular masculine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": true,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "14f78a7d494e8be04395c46a17f26468214e89ce00e1a5de7176a1d1ed22402e",
-          "inputHash": "68c915c1325543f9e52253d85af0ab17a61d227aa59d29fe5ca760418b02b7f5",
+          "inputHash": "e990a695fe9f5f89c2d190db03b8971b1b6febd7a6ad40ec01d1a22e87d792b8",
           "baseFeaturesHash": "b994cd1c1fc0da35d9480f1b99910e793bb30e106bccf08c54cfc16fde93a248",
-          "evidenceHash": "a429711962e4c4d9dfe1c659cdee33b732e7ffc4e31ff7631cb9100bf2b2f896"
+          "evidenceHash": "3e5057fbb1d00de245f6a5679f5fce2a6447994ae4f9c5ab0b510caa36ad42c8"
         }
       },
       "audio": {

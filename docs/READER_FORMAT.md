@@ -29,6 +29,9 @@ window.SONG_TIMINGS = [{ start, end }];
   mentioned. Optional: `sectionNotices`, `sourceNote`, `writerAttribution`, `originalPoet`,
   `singerGroup`, `ensemble`, `musicDirector`, `sourceUrl`. `adaptedSequenceIndices` marks a
   line that carries a Sāī form of an older poet's words.
+- A verse of names has `nameTable: true`. Each word then has a `gloss` of at most 34 characters shown
+  beside it, a `detail` sentence that opens on a tap, sometimes an `analysis` of its parts, and a
+  `citationRoman` form. Its timing entry has `names`, the start of each name in seconds.
 - Roman text is precomposed IAST (`ṛ`, not `r` with a combining ring). Never put local paths,
   review notes or extraction remarks in these files; they are public.
 

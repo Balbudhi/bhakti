@@ -346,7 +346,7 @@ let PAGE_SEQUENCE = window.SONG_SEQUENCE || null;
 let PAGE_TIMINGS = window.SONG_TIMINGS || null;
 // All readable text and occurrence controls exist immediately. Rich word links
 // are added only near the viewport, by estimated element cost rather than line
-// count (a name-table line can contain far more elements than a lyric line).
+// count (a verse of names can contain far more elements than a lyric line).
 const READER_CHUNK_BUDGET = 480;
 let readerChunks = [];
 let lineChunks = [];
@@ -365,8 +365,9 @@ function glossFor(words, indices) {
   return [...new Set(indices.map(index => words?.[index]?.gloss).filter(Boolean))].join(" · ");
 }
 
-function analysisFor(words, indices) {
-  return [...new Set(indices.map(index => words?.[index]?.analysis).filter(Boolean))].join(" · ");
+// A name's popup: what the short meaning beside it leaves out, then the parts of the word.
+function nameDetail(word) {
+  return [word?.detail, word?.analysis].filter(Boolean).join("\n");
 }
 
 function linkedWord(className, surface, indices, words, tooltip = undefined) {
@@ -431,19 +432,24 @@ function renderSourceWithSpans(source, sourceWords, words) {
   return html;
 }
 
-function renderNameTable(words, interactive = true) {
-  const cell = (className, text, index, tooltip) => interactive
-    ? linkedWord(className, text, [index], words, tooltip) : escapeHtml(text);
+// A verse of names: the verse as sung, then each name beside a meaning short enough to
+// read as it passes. The row being sung is marked by the playback clock.
+function renderNameVerse(line, interactive = true) {
+  const { words } = line;
+  const source = line.source.replace(/ (?=[।॥])/g, "\u00a0"); // a danda never starts a line
+  const names = words.map(word => ({ gloss: nameDetail(word) }));
+  const cell = (className, text, index) => interactive ? linkedWord(className, text, [index], names) : escapeHtml(text);
   const rows = words.map((word, index) => `
-    <div class="name-table-row" role="row">
-      <div class="name-table-cell name-table-deva" role="cell" lang="sa-Deva">${cell("ws", word.deva || "", index, analysisFor(words, [index]))}</div>
-      <div class="name-table-cell name-table-iast" role="cell" lang="sa-Latn">${cell("w", word.citationRoman || word.roman || "", index, analysisFor(words, [index]))}</div>
-      <div class="name-table-cell name-table-meaning" role="cell">${interactive ? linkedWord("we", word.gloss || "", [index], words, false) : escapeHtml(word.gloss || "")}</div>
+    <div class="name-row" role="row">
+      <div class="name-iast" role="cell" lang="sa-Latn">${cell("w", word.citationRoman || word.roman, index)}</div>
+      <div class="name-meaning" role="cell">${cell("we", word.gloss, index)}</div>
     </div>`).join("");
-  return `<div class="name-table" role="table" aria-label="Devanāgarī, IAST, and meanings">
-    ${rows}
-  </div>`;
+  return `<div class="line-source" lang="sa">${interactive ? renderSourceWithSpans(source, line.sourceWords, names) : escapeHtml(source)}</div>
+    <div class="name-list" role="table" aria-label="Names and meanings">${rows}
+    </div>`;
 }
+
+const isNameVerse = line => Boolean(line?.nameTable && line.words?.length);
 
 function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSeconds, adapted = false, label = "", interactive = true) {
   const repBadge = repeats && repeats > 1
@@ -453,14 +459,14 @@ function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSecon
     ? `<span class="adapted-badge" aria-label="Sai-specific adaptation">Sai adaptation</span>`
     : "";
   const startAttr = Number.isFinite(startSeconds) ? ` data-start="${startSeconds}"` : "";
-  const nameTable = Boolean(line.nameTable && line.words?.length && line.words.every(word => word.deva));
+  const nameVerse = isNameVerse(line);
   return `
-    <article class="line${nameTable ? " name-table-line" : ""}${adapted ? " is-adapted" : ""}" id="${instanceId}"${startAttr}>
+    <article class="line${nameVerse ? " name-verse" : ""}${adapted ? " is-adapted" : ""}" id="${instanceId}"${startAttr}>
       <button class="line-seek" type="button" aria-label="Play from this line" title="Play from this line">
         <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M7 5l12 7-12 7V5z" fill="currentColor"/></svg>
       </button>
       ${label ? `<div class="line-label">${escapeHtml(label)}</div>` : ""}
-      ${nameTable ? renderNameTable(line.words, interactive) : `
+      ${nameVerse ? renderNameVerse(line, interactive) : `
         ${line.source ? `<div class="line-source" lang="${escapeHtml(line.sourceLanguage || defaultSourceLanguage || "")}">${interactive ? renderSourceWithSpans(line.source, line.sourceWords, line.words) : escapeHtml(line.source)}</div>` : ""}
         <div class="line-roman">${interactive ? renderRomanWithSpans(line.roman, line.words) : escapeHtml(line.roman)}${repBadge}${adaptedBadge}</div>
         <div class="line-english">${interactive ? renderEnglishWithSpans(line.english, line.words) : escapeHtml(line.english.replace(/\{[\d,\s]+:([^}]*)\}/g, "$1"))}</div>`}
@@ -669,9 +675,16 @@ function readerIsVisible() {
 
 function estimatedLineElements(line) {
   const words = line?.words || [];
-  if (line?.nameTable && words.length && words.every(word => word.deva)) return 8 + words.length * 7;
+  if (isNameVerse(line)) return 10 + words.length * 5 + (line.sourceWords?.length || 0);
   return 8 + words.length + (line?.sourceWords?.length || 0)
     + (line?.english?.match(/\{[\d,\s]+:/g)?.length || 0);
+}
+
+// An unvisited chunk reserves this many ordinary lines, so a far seek lands close.
+function chunkHeightInLines({ seq, lines }, { start, end }) {
+  let height = 0;
+  for (let index = start; index < end; index++) height += isNameVerse(lines[seq[index].ref]) ? 2.2 : 1;
+  return Math.round(height * 10) / 10;
 }
 
 function enhanceReaderChunk(chunk) {
@@ -683,7 +696,7 @@ function enhanceReaderChunk(chunk) {
     const article = document.getElementById(`ln-${index}-${chunk.context.seq[index].ref}`);
     if (!article) continue;
     template.innerHTML = renderLineRange(chunk.context, index, index + 1);
-    const selector = ".line-source, .line-roman, .line-english, .name-table-cell";
+    const selector = ".line-source, .line-roman, .line-english, .name-iast, .name-meaning";
     const replacements = template.content.querySelectorAll(selector);
     article.querySelectorAll(selector).forEach((layer, layerIndex) => {
       if (layer.dataset.enhanced) return;
@@ -752,7 +765,7 @@ function render() {
   if (start < context.seq.length) addChunk(context.seq.length);
   root.replaceChildren();
   root.insertAdjacentHTML("beforeend", readerChunks.map(chunk =>
-    `<div class="lyric-chunk" style="--lyric-chunk-lines:${chunk.end - chunk.start}">${renderLineRange(context, chunk.start, chunk.end, chunk.complete)}</div>`
+    `<div class="lyric-chunk" style="--lyric-chunk-lines:${chunkHeightInLines(context, chunk)}">${renderLineRange(context, chunk.start, chunk.end, chunk.complete)}</div>`
   ).join(""));
   root.querySelectorAll(":scope > .lyric-chunk").forEach((element, index) => { readerChunks[index].element = element; });
   observeReaderChunks();
@@ -781,7 +794,7 @@ function ensureTooltip() {
 }
 
 function highlightedWordRects(anchor) {
-  const line = anchor.closest(".line");
+  const line = anchor.closest(".name-row") || anchor.closest(".line"); // a name's meaning opens beside its own row
   const nodes = line ? [...line.querySelectorAll(".word-link.is-hi")] : [anchor];
   if (!nodes.includes(anchor)) nodes.push(anchor);
   return nodes.flatMap(node => [...node.getClientRects()]).filter(rect =>
@@ -1084,18 +1097,37 @@ function activeTimingIndex(timings, time) {
 // on screen between centered lines, even when their heights differ.
 const LYRIC_GLIDE_MS = 200;
 let cancelLyricGlide = null;
+const READER_CLEAR_TOP = 72, READER_CLEAR_BOTTOM = 104;
+function readerView(element) {
+  const scroller = element.closest(".app-scroll");
+  return {
+    owner: scroller || window,
+    start: scroller ? scroller.scrollTop : window.scrollY,
+    height: scroller ? scroller.clientHeight : window.innerHeight,
+    top: scroller ? scroller.getBoundingClientRect().top : 0,
+    limit: (scroller || document.documentElement).scrollHeight,
+  };
+}
+
+// The name being sung must stay in the clear space when its verse is taller than the screen.
+function keepNameInView(row) {
+  const { owner, start, height, top } = readerView(row);
+  const box = row.getBoundingClientRect();
+  if (box.top - top >= READER_CLEAR_TOP && box.bottom - top <= height - READER_CLEAR_BOTTOM) return;
+  const far = box.bottom < top - height || box.top > top + 2 * height;
+  owner.scrollTo({ top: start + box.top - top - READER_CLEAR_TOP,
+    behavior: far || window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+}
+
 function scrollReaderArticle(article, previous = null) {
   cancelLyricGlide?.();
   if (!article) return;
-  const scroller = article.closest(".app-scroll");
-  const owner = scroller || window;
-  const start = scroller ? scroller.scrollTop : window.scrollY;
-  const height = scroller ? scroller.clientHeight : window.innerHeight;
-  const top = scroller ? scroller.getBoundingClientRect().top : 0;
-  const limit = (scroller || document.documentElement).scrollHeight - height;
+  const { owner, start, height, top, limit } = readerView(article);
   const box = article.getBoundingClientRect();
   const center = rect => rect.top + rect.height / 2;
-  const target = Math.max(0, Math.min(limit, start + center(box) - top - height / 2));
+  const tall = article.classList.contains("name-verse") && box.height > height - READER_CLEAR_TOP - READER_CLEAR_BOTTOM;
+  const target = Math.max(0, Math.min(limit - height,
+    start - top + (tall ? box.top - READER_CLEAR_TOP : center(box) - height / 2)));
   const move = y => owner.scrollTo({ top: y, behavior: "instant" });
   if (!box.height) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -1151,7 +1183,23 @@ function setupKaraoke() {
   let singing = null;
   let followedIdx = -1;
   let highlighted = null;
+  let sungName = null;
   let running = false;
+  // Within a verse of names, mark the one being sung.
+  const markName = (timing, time) => {
+    const starts = timing?.names;
+    let row = null;
+    if (starts && singing) {
+      let index = starts.length - 1;
+      while (index > 0 && starts[index] > time) index--;
+      row = singing.querySelectorAll(".name-row")[index] || null;
+    }
+    if (row === sungName) return;
+    sungName?.classList.remove("is-sung");
+    sungName = row;
+    row?.classList.add("is-sung");
+    if (row && lyricsFollowPlayback && running && !cancelLyricGlide) keepNameInView(row);
+  };
   const updateKaraoke = () => {
     if (!readerIsVisible()) return;
     const timings = PAGE_TIMINGS || [];
@@ -1163,6 +1211,7 @@ function setupKaraoke() {
       singing = ensureRenderedThrough(index);
       singing?.classList.add("is-singing");
     }
+    markName(timings[index], time);
     // Only the visual target leads. Never cut the last line short or
     // anticipate an empty instrumental, a paused seek or a buffering clock.
     let target = index;
@@ -1205,7 +1254,8 @@ function setupKaraoke() {
     activeIdx = followedIdx = -1;
     singing?.classList.remove("is-singing");
     highlighted?.classList.remove("is-highlighted");
-    singing = highlighted = null;
+    sungName?.classList.remove("is-sung");
+    singing = highlighted = sungName = null;
     startKaraokeClock();
   };
   readerClock = { refresh() {

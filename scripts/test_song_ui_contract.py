@@ -125,17 +125,13 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('matchMedia?.("(hover: hover) and (pointer: fine)")', script)
         self.assertIn('if (hasRealHover)', script)
 
-    def test_vishnu_name_table_uses_analysis_hover_not_visible_meaning(self) -> None:
+    def test_vishnu_names_have_a_meaning_to_read_and_a_fuller_one_to_open(self) -> None:
         import json
         import subprocess
 
-        script_path = ROOT / "assets" / "song.js"
-        reader = script_path.read_text(encoding="utf-8")
-        self.assertIn("function analysisFor(words, indices)", reader)
-        self.assertIn('linkedWord("we", word.gloss || "", [index], words, false)', reader)
         node = (
             "global.window={};require(process.argv[1]);"
-            "process.stdout.write(JSON.stringify(window.SONG_LINES));"
+            "process.stdout.write(JSON.stringify([window.SONG_META,window.SONG_LINES,window.SONG_SEQUENCE,window.SONG_TIMINGS]));"
         )
         raw = subprocess.run(
             ["node", "-e", node, str(ROOT / "songs" / "vishnu-sahasranama" / "data.js")],
@@ -143,21 +139,20 @@ class SongUiContractTests(unittest.TestCase):
             text=True,
             capture_output=True,
         ).stdout
-        lines = json.loads(raw)
-        names = [word for line in lines.values() if line.get("nameTable") for word in line["words"]]
-        self.assertEqual(len(names), 1000)
+        meta, lines, sequence, timings = json.loads(raw)
+        verses = [(lines[entry["ref"]], timing) for entry, timing in zip(sequence, timings) if lines[entry["ref"]].get("nameTable")]
+        names = [word for line, _ in verses for word in line["words"]]
+        self.assertEqual((len(verses), len(names)), (107, 1000))
         for word in names:
-            self.assertTrue(word.get("analysis"))
-            self.assertNotEqual(word["analysis"], word.get("gloss"))
-        ksetrajna = next(word for word in names if word.get("citationRoman") == "kṣetrajñaḥ")
-        self.assertEqual(
-            ksetrajna["analysis"],
-            "kṣetra — field · jña — knowing; knower · nominative singular masculine",
-        )
-        self.assertEqual(
-            ksetrajna["gloss"],
-            "Knower of the body, the field of experience",
-        )
+            self.assertLessEqual(len(word["gloss"]), 34, "a listener has about a second")
+            self.assertGreater(len(word["detail"]), len(word["gloss"]))
+        for line, timing in verses:
+            starts = timing["names"]
+            self.assertEqual(len(starts), len(line["words"]))
+            self.assertEqual(starts, sorted(set(starts)))
+            self.assertTrue(timing["start"] <= starts[0] and starts[-1] < timing["end"])
+        self.assertEqual(meta["translator"], "")
+        self.assertIn("written for this site", meta["sourceNote"])
 
     def test_the_generator_still_reproduces_every_committed_song_page(self) -> None:
         """Compare complete templates before assembly assigns final content hashes.
