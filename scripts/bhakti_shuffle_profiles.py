@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import copy
 import hashlib
+import song_moves
 from functools import cache
 import json
 import math
@@ -274,7 +275,7 @@ def reviewed_subject_tag_revision(root, slug, reader, record, *, prior_tags):
     """
     root = Path(root)
     policy, reviews, taxonomy = _configuration(root)
-    queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+    queue_id = song_moves.queue_id(slug)
     if (not isinstance(record, dict) or record.get('slug') != slug
             or record != reviews['profiles'].get(queue_id)):
         raise ValueError('subject tag revision must retain the stored assessment record')
@@ -319,7 +320,7 @@ def reviewed_retag_semantic(root, slug, reader, record, *, prior_tags):
     from tag_taxonomy import apply_reviewed_subject_tags
     root = Path(root)
     policy, reviews, taxonomy = _configuration(root)
-    queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+    queue_id = song_moves.queue_id(slug)
     if (not isinstance(record, dict) or record.get('slug') != slug
             or record != reviews['profiles'].get(queue_id)):
         raise ValueError('retag must retain the stored assessment record')
@@ -457,7 +458,7 @@ def reviewed_editorial_text_revision(root, slug, reader, record):
     """Prepare only an amendment from a real stored assessment and repair receipt."""
     root = Path(root)
     policy, reviews, taxonomy = _configuration(root)
-    queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+    queue_id = song_moves.queue_id(slug)
     if (not isinstance(record, dict) or record.get('slug') != slug
             or record != reviews['profiles'].get(queue_id)):
         raise ValueError('text revision must retain the stored assessment record')
@@ -764,7 +765,7 @@ def _configuration(root):
         raise ValueError('shuffle profile configuration schema invalid')
     for queue_id, slug in policy['legacySongs'].items():
         if (not isinstance(slug, str) or Path(slug).name != slug
-                or hashlib.blake2s(slug.encode(), digest_size=4).hexdigest() != queue_id):
+                or song_moves.queue_id(slug) != queue_id):
             raise ValueError('legacy policy song identity invalid')
     return policy, reviews, taxonomy
 
@@ -801,7 +802,7 @@ def require_song_profile(root, slug, reader):
     if not enabled(root):
         return None
     policy, reviews, taxonomy = _configuration(root)
-    queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+    queue_id = song_moves.queue_id(slug)
     required = policy['legacySongs'].get(queue_id) != slug
     try:
         media_hash = recording_sha256(root, slug, reader)
@@ -833,7 +834,7 @@ def build_public_profiles(root, catalogue):
     slugs = [row['slug'] for row in catalogue]
     if len(set(ids)) != len(ids) or len(set(slugs)) != len(slugs):
         raise ValueError('duplicate catalogue profile identity')
-    if any(hashlib.blake2s(row['slug'].encode(), digest_size=4).hexdigest() != row['queueId'] for row in catalogue):
+    if any(song_moves.queue_id(row['slug']) != row['queueId'] for row in catalogue):
         raise ValueError('catalogue profile identity differs from song')
     actual_slugs = {path.parent.name for path in (root / 'songs').glob('*/data.js')}
     if set(slugs) != actual_slugs:
@@ -911,7 +912,7 @@ def store_reviewed_profile(root, slug, reader, media_hash, record):
     root = Path(root)
     with boundary_transaction(root / 'data'):
         policy, reviews, taxonomy = _configuration(root)
-        queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+        queue_id = song_moves.queue_id(slug)
         record = copy.deepcopy(record)
         previous = reviews['profiles'].get(queue_id, {})
         incoming, existing = record.get('semantic'), previous.get('semantic')

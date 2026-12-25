@@ -474,10 +474,10 @@ function creditNames(value, group = false) {
   return [...new Set(names.map(name => name.trim()).filter(Boolean))];
 }
 
-function libraryButton(kind, tag, text = tag) {
+function libraryButton(kind, tag, text = tag, after = "") {
   const label = text === tag ? kind : text;
   const isTag = kind === "subject" || kind === "language";
-  const content = isTag ? `<span class="song-tag ${kind}-tag">${escapeHtml(text)}</span>` : escapeHtml(text);
+  const content = isTag ? `<span class="song-tag ${kind}-tag">${escapeHtml(text)}</span>` : `<span>${escapeHtml(text)}</span>${after}`;
   return `<button type="button" class="${isTag ? "song-tag-filter" : "credit-filter"}" data-library-kind="${kind}" data-tag="${escapeHtml(tag)}"
     aria-label="Show songs · ${escapeHtml(label)} · ${escapeHtml(tag)}">${content}</button>`;
 }
@@ -600,9 +600,13 @@ function renderSongMeta() {
       if (names.length > 1) return role === "Music" ? role : role + "s";
       return choices.length > 1 && kind(role) ? libraryButton(kind(role), names[0], role) : escapeHtml(role);
     }).join(" · ");
-    const links = names.map(name => choices.length === 1 ? libraryButton(choices[0], name) : escapeHtml(name));
-    const text = links.length === 1 ? links[0] : links.slice(0, -1).join(", ")
-      + (links.length > 2 ? ", and " : " and ") + links.at(-1);
+    // A line may break after any button, so each comma stays inside its name's box.
+    const links = names.map((name, index) => {
+      const comma = names.length > 2 && index < names.length - 1 ? "," : "";
+      return choices.length === 1 ? libraryButton(choices[0], name, name, comma)
+        : `<span class="credit-name">${escapeHtml(name)}${comma}</span>`;
+    });
+    const text = links.length === 1 ? links[0] : `${links.slice(0, -1).join(" ")} and ${links.at(-1)}`;
     return `<div class="song-credit-entry"><dt>${labels}</dt><dd>${text}</dd></div>`;
   }).join("");
   const tags = [

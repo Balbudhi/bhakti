@@ -262,6 +262,7 @@ when the evidence settles it.
 channel, uploader, label, producer, director, film-wide roster or appearance in a video does not
 establish who sang or composed. Voice similarity is only support, and only after showing it
 separates that group of singers. A name sung in the words is not by itself the author.
+A description such as “21 Brahmins”, “chorus” or “Vedic pundits” is not a name: leave the role blank.
 
 Credit the poet the tradition names, without caveat. Never write “Traditional”. A poet of
 another version did not write this one. If a role is unknown leave it blank and move on: five
@@ -286,6 +287,12 @@ for the song. The spelling comes from the slug, then the aliases, then the IAST.
 
 - Choose a slug in the common spelling of the title: `vaishnav-jan-to`, not
   `vaisnav-jan-to` or a shortened name.
+  Never put a description of the performers or an organisation in it.
+- To change a published address, rename the folder, add `"old": "new"` to
+  `data/song_moves.json`, and rename the slug in `data/media.json`,
+  `data/queue_numbers.json`, `data/subject-tag-review.json` and
+  `data/shuffle-profile-reviews.json`. The old address then redirects and shared queues keep
+  working.
 - Put the usual spelling first in `aliases:`, then real alternatives. Do not pad the
   list with keywords.
 - If the printed title is still not how people write it, set `searchTitle: Vaishnav Jan To`

@@ -21,6 +21,7 @@ import concurrent.futures
 import copy
 import difflib
 import hashlib
+import song_moves
 import bhakti_shuffle_profiles
 import json
 import math
@@ -5942,16 +5943,18 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
             continue
         if len(names) > 1:
             role = role if role == "Music" else role + "s"
-            text = ", ".join(names[:-1]) + (", and " if len(names) > 2 else " and ") + names[-1]
-            rows.append(([role], text))
+            # Each comma stays inside its name's box, so no line can start with one.
+            comma = "," if len(names) > 2 else ""
+            boxes = [f'<span class="credit-name">{escape(name)}{comma}</span>' for name in names[:-1]]
+            rows.append(([role], f'{" ".join(boxes)} and <span class="credit-name">{escape(names[-1])}</span>'))
         else:
             name = names[0]
             if name not in solo:
                 solo[name] = []
-                rows.append((solo[name], name))
+                rows.append((solo[name], f'<span class="credit-name">{escape(name)}</span>'))
             solo[name].append(role)
     credits = "".join(
-        f'<div class="song-credit-entry"><dt>{escape(" · ".join(roles))}</dt><dd>{escape(text)}</dd></div>'
+        f'<div class="song-credit-entry"><dt>{escape(" · ".join(roles))}</dt><dd>{text}</dd></div>'
         for roles, text in rows
     )
     tags = "".join(
@@ -6058,7 +6061,7 @@ def catalogue_sort_key(entry: dict[str, Any]) -> tuple[str, str, str, str, str]:
 def catalogue_entry(song_dir: Path, meta: dict[str, Any]) -> dict[str, Any]:
     entry = {
         "slug": song_dir.name,
-        "queueId": hashlib.blake2s(song_dir.name.encode("utf-8"), digest_size=4).hexdigest(),
+        "queueId": song_moves.queue_id(song_dir.name),
         "title": str(meta.get("title") or song_dir.name.replace("-", " ").title()),
         "credit": str(meta.get("credit") or ""),
         "languageTags": list(meta.get("languages") or []),

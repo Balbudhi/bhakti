@@ -56,6 +56,13 @@ class MusicDirectionTests(unittest.TestCase):
         javascript=Credits(js_markup(meta)).rows
         self.assertEqual(python,javascript,'server and live reader credit roles agree')
         return python
+    def test_no_line_can_start_with_a_comma(self):
+        """A line may break beside a button or name box, so punctuation stays inside it."""
+        for field in ('singer', 'composer'):
+            meta = {'title':'T', field:'Uma Mohan & Gayatri & Krupa'}
+            self.assertEqual(self.rows(meta)[0]['person'], 'Uma Mohan, Gayatri, and Krupa')
+            for markup in (bp.page_html(meta,'fixture'), js_markup(meta)):
+                self.assertNotRegex(markup, r'(?:</button>|</span>)\s*,(?!</button>)')
     def test_source_roles_do_not_become_public_credits(self):
         extra = {'ensemble':'Label',
                  'vocalist':'Legacy', 'translator':'Other', 'translatorAttribution':'New role'}

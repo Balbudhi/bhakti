@@ -208,7 +208,9 @@ html, body {
   letter-spacing: 0.015em;
   line-height: 1.25;
   margin: 0;
+  text-wrap: balance;
 }
+.credit-name { display: inline-block; max-width: 100%; }
 .credit-filter, .song-tag-filter {
   appearance: none;
   background: none;
@@ -221,14 +223,14 @@ html, body {
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-.credit-filter { position: relative; text-underline-offset: .19em; }
+.credit-filter { position: relative; max-width: 100%; text-underline-offset: .19em; }
 .song-tag-filter { display: inline-flex; align-items: center; justify-content: center; }
 .credit-filter:focus-visible, .song-tag-filter:focus-visible {
   outline: 2px solid var(--kh-ink);
   outline-offset: 2px;
 }
 @media (hover: hover) and (pointer: fine) {
-  .credit-filter:hover { text-decoration: underline; }
+  .credit-filter:hover > span { text-decoration: underline; }
   .song-tag-filter:hover .song-tag { border-color: currentColor; }
 }
 .song-meta-tags {

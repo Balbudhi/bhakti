@@ -10,7 +10,7 @@ check every original feature against the corrected meaning before retaining it.
 from __future__ import annotations
 import argparse
 import copy
-import hashlib
+import song_moves
 import json
 from pathlib import Path
 
@@ -36,7 +36,7 @@ def refresh(root, slugs, *, apply=False):
     for slug in slugs:
         source = snapshot(root / 'songs' / slug / 'data.js').decode('utf-8')
         reader = profiles.parse_javascript_sources({slug: source})[slug]
-        queue_id = hashlib.blake2s(slug.encode(), digest_size=4).hexdigest()
+        queue_id = song_moves.queue_id(slug)
         stored = reviews['profiles'].get(queue_id)
         amendment = profiles.reviewed_editorial_text_revision(root, slug, reader, stored)
         record = copy.deepcopy(stored)

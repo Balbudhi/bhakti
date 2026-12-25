@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Rudrī Pāṭha: Śrī Rudram",
   "subtitle": "Śiva",
-  "credit": "21 Brahmins",
-  "pageCredit": "21 Brahmins",
+  "credit": "",
+  "pageCredit": "",
   "writer": "",
-  "singer": "21 Brahmins",
+  "singer": "",
   "composer": "",
   "languages": [
     "Sanskrit"
