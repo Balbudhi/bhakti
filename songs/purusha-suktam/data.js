@@ -24,6 +24,7 @@ window.SONG_META = {
     "Purusa Suktam",
     "Visnu"
   ],
+  "titleScript": "पुरुष सूक्तम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4910ffb4b653c290fb1485d09f1c8d24c29f1824d9d0be2b70d70249f45af452.m4a",

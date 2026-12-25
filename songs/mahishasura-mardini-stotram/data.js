@@ -26,6 +26,7 @@ window.SONG_META = {
     "Durga",
     "Sakti"
   ],
+  "titleScript": "महिषासुरमर्दिनी स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/92f7dbda0f6c2ab9c4fd7343b3f9e5f06c2beafe770b73211f5f5f17ce55c0cb.m4a",

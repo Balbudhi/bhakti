@@ -25,6 +25,7 @@ window.SONG_META = {
     "Durga"
   ],
   "searchTitle": "Apaduddharashtakam",
+  "titleScript": "आपदुद्धाराष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8a04d2be69c5ef7ea5562943554b7884204bc9883acf6b1980931968844c00a8.m4a",

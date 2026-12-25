@@ -24,6 +24,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva"
   ],
+  "titleScript": "दक्षिणामूर्ति स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c28f6f3f57c1dcad928b1e0e764d7b56e337e14da92fabd35bc268ac4598b018.m4a",

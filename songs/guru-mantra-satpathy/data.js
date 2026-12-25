@@ -23,6 +23,7 @@ window.SONG_META = {
     "Satpathy Baba",
     "Chandra Bhanu Satpathy"
   ],
+  "titleScript": "गुरु मन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8e712bd51ba9e770c47b225ffcaac1500844ca6f4ba7c2cf750816cab4bf4f04.m4a",

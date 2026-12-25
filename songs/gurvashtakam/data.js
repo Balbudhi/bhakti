@@ -24,6 +24,7 @@ window.SONG_META = {
     "Gurvastakam",
     "Adi Sankaracarya"
   ],
+  "titleScript": "गुर्वष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a0651e35202b0ef31e5c170d30f1b3375336f33fd895133a0a5f822323c0bf55.m4a",

@@ -23,6 +23,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva"
   ],
+  "titleScript": "सुवर्णमाला स्तुति",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5d752e05dfaa219fcdfbe1cb930c4c630ca7c370436eb77342ea58cd59bdd793.m4a",

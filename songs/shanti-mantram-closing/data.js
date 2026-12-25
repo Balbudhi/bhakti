@@ -22,6 +22,7 @@ window.SONG_META = {
     "Santi Mantra: Closing"
   ],
   "searchTitle": "Shanti Mantra Closing",
+  "titleScript": "शान्ति मन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4d59c3695e60caf85e33431f9f9c372529fa8e2e9b746ed357af2875b7bf5794.m4a",

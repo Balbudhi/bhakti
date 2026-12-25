@@ -24,6 +24,7 @@ window.SONG_META = {
     "Upasani Baba Maharaj",
     "Sirdi Sai"
   ],
+  "titleScript": "श्री साईनाथ महिम्न स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9aa96429c59993f830b3a0133f3996aa5d4bc7348a65e96b9343f720cbb15455.mp3",

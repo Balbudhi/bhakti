@@ -28,6 +28,7 @@ window.SONG_META = {
     "Sakti"
   ],
   "sourceNote": "Kālikā Purāṇa 59.12–22.",
+  "titleScript": "श्री दुर्गादेवी ध्यानम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b97359dc9aa91f05880d3519d38d953b54fb9fe06bab7c86088c1574ff7476e9.m4a",

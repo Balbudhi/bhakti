@@ -24,6 +24,7 @@ window.SONG_META = {
     "Vallabhacarya",
     "Krsna"
   ],
+  "titleScript": "मधुराष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a0eb073efd321be079e09c52b36e4b8d515a1e214842fecc2ca49bea18ba3ab6.m4a",

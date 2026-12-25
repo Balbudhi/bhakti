@@ -26,6 +26,7 @@ window.SONG_META = {
     "Krsna",
     "Visnu"
   ],
+  "titleScript": "अच्युताष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/56676567aa4918a1c4ddcbd777eaf4b7168cacbd304d958b9a7b00255b0c191b.m4a",

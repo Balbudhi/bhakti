@@ -270,9 +270,10 @@ part of adding a song, and nearly all of it is automatic. Two titles do two jobs
 | | Example | Where it shows |
 |---|---|---|
 | Heading (`title:`) | Vaiṣṇav Jan To | On the page, in the library and in shared links. Reviewed IAST, nothing added |
-| Webpage title | Vaishnav Jan To – Lyrics, Meaning & Translation | The search result, and the browser tab when the page is opened directly |
+| Webpage title | Vaishnav Jan To – વૈષ્ણવ જન તો – Lyrics & Translation | The search result, and the browser tab when the page is opened directly |
 
-The webpage title is the text search engines show, so it uses the spelling people type.
+The webpage title is the text search engines show, so it has the spelling people type,
+the title in the song's own script, and “Lyrics & Translation”. Add nothing else to it.
 Never put that spelling, or words like “lyrics”, in the heading.
 
 `build` prints the webpage title and description. Read them once, as someone looking
@@ -284,6 +285,10 @@ for the song. The spelling comes from the slug, then the aliases, then the IAST.
   list with keywords.
 - If the printed title is still not how people write it, set `searchTitle: Vaishnav Jan To`
   in `song.txt`. For a song without `song.txt`, set `searchTitle` in `SONG_META`.
+- The title in its own script is taken from the sung words. When the title is never sung,
+  as with many hymn names, `build` stops and asks for it. Add, for example,
+  `titleScript: हनुमान चालीसा`, using the script and spelling of the song's own lyrics.
+  Songs without `song.txt` have theirs in `data/title-scripts.json`.
 
 The build also writes the full lyrics and translation into the page itself, adds the song
 to the sitemap, and names the singer when two songs share a title. The deployment tells Bing

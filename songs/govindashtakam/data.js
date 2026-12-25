@@ -22,6 +22,7 @@ window.SONG_META = {
     "Svami Brahmananda",
     "Krsna"
   ],
+  "titleScript": "गोविन्दाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7548c6c4fbd6982abe6206d2e1fb94a41723c96b93373056e3119f1a8fcc8e18.m4a",

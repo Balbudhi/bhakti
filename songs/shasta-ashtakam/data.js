@@ -24,6 +24,7 @@ window.SONG_META = {
     "Harivarasanam (Sasta Astakam)"
   ],
   "writerAttribution": "Poet",
+  "titleScript": "हरिवरासनम् शास्ता अष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/486180e1d2aa364031090d990881a0fa58a36e557c432070f5006d9d5d5a9f8d.m4a",

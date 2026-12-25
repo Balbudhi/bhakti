@@ -24,6 +24,7 @@ window.SONG_META = {
     "Sahana Vavatu",
     "Saha Navavatu"
   ],
+  "titleScript": "ब्रह्मानन्द मीमांसा",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1c814b99304105ce9e3e0fb7ebc199b585498796ca71e89306001f6d6e36d17f.m4a",

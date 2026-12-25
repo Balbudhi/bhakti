@@ -28,6 +28,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Sakti"
   ],
+  "titleScript": "भवान्यष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b28a1c96b302211e5da6e288935cc606e966847add757140e8bd4b3acbdd9004.m4a",

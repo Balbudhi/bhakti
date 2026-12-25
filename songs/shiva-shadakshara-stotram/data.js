@@ -22,6 +22,7 @@ window.SONG_META = {
     "Sivasadaksara Stotram",
     "Siva"
   ],
+  "titleScript": "शिवषडक्षर स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6d4a1ceddfd6f3e05967703ca9a3372a0be650474ec2e9e15806a3eecce8e478.m4a",

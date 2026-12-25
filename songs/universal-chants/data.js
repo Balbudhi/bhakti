@@ -46,6 +46,7 @@ window.SONG_META = {
     "Rama",
     "Krsna"
   ],
+  "titleScript": "यूनिवर्सल चैंट्स",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a436ebacea7948916e5b08555b658bb00a794a363144b9dfc7adcf12d8a8b1f.m4a",

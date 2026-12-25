@@ -25,6 +25,7 @@ window.SONG_META = {
     "Siva",
     "Munisvara"
   ],
+  "titleScript": "महामुनीश्वर मन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/252a8a43b0ef53ab58a603bda764a5e52c2a968fede157486c88fbf0edbbcb5a.m4a",

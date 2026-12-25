@@ -24,6 +24,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva"
   ],
+  "titleScript": "शिव मानस पूजा",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/302a591459791aab95eb1db8f828e542849f5a644bf9468b464ea774399264c8.m4a",

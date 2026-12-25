@@ -23,6 +23,7 @@ window.SONG_META = {
     "Santi Mantra: Opening"
   ],
   "searchTitle": "Shanti Mantra Opening",
+  "titleScript": "शान्ति मन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2ddd9cb37166c05f11aa3baf98fd3c948f2bf333a1d0fe5b7141d7b439727d8e.m4a",

@@ -24,6 +24,7 @@ window.SONG_META = {
     "Siva"
   ],
   "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa 108.",
+  "titleScript": "रुद्राष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/85ee05ea12f1628e2dd334398cbdf36f3e6984a4918fc3d7841390ea89596acd.m4a",

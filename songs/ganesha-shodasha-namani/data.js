@@ -23,6 +23,7 @@ window.SONG_META = {
     "Sri Ganesa Sodasanamani",
     "Ganesa"
   ],
+  "titleScript": "श्री गणेश षोडशनामानि",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/371ba5e83381665dd6438451dd6d2eded63a08f6cfa198e5f2fe3baf9a7aa9ff.m4a",

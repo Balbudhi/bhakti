@@ -26,6 +26,7 @@ window.SONG_META = {
     "Laksmi",
     "Sakti"
   ],
+  "titleScript": "श्री सूक्तम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d3d6f139616c7c282946f0c061e854d20f7f844d9b52c2014dd4f1273c601868.m4a",

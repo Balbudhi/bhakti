@@ -21,6 +21,7 @@ window.SONG_META = {
     "Tam Suryam Pranamamyaham",
     "Surya"
   ],
+  "titleScript": "सूर्याष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e1cd0f3c4727bc7edde4416e795e57711d47a0dceaff7231b3c43d75bcfcc93c.m4a",

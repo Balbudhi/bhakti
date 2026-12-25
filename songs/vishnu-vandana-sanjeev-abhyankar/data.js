@@ -19,6 +19,7 @@ window.SONG_META = {
     "Visnu Vandana",
     "Visnu"
   ],
+  "titleScript": "विष्णु वन्दना",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/af0d0d44d496496927ef9bf85d00bc834289fd99561fdaf7c25e2afe0fc9dbbc.m4a",

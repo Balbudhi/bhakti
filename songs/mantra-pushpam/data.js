@@ -20,6 +20,7 @@ window.SONG_META = {
     "Taittiriya Aranyaka",
     "Mantra Puspam"
   ],
+  "titleScript": "मन्त्र पुष्पम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/867803e859f21eaf3b155820eb39a7b43800a27f27a4e21d566ac98b1cabb9c4.m4a",

@@ -24,6 +24,7 @@ window.SONG_META = {
     "Mrtyunjaya Stotram",
     "Siva"
   ],
+  "titleScript": "मृत्युञ्जय स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c88675782deb916a34469f9b3bbe4ec4684d12a5e06671e597646c6a5a0ca190.m4a",

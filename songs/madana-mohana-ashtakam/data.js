@@ -23,6 +23,7 @@ window.SONG_META = {
     "Sri Madanamohanastakam",
     "Krsna"
   ],
+  "titleScript": "श्री मदनमोहनाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/03e98ddb72bdbad92e43939a1fc84bb697fe06b9afff6b6735a342eb1913adfa.m4a",

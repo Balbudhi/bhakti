@@ -24,6 +24,7 @@ window.SONG_META = {
     "Visnu"
   ],
   "searchTitle": "Vishnu Shodasha Nama Stotram",
+  "titleScript": "विष्णु स्तुति विष्णु षोडशनामानि",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/16ac6671f1bea7a757426f14795f9d4a139b705b7c2ff25deccd7c87d7647d9a.m4a",

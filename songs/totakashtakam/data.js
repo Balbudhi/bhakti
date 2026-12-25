@@ -26,6 +26,7 @@ window.SONG_META = {
     "Totakacarya",
     "Adi Sankaracarya"
   ],
+  "titleScript": "तोटकाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7d2eba4fa2c8c01a7d3c0d358664cc1348534a5905e8c57c99e1a7541e117ba4.m4a",

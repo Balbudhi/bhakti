@@ -23,6 +23,7 @@ window.SONG_META = {
     "Krsnastakam",
     "Krsna"
   ],
+  "titleScript": "कृष्णाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ef1bb73c174bb35661d03d0d33a83205246d637848a5d8b2024fa634c190a5e7.m4a",

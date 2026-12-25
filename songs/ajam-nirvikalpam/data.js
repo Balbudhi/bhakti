@@ -25,6 +25,7 @@ window.SONG_META = {
     "Garga Rsi",
     "Ganesa"
   ],
+  "titleScript": "अजं निर्विकल्पम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/15e7d3db33e0a999e5447ce28bff6f4e4d666c415e28b899caba255acec91acb.m4a",

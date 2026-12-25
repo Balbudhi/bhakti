@@ -33,6 +33,7 @@ window.SONG_META = {
     "Sakti",
     "Visnu"
   ],
+  "titleScript": "सुप्रीम चैंट्स",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8388321255d32865db71922ecd6c7faebd7bd7edcb3f39147f471d6b6dfa2ec6.m4a",

@@ -24,6 +24,7 @@ window.SONG_META = {
     "Visvamitra",
     "Surya"
   ],
+  "titleScript": "गायत्री मन्त्र घनपाठ",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/43176320cd9784d214efa9a436a391f6c0215de5b8b5d39f906a50a1163bddc7.m4a",
