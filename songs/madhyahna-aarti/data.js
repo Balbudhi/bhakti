@@ -7052,7 +7052,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "marutaḥ pariveṣṭāro maruttasyavasan gṛhe",
+    "roman": "marutaḥ pariveṣṭāro maruttasyāvasan gṛhe",
     "english": "{0:“The Maruts, }{1:serving the food, }{3:dwelt }{4:in the house }{2:of Marutta,}",
     "words": [
       {
@@ -7074,7 +7074,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "avasan",
+        "roman": "āvasan",
         "gloss": "dwelt: third plural, past",
         "concept_key": "",
         "preserve_in_english": false

@@ -1,5 +1,93 @@
 window.BHAKTI_SONGS = [
   {
+    "slug": "ganesha-vandana-21-brahmins",
+    "queueId": "0fb59c76",
+    "title": "Gaṇapati Atharvaśīrṣa",
+    "credit": "21 Brahmins",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganapati Atharvashirsha",
+      "Ganesh Atharvashirsha",
+      "Ganapati Atharvasirsha Upanishad",
+      "Ganapathi Atharvashirsham",
+      "Ganapati Upanishad",
+      "Om Namaste Ganapataye",
+      "Tvameva Pratyaksham Tattvamasi",
+      "Bhadram Karnebhih",
+      "Ekadantaya Vidmahe",
+      "Ganesh Vandana",
+      "Ganesha Vandana",
+      "Ganesh Vandana by 21 Brahmins",
+      "Gananam Tva Ganapatim Havamahe",
+      "Vedic Chants",
+      "Ganapati Atharvasirsa",
+      "Ganesa"
+    ],
+    "writer": "",
+    "singer": "21 Brahmins",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 844
+  },
+  {
+    "slug": "rudri-patha-extended",
+    "queueId": "a1a33c0c",
+    "title": "Rudrī Pāṭha: Śrī Rudram",
+    "credit": "21 Brahmins",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Rudri Path",
+      "Rudri Paath",
+      "Rudri Patha",
+      "Sri Rudram",
+      "Shri Rudram",
+      "Rudram Chamakam",
+      "Namakam Chamakam",
+      "Rudra Prashna",
+      "Shatarudriya",
+      "Laghunyasam",
+      "Namaste Rudra Manyava",
+      "Rudri Path by 21 Brahmins",
+      "Rudri Patha: Sri Rudram",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "21 Brahmins",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1136a75e8e12acbf9828bd71513a20bc937d4e4debbc3d56d37584cfd4b16ee9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/398d66b055830d7ac1eaaca73709e5be0ae7f05eac8586ace065af55e9d4749f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 914
+  },
+  {
     "slug": "shyam-teri-bansi-pukare",
     "queueId": "7f54deb3",
     "title": "Śyām Terī Baṃsī Pukāre",
@@ -39,6 +127,48 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 519
+  },
+  {
+    "slug": "ashtami",
+    "queueId": "162306aa",
+    "title": "Aṣṭamī",
+    "credit": "Mangesh Kangane · Adarsh Shinde · Chinar-Mahesh",
+    "languageTags": [
+      "Marathi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā"
+    ],
+    "searchAliases": [
+      "Ashtami",
+      "Aai Jagdambe",
+      "Aai Jagadambe",
+      "Dharmaveer",
+      "Dharmaveer Mukkam Post Thane",
+      "Navdurga",
+      "Prathamam Shailputri",
+      "Ayi Giri Nandini",
+      "Astami",
+      "Sakti",
+      "Durga"
+    ],
+    "writer": "Mangesh Kangane",
+    "singer": "Adarsh Shinde",
+    "composer": "Chinar-Mahesh",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c6ab5ad954611d5c09fbfe9c699361ea02ba1375f2764bb86cd923aa59aab921.mp3",
+        "type": "audio/mpeg"
+      }
+    ],
+    "sectionPoets": [
+      "Mangesh Kangane",
+      "Ādi Śaṅkarācārya"
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 833
   },
   {
     "slug": "reham-nazar-sai-mere-sai",
@@ -2844,6 +2974,44 @@ window.BHAKTI_SONGS = [
     "queueNumber": 112
   },
   {
+    "slug": "brahma-jnanavali",
+    "queueId": "60a44308",
+    "title": "Brahmajñānāvalī",
+    "credit": "Ādi Śaṅkarācārya · Aparna Panshikar · Bhargav Mistry",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Brahma Jnanavali",
+      "Brahma Jnanavali Mala",
+      "Brahmajnanavalimala",
+      "Brahma Gyanavali Mala",
+      "Asangoham Asangoham",
+      "Asangoham Punah Punah",
+      "Satchidananda Rupoham",
+      "Aham Evaham Avyayah",
+      "Adi Shankaracharya",
+      "Bhargav Mistry sarod",
+      "Brahmajnanavali",
+      "Adi Sankaracarya"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Aparna Panshikar",
+    "composer": "Bhargav Mistry",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/25f315d0d9ab575d6ae693597f88bbc1408d0ab150ac3627268024701469a2ca.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e1023bc218bcd5bd71b0266a21ed2fc714f205332b06317b35090a0b1131165.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 837
+  },
+  {
     "slug": "yei-ho-vitthale",
     "queueId": "5427d051",
     "title": "Yeī Vo Viṭṭhale",
@@ -2889,6 +3057,41 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 369
+  },
+  {
+    "slug": "asato-ma-chants-of-india",
+    "queueId": "8a3fa29a",
+    "title": "Asato Mā",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Asato Ma Sadgamaya",
+      "Asatoma",
+      "Asato Maa",
+      "Tamaso Ma Jyotirgamaya",
+      "Mrityorma Amritam Gamaya",
+      "Pavamana Mantra",
+      "Brihadaranyaka Upanishad 1.3.28",
+      "Chants of India",
+      "Asato Ma"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6b79e8a7287f77518e68c862f6039746e7d276d522b3c90a9ef4cc61c6eb764c.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7d02905d9da187b90b5582315679b2d9982ef0d57cddcacf91a61001c464740c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 832
   },
   {
     "slug": "ik-onkar-mul-mantar",
@@ -3207,6 +3410,54 @@ window.BHAKTI_SONGS = [
     "queueNumber": 438
   },
   {
+    "slug": "shakradi-stuti",
+    "queueId": "06cf26ea",
+    "title": "Śakrādi Stuti",
+    "credit": "Vyāsa · Ashit Desai & Hema Desai",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Shakradi Stuti",
+      "Shakradaya Stuti",
+      "Sakradi Stuti",
+      "Sakradaya Stuti",
+      "Shakradayah Suragana",
+      "Devi Mahatmyam Chapter 4",
+      "Durga Saptashati Chapter 4",
+      "Chandi Path Adhyay 4",
+      "Ya Shri Svayam Sukritinam",
+      "Durge Smrita Harasi Bhitim",
+      "Shulena Pahi No Devi",
+      "Vyasa",
+      "Durga",
+      "Sakti"
+    ],
+    "writer": "Vyāsa",
+    "singer": "Ashit Desai & Hema Desai",
+    "composer": "Ashit Desai",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fd76241c8c43a375a9b7440997df7c4bfcb29b7fc31719d97cb01979d243f388.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c9f4e37997d2f545eeb64837d0cab5eb0d2fa54efed18aec0234d6cb813c3de2.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Ashit Desai",
+      "Hema Desai"
+    ],
+    "subtitle": "Durgā",
+    "queueNumber": 890
+  },
+  {
     "slug": "devi-aparadha-kshamapana-stotram",
     "queueId": "09c13e74",
     "title": "Devī Aparādha Kṣamāpana Stotram",
@@ -3258,6 +3509,49 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 390
+  },
+  {
+    "slug": "shanti-mantra-inside-the-kremlin",
+    "queueId": "3d876db8",
+    "title": "Śānti Mantra: Dyauḥ Śāntiḥ",
+    "credit": "Dadhyaṅ Ātharvaṇa · Ashit Desai & Ravindra Sathe & Ratna Mala & Hemangini Desai & Harihar Rao · Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Shanti Mantra",
+      "Om Dyauh Shantir Antariksham Shantih",
+      "Prithivi Shantir Apah Shantih",
+      "Vanaspatayah Shantih",
+      "Sarvam Shantih",
+      "Ananta Hari Om",
+      "Inside the Kremlin",
+      "Shukla Yajurveda 36.17",
+      "Santi Mantra: Dyauh Santih",
+      "Dadhyan Atharvana"
+    ],
+    "writer": "Dadhyaṅ Ātharvaṇa",
+    "singer": "Ashit Desai & Ravindra Sathe & Ratna Mala & Hemangini Desai & Harihar Rao",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/552a614926c1c1592059f728cf705646b24d17354f05c04e08e278cb9833360f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/67567da0260c25037140d4aee2415ed73bbff02480e6b19f217fe2a313dc8baa.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Ashit Desai",
+      "Ravindra Sathe",
+      "Ratna Mala",
+      "Hemangini Desai",
+      "Harihar Rao"
+    ],
+    "queueNumber": 894
   },
   {
     "slug": "kaha-dhundhu-sai",
@@ -3909,6 +4203,93 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 616
+  },
+  {
+    "slug": "narayana-kavacham",
+    "queueId": "60171a9b",
+    "title": "Nārāyaṇa Kavacam",
+    "credit": "Vyāsa · Bhagwat Acharya Shri Venu Gopal Goswamiji",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Narayana Kavacham",
+      "Narayan Kavach",
+      "Shri Narayan Kavach",
+      "Narayana Kavacha",
+      "Narayan Kavacham Paath",
+      "Om Harir Vidadhyan Mama Sarva Raksham",
+      "Bhagavatam",
+      "Bhagavata Purana",
+      "Narayana Kavacam",
+      "Vyasa",
+      "Visnu"
+    ],
+    "writer": "Vyāsa",
+    "singer": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/64d3bc85461f8625bb23e7ec5ffe2c8b1b86e044c5fe68b2c1668dabc522f32d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/66bf0c71fa7a683f69023f8cf7b89d70fab8f4087444f044d8c0ec634b5e589d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 867
+  },
+  {
+    "slug": "gajendra-moksha-stotram",
+    "queueId": "2f82d00c",
+    "title": "Gajendra Mokṣa Stotram",
+    "credit": "Vyāsa · Bhagwat Acharya Shri Venu Gopal Goswamiji",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Gajendra Moksha Stotram",
+      "Gajendra Moksh Stotra",
+      "Shree Gajendra Moksha Stotra",
+      "Gajendra Moksham",
+      "Gajendra Stuti",
+      "Gajendra Moksh Path",
+      "Evam Vyavasito Buddhya",
+      "Om Namo Bhagavate Tasmai",
+      "Bhagavatam",
+      "Bhagavata Purana",
+      "Hari Sharanam",
+      "Jivan Ka Maine Saunp Diya Sab Bhar Tumhare Hathon Mein",
+      "Gajendra Moksa Stotram",
+      "Vyasa",
+      "Visnu",
+      "Krsna"
+    ],
+    "writer": "Vyāsa",
+    "singer": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d97e0aa97297baf0bead91f5c5036deb2b92606a868ac8e2d396660a025fa6b9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ac759383e7c0d9952ad0d1abf288668f4878c60b637ff1d27af3732759a9ae56.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 908
   },
   {
     "slug": "bhagauti-astotar",
@@ -5209,6 +5590,94 @@ window.BHAKTI_SONGS = [
     "queueNumber": 367
   },
   {
+    "slug": "bhairavi-namostute",
+    "queueId": "edcc0c24",
+    "title": "Bhairavi Namo'stu Te",
+    "credit": "Sounds of Isha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Durgā"
+    ],
+    "searchAliases": [
+      "Bhairavi Namostute",
+      "Bhairavi Namosthute",
+      "Bhairavi Vandana",
+      "Shivaduti Svarupena",
+      "Narayani Stuti",
+      "Devi Mahatmyam",
+      "Durga Saptashati",
+      "Triveni",
+      "Navratri",
+      "Linga Bhairavi",
+      "Sounds of Isha",
+      "Sakti",
+      "Durga"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9807f4b3d1eaf4afd4f5225900607c5b7b313095034fa50e9ec4d024cc7d1691.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/24753cabc280971a2bf37184003ae64d126b564b6a1f8059bf9cd3f50e7e3eac.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śakti",
+    "queueNumber": 835
+  },
+  {
+    "slug": "devi-kavacham",
+    "queueId": "91ee8cae",
+    "title": "Devī Kavacam",
+    "credit": "Bhanumathi Narasimhan",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Devi Kavacham",
+      "Devi Kavach",
+      "Durga Kavach",
+      "Durga Kavacham",
+      "Chandi Kavach",
+      "Chandi Kavacham",
+      "Yad Guhyam Paramam Loke",
+      "Prathamam Shailaputri",
+      "Navadurga",
+      "Nine Names of Durga",
+      "Art of Living Devi Kavacham",
+      "Devi Kavacam",
+      "Durga",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Bhanumathi Narasimhan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5345bc76fa3c900b7556f12f3daab12c78e5a6845c5e680116c91c8836fbc1a3.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/97057bbad28b7eebf10615498fb7728164b82656b0e50727b24b090d87c861e2.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Durgā",
+    "queueNumber": 907
+  },
+  {
     "slug": "ahe-nila-saila",
     "queueId": "80dfee50",
     "title": "Āhe Nīḷa Śaiḷa",
@@ -6440,6 +6909,124 @@ window.BHAKTI_SONGS = [
     "queueNumber": 469
   },
   {
+    "slug": "dum-dum-durga",
+    "queueId": "f49a50d8",
+    "title": "Duṃ Duṃ Durgā",
+    "credit": "Bindu Subramaniam & Ambi Subramaniam & Vivek Sadasivam · Sri Ganapathy Sachchidananda Swamiji",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Dum Dum Durga",
+      "Dum Dum Dum Dum Durga",
+      "Lam Lam Lam Lam Lalita",
+      "Durgati Nashini Durmati Bhedini",
+      "Bhajans for Kids",
+      "Durga",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Bindu Subramaniam & Ambi Subramaniam & Vivek Sadasivam",
+    "composer": "Sri Ganapathy Sachchidananda Swamiji",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aaafb50f98423001370cfc804780eb88ca576def67fc4f873894518884b4ed25.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/75a7f00cb08443ee60727483ffa7be580ff8787a08bd787b6622b003605a3d36.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Bindu Subramaniam",
+      "Ambi Subramaniam",
+      "Vivek Sadasivam"
+    ],
+    "subtitle": "Durgā",
+    "queueNumber": 840
+  },
+  {
+    "slug": "ganga-stotram",
+    "queueId": "3dd60718",
+    "title": "Gaṅgā Stotram",
+    "credit": "Ādi Śaṅkarācārya · Bombay Sisters",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṅgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Ganga Stotram",
+      "Ganga Stotra",
+      "Devi Sureshwari Bhagavati Gange",
+      "Devi Suresvari Bhagavati Gange",
+      "Tribhuvana Tarini Tarala Tarange",
+      "Adi Shankaracharya",
+      "Shankara",
+      "Adi Sankaracarya",
+      "Ganga",
+      "Sakti"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Bombay Sisters",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/75ccbd2e5c3eb7a7844e7023e060b9b1d92a209a466603a26cf70b08a1767877.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/388e7b8abbb31761d48cd348d678b3f5026d69bf3ddcb102351dcce72688d1b5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṅgā",
+    "queueNumber": 845
+  },
+  {
+    "slug": "balamukundashtakam",
+    "queueId": "aaed97a6",
+    "title": "Bālamukundāṣṭakam",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Balamukundashtakam",
+      "Bala Mukunda Ashtakam",
+      "Balamukundastakam",
+      "Kararavindena Padaravindam",
+      "Vatasya Patrasya Pute Shayanam",
+      "Balam Mukundam Manasa Smarami",
+      "Krsna"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/85c74359979cc38e0cd99c9d436659e0d653735dbe91bcbc5f79eb2a59472b71.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0b1a1fff67853d6c1b4c4f6e428d69cb894538c1426f114d9afef50759705875.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 834
+  },
+  {
     "slug": "bayasi-bandudu",
     "queueId": "2fba9523",
     "title": "Bayasi Bandudu",
@@ -7449,6 +8036,83 @@ window.BHAKTI_SONGS = [
     "queueNumber": 305
   },
   {
+    "slug": "durga-dvatrimshan-nama-mala",
+    "queueId": "0a476fdb",
+    "title": "Durgā Dvātriṃśannāmamālā",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Durga Dvatrimshan Nama Mala",
+      "Durga Dwatrinsha Naam Mala",
+      "Durga 32 Names",
+      "32 Names of Durga",
+      "Om Durga",
+      "Durga Naam Mala",
+      "Durga Battis Naam Mala",
+      "Durga Durgartishamani",
+      "Durga Dvatrimsannamamala",
+      "Durga",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6c2e3dfd6aff019f02c7b00c98d2f177ea5a50ab23e2552489edfcdf07ec550c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Durgā",
+    "queueNumber": 841
+  },
+  {
+    "slug": "chamunda-devi-aarti",
+    "queueId": "2688acc9",
+    "title": "Durgā Āpaduddhārāṣṭakam",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Chamunda Devi Aarti",
+      "Chamunda Devi Kangra Aarti",
+      "Durga Apaduddharashtakam",
+      "Durga Apaduddhara Stotram",
+      "Namaste Sharanye Shive Sanukampe",
+      "Namaste Jagattarini Trahi Durge",
+      "Sharanamasi Suranam",
+      "Durga Apaduddharastakam",
+      "Durga",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ac5368d4f8f2d70bdfe8098f369fb9af6d7dd738bbb4f3de6195af11d9298cfa.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/761497a5a799ace8edfbca3b827c9b256ac25d96a4f0bbfb70a21b7aa5cfa68d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Cāmuṇḍā Devī Āratī",
+    "queueNumber": 906
+  },
+  {
     "slug": "durga-apaduddharashtakam",
     "queueId": "8fb8a4f3",
     "title": "Durgā Āpaduddhārāṣṭakam",
@@ -8404,6 +9068,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 659
   },
   {
+    "slug": "heart-sutra-sanskrit",
+    "queueId": "52e71d06",
+    "title": "Prajñāpāramitā Hṛdaya Sūtram",
+    "credit": "Gaiea Sanskrit",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Buddha"
+    ],
+    "searchAliases": [
+      "Heart Sutra",
+      "Buddhist Heart Sutra in Sanskrit",
+      "Prajnaparamita Hridaya Sutra",
+      "Prajna Paramita Hrdaya Sutram",
+      "Prajnaparamita Heart Sutra",
+      "Gate Gate Paragate Parasamgate Bodhi Svaha",
+      "Om Namo Bhagavatyai Arya Prajnaparamitayai",
+      "Avalokiteshvara",
+      "Form is Emptiness",
+      "Prajnaparamita Hrdaya Sutram"
+    ],
+    "writer": "",
+    "singer": "Gaiea Sanskrit",
+    "composer": "Gaiea Sanskrit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/900f81e5e70c673c83da8cd04248d870aebfbb0cde0404584b9dd9b5ed2191a5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e81fa652fad963d958d9324a119067df9368c1262c8e9b24cbfa69d0ee3c4154.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Buddha",
+    "queueNumber": 853
+  },
+  {
     "slug": "mama-mana-mandire",
     "queueId": "9edd5bdd",
     "title": "Mama Mana Mandire",
@@ -8443,6 +9146,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 708
+  },
+  {
+    "slug": "gauranga-sounds-of-isha",
+    "queueId": "efdda477",
+    "title": "Gaurāṅga Ardhāṅga",
+    "credit": "Sounds of Isha",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Gauranga",
+      "Gauranga Ardhanga Ganga Tarange",
+      "Yogi Mahayoga Ka Roop Raje",
+      "Damaru",
+      "Adiyogi Chants",
+      "Sounds of Isha",
+      "Gauranga Ardhanga",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/86ea93215a18ff9b1fc93dadaeee092a5325ba079f8755b00c5d7e4e57af2390.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/36aeadef7bf7081c7308bf3742908948aa3b09060ca2b8250c8527f398a9169d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śiva",
+    "queueNumber": 909
   },
   {
     "slug": "brahmananda-mimamsa",
@@ -8896,6 +9637,83 @@ window.BHAKTI_SONGS = [
     "queueNumber": 588
   },
   {
+    "slug": "hara-hara-shambho-panduranga-mahatyam",
+    "queueId": "aebdd8f6",
+    "title": "Hara Hara Śambhō",
+    "credit": "Samudrala Jr. · Ghantasala · T. V. Raju",
+    "languageTags": [
+      "Telugu",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Hara Hara Shambho",
+      "Hara Hara Sambho",
+      "Hara Hara Hara Shambho",
+      "Himagiri Shringa Vihari",
+      "Panduranga Mahatyam",
+      "Pandu Ranga Mahatyam",
+      "Siva"
+    ],
+    "writer": "Samudrala Jr.",
+    "singer": "Ghantasala",
+    "composer": "T. V. Raju",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b12ae29c9c06fa72938f75a8b2fe63dea4b21520d8e34626d674241e01b7f6ca.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/24f82a0c0d5cf97e7c5c66f8d719c31cc1071fc5df3b388f4fe1ceca8edc0abd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 850
+  },
+  {
+    "slug": "deva-deva-dhavalachala-mandira",
+    "queueId": "e3efa697",
+    "title": "Dēva Dēva Dhavaḷācala Mandira",
+    "credit": "Samudrala Raghavacharya · Ghantasala · R. Sudarsanam & R. Govardhanam",
+    "languageTags": [
+      "Telugu"
+    ],
+    "subjectTags": [
+      "Śiva",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Deva Deva Dhavalachala Mandira",
+      "Deva Deva Davalachala Mandira",
+      "Gangadhara Hara Namo Namo",
+      "Narayana Hari Namo Namo",
+      "Bhookailas",
+      "Bhukailas",
+      "Samudrala Sr",
+      "Deva Deva Dhavalacala Mandira",
+      "Siva",
+      "Visnu"
+    ],
+    "writer": "Samudrala Raghavacharya",
+    "singer": "Ghantasala",
+    "composer": "R. Sudarsanam & R. Govardhanam",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b4bd8932a6dd6e140a097a43f5188e6edb148dc4a40f760f580a4f82632fb5ee.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/24e8136f26ded4b36f3fea5132c409dfb3328a07ce7debce620c139f290bbc1b.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 839
+  },
+  {
     "slug": "muh-pher-jidhar-dekhu-gurdas-maan",
     "queueId": "a7e136ec",
     "title": "Mũh Pher Jidhar Dekhū̃",
@@ -9002,6 +9820,49 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Durgā",
     "queueNumber": 333
+  },
+  {
+    "slug": "shambhu-stuti",
+    "queueId": "bde00902",
+    "title": "Śambhu Stuti",
+    "credit": "Vyāsa · Hari Nath",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shambhu Stuti",
+      "Sambhu Stuti",
+      "Namami Shambhum Purusham Puranam",
+      "Namami Shambho",
+      "Rama Krita Shiva Stuti",
+      "Shiva Stuti by Rama",
+      "Rameshwaram",
+      "Brahma Purana",
+      "Pandit Harinath",
+      "Shiva Tandava",
+      "Isha Music",
+      "Shiva",
+      "Vyasa",
+      "Siva"
+    ],
+    "writer": "Vyāsa",
+    "singer": "Hari Nath",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5f9991440a2fe0ad2630b114abb411398b89374c4ef3cd4d621976c478d9b00a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/710a240247f15e9b1cdb5fd3c9d3b5454668f9a5565f21721cbcbada271b9d88.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 892
   },
   {
     "slug": "ab-na-bani-to-phir-na-banegi",
@@ -10465,6 +11326,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 517
   },
   {
+    "slug": "hari-om-chants-of-india",
+    "queueId": "c8e2c66e",
+    "title": "Hari Oṃ",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Hari Om",
+      "Hari Om Shanti",
+      "Om Shanti Shanti Shanti",
+      "Chants of India",
+      "Visnu"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6bc3478155afa3b26bc32ff82f67305ca317ce947e5389a3963f5337f6e2977.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0240e905a510e42d0d0d95429f778bcd16c7dddba985f46a5f30af07d77bb892.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 852
+  },
+  {
     "slug": "shri-krishna-govinda-hare-murare",
     "queueId": "88f9c9d2",
     "title": "Śrī Kṛṣṇa Govinda Hare Murāre",
@@ -10642,6 +11537,51 @@ window.BHAKTI_SONGS = [
     "queueNumber": 732
   },
   {
+    "slug": "sita-kalyana-vaibhogame",
+    "queueId": "00de176f",
+    "title": "Sītā Kalyāṇa Vaibhōgamē",
+    "credit": "Tyāgarāja · Hyderabad Vocals",
+    "languageTags": [
+      "Sanskrit",
+      "Telugu"
+    ],
+    "subjectTags": [
+      "Rāma",
+      "Sītā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Seetha Kalyana Vaibhogame",
+      "Sita Kalyana Vaibhogame",
+      "Rama Kalyana Vaibhogame",
+      "Pavanaja Stuti Patra",
+      "Thyagaraja",
+      "Tyagaraja",
+      "Utsava Sampradaya",
+      "Raga Parampara",
+      "Ameya Records",
+      "wedding song",
+      "Rama",
+      "Sita",
+      "Sakti"
+    ],
+    "writer": "Tyāgarāja",
+    "singer": "Hyderabad Vocals",
+    "composer": "Tyāgarāja",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e0acf51d9c3671821f4a9941c3c111736b8e4577b69a7d082b75fff34ae5309d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1e65f1656a913ee3e6dd44432eecb3d0e97c40f83f8525571d085c3059916813.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 918
+  },
+  {
     "slug": "vitthala-salaho-swami",
     "queueId": "63243860",
     "title": "Viṭṭhala Salahō Svāmi",
@@ -10794,6 +11734,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rādhā",
     "queueNumber": 473
+  },
+  {
+    "slug": "arogya-mantra-jagjit-singh",
+    "queueId": "c100b889",
+    "title": "Ārogya Mantra",
+    "credit": "Jagjit Singh",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Aarogya Mantra",
+      "Arogya Mantra",
+      "Dhanvantari Mantra",
+      "Dhanwantari Mantra",
+      "Om Namo Bhagavate Vasudevaya Dhanvantaraye",
+      "Amrita Kalasha Hastaya",
+      "Sri Mahavishnave Namah",
+      "Health Mantra",
+      "Visnu"
+    ],
+    "writer": "",
+    "singer": "Jagjit Singh",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/884aef191c13ae9dab3fbc58bf4dc973180392e9e836a26646bb0445602d9814.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f932e74ce2a146a7d2f9a02319b6c610b701e36787ae7559d17054a57e0cdf98.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 831
   },
   {
     "slug": "maiya-main-teri-patang",
@@ -11029,6 +12007,50 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kālī",
     "queueNumber": 120
+  },
+  {
+    "slug": "sarasvati-stotram-agastya",
+    "queueId": "013c2b32",
+    "title": "Śrī Sarasvatī Stotram",
+    "credit": "Agastya · Jayasree & Syama",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Sarasvatī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Saraswati Stotram",
+      "Sarasvati Stotram",
+      "Agastya Saraswati Stotram",
+      "Ya Kundendu Tushara Hara Dhavala",
+      "Saraswati Namastubhyam",
+      "Vidyarambham Karishyami",
+      "Saraswathi",
+      "Sri Sarasvati Stotram",
+      "Sarasvati",
+      "Sakti"
+    ],
+    "writer": "Agastya",
+    "singer": "Jayasree & Syama",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/38a747492dd765eb61f8fd375d9003047e9cd140406e238c39c364a45844ea13.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e28d7e315caa306c133dc0140000920e059f336e514aff798c802799544512f6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Jayasree",
+      "Syama"
+    ],
+    "subtitle": "Sarasvatī",
+    "queueNumber": 887
   },
   {
     "slug": "charan-tumhare-kashi-meri",
@@ -11417,6 +12439,47 @@ window.BHAKTI_SONGS = [
     "queueNumber": 625
   },
   {
+    "slug": "shri-anjaneyam-shlokam",
+    "queueId": "a72ef5d4",
+    "title": "Śrī Āñjaneyaṃ",
+    "credit": "K. S. Chithra & Kalpana Raghavendar · Mani Sharma",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Sri Anjaneyam",
+      "Sri Anjaneyam Slokam",
+      "Prasannanjaneyam",
+      "Prabha Divya Kayam",
+      "Bhaje Vayuputram",
+      "Bhajeham Pavitram",
+      "Anjaneya Dandakam",
+      "Hanuman"
+    ],
+    "writer": "",
+    "singer": "K. S. Chithra & Kalpana Raghavendar",
+    "composer": "Mani Sharma",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f41b1496f690c4b9bf4137284728359145f21930eb01bd53d4f6bc136824a6dd.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8281463528c1cbb073a76b9a065cee9011c01fbf693882acf3ce472a8795a3de.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "K. S. Chithra",
+      "Kalpana Raghavendar"
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 898
+  },
+  {
     "slug": "aval-allah-nur-upaya",
     "queueId": "1f8e6a0e",
     "title": "Aval Allāh Nūr Upāiā",
@@ -11709,6 +12772,49 @@ window.BHAKTI_SONGS = [
     "queueNumber": 417
   },
   {
+    "slug": "kaun-hain-voh",
+    "queueId": "c659473c",
+    "title": "Kaun Hai Vo",
+    "credit": "Manoj Muntashir · Kailash Kher & Mounima · M. M. Keeravani",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Kaun Hain Voh",
+      "Kaun Hai Woh",
+      "Baahubali",
+      "Bahubali The Beginning",
+      "Shiva Tandava Stotram",
+      "Shiv Tandav",
+      "Jatakataha Sambhrama",
+      "M. M. Kreem",
+      "Siva"
+    ],
+    "writer": "Manoj Muntashir",
+    "singer": "Kailash Kher & Mounima",
+    "composer": "M. M. Keeravani",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/213f68c8c97ed8915696fbed81fc2465a51eaf78659d4b240ab6d10a4456fccd.mp3",
+        "type": "audio/mpeg"
+      }
+    ],
+    "singers": [
+      "Kailash Kher",
+      "Mounima"
+    ],
+    "sectionPoets": [
+      "Rāvaṇa",
+      "Manoj Muntashir"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 856
+  },
+  {
     "slug": "kachi-che-kaya-thari",
     "queueId": "b8b50b11",
     "title": "Kācī Che Kāyā Thārī",
@@ -11824,6 +12930,43 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 459
+  },
+  {
+    "slug": "manojavam-maruta-tulya-vegam",
+    "queueId": "6c7e010d",
+    "title": "Manojavaṃ Mārutatulyavegam",
+    "credit": "Budhakauśika · Kanchan Jadhao",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Manojawam Maruta Tulya Vegam",
+      "Manojavam Marutatulyavegam",
+      "Hanuman Mantra",
+      "Jitendriyam Buddhimatam Varishtham",
+      "Vatatmajam Vanarayutha Mukhyam",
+      "Sri Rama Dutam Sharanam Prapadye",
+      "Budhakausika",
+      "Hanuman"
+    ],
+    "writer": "Budhakauśika",
+    "singer": "Kanchan Jadhao",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cd4161df6529c49fef772ebe0cc5fa318f31216950e74e987328197153712890.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/41b126829641062501563ad0792ea1fc4529103db808e7915baf3268044c489d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 861
   },
   {
     "slug": "guru-karo-aparadha-kshyama",
@@ -12417,6 +13560,51 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 349
+  },
+  {
+    "slug": "shanti-durga-smritimala",
+    "queueId": "23abf989",
+    "title": "Śrī Śāntidurgā Smṛtimālā",
+    "credit": "Ramaṇacaraṇatīrtha · Kuldeep M Pai",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Shantidurga Smritimala",
+      "Sri Shanti Durga Smritimala",
+      "Santhi Durga",
+      "Samprasthitam Dirgha Vichara",
+      "Nochur Swami",
+      "Ramanacharanatirtha",
+      "Nochur Venkataraman",
+      "Voice of Rishis",
+      "Kuldeep Pai",
+      "Anandamakaranda",
+      "Shanti Durga Parameswari",
+      "Sri Santidurga Smrtimala",
+      "Ramanacaranatirtha",
+      "Durga",
+      "Sakti"
+    ],
+    "writer": "Ramaṇacaraṇatīrtha",
+    "singer": "Kuldeep M Pai",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/855c011270a94be66bb7f574d0c97f1982ec74d321170f2729862b1b8e53aee6.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/19c02394b9f29140eedc6e81597d79fa0828e7b17c1555259080ca39a0824526.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Durgā",
+    "queueNumber": 893
   },
   {
     "slug": "ud-jayega-hans-akela",
@@ -13559,6 +14747,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 264
   },
   {
+    "slug": "maitrim-bhajata",
+    "queueId": "d3cffc56",
+    "title": "Maitrīṃ Bhajata",
+    "credit": "Candraśekharendra Sarasvatī · M. S. Subbulakshmi · Vasant Desai",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Maithreem Bhajatha",
+      "Maitreem Bhajata",
+      "Maitrim Bhajata",
+      "Akhila Hrit Jetrim",
+      "United Nations benediction",
+      "Chandrasekharendra Saraswati",
+      "Kanchi Paramacharya",
+      "MS Subbulakshmi",
+      "Candrasekharendra Sarasvati"
+    ],
+    "writer": "Candraśekharendra Sarasvatī",
+    "singer": "M. S. Subbulakshmi",
+    "composer": "Vasant Desai",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e48960fe9dfbc1896bc9c11726f296a046911fcb24768492f4c8aa9c3603afb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/09d607b8748d4d5bdd2ea4c9afb7f8aa5b8cbe098d1bbd4df09a9b80ae0a5bfd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 859
+  },
+  {
     "slug": "hari-tum-haro",
     "queueId": "530a2fef",
     "title": "Hari Tum Haro",
@@ -13628,6 +14851,54 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 295
+  },
+  {
+    "slug": "venkatesha-suprabhatam",
+    "queueId": "057aa314",
+    "title": "Śrī Veṅkaṭeśa Suprabhātam",
+    "credit": "Prativādi Bhayaṅkaram Aṇṇan · M. S. Subbulakshmi",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Venkatesha Suprabhatam",
+      "Venkatesa Suprabhatam",
+      "Venkateswara Suprabhatam",
+      "Kausalya Supraja Rama",
+      "Uttishthottishtha Govinda",
+      "Tirupati Suprabhatam",
+      "Tirumala",
+      "Balaji",
+      "Srinivasa",
+      "Venkatesha Prapatti",
+      "Venkatesha Mangalam",
+      "Mangalasasanam",
+      "Kamala Kucha Chuchuka",
+      "MS Subbulakshmi",
+      "Sri Venkatesa Suprabhatam",
+      "Prativadi Bhayankaram Annan",
+      "Visnu",
+      "Venkatesa"
+    ],
+    "writer": "Prativādi Bhayaṅkaram Aṇṇan",
+    "singer": "M. S. Subbulakshmi",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4f63f2a1631cfb6e348b6e3ac119cec721f7e3f5efb045e1435062e3e8e01ebd.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cd3ca20fe5d955051ce5f1737e2c1edca0fa976596be60216df02525202692ad.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 921
   },
   {
     "slug": "srimannarayana-annamacharya",
@@ -13782,6 +15053,49 @@ window.BHAKTI_SONGS = [
     "queueNumber": 614
   },
   {
+    "slug": "nama-ramayanam",
+    "queueId": "a34f037a",
+    "title": "Nāma Rāmāyaṇam",
+    "credit": "M. S. Subbulakshmi & Radha Viswanathan",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Nama Ramayanam",
+      "Naama Ramayanam",
+      "Nama Ramayana",
+      "Shuddha Brahma Paratpara Rama",
+      "Suddha Brahma Paratpara Ram",
+      "Kalatmaka Parameshwara Ram",
+      "Rama Rama Jaya Raja Ram",
+      "MS Subbulakshmi",
+      "Rama"
+    ],
+    "writer": "",
+    "singer": "M. S. Subbulakshmi & Radha Viswanathan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a11c43e65abf1a658d997f790da5cb55847c904c4011153e09bd76a876d696ba.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/87ec9fc6226f073f5ac770948a0842ecfadaa917ca053690404db400588e35f4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "M. S. Subbulakshmi",
+      "Radha Viswanathan"
+    ],
+    "musicDirector": "Sri Tulsidas",
+    "subtitle": "Rāma",
+    "queueNumber": 863
+  },
+  {
     "slug": "nanati-baduku",
     "queueId": "3081c90c",
     "title": "Nānāṭi Baduku",
@@ -13898,6 +15212,85 @@ window.BHAKTI_SONGS = [
     "queueNumber": 731
   },
   {
+    "slug": "jagadisha-sudhisha",
+    "queueId": "a9868f1b",
+    "title": "Parameśvara Stotram",
+    "credit": "Madhura Hasabnis · Bombay Jayashri",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Jagadisha Sudhisha",
+      "Jagadeesha Sudheesha",
+      "Jagadisha Sudhisha Bhavesha Vibho",
+      "Parameshwara Stotram",
+      "Janatarana Taraya Tapitakam",
+      "Jagadeesha Sudheesha Bhavesha Vibho",
+      "Sounds of Isha",
+      "Paramesvara Stotram",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "Madhura Hasabnis",
+    "composer": "Bombay Jayashri",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0d7eba66ae0b96e56cc81878a1942f80833fda57249a4688ff1a9266ef6386d6.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3ad84fbb690a0257b779d14b58a096b5f4c005b578b211c87c59aeebe0b20510.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śiva",
+    "queueNumber": 854
+  },
+  {
+    "slug": "chandrashekharashtakam",
+    "queueId": "97001b75",
+    "title": "Candraśekhara Aṣṭakam",
+    "credit": "Mārkaṇḍeya · Madhvi Madhukar Jha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Chandrashekhara Ashtakam",
+      "Chandrasekhara Ashtakam",
+      "Chandrashekhar Ashtak",
+      "Chandrashekharashtakam",
+      "Chandrashekhara Pahi Mam",
+      "Ratnasanu Sharasanam",
+      "Mama Kim Karishyati Vai Yamah",
+      "Markandeya",
+      "Candrasekhara Astakam",
+      "Siva"
+    ],
+    "writer": "Mārkaṇḍeya",
+    "singer": "Madhvi Madhukar Jha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/994376cd927eebc6495e7d8850505631bae2149700b1c4c7727bdc4dfe0ed825.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a53238dd2c4fdf5211e2c6cd63bbb8204711be0092821dc4204a34d738e2d575.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Nikhil Bisht & Rajkumar",
+    "subtitle": "Śiva",
+    "queueNumber": 838
+  },
+  {
     "slug": "jo-jo-sri-krishna-paramananda",
     "queueId": "f87a1116",
     "title": "Jō Jō Śrī Kṛṣṇa Paramānanda",
@@ -13932,6 +15325,46 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 538
+  },
+  {
+    "slug": "ganapati-atharvashirsha",
+    "queueId": "283d6e33",
+    "title": "Gaṇapati Atharvaśīrṣa",
+    "credit": "Maharishi Vedic Pundits",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganapati Atharvashirsha",
+      "Ganesh Atharvashirsha",
+      "Ganapati Atharvasirsha Upanishad",
+      "Ganapathi Atharvashirsham",
+      "Ganapati Upanishad",
+      "Om Namaste Ganapataye",
+      "Tvameva Pratyaksham Tattvamasi",
+      "Bhadram Karnebhih",
+      "Ekadantaya Vidmahe",
+      "Ganapati Atharvasirsa",
+      "Ganesa"
+    ],
+    "writer": "",
+    "singer": "Maharishi Vedic Pundits",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7078d93cc07e4832eafccfa10410c96bf3bcf81dc7561b47933f8d85e8fa5d99.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5e18a6eff6ef99ab0d056abb4d7210e0dfcda912f0e068937a2f68048faf4fab.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 842
   },
   {
     "slug": "chalo-bulawa-aaya-hai",
@@ -15091,6 +16524,49 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 270
+  },
+  {
+    "slug": "venkatesha-stotram",
+    "queueId": "b3a6d711",
+    "title": "Śrī Veṅkaṭeśa Stotram",
+    "credit": "Prativādi Bhayaṅkaram Aṇṇan · Manojavvam Aatreya",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Venkatesha Stotram",
+      "Venkatesa Stotram",
+      "Venkateswara Stotram",
+      "Kamala Kucha Chuchuka Kunkumato",
+      "Vina Venkatesham Na Natho",
+      "Balaji",
+      "Srinivasa",
+      "Govinda",
+      "Prativadi Bhayankaram Annan",
+      "Sri Venkatesa Stotram",
+      "Visnu",
+      "Venkatesa"
+    ],
+    "writer": "Prativādi Bhayaṅkaram Aṇṇan",
+    "singer": "Manojavvam Aatreya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/999f5efe24163f186ca6ee8044fd77f4b629a6c852c76b1b27a86d348a15565a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/030ebdc8213c21a498c486f4c3a016d105d111e21f433666309bd746ef4022b0.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "ISKCON Bangalore",
+    "subtitle": "Viṣṇu",
+    "queueNumber": 902
   },
   {
     "slug": "mana-calo-nija-niketane",
@@ -16300,6 +17776,83 @@ window.BHAKTI_SONGS = [
     "queueNumber": 312
   },
   {
+    "slug": "naga-stuti",
+    "queueId": "17e7b137",
+    "title": "Nāga Stuti",
+    "credit": "Sounds of Isha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Nāga"
+    ],
+    "searchAliases": [
+      "Naga Stuti",
+      "Naga Nagam Ashrayeham",
+      "Shivabharanam Ghorarupam",
+      "Naga Pratishtha",
+      "Naga Consecration Chant",
+      "Serpent",
+      "Sounds of Isha",
+      "Naga"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Sounds of Isha",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/38f63e8081cd8caa339b718701c263f3cc30411e82157be269f61aeb76f28bae.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ad1ac2308aa3a642c1591ac7a14a4ea1f4b49c2668ec6781315f4bfff7bd3854.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Nāga",
+    "queueNumber": 911
+  },
+  {
+    "slug": "narayana-suktam",
+    "queueId": "ab79b478",
+    "title": "Nārāyaṇa Sūktam",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Narayana Suktam",
+      "Narayana Suktham",
+      "Narayana Sooktam",
+      "Sahasra Shirsham Devam",
+      "Sahasrashirsham Devam Vishvaksham",
+      "Taittiriya Aranyaka",
+      "Mahanarayana Upanishad",
+      "Yajur Veda",
+      "Pancha Suktam",
+      "Visnu"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dd0c623ef2e5d1b60375a6aaa2b65ac54712173d6a3ab29cd43ffcd9b30f0a9a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ee89f4a754e8688103c3d4314e81e0529610e9e656fdc278020666c160ee0fb9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 868
+  },
+  {
     "slug": "om-namah-shiva-unknown",
     "queueId": "a0eec712",
     "title": "Oṃ Namaḥ Śivāya: Bolo Bolo Sab Mil Bolo",
@@ -16367,6 +17920,38 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 792
+  },
+  {
+    "slug": "omkaraya-namah",
+    "queueId": "a8e4be3b",
+    "title": "Oṃkārāya Namaḥ",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Omkaraya Namah",
+      "Omkaaraaya Namaha",
+      "Omkaram Bindu Samyuktam Nityam Dhyayanti Yoginah",
+      "Kamadam Mokshadam Chaiva",
+      "Omkaraya Namo Namah",
+      "Chants of India"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/199ea5d447166cdb5f537ccd91536e2ff30b7f5a78e7dfe6c3f587fa44b45574.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c1802a787349e56e7656f1d90cdbe27d20ea00c4e89509251338d15d3f6f2f3f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 874
   },
   {
     "slug": "yelli-mareyade-vittala",
@@ -16440,6 +18025,45 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 502
+  },
+  {
+    "slug": "namah-somaya-dakshayagnam",
+    "queueId": "6db58179",
+    "title": "Namaḥ Somāya",
+    "credit": "Aarudhra · P. Suri Babu · Saluri Hanumantha Rao",
+    "languageTags": [
+      "Telugu",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Namah Somaya",
+      "Namaha Somaya Rudraya",
+      "Hara Hara Mahadeva Shambho",
+      "Akshaya Linga Vibho",
+      "Eeredu Jagamulu",
+      "Dakshayagnam",
+      "Daksha Yagnam",
+      "Daksha Yagnyam",
+      "Siva"
+    ],
+    "writer": "Aarudhra",
+    "singer": "P. Suri Babu",
+    "composer": "Saluri Hanumantha Rao",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ed799f18625be4e044faa48a5f93cafc0cccc934e4422a03ba551380c129f9ce.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cf8571c91b12dc38cfb1c148e19e1aa55f75159040608a0727e28bff85ac03f7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 864
   },
   {
     "slug": "narayana-mantram-bhakta-prahlada",
@@ -16626,6 +18250,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 814
   },
   {
+    "slug": "govinda-damodara-madhaveti-pandit-jasraj",
+    "queueId": "26fd2072",
+    "title": "Govinda Dāmodara Stotram",
+    "credit": "Bilvamaṅgala · Pandit Jasraj",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Govind Damodar Madhaveti",
+      "Govinda Damodara Madhaveti",
+      "Govind Damodar Stotra",
+      "Govinda Damodara Stotram",
+      "Kararavindena Padaravindam",
+      "Bala Mukundam Manasa Smarami",
+      "Vikretukama Kila Gopakanya",
+      "Shri Krishna Govinda Hare Murare",
+      "Bilvamangala",
+      "Lilashuka",
+      "Krsna"
+    ],
+    "writer": "Bilvamaṅgala",
+    "singer": "Pandit Jasraj",
+    "composer": "Pandit Jasraj",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/358504e394b0dc633cceed087f173b21941ae8c91c83f28a062b2308a0de7d56.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3d0c6cea6ca9ce15fbb4937064e28791d0c5234db39af035b39f9e047dab5ac0.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 848
+  },
+  {
     "slug": "om-pandit-jasraj-extended",
     "queueId": "98403d5e",
     "title": "Oṃ",
@@ -16687,6 +18351,51 @@ window.BHAKTI_SONGS = [
     "queueNumber": 232
   },
   {
+    "slug": "shri-radhe-sharanam-mama",
+    "queueId": "2a77c929",
+    "title": "Śrī Rādhe Śaraṇaṃ Mama: Rādhāvarāṣṭakam",
+    "credit": "Nimbārkācārya · Pandit Jasraj",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rādhā",
+      "Kṛṣṇa",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Shri Radhe Sharanam Mamah",
+      "Shree Radhe Sharanam Mama",
+      "Shri Radhey Sharnam Mamah",
+      "Radha Varashtakam",
+      "Radhavarastakam",
+      "Radhikadhipa Ashtakam",
+      "Chaturmukhadi Samstutam",
+      "Namami Radhikadhipam",
+      "Nimbarkacharya",
+      "Sri Radhe Saranam Mama: Radhavarastakam",
+      "Nimbarkacarya",
+      "Radha",
+      "Krsna",
+      "Sakti"
+    ],
+    "writer": "Nimbārkācārya",
+    "singer": "Pandit Jasraj",
+    "composer": "Pandit Jasraj",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c7fe22e4a5e17625d1dc2e734961b87d99485f54f636d68373778a524b7e65ef.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e43f4831d459386167f263ae1cd1d011fc981bc0feb273a3b0e109ccc47473c4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rādhā",
+    "queueNumber": 899
+  },
+  {
     "slug": "ram-bhajo-aaram-tajo",
     "queueId": "768dacc6",
     "title": "Rām Bhajo Ārām Tajo",
@@ -16728,6 +18437,50 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rāma",
     "queueNumber": 717
+  },
+  {
+    "slug": "om-namo-bhagavate-pandit-jasraj",
+    "queueId": "df97bee1",
+    "title": "Oṃ Namo Bhagavate Vāsudevāya: Harināmamālā Stotram",
+    "credit": "Mahābali · Pandit Jasraj",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Om Namo Bhagwate Vasudevaya",
+      "Om Namo Bhagavate Vasudevaya",
+      "Om Namo Bhagwate",
+      "Hari Nama Mala Stotram",
+      "Harinama Mala Stotra",
+      "Harinamamala",
+      "Govindam Gokulanandam",
+      "Gopalam Gopi Vallabham",
+      "Tam Vande Gomati Priyam",
+      "Bali Maharaja",
+      "Om Namo Bhagavate Vasudevaya: Harinamamala Stotram",
+      "Mahabali",
+      "Visnu",
+      "Krsna"
+    ],
+    "writer": "Mahābali",
+    "singer": "Pandit Jasraj",
+    "composer": "Pandit Jasraj",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/839bae9823b9529552401ec75b6508c7e257ad016af3f0fde70e7407d26c025e.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/94aac5bed6a7b3ca331d0ac256558df70183aca5a6eba5f569fa8e08779a41f9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 871
   },
   {
     "slug": "jagadamb-jagadamb",
@@ -16818,6 +18571,51 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 790
+  },
+  {
+    "slug": "shiv-dhun-pandit-jasraj",
+    "queueId": "6da2beed",
+    "title": "Śiv Dhun",
+    "credit": "Pandit Jasraj · Kedar Pandit",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiv Dhun",
+      "Shiv Stuti Bhajan",
+      "Om Namah Shivaya",
+      "Om Namah Shivay",
+      "Har Har Bhole Namah Shivaya",
+      "Hara Hara Bhole Namah Shivaya",
+      "Rameshwaraya Shiv Rameshwaraya",
+      "Gangadharaya",
+      "Jatadharaya",
+      "Someshwaraya",
+      "Vishweshwaraya",
+      "Koteshwaraya",
+      "Shiv Upasana",
+      "Siv Dhun",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "Pandit Jasraj",
+    "composer": "Kedar Pandit",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bd562c30b2702a59ee89375c60a3ee357c646820186a2a6dc2bac28725d75d95.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/34c8a1c948270ccfff3a691c1b9e6b420cbb621f681fce7ea8292362f2ad2d2a.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 895
   },
   {
     "slug": "mata-kalika-jasraj",
@@ -18001,6 +19799,43 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Kṛṣṇa",
     "queueNumber": 627
+  },
+  {
+    "slug": "panchamukha-hanuman-kavacham",
+    "queueId": "2fb7e520",
+    "title": "Pañcamukha Hanumat Kavacam",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Panchamukha Hanuman Kavacham",
+      "Panchmukhi Hanuman Kavach",
+      "Panchamukhi Hanumat Kavacham",
+      "Five Faced Hanuman Armour",
+      "Hari Markata Markataya",
+      "Panchavaktram Mahabhimam",
+      "Pancamukha Hanumat Kavacam",
+      "Hanuman"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8d0d94e71a9de242704efaa2e400c891466a7d41024cc176c47e3b3d592d7afa.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ee0b9d23c733b3f3e1a658f25ebcd6e4444c14d32ee341874ced4de972a6312.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 875
   },
   {
     "slug": "ksirabdhisayana-sribhasya-mangala",
@@ -19414,6 +21249,44 @@ window.BHAKTI_SONGS = [
     "queueNumber": 258
   },
   {
+    "slug": "ganesha-sharanam",
+    "queueId": "db95b0c4",
+    "title": "Gaṇeśa Śaraṇam",
+    "credit": "Priya & Subhiksha Rangarajan",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Ganesha Sharanam Sharanam Ganesha",
+      "Vageesha Sharanam",
+      "Saaresha Sharanam",
+      "Ganesa Saranam",
+      "Ganesa"
+    ],
+    "writer": "",
+    "singer": "Priya & Subhiksha Rangarajan",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4cfcc651458d89ad58d966f0109053a69b178054f8f5e7f8e51f5fc8d9636384.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a96efab4be2c45f793ebdef3a235d7667cb4747b22d072655117e0ed3673152.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Priya",
+      "Subhiksha Rangarajan"
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 843
+  },
+  {
     "slug": "ghatikachaladi-ninta-shri-hanumanta",
     "queueId": "7df132fd",
     "title": "Ghaṭikācaladi Ninta Śrī Hanumanta",
@@ -19548,6 +21421,80 @@ window.BHAKTI_SONGS = [
     ],
     "musicDirector": "Kuldeep Singh",
     "queueNumber": 646
+  },
+  {
+    "slug": "parvati-vallabha-ashtakam",
+    "queueId": "b6f8220e",
+    "title": "Pārvatīvallabha Aṣṭakam",
+    "credit": "Sounds of Isha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Parvati Vallabha Ashtakam",
+      "Parvathi Vallabha Ashtakam",
+      "Namo Bhutanatham Namo Devadevam",
+      "Bhaje Parvati Vallabham Neelakantham",
+      "Nilakantha Ashtakam",
+      "Damaru",
+      "Adiyogi Chants",
+      "Sounds of Isha",
+      "Parvativallabha Astakam",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e843d5db166017fcdd86e04dbb7435699f8b1a6b03cb43a2d0dfb07ee4a09008.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aae9608bc76f26a5799388886a52564ec5a5421b735d48d4cd0d3ae1dcd01b76.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śiva",
+    "queueNumber": 876
+  },
+  {
+    "slug": "purnam-adah-chants-of-india",
+    "queueId": "8d7a2c73",
+    "title": "Pūrṇam Adaḥ",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Purnamadah Purnamidam",
+      "Poornamadah Poornamidam",
+      "Om Purnamadah",
+      "Purnasya Purnamadaya Purnamevavashishyate",
+      "Shanti Mantra",
+      "Brihadaranyaka Upanishad 5.1.1",
+      "Chants of India",
+      "Purnam Adah"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2d1bf8a5b67dc4bf5dbd12ebe9822117b0d439cd5f7744db94c54664cf4c6ecd.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ff8b60726f741875743afb08df441e4b0662258eb2c43c6c246b7403ded3ab7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 878
   },
   {
     "slug": "mangalam-jaya-mangalam",
@@ -20332,6 +22279,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 418
   },
   {
+    "slug": "om-namo-bhagavate-sri-ramanaya",
+    "queueId": "7b1a1547",
+    "title": "Oṃ Namo Bhagavate Śrī Ramaṇāya",
+    "credit": "Ramana Balachandhran",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Ramaṇa Maharṣi"
+    ],
+    "searchAliases": [
+      "Om Namo Bhagavate Sri Ramanaya",
+      "Om Namo Bhagavathe Shri Ramanaya",
+      "Om Namo Bhagavate Sri Ramanaya Chant",
+      "Ramana Maharshi Mantra",
+      "Ramana Maharishi Chant",
+      "Arunachala Ramana",
+      "Ramana Maharsi"
+    ],
+    "writer": "",
+    "singer": "Ramana Balachandhran",
+    "composer": "Balachandhran",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fbbb41f4d19effc9b7de3d0224cc877c9f44bffecf5798ad7e33f448ad09aa85.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/01c3cf3770bff3dd8769172a42b5fbefea7e5d80c58a118a24a95b12e4ef6b4d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Ramaṇa Maharṣi",
+    "queueNumber": 872
+  },
+  {
     "slug": "shri-ram-jai-ram-jai-jai-ram",
     "queueId": "a2cc7f67",
     "title": "Śrī Rām Jai Rām Jai Jai Rām",
@@ -20403,6 +22386,43 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 291
+  },
+  {
+    "slug": "bhairavi-jaya-bhairavi",
+    "queueId": "295a11c8",
+    "title": "Bhairavī Jaya Bhairavī",
+    "credit": "Rasika Balaji",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Bhairavi Jaya Bhairavi",
+      "Sarvadhara Mahashakti",
+      "Mulashraya Vasini",
+      "Linga Bhairavi",
+      "Devi",
+      "Sounds of Isha",
+      "Sakti"
+    ],
+    "writer": "Rasika Balaji",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ddd1e5469ef6435d90bb788be17755185a6006558a7ef7f0b9e22985eef0134e.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/81ab328d722d2e035e8dee09532a7145c2c5aa925d98f39be53ec82304ae09c6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śakti",
+    "queueNumber": 904
   },
   {
     "slug": "ram-ram-jai-raja-ram",
@@ -21014,6 +23034,61 @@ window.BHAKTI_SONGS = [
     "queueNumber": 686
   },
   {
+    "slug": "shri-ramanjaneya",
+    "queueId": "8f369d1b",
+    "title": "Śrī Rāmāñjaneya",
+    "credit": "Tulsīdās & Somayajula Murty · S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha · D. V. Ramani",
+    "languageTags": [
+      "Sanskrit",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Hanumān",
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Sri Ramanjaneya",
+      "Shri Ramanjaneya",
+      "Hanuman Chalisa",
+      "Hanuman Suprabhatam",
+      "Kondagattu Anjaneya Suprabhatam",
+      "Kondagattu Hanuman Suprabhatam",
+      "Namo Anjaneyam Namo Divyakayam",
+      "Anjaneya Stuti",
+      "Nama Ramayanam",
+      "SP Balasubramaniam Hanuman Songs",
+      "Shuddha Brahma Paratpara Rama",
+      "Tulsidas & Somayajula Murty",
+      "Hanuman",
+      "Rama"
+    ],
+    "writer": "Tulsīdās & Somayajula Murty",
+    "singer": "S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha",
+    "composer": "D. V. Ramani",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/028c127e005a499e774d43b6816ab5a0a6e411f9f7094e3835772e57bffb9216.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9e25fec233af929cd3f2b00699cfbb5226b560b87ddfad1c5c1aef3f08803c06.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Usha Raj",
+      "P. Unnikrishnan",
+      "K. Lalitha"
+    ],
+    "sectionPoets": [
+      "Tulsīdās",
+      "Somayajula Murty"
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 917
+  },
+  {
     "slug": "ram-siya-ram-adipurush",
     "queueId": "f5d16fda",
     "title": "Rām Siyā Rām",
@@ -21436,6 +23511,41 @@ window.BHAKTI_SONGS = [
     "queueNumber": 278
   },
   {
+    "slug": "saha-navavatu-chants-of-india",
+    "queueId": "bf88cc13",
+    "title": "Saha Nāv Avatu",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Saha Navavatu",
+      "Sahanaa Vavatu",
+      "Om Sahana Vavatu Sahanau Bhunaktu",
+      "Saha Viryam Karavavahai",
+      "Tejasvi Navadhitamastu Ma Vidvishavahai",
+      "Shanti Mantra",
+      "Taittiriya Upanishad",
+      "Chants of India",
+      "Saha Nav Avatu"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a465deb24cbd4e60d997a6f09566b8dff720e6cdaa829ce0107ceb7496c742b5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4b821335b13365a7bd52e7611813a2e21d90f82717b98da7bd7c907624820d2e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 885
+  },
+  {
     "slug": "ei-je-tomar-prem",
     "queueId": "fca749a1",
     "title": "Ei Ye Tomār Prem",
@@ -21805,6 +23915,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 562
   },
   {
+    "slug": "varaha-roopam",
+    "queueId": "0c7f71bf",
+    "title": "Varāha Rūpaṃ",
+    "credit": "Shashiraj Kavoor · Sai Vignesh · B. Ajaneesh Loknath",
+    "languageTags": [
+      "Kannada",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Varāha"
+    ],
+    "searchAliases": [
+      "Varaha Roopam",
+      "Varaha Roopam Daiva Va Rishtam",
+      "Varaha Rupam Daiva Varishtam",
+      "Kantara",
+      "Panjurli",
+      "ವರಾಹ ರೂಪಂ",
+      "Varaha Rupam",
+      "Varaha"
+    ],
+    "writer": "Shashiraj Kavoor",
+    "singer": "Sai Vignesh",
+    "composer": "B. Ajaneesh Loknath",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6466f535395215c8b0c0e533dee19502185a53ad239b7a40d1fe654c46d77dd5.mp3",
+        "type": "audio/mpeg"
+      }
+    ],
+    "subtitle": "Varāha",
+    "queueNumber": 920
+  },
+  {
     "slug": "anudini-anutape-ramaraya",
     "queueId": "61b9074a",
     "title": "Anudinī Anutāpe Tāpalo Rāmarāyā",
@@ -22150,6 +24294,49 @@ window.BHAKTI_SONGS = [
     "queueNumber": 662
   },
   {
+    "slug": "bhavayami-raghuramam",
+    "queueId": "63f522b2",
+    "title": "Bhāvayāmi Raghurāmam",
+    "credit": "Svāti Tirunāḷ · Santhosh Subramanian · Svāti Tirunāḷ & Semmangudi Srinivasa Iyer",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Bhavayami Raghuramam",
+      "Swathi Thirunal",
+      "Swati Tirunal",
+      "Svathi Thirunal",
+      "Semmangudi",
+      "Ragamalika",
+      "Ramayana Ragamalika",
+      "Bhavya Sugunaramam",
+      "Dinakaranvaya Tilakam",
+      "Padmanabha",
+      "Saveri",
+      "SAPTA",
+      "Svati Tirunal",
+      "Rama"
+    ],
+    "writer": "Svāti Tirunāḷ",
+    "singer": "Santhosh Subramanian",
+    "composer": "Svāti Tirunāḷ & Semmangudi Srinivasa Iyer",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/17255586b978c35ad69bf9de38d58a109854a0e37e28d41fffe4bfe8071f3453.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/54149a2a201991ee5849fab9a9a46ae5b92ce4e3e6379a129a465a6cb3023394.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 905
+  },
+  {
     "slug": "madhur-madhur-sai-naam",
     "queueId": "884d8105",
     "title": "Madhura Madhura Hari Nāma Sāī Nāma",
@@ -22450,6 +24637,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 582
   },
   {
+    "slug": "sarvesham-chants-of-india",
+    "queueId": "5df6054b",
+    "title": "Sarveṣām",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Sarvesham Svastir Bhavatu",
+      "Sarve Shaam",
+      "Sarvesham Shantir Bhavatu",
+      "Sarve Bhavantu Sukhinah Sarve Santu Niramayah",
+      "Sarve Bhadrani Pashyantu",
+      "Om Shanti Shanti Shanti",
+      "Chants of India",
+      "Sarvesam"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f1ffda43972c3f98d299b4027844a49733ac3497a841502c807270e8b7af5352.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/591788ddf05326b9e7dabd5e98ae9a07e6a4c38301a6f7708c5db2fba0175de6.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 889
+  },
+  {
     "slug": "om-namah-shivaya-damaru-paani-shool",
     "queueId": "14b05f80",
     "title": "Oṃ Namaḥ Śivāya: Ḍamarū Pāṇi Śūla Pāṇi",
@@ -22604,6 +24825,84 @@ window.BHAKTI_SONGS = [
     "queueNumber": 447
   },
   {
+    "slug": "maha-ganapatim",
+    "queueId": "087814fc",
+    "title": "Mahāgaṇapatiṃ Manasā Smarāmi",
+    "credit": "Muttusvāmi Dīkṣitar · Shankar Mahadevan",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Mahaganapathim",
+      "Maha Ganapathim",
+      "Mahaganapatim Manasa Smarami",
+      "Muthuswami Dikshitar",
+      "Muthuswamy Dikshitar",
+      "Nattai",
+      "This is Carnatic Fusion",
+      "Ganesha",
+      "Ganapati",
+      "Muttusvami Diksitar",
+      "Ganesa"
+    ],
+    "writer": "Muttusvāmi Dīkṣitar",
+    "singer": "Shankar Mahadevan",
+    "composer": "Muttusvāmi Dīkṣitar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7e87606c8e640c415af737f33a8b196a6edf2e99f911919072d45631331c5a2.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/24ec1272c5c3f2c00c36da186de8fa76f082fe8a57c79928714660a0a081375b.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 858
+  },
+  {
+    "slug": "shri-ganeshaya-dhimahi",
+    "queueId": "979811ab",
+    "title": "Śrī Gaṇeśāya Dhīmahi",
+    "credit": "Ajay-Atul · Shankar Mahadevan",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa"
+    ],
+    "searchAliases": [
+      "Shree Ganeshay Dheemahi",
+      "Shree Ganeshaya Dheemahi",
+      "Shri Ganeshaya Dhimahi",
+      "Ekadantaya Vakratundaya Gauritanayaya Dhimahi",
+      "Gananayakaya Ganadaivataya",
+      "Viruddh Ganesh song",
+      "Vishwa Vinayaka",
+      "Sri Ganesaya Dhimahi",
+      "Ganesa"
+    ],
+    "writer": "Ajay-Atul",
+    "singer": "Shankar Mahadevan",
+    "composer": "Ajay-Atul",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/67c552f83adf36e4f63dd1d6a11c500212a94ec78afc18859d346a11a189353d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d69a055174825fb675f210139e090045f1d1a897e5a11fa4545828252bd7fc99.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 916
+  },
+  {
     "slug": "ganesh-mahamantra",
     "queueId": "43b95af8",
     "title": "Gaṇeśa Mahāmantra",
@@ -22734,6 +25033,45 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 777
+  },
+  {
+    "slug": "om-mahaprana-dipam",
+    "queueId": "3d57514e",
+    "title": "Oṃ Mahāprāṇadīpaṃ",
+    "credit": "Sri Vedavyasa · Shankar Mahadevan · Hamsalekha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Om Mahaprana Deepam",
+      "Om Mahapraana Deepam Shivam Shivam",
+      "Mahaprana Dipam",
+      "Bhaje Manjunatham",
+      "Manjunatha",
+      "Sri Manjunatha",
+      "Dharmasthala",
+      "Breathless Song",
+      "Om Mahapranadipam",
+      "Siva"
+    ],
+    "writer": "Sri Vedavyasa",
+    "singer": "Shankar Mahadevan",
+    "composer": "Hamsalekha",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/842c8f58544ce5be86309e7d4b0c501153a2acb0ffc9af45cd4389637e7b80ae.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/de7b11cbeee99885a500156abec65d3b135300c89d2c55b83684238dae9a47b4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 870
   },
   {
     "slug": "sur-niragas-ho",
@@ -23185,6 +25523,46 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Durgā",
     "queueNumber": 637
+  },
+  {
+    "slug": "garuda-gamana-tava",
+    "queueId": "daa63647",
+    "title": "Garuḍagamana Tava",
+    "credit": "Bhāratī Tīrtha · Shree Naval Kishori · Ashwin Trivedi",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Garuda Gamana Tava",
+      "Garuda Gamana Tava Charana Kamala Miha",
+      "Mama Tapam Apakuru Deva",
+      "Maha Vishnu Stotram",
+      "Mahavishnu Stotram",
+      "Vishnu Gitam",
+      "Bharati Tirtha",
+      "Bharathi Theertha",
+      "Sringeri",
+      "Garudagamana Tava",
+      "Visnu"
+    ],
+    "writer": "Bhāratī Tīrtha",
+    "singer": "Shree Naval Kishori",
+    "composer": "Ashwin Trivedi",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/80d5cdba418baf6e495bf895e3c306f3d9736fb38986fc3901816b4354e4ff2a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fa841268a512c154c3dc9b9549703decd58ecee042480a4800bc7f55171754e4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 846
   },
   {
     "slug": "nammina-na-madhi",
@@ -24631,6 +27009,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 782
   },
   {
+    "slug": "rama-raksha-stotram",
+    "queueId": "567d9652",
+    "title": "Rāma Rakṣā Stotram",
+    "credit": "Budhakauśika · Shrirang Bhave",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Ram Raksha Stotra",
+      "Rama Raksha Stotram",
+      "Ramraksha",
+      "Shri Ram Raksha Stotram",
+      "Charitam Raghunathasya",
+      "Dhyayed Ajanubahum",
+      "Budha Kaushika",
+      "Sri Rama Rama Rameti",
+      "Rama Raksa Stotram",
+      "Budhakausika",
+      "Rama"
+    ],
+    "writer": "Budhakauśika",
+    "singer": "Shrirang Bhave",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/790cc19babb48995f5352fa941d34d5815ae5735703f76d717194e7f5f050f06.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f07170e704c665cad1353217dd9f9569eb71909afa1d1a3860537be3223955e9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 879
+  },
+  {
     "slug": "jai-ganesh-jai-ganesh-pyare",
     "queueId": "6c8d9d58",
     "title": "Jaya Gaṇeśa Jaya Gaṇeśa Pyāre",
@@ -25416,6 +27834,51 @@ window.BHAKTI_SONGS = [
     "queueNumber": 555
   },
   {
+    "slug": "shiva-panchakshara-stotram-sid-sriram",
+    "queueId": "356413ec",
+    "title": "Śiva Pañcākṣara Stotram",
+    "credit": "Ādi Śaṅkarācārya · Sid Sriram & SLGV Carnatic Choir",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva Panchakshara Stotram",
+      "Shiva Panchakshari Stotra",
+      "Nagendra Haraya Trilochanaya",
+      "Nagendraharaya",
+      "Om Namah Shivaya",
+      "Sid Sriram",
+      "Latha Sriram",
+      "Sri Lalitha Gana Vidyalaya",
+      "Adi Shankaracharya",
+      "Siva Pancaksara Stotram",
+      "Adi Sankaracarya",
+      "Siva"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Sid Sriram & SLGV Carnatic Choir",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0e3db64272da4b5edf736c2d042ce4e09b348578bd035201b4f8485698dc44a6.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6a51b84488caeb113496e83f09392e8a19355af88a223ab2dd6bf814f6406034.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Sid Sriram",
+      "SLGV Carnatic Choir"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 896
+  },
+  {
     "slug": "siddha-kunjika-stotram",
     "queueId": "b096d731",
     "title": "Siddhakuñjikā Stotram",
@@ -25933,6 +28396,89 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 490
+  },
+  {
+    "slug": "lalita-sahasranama",
+    "queueId": "e1f62128",
+    "title": "Lalitā Sahasranāma Stotram",
+    "credit": "Sri Ganapathi Sachchidananda Swamiji",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Lalita Sahasranama",
+      "Lalitha Sahasranamam",
+      "Lalita Sahasranamam",
+      "Sri Lalita Sahasranama Stotram",
+      "Shri Lalitha Sahasranama Stotram",
+      "Shrimata Shrimaharajni Shrimatsimhasaneshvari",
+      "Srimata Srimaharajni",
+      "thousand names of Lalita",
+      "1000 names of Lalita",
+      "Lalita Rahasya Nama Sahasra",
+      "Lalita Sahasranama Stotram",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Sri Ganapathi Sachchidananda Swamiji",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9d956df6b6bf1a1d45f6b9cf4442c2be6cbea1cb7d669859596501fc44b34048.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a82516b2374304e7bfcfb8fc8c80a60975b1fd322243b3c1a69875ab07abb6bb.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 857
+  },
+  {
+    "slug": "hare-krishna-mahamantra-prabhupada",
+    "queueId": "2a2c4661",
+    "title": "Hare Kṛṣṇa Mahāmantra",
+    "credit": "Srila Prabhupada",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Śrī Caitanya"
+    ],
+    "searchAliases": [
+      "Hare Krishna Mahamantra",
+      "Hare Krishna Maha Mantra",
+      "Hare Krsna Maha Mantra",
+      "Pure Singing Maha Mantra",
+      "Hare Krishna Hare Rama",
+      "Pancha Tattva Mantra",
+      "Panca Tattva Mantra",
+      "Bhaja Sri Krishna Chaitanya Prabhu Nityananda",
+      "A C Bhaktivedanta Swami Prabhupada",
+      "Hare Krsna Mahamantra",
+      "Krsna",
+      "Sri Caitanya"
+    ],
+    "writer": "",
+    "singer": "Srila Prabhupada",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fa57ad5d484202730f78df22b7d019c0bfbb4cdb999b2201e0506afb982560b8.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/52f7543d368c0fe8910a8b14ff1d900cfd0e707598180bbce5b900d35122f7ed.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 851
   },
   {
     "slug": "uyarvara-uyar-nalam",
@@ -27008,6 +29554,50 @@ window.BHAKTI_SONGS = [
     "queueNumber": 553
   },
   {
+    "slug": "mam-ishta-mam-aradhya",
+    "queueId": "2e769101",
+    "title": "Mam Iṣṭa Mam Ārādhya He Śiv Śambhu",
+    "credit": "Ravindra Jain · Suresh Wadkar",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Mam Isht Mam Aradhya",
+      "Mam Isht Mam Aradhya He Shiv Shambhu",
+      "Mam Ishth Mam Aradhy Hey Shiv Shambhu",
+      "Omkaram Bindu Samyuktam",
+      "Karpura Gauram",
+      "Ramayan",
+      "Uttar Ramayan",
+      "Ramanand Sagar",
+      "Tilak",
+      "Mam Ista Mam Aradhya He Siv Sambhu",
+      "Siva"
+    ],
+    "writer": "Ravindra Jain",
+    "singer": "Suresh Wadkar",
+    "composer": "Ravindra Jain",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/373d5625d9dfff490dad99b1381c97fbe2cf3d44785e8b801006caf3753a5dc1.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5250ed449349f3d6b3bf5eafe00f4869ef63d4c5b5b488a6e2c20ac35b3f642c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Ravindra Jain"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 860
+  },
+  {
     "slug": "kara-charana-kritam-suresh-wadkar",
     "queueId": "f7e12087",
     "title": "Kara Caraṇa Kṛtaṃ",
@@ -27213,6 +29803,168 @@ window.BHAKTI_SONGS = [
     "queueNumber": 534
   },
   {
+    "slug": "ramakrishna-morning-prayer",
+    "queueId": "7099a03d",
+    "title": "Śrī Rāmakṛṣṇa Stotra Daśakam",
+    "credit": "Svāmī Virajānanda",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāmakṛṣṇa Paramahaṃsa"
+    ],
+    "searchAliases": [
+      "Ramakrishna Morning Prayer",
+      "Belur Math Morning Prayer",
+      "Sri Ramakrishna Stotra Dashakam",
+      "Brahma Rupam Adi Madhya",
+      "Tam Namami Deva Deva",
+      "Swami Virajananda",
+      "Sri Ramakrsna Stotra Dasakam",
+      "Svami Virajananda",
+      "Ramakrsna Paramahamsa"
+    ],
+    "writer": "Svāmī Virajānanda",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bfb2cceeafae657fd51391c4904e5e22fdfbb82cfac7fe28d1eb8035c76c00e6.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/64ad78b343a6ca3408f5a4f2a2435d8fc169221ff051e602b61e5bb484a075ae.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
+    "queueNumber": 880
+  },
+  {
+    "slug": "minakshi-stotram",
+    "queueId": "a024dd16",
+    "title": "Mīnākṣī Pañcaratnam",
+    "credit": "Ādi Śaṅkarācārya · Swami Brahmananda",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti",
+      "Pārvatī"
+    ],
+    "searchAliases": [
+      "Meenakshi Pancharatnam",
+      "Meenakshi Stotram",
+      "Minakshi Pancharatna Stotram",
+      "Minakshi Stotra",
+      "Udyad Bhanu Sahasra Koti Sadrisham",
+      "Meenakshim Pranatosmi",
+      "Adi Shankaracharya",
+      "Chinmaya Mission Boston",
+      "Madurai Meenakshi",
+      "Minaksi Pancaratnam",
+      "Adi Sankaracarya",
+      "Sakti",
+      "Parvati"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Swami Brahmananda",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f50c32a911805bcddddb64939307378a5f495b6e9f84a6b8f40e54206726eb7a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dab83c225b00aaa5022f89bb24e645c2856b57b7933b42f6d06193302c1c3261.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śakti",
+    "queueNumber": 862
+  },
+  {
+    "slug": "ramakrishna-sharanam",
+    "queueId": "45ce34ae",
+    "title": "Rāmakṛṣṇa Śaraṇam",
+    "credit": "Swami Divyanathananda & Swami Rameshwarananda & Monks and Devotees of Ramakrishna Math Pune",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāmakṛṣṇa Paramahaṃsa"
+    ],
+    "searchAliases": [
+      "Ramakrishna Sharanam",
+      "Ramakrishna Sharanam Sharanye",
+      "Kripa Hi Kevalam",
+      "Sharanagatoham",
+      "Namo Shri Gurave",
+      "Ramakrishna Math Pune",
+      "Ramakrsna Saranam",
+      "Ramakrsna Paramahamsa"
+    ],
+    "writer": "",
+    "singer": "Swami Divyanathananda & Swami Rameshwarananda & Monks and Devotees of Ramakrishna Math Pune",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4eacce8a46752f06831f44ae1989852afcf37d5b7c84c131477c26c42f428bb8.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/91b10dcdd413f74e3e750ec34bcb23e2caf0010a0843a05f47515fc1f0322ea7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Swami Divyanathananda",
+      "Swami Rameshwarananda",
+      "Monks",
+      "Devotees of Ramakrishna Math Pune"
+    ],
+    "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
+    "queueNumber": 882
+  },
+  {
+    "slug": "ramakrishna-sangha-stotram",
+    "queueId": "6a37d0a7",
+    "title": "Śrī Rāmakṛṣṇa Saṅgha Stotram",
+    "credit": "Svāmī Śāradānanda · Swami Keshavananda",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāmakṛṣṇa Paramahaṃsa"
+    ],
+    "searchAliases": [
+      "Sri Ramakrishna Sangha Stotram",
+      "Saparshada Sri Ramakrishna Stotram",
+      "Sarvadharma Sthapakas Tvam",
+      "Yathagner Dahika Shakti",
+      "Brahmanandam Shivam Shantam",
+      "Swami Saradananda",
+      "Sri Ramakrsna Sangha Stotram",
+      "Svami Saradananda",
+      "Ramakrsna Paramahamsa"
+    ],
+    "writer": "Svāmī Śāradānanda",
+    "singer": "Swami Keshavananda",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/83606d601f228cba4b45d1db8ffd4683c5a8241532d7d6f437b7d0e0406c822a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/118834e97a7c8f03dc9eff13c40287c336baea3dd5ed13ebd109ae78e7ce64c5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
+    "queueNumber": 881
+  },
+  {
     "slug": "jaya-jaya-janani-jaya-shri-saradamani",
     "queueId": "54f5b93a",
     "title": "Jaẏ Jaẏ Jananī Jaẏ Śrī Sāradāmaṇi",
@@ -27251,6 +30003,129 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śāradā Devī",
     "queueNumber": 537
+  },
+  {
+    "slug": "sarvadharma-sthapakas-tvam",
+    "queueId": "0b39ca22",
+    "title": "Sarvadharmasthāpakas Tvam",
+    "credit": "Swami Purushottamananda",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāmakṛṣṇa Paramahaṃsa",
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Sarvadharma Sthapakas Tvam",
+      "Sarva Dharma Sthapakastvam",
+      "Ramakrishna Pranama Mantra",
+      "Sarada Devi Pranama Mantra",
+      "Vivekananda Pranama Mantra",
+      "Yathagner Dahika Shakti",
+      "Paratattve Sada Lino",
+      "Sarvadharmasthapakas Tvam",
+      "Ramakrsna Paramahamsa",
+      "Sarada Devi",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Swami Purushottamananda",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6acda4458000d46773506f0149a5c6c9435e6d1721ca603dcb730c7874299709.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/40ded383ec4bd0967d69951fd32b0b69be57746681e2bcfda78059ddce925536.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
+    "queueNumber": 888
+  },
+  {
+    "slug": "kanakambara-kamalasana",
+    "queueId": "5f8bf45b",
+    "title": "Kanakāmbara Kamalāsana",
+    "credit": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Kanakambara Kamalasana",
+      "Kanakambara Kamalasana Janakakhila Dhama",
+      "Sanakadika Muni Manasa",
+      "Rama Stava",
+      "Ramakrishna Math Bangalore",
+      "Rama"
+    ],
+    "writer": "",
+    "singer": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ee5520487f01736e7e83b593a4f2ac4cd38b5377f6cf0cdf658faaa33d6f7e5d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/364473a5a7bd316882b97044beda6ae2774ecc308c375324136879424c6134fe.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Swami Purushottamananda",
+      "Members of Swami Vivekananda Yuvaka Sangha"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 855
+  },
+  {
+    "slug": "om-hrim-ritam",
+    "queueId": "3804952a",
+    "title": "Oṃ Hrīṃ Ṛtaṃ",
+    "credit": "Svāmī Vivekānanda · Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāmakṛṣṇa Paramahaṃsa"
+    ],
+    "searchAliases": [
+      "Om Hrim Ritam Tvamachalo",
+      "A Hymn to Sri Ramakrishna",
+      "Sri Ramakrishna Stotram",
+      "Tasmat Tvameva Sharanam Mama Dinabandho",
+      "Swami Vivekananda",
+      "Ramakrishna Math Bangalore",
+      "Om Hrim Rtam",
+      "Svami Vivekananda",
+      "Ramakrsna Paramahamsa"
+    ],
+    "writer": "Svāmī Vivekānanda",
+    "singer": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f4b164cdd8fa1554a8ed8edd435f0814aff82ea848ff124733434c9024a819fd.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9cb0f064612b8d97cf93015a0f4337ac872027aafb164554f3aa5afa96920777.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Swami Purushottamananda",
+      "Members of Swami Vivekananda Yuvaka Sangha"
+    ],
+    "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
+    "queueNumber": 869
   },
   {
     "slug": "arati-ram-tumhari",
@@ -27419,6 +30294,54 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Rāma",
     "queueNumber": 478
+  },
+  {
+    "slug": "shiva-aparadha-kshamapana-stotram",
+    "queueId": "52fa0f89",
+    "title": "Śiva Aparādha Kṣamāpaṇa Stotram",
+    "credit": "Ādi Śaṅkarācārya · Swami Tejomayananda",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva Aparadha Kshamapana Stotram",
+      "Shivaparadha Kshamapana Stotram",
+      "Shiv Aparadh Kshamapan Stotra",
+      "Shivaparadha Bhanjana Stotram",
+      "Kshantavyo Me Aparadhah",
+      "Aadau Karma Prasangat",
+      "Forgive Me",
+      "Adi Shankaracharya",
+      "Chinmaya Mission",
+      "Siva Aparadha Ksamapana Stotram",
+      "Adi Sankaracarya",
+      "Siva"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Swami Tejomayananda",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/79f742fc8ae39f75e5a7c2a6eaba96876d9791af52f24ad36a8c3d12970c2527.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b75bf9333086cc3e95f327fd53e50efb190491b18c271c2fa317ef9e13554797.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "sectionPoets": [
+      "Ādi Śaṅkarācārya",
+      "Tulsīdās",
+      "Bhartṛhari",
+      "Sūrdās"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 915
   },
   {
     "slug": "shri-guru-vandana",
@@ -27609,6 +30532,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 799
   },
   {
+    "slug": "tripura-sundari-ma-sharada-devi",
+    "queueId": "641fc443",
+    "title": "Tripurasundarī Mā̃",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Tripura Sundari Maa",
+      "Tripura Sundari Ma",
+      "Sri Sarada Devi Song",
+      "Amba Daya Sagari Maa",
+      "Jaya Jaga Janani Maa",
+      "Holy Mother",
+      "Tripurasundari Ma",
+      "Sarada Devi",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/154d1a00d48f67abd80cfee63755207fe3ec3e55cf4eb49780e81b22ba403537.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a656e95207855ef264af7ba3b5e9d80442cb693b53a6e721e31847a5b7396a52.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śāradā Devī",
+    "queueNumber": 900
+  },
+  {
     "slug": "bajrang-baan",
     "queueId": "4b94ab8a",
     "title": "Bajraṅg Bāṇ",
@@ -27716,6 +30678,90 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 495
+  },
+  {
+    "slug": "tivra-chandika-stotram",
+    "queueId": "c2ba82c3",
+    "title": "Tīvra Caṇḍikā Stotram",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Durgā",
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Tivra Chandika Stotram",
+      "Teevra Chandika Stotram",
+      "Tivrachandika Stotra",
+      "Chandika Stotram",
+      "Chamunda Stotram",
+      "Ya Devi Khadgahasta",
+      "Chandamunda Prachanda",
+      "Pradahatu Duritam",
+      "Tivra Candika Stotram",
+      "Durga",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9d51f148e44a30e6a451a85608071ce67b3208f2e148b6344aa8de87997316bf.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/528928abf745695473640a2e9dcb8a7048dd940106fcaa6557567f1394561b62.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Durgā",
+    "queueNumber": 919
+  },
+  {
+    "slug": "rudra-rudra-maharudra",
+    "queueId": "3acca685",
+    "title": "Rudra Rudra Mahārudra",
+    "credit": "Abhilash · Udit Narayan & Vinod Rathod · Shaarang Dev",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Rudra Rudra Maha Rudra",
+      "Rudra Rudra Maharudra Shiv Shankar Pralayankar",
+      "Namo Namah Shiv Shankar",
+      "Jyotirling",
+      "Om Namah Shivay serial song",
+      "Rudra Rudra Maharudra",
+      "Siva"
+    ],
+    "writer": "Abhilash",
+    "singer": "Udit Narayan & Vinod Rathod",
+    "composer": "Shaarang Dev",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6f775ca7f7707fc8dcc37fe1210c009136a3ab645111acee4d114fb0c39b849e.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b72bc7a1440c0775248efc431faa18f8b2d993f20e70f531c91befa4f73e319e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Udit Narayan",
+      "Vinod Rathod"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 884
   },
   {
     "slug": "mangalacharan-sacred-chants",
@@ -29463,6 +32509,88 @@ window.BHAKTI_SONGS = [
     "queueNumber": 636
   },
   {
+    "slug": "ramakrishna-stotram-brahma-rupam",
+    "queueId": "8542d672",
+    "title": "Śrī Rāmakṛṣṇa Stotram · Brahmarūpam",
+    "credit": "Svāmī Virajānanda · Utsab Das",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāmakṛṣṇa Paramahaṃsa"
+    ],
+    "searchAliases": [
+      "Sri Ramakrishna Stotram",
+      "Brahma Rupam Adi Madhya",
+      "Bramha Rupamadi Madhya",
+      "Twang Namami Deva Deva",
+      "Sri Ramakrishna Stotra Dashakam",
+      "Swami Virajananda",
+      "Sri Ramakrsna Stotram  Brahmarupam",
+      "Svami Virajananda",
+      "Ramakrsna Paramahamsa"
+    ],
+    "writer": "Svāmī Virajānanda",
+    "singer": "Utsab Das",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7469942ab3adf3418d362508785021d692955ab8b8fd70cf836aa515ddf6f6e7.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c049d40c24a88fab88c035c9da828abfc75ce291929df42973c5d180c4dc251f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
+    "queueNumber": 883
+  },
+  {
+    "slug": "vandana-trayi-chants-of-india",
+    "queueId": "4d71af9b",
+    "title": "Vandanā Trayī",
+    "credit": "Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Gaṇeśa",
+      "Sarasvatī",
+      "Śakti",
+      "Guru"
+    ],
+    "searchAliases": [
+      "Vandanaa Trayee",
+      "Vandana Trayee",
+      "Vakratunda Mahakaya Koti Surya Samaprabha",
+      "Nirvighnam Kuru Me Deva",
+      "Ya Kundendu Tusharahara Dhavala",
+      "Saraswati Vandana",
+      "Gurur Brahma Gurur Vishnu",
+      "Chants of India",
+      "Vandana Trayi",
+      "Ganesa",
+      "Sarasvati",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/bd5eae995e294c9419880f1d54b8de42b9e486e73473a830ed59b399fb77e38a.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1921c3808b5fa11be3b4710858d5be85108476cd648b3d045ccab229027323cf.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Gaṇeśa",
+    "queueNumber": 901
+  },
+  {
     "slug": "ajam-nirvikalpam",
     "queueId": "2dbb8683",
     "title": "Ajaṃ Nirvikalpam",
@@ -29533,6 +32661,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 823
+  },
+  {
+    "slug": "kaali-dhun",
+    "queueId": "41449ef9",
+    "title": "Kālī Dhun",
+    "credit": "Veena Sahasrabuddhe",
+    "languageTags": [
+      "Sanskrit",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Kālī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Kaali Dhun",
+      "Kali Dhun",
+      "Om Kali Jai Kali Om Kali Mahakali",
+      "Kali Kapalini Mata Bhavani",
+      "Ya Devi Sarvabhuteshu Kali Rupena",
+      "Kali",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Veena Sahasrabuddhe",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ce99822af192919d903c128c7893206d7a711e2662e503308dc991c388598839.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e0bd90a9ed8069ca805801f9ecf6a1a992fe80d92ffc711ca0215e8af1eafff.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kālī",
+    "queueNumber": 910
   },
   {
     "slug": "siddh-bhajo-omkar-avadho",
@@ -29919,6 +33085,80 @@ window.BHAKTI_SONGS = [
     "queueNumber": 385
   },
   {
+    "slug": "om-shivoham",
+    "queueId": "61dd19c7",
+    "title": "Oṃ Śivohaṃ",
+    "credit": "Vaali · Vijay Prakash · Ilaiyaraaja",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Om Shivoham",
+      "Om Sivoham",
+      "Om Shivoham Rudra Namam Bhajeham",
+      "Rudra Naamam Bhaje Ham",
+      "Naan Kadavul",
+      "Aghori Song",
+      "Har Har Mahadev",
+      "Siva"
+    ],
+    "writer": "Vaali",
+    "singer": "Vijay Prakash",
+    "composer": "Ilaiyaraaja",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cb02eabd283ea3dfe4984c11d0ef8e422cd30082387cfb3e8d94e38f39f7aaad.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/61aadc425169d727febacb68bf8ebae3dc21484e7da788b212ab8afc1b6cba92.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 873
+  },
+  {
+    "slug": "ramam-raghavam",
+    "queueId": "61750f00",
+    "title": "Rāmaṃ Rāghavaṃ",
+    "credit": "K. Shiva Dutta · Vijay Prakash & Chandana Bala Kalyan & Charu Hariharan · M. M. Keeravani",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Raamam Raaghavam",
+      "Ramam Raghavam",
+      "Ranadheeram Rajasam",
+      "RRR",
+      "Rise of Ram",
+      "Alluri Sitarama Raju",
+      "Rama"
+    ],
+    "writer": "K. Shiva Dutta",
+    "singer": "Vijay Prakash & Chandana Bala Kalyan & Charu Hariharan",
+    "composer": "M. M. Keeravani",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/20caed6f2fb2f9c87df78b2a3bd6a88b0bf40f7958008d1a8d69872840a00b8b.mp3",
+        "type": "audio/mpeg"
+      }
+    ],
+    "singers": [
+      "Vijay Prakash",
+      "Chandana Bala Kalyan",
+      "Charu Hariharan"
+    ],
+    "subtitle": "Rāma",
+    "queueNumber": 913
+  },
+  {
     "slug": "mahabali-maharudra",
     "queueId": "16a1300c",
     "title": "Mahābalī Mahārudra",
@@ -30184,6 +33424,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 272
   },
   {
+    "slug": "samsara-davanala",
+    "queueId": "2ef2b426",
+    "title": "Śrī Gurvaṣṭakam",
+    "credit": "Viśvanātha Cakravartī Ṭhākura",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Guru"
+    ],
+    "searchAliases": [
+      "Samsara Davanala",
+      "Samsara Davanala Lidha Loka",
+      "Sri Sri Gurvastakam",
+      "Gurvashtakam",
+      "Guruvashtakam",
+      "Sri Guru Devashtakam",
+      "Vande Guroh Sri Charanaravindam",
+      "ISKCON Mangala Aarti",
+      "Sri Gurvastakam",
+      "Visvanatha Cakravarti Thakura"
+    ],
+    "writer": "Viśvanātha Cakravartī Ṭhākura",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3eb1bd8032449d7648af2c12756def95a6a8da5cb501909deb86dc60e2d1486f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c1ba4a69799297ef9e61164d11c10727f7d82e6ac9a6ed0968932ced50f397f8.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Guru",
+    "queueNumber": 886
+  },
+  {
     "slug": "gayatri-mantra-chants-of-india",
     "queueId": "f553740e",
     "title": "Gāyatrī Mantra",
@@ -30216,6 +33495,129 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Sūrya",
     "queueNumber": 758
+  },
+  {
+    "slug": "gita-selections-chants-of-india",
+    "queueId": "f75d03d0",
+    "title": "Karmaṇy Evādhikāras Te",
+    "credit": "Vyāsa · Ravi Shankar",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Karmanye Vadhikaraste Ma Phaleshu Kadachana",
+      "Karmanyevadhikaraste",
+      "Geetaa",
+      "Bhagavad Gita 2.47",
+      "Gita Chapter 2 Verse 47",
+      "Gita Selections",
+      "Chants of India",
+      "Karmany Evadhikaras Te",
+      "Vyasa",
+      "Krsna"
+    ],
+    "writer": "Vyāsa",
+    "singer": "",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/936b19e937aa4a2c74d6864f68cfd0e91d7cae8fb29c13b94baa1b2cd9665905.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/17b4fb91b5e7ed62b17c1c66d01d0c1bf027538fa1c46bae2d399d0df01e8357.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 847
+  },
+  {
+    "slug": "narasimha-kavacha-stotram",
+    "queueId": "ce6e578c",
+    "title": "Narasiṃha Kavaca Stotram",
+    "credit": "Vyāsa",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Nṛsiṃha"
+    ],
+    "searchAliases": [
+      "Narasimha Kavacham",
+      "Narasimha Kavacha Stotram",
+      "Nrisimha Kavacham",
+      "Narsimha Kavach",
+      "Narasimha Kavach",
+      "Lakshmi Narasimha Kavacham",
+      "Nrisimha Kavacha Stotra",
+      "Nrisimha Kavacham Vakshye",
+      "Prahlada",
+      "Narasimha Kavaca Stotram",
+      "Vyasa",
+      "Visnu",
+      "Nrsimha"
+    ],
+    "writer": "Vyāsa",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/865908ce52fd166a9c12ce2a9ba69113d29023a58f6fb14e551b251cfb52ad87.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/157e5f6f8751ecc9219b51efd0f0e103ccab811e2c65ca91126b9f8094516464.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 865
+  },
+  {
+    "slug": "narasimha-prayer",
+    "queueId": "ee0cf479",
+    "title": "Oṃ Namo Bhagavate Narasiṃhāya",
+    "credit": "Vyāsa",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Nṛsiṃha"
+    ],
+    "searchAliases": [
+      "Narasimha Prayer",
+      "Om Namo Bhagavate Narasimhaya",
+      "Narasimha Mantra",
+      "Nrisimha Mantra",
+      "Narsimha Prayer",
+      "Narasimha Prayer for Protection",
+      "Namas Tejas Tejase",
+      "Vajra Nakha Vajra Damstra",
+      "Vyasa",
+      "Visnu",
+      "Nrsimha"
+    ],
+    "writer": "Vyāsa",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2f8a9c6d8111a731a87687042aab1e5dbf0fb16f437969138688cf51a45411d1.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5b75d5e89500479452c580563eebff5608270f9062e57fa4395a1c360d888535.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 866
   },
   {
     "slug": "ya-devi-sarvabhuteshu",
@@ -30413,6 +33815,46 @@ window.BHAKTI_SONGS = [
     "queueNumber": 328
   },
   {
+    "slug": "govinda-radha-krishna-temple",
+    "queueId": "645ce933",
+    "title": "Govindam Ādipuruṣam",
+    "credit": "Yamuna Devi",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Govinda",
+      "Govindam Adi Purusham",
+      "Govindam Adi Purusam Tam Aham Bhajami",
+      "Radha Krishna Temple Govinda",
+      "Venum Kvanantam",
+      "Brahma Samhita",
+      "Brahma Samhita Prayers",
+      "George Harrison Govinda",
+      "Govindam Adipurusam",
+      "Krsna"
+    ],
+    "writer": "",
+    "singer": "Yamuna Devi",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ef05935434eafbaf6592b1cd3fc57469acd99abf22ca0d11d3c54b38d2795c32.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/561b403ee210f921d1689b048d91062c07f6803653cf7fe62a0b83bee86dbef7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "The Radha Krsna Temple (London)",
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 849
+  },
+  {
     "slug": "mujhe-tera-hi-sahara-sheranwali-maa",
     "queueId": "d25c1161",
     "title": "Mujhe Terā Hī Sahārā Śeroṃvālī Mā̃",
@@ -30566,6 +34008,163 @@ window.BHAKTI_SONGS = [
     "queueNumber": 386
   },
   {
+    "slug": "pratah-smarana-stotram",
+    "queueId": "f3a384e4",
+    "title": "Prātaḥ Smaraṇa Stotram",
+    "credit": "Ādi Śaṅkarācārya",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Pratah Smarana Stotram",
+      "Pratasmarana Stotra",
+      "Pratah Smarami Hridi Samsphurad Atma Tattvam",
+      "Pratar Bhajami",
+      "Pratar Namami",
+      "Adi Shankaracharya",
+      "Shankara",
+      "Advaita Vedanta",
+      "Adi Sankaracarya"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/961c64f055c2e763d121afaf0ccc69be6891035a0d10f5388a7b877707aa10d5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93c87e3ea193d0f43fb66e110d06fe4da17fa2af18c2bdb9664e410a6622b8ab.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 877
+  },
+  {
+    "slug": "vishnu-shatpadi",
+    "queueId": "735df64c",
+    "title": "Viṣṇu Ṣaṭpadī",
+    "credit": "Ādi Śaṅkarācārya",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Vishnu Shatpadi",
+      "Vishnu Shatpadi Stotram",
+      "Shatpadi Stotra",
+      "Avinayam Apanaya Vishno",
+      "Avinayamapanaya Vishno Damaya Manah",
+      "Adi Shankaracharya",
+      "Shankara",
+      "Visnu Satpadi",
+      "Adi Sankaracarya",
+      "Visnu"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ce6244d868362caabb1866e7e142ec2bd648c16c1c31647a3235587ff8431c41.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/650915a8d783ec26ae53ed1629d54753143007baefc3301dfa81c4920cf3c85e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 903
+  },
+  {
+    "slug": "bhairavi-shambhavi",
+    "queueId": "e84e3b38",
+    "title": "Bhairavī Śāmbhavī",
+    "credit": "Ādi Śaṅkarācārya",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Bhairavi Shambhavi",
+      "Bhairavi Shatakam",
+      "Bhairavi Shatkam",
+      "Bhairavi Shambhavi Chandramouli",
+      "Chidrupi Paradevata Bhagavati Shri Linga Bhairavi",
+      "Linga Bhairavi",
+      "Rajarajeshwari Ashtakam",
+      "Sounds of Isha",
+      "Bhairavi Sambhavi",
+      "Adi Sankaracarya",
+      "Sakti"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c24daeadf59b110e5f8cc9c692863dc93491e69d5a72bbce3fa39d951e67f25.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d873b2d3fea652494a4b7cea9f775a37c2e2362a8d7bb752343a44ab7a6959cd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śakti",
+    "queueNumber": 836
+  },
+  {
+    "slug": "nirvana-shatkam-sounds-of-isha",
+    "queueId": "960e03a1",
+    "title": "Nirvāṇa Ṣaṭkam",
+    "credit": "Ādi Śaṅkarācārya",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Nirvana Shatkam",
+      "Nirvana Shatakam",
+      "Atma Shatkam",
+      "Atmashatkam",
+      "Chidananda Rupah Shivoham Shivoham",
+      "Mano Buddhyahankara Chittani Naham",
+      "Shivoham",
+      "Vairagya",
+      "Sounds of Isha",
+      "Nirvana Satkam",
+      "Adi Sankaracarya",
+      "Siva"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d0e32b25c720682d8a160fb09cd73681db52df57f3d6d7bab9311d657fc22fff.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/84cda7b7413873b3139c5a67b6af16fd03e6655f60abacdb9dcaeac66d76e9fd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "ensemble": "Sounds of Isha",
+    "subtitle": "Śiva",
+    "queueNumber": 912
+  },
+  {
     "slug": "uma-maheshwara-stotram",
     "queueId": "3d9b54f9",
     "title": "Umāmaheśvara Stotram",
@@ -30607,6 +34206,43 @@ window.BHAKTI_SONGS = [
     "queueNumber": 420
   },
   {
+    "slug": "shambho-shankar-namah-shivay",
+    "queueId": "fadc841c",
+    "title": "Śambho Śaṅkara Namaḥ Śivāya",
+    "credit": "Kanchan Jadhao",
+    "languageTags": [
+      "Hindi",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shambho Shankar Namah Shivay",
+      "Girija Shankar Namah Shivay",
+      "Adi Dev Tum Namah Shivay",
+      "He Jagdata Namah Shivay",
+      "Tum Kailashpati Shiv Shankar",
+      "Sambho Sankara Namah Sivaya",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "Kanchan Jadhao",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b33aad5f2af371d8aa1107ef89b4e7d55606f03a9dfd662ac56d767fa1414219.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ef403edfde15051fa41dde652739cd49c8e9d8e798dd6b9ae2801342cff086d4.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 891
+  },
+  {
     "slug": "shirdi-wale-sai-baba",
     "queueId": "5b289d2a",
     "title": "Śirḍī Vāle Sāī̃ Bābā Ke Jo Dar Pe Jāegā",
@@ -30636,6 +34272,44 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 200
+  },
+  {
+    "slug": "shiva-sankalpa-suktam",
+    "queueId": "da1a6795",
+    "title": "Śivasaṅkalpa Sūktam",
+    "credit": "",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva Sankalpa Suktam",
+      "Shivasankalpa Suktam",
+      "Siva Sankalpa Sukta",
+      "Yajjagrato Duramudaiti",
+      "Tanme Manah Shiva Sankalpamastu",
+      "Shukla Yajurveda",
+      "Vajasaneyi Samhita 34",
+      "Sivasankalpa Suktam",
+      "Siva"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5383d55ce95577324a131053be55036d42dddbef8e7aa06df2121bed1924ffbd.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f213254619024337f26af66bfae8b39e27c937f6b5d188545a38e840c66e5c12.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 897
   },
   {
     "slug": "sri-ramakrishna-prema-suradhuni",
@@ -30675,4 +34349,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "0247ba42de0d1a8d03b4dcde41d2c7ac677f9f3942ccf4922ca3b7b8a0823b3e";
+window.BHAKTI_SHUFFLE_REVISION = "c1e56ccd8df1d97713378d90c01331e16fc7ded7d52024443b742bdff077df2e";

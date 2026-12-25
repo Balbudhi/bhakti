@@ -12207,7 +12207,7 @@ window.SONG_LINES = {
   "line-143": {
     "source": "तदप्येष श्लोकोऽभिगीतो मरुतः परिवेष्टारो मरुत्तस्यावसन् गृहे",
     "sourceLanguage": "sa",
-    "roman": "tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyavasan gṛhe",
+    "roman": "tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyāvasan gṛhe",
     "english": "{0:On that }{1:too }{2:this }{3:verse }{4:is sung: }{5:“The Maruts, }{6:serving the food, }{8:dwelt }{9:in the house }{7:of Marutta,}",
     "words": [
       {
@@ -12259,7 +12259,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "avasan",
+        "roman": "āvasan",
         "gloss": "dwelt: third plural, past",
         "concept_key": "",
         "preserve_in_english": false

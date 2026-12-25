@@ -792,11 +792,11 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "tasmi~llalitasudeśe śālāmaṇiracitā",
+    "roman": "tasmim̐llalitasudeśe śālāmaṇiracitā",
     "english": "{0:In that} {1:lovely,} {2:charming} {3:place }{4:is a pavilion} {6:fashioned} {5:of jewels,}",
     "words": [
       {
-        "roman": "tasmi~l",
+        "roman": "tasmim̐l",
         "gloss": "in that; tasmin, joined n + l",
         "concept_key": "",
         "preserve_in_english": false
@@ -838,7 +838,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "tasmi~llalitasudeśe (tasmin + lalitasudeśe with parasavarṇa/anunāsika sandhi, loc. masc./neut. sg.); śālā-maṇi-racitā (tatpuruṣa/bahuvrīhi, nom. fem. sg.)."
+    "grammarNote": "tasmim̐llalitasudeśe (tasmin + lalitasudeśe with parasavarṇa/anunāsika sandhi, loc. masc./neut. sg.); śālā-maṇi-racitā (tatpuruṣa/bahuvrīhi, nom. fem. sg.)."
   },
   "verse-3-2": {
     "source": "स्वामी शालामणिरचिता",

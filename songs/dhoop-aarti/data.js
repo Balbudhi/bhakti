@@ -14835,7 +14835,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "ekarāḷiti tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyavasan gṛhe āvikṣitasya kāmaprerviśve devāḥ sabhāsada iti",
+    "roman": "ekarāḷiti tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyāvasan gṛhe āvikṣitasya kāmaprerviśve devāḥ sabhāsada iti",
     "english": "{0:the sole }{1:king: }{2:thus. }{3:On that }{4:too }{5:this }{6:verse }{7:is sung: }{8:“The Maruts, }{9:serving the food, }{11:dwelt }{12:in the house }{10:of Marutta, }{13:Avikṣit’s son, }{15:fulfiller }{14:of desires; }{16:all }{17:the gods }{19:sat }{18:in his assembly”—}{20:thus.}",
     "words": [
       {
@@ -14905,7 +14905,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "avasan",
+        "roman": "āvasan",
         "gloss": "dwelt: third plural, past",
         "concept_key": "",
         "preserve_in_english": false

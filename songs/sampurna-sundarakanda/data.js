@@ -527,7 +527,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "vande'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūṛāmaṇim",
+    "roman": "vande'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūḍāmaṇim",
     "english": "{0:I bow to Him, }{1:the mine of compassion, }{2:the foremost of the Raghus, }{3:the crest-jewel among kings}",
     "words": [
       {
@@ -549,7 +549,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "bhūpālacūṛāmaṇim",
+        "roman": "bhūpālacūḍāmaṇim",
         "gloss": "crest-jewel among kings",
         "concept_key": "",
         "preserve_in_english": false

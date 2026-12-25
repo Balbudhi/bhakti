@@ -512,6 +512,8 @@ def plain(word):
 def meaning(words):
     """Print reviewed meanings from published readers and dictionary entries; both are evidence, not replacements."""
     pair = re.compile(r'"roman":\s*"([^"]*)",\s*"gloss":\s*"([^"]*)"')
+    if not all(map(plain, words)):
+        fail("give each word in IAST or plain Roman letters")
     seen = {plain(word): {} for word in words}
     for path in sorted((ROOT / "songs").glob("*/data.js")):
         for roman, gloss in pair.findall(path.read_text()):
@@ -531,11 +533,15 @@ def meaning(words):
 def align(slug):
     _, lines, order = compile_song(slug)
     rows = WORK / slug / "lines.json"
-    flat = [(row["ref"], spoken(lines[row["ref"]]["roman"])) for row in order for _ in range(row["repeats"])]
+    sung = [row for row in order if lines[row["ref"]].get("roman")]
+    flat = [(row["ref"], spoken(lines[row["ref"]]["roman"])) for row in sung for _ in range(row["repeats"])]
     rows.write_text(json.dumps([text for _, text in flat]))
     result = json.loads(isolated(["torch==2.5.1", "torchaudio==2.5.1", "numpy"], ALIGN, wav(slug), rows))
     starts, i = [], 0
     for row in order:
+        if row not in sung:  # an instrumental or untranscribed passage begins where the last sung line ends
+            starts.append(result[i - 1][1] if i else 0.0)
+            continue
         starts.append(result[i][0])
         i += row["repeats"]
     (WORK / slug / "align.json").write_text(json.dumps({"order": [r["ref"] + f"*{r['repeats']}" for r in order], "starts": starts}))

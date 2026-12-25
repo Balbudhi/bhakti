@@ -48,6 +48,10 @@
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "9d3f701cc2bc1a4589425a383d0f4ab82cbc2cc8cca873c57ff2c76d63a6a40f"
     },
+    "devi-kavacham": {
+      "reason": "The speaker rubrics mark the dialogue of the recited scripture.",
+      "sha256": "963b6c316418f2d6002de3df17b72306ff8e5a88da029c7be92693f4de184913"
+    },
     "devi-kshama-prarthana": {
       "reason": "The recited verses address or praise the object of worship.",
       "sha256": "ec194339aff49d8f623d18b4f1abe08206b918082f361758d9bfa4ba87d0d9e5"
@@ -59,6 +63,10 @@
     "durga-apaduddharashtakam": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
       "sha256": "99eef3a3be46f275421670ebcb981778d84cff91e4a705c5d312c888e90ae125"
+    },
+    "gajendra-moksha-stotram": {
+      "reason": "The title and the speaker rubrics belong to the recited scripture.",
+      "sha256": "3490841685befe9afa616dd3f1fa4d471673f887c7a34b7b516b82903887d796"
     },
     "ham-katha-sunate": {
       "reason": "The reciters tell the story of the exile and Sītā’s work. These episodes belong to the performed kathā.",
@@ -212,6 +220,10 @@
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
       "sha256": "01eb61fb81707f619c6b58ccd398a0d492af4b41fb64bbf1fc395d8dca4877c5"
     },
+    "shakradi-stuti": {
+      "reason": "The speaker rubrics mark the dialogue of the recited scripture.",
+      "sha256": "c0e9ce0057c97e0d555cb4e7681c69e8c07c0c7004dc3f956f94ea0b1e9fa4b7"
+    },
     "shankar-ho": {
       "reason": "The opening promises the fruit of wholehearted devotion to Śiva, a promise repeated in the verses.",
       "sha256": "8e750a2dee114cc8734401ce3a597f1c7eba34bb6ddfc849c4b6b8a7ce30cf7d"
@@ -219,6 +231,10 @@
     "shirdi-mera-pandharpur-1977": {
       "reason": "The recited verses address or praise the object of worship.",
       "sha256": "3cd101b362f6633f72317f92ccd0a92f4d4b82fb5db94bd5232d7033bd7281d3"
+    },
+    "shiva-aparadha-kshamapana-stotram": {
+      "reason": "The title opens the recitation, and the verses are recited within the teacher’s own talk between the hymn and the closing chant.",
+      "sha256": "2d737c617301e1b1d1aa5df46cd39d8a856d738ae21970ed9bfb49822a2fc870"
     },
     "shiva-sahasranama": {
       "reason": "The spoken title names the hymn and Viṣṇu as its reciter before the thousand names begin.",
@@ -255,6 +271,10 @@
     "thara-rang-mahal-me": {
       "reason": "The prompts and the Hindi and English account of a shared ghāṭ connect Kabīr’s verses on human divisions to the singer’s return to the image of one landing.",
       "sha256": "9489c1d9295561e3d0b5da38655667dbd1c93238f0c81698570170c21488baae"
+    },
+    "tivra-chandika-stotram": {
+      "reason": "The closing colophon belongs to the recited hymn.",
+      "sha256": "afa620e34d203c82e220866a17b7c4a483df9dc8e1873f0e612c2cc739198a5e"
     },
     "vishnu-sahasranama-phalashruti": {
       "reason": "The speaker rubrics mark the dialogue of the recited epic text.",
