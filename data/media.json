@@ -6457,16 +6457,16 @@
     ],
     "nuvvu-leka-anathalam": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/655fd6d69ab76775d31ebb977e27215e227b6b34ec64be138617a6f4b2c0729b.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d4d1b160fce2d89f78ed525faaa5a0533f3da4aa1712982f1d56903ee789c7ba.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "655fd6d69ab76775d31ebb977e27215e227b6b34ec64be138617a6f4b2c0729b",
-        "masterSha256": "bc7ed5011b9de397f51c2e2a16ee73c5e180629ee9a476533ad97972cbcff559"
+        "sha256": "d4d1b160fce2d89f78ed525faaa5a0533f3da4aa1712982f1d56903ee789c7ba",
+        "masterSha256": "64868b5368032441798f4498399967048586acf61088464ec06672efb166197b"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a64d4b586a7027f106b28e814cc773a4250253b9222bc73695f4f6ec68622805.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/779ef89616e3fbe467708853ba2961e2dd9e5e11e581b16f1041a78ac24c2052.m4a",
         "type": "audio/mp4",
-        "sha256": "a64d4b586a7027f106b28e814cc773a4250253b9222bc73695f4f6ec68622805",
-        "masterSha256": "78bcc44df0ffd3e63fe0efc4a0e0d2e79775b22e2745c7f143a94798d22eb4de"
+        "sha256": "779ef89616e3fbe467708853ba2961e2dd9e5e11e581b16f1041a78ac24c2052",
+        "masterSha256": "621c441c63140a19f35d52f3486a57bbb845437cb2913ebace26fc51812b1562"
       }
     ],
     "o-banda-sri-guru-vivekananda": [
