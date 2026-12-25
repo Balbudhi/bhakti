@@ -968,7 +968,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "n-a": {
-    "source": "नटराज चिद्राज जगद्गुरु",
+    "source": "नटराज क्षितिराज जगत गुरु",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -978,7 +978,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "चिद्",
+        "text": "क्षिति",
         "wordIndices": [
           1
         ]
@@ -990,7 +990,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "जगद्",
+        "text": "जगत",
         "wordIndices": [
           3
         ]
@@ -1002,8 +1002,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "naṭarāja cidrāja jagadguru",
-    "english": "{0:Naṭarāja, }{2:king }{1:of consciousness, }{4:teacher }{3:of the world,}",
+    "roman": "naṭarāja kṣitirāja jagata guru",
+    "english": "{0:Naṭarāja, }{2:king }{1:of the earth, }{4:teacher }{3:of the world,}",
     "words": [
       {
         "roman": "naṭarāja",
@@ -1012,8 +1012,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "cid",
-        "gloss": "consciousness",
+        "roman": "kṣiti",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1024,7 +1024,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "jagad",
+        "roman": "jagata",
         "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
@@ -1040,7 +1040,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "n-b": {
-    "source": "नटराज चिद्राज",
+    "source": "नटराज क्षितिराज",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1050,7 +1050,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "चिद्",
+        "text": "क्षिति",
         "wordIndices": [
           1
         ]
@@ -1062,8 +1062,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "naṭarāja cidrāja",
-    "english": "{0:Naṭarāja, }{2:king }{1:of consciousness!}",
+    "roman": "naṭarāja kṣitirāja",
+    "english": "{0:Naṭarāja, }{2:king }{1:of the earth!}",
     "words": [
       {
         "roman": "naṭarāja",
@@ -1072,8 +1072,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "cid",
-        "gloss": "consciousness",
+        "roman": "kṣiti",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1088,7 +1088,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "n-c": {
-    "source": "महादेव नटन साजे",
+    "source": "महादेव नर्तन सजे साज",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1098,20 +1098,26 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "नटन",
+        "text": "नर्तन",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "साजे",
+        "text": "सजे",
         "wordIndices": [
           2
         ]
+      },
+      {
+        "text": "साज",
+        "wordIndices": [
+          3
+        ]
       }
     ],
-    "roman": "mahādeva naṭana sāje",
-    "english": "{0:Mahādeva }{2:adorns }{1:the dance.}",
+    "roman": "mahādeva nartana saje sāja",
+    "english": "{0:Mahādeva }{2:puts on }{3:the finery }{1:of the dance.}",
     "words": [
       {
         "roman": "mahādeva",
@@ -1120,14 +1126,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "naṭana",
+        "roman": "nartana",
         "gloss": "dance, dancing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sāje",
-        "gloss": "adorns, takes up in splendor",
+        "roman": "saje",
+        "gloss": "puts on, decks out",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sāja",
+        "gloss": "finery, adornment",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1196,11 +1208,11 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "n-e": {
-    "source": "अगाध गभीर कर नाद वाणी",
+    "source": "अथ गभीर कर नाद वाणी",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
-        "text": "अगाध",
+        "text": "अथ",
         "wordIndices": [
           0
         ]
@@ -1230,12 +1242,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "agādha gabhīra kara nāda vāṇī",
-    "english": "{2:sounding }{3:the primal sound }{4:and speech, }{1:deep, }{0:unfathomable,}",
+    "roman": "atha gabhīra kara nāda vāṇī",
+    "english": "{0:then }{2:sounding }{1:the deep }{3:primal sound }{4:and speech,}",
     "words": [
       {
-        "roman": "agādha",
-        "gloss": "unfathomable",
+        "roman": "atha",
+        "gloss": "now, then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1268,7 +1280,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "n-f": {
-    "source": "वर सूत्र शुभ देय ब्रह्मजन काज",
+    "source": "वर सूत्र शुभ दिये प्रभु जन काज",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1290,13 +1302,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "देय",
+        "text": "दिये",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "ब्रह्म",
+        "text": "प्रभु",
         "wordIndices": [
           4
         ]
@@ -1314,8 +1326,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "vara sūtra śubha deya brahmajana kāja",
-    "english": "{3:he gives }{0:the choice, }{2:auspicious }{1:sūtras }{6:for the sake }{4:of Brahmā’s }{5:people.}",
+    "roman": "vara sūtra śubha diye prabhu jana kāja",
+    "english": "{4:the Lord }{3:gave }{0:the choice, }{2:auspicious }{1:sūtras }{6:for the sake }{5:of the people.}",
     "words": [
       {
         "roman": "vara",
@@ -1336,20 +1348,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "deya",
-        "gloss": "gives",
+        "roman": "diye",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "brahma",
-        "gloss": "Brahmā, the creator",
+        "roman": "prabhu",
+        "gloss": "lord, master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jana",
-        "gloss": "people: Sanaka and the other sages",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
