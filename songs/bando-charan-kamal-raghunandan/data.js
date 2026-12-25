@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bando Caraṇ Kamal Raghunandan",
   "subtitle": "Rāma",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Surbhi Chahal · Mohan Chahal",
+  "pageCredit": "Surbhi Chahal",
   "writer": "",
-  "singer": "",
+  "singer": "Surbhi Chahal",
   "composer": "",
   "languages": [
     "Braj"
@@ -31,7 +31,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Mohan Chahal"
 };
 
 window.SONG_LINES = {

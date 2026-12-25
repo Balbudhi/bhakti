@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Bhāvayāmi Raghurāmam",
   "subtitle": "Rāma",
-  "credit": "Svāti Tirunāḷ · Santhosh Subramanian · Svāti Tirunāḷ & Semmangudi Srinivasa Iyer",
+  "credit": "Svāti Tirunāḷ · Santhosh Subramanian · Semmangudi Srinivasa Iyer · Dhyan Rangarajan",
   "pageCredit": "Santhosh Subramanian",
   "writer": "Svāti Tirunāḷ",
   "singer": "Santhosh Subramanian",
@@ -40,7 +40,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Dhyan Rangarajan"
 };
 
 window.SONG_LINES = {

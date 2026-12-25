@@ -1,8 +1,8 @@
 window.SONG_META = {
   "title": "Duniyā De Dukkhā̃ Mainū̃ Baṛā Hī Satāyā Mā̃",
   "subtitle": "Jai Mātā Dī",
-  "credit": "Suresh Ji",
-  "writer": "",
+  "credit": "Swami Surendra Buddhiraja · Suresh Ji",
+  "writer": "Swami Surendra Buddhiraja",
   "singer": "Suresh Ji",
   "composer": "",
   "searchAliases": [
@@ -27,7 +27,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/duniya-de-dukhan.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "Suresh Ji"
 };
 
 window.SONG_LINES = {

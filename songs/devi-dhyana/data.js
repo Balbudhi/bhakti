@@ -7,15 +7,16 @@ window.SONG_META = {
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "",
+  "singer": "Shri Mata Vaishno Devi Bhawan",
   "vocalist": "",
   "composer": "",
-  "ensemble": "Shri Mata Vaishno Devi Bhawan",
+  "ensemble": "",
   "languages": [
     "Sanskrit"
   ],
   "subjectTags": [
     "Śakti",
+    "Vaiṣṇo Devī",
     "Kālī",
     "Lakṣmī",
     "Sarasvatī"
@@ -53,7 +54,8 @@ window.SONG_META = {
       "title": "Mahāsarasvatī",
       "poet": ""
     }
-  ]
+  ],
+  "singerGroup": true
 };
 
 window.SONG_LINES = {

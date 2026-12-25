@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śānti Mantra: Opening",
   "subtitle": "",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "composer": "",
+  "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"
   ],

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Hamkā Uḍhāe Cadariyā",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Shujaat Khan",
+  "credit": "Kabīr · Shujaat Khan · Amit Choubey & Sachin Sunil Tayde",
   "pageCredit": "Shujaat Khan",
   "writer": "Kabīr",
   "singer": "Shujaat Khan",
@@ -36,7 +36,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Amit Choubey & Sachin Sunil Tayde"
 };
 
 window.SONG_LINES = {

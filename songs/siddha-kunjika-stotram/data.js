@@ -7,15 +7,16 @@ window.SONG_META = {
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "",
+  "singer": "Shri Mata Vaishno Devi Bhawan",
   "vocalist": "",
   "composer": "",
-  "ensemble": "Shri Mata Vaishno Devi Bhawan",
+  "ensemble": "",
   "languages": [
     "Sanskrit"
   ],
   "subjectTags": [
     "Śakti",
+    "Vaiṣṇo Devī",
     "Durgā",
     "Cāmuṇḍā"
   ],
@@ -55,7 +56,8 @@ window.SONG_META = {
       "sequenceIndex": 42,
       "title": "Idaṃ Tu Kuñjikāstotram"
     }
-  ]
+  ],
+  "singerGroup": true
 };
 
 window.SONG_LINES = {

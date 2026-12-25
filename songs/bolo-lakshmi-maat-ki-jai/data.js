@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jay Lakṣmī Mātā",
   "subtitle": "Śakti",
-  "credit": "Amit Kumar",
+  "credit": "Amit Kumar · Jatin-Lalit",
   "pageCredit": "Amit Kumar",
   "writer": "",
   "singer": "Amit Kumar",
-  "composer": "",
+  "composer": "Jatin-Lalit",
   "languages": [
     "Hindi"
   ],

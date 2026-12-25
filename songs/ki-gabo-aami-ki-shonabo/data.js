@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kī Gāba Āmi Kī Śunāba",
   "subtitle": "",
-  "credit": "Rabindranath Tagore · Sahana Bajpaie",
+  "credit": "Rabindranath Tagore · Sahana Bajpaie · Zoe Rahman & Idris Rahman",
   "pageCredit": "Sahana Bajpaie",
   "writer": "Rabindranath Tagore",
   "singer": "Sahana Bajpaie",
@@ -30,7 +30,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Zoe Rahman & Idris Rahman"
 };
 
 window.SONG_LINES = {

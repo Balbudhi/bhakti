@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hara Hara Deva",
   "subtitle": "Śiva",
-  "credit": "Shruti Sadolikar",
+  "credit": "Shruti Sadolikar · Ulhas Bapat",
   "pageCredit": "Shruti Sadolikar",
   "writer": "",
   "singer": "Shruti Sadolikar",
-  "composer": "",
+  "composer": "Shruti Sadolikar & Ulhas Bapat",
   "languages": [
     "Hindi"
   ],

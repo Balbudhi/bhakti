@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Lakhwinder Singh",
   "vocalist": "",
-  "composer": "",
+  "composer": "Bhai Lakhwinder Singh",
   "ensemble": "",
   "languages": [
     "Punjabi"

@@ -312,18 +312,32 @@ once from an up-to-date checkout: `python3 scripts/assemble_public_site.py`, the
 
 - One reviewed IAST title for the performed song, used everywhere. The release spelling, film
   titles, common spellings and likely searches go in hidden aliases.
-- Public roles are Poet, Singer and Composer. Music direction is source metadata only;
-  `ensemble` is searchable but is not a role. The reader, static page and playlist label every
-  role, even a single name; library rows show each name once with middle dots.
+- Public credits use four roles and no others: Poet, Singer, Composer and Music. Music is the
+  music director, arranger or musicians (`musicDirector`); it does not repeat a name already
+  given as Composer. Never qualify a role, as in “Poet (original)”. The reader, static page and
+  playlist label every role, even a single name; library rows show each name once with middle dots.
+- When no individual is named, the group billed on the recording is the Singer, with
+  `singerGroup: true`, as with the recitations at the Vaiṣṇo Devī Bhawan. A group that only plays
+  goes under `musicDirector`. `ensemble` is searchable but is not a role and is never shown.
+- Credit a group only when there is real reason to think that group itself performed the
+  recording, as when its page calls it that group's own rendition (Isha Samskriti). An
+  organisation that produced or released a recording usually stands for individuals whose names
+  are not known. Credit the people the release names and leave the other roles unknown.
+- Never credit Sounds of Isha in any role; its name stays in `ensemble` for search only. When one
+  of its recordings names no individual singer, the Singer is Isha Samskriti.
+- Omit an unknown role on the page. In
+  [`data/credit-review-status.json`](../data/credit-review-status.json) a reviewed song is `done`,
+  with any role nobody could be found for under `unknown` and what was checked. `open` means only
+  that the review has not been done.
 - Name individual singers. Store full names separated by ` & ` in billing order; the page
   shows one label with commas and a final “and”, and each singer stays separately selectable.
   Give one person who holds several roles one combined label. A solo composer who also sings in
   a duet is listed in the duet too.
 - Keep a real performing group whole (Sharma Bandhu). Set `singerGroup: true` if its name
   contains a separator.
-- With both an adapter and a different original poet, put the adapter in `writer`, qualified,
-  and the source poet in `originalPoet`. Use `writerAttribution` only to tell the source poet
-  from whoever wrote new words.
+- With both an adapter and a different original poet, put the adapter in `writer`
+  and the source poet in `originalPoet`; both appear under Poet. `writerAttribution` records who
+  wrote which words and is not shown.
 - Use one spelling for a person across roles and recordings, with alternates searchable. A
   contemporary artist keeps their established spelling; never invent diacritics for one.
 

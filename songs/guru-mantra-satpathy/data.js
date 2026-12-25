@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Guru Mantra",
   "subtitle": "Gururbrahmā Gururviṣṇuḥ",
-  "credit": "Shri Chandra Bhanu Satpathy",
+  "credit": "Vyāsa · Shri Chandra Bhanu Satpathy",
   "pageCredit": "Shri Chandra Bhanu Satpathy",
-  "writer": "",
+  "writer": "Vyāsa",
   "singer": "Shri Chandra Bhanu Satpathy",
   "composer": "Shri Chandra Bhanu Satpathy",
   "languages": [

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Puruṣa Sūktam",
   "subtitle": "Viṣṇu",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Nārāyaṇa Ṛṣi · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "writer": "",
+  "writer": "Nārāyaṇa Ṛṣi",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "composer": "",
   "languages": [

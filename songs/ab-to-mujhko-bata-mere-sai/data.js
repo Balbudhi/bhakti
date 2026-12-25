@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Ab To Mujhko Batā Mere Sāī̃",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
+  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar · Amit Vishanoi & Raj Ravat",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "Deepak Kumar",
-  "composer": "",
+  "composer": "Amit Vishanoi & Raj Ravat",
   "languages": [
     "Hindi"
   ],

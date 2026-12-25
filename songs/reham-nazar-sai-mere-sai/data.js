@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Raham Nazar Sāīṃ",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Sameer Samant · Adarsh Shinde · Kaushal Inamdar",
+  "credit": "Sameer Samant · Adarsh Shinde · Kaushal Inamdar · Prabhakar Mosamkar & Pratap Rath & Vijay Jadhav & Prasad Padhye & Manish Kulkarni",
   "pageCredit": "Adarsh Shinde",
   "writer": "Sameer Samant",
   "singer": "Adarsh Shinde",
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Prabhakar Mosamkar & Pratap Rath & Vijay Jadhav & Prasad Padhye & Manish Kulkarni"
 };
 
 window.SONG_LINES = {

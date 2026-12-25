@@ -7,17 +7,18 @@ window.SONG_META = {
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "",
+  "singer": "Shri Mata Vaishno Devi Bhawan",
   "vocalist": "",
   "composer": "",
-  "ensemble": "Shri Mata Vaishno Devi Bhawan",
+  "ensemble": "",
   "languages": [
     "Sanskrit",
     "Hindi",
     "Punjabi"
   ],
   "subjectTags": [
-    "Śakti"
+    "Śakti",
+    "Vaiṣṇo Devī"
   ],
   "searchAliases": [
     "Devi Ksama Prarthana",
@@ -48,7 +49,8 @@ window.SONG_META = {
       "title": "Sacciyā̃ Jotā̃ Vālī Mātā",
       "poet": ""
     }
-  ]
+  ],
+  "singerGroup": true
 };
 
 window.SONG_LINES = {

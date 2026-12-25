@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Pārvatīvallabha Aṣṭakam",
   "subtitle": "Śiva",
-  "credit": "Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
-  "writer": "",
-  "singer": "",
-  "composer": "",
+  "credit": "Ādi Śaṅkarācārya · Isha Samskriti · Bharadwaj Ravi & Jayashree Aravind",
+  "pageCredit": "Isha Samskriti",
+  "writer": "Ādi Śaṅkarācārya",
+  "singer": "Isha Samskriti",
+  "composer": "Bharadwaj Ravi & Jayashree Aravind",
   "languages": [
     "Sanskrit"
   ],
@@ -22,9 +22,11 @@ window.SONG_META = {
     "Adiyogi Chants",
     "Sounds of Isha",
     "Parvativallabha Astakam",
-    "Siva"
+    "Siva",
+    "Adi Shankaracharya",
+    "Adi Sankaracharya",
+    "Adi Shankara"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "पार्वतीवल्लभ अष्टकम्",
   "audioSources": [
     {
@@ -38,7 +40,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

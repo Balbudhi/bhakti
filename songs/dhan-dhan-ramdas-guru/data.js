@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Dhannu Dhannu Rāmadāsa Guru",
   "subtitle": "Gurbāṇī",
-  "credit": "Sattā · Balvaṇḍ · Bhai Harjinder Singh (Srinagar Wale)",
+  "credit": "Sattā & Balvaṇḍ · Bhai Harjinder Singh (Srinagar Wale)",
   "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)",
   "writer": "Sattā · Balvaṇḍ",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
-  "composer": "",
+  "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "ensemble": "",
   "languages": [
     "Punjabi"

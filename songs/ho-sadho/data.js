@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Ho Sādho · Yah Tan Ṭhāṭh Tambūre Kā",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Kabīr · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Hindi"
@@ -22,7 +22,6 @@ window.SONG_META = {
     "Ho Sadhu Yeh Tan Thath Tambure Ka"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=lTmCtuQvtNY",
-  "singerGroup": true,
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ef45615bfaa692c4261ecf693920ce0bf17a89980b22fa2e838faccc34f090cb.webm",
@@ -35,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

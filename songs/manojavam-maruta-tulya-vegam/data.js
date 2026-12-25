@@ -2,10 +2,10 @@ window.SONG_META = {
   "title": "Manojavaṃ Mārutatulyavegam",
   "subtitle": "Hanumān",
   "credit": "Budhakauśika · Kanchan Jadhao",
-  "pageCredit": "Kanchan Jadhao",
+  "pageCredit": "Budhakauśika · Kanchan Jadhao",
   "writer": "Budhakauśika",
-  "singer": "Kanchan Jadhao",
-  "composer": "",
+  "singer": "",
+  "composer": "Kanchan Jadhao",
   "languages": [
     "Sanskrit"
   ],

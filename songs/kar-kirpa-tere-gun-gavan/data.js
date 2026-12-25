@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Bhai Satinderbir Singh",
   "writer": "Gurū Arjan",
   "singer": "Bhai Satinderbir Singh",
-  "composer": "",
+  "composer": "Bhai Satinderbir Singh",
   "languages": [
     "Punjabi"
   ],

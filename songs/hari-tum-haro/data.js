@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hari Tum Haro",
   "subtitle": "Kṛṣṇa",
-  "credit": "Mīrābāī · M. S. Subbulakshmi",
+  "credit": "Mīrābāī · M. S. Subbulakshmi · S. V. Venkatraman & Ramnath & Naresh Bhattacharya",
   "pageCredit": "M. S. Subbulakshmi",
   "writer": "Mīrābāī",
   "singer": "M. S. Subbulakshmi",
-  "composer": "",
+  "composer": "S. V. Venkatraman & Ramnath & Naresh Bhattacharya",
   "languages": [
     "Braj"
   ],

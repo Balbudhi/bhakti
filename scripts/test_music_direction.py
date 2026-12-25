@@ -57,17 +57,26 @@ class MusicDirectionTests(unittest.TestCase):
         self.assertEqual(python,javascript,'server and live reader credit roles agree')
         return python
     def test_source_roles_do_not_become_public_credits(self):
-        extra = {'musicDirector':'Govind & Dinesh','ensemble':'Label',
+        extra = {'ensemble':'Label',
                  'vocalist':'Legacy', 'translator':'Other', 'translatorAttribution':'New role'}
         base = {'title':'Fixture','writer':'Tulasīdāsa','singer':'Sharma Bandhu'}
         self.assertEqual(self.rows({**base, **extra}), [
             {'role':'Poet','person':'Tulasīdāsa','hidden':False},
             {'role':'Singer','person':'Sharma Bandhu','hidden':False}])
         self.assertEqual(self.rows({'title':'Fixture', **extra}), [])
-        self.assertEqual(self.rows({'title':'Fixture', 'musicDirector':'A <B> & C'}), [])
         self.assertEqual(self.rows({'title':'Fixture','composer':'Govind & Dinesh',**extra}),
             [{'role':'Composers','person':'Govind and Dinesh','hidden':False}])
-        self.assertEqual(self.rows({**base,'musicDirector':'Sharma Bandhu'}), self.rows(base))
+
+    def test_only_the_four_standard_roles(self):
+        rows = lambda meta: [(r['role'], r['person']) for r in self.rows({'title':'Fixture', **meta})]
+        self.assertEqual(rows({'writer':'A', 'writerAttribution':'Poet (adaptation)', 'originalPoet':'B',
+                               'singer':'C', 'composer':'D', 'musicDirector':'E'}),
+                         [('Poets','A and B'), ('Singer','C'), ('Composer','D'), ('Music','E')])
+        self.assertEqual(rows({'writer':'A', 'originalPoet':'A'}), [('Poet','A')])
+        self.assertEqual(rows({'musicDirector':'A <B> & C'}), [('Music','A <B> and C')])
+        self.assertEqual(rows({'singer':'A', 'musicDirector':'A'}), [('Singer · Music','A')])
+        self.assertEqual(rows({'composer':'A', 'musicDirector':'A & B'}), [('Composer','A'), ('Music','B')])
+        self.assertEqual(rows({'composer':'A', 'musicDirector':'A'}), [('Composer','A')])
 
     def test_individuals_and_groups(self):
         meta = {'title': 'Fixture', 'writer': 'One & Two', 'singer': 'Two, Three and Four', 'composer': 'Four'}
@@ -151,7 +160,8 @@ class MusicDirectionTests(unittest.TestCase):
             self.assertEqual(meta['musicDirector'],'Govind & Dinesh')
             self.assertEqual(meta['composer'],'')
             self.assertNotIn('Govind & Dinesh',meta['credit'])
-            self.assertEqual(Credits(page).rows, Credits(baseline[2]).rows)
+            self.assertEqual(Credits(page).rows, [*Credits(baseline[2]).rows,
+                {'role':'Music','person':'Govind and Dinesh','hidden':False}])
             variant,_,_=generate({'musicDirector':'Surjoo Bhattacharya'})
             self.assertEqual(variant['musicDirector'],'Shurjo Bhattacharya')
             self.assertIn('Surjoo Bhattacharya',variant['searchAliases'])

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Guru Stotram",
   "subtitle": "Guru",
-  "credit": "G. Gayathri Devi & Saindhavi · Stephen Devassy",
+  "credit": "Vyāsa · G. Gayathri Devi & Saindhavi · Stephen Devassy",
   "pageCredit": "G. Gayathri Devi & Saindhavi",
-  "writer": "",
+  "writer": "Vyāsa",
   "singer": "G. Gayathri Devi & Saindhavi",
   "composer": "Stephen Devassy",
   "languages": [

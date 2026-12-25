@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Agar Hai Śauq Milne Kā",
   "subtitle": "Nirguṇa",
-  "credit": "Ashit Desai · Aalap Desai",
+  "credit": "Mansūr · Ashit Desai · Aalap Desai",
   "pageCredit": "Ashit Desai",
-  "writer": "",
+  "writer": "Mansūr",
   "singer": "Ashit Desai",
   "composer": "Aalap Desai",
   "languages": [

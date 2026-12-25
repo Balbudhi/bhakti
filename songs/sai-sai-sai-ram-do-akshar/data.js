@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Do Akṣar Kā Pyārā Nām",
   "subtitle": "Śirḍī Sāī",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Deepak Kumar · Amit Vishanoi & Raj Ravat",
+  "pageCredit": "Deepak Kumar",
   "writer": "",
-  "singer": "",
-  "composer": "",
+  "singer": "Deepak Kumar",
+  "composer": "Amit Vishanoi & Raj Ravat",
   "languages": [
     "Hindi"
   ],

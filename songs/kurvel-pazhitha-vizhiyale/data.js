@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kūrvēl Paḻitta Viḻiyālē",
   "subtitle": "Kārtikeya",
-  "credit": "Aruṇakirinātar · Neha Murthy",
+  "credit": "Aruṇakirinātar · Neha Murthy · Sahana Sreeram & Ashwinn Balachandran",
   "pageCredit": "Neha Murthy",
   "writer": "Aruṇakirinātar",
   "singer": "Neha Murthy",
@@ -38,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Sahana Sreeram & Ashwinn Balachandran"
 };
 
 window.SONG_LINES = {

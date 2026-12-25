@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Namo Namo Vindhyeśvarī",
   "subtitle": "Śakti",
-  "credit": "Hari Om Sharan",
+  "credit": "Hari Om Sharan · Triveni-Bhavani",
   "pageCredit": "Hari Om Sharan",
   "writer": "",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Triveni-Bhavani",
   "languages": [
     "Hindi"
   ],

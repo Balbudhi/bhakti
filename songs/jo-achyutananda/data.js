@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Priya Sisters",
   "vocalist": "",
-  "composer": "",
+  "composer": "Annamācārya",
   "ensemble": "",
   "languages": [
     "Telugu"

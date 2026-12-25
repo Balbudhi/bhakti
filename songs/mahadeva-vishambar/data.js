@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mahādeva Viṣambhara",
   "subtitle": "",
-  "credit": "Shruti Sadolikar",
+  "credit": "Shruti Sadolikar · Ulhas Bapat",
   "pageCredit": "Shruti Sadolikar",
   "writer": "",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Shruti Sadolikar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Shruti Sadolikar & Ulhas Bapat",
   "ensemble": "",
   "languages": [
     "Hindi"

@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh Ji (Delhi Wale)",
   "vocalist": "",
-  "composer": "",
+  "composer": "Bhai Harvinder Singh Ji (Delhi Wale)",
   "ensemble": "",
   "languages": [
     "Punjabi"

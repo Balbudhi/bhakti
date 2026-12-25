@@ -23,7 +23,6 @@ window.SONG_META = {
     "Paramesvara Stotram",
     "Siva"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "परमेश्वर स्तोत्रम्",
   "audioSources": [
     {
@@ -37,7 +36,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

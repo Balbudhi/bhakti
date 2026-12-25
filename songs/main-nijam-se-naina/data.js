@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Maiṃ Nizām Se Nainā",
   "subtitle": "Nizāmuddīn Auliyā",
-  "credit": "Amīr Khusrau · Fariduddin Ayaz & Abu Muhammad",
+  "credit": "Amīr Khusrau · Fariduddin Ayaz & Abu Muhammad · Muhammad Ashfa & Muhammad Nawab Kallan",
   "pageCredit": "Fariduddin Ayaz & Abu Muhammad",
   "writer": "Amīr Khusrau",
   "singer": "Fariduddin Ayaz & Abu Muhammad",
@@ -64,7 +64,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Muhammad Ashfa & Muhammad Nawab Kallan"
 };
 
 window.SONG_LINES = {

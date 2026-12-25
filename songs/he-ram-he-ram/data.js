@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "He Rām He Rām",
   "subtitle": "Rāma",
-  "credit": "Sudarshan Faakir",
-  "pageCredit": "Sudarshan Faakir",
+  "credit": "Sudarshan Faakir · Jagjit Singh",
+  "pageCredit": "Jagjit Singh",
   "writer": "Sudarshan Faakir",
-  "singer": "",
-  "composer": "",
+  "singer": "Jagjit Singh",
+  "composer": "Jagjit Singh",
   "languages": [
     "Hindi",
     "Braj"
@@ -37,7 +37,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Jagjit Singh"
 };
 
 window.SONG_LINES = {

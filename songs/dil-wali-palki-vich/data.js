@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Dil Vālī Pālkī Vic",
   "subtitle": "Śakti",
-  "credit": "Maninder Ji",
+  "credit": "Narendra Chanchal · Maninder Ji",
   "pageCredit": "Maninder Ji",
-  "writer": "",
+  "writer": "Narendra Chanchal",
   "singer": "Maninder Ji",
   "composer": "",
   "languages": [

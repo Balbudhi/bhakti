@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Uthara Unnikrishnan",
   "vocalist": "",
-  "composer": "",
+  "composer": "Bhadrācala Rāmadāsu",
   "ensemble": "",
   "languages": [
     "Telugu"

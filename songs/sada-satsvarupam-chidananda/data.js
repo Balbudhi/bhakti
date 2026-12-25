@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śrī Sāīnātha Mahimna Stotram",
   "subtitle": "Sadā Satsvarūpaṃ Cidānandakandaṃ",
-  "credit": "Upāsanī Bābā Mahārāj · Pramod Medhi",
+  "credit": "Upāsanī Bābā Mahārāj · Pramod Medhi · Sanjayraj",
   "pageCredit": "Pramod Medhi",
   "writer": "Upāsanī Bābā Mahārāj",
   "singer": "Pramod Medhi",
-  "composer": "",
+  "composer": "Sanjayraj",
   "languages": [
     "Sanskrit"
   ],

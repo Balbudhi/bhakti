@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Biḍuvenēnayya Hanuma",
   "writer": "Purandaradāsa",
   "singer": "Dr. Vidyabhushana",
-  "composer": "",
+  "composer": "Dr. Vidyabhushana",
   "subjectTags": [
     "Hanumān",
     "Viṣṇu",
@@ -31,7 +31,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/biduvenenayya-hanuma-8141e9cbaef34fb932e41cc8083cc4e4cc10892e6b0dab673fb9bf6d84d64ab0.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "Dr. Vidyabhushana"
 };
 
 window.SONG_LINES = {

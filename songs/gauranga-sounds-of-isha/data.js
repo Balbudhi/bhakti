@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Gaurāṅga Ardhāṅga",
   "subtitle": "Śiva",
-  "credit": "Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "",
-  "singer": "",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Hindi"
@@ -22,7 +22,6 @@ window.SONG_META = {
     "Gauranga Ardhanga",
     "Siva"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "गौराङ्ग अर्धाङ्ग",
   "audioSources": [
     {
@@ -36,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

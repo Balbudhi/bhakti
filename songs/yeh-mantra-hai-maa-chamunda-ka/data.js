@@ -7,10 +7,10 @@ window.SONG_META = {
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "",
+  "singer": "Shri Mata Vaishno Devi Bhawan",
   "vocalist": "",
   "composer": "",
-  "ensemble": "Shri Mata Vaishno Devi Bhawan",
+  "ensemble": "",
   "languages": [
     "Hindi",
     "Punjabi",
@@ -18,6 +18,7 @@ window.SONG_META = {
   ],
   "subjectTags": [
     "Śakti",
+    "Vaiṣṇo Devī",
     "Cāmuṇḍā"
   ],
   "searchAliases": [
@@ -36,7 +37,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "singerGroup": true
 };
 
 window.SONG_LINES = {

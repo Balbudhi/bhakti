@@ -7,15 +7,16 @@ window.SONG_META = {
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "",
+  "singer": "Shri Mata Vaishno Devi Bhawan",
   "vocalist": "",
   "composer": "",
-  "ensemble": "Shri Mata Vaishno Devi Bhawan",
+  "ensemble": "",
   "languages": [
     "Sanskrit"
   ],
   "subjectTags": [
     "Śakti",
+    "Vaiṣṇo Devī",
     "Durgā"
   ],
   "searchAliases": [
@@ -65,7 +66,8 @@ window.SONG_META = {
       "title": "Devyuvāca",
       "poet": "Vyāsa"
     }
-  ]
+  ],
+  "singerGroup": true
 };
 
 window.SONG_LINES = {

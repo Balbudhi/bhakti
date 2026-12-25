@@ -7,16 +7,17 @@ window.SONG_META = {
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "",
+  "singer": "Shri Mata Vaishno Devi Bhawan",
   "vocalist": "",
   "composer": "",
-  "ensemble": "Shri Mata Vaishno Devi Bhawan",
+  "ensemble": "",
   "languages": [
     "Sanskrit",
     "Hindi"
   ],
   "subjectTags": [
-    "Śakti"
+    "Śakti",
+    "Vaiṣṇo Devī"
   ],
   "searchAliases": [
     "Ya Devi Sarvabhutesu",
@@ -53,7 +54,8 @@ window.SONG_META = {
       "title": "Bhadrakālī Mātā Kī Jai",
       "poet": ""
     }
-  ]
+  ],
+  "singerGroup": true
 };
 
 window.SONG_LINES = {

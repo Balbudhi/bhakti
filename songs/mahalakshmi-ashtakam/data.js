@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mahālakṣmī Aṣṭakam",
   "subtitle": "Lakṣmī",
-  "credit": "Indra · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Indra · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy & Sangeeth",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "Indra",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "composer": "",
+  "composer": "Stephen Devassy & Sangeeth",
   "languages": [
     "Sanskrit"
   ],

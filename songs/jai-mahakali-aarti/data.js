@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jay Mahākālī Āratī",
   "subtitle": "Kālī",
-  "credit": "Anuradha Paudwal · Dhananjay Mishra",
+  "credit": "Deep Mohamdabadi & Ishawar Deepak · Anuradha Paudwal · Dhananjay Mishra",
   "pageCredit": "Anuradha Paudwal",
-  "writer": "",
+  "writer": "Deep Mohamdabadi & Ishawar Deepak",
   "singer": "Anuradha Paudwal",
   "composer": "Dhananjay Mishra",
   "languages": [

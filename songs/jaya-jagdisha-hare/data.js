@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Anup Jalota",
   "writer": "Paṇḍit Śraddhārām Phillaurī",
   "singer": "Anup Jalota",
-  "composer": "",
+  "composer": "Anup Jalota",
   "languages": [
     "Hindi"
   ],

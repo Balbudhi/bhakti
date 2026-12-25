@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "O Manvā Re Bhaj Le",
   "subtitle": "Śiva",
-  "credit": "Anup Jalota",
+  "credit": "Chandra Shekhar Pandey · Anup Jalota · Prem Gupta",
   "pageCredit": "Anup Jalota",
-  "writer": "",
+  "writer": "Chandra Shekhar Pandey",
   "singer": "Anup Jalota",
-  "composer": "",
+  "composer": "Prem Gupta",
   "languages": [
     "Hindi"
   ],

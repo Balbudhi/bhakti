@@ -49,7 +49,7 @@ function setup(slug) {
   const initial = credits();
   for (const [roles] of initial) {
     for (const role of roles.split(" · ")) {
-      assert.match(role, /^(?:Poets?(?: \([^)]+\))?|Singers?|Composers?)$/, slug);
+      assert.match(role, /^(?:Poets?|Singers?|Composers?|Music)$/, slug);
     }
   }
   // A spoken cue can be a prayer or unrelated dialogue. Require a contextual
@@ -117,7 +117,7 @@ function setup(slug) {
   });
   if (slug === "sai-tere-charnon-ki") {
     assert.equal(meta.title, "Sāī̃ Tere Caraṇõ Kī");
-    assert.deepEqual(initial[0], ["Poet (original verses)", "Indra Prakash Mehta"]);
+    assert.deepEqual(initial[0], ["Poet", "Indra Prakash Mehta"]);
     assert.deepEqual(notices.map(node => node.nextElementSibling.id.split("-")[1]), ["35", "58"]);
     assert.doesNotMatch(meta.sourceNote || "", /Rādhā/);
     assert.match(notices[0].textContent, /added|absent/i);

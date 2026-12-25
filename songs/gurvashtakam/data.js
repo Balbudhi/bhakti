@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Gurvaṣṭakam",
   "subtitle": "Guru",
-  "credit": "Ādi Śaṅkarācārya · Uma Mohan & Gayatri & Ramya & Roopa & Usha & Chitra & Gowri & Bhanu & Jaya & Saindhavi & Krupa & Kruti",
+  "credit": "Ādi Śaṅkarācārya · Uma Mohan & Gayatri & Ramya & Roopa & Usha & Chitra & Gowri & Bhanu & Jaya & Saindhavi & Krupa & Kruti · Stephen Devassy & Sangeeth",
   "pageCredit": "Uma Mohan & Gayatri & Ramya & Roopa & Usha & Chitra & Gowri & Bhanu & Jaya & Saindhavi & Krupa & Kruti",
   "writer": "Ādi Śaṅkarācārya",
   "singer": "Uma Mohan & Gayatri & Ramya & Roopa & Usha & Chitra & Gowri & Bhanu & Jaya & Saindhavi & Krupa & Kruti",
-  "composer": "",
+  "composer": "Stephen Devassy & Sangeeth",
   "languages": [
     "Sanskrit"
   ],

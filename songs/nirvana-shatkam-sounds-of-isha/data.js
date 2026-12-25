@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Nirvāṇa Ṣaṭkam",
   "subtitle": "Śiva",
-  "credit": "Ādi Śaṅkarācārya",
-  "pageCredit": "Ādi Śaṅkarācārya",
+  "credit": "Ādi Śaṅkarācārya · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Ādi Śaṅkarācārya",
-  "singer": "",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Sanskrit"
@@ -26,7 +26,6 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "निर्वाणषट्कम्",
   "audioSources": [
     {
@@ -40,7 +39,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

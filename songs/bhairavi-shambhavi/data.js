@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Bhairavī Śāmbhavī",
   "subtitle": "Śakti",
-  "credit": "Ādi Śaṅkarācārya",
-  "pageCredit": "Ādi Śaṅkarācārya",
+  "credit": "Ādi Śaṅkarācārya · Isha Samskriti · Jayashree Aravind",
+  "pageCredit": "Isha Samskriti",
   "writer": "Ādi Śaṅkarācārya",
-  "singer": "",
-  "composer": "",
+  "singer": "Isha Samskriti",
+  "composer": "Jayashree Aravind",
   "languages": [
     "Sanskrit"
   ],
@@ -25,7 +25,6 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Sakti"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "भैरवी शाम्भवी",
   "audioSources": [
     {
@@ -39,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

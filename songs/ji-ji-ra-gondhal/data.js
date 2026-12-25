@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jī Jī Raṃ · Gondhaḷ",
   "subtitle": "Śiva",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "",
-  "singer": "",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Marathi"
@@ -41,7 +41,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

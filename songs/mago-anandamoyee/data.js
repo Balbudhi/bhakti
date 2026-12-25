@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Mā Go Ānandamaẏī",
   "subtitle": "Durgā",
-  "credit": "Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya · Robin Chatterjee",
   "pageCredit": "Pannalal Bhattacharya",
-  "writer": "",
+  "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
   "composer": "",
   "languages": [

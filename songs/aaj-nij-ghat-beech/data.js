@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Āj Nij Ghaṭ Bīc",
   "subtitle": "Nirguṇa",
-  "credit": "Ravi Joshi",
+  "credit": "Dharamdās · Ravi Joshi",
   "pageCredit": "Ravi Joshi",
-  "writer": "",
+  "writer": "Dharamdās",
   "singer": "Ravi Joshi",
   "composer": "",
   "languages": [

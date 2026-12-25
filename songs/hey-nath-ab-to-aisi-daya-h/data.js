@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "He Nātha Aba To Aisī Dayā Ho",
   "subtitle": "",
-  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
+  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar · Amit Vishanoi & Raj Ravat",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "Deepak Kumar",
-  "composer": "",
+  "composer": "Amit Vishanoi & Raj Ravat",
   "languages": [
     "Hindi"
   ],

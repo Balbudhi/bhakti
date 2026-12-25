@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Piyā Tose",
   "subtitle": "Kṛṣṇa",
-  "credit": "Shouweick Dey · Mou Roy & Ipsita Saha & Manideepa Dutta",
+  "credit": "Shouweick Dey · Mou Roy & Ipsita Saha & Manideepa Dutta · Jatileswar Ganguly & Mr Joy & Soumyajyoti",
   "pageCredit": "Mou Roy & Ipsita Saha & Manideepa Dutta",
   "writer": "Shouweick Dey",
   "singer": "Mou Roy & Ipsita Saha & Manideepa Dutta",
@@ -35,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Jatileswar Ganguly & Mr Joy & Soumyajyoti"
 };
 
 window.SONG_LINES = {

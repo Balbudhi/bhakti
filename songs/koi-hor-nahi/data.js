@@ -1,8 +1,8 @@
 window.SONG_META = {
   "title": "Koī Hor Nahī̃ E Merā",
   "subtitle": "Jai Mātā Dī",
-  "credit": "Aman Ji",
-  "writer": "",
+  "credit": "Matesh Ji · Aman Ji",
+  "writer": "Matesh Ji",
   "singer": "Aman Ji",
   "composer": "",
   "searchAliases": [
@@ -27,7 +27,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/koi-hor-nahi.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "Aman Ji"
 };
 
 window.SONG_LINES = {

@@ -1,8 +1,8 @@
 window.SONG_META = {
   "title": "Lāj Bacāo Kṛṣṇa Murāri",
   "subtitle": "Kṛṣṇa",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Aradhaya Sinha & Anjali Sinha & Ramprasad Mehta",
+  "pageCredit": "Aradhaya Sinha & Anjali Sinha & Ramprasad Mehta",
   "writer": "",
   "singer": "",
   "composer": "",
@@ -35,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Aradhaya Sinha & Anjali Sinha & Ramprasad Mehta"
 };
 
 window.SONG_LINES = {

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Paluku Kaṇḍa",
   "subtitle": "Rāma",
-  "credit": "Tyāgarāja · Nedunuri Krishnamurthy",
+  "credit": "Tyāgarāja · Nedunuri Krishnamurthy · R. Ramanathan & P. S. Devarajan",
   "pageCredit": "Nedunuri Krishnamurthy",
   "writer": "Tyāgarāja",
   "singer": "Nedunuri Krishnamurthy",
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "R. Ramanathan & P. S. Devarajan"
 };
 
 window.SONG_LINES = {

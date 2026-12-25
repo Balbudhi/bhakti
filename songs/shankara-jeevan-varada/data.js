@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śaṅkarā Jīvana Varadā",
   "subtitle": "Śiva",
-  "credit": "Shruti Sadolikar",
+  "credit": "Shruti Sadolikar · Ulhas Bapat",
   "pageCredit": "Shruti Sadolikar",
-  "writer": "",
+  "writer": "Shruti Sadolikar",
   "singer": "Shruti Sadolikar",
-  "composer": "",
+  "composer": "Shruti Sadolikar & Ulhas Bapat",
   "languages": [
     "Hindi"
   ],

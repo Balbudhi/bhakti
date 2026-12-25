@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mere Sāī̃ Ke Darbār Mẽ",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
+  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar · G. L. Bakshi & Sandeep",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "Deepak Kumar",
-  "composer": "",
+  "composer": "G. L. Bakshi & Sandeep",
   "languages": [
     "Hindi"
   ],

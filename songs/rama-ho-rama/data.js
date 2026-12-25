@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Rāmā Ho Rāmā",
   "subtitle": "Rāma",
-  "credit": "Tulsīdās · Veena Sahasrabuddhe",
+  "credit": "Tulsīdās · Veena Sahasrabuddhe · Devdutt Sable",
   "pageCredit": "Veena Sahasrabuddhe",
   "writer": "Tulsīdās",
   "singer": "Veena Sahasrabuddhe",
-  "composer": "",
+  "composer": "Devdutt Sable",
   "languages": [
     "Awadhi"
   ],

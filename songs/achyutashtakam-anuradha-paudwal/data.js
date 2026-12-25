@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Acyutāṣṭakam",
   "subtitle": "Kṛṣṇa",
-  "credit": "Ādi Śaṅkarācārya · Anuradha Paudwal",
+  "credit": "Ādi Śaṅkarācārya · Anuradha Paudwal · Shekhar Sen",
   "pageCredit": "Anuradha Paudwal",
   "writer": "Ādi Śaṅkarācārya",
   "singer": "Anuradha Paudwal",
-  "composer": "",
+  "composer": "Shekhar Sen",
   "languages": [
     "Sanskrit"
   ],

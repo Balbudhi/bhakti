@@ -373,14 +373,13 @@
     return { facets, byKind };
   };
 
-  // Section poets belong to their passages. Never promote them to whole-song authors.
+  // Every credit uses one of four roles: Poet, Singer, Composer, Music. The reader
+  // marks which passage a section poet wrote. Music repeats nobody named as Composer.
   const creditGroups = song => {
-    const poetRole = /^Poet(?: \([^)]+\))?$/.test(song.writerAttribution) ? song.writerAttribution : "Poet";
-    const main = writersFor(song);
-    const source = song.originalPoet ? [song.originalPoet] : [];
-    const parts = [...new Set(song.sectionPoets || [])].filter(name => !main.includes(name) && !source.includes(name));
-    return [[poetRole, main], ["Poet (original)", source], ["Singer", singersFor(song)],
-      ["Composer", splitNames(song.composer)], ["Poet (part)", parts]];
+    const composers = splitNames(song.composer);
+    const music = splitNames(song.musicDirector).filter(name => !composers.includes(name));
+    return [["Poet", [...new Set(poetsFor(song))]], ["Singer", singersFor(song)],
+      ["Composer", composers], ["Music", music]];
   };
   const creditLine = song => {
     const rows = new Map();
@@ -388,7 +387,7 @@
       if (!names.length) continue;
       if (names.length > 1) {
         const list = names.slice(0, -1).join(", ") + (names.length > 2 ? ", and " : " and ") + names.at(-1);
-        rows.set(names, { label: role.replace(/^\w+/, "$&s"), text: list });
+        rows.set(names, { label: role === "Music" ? role : role + "s", text: list });
       } else {
         const previous = rows.get(names[0]);
         rows.set(names[0], { label: previous ? previous.label + " · " + role : role, text: names[0] });

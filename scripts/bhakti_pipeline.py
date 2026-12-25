@@ -5932,17 +5932,16 @@ def page_html(meta: dict[str, Any], slug: str) -> str:
                            .replace('"', "&quot;").replace("'", "&#39;"))
     rows: list[tuple[list[str], str]] = []
     solo: dict[str, list[str]] = {}
-    poet_role = str(meta.get("writerAttribution") or "Poet")
-    if not re.fullmatch(r"Poet(?: \([^)]+\))?", poet_role):
-        poet_role = "Poet"
-    for field, role in (("writer", poet_role), ("originalPoet", "Poet (original)"),
-                        ("singer", "Singer"), ("composer", "Composer")):
-        group = field == "originalPoet" or (field == "singer" and meta.get("singerGroup"))
-        names = credit_names(str(meta.get(field) or ""), group)
+    # The four standard roles, as in assets/song.js. Music repeats nobody named as Composer.
+    people = lambda field, group=False: credit_names(str(meta.get(field) or ""), group)
+    composers = people("composer")
+    for role, names in (("Poet", list(dict.fromkeys(people("writer") + people("originalPoet", True)))),
+                        ("Singer", people("singer", meta.get("singerGroup", False))), ("Composer", composers),
+                        ("Music", [name for name in people("musicDirector") if name not in composers])):
         if not names:
             continue
         if len(names) > 1:
-            role = re.sub(r"^\w+", lambda match: match.group() + "s", role)
+            role = role if role == "Music" else role + "s"
             text = ", ".join(names[:-1]) + (", and " if len(names) > 2 else " and ") + names[-1]
             rows.append(([role], text))
         else:

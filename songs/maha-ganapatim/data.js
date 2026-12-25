@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mahāgaṇapatiṃ Manasā Smarāmi",
   "subtitle": "Gaṇeśa",
-  "credit": "Muttusvāmi Dīkṣitar · Shankar Mahadevan",
+  "credit": "Muttusvāmi Dīkṣitar · Shankar Mahadevan · Sai Madhukar",
   "pageCredit": "Shankar Mahadevan",
   "writer": "Muttusvāmi Dīkṣitar",
   "singer": "Shankar Mahadevan",
@@ -38,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Sai Madhukar"
 };
 
 window.SONG_LINES = {

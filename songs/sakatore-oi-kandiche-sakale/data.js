@@ -6,7 +6,7 @@ window.SONG_META = {
   "writer": "Rabindranath Tagore",
   "singer": "Sahana Bajpaie",
   "vocalist": "",
-  "composer": "",
+  "composer": "Rabindranath Tagore",
   "ensemble": "",
   "languages": [
     "Bengali"

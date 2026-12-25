@@ -102,7 +102,7 @@ test('shuffle preserves exact visible results and groups numeric facet hints by 
   assert.deepEqual(shuffleRequest(app).groups, [[2]], 'identical sets need only one dictionary entry');
 });
 
-test('group metadata remains searchable without creating another credit', () => {
+test('ensemble source data stays searchable without creating a fifth role', () => {
   const tracks = [
     {...songs[0], singer:'Ram Miriyala', ensemble:'Sounds of Isha'},
     {...songs[1], singer:'', writer:'', ensemble:'Shri Mata Vaishno Devi Bhawan'},
@@ -124,11 +124,11 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
     {...songs[0], writer:'Ravindra Jain', singer:'Aarti Mukherji & Jaspal Singh',
       singers:['Aarti Mukherji','Jaspal Singh'], composer:'Ravindra Jain'},
     {...songs[1], writer:'A & B', singer:'C & Party', composer:'B & D', sectionPoets:['A','E']},
-    {...songs[2], writer:'', singer:'', credit:'unverified legacy text', musicDirector:'Label', vocalist:'Legacy', translator:'Other'},
+    {...songs[2], writer:'', singer:'', credit:'unverified legacy text', vocalist:'Legacy', translator:'Other'},
   ]);
   const line = slug => app.list.querySelector(`[data-song-slug="${slug}"] .credit`)?.textContent;
   assert.equal(line('one'), 'Ravindra Jain · Aarti Mukherji · Jaspal Singh');
-  assert.equal(line('two'), 'A · B · C & Party · D · E');
+  assert.equal(line('two'), 'A · B · E · C & Party · D');
   assert.equal(line('three'), undefined);
 
   const { creditLine } = mount().api;
@@ -141,9 +141,14 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
   assert.equal(creditLine({writer: 'Vyāsa', ensemble: 'Bhawan'}), 'Poet Vyāsa');
   assert.equal(creditLine({ensemble: 'Bhawan'}), '');
   assert.equal(creditLine({credit: ''}), '');
-  const sourceOnly = {musicDirector:'Label', vocalist:'Unconfirmed', translator:'Other'};
+  const sourceOnly = {vocalist:'Unconfirmed', translator:'Other'};
   assert.equal(creditLine(sourceOnly), '');
   assert.equal(creditLine({...sourceOnly, singer:'Label'}), 'Singer Label');
+  assert.equal(creditLine({singer:'A', musicDirector:'B & C'}), 'Singer A · Music B and C');
+  assert.equal(creditLine({singer:'A', musicDirector:'A'}), 'Singer · Music A');
+  assert.equal(creditLine({composer:'A', musicDirector:'A & B'}), 'Composer A · Music B',
+    'a composer is not named again for music');
+  assert.equal(creditLine({writer:'A', originalPoet:'B', writerAttribution:'Poet (this version)'}), 'Poets A and B');
 });
 const visible = app => Array.from(app.controller.getVisibleSongs(), s => s.slug).sort();
 test('compact filter toggle preserves controls and selection while closing and reopening', () => {
@@ -393,9 +398,9 @@ test('individual singer and source poet facets reach the performance without spl
   app.click('singer','B');
   app.click('poet','Mīrābāī');
   assert.deepEqual(visible(app), ['one']);
-  assert.equal(app.list.querySelector('[data-song-slug="one"] .credit').textContent, 'Kabīr · A · B · Mīrābāī');
+  assert.equal(app.list.querySelector('[data-song-slug="one"] .credit').textContent, 'Kabīr · Mīrābāī · A · B');
   assert.equal(app.api.creditLine(app.controller.getVisibleSongs()[0]),
-    'Poet (adaptation) Kabīr · Singers A and B · Poet (part) Mīrābāī');
+    'Poets Kabīr and Mīrābāī · Singers A and B');
   app.search.value = 'mirabai';
   app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
   assert.deepEqual(visible(app), ['one']);

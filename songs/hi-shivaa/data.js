@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Hī Śivā",
   "subtitle": "Śakti",
-  "credit": "Mārtaṇḍa Māṇik Prabhu · Anandraj Manik Prabhu",
+  "credit": "Mārtaṇḍa Māṇik Prabhu · Anandraj Manik Prabhu · Vijay Tambe",
   "pageCredit": "Anandraj Manik Prabhu",
   "writer": "Mārtaṇḍa Māṇik Prabhu",
   "writerAttribution": "Poet",
@@ -45,7 +45,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Vijay Tambe"
 };
 
 window.SONG_LINES = {

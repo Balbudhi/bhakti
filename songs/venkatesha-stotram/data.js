@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śrī Veṅkaṭeśa Stotram",
   "subtitle": "Viṣṇu",
-  "credit": "Prativādi Bhayaṅkaram Aṇṇan · Manojavvam Aatreya",
-  "pageCredit": "Manojavvam Aatreya",
+  "credit": "Prativādi Bhayaṅkaram Aṇṇan · Manojavvam Aatreya & Abhishek & Vishak & Niskinchana Nitai Dasa & Charu Chaitanya Dasa & Sri Radha Govinda Dasa · Sumadhur Anooru & Manjari Chandrashekar",
+  "pageCredit": "Manojavvam Aatreya & Abhishek & Vishak & Niskinchana Nitai Dasa & Charu Chaitanya Dasa & Sri Radha Govinda Dasa",
   "writer": "Prativādi Bhayaṅkaram Aṇṇan",
-  "singer": "Manojavvam Aatreya",
+  "singer": "Manojavvam Aatreya & Abhishek & Vishak & Niskinchana Nitai Dasa & Charu Chaitanya Dasa & Sri Radha Govinda Dasa",
   "composer": "",
   "languages": [
     "Sanskrit"
@@ -25,9 +25,9 @@ window.SONG_META = {
     "Prativadi Bhayankaram Annan",
     "Sri Venkatesa Stotram",
     "Visnu",
-    "Venkatesa"
+    "Venkatesa",
+    "ISKCON Bangalore"
   ],
-  "ensemble": "ISKCON Bangalore",
   "titleScript": "श्रीवेङ्कटेशस्तोत्रम्",
   "audioSources": [
     {
@@ -41,7 +41,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Sumadhur Anooru & Manjari Chandrashekar"
 };
 
 window.SONG_LINES = {

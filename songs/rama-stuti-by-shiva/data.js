@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jay Rāma Ramāramanaṃ",
   "subtitle": "Rāma",
-  "credit": "Tulsīdās",
-  "pageCredit": "Tulsīdās",
+  "credit": "Tulsīdās · Snehvardhan Shukla",
+  "pageCredit": "Snehvardhan Shukla",
   "writer": "Tulsīdās",
-  "singer": "",
+  "singer": "Snehvardhan Shukla",
   "composer": "",
   "languages": [
     "Awadhi"

@@ -2040,7 +2040,7 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "composer": "",
+  "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "credit": "Gurū Amar Dās · Bhai Harjinder Singh (Srinagar Wale)",
   "ensemble": "",
   "languages": [

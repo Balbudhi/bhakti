@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Sāī Ke Gyārah Vacan",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Keśav Mohanirāj Paṇḍit · Pramod Medhi",
+  "credit": "Keśav Mohanirāj Paṇḍit · Pramod Medhi · Sudhanshu",
   "pageCredit": "Pramod Medhi",
   "writer": "Keśav Mohanirāj Paṇḍit",
   "singer": "Pramod Medhi",
-  "composer": "",
+  "composer": "Sudhanshu",
   "languages": [
     "Hindi"
   ],

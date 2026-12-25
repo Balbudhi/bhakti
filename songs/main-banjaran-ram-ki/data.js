@@ -4,7 +4,7 @@ window.SONG_META = {
   "writer": "Gurū Nānak",
   "writerAttribution": "Poet",
   "singer": "Bhai Nirmal Singh Khalsa",
-  "composer": "",
+  "composer": "Bhai Nirmal Singh Khalsa",
   "languages": [
     "Punjabi"
   ],
@@ -40,7 +40,8 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 157 · Gauṛī Bairāgaṇi · Mahallā 1."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 157 · Gauṛī Bairāgaṇi · Mahallā 1.",
+  "pageCredit": "Bhai Nirmal Singh Khalsa"
 };
 
 window.SONG_LINES = {

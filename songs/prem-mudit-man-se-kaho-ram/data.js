@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Prem Mudit Man Se Kaho Rām",
   "subtitle": "Rāma",
-  "credit": "Kaushiki Chakraborty",
+  "credit": "Kaushiki Chakraborty · Ghulam Ali & Sandip Ghosh & Jyotirmoy Banerjee & Soumyajyoti Ghosh & Harshada & Bhopali",
   "pageCredit": "Kaushiki Chakraborty",
   "writer": "",
   "singer": "Kaushiki Chakraborty",
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Ghulam Ali & Sandip Ghosh & Jyotirmoy Banerjee & Soumyajyoti Ghosh & Harshada & Bhopali"
 };
 
 window.SONG_LINES = {
