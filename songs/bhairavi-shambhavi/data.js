@@ -1,0 +1,2320 @@
+window.SONG_META = {
+  "title": "Bhairavī Śāmbhavī",
+  "subtitle": "Śakti",
+  "credit": "Ādi Śaṅkarācārya",
+  "pageCredit": "Ādi Śaṅkarācārya",
+  "writer": "Ādi Śaṅkarācārya",
+  "singer": "",
+  "composer": "",
+  "languages": [
+    "Sanskrit"
+  ],
+  "subjectTags": [
+    "Śakti"
+  ],
+  "searchAliases": [
+    "Bhairavi Shambhavi",
+    "Bhairavi Shatakam",
+    "Bhairavi Shatkam",
+    "Bhairavi Shambhavi Chandramouli",
+    "Chidrupi Paradevata Bhagavati Shri Linga Bhairavi",
+    "Linga Bhairavi",
+    "Rajarajeshwari Ashtakam",
+    "Sounds of Isha",
+    "Bhairavi Sambhavi",
+    "Adi Sankaracarya",
+    "Sakti"
+  ],
+  "ensemble": "Sounds of Isha",
+  "titleScript": "भैरवी शाम्भवी",
+  "audioSources": [
+    {
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c24daeadf59b110e5f8cc9c692863dc93491e69d5a72bbce3fa39d951e67f25.webm",
+      "type": "audio/webm; codecs=opus"
+    },
+    {
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d873b2d3fea652494a4b7cea9f775a37c2e2362a8d7bb752343a44ab7a6959cd.m4a",
+      "type": "audio/mp4"
+    }
+  ],
+  "timingStatus": "start-only-reviewed",
+  "translationStatus": "gloss-derived literal",
+  "sourceStatus": "reviewed"
+};
+
+window.SONG_LINES = {
+  "v1-a": {
+    "source": "भैरवि शाम्भवि चन्द्रमौलिरबला अपर्णा उमा पार्वती",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "भैरवि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "शाम्भवि",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "चन्द्र",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "मौलिर",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "बला",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "अपर्णा",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "उमा",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "पार्वती",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "bhairavi śāmbhavi candramaulirabalā aparṇā umā pārvatī",
+    "english": "{0:Bhairavī, }{1:Śāmbhavī, }{2:moon-}{3:crested, }{4:tender woman, }{5:Aparṇā, }{6:Umā, }{7:Pārvatī,}",
+    "words": [
+      {
+        "roman": "bhairavi",
+        "gloss": "O fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śāmbhavi",
+        "gloss": "Śambhu’s own; Śiva’s consort; Śāmbhavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "candra",
+        "gloss": "moon",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "maulir",
+        "gloss": "whose crest (is)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "abalā",
+        "gloss": "woman, the tender one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aparṇā",
+        "gloss": "she who fasted without even a leaf; Pārvatī; Aparṇā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "umā",
+        "gloss": "bright, serene; Śiva’s consort; Umā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v1-b": {
+    "source": "काली हैमवती शिवा त्रिनयनी कात्यायनी भैरवी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "काली",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "हैमवती",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "शिवा",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "त्रि",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "नयनी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "कात्यायनी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "भैरवी",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "kālī haimavatī śivā trinayanī kātyāyanī bhairavī",
+    "english": "{0:Kālī, }{1:Haimavatī, }{2:Śivā, }{3:three-}{4:eyed, }{5:Kātyāyanī, }{6:Bhairavī,}",
+    "words": [
+      {
+        "roman": "kālī",
+        "gloss": "the dark one, power of Time; the fierce Goddess; Kālī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "haimavatī",
+        "gloss": "daughter of Himavat, the snow mountain; Pārvatī; Haimavatī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śivā",
+        "gloss": "the gracious one; Śiva’s consort; Śivā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tri",
+        "gloss": "three",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nayanī",
+        "gloss": "whose eyes (are)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kātyāyanī",
+        "gloss": "daughter in sage Kātyāyana’s line; Durgā; Kātyāyanī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhairavī",
+        "gloss": "the fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v1-c": {
+    "source": "सावित्री नवयौवना शुभकरी साम्राज्यलक्ष्मीप्रदा",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "सावित्री",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "नव",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "यौवना",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "शुभ",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "करी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "साम्राज्य",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "लक्ष्मी",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "प्रदा",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "sāvitrī navayauvanā śubhakarī sāmrājyalakṣmīpradā",
+    "english": "{0:Sāvitrī, }{1:fresh }{2:in youth, }{4:maker }{3:of good, }{7:giver }{6:of the fortune }{5:of empire,}",
+    "words": [
+      {
+        "roman": "sāvitrī",
+        "gloss": "she of the Sun’s impelling light; the Gāyatrī verse as Goddess; Sāvitrī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nava",
+        "gloss": "fresh, new",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "yauvanā",
+        "gloss": "whose youth (is)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śubha",
+        "gloss": "good, blessing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karī",
+        "gloss": "she who makes",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sāmrājya",
+        "gloss": "empire, sovereignty",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "lakṣmī",
+        "gloss": "fortune, splendour",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pradā",
+        "gloss": "giver",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "ref": {
+    "source": "चिद्रूपी परदेवता भगवती श्री लिङ्गभैरवी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "चिद्",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "रूपी",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "पर",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "देवता",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "भगवती",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "श्री",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "लिङ्ग",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "भैरवी",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "cidrūpī paradevatā bhagavatī śrī liṅgabhairavī",
+    "english": "{1:whose form }{0:is consciousness, }{2:highest }{3:deity, }{4:blessed Goddess, }{5:glorious }{6:Liṅga }{7:Bhairavī.}",
+    "words": [
+      {
+        "roman": "cid",
+        "gloss": "consciousness",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rūpī",
+        "gloss": "whose form (is)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "para",
+        "gloss": "highest",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "devatā",
+        "gloss": "deity",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhagavatī",
+        "gloss": "the blessed Goddess, full of glory",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śrī",
+        "gloss": "glorious",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "liṅga",
+        "gloss": "Śiva’s emblem; with the next word: the Goddess enshrined in the form of a liṅga",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhairavī",
+        "gloss": "the fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v2-a": {
+    "source": "भैरवि मोहिनि देवता त्रिभुवनी आनन्दसन्दायिनी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "भैरवि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "मोहिनि",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "देवता",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "त्रिभुवनी",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "आनन्द",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "सन्दायिनी",
+        "wordIndices": [
+          5
+        ]
+      }
+    ],
+    "roman": "bhairavi mohini devatā tribhuvanī ānandasandāyinī",
+    "english": "{0:Bhairavī, }{1:enchantress, }{2:deity, }{3:lady of the three worlds, }{5:bestower }{4:of bliss,}",
+    "words": [
+      {
+        "roman": "bhairavi",
+        "gloss": "O fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mohini",
+        "gloss": "enchantress",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "devatā",
+        "gloss": "deity",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tribhuvanī",
+        "gloss": "lady of the three worlds",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ānanda",
+        "gloss": "bliss",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sandāyinī",
+        "gloss": "she who bestows",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v2-b": {
+    "source": "वाणी पल्लवपाणि वेणुमुरलीगानप्रिया लोलिनी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "वाणी",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "पल्लव",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "पाणि",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "वेणु",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "मुरली",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "गान",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "प्रिया",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "लोलिनी",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "vāṇī pallavapāṇi veṇumuralīgānapriyā lolinī",
+    "english": "{0:Vāṇī, }{2:whose hands }{1:are tender leaves, }{6:who loves }{5:the song }{3:of flute }{4:and pipe, }{7:swaying,}",
+    "words": [
+      {
+        "roman": "vāṇī",
+        "gloss": "speech; Goddess of speech; Sarasvatī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pallava",
+        "gloss": "tender young leaves",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pāṇi",
+        "gloss": "whose hands (are)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "veṇu",
+        "gloss": "bamboo flute",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "muralī",
+        "gloss": "pipe",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gāna",
+        "gloss": "song",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "priyā",
+        "gloss": "she who loves",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "lolinī",
+        "gloss": "swaying, playful",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v2-c": {
+    "source": "कल्याणी उडुराजबिम्बवदना धूम्राक्षसंहारिणी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "कल्याणी",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "उडु",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "राज",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "बिम्ब",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "वदना",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "धूम्रा",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "क्ष",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "संहारिणी",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "kalyāṇī uḍurājabimbavadanā dhūmrākṣasaṃhāriṇī",
+    "english": "{0:lovely in goodness, }{4:whose face }{3:is the disc }{2:of the king }{1:of stars, }{7:destroyer }{5:of the smoky-}{6:eyed demon,}",
+    "words": [
+      {
+        "roman": "kalyāṇī",
+        "gloss": "the auspicious, lovely one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "uḍu",
+        "gloss": "stars",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rāja",
+        "gloss": "king; with “stars”: the moon",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bimba",
+        "gloss": "disc",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vadanā",
+        "gloss": "whose face (is)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dhūmr",
+        "gloss": "smoky",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ākṣa",
+        "gloss": "the eyed one; with “smoky”: the demon Dhūmrākṣa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "saṃhāriṇī",
+        "gloss": "destroyer",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v3-a": {
+    "source": "भैरवि रौद्रिणि भद्रकालि बगला ज्वालामुखी वैष्णवी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "भैरवि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "रौद्रिणि",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "भद्र",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "कालि",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "बगला",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "ज्वाला",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "मुखी",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "वैष्णवी",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "bhairavi raudriṇi bhadrakāli bagalā jvālāmukhī vaiṣṇavī",
+    "english": "{0:Bhairavī, }{1:wrathful one, }{2:Bhadra}{3:kālī, }{4:Bagalā, }{6:whose mouth }{5:is flame, }{7:Vaiṣṇavī,}",
+    "words": [
+      {
+        "roman": "bhairavi",
+        "gloss": "O fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "raudriṇi",
+        "gloss": "the wrathful one, Rudra’s power",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhadra",
+        "gloss": "auspicious",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kāli",
+        "gloss": "the dark Goddess; with “auspicious”: Bhadrakālī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bagalā",
+        "gloss": "the Goddess who stills an enemy’s tongue; Bagalāmukhī; Bagalā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jvālā",
+        "gloss": "flame",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mukhī",
+        "gloss": "whose mouth, face (is)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vaiṣṇavī",
+        "gloss": "Viṣṇu’s own power as Goddess; Vaiṣṇavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v3-b": {
+    "source": "ब्रह्माणी त्रिपुरान्तकी सुरनुता देदीप्यमानोज्ज्वला",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "ब्रह्माणी",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "त्रिपुरा",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "न्तकी",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "सुर",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "नुता",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "देदीप्यमानो",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "ज्ज्वला",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "brahmāṇī tripurāntakī suranutā dedīpyamānojjvalā",
+    "english": "{0:Brahmāṇī, }{2:ender }{1:of the three cities, }{4:praised }{3:by the gods, }{5:blazing, }{6:radiant,}",
+    "words": [
+      {
+        "roman": "brahmāṇī",
+        "gloss": "Brahmā’s own power as Goddess; Brahmāṇī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tripur",
+        "gloss": "the three cities of the demons",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āntakī",
+        "gloss": "she who ends",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sura",
+        "gloss": "the gods",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nutā",
+        "gloss": "praised by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dedīpyamān",
+        "gloss": "blazing again and again",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ojjvalā",
+        "gloss": "radiant",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v3-c": {
+    "source": "चामुण्डाश्रितरक्षपोषजननी दाक्षायणी वल्लवी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "चामुण्डा",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "श्रित",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "रक्ष",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "पोष",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "जननी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "दाक्षायणी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "वल्लवी",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "cāmuṇḍāśritarakṣapoṣajananī dākṣāyaṇī vallavī",
+    "english": "{0:Cāmuṇḍā, }{4:mother }{2:who protects }{3:and nourishes }{1:those who come for refuge, }{5:Dākṣāyaṇī, }{6:cowherd maid,}",
+    "words": [
+      {
+        "roman": "cāmuṇḍ",
+        "gloss": "slayer of the demons Caṇḍa and Muṇḍa; Kālī; Cāmuṇḍā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āśrita",
+        "gloss": "those who have come for refuge",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rakṣa",
+        "gloss": "protecting",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "poṣa",
+        "gloss": "nourishing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jananī",
+        "gloss": "mother",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dākṣāyaṇī",
+        "gloss": "daughter of Dakṣa; Satī; Dākṣāyaṇī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vallavī",
+        "gloss": "cowherd woman",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v4-a": {
+    "source": "भैरवि शूलधनुःकशाङ्कुशधरी अर्धेन्दुबिम्बाधरी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "भैरवि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "शूल",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "धनुः",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "कशा",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "ङ्कुश",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "धरी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "अर्धे",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "न्दु",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "बिम्बा",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "धरी",
+        "wordIndices": [
+          9
+        ]
+      }
+    ],
+    "roman": "bhairavi śūladhanuḥkaśāṅkuśadharī ardhendubimbādharī",
+    "english": "{0:Bhairavī, }{5:holding }{1:spear, }{2:bow, }{3:whip }{4:and goad, }{9:bearing }{8:the disc }{6:of the half-}{7:moon,}",
+    "words": [
+      {
+        "roman": "bhairavi",
+        "gloss": "O fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śūla",
+        "gloss": "spear, trident",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dhanuḥ",
+        "gloss": "bow",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kaś",
+        "gloss": "whip",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āṅkuśa",
+        "gloss": "elephant goad",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dharī",
+        "gloss": "she who holds",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ardh",
+        "gloss": "half",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "endu",
+        "gloss": "moon",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bimb",
+        "gloss": "disc",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādharī",
+        "gloss": "she who bears",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v4-b": {
+    "source": "वाराही मधुकैटभप्रशमनी वाणीरमासेविता",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "वाराही",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "मधु",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "कैटभ",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "प्रशमनी",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "वाणी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "रमा",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "सेविता",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "vārāhī madhukaiṭabhapraśamanī vāṇīramāsevitā",
+    "english": "{0:Vārāhī, }{3:queller }{1:of Madhu }{2:and Kaiṭabha, }{6:attended }{4:by Vāṇī }{5:and Ramā,}",
+    "words": [
+      {
+        "roman": "vārāhī",
+        "gloss": "the Boar’s own power as Goddess; Vārāhī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "madhu",
+        "gloss": "a demon born with Kaiṭabha; Madhu",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kaiṭabha",
+        "gloss": "a demon born with Madhu; Kaiṭabha",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "praśamanī",
+        "gloss": "she who quells",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vāṇī",
+        "gloss": "speech; Goddess of speech; Sarasvatī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ramā",
+        "gloss": "she who delights; Goddess of fortune; Lakṣmī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sevitā",
+        "gloss": "served, attended by",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v4-c": {
+    "source": "मल्लाद्यासुरमूकदैत्यमथनी माहेश्वरी चाम्बिका",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "मल्ला",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "द्या",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "सुर",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "मूक",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "दैत्य",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "मथनी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "माहेश्वरी",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "चा",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "म्बिका",
+        "wordIndices": [
+          8
+        ]
+      }
+    ],
+    "roman": "mallādyāsuramūkadaityamathanī māheśvarī cāmbikā",
+    "english": "{5:crusher }{2:of the demons }{1:led by }{0:Malla }{3:and of Mūka }{4:the Daitya, }{6:Māheśvarī }{7:and }{8:Ambikā,}",
+    "words": [
+      {
+        "roman": "mall",
+        "gloss": "wrestler; a demon; Malla",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādy",
+        "gloss": "first, led by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āsura",
+        "gloss": "demons",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mūka",
+        "gloss": "mute; a demon the Goddess slew; Mūka",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "daitya",
+        "gloss": "demon, son of Diti",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mathanī",
+        "gloss": "she who crushes",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "māheśvarī",
+        "gloss": "the Great Lord Śiva’s own power; Māheśvarī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "c",
+        "gloss": "and",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āmbikā",
+        "gloss": "dear mother; the Goddess; Ambikā",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v5-a": {
+    "source": "भैरवि सृष्टविनाशपालनकरी आर्या विसंशोभिता",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "भैरवि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "सृष्ट",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "विनाश",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "पालन",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "करी",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "आर्या",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "विसंशोभिता",
+        "wordIndices": [
+          6
+        ]
+      }
+    ],
+    "roman": "bhairavi sṛṣṭavināśapālanakarī āryā visaṃśobhitā",
+    "english": "{0:Bhairavī, }{4:who works }{2:the destruction }{3:and protection }{1:of all created things, }{5:noble one }{6:splendid through and through,}",
+    "words": [
+      {
+        "roman": "bhairavi",
+        "gloss": "O fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sṛṣṭa",
+        "gloss": "what is created",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vināśa",
+        "gloss": "destruction",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pālana",
+        "gloss": "protection",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karī",
+        "gloss": "she who does",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āryā",
+        "gloss": "the noble one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "visaṃśobhitā",
+        "gloss": "splendid through and through",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v5-b": {
+    "source": "गायत्री प्रणवाक्षरामृतरसा पूर्णानुसन्धीकृता",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "गायत्री",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "प्रणवा",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "क्षरा",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "मृत",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "रसा",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "पूर्णा",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "नुसन्धी",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "कृता",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "gāyatrī praṇavākṣarāmṛtarasā pūrṇānusandhīkṛtā",
+    "english": "{0:Gāyatrī, }{4:whose essence }{3:is the nectar }{2:of the syllable }{1:Oṃ, }{7:brought into }{5:full }{6:contemplation,}",
+    "words": [
+      {
+        "roman": "gāyatrī",
+        "gloss": "she who saves the one who chants her; the Vedic verse as Goddess; Gāyatrī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "praṇav",
+        "gloss": "the sound Oṃ",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ākṣar",
+        "gloss": "syllable, the imperishable",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āmṛta",
+        "gloss": "nectar, deathless",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rasā",
+        "gloss": "whose essence, taste (is)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pūrṇ",
+        "gloss": "full",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ānusandhī",
+        "gloss": "contemplation, inward joining",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kṛtā",
+        "gloss": "made, brought into",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v5-c": {
+    "source": "ओङ्कारी विनतासुतार्चितपदा उद्दण्डदैत्यापहा",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "ओङ्कारी",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "विनता",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "सुता",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "र्चित",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "पदा",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "उद्दण्ड",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "दैत्या",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "पहा",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "oṅkārī vinatāsutārcitapadā uddaṇḍadaityāpahā",
+    "english": "{0:she who is Oṃ, }{4:whose feet }{3:are worshipped }{1:by Vinatā’s }{2:son, }{7:who strikes away }{5:the violent }{6:Daityas,}",
+    "words": [
+      {
+        "roman": "oṅkārī",
+        "gloss": "she who is the sound Oṃ",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vinatā",
+        "gloss": "Garuḍa’s mother; Vinatā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sut",
+        "gloss": "son; with “Vinatā”: Garuḍa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ārcita",
+        "gloss": "worshipped",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "padā",
+        "gloss": "whose feet (are)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "uddaṇḍa",
+        "gloss": "with raised staff, violent",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "daity",
+        "gloss": "demons, sons of Diti",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āpahā",
+        "gloss": "she who strikes away",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v6-a": {
+    "source": "भैरवि शाश्वत आगमादिविनुता आर्या महादेवता",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "भैरवि",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "शाश्वत",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "आगमा",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "दि",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "विनुता",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "आर्या",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "महा",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "देवता",
+        "wordIndices": [
+          7
+        ]
+      }
+    ],
+    "roman": "bhairavi śāśvata āgamādivinutā āryā mahādevatā",
+    "english": "{0:Bhairavī, }{4:praised }{1:by the eternal }{2:scriptures }{3:and all the rest, }{5:noble one, }{6:great }{7:deity,}",
+    "words": [
+      {
+        "roman": "bhairavi",
+        "gloss": "O fearsome one; Bhairava’s consort; Bhairavī",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śāśvata",
+        "gloss": "eternal",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āgam",
+        "gloss": "scriptures handed down",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādi",
+        "gloss": "and the rest",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vinutā",
+        "gloss": "praised by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āryā",
+        "gloss": "the noble one",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mahā",
+        "gloss": "great",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "devatā",
+        "gloss": "deity",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v6-b": {
+    "source": "या ब्रह्मादिपिपीलिकान्तजननी या वै जगन्मोहिनी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "या",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "ब्रह्मा",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "दि",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "पिपीलिका",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "न्त",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "जननी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "या",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "वै",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "जगन्",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "मोहिनी",
+        "wordIndices": [
+          9
+        ]
+      }
+    ],
+    "roman": "yā brahmādipipīlikāntajananī yā vai jaganmohinī",
+    "english": "{0:she who is }{5:mother of all }{2:from }{1:Brahmā }{4:down to }{3:the ant, }{6:she who }{7:indeed }{9:enchants }{8:the world,}",
+    "words": [
+      {
+        "roman": "yā",
+        "gloss": "she who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "brahm",
+        "gloss": "the creator; Brahmā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādi",
+        "gloss": "beginning with",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pipīlik",
+        "gloss": "ant",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ānta",
+        "gloss": "ending with",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jananī",
+        "gloss": "mother of all",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "yā",
+        "gloss": "she who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vai",
+        "gloss": "indeed",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jagan",
+        "gloss": "world",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mohinī",
+        "gloss": "enchantress",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "v6-c": {
+    "source": "या पञ्चप्रणवादिरेफजननी या चित्कलामालिनी",
+    "sourceLanguage": "sa",
+    "sourceWords": [
+      {
+        "text": "या",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "पञ्च",
+        "wordIndices": [
+          1
+        ]
+      },
+      {
+        "text": "प्रणवा",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "दि",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "रेफ",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "जननी",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "या",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "चित्",
+        "wordIndices": [
+          7
+        ]
+      },
+      {
+        "text": "कला",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "मालिनी",
+        "wordIndices": [
+          9
+        ]
+      }
+    ],
+    "roman": "yā pañcapraṇavādirephajananī yā citkalāmālinī",
+    "english": "{0:she who is }{5:mother }{1:of the five }{2:seed sounds }{3:and the rest, }{4:of the letter ra, }{6:she who is }{9:garlanded }{8:with the digits }{7:of consciousness,}",
+    "words": [
+      {
+        "roman": "yā",
+        "gloss": "she who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pañca",
+        "gloss": "five",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "praṇav",
+        "gloss": "sacred seed sounds, as Oṃ is",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādi",
+        "gloss": "and the rest, beginning with",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "repha",
+        "gloss": "the letter ra",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jananī",
+        "gloss": "mother",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "yā",
+        "gloss": "she who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "cit",
+        "gloss": "consciousness",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kalā",
+        "gloss": "digits, as of the moon",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mālinī",
+        "gloss": "garlanded with",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  }
+};
+
+window.SONG_SEQUENCE = [
+  {
+    "ref": "v1-a",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v1-b",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v1-c",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "ref",
+    "section": "refrain",
+    "repeats": 1
+  },
+  {
+    "ref": "v2-a",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v2-b",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v2-c",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "ref",
+    "section": "refrain",
+    "repeats": 1
+  },
+  {
+    "ref": "v3-a",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v3-b",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v3-c",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "ref",
+    "section": "refrain",
+    "repeats": 1
+  },
+  {
+    "ref": "v4-a",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v4-b",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v4-c",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "ref",
+    "section": "refrain",
+    "repeats": 1
+  },
+  {
+    "ref": "v5-a",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v5-b",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v5-c",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "ref",
+    "section": "refrain",
+    "repeats": 1
+  },
+  {
+    "ref": "v6-a",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v6-b",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "v6-c",
+    "section": "verse",
+    "repeats": 1
+  },
+  {
+    "ref": "ref",
+    "section": "refrain",
+    "repeats": 3
+  }
+];
+
+window.SONG_TIMINGS = [
+  {
+    "start": 15.52,
+    "end": 23.34
+  },
+  {
+    "start": 23.34,
+    "end": 31.0
+  },
+  {
+    "start": 31.0,
+    "end": 38.74
+  },
+  {
+    "start": 38.74,
+    "end": 46.54
+  },
+  {
+    "start": 46.54,
+    "end": 54.22
+  },
+  {
+    "start": 54.22,
+    "end": 61.96
+  },
+  {
+    "start": 61.96,
+    "end": 69.7
+  },
+  {
+    "start": 69.7,
+    "end": 92.96
+  },
+  {
+    "start": 92.96,
+    "end": 100.66
+  },
+  {
+    "start": 100.66,
+    "end": 108.4
+  },
+  {
+    "start": 108.4,
+    "end": 116.14
+  },
+  {
+    "start": 116.14,
+    "end": 123.9
+  },
+  {
+    "start": 123.9,
+    "end": 131.62
+  },
+  {
+    "start": 131.62,
+    "end": 139.38
+  },
+  {
+    "start": 139.38,
+    "end": 147.08
+  },
+  {
+    "start": 147.08,
+    "end": 170.36
+  },
+  {
+    "start": 170.36,
+    "end": 178.08
+  },
+  {
+    "start": 178.08,
+    "end": 185.88
+  },
+  {
+    "start": 185.88,
+    "end": 193.54
+  },
+  {
+    "start": 193.54,
+    "end": 201.3
+  },
+  {
+    "start": 201.3,
+    "end": 209.1
+  },
+  {
+    "start": 209.1,
+    "end": 216.82
+  },
+  {
+    "start": 216.82,
+    "end": 224.5
+  },
+  {
+    "start": 224.5,
+    "end": 260.901
+  }
+];

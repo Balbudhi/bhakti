@@ -151,6 +151,15 @@ order: a
         wide = GOOD.replace("japa |", "bho | O | भो\njapa |").replace("{2:Chant }{1:the name }{0:of Śiva.}", "{0,1,2,3:Chant.}")
         self.assertIn("word by word", self.rejected(wide))
 
+    def test_a_wordless_passage_starts_where_the_last_sung_line_ends(self):
+        self.compile(GOOD.replace("order: r-1*2", "[talk instrumental]\n\norder: talk r-1*2 talk r-1"))
+        heard = [[3.0, 5.0, .9], [5.5, 7.0, .9], [60.0, 62.0, .9]]
+        with patch.object(song, "wav"), patch.object(song, "isolated", return_value=json.dumps(heard)) as aligner, \
+                contextlib.redirect_stdout(io.StringIO()):
+            song.align("x")
+        self.assertEqual(len(json.loads(Path(aligner.call_args.args[3]).read_text())), 3)
+        self.assertEqual(json.loads((song.WORK / "x" / "align.json").read_text())["starts"], [0.0, 3.0, 7.0, 60.0])
+
     def test_duplicates(self):
         songs = [("a", {song.fold("Yeh Garv Bhara")}, {288.0}), ("b", {song.fold("Rudrashtakam")}, {600.0})]
         self.assertEqual(song.closest("Ye Garv Bhara", 287.0, songs), ("a", "recording"))

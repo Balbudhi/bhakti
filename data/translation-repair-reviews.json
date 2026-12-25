@@ -46836,7 +46836,7 @@
               ]
             }
           ],
-          "roman": "ekarāḷiti tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyavasan gṛhe āvikṣitasya kāmaprerviśve devāḥ sabhāsada iti",
+          "roman": "ekarāḷiti tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyāvasan gṛhe āvikṣitasya kāmaprerviśve devāḥ sabhāsada iti",
           "english": "{0:the sole }{1:king: }{2:thus. }{3:On that }{4:too }{5:this }{6:verse }{7:is sung: }{8:“The Maruts, }{9:serving the food, }{11:dwelt }{12:in the house }{10:of Marutta, }{13:Avikṣit’s son, }{15:fulfiller }{14:of desires; }{16:all }{17:the gods }{19:sat }{18:in his assembly”—}{20:thus.}",
           "words": [
             {
@@ -46906,7 +46906,7 @@
               "preserve_in_english": false
             },
             {
-              "roman": "avasan",
+              "roman": "āvasan",
               "gloss": "dwelt: third plural, past",
               "concept_key": "",
               "preserve_in_english": false
@@ -47070,7 +47070,7 @@
         "line-153": "mahimānaḥ is nominative plural in apposition to te, the great ones, not a quality of theirs; pūrve sādhyāḥ devāḥ agree.",
         "line-157": "ayam is a separate masculine word, this one, the subject of syāt; the preceding neuters list the forms of rule.",
         "line-158": "ā + antāt and ā + parārdhāt are ablatives of limit; the earth belongs to ekarāṭ in the next words.",
-        "line-159": "Aitareya Brāhmaṇa 8.15 reads tad apy eṣa śloko 'bhigītaḥ. āvikṣitasya kāmapreḥ are genitives qualifying maruttasya; the gods are his courtiers."
+        "line-159": "Aitareya Brāhmaṇa 8.15 reads tad apy eṣa śloko 'bhigītaḥ. āvikṣitasya kāmapreḥ are genitives qualifying maruttasya; the gods are his courtiers. Śatapatha Brāhmaṇa 13.5.4.6 and Aitareya Brāhmaṇa 8.21: maruttasya + āvasan, imperfect of ā-vas; the Roman line now shows the long ā already in the Sanskrit."
       },
       "featureDispositions": [
         {
@@ -148714,7 +148714,7 @@
         "line-143": {
           "source": "तदप्येष श्लोकोऽभिगीतो मरुतः परिवेष्टारो मरुत्तस्यावसन् गृहे",
           "sourceLanguage": "sa",
-          "roman": "tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyavasan gṛhe",
+          "roman": "tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyāvasan gṛhe",
           "english": "{0:On that }{1:too }{2:this }{3:verse }{4:is sung: }{5:“The Maruts, }{6:serving the food, }{8:dwelt }{9:in the house }{7:of Marutta,}",
           "words": [
             {
@@ -148766,7 +148766,7 @@
               "preserve_in_english": false
             },
             {
-              "roman": "avasan",
+              "roman": "āvasan",
               "gloss": "dwelt: third plural, past",
               "concept_key": "",
               "preserve_in_english": false
@@ -151326,7 +151326,7 @@
         "line-129": "One reading, word split and English for this verse in every reader.",
         "line-137": "mahimānaḥ is nominative plural in apposition to te, the great ones, not a quality of theirs; pūrve sādhyāḥ devāḥ agree.",
         "line-142": "ā + antāt and ā + parārdhāt are ablatives of limit; the earth belongs to ekarāṭ in the next words.",
-        "line-143": "Aitareya Brāhmaṇa 8.15 reads tad apy eṣa śloko 'bhigītaḥ.",
+        "line-143": "Aitareya Brāhmaṇa 8.15 reads tad apy eṣa śloko 'bhigītaḥ. Śatapatha Brāhmaṇa 13.5.4.6 and Aitareya Brāhmaṇa 8.21: maruttasya + āvasan, imperfect of ā-vas; the Roman line now shows the long ā already in the Sanskrit.",
         "line-190": "The bhujaṅgaprayāta pāda and the sense need satsvarūpam, a bahuvrīhi: whose own nature is Being.",
         "line-191": "One reading, word split and English for this verse in every reader.",
         "line-194": "One reading, word split and English for this verse in every reader.",
@@ -180638,7 +180638,7 @@
               ]
             }
           ],
-          "roman": "marutaḥ pariveṣṭāro maruttasyavasan gṛhe",
+          "roman": "marutaḥ pariveṣṭāro maruttasyāvasan gṛhe",
           "english": "{0:“The Maruts, }{1:serving the food, }{3:dwelt }{4:in the house }{2:of Marutta,}",
           "words": [
             {
@@ -180660,7 +180660,7 @@
               "preserve_in_english": false
             },
             {
-              "roman": "avasan",
+              "roman": "āvasan",
               "gloss": "dwelt: third plural, past",
               "concept_key": "",
               "preserve_in_english": false
@@ -187768,7 +187768,7 @@
         "line-089": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. ā + antāt and ā + parārdhāt are ablatives of limit; the earth belongs to ekarāṭ in the next words.",
         "line-090": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. One reading, word split and English for this verse in every reader.",
         "line-091": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. Aitareya Brāhmaṇa 8.15 reads tad apy eṣa śloko 'bhigītaḥ.",
-        "line-092": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. One reading, word split and English for this verse in every reader.",
+        "line-092": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. One reading, word split and English for this verse in every reader. Śatapatha Brāhmaṇa 13.5.4.6 and Aitareya Brāhmaṇa 8.21: maruttasya + āvasan, imperfect of ā-vas; the Roman line now shows the long ā already in the Sanskrit.",
         "line-137": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. The bhujaṅgaprayāta pāda and the sense need satsvarūpam, a bahuvrīhi: whose own nature is Being.",
         "line-138": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. One reading, word split and English for this verse in every reader.",
         "line-139": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. One reading, word split and English for this verse in every reader.",
@@ -212042,11 +212042,11 @@
               ]
             }
           ],
-          "roman": "tasmi~llalitasudeśe śālāmaṇiracitā",
+          "roman": "tasmim̐llalitasudeśe śālāmaṇiracitā",
           "english": "{0:In that} {1:lovely,} {2:charming} {3:place }{4:is a pavilion} {6:fashioned} {5:of jewels,}",
           "words": [
             {
-              "roman": "tasmi~l",
+              "roman": "tasmim̐l",
               "gloss": "in that; tasmin, joined n + l",
               "concept_key": "",
               "preserve_in_english": false
@@ -212088,7 +212088,7 @@
               "preserve_in_english": false
             }
           ],
-          "grammarNote": "tasmi~llalitasudeśe (tasmin + lalitasudeśe with parasavarṇa/anunāsika sandhi, loc. masc./neut. sg.); śālā-maṇi-racitā (tatpuruṣa/bahuvrīhi, nom. fem. sg.)."
+          "grammarNote": "tasmim̐llalitasudeśe (tasmin + lalitasudeśe with parasavarṇa/anunāsika sandhi, loc. masc./neut. sg.); śālā-maṇi-racitā (tatpuruṣa/bahuvrīhi, nom. fem. sg.)."
         },
         "verse-3-2": {
           "source": "स्वामी शालामणिरचिता",
@@ -214628,7 +214628,7 @@
         "verse-2-2": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi.",
         "verse-2-3": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi.",
         "verse-2-4": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi.",
-        "verse-3-1": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi.",
+        "verse-3-1": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi. The Roman spelling now marks the nasal l of the joined tasmin + lalita correctly.",
         "verse-3-2": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi.",
         "verse-3-3": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi. Name-popup review 2026-12-06: 1 beside Hara, Śiva the destroyer → beside the destroyer; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
         "verse-3-4": "Reviewed as part of this Sanskrit āratī, including its sung response fragments: Sanskrit finite verbs and case forms connect the source sequence (pālaya, kūjati, racayati, nṛtyati, kurute, namāmi; locative -e and accusative -am). This exact line belongs to that Sanskrit text, not Hindi prose. Nonclassical/performed inflections and percussion syllables do not turn the passage into Hindi. Name-popup review 2026-12-06: 0 the radiant/fair one; epithet of Pārvatī → fair and radiant one; Pārvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
@@ -264963,7 +264963,7 @@
               ]
             }
           ],
-          "roman": "vande'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūṛāmaṇim",
+          "roman": "vande'haṁ karuṇākaraṁ raghuvaraṁ bhūpālacūḍāmaṇim",
           "english": "{0:I bow to Him, }{1:the mine of compassion, }{2:the foremost of the Raghus, }{3:the crest-jewel among kings}",
           "words": [
             {
@@ -264985,7 +264985,7 @@
               "preserve_in_english": false
             },
             {
-              "roman": "bhūpālacūṛāmaṇim",
+              "roman": "bhūpālacūḍāmaṇim",
               "gloss": "crest-jewel among kings",
               "concept_key": "",
               "preserve_in_english": false
@@ -296966,7 +296966,7 @@
         "line-001": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language. Three independent adjectives (śāśvatam, aprameyam, anagham) were fused into one word and one link.",
         "line-002": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language. The adverb aniśam is a separate word that was fused to the compound; sevya is a gerundive (√sev + ṇyat), 'to be served', not a past participle.",
         "line-003": "The incarnation phrase retains an unexplained concept although its own primary gloss supplies the sense. Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language. Name-popup review 2026-12-06: 0 known by the name of Rāma; Rāma means “pleasing” or “delightful” → called the delightful one; Rāma; 4 Lord Viṣṇu; Hari is “the remover” of evil and suffering → remover of evil and suffering; Viṣṇu as Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
-        "line-004": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language.",
+        "line-004": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language. The Roman spelling of cūḍāmaṇim now follows the Sanskrit ḍ.",
         "line-005": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language.",
         "line-006": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language. Subject bhavān and predicate akhilāntarātmā are separate words that were fused into one.",
         "line-007": "Three complete Sanskrit invocation stanzas; Awadhi begins at line012a. Sanskrit inflected compounds, finite forms vande/prayaccha/kuru/namāmi establish the language. nirbhara is 'full, beyond measure' (Śabdakalpadruma: niḥśeṣeṇa bharaḥ, atiśayaḥ; Amara 3.4.2), not 'unwavering'.",

@@ -1309,7 +1309,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "v6-a": {
-    "source": "तेजोमयं सगुणनिर्गुणमद्वितीय",
+    "source": "तेजोमयं सगुणनिर्गुणमद्वितीयम्",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -1337,7 +1337,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "मद्वितीय",
+        "text": "मद्वितीयम्",
         "wordIndices": [
           4
         ]
