@@ -1344,6 +1344,11 @@ window.SONG_SEQUENCE = [
     "ref": "sodi-sonyaca-pinjara",
     "section": "refrain",
     "repeats": 1
+  },
+  {
+    "ref": "tuja-pankha-dile-devane",
+    "section": "refrain",
+    "repeats": 1
   }
 ];
 
@@ -1510,6 +1515,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 351.778,
-    "end": 381.611
+    "end": 376.06
+  },
+  {
+    "start": 376.06,
+    "end": 381.62
   }
 ];
