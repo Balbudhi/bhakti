@@ -1,5 +1,7 @@
 # Audio measurement qualification — 15 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 The current 353-recording library has 353 successful physical measurement receipts covering 45.267193 hours of retained listener audio. After the initial population, only new recordings were processed; all prior receipt files remained byte-identical. Each run used four local CPU workers without cache reuse or paid API calls. Original recordings were preserved.
 
 | Recordings newly measured | Elapsed seconds | Sampled peak aggregate RSS, KiB |

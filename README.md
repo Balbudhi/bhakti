@@ -51,11 +51,14 @@ songs/<slug>/data.js       SONG_META, SONG_LINES, SONG_SEQUENCE, SONG_TIMINGS
 assets/                    Stylesheets, client JavaScript, icons
 data/songs.js              Generated catalogue used by search and the queue
 data/media.json            Audio release manifest (URL + SHA-256 per song)
-data/preserved_terms.json  Legacy preserved-term metadata for existing readers
 scripts/song.py            The one command for adding a song (docs/ADD_A_SONG.md)
 scripts/                   Content pipeline, audits, and tests (Python + Node)
-docs/                      Design and content standards
+docs/                      Current documents; docs/history and docs/research are records
 ```
+
+[AGENTS.md](AGENTS.md#documents) lists every document and when to read it.
+
+## Audio
 
 Audio is not stored in the repository. Listener audio is published as GitHub release
 assets. `data/media.json` identifies each original by SHA-256. Pages assembly maps
@@ -79,53 +82,14 @@ plays the originals. Reverting the site leaves both sets of streams usable.
 
 ## How the song pages are produced
 
-Start with [Adding or revising a song](docs/ADD_A_SONG.md). The author establishes
-source words, writes contextual word meanings, then derives the English from
-those meanings. `scripts/song.py` handles the mechanical build and release.
-For recording or batch intake, use the current [supported intake commands](docs/BHAKTI_INTAKE.md);
-their authoring and review obey the same editorial rules.
-The [translation workflow](docs/TRANSLATION_WORKFLOW.md) documents the older
-hosted model pipeline and its additional generation/review gates.
+[Add or revise a song](docs/ADD_A_SONG.md) is the whole procedure. The words are heard by a
+transcription model and settled against published texts and the recording. An editor, usually an
+AI agent, then writes a meaning for each word in its line and the English from those meanings.
+`scripts/song.py` times the lines, builds the page, checks it and prepares the release. A mistake
+in the word map, order or timing stops the build. A supplied human translation is kept exactly.
 
-The current editorial rules live together in **[ADD_A_SONG.md](docs/ADD_A_SONG.md)**:
-
-- [Translation](docs/ADD_A_SONG.md#2-the-translation): source → IAST → contextual
-  literal word map → readable English, preserving voice, agency and imagery.
-- [Names and popups](docs/ADD_A_SONG.md#names-and-popups): meaning; contextual role;
-  identity, in concise phrases such as “Divine Beloved”.
-- [Sanskrit and source evidence](docs/ADD_A_SONG.md#language-and-source-evidence):
-  actual cited witnesses, language-specific grammar and contextual sense selection.
-- [Translation quality](docs/ADD_A_SONG.md#translation-review-and-records): protected
-  English, reviewed file versions, bounded screening and unresolved source questions.
-- [Tags](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review): devotional subjects,
-  source-bound decisions, specific named gurus and the Goddess umbrella `Śakti`.
-
-The [library repair record](docs/LIBRARY_REPAIR_TASKS.md) records current scope,
-confirmed corrections, unresolved readings and validation. The dated
-[name-popup review](data/name-popup-review-2026-12-06.json) holds exact changes
-and coverage. Historical review documents retain their original scope.
-
-The hosted pipeline stages are deliberately separated so that each can be checked:
-
-1. Transcription of the complete recording.
-2. An independent transcription and running-order audit.
-3. Exact ordered start-only timing, with a bounded verification pass.
-4. Literal word glosses and grammar notes.
-5. An English translation derived from those glosses — never written first and
-   back-fitted.
-6. An independent adversarial translation review that can reject but cannot rewrite.
-7. Deterministic page and catalogue generation.
-
-Publication is gated. Missing, reordered, duplicated, non-increasing, or
-out-of-duration timings; unresolved transcription uncertainty; unmappable glosses; or a
-translation that changes agency, loses imagery, or adds unsupported material all block
-the release rather than being smoothed over. A supplied human translation is treated as
-the editorial baseline and copied exactly.
-
-[AGENTS.md](AGENTS.md) sets repository invariants and release checks.
-[DESIGN_STANDARD.md](docs/DESIGN_STANDARD.md) governs visual and interaction design.
-[SONG_PROCESSING_STANDARD.md](docs/SONG_PROCESSING_STANDARD.md) is implementation
-reference; it does not replace the current editorial procedure.
+The owner can also start a [hosted intake](docs/MODEL_PIPELINE.md) in which models draft every
+stage under the same editorial rules.
 
 ## Running the site locally
 
@@ -158,15 +122,6 @@ change, follow [playlist sharing](docs/PLAYLIST_SHARING.md). Keep permanent
 queue numbers, the edition registry, manifest and new archive together.
 Never overwrite a published edition.
 
-## Generating a new song page
-
-Follow [Add a song](docs/ADD_A_SONG.md) and the [intake guide](docs/BHAKTI_INTAKE.md).
-Review the exact paths printed by `python3 scripts/song.py release SLUG`
-and inspect the staged diff before committing. Keep working audio and review
-packets private. Scripts and tests must work outside the maintainer's home
-directory. Use the checkout for project data and explicit options such as
-`--source-root` for external collections.
-
 ## Deployment
 
 Pushing to `main` deploys the site to GitHub Pages via
@@ -179,7 +134,7 @@ The owner can dispatch `Intake Bhakti Songs` on `main` with public HTTPS
 media URLs and a positive `budget_usd`. Use only URLs suitable for workflow
 metadata. The hosted runner writes the encrypted repository secret to a
 temporary owner-only file and supplies its path as `OPENROUTER_API_KEY_FILE`.
-The older model pipeline requires an explicit `--budget-usd`. The workflow
+The workflow
 checks a clean checkout of the generated commit before pushing and deploying.
 
 ## Contributing
@@ -188,9 +143,9 @@ Corrections are the most valuable contribution. A mistranscribed word, a misplac
 start, a translation that flattens an image, or a wrong credit — please open an issue
 with the song slug and the specific line.
 
-If you are changing the site's UI, read `docs/DESIGN_STANDARD.md` first; if you are
-changing content, follow `docs/ADD_A_SONG.md`, including its procedure for
-legacy readers. For pipeline changes consult `docs/SONG_PROCESSING_STANDARD.md`.
+For the site's UI read `docs/DESIGN_STANDARD.md` first; for content follow
+`docs/ADD_A_SONG.md`. Scripts and tests must work outside the maintainer's home
+directory. Keep working audio and review packets private.
 
 ## License and attribution
 

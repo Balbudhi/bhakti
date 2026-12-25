@@ -65,38 +65,24 @@ The current measures and breakpoints live in `assets/site.css:26-39,365-408` and
 
 ### Song titles and attribution
 
-Use one centered title. Keep every name with its visible role even when it is
-the only credit. Group a shared role under one plural label. Join two
-names with “and” and longer lists with commas and a final “, and”. Keep each
-singer and poet individually selectable. Keep a billed ensemble intact.
-Combine a single person’s solo roles, preserving full membership and billing
-order in every shared list. Catalogue names remain distinct with middle dots.
-Use only Poet, Singer and Composer roles, with a scope qualifier when needed
-to distinguish passages. Keep music direction and unverified ensemble names
-out of public credits. Omit descriptive paragraphs by default.
-At a change of work use a quiet left-aligned
-heading and local Poet credit when known. Keep a necessary source clarification
-in one place, next to the credit it qualifies. Use one hairline between regions.
-Omit a second rule immediately below the header and keep notices outside
-timed lyrics. Keep explicit role labels in the playlist and reader.
-On the homepage and in filtered results, list each credited name once in
-billing order, separated by a middle dot. Omit role labels and unused credit
-lines. Keep billed groups intact and include poets of individual parts.
-Distinguish poets of individual parts from joint authors. In the reader, names and tags open the matching library
-filter. When a name has both roles, make each role independently selectable.
-Show each component title and its poets inline at the first sung line, as for
-inserted shayari. Keep the header free of a parts menu. Use the work’s name
-or opening words. Ordinary changes of image or stanza need no heading.
+Who is credited, and how names combine, is decided in
+[ADD_A_SONG.md](ADD_A_SONG.md#titles-people-and-works-within-a-recording). This is how it looks:
 
-Keep the same compact subject and language pills before and after the reader
-loads. At phone size use 9px type with 6px vertical and 9px horizontal padding
-inside a hairline border. Give the transparent button a 44px touch target.
-Keep the credit typography quiet at rest and show keyboard focus clearly.
-Keep both top controls on solid ground at least 16px below the safe area,
-including when an installed viewport reports a zero inset. In the installed
-iOS reader, place the rings 36px below the safe area, just clear of the status
-bar blur. Draw keyboard focus inside each ring. Preserve the offset during
-swipes and keep the title and share confirmation spaced from the controls.
+- One centered title. In the reader and playlist every name has a visible role label, even a
+  single name; a shared role has one label, with commas and a final “and”. Each name and tag
+  opens its library filter, and a person with two roles can be chosen by either.
+- On the homepage and in filtered results, each name once in billing order, separated by a middle
+  dot, with no role labels and no empty credit line.
+- At a change of work, a quiet left-aligned heading with its poet, at the first sung line and
+  outside the timed lyrics. No parts menu, and no heading for an ordinary change of stanza.
+- No descriptive paragraph by default. A necessary clarification appears once, beside the credit
+  it qualifies. One hairline between regions, and no second rule under the header.
+- Subject and language pills look the same before and after the reader loads. On a phone: 9px
+  type, 6px by 9px padding, a hairline border and a transparent 44px touch target.
+- Both top controls sit on solid ground at least 16px below the safe area, even when the installed
+  viewport reports a zero inset. In the installed iOS reader the rings sit 36px below it, clear of
+  the status-bar blur. Draw keyboard focus inside each ring. Keep the offset during swipes and
+  keep the title and share confirmation clear of the controls.
 
 ## Controls and icons
 
@@ -252,7 +238,7 @@ The current implementation is in `assets/app.css` under `.app-stage`, `.queue-sh
 
 ## Responsive acceptance
 
-Every material UI change is checked in the Codex in-app Browser at:
+Every material UI change is checked in the built-in browser of the app you work in (see [AGENTS.md](../AGENTS.md#before-release)) at:
 
 - 390px mobile;
 - tablet;
@@ -286,6 +272,12 @@ Reject a design that introduces any of these without an explicit revision to thi
 - drag-only, hover-only, or swipe-only functionality;
 - long or layout-triggering animations;
 - UI copy that explains implementation metadata rather than helping the listener.
+
+## App mark
+
+A lit lamp sits in the centre of an open eight-petalled lotus. In the [Bhāgavata Purāṇa 11.14.36–37](https://vedabase.io/en/library/sb/11/14/36-42/), Kṛṣṇa instructs Uddhava to visualize the heart lotus opening upwards. Its centre contains sun, moon and fire. The lamp is our way of drawing attention to that fire. The [Agni Purāṇa 320.10–14](https://www.wisdomlib.org/hinduism/book/the-agni-purana/d/doc1083550.html) gives the designer a practical method for the lotus, laying out directions and intermediate directions through the centre. The mark uses those eight axes. The spacing, petal shoulders, lamp and colour treatment are original to the app.
+
+Edit `assets/favicon.svg`, then run `uv run --no-project --with resvg-py==0.5.0 --with pillow scripts/draw_bhakti_icon.py`. The 512-pixel touch icon is opaque. The separate maskable version draws within the central safe circle. The assembly step stamps the current asset hashes into the browser links and install manifest. Existing song documents and reader identities stay untouched.
 
 ## Review gate
 

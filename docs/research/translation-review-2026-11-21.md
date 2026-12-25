@@ -1,5 +1,7 @@
 # Translation review — 21 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Reviewed the full published population at `57c3c740`: 365 readers and 8,859 stored lyric definitions, reading source and English with adjacent context. Source uncertainty received targeted investigation; this was not a fresh reconstruction of every word analysis or a listening audit.
 
 The final conservative selection changes 305 English definitions across 83 readers, plus two annotation-only definitions, 61 glosses, eight grammar notes and 26 legacy concept-preservation flags. It rejects 163 earlier proposals that merely substitute synonyms, weaken an image or force an uncertain sense. Other translations were comparison evidence, not replacement authority. Source, Roman text, source-token mapping, metadata, listener audio URLs, sequence, repetitions and timings remain identical. The original dirty checkout was not modified.

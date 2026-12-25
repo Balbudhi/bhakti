@@ -1,5 +1,7 @@
 # Bounded semantic-tagging capability pilot
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 Research date: 2026-11-15. This is an assistant annotation exercise, not independently reviewed gold, a model benchmark, or production metadata. No paid API calls, model runs, all-song tagging, or product changes were performed.
 
 ## Input integrity and boundaries

@@ -1,5 +1,7 @@
 # Actual catalogue ordering qualification — 15 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 The measured 345-song catalogue supports the bounded ILS production default (8 constructions, 256 local proposals). It does not support adopting ants: elapsed/CPU-matched ILS improved the chosen objective substantially more than MMAS. These are numerical ordering and exposure findings, not listening preference or semantic accuracy measurements. No weights or profiles were changed in response to these results.
 
 ## Frozen instance and reproducibility

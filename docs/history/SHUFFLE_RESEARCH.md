@@ -1,5 +1,7 @@
 # Intelligent shuffle: research and design assessment
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Research date: 15 November 2026. This section records the initial investigation, when the scope was research only. The owner subsequently authorized implementation, bulk assessment and release; current qualification and release evidence are recorded in [the implementation plan](SHUFFLE_QUALIFICATION_PLAN.md). The subsequent [qualification plan](SHUFFLE_QUALIFICATION_PLAN.md) adds ant-colony/local-search theory, a bounded three-recording audio probe, six lyric examples, and a concrete future intake mandate. This is a private repository design document, not song-page content. Current catalogue evidence is from published revision `a87bfbef`, not the older, extensively modified working checkout.
 
 Completed with five sub-agents covering current queue/catalogue, sequencing literature, audio literature/tooling, semantic representation, and independent critique. The critic's material corrections—distinct shuffle operations, finite-seed versus ideal randomness, counting assumptions, representation–optimizer interactions, and missing-data/stopping rules—are incorporated. The audio specialist checked the expanded source/model section. Empirical effectiveness on Bhakti remains an explicitly unperformed future experiment, not a claimed result.

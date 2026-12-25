@@ -1,5 +1,7 @@
 # Bounded acoustic capability probe — 2026-11-15
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 Only three existing local listener-source Opus files were analyzed. No originals, repository files, models, packages or credentials were changed. No paid calls, model inference, model downloads or human listening occurred. Inventory/hash/probe work preceded an interruption; the resumed window analysis took 3.03 seconds wall time, about one second per file. This is one warm/local capability measurement, not an all-library performance benchmark.
 
 ## Actual tool environment

@@ -1,5 +1,7 @@
 # Credits release and two resolved readings — 22 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Thirty-one readers carried researched credits and component notices (28 October) that had never been committed. Before release each reader was checked against `data/translation-review-status.json`: all 31 matched the recorded bytes exactly. Twenty-eight translations were already finished, Aruṇācala is owner-protected (its English is unchanged; only its 108 verse labels were added), and two readers each had one open line. Both lines are now resolved, so all 31 are marked complete. Lyrics, English, glosses, sequence and timings are otherwise unchanged.
 
 ## Resolved lines

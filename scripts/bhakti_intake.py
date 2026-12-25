@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Supported song tool: recording evidence, research, translation and review."""
+"""Model-run batch intake and repair (docs/MODEL_PIPELINE.md). An agent adding a song uses scripts/song.py."""
 from __future__ import annotations
 
 import argparse

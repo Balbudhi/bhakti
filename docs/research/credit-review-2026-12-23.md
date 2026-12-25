@@ -1,5 +1,7 @@
 # Catalogue credits · 23 December 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 The starting catalogue at `429c86c3` contains 726 recordings. The review covered
 the whole list of attributions and compared the source roles, passage poets,
 name variants, group billing, searchable aliases, static pages and catalogue.

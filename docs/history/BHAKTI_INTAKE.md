@@ -1,5 +1,7 @@
 # Song intake tool
 
+> Record, not instructions: the full manual as of 7 December 2026, kept as reference for maintaining these tools. The short current manual is [MODEL_PIPELINE.md](../MODEL_PIPELINE.md). Songs are added with [ADD_A_SONG.md](../ADD_A_SONG.md), not with this.
+
 Use `scripts/bhakti_intake.py` for requested recording intake. This is Bhakti's
 supported interface, following the same caller contract as
 `Dev/tools/research-mcp/RESEARCH-SOURCES.md` and `research-acquisition.acquire_book`.
@@ -305,7 +307,7 @@ performed source text and IAST, checks them against the audio, aligns the perfor
 occurrences, and proposes contextual word meanings. It runs ready audio/model
 work in parallel and retains intermediate evidence privately. Local Codex then
 researches unresolved meanings, corrects the word map, writes the linked English,
-and reviews it in a separate context according to [ADD_A_SONG.md](ADD_A_SONG.md).
+and reviews it in a separate context according to [ADD_A_SONG.md](../ADD_A_SONG.md).
 Concrete findings return to the author for correction. The audio models do not
 write the fluent English.
 

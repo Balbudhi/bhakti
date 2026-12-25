@@ -1,5 +1,7 @@
 # Player reliability
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 ## Outcome and current work
 
 Listeners can remove earlier playlist occurrences, repeat a song or playlist,

@@ -1,5 +1,7 @@
 # Library search ranking
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 ## Outcome and evidence
 
 A remembered title must outrank a deity tag or incidental lyric. On 24 November

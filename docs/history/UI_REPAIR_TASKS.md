@@ -1,5 +1,7 @@
 # Library and playlist repair — 23 October 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 ## Letters, tag rows and view motion — 22 November 2026
 
 Owner reports: some romanized vowels (notably `e`) carry odd marks or look much

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build reviewed Bhakti readers from local audio or YouTube URLs.
 
-This is the production intake command.  It deliberately separates the model
-jobs which were previously interleaved in ad-hoc song work:
+The hosted owner intake runs this; an agent adding a song uses scripts/song.py
+(docs/ADD_A_SONG.md) instead.  It separates the model jobs:
 
   1. complete transcription, 2. transcript-aware audit, 3. lyric-aware timing,
   4. word glosses, 5. literal translation derived only from those glosses,
@@ -6487,7 +6487,7 @@ def preflight_blocked_reason(options: argparse.Namespace) -> str | None:
         return (
             "Together text processing is configured, but the sung-Punjabi audio "
             "qualification failed coverage checks. Full intake remains blocked; "
-            "see docs/TOGETHER_AUDIO_QUALIFICATION.md. Text-only review can use "
+            "see docs/history/TOGETHER_AUDIO_QUALIFICATION.md. Text-only review can use "
             "scripts/audit_translation_style.py; reviewed artifacts can use --generate-only."
         )
     if gemini.provider_name() != "openrouter":

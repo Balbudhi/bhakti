@@ -1,8 +1,10 @@
 # Kākaḍ Āratī component sources
 
+> Evidence, not instructions: the sources behind these readers’ component credits. Read it before changing those credits; the rules are in [ADD_A_SONG.md](../ADD_A_SONG.md).
+
 Two Pramod Medhi recordings cover complementary portions of the morning
 service. Each keeps its own sequence, beginning at zero. The
-[performance review](research/reader-credits-2026-12-18.md#six-sāī-services-checked-against-performed-order)
+[performance review](reader-credits-2026-12-18.md#six-sāī-services-checked-against-performed-order)
 records the language changes and the evidence for original and adapted texts.
 
 The Shree Saibaba Sansthan Trust's official Aarti directory establishes the

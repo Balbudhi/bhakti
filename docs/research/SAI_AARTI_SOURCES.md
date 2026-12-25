@@ -1,5 +1,7 @@
 # Sai Āratī source notes
 
+> Evidence, not instructions: the sources behind these readers’ component credits. Read it before changing those credits; the rules are in [ADD_A_SONG.md](../ADD_A_SONG.md).
+
 The composite Madhyāhna, Dhūp, and Śej song pages use the exact Pramod Medhi
 recordings published by Wings Music. Section boundaries follow the independently
 audited performance order. Poet labels are component-level evidence, not an
@@ -8,7 +10,7 @@ album-wide writer claim.
 ## Reading the six recordings
 
 See [the two morning recordings](KAKAD_ARTI_SOURCES.md) and the
-[full review of performed parts](research/reader-credits-2026-12-18.md#six-sāī-services-checked-against-performed-order).
+[full review of performed parts](reader-credits-2026-12-18.md#six-sāī-services-checked-against-performed-order).
 All positions are zero-based. The short Hindi Āratī Sāī Bābā at
 `shree-sai-aarti` opens with an acclamation. Adkar’s āratī starts at 1.
 The Sanskrit conclusion of the Mahimna Stotram begins at 27, the prayer
@@ -66,5 +68,5 @@ Attribution policy:
 - Exact Sai-name substitutions in Tukārām-derived Śej components receive the
   line badge; the badge does not imply that Tukārām wrote the substituted name.
 - Omit an uncertain poet from the public notice. Keep the competing claims
-  in the research notes. See the [component review](research/credit-research-2026-11-23.md#december-2026-performance-and-credit-review)
+  in the research notes. See the [component review](credit-research-2026-11-23.md#december-2026-performance-and-credit-review)
   for the separate closing prayers and revised attribution boundaries.

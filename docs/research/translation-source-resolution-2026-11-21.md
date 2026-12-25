@@ -1,5 +1,7 @@
 # Focused source-resolution checkpoint — 21 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 The first checkpoint stopped at the owner’s request. The owner subsequently authorized integrating and publishing only the 14 prepared readers; the other 14 pending readers remain deferred. The historical checkpoint below is retained, followed by the integration outcome.
 
 ## Outcome

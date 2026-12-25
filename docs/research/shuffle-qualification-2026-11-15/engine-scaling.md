@@ -1,5 +1,7 @@
 # Smart Shuffle as the catalogue grows
 
+> Still current: the behavior of the live shuffle engine, linked from [PLAYLIST_SHARING.md](../../PLAYLIST_SHARING.md). Its measurements are dated.
+
 ## Contract and design
 
 The worker asks `BHAKTI_SHUFFLE.order(items, {seed, fixedPrefix, profiles})` for a deterministic permutation of the supplied occurrence objects. The initial seeded Fisher–Yates song stays fixed. For Shuffle Upcoming, the supplied history and current occurrence stay fixed and still contribute context. The ordering objective, neutral treatment of missing evidence, selection among near-best results and no-worse-than-baseline guarantee remain as in [the engine contract](engine-contract.md). Use a new immutable edition for the new search. Older seeds must replay with the archived engine that generated them.

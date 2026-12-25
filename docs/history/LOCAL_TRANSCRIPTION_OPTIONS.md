@@ -1,7 +1,9 @@
 # Local transcription options
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 **Closed record. Local speech-to-text is not used in this project.** Transcribe with
-`song.py draft`, which uses OpenRouter; see [ADD_A_SONG.md](ADD_A_SONG.md).
+`song.py draft`, which uses OpenRouter; see [ADD_A_SONG.md](../ADD_A_SONG.md).
 
 This is an offline evaluation record for the Bhakti pipeline. No local model
 may replace Gemini unless it matches the reviewed devotional-song corpus with
