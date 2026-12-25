@@ -6,16 +6,17 @@ const encoder = new TextEncoder();
 export function catalogueBreakdown(songs, field) {
   const counts = new Map();
   for (const song of songs) {
-    const labels = [...new Set((song[field] || []).filter(label => typeof label === 'string' && label.trim()))];
-    for (const label of labels.length ? labels : ['Unspecified']) counts.set(label, (counts.get(label) || 0) + 1);
+    for (const label of songLabels(song, field)) counts.set(label, (counts.get(label) || 0) + 1);
   }
   return [...counts].map(([label, count]) => ({ label, count, coverage: count / songs.length * 100 }))
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
+// Songs to no particular deity are complete; the name says so, unlike "Unspecified".
+const UNLABELLED = { subjectTags: 'No subject', languageTags: 'No language' };
 function songLabels(song, field) {
   const labels = [...new Set((song[field] || []).filter(label => typeof label === 'string' && label.trim()))];
-  return labels.length ? labels : ['Unspecified'];
+  return labels.length ? labels : [UNLABELLED[field]];
 }
 export function catalogueSubset(songs, language, subject) {
   return songs.filter(song => (!language || songLabels(song, 'languageTags').includes(language)) &&
@@ -49,7 +50,10 @@ export function validVisitors(data) {
   return Boolean(data) && isDay(data.from) && isDay(data.to) && (data.since === null || isDay(data.since)) &&
     [data.visitors, data.firstTime, data.unlocated].every(isCount) && Array.isArray(data.daily) && Array.isArray(data.places) &&
     (data.since === null) === !data.daily.length &&
-    data.daily.every(row => row && isDay(row.day) && isCount(row.visitors) && isCount(row.firstTime) && row.firstTime <= row.visitors) &&
+    isCount(data.listens) && isCount(data.listensTotal) && data.listens <= data.listensTotal &&
+    (data.listensSince === null ? data.listensTotal === 0 : isDay(data.listensSince) && data.listensTotal > 0) &&
+    data.daily.every(row => row && isDay(row.day) && isCount(row.visitors) && isCount(row.firstTime) && row.firstTime <= row.visitors &&
+      (row.listens === null || isCount(row.listens))) &&
     data.places.every(row => row && [row.country, row.region, row.city].every(value => typeof value === 'string') && row.country &&
       isCount(row.visitors) && Math.abs(row.lat) <= 90 && Math.abs(row.lon) <= 180) &&
     data.places.reduce((sum, row) => sum + row.visitors, data.unlocated) === data.visitors;
@@ -58,15 +62,16 @@ function countryName(code) {
   try { return new Intl.DisplayNames(undefined, { type: 'region' }).of(code) || code; } catch { return code; }
 }
 // Every visitor appears in exactly one row, so each list adds up to all visitors.
+// A city carries its region, or its country where the two share a name.
 export function visitorPlaces(data) {
-  const row = (label, count) => ({ label, count, coverage: count / data.visitors * 100 });
+  const row = (label, count, region = '') => ({ label, count, region });
   const countries = new Map();
   for (const item of data.places) countries.set(item.country, (countries.get(item.country) || 0) + item.visitors);
   const unknown = data.unlocated ? [row('Unknown place', data.unlocated)] : [];
+  const region = item => [item.region, countryName(item.country)].find(name => name && name !== item.city) || '';
   return {
-    countryCount: countries.size,
     countries: [...[...countries].sort((a, b) => b[1] - a[1]).map(([code, count]) => row(countryName(code), count)), ...unknown],
-    cities: [...data.places.map(item => row(placeName(item), item.visitors)), ...unknown],
+    cities: [...data.places.map(item => item.city ? row(item.city, item.visitors, region(item)) : row(placeName(item), item.visitors)), ...unknown],
   };
 }
 function placeName(item) {
@@ -86,7 +91,8 @@ function validRequest(request) {
       Number.isFinite(Date.parse(request.completedAt)) && Date.parse(request.completedAt) >= Date.parse(request.createdAt)));
 }
 function formattedDate(value) {
-  return new Date(value).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+  const date = new Date(value);
+  return date.toLocaleDateString(undefined, { day: 'numeric', month: 'long', ...(date.getFullYear() !== new Date().getFullYear() && { year: 'numeric' }) });
 }
 
 function decodeBase64url(value) {
@@ -138,8 +144,10 @@ export async function mountOwner(env) {
   let catalogue = [], matrixModel = null, matrixButtons = [];
   let matrixSelection = null;
   const RANGES = [7, 30, 90, 400];
-  const LISTED_PLACES = 8;
+  const LISTED_PLACES = 5;
   let visitorRange = 30;
+  let visitorData = null;
+  let charted = 'listens'; // The headline number the daily chart shows.
   let visitorLoad = 0; // Only the latest load may render; sign-out invalidates all.
 
   const status = message => { element('status').textContent = message; };
@@ -165,6 +173,8 @@ export async function mountOwner(env) {
     element('inbox').hidden = true;
     element('auth').hidden = setupView;
     element('setup').hidden = !setupView;
+    element('refresh-requests').hidden = true;
+    element('heading').hidden = false;
     element('heading').textContent = setupView ? 'Create your passkey' : 'Owner';
     element(setupView ? 'setup-form' : 'sign-in').after(element('status'));
   }
@@ -175,7 +185,8 @@ export async function mountOwner(env) {
     element('auth').hidden = true;
     element('setup').hidden = true;
     element('inbox').hidden = false;
-    element('heading').textContent = 'Your library';
+    element('heading').hidden = true;
+    element('refresh-requests').hidden = false;
     element('queue-section').after(element('status'));
     element('setup-code').value = '';
   }
@@ -203,20 +214,23 @@ export async function mountOwner(env) {
   }
   function countDraft() {
     const count = encoder.encode(draft).byteLength;
-    element('byte-count').textContent = `${(count / 1024).toFixed(count ? 1 : 0)} / 64 KiB`;
+    element('byte-count').textContent = count > MAX_BYTES / 2 ? `${(count / 1024).toFixed(1)} of 64 KiB` : '';
   }
   function requestElement(request) {
-    const details = doc.createElement('details'); details.className = 'request';
-    const summary = doc.createElement('summary');
-    const title = Array.from(request.text.split(/\r?\n/).find(line => line.trim()) || 'Song request').slice(0, 120).join('');
-    summary.textContent = title;
+    const first = request.text.split(/\r?\n/).find(line => line.trim()) || 'Song request';
+    const title = Array.from(first).slice(0, 120).join('');
+    // The row already shows a short first line; opening it adds only what follows.
+    const rest = title === first ? request.text.slice(request.text.indexOf(first) + first.length).trim() : request.text;
+    const opens = Boolean(rest) || request.status === 'queued';
+    const details = doc.createElement(opens ? 'details' : 'div'); details.className = 'request';
+    const summary = doc.createElement(opens ? 'summary' : 'div');
+    if (!opens) summary.className = 'request-row';
+    const name = doc.createElement('span'); name.textContent = title;
     const date = doc.createElement('span'); date.className = 'request-date';
     date.textContent = request.status === 'completed'
-      ? `Completed ${formattedDate(request.completedAt)} · Saved ${formattedDate(request.createdAt)}`
-      : `Saved ${formattedDate(request.createdAt)} · Pending`;
-    summary.append(date);
-    const text = doc.createElement('pre'); text.textContent = request.text;
-    details.append(summary, text);
+      ? `Completed ${formattedDate(request.completedAt)}` : formattedDate(request.createdAt);
+    name.append(date); summary.append(name); details.append(summary);
+    if (rest) { const text = doc.createElement('pre'); text.textContent = rest; details.append(text); }
     if (request.status === 'queued') {
       const button = doc.createElement('button'); button.type = 'button'; button.className = 'text-action complete-request';
       button.textContent = 'Mark completed'; button.disabled = busy;
@@ -230,13 +244,10 @@ export async function mountOwner(env) {
     requestButtons = [];
     const queued = requests.filter(request => request.status === 'queued');
     const completed = requests.filter(request => request.status === 'completed');
-    element('pending-heading').textContent = `${queued.length} pending request${queued.length === 1 ? '' : 's'}`;
-    element('completed-heading').textContent = `${completed.length} completed request${completed.length === 1 ? '' : 's'}`;
+    element('pending-heading').textContent = queued.length ? plural(queued.length, 'pending request') : 'No pending requests';
+    element('completed-heading').textContent = plural(completed.length, 'completed request');
     element('requests').replaceChildren();
     element('completed-requests').replaceChildren();
-    if (!queued.length) {
-      const empty = doc.createElement('p'); empty.className = 'empty'; empty.textContent = 'No pending requests.'; element('requests').append(empty);
-    }
     for (const request of queued.slice(0, visibleCount)) element('requests').append(requestElement(request));
     for (const request of completed.slice(0, completedVisibleCount)) element('completed-requests').append(requestElement(request));
     element('completed-history').hidden = !completed.length;
@@ -265,25 +276,6 @@ export async function mountOwner(env) {
     if (!Array.isArray(data.requests) || !data.requests.every(validRequest)) throw new Error('Could not load your requests. Please refresh.');
     requests = data.requests;
     renderRequests();
-  }
-  function renderBreakdown(target, rows, noun = 'song') {
-    const list = doc.createElement('ul'); list.className = 'breakdown-list';
-    for (const row of rows) {
-      const item = doc.createElement('li');
-      const line = doc.createElement('div'); line.className = 'breakdown-label';
-      const label = doc.createElement('span'); label.textContent = row.label;
-      const value = doc.createElement('span'); value.className = 'breakdown-value';
-      value.textContent = `${plural(row.count, noun)} · ${row.coverage.toFixed(1)}%`;
-      line.append(label, value);
-      // SVG presentation attributes work under the existing strict style CSP.
-      // Text above contains the entire meaning, so the graphic is decorative.
-      const svg = doc.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      svg.setAttribute('viewBox', '0 0 100 2'); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-hidden', 'true');
-      const bar = doc.createElementNS('http://www.w3.org/2000/svg', 'rect');
-      bar.setAttribute('width', String(row.coverage)); bar.setAttribute('height', '2'); bar.setAttribute('fill', 'currentColor');
-      svg.append(bar); item.append(line, svg); list.append(item);
-    }
-    element(target).replaceChildren(list);
   }
   function clearCatalogue() {
     catalogue = [];
@@ -381,12 +373,11 @@ export async function mountOwner(env) {
       body.append(row);
     });
     table.append(body); element('library-matrix').replaceChildren(table);
-    element('matrix-summary').textContent = `${subjects.length} subjects · ${languages.length} languages · ordered by song count`;
-
   }
   async function refreshCatalogue() {
     element('analytics-detail').hidden = true;
-    element('analytics-status').textContent = 'Loading the public library…';
+    element('refresh-catalogue').hidden = true;
+    element('analytics-status').textContent = 'Loading…';
     try {
       const data = await api('/api/catalogue', undefined, true);
       if (!Array.isArray(data.songs) || !Number.isFinite(Date.parse(data.fetchedAt)) ||
@@ -399,21 +390,24 @@ export async function mountOwner(env) {
       catalogue = data.songs; matrixModel = catalogueMatrix(catalogue);
       renderMatrix();
       element('analytics-detail').hidden = data.songs.length === 0;
-      const count = data.songs.length ? plural(data.songs.length, 'song') : 'No songs in the public library yet';
-      element('analytics-status').textContent = `${count} · Checked ${formattedDate(data.fetchedAt)}`;
+      element('analytics-status').textContent = data.songs.length
+        ? [plural(matrixModel.subjects.length, 'subject'), plural(matrixModel.languages.length, 'language')].join(' · ')
+        : 'No songs yet';
     } catch (error) {
       clearCatalogue();
-      if (csrfToken) element('analytics-status').textContent = 'Catalogue unavailable. Use Refresh to try again.';
+      if (csrfToken) {
+        element('analytics-status').textContent = 'Unavailable';
+        element('refresh-catalogue').hidden = false;
+      }
       else status(errorMessage(error));
     }
   }
   function clearVisitors() {
+    visitorData = null;
     for (const id of ['daily-chart', 'visitor-points', 'country-list', 'city-list', 'daily-rows']) element(id).replaceChildren();
-    for (const id of ['figure-visitors', 'figure-first', 'figure-today', 'figure-countries', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
+    for (const id of ['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
     element('visitor-detail').hidden = true;
     element('visitor-detail').removeAttribute('aria-busy');
-    element('visitor-glance').hidden = true;
-    element('visitor-glance').textContent = '';
   }
   function svgElement(tag, attributes) {
     const result = doc.createElementNS('http://www.w3.org/2000/svg', tag);
@@ -436,28 +430,37 @@ export async function mountOwner(env) {
     container.onpointerleave = () => show(null);
     show(null);
   }
-  function renderDaily(days) {
+  function renderChart() {
+    const { daily: days, from, to, listensSince } = visitorData, songs = charted === 'listens';
+    for (const name of ['listens', 'visitors']) element(`show-${name}`).setAttribute('aria-pressed', String(name === charted));
+    const say = (row, metric) => plural(row[metric], metric === 'listens' ? 'song' : 'visitor');
     const chart = element('daily-chart');
-    const largest = Math.max(...days.map(row => row.visitors));
-    const busiest = days.find(row => row.visitors === largest);
-    const summary = largest ? `Busiest day: ${dayLabel(busiest.day)}, ${plural(largest, 'visitor')}.` : 'No visitors in this period.';
+    // A day before songs were counted has no value, which is not zero.
+    const largest = Math.max(0, ...days.map(row => row[charted] ?? 0));
+    const busiest = days.find(row => row[charted] === largest);
+    const began = songs && largest && listensSince > from ? ` Counted since ${dayLabel(listensSince)}.` : '';
+    const summary = began && listensSince === to ? `Songs counted since ${dayLabel(to)}.` : largest ? `Busiest day: ${dayLabel(busiest.day)}, ${say(busiest, charted)}.${began}` : songs ? 'No songs counted in this period.' : 'No visitors in this period.';
     const marks = days.map(row => {
       const node = doc.createElement('div');
       const bar = doc.createElement('span');
       // CSSOM assignment is permitted by the strict style policy.
-      bar.style.height = `${largest ? row.visitors / largest * 100 : 0}%`;
+      bar.style.height = `${largest ? (row[charted] ?? 0) / largest * 100 : 0}%`;
       node.append(bar);
-      return { node, name: 'day', text: `${dayLabel(row.day)}: ${plural(row.visitors, 'visitor')}, ${row.firstTime.toLocaleString()} new.` };
+      const detail = !songs ? `${say(row, 'visitors')}, ${row.firstTime.toLocaleString()} new`
+        : row.listens === null ? 'songs were not counted yet' : `${say(row, 'listens')}, ${say(row, 'visitors')}`;
+      return { node, name: 'day', text: `${dayLabel(row.day)}: ${detail}.` };
     });
     chart.className = days.length > 100 ? 'daily-chart dense' : 'daily-chart';
     chart.replaceChildren(...marks.map(mark => mark.node));
-    chart.setAttribute('aria-label', `Visitors each day. ${summary} Every day is listed under Daily numbers.`);
-    element('daily-max').textContent = largest.toLocaleString();
+    chart.setAttribute('aria-label', `${songs ? 'Songs played' : 'Visitors'} each day. ${summary} Every day is listed under Daily numbers.`);
+    element('daily-max').textContent = largest ? largest.toLocaleString() : '';
     element('daily-from').textContent = days.length > 1 ? dayLabel(days[0].day) : '';
     describeMarks(chart, 'daily-readout', summary, marks);
+  }
+  function renderDailyTable(days) {
     element('daily-rows').replaceChildren(...[...days].reverse().map(row => {
       const line = doc.createElement('tr');
-      for (const text of [dayLabel(row.day), row.visitors.toLocaleString(), row.firstTime.toLocaleString()]) {
+      for (const text of [dayLabel(row.day), row.listens === null ? '–' : row.listens.toLocaleString(), row.visitors.toLocaleString(), row.firstTime.toLocaleString()]) {
         const cell = doc.createElement('td'); cell.textContent = text; line.append(cell);
       }
       return line;
@@ -487,7 +490,17 @@ export async function mountOwner(env) {
   function renderPlaceList(list, more, rows, noun) {
     const button = element(more);
     const draw = all => {
-      renderBreakdown(list, all ? rows : rows.slice(0, LISTED_PLACES), 'visitor');
+      const target = doc.createElement('ul'); target.className = 'place-list';
+      target.append(...(all ? rows : rows.slice(0, LISTED_PLACES)).map(row => {
+        const item = doc.createElement('li');
+        const label = doc.createElement('span'); label.textContent = row.label;
+        if (row.region) {
+          const region = doc.createElement('span'); region.className = 'place-region'; region.textContent = row.region; label.append(region);
+        }
+        const count = doc.createElement('span'); count.textContent = row.count.toLocaleString();
+        item.append(label, count); return item;
+      }));
+      element(list).replaceChildren(target);
       button.hidden = all || rows.length <= LISTED_PLACES;
       button.textContent = `Show all ${rows.length} ${noun}`;
     };
@@ -500,26 +513,29 @@ export async function mountOwner(env) {
       element('visitors-status').textContent = 'No visits counted yet. The first one appears after someone opens the library.';
       return;
     }
-    const today = data.daily[data.daily.length - 1].visitors;
+    visitorData = data;
+    const today = data.daily[data.daily.length - 1];
     const places = visitorPlaces(data);
+    // Visitor days expire; the all-time song number does not.
+    const listens = visitorRange === Math.max(...RANGES) ? data.listensTotal : data.listens;
+    element('figure-listens').textContent = data.listensSince === null ? '–' : listens.toLocaleString();
+    element('note-listens').textContent = data.listensSince === null ? 'None counted yet'
+      : `${today.listens.toLocaleString()} today`;
     element('figure-visitors').textContent = data.visitors.toLocaleString();
-    element('figure-first').textContent = data.firstTime.toLocaleString();
-    element('figure-today').textContent = today.toLocaleString();
-    element('figure-countries').textContent = places.countryCount.toLocaleString();
-    renderDaily(data.daily);
+    element('note-visitors').textContent = `${today.visitors.toLocaleString()} today, ${data.firstTime.toLocaleString()} new`;
+    renderChart();
+    renderDailyTable(data.daily);
     renderMap(data);
     renderPlaceList('country-list', 'more-countries', places.countries, 'countries');
     renderPlaceList('city-list', 'more-cities', places.cities, 'cities');
-    element('visitors-status').textContent = data.since > data.from ? `Counting began on ${dayLabel(data.since)}.` : '';
-    element('visitor-glance').textContent = `${plural(today, 'visitor')} today`;
-    element('visitor-glance').hidden = false;
+    element('visitors-status').textContent = '';
     element('visitor-detail').hidden = false;
   }
   async function refreshVisitors() {
     const load = ++visitorLoad;
     for (const days of RANGES) element(`range-${days}`).setAttribute('aria-pressed', String(days === visitorRange));
     element('visitor-detail').setAttribute('aria-busy', 'true');
-    if (element('visitor-detail').hidden) element('visitors-status').textContent = 'Loading visitors…';
+    if (element('visitor-detail').hidden) element('visitors-status').textContent = 'Loading…';
     try {
       const data = await api(`/api/visitors?days=${visitorRange}`, undefined, true);
       if (load !== visitorLoad) return;
@@ -529,7 +545,7 @@ export async function mountOwner(env) {
     } catch (error) {
       if (load !== visitorLoad) return;
       clearVisitors();
-      element('visitors-status').textContent = 'Visitor counts are unavailable. Use Refresh to try again.';
+      element('visitors-status').textContent = 'Listening counts are unavailable. Refresh to try again.';
     }
   }
   async function refreshDashboard() {
@@ -557,7 +573,7 @@ export async function mountOwner(env) {
       status('');
       await refreshDashboard();
     } catch (error) { status(errorMessage(error)); }
-    finally { setBusy(false); if (csrfToken) element('pending-heading').focus(); }
+    finally { setBusy(false); if (csrfToken) element('visitors-heading').focus(); }
   }
 
   element('sign-in').addEventListener('click', () => authenticate(false));
@@ -613,6 +629,11 @@ export async function mountOwner(env) {
     visitorRange = days;
     return refreshVisitors();
   });
+  for (const name of ['listens', 'visitors']) element(`show-${name}`).addEventListener('click', () => {
+    if (!visitorData || name === charted) return;
+    charted = name;
+    renderChart();
+  });
   element('refresh-requests').addEventListener('click', async () => {
     if (busy) return;
     setBusy(true);
@@ -627,9 +648,9 @@ export async function mountOwner(env) {
     try { await refreshCatalogue(); }
     finally {
       setBusy(false);
-      // Disabling a focused button drops focus in WebKit. Restore it unless
-      // the user has moved elsewhere or the session expired during the fetch.
-      if (hadFocus && csrfToken && doc.activeElement === doc.body) button.focus({ preventScroll: true });
+      // Disabling or hiding a focused button drops focus. Keep it in this section
+      // unless the user has moved elsewhere or the session expired during the fetch.
+      if (hadFocus && csrfToken && doc.activeElement === doc.body) element(button.hidden ? 'analytics-heading' : 'refresh-catalogue').focus({ preventScroll: true });
     }
   });
   element('sign-out').addEventListener('click', async () => {

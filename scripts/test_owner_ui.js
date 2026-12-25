@@ -24,8 +24,8 @@ class Element {
   click() { return this.emit('click'); }
 }
 const ids = ['heading', 'auth', 'sign-in', 'setup', 'setup-form', 'setup-code', 'create-passkey', 'inbox', 'request-form', 'request-text', 'request-file', 'import-file', 'submit-request', 'byte-count', 'requests', 'load-more', 'refresh-requests', 'sign-out', 'status', 'pending-heading', 'completed-heading', 'completed-history', 'completed-requests', 'load-completed', 'analytics', 'analytics-status', 'queue-section',
-  'visitors', 'visitors-heading', 'visitors-status', 'visitor-detail', 'visitor-glance', 'visitor-points', 'figure-visitors', 'figure-first', 'figure-today', 'figure-countries', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
-ids.push('refresh-catalogue', 'analytics-detail', 'library-matrix', 'matrix-summary', 'matrix-selection', 'matrix-selection-title', 'matrix-selection-count', 'matrix-songs');
+  'visitors', 'visitors-heading', 'visitors-status', 'visitor-detail', 'visitor-points', 'show-listens', 'show-visitors', 'figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
+ids.push('analytics-heading', 'refresh-catalogue', 'analytics-detail', 'library-matrix', 'matrix-selection', 'matrix-selection-title', 'matrix-selection-count', 'matrix-songs');
 const response = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 const bytes = (...values) => Uint8Array.from(values).buffer;
 const assertion = () => ({ id: 'AQI', rawId: bytes(1, 2), type: 'public-key', authenticatorAttachment: 'cross-platform', response: { clientDataJSON: bytes(3, 4), authenticatorData: bytes(5, 6), signature: bytes(7, 8), userHandle: null }, getClientExtensionResults: () => ({}) });
@@ -45,7 +45,7 @@ async function fixture({ setup = false, authenticated = false, getCredential = a
       const result = handler ? await handler(call) : undefined;
       if (result) return result;
       if (url === '/api/catalogue') return response({songs: [], fetchedAt: '2026-11-15T00:00:00Z'});
-      if (url.startsWith('/api/visitors')) return response({ from: '2026-10-24', to: '2026-11-22', since: null, visitors: 0, firstTime: 0, daily: [], places: [], unlocated: 0 });
+      if (url.startsWith('/api/visitors')) return response({ from: '2026-10-24', to: '2026-11-22', since: null, visitors: 0, firstTime: 0, daily: [], places: [], unlocated: 0, listens: 0, listensTotal: 0, listensSince: null });
       if (url === '/api/session') return response(authenticated ? { authenticated: true, csrfToken: 'csrf' } : { authenticated: false });
       if (url === '/api/requests') return call.method === 'POST' ? response({ request: { id: call.body.requestId, text: call.body.text, status: 'queued', createdAt: '2026-01-01T00:00:00Z' } }) : response({ requests: [] });
       if (url.endsWith('/begin')) return response({ publicKey: { challenge: 'AQI', allowCredentials: [{ type: 'public-key', id: 'AwQ' }] }, challengeId: 'challenge' });
@@ -67,7 +67,7 @@ function collect(element) { return [element.textContent, ...element.children.map
       {languageTags:['Hindi','Sanskrit','Hindi']}, {languageTags:['Hindi']},
       {}, {languageTags:['Sanskrit','Tamil']}, {languageTags:['Kannada']}
     ], 'languageTags');
-    const expected = {Hindi:[2,40], Sanskrit:[2,40], Tamil:[1,20], Kannada:[1,20], Unspecified:[1,20]};
+    const expected = {Hindi:[2,40], Sanskrit:[2,40], Tamil:[1,20], Kannada:[1,20], 'No language':[1,20]};
     assert.deepEqual(rows.map(row=>row.label).sort(),Object.keys(expected).sort());
     for (const row of rows) {
       assert.deepEqual([row.count, row.coverage], expected[row.label]);
@@ -93,7 +93,7 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.equal(finish.body.credential.response.signature, 'Bwg');
     assert.equal(finish.body.credential.response.userHandle, null);
     assert.equal(f.elements.inbox.hidden, false);
-    assert.equal(f.elements['pending-heading'].focused, true);
+    assert.equal(f.elements['visitors-heading'].focused, true);
     assert.equal(f.elements['request-text'].focused, undefined);
     assert.equal(f.elements['queue-section'].following, f.elements.status);
   }
@@ -172,7 +172,8 @@ function collect(element) { return [element.textContent, ...element.children.map
   {
     const hostile = '<img src=x onerror=alert(1)>\n<script>bad()</script>';
     const f = await fixture({ authenticated: true, handler: call => call.url === '/api/requests' ? response({ requests: [{ id: 'id', text: hostile, status: 'queued', createdAt: '2026-01-01T00:00:00Z' }] }) : undefined });
-    assert.ok(collect(f.elements.requests).includes(hostile));
+    // The row shows the first line and opening it the rest, each once and as text.
+    for (const line of hostile.split('\n')) assert.equal(collect(f.elements.requests).split(line).length, 2, line);
   }
   {
     let saved = false;
@@ -214,22 +215,22 @@ function collect(element) { return [element.textContent, ...element.children.map
   {
     const f = await fixture({authenticated:true, handler:call => call.url === '/api/catalogue' ? response({songs:[{slug:'one',languageTags:['<img onerror=bad()>'],subjectTags:[]}],fetchedAt:'2026-11-15T00:00:00Z'}) : undefined});
     assert.ok(collect(f.elements['library-matrix']).includes('<img onerror=bad()>'));
-    assert.ok(collect(f.elements['library-matrix']).includes('Unspecified'));
-    assert.match(f.elements['analytics-status'].textContent,/1 song/);
+    assert.ok(collect(f.elements['library-matrix']).includes('No '));
+    assert.match(f.elements['analytics-status'].textContent,/1 subject · 1 language/);
   }
   {
     const f = await fixture({authenticated:true,handler:call => call.url === '/api/catalogue' ? response({error:'Catalogue unavailable'},503) : undefined});
     assert.match(f.elements['analytics-status'].textContent,/unavailable/i);
     assert.doesNotMatch(f.elements['analytics-status'].textContent,/0 songs/);
     assert.equal(f.elements.inbox.hidden,false);
-    assert.match(f.elements['pending-heading'].textContent,/0 pending requests/i);
+    assert.match(f.elements['pending-heading'].textContent,/no pending requests/i);
   }
   {
     const songs=Array.from({length:9},(_,i)=>({slug:'s'+i,languageTags:['Label '+i],subjectTags:[]}));
     const f=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs,fetchedAt:'2026-11-15T00:00:00Z'}):undefined});
     assert.doesNotMatch(collect(f.elements['library-matrix']),/Other/);
     for(let i=0;i<9;i++) assert.ok(collect(f.elements['library-matrix']).includes('Label '+i));
-    assert.match(f.elements['matrix-summary'].textContent,/9 languages/);
+    assert.equal(f.elements['analytics-status'].textContent,'1 subject · 9 languages');
   }
   {
     let resolveCatalogue;
@@ -241,6 +242,8 @@ function collect(element) { return [element.textContent, ...element.children.map
       return new Promise(resolve => { resolveCatalogue = resolve; });
     }});
     assert.equal(f.elements['analytics-detail'].hidden,true);
+    assert.equal(f.elements['analytics-status'].textContent,'Unavailable');
+    assert.equal(f.elements['refresh-catalogue'].hidden,false,'only a failure offers Try again');
     phase = 'loading';
     const button = f.elements['refresh-catalogue'];
     f.env.document.body = new Element('body');
@@ -264,7 +267,8 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.equal(f.elements['analytics-detail'].hidden,false);
     assert.match(collect(f.elements['library-matrix']),/Hindi/);
     assert.equal(f.elements['refresh-catalogue'].disabled,false);
-    assert.equal(button.focused,true,'keyboard focus returns after disabling Refresh');
+    assert.equal(f.elements['refresh-catalogue'].hidden,true);
+    assert.equal(f.elements['analytics-heading'].focused,true,'keyboard focus survives the button disappearing');
     phase = 'failed';
     await f.elements['refresh-catalogue'].emit('click');
     assert.equal(f.elements['analytics-detail'].hidden,true);
@@ -285,11 +289,11 @@ function collect(element) { return [element.textContent, ...element.children.map
     const cell = (subject, language) => model.counts[model.subjects.findIndex(x=>x.label===subject)][model.languages.findIndex(x=>x.label===language)];
     assert.equal(cell('Rāma','Hindi'),2);
     assert.equal(cell('Śiva','Tamil'),1);
-    assert.equal(cell('Unspecified','Unspecified'),1);
-    assert.equal(cell('Rāma','Unspecified'),0);
+    assert.equal(cell('No subject','No language'),1);
+    assert.equal(cell('Rāma','No language'),0);
     assert.deepEqual(catalogueSubset(songs,'Hindi','Śiva').map(x=>x.slug),['one']);
     assert.deepEqual(catalogueSubset(songs,null,'Rāma').map(x=>x.slug),['one','two']);
-    assert.deepEqual(catalogueSubset(songs,'Unspecified',null).map(x=>x.slug),['four']);
+    assert.deepEqual(catalogueSubset(songs,'No language',null).map(x=>x.slug),['four']);
     assert.deepEqual(catalogueMatrix([]),{languages:[],subjects:[],counts:[]});
     const f=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs,fetchedAt:'2026-12-06T20:00:00Z'}):undefined});
     const descendants = e => [e,...e.children.flatMap(descendants)];
@@ -304,7 +308,7 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.equal(match.attributes['aria-pressed'],'true');
     await match.emit('keydown',{key:'ArrowRight'});
     assert.ok(buttons.some(x=>x!==match && x.focused));
-    await buttons.find(x=>x.attributes['aria-label']==='Rāma · Unspecified: 0 songs').emit('click');
+    await buttons.find(x=>x.attributes['aria-label']==='Rāma · No language: 0 songs').emit('click');
     assert.match(f.elements['matrix-selection-count'].textContent,/No songs/);
     assert.equal(f.elements['matrix-songs'].children.length,0);
     await f.elements['sign-out'].emit('click');
@@ -320,9 +324,9 @@ function collect(element) { return [element.textContent, ...element.children.map
     const source=fs.readFileSync(path.join(__dirname,'../data/songs.js'),'utf8');
     const catalogue={window:{}}; require('node:vm').runInNewContext(source,catalogue);
     const real=await fixture({authenticated:true,handler:call=>call.url==='/api/catalogue'?response({songs:catalogue.window.BHAKTI_SONGS,fetchedAt:'2026-12-06T20:00:00Z'}):undefined});
-    const languageCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.languageTags.length?song.languageTags:['Unspecified'])).size;
-    const subjectCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.subjectTags.length?song.subjectTags:['Unspecified'])).size;
-    assert.equal(real.elements['matrix-summary'].textContent,`${subjectCount} subjects · ${languageCount} languages · ordered by song count`);
+    const languageCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.languageTags.length?song.languageTags:['No language'])).size;
+    const subjectCount=new Set(catalogue.window.BHAKTI_SONGS.flatMap(song=>song.subjectTags.length?song.subjectTags:['No subject'])).size;
+    assert.equal(real.elements['analytics-status'].textContent,`${subjectCount} subjects · ${languageCount} languages`);
     assert.equal(real.elements['library-matrix'].children[0].children[1].children.length,subjectCount);
     const allTable=real.elements['library-matrix'].children[0];
     const headButtons=allTable.children[0].children[0].children.map(x=>x.children[0]);
@@ -346,11 +350,11 @@ function collect(element) { return [element.textContent, ...element.children.map
     const post = f.requests.find(r => r.url === '/api/requests/complete');
     assert.deepEqual(post.body, {requestId:queued.id});
     assert.equal(post.headers['X-CSRF-Token'],'csrf');
-    assert.match(f.elements['pending-heading'].textContent,/0 pending requests/i);
+    assert.match(f.elements['pending-heading'].textContent,/no pending requests/i);
     assert.equal(f.elements['pending-heading'].focused,true);
     await f.elements['refresh-requests'].emit('click');
-    assert.match(f.elements['pending-heading'].textContent,/0 pending requests/i);
-    assert.ok(collect(f.elements['completed-requests']).includes(queued.text));
+    assert.match(f.elements['pending-heading'].textContent,/no pending requests/i);
+    for (const line of queued.text.split('\n')) assert.ok(collect(f.elements['completed-requests']).includes(line));
   }
   for (const result of [() => {throw new TypeError('offline');}, () => response({request:{...completed,id:'wrong'}}), () => response({request:{...completed,text:'wrong'}}), () => response({request:{...completed,createdAt:'2026-02-01T00:00:00Z'}}), () => response({request:{...completed,completedAt:'invalid'}}), () => response({request:{...completed,status:'queued'}}), () => response({request:{...completed,status:'running'}}), () => response({request:{...completed,completedAt:'2025-12-01T00:00:00Z'}})]) {
     let tries = 0;
@@ -361,7 +365,7 @@ function collect(element) { return [element.textContent, ...element.children.map
     await completionButton(f).emit('click');
     assert.match(f.elements['pending-heading'].textContent,/1 pending request/i);
     await completionButton(f).emit('click');
-    assert.match(f.elements['pending-heading'].textContent,/0 pending requests/i);
+    assert.match(f.elements['pending-heading'].textContent,/no pending requests/i);
     assert.deepEqual(f.requests.filter(r=>r.url==='/api/requests/complete').map(r=>r.body.requestId),[queued.id,queued.id]);
   }
   {
@@ -421,8 +425,8 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.ok(Math.abs(projectPlace(0, 180).x - 1000) < 1e-9 && Math.abs(projectPlace(0, 0).x - 500) < 1e-9);
   }
   const visitors = {
-    from: '2026-10-24', to: '2026-11-22', since: '2026-11-20', visitors: 12, firstTime: 7, unlocated: 1,
-    daily: [{ day: '2026-11-20', visitors: 9, firstTime: 5 }, { day: '2026-11-21', visitors: 0, firstTime: 0 }, { day: '2026-11-22', visitors: 4, firstTime: 2 }],
+    from: '2026-10-24', to: '2026-11-22', since: '2026-11-20', visitors: 12, firstTime: 7, unlocated: 1, listens: 31, listensTotal: 1040, listensSince: '2026-11-21',
+    daily: [{ day: '2026-11-20', visitors: 9, firstTime: 5, listens: null }, { day: '2026-11-21', visitors: 0, firstTime: 0, listens: 0 }, { day: '2026-11-22', visitors: 4, firstTime: 2, listens: 31 }],
     places: [
       { country: 'IN', region: 'Maharashtra', city: 'Mumbai', lat: 19.1, lon: 72.9, visitors: 6 },
       { country: 'US', region: 'Massachusetts', city: '<b>Cambridge</b>', lat: 42.4, lon: -71.1, visitors: 3 },
@@ -435,25 +439,33 @@ function collect(element) { return [element.textContent, ...element.children.map
     const f = await showing();
     const text = id => f.elements[id].textContent;
     assert.deepEqual(f.requests.filter(r => r.url.startsWith('/api/visitors')).map(r => r.url), ['/api/visitors?days=30']);
-    assert.deepEqual(['figure-visitors', 'figure-first', 'figure-today', 'figure-countries'].map(text), ['12', '7', '4', '3']);
-    assert.equal(text('visitor-glance'), '4 visitors today');
-    assert.equal(f.elements['visitor-glance'].hidden, false);
+    // The two headline numbers carry today; a later start says so, and nothing repeats.
+    assert.deepEqual(['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'visitors-status'].map(text), ['31', '31 today', '12', '4 today, 7 new', '']);
     assert.equal(f.elements['visitor-detail'].hidden, false);
     assert.equal(f.elements['visitor-detail'].attributes['aria-busy'], undefined);
-    assert.match(text('visitors-status'), /Counting began on/);
-    // Bars share the 9-visitor scale and a zero day stays a zero-height day.
-    assert.deepEqual(f.elements['daily-chart'].children.map(day => day.children[0].style.height), ['100%', '0%', `${4 / 9 * 100}%`]);
+    const heights = () => f.elements['daily-chart'].children.map(day => day.children[0].style.height);
+    const chosen = () => ['listens', 'visitors'].map(name => f.elements[`show-${name}`].attributes['aria-pressed']);
+    // Songs are charted first. A day before counting says so instead of showing zero.
+    assert.deepEqual([chosen(), heights(), text('daily-max')], [['true', 'false'], ['0%', '0%', '100%'], '31']);
+    assert.match(text('daily-readout'), /Busiest day.*November 22, 31 songs\. Counted since .*November 21\.$/);
+    await f.elements['daily-chart'].children[0].emit('click');
+    assert.match(text('daily-readout'), /November 20: songs were not counted yet\.$/);
+    await f.elements['daily-chart'].children[2].emit('click');
+    assert.match(text('daily-readout'), /31 songs, 4 visitors\.$/);
+    // Choosing the visitors number charts it, on its own scale.
+    const before = f.requests.length;
+    await f.elements['show-visitors'].emit('click');
+    assert.equal(f.requests.length, before, 'switching the chart needs no request');
+    assert.deepEqual([chosen(), heights(), text('daily-max')], [['false', 'true'], ['100%', '0%', `${4 / 9 * 100}%`], '9']);
     // Marks are styled before anyone points at them, and only one is highlighted.
     const classes = () => [...f.elements['daily-chart'].children, ...f.elements['visitor-points'].children].map(mark => mark.attributes.class);
     assert.deepEqual(classes(), ['day', 'day', 'day', 'place', 'place', 'place']);
-    assert.equal(f.elements['daily-rows'].children.length, 3);
-    assert.deepEqual(f.elements['daily-rows'].children[0].children.slice(1).map(cell => cell.textContent), ['4', '2']);
-    assert.match(text('daily-readout'), /9 visitors/);
     await f.elements['daily-chart'].children[2].emit('click');
-    assert.match(text('daily-readout'), /4 visitors, 2 new/);
+    assert.match(text('daily-readout'), /4 visitors, 2 new\.$/);
     assert.deepEqual(classes().slice(0, 3), ['day', 'day', 'day shown']);
     f.elements['daily-chart'].onpointerleave();
     assert.match(text('daily-readout'), /Busiest day.*9 visitors/);
+    assert.deepEqual(f.elements['daily-rows'].children.map(row => row.children.slice(1).map(cell => cell.textContent)), [['31', '4', '2'], ['0', '0', '0'], ['–', '9', '5']]);
     // Three places have coordinates; circle area follows visitors.
     const points = f.elements['visitor-points'].children;
     assert.equal(points.length, 3);
@@ -463,32 +475,32 @@ function collect(element) { return [element.textContent, ...element.children.map
     await points[0].emit('pointerenter');
     assert.match(text('map-readout'), /^Mumbai, Maharashtra, India: 6 visitors/);
     // Both lists account for all twelve visitors; hostile names stay text.
-    const rows = id => f.elements[id].children[0].children.map(item => item.children[0].children.map(part => part.textContent));
-    assert.deepEqual(rows('country-list').map(row => row[1]), ['7 visitors · 58.3%', '3 visitors · 25.0%', '1 visitor · 8.3%', '1 visitor · 8.3%']);
-    assert.equal(rows('country-list')[0][0], 'India');
-    assert.deepEqual(rows('city-list').map(row => row[0]), ['Mumbai, Maharashtra, India', '<b>Cambridge</b>, Massachusetts, United States', 'Delhi, India', 'Singapore, city unknown', 'Unknown place']);
+    const rows = id => f.elements[id].children[0].children.map(item => [item.children[0].textContent, ...item.children[0].children.map(part => part.textContent), item.children[1].textContent]);
+    assert.deepEqual(rows('country-list'), [['India', '7'], ['United States', '3'], ['Singapore', '1'], ['Unknown place', '1']]);
+    assert.deepEqual(rows('city-list'), [['Mumbai', 'Maharashtra', '6'], ['<b>Cambridge</b>', 'Massachusetts', '3'], ['Delhi', 'India', '1'], ['Singapore, city unknown', '1'], ['Unknown place', '1']]);
     assert.equal(f.elements['more-cities'].hidden, true);
     // Signing out leaves no visitor data on the page.
     await f.elements['sign-out'].emit('click');
-    assert.equal(f.elements['visitor-glance'].hidden, true);
     assert.equal(f.elements['visitor-detail'].hidden, true);
-    for (const id of ['visitor-glance', 'visitor-points', 'city-list', 'country-list', 'daily-chart', 'daily-rows', 'figure-visitors', 'map-readout', 'visitors-status']) assert.equal(collect(f.elements[id]).trim(), '', id);
+    for (const id of ['note-listens', 'note-visitors', 'visitor-points', 'city-list', 'country-list', 'daily-chart', 'daily-rows', 'figure-listens', 'figure-visitors', 'map-readout', 'visitors-status']) assert.equal(collect(f.elements[id]).trim(), '', id);
   }
   {
     // No history is not zero visitors; an empty recent window is.
     const none = await showing({ since: null, daily: [], places: [], visitors: 0, firstTime: 0, unlocated: 0 });
     assert.match(none.elements['visitors-status'].textContent, /No visits counted yet/);
     assert.equal(none.elements['visitor-detail'].hidden, true);
-    assert.equal(none.elements['visitor-glance'].hidden, true);
-    const quiet = await showing({ since: '2026-01-01', daily: [{ day: '2026-11-22', visitors: 0, firstTime: 0 }], places: [], visitors: 0, firstTime: 0, unlocated: 0 });
+    const quiet = await showing({ since: '2026-01-01', daily: [{ day: '2026-11-22', visitors: 0, firstTime: 0, listens: null }], places: [], visitors: 0, firstTime: 0, unlocated: 0, listens: 0, listensTotal: 0, listensSince: null });
     assert.equal(quiet.elements['figure-visitors'].textContent, '0');
-    assert.equal(quiet.elements['visitors-status'].textContent, '');
+    assert.equal(quiet.elements['note-listens'].textContent, 'None counted yet');
+    assert.equal(quiet.elements['figure-listens'].textContent, '–');
+    assert.match(quiet.elements['daily-readout'].textContent, /No songs counted/);
+    await quiet.elements['show-visitors'].emit('click');
     assert.match(quiet.elements['daily-readout'].textContent, /No visitors/);
   }
   {
     const many = Array.from({ length: 11 }, (_, i) => ({ country: 'IN', region: 'R', city: `City ${i}`, lat: 20, lon: 78, visitors: 1 }));
     const f = await showing({ places: many });
-    assert.equal(f.elements['city-list'].children[0].children.length, 8);
+    assert.equal(f.elements['city-list'].children[0].children.length, 5);
     assert.match(f.elements['more-cities'].textContent, /Show all 12 cities/);
     f.elements['more-cities'].onclick();
     assert.equal(f.elements['city-list'].children[0].children.length, 12);
@@ -499,15 +511,14 @@ function collect(element) { return [element.textContent, ...element.children.map
     // the queue and the library breakdown working.
     const broken = { visitors: 13 };
     assert.equal(validVisitors(visitors), true);
-    for (const bad of [{ ...visitors, ...broken }, { ...visitors, since: null }, { ...visitors, daily: [{ day: 'x', visitors: 1, firstTime: 0 }] }, { ...visitors, firstTime: -1 }, { ...visitors, places: [{ ...visitors.places[0], lat: 'x' }] }, null, {}]) assert.equal(validVisitors(bad), false);
+    for (const bad of [{ ...visitors, ...broken }, { ...visitors, since: null }, { ...visitors, daily: [{ day: 'x', visitors: 1, firstTime: 0, listens: null }] }, { ...visitors, firstTime: -1 }, { ...visitors, listens: 1041 }, { ...visitors, listensSince: null }, { ...visitors, listens: undefined }, { ...visitors, daily: [{ day: '2026-11-22', visitors: 1, firstTime: 0 }] }, { ...visitors, places: [{ ...visitors.places[0], lat: 'x' }] }, null, {}]) assert.equal(validVisitors(bad), false);
     for (const answer of [() => response({ ...visitors, ...broken }), () => response({ error: 'no' }, 503), () => { throw new TypeError('offline'); }]) {
       const f = await fixture({ authenticated: true, handler: call => call.url.startsWith('/api/visitors') ? answer() : call.url === '/api/catalogue' ? response({ songs: [{ slug: 'a', languageTags: ['Hindi'], subjectTags: ['Kṛṣṇa'] }], fetchedAt: '2026-11-15T00:00:00Z' }) : undefined });
       assert.match(f.elements['visitors-status'].textContent, /unavailable/);
       assert.equal(f.elements['visitor-detail'].hidden, true);
       assert.equal(f.elements['figure-visitors'].textContent, '');
-      assert.equal(f.elements['visitor-glance'].hidden, true);
-      assert.match(f.elements['analytics-status'].textContent, /1 song/);
-      assert.match(f.elements['pending-heading'].textContent, /0 pending/);
+      assert.match(f.elements['analytics-status'].textContent, /1 subject · 1 language/);
+      assert.match(f.elements['pending-heading'].textContent, /No pending/);
     }
   }
   {
@@ -520,11 +531,29 @@ function collect(element) { return [element.textContent, ...element.children.map
     } });
     const slow = f.elements['range-90'].emit('click');
     assert.equal(f.elements['visitor-detail'].attributes['aria-busy'], 'true');
-    assert.equal(f.elements['figure-first'].textContent, '7', 'previous figures stay while loading');
+    assert.equal(f.elements['note-visitors'].textContent, '4 today, 7 new', 'previous figures stay while loading');
     const fast = f.elements['range-7'].emit('click');
     waiting['7'](); await fast; waiting['90'](); await slow;
-    assert.equal(f.elements['figure-first'].textContent, '1');
+    assert.equal(f.elements['note-visitors'].textContent, '4 today, 1 new');
     assert.deepEqual([7, 30, 90, 400].map(days => f.elements[`range-${days}`].attributes['aria-pressed']), ['true', 'false', 'false', 'false']);
+  }
+  {
+    // All shows the all-time songs number, which outlasts the retained visitor days.
+    const f = await showing();
+    await f.elements['range-400'].emit('click');
+    assert.equal(f.elements['figure-listens'].textContent, (1040).toLocaleString());
+    await f.elements['range-90'].emit('click');
+    assert.equal(f.elements['figure-listens'].textContent, '31');
+  }
+  {
+    // A shortened title keeps the whole request inside; a one-line request repeats nothing.
+    const long = 'x'.repeat(130) + '\n\n  indented';
+    const f = await fixture({ authenticated: true, handler: call => call.url === '/api/requests' ? response({ requests: [long, 'one line'].map((text, i) => ({ id: `id${i}`, text, status: 'queued', createdAt: '2026-01-01T00:00:00Z' })) }) : undefined });
+    const inside = f.elements.requests.children.map(request => request.children.filter(child => child.tagName === 'pre').map(child => child.textContent));
+    assert.deepEqual(inside, [[long], []]);
+    // A finished one-line request has nothing to open, so it offers no disclosure.
+    const done = await fixture({ authenticated: true, handler: call => call.url === '/api/requests' ? response({ requests: ['one', 'one\ntwo'].map((text, i) => ({ id: `id${i}`, text, status: 'completed', createdAt: '2026-01-01T00:00:00Z', completedAt: '2026-01-02T00:00:00Z' })) }) : undefined });
+    assert.deepEqual(done.elements['completed-requests'].children.map(row => row.tagName), ['div', 'details']);
   }
   console.log('owner UI: authentication flow, exact import, safe rendering, and retry cases passed');
 })().catch(error => { console.error(error); process.exitCode = 1; });

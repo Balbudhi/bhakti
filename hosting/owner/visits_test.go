@@ -21,6 +21,9 @@ const testPublicOrigin = "https://bhakti.eeshan.xyz"
 const phoneAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) AppleWebKit/605.1.15 Version/26.1 Mobile Safari/604.1"
 
 func (b *browser) visit(remote, body string, change func(*httptest.ResponseRecorder, map[string]string)) *httptest.ResponseRecorder {
+	return b.anonymous("/api/visit", remote, body, change)
+}
+func (b *browser) anonymous(path, remote, body string, change func(*httptest.ResponseRecorder, map[string]string)) *httptest.ResponseRecorder {
 	headers := map[string]string{"Origin": testPublicOrigin, "Content-Type": "text/plain;charset=UTF-8", "User-Agent": phoneAgent}
 	method := "POST"
 	if change != nil {
@@ -30,7 +33,7 @@ func (b *browser) visit(remote, body string, change func(*httptest.ResponseRecor
 			delete(headers, "method")
 		}
 	}
-	r := httptest.NewRequest(method, testOrigin+"/api/visit", bytes.NewReader([]byte(body)))
+	r := httptest.NewRequest(method, testOrigin+path, bytes.NewReader([]byte(body)))
 	for k, v := range headers {
 		r.Header.Set(k, v)
 	}

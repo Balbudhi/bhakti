@@ -107,7 +107,7 @@ func trustedRequest(r *http.Request) bool {
 		}
 	}
 	expected := origin
-	if r.URL.Path == visitPath {
+	if r.URL.Path == visitPath || r.URL.Path == listenPath {
 		expected = publicOrigin
 	}
 	return r.Method != "POST" || r.Header.Get("Origin") == expected
@@ -148,6 +148,8 @@ func (s *Service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		e = s.catalogue(w, r)
 	case visitPath:
 		e = s.visit(w, r)
+	case listenPath:
+		e = s.listen(w, r)
 	case "/api/visitors":
 		e = s.visitors(w, r)
 	case "/api/session", "/api/logout", "/api/requests", "/api/requests/complete", "/api/export":

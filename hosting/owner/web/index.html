@@ -13,14 +13,15 @@
   <main>
     <header>
       <a class="library-link" href="https://bhakti.eeshan.xyz">Bhakti</a>
-      <h1 id="heading">Owner</h1>
+      <button id="refresh-requests" type="button" class="ring" aria-label="Refresh" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95L19 9.1M19 4.6v4.5h-4.5"/></svg></button>
     </header>
+    <h1 id="heading">Owner</h1>
     <section id="auth" aria-label="Sign in" hidden>
-      <p class="intro">Your private song queue.</p>
+      <p class="intro">Private listening counts and song requests.</p>
       <button id="sign-in" type="button" class="primary">Sign in with passkey</button>
     </section>
     <section id="setup" aria-label="Create your passkey" hidden>
-      <p class="intro">Create a passkey for your private song queue.</p>
+      <p class="intro">Create a passkey for this private page.</p>
       <form id="setup-form">
         <label for="setup-code">One-time setup code</label>
         <input id="setup-code" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required maxlength="512">
@@ -29,40 +30,11 @@
       </form>
       <a class="text-action" href="/">Already set up? Sign in</a>
     </section>
-    <section id="inbox" aria-label="Song requests" hidden>
-      <p class="visitor-glance"><a id="visitor-glance" href="#visitors" hidden></a></p>
-      <section id="queue-section" aria-labelledby="pending-heading">
+    <section id="inbox" aria-label="Library activity" hidden>
+      <section id="visitors" aria-labelledby="visitors-heading">
         <div class="section-heading">
-          <h2 id="pending-heading" tabindex="-1">Pending requests</h2>
-          <button id="refresh-requests" type="button" class="text-action">Refresh</button>
-        </div>
-        <p class="hint queue-note">Requests stay pending until you mark them completed.</p>
-        <div id="requests"></div>
-        <button id="load-more" type="button" class="text-action" hidden>Show more pending requests</button>
-        <details id="completed-history" class="completed-history" hidden>
-          <summary id="completed-heading">Completed requests</summary>
-          <div id="completed-requests"></div>
-          <button id="load-completed" type="button" class="text-action" hidden>Show more completed requests</button>
-        </details>
-      </section>
-      <details class="new-request">
-        <summary>Add song requests</summary>
-        <form id="request-form">
-          <label for="request-text">Songs and notes</label>
-          <textarea id="request-text" rows="6" spellcheck="false" aria-describedby="draft-hint byte-count" placeholder="Paste song links, titles, or notes…"></textarea>
-          <div class="draft-meta">
-            <button id="import-file" type="button" class="text-action">Choose text file</button>
-            <input id="request-file" type="file" accept=".txt,text/plain" hidden>
-            <span id="byte-count" class="hint">0 / 64 KiB</span>
-          </div>
-          <p id="draft-hint" class="hint">UTF-8 text, up to 64 KiB. Saved requests stay private.</p>
-          <button id="submit-request" type="submit" class="primary">Add to queue</button>
-        </form>
-      </details>
-      <section id="visitors" class="analytics" aria-labelledby="visitors-heading">
-        <div class="section-heading">
-          <h2 id="visitors-heading" tabindex="-1">Visitors</h2>
-          <div class="ranges" role="group" aria-label="Visitor date range">
+          <h2 id="visitors-heading" tabindex="-1">Listening</h2>
+          <div class="ranges" role="group" aria-label="Date range">
             <button id="range-7" type="button" aria-pressed="false">7 days</button>
             <button id="range-30" type="button" aria-pressed="true">30 days</button>
             <button id="range-90" type="button" aria-pressed="false">90 days</button>
@@ -71,54 +43,68 @@
         </div>
         <p id="visitors-status" class="hint" role="status" aria-live="polite"></p>
         <div id="visitor-detail" hidden>
-          <dl class="figures">
-            <div class="hero"><dt>Visitors</dt><dd id="figure-visitors"></dd></div>
-            <div><dt>New</dt><dd id="figure-first"></dd></div>
-            <div><dt>Today</dt><dd id="figure-today"></dd></div>
-            <div><dt>Countries</dt><dd id="figure-countries"></dd></div>
-          </dl>
-          <h3>Visitors each day</h3>
-          <div class="daily">
-            <p id="daily-max" class="axis" aria-hidden="true"></p>
-            <div id="daily-chart" class="daily-chart" role="img"></div>
-            <div class="daily-dates axis" aria-hidden="true"><span id="daily-from"></span><span>Today</span></div>
+          <div class="figures" role="group" aria-label="Shown in the chart">
+            <button id="show-listens" type="button" aria-pressed="true"><span class="figure-name">Songs played</span><span id="figure-listens" class="figure"></span><span id="note-listens" class="figure-note"></span></button>
+            <button id="show-visitors" type="button" aria-pressed="false"><span class="figure-name">Visitors</span><span id="figure-visitors" class="figure"></span><span id="note-visitors" class="figure-note"></span></button>
           </div>
+          <p id="daily-max" class="axis" aria-hidden="true"></p>
+          <div id="daily-chart" class="daily-chart" role="img"></div>
+          <div class="daily-dates axis" aria-hidden="true"><span id="daily-from"></span><span>Today</span></div>
           <p id="daily-readout" class="hint readout"></p>
-          <h3>Where they are</h3>
           <div class="visitor-map">
             <img src="/world.svg" alt="" width="920" height="429">
             <svg id="visitor-points" viewBox="40 0 920 429" role="img" aria-label="World map of visitors; the same numbers are listed below"></svg>
           </div>
           <p id="map-readout" class="hint readout"></p>
-          <div class="breakdown-columns">
+          <div class="places">
             <section aria-labelledby="country-heading"><h3 id="country-heading">Countries</h3><div id="country-list"></div><button id="more-countries" type="button" class="text-action" hidden></button></section>
             <section aria-labelledby="city-heading"><h3 id="city-heading">Cities</h3><div id="city-list"></div><button id="more-cities" type="button" class="text-action" hidden></button></section>
           </div>
-          <details class="daily-table">
+          <details>
             <summary>Daily numbers</summary>
-            <table>
-              <thead><tr><th scope="col">Day</th><th scope="col">Visitors</th><th scope="col">New</th></tr></thead>
+            <table class="daily-table">
+              <thead><tr><th scope="col">Day</th><th scope="col">Songs</th><th scope="col">Visitors</th><th scope="col">New</th></tr></thead>
               <tbody id="daily-rows"></tbody>
             </table>
           </details>
+          <details>
+            <summary>How this is counted</summary>
+            <p class="hint">A song counts after 30 seconds of listening, or half of a shorter song, every time anyone plays it. A device counts as one visitor a day and once in the total. Clearing the browser makes it look new. Days follow New York time. Places are estimates and can be off by a city or more. Nothing recorded identifies a listener or says which song was played. <a href="https://db-ip.com" rel="noreferrer">IP Geolocation by DB-IP</a>.</p>
+          </details>
         </div>
-        <p class="hint">Approximate. Each device counts once a day, and once in the totals above. Cleared or private browsing looks new. Days follow New York time. Places are estimated from the network and can be off by a city or more. The counter keeps no addresses. <a href="https://db-ip.com" rel="noreferrer">IP Geolocation by DB-IP</a>.</p>
       </section>
-      <section id="analytics" class="analytics" aria-labelledby="analytics-heading">
+      <section id="queue-section" aria-labelledby="pending-heading">
+        <div class="section-heading"><h2 id="pending-heading" tabindex="-1">Requests</h2></div>
+        <div id="requests"></div>
+        <button id="load-more" type="button" class="text-action" hidden>Show more pending requests</button>
+        <details class="new-request">
+          <summary>Add songs</summary>
+          <form id="request-form">
+            <label for="request-text" class="visually-hidden">Songs and notes</label>
+            <textarea id="request-text" rows="6" spellcheck="false" aria-describedby="byte-count" placeholder="Paste song links, titles, or notes…"></textarea>
+            <div class="draft-actions">
+              <button id="submit-request" type="submit" class="primary">Add to queue</button>
+              <button id="import-file" type="button" class="text-action">Choose text file</button>
+              <input id="request-file" type="file" accept=".txt,text/plain" hidden>
+              <span id="byte-count" class="hint"></span>
+            </div>
+          </form>
+        </details>
+        <details id="completed-history" hidden>
+          <summary id="completed-heading">Completed requests</summary>
+          <div id="completed-requests"></div>
+          <button id="load-completed" type="button" class="text-action" hidden>Show more completed requests</button>
+        </details>
+      </section>
+      <section id="analytics" aria-labelledby="analytics-heading">
         <div class="section-heading">
-          <h2 id="analytics-heading">Library breakdown</h2>
-          <button id="refresh-catalogue" type="button" class="text-action" aria-label="Refresh library breakdown">Refresh</button>
+          <h2 id="analytics-heading" tabindex="-1">Library</h2>
+          <p id="analytics-status" class="hint" role="status" aria-live="polite"></p>
+          <button id="refresh-catalogue" type="button" class="text-action" aria-label="Try loading the library again" hidden>Try again</button>
         </div>
-        <p id="analytics-status" class="hint" role="status" aria-live="polite"></p>
         <div id="analytics-detail" hidden>
-          <p class="matrix-intro">Subjects across languages</p>
-          <p id="matrix-help" class="hint">Scroll across and down to explore all labels. Select a count or heading to see the songs. <span class="visually-hidden">Use arrow keys to move within the table.</span></p>
-          <div class="matrix-legend" aria-label="Cell shading by song count">
-            <span>Songs</span><span class="heat-0">0</span><span class="heat-1">1–5</span><span class="heat-2">6–20</span><span class="heat-3">21–50</span><span class="heat-4">51+</span>
-          </div>
+          <p id="matrix-help" class="visually-hidden">Songs by subject and language. A song can have several labels, so counts overlap. Select a count or heading to see its songs. Use arrow keys to move within the table.</p>
           <div id="library-matrix" class="matrix-scroll"></div>
-          <p id="matrix-summary" class="hint matrix-summary"></p>
-          <p class="hint matrix-note">Totals include all labels. Songs may have several labels, so counts overlap.</p>
           <section id="matrix-selection" class="matrix-selection" aria-labelledby="matrix-selection-title" hidden>
             <div class="matrix-result-heading">
               <h3 id="matrix-selection-title"></h3>
