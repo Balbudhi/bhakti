@@ -28,7 +28,7 @@ assert.equal(ordinaryTitle(meta('Śirḍī Vṛkṣa'), 'shrdi-vrksha'), 'Shirdi
 assert.equal(ordinaryTitle(meta('Achyuta Sāṃba'), 'zzz'), 'Achyuta Samba');
 
 const reader = (title, lines, sequence, more) => ({SONG_META: meta(title, [], more), SONG_LINES: lines, SONG_SEQUENCE: sequence.map(ref => ({ref}))});
-const lines = {a: {source: 'पहले, वैष्णव जन तो।', roman: 'pahle, Vaiṣṇav jan to'}, b: {source: 'एक दो', roman: 'Vaiṣṇav jan to'}, c: {source: 'राम नाम', roman: 'Rām nām'}};
+const lines = {a: {source: 'पहले, वैष्णव जन तो।', roman: 'pahle, Vaiṣṇav jan to'}, b: {source: 'एक दो', roman: 'Vaiṣṇav jan to hai'}, c: {source: 'राम नाम', roman: 'Rām nām'}};
 assert.equal(nativeTitle(reader('Vaiṣṇav Jan To', lines, ['a'])), 'वैष्णव जन तो');
 assert.equal(nativeTitle(reader('Vaiṣṇav Jan To', lines, ['b'])), '', 'unaligned words are not guessed');
 assert.equal(nativeTitle(reader('Rām Nām', lines, ['a'])), '', 'an unperformed line is not used');
@@ -36,6 +36,8 @@ assert.equal(nativeTitle(reader('Rām Nām', lines, ['a'])), '', 'an unperformed
 const varied = {a: {source: 'साईं की पालकी', roman: 'sāīm̐ kī pālakī'}, b: {source: 'मेरे राम', roman: 'mērē rāma'}, c: {source: 'राम चलीसा', roman: 'rāma calīsā'}};
 assert.equal(nativeTitle(reader('Sāī̃ Kī Pālkī', varied, ['a'])), 'साईं की पालकी');
 assert.equal(nativeTitle(reader('Mere Rām · Pālakī', varied, ['a', 'b'])), 'मेरे राम पालकी');
+assert.equal(nativeTitle(reader('Jaya Mātā', {a: {source: 'नमो जयमाता', roman: 'namo jayamātā'}}, ['a'])), 'जयमाता', 'a title written as one word');
+assert.equal(nativeTitle(reader('Jaya Mātā', {a: {source: 'जयमाता ॥', roman: 'jaya mātā'}}, ['a'])), 'जयमाता', 'a whole line that is the title');
 assert.equal(nativeTitle(reader('Rām Cālīsā', varied, ['c'])), '', 'calīsā, forty, is not the title Cālīsā');
 assert.equal(nativeTitle(reader('Rām Nām', lines, ['a'], {titleScript: 'राम'})), 'राम', "the author's script is final");
 

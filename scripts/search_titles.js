@@ -1,7 +1,8 @@
 'use strict';
 // The webpage title and description search engines show for each song. The heading
 // on the page keeps reviewed IAST; people search for "Vaishnav Jan To", not
-// "Vaiṣṇav Jan To". `node scripts/search_titles.js SLUG` prints both.
+// "Vaiṣṇav Jan To". `node scripts/search_titles.js SLUG`, run from the
+// repository, prints both.
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 
 // Titles in their own script for songs that never sing the title and have no
@@ -79,6 +80,9 @@ const strictKey = word => nasal(word).replace(/[^\p{L}\p{M}]/gu, '').replace(/ē
   .replace(/n(?=[^aāiīuūeoṛ]|$)/g, '').replace(/(?<=[^aāiīuūeo])a$/, '');
 const soundsLike = word => (/^[aā]/.test(nasal(word)) ? 'a' : '') + (soundKey(nasal(word)).replace(/n$/, '') || strictKey(word));
 
+// The letters alone, for titles written as one word: Jaya Mātā, जयमाता.
+const letters = text => nasal(text).replace(/[^\p{L}\p{M}]/gu, '').replace(/ē/g, 'e').replace(/ō/g, 'o');
+
 const scriptOf = text => ['Devanagari', 'Bengali', 'Gurmukhi', 'Gujarati', 'Oriya', 'Tamil', 'Telugu', 'Kannada']
   .find(script => new RegExp(`\\p{Script=${script}}`, 'u').test(text));
 const bare = word => word.replace(/^[^\p{L}]+|[^\p{L}\p{M}]+$/gu, '');
@@ -96,12 +100,19 @@ function nativeTitle(reader, slug = '') {
     const line = reader.SONG_LINES[ref];
     if (!line?.source || !line.roman) continue;
     const roman = words(line.roman), source = words(line.source);
+    // A line that is the title needs no word-by-word match.
+    if (!phrase && letters(line.roman) === letters(title.join(''))) phrase = source.map(bare).filter(Boolean).join(' ');
     if (roman.length !== source.length) continue;
     const sung = (wanted, key) => {
       const keys = roman.map(key), at = keys.findIndex((_, i) => wanted.every((word, j) => word && keys[i + j] === word));
       return at < 0 ? '' : source.slice(at, at + wanted.length).map(bare).join(' ');
     };
     phrase ||= sung(exact, strictKey);
+    for (let start = 0; start < roman.length && !phrase; start++) {
+      for (let end = start + 1; end <= roman.length && !phrase; end++) {
+        if (letters(roman.slice(start, end).join('')) === letters(title.join(''))) phrase = source.slice(start, end).map(bare).join(' ');
+      }
+    }
     // Sounding alike is only convincing across a whole phrase.
     if (title.length > 2) alike ||= sung(heard, soundsLike);
     roman.map(strictKey).forEach((key, i) => { if (key && bare(source[i]) && !known.has(key)) known.set(key, bare(source[i])); });
@@ -146,7 +157,7 @@ function readLibrary(root) {
 }
 
 if (require.main === module) {
-  const heads = readLibrary(path.resolve(__dirname, '..'));
+  const heads = readLibrary(process.cwd());
   for (const slug of process.argv.slice(2)) {
     const head = heads.get(slug);
     if (!head) throw Error(`no such song: ${slug}`);

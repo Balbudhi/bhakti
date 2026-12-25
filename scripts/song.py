@@ -563,7 +563,7 @@ def build(slug):
     (folder / "index.html").write_text(pipeline.page_html(pipeline.load_song_meta(folder), slug))
     print("\n".join(re.sub(r"\{[\d,]+:([^}]*)\}", r"\1", lines[r["ref"]]["english"]) for r in sequence))
     print("\nRead the English above aloud. Built", folder)
-    head = subprocess.run(["node", "scripts/search_titles.js", slug], cwd=ROOT, capture_output=True, text=True)
+    head = subprocess.run(["node", str(Path(__file__).with_name("search_titles.js")), slug], cwd=ROOT, capture_output=True, text=True)
     if head.returncode not in (0, 3):
         fail(head.stderr)
     print("\nIn search results (if people spell it differently, set searchTitle: in song.txt):\n" + head.stdout)
