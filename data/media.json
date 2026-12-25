@@ -1485,6 +1485,20 @@
         "masterSha256": "c935cb93f577a7f9e3d23a7a872777acc5311eae32f0b03dfcef67986057f394"
       }
     ],
+    "chintaya-mama-manasa-hari": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7ffa4a4a52b3d75d4173e18f467580fefa8daf8793de08a96c17f8f7e6489255.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "7ffa4a4a52b3d75d4173e18f467580fefa8daf8793de08a96c17f8f7e6489255",
+        "masterSha256": "ce61f7ed7938622b37fcdca233a0d1164ff5e6766bc614151e082adb9b26e785"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c1b1c1bf7612c0b2e4cc2c335665c50188ade2eb565469ef30d17edaf245130.m4a",
+        "type": "audio/mp4",
+        "sha256": "5c1b1c1bf7612c0b2e4cc2c335665c50188ade2eb565469ef30d17edaf245130",
+        "masterSha256": "3bc14ff7c4d7ea3aa612c0a8e57b6fba49f383be9a09d4746e58b99926b7d434"
+      }
+    ],
     "chitrakoot-ati-vichitra": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/chitrakoot-ati-vichitra.m4a",
@@ -2301,6 +2315,20 @@
         "sha256": "5e18a6eff6ef99ab0d056abb4d7210e0dfcda912f0e068937a2f68048faf4fab"
       }
     ],
+    "ganapati-atharvashirsha-ganesh-vandana": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf",
+        "masterSha256": "04ecc41b4f1a3591346f35c69d629fd2cf0ddc80db1d9469d1677d5c4ef21a2c"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132.m4a",
+        "type": "audio/mp4",
+        "sha256": "fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132",
+        "masterSha256": "aa60a9a5b4c9a4a72452be6281f32af75d525613351b4351da5b1cd9a2fa304e"
+      }
+    ],
     "ganapati-stavah": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/27a78e1b1f8089c9cadf1cea7c4d967fed04e6677ce4be3c89c4362eb8519898.m4a",
@@ -2345,20 +2373,6 @@
         "type": "audio/mp4",
         "sha256": "371ba5e83381665dd6438451dd6d2eded63a08f6cfa198e5f2fe3baf9a7aa9ff",
         "masterSha256": "f32ca02443b0ebc99d0143fd0ca20587e1cee95b3a5f86aaf75e4978dd13eb90"
-      }
-    ],
-    "ganapati-atharvashirsha-ganesh-vandana": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf.webm",
-        "type": "audio/webm; codecs=opus",
-        "sha256": "b7d4b534b59f4185b4c8831fb257b9c49549ba33aacbc05ee5e298789af7eadf",
-        "masterSha256": "04ecc41b4f1a3591346f35c69d629fd2cf0ddc80db1d9469d1677d5c4ef21a2c"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132.m4a",
-        "type": "audio/mp4",
-        "sha256": "fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132",
-        "masterSha256": "aa60a9a5b4c9a4a72452be6281f32af75d525613351b4351da5b1cd9a2fa304e"
       }
     ],
     "ganga-stotram": [

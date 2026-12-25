@@ -882059,6 +882059,113 @@
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
       }
+    },
+    "6f03eeea": {
+      "slug": "chintaya-mama-manasa-hari",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "e0c7a542252e766ed5c806cfe62dd12dca2969933b7c1e85a50f57f4ba66a298",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "e6a0240073f633ee7d609c1ada0b89410008a17efb2f46897cb6679b7a5efe1e",
+          "extractionRequestIds": [
+            "587eb8e554f5405e9c4fc6e1a8fd44ec"
+          ],
+          "reviewRequestIds": [
+            "ad162486afb0447a93e18f628a9011db"
+          ],
+          "coveredLineCount": 8
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.beauty",
+              "weight": 0.3333333333333333
+            },
+            {
+              "id": "theme.beloved_relationship",
+              "weight": 0.3333333333333333
+            },
+            {
+              "id": "theme.joy",
+              "weight": 0.3333333333333333
+            }
+          ],
+          "actions": [
+            {
+              "id": "action.meditation",
+              "weight": 1.0
+            }
+          ],
+          "subjects": [
+            {
+              "id": "subject.vishnu",
+              "weight": 1.0,
+              "role": "worship_focus"
+            }
+          ]
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
+      "audio": {
+        "inputHash": "e9eddc780dec0411d208cb3a6910a73e694e740ce12b2f13e31838a4aabf2fae",
+        "mediaSha256": "ce61f7ed7938622b37fcdca233a0d1164ff5e6766bc614151e082adb9b26e785",
+        "assessment": "measured",
+        "outcome": "known",
+        "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
+        "method": {
+          "id": "physical",
+          "version": "physical-2",
+          "fingerprint": "a6e2ae13d4def2cc8a93a509efb7e7720302ddfb698a5f8ac91ab067deeacc29"
+        },
+        "domain": {
+          "codec": "opus",
+          "sampleRate": 48000,
+          "channels": 2,
+          "durationSeconds": 281.821
+        },
+        "receiptHash": "0a42415c348c89ac2439f7d4eb47a484beef064dc40789e620301c297071c252",
+        "physical": {
+          "whole": {
+            "integratedLufs": -15.3,
+            "truePeakDbfs": -1.1,
+            "rmsDbfs": -16.11932060479201,
+            "centroidHz": 1660.5391091659926
+          },
+          "profiles": {
+            "beginning": {
+              "startSeconds": 0,
+              "endSeconds": 30.0,
+              "rmsDbfs": -16.22118811726162,
+              "centroidHz": 1469.1937569548945
+            },
+            "body": {
+              "startSeconds": 0,
+              "endSeconds": 281.8,
+              "rmsDbfs": -16.11932060479201,
+              "centroidHz": 1660.5391091659926
+            },
+            "end": {
+              "startSeconds": 251.8,
+              "endSeconds": 281.8,
+              "rmsDbfs": -16.39992437447788,
+              "centroidHz": 1473.931024645492
+            }
+          }
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      }
     }
   }
 }
