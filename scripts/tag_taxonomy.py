@@ -59,6 +59,7 @@ SUBJECT_TAG_ALIASES = {
     "Devi": "Śakti",
     "Shakti": "Śakti",
     "Sakti": "Śakti",
+    **dict.fromkeys(("Shanti", "Santi", "Peace"), "Śānti"),
     "Gurū": "Guru",
     "Satguru": "Guru",
     "Sadguru": "Guru",

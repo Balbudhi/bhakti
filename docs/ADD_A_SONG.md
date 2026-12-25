@@ -437,7 +437,9 @@ every result in a category used once or twice, and heavily tagged songs. Do not 
 rarity, by hope of later songs, by a tag cap or by a list of famous deities.
 
 **Which names.** `Guru` means an abstract or unspecified spiritual teacher; named gurus get
-their own tags without it, and an author's signature is not the addressed guru. `Śakti` stays on
+their own tags without it, and an author's signature is not the addressed guru. `Śānti` is a prayer
+for peace as a whole performance: the śānti mantras and benedictions such as Maitrīṃ Bhajata. A
+closing “śāntiḥ śāntiḥ śāntiḥ” alone does not qualify. `Śakti` stays on
 every qualifying Goddess devotion. Keep central-form links that help discovery (a Viṭṭhala,
 Veṅkaṭeśa or Nṛsiṃha hymn may also be under Viṣṇu), but do not add Viṣṇu to every Rāma or Kṛṣṇa
 song. Apply one standard across traditions: Gurbāṇī/Nirguṇa can coexist with a named Divine
@@ -445,7 +447,7 @@ subject that is a real focus; do not erase a central Hari/Gobind devotion becaus
 tradition, or turn an incidental name into a devotion. The Gurbāṇī filter includes Guru Gobind Singh's works outside the
 Gurū Granth Sāhib; cite the actual work, never an invented Aṅg. Tags are subjects, not albums:
 `Śiva`, `Viṣṇu`, `Rāma`, `Kṛṣṇa`, `Śakti`, `Durgā`, `Kālī`, `Lakṣmī`, `Sarasvatī`, `Gaṇeśa`,
-`Hanumān`, `Guru`, `Śirḍī Sāī`, `Vaiṣṇo Devī`, `Nirguṇa`, `Gurbāṇī`, and others already used.
+`Hanumān`, `Guru`, `Śirḍī Sāī`, `Vaiṣṇo Devī`, `Nirguṇa`, `Gurbāṇī`, `Śānti`, and others already used.
 
 Read names in their language and context: Murāri/Banvārī, Nanda's son, Girijā's husband,
 regional spellings and compounds. A relational epithet can identify the addressee without
@@ -475,8 +477,9 @@ aliases where needed. A review across the catalogue also records every song cons
 uncertain cases.
 
 The latest decisions are in the [7 December](../data/subject-tag-collapse-2026-12-07.json),
-[23 December](../data/subject-tag-review-2026-12-23.json) and
-[24 December](../data/subject-tag-review-2026-12-24.json) reviews; earlier ones are superseded.
+[23 December](../data/subject-tag-review-2026-12-23.json),
+[24 December](../data/subject-tag-review-2026-12-24.json) and
+[25 December](../data/subject-tag-review-2026-12-25.json) reviews; earlier ones are superseded.
 In Gaura Ārati the lamps are offered to Śrī Caitanya. Nitāi stands beside him and shares the
 closing chant, so he is found in the text without a tag of his own.
 
