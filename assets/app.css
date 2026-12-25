@@ -336,7 +336,7 @@ body.queue-open .app-stage { transform: none; }
   word-break: normal;
   font: 400 28px/1.25 "EB Garamond", Georgia, serif;
 }
-.queue-credit { margin-top: 5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: rgba(244, 234, 208, 0.58); font: 400 13px/1.25 Inter, sans-serif; }
+.queue-credit { margin-top: 5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: rgba(244, 234, 208, 0.58); font: 400 15px/1.3 "EB Garamond", "Cormorant Garamond", Georgia, serif; letter-spacing: 0.015em; }
 .queue-drag-handle {
   appearance: none;
   width: 42px;
@@ -426,7 +426,6 @@ body.queue-open .app-stage { transform: none; }
   .queue-pill { width: 36px; height: 36px; flex-basis: 36px; }
   .queue-row { grid-template-columns: 38px minmax(0, 1fr) 94px; gap: 4px; min-height: 72px; padding: 7px 2px; }
   .queue-song-title { font-size: 25px; }
-  .queue-credit { font-size: 13px; }
   .queue-drag-handle { width: 38px; height: 44px; font-size: 18px; }
   .queue-row-action { width: 44px; height: 44px; }
   .queue-sheet-tools { min-height: 48px; padding: 6px 10px 0; }
@@ -437,7 +436,7 @@ body.queue-open .app-stage { transform: none; }
   .queue-pill { width: 42px; height: 42px; flex-basis: 42px; }
   .queue-row { grid-template-columns: 48px minmax(0, 1fr) 98px; min-height: 98px; padding: 13px 16px; }
   .queue-song-title { font-size: 28px; }
-  .queue-credit { font-size: 14px; }
+  .queue-credit { font-size: 16px; }
   .queue-drag-handle { width: 46px; height: 46px; font-size: 21px; }
   .queue-row-action { width: 46px; height: 46px; }
   .queue-action { width: 38px; height: 38px; font-size: 13px; }
@@ -447,7 +446,7 @@ body.queue-open .app-stage { transform: none; }
   .queue-pill { width: 42px; height: 42px; flex-basis: 42px; }
   .queue-row { grid-template-columns: 48px minmax(0, 1fr) 98px; min-height: 100px; padding: 14px 18px; }
   .queue-song-title { font-size: 26px; }
-  .queue-credit { font-size: 14px; }
+  .queue-credit { font-size: 16px; }
   .queue-drag-handle { width: 46px; height: 46px; font-size: 21px; }
   .queue-row-action { width: 46px; height: 46px; }
   .queue-action { width: 38px; height: 38px; font-size: 13px; }
@@ -459,12 +458,6 @@ body.queue-open .app-stage { transform: none; }
     transform: translateX(calc(-1 * var(--queue-panel-shift)));
   }
   body.queue-open .audio-player { transform: none; }
-  .line-source { transition: transform 200ms cubic-bezier(.2,.8,.2,1); }
-  .line-roman { transition: transform 170ms cubic-bezier(.2,.8,.2,1); }
-  .line-english { transition: transform 215ms cubic-bezier(.2,.8,.2,1); }
-  body.queue-open .line-source { transform: translateX(-7px); }
-  body.queue-open .line-roman { transform: translateX(-13px); }
-  body.queue-open .line-english { transform: translateX(-4px); }
   .queue-sheet {
     top: calc(var(--app-viewport-top) + var(--app-safe-top));
     right: 0;
@@ -494,7 +487,7 @@ body.queue-open .app-stage { transform: none; }
   .queue-pill { width: 52px; height: 52px; flex-basis: 52px; }
   .queue-list { width: min(980px, 100%); }
   .queue-sheet-tools { padding: 22px 26px; }
-  .queue-credit { font-size: 18px; }
+  .queue-credit { font-size: 21px; }
   .queue-row { min-height: 124px; padding: 18px 26px; grid-template-columns: 60px minmax(0, 1fr) 114px; }
   .queue-song-title { font-size: 32px; }
   .queue-drag-handle { width: 54px; height: 54px; font-size: 25px; }

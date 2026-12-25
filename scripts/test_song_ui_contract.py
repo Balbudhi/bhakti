@@ -152,7 +152,7 @@ class SongUiContractTests(unittest.TestCase):
             self.assertEqual(starts, sorted(set(starts)))
             self.assertTrue(timing["start"] <= starts[0] and starts[-1] < timing["end"])
         self.assertEqual(meta["translator"], "")
-        self.assertIn("written for this site", meta["sourceNote"])
+        self.assertEqual(meta["sourceNote"], "Meanings after Swami Chinmayananda.")
 
     def test_the_generator_still_reproduces_every_committed_song_page(self) -> None:
         """Compare complete templates before assembly assigns final content hashes.
@@ -209,6 +209,36 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('font-family: var(--kh-iast-serif)', song_css)
         self.assertIn('"EB Garamond", "Cormorant Garamond"', site_css)
         self.assertIn('overflow-wrap: anywhere', song_css)
+
+    def test_each_kind_of_text_keeps_its_one_typeface(self) -> None:
+        import re
+        css = {name: re.sub(r"/\*.*?\*/", "", (ROOT / "assets" / name).read_text(encoding="utf-8"), flags=re.S)
+               for name in ("site.css", "song.css", "app.css")}
+
+        def face(name, selector):
+            for selectors, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css[name]):
+                found = re.search(r"font(?:-family)?:[^;]*?(Inter|Cormorant Garamond|EB Garamond|--kh-serif|--kh-iast-serif)", body)
+                if found and selector in [part.strip() for part in selectors.split(",")]:
+                    return {"--kh-serif": "Cormorant Garamond", "--kh-iast-serif": "EB Garamond"}.get(found[1], found[1])
+            return None
+
+        roles = {
+            "Cormorant Garamond": [("song.css", ".song-hint"), ("song.css", ".song-source-note"),
+                ("song.css", ".source-notice-detail"), ("song.css", ".line-english"), ("song.css", ".word-tooltip"),
+                ("site.css", ".preface-tooltip"), ("site.css", ".about-panel p"), ("site.css", ".library-empty"),
+                ("app.css", ".queue-empty")],
+            "EB Garamond": [("song.css", ".song-title"), ("song.css", ".source-notice h2"),
+                ("song.css", ".song-credit-entry dd"), ("song.css", ".source-notice-poet"), ("song.css", ".line-roman"),
+                ("site.css", ".library-song-title"), ("site.css", ".credit"),
+                ("app.css", ".queue-song-title"), ("app.css", ".queue-credit")],
+            "Inter": [("song.css", ".ap-time"), ("song.css", ".rep"), ("song.css", ".song-tag"),
+                ("song.css", ".source-notice-poet > span"), ("app.css", ".queue-progress"), ("site.css", "body")],
+        }
+        for expected, selectors in roles.items():
+            for name, selector in selectors:
+                self.assertEqual(face(name, selector), expected, f"{name} {selector}")
+        # A poet's name is a span inside a button; the label rule must not reach it.
+        self.assertNotRegex(css["song.css"], r"\.source-notice-poet span")
 
     def test_top_controls_use_matched_lock_states_and_shared_player_icons(self) -> None:
         song_css = (ROOT / "assets" / "song.css").read_text(encoding="utf-8")
@@ -359,7 +389,7 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn("border: 1px solid rgba(244, 234, 208, 0.24);", css)
         self.assertIn("border: 1px solid rgba(244, 234, 208, 0.22);", css)
         self.assertIn("@keyframes lyric-roman-in", css)
-        self.assertIn("body.queue-open .line-roman { transform: translateX(-13px); }", css)
+        self.assertNotRegex(css, r"queue-open \.line-(source|roman|english)", "a verse keeps one left edge")
         self.assertIn(".queue-action:active:not(:disabled)", css)
         self.assertIn("const reorderUpcoming", queue)
 

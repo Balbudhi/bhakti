@@ -40,7 +40,7 @@ func serveWeb(w http.ResponseWriter, r *http.Request) {
 	case "/world.svg", "/assets/favicon.svg":
 		name = r.URL.Path[1:]
 		mime = "image/svg+xml"
-	case "/fonts/cormorant-garamond-latin.woff2", "/fonts/inter-latin-ext.woff2", "/fonts/inter-latin.woff2":
+	case "/fonts/cormorant-garamond-latin.woff2", "/fonts/inter-normal.woff2":
 		name = r.URL.Path[1:]
 		mime = "font/woff2"
 	case "/fonts/inter-OFL.txt", "/fonts/cormorantgaramond-OFL.txt", "/fonts/SOURCES.txt":
