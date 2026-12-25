@@ -80,7 +80,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmhā gharī dhan śabdāñcīc ratne",
-    "english": "{0:In our} {1:home}, {4:the jewels} {3:of words alone} {2:are our wealth}.",
+    "english": "{0:In our}{1: house}{2: the wealth is}{4: jewels}{3: of words alone.}",
     "words": [
       {
         "roman": "āmhā",
@@ -136,7 +136,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabdāñcīc śastre yatne karū",
-    "english": "{3:Let us fashion} {1:weapons} {0:of words alone} {2:with care}.",
+    "english": "{3:Let us forge}{1: weapons}{0: of words alone,}{2: and with care.}",
     "words": [
       {
         "roman": "śabdāñcīc",
@@ -148,11 +148,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yatne",
-        "gloss": "with effort; carefully"
+        "gloss": "with care"
       },
       {
         "roman": "karū",
-        "gloss": "let us make; we shall fashion"
+        "gloss": "let us make"
       }
     ],
     "nameTable": false,
@@ -188,11 +188,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabdaci āmucyā jīvāce jīvan",
-    "english": "{0:Words themselves are} {3:the life} {2:of} {1:our} {2:life}.",
+    "english": "{0:Words themselves are}{3: the life}{2: of}{1: our}{2: life;}",
     "words": [
       {
         "roman": "śabdaci",
-        "gloss": "words themselves; emphatic ci"
+        "gloss": "words themselves"
       },
       {
         "roman": "āmucyā",
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvāce",
-        "gloss": "of life; of our living self"
+        "gloss": "of life"
       },
       {
         "roman": "jīvan",
@@ -240,11 +240,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabd vāṭū dhan janalokāṃ",
-    "english": "{1:Let us distribute} {0:words} {2:as wealth} {3:among the people}.",
+    "english": "{0:words}{2: are the wealth}{1: we will share out}{3: among the people.}",
     "words": [
       {
         "roman": "śabd",
-        "gloss": "words; the wealth being distributed"
+        "gloss": "words"
       },
       {
         "roman": "vāṭū",
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhan",
-        "gloss": "wealth; here in apposition to words"
+        "gloss": "wealth"
       },
       {
         "roman": "janalokāṃ",
@@ -304,11 +304,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe pāhā śabdaci hā dev",
-    "english": "{0:Tukā} {1:says}, {2:behold}: {3:words themselves are} {4:this very} {5:God}.",
+    "english": "{0:Tukā}{1: says:}{2: look,}{3: words themselves}{4: are this very}{5: God.}",
     "words": [
       {
         "roman": "tukā",
-        "gloss": "the poet Tukārām, using his signature name"
+        "gloss": "poet of this song; Tukārām"
       },
       {
         "roman": "mhaṇe",
@@ -316,11 +316,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāhā",
-        "gloss": "look; behold"
+        "gloss": "look"
       },
       {
         "roman": "śabdaci",
-        "gloss": "words themselves; emphatic ci"
+        "gloss": "words themselves"
       },
       {
         "roman": "hā",
@@ -358,11 +358,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabdaci hā dev",
-    "english": "{0:Words themselves are} {1:this very} {2:God}.",
+    "english": "{0:Words themselves are}{1: this very}{2: God.}",
     "words": [
       {
         "roman": "śabdaci",
-        "gloss": "words themselves; emphatic ci"
+        "gloss": "words themselves"
       },
       {
         "roman": "hā",
@@ -400,7 +400,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe dev",
-    "english": "{0:Tukā} {1:says}: {2:God}.",
+    "english": "{0:Tukā}{1: says:}{2: God.}",
     "words": [
       {
         "roman": "tukā",
@@ -448,7 +448,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dev tukā mhaṇe dev",
-    "english": "{0:God}. {1:Tukā} {2:says}: {3:God}.",
+    "english": "{0:God.}{1: Tukā}{2: says:}{3: God.}",
     "words": [
       {
         "roman": "dev",
@@ -506,11 +506,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabdaci hā dev dev dev",
-    "english": "{0:Words themselves are} {1:this very} {2:God}. {3:God}. {4:God}.",
+    "english": "{0:Words themselves are}{1: this very}{2: God.}{3: God.}{4: God.}",
     "words": [
       {
         "roman": "śabdaci",
-        "gloss": "words themselves; emphatic ci"
+        "gloss": "words themselves"
       },
       {
         "roman": "hā",
@@ -562,11 +562,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabdeci gaurav pūjā karū",
-    "english": "{0:With words alone}, {3:let us offer} {1:honour} {2:and worship}.",
+    "english": "{0:With words alone,}{3: let us offer}{1: honour}{2: and worship.}",
     "words": [
       {
         "roman": "śabdeci",
-        "gloss": "with words alone; instrumental with emphatic ci"
+        "gloss": "with words alone"
       },
       {
         "roman": "gaurav",
@@ -626,7 +626,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dev tukā mhaṇe dev dev dev",
-    "english": "{0:God}. {1:Tukā} {2:says}: {3:God}. {4:God}. {5:God}.",
+    "english": "{0:God.}{1: Tukā}{2: says:}{3: God.}{4: God.}{5: God.}",
     "words": [
       {
         "roman": "dev",
@@ -674,7 +674,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe",
-    "english": "{0:Tukā} {1:says}—",
+    "english": "{0:Tukā}{1: says—}",
     "words": [
       {
         "roman": "tukā",
@@ -700,7 +700,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā",
-    "english": "{0:Tukā}…",
+    "english": "{0:Tukā…}",
     "words": [
       {
         "roman": "tukā",
@@ -752,7 +752,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe dev śabdaci hā dev",
-    "english": "{0:Tukā} {1:says}: {2:God}. {3:Words themselves are} {4:this very} {5:God}.",
+    "english": "{0:Tukā}{1: says:}{2: God.}{3: Words themselves are}{4: this very}{5: God.}",
     "words": [
       {
         "roman": "tukā",
@@ -768,7 +768,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śabdaci",
-        "gloss": "words themselves; emphatic ci"
+        "gloss": "words themselves"
       },
       {
         "roman": "hā",
@@ -1072,10 +1072,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 489.6,
-    "end": 501.0
+    "end": 501
   },
   {
-    "start": 501.0,
+    "start": 501,
     "end": 518.768
   },
   {

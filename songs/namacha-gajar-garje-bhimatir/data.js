@@ -96,7 +96,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay viṭṭhal jay harī viṭṭhal",
-    "english": "{0:Hail}, {1:hail}, {2:Viṭṭhal}! {3:Hail}, {4:Hari} {5:Viṭṭhal}!",
+    "english": "{0:Hail,}{1: hail,}{2: Viṭṭhal!}{3: Hail,}{4: Hari}{5: Viṭṭhal!}",
     "words": [
       {
         "roman": "jay",
@@ -104,11 +104,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; repeated acclamation"
+        "gloss": "hail"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur"
+        "gloss": "the Lord who stands on a brick at Paṇḍharpur; Kṛṣṇa"
       },
       {
         "roman": "jay",
@@ -120,7 +120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur"
+        "gloss": "the Lord who stands on a brick at Paṇḍharpur; Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -138,11 +138,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal",
-    "english": "{0:Viṭṭhal}!",
+    "english": "{0:Viṭṭhal!}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur"
+        "gloss": "the Lord who stands on a brick at Paṇḍharpur; Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -166,7 +166,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmācā gajar",
-    "english": "{1:The acclaim} {0:of the name}",
+    "english": "{1:The great shout}{0: of the Name}",
     "words": [
       {
         "roman": "nāmācā",
@@ -174,7 +174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajar",
-        "gloss": "resounding acclaim; loud communal chanting"
+        "gloss": "the loud chant of many voices"
       }
     ],
     "nameTable": false,
@@ -198,7 +198,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "garje bhīmātīr",
-    "english": "{0:roars} {1:along the Bhīmā’s bank}.",
+    "english": "{0:roars}{1: along the Bhīmā’s bank.}",
     "words": [
       {
         "roman": "garje",
@@ -236,7 +236,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahimā sāje thor",
-    "english": "{2:Great} {0:glory} {1:befits}…",
+    "english": "{2:Great}{0: glory}{1: befits}",
     "words": [
       {
         "roman": "mahimā",
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuj ekā",
-    "english": "{0:you} {1:alone}.",
+    "english": "{0:you}{1: alone.}",
     "words": [
       {
         "roman": "tuj",
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāje tuj ekā mahimā sāje tuj ekā",
-    "english": "{0:befits} {1:you} {2:alone}. {3:Glory} {4:befits} {5:you} {6:alone}.",
+    "english": "{0:befits}{1: you}{2: alone,}{3: glory}{4: befits}{5: you}{6: alone.}",
     "words": [
       {
         "roman": "sāje",
@@ -404,15 +404,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "riddhi siddhi dāsī aṅgaṇ jhāḍitī",
-    "english": "{0:Prosperity} and {1:accomplishment}, {2:as maidservants}, {4:sweep} {3:the courtyard};",
+    "english": "{0:Prosperity}{1: and Accomplishment,}{2: as maids,}{4: sweep}{3: the courtyard;}",
     "words": [
       {
         "roman": "riddhi",
-        "gloss": "prosperity personified"
+        "gloss": "Ṛddhi, abundance, here a servant"
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual accomplishment personified"
+        "gloss": "Siddhi, uncanny power, here a servant"
       },
       {
         "roman": "dāsī",
@@ -484,15 +484,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "riddhi siddhi dāsī riddhi siddhi dāsī aṅgaṇ jhāḍitī",
-    "english": "{0:Prosperity} and {1:accomplishment}, {2:as maidservants}, {3:Prosperity} and {4:accomplishment}, {5:as maidservants}, {7:sweep} {6:the courtyard};",
+    "english": "{0:Prosperity}{1: and Accomplishment,}{2: as maids,}{3: Prosperity}{4: and Accomplishment,}{5: as maids,}{7: sweep}{6: the courtyard;}",
     "words": [
       {
         "roman": "riddhi",
-        "gloss": "prosperity personified"
+        "gloss": "Ṛddhi, abundance, here a servant"
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual accomplishment personified"
+        "gloss": "Siddhi, uncanny power, here a servant"
       },
       {
         "roman": "dāsī",
@@ -500,11 +500,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "riddhi",
-        "gloss": "prosperity personified"
+        "gloss": "Ṛddhi, abundance, here a servant"
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual accomplishment personified"
+        "gloss": "Siddhi, uncanny power, here a servant"
       },
       {
         "roman": "dāsī",
@@ -552,11 +552,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ucchiṣṭeṃ kāḍhitī muktī cārī",
-    "english": "{3:The four} {2:liberations} {1:clear away} {0:the food leavings}.",
+    "english": "{3:the four}{2: Liberations}{1: clear away}{0: the leavings of the meal,}",
     "words": [
       {
         "roman": "ucchiṣṭeṃ",
-        "gloss": "leftover food; leavings after eating"
+        "gloss": "leftover food"
       },
       {
         "roman": "kāḍhitī",
@@ -564,7 +564,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muktī",
-        "gloss": "liberations, personified"
+        "gloss": "the kinds of liberation, here servants"
       },
       {
         "roman": "cārī",
@@ -592,11 +592,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muktī cārī",
-    "english": "{1:the four} {0:liberations}.",
+    "english": "{1:the four}{0: Liberations.}",
     "words": [
       {
         "roman": "muktī",
-        "gloss": "liberations, personified"
+        "gloss": "the kinds of liberation, here servants"
       },
       {
         "roman": "cārī",
@@ -642,7 +642,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cārī ved bhāṭ hoūni garjatī",
-    "english": "{0:The four} {1:Vedas}, {3:becoming} {2:bards}, {4:roar};",
+    "english": "{0:The four}{1: Vedas,}{3: turned}{2: bards,}{4: roar out;}",
     "words": [
       {
         "roman": "cārī",
@@ -698,7 +698,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanakādik gātī kīrti tujhī",
-    "english": "{0:Sanaka and the other sages} {1:sing} {3:your} {2:glory}.",
+    "english": "{0:Sanaka and the other sages}{1: sing}{3: your}{2: fame,}",
     "words": [
       {
         "roman": "sanakādik",
@@ -756,7 +756,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīrti tujhī gātī kīrti tujhī",
-    "english": "{1:your} {0:glory}. {2:They sing} {4:your} {3:glory}.",
+    "english": "{1:your}{0: fame,}{2: they sing}{4: your}{3: fame.}",
     "words": [
       {
         "roman": "kīrti",
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suravarāñce bhār",
-    "english": "{1:Hosts} {0:of the foremost gods}",
+    "english": "{1:Hosts}{0: of the highest gods}",
     "words": [
       {
         "roman": "suravarāñce",
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suravarāñce bhār aṅgaṇī loḷatī",
-    "english": "{1:Hosts} {0:of the foremost gods} {3:roll} {2:in the courtyard};",
+    "english": "{1:Hosts}{0: of the highest gods}{3: roll on the ground}{2: in your courtyard;}",
     "words": [
       {
         "roman": "suravarāñce",
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suravarāñce bhār suravarāñce bhār suravarāñce bhār aṅgaṇī loḷatī",
-    "english": "{1:Hosts} {0:of the foremost gods} {3:Hosts} {2:of the foremost gods} {5:Hosts} {4:of the foremost gods} {7:roll} {6:in the courtyard};",
+    "english": "{1:Hosts}{0: of the highest gods,}{3: hosts}{2: of the highest gods,}{5: hosts}{4: of the highest gods}{7: roll on the ground}{6: in your courtyard;}",
     "words": [
       {
         "roman": "suravarāñce",
@@ -988,7 +988,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇaraj kṣitī śiv vandī",
-    "english": "{2:Śiva} {3:venerates} {0:the foot-dust} {1:on the earth}.",
+    "english": "{2:Śiva}{3: bows to}{0: the dust of your feet}{1: upon the earth.}",
     "words": [
       {
         "roman": "caraṇaraj",
@@ -996,15 +996,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣitī",
-        "gloss": "on the earth; earth in the courtyard context"
+        "gloss": "on the earth"
       },
       {
         "roman": "śiv",
-        "gloss": "auspicious one; devotee of Viṭṭhala’s feet; Śiva"
+        "gloss": "auspicious one; devotee of Viṭṭhala; Śiva"
       },
       {
         "roman": "vandī",
-        "gloss": "bows to; venerates"
+        "gloss": "bows to"
       }
     ],
     "nameTable": false,
@@ -1028,15 +1028,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiv vandī",
-    "english": "{0:Śiva} {1:venerates}.",
+    "english": "{0:Śiva }{1:bows.}",
     "words": [
       {
         "roman": "śiv",
-        "gloss": "auspicious one; devotee of Viṭṭhala’s feet; Śiva"
+        "gloss": "auspicious one; devotee of Viṭṭhala; Śiva"
       },
       {
         "roman": "vandī",
-        "gloss": "bows to; venerates"
+        "gloss": "bows to"
       }
     ],
     "nameTable": false,
@@ -1084,7 +1084,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe dev aisā ho kṛpāḷū",
-    "english": "{0:Nāmā} {1:says}: {2:God} is {3:so} {5:merciful}, {4:indeed};",
+    "english": "{0:Nāmā}{1: says:}{2: God,}{4: oh,}{3: is so}{5: merciful;}",
     "words": [
       {
         "roman": "nāmā",
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "emphatic address or affirmation"
+        "gloss": "oh, yes"
       },
       {
         "roman": "kṛpāḷū",
@@ -1138,7 +1138,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe dev",
-    "english": "{0:Nāmā} {1:says}: {2:God}…",
+    "english": "{0:Nāmā}{1: says:}{2: God…}",
     "words": [
       {
         "roman": "nāmā",
@@ -1174,7 +1174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe",
-    "english": "{0:Nāmā} {1:says}…",
+    "english": "{0:Nāmā}{1: says…}",
     "words": [
       {
         "roman": "nāmā",
@@ -1254,7 +1254,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe dev dev nāmā mhaṇe dev aisā ho kṛpāḷū",
-    "english": "{0:Nāmā} {1:says}: {2:God}… {3:God}… {4:Nāmā} {5:says}: {6:God} is {7:so} {9:merciful}, {8:indeed};",
+    "english": "{0:Nāmā}{1: says:}{2: God…}{3: God…}{4: Nāmā}{5: says:}{6: God,}{8: oh,}{7: is so}{9: merciful;}",
     "words": [
       {
         "roman": "nāmā",
@@ -1290,7 +1290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "emphatic address or affirmation"
+        "gloss": "oh, yes"
       },
       {
         "roman": "kṛpāḷū",
@@ -1324,7 +1324,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karito sāṃbhāḷū anāthāñcā",
-    "english": "{0,1:He cares for} {2:those without a protector}.",
+    "english": "{0:he takes}{1: care}{2: of those who have no one.}",
     "words": [
       {
         "roman": "karito",
@@ -1354,7 +1354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anāthāñcā",
-    "english": "{0:those without a protector}.",
+    "english": "{0:Those who have no one.}",
     "words": [
       {
         "roman": "anāthāñcā",
@@ -1430,7 +1430,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahimā sāje thor mahimā sāje thor thor mahimā sāje thor",
-    "english": "{2:Great} {0:glory} {1:befits}… {5:Great} {3:glory} {4:befits}… {6:Great}— {9:Great} {7:glory} {8:befits}…",
+    "english": "{2:Great}{0: glory}{1: befits…}{5: Great}{3: glory}{4: befits…}{6: Great…}{9: great}{7: glory}{8: befits…}",
     "words": [
       {
         "roman": "mahimā",
@@ -1722,10 +1722,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 16.8,
-    "end": 21.0
+    "end": 21
   },
   {
-    "start": 21.0,
+    "start": 21,
     "end": 27.2
   },
   {
@@ -1778,10 +1778,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 113.3,
-    "end": 126.0
+    "end": 126
   },
   {
-    "start": 126.0,
+    "start": 126,
     "end": 140.1
   },
   {
@@ -1830,10 +1830,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 248.3,
-    "end": 255.0
+    "end": 255
   },
   {
-    "start": 255.0,
+    "start": 255,
     "end": 261.8
   },
   {
@@ -1842,10 +1842,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 268.8,
-    "end": 289.0
+    "end": 289
   },
   {
-    "start": 289.0,
+    "start": 289,
     "end": 291.6
   },
   {
@@ -1890,10 +1890,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 376.3,
-    "end": 382.0
+    "end": 382
   },
   {
-    "start": 382.0,
+    "start": 382,
     "end": 388.481
   }
 ];

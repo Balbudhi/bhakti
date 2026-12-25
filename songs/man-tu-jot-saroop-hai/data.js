@@ -101,7 +101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man tūṃ jot sarūp hai āpaṇā mūl pachāṇ",
-    "english": "{0:O mind, }{1,3:your very being }{4:is }{2:divine light; }{7:recognize }{5:your own }{6:source.}",
+    "english": "{0:O mind, }{1,4:you are }{2,3:light itself; }{7:know }{5:your own }{6:source.}",
     "words": [
       {
         "roman": "Man",
@@ -113,11 +113,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jot",
-        "gloss": "divine light; the radiance of God"
+        "gloss": "light; the divine light"
       },
       {
         "roman": "sarūp",
-        "gloss": "one’s own form or essential being; jot sarūp addresses the mind as the embodiment of divine light"
+        "gloss": "one’s own form; very being"
       },
       {
         "roman": "hai",
@@ -181,7 +181,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man har jī terai nāl hai",
-    "english": "{0:O mind, }{1,2:dear Har }{5:is }{4:with }{3:you.}",
+    "english": "{0:O mind, }{1,2:dear Hari }{5:is }{4:with }{3:you.}",
     "words": [
       {
         "roman": "Man",
@@ -193,7 +193,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "respected one; honorific"
+        "gloss": "respected one"
       },
       {
         "roman": "terai",
@@ -271,7 +271,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man har jī terai nāl hai gurmatī raṅg māṇ",
-    "english": "{0:O mind, }{1,2:dear Har }{5:is }{4:with }{3:you; }{6:through the Guru’s teaching, }{8:savour }{7:the joy.}",
+    "english": "{0:O mind, }{1,2:dear Hari }{5:is }{4:with }{3:you; }{6:by the Guru’s teaching }{8:savour }{7:the joy.}",
     "words": [
       {
         "roman": "Man",
@@ -283,7 +283,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "respected one; honorific"
+        "gloss": "respected one"
       },
       {
         "roman": "terai",
@@ -303,7 +303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅg",
-        "gloss": "joy; here, the spiritual joy of communion with the Lord"
+        "gloss": "joy"
       },
       {
         "roman": "māṇ",
@@ -379,7 +379,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūl pachāṇahi tā sahu jāṇahi maraṇ jīvaṇ kī sojhī hoī",
-    "english": "{1:When you recognize }{0:your source, }{2:then }{4:you know }{3:the divine Husband; }{8:understanding }{7:of }{5:dying }and {6:living }{9:arises.}",
+    "english": "{1:When you know }{0:your source, }{2:then }{4:you know }{3:your Husband, }{9:and you come }{8:to understand }{5,7:dying }{6:and living.}",
     "words": [
       {
         "roman": "Mūl",
@@ -395,7 +395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahu",
-        "gloss": "the Husband; the divine Lord as the soul’s spouse"
+        "gloss": "the Husband; the Lord as the soul’s spouse"
       },
       {
         "roman": "jāṇahi",
@@ -403,11 +403,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "maraṇ",
-        "gloss": "dying; here, spiritual death"
+        "gloss": "dying"
       },
       {
         "roman": "jīvaṇ",
-        "gloss": "living; here, spiritual life"
+        "gloss": "living"
       },
       {
         "roman": "kī",
@@ -485,7 +485,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gur parasādī eko jāṇahi tā dūjā bhāu na hoī",
-    "english": "{3:When you know }{2:the One alone }{0,1:through the Guru’s grace, }{4:then }{6:love }for {5:another }{7,8:is no more.}",
+    "english": "{3:When you know }{2:the One alone }{0,1:by the Guru’s grace, }{4:then }{6:love }{5:for any other }{7,8:is gone.}",
     "words": [
       {
         "roman": "Gur",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūjā",
-        "gloss": "another; here, anything apart from the Lord"
+        "gloss": "another; anything but the One"
       },
       {
         "roman": "bhāu",
@@ -563,7 +563,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tā dūjā bhāu na hoī",
-    "english": "{0:Then }{2:love }for {1:another }{3,4:is no more.}",
+    "english": "{0:Then }{2:love }{1:for any other }{3,4:is gone.}",
     "words": [
       {
         "roman": "Tā",
@@ -571,7 +571,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūjā",
-        "gloss": "another; here, anything apart from the Lord"
+        "gloss": "another; anything but the One"
       },
       {
         "roman": "bhāu",
@@ -643,7 +643,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man sāṃt āī vajī vadhāī tā hoā parvāṇ",
-    "english": "{1:Peace }{2:came }{0:to the mind, }{4:joyful acclaim }{3:resounded, }{5:and then }you {6:were }{7:accepted.}",
+    "english": "{1:Peace }{2:came }{0:into the mind, }{4:glad celebration }{3:rang out, }{5:and then }{6,7:you were accepted.}",
     "words": [
       {
         "roman": "Man",
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vadhāī",
-        "gloss": "congratulation; joyful acclaim"
+        "gloss": "congratulations; celebration"
       },
       {
         "roman": "tā",
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Iu kahai Nānak man tūṃ jot sarūp hai",
-    "english": "{0:Thus }{1:says }{2:Nānak: }{3:O mind, }{4,6:your very being }{7:is }{5:divine light.}",
+    "english": "{0:Thus }{1:says }{2:Nānak: }{3:O mind, }{4,7:you are }{5,6:light itself.}",
     "words": [
       {
         "roman": "Iu",
@@ -759,11 +759,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jot",
-        "gloss": "divine light; the radiance of God"
+        "gloss": "light; the divine light"
       },
       {
         "roman": "sarūp",
-        "gloss": "one’s own form or essential being; jot sarūp addresses the mind as the embodiment of divine light"
+        "gloss": "one’s own form; very being"
       },
       {
         "roman": "hai",
@@ -845,7 +845,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Iu kahai Nānak man tūṃ jot sarūp hai āpaṇā mūl pachāṇ",
-    "english": "{0:Thus }{1:says }{2:Nānak: }{3:O mind, }{4,6:your very being }{7:is }{5:divine light; }{10:recognize }{8:your own }{9:source.}",
+    "english": "{0:Thus }{1:says }{2:Nānak: }{3:O mind, }{4,7:you are }{5,6:light itself; }{10:know }{8:your own }{9:source.}",
     "words": [
       {
         "roman": "Iu",
@@ -869,11 +869,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jot",
-        "gloss": "divine light; the radiance of God"
+        "gloss": "light; the divine light"
       },
       {
         "roman": "sarūp",
-        "gloss": "one’s own form or essential being; jot sarūp addresses the mind as the embodiment of divine light"
+        "gloss": "one’s own form; very being"
       },
       {
         "roman": "hai",
@@ -1036,10 +1036,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 128.9,
-    "end": 154.0
+    "end": 154
   },
   {
-    "start": 154.0,
+    "start": 154,
     "end": 173.6
   },
   {

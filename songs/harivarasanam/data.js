@@ -37,7 +37,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "शरणमय्यप्पा स्वामि शरणमय्यप्पा",
     "roman": "śaraṇam ayyappā svāmi śaraṇam ayyappā",
-    "english": "{0:Refuge}, {1:Ayyappā}! {2:Lord}, {3:refuge}, {4:Ayyappā}!",
+    "english": "{0:Refuge,}{1: Ayyappā!}{2: Lord,}{3: refuge,}{4: Ayyappā!}",
     "words": [
       {
         "roman": "śaraṇam",
@@ -49,7 +49,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "śaraṇam",
@@ -87,15 +87,15 @@ window.SONG_LINES = {
   "l002": {
     "source": "हरिवरासनं स्वामि विश्वमोहनम्",
     "roman": "harivarāsanaṃ svāmi viśvamohanam",
-    "english": "{1:O Lord}, {0:whose seat is an excellent lion-throne}, {2:enchanter of the world},",
+    "english": "{0:Seated on the great lion-throne,}{1: Lord,}{2: enchanter of the world,}",
     "words": [
       {
         "roman": "harivarāsanaṃ",
-        "gloss": "hari, lion; vara, excellent; āsana, seat: whose seat is an excellent lion-throne"
+        "gloss": "whose seat is the great lion-throne"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "viśvamohanam",
@@ -127,15 +127,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "हरिदधीश्वरं आराध्यपादुकम्",
     "roman": "haridadhīśvaraṃ ārādhyapādukam",
-    "english": "{1:Lord }{0:of the quarters of space}, {3:whose sandals }{2:are worthy of worship},",
+    "english": "{1:sovereign}{0: of every direction,}{3: your sandals}{2: worthy of worship,}",
     "words": [
       {
         "roman": "harid",
-        "gloss": "the quarters of space; harit"
+        "gloss": "the directions of space"
       },
       {
         "roman": "adhīśvaraṃ",
-        "gloss": "supreme lord: accusative"
+        "gloss": "supreme lord"
       },
       {
         "roman": "ārādhya",
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādukam",
-        "gloss": "whose sandals are: accusative"
+        "gloss": "whose sandals are"
       }
     ],
     "sourceWords": [
@@ -177,7 +177,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "अरिविमर्दनं स्वामि नित्यनर्तनम्",
     "roman": "arivimardanaṃ svāmi nityanartanam",
-    "english": "{1:O Lord}, {0:crusher of foes}, {2:ever dancing},",
+    "english": "{0:crusher of foes,}{1: Lord,}{2: forever dancing,}",
     "words": [
       {
         "roman": "arivimardanaṃ",
@@ -185,7 +185,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "nityanartanam",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "हरिहरात्मजं स्वामि देवमाश्रये",
     "roman": "hariharātmajaṃ svāmi devam āśraye",
-    "english": "{3:O Lord}, {5:I take refuge in} the {4:god}, the {2:son }{0:of Hari }{1:and Hara}.",
+    "english": "{2:son}{0: of Hari}{1: and Hara,}{3: Lord,}{4: my god,}{5: I take refuge in you.}",
     "words": [
       {
         "roman": "hari",
@@ -225,15 +225,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "remover, destroyer; Śiva; hara joined a + ā"
+        "gloss": "remover, destroyer; Śiva"
       },
       {
         "roman": "ātmajaṃ",
-        "gloss": "son, born of oneself: accusative"
+        "gloss": "son, born of oneself"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "devam",
@@ -287,7 +287,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "शरणकीर्तनं स्वामि शक्तमानसम्",
     "roman": "śaraṇakīrtanaṃ svāmi śaktamānasam",
-    "english": "{1:Praised in chants }{0:of refuge}, {2:O Lord}, {4:whose mind }{3:is strong},",
+    "english": "{1:Praised in chants}{0: of “Refuge!”,}{2: Lord,}{3: strong}{4: of mind,}",
     "words": [
       {
         "roman": "śaraṇa",
@@ -295,11 +295,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīrtanaṃ",
-        "gloss": "praised in chants: accusative"
+        "gloss": "praised in chants"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "śakta",
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānasam",
-        "gloss": "whose mind is: accusative"
+        "gloss": "whose mind is"
       }
     ],
     "sourceWords": [
@@ -347,7 +347,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "भरणलोलुपं स्वामि नर्तनालसम्",
     "roman": "bharaṇalolupaṃ svāmi nartanālasam",
-    "english": "{2:O Lord}, {1:eager }{0:to sustain and nurture}, {4:languid }{3:in dancing},",
+    "english": "{1:eager}{0: to nourish and sustain,}{2: Lord,}{4: languid}{3: in the dance,}",
     "words": [
       {
         "roman": "bharaṇa",
@@ -355,19 +355,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lolupaṃ",
-        "gloss": "eager for: accusative"
+        "gloss": "eager for"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "nartan",
-        "gloss": "dancing; nartana, joined a + a"
+        "gloss": "dancing"
       },
       {
         "roman": "ālasam",
-        "gloss": "languid; alasam, accusative"
+        "gloss": "languid; alasam"
       }
     ],
     "sourceWords": [
@@ -407,7 +407,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "अरुणभासुरं स्वामि भूतनायकम्",
     "roman": "aruṇabhāsuraṃ svāmi bhūtanāyakam",
-    "english": "{1:O Lord}, {0:shining red like the dawn}, {2:leader of beings},",
+    "english": "{0:glowing red as the dawn,}{1: Lord,}{2: leader of all beings,}",
     "words": [
       {
         "roman": "aruṇabhāsuraṃ",
@@ -415,7 +415,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "bhūtanāyakam",
@@ -447,7 +447,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "प्रणयसत्यकं स्वामि प्राणनायकम्",
     "roman": "praṇayasatyakaṃ svāmi prāṇanāyakam",
-    "english": "{2:O Lord}, {1:true }{0:in love}, {4:lord }{3:of vital breath},",
+    "english": "{1:True}{0: in love,}{2: Lord,}{4: master}{3: of the breath of life,}",
     "words": [
       {
         "roman": "praṇaya",
@@ -455,11 +455,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "satyakaṃ",
-        "gloss": "true: accusative"
+        "gloss": "true"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "prāṇa",
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyakam",
-        "gloss": "lord, leader: accusative"
+        "gloss": "lord, leader"
       }
     ],
     "sourceWords": [
@@ -507,7 +507,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "प्रणतकल्पकं स्वामि सुप्रभाञ्चितम्",
     "roman": "praṇatakalpakaṃ svāmi suprabhāñcitam",
-    "english": "{2:O Lord}, {1:wish-fulfilling tree }{0:for those who bow}, {4:adorned }{3:with splendid radiance},",
+    "english": "{1:wish-granting tree}{0: to those who bow,}{2: Lord,}{4: robed}{3: in splendour,}",
     "words": [
       {
         "roman": "praṇata",
@@ -515,19 +515,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalpakaṃ",
-        "gloss": "wish-fulfilling tree: accusative"
+        "gloss": "wish-granting tree"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "suprabh",
-        "gloss": "splendid radiance; suprabhā, joined ā + a"
+        "gloss": "splendid light"
       },
       {
         "roman": "āñcitam",
-        "gloss": "adorned; añcitam, accusative"
+        "gloss": "graced with"
       }
     ],
     "sourceWords": [
@@ -567,7 +567,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "प्रणवमन्दिरं स्वामि कीर्तनप्रियम्",
     "roman": "praṇavamandiraṃ svāmi kīrtanapriyam",
-    "english": "{2:O Lord}, {1:abode }{0:of the sacred syllable Oṃ}, {4:fond }{3:of songs of praise},",
+    "english": "{1:temple}{0: of the sound Oṃ,}{2: Lord,}{4: lover}{3: of songs of praise,}",
     "words": [
       {
         "roman": "praṇava",
@@ -575,11 +575,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandiraṃ",
-        "gloss": "abode: accusative"
+        "gloss": "abode"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "kīrtana",
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyam",
-        "gloss": "fond of: accusative"
+        "gloss": "fond of"
       }
     ],
     "sourceWords": [
@@ -627,7 +627,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "तुरगवाहनं स्वामि सुन्दराननम्",
     "roman": "turagavāhanaṃ svāmi sundarānanam",
-    "english": "{1:O Lord}, {0:whose mount is a horse}, {2:beautiful-faced},",
+    "english": "{0:Riding a horse,}{1: Lord,}{2: beautiful of face,}",
     "words": [
       {
         "roman": "turagavāhanaṃ",
@@ -635,7 +635,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "sundarānanam",
@@ -667,7 +667,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "वरगदायुधं स्वामि वेदवर्णितम्",
     "roman": "varagadāyudhaṃ svāmi vedavarṇitam",
-    "english": "{3:O Lord}, {2:whose weapon }{0:is an excellent }{1:mace}, {5:described }{4:in the Vedas},",
+    "english": "{0:a peerless}{1: mace}{2: your weapon,}{3: Lord,}{5: told of}{4: in the Vedas,}",
     "words": [
       {
         "roman": "vara",
@@ -675,15 +675,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "gad",
-        "gloss": "mace; gadā, joined ā + ā"
+        "gloss": "mace"
       },
       {
         "roman": "āyudhaṃ",
-        "gloss": "whose weapon is: accusative"
+        "gloss": "whose weapon is"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "veda",
@@ -691,7 +691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇitam",
-        "gloss": "described: accusative"
+        "gloss": "described"
       }
     ],
     "sourceWords": [
@@ -737,15 +737,15 @@ window.SONG_LINES = {
   "l014": {
     "source": "गुरुकृपाकरं स्वामि कीर्तनप्रियम्",
     "roman": "gurukṛpākaraṃ svāmi kīrtanapriyam",
-    "english": "{0:Bestower of abundant grace}, {1:O Lord}, {2:fond of songs of praise},",
+    "english": "{0:giver of abundant grace,}{1: Lord,}{2: lover of songs of praise,}",
     "words": [
       {
         "roman": "gurukṛpākaraṃ",
-        "gloss": "bestower of abundant grace"
+        "gloss": "giver of abundant grace"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "kīrtanapriyam",
@@ -777,7 +777,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "त्रिभुवनार्चितं स्वामि देवतात्मकम्",
     "roman": "tribhuvanārcitaṃ svāmi devatātmakam",
-    "english": "{3:O Lord}, {2:worshipped }{0:by the three }{1:worlds}, {5:whose nature }{4:is divine},",
+    "english": "{2:Worshipped}{0: by the three}{1: worlds,}{3: Lord,}{4: divine}{5: in your very being,}",
     "words": [
       {
         "roman": "tri",
@@ -785,23 +785,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhuvan",
-        "gloss": "worlds; bhuvana, joined a + a"
+        "gloss": "worlds"
       },
       {
         "roman": "ārcitaṃ",
-        "gloss": "worshipped; arcitam, accusative"
+        "gloss": "worshipped; arcitam"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "devat",
-        "gloss": "divinity; devatā, joined ā + ā"
+        "gloss": "divinity"
       },
       {
         "roman": "ātmakam",
-        "gloss": "whose nature is: accusative"
+        "gloss": "whose nature is"
       }
     ],
     "sourceWords": [
@@ -847,7 +847,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "त्रिनयनं प्रभुं स्वामि दिव्यदेशिकम्",
     "roman": "trinayanaṃ prabhuṃ svāmi divyadeśikam",
-    "english": "{0:Three-eyed} {1:lord}, {2:O Lord}, {3:divine teacher},",
+    "english": "{0:three-eyed}{1: master,}{2: Lord,}{3: divine teacher,}",
     "words": [
       {
         "roman": "trinayanaṃ",
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "divyadeśikam",
@@ -897,7 +897,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "त्रिदशपूजितं स्वामि चिन्तितप्रदम्",
     "roman": "tridaśapūjitaṃ svāmi cintitapradam",
-    "english": "{2:O Lord}, {1:worshipped }{0:by the gods}, {4:giver }{3:of what is wished for},",
+    "english": "{1:honoured}{0: by the gods,}{2: Lord,}{4: giving}{3: what the heart desires,}",
     "words": [
       {
         "roman": "tridaśa",
@@ -905,11 +905,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjitaṃ",
-        "gloss": "worshipped: accusative"
+        "gloss": "worshipped"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "cintita",
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradam",
-        "gloss": "giver: accusative"
+        "gloss": "giver"
       }
     ],
     "sourceWords": [
@@ -957,31 +957,31 @@ window.SONG_LINES = {
   "l018": {
     "source": "भवभयापहं स्वामि भावुकावहम्",
     "roman": "bhavabhayāpahaṃ svāmi bhāvukāvaham",
-    "english": "{3:O Lord}, {2:remover }{1:of fear }{0:of worldly existence}, {5:bringer }{4:of good fortune},",
+    "english": "{2:You who take away}{1: the fear}{0: of birth and death,}{3: Lord,}{5: and bring}{4: good fortune,}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "worldly existence"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "bhay",
-        "gloss": "fear; bhaya, joined a + a"
+        "gloss": "fear"
       },
       {
         "roman": "āpahaṃ",
-        "gloss": "remover; apaham, accusative"
+        "gloss": "remover"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "bhāvuk",
-        "gloss": "good fortune; bhāvuka, joined a + ā"
+        "gloss": "good fortune"
       },
       {
         "roman": "āvaham",
-        "gloss": "bringer: accusative"
+        "gloss": "bringer"
       }
     ],
     "sourceWords": [
@@ -1027,7 +1027,7 @@ window.SONG_LINES = {
   "l019": {
     "source": "भुवनमोहनं स्वामि भूतिभूषणम्",
     "roman": "bhuvanamohanaṃ svāmi bhūtibhūṣaṇam",
-    "english": "{2:O Lord}, {1:enchanter }{0:of the world}, {4:adorned }{3:with sacred ash},",
+    "english": "{1:enchanter}{0: of the world,}{2: Lord,}{3: sacred ash}{4: your jewel,}",
     "words": [
       {
         "roman": "bhuvana",
@@ -1035,11 +1035,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohanaṃ",
-        "gloss": "enchanter: accusative"
+        "gloss": "enchanter"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "bhūti",
@@ -1047,7 +1047,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūṣaṇam",
-        "gloss": "adorned with, whose ornament is: accusative"
+        "gloss": "whose ornament is"
       }
     ],
     "sourceWords": [
@@ -1087,7 +1087,7 @@ window.SONG_LINES = {
   "l020": {
     "source": "धवळवाहनं स्वामि दिव्यवारणम्",
     "roman": "dhavaḷavāhanaṃ svāmi divyavāraṇam",
-    "english": "{2:O Lord}, {1:whose mount }{0:is white}—{3:a divine }{4:elephant},",
+    "english": "{1:riding}{0: on white,}{2: Lord,}{3: on a heavenly}{4: elephant,}",
     "words": [
       {
         "roman": "dhavaḷa",
@@ -1095,11 +1095,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāhanaṃ",
-        "gloss": "whose mount is: accusative"
+        "gloss": "whose mount is"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "divya",
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
   "l021": {
     "source": "कळमृदुस्मितं स्वामि सुन्दराननम्",
     "roman": "kaḷamṛdusmitaṃ svāmi sundarānanam",
-    "english": "{3:O Lord}, {2:whose smile }{0:is sweet }{1:and gentle}, {4:beautiful-}{5:faced},",
+    "english": "{0:Sweet}{1: and gentle}{2: of smile,}{3: Lord,}{4: beautiful}{5: of face,}",
     "words": [
       {
         "roman": "kaḷa",
@@ -1159,19 +1159,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "smitaṃ",
-        "gloss": "whose smile is: accusative"
+        "gloss": "whose smile is"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "sundar",
-        "gloss": "beautiful; sundara, joined a + ā"
+        "gloss": "beautiful"
       },
       {
         "roman": "ānanam",
-        "gloss": "faced, whose face is: accusative"
+        "gloss": "faced, whose face is"
       }
     ],
     "sourceWords": [
@@ -1217,7 +1217,7 @@ window.SONG_LINES = {
   "l022": {
     "source": "कळभकोमलं स्वामि गात्रमोहनम्",
     "roman": "kaḷabhakomalaṃ svāmi gātramohanam",
-    "english": "{1:Tender }{0:as a young elephant}, {2:O Lord}, {4:enchanting }{3:in body},",
+    "english": "{1:tender}{0: as an elephant calf,}{2: Lord,}{4: enchanting}{3: in every limb,}",
     "words": [
       {
         "roman": "kaḷabha",
@@ -1225,11 +1225,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "komalaṃ",
-        "gloss": "tender, soft: accusative"
+        "gloss": "tender, soft"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "gātra",
@@ -1237,7 +1237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohanam",
-        "gloss": "enchanting: accusative"
+        "gloss": "enchanting"
       }
     ],
     "sourceWords": [
@@ -1277,7 +1277,7 @@ window.SONG_LINES = {
   "l023": {
     "source": "कळभकेसरी स्वामि वाजिवाहनम्",
     "roman": "kaḷabhakesarī svāmi vājivāhanam",
-    "english": "{1:O Lord}, {2:whose mounts are }{0:young elephant, lion }{2:and horse},",
+    "english": "{0:with elephant calf, lion}{2: and horse to carry you,}{1: Lord,}",
     "words": [
       {
         "roman": "kaḷabhakesarī",
@@ -1285,7 +1285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "vājivāhanam",
@@ -1317,7 +1317,7 @@ window.SONG_LINES = {
   "l024": {
     "source": "श्रितजनप्रियं स्वामि चिन्तितप्रदम्",
     "roman": "śritajanapriyaṃ svāmi cintitapradam",
-    "english": "{2:Fond }{1:of those }{0:who have sought refuge}, {3:O Lord}, {5:giver }{4:of what is wished for},",
+    "english": "{2:You who love}{1: those}{0: who come for shelter,}{3: Lord,}{5: giving}{4: what the heart desires,}",
     "words": [
       {
         "roman": "śrita",
@@ -1329,11 +1329,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyaṃ",
-        "gloss": "fond of: accusative"
+        "gloss": "fond of"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "cintita",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradam",
-        "gloss": "giver: accusative"
+        "gloss": "giver"
       }
     ],
     "sourceWords": [
@@ -1387,19 +1387,19 @@ window.SONG_LINES = {
   "l025": {
     "source": "श्रुतिविभूषणं स्वामि साधुजीवनम्",
     "roman": "śrutivibhūṣaṇaṃ svāmi sādhujīvanam",
-    "english": "{2:O Lord}, {1:ornament }{0:of sacred revelation}, {4:life }{3:of the good},",
+    "english": "{1:jewel}{0: of the Vedas,}{2: Lord,}{4: life}{3: of the good,}",
     "words": [
       {
         "roman": "śruti",
-        "gloss": "sacred revelation"
+        "gloss": "the Veda, the revealed word"
       },
       {
         "roman": "vibhūṣaṇaṃ",
-        "gloss": "ornament: accusative"
+        "gloss": "ornament"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "sādhu",
@@ -1407,7 +1407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvanam",
-        "gloss": "life: accusative"
+        "gloss": "life"
       }
     ],
     "sourceWords": [
@@ -1447,7 +1447,7 @@ window.SONG_LINES = {
   "l026": {
     "source": "श्रुतिमनोहरं स्वामि गीतलालसम्",
     "roman": "śrutimanoharaṃ svāmi gītalālasam",
-    "english": "{2:O Lord}, {1:delightful }{0:to the ear}, {4:eager }{3:for song},",
+    "english": "{1:enchanting}{0: to the ear,}{2: Lord,}{4: longing}{3: for song,}",
     "words": [
       {
         "roman": "śruti",
@@ -1455,11 +1455,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "manoharaṃ",
-        "gloss": "delightful, heart-captivating: accusative"
+        "gloss": "delightful, heart-captivating"
       },
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "gīta",
@@ -1467,7 +1467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lālasam",
-        "gloss": "eager for: accusative"
+        "gloss": "eager for"
       }
     ],
     "sourceWords": [
@@ -1507,11 +1507,11 @@ window.SONG_LINES = {
   "l027": {
     "source": "स्वामि शरणमय्यप्पा",
     "roman": "svāmi śaraṇam ayyappā",
-    "english": "{0:Lord}, {1:refuge}, {2:Ayyappā}",
+    "english": "{0:Lord,}{1: refuge,}{2: Ayyappā!}",
     "words": [
       {
         "roman": "svāmi",
-        "gloss": "Lord, addressed directly"
+        "gloss": "Lord"
       },
       {
         "roman": "śaraṇam",

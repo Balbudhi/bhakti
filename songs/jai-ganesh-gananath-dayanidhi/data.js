@@ -73,29 +73,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā... jaya gaṇēśa gaṇanā...tha",
-    "english": "{0:Ah... }{1:Victory to }{2:Ganesha, }{3:Master of the Hosts...}",
+    "english": "{0:Ā… }{1:Victory to }{2:Gaṇeśa, }{3:lord of the hosts…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (melodic vocalization / opening exclamation)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇēśa",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanā...tha",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -132,29 +132,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya gaṇēśa gaṇanāthā dayānidhi",
-    "english": "{0:Victory to }{1:Ganesha, }{2:Master of the Hosts, }{3:treasury of compassion,}",
+    "english": "{0:Victory to }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇēśa",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanāthā",
-        "gloss": "O Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānidhi",
-        "gloss": "O ocean of compassion / treasure-house of mercy",
+        "gloss": "treasury of compassion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -197,35 +197,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakala vighana kara dūra hamārē",
-    "english": "{2:Drive }{3:far away }{0:all }{4:our }{1:obstacles.}",
+    "english": "{2:Drive }{3:far away }{0:every }{1:obstacle }{4:of ours.}",
     "words": [
       {
         "roman": "Sakala",
-        "gloss": "all / every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighana",
-        "gloss": "obstacles / impediments",
+        "gloss": "obstacle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make / do (imperative: kara dūra = drive away)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "far / away / distant",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārē",
-        "gloss": "our / of ours",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -268,35 +268,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prathama dharē jō dhyāna tumhārō",
-    "english": "{2:Whoever }{0:first }{1:fixes }{3:their meditation }{4:upon You,}",
+    "english": "{2:Whoever }{1:turns }{3:their thoughts }{0:first }{4:to you,}",
     "words": [
       {
         "roman": "Prathama",
-        "gloss": "first / before all else",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharē",
-        "gloss": "holds / focuses / places",
+        "gloss": "holds, fixes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever / whosoever",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārō",
-        "gloss": "Your / upon You",
+        "gloss": "of you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -333,29 +333,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tinakē pūraṇa kāraja sārē",
-    "english": "{3:all }{0:their }{2:endeavors }{1:are fulfilled.}",
+    "english": "{3:every }{2:work }{0:of theirs }{1:is fulfilled.}",
     "words": [
       {
         "roman": "Tinakē",
-        "gloss": "their / of those people",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūraṇa",
-        "gloss": "fulfilled / complete",
+        "gloss": "fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāraja",
-        "gloss": "tasks / works / endeavors",
+        "gloss": "work, task",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārē",
-        "gloss": "all / entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -386,23 +386,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya gaṇēśa gaṇanā...tha",
-    "english": "{0:Victory to }{1:Ganesha, }{2:Master of the Hosts...}",
+    "english": "{0:Victory to }{1:Gaṇeśa, }{2:lord of the hosts…}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇēśa",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanā...tha",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,23 +433,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lambōdara gajavadana manōharā",
-    "english": "{0:O large-bellied, }{1:elephant-faced, }{2:enchanting one,}",
+    "english": "{0:Great-bellied, }{1:elephant-faced, }{2:stealer of hearts,}",
     "words": [
       {
         "roman": "Lambōdara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "great-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manōharā",
-        "gloss": "captivating / beautiful / enchanting",
+        "gloss": "stealing the heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -474,17 +474,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lambōdara... ā...",
-    "english": "{0:O large-bellied Lord... }{1:ah... }",
+    "english": "{0:Great-bellied one… }{1:ā…}",
     "words": [
       {
         "roman": "Lambōdara...",
-        "gloss": "large-bellied Lord (melodically prolonged)",
+        "gloss": "great-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah (melodic vocalization)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -521,11 +521,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kara triśūla paraśu varadhārē",
-    "english": "{0:With }{1:a trident }{2:and axe }{0:in hand, }{3:bearing boons,}",
+    "english": "{0:in your hands }{1:a trident, }{2:an axe }{3:and the gift of boons.}",
     "words": [
       {
         "roman": "Kara",
-        "gloss": "in His hands",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -543,7 +543,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varadhārē",
-        "gloss": "bearing boons / holding the boon-bestowing gesture",
+        "gloss": "holding out boons",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -586,17 +586,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṛddhi siddhi dō'u caṁvara ḍulāvēṁ",
-    "english": "{2:Both }{0:Riddhi }{1:and Siddhi }{4:wave }{3:the fly-whisks,}",
+    "english": "{0:Ṛddhi }{1:and Siddhi }{2:both }{4:wave }{3:their whisks,}",
     "words": [
       {
         "roman": "Ṛddhi",
-        "gloss": "prosperity and growth; Ṛddhi",
+        "gloss": "prosperity; Gaṇeśa’s wife; Ṛddhi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual attainment and perfection; Siddhi",
+        "gloss": "success; Gaṇeśa’s wife; Siddhi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -608,13 +608,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṁvara",
-        "gloss": "ceremonial fly-whisks (yak-tail fans)",
+        "gloss": "ceremonial fly-whisks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍulāvēṁ",
-        "gloss": "wave / swing gently",
+        "gloss": "wave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -651,29 +651,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūṣaka vāhana parama sukhārē",
-    "english": "{0:With the mouse }{1:as Your mount, }{3:bestowing }{2:supreme }{3:joy.}",
+    "english": "{0:a mouse }{1:is your mount, }{2:the highest }{3:joy is yours to give.}",
     "words": [
       {
         "roman": "Mūṣaka",
-        "gloss": "mouse / rat",
+        "gloss": "mouse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāhana",
-        "gloss": "mount / vehicle",
+        "gloss": "mount",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "supreme / highest",
+        "gloss": "highest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhārē",
-        "gloss": "blissful / joyful / giver of great delight",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -716,35 +716,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Brahmādika sura dhyāvata mana mēṁ",
-    "english": "{1:The gods }{0:headed by Brahma }{2:meditate }{4:within }{3:their minds,}",
+    "english": "{0:Brahmā }{1:and the gods }{2:hold you }{4:in }{3:their minds,}",
     "words": [
       {
         "roman": "Brahmādika",
-        "gloss": "Brahma and others / celestials headed by Brahma",
+        "gloss": "Brahmā and the other great gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāvata",
-        "gloss": "meditate upon / contemplate",
+        "gloss": "meditate on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in / within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -799,47 +799,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Brahmādika... ā... brahmādika sura dhyāvata mana mēṁ",
-    "english": "{0:Headed by Brahma... }{1:ah... }{3:the gods }{2:headed by Brahma }{4:meditate }{6:within }{5:their minds,}",
+    "english": "{0:Brahmā and the gods… }{1:ā… }{2:Brahmā }{3:and the gods }{4:hold you }{6:in }{5:their minds,}",
     "words": [
       {
         "roman": "Brahmādika...",
-        "gloss": "beginning with Brahma (melodically extended)",
+        "gloss": "Brahmā and the other great gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah (melodic vocalization)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmādika",
-        "gloss": "Brahmā, the Creator, and the other gods",
+        "gloss": "Brahmā and the other great gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāvata",
-        "gloss": "meditate upon / contemplate",
+        "gloss": "meditate on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in / within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -882,17 +882,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṛṣi munigaṇa saba dāsa tumhārē",
-    "english": "{2:All }{0:seers }{1:and assemblies of sages }{4:are Your }{3:servants.}",
+    "english": "{0:the seers }{1:and the bands of sages }{2:are all }{4:your }{3:servants.}",
     "words": [
       {
         "roman": "Ṛṣi",
-        "gloss": "seers / sages",
+        "gloss": "seers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "munigaṇa",
-        "gloss": "assemblies of ascetics / silent sages",
+        "gloss": "bands of sages",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -904,13 +904,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsa",
-        "gloss": "servants / humble devotees",
+        "gloss": "servants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārē",
-        "gloss": "Your / of Yours",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -947,29 +947,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Muktānanda sahāya karō Prabhu",
-    "english": "{3:O Lord, }{2:grant }{1:aid }{0:to Muktanand,}",
+    "english": "{3:Lord, }{2:come }{1:to the help }{0:of Muktānanda;}",
     "words": [
       {
         "roman": "Muktānanda",
-        "gloss": "to Muktānanda, the supplicant named here",
+        "gloss": "joy of the freed; poet of this song; Muktānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāya",
-        "gloss": "aid / help / assistance",
+        "gloss": "help",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karō",
-        "gloss": "grant / do / render",
+        "gloss": "do, give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Prabhu",
-        "gloss": "O Lord / sovereign master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1007,17 +1007,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakta janana kē tuma rakhavārē",
-    "english": "{3:You }{4:are the protector }{2:of }{0,1:the devotees.}",
+    "english": "{3:you }{4:are the guardian }{2:of }{0,1:all who love you.}",
     "words": [
       {
         "roman": "Bhakta",
-        "gloss": "devotee / devoted",
+        "gloss": "devoted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janana",
-        "gloss": "people / devotees (plural)",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1029,13 +1029,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuma",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhavārē",
-        "gloss": "protector / guardian / preserver",
+        "gloss": "guardian",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1054,11 +1054,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaṇanā...tha",
-    "english": "{0:Master of the Hosts...}",
+    "english": "{0:Lord of the hosts…}",
     "words": [
       {
         "roman": "Gaṇanā...tha",
-        "gloss": "O master of the celestial attendants (fading melodic call)",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }

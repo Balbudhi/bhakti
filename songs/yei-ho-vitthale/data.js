@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktajanavatsal",
-    "english": "{2:Loving }{0,1:toward your devotees}.",
+    "english": "{2:Tender}{0,1: to your devotees!}",
     "words": [
       {
         "roman": "bhakta",
@@ -119,11 +119,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yeī vo viṭṭhale",
-    "english": "{0:Come}, {1:O} {2:Viṭṭhal}.",
+    "english": "{0:Come,}{1: O}{2: Mother Viṭṭhal!}",
     "words": [
       {
         "roman": "yeī",
-        "gloss": "come; imperative"
+        "gloss": "come"
       },
       {
         "roman": "vo",
@@ -131,7 +131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhale",
-        "gloss": "Mother; Lord of Paṇḍharpur; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur, called here as a mother; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -149,11 +149,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karuṇākalloḷe",
-    "english": "{0:Surging with compassion}—",
+    "english": "{0:Wave upon wave of mercy,}",
     "words": [
       {
         "roman": "karuṇākalloḷe",
-        "gloss": "surging with compassion; feminine address"
+        "gloss": "she in whom mercy surges in waves"
       }
     ],
     "nameTable": false,
@@ -171,11 +171,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāṇḍuraṅge",
-    "english": "{0:O Pāṇḍuraṅga}.",
+    "english": "{0:Mother Pāṇḍuraṅga!}",
     "words": [
       {
         "roman": "pāṇḍuraṅge",
-        "gloss": "Mother; Pāṇḍuraṅga, Viṭṭhala"
+        "gloss": "the pale-hued Lord, called here as a mother; Pāṇḍuraṅga; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -199,7 +199,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sajal jaladhadhar",
-    "english": "{0:A rain-laden} {1:cloud}.",
+    "english": "{0:Rain-laden}{1: cloud,}",
     "words": [
       {
         "roman": "sajal",
@@ -231,11 +231,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pītāṃbar paridhān",
-    "english": "{1:Clothed in} {0:yellow}.",
+    "english": "{1:clothed in}{0: yellow silk,}",
     "words": [
       {
         "roman": "pītāṃbar",
-        "gloss": "yellow garment"
+        "gloss": "yellow silk garment"
       },
       {
         "roman": "paridhān",
@@ -257,11 +257,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pītāṃbar",
-    "english": "{0:Yellow garment}—",
+    "english": "{0:Yellow silk…}",
     "words": [
       {
         "roman": "pītāṃbar",
-        "gloss": "yellow garment"
+        "gloss": "yellow silk garment"
       }
     ],
     "nameTable": false,
@@ -279,11 +279,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "keśīrāje",
-    "english": "{0:O Keśirāja}.",
+    "english": "{0:Mother Keśirāja!}",
     "words": [
       {
         "roman": "keśīrāje",
-        "gloss": "Divine Lord; Keśirāja; Viṣṇu/Kṛṣṇa"
+        "gloss": "the long-haired Lord, called here as a mother; Keśirāja; Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -313,11 +313,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yeī vo yeī",
-    "english": "{0:Come}, {1:O}, {2:come}.",
+    "english": "{0:Come,}{1: O}{2: come!}",
     "words": [
       {
         "roman": "yeī",
-        "gloss": "come; imperative"
+        "gloss": "come"
       },
       {
         "roman": "vo",
@@ -325,7 +325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yeī",
-        "gloss": "come; imperative"
+        "gloss": "come"
       }
     ],
     "nameTable": false,
@@ -349,7 +349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe",
-    "english": "{0:Nāmā} {1:says}:",
+    "english": "{0:Nāmā}{1: says:}",
     "words": [
       {
         "roman": "nāmā",
@@ -399,7 +399,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe tū viśvācī jananī",
-    "english": "{0:Nāmā} {1:says}: {2:you} are {4:the mother} {3:of the universe},",
+    "english": "{0:Nāmā}{1: says:}{2: you are}{4: the mother}{3: of the universe,}",
     "words": [
       {
         "roman": "nāmā",
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṣīrābdhī nivāsinī jagadambe",
-    "english": "{2:O mother of the world}, {1:dwelling} {0:in the ocean of milk}.",
+    "english": "{1:who dwells}{0: in the ocean of milk,}{2: Mother of the world.}",
     "words": [
       {
         "roman": "kṣīrābdhī",
@@ -479,11 +479,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal",
-    "english": "{0:Viṭṭhal}.",
+    "english": "{0:Viṭṭhal!}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Mother; Lord of Paṇḍharpur; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur, called here as a mother; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -501,11 +501,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhalā",
-    "english": "{0:O Viṭṭhal}.",
+    "english": "{0:O Viṭṭhal!}",
     "words": [
       {
         "roman": "viṭṭhalā",
-        "gloss": "Mother; Lord of Paṇḍharpur; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur, called here as a mother; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -759,10 +759,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 632.067,
-    "end": 648.0
+    "end": 648
   },
   {
-    "start": 648.0,
+    "start": 648,
     "end": 716.2
   },
   {

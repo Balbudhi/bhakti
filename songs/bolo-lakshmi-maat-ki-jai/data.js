@@ -86,17 +86,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bolo Lakṣmī māt kī jay!",
-    "english": "{0:Proclaim }{3,4:victory to }{2:Mother }{1:Lakshmi!}",
+    "english": "{0:Call out: }{3,4:victory to }{2:Mother }{1:Lakṣmī!}",
     "words": [
       {
         "roman": "Bolo",
-        "gloss": "speak, utter, say",
+        "gloss": "call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "goddess of fortune and flourishing; consort of Viṣṇu; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -114,7 +114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay!",
-        "gloss": "victory!, hail!, glory!",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -151,11 +151,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bolo Mahālakṣmī kī jay!",
-    "english": "{0:Proclaim }{2,3:victory to }{1:Mahalakshmi!}",
+    "english": "{0:Call out: }{2,3:victory to }{1:Mahālakṣmī!}",
     "words": [
       {
         "roman": "Bolo",
-        "gloss": "speak, utter, say",
+        "gloss": "call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -173,7 +173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay!",
-        "gloss": "victory!, glory!",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -228,17 +228,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jay Lakṣmī mātā, maiyā jay Lakṣmī mātā",
-    "english": "{0:Victory to }{2:Mother }{1:Lakshmi, }{3:Mother, }{4:victory to }{6:Mother }{5:Lakshmi,}",
+    "english": "{0:Victory to }{2:Mother }{1:Lakṣmī, }{3:Mother, }{4:victory to }{6:Mother }{5:Lakṣmī!}",
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory, glory, hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "goddess of fortune and flourishing; consort of Viṣṇu; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,19 +250,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate vocative)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory, glory, hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "goddess of fortune and flourishing; consort of Viṣṇu; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -299,23 +299,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumko nisadin sevat,",
-    "english": "{1:Day and night }{2:they serve }{0:You, }",
+    "english": "{1:Day and night }{2:they serve }{0:You:}",
     "words": [
       {
         "roman": "Tumko",
-        "gloss": "to You",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nisadin",
-        "gloss": "day and night, night and day, constantly",
+        "gloss": "day and night",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevat,",
-        "gloss": "serve, worship, attend upon",
+        "gloss": "serve; worship",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -346,7 +346,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har Viṣṇu vidhātā",
-    "english": "{0:Hara, }{1:Vishnu, }{2:and the Creator,}",
+    "english": "{0:Hara, }{1:Viṣṇu }{2:and the Creator.}",
     "words": [
       {
         "roman": "Har",
@@ -399,23 +399,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jay jay Lakṣmī mātā",
-    "english": "{0:Victory, }{1:victory to }{3:Mother }{2:Lakshmi.}",
+    "english": "{0:Victory, }{1:victory to }{3:Mother }{2:Lakṣmī!}",
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory, glory, hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory, glory, hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "goddess of fortune and flourishing; consort of Viṣṇu; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -488,7 +488,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Umā Ramā Brahmāṇī, tū hī jag kī hai mātā",
-    "english": "{0:Umā, }{1:Ramā, }{2:Brahmāṇī—}{3:You }{4:alone }{7:are }{8:the Mother }{5,6:of the universe,}",
+    "english": "{0:Umā, }{1:Ramā, }{2:Brahmāṇī: }{3:You }{4:alone }{7:are }{8:the Mother }{5,6:of the world,}",
     "words": [
       {
         "roman": "Umā",
@@ -504,13 +504,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Brahmāṇī,",
-        "gloss": "feminine creative power of Brahmā; Brahmāṇī",
+        "gloss": "feminine creative power of Brahmā; his consort",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "You (intimate second-person singular)",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -522,7 +522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jag",
-        "gloss": "world, universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -595,11 +595,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā tū hī jag kī hai mātā",
-    "english": "{0:Mother, }{1:You }{2:alone }{5:are }{6:the Mother }{3,4:of the universe,}",
+    "english": "{0:Mother, }{1:You }{2:alone }{5:are }{6:the Mother }{3,4:of the world.}",
     "words": [
       {
         "roman": "Maiyā",
-        "gloss": "Mother (affectionate vocative)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -617,7 +617,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jag",
-        "gloss": "world, universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -666,23 +666,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūrya Candramā dhyāvat,",
-    "english": "{0:The Sun }{1:and Moon }{2:meditate upon You, }",
+    "english": "{0:The Sun }{1:and the Moon }{2:hold You in their thoughts,}",
     "words": [
       {
         "roman": "Sūrya",
-        "gloss": "sun; Solar Deity; Sūrya",
+        "gloss": "the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Candramā",
-        "gloss": "moon; Lunar Deity; Candra",
+        "gloss": "the Moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāvat,",
-        "gloss": "meditate upon, contemplate in worship",
+        "gloss": "hold in thought; meditate upon",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -713,23 +713,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nārad ṛṣi gātā",
-    "english": "{1:Sage }{0:Narada }{2:sings.}",
+    "english": "{0:Nārada }{1:the sage }{2:sings to You.}",
     "words": [
       {
         "roman": "Nārad",
-        "gloss": "the divine celestial sage",
+        "gloss": "the wandering heavenly sage; Nārada",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṛṣi",
-        "gloss": "seer, sage",
+        "gloss": "sage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gātā",
-        "gloss": "sings, chants praises",
+        "gloss": "sings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -778,7 +778,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Durgā rūp nirañjan, sukh sampati dātā",
-    "english": "{2:Immaculate }{1:in the form of }{0:Durga, }{5:giver of }{3:joy }{4:and prosperity,}",
+    "english": "{2:Spotless One }{1:in the form of }{0:Durgā, }{5:giver of }{3:joy }{4:and plenty,}",
     "words": [
       {
         "roman": "Durgā",
@@ -788,31 +788,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūp",
-        "gloss": "form, manifestation",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirañjan,",
-        "gloss": "taintless, immaculate, stainless, free from worldly stain",
+        "gloss": "spotless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness, joy, peace",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sampati",
-        "gloss": "wealth, prosperity, spiritual abundance",
+        "gloss": "plenty; wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver, bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -849,7 +849,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā sukh sampati dātā",
-    "english": "{0:Mother, }{3:giver of }{1:joy }{2:and prosperity,}",
+    "english": "{0:Mother, }{3:giver of }{1:joy }{2:and plenty,}",
     "words": [
       {
         "roman": "Maiyā",
@@ -859,19 +859,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukh",
-        "gloss": "happiness, joy",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sampati",
-        "gloss": "wealth, prosperity",
+        "gloss": "plenty; wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver, bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -908,7 +908,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jo koī tumko dhyāvat,",
-    "english": "{0,1:Whoever }{3:meditates upon }{2:You, }",
+    "english": "{0,1:whoever }{3:turns their thoughts }{2:to You}",
     "words": [
       {
         "roman": "Jo",
@@ -918,19 +918,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "anyone, someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumko",
-        "gloss": "upon You",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāvat,",
-        "gloss": "meditates, contemplates in devotion",
+        "gloss": "hold in thought; meditate upon",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -961,23 +961,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṛddhi siddhi pātā",
-    "english": "{2:obtains }{0:prosperity }{1:and spiritual mastery.}",
+    "english": "{2:finds }{0:prosperity }{1:and spiritual power.}",
     "words": [
       {
         "roman": "Ṛddhi",
-        "gloss": "Riddhi (prosperity, abundance, spiritual increase)",
+        "gloss": "prosperity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "accomplishment, spiritual attainment, mastery",
+        "gloss": "spiritual power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātā",
-        "gloss": "obtains, receives, attains",
+        "gloss": "finds; receives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū hī pātāl basantī, tū hī śubhadātā",
-    "english": "{0:You }{1:alone }{3:dwell in }{2:the netherworld, }{4:You }{5:alone }{6:are the bestower of auspiciousness,}",
+    "english": "{0:You }{1:alone }{3:dwell in }{2:the world below, }{4:You }{5:alone }{6:give good fortune,}",
     "words": [
       {
         "roman": "Tū",
@@ -1042,19 +1042,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone, indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātāl",
-        "gloss": "in the netherworld, nether realm",
+        "gloss": "the netherworld",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basantī,",
-        "gloss": "dwelling, residing, resident (feminine)",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1066,13 +1066,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone, indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śubhadātā",
-        "gloss": "bestower of auspiciousness, giver of good fortune",
+        "gloss": "giver of good fortune",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1109,7 +1109,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā tū hī śubhadātā",
-    "english": "{0:Mother, }{1:You }{2:alone }{3:are the bestower of auspiciousness,}",
+    "english": "{0:Mother, }{1:You }{2:alone }{3:give good fortune,}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1125,13 +1125,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone, indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śubhadātā",
-        "gloss": "bestower of auspiciousness",
+        "gloss": "giver of good fortune",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1162,7 +1162,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karma prabhāv prakāśinī,",
-    "english": "{2:Revealer of }{1:the power of }{0:deeds and their consequences, }",
+    "english": "{2:You who bring to light }{1:the power }{0:of our deeds,}",
     "words": [
       {
         "roman": "Karma",
@@ -1172,13 +1172,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāv",
-        "gloss": "power, efficacy, influence",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāśinī,",
-        "gloss": "illuminator, revealer, one who manifests (feminine)",
+        "gloss": "one who reveals",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1209,23 +1209,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaganidhi kī trātā",
-    "english": "{2:protectress }{1:of }{0:the treasure of the universe.}",
+    "english": "{2:who save us }{1:from }{0:the ocean of the world.}",
     "words": [
       {
         "roman": "Jaganidhi",
-        "gloss": "treasure of the universe",
+        "gloss": "ocean of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of",
+        "gloss": "of; from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "trātā",
-        "gloss": "protectress, savior, guardian",
+        "gloss": "saviour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1286,35 +1286,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jis ghar thāro vāso, tehi meṁ guṇ ātā",
-    "english": "{6:Virtue }{7:enters }{4,5:that }{1:home }{0:where }{2,3:you dwell,}",
+    "english": "{0:Whatever }{1:house }{2:You }{3:make Your home, }{6:goodness }{7:enters }{4,5:there,}",
     "words": [
       {
         "roman": "Jis",
-        "gloss": "which, whichever (oblique relative)",
+        "gloss": "whichever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghar",
-        "gloss": "house, home",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāro",
-        "gloss": "Your (Rajasthani/Braj possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāso,",
-        "gloss": "dwelling, residence, abode",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tehi",
-        "gloss": "that (oblique correlative demonstrative)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,13 +1326,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "virtue; good quality",
+        "gloss": "virtue; goodness",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "ātā",
-        "gloss": "enters, comes, arrives",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1375,7 +1375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā tehi meṁ guṇ ātā",
-    "english": "{0:Mother, }{3:virtue }{4:enters }{1,2:that home,}",
+    "english": "{0:Mother, }{3:goodness }{4:enters }{1,2:there;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1397,13 +1397,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "virtue; good quality",
+        "gloss": "virtue; goodness",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "ātā",
-        "gloss": "enters, comes",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kar na sake sohī kar le,",
-    "english": "{3:Even what }{2:one }{1:could not }{0:do, }{4,5:one accomplishes; }",
+    "english": "{3:the very thing }{2:one could }{1:not }{0:do }{4,5:gets done,}",
     "words": [
       {
         "roman": "Kar",
@@ -1468,13 +1468,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sake",
-        "gloss": "could, can (potential auxiliary)",
+        "gloss": "could, can",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sohī",
-        "gloss": "that very thing, the impossible deed itself",
+        "gloss": "that very thing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1486,7 +1486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "le,",
-        "gloss": "takes, accomplishes (completive/reflexive light verb)",
+        "gloss": "brings it about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1517,7 +1517,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man nahīṁ bharapātā",
-    "english": "{0:the heart }{1:never }{2:has enough.}",
+    "english": "{0:and the heart }{1:never }{2:has its fill.}",
     "words": [
       {
         "roman": "Man",
@@ -1533,7 +1533,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharapātā",
-        "gloss": "is satisfied, is filled, reaches satiety",
+        "gloss": "has its fill",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1600,7 +1600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum bin yajña na hove, vastra na koī pātā",
-    "english": "{1:Without }{0:You }{3:no }{2:sacred ritual }{4:takes place, }{6:no }{7:one }{8:receives }{5:clothing,}",
+    "english": "{1:Without }{0:You }{3:no }{2:sacred rite }{4:takes place, }{6:no }{7:one }{8:has }{5:clothes to wear,}",
     "words": [
       {
         "roman": "Tum",
@@ -1616,7 +1616,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yajña",
-        "gloss": "sacred ritual, Vedic sacrifice, offering",
+        "gloss": "sacred rite; fire offering",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1628,13 +1628,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove,",
-        "gloss": "happens, can occur, takes place",
+        "gloss": "takes place",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vastra",
-        "gloss": "clothing, garment, cloth",
+        "gloss": "clothes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1646,13 +1646,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "anyone, someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātā",
-        "gloss": "receives, obtains",
+        "gloss": "finds; receives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1695,7 +1695,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā vastra na koī pātā",
-    "english": "{0:Mother, }{2:no }{3:one }{4:receives }{1:clothing,}",
+    "english": "{0:Mother, }{2:no }{3:one }{4:has }{1:clothes to wear;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1705,7 +1705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vastra",
-        "gloss": "clothing, garment",
+        "gloss": "clothes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1723,7 +1723,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pātā",
-        "gloss": "receives, obtains",
+        "gloss": "finds; receives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1760,29 +1760,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Khān pān ko vaibhav,",
-    "english": "{3:The abundance }{2:of }{0:food }{1:and drink, }",
+    "english": "{3:the plenty }{2:of }{0:food }{1:and drink,}",
     "words": [
       {
         "roman": "Khān",
-        "gloss": "food, eating",
+        "gloss": "food",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pān",
-        "gloss": "drink, drinking",
+        "gloss": "drink",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of (Braj/dialectal possessive)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaibhav,",
-        "gloss": "abundance, splendor, bounty",
+        "gloss": "plenty; splendour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1819,7 +1819,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum bin ko dātā",
-    "english": "{1:without }{0:You, }{2:who }{3:is the giver?}",
+    "english": "{1:without }{0:You, }{2:who }{3:would give it?}",
     "words": [
       {
         "roman": "Tum",
@@ -1835,13 +1835,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "who (interrogative pronoun, Braj/dialectal)",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver, bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1890,23 +1890,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śubh guṇ sundar muktā, Kṣīranidhi jātā",
-    "english": "{2:A beautiful }{3:pearl }{0:of auspicious }{1:virtues, }{5:born of }{4:the Ocean of Milk,}",
+    "english": "{2:Lovely }{3:pearl }{0:of all good }{1:virtues, }{5:born of }{4:the Ocean of Milk,}",
     "words": [
       {
         "roman": "Śubh",
-        "gloss": "auspicious, good",
+        "gloss": "good; auspicious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇ",
-        "gloss": "virtue; good quality",
+        "gloss": "virtue; goodness",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "sundar",
-        "gloss": "beautiful, lovely",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1918,13 +1918,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kṣīranidhi",
-        "gloss": "Ocean of Milk (the primordial ocean from which Lakshmi emerged)",
+        "gloss": "Ocean of Milk, from which Lakṣmī rose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātā",
-        "gloss": "born of, daughter of, emerged from",
+        "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1965,13 +1965,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kṣīranidhi",
-        "gloss": "Ocean of Milk",
+        "gloss": "Ocean of Milk, from which Lakṣmī rose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātā",
-        "gloss": "born of, daughter of",
+        "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2002,11 +2002,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ratna caturdaś toko,",
-    "english": "{1:The fourteen }{0:jewels, }{2:beside You—}",
+    "english": "{1:the fourteen }{0:jewels }{2:beside You:}",
     "words": [
       {
         "roman": "Ratna",
-        "gloss": "gems, jewels, precious treasures",
+        "gloss": "jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2018,7 +2018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toko,",
-        "gloss": "You; object of the comparison completed by pātā in the next line",
+        "gloss": "You; beside You",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2049,11 +2049,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koī nahīṁ pātā",
-    "english": "{0,1:not one }{2:measures up.}",
+    "english": "{0,1:not one }{2:can compare.}",
     "words": [
       {
         "roman": "Koī",
-        "gloss": "anyone, someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2065,7 +2065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pātā",
-        "gloss": "equals; measures up to (here, to Lakṣmī)",
+        "gloss": "measures up; compares",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2126,7 +2126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ye āratī Lakṣmī jī kī, jo koī gātā",
-    "english": "{5,6:For whoever }{7:sings }{0:this }{1:hymn of worship }{4:of }{3:revered }{2:Lakṣmī,}",
+    "english": "{5,6:Whoever }{7:sings }{0:this }{1:āratī }{4:of }{3:dear }{2:Lakṣmī,}",
     "words": [
       {
         "roman": "Ye",
@@ -2136,19 +2136,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "hymn sung during worship with lights",
+        "gloss": "hymn sung while waving the lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Lakṣmī",
-        "gloss": "goddess of flourishing and fortune",
+        "gloss": "goddess of fortune and flourishing; consort of Viṣṇu; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered, venerable (honorific particle)",
+        "gloss": "revered; dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2172,7 +2172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gātā",
-        "gloss": "sings, chants",
+        "gloss": "sings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2209,7 +2209,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā jo koī gātā",
-    "english": "{0:Mother, }{1,2:for whoever }{3:sings,}",
+    "english": "{0:Mother, }{1,2:whoever }{3:sings it,}",
     "words": [
       {
         "roman": "Maiyā",
@@ -2231,7 +2231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gātā",
-        "gloss": "sings, chants",
+        "gloss": "sings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2268,29 +2268,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ur ānand ati umaṛe,",
-    "english": "{2:Immense }{1:bliss }{3:surges }{0:in the heart; }",
+    "english": "{2:great }{1:joy }{3:wells up }{0:in their heart,}",
     "words": [
       {
         "roman": "Ur",
-        "gloss": "in the heart, heart, chest",
+        "gloss": "in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānand",
-        "gloss": "bliss, joy, spiritual delight",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "greatly, exceedingly, intensely",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "umaṛe,",
-        "gloss": "wells up, surges, overflows",
+        "gloss": "wells up; overflows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2321,23 +2321,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pār utar jātā",
-    "english": "{1,2:they cross over }{0:to the other shore.}",
+    "english": "{1,2:and they cross over }{0:to the far shore.}",
     "words": [
       {
         "roman": "Pār",
-        "gloss": "across, to the other shore",
+        "gloss": "far shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utar",
-        "gloss": "cross, descend, alight",
+        "gloss": "cross over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātā",
-        "gloss": "goes, is ferried (completive/habitual auxiliary)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }

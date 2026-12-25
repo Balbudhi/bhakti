@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhikṣā de de māī",
-    "english": "{0,1,2:Give alms, }{3:Mother}",
+    "english": "{0,1,2:Give alms, }{3:mother!}",
     "words": [
       {
         "roman": "bhikṣā",
@@ -82,13 +82,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give (compound auxiliary completing the act of giving)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māī",
-        "gloss": "mother (respectful address to the householder woman)",
+        "gloss": "mother, said to the woman of the house",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere dvār pe calkar āyā śiraḍī vālā sāīṁ",
-    "english": "{7:Sai }{6:of }{5:Shirdi }{4:has come }{3:walking }{0,1,2:to your doorstep}",
+    "english": "{2:To }{0:your }{1:door, }{3:on foot, }{4:has come }{7:Sāī }{6:of }{5:Śirḍī.}",
     "words": [
       {
         "roman": "tere",
@@ -159,43 +159,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvār",
-        "gloss": "doorstep; door",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "at; upon",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calkar",
-        "gloss": "having walked; on foot",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "has come; arrived",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi (place name)",
+        "gloss": "village in Mahārāṣṭra; Sāī Bābā’s home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālā",
-        "gloss": "one of; belonging to",
+        "gloss": "of, belonging to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -250,29 +250,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cimaṭā kaṭorā saṭkā lekar bhikṣā māṅgne āye",
-    "english": "{3:Carrying }{0:tongs, }{1:bowl, }{2:and staff, }{6:he has come }{5:to ask for }{4:alms}",
+    "english": "{3:With }{0:tongs }{1:and bowl }{2:and stick }{6:he has come }{5:to ask for }{4:alms;}",
     "words": [
       {
         "roman": "cimaṭā",
-        "gloss": "fire-tongs (mendicant's iron tongs)",
+        "gloss": "fire-tongs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭorā",
-        "gloss": "bowl (begging bowl)",
+        "gloss": "bowl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṭkā",
-        "gloss": "short wooden staff; baton",
+        "gloss": "short stick",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lekar",
-        "gloss": "taking; carrying; holding",
+        "gloss": "carrying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -284,13 +284,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṅgne",
-        "gloss": "to ask for; to beg",
+        "gloss": "to ask for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "has come (honorific)",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū de nā de phir bhī sāīṁ",
-    "english": "{0,1:Whether you give }{2,3:or not, }{6:Sai }{4,5:still}",
+    "english": "{0:whether you }{1:give }{2:or don’t }{3:give, }{4,5:even then }{6:Sāī}",
     "words": [
       {
         "roman": "tū",
@@ -373,19 +373,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "phir",
-        "gloss": "then; still",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even; also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,23 +416,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āśīṣ dekar jāyeṁ",
-    "english": "{2:Departs }{1:after giving }{0:a blessing}",
+    "english": "{1:will give }{0:his blessing }{2:as he goes.}",
     "words": [
       {
         "roman": "āśīṣ",
-        "gloss": "blessing; benediction",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekar",
-        "gloss": "having given; giving",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyeṁ",
-        "gloss": "departs; goes (honorific)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "de de bhikṣā usko sāīṁ das paṭ kar lauṭāye",
-    "english": "{0,1:Give }{2:alms }{3:to him, }{4:Sai }{8:returns it }{5,6,7:tenfold}",
+    "english": "{0,1:Give }{3:him }{2:alms, }{4:Sāī }{8:gives it back }{5:ten }{6,7:times over;}",
     "words": [
       {
         "roman": "de",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give (compound auxiliary completing the act of giving)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -527,7 +527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -539,19 +539,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭ",
-        "gloss": "fold; times; multiplicity",
+        "gloss": "times over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "having made; making",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lauṭāye",
-        "gloss": "returns; gives back",
+        "gloss": "gives back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā bhī de to har pal sāīṁ",
-    "english": "{0,1,2:Even if one does not give, }{3:then }{4,5:at every moment }{6:Sai}",
+    "english": "{1:even }{0,2:if nothing is given, }{3:still }{4:every }{5:moment }{6:Sāī}",
     "words": [
       {
         "roman": "nā",
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "gives",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -677,23 +677,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uskā bhār uṭhāye",
-    "english": "{2:Carries }{0:their }{1:burden}",
+    "english": "{2:carries }{0:that person’s }{1:burden.}",
     "words": [
       {
         "roman": "uskā",
-        "gloss": "his; her; their (that person's)",
+        "gloss": "his",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhār",
-        "gloss": "burden; weight; responsibility",
+        "gloss": "burden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhāye",
-        "gloss": "lifts; carries; shoulders",
+        "gloss": "lifts and carries",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -760,29 +760,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dān dharm se moh hai ghaṭtā yah batlāne āye",
-    "english": "{2:Through }{0:charity }{1:and righteous conduct, }{3:deluded attachment }{4,5:diminishes; }{8:he has come }{7:to teach }{6:this}",
+    "english": "{2:By }{0:giving }{1:and right living, }{3:infatuation }{4,5:shrinks: }{6:this }{8:he has come }{7:to tell.}",
     "words": [
       {
         "roman": "dān",
-        "gloss": "charity; giving",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharm",
-        "gloss": "righteous conduct",
+        "gloss": "right living",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by; through",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "moh",
-        "gloss": "deluded attachment; infatuated clinging to worldly things, diminished here through charity and righteous conduct",
+        "gloss": "infatuation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -794,25 +794,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṭtā",
-        "gloss": "decreasing; diminishing",
+        "gloss": "shrinking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yah",
-        "gloss": "this (truth/teaching)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "batlāne",
-        "gloss": "to explain; to teach; to show",
+        "gloss": "to tell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "has come (honorific)",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -855,35 +855,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ek iśārā ho jāye uskā",
-    "english": "{4:If he }{2,3:makes }{0:a single }{1:gesture},",
+    "english": "{2,3:Let there be }{0:one }{1:sign }{4:from him}",
     "words": [
       {
         "roman": "ek",
-        "gloss": "one; a single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iśārā",
-        "gloss": "gesture; sign; indication",
+        "gloss": "sign",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; occur",
+        "gloss": "be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāye",
-        "gloss": "happens (compound auxiliary)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uskā",
-        "gloss": "his (of Sai)",
+        "gloss": "his",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -926,17 +926,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav se tū tar jāye",
-    "english": "{2:You }{3,4:would cross over }{1:from }{0:worldly existence}",
+    "english": "{2:and you }{3,4:cross over }{0,1:this world.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence; the ocean of conditioned becoming",
+        "gloss": "this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; across",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -948,13 +948,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tar",
-        "gloss": "cross over; swim across; be delivered",
+        "gloss": "crossing over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāye",
-        "gloss": "go (compound auxiliary completing deliverance)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1015,47 +1015,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rūp badalnā ādat iskī ghar bhaktoṁ ke jāye",
-    "english": "{1:Changing }{0:form }{3:is his }{2:habit; }{7:he goes }{4,6:to the homes }{5:of devotees}",
+    "english": "{1:Changing }{0:form }{3:is his }{2:habit; }{7:he goes }{6:to }{5:his devotees’ }{4:homes,}",
     "words": [
       {
         "roman": "rūp",
-        "gloss": "form; appearance; guise",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badalnā",
-        "gloss": "changing; shifting",
+        "gloss": "changing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādat",
-        "gloss": "habit; custom; way",
+        "gloss": "habit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iskī",
-        "gloss": "his (this one's)",
+        "gloss": "his",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghar",
-        "gloss": "house; home",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "to; of (postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1098,17 +1098,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "roṭī ṭukṛā bhikṣā māṅge",
-    "english": "{3:He asks for }{1:a morsel }{0:of bread }{2:as alms}",
+    "english": "{3:asks for }{1:a scrap }{0:of bread }{2:as alms,}",
     "words": [
       {
         "roman": "roṭī",
-        "gloss": "flatbread; bread",
+        "gloss": "bread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭukṛā",
-        "gloss": "piece; crumb; morsel",
+        "gloss": "scrap",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1120,7 +1120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṅge",
-        "gloss": "asks for; begs",
+        "gloss": "asks for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1151,23 +1151,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aslī rūp chipāye",
-    "english": "{2:Concealing }{0:his true }{1:form}",
+    "english": "{2:hides }{0:his real }{1:form.}",
     "words": [
       {
         "roman": "aslī",
-        "gloss": "real; true; original",
+        "gloss": "real",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form; nature; appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chipāye",
-        "gloss": "hides; conceals",
+        "gloss": "hides",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1413,10 +1413,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 321.675,
-    "end": 330.0
+    "end": 330
   },
   {
-    "start": 330.0,
+    "start": 330,
     "end": 338.375
   },
   {

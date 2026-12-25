@@ -89,7 +89,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū̃ ṭhākuru tum pehi ardāsi ॥",
-    "english": "{0:You }{1:are the Master; }{4:this prayer is }{3:before }{2:You.}",
+    "english": "{0:You }{1:are the Master; }{2,3:to You }{4:I bring this prayer.}",
     "words": [
       {
         "roman": "tū̃",
@@ -161,7 +161,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīu piṇḍu sabhu terī rāsi ॥",
-    "english": "{0:Life }{1:and body }{2:are all }{3:Your }{4:capital.}",
+    "english": "{0:Life }{1:and body, }{2:all of it }{3:is Your }{4:wealth.}",
     "words": [
       {
         "roman": "jīu",
@@ -189,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāsi",
-        "gloss": "capital; wealth; entrusted stock",
+        "gloss": "wealth; the capital you gave us to trade with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -239,7 +239,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum māt pitā ham bārik tere ॥",
-    "english": "{0:You are }{1:mother }{2:and father; }{3:we are }{5:Your }{4:children.}",
+    "english": "{0:You are }{1:our mother }{2:and father, }{3:we are }{5:Your }{4:children;}",
     "words": [
       {
         "roman": "tum",
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumrī kripā mahi sūkh ghanere ॥",
-    "english": "{2:Within }{0:Your }{1:grace }{4:are abundant }{3:joys.}",
+    "english": "{2:in }{0:Your }{1:grace }{3:are joys }{4:beyond counting.}",
     "words": [
       {
         "roman": "tumrī",
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghanere",
-        "gloss": "abundant; manifold; countless",
+        "gloss": "many; plentiful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -389,7 +389,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koe na jānai tumrā antu ॥",
-    "english": "{0,1:No one }{2:knows }{3:Your }{4:limit.}",
+    "english": "{0,1:No one }{2:knows }{3:where You }{4:end,}",
     "words": [
       {
         "roman": "koe",
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ūce te ūcā bhagvantu ॥",
-    "english": "{2:Higher }{1:than }{0:the highest, }{3:O Bhagvant.}",
+    "english": "{2:higher }{1:than }{0:the highest, }{3:Bhagvant.}",
     "words": [
       {
         "roman": "ūce",
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ūcā",
-        "gloss": "higher; highest; supreme",
+        "gloss": "higher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum te hoi su āgiākārī ॥",
-    "english": "{3:Whatever }{2:arises }{1:from }{0:You }{4:is obedient.}",
+    "english": "{3:Whatever }{2:comes }{1:from }{0:You }{4:obeys You.}",
     "words": [
       {
         "roman": "tum",
@@ -671,7 +671,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumrī gati miti tum hī jānī ॥",
-    "english": "{0:Your }{1:nature }{2:and extent, }{3:You }{4:alone }{5:know.}",
+    "english": "{0:Your }{1:state }{2:and Your measure }{3:You }{4:alone }{5:know.}",
     "words": [
       {
         "roman": "tumrī",
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gati",
-        "gloss": "state; condition; here, divine nature",
+        "gloss": "state; divine nature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -743,7 +743,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak dās sadā kurbānī ॥",
-    "english": "{1:Servant }{0:Nānak }{2:is forever }{3:a sacrifice.}",
+    "english": "{1:Your servant }{0:Nānak }{2:forever }{3:offers himself to You.}",
     "words": [
       {
         "roman": "nānak",
@@ -989,18 +989,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 259.2,
-    "end": 291.0
+    "end": 291
   },
   {
-    "start": 291.0,
+    "start": 291,
     "end": 308.75
   },
   {
     "start": 308.75,
-    "end": 327.0
+    "end": 327
   },
   {
-    "start": 327.0,
+    "start": 327,
     "end": 365.25
   },
   {

@@ -37,11 +37,11 @@ window.SONG_LINES = {
     "source": "ଆ...",
     "sourceLanguage": "",
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "Ah... (melodic vocalization)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -60,7 +60,7 @@ window.SONG_LINES = {
     "source": "ଜାଣେନା ମୁଁ କିବା ଦେବି",
     "sourceLanguage": "",
     "roman": "Jāṇenā muṁ kibā debi",
-    "english": "{0:I do not know }{2:what }{1:I }{3:shall give}",
+    "english": "{0:I do not know}{2: what}{1: I}{3: could give}",
     "words": [
       {
         "roman": "Jāṇenā",
@@ -82,7 +82,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "debi",
-        "gloss": "I shall give / offer",
+        "gloss": "I will give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -119,7 +119,7 @@ window.SONG_LINES = {
     "source": "ତୁମ ଶ୍ରୀଚରଣେ ହେ ଜଗନ୍ନାଥ",
     "sourceLanguage": "",
     "roman": "Tuma śrīcaraṇe he Jagannātha",
-    "english": "{1:at }{0:Your }{1:holy feet, }{2:O }{3:Jagannatha}",
+    "english": "{1:at}{0: Your}{1: holy feet,}{2: O}{3: Jagannātha;}",
     "words": [
       {
         "roman": "Tuma",
@@ -178,7 +178,7 @@ window.SONG_LINES = {
     "source": "ସବୁକିଛି ମୋର ଯେ ତୁମର",
     "sourceLanguage": "",
     "roman": "Sabukichi mora je tumara",
-    "english": "{0:everything }{1:of mine }{2:is indeed }{3:Yours}",
+    "english": "{0:everything}{1: I have}{2: is, after all,}{3: Yours.}",
     "words": [
       {
         "roman": "Sabukichi",
@@ -188,13 +188,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mora",
-        "gloss": "mine / of mine",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "indeed / which is",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -237,7 +237,7 @@ window.SONG_LINES = {
     "source": "ତୁମେ ମହାସିନ୍ଧୁ ମୁଁ ଯେ ଜଳବିନ୍ଦୁ",
     "sourceLanguage": "",
     "roman": "Tume mahāsindhu muṁ je jaḷabindu",
-    "english": "{0:You are }{1:the great ocean, }{2:I }{3:am indeed }{4:a drop of water}",
+    "english": "{0:You are}{1: the great ocean}{3: and}{2: I}{4: a drop of water;}",
     "words": [
       {
         "roman": "Tume",
@@ -259,7 +259,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "je",
-        "gloss": "indeed / while",
+        "gloss": "while",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -308,7 +308,7 @@ window.SONG_LINES = {
     "source": "ତୁମ ଭିତରେ ହିଁ ମୋ ଜୀବନ ହେ ମହାବାହୁ",
     "sourceLanguage": "",
     "roman": "Tuma bhitare hiṁ mo jībana he Mahābāhu",
-    "english": "{1:within }{0:You }{2:alone }{3:is my }{4:life, }{5:O }{6:Mahābāhu}",
+    "english": "{1:within}{0: You}{2: alone}{3: is my}{4: life,}{5: O}{6: Mahābāhu.}",
     "words": [
       {
         "roman": "Tuma",
@@ -318,13 +318,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhitare",
-        "gloss": "inside / within",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hiṁ",
-        "gloss": "alone / only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mahābāhu",
-        "gloss": "Mighty-Armed One / Mahabahu",
+        "gloss": "mighty-armed one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -403,7 +403,7 @@ window.SONG_LINES = {
     "source": "ତୁମ ବଡ଼ଦାଣ୍ଡରେ ନାଚି କାନ୍ଦି ଯାଏ ଯେବେ",
     "sourceLanguage": "",
     "roman": "Tuma baṛadāṇḍare nāci kāndi jāe jebe",
-    "english": "{5:When }{4:I go }{2:dancing }{3:and weeping }{1:on }{0:Your }{1:Grand Road,}",
+    "english": "{5:When}{4: I go}{2: dancing}{3: and weeping}{1: down}{0: Your}{1: Grand Road,}",
     "words": [
       {
         "roman": "Tuma",
@@ -413,7 +413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛadāṇḍare",
-        "gloss": "on the Grand Road",
+        "gloss": "on the Grand Road, where Jagannātha’s chariot goes in Puri",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -431,13 +431,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāe",
-        "gloss": "I go / one goes",
+        "gloss": "I go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jebe",
-        "gloss": "when / whenever",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -486,7 +486,7 @@ window.SONG_LINES = {
     "source": "ନିର୍ଲଜ ପରି ହେ ଗୋସାଇଁ",
     "sourceLanguage": "",
     "roman": "Nirlaja pari he gosāiṁ",
-    "english": "{1:like }{0:a shameless one, }{2:O }{3:Lord,}",
+    "english": "{1:like someone}{0: past all shame,}{2: O}{3: Lord,}",
     "words": [
       {
         "roman": "Nirlaja",
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pari",
-        "gloss": "like / as if",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gosāiṁ",
-        "gloss": "Lord / Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -545,7 +545,7 @@ window.SONG_LINES = {
     "source": "ମୋ ହୃଦୟେ ଆନ ଭାବ ନାହିଁ",
     "sourceLanguage": "",
     "roman": "Mo hrudaye āna bhāba nāhiṁ",
-    "english": "{1:in }{0:my }{1:heart }{4:there is no }{2:other }{3:feeling.}",
+    "english": "{1:in}{0: my}{1: heart}{4: there is no}{2: other}{3: feeling.}",
     "words": [
       {
         "roman": "Mo",
@@ -561,19 +561,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āna",
-        "gloss": "other / another",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāba",
-        "gloss": "feeling / intent",
+        "gloss": "feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhiṁ",
-        "gloss": "is not / there is none",
+        "gloss": "there is none",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -616,11 +616,11 @@ window.SONG_LINES = {
     "source": "ଆ...",
     "sourceLanguage": "",
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "Ah... (melodic vocalization)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -86,7 +86,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇa śaraṇa meṁ āye ke dharūṁ tihārā dhyāna",
-    "english": "{3,4:Having sought }{0,1,2:refuge at your feet, }{5:I }{6,7:meditate on you}",
+    "english": "{3,4:Coming }{2:into }{1:the shelter }{0:of your feet, }{5:I fix }{7:my mind }{6:on you;}",
     "words": [
       {
         "roman": "caraṇa",
@@ -96,7 +96,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇa",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -108,19 +108,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āye",
-        "gloss": "having come",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done / after",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharūṁ",
-        "gloss": "I fix / I hold",
+        "gloss": "I fix",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / focus",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -169,11 +169,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅkaṭa se rakṣā karo",
-    "english": "{2,3:Protect me }{1:from }{0:distress}",
+    "english": "{2,3:protect me }{1:from }{0:trouble,}",
     "words": [
       {
         "roman": "saṅkaṭa",
-        "gloss": "peril / distress / trouble",
+        "gloss": "trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -191,7 +191,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "do / grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavanaputra hanumāna",
-    "english": "{0:O son of the wind, }{1:Hanuman}",
+    "english": "{0:son of the Wind, }{1:Hanumān!}",
     "words": [
       {
         "roman": "pavanaputra",
@@ -226,7 +226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "he of the strong jaw; Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -281,35 +281,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durgama kāja banāye ke kīnheṁ bhakta nihāla",
-    "english": "{3:Having }{2:accomplished }{0:difficult }{1:tasks, }{4:you brought }{6:joy }{5:to devotees}",
+    "english": "{2,3:Making }{0:hard }{1:tasks }{2,3:come right, }{4:you filled }{5:your devotees }{6:with happiness;}",
     "words": [
       {
         "roman": "durgama",
-        "gloss": "arduous / difficult",
+        "gloss": "hard to reach, difficult",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāja",
-        "gloss": "tasks / works",
+        "gloss": "tasks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāye",
-        "gloss": "having accomplished / having made right",
+        "gloss": "making come right",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done / after",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnheṁ",
-        "gloss": "made / rendered",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nihāla",
-        "gloss": "fulfilled / joyful / blessed",
+        "gloss": "happy, every wish fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -358,7 +358,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aba morī binatī suno",
-    "english": "{0:Now }{3:listen to }{1:my }{2:plea,}",
+    "english": "{0:now }{3:hear }{1:my }{2:plea,}",
     "words": [
       {
         "roman": "aba",
@@ -374,13 +374,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "binatī",
-        "gloss": "supplication / plea",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "hear / listen to",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he añjanī ke lāla",
-    "english": "{0:O }{3:beloved son }{1,2:of Anjani!}",
+    "english": "{0:O }{1,2:Añjanī’s }{3:darling boy!}",
     "words": [
       {
         "roman": "he",
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla",
-        "gloss": "darling son / boy",
+        "gloss": "darling son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hātha joṛa binatī karūṁ suno bīra hanumāna",
-    "english": "{0,1:With folded hands }{2,3:I make a plea; }{4:listen, }{5:heroic }{6:Hanuman!}",
+    "english": "{0,1:With joined hands }{3:I make }{2:my plea: }{4:listen, }{5:brave }{6:Hanumān!}",
     "words": [
       {
         "roman": "hātha",
@@ -504,37 +504,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "joṛa",
-        "gloss": "having joined / having folded",
+        "gloss": "joining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "binatī",
-        "gloss": "supplication / plea",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūṁ",
-        "gloss": "I make / I offer",
+        "gloss": "I make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "listen / hear",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "brave / heroic",
+        "gloss": "brave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "he of the strong jaw; Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -571,11 +571,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṣṭoṁ se rakṣā karo",
-    "english": "{2,3:Protect me }{1:from }{0:afflictions}",
+    "english": "{2,3:Protect me }{1:from }{0:pain,}",
     "words": [
       {
         "roman": "kaṣṭoṁ",
-        "gloss": "sufferings / afflictions",
+        "gloss": "pains",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "do / grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -630,11 +630,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma bhakti dehu dāna",
-    "english": "{2:Grant me }{3:the gift of }{0,1:devotion to Rama}",
+    "english": "{2:give me }{3:the gift }{1:of devotion }{0:to Rāma.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -646,13 +646,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehu",
-        "gloss": "give / grant",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāna",
-        "gloss": "gift / boon / alms",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -689,11 +689,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolo pavanasuta hanumāna kī",
-    "english": "{0,3:Call out: '}{1:Son of the Wind, }{2:Hanumān—'}",
+    "english": "{0:Call out: }{3:to }{1:the son of the Wind, }{2:Hanumān,}",
     "words": [
       {
         "roman": "bolo",
-        "gloss": "speak / proclaim / call out",
+        "gloss": "call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "he of the strong jaw; Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -730,11 +730,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya!",
-    "english": "{0:Victory!}",
+    "english": "{0:victory!}",
     "words": [
       {
         "roman": "jaya!",
-        "gloss": "victory! / glory!",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

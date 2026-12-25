@@ -76,11 +76,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī prajñāvivardhanastotram",
-    "english": "{0:Sacred }{3:Hymn }{2:for the Expansion }{1:of Wisdom}",
+    "english": "{0:The Sacred }{3:Hymn }{2:That Makes }{1:Wisdom }{2:Grow}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "sacred / auspicious",
+        "gloss": "sacred",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -159,7 +159,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asya śrīprajñāvivardhanastotramantrasya sanatkumāra ṛṣiḥ",
-    "english": "{0:Of this }{1:sacred }{2:wisdom-}{3:expanding }{4:hymn }{5:used as a sacred formula, }{6:Sanatkumāra }{7:is the seer.}",
+    "english": "{0:Of this }{1:sacred }{4:hymn }{2:that makes wisdom }{3:grow, }{5:recited as a mantra, }{6:Sanatkumāra }{7:is the seer;}",
     "words": [
       {
         "roman": "asya",
@@ -205,7 +205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṛṣiḥ",
-        "gloss": "the seer / revelator",
+        "gloss": "the seer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -236,23 +236,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī kārtikeyo devatā",
-    "english": "{0:Master }{1:Kārtikeya }{2:is the presiding deity.}",
+    "english": "{1:Kārttikeya }{0:the Master }{2:is its deity;}",
     "words": [
       {
         "roman": "svāmī",
-        "gloss": "the master / supreme leader",
+        "gloss": "the master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kārtikeyo",
-        "gloss": "child of the Kṛttikā foster-mothers; Kārttikeya",
+        "gloss": "child of the Kṛttikā foster-mothers; Śiva’s son; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devatā",
-        "gloss": "the presiding deity",
+        "gloss": "deity of the hymn",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -349,17 +349,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mama sakalavidyāsiddhyarthaṁ jape viniyogaḥ",
-    "english": "{6:The ritual application }{5:in recitation }{4:is for }{0:my }{3:attainment }{1:of all }{2:knowledge.}",
+    "english": "{6:it is }{5:recited }{4:so that }{0:I }{3:may gain }{1:all }{2:knowledge.}",
     "words": [
       {
         "roman": "mama",
-        "gloss": "my / for me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -371,25 +371,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhy",
-        "gloss": "attainment; siddhi before a vowel",
+        "gloss": "gaining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arthaṁ",
-        "gloss": "for the purpose of",
+        "gloss": "for the sake of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jape",
-        "gloss": "in meditative recitation",
+        "gloss": "in recitation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viniyogaḥ",
-        "gloss": "ritual application / employment",
+        "gloss": "use, application",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -414,7 +414,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīskanda uvāca",
-    "english": "{0:Glorious Skanda }{1:spoke:}",
+    "english": "{0:Glorious Skanda }{1:said:}",
     "words": [
       {
         "roman": "śrīskanda",
@@ -479,11 +479,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogīśvaro mahāsenaḥ kārtikeyo'gninandanaḥ |",
-    "english": "{1:Lord }{0:of Yogins, }{3:whose army }{2:is great, }{4:Kārtikeya, }{6:the delight }{5:of Agni,}",
+    "english": "{1:Lord }{0:of yogis, }{2:commander of a great }{3:army, }{4:Kārttikeya, }{5:Agni’s }{6:delight,}",
     "words": [
       {
         "roman": "yog",
-        "gloss": "practitioners of yoga, spiritual discipline; yogins, from yogin joined to īśvara",
+        "gloss": "practitioners of yoga, spiritual discipline; yogins",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -495,7 +495,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahā",
-        "gloss": "great; vast",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -568,7 +568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "skandaḥ kumāraḥ senānīḥ svāmī śaṅkarasambhavaḥ ||",
-    "english": "{0:Skanda, }{1:the youthful prince, }{2:commander of the host, }{3:the master, }{5:born }{4:of Śaṅkara;}",
+    "english": "{0:Skanda, }{1:forever young, }{2:general of the gods, }{3:the Master, }{5:born }{4:of Śaṅkara,}",
     "words": [
       {
         "roman": "skandaḥ",
@@ -578,7 +578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumāraḥ",
-        "gloss": "the eternal youth / youthful prince",
+        "gloss": "the eternal youth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "the master / supreme leader",
+        "gloss": "the master",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāṅgeyastāmracūḍaśca brahmacārī śikhidhvajaḥ |",
-    "english": "{0:Son of Gaṅgā, }{1:bearer of the red-crested rooster, }{2:and }{3:celibate student, }{4:peacock-}{5:bannered;}",
+    "english": "{0:Gaṅgā’s son, }{1:who carries the copper-crested rooster, }{3:sworn to the celibate life, }{2:and }{4:the peacock }{5:on his banner,}",
     "words": [
       {
         "roman": "gāṅgeyas",
@@ -673,7 +673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmacārī",
-        "gloss": "practitioner of sacred discipline; celibate student; Kārttikeya",
+        "gloss": "one vowed to celibacy and sacred study",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -752,11 +752,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tārakārirumāputraḥ krauñcāriśca ṣaḍānanaḥ ||",
-    "english": "{1:Foe }{0:of Tāraka, }{3:son }{2:of Umā, }{5:adversary }{4:of Krauñca, }{6:and }{7:the six-}{8:faced one;}",
+    "english": "{0:Tāraka’s }{1:slayer, }{2:Umā’s }{3:son, }{4:Krauñca’s }{5:foe, }{6:and }{7:six-}{8:faced,}",
     "words": [
       {
         "roman": "tārak",
-        "gloss": "Tāraka, the demon; joined a + a",
+        "gloss": "Tāraka, the demon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "krauñc",
-        "gloss": "Krauñca, the mountain he cleft; joined a + a",
+        "gloss": "Krauñca, the mountain he cleft",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -853,7 +853,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śabdabrahmasamudraśca siddhasārasvato guhaḥ |",
-    "english": "{1:Ocean }{0:of the sacred Word, }{2:and }{3:perfect }{4:in eloquence and learning, }{5:Guha;}",
+    "english": "{1:ocean }{0:of the Word that is Brahman, }{2:and }{3:master }{4:of all eloquence, }{5:Guha,}",
     "words": [
       {
         "roman": "śabdabrahma",
@@ -936,7 +936,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanatkumāro bhagavān bhogamokṣaphalapradaḥ ||",
-    "english": "{0:Sanatkumāra, }{1:the blessed Lord, }{5:granter }{4:of the fruits }{2:of worldly enjoyment }{3:and liberation;}",
+    "english": "{0:Sanatkumāra, }{1:the blessed Lord, }{5:giver }{4:of the fruits }{2:of life’s joys }{3:and of liberation,}",
     "words": [
       {
         "roman": "sanatkumāro",
@@ -946,7 +946,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "the blessed / glorious lord",
+        "gloss": "the blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1031,7 +1031,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śarajanmā gaṇādhīśapūrvajo muktimārgakṛt |",
-    "english": "{1:Born }{0:in the reed-thicket, }{4:elder brother }{3:of the lord }{2:of the attendant hosts, }{7:creator }{6:of the path }{5:to liberation;}",
+    "english": "{1:born }{0:among the reeds, }{4:elder brother }{3:of the lord }{2:of Śiva’s hosts, }{7:maker }{6:of the way }{5:to liberation,}",
     "words": [
       {
         "roman": "śara",
@@ -1132,11 +1132,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvāgamapraṇetā ca vāñchitārthapradarśanaḥ ||",
-    "english": "{2:Author }{0:of all }{1:sacred scriptures, }{3:and }{6:revealer }{4:of all desired }{5:aims—}",
+    "english": "{2:author }{0:of every }{1:scripture, }{3:and }{6:the one who shows the way }{4:to what we long }{5:for:}",
     "words": [
       {
         "roman": "sarv",
-        "gloss": "all; sarva joined a + ā",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1160,7 +1160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāñchit",
-        "gloss": "desired; vāñchita joined a + a",
+        "gloss": "desired",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1215,7 +1215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭāviṁśatināmāni madīyānīti yaḥ paṭhet |",
-    "english": "{3:Whoever }{4:recites }{0:these twenty-eight }{1:names }{2:of mine,}",
+    "english": "{3:whoever }{4:recites }{0:these twenty-eight }{1:names }{2:of mine}",
     "words": [
       {
         "roman": "aṣṭāviṁśati",
@@ -1237,13 +1237,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yaḥ",
-        "gloss": "whoever / the one who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṭhet",
-        "gloss": "recites / reads",
+        "gloss": "recites",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1298,47 +1298,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pratyūṣaṁ śraddhayā yukto mūko vācaspatirbhavet ||",
-    "english": "{0:at dawn, }{2:endowed }{1:with faith, }{3:though mute, }{6:would become }{5:a master }{4:of speech.}",
+    "english": "{0:at daybreak, }{2:full }{1:of faith, }{3:though mute, }{6:will become }{5:a master }{4:of speech.}",
     "words": [
       {
         "roman": "pratyūṣaṁ",
-        "gloss": "at dawn / daybreak",
+        "gloss": "at dawn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śraddhayā",
-        "gloss": "with faith / earnest devotion",
+        "gloss": "with faith",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yukto",
-        "gloss": "endowed / joined",
+        "gloss": "filled with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūko",
-        "gloss": "mute, a mute person: nominative with whoever recites",
+        "gloss": "mute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vācas",
-        "gloss": "of speech; genitive of vāc",
+        "gloss": "of speech",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patir",
-        "gloss": "lord, master; patiḥ before bh",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavet",
-        "gloss": "would become; optative",
+        "gloss": "would become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1387,7 +1387,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāmantramayānīti mama nāmānukīrtanam |",
-    "english": "{5:Through the chanting of }{3:my }{4:names, }{2:which consist }{0:of great }{1:sacred formulas,}",
+    "english": "{5:By chanting }{3:my }{4:names, }{2:which are }{0:great }{1:mantras,}",
     "words": [
       {
         "roman": "mahā",
@@ -1397,13 +1397,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantra",
-        "gloss": "sacred formulas, mantras",
+        "gloss": "mantras, sacred words",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mayānīti",
-        "gloss": "consisting of; mayāni with iti, “thus”",
+        "gloss": "made of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1415,13 +1415,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "names; nāma joined a + a",
+        "gloss": "names",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānukīrtanam",
-        "gloss": "chanting, recitation; anukīrtana",
+        "gloss": "chanting",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1476,7 +1476,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāprajñāmavāpnoti nātra kāryā vicāraṇā ||",
-    "english": "{2:one attains }{0:great }{1:wisdom; }{3:no }{6:doubt }{5:should be entertained }{4:here.}",
+    "english": "{2:one gains }{0:great }{1:wisdom; }{4:of this }{5:have }{3:no }{6:doubt.}",
     "words": [
       {
         "roman": "mahā",
@@ -1486,25 +1486,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prajñām",
-        "gloss": "wisdom; accusative",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avāpnoti",
-        "gloss": "one attains",
+        "gloss": "one gains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "n",
-        "gloss": "not, no; na joined a + a",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātra",
-        "gloss": "here; atra",
+        "gloss": "here",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1516,7 +1516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vicāraṇā",
-        "gloss": "doubt / hesitation",
+        "gloss": "doubt, hesitation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1587,7 +1587,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "iti",
-        "gloss": "thus / here ends",
+        "gloss": "thus",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1599,13 +1599,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrayāmale",
-        "gloss": "in the Rudrayāmala, a Tantra; locative",
+        "gloss": "in the Rudrayāmala, a Tantra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prajñāvivardhan",
-        "gloss": "Prajñāvivardhana, “expansion of wisdom”; joined a + ā",
+        "gloss": "Prajñāvivardhana, “expansion of wisdom”",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -82,29 +82,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari jīu kripā karahu",
-    "english": "{1:O revered }{0:Hari, }{3:bestow }{2:grace,}",
+    "english": "{0,1:Dear Hari, }{2,3:be gracious,}",
     "words": [
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Divine Beloved and giver of grace; Viṣṇu/Kṛṣṇa",
+        "gloss": "one who takes away suffering; the Divine Beloved; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīu",
-        "gloss": "venerable; O revered One",
+        "gloss": "revered one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kripā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karahu",
-        "gloss": "bestow; extend; grant",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -142,17 +142,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kripā karahu tum piāre",
-    "english": "{1:bestow }{0:grace, }{2,3:O Beloved.}",
+    "english": "{0,1:be gracious, }{2,3:my Beloved.}",
     "words": [
       {
         "roman": "kripā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karahu",
-        "gloss": "bestow; extend; grant",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "satiguru dātā meli milāvahu",
-    "english": "{2,3:Bring me to meet }{0:the True Guru, }{1:the Giver,}",
+    "english": "{2,3:Bring me to }{0:the True Guru, }{1:the Giver,}",
     "words": [
       {
         "roman": "satiguru",
@@ -212,7 +212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātā",
-        "gloss": "the Giver; the Bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari nāmu devahu ādhāre",
-    "english": "{2:and grant }{0:Hari’s }{1:Name }{3:as my support.}",
+    "english": "{2:and give me }{0:Hari’s }{1:Name }{3:to lean on.}",
     "words": [
       {
         "roman": "hari",
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmu",
-        "gloss": "divine name; divine appellation",
+        "gloss": "the divine name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -352,7 +352,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "binu satiguru seve bahutā dukhu lāgā juga cāre bharamāī",
-    "english": "{0:Without }{2:serving }{1:the True Guru, }{3:immense }{4:suffering }{5:clings to one, }{8:and one wanders deluded }{7:through all four }{6:ages.}",
+    "english": "{0,2:Unless we serve }{1:the True Guru, }{3:great }{4:suffering }{5:clings to us, }{8:and we wander lost }{7:through all four }{6:ages.}",
     "words": [
       {
         "roman": "binu",
@@ -368,7 +368,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "seve",
-        "gloss": "serving; devotion to",
+        "gloss": "serving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgā",
-        "gloss": "afflicted; attached; struck",
+        "gloss": "clings; strikes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hama dīna tum juga jugu dāte sabade dehi bujhāī",
-    "english": "{0:We are }{1:destitute, }{2:and You are }{5:the Giver }{3:age }{4:after age; }{7:grant }{8:understanding }{6:through the Word.}",
+    "english": "{0:We are }{1:poor }{2:and You are }{5:the Giver, }{3:age }{4:after age; }{7:give us }{8:understanding }{6:through the Word.}",
     "words": [
       {
         "roman": "hama",
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīna",
-        "gloss": "meek; humble; destitute",
+        "gloss": "poor, humble",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -506,25 +506,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāte",
-        "gloss": "giver; bestower (respectful address)",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabade",
-        "gloss": "through the divine Word",
+        "gloss": "through the Word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dehi",
-        "gloss": "grant; bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bujhāī",
-        "gloss": "understanding; realization; insight",
+        "gloss": "understanding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -586,41 +586,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mansā māri dubidhā sahaji samāṇī pāiā nāmu apārā",
-    "english": "{0:With desire }{1:subdued, }{2:double-mindedness }{4:dissolves }{3:in natural stillness, }{7:and the boundless }{6:Name }{5:is attained.}",
+    "english": "{0:Craving }{1:is struck down, }{2:the divided mind }{4:melts }{3:into ease, }{7:and the boundless }{6:Name }{5:is found.}",
     "words": [
       {
         "roman": "mansā",
-        "gloss": "worldly desire; mental craving",
+        "gloss": "craving of the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māri",
-        "gloss": "having subdued; having stilled",
+        "gloss": "struck down; stilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dubidhā",
-        "gloss": "duality; double-mindedness",
+        "gloss": "dividedness of mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahaji",
-        "gloss": "in natural stillness; in equipoise",
+        "gloss": "in natural ease",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāṇī",
-        "gloss": "merged; dissolved; absorbed",
+        "gloss": "dissolved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāiā",
-        "gloss": "obtained; realized; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -632,7 +632,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apārā",
-        "gloss": "the boundless; the infinite",
+        "gloss": "boundless",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari rasu cākhi manu nirmalu hoā kilbikha kāṭaṇhārā",
-    "english": "{2:Having tasted }{0:Hari’s }{1:sweetness, }{7:which cuts away }{6:sins, }{3:the mind }{5:has become }{4:pure.}",
+    "english": "{2:Tasting }{0:Hari’s }{1:sweetness, }{7:which cuts }{6:sins }{7:away, }{3:the mind }{5:has become }{4:pure.}",
     "words": [
       {
         "roman": "hari",
@@ -820,7 +820,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabadi marahu phiri jīvahu sada hī tā phiri maraṇu na hoī",
-    "english": "{1:Die }{0:through the Word, }{2:then }{3:live }{4,5:forever; }{6:then }{8:death }{9:will not }{10:come }{7:again.}",
+    "english": "{1:Die }{0:in the Word, }{2:and then }{3:live }{4,5:forever; }{6:then }{8:death }{9,10:will not come }{7:again.}",
     "words": [
       {
         "roman": "sabadi",
@@ -830,7 +830,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "marahu",
-        "gloss": "die (to self/ego)",
+        "gloss": "die to the ego",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -842,7 +842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvahu",
-        "gloss": "live (in spiritual life)",
+        "gloss": "live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -854,7 +854,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "emphatic particle: indeed; here, reinforcing forever",
+        "gloss": "itself; indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -946,11 +946,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amritu nāmu sadā mani mīṭhā sabade pāvai koī",
-    "english": "{0:The ambrosial }{1:Name }{2:is ever }{4:sweet }{3:in the mind; }{5:through the Word, }{7:one }{6:attains it.}",
+    "english": "{0:The nectar }{1:of the Name }{2:is always }{4:sweet }{3:in the mind; }{5:through the Word }{7:a rare few }{6:find it.}",
     "words": [
       {
         "roman": "amritu",
-        "gloss": "ambrosial; immortalizing nectar",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,37 +962,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadā",
-        "gloss": "always; ever",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mani",
-        "gloss": "in the mind; in the heart",
+        "gloss": "in the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mīṭhā",
-        "gloss": "sweet; delightful",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabade",
-        "gloss": "through the divine Word",
+        "gloss": "through the Word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvai",
-        "gloss": "attains; realizes",
+        "gloss": "finds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "one; someone",
+        "gloss": "someone, a rare one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1060,11 +1060,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dātai dāti rakhī hathi apaṇai jisu bhāvai tisu deī",
-    "english": "{0:The Giver }{2:has kept }{1:the gift }{3:in }{4:His own }{3:hand; }{8:He gives it }{7:to }{5:whomever }{6:He chooses.}",
+    "english": "{0:The Giver }{2:keeps }{1:the gift }{3:in }{4:His own }{3:hand }{8:and gives it }{7:to }{5:whomever }{6:He pleases.}",
     "words": [
       {
         "roman": "dātai",
-        "gloss": "the Giver; by the Giver",
+        "gloss": "the Giver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1174,47 +1174,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānaka nāmi rate sukhu pāiā daragaha jāpahi seī",
-    "english": "{0:O Nānak, }{2:those imbued }{1:with the Name }{4:attain }{3:peace, }{7:and those very ones }{6:are honored }{5:in the Divine Court.}",
+    "english": "{0:Nānak: }{2:dyed }{1:in the Name, }{4:they find }{3:peace, }{7:and they alone }{6:are honored }{5:in His court.}",
     "words": [
       {
         "roman": "nānaka",
-        "gloss": "the poetic signature shared by the Sikh Gurūs",
+        "gloss": "the name with which the Gurūs sign their verses; Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāmi",
-        "gloss": "in the divine name",
+        "gloss": "in the Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rate",
-        "gloss": "imbued; dyed; absorbed",
+        "gloss": "dyed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhu",
-        "gloss": "peace; spiritual bliss",
+        "gloss": "peace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāiā",
-        "gloss": "obtained; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daragaha",
-        "gloss": "in the Divine Court / Presence",
+        "gloss": "in the divine court",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāpahi",
-        "gloss": "are honored; are recognized",
+        "gloss": "are known, honored",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -67,17 +67,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī kījai śailasutā kī",
-    "english": "{0,1:Offer worship with lights}{2,3: to the Daughter of the Mountain}",
+    "english": "{0,1:Wave the lamps }{3:for }{2:the Daughter of the Mountain,}",
     "words": [
       {
         "roman": "Āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "offer; perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -126,11 +126,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadambā kī āratī kījai",
-    "english": "{2,3:Offer worship with lights}{1: to }{0:the Mother of the Universe}",
+    "english": "{2,3:wave the lamps }{1:for }{0:the Mother of the World}",
     "words": [
       {
         "roman": "Jagadambā",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the World",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -142,13 +142,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "offer; perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -197,29 +197,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī kījai āratī kījai śailasutā kī",
-    "english": "{0,1:Offer worship with lights}, {2,3:offer worship with lights}{4,5: to the Daughter of the Mountain}",
+    "english": "{0,1:Wave the lamps, }{2,3:wave the lamps }{5:for }{4:the Daughter of the Mountain}",
     "words": [
       {
         "roman": "Āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "let be performed; one should perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "let be performed; one should perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -274,35 +274,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sneha sudhā sukha sundara lījai",
-    "english": "{4:Receive }{0,1:the nectar of love} and {3:beautiful }{2:joy}",
+    "english": "{4:Drink in }{3:the lovely }{2:joy }{0:of love’s }{1:nectar!}",
     "words": [
       {
         "roman": "Sneha",
-        "gloss": "affection; loving devotion; lamp oil",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhā",
-        "gloss": "nectar; ambrosia",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "joy; bliss; happiness",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; fine; lovely",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lījai",
-        "gloss": "let be received; one should take / partake of",
+        "gloss": "let us take",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jinake nāma leta dṛga bhījai",
-    "english": "{2:Upon uttering }{0:whose }{1:name}, {3:the eyes }{4:become moist}",
+    "english": "{0:She whose }{1:name, }{2:once spoken, }{4:leaves }{3:the eyes }{4:wet,}",
     "words": [
       {
         "roman": "Jinake",
@@ -361,7 +361,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "leta",
-        "gloss": "upon uttering; while taking / chanting",
+        "gloss": "speaking",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -373,7 +373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhījai",
-        "gloss": "become moist; get soaked (with tears of devotion)",
+        "gloss": "grow wet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,17 +416,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisī vo mātā vasudhā kī",
-    "english": "{0:Such }{1:is She}{2:, the Mother }{4:of }{3:the earth}",
+    "english": "{0:such }{1:is she, }{2:the Mother }{4:of }{3:the earth.}",
     "words": [
       {
         "roman": "Aisī",
-        "gloss": "such (wondrous)",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "she; that",
+        "gloss": "she",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,7 +438,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vasudhā",
-        "gloss": "the earth; the world",
+        "gloss": "the earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -487,17 +487,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa vināśinī kalimalahāriṇī",
-    "english": "{1:Destroyer}{0: of sin}, {4:dispeller} {3:of the impurities} {2:of the Kali age}",
+    "english": "{1:Destroyer }{0:of sin, }{4:she takes away }{3:the filth }{2:of the Kali age;}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin; demerit; wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināśinī",
-        "gloss": "destroyer (feminine); she who obliterates",
+        "gloss": "destroyer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -509,13 +509,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mala",
-        "gloss": "impurity; taint",
+        "gloss": "filth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāriṇī",
-        "gloss": "she who removes; dispeller (feminine)",
+        "gloss": "she who takes away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -540,17 +540,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa vināśinī",
-    "english": "{0,1:Destroyer of sin}",
+    "english": "{1:Destroyer }{0:of sin}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin; demerit",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināśinī",
-        "gloss": "destroyer (feminine)",
+        "gloss": "destroyer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -581,23 +581,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dayāmayī bhavasāgara tāriṇī",
-    "english": "{0:Full of compassion}, {2:She who ferries across }{1:the ocean of worldly existence}",
+    "english": "{0:all mercy, }{2:she carries us across }{1:the ocean of this world.}",
     "words": [
       {
         "roman": "Dayāmayī",
-        "gloss": "full of compassion; embodiment of mercy",
+        "gloss": "full of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavasāgara",
-        "gloss": "ocean of worldly existence; sea of transmigratory life",
+        "gloss": "ocean of this world, of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāriṇī",
-        "gloss": "she who ferries across; deliverer / savior (feminine)",
+        "gloss": "she who carries across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -622,17 +622,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śastradhāriṇī śailavihāriṇī",
-    "english": "{0:Wielder of weapons}, {1:She who roams the mountains}",
+    "english": "{0:Bearer of weapons, }{1:roamer of the mountains,}",
     "words": [
       {
         "roman": "Śastradhāriṇī",
-        "gloss": "wielder of weapons; armed Goddess",
+        "gloss": "bearer of weapons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śailavihāriṇī",
-        "gloss": "she who roams / delights in the mountains",
+        "gloss": "she who roams the mountains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -669,17 +669,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Buddhirāśi gaṇapati mātā kī",
-    "english": "{3:Of }{2:the Mother }{1:of Ganapati}, {0:the treasury of wisdom}",
+    "english": "{0:storehouse of wisdom, }{2,3:the Mother }{1:of Gaṇapati:}",
     "words": [
       {
         "roman": "Buddhirāśi",
-        "gloss": "treasury of intellect; embodiment of wisdom",
+        "gloss": "storehouse of wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇapati",
-        "gloss": "leader of the celestial hosts; Gaṇeśa",
+        "gloss": "lord of the gaṇas; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -722,11 +722,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Siṁhavāhinī mātu bhavānī",
-    "english": "{0:Lion-mounted }{1:Mother }{2:Bhavani}",
+    "english": "{0:Lion-riding }{1:Mother }{2:Bhavānī,}",
     "words": [
       {
         "roman": "Siṁhavāhinī",
-        "gloss": "she whose mount is a lion; lion-riding goddess",
+        "gloss": "rider of the lion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Pārvatī",
+        "gloss": "Bhava’s consort; the Goddess; Śiva’s wife",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -781,35 +781,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaurava gāna kare jaga prāṇī",
-    "english": "{4:The living beings }{3:of the world }{2:sing }{0,1:songs of glory}",
+    "english": "{4:the living beings }{3:of the world }{2:sing }{0:her glory }{1:in song.}",
     "words": [
       {
         "roman": "Gaurava",
-        "gloss": "glory; majesty; honor",
+        "gloss": "glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāna",
-        "gloss": "singing; song of praise",
+        "gloss": "song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "perform; do; sing",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "the world; cosmic",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇī",
-        "gloss": "living beings; creatures; mortals",
+        "gloss": "living beings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -834,17 +834,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaurava gāna",
-    "english": "{0,1:Songs of glory}",
+    "english": "{1:Songs }{0:of glory}",
     "words": [
       {
         "roman": "Gaurava",
-        "gloss": "glory; majesty",
+        "gloss": "glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāna",
-        "gloss": "singing; song of praise",
+        "gloss": "song",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -887,11 +887,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiva ke hṛdayāsana kī rānī",
-    "english": "{4:Queen }{3:of }{2:the throne in }{0,1:Śiva’s }{2:heart}",
+    "english": "{4:Queen }{3:of }{2:the throne }{0,1:of Śiva’s }{2:heart:}",
     "words": [
       {
         "roman": "Śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -903,7 +903,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hṛdayāsana",
-        "gloss": "heart-throne; seat of the heart",
+        "gloss": "throne of the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -915,7 +915,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rānī",
-        "gloss": "queen; sovereign lady",
+        "gloss": "queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -952,29 +952,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kare āratī milajula tākī",
-    "english": "{2:Together }{0:let us offer }{1:worship with lights }{3:to Her}",
+    "english": "{2:all together, }{0:let us wave }{1:the lamps }{3:for her!}",
     "words": [
       {
         "roman": "Kare",
-        "gloss": "let us offer",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milajula",
-        "gloss": "joining together; unitedly; in unison",
+        "gloss": "all together",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tākī",
-        "gloss": "of Her; marks the recipient of the worship",
+        "gloss": "of her",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1035,41 +1035,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī kījai āratī kījai āratī kījai śailasutā kī",
-    "english": "{0,1:Offer worship with lights}, {2,3:offer worship with lights}, {4,5:offer worship with lights}{6,7: to the Daughter of the Mountain}",
+    "english": "{0,1:Wave the lamps, }{2,3:wave the lamps, }{4,5:wave the lamps }{7:for }{6:the Daughter of the Mountain}",
     "words": [
       {
         "roman": "Āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "let be performed; one should perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "let be performed; one should perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "let be performed; one should perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1112,7 +1112,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kī āratī kījai",
-    "english": "{1,2:Offer worship with lights}{0: to...}",
+    "english": "{1,2:Wave the lamps }{0:for...}",
     "words": [
       {
         "roman": "Kī",
@@ -1122,13 +1122,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "let be performed; one should perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1153,11 +1153,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadambā kī",
-    "english": "{1:Of }{0:the Mother of the Universe}",
+    "english": "{1:For }{0:the Mother of the World}",
     "words": [
       {
         "roman": "Jagadambā",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the World",
         "concept_key": "",
         "preserve_in_english": false
       },

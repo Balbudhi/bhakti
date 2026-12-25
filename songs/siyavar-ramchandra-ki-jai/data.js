@@ -74,15 +74,15 @@ window.SONG_LINES = {
   "l02": {
     "source": "नाम से तुम्हरे मानुस क्या जी पत्थर भी तर जाए।",
     "roman": "nām se tumhare mānus kyā jī patthar bhī tar jāe",
-    "english": "{0,1,2:Through your name}, {3,4,5:let alone human beings}— {7:even} {6:stones} {8,9:cross over}.",
+    "english": "{2:By your }{0,1:name, }{4,5:never mind }{3:people, }{7:even }{6:stones }{8,9:float across.}",
     "words": [
       {
         "roman": "nām",
-        "gloss": "the word by which the deity is invoked"
+        "gloss": "the holy Name"
       },
       {
         "roman": "se",
-        "gloss": "through"
+        "gloss": "by"
       },
       {
         "roman": "tumhare",
@@ -98,7 +98,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "respectful particle"
+        "gloss": "a word of courtesy"
       },
       {
         "roman": "patthar",
@@ -110,11 +110,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tar",
-        "gloss": "cross or float across"
+        "gloss": "cross over"
       },
       {
         "roman": "jāe",
-        "gloss": "accomplish, with tar"
+        "gloss": "go"
       }
     ],
     "sourceWords": [
@@ -184,11 +184,11 @@ window.SONG_LINES = {
   "l03": {
     "source": "ओ मर्यादा पुरुषोत्तम, बस तुम ही हमका सुहाए",
     "roman": "o maryādā puruṣottam bas tum hī hamkā suhāe",
-    "english": "{0:O} {2:foremost among persons} {1:in right conduct}, {3,4,5:You alone} {7:are pleasing} {6:to me}.",
+    "english": "{0:O }{2:best of men, }{1:who keeps to what is right, }{3,5:only }{4:you }{7:delight }{6:me.}",
     "words": [
       {
         "roman": "o",
-        "gloss": "O, direct address"
+        "gloss": "O"
       },
       {
         "roman": "maryādā",
@@ -196,11 +196,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣottam",
-        "gloss": "foremost among persons"
+        "gloss": "best of men; the one who keeps every bound; Rāma"
       },
       {
         "roman": "bas",
-        "gloss": "simply; only"
+        "gloss": "simply"
       },
       {
         "roman": "tum",
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone, emphasis"
+        "gloss": "only"
       },
       {
         "roman": "hamkā",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suhāe",
-        "gloss": "are pleasing"
+        "gloss": "please"
       }
     ],
     "sourceWords": [
@@ -274,7 +274,7 @@ window.SONG_LINES = {
   "l04": {
     "source": "धनुष को साजे बन-बन भटके",
     "roman": "dhanuṣ ko sāje ban-ban bhaṭke",
-    "english": "{2:Bearing} {0,1:a bow}— {4:Wandered} {3:from forest to forest}—",
+    "english": "{2:Wearing }{0,1:his bow, }{3:from forest to forest }{4:he wandered,}",
     "words": [
       {
         "roman": "dhanuṣ",
@@ -286,7 +286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāje",
-        "gloss": "bearing; equipped with"
+        "gloss": "decked with"
       },
       {
         "roman": "ban-ban",
@@ -334,7 +334,7 @@ window.SONG_LINES = {
   "l05": {
     "source": "धनुष को साजे बन-बन भटके मेरे सियावर राम।",
     "roman": "dhanuṣ ko sāje ban-ban bhaṭke mere siyāvar rām",
-    "english": "{5:My} {7:Rāma}, {6:Sītā’s husband}, {4:wandered} {3:from forest to forest}, {2:bearing} {0,1:a bow}.",
+    "english": "{2:wearing }{0,1:his bow, }{3:from forest to forest }{4:he wandered, }{5:my }{7:Rāma, }{6:Sītā’s husband.}",
     "words": [
       {
         "roman": "dhanuṣ",
@@ -346,7 +346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāje",
-        "gloss": "bearing; equipped with"
+        "gloss": "decked with"
       },
       {
         "roman": "ban-ban",
@@ -362,11 +362,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyāvar",
-        "gloss": "husband of Sītā; Rāma"
+        "gloss": "husband of Sītā"
       },
       {
         "roman": "rām",
-        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
+        "gloss": "delightful one; the forest wanderer; Rāma"
       }
     ],
     "sourceWords": [
@@ -424,11 +424,11 @@ window.SONG_LINES = {
   "l06": {
     "source": "सजे सिंहासन सूर्यवंश को चरण धूली के नाम",
     "roman": "saje siṃhāsan sūryavaṃś ko caraṇ dhūlī ke nām",
-    "english": "{2,3:The Solar dynasty’s} {1:throne} {0:stands adorned} {6,7:in the name of} {4,5:the dust of your feet}.",
+    "english": "{2,3:The Solar line’s }{1:throne }{0:stands adorned }{6,7:in the name of }{4,5:the dust of your feet;}",
     "words": [
       {
         "roman": "saje",
-        "gloss": "stands adorned; looks splendid"
+        "gloss": "stands adorned"
       },
       {
         "roman": "siṃhāsan",
@@ -436,15 +436,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūryavaṃś",
-        "gloss": "the Solar dynasty, Rāma’s royal lineage"
+        "gloss": "the line of the Sun, Rāma’s royal house"
       },
       {
         "roman": "ko",
-        "gloss": "of, regional masculine genitive"
+        "gloss": "object marker"
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet of the addressed Rāma"
+        "gloss": "feet"
       },
       {
         "roman": "dhūlī",
@@ -456,7 +456,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "dedication or attribution, in ke nām"
+        "gloss": "name"
       }
     ],
     "sourceWords": [
@@ -514,11 +514,11 @@ window.SONG_LINES = {
   "l07": {
     "source": "हनुमान सो वीर, चरण रज माथे पर है लगाए",
     "roman": "hanumān so vīr caraṇ raj māthe par hai lagāe",
-    "english": "{2:A hero} {1:such as} {0:Hanumān} {7:has }{8:applied} {3,4:the dust of your feet} {5,6:on his forehead}.",
+    "english": "{2:a hero }{1:like }{0:Hanumān }{7,8:has worn }{3,4:the dust of your feet }{5,6:on his brow.}",
     "words": [
       {
         "roman": "hanumān",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān"
+        "gloss": "having prominent jaws; the hero who serves Rāma; Hanumān"
       },
       {
         "roman": "so",
@@ -546,11 +546,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has, verbal auxiliary"
+        "gloss": "has"
       },
       {
         "roman": "lagāe",
-        "gloss": "applied"
+        "gloss": "put on"
       }
     ],
     "sourceWords": [
@@ -614,11 +614,11 @@ window.SONG_LINES = {
   "l08": {
     "source": "बस यही राजा राम सियावर मोरे मन है भाए।",
     "roman": "bas yahī rājā rām siyāvar more man hai bhāe",
-    "english": "{0:Only} {1:this very} {2:King} {3:Rāma}, {4:Sītā’s husband}, {7,8:pleases} {5:my }{6:heart}.",
+    "english": "{0:Only }{1:this one }{2:King }{3:Rāma, }{4:Sītā’s husband, }{7,8:delights }{5:my }{6:heart.}",
     "words": [
       {
         "roman": "bas",
-        "gloss": "only; simply"
+        "gloss": "only"
       },
       {
         "roman": "yahī",
@@ -630,11 +630,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
+        "gloss": "delightful one; the king the singer loves; Rāma"
       },
       {
         "roman": "siyāvar",
-        "gloss": "husband of Sītā; Rāma"
+        "gloss": "husband of Sītā"
       },
       {
         "roman": "more",
@@ -642,15 +642,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "heart or mind"
+        "gloss": "heart"
       },
       {
         "roman": "hai",
-        "gloss": "does, verbal auxiliary"
+        "gloss": "does"
       },
       {
         "roman": "bhāe",
-        "gloss": "pleases or appeals to"
+        "gloss": "pleases"
       }
     ],
     "sourceWords": [
@@ -864,11 +864,11 @@ window.SONG_LINES = {
   "l12": {
     "source": "बोलो भाई, सब संतन की जय।",
     "roman": "bolo bhāī sab santan kī jay",
-    "english": "{0:Proclaim}, {1:brothers}: {4,5:hail} {2,3:all the saints}!",
+    "english": "{0:Say it, }{1:brothers: }{4,5:hail to }{2,3:all the saints!}",
     "words": [
       {
         "roman": "bolo",
-        "gloss": "say; proclaim"
+        "gloss": "say"
       },
       {
         "roman": "bhāī",
@@ -880,15 +880,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "santan",
-        "gloss": "saints, oblique plural"
+        "gloss": "saints"
       },
       {
         "roman": "kī",
-        "gloss": "to, in the victory acclamation"
+        "gloss": "of"
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail"
+        "gloss": "victory"
       }
     ],
     "sourceWords": [
@@ -1079,10 +1079,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 77.6,
-    "end": 88.0
+    "end": 88
   },
   {
-    "start": 88.0,
+    "start": 88,
     "end": 93.11
   },
   {
@@ -1099,10 +1099,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 105.2,
-    "end": 108.0
+    "end": 108
   },
   {
-    "start": 108.0,
+    "start": 108,
     "end": 111.1
   },
   {

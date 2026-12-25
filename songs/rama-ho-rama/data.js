@@ -46,11 +46,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "Ah... (introductory vocalization / melodic syllable)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -81,23 +81,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā ho Rāmā",
-    "english": "{1:O }{0:Rama, }{2:O Rama}",
+    "english": "{0:Rāma, }{1:O }{2:Rāma}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -128,23 +128,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā ho Rāmā,",
-    "english": "{1:O }{0:Rama, }{2:O Rama, }",
+    "english": "{0:Rāma, }{1:O }{2:Rāma}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā,",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -223,71 +223,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chaita Ayodhyā, Chaita Ayodhyā Rāma jī janamile ho Rāmā ho Rāmā",
-    "english": "{0,1:In Chaitra in Ayodhya, }{2,3:in Chaitra in Ayodhya, }{4,5:Lord Rama }{6:was born, }{7:O }{8:Rama, }{9:O }{10:Rama}",
+    "english": "{0:In Caitra, }{1:in Ayodhyā, }{2:in Caitra, }{3:in Ayodhyā, }{5:dear }{4:Rāma }{6:was born, }{7:O }{8:Rāma, }{9:O }{10:Rāma}",
     "words": [
       {
         "roman": "Chaita",
-        "gloss": "in [the month of] Chaitra",
+        "gloss": "in the spring month of Caitra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ayodhyā,",
-        "gloss": "Rāma's royal city",
+        "gloss": "Rāma’s royal city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Chaita",
-        "gloss": "in [the month of] Chaitra",
+        "gloss": "in the spring month of Caitra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ayodhyā",
-        "gloss": "Rāma's royal city",
+        "gloss": "Rāma’s royal city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "[honorific particle]",
+        "gloss": "dear and honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamile",
-        "gloss": "was born / took birth",
+        "gloss": "was born",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -342,47 +342,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma jī janamile ho Rāmā ho Rāmā",
-    "english": "{0,1:Lord Rama }{2:was born, }{3:O }{4:Rama, }{5:O }{6:Rama}",
+    "english": "{1:Dear }{0:Rāma }{2:was born, }{3:O }{4:Rāma, }{5:O }{6:Rāma}",
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "[honorific particle]",
+        "gloss": "dear and honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamile",
-        "gloss": "was born / took birth",
+        "gloss": "was born",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -431,41 +431,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghara-ghara bajailā re badhaiyā ho Rāmā",
-    "english": "{0:In every house }{1:resound }{2,3:celebratory songs, }{4:O }{5:Rama}",
+    "english": "{2:Oh, }{0:in every house }{1:ring out }{3:the songs of joy, }{4:O }{5:Rāma}",
     "words": [
       {
         "roman": "Ghara-ghara",
-        "gloss": "in house after house / in every home",
+        "gloss": "in every house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajailā",
-        "gloss": "is played / resounds",
+        "gloss": "is played, rings out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badhaiyā",
-        "gloss": "congratulatory songs / felicitations",
+        "gloss": "songs of congratulation for a birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -550,29 +550,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā ho Rāmā, sone kī chavakiyā Rāma nihavāve ho Rāmā ho Rāmā",
-    "english": "{1:O }{0:Rama, }{2:O Rama, }{3,4,5:upon a golden stool }{7:they bathe }{6:Rama, }{8:O }{9:Rama, }{10:O }{11:Rama}",
+    "english": "{0:Rāma, }{1:O }{2:Rāma, }{5:on a little stool }{3,4:of gold }{7:they bathe }{6:Rāma, }{8:O }{9:Rāma, }{10:O }{11:Rāma}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā,",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sone",
-        "gloss": "of gold",
+        "gloss": "gold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -584,43 +584,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "chavakiyā",
-        "gloss": "on the low stool / bathing seat",
+        "gloss": "on a low bathing stool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihavāve",
-        "gloss": "they bathe / gives bath to",
+        "gloss": "they bathe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -675,11 +675,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakhī saba ḍalelī ho nichhāva ho Rāmā",
-    "english": "{0,1:All the companions }{2:shower }{3,4:auspicious offerings, }{5:O }{6:Rama}",
+    "english": "{1:All }{0:the women }{2,3:shower }{4:gifts over him, }{5:O }{6:Rāma}",
     "words": [
       {
         "roman": "Sakhī",
-        "gloss": "female companions / friends",
+        "gloss": "women friends",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -691,31 +691,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍalelī",
-        "gloss": "shower / cast / offer",
+        "gloss": "scatter, lay down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "sung lengthening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nichhāva",
-        "gloss": "auspicious offering / protective gifts",
+        "gloss": "gifts waved over someone for protection and given away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -770,47 +770,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā ho Rāmā ko sakhī ḍalelī ho",
-    "english": "{1:O }{0:Rama, }{2:O Rama, }{3:one }{4:companion }{5,6:offers—}",
+    "english": "{0:Rāma, }{1:O }{2:Rāma, }{3:one }{4:friend }{5,6:gives}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "some / one (indefinite pronoun)",
+        "gloss": "one, some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakhī",
-        "gloss": "companion / friend",
+        "gloss": "woman friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍalelī",
-        "gloss": "offers / bestows",
+        "gloss": "lays down, gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "sung lengthening",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṅgūṭhī muñdariyā ho Rāmā ho Rāmā",
-    "english": "{0,1:finger-rings and ornamental bands, }{2:O }{3:Rama, }{4:O }{5:Rama}",
+    "english": "{0:a ring, }{1:a signet ring, }{2:O }{3:Rāma, }{4:O }{5:Rāma}",
     "words": [
       {
         "roman": "Aṅgūṭhī",
@@ -869,31 +869,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "muñdariyā",
-        "gloss": "ornamental ring / finger-band",
+        "gloss": "signet ring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -942,41 +942,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koī sakhī ḍalelī ho ratana padāratha",
-    "english": "{0:Another }{1:companion }{2:offers, }{3:O, }{4,5:jewels and precious treasures}",
+    "english": "{0:Another }{1:friend }{2,3:gives }{4:jewels }{5:and precious things}",
     "words": [
       {
         "roman": "Koī",
-        "gloss": "some / another",
+        "gloss": "another, some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakhī",
-        "gloss": "companion / friend",
+        "gloss": "woman friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍalelī",
-        "gloss": "offers / bestows",
+        "gloss": "lays down, gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "sung lengthening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ratana",
-        "gloss": "jewels / gems",
+        "gloss": "jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padāratha",
-        "gloss": "precious treasures / valuables",
+        "gloss": "precious things",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1025,41 +1025,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā ho Rāmā Kaikayī jī ḍalelī",
-    "english": "{1:O }{0:Rama, }{2:O Rama, }{3,4:Queen Kaikeyi }{5:offers}",
+    "english": "{0:Rāma, }{1:O }{2:Rāma, }{4:dear }{3:Kaikeyī }{5:gives}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kaikayī",
-        "gloss": "Kaikeyi (queen)",
+        "gloss": "princess of the Kekayas; Daśaratha’s queen, Bharata’s mother; Kaikeyī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "[honorific particle]",
+        "gloss": "dear and honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍalelī",
-        "gloss": "offers / bestows",
+        "gloss": "lays down, gives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1108,41 +1108,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kausalyā jī ḍalelī ho ratana padāratha",
-    "english": "{0,1:Queen Kaushalya }{2:offers, }{3:O, }{4,5:jewels and precious treasures}",
+    "english": "{1:Dear }{0:Kauśalyā }{2,3:gives }{4:jewels }{5:and precious things}",
     "words": [
       {
         "roman": "Kausalyā",
-        "gloss": "queen mother",
+        "gloss": "princess of Kosala; Rāma’s mother; Kauśalyā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "[honorific particle]",
+        "gloss": "dear and honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍalelī",
-        "gloss": "offers / bestows",
+        "gloss": "lays down, gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "sung lengthening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ratana",
-        "gloss": "jewels / gems",
+        "gloss": "jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padāratha",
-        "gloss": "precious treasures / valuables",
+        "gloss": "precious things",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1257,107 +1257,107 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chaita Ayodhyā, Chaita Ayodhyā Rāma jī janamile ho Rāmā ho Rāmā, ghara-ghara bajailā re badhaiyā ho Rāmā",
-    "english": "{0,1:In Chaitra in Ayodhya, }{2,3:in Chaitra in Ayodhya, }{4,5:Lord Rama }{6:was born, }{7:O }{8:Rama, }{9:O }{10:Rama, }{11:in every house }{12:resound }{13,14:celebratory songs, }{15:O }{16:Rama}",
+    "english": "{0:In Caitra, }{1:in Ayodhyā, }{2:in Caitra, }{3:in Ayodhyā, }{5:dear }{4:Rāma }{6:was born, }{7:O }{8:Rāma, }{9:O }{10:Rāma, }{13:oh, }{11:in every house }{12:ring out }{14:the songs of joy, }{15:O }{16:Rāma}",
     "words": [
       {
         "roman": "Chaita",
-        "gloss": "in [the month of] Chaitra",
+        "gloss": "in the spring month of Caitra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ayodhyā,",
-        "gloss": "Rāma's royal city",
+        "gloss": "Rāma’s royal city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Chaita",
-        "gloss": "in [the month of] Chaitra",
+        "gloss": "in the spring month of Caitra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ayodhyā",
-        "gloss": "Rāma's royal city",
+        "gloss": "Rāma’s royal city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "[honorific particle]",
+        "gloss": "dear and honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamile",
-        "gloss": "was born / took birth",
+        "gloss": "was born",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā,",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghara-ghara",
-        "gloss": "in house after house / in every home",
+        "gloss": "in every house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajailā",
-        "gloss": "is played / resounds",
+        "gloss": "is played, rings out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badhaiyā",
-        "gloss": "congratulatory songs / celebratory music",
+        "gloss": "songs of congratulation for a birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma",
+        "gloss": "delightful one; Kauśalyā’s newborn son; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }

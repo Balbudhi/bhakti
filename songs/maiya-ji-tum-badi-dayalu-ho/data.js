@@ -86,11 +86,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī śerāvālī maiyā jī kā",
-    "english": "{0:Raise a victory cry}{5: for}{1: my}{4: revered}{3: Mother}{2: who rides the lion!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion!}",
     "words": [
       {
         "roman": "Jaikārā",
-        "gloss": "acclamation of victory; triumph-cry",
+        "gloss": "cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -102,19 +102,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "lion-riding one; lion-mounted Mother",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -242,17 +242,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā jī tum baṛī dayālu ho",
-    "english": "{1:Revered}{0: Mother}{2:, you}{5: are}{3: so}{4: compassionate.}",
+    "english": "{1:Dear }{0:Mother, }{2:you }{5:are }{3:so }{4:merciful.}",
     "words": [
       {
         "roman": "Maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -264,13 +264,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -320,11 +320,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ambe mā̃ baṛī dayālu ho",
-    "english": "{1:Mother}{0: Ambā}{4:, you are}{2: so}{3: compassionate.}",
+    "english": "{1:Mother }{0:Ambā, }{4:you are }{2:so }{3:merciful.}",
     "words": [
       {
         "roman": "Ambe",
-        "gloss": "O Mother; Ambā",
+        "gloss": "mother; the Goddess the servant turns to; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -336,13 +336,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -404,23 +404,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ maiyā jī tum baṛī dayālu ho",
-    "english": "{0:Yes}{2:, revered}{1: Mother}{3:, you}{6: are}{4: so}{5: compassionate.}",
+    "english": "{0:Yes, }{2:dear }{1:Mother, }{3:you }{6:are }{4:so }{5:merciful.}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes; yea",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -432,13 +432,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -482,23 +482,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho maiyā jī tum",
-    "english": "{0:O}{2: revered}{1: Mother}{3:, you…}",
+    "english": "{0:Oh, }{2:dear }{1:Mother, }{3:you…}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -536,17 +536,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā jī tum",
-    "english": "{1:Revered}{0: Mother}{2:, you…}",
+    "english": "{1:Dear }{0:Mother, }{2:you…}",
     "words": [
       {
         "roman": "Maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -578,17 +578,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jay ho",
-    "english": "{1:May there be}{0: victory!}",
+    "english": "{0,1:Victory to you!}",
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory; triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -638,23 +638,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hamẽ to bas terā sahārā hai",
-    "english": "{3:You}{1,2: alone}{5: are}{0: our}{4: support.}",
+    "english": "{0,1:We }{5:have }{2:only }{3:you }{4:to lean on.}",
     "words": [
       {
         "roman": "Hamẽ",
-        "gloss": "to us; us",
+        "gloss": "to us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; at least",
+        "gloss": "as for us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bas",
-        "gloss": "only; solely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -666,7 +666,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahārā",
-        "gloss": "support; refuge",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,29 +800,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ hamẽ to bas terā sahārā hai",
-    "english": "{0:Yes}{4:, you}{2,3: alone}{6: are}{1: our}{5: support.}",
+    "english": "{0:Yes, }{1,2:we }{6:have }{3:only }{4:you }{5:to lean on.}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes; yea",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamẽ",
-        "gloss": "to us; us",
+        "gloss": "to us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; at least",
+        "gloss": "as for us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bas",
-        "gloss": "only; solely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -834,7 +834,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahārā",
-        "gloss": "support; refuge",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Terā dar prāṇõ se pyārā hai",
-    "english": "{0:Your}{1: threshold}{5: is}{4: dearer}{3: than}{2: life’s breath.}",
+    "english": "{0:Your }{1:door }{5:is }{4:dearer }{3:to us than }{2:our life’s breath.}",
     "words": [
       {
         "roman": "Terā",
@@ -900,25 +900,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door; threshold; court",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇõ",
-        "gloss": "life-breaths; lives",
+        "gloss": "life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "than; more than",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārā",
-        "gloss": "dearer; dear",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -974,11 +974,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho terā yaś gāyā vedõ ne",
-    "english": "{0:O}{4,5:, the Vedas}{3: have sung}{1: your}{2: glory.}",
+    "english": "{0:Oh, }{4,5:the Vedas }{3:have sung }{1:your }{2:glory.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -990,25 +990,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "yaś",
-        "gloss": "glory; renown; praise",
+        "gloss": "glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāyā",
-        "gloss": "sang; has sung",
+        "gloss": "sang",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vedõ",
-        "gloss": "Vedas; scriptures",
+        "gloss": "the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "by [ergative marker]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1472,11 +1472,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho tumhārā nām mile maiyā",
-    "english": "{0:O}{3:, may we receive}{1: your}{2: name}{4:, Mother.}",
+    "english": "{0:Oh, }{3:may we receive }{1:your }{2:name, }{4:Mother.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1488,13 +1488,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "divine name",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mile",
-        "gloss": "may [we] receive; may be attained",
+        "gloss": "may it be received",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1616,29 +1616,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur sab jhūṭhī māyā hai",
-    "english": "{1:All}{0: else}{4: is}{3: the world’s}{2: false}{3: show.}",
+    "english": "{0,1:All else }{4:is }{2:a false }{3:show.}",
     "words": [
       {
         "roman": "Aur",
-        "gloss": "other; else; and",
+        "gloss": "else",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sab",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhūṭhī",
-        "gloss": "false; untrue; fleeting",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "worldly appearance or entanglement",
+        "gloss": "illusion, passing show",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -1694,17 +1694,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā jī mujhe kyõ bisrāyā hai",
-    "english": "{1:Revered}{0: Mother}{3:, why}{4,5: have you forgotten}{2: me?}",
+    "english": "{1:Dear }{0:Mother, }{3:why }{4,5:have you forgotten }{2:me?}",
     "words": [
       {
         "roman": "Maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1722,13 +1722,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bisrāyā",
-        "gloss": "forgotten; forsaken",
+        "gloss": "forgotten",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "have [you]",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1862,17 +1862,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ ambe mā̃ baṛī dayālu ho",
-    "english": "{0:Yes}{2:, Mother}{1: Ambā}{5:, you are}{3: so}{4: compassionate.}",
+    "english": "{0:Yes, }{2:Mother }{1:Ambā, }{5:you are }{3:so }{4:merciful.}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes; yea",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambe",
-        "gloss": "O Mother; Ambā",
+        "gloss": "mother; the Goddess the servant turns to; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1884,13 +1884,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1952,23 +1952,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho maiyā jī tum baṛī dayālu ho",
-    "english": "{0:O}{2: revered}{1: Mother}{3:, you}{6: are}{4: so}{5: compassionate.}",
+    "english": "{0:Oh, }{2:dear }{1:Mother, }{3:you }{6:are }{4:so }{5:merciful.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1980,13 +1980,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2054,29 +2054,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jay ho maiyā jī tum baṛī dayālu ho",
-    "english": "{1:May there be}{0: victory}{3:! Revered}{2: Mother}{4:, you}{7: are}{5: so}{6: compassionate.}",
+    "english": "{0,1:Victory to you! }{3:Dear }{2:Mother, }{4:you }{7:are }{5:so }{6:merciful.}",
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory; triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2088,13 +2088,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2162,29 +2162,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āhā o maiyā jī tum baṛī dayālu ho",
-    "english": "{0:Ah}{1:, O}{3: revered}{2: Mother}{4:, you}{7: are}{5: so}{6: compassionate.}",
+    "english": "{0:Ah, }{1:oh, }{3:dear }{2:Mother, }{4:you }{7:are }{5:so }{6:merciful.}",
     "words": [
       {
         "roman": "Āhā",
-        "gloss": "ah; aha",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "O; oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2196,13 +2196,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "very; greatly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       },

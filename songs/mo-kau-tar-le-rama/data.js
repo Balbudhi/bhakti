@@ -81,15 +81,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāg Goṇḍ",
-    "english": "{0:In the musical mode }{1:Goṇḍ.}",
+    "english": "{0:In the rāga }{1:Goṇḍ.}",
     "words": [
       {
         "roman": "Rāg",
-        "gloss": "musical mode"
+        "gloss": "raga, melodic mode"
       },
       {
         "roman": "Goṇḍ",
-        "gloss": "the name of the musical mode, Goṇḍ"
+        "gloss": "the name of this rāga"
       }
     ],
     "nameTable": false,
@@ -119,11 +119,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bāṇī bhagtāṃ kī",
-    "english": "{0:The utterances }{2:of }{1:the devotees.}",
+    "english": "{0:The sacred words }{2:of }{1:the devotees.}",
     "words": [
       {
         "roman": "Bāṇī",
-        "gloss": "utterances; sacred compositions"
+        "gloss": "sacred words"
       },
       {
         "roman": "bhagtāṃ",
@@ -165,15 +165,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Srī",
-        "gloss": "revered; honorific"
+        "gloss": "revered"
       },
       {
         "roman": "Nāmadeu",
-        "gloss": "devotee-poet; Nāmadev"
+        "gloss": "the devotee and poet; Nāmadev"
       },
       {
         "roman": "jīu",
-        "gloss": "respectful honorific"
+        "gloss": "said with respect"
       }
     ],
     "nameTable": false,
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār le Rāmā tār le",
-    "english": "{2,3:Carry }{0,1:me }{2:across!} {4:Rāma!} {5,6:Carry me across!}",
+    "english": "{2,3:Carry }{0,1:me }{2,3:across, }{4:Rāma, }{5,6:carry me across!}",
     "words": [
       {
         "roman": "Mo",
@@ -235,27 +235,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār le",
-    "english": "{2,3:Carry }{0,1:me }{2:across!}",
+    "english": "{2,3:Carry }{0,1:me }{2,3:across!}",
     "words": [
       {
         "roman": "Mo",
@@ -299,15 +299,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -337,19 +337,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā tār le",
-    "english": "{0:Rāma!} {1,2:Carry me across!}",
+    "english": "{0:Rāma, }{1,2:carry me across!}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -391,7 +391,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār le Rāmā",
-    "english": "{2,3:Carry }{0,1:me }{2:across!} {4:Rāma!}",
+    "english": "{2,3:Carry }{0,1:me }{2,3:across, }{4:Rāma!}",
     "words": [
       {
         "roman": "Mo",
@@ -399,19 +399,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       }
     ],
     "nameTable": false,
@@ -439,11 +439,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -491,7 +491,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mai ajān jan taribā na jānau",
-    "english": "{0:I, }{1:an ignorant }{2:servant, }{4,5:do not know how }{3:to swim;}",
+    "english": "{0:I }{1:am an unknowing }{2:servant, }{4,5:I do not know how }{3:to swim;}",
     "words": [
       {
         "roman": "Mai",
@@ -499,15 +499,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajān",
-        "gloss": "ignorant; unknowing"
+        "gloss": "ignorant, unknowing"
       },
       {
         "roman": "jan",
-        "gloss": "a servant"
+        "gloss": "servant"
       },
       {
         "roman": "taribā",
-        "gloss": "to swim; to cross the water"
+        "gloss": "to swim"
       },
       {
         "roman": "na",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānau",
-        "gloss": "know how"
+        "gloss": "I know"
       }
     ],
     "nameTable": false,
@@ -551,23 +551,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāp Bīṭhulā bāh de",
-    "english": "{0:Father }{1:Viṭṭhala, }{3:extend }{2:your arm!}",
+    "english": "{0:Father }{1:Viṭṭhala, }{3:give me }{2:your arm!}",
     "words": [
       {
         "roman": "bāp",
-        "gloss": "O father"
+        "gloss": "father"
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
+        "gloss": "the Lord of Paṇḍharpur, whom Nāmadev calls father; Viṭṭhala"
       },
       {
         "roman": "bāh",
-        "gloss": "your arm"
+        "gloss": "arm"
       },
       {
         "roman": "de",
-        "gloss": "give; extend"
+        "gloss": "give"
       }
     ],
     "nameTable": false,
@@ -589,7 +589,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       }
     ],
     "nameTable": false,
@@ -619,7 +619,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār",
-    "english": "{0,1,2:Carry me across—}",
+    "english": "{0,1,2:Carry me across!}",
     "words": [
       {
         "roman": "Mo",
@@ -627,11 +627,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       }
     ],
     "nameTable": false,
@@ -721,7 +721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār Mo kau tār Mo kau tār le Rāmā tār le",
-    "english": "{0,1,2:Carry me across—}{3,4,5: Carry me across—}{8,9: Carry }{6,7:me }{8:across!} {10:Rāma!} {11,12:Carry me across!}",
+    "english": "{0,1,2:Carry me across, }{3,4,5:carry me across, }{8,9:carry }{6,7:me }{8,9:across, }{10:Rāma, }{11,12:carry me across!}",
     "words": [
       {
         "roman": "Mo",
@@ -729,11 +729,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -741,11 +741,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -753,27 +753,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -803,7 +803,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mai ajān jan",
-    "english": "{0:I, }{1:an ignorant }{2:servant—}",
+    "english": "{0:I }{1:am an unknowing }{2:servant,}",
     "words": [
       {
         "roman": "Mai",
@@ -811,11 +811,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajān",
-        "gloss": "ignorant; unknowing"
+        "gloss": "ignorant, unknowing"
       },
       {
         "roman": "jan",
-        "gloss": "a servant"
+        "gloss": "servant"
       }
     ],
     "nameTable": false,
@@ -833,11 +833,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tār",
-    "english": "{0:Carry across!}",
+    "english": "{0:Carry me across!}",
     "words": [
       {
         "roman": "Tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       }
     ],
     "nameTable": false,
@@ -909,7 +909,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār Mo kau tār Mo kau tār le",
-    "english": "{0,1,2:Carry me across—}{3,4,5: Carry me across—}{8,9: Carry }{6,7:me }{8:across!}",
+    "english": "{0,1,2:Carry me across, }{3,4,5:carry me across, }{8,9:carry }{6,7:me }{8,9:across!}",
     "words": [
       {
         "roman": "Mo",
@@ -917,11 +917,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -929,11 +929,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -941,15 +941,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -977,11 +977,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bāp",
-        "gloss": "O father"
+        "gloss": "father"
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
+        "gloss": "the Lord of Paṇḍharpur, whom Nāmadev calls father; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -1035,11 +1035,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te sur hoi jāt nimakh mai",
-    "english": "{1:From }{0:a human }{3,4:one becomes }{2:a god }{6:in }{5:the blink of an eye,}",
+    "english": "{1:From }{0:a human, }{3,4:one becomes }{2:a god }{6:in }{5:the blink of an eye:}",
     "words": [
       {
         "roman": "Nar",
-        "gloss": "a human being"
+        "gloss": "human being"
       },
       {
         "roman": "te",
@@ -1047,7 +1047,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "a god; a divine being"
+        "gloss": "god"
       },
       {
         "roman": "hoi",
@@ -1055,11 +1055,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāt",
-        "gloss": "one becomes; continuation of the verb"
+        "gloss": "goes, one becomes"
       },
       {
         "roman": "nimakh",
-        "gloss": "the blink of an eye"
+        "gloss": "blink of an eye"
       },
       {
         "roman": "mai",
@@ -1093,19 +1093,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "satigur budh sikhalāī",
-    "english": "through {1:the understanding }{2:taught }by {0:the true teacher.}",
+    "english": "{0:the true Guru }{2:taught me }{1:this wisdom.}",
     "words": [
       {
         "roman": "satigur",
-        "gloss": "the true spiritual teacher"
+        "gloss": "the true Guru"
       },
       {
         "roman": "budh",
-        "gloss": "understanding; discernment"
+        "gloss": "understanding"
       },
       {
         "roman": "sikhalāī",
-        "gloss": "taught; imparted"
+        "gloss": "taught"
       }
     ],
     "nameTable": false,
@@ -1153,11 +1153,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te upaj surag kau jītio",
-    "english": "{2:Born }{1:of }{0:human beings, }one {5:conquers }{3,4:heaven—}",
+    "english": "{2:Born }{1:of }{0:humans, }{5:I have won }{3,4:heaven:}",
     "words": [
       {
         "roman": "Nar",
-        "gloss": "human beings"
+        "gloss": "human being"
       },
       {
         "roman": "te",
@@ -1173,11 +1173,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; for"
+        "gloss": "to"
       },
       {
         "roman": "jītio",
-        "gloss": "conquered; won"
+        "gloss": "won"
       }
     ],
     "nameTable": false,
@@ -1213,7 +1213,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so avakhadh mai pāī",
-    "english": "{2:I }{3:would obtain }{0:that }{1:medicine.}",
+    "english": "{0:that }{1:medicine }{2:I }{3:have found.}",
     "words": [
       {
         "roman": "so",
@@ -1221,7 +1221,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avakhadh",
-        "gloss": "medicine; remedy"
+        "gloss": "medicine"
       },
       {
         "roman": "mai",
@@ -1229,7 +1229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāī",
-        "gloss": "may I obtain"
+        "gloss": "found"
       }
     ],
     "nameTable": false,
@@ -1271,27 +1271,27 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tār le Rāmā tār le",
-    "english": "{0,1:Carry me across!} {2:Rāma!} {3,4:Carry me across!}",
+    "english": "{0,1:Carry me across! }{2:Rāma, }{3,4:carry me across!}",
     "words": [
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -1405,7 +1405,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār le Rāmā tār le Mai ajān jan taribā na jānau bāp Bīṭhulā bāh de",
-    "english": "{2,3:Carry }{0,1:me }{2:across!} {4:Rāma!} {5,6:Carry me across!} {7:I, }{8:an ignorant }{9:servant, }{11,12:do not know how }{10:to swim;} {13:Father }{14:Viṭṭhala, }{16:extend }{15:your arm!}",
+    "english": "{2,3:Carry }{0,1:me }{2,3:across, }{4:Rāma, }{5,6:carry me across! }{7:I }{8:am an unknowing }{9:servant, }{11,12:I do not know how }{10:to swim; }{13:Father }{14:Viṭṭhala, }{16:give me }{15:your arm!}",
     "words": [
       {
         "roman": "Mo",
@@ -1413,27 +1413,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Mai",
@@ -1441,15 +1441,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajān",
-        "gloss": "ignorant; unknowing"
+        "gloss": "ignorant, unknowing"
       },
       {
         "roman": "jan",
-        "gloss": "a servant"
+        "gloss": "servant"
       },
       {
         "roman": "taribā",
-        "gloss": "to swim; to cross the water"
+        "gloss": "to swim"
       },
       {
         "roman": "na",
@@ -1457,23 +1457,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānau",
-        "gloss": "know how"
+        "gloss": "I know"
       },
       {
         "roman": "bāp",
-        "gloss": "O father"
+        "gloss": "father"
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
+        "gloss": "the Lord of Paṇḍharpur, whom Nāmadev calls father; Viṭṭhala"
       },
       {
         "roman": "bāh",
-        "gloss": "your arm"
+        "gloss": "arm"
       },
       {
         "roman": "de",
-        "gloss": "give; extend"
+        "gloss": "give"
       }
     ],
     "nameTable": false,
@@ -1545,11 +1545,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te sur hoi jāt nimakh mai satigur budh sikhalāī",
-    "english": "{1:From }{0:a human }{3,4:one becomes }{2:a god }{6:in }{5:the blink of an eye,} through {8:the understanding }{9:taught }by {7:the true teacher.}",
+    "english": "{1:From }{0:a human, }{3,4:one becomes }{2:a god }{6:in }{5:the blink of an eye: }{7:the true Guru }{9:taught me }{8:this wisdom.}",
     "words": [
       {
         "roman": "Nar",
-        "gloss": "a human being"
+        "gloss": "human being"
       },
       {
         "roman": "te",
@@ -1557,7 +1557,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "a god; a divine being"
+        "gloss": "god"
       },
       {
         "roman": "hoi",
@@ -1565,11 +1565,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāt",
-        "gloss": "one becomes; continuation of the verb"
+        "gloss": "goes, one becomes"
       },
       {
         "roman": "nimakh",
-        "gloss": "the blink of an eye"
+        "gloss": "blink of an eye"
       },
       {
         "roman": "mai",
@@ -1577,15 +1577,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "satigur",
-        "gloss": "the true spiritual teacher"
+        "gloss": "the true Guru"
       },
       {
         "roman": "budh",
-        "gloss": "understanding; discernment"
+        "gloss": "understanding"
       },
       {
         "roman": "sikhalāī",
-        "gloss": "taught; imparted"
+        "gloss": "taught"
       }
     ],
     "nameTable": false,
@@ -1657,11 +1657,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te upaj surag kau jītio so avakhadh mai pāī",
-    "english": "{2:Born }{1:of }{0:human beings, }one {5:conquers }{3,4:heaven—}{8: may I }{9:obtain }{6:that }{7:medicine.}",
+    "english": "{2:Born }{1:of }{0:humans, }{5:I have won }{3,4:heaven: }{6:that }{7:medicine }{8:I }{9:have found.}",
     "words": [
       {
         "roman": "Nar",
-        "gloss": "human beings"
+        "gloss": "human being"
       },
       {
         "roman": "te",
@@ -1677,11 +1677,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; for"
+        "gloss": "to"
       },
       {
         "roman": "jītio",
-        "gloss": "conquered; won"
+        "gloss": "won"
       },
       {
         "roman": "so",
@@ -1689,7 +1689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avakhadh",
-        "gloss": "medicine; remedy"
+        "gloss": "medicine"
       },
       {
         "roman": "mai",
@@ -1697,7 +1697,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāī",
-        "gloss": "may I obtain"
+        "gloss": "found"
       }
     ],
     "nameTable": false,
@@ -1805,11 +1805,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā Mo kau tār le Mai ajān jan taribā na jānau bāp Bīṭhulā bāh de Rāmā",
-    "english": "{0:Rāma!} {3,4:Carry }{1,2:me }{3:across!} {5:I, }{6:an ignorant }{7:servant, }{9,10:do not know how }{8:to swim;} {11:Father }{12:Viṭṭhala, }{14:extend }{13:your arm!} {15:Rāma!}",
+    "english": "{0:Rāma, }{3,4:carry }{1,2:me }{3,4:across! }{5:I }{6:am an unknowing }{7:servant, }{9,10:I do not know how }{8:to swim; }{11:Father }{12:Viṭṭhala, }{14:give me }{13:your arm! }{15:Rāma!}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       },
       {
         "roman": "Mo",
@@ -1817,15 +1817,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       },
       {
         "roman": "Mai",
@@ -1833,15 +1833,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajān",
-        "gloss": "ignorant; unknowing"
+        "gloss": "ignorant, unknowing"
       },
       {
         "roman": "jan",
-        "gloss": "a servant"
+        "gloss": "servant"
       },
       {
         "roman": "taribā",
-        "gloss": "to swim; to cross the water"
+        "gloss": "to swim"
       },
       {
         "roman": "na",
@@ -1849,27 +1849,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānau",
-        "gloss": "know how"
+        "gloss": "I know"
       },
       {
         "roman": "bāp",
-        "gloss": "O father"
+        "gloss": "father"
       },
       {
         "roman": "Bīṭhulā",
-        "gloss": "Divine Father and rescuer; Viṭṭhala of Paṇḍharpur, Kṛṣṇa/Viṣṇu"
+        "gloss": "the Lord of Paṇḍharpur, whom Nāmadev calls father; Viṭṭhala"
       },
       {
         "roman": "bāh",
-        "gloss": "your arm"
+        "gloss": "arm"
       },
       {
         "roman": "de",
-        "gloss": "give; extend"
+        "gloss": "give"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       }
     ],
     "nameTable": false,
@@ -1905,7 +1905,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār Rāmā",
-    "english": "{0,1,2:Carry me across—}{3: Rāma!}",
+    "english": "{0,1,2:Carry me across, }{3:Rāma!}",
     "words": [
       {
         "roman": "Mo",
@@ -1913,15 +1913,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Rāmā",
-        "gloss": "delightful one; Divine Rescuer; Rāma"
+        "gloss": "source of delight; the Lord who carries across; Rāma"
       }
     ],
     "nameTable": false,
@@ -1963,7 +1963,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā jahā Dhūa Nārad ṭeke",
-    "english": "{0,1:Wherever }you {4:have established }{2:Dhruva }and {3:Nārada,}",
+    "english": "{0,1:Wherever }{4:you have settled }{2:Dhruva }{3:and Nārada,}",
     "words": [
       {
         "roman": "Jahā",
@@ -1971,19 +1971,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "ṭeke",
-        "gloss": "you have established"
+        "gloss": "you have set, you have settled"
       }
     ],
     "nameTable": false,
@@ -2097,7 +2097,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā jahā Dhūa Nārad Jahā jahā Dhūa Nārad Jahā jahā Dhūa Nārad Jahā jahā Dhūa Nārad ṭeke",
-    "english": "{0,1:Wherever }{2:Dhruva }and {3:Nārada—}{4,5: Wherever }{6:Dhruva }and {7:Nārada—}{8,9: Wherever }{10:Dhruva }and {11:Nārada—}{12,13: Wherever }you {16:have established }{14:Dhruva }and {15:Nārada,}",
+    "english": "{0,1:Wherever }{2:Dhruva }{3:and Nārada, }{4,5:wherever }{6:Dhruva }{7:and Nārada, }{8,9:wherever }{10:Dhruva }{11:and Nārada, }{12,13:wherever }{16:you have settled }{14:Dhruva }{15:and Nārada,}",
     "words": [
       {
         "roman": "Jahā",
@@ -2105,15 +2105,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "Jahā",
@@ -2121,15 +2121,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "Jahā",
@@ -2137,15 +2137,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "Jahā",
@@ -2153,19 +2153,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "ṭeke",
-        "gloss": "you have established"
+        "gloss": "you have set, you have settled"
       }
     ],
     "nameTable": false,
@@ -2225,7 +2225,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā jahā Dhūa Nārad ṭeke naiku ṭikāvahu mohi",
-    "english": "{0,1:Wherever }you {4:have established }{2:Dhruva }and {3:Nārada,} {6:establish }{7:me }{5:for ever.}",
+    "english": "{0,1:Wherever }{4:you have settled }{2:Dhruva }{3:and Nārada, }{6:settle }{7:me }{5:there forever.}",
     "words": [
       {
         "roman": "Jahā",
@@ -2233,27 +2233,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "ṭeke",
-        "gloss": "you have established"
+        "gloss": "you have set, you have settled"
       },
       {
         "roman": "naiku",
-        "gloss": "enduringly; for ever"
+        "gloss": "for ever"
       },
       {
         "roman": "ṭikāvahu",
-        "gloss": "establish; cause to remain"
+        "gloss": "settle, make stay"
       },
       {
         "roman": "mohi",
@@ -2323,7 +2323,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā jahā Dhūa Nārad Dhūa Nārad Dhūa Nārad ṭeke",
-    "english": "{0,1:Wherever }you {8:have established }{2:Dhruva }and {3:Nārada—}{4:Dhruva }and {5:Nārada—}{6:Dhruva }and {7:Nārada,}",
+    "english": "{0,1:Wherever }{8:you have settled }{2:Dhruva }{3:and Nārada, }{4:Dhruva }{5:and Nārada, }{6:Dhruva }{7:and Nārada,}",
     "words": [
       {
         "roman": "Jahā",
@@ -2331,35 +2331,35 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "ṭeke",
-        "gloss": "you have established"
+        "gloss": "you have set, you have settled"
       }
     ],
     "nameTable": false,
@@ -2383,7 +2383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā jahā",
-    "english": "{0,1:Wherever—}",
+    "english": "{0,1:Wherever…}",
     "words": [
       {
         "roman": "Jahā",
@@ -2391,7 +2391,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       }
     ],
     "nameTable": false,
@@ -2421,15 +2421,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naiku ṭikāvahu mohi",
-    "english": "{1:establish }{2:me }{0:for ever.}",
+    "english": "{1:settle }{2:me }{0:there forever.}",
     "words": [
       {
         "roman": "naiku",
-        "gloss": "enduringly; for ever"
+        "gloss": "for ever"
       },
       {
         "roman": "ṭikāvahu",
-        "gloss": "establish; cause to remain"
+        "gloss": "settle, make stay"
       },
       {
         "roman": "mohi",
@@ -2481,7 +2481,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tere nāme avalamb bahut jan udhare",
-    "english": "With {0:your }{1:name }{2:as their support, }{3:many }{4:people }{5:have crossed over:}",
+    "english": "{2:Leaning on }{0:your }{1:name, }{3:so many }{4:people }{5:have crossed over:}",
     "words": [
       {
         "roman": "Tere",
@@ -2489,11 +2489,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāme",
-        "gloss": "divine name"
+        "gloss": "by the divine name"
       },
       {
         "roman": "avalamb",
-        "gloss": "through reliance on; with support of"
+        "gloss": "support"
       },
       {
         "roman": "bahut",
@@ -2501,11 +2501,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jan",
-        "gloss": "persons; devotees"
+        "gloss": "servant"
       },
       {
         "roman": "udhare",
-        "gloss": "were carried across; delivered"
+        "gloss": "were saved, were carried across"
       }
     ],
     "nameTable": false,
@@ -2547,15 +2547,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāme kī nij mat eh",
-    "english": "{4:this }is {0,1:Nāmadev’s }{2:own }{3:conviction.}",
+    "english": "{4:this }{0,1:is Nāmadev’s }{2:own }{3:understanding.}",
     "words": [
       {
         "roman": "Nāme",
-        "gloss": "poet’s signature; Nāmadev"
+        "gloss": "the poet Nāmadev, signing his song"
       },
       {
         "roman": "kī",
-        "gloss": "of; belonging to"
+        "gloss": "of"
       },
       {
         "roman": "nij",
@@ -2563,7 +2563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mat",
-        "gloss": "conviction; understanding"
+        "gloss": "understanding"
       },
       {
         "roman": "eh",
@@ -2693,7 +2693,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā jahā Dhūa Nārad ṭeke naiku ṭikāvahu mohi Tere nāme avalamb bahut jan udhare Nāme kī nij mat eh",
-    "english": "{0,1:Wherever }you {4:have established }{2:Dhruva }and {3:Nārada,} {6:establish }{7:me }{5:for ever.} With {8:your }{9:name }{10:as their support, }{11:many }{12:people }{13:have crossed over:} {18:this }is {14,15:Nāmadev’s }{16:own }{17:conviction.}",
+    "english": "{0,1:Wherever }{4:you have settled }{2:Dhruva }{3:and Nārada, }{6:settle }{7:me }{5:there forever. }{10:Leaning on }{8:your }{9:name, }{11:so many }{12:people }{13:have crossed over: }{18:this }{14,15:is Nāmadev’s }{16:own }{17:understanding.}",
     "words": [
       {
         "roman": "Jahā",
@@ -2701,27 +2701,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā",
-        "gloss": "where; repeated correlative"
+        "gloss": "where"
       },
       {
         "roman": "Dhūa",
-        "gloss": "steadfast one; child devotee; Dhruva"
+        "gloss": "the firm one; the child devotee who became the pole star; Dhruva"
       },
       {
         "roman": "Nārad",
-        "gloss": "Divine Sage; Nārada"
+        "gloss": "the sage who wanders the worlds singing of the Lord; Nārada"
       },
       {
         "roman": "ṭeke",
-        "gloss": "you have established"
+        "gloss": "you have set, you have settled"
       },
       {
         "roman": "naiku",
-        "gloss": "enduringly; for ever"
+        "gloss": "for ever"
       },
       {
         "roman": "ṭikāvahu",
-        "gloss": "establish; cause to remain"
+        "gloss": "settle, make stay"
       },
       {
         "roman": "mohi",
@@ -2733,11 +2733,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāme",
-        "gloss": "divine name"
+        "gloss": "by the divine name"
       },
       {
         "roman": "avalamb",
-        "gloss": "through reliance on; with support of"
+        "gloss": "support"
       },
       {
         "roman": "bahut",
@@ -2745,19 +2745,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jan",
-        "gloss": "persons; devotees"
+        "gloss": "servant"
       },
       {
         "roman": "udhare",
-        "gloss": "were carried across; delivered"
+        "gloss": "were saved, were carried across"
       },
       {
         "roman": "Nāme",
-        "gloss": "poet’s signature; Nāmadev"
+        "gloss": "the poet Nāmadev, signing his song"
       },
       {
         "roman": "kī",
-        "gloss": "of; belonging to"
+        "gloss": "of"
       },
       {
         "roman": "nij",
@@ -2765,7 +2765,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mat",
-        "gloss": "conviction; understanding"
+        "gloss": "understanding"
       },
       {
         "roman": "eh",
@@ -2859,7 +2859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo kau tār Mo kau tār Mo kau tār Mo kau tār le",
-    "english": "{0,1,2:Carry me across—}{3,4,5: Carry me across—}{6,7,8: Carry me across—}{11,12: Carry }{9,10:me }{11:across!}",
+    "english": "{0,1,2:Carry me across, }{3,4,5:carry me across, }{6,7,8:carry me across, }{11,12:carry }{9,10:me }{11,12:across!}",
     "words": [
       {
         "roman": "Mo",
@@ -2867,11 +2867,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -2879,11 +2879,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -2891,11 +2891,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "Mo",
@@ -2903,15 +2903,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "object marker; to"
+        "gloss": "to"
       },
       {
         "roman": "tār",
-        "gloss": "carry across; rescue from drowning"
+        "gloss": "carry across"
       },
       {
         "roman": "le",
-        "gloss": "do it for me; completive imperative"
+        "gloss": "do it for me"
       }
     ],
     "nameTable": false,
@@ -3367,10 +3367,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 68.3,
-    "end": 82.0
+    "end": 82
   },
   {
-    "start": 82.0,
+    "start": 82,
     "end": 91.9
   },
   {
@@ -3479,10 +3479,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 345.3,
-    "end": 349.0
+    "end": 349
   },
   {
-    "start": 349.0,
+    "start": 349,
     "end": 354.5
   },
   {
@@ -3515,10 +3515,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 459.1,
-    "end": 466.0
+    "end": 466
   },
   {
-    "start": 466.0,
+    "start": 466,
     "end": 470.8
   },
   {
@@ -3539,10 +3539,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 500.2,
-    "end": 510.0
+    "end": 510
   },
   {
-    "start": 510.0,
+    "start": 510,
     "end": 524.9
   },
   {
@@ -3639,18 +3639,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 715.1,
-    "end": 731.0
+    "end": 731
   },
   {
-    "start": 731.0,
-    "end": 742.0
+    "start": 731,
+    "end": 742
   },
   {
-    "start": 742.0,
-    "end": 750.0
+    "start": 742,
+    "end": 750
   },
   {
-    "start": 750.0,
+    "start": 750,
     "end": 760.6
   },
   {

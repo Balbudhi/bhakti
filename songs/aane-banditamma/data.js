@@ -39,7 +39,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ಆನೆ ಬಂದಿತಮ್ಮ ಮರಿಯಾನೆ ಬಂದಿತಮ್ಮ",
     "roman": "āne banditamma mariyāne banditamma",
-    "english": "{0:The elephant} {1:has come, Mother}; {2:the young elephant} {3:has come, Mother}.",
+    "english": "{0:The elephant}{1: has come, Mother!}{2: The young elephant}{3: has come, Mother!}",
     "words": [
       {
         "roman": "āne",
@@ -47,7 +47,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banditamma",
-        "gloss": "has come, Mother; affectionate address"
+        "gloss": "has come, Mother"
       },
       {
         "roman": "mariyāne",
@@ -55,7 +55,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banditamma",
-        "gloss": "has come, Mother; affectionate address"
+        "gloss": "has come, Mother"
       }
     ],
     "sourceWords": [
@@ -89,19 +89,19 @@ window.SONG_LINES = {
   "l002": {
     "source": "ತೊಲಗಿರೆ ತೊಲಗಿರೆ ಪರಬ್ರಹ್ಮ ಬಲು ಸರಪಣಿ ಕಡಕೊಂಡು ಬಂತಮ್ಮ",
     "roman": "tolagire tolagire parabrahma balu sarapaṇi kaḍakoṇḍu bantamma",
-    "english": "{0:Move aside}, {1:move aside}! {2:The supreme Being} {6:has come, Mother}, {5:having broken} {3:the strong} {4:chain}.",
+    "english": "{0:Move aside,}{1: move aside!}{2: The supreme Brahman}{5: has broken}{3: the mighty}{4: chain}{6: and come, Mother!}",
     "words": [
       {
         "roman": "tolagire",
-        "gloss": "move aside; plural imperative"
+        "gloss": "move aside"
       },
       {
         "roman": "tolagire",
-        "gloss": "move aside; repeated imperative"
+        "gloss": "move aside"
       },
       {
         "roman": "parabrahma",
-        "gloss": "the supreme divine reality"
+        "gloss": "the supreme Brahman; Kṛṣṇa himself"
       },
       {
         "roman": "balu",
@@ -169,15 +169,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಕಪಟ ನಾಟಕದ ಮರಿಯಾನೆ ನಿಕಟ ಸಭೆಯಲಿ ನಿಂತಾನೆ",
     "roman": "kapaṭa nāṭakada mariyāne nikaṭa sabheyali nintāne",
-    "english": "{2:The young elephant} {0,1:of artful play} {5:stands} {4:in the assembly} {3:close at hand}.",
+    "english": "{2:The young elephant}{0: of tricks}{1: and make-believe}{5: stands}{3: right here}{4: in our midst.}",
     "words": [
       {
         "roman": "kapaṭa",
-        "gloss": "deceptive; artful"
+        "gloss": "of trickery"
       },
       {
         "roman": "nāṭakada",
-        "gloss": "of dramatic play"
+        "gloss": "of play-acting"
       },
       {
         "roman": "mariyāne",
@@ -239,7 +239,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಶಕಟನ ಬಂಡಿಯ ಮುರಿದಾನೆ",
     "roman": "śakaṭana baṇḍiya muridāne",
-    "english": "{2:He broke} {0:Śakaṭa’s} {1:cart}.",
+    "english": "{2:He broke}{0: Śakaṭa’s}{1: cart.}",
     "words": [
       {
         "roman": "śakaṭana",
@@ -247,7 +247,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṇḍiya",
-        "gloss": "the cart; object of breaking"
+        "gloss": "the cart"
       },
       {
         "roman": "muridāne",
@@ -279,11 +279,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "ಏ ಶಕಟನ ಬಂಡಿಯ ಮುರಿದಾನೆ",
     "roman": "ē śakaṭana baṇḍiya muridāne",
-    "english": "{0:O}, {3:he broke} {1:Śakaṭa’s} {2:cart}.",
+    "english": "{0:O,}{3: he broke}{1: Śakaṭa’s}{2: cart.}",
     "words": [
       {
         "roman": "ē",
-        "gloss": "O; sung exclamation"
+        "gloss": "O"
       },
       {
         "roman": "śakaṭana",
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṇḍiya",
-        "gloss": "the cart; object of breaking"
+        "gloss": "the cart"
       },
       {
         "roman": "muridāne",
@@ -329,19 +329,19 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಕಪಟ ನಾಟಕದಿಂದ ಸೋದರಮಾವನ",
     "roman": "kapaṭa nāṭakadinda sōdaramāvana",
-    "english": "{0,1:Through artful play}, {2:his maternal uncle}…",
+    "english": "{0:With tricks}{1: and make-believe,}{2: his own uncle}",
     "words": [
       {
         "roman": "kapaṭa",
-        "gloss": "artful; deceptive"
+        "gloss": "of trickery"
       },
       {
         "roman": "nāṭakadinda",
-        "gloss": "through dramatic play; by masquerade"
+        "gloss": "through play-acting"
       },
       {
         "roman": "sōdaramāvana",
-        "gloss": "his maternal uncle; Kaṃsa, as object of the following killing"
+        "gloss": "his mother’s brother; Kaṃsa"
       }
     ],
     "sourceWords": [
@@ -369,15 +369,15 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಅಕಟಕಟೆನ್ನದೆ ಕೊಂದಾನೆ",
     "roman": "akaṭakaṭennade kondāne",
-    "english": "{2:He killed him} {1:without so much as an} {0:“alas”}.",
+    "english": "{2:he killed,}{1: without so much as}{0: an “alas”.}",
     "words": [
       {
         "roman": "akaṭakaṭ",
-        "gloss": "alas, alas; a cry of pity (akaṭakaṭa)"
+        "gloss": "alas, alas; a cry of pity"
       },
       {
         "roman": "ennade",
-        "gloss": "without saying; negative participle"
+        "gloss": "without saying"
       },
       {
         "roman": "kondāne",
@@ -416,7 +416,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "ಏಳು ಭುವನವನು ಉಂಡಾನೆ ಸ್ವಾಮಿ ಬಾಲಕನೆಂಬ ಚೆಲ್ವಾನೆ",
     "roman": "ēḷu bhuvanavanu uṇḍāne svāmi bālakanemba celvāne",
-    "english": "{2:He swallowed} {0:the seven} {1:worlds}—{3:the Lord}, {5:the handsome one} {4:called a child}.",
+    "english": "{2:He swallowed}{0: the seven}{1: worlds,}{3: this Lord,}{5: this beauty}{4: they call a child.}",
     "words": [
       {
         "roman": "ēḷu",
@@ -424,7 +424,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhuvanavanu",
-        "gloss": "worlds; object of swallowing"
+        "gloss": "worlds"
       },
       {
         "roman": "uṇḍāne",
@@ -486,15 +486,15 @@ window.SONG_LINES = {
   "l009": {
     "source": "ಬಲ್ಲ ಗೋವುಗಳ ಕೂಡ ನಲಿದಾನೆ",
     "roman": "balla gōvugaḷa kūḍa nalidāne",
-    "english": "{3:He played joyfully} {2:with} {0:the familiar} {1:cows}.",
+    "english": "{3:He frolicked}{2: with}{1: the cows}{0: he knew.}",
     "words": [
       {
         "roman": "balla",
-        "gloss": "known; familiar, from knowing in this contextual relative construction"
+        "gloss": "he knew"
       },
       {
         "roman": "gōvugaḷa",
-        "gloss": "the cows; with the following accompaniment marker"
+        "gloss": "the cows"
       },
       {
         "roman": "kūḍa",
@@ -502,7 +502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalidāne",
-        "gloss": "he played joyfully; rejoiced"
+        "gloss": "he frolicked"
       }
     ],
     "sourceWords": [
@@ -536,7 +536,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "ಚೆಲುವ ಕಾಳಿಂಗನ ಹೆಡೆಯಲಾಡುತ್ತ",
     "roman": "celuva kāḷiṅgana heḍeyalāḍutta",
-    "english": "{0:The beautiful one}, {2:dancing upon the hood} {1:of Kāḷiṅga}…",
+    "english": "{0:The beautiful one,}{2: dancing on the hood}{1: of Kāḷiṅga…}",
     "words": [
       {
         "roman": "celuva",
@@ -576,7 +576,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "ಸೊಬಗು ಹೆಚ್ಚಿದ ಪಟ್ಟದಾನೆ",
     "roman": "sobagu heccida paṭṭadāne",
-    "english": "{2:The royal elephant}, {0:whose beauty} {1:has grown}.",
+    "english": "{2:The royal elephant,}{0: his beauty}{1: ever greater…}",
     "words": [
       {
         "roman": "sobagu",
@@ -588,7 +588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭṭadāne",
-        "gloss": "royal or consecrated elephant"
+        "gloss": "the royal elephant"
       }
     ],
     "sourceWords": [
@@ -616,15 +616,15 @@ window.SONG_LINES = {
   "l012": {
     "source": "ಮದ ಸೊಕ್ಕಿ ಬರುತಾನೆ",
     "roman": "mada sokki barutāne",
-    "english": "{2:He comes}, {1:filled with} {0:musth}.",
+    "english": "{2:Here he comes,}{1: drunk with}{0: musth!}",
     "words": [
       {
         "roman": "mada",
-        "gloss": "musth; elephant’s proud exhilaration"
+        "gloss": "musth; the frenzy of a bull elephant"
       },
       {
         "roman": "sokki",
-        "gloss": "being filled or intoxicated with"
+        "gloss": "being drunk with"
       },
       {
         "roman": "barutāne",
@@ -656,23 +656,23 @@ window.SONG_LINES = {
   "l013": {
     "source": "ಭೀಮಾರ್ಜುನರನು ಗೆಲಿಸ್ಯಾನೆ ಪರಮ ಭಾಗವತರ ಪ್ರಿಯಾನೆ",
     "roman": "bhīmārjunaranu gelisyāne parama bhāgavatara priyāne",
-    "english": "{2:He made} {0:Bhīma} {1:and Arjuna} {2:victorious}; {5:he is beloved} {4:of the} {3:foremost} {4:devotees}.",
+    "english": "{2:He gave}{0: Bhīma}{1: and Arjuna}{2: their victory;}{5: he is dear}{3: to the greatest}{4: of devotees.}",
     "words": [
       {
         "roman": "bhīm",
-        "gloss": "formidable one; Pāṇḍava warrior; Bhīma, joined to Arjuna"
+        "gloss": "formidable one; Pāṇḍava warrior; Bhīma"
       },
       {
         "roman": "ārjunaranu",
-        "gloss": "and the fair one; Arjuna, Pāṇḍava archer; object of making victorious"
+        "gloss": "bright one; Pāṇḍava archer; Arjuna"
       },
       {
         "roman": "gelisyāne",
-        "gloss": "he made victorious; causative of winning"
+        "gloss": "he made them win"
       },
       {
         "roman": "parama",
-        "gloss": "supreme; foremost"
+        "gloss": "greatest"
       },
       {
         "roman": "bhāgavatara",
@@ -726,7 +726,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "ಮುದದಿಂದ ಮಧುರೆಲಿ ನಿಂತಾನೆ",
     "roman": "mudadinda madhureli nintāne",
-    "english": "{0:With joy} {2:he stands} {1:in Mathurā}.",
+    "english": "{0:With joy}{2: he stands}{1: in Mathurā.}",
     "words": [
       {
         "roman": "mudadinda",
@@ -734,11 +734,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhureli",
-        "gloss": "in Mathurā; performed contracted place-name"
+        "gloss": "in Mathurā"
       },
       {
         "roman": "nintāne",
-        "gloss": "he stood; he abides"
+        "gloss": "he stands"
       }
     ],
     "sourceWords": [
@@ -766,7 +766,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "ಮದಮುಖದ ಸುರರ ದಿಗಿಲಿಟ್ಟು ಕೊಂದ",
     "roman": "madamukhadasurara digiliṭṭu konda",
-    "english": "{5:Who killed} {2:the demons} {0,1:with pride on their faces}, {4:striking} {3:terror} {4:into them}.",
+    "english": "{5:Killer of}{0: the proud-}{1:faced}{2: demons,}{4: striking}{3: terror}{4: into them,}",
     "words": [
       {
         "roman": "mada",
@@ -774,19 +774,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhad",
-        "gloss": "-faced; mukhada, having such a face"
+        "gloss": "having such a face"
       },
       {
         "roman": "asurara",
-        "gloss": "demons; objects of killing"
+        "gloss": "demons"
       },
       {
         "roman": "digil",
-        "gloss": "terror; digilu"
+        "gloss": "terror"
       },
       {
         "roman": "iṭṭu",
-        "gloss": "having put or struck into; participle"
+        "gloss": "having struck into"
       },
       {
         "roman": "konda",
@@ -843,23 +843,23 @@ window.SONG_LINES = {
   "l016": {
     "source": "ಪುರಂದರ ವಿಠಲನೆಂಬಾನೆ",
     "roman": "purandara viṭhalanembāne",
-    "english": "{3:The elephant} {2:called} {0:Purandara} {1:Viṭṭhala}.",
+    "english": "{3:this is the elephant}{2: called}{0: Purandara}{1: Viṭṭhala.}",
     "words": [
       {
         "roman": "purandara",
-        "gloss": "destroyer of strongholds; poet’s signature Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhalan",
-        "gloss": "Divine Lord; poet’s signature Purandara Viṭṭhala; Viṣṇu/Kṛṣṇa"
+        "gloss": "Divine Lord; Viṭṭhala; Kṛṣṇa"
       },
       {
         "roman": "emb",
-        "gloss": "called; emba"
+        "gloss": "called"
       },
       {
         "roman": "āne",
-        "gloss": "elephant; the song’s sustained wordplay"
+        "gloss": "elephant"
       }
     ],
     "sourceWords": [
@@ -1012,14 +1012,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 36.6,
-    "end": 51.0
+    "end": 51
   },
   {
-    "start": 51.0,
-    "end": 94.0
+    "start": 51,
+    "end": 94
   },
   {
-    "start": 94.0,
+    "start": 94,
     "end": 108.3
   },
   {
@@ -1076,14 +1076,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 270.8,
-    "end": 278.0
+    "end": 278
   },
   {
-    "start": 278.0,
-    "end": 285.0
+    "start": 278,
+    "end": 285
   },
   {
-    "start": 285.0,
+    "start": 285,
     "end": 299.3
   },
   {

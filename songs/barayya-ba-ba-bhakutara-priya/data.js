@@ -105,11 +105,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vārijālayapate vārijanābhane vārijabhavapita vārijanētrane",
-    "english": "{2:Husband} {1:of the} {0:lotus}-{1:dwelling lady}, {3:lotus}-{4:naveled Lord}, {7:father} {6:of} {5:lotus}-{6:born Brahmā}, {8:lotus}-{9:eyed Lord},",
+    "english": "{2:Husband of}{1: her who lives in}{0: the lotus,}{3: lotus-}{4:navelled Lord,}{7: father of}{6: him who was born}{5: from the lotus,}{8: lotus-}{9:eyed Lord,}",
     "words": [
       {
         "roman": "vārij",
-        "gloss": "lotus, “water-born”; vārija, vowel joined to ālaya"
+        "gloss": "lotus, “water-born”"
       },
       {
         "roman": "ālaya",
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pate",
-        "gloss": "O husband; vocative"
+        "gloss": "husband"
       },
       {
         "roman": "vārija",
@@ -193,7 +193,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vārijamitra apāra prabhāvane vārijajāṃḍada kāraṇa doreye",
-    "english": "{0:friend of the lotus}, {2:of} {1:boundless} {2:splendor}, {5:Lord}, {4:the cause} {3:of Brahmā’s cosmic egg}.",
+    "english": "{0:friend of the lotus as the sun is,}{2: of splendour}{1: without bound,}{5: Lord,}{4: source}{3: of Brahmā’s great egg of worlds:}",
     "words": [
       {
         "roman": "vārijamitra",
@@ -209,11 +209,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vārijajāṃḍada",
-        "gloss": "of Brahmā’s cosmic egg; vārijaja, lotus-born Brahmā, plus aṇḍa"
+        "gloss": "of the cosmic egg of lotus-born Brahmā"
       },
       {
         "roman": "kāraṇa",
-        "gloss": "cause; source of arising"
+        "gloss": "source"
       },
       {
         "roman": "doreye",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bārayya bā bā bā bā bā bā bhakutara priyā śrīnivāsarāya",
-    "english": "{0:Come, Lord}, {1:come}, {2:come}, {3:come}, {4:come}, {5:come}, {6:come}, {8:beloved} {7:of devotees}, {9:Śrīnivāsa Rāya}.",
+    "english": "{0:Come, Lord,}{1: come,}{2: come,}{3: come,}{4: come,}{5: come,}{6: come,}{8: beloved}{7: of devotees,}{9: Śrīnivāsa Rāya.}",
     "words": [
       {
         "roman": "bārayya",
@@ -297,27 +297,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bhakutara",
@@ -359,7 +359,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakutara priyā śrīnivāsarāya",
-    "english": "{1:Beloved} {0:of devotees}, {2:Śrīnivāsa Rāya}.",
+    "english": "{1:Beloved}{0: of devotees,}{2: Śrīnivāsa Rāya.}",
     "words": [
       {
         "roman": "bhakutara",
@@ -413,7 +413,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mārajanaka mukutaroḍeya dēvayya ā ayya",
-    "english": "{0:Father of the god of love}, {1:Lord of the liberated}, {2:divine Lord}, {3:ah}, {4:Lord}.",
+    "english": "{0:Father of the god of love,}{1: Lord of the liberated,}{2: divine Lord,}{3: ah,}{4: Lord!}",
     "words": [
       {
         "roman": "mārajanaka",
@@ -429,7 +429,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "ah; vocal address"
+        "gloss": "ah"
       },
       {
         "roman": "ayya",
@@ -487,7 +487,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candānavēri bāppa raṅga dēvōttuṅga nandanandana arimada bhaṅga",
-    "english": "{2:Raṅga}, {1:coming} {0:mounted on a chariot}, {3:highest among the gods}, {4:Nanda’s son}, {6:breaker} {5:of enemies’ pride},",
+    "english": "{2:Raṅga,}{1: who comes}{0: riding in a chariot,}{3: highest of the gods,}{4: Nanda’s son,}{6: breaker}{5: of enemies’ pride,}",
     "words": [
       {
         "roman": "candānavēri",
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāruṇyāpāṃga siṃdhuśayana suṃdarāṃga hē nārasiṃga",
-    "english": "{0:With a compassionate sidelong glance}, {1:reclining on the ocean}, {2:beautiful-limbed Lord}, {3:O} {4:Nārasiṅga},",
+    "english": "{0:mercy in your sidelong glance,}{1: resting on the ocean,}{2: beautiful in every limb,}{3: O}{4: Nārasiṅga,}",
     "words": [
       {
         "roman": "kāruṇyāpāṃga",
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hē",
-        "gloss": "O; vocative address"
+        "gloss": "O"
       },
       {
         "roman": "nārasiṃga",
@@ -661,7 +661,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṃda viriṃciyu naṃdivāhana amarēṃdra sanaka sanaṃdanādi munivṛṃda baṃdu niṃdu dhīṃ dhīṃ dhīmikeṃdu",
-    "english": "{0:Your son} {1:Viriñci}, {2:Nandi’s rider}, {3:Indra}, {6:and the company of sages}—{4:Sanaka}, {5:Sanandana and the others}—{7:come} {8:and stand}, {9:“dhīṃ}, {10:dhīṃ}, {11:dhīmiki” on their lips},",
+    "english": "{0:your son}{1: Viriñci,}{2: Nandī’s rider,}{3: Indra,}{4: Sanaka,}{5: Sanandana}{6: and the company of sages}{7: have come}{8: and stand here,}{9: “dhīṃ,}{10: dhīṃ,}{11: dhīmiki” on their lips,}",
     "words": [
       {
         "roman": "kaṃda",
@@ -709,7 +709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhīmikeṃdu",
-        "gloss": "uttering dhīmiki, the dance rhythm, plus endu"
+        "gloss": "saying “dhīmiki”, the beat of the dance"
       }
     ],
     "nameTable": false,
@@ -739,11 +739,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niṃdāḍalu ānaṃdadi manake",
-    "english": "{0:as they dance}; {1:joyfully}, {2:into my heart}—",
+    "english": "{0:dancing;}{1: in joy,}{2: into my heart…}",
     "words": [
       {
         "roman": "niṃdāḍalu",
-        "gloss": "as they dance standing; nindu plus āḍalu"
+        "gloss": "as they stand and dance"
       },
       {
         "roman": "ānaṃdadi",
@@ -823,15 +823,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagajjanmādikarta gōviṃda udaradi lōka laghuvāgi dharisida mukuṃda",
-    "english": "{4:Govinda}, {3:maker} {1:of} {0:the world’s} {1:birth} {2:and all that follows}, {9:Mukunda}, {8:who held} {6:the world} {7:lightly} {5:in your belly},",
+    "english": "{4:Govinda,}{3: maker}{0: of the world’s}{1: birth}{2: and all that follows,}{9: Mukunda,}{8: who held}{6: the world}{7: so lightly}{5: in your belly,}",
     "words": [
       {
         "roman": "jagaj",
-        "gloss": "of the world; jagat before j"
+        "gloss": "of the world"
       },
       {
         "roman": "janm",
-        "gloss": "birth; janma, vowel joined to ādi"
+        "gloss": "birth"
       },
       {
         "roman": "ādi",
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktara manake jhagajhagisuta poḷevānaṃda nigamāvaḷiyiṃda",
-    "english": "{4:bliss} {3:that shines}, {2:sparkling} {1:in the hearts} {0:of devotees}; {6:with rows} {5:of Vedic hymns},",
+    "english": "{4:bliss}{3: that glows}{2: and flashes}{1: in the hearts}{0: of devotees,}{6: to line upon line}{5: of the Veda’s hymns}",
     "words": [
       {
         "roman": "bhaktara",
@@ -945,7 +945,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvaḷiyiṃda",
-        "gloss": "with rows or collections; āvaḷi, instrumental"
+        "gloss": "with rows or collections; āvaḷi"
       }
     ],
     "nameTable": false,
@@ -1041,7 +1041,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agaṇita munigaṇa naga khaga mṛga śaśi gaganamaṇyādyaru sogasāgi bagebage pogaḷutalī bēga",
-    "english": "{0:countless} {2:companies} {1:of sages}, {3:mountains}, {4:birds}, {5:beasts}, {6:the moon}, {7:the sky’s} {8:jewel} {9:and others}, {10:beautifully} {12:praising you} {11:in varied ways}, {13:eagerly},",
+    "english": "{0:countless}{2: companies}{1: of sages,}{3: mountains,}{4: birds,}{5: beasts,}{6: the moon,}{7: the sky’s}{8: jewel}{9: and all the rest}{10: beautifully,}{11: each in its own way,}{12: sing your praise,}{13: and eagerly}",
     "words": [
       {
         "roman": "agaṇita",
@@ -1097,7 +1097,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēga",
-        "gloss": "quickly; eagerly"
+        "gloss": "eagerly"
       }
     ],
     "nameTable": false,
@@ -1157,19 +1157,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cigicigidāḍalu muguḷunageya mahōragagirivāsa",
-    "english": "{1:as they} {0:leap} {1:and dance}, {3:smiling} {2:gently}, {7:dweller} {6:on the} {4:great}-{5:serpent} {6:hill}.",
+    "english": "{0:leap}{1: and dance;}{3: and you smile, a smile}{2: just opening,}{7: dweller}{6: on the hill}{4: of the great}{5: serpent,}",
     "words": [
       {
         "roman": "cigicigid",
-        "gloss": "springing or leaping again and again; cigicigidu"
+        "gloss": "leaping again and again"
       },
       {
         "roman": "āḍalu",
-        "gloss": "as they dance or play"
+        "gloss": "as they dance"
       },
       {
         "roman": "muguḷu",
-        "gloss": "gentle, half-opened; literally bud"
+        "gloss": "budding, just opening"
       },
       {
         "roman": "nageya",
@@ -1177,7 +1177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mah",
-        "gloss": "great; mahā, vowel joined to uraga"
+        "gloss": "great"
       },
       {
         "roman": "ōraga",
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taḍamāḍabēḍavo hē nalla vākulālisennoḍeya śrī gōpālaviṭhṭhala",
-    "english": "{2:Do not} {0,1:delay}, {3:O} {4:beloved}; {6:heed} {5:my words}, {7:my} {8:Lord}, {9:Śrī} {10:Gopāla Viṭṭhala}.",
+    "english": "{1:make}{2: no}{0: delay,}{3: O}{4: beloved;}{6: listen to}{5: my words,}{7: my}{8: Lord,}{9: Śrī}{10: Gopāla Viṭṭhala.}",
     "words": [
       {
         "roman": "taḍa",
@@ -1275,15 +1275,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍa",
-        "gloss": "make, do; with “delay”, to tarry"
+        "gloss": "make"
       },
       {
         "roman": "bēḍavo",
-        "gloss": "do not; prohibition with vocative ending"
+        "gloss": "do not"
       },
       {
         "roman": "hē",
-        "gloss": "O; vocative address"
+        "gloss": "O"
       },
       {
         "roman": "nalla",
@@ -1365,7 +1365,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dēva parāku aḍigaḷa nīḍu bhaktavatsala hē lakuminalla",
-    "english": "{0:Divine Lord}, {1:hail}! {3:Grant me} {2:your feet}, {4:lover of devotees}, {5:O} {6:Lakṣmī’s beloved}.",
+    "english": "{0:Divine Lord,}{1: hail!}{3: Give me}{2: your feet,}{4: you who love your devotees,}{5: O}{6: Lakṣmī’s beloved.}",
     "words": [
       {
         "roman": "dēva",
@@ -1377,7 +1377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aḍigaḷa",
-        "gloss": "feet, object of granting"
+        "gloss": "feet"
       },
       {
         "roman": "nīḍu",
@@ -1389,7 +1389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hē",
-        "gloss": "O; vocative address"
+        "gloss": "O"
       },
       {
         "roman": "lakuminalla",
@@ -1483,7 +1483,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maḍuvinoḷage gaja moreyiḍalākṣaṇa maḍadige hēḷade duḍuduḍane baṃdu hiḍidu nakrana bāyi kaḍidu biḍisidane",
-    "english": "{3:The moment} {1:the elephant} {2:cried for help} {0:in the pool}, {7:you came} {6:rushing}, {5:without telling} {4:your wife}; {8:you seized} {9:the crocodile} {11:and cut} {10:its jaws}, {12:freeing the elephant}.",
+    "english": "{0:In the pool}{1: the elephant}{2: cried out,}{3: and that very instant,}{5: without a word to}{4: your wife,}{7: you came}{6: running headlong;}{8: you seized}{9: the crocodile,}{11: cut open}{10: its jaws}{12: and set the elephant free.}",
     "words": [
       {
         "roman": "maḍuvinoḷage",
@@ -1571,7 +1571,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saḍagaradali rame poḍaviyoḍane kūḍi",
-    "english": "{0:With joy}, {3:joined} {1:by Ramā} {2:and Earth}.",
+    "english": "{0:In high delight,}{1: with Ramā}{2: and with Earth}{3: beside you:}",
     "words": [
       {
         "roman": "saḍagaradali",
@@ -1671,7 +1671,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bārayya bā bā bā bā bā bā bā bā bhakutara priyā śrīnivāsarāya",
-    "english": "{0:Come, Lord}, {1:come}, {2:come}, {3:come}, {4:come}, {5:come}, {6:come}, {7:come}, {8:come}, {10:beloved} {9:of devotees}, {11:Śrīnivāsa Rāya}.",
+    "english": "{0:Come, Lord,}{1: come,}{2: come,}{3: come,}{4: come,}{5: come,}{6: come,}{7: come,}{8: come,}{10: beloved}{9: of devotees,}{11: Śrīnivāsa Rāya.}",
     "words": [
       {
         "roman": "bārayya",
@@ -1679,35 +1679,35 @@ window.SONG_LINES = {
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bā",
-        "gloss": "come; repeated invitation"
+        "gloss": "come"
       },
       {
         "roman": "bhakutara",
@@ -1743,7 +1743,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakutara priyā",
-    "english": "{1:Beloved} {0:of devotees}.",
+    "english": "{1:Beloved}{0: of devotees.}",
     "words": [
       {
         "roman": "bhakutara",
@@ -1769,7 +1769,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīnivāsarāya",
-    "english": "{0:Śrīnivāsa Rāya}.",
+    "english": "{0:Śrīnivāsa Rāya.}",
     "words": [
       {
         "roman": "śrīnivāsarāya",
@@ -1797,7 +1797,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīnivāsa rāya",
-    "english": "{0:Śrīnivāsa} {1:Rāya}.",
+    "english": "{0:Śrīnivāsa}{1: Rāya.}",
     "words": [
       {
         "roman": "śrīnivāsa",
@@ -2163,10 +2163,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 273.2,
-    "end": 277.0
+    "end": 277
   },
   {
-    "start": 277.0,
+    "start": 277,
     "end": 287.3
   },
   {

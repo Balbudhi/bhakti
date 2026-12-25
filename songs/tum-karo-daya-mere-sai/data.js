@@ -85,7 +85,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum karahu daiā mere sāī",
-    "english": "{0:You, }{3:my }{4:Master, }{1:show }{2:compassion.}",
+    "english": "{0,1:Show me }{2:kindness, }{3:my }{4:Master.}",
     "words": [
       {
         "roman": "Tum",
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisī mat dījai mere ṭhākur",
-    "english": "{3:My }{4:Lord, }{2:grant }{0:such }{1:understanding,}",
+    "english": "{3:My }{4:Lord, }{2:give me }{0:such }{1:a mind}",
     "words": [
       {
         "roman": "Aisī",
@@ -155,7 +155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mat",
-        "gloss": "understanding; disposition"
+        "gloss": "mind; understanding"
       },
       {
         "roman": "dījai",
@@ -203,7 +203,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadā sadā tudh dhiāī",
-    "english": "that {3:I may contemplate }{2:you }{0:always, }{1:always.}",
+    "english": "{3:that I may keep }{2:you }{3:in mind }{0:always, }{1:always.}",
     "words": [
       {
         "roman": "sadā",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadā",
-        "gloss": "always; repeated emphasis"
+        "gloss": "always"
       },
       {
         "roman": "tudh",
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhiāī",
-        "gloss": "may I contemplate; may I remember"
+        "gloss": "may I keep in mind"
       }
     ],
     "nameTable": false,
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pānī pakhā pīsau sant āgai",
-    "english": "{0:May I carry water, }{1:fan }and {2:grind grain }{4:in the service of }{3:the saints,}",
+    "english": "{0:Let me carry water, }{1:wave the fan }{2:and grind the grain }{4:for }{3:the saints,}",
     "words": [
       {
         "roman": "Pānī",
@@ -281,7 +281,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āgai",
-        "gloss": "before; in service of"
+        "gloss": "before; in the service of"
       }
     ],
     "nameTable": false,
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guṇ Govid jas gāī",
-    "english": "and {3:sing }{1:Govind’s }{0:virtues }and {2:praise.}",
+    "english": "{3:and sing }{1:Govind’s }{0:virtues }{2:and his praise.}",
     "words": [
       {
         "roman": "guṇ",
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sās sās man nām samhārai",
-    "english": "{0,1:With every breath, }may {2:my heart }{4:remember }{3:the Name;}",
+    "english": "{0,1:With every breath }{2:let my heart }{4:hold fast to }{3:the Name;}",
     "words": [
       {
         "roman": "Sās",
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sās",
-        "gloss": "with a breath; repetition means every breath"
+        "gloss": "breath; with every breath"
       },
       {
         "roman": "man",
@@ -431,7 +431,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ih bisrām nidh pāī",
-    "english": "{3:may I gain }{0:this }{2:treasure }of {1:rest.}",
+    "english": "{3:let me find }{0:this }{2:treasure }{1:of rest.}",
     "words": [
       {
         "roman": "ih",
@@ -495,7 +495,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumrī kirpā te moh mān chūṭai",
-    "english": "{2:Through }{0:your }{1:grace, }may {3:attachment }and {4:pride }{5:fall away,}",
+    "english": "{2:By }{0:your }{1:grace, }{3:let infatuation }{4:and pride }{5:fall away,}",
     "words": [
       {
         "roman": "Tumrī",
@@ -511,7 +511,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "moh",
-        "gloss": "attachment"
+        "gloss": "infatuation; the delusion that binds"
       },
       {
         "roman": "mān",
@@ -549,11 +549,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "moh mān chūṭai",
-    "english": "may {0:attachment }and {1:pride }{2:fall away,}",
+    "english": "{0:let infatuation }{1:and pride }{2:fall away,}",
     "words": [
       {
         "roman": "moh",
-        "gloss": "attachment"
+        "gloss": "infatuation; the delusion that binds"
       },
       {
         "roman": "mān",
@@ -591,15 +591,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "binas jāi bharmāī",
-    "english": "and {2:wandering confusion }{0,1:come to an end.}",
+    "english": "{2:and my lost wandering }{0,1:come to an end.}",
     "words": [
       {
         "roman": "binas",
-        "gloss": "may perish"
+        "gloss": "perish"
       },
       {
         "roman": "jāi",
-        "gloss": "go; completive auxiliary"
+        "gloss": "go"
       },
       {
         "roman": "bharmāī",
@@ -645,7 +645,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anad rūp ravio sabh madhe",
-    "english": "{0,1:Bliss embodied, }{2:pervading }{4:within }{3:all—}",
+    "english": "{0,1:Bliss itself, }{2:you are present }{4:within }{3:all;}",
     "words": [
       {
         "roman": "Anad",
@@ -701,7 +701,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jat kat pekhau jāī",
-    "english": "{2:may I behold }you {0,1:wherever }{3:I go.}",
+    "english": "{0,1:wherever }{3:I go, }{2:let me see you.}",
     "words": [
       {
         "roman": "jat",
@@ -709,15 +709,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kat",
-        "gloss": "wherever; reinforcing the distributive"
+        "gloss": "wherever"
       },
       {
         "roman": "pekhau",
-        "gloss": "may I behold; I see"
+        "gloss": "may I see"
       },
       {
         "roman": "jāī",
-        "gloss": "having gone"
+        "gloss": "going"
       }
     ],
     "nameTable": false,
@@ -759,7 +759,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum daiāl kripāl kripā nidh",
-    "english": "{0:You }are {1:compassionate, }{2:merciful, }{4:a treasure }of {3:grace,}",
+    "english": "{0:You }{1:are kind, }{2:you are merciful, }{4:a treasure }{3:of grace,}",
     "words": [
       {
         "roman": "Tum",
@@ -767,7 +767,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daiāl",
-        "gloss": "compassionate"
+        "gloss": "kind; compassionate"
       },
       {
         "roman": "kripāl",
@@ -803,7 +803,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum daiāl",
-    "english": "{0:You }are {1:compassionate,}",
+    "english": "{0:You }{1:are kind,}",
     "words": [
       {
         "roman": "Tum",
@@ -811,7 +811,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daiāl",
-        "gloss": "compassionate"
+        "gloss": "kind; compassionate"
       }
     ],
     "nameTable": false,
@@ -841,7 +841,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kripāl kripā nidh",
-    "english": "{0:merciful, }{2:a treasure }of {1:grace,}",
+    "english": "{0:you are merciful, }{2:a treasure }{1:of grace,}",
     "words": [
       {
         "roman": "kripāl",
@@ -883,7 +883,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "patit pāvan gosāī",
-    "english": "{1:purifier }of {0:the fallen, }{2:Lord of the world.}",
+    "english": "{1:you who make }{0:the fallen }{1:pure, }{2:Lord of the world.}",
     "words": [
       {
         "roman": "patit",
@@ -937,11 +937,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koṭ sūkh ānand rāj pāe",
-    "english": "{0:Countless }{1:comforts }and {2:delights }of {3:kingship }{4:are gained}",
+    "english": "{0:Millions }{1:of comforts, }{2:the joys }{3:of kings, }{4:are won}",
     "words": [
       {
         "roman": "Koṭ",
-        "gloss": "ten millions; countless in poetic usage"
+        "gloss": "ten million; countless"
       },
       {
         "roman": "sūkh",
@@ -993,7 +993,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mukh te nimakh bulāī",
-    "english": "when {0,1,3:I utter a call }for {2:a moment.}",
+    "english": "{2:in the blink of an eye }{0,1:when my lips }{3:call you.}",
     "words": [
       {
         "roman": "mukh",
@@ -1051,15 +1051,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāp tāp bhagat sā pūrī",
-    "english": "{0:Repetition, }{1:austerity }and {2:devotion—}{3:that alone }is {4:complete}",
+    "english": "{0:Chanting, }{1:austerity, }{2:devotion: }{3:that alone }{4:is complete}",
     "words": [
       {
         "roman": "Jāp",
-        "gloss": "repetition of the divine name"
+        "gloss": "chanting; repetition of the divine name"
       },
       {
         "roman": "tāp",
-        "gloss": "austerity; disciplined effort"
+        "gloss": "austerity"
       },
       {
         "roman": "bhagat",
@@ -1089,11 +1089,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāp",
-    "english": "{0:Repetition…}",
+    "english": "{0:Chanting…}",
     "words": [
       {
         "roman": "Jāp",
-        "gloss": "repetition of the divine name"
+        "gloss": "chanting; repetition of the divine name"
       }
     ],
     "nameTable": false,
@@ -1129,11 +1129,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāp bhagat sā pūrī",
-    "english": "{0:austerity }and {1:devotion—}{2:that alone }is {3:complete}",
+    "english": "{0:austerity, }{1:devotion: }{2:that alone }{3:is complete}",
     "words": [
       {
         "roman": "tāp",
-        "gloss": "austerity; disciplined effort"
+        "gloss": "austerity"
       },
       {
         "roman": "bhagat",
@@ -1169,15 +1169,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāp tāp",
-    "english": "{0:Repetition }and {1:austerity…}",
+    "english": "{0:Chanting, }{1:austerity…}",
     "words": [
       {
         "roman": "Jāp",
-        "gloss": "repetition of the divine name"
+        "gloss": "chanting; repetition of the divine name"
       },
       {
         "roman": "tāp",
-        "gloss": "austerity; disciplined effort"
+        "gloss": "austerity"
       }
     ],
     "nameTable": false,
@@ -1207,7 +1207,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagat sā pūrī",
-    "english": "{0:devotion—}{1:that alone }is {2:complete}",
+    "english": "{0:devotion: }{1:that alone }{2:is complete}",
     "words": [
       {
         "roman": "bhagat",
@@ -1261,7 +1261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo prabh kai man bhāī",
-    "english": "{0:which }{4:pleases }{1:the Lord}{2:’s }{3:heart.}",
+    "english": "{0:which }{4:pleases }{1,2:the Lord’s }{3:heart.}",
     "words": [
       {
         "roman": "jo",
@@ -1329,7 +1329,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nām japat trisnā sabh bujhī hai",
-    "english": "{1:Repeating }{0:the Name, }{3:all }{2:craving }{4,5:is quenched;}",
+    "english": "{1:By chanting }{0:the Name, }{3:all }{2:thirst }{4,5:is quenched;}",
     "words": [
       {
         "roman": "Nām",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "trisnā",
-        "gloss": "craving; thirst for more"
+        "gloss": "thirst; craving"
       },
       {
         "roman": "sabh",
@@ -1353,7 +1353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has; auxiliary"
+        "gloss": "has"
       }
     ],
     "nameTable": false,
@@ -1383,19 +1383,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nānak tripat aghāī",
-    "english": "{0:Nānak, }one is {1:satisfied }and {2:utterly fulfilled.}",
+    "english": "{0:Nānak: }{1:I am content, }{2:filled to the full.}",
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "shared poetic signature; Gurū Arjan"
+        "gloss": "the poet’s signature; Gurū Arjan"
       },
       {
         "roman": "tripat",
-        "gloss": "satisfied"
+        "gloss": "content"
       },
       {
         "roman": "aghāī",
-        "gloss": "fully filled; sated"
+        "gloss": "wholly filled"
       }
     ],
     "nameTable": false,
@@ -1431,7 +1431,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karahu daiā mere sāī",
-    "english": "{2:my }{3:Master, }{0:show }{1:compassion.}",
+    "english": "{0:Show me }{1:kindness, }{2:my }{3:Master.}",
     "words": [
       {
         "roman": "karahu",
@@ -1705,11 +1705,11 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.0,
-    "end": 27.0
+    "start": 0,
+    "end": 27
   },
   {
-    "start": 27.0,
+    "start": 27,
     "end": 33.8
   },
   {
@@ -1750,10 +1750,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 219.3,
-    "end": 229.0
+    "end": 229
   },
   {
-    "start": 229.0,
+    "start": 229,
     "end": 242.1
   },
   {
@@ -1806,10 +1806,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 445.4,
-    "end": 454.0
+    "end": 454
   },
   {
-    "start": 454.0,
+    "start": 454,
     "end": 466.3
   },
   {
@@ -1858,10 +1858,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 645.1,
-    "end": 667.0
+    "end": 667
   },
   {
-    "start": 667.0,
+    "start": 667,
     "end": 683.6
   },
   {
@@ -1890,10 +1890,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 752.6,
-    "end": 758.0
+    "end": 758
   },
   {
-    "start": 758.0,
+    "start": 758,
     "end": 762.8
   },
   {

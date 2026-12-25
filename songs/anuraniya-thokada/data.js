@@ -51,11 +51,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ā...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic vocable",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -80,7 +80,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṇureṇiyā thokaḍā",
-    "english": "{1:Smaller}{0: than an atom and a speck of dust,}",
+    "english": "{1:Smaller}{0: than the atom, than a speck of dust,}",
     "words": [
       {
         "roman": "Aṇureṇiyā",
@@ -115,7 +115,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā ākāśāevaḍhā",
-    "english": "{0:Tuka}{1: is as vast as space.}",
+    "english": "{0:Tukā}{1: is as vast as the sky.}",
     "words": [
       {
         "roman": "Tukā",
@@ -125,7 +125,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākāśāevaḍhā",
-        "gloss": "as vast as space",
+        "gloss": "as vast as the sky",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -156,7 +156,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Giḷunī sāṇḍileṁ kalevara",
-    "english": "{0:He swallowed}{1: and cast off}{2: the bodily frame,}",
+    "english": "{0:He swallowed}{1: and cast away}{2: the body,}",
     "words": [
       {
         "roman": "Giḷunī",
@@ -172,7 +172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalevara",
-        "gloss": "the bodily frame",
+        "gloss": "the body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -197,11 +197,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavabhramācā ākāra",
-    "english": "{1:the form}{0: of worldly delusion.}",
+    "english": "{1:the shape}{0: that this world’s delusion takes.}",
     "words": [
       {
         "roman": "Bhavabhramācā",
-        "gloss": "of worldly delusion",
+        "gloss": "of the delusion of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāṇḍilī tripuṭī",
-    "english": "{1:The triad}{0: was cast off,}",
+    "english": "{1:Knower, known and knowing:}{0: he cast off all three,}",
     "words": [
       {
         "roman": "Sāṇḍilī",
@@ -242,7 +242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tripuṭī",
-        "gloss": "the triad",
+        "gloss": "the three: knower, known and knowing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -273,7 +273,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dīpa ujaḷalā ghaṭīṁ",
-    "english": "{0:a lamp}{1: blazed}{2: within the vessel.}",
+    "english": "{0:and a lamp}{1: blazed up}{2: inside the jar.}",
     "words": [
       {
         "roman": "Dīpa",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṭīṁ",
-        "gloss": "in the vessel",
+        "gloss": "inside the jar; the body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -320,7 +320,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā mhaṇe ātāṁ",
-    "english": "{0:Tuka}{1: says,}{2: “Now}",
+    "english": "{0:Tukā}{1: says:}{2: now}",
     "words": [
       {
         "roman": "Tukā",
@@ -361,7 +361,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uraloṁ upakārāpuratā",
-    "english": "{0:I remain}{1: only to do good.”}",
+    "english": "{0:what is left of me is}{1: only for doing good.}",
     "words": [
       {
         "roman": "Uraloṁ",
@@ -390,11 +390,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ā...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic vocable",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }

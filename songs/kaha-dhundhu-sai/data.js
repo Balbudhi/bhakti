@@ -91,7 +91,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahā̃ ḍhū̃ḍhū̃ sāī̃ tumko mujhe ye batā de",
-    "english": "{0:Where }{1:should I search }{3:for you, }{2:O Sai? }{6,7:Tell }{4:me }{5:this.}",
+    "english": "{0:Where }{1:do I look }{3:for you, }{2:Sāī? }{6,7:Tell }{4:me }{5:that.}",
     "words": [
       {
         "roman": "kahā̃",
@@ -101,13 +101,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhū̃ḍhū̃",
-        "gloss": "should I search",
+        "gloss": "am I to look for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -137,7 +137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "grant / give",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -192,11 +192,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pareśā̃ hū̃ maĩ terī śirḍī mẽ āke",
-    "english": "{2:I }{1:am }{0:bewildered, }{6:having come }{5:into }{3:your }{4:Shirdi.}",
+    "english": "{2:I }{6:have come }{5:to }{3:your }{4:Śirḍī }{1:and am }{0:at my wits’ end.}",
     "words": [
       {
         "roman": "pareśā̃",
-        "gloss": "distressed / bewildered",
+        "gloss": "troubled, at a loss",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -269,7 +269,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahā̃ ḍhū̃ḍhū̃ sāī̃ tumko",
-    "english": "{0:Where }{1:should I search }{3:for you, }{2:O Sai?}",
+    "english": "{0:Where }{1:do I look }{3:for you, }{2:Sāī?}",
     "words": [
       {
         "roman": "kahā̃",
@@ -279,13 +279,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhū̃ḍhū̃",
-        "gloss": "should I search",
+        "gloss": "am I to look for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -328,7 +328,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sune kārnāme kariśme ḵẖudāī",
-    "english": "{0:I heard }{1:of great deeds }{3:and divine }{2:miracles,}",
+    "english": "{0:I heard }{1:of your deeds, }{3:your godly }{2:miracles,}",
     "words": [
       {
         "roman": "sune",
@@ -338,19 +338,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kārnāme",
-        "gloss": "great deeds / exploits",
+        "gloss": "great deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kariśme",
-        "gloss": "miracles / wonders",
+        "gloss": "miracles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḵẖudāī",
-        "gloss": "divine",
+        "gloss": "godly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -417,11 +417,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "fidā ho gayā tab se tujh par maĩ sāī̃",
-    "english": "{4:Since }{3:then, }{7:I }{0,1,2:became devoted }{5,6:to you, }{8:O Sai.}",
+    "english": "{4:and from }{3:then on }{7:I }{0,1,2:lost my heart }{5,6:to you, }{8:Sāī.}",
     "words": [
       {
         "roman": "fidā",
-        "gloss": "enamored / devoted",
+        "gloss": "head over heels in love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gayā",
-        "gloss": "went / became",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -506,11 +506,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "calā soc ke maĩ",
-    "english": "{3:I }{0:set out }{1,2:thinking,}",
+    "english": "{3:I }{0:set out }{2:with }{1:the thought,}",
     "words": [
       {
         "roman": "calā",
-        "gloss": "set out / departed",
+        "gloss": "set out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -589,7 +589,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "calā soc ke maĩ bhī dīdār kar lū̃",
-    "english": "{3:I }{0:set out }{1,2:thinking }{4:that I too }{5,6,7:might behold you,}",
+    "english": "{3:I }{0:set out }{2:with }{1:the thought }{4:that I too }{6,7:would have }{5:a look at you,}",
     "words": [
       {
         "roman": "calā",
@@ -617,25 +617,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "also",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīdār",
-        "gloss": "vision / sight of the beloved",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lū̃",
-        "gloss": "may take / obtain",
+        "gloss": "might get",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -696,7 +696,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "magar tū to baiṭhā hai samādhi mẽ jāke",
-    "english": "{0:But }{1:you, }{2:indeed, }{3,4:are seated }{7:having entered }{6:into }{5:the tomb.}",
+    "english": "{0:but }{1:you, }{2:well, }{7:you have gone }{6:into }{5:the tomb }{3,4:and sat down.}",
     "words": [
       {
         "roman": "magar",
@@ -712,7 +712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed / on the contrary",
+        "gloss": "well, as for you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -730,7 +730,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samādhi",
-        "gloss": "tomb; here Sāī Bābā’s burial shrine",
+        "gloss": "tomb of a saint; Sāī Bābā’s in Śirḍī",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
@@ -742,7 +742,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāke",
-        "gloss": "having gone / entered",
+        "gloss": "having gone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -791,7 +791,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī kahtā hai pūjā karnī hogī",
-    "english": "{0:Someone }{1,2:says }{4,5:that you must perform }{3:worship,}",
+    "english": "{0:Someone }{1,2:tells me, }{4,5:you have to do }{3:worship;}",
     "words": [
       {
         "roman": "koī",
@@ -813,7 +813,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjā",
-        "gloss": "worship / ritual veneration",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -825,7 +825,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogī",
-        "gloss": "will have to be",
+        "gloss": "will be needed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -874,7 +874,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī kahtā hai pothī paṛhnī hogī",
-    "english": "{0:Someone }{1,2:says }{3:that scriptures }{4,5:must be read,}",
+    "english": "{0:someone }{1,2:tells me, }{4,5:you have to read }{3:holy books;}",
     "words": [
       {
         "roman": "koī",
@@ -896,7 +896,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pothī",
-        "gloss": "sacred book / scripture",
+        "gloss": "sacred book",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -908,7 +908,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogī",
-        "gloss": "will have to be",
+        "gloss": "will be needed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -945,7 +945,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "magar mere bas kī",
-    "english": "{0:But }{1:within my }{2,3:capacity...}",
+    "english": "{0:but }{3:in }{1:my }{2:power…}",
     "words": [
       {
         "roman": "magar",
@@ -961,7 +961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bas",
-        "gloss": "power / capacity",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1028,7 +1028,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "magar mere bas kī ye bāt nahī̃ hai",
-    "english": "{0:But }{4,5:this }{6,7:is beyond }{1,2,3:what I can do,}",
+    "english": "{0:but }{4,5:that }{7:is }{6:not }{3:in }{1:my }{2:power.}",
     "words": [
       {
         "roman": "magar",
@@ -1044,7 +1044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bas",
-        "gloss": "capacity / power",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1062,7 +1062,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāt",
-        "gloss": "matter / thing",
+        "gloss": "matter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1129,17 +1129,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dekh phasā̃ maĩ tere ghar mẽ āke",
-    "english": "{0:See, }{2:I }{1:am trapped, }{6:having come }{5:into }{3:your }{4:house.}",
+    "english": "{0:Look, }{2:I }{1:am caught, }{6:now that I have come }{5:into }{3:your }{4:house;}",
     "words": [
       {
         "roman": "dekh",
-        "gloss": "see / behold",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phasā̃",
-        "gloss": "trapped / entangled",
+        "gloss": "caught",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1157,7 +1157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghar",
-        "gloss": "house / abode",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1224,7 +1224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nahī̃ jāū̃gā lauṭ kar maĩ bhī sāī̃",
-    "english": "{4:I }{5:too }{0:will not }{1,2,3:turn back and go, }{6:O Sai,}",
+    "english": "{4:I, }{5:for my part, }{0,1:won’t }{2,3:turn back, }{6:Sāī,}",
     "words": [
       {
         "roman": "nahī̃",
@@ -1258,13 +1258,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "too / either",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "O holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1313,7 +1313,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tujhe ḍhū̃ḍhne kī qasam maĩne khāī",
-    "english": "{4,5:I have sworn }{3:an oath }{1,2:to find }{0:you.}",
+    "english": "{4,5:I have sworn }{3:an oath }{2:to }{1:find }{0:you.}",
     "words": [
       {
         "roman": "tujhe",
@@ -1323,7 +1323,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhū̃ḍhne",
-        "gloss": "finding / searching for",
+        "gloss": "finding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1335,7 +1335,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "qasam",
-        "gloss": "oath / vow",
+        "gloss": "oath",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1347,7 +1347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khāī",
-        "gloss": "swore / took",
+        "gloss": "swore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1384,11 +1384,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are tū to maulā",
-    "english": "{0:Ah, }{1:you }{2:indeed }{3:are the Lord...}",
+    "english": "{0:Ah, }{1:you }{2,3:are the Master…}",
     "words": [
       {
         "roman": "are",
-        "gloss": "O / hey",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1400,13 +1400,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "well, as for you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maulā",
-        "gloss": "Lord / master",
+        "gloss": "master, protector",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1461,11 +1461,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are tū to maulā nūre ḵẖudā hai",
-    "english": "{0:Ah, }{1:you }{2:indeed }{3,6:are the Lord, }{4:the light of }{5:God,}",
+    "english": "{0:Ah, }{1:you }{6:are }{2,3:the Master, }{5:God’s }{4:own light;}",
     "words": [
       {
         "roman": "are",
-        "gloss": "O / hey",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1477,13 +1477,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "well, as for you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maulā",
-        "gloss": "Lord / master",
+        "gloss": "master, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1556,7 +1556,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḵẖudā kī qasam de de darśan āke",
-    "english": "{0,1,2:By God, }{6:come }{3,4:and grant me }{5:the sight of you!}",
+    "english": "{1:in }{0:God’s }{2:name, }{6:come }{3,4:and let me }{5:see you!}",
     "words": [
       {
         "roman": "ḵẖudā",
@@ -1572,13 +1572,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "qasam",
-        "gloss": "oath / by",
+        "gloss": "oath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "grant",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1590,7 +1590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśan",
-        "gloss": "sacred sight of you",
+        "gloss": "sight of you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1651,23 +1651,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṛī muśkilõ se maĩ pahuñcā yahā̃ par",
-    "english": "{0:Through great }{1,2:hardships, }{3:I }{4:reached }{5,6:here,}",
+    "english": "{2:With }{0:such }{1:hardship }{3:I }{4:got }{6:to }{5:this place,}",
     "words": [
       {
         "roman": "baṛī",
-        "gloss": "great / severe",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muśkilõ",
-        "gloss": "difficulties / hardships",
+        "gloss": "hardships",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / through",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1679,7 +1679,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pahuñcā",
-        "gloss": "reached / arrived",
+        "gloss": "reached",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1691,7 +1691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "at",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1734,17 +1734,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dukhṛā sunāne merā tujhko rahbar",
-    "english": "{1:To tell }{3:you }{2:my }{0:tale of woe, }{4:O Guide,}",
+    "english": "{1:to tell }{3:you }{2:my }{0:tale of sorrow, }{4:my Guide.}",
     "words": [
       {
         "roman": "dukhṛā",
-        "gloss": "tale of woe / sorrow",
+        "gloss": "tale of woe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāne",
-        "gloss": "to narrate / tell",
+        "gloss": "to narrate",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1762,7 +1762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahbar",
-        "gloss": "spiritual guide / leader",
+        "gloss": "guide who shows the road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1799,7 +1799,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agar tere dil mẽ",
-    "english": "{0:If }{3:in }{1:your }{2:heart...}",
+    "english": "{0:If }{3:in }{1:your }{2:heart…}",
     "words": [
       {
         "roman": "agar",
@@ -1876,7 +1876,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agar tere dil mẽ raham hai anantā",
-    "english": "{0:If }{4,5:there is mercy }{3:in }{1:your }{2:heart, }{6:O Infinite One,}",
+    "english": "{0:If }{3:in }{1:your }{2:heart }{5:there is }{4:mercy, }{6:Anantā,}",
     "words": [
       {
         "roman": "agar",
@@ -1904,7 +1904,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raham",
-        "gloss": "mercy / pity",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1916,7 +1916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anantā",
-        "gloss": "O Infinite One",
+        "gloss": "the infinite one; poet’s signature; Anant Thorat",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1977,11 +1977,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gale se lagā le samādhi se uṭh ke",
-    "english": "{6,7:Rise }{5:from }{4:the tomb }{0,1,2:and embrace }{3:me!}",
+    "english": "{6,7:get up }{5:from }{4:the tomb }{2,3:and hold me }{0,1:in your arms!}",
     "words": [
       {
         "roman": "gale",
-        "gloss": "neck / embrace",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1993,19 +1993,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "clasp / draw close",
+        "gloss": "press close",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / do",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samādhi",
-        "gloss": "tomb; here Sāī Bābā’s burial shrine",
+        "gloss": "tomb of a saint; Sāī Bābā’s in Śirḍī",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
@@ -2017,7 +2017,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭh",
-        "gloss": "rise / arise",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2042,7 +2042,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahā̃",
-    "english": "{0:Where...}",
+    "english": "{0:Where…}",
     "words": [
       {
         "roman": "kahā̃",

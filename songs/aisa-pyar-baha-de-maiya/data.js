@@ -55,7 +55,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "invocation_1": {
     "roman": "Yā devī sarvabhūteṣu dayā-rūpeṇa saṃsthitā",
-    "english": "{1:The Goddess }{0:who }{5:abides }{2:in all beings }{4:in the form of }{3:compassion,}",
+    "english": "{1:To the Goddess}{0: who}{5: dwells}{2: in all beings}{4: in the form of}{3: compassion,}",
     "words": [
       {
         "roman": "Yā",
@@ -120,7 +120,7 @@ window.SONG_LINES = {
   },
   "invocation_2": {
     "roman": "Namastasyai namastasyai namastasyai namo namaḥ",
-    "english": "{0:homage to her, }{1:homage to her, }{2:homage to her, }{3:homage, homage!}",
+    "english": "{0:homage to her,}{1: homage to her,}{2: homage to her,}{3: homage, homage!}",
     "words": [
       {
         "roman": "Namastasyai",
@@ -176,15 +176,15 @@ window.SONG_LINES = {
   },
   "invocation_3": {
     "roman": "Durgā durgati dūr kar, maṅgal kar sab kāj",
-    "english": "{0:O Durgā, }{3:drive }{1:misfortune }{2:away; }{5:make }{6:all }{7:undertakings }{4:auspicious.}",
+    "english": "{0:Durgā,}{3: send}{1: misfortune}{2: far away;}{5: bring}{4: blessing}{6: to all}{7: our work.}",
     "words": [
       {
         "roman": "Durgā",
-        "gloss": "the difficult-to-reach, protective one; form of the Goddess"
+        "gloss": "she who is hard to reach; protecting Goddess; Durgā"
       },
       {
         "roman": "durgati",
-        "gloss": "misfortune, difficult condition"
+        "gloss": "misfortune"
       },
       {
         "roman": "dūr",
@@ -266,7 +266,7 @@ window.SONG_LINES = {
   },
   "invocation_4": {
     "roman": "Man mandir ujjval karo, kṛpā karke āj",
-    "english": "{3:Make }{2:bright }{1:the temple }{0:of my heart, }{4,5:by Your grace, }{6:today.}",
+    "english": "{3:Make}{0: my heart’s}{1: temple}{2: bright}{6: today,}{4,5: in Your mercy.}",
     "words": [
       {
         "roman": "Man",
@@ -346,7 +346,7 @@ window.SONG_LINES = {
   },
   "refrain_a": {
     "roman": "Aisā pyār bahā de maiyā",
-    "english": "{2:Let }{0:such }{1:love }{2:flow, }{3:O Mother.}",
+    "english": "{2:Let}{0: such}{1: love}{2: flow,}{3: Mother,}",
     "words": [
       {
         "roman": "Aisā",
@@ -402,11 +402,11 @@ window.SONG_LINES = {
   },
   "refrain_b": {
     "roman": "Charaṇoṅ se lag jāūṅ main",
-    "english": "{2,3:May I cling }{1:to }{0:Your feet.}",
+    "english": "{3:that I}{2: may cling}{1: to}{0: Your feet.}",
     "words": [
       {
         "roman": "Charaṇoṅ",
-        "gloss": "feet (honorific/plural)"
+        "gloss": "feet"
       },
       {
         "roman": "se",
@@ -458,7 +458,7 @@ window.SONG_LINES = {
   },
   "refrain_c": {
     "roman": "Sab andhakār miṭā de maiyā",
-    "english": "{2:Dispel }{0:all }{1:darkness, }{3:O Mother.}",
+    "english": "{2:Wipe away}{0: all}{1: the darkness,}{3: Mother,}",
     "words": [
       {
         "roman": "Sab",
@@ -470,7 +470,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭā de",
-        "gloss": "erase, remove"
+        "gloss": "wipe away"
       },
       {
         "roman": "maiyā",
@@ -514,11 +514,11 @@ window.SONG_LINES = {
   },
   "refrain_d": {
     "roman": "Daras terā kar pāūṅ main",
-    "english": "{3:May I }{0,2:behold }{1:You.}",
+    "english": "{3:that I}{2: may have}{0: the sight}{1: of You.}",
     "words": [
       {
         "roman": "Daras",
-        "gloss": "sacred sight, vision"
+        "gloss": "sight"
       },
       {
         "roman": "terā",
@@ -526,7 +526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar pāūṅ",
-        "gloss": "may I obtain, may I be able to do"
+        "gloss": "may I be able to do"
       },
       {
         "roman": "main",
@@ -570,7 +570,7 @@ window.SONG_LINES = {
   },
   "v1a": {
     "roman": "Jag meṅ ākar jag ko maiyā, ab tak na pahchān sakā",
-    "english": "{2:I have come }{0,1:into the world, }{5:Mother, }but {6:still }{7,9:cannot }{8:understand }{3,4:it.}",
+    "english": "{2:I came}{1: into}{0: the world,}{5: Mother,}{6: and to this day}{7: I have not}{9: been able}{8: to understand}{4: the}{3: world;}",
     "words": [
       {
         "roman": "Jag",
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "object marker, the"
+        "gloss": "the; marks what is understood"
       },
       {
         "roman": "maiyā",
@@ -686,7 +686,7 @@ window.SONG_LINES = {
   },
   "v1a_tail": {
     "roman": "Ab tak na pahchān sakā",
-    "english": "{0:Still }{1,3:I cannot }{2:understand }it.",
+    "english": "{0:to this day}{1: I have not}{3: been able}{2: to understand.}",
     "words": [
       {
         "roman": "Ab tak",
@@ -742,7 +742,7 @@ window.SONG_LINES = {
   },
   "v1b": {
     "roman": "Kyoṅ āyā hūṅ, kahāṅ hai jānā",
-    "english": "{0:Why }{1,2:have I come, }and {3:where }{4,5:must I go?}",
+    "english": "{0:Why}{2: have I}{1: come,}{3: where}{4: is it I am}{5: to go?}",
     "words": [
       {
         "roman": "Kyoṅ",
@@ -812,7 +812,7 @@ window.SONG_LINES = {
   },
   "v1c": {
     "roman": "Ye bhī na main jān sakā",
-    "english": "{1:Even }{0:this }{3:I }{2,4,5:have not understood.}",
+    "english": "{0:This}{1: too}{3: I}{2: have not}{5: been able}{4: to know.}",
     "words": [
       {
         "roman": "Ye",
@@ -882,7 +882,7 @@ window.SONG_LINES = {
   },
   "v1d_a": {
     "roman": "Tū hai agam agochar maiyā",
-    "english": "{0:You }{1:are }{2:beyond reach }and {3:beyond the senses, }{4:Mother.}",
+    "english": "{0:You}{1: are}{2: beyond reach,}{3: beyond the senses,}{4: Mother;}",
     "words": [
       {
         "roman": "Tū",
@@ -942,7 +942,7 @@ window.SONG_LINES = {
   },
   "v1d_b": {
     "roman": "Kaho kaise lakh pāūṅ main",
-    "english": "{0:Tell me: }{1:how }{3:may }{4:I }{2:behold }You?",
+    "english": "{0:tell me,}{1: how}{3: can}{4: I}{2: see You?}",
     "words": [
       {
         "roman": "Kaho",
@@ -954,11 +954,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakh",
-        "gloss": "see, perceive"
+        "gloss": "see"
       },
       {
         "roman": "pāūṅ",
-        "gloss": "may I attain, may I be able"
+        "gloss": "may I be able"
       },
       {
         "roman": "main",
@@ -1002,7 +1002,7 @@ window.SONG_LINES = {
   },
   "v2a": {
     "roman": "Kar kṛpā jagadambe bhavānī, main bālak nādān hūṅ",
-    "english": "{0,1:Show grace, }{2:Mother of the world, }{3:Bhavānī; }{4:I }{7:am }{6:an innocent }{5:child.}",
+    "english": "{0:Have}{1: mercy,}{2: Mother of the world,}{3: Bhavānī;}{4: I}{7: am}{5: a child}{6: who knows nothing.}",
     "words": [
       {
         "roman": "Kar",
@@ -1030,7 +1030,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nādān",
-        "gloss": "innocent, unknowing"
+        "gloss": "one who does not know"
       },
       {
         "roman": "hūṅ",
@@ -1092,7 +1092,7 @@ window.SONG_LINES = {
   },
   "v2b": {
     "roman": "Nahīṅ ārādhan jap tap jānūṅ, main avaguṇ kī khān hūṅ",
-    "english": "{4:I know }{0:neither }{1:worship, }{2:chanting, }{0:nor }{3:austerity; }{5:I }{9:am }{7,8:a mine of }{6:flaws.}",
+    "english": "{4:I know}{0: no}{1: worship,}{2: no chanting,}{3: no penance;}{5: I}{9: am}{8: a mine}{7: of}{6: faults.}",
     "words": [
       {
         "roman": "Nahīṅ",
@@ -1202,7 +1202,7 @@ window.SONG_LINES = {
   },
   "v2a_tail": {
     "roman": "Main bālak nādān hūṅ",
-    "english": "{0:I }{3:am }{2:an innocent }{1:child.}",
+    "english": "{0:I}{3: am}{1: a child}{2: who knows nothing.}",
     "words": [
       {
         "roman": "Main",
@@ -1214,7 +1214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nādān",
-        "gloss": "innocent, unknowing"
+        "gloss": "one who does not know"
       },
       {
         "roman": "hūṅ",
@@ -1252,7 +1252,7 @@ window.SONG_LINES = {
   },
   "v2b_tail": {
     "roman": "Main avaguṇ kī khān hūṅ",
-    "english": "{0:I }{4:am }{3:a mine }{2:of }{1:flaws.}",
+    "english": "{0:I}{4: am}{3: a mine}{2: of}{1: faults.}",
     "words": [
       {
         "roman": "Main",
@@ -1312,7 +1312,7 @@ window.SONG_LINES = {
   },
   "v2c": {
     "roman": "De aisā vardān he maiyā",
-    "english": "{0:Grant }{1:such a }{2:boon, }{3:O }{4:Mother.}",
+    "english": "{0:Give me}{1: such a}{2: blessing,}{3: O}{4: Mother;}",
     "words": [
       {
         "roman": "De",
@@ -1372,7 +1372,7 @@ window.SONG_LINES = {
   },
   "v2d": {
     "roman": "De aisā vardān he maiyā, sumiran terā gāūṅ main",
-    "english": "{0:Grant }{1:such a }{2:boon, }{3:O }{4:Mother: }{8:may I }{7:sing }{5:in remembrance }{6:of You.}",
+    "english": "{0:give me}{1: such a}{2: blessing,}{3: O}{4: Mother,}{8: that I}{7: may sing,}{5: remembering}{6: You.}",
     "words": [
       {
         "roman": "De",
@@ -1384,7 +1384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vardān",
-        "gloss": "boon, blessing"
+        "gloss": "boon"
       },
       {
         "roman": "he",
@@ -1396,7 +1396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance; devotional recollection"
+        "gloss": "remembrance"
       },
       {
         "roman": "terā",
@@ -1472,7 +1472,7 @@ window.SONG_LINES = {
   },
   "v3a": {
     "roman": "Main bālak, tū maiyā merī, nish din terī oṭ hai",
-    "english": "{0,1:I am a child; }{2:You are }{4:my }{3:Mother. }{5:Day and night, }{6:Your }{7:protection }{8:is mine.}",
+    "english": "{0:I am}{1: a child,}{2: You are}{4: my}{3: Mother;}{5: night and day}{6: Your}{7: shelter}{8: is mine.}",
     "words": [
       {
         "roman": "Main",
@@ -1504,7 +1504,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṭ",
-        "gloss": "shelter, protection"
+        "gloss": "shelter"
       },
       {
         "roman": "hai",
@@ -1578,7 +1578,7 @@ window.SONG_LINES = {
   },
   "v3a_tail": {
     "roman": "Nish din terī oṭ hai",
-    "english": "{0:Day and night, }{1:Your }{2:protection }{3:is mine.}",
+    "english": "{0:Night and day}{1: Your}{2: shelter}{3: is mine.}",
     "words": [
       {
         "roman": "Nish din",
@@ -1590,7 +1590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṭ",
-        "gloss": "shelter, protection"
+        "gloss": "shelter"
       },
       {
         "roman": "hai",
@@ -1633,43 +1633,65 @@ window.SONG_LINES = {
     ]
   },
   "v3b": {
-    "roman": "Terī kṛpā hī miṭegī, bhītar jo bhī khoṭ hai",
-    "english": "{2:Only }{0:by Your }{1:grace }{3:will }{5:whatever }{6:flaw }{7:is }{4:within }{3:be erased.}",
+    "roman": "Terī kṛpā hī meṭegī bhītar jo bhī khoṭ hai",
+    "english": "{0:Your }{1:grace }{2:alone }{3:will wipe out }{5,6:whatever }{7:falseness }{8:there is }{4:within.}",
     "words": [
       {
         "roman": "Terī",
-        "gloss": "Your"
+        "gloss": "your",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace"
+        "gloss": "grace",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only, indeed"
+        "gloss": "alone",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
-        "roman": "miṭegī",
-        "gloss": "will be erased"
+        "roman": "meṭegī",
+        "gloss": "will wipe out",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "bhītar",
-        "gloss": "inside, within"
+        "gloss": "within",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
-        "roman": "jo bhī",
-        "gloss": "whatever"
+        "roman": "jo",
+        "gloss": "whatever",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhī",
+        "gloss": "at all",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "khoṭ",
-        "gloss": "flaw, impurity, defect"
+        "gloss": "falseness, flaw",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is"
+        "gloss": "there is",
+        "concept_key": "",
+        "preserve_in_english": false
       }
     ],
-    "source": "तेरी कृपा ही मिटेगी, भीतर जो भी खोट है",
+    "source": "तेरी कृपा ही मेटेगी, भीतर जो भी खोट है",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1691,7 +1713,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "मिटेगी,",
+        "text": "मेटेगी,",
         "wordIndices": [
           3
         ]
@@ -1711,26 +1733,26 @@ window.SONG_LINES = {
       {
         "text": "भी",
         "wordIndices": [
-          5
+          6
         ]
       },
       {
         "text": "खोट",
         "wordIndices": [
-          6
+          7
         ]
       },
       {
         "text": "है",
         "wordIndices": [
-          7
+          8
         ]
       }
     ]
   },
   "v3b_tail": {
     "roman": "Bhītar jo bhī khoṭ hai",
-    "english": "{1:Whatever }{2:flaw }{3:is }{0:within.}",
+    "english": "{1:whatever}{2: falseness}{3: there is}{0: within.}",
     "words": [
       {
         "roman": "Bhītar",
@@ -1742,7 +1764,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khoṭ",
-        "gloss": "flaw, impurity, defect"
+        "gloss": "falseness, flaw"
       },
       {
         "roman": "hai",
@@ -1786,7 +1808,7 @@ window.SONG_LINES = {
   },
   "v3c": {
     "roman": "Sharaṇ lagā lo mujhko maiyā",
-    "english": "{1:Take }{2:me }{0:into Your refuge, }{3:Mother.}",
+    "english": "{1:Take}{2: me}{0: into Your refuge,}{3: Mother;}",
     "words": [
       {
         "roman": "Sharaṇ",
@@ -1842,7 +1864,7 @@ window.SONG_LINES = {
   },
   "v3d": {
     "roman": "Sharaṇ lagā lo mujhko maiyā, tujh par balī balī jāūṅ main",
-    "english": "{1:Take }{2:me }{0:into Your refuge, }{3:Mother; }{8:I }{6,7:offer myself again and again }{5:to }{4:You.}",
+    "english": "{1:take}{2: me}{0: into Your refuge,}{3: Mother;}{8: I}{7: would give myself}{5: to}{4: You}{6: again and again.}",
     "words": [
       {
         "roman": "Sharaṇ",
@@ -1954,7 +1976,7 @@ window.SONG_LINES = {
   },
   "alap": {
     "roman": "Ā... ā...",
-    "english": "{0:Wordless melodic vocalization.}",
+    "english": "{0:Ā… ā…}",
     "words": [
       {
         "roman": "Ā... ā...",

@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "e baraṣe āsiachi naba kaḷebara",
-    "english": "{0:This }{1:year, }{3:the new }{4:embodiment }{2:has arrived,}",
+    "english": "{0:This }{1:year }{3:the new }{4:body }{2:has come!}",
     "words": [
       {
         "roman": "e",
@@ -76,13 +76,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baraṣe",
-        "gloss": "in [this] year",
+        "gloss": "in the year",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsiachi",
-        "gloss": "has arrived",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -94,7 +94,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷebara",
-        "gloss": "embodiment; physical form",
+        "gloss": "body; the freshly carved wooden image of Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -143,41 +143,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cāla sāṅga jibā dekhi kāḷiā sundara",
-    "english": "{0:Come, }{1:friend, }{2:let us go }{3:to behold }{5:the beautiful }{4:dark Lord.}",
+    "english": "{0:Come, }{1:friend, }{2:let’s go }{3:and see }{5:the beautiful }{4:Dark One.}",
     "words": [
       {
         "roman": "cāla",
-        "gloss": "come; let us move",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāṅga",
-        "gloss": "O friend; companion",
+        "gloss": "friend; companion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jibā",
-        "gloss": "we will go; let us go",
+        "gloss": "let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhi",
-        "gloss": "having seen; to behold",
+        "gloss": "having seen; to see",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷiā",
-        "gloss": "dark-complexioned Lord; Jagannātha",
+        "gloss": "dark one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "the beautiful one",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -220,11 +220,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bājuthiba ghaṇṭa ghaṇṭā mardaḷa kāhāḷī",
-    "english": "{1:Gongs, }{2:bells, }{3:mardala drums, }{4:and kahali horns }{0:will be sounding,}",
+    "english": "{1:Gongs }{2:and bells, }{3:drums }{4:and trumpets }{0:will be sounding,}",
     "words": [
       {
         "roman": "bājuthiba",
-        "gloss": "will be ringing; will be sounding",
+        "gloss": "will be sounding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -236,19 +236,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṇṭā",
-        "gloss": "large bell; plate gong",
+        "gloss": "bell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mardaḷa",
-        "gloss": "principal percussion drum of Odissi music",
+        "gloss": "large two-headed drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhāḷī",
-        "gloss": "traditional wind horn or trumpet",
+        "gloss": "metal trumpet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -291,11 +291,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "matta bhakta nācuthibe dei karatāḷi",
-    "english": "{0:ecstatic }{1:devotees }{2:will be dancing, }{3:clapping }{4:their hands.}",
+    "english": "{1:devotees }{0:drunk with joy }{2:will be dancing, }{3:clapping }{4:their hands.}",
     "words": [
       {
         "roman": "matta",
-        "gloss": "ecstatic; impassioned",
+        "gloss": "drunk; wild with joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -313,13 +313,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dei",
-        "gloss": "giving; striking",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karatāḷi",
-        "gloss": "clapping of hands",
+        "gloss": "hand-claps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,29 +356,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haribola saṅge huḷahuḷi paṛuthiba",
-    "english": "{2:Ululations }{3:will be ringing out }{1:along with }{0:chants of 'Haribol,'}",
+    "english": "{0:Shouts of “Hari bol!” }{1:and }{2:trilling cries of joy }{3:will ring out}",
     "words": [
       {
         "roman": "haribola",
-        "gloss": "call out to the remover of evil and sin; Hari; devotional chant",
+        "gloss": "“Say Hari!”; a crowd’s shout of the name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅge",
-        "gloss": "along with; together with",
+        "gloss": "along with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huḷahuḷi",
-        "gloss": "auspicious ululation",
+        "gloss": "ululation; the women’s trilling cry at glad moments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛuthiba",
-        "gloss": "will be ringing out; will be resounding",
+        "gloss": "will be ringing out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -415,29 +415,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṛadāṇḍe nandighoṣa jebe gaṛuthiba",
-    "english": "{2:when }{1:Nandighosha }{3:rolls }{0:on the Grand Road.}",
+    "english": "{2:when }{1:Nandighoṣa }{3:comes rolling }{0:down the Grand Road.}",
     "words": [
       {
         "roman": "baṛadāṇḍe",
-        "gloss": "on the Grand Road",
+        "gloss": "on the Grand Road, the broad street of Purī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandighoṣa",
-        "gloss": "Jagannātha's chariot",
+        "gloss": "joyful roar; Jagannātha’s chariot",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jebe",
-        "gloss": "when; as soon as",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṛuthiba",
-        "gloss": "will be rolling forward",
+        "gloss": "will be rolling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -481,29 +481,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ki sundara śobhā dekha naba kaḷebara",
-    "english": "{3:Behold }{0:how }{1:beautiful }{2:the splendor }{4:of the new }{5:embodiment is,}",
+    "english": "{3:Look, }{0:how }{1:lovely }{2:is the splendor }{4:of the new }{5:body:}",
     "words": [
       {
         "roman": "ki",
-        "gloss": "what; how",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; wondrous",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śobhā",
-        "gloss": "splendor; radiance",
+        "gloss": "splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekha",
-        "gloss": "look; behold",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷebara",
-        "gloss": "embodiment; physical form",
+        "gloss": "body; the freshly carved wooden image of Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -552,29 +552,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāibhauṇī sāthire kamaḷāra bara",
-    "english": "{3:the consort }{2:of Kamala }{1:together with }{0:brother and sister.}",
+    "english": "{2:Kamalā’s }{3:bridegroom, }{1:with }{0:his brother and sister beside him!}",
     "words": [
       {
         "roman": "bhāibhauṇī",
-        "gloss": "brother and sister (Balabhadra and Subhadra)",
+        "gloss": "brother and sister; Balabhadra and Subhadrā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthire",
-        "gloss": "along with; in company of",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamaḷāra",
-        "gloss": "of the lotus-bearing Goddess of prosperity; Kamalā, Lakṣmī",
+        "gloss": "of Kamalā, the lotus goddess; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bara",
-        "gloss": "consort; husband",
+        "gloss": "bridegroom; husband",
         "concept_key": "",
         "preserve_in_english": false
       }

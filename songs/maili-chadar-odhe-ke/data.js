@@ -107,41 +107,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mailī cādar oṛh ke kaise dvār tumhāre āū̃",
-    "english": "{2,3:Wearing }{0:a soiled }{1:sheet, }{4:how }{7:can I come }{6:to your }{5:door?}",
+    "english": "{2,3:Wrapped in }{0:a soiled }{1:shawl, }{4:how }{7:can I come }{6:to your }{5:door?}",
     "words": [
       {
         "roman": "Mailī",
-        "gloss": "soiled; dirty; stained",
+        "gloss": "soiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cādar",
-        "gloss": "sheet; shawl; covering cloth",
+        "gloss": "shawl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṛh",
-        "gloss": "draping; wrapping around; wearing",
+        "gloss": "wrapped in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having [done] (conjunctive particle)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how; in what manner",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvār",
-        "gloss": "door; threshold; gate",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -153,7 +153,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āū̃",
-        "gloss": "can I come; may I approach (1st person singular subjunctive)",
+        "gloss": "can I come; may I approach",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -214,23 +214,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He pāvan parameśvar mere man hī man śaramāū̃",
-    "english": "{0:O }{1:pure }{2:Supreme Lord, }{3:my }{4,5,6:heart }{7:is ashamed.}",
+    "english": "{0:O }{3:my }{1:pure, }{2:supreme Lord, }{4,5,6:in my heart of hearts }{7:I am ashamed.}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "pure; holy; sanctifying",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parameśvar",
-        "gloss": "Supreme Lord; God",
+        "gloss": "Supreme Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -242,25 +242,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; within (emphatic particle)",
+        "gloss": "itself, within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaramāū̃",
-        "gloss": "I feel ashamed; I shrink in shame (1st person singular present/subjunctive)",
+        "gloss": "I feel ashamed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -303,35 +303,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mailī cādar oṛh ke kaise",
-    "english": "{2,3:Wearing }{0:a soiled }{1:sheet, }{4:how...?}",
+    "english": "{2,3:Wrapped in }{0:a soiled }{1:shawl, }{4:how…?}",
     "words": [
       {
         "roman": "Mailī",
-        "gloss": "soiled; dirty; stained",
+        "gloss": "soiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cādar",
-        "gloss": "sheet; shawl; covering cloth",
+        "gloss": "shawl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṛh",
-        "gloss": "draping; wrapping around; wearing",
+        "gloss": "wrapped in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having [done] (conjunctive particle)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how; in what manner",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -392,17 +392,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tūne mujhko jag mẽ bhejā nirmal dekar kāyā",
-    "english": "{0:You }{4:sent }{1:me }{2,3:into the world, }{6:granting me }{5:a spotless }{7:body.}",
+    "english": "{0:You }{4:sent }{1:me }{2,3:into the world }{6:with }{5:a spotless }{7:body.}",
     "words": [
       {
         "roman": "Tūne",
-        "gloss": "you (ergative subject)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhko",
-        "gloss": "me (accusative/dative object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -414,31 +414,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhejā",
-        "gloss": "sent (perfective masculine singular)",
+        "gloss": "sent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirmal",
-        "gloss": "spotless; unstained; pure",
+        "gloss": "spotless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekar",
-        "gloss": "having given (conjunctive participle)",
+        "gloss": "having given",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāyā",
-        "gloss": "body; physical form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -499,53 +499,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ākar ke saṁsār mẽ maine isko dāg lagāyā",
-    "english": "{0,1:Having come }{3:into }{2:the world, }{4:I }{6,7:stained }{5:it.}",
+    "english": "{0,1:I came }{3:into }{2:this world }{4:and }{6,7:stained }{5:it.}",
     "words": [
       {
         "roman": "Ākar",
-        "gloss": "having come; arriving",
+        "gloss": "having come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "conjunctive particle",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsār",
-        "gloss": "world; worldly life",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maine",
-        "gloss": "I (ergative subject)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isko",
-        "gloss": "to this; upon this (accusative/dative pronoun referring to the body)",
+        "gloss": "it, the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāg",
-        "gloss": "stain; blemish; blot",
+        "gloss": "stain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāyā",
-        "gloss": "applied; caused to get stained (perfective masculine singular)",
+        "gloss": "put on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -606,53 +606,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam janam kī mailī cādar kaise dāg chuṛāū̃",
-    "english": "{4:The sheet }{3:soiled }{2:across }{0:birth }{1:after birth, }{5:how }{7:can I remove }{6:the stains?}",
+    "english": "{4:This shawl, }{3:soiled }{2:through }{0:birth }{1:after birth: }{5:how }{7:do I get }{6:the stains }{7:out?}",
     "words": [
       {
         "roman": "Janam",
-        "gloss": "birth; lifetime",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janam",
-        "gloss": "birth; lifetime",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine possessive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mailī",
-        "gloss": "soiled; dirty; stained",
+        "gloss": "soiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cādar",
-        "gloss": "sheet; shawl; covering cloth",
+        "gloss": "shawl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how; in what manner",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāg",
-        "gloss": "stain; blemish",
+        "gloss": "stain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chuṛāū̃",
-        "gloss": "can I remove; may I cleanse (1st person singular subjunctive)",
+        "gloss": "can I remove; may I cleanse",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -713,41 +713,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirmal vāṇī pākar tujhse nām na terā gāyā",
-    "english": "{2:Having received }{0:pure }{1:speech }{3:from you, }{5:I did not }{7:sing }{6:your }{4:name.}",
+    "english": "{0:Pure }{1:speech }{2:I had }{3:from you, }{5:and never }{7:sang }{6:your }{4:Name.}",
     "words": [
       {
         "roman": "Nirmal",
-        "gloss": "pure; spotless; unblemished",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṇī",
-        "gloss": "speech; voice",
+        "gloss": "speech",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pākar",
-        "gloss": "having received; having obtained",
+        "gloss": "having received",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhse",
-        "gloss": "from you (ablative postposition)",
+        "gloss": "from you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not (negation particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -759,7 +759,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāyā",
-        "gloss": "sang; chanted (perfective masculine singular)",
+        "gloss": "sang",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -820,7 +820,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nain mūndkar he parameśvar kabhī na tujhko dhyāyā",
-    "english": "{2:O }{3:Supreme Lord, }{4,5:I never }{1:closed my }{0:eyes }to {7:meditate }{6:upon you.}",
+    "english": "{4,5:Never, }{2:O }{3:Supreme Lord, }{1:did I close }{0:my eyes }{7:and dwell }{6:on you.}",
     "words": [
       {
         "roman": "Nain",
@@ -830,25 +830,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūndkar",
-        "gloss": "having closed; closing",
+        "gloss": "having closed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parameśvar",
-        "gloss": "Supreme Lord; God",
+        "gloss": "Supreme Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabhī",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -860,13 +860,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tujhko",
-        "gloss": "upon you; you (accusative/dative object)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāyā",
-        "gloss": "meditated upon; contemplated (perfective)",
+        "gloss": "meditated on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -933,23 +933,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man vīṇā kī tārẽ ṭūṭī̃ ab kyā gīt sunāū̃",
-    "english": "{3:The strings }{2:of the }{0:mind's }{1:lute }{4:have broken; }{5:now }{6:what }{7:song }{8:can I sing?}",
+    "english": "{3:The strings }{0,2:of my heart’s }{1:vīṇā }{4:have snapped; }{5:now }{6:what }{7:song }{8:can I sing you?}",
     "words": [
       {
         "roman": "Man",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṇā",
-        "gloss": "Indian plucked lute",
+        "gloss": "lute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine possessive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -961,7 +961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭūṭī̃",
-        "gloss": "broke; snapped (feminine plural perfective)",
+        "gloss": "snapped",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -985,7 +985,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sunāū̃",
-        "gloss": "can I sing / recite / make heard (1st person singular subjunctive)",
+        "gloss": "can I sing to you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1052,11 +1052,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "In pairõ se chalkar tere mandir kabhī na āyā",
-    "english": "{6,7:I never }{3,8:walked }{4:to your }{5:temple }{2:on }{0:these }{1:feet.}",
+    "english": "{2:On }{0:these }{1:feet }{6,7:I never }{3:walked }{8:here }{4:to your }{5:temple;}",
     "words": [
       {
         "roman": "In",
-        "gloss": "these (oblique plural demonstrative)",
+        "gloss": "these",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1068,13 +1068,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with; by means of (instrumental postposition)",
+        "gloss": "by, on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chalkar",
-        "gloss": "having walked; walking",
+        "gloss": "having walked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1086,13 +1086,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandir",
-        "gloss": "temple; shrine; sanctuary",
+        "gloss": "temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabhī",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āyā",
-        "gloss": "came; arrived (perfective masculine singular)",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1171,29 +1171,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā̃ jahā̃ ho pūjā terī kabhī na śīś jhukāyā",
-    "english": "{0,1:Wherever }{4:your }{3:worship }{2:takes place, }{5,6:I never }{8:bowed }{7:my head.}",
+    "english": "{0,1:wherever }{4:you }{2:are }{3:worshipped, }{5,6:I never }{8:bowed }{7:my head.}",
     "words": [
       {
         "roman": "Jahā̃",
-        "gloss": "wherever; where (relative locative adverb)",
+        "gloss": "wherever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jahā̃",
-        "gloss": "wherever; where",
+        "gloss": "wherever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "takes place; is performed (present subjunctive/indicative of honā)",
+        "gloss": "happens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjā",
-        "gloss": "worship; ritual reverence",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1205,7 +1205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kabhī",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1223,7 +1223,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhukāyā",
-        "gloss": "bowed; bent (perfective masculine singular)",
+        "gloss": "bowed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1296,41 +1296,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He harihar maĩ hār ke āyā ab kyā hār caṛhāū̃",
-    "english": "{0:O }{1:Harihar, }{2:I }{5:have come }{3,4:defeated; }{6:now }{7:what }{8:garland }{9:can I offer?}",
+    "english": "{0:O }{1:Harihara, }{2:I }{5:come to you }{3,4:beaten; }{6:now }{7:what }{8:garland }{9:can I offer?}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harihar",
-        "gloss": "remover of evil and destroyer; united Viṣṇu and Śiva",
+        "gloss": "Viṣṇu and Śiva in one; the Lord the singer comes to; Harihara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maĩ",
-        "gloss": "I (nominative subject pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hār",
-        "gloss": "having lost; being defeated",
+        "gloss": "beaten, defeated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "conjunctive particle",
+        "gloss": "having been",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "have come (perfective masculine singular)",
+        "gloss": "have come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1348,13 +1348,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hār",
-        "gloss": "garland; floral offering",
+        "gloss": "garland; the same sound as “beaten”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṛhāū̃",
-        "gloss": "can I offer; may I place before you (1st person singular subjunctive)",
+        "gloss": "can I offer",
         "concept_key": "",
         "preserve_in_english": false
       }

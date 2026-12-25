@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā śērāwālī dā",
-    "english": "{0:Shout of victory }{1,2:to the lion-riding Goddess!}",
+    "english": "{0:Shout out for }{1,2:the Rider of the Lion!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -88,7 +88,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śērāwālī",
-        "gloss": "of the lion-riding Goddess",
+        "gloss": "of the lion-riding Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -138,23 +138,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bōl saccē darabār kī jay",
-    "english": "{0:Proclaim }{4:victory }{3:to the }{1:true }{2:court!}",
+    "english": "{0:Say it: }{4:victory }{3:to the }{1:true }{2:court!}",
     "words": [
       {
         "roman": "Bōl",
-        "gloss": "say / proclaim",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saccē",
-        "gloss": "true / righteous",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darabār",
-        "gloss": "court / royal presence",
+        "gloss": "royal court",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{4,5:Take }{0:me }{1,3:into your }{2:refuge, }{6:Mother, }{7,8:take me, }{9:Mother}",
+    "english": "{4,5:Take }{0:me }{1,3:into your }{2:shelter, }{6:Mother, }{7,8:take me in, }{9:Mother}",
     "words": [
       {
         "roman": "Mujhē",
@@ -328,7 +328,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -346,7 +346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -444,7 +444,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{4,5:Take }{0:me }{1,3:into your }{2:refuge, }{6:Mother, }{7,8:take me, }{9:Mother}",
+    "english": "{4,5:Take }{0:me }{1,3:into your }{2:shelter, }{6:Mother, }{7,8:take me in, }{9:Mother}",
     "words": [
       {
         "roman": "Mujhē",
@@ -460,7 +460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -478,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -582,11 +582,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{0:Yes, }{5,6:take }{1:me }{2,4:into your }{3:refuge, }{7:Mother, }{8,9:take me, }{10:Mother}",
+    "english": "{0:Yes, }{5,6:take }{1:me }{2,4:into your }{3:shelter, }{7:Mother, }{8,9:take me in, }{10:Mother}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes / truly",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,7 +640,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -712,7 +712,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes / truly",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -736,7 +736,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -748,7 +748,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "take / accept",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -832,7 +832,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "take / accept",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -906,11 +906,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ mujhē apanā dās banā lō mā̃",
-    "english": "{0:Yes, }{4,5:make }{1:me }{2:your }{3:servant, }{6:Mother}",
+    "english": "{0:Yes, }{4,5:make }{1:me }{2:your own }{3:servant, }{6:Mother}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes / truly",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -928,7 +928,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dās",
-        "gloss": "servant / devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,7 +940,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "take / accept",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -996,7 +996,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhē apanā dās banā lō mā̃",
-    "english": "{3,4:Make }{0:me }{1:your }{2:servant, }{5:Mother}",
+    "english": "{3,4:Make }{0:me }{1:your own }{2:servant, }{5:Mother}",
     "words": [
       {
         "roman": "Mujhē",
@@ -1012,7 +1012,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dās",
-        "gloss": "servant / devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1024,7 +1024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "take / accept",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1110,11 +1110,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{0:O, }{5,6:take }{1:me }{2,4:into your }{3:refuge, }{7:Mother, }{8,9:take me, }{10:Mother}",
+    "english": "{0:O, }{5,6:take }{1:me }{2,4:into your }{3:shelter, }{7:Mother, }{8,9:take me in, }{10:Mother}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1132,7 +1132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1150,7 +1150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1168,7 +1168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1272,7 +1272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dar dar bhaṭakā maĩ āyā tērē dvārē zindagī hai mērī ab tērē hī sahārē",
-    "english": "{2:Having wandered }{0:from door }{1:to door, }{3:I }{4:came }{5:to your }{6:door; }{9:my }{7:life }{8:is }{10:now }{11,13:sustained by you }{12:alone}",
+    "english": "{0:From door }{1:to door }{2:I wandered, }{3:and }{4:now I have come }{5:to your }{6:door. }{9:My }{7:life }{10:now }{8:rests }{11,13:on you }{12:alone,}",
     "words": [
       {
         "roman": "Dar",
@@ -1348,13 +1348,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārē",
-        "gloss": "on the support",
+        "gloss": "resting on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1410,7 +1410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Zindagī hai mērī ab tērē hī sahārē",
-    "english": "{2:My }{0:life }{1:is }{3:now }{4,6:sustained by you }{5:alone.}",
+    "english": "{2:my }{0:life }{3:now }{1:rests }{4,6:on you }{5:alone.}",
     "words": [
       {
         "roman": "Zindagī",
@@ -1444,13 +1444,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārē",
-        "gloss": "on the support",
+        "gloss": "resting on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1554,11 +1554,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō dar dar bhaṭakā maĩ āyā tērē dvārē zindagī hai mērī ab tērē hī sahārē",
-    "english": "{0:O, }{3:having wandered }{1:from door }{2:to door, }{4:I }{5:came }{6:to your }{7:door; }{10:my }{8:life }{9:is }{11:now }{12,14:sustained by you }{13:alone}",
+    "english": "{0:O, }{1:from door }{2:to door }{3:I wandered, }{4:and }{5:now I have come }{6:to your }{7:door. }{10:My }{8:life }{11:now }{9:rests }{12,14:on you }{13:alone,}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1636,13 +1636,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārē",
-        "gloss": "on the support",
+        "gloss": "resting on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1746,7 +1746,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Zindagī hai mērī ab tērē hī sahārē hō zindagī hai mērī ab tērē hī sahārē",
-    "english": "{2:My }{0:life }{1:is }{3:now }{4,6:sustained by you }{5:alone; }{7:O, }{10:my }{8:life }{9:is }{11:now }{12,14:sustained by you }{13:alone}",
+    "english": "{2:my }{0:life }{3:now }{1:rests }{4,6:on you }{5:alone. }{7:O, }{10:my }{8:life }{11:now }{9:rests }{12,14:on you }{13:alone.}",
     "words": [
       {
         "roman": "Zindagī",
@@ -1780,19 +1780,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārē",
-        "gloss": "on the support",
+        "gloss": "resting on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1828,13 +1828,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārē",
-        "gloss": "on the support",
+        "gloss": "resting on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1890,11 +1890,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō tērē dvār khaṛē nar nārī mā̃",
-    "english": "{0:O, }{4:men }{5:and women }{3:stand }{1:at your }{2:door, }{6:Mother}",
+    "english": "{0:O, }{4:men }{5:and women }{3:are standing }{1:at your }{2:door, }{6:Mother.}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1906,7 +1906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvār",
-        "gloss": "door / threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1980,7 +1980,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tērē dvār khaṛē nar nārī mā̃",
-    "english": "{3:Men }{4:and women }{2:stand }{0:at your }{1:door, }{5:Mother}",
+    "english": "{3:Men }{4:and women }{2:are standing }{0:at your }{1:door, }{5:Mother.}",
     "words": [
       {
         "roman": "Tērē",
@@ -1990,7 +1990,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvār",
-        "gloss": "door / threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2058,7 +2058,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab rākhō lāj hamārī mā̃",
-    "english": "{0:Now }{1:protect }{3:our }{2:honor, }{4:Mother}",
+    "english": "{0:Now }{1:keep }{3:our }{2:honor safe, }{4:Mother.}",
     "words": [
       {
         "roman": "Ab",
@@ -2068,13 +2068,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākhō",
-        "gloss": "protect / preserve",
+        "gloss": "keep, protect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāj",
-        "gloss": "honor / dignity",
+        "gloss": "honor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2130,7 +2130,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab rākhō lāj hamārī mā̃",
-    "english": "{0:Now }{1:protect }{3:our }{2:honor, }{4:Mother}",
+    "english": "{0:Now }{1:keep }{3:our }{2:honor safe, }{4:Mother.}",
     "words": [
       {
         "roman": "Ab",
@@ -2140,13 +2140,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākhō",
-        "gloss": "protect / preserve",
+        "gloss": "keep, protect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāj",
-        "gloss": "honor / dignity",
+        "gloss": "honor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2268,11 +2268,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō mujhē hō mujhē jay hō mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{0:O }{1:me, }{2:O }{3:me, }{4:victory }{5:be! }{10,11:Take }{6:me }{7,9:into your }{8:refuge, }{12:Mother, }{13,14:take me, }{15:Mother}",
+    "english": "{0:O, }{1:me, }{2:O, }{3:me, }{4:victory }{5:to you! }{10,11:Take }{6:me }{7,9:into your }{8:shelter, }{12:Mother, }{13,14:take me in, }{15:Mother}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2284,7 +2284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2320,7 +2320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2338,7 +2338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2356,7 +2356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2478,17 +2478,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō dvārē tērē ā kē jō bhī hai mā̃ āyā kabhī tūnē usakō mā̃ khālī nā lauṭāyā",
-    "english": "{0:O, }{5,6:whoever }{7:has }{3,4,9:come }{2:to your }{1:door, }{8:Mother, }{10,15:never }{11:have you }{12,16:turned them back }{14:empty-handed, }{13:Mother}",
+    "english": "{0:O, }{5,6:whoever }{3,4,9:came }{2:to your }{1:door, }{8:Mother, }{10,15:never }{7:yet }{11:have you }{16:sent }{12:them }{16:away }{14:empty-handed, }{13:Mother,}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārē",
-        "gloss": "to the door / threshold",
+        "gloss": "to the door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2518,7 +2518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "ever / also",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2554,7 +2554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "usakō",
-        "gloss": "him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2578,7 +2578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned away / sent back",
+        "gloss": "turned away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2634,7 +2634,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kabhī tūnē usakō mā̃ khālī nā lauṭāyā",
-    "english": "{0,5:Never }{1:have you }{2,6:turned them back }{4:empty-handed, }{3:Mother.}",
+    "english": "{0,5:never }{1:have you }{6:sent }{2:them }{6:away }{4:empty-handed, }{3:Mother.}",
     "words": [
       {
         "roman": "Kabhī",
@@ -2650,7 +2650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "usakō",
-        "gloss": "him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2674,7 +2674,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned away / sent back",
+        "gloss": "turned away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2790,17 +2790,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō dvārē tērē ā kē jō bhī hai mā̃ āyā kabhī tūnē usakō mā̃ khālī nā lauṭāyā",
-    "english": "{0:O, }{5,6:whoever }{7:has }{3,4,9:come }{2:to your }{1:door, }{8:Mother, }{10,15:never }{11:have you }{12,16:turned them back }{14:empty-handed, }{13:Mother}",
+    "english": "{0:O, }{5,6:whoever }{3,4,9:came }{2:to your }{1:door, }{8:Mother, }{10,15:never }{7:yet }{11:have you }{16:sent }{12:them }{16:away }{14:empty-handed, }{13:Mother,}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārē",
-        "gloss": "to the door / threshold",
+        "gloss": "to the door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2830,7 +2830,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "ever / also",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2866,7 +2866,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "usakō",
-        "gloss": "him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2890,7 +2890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned away / sent back",
+        "gloss": "turned away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2994,7 +2994,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kabhī tūnē usakō mā̃ khālī nā lauṭāyā hō kabhī tūnē usakō mā̃ khālī nā lauṭāyā",
-    "english": "{0,5:Never }{1:have you }{2,6:turned them back }{4:empty-handed, }{3:Mother; }{7:O, }{8,13:never }{9:have you }{10,14:turned them back }{12:empty-handed, }{11:Mother}",
+    "english": "{0,5:never }{1:have you }{6:sent }{2:them }{6:away }{4:empty-handed, }{3:Mother. }{7:O, }{8,13:never }{9:have you }{14:sent }{10:them }{14:away }{12:empty-handed, }{11:Mother.}",
     "words": [
       {
         "roman": "Kabhī",
@@ -3010,7 +3010,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "usakō",
-        "gloss": "him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3034,13 +3034,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned away / sent back",
+        "gloss": "turned away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3058,7 +3058,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "usakō",
-        "gloss": "him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3082,7 +3082,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned away / sent back",
+        "gloss": "turned away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3132,11 +3132,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō tērī mahimā vēd ucārī mā̃",
-    "english": "{0:O, }{3:the Vedas }{4:proclaim }{1:your }{2:glory, }{5:Mother}",
+    "english": "{0:O, }{3:the Vedas }{4:have sung }{1:your }{2:greatness, }{5:Mother.}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3148,19 +3148,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahimā",
-        "gloss": "glory / greatness",
+        "gloss": "greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vēd",
-        "gloss": "scriptures",
+        "gloss": "the Vedas, the oldest scriptures",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucārī",
-        "gloss": "proclaimed / chanted",
+        "gloss": "have sung",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3210,7 +3210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tērī mahimā vēd ucārī mā̃",
-    "english": "{2:The Vedas }{3:proclaim }{0:your }{1:glory, }{4:Mother}",
+    "english": "{2:The Vedas }{3:have sung }{0:your }{1:greatness, }{4:Mother.}",
     "words": [
       {
         "roman": "Tērī",
@@ -3220,19 +3220,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahimā",
-        "gloss": "glory / greatness",
+        "gloss": "greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vēd",
-        "gloss": "scriptures",
+        "gloss": "the Vedas, the oldest scriptures",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucārī",
-        "gloss": "proclaimed / chanted",
+        "gloss": "have sung",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3288,7 +3288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū bhaktō̃ kī hai pyārī mā̃",
-    "english": "{0:You }{3:are }{4:beloved }{2:of the }{1:devotees, }{5:Mother}",
+    "english": "{0:You }{3:are }{1:your devotees’ }{2:own }{4:beloved, }{5:Mother.}",
     "words": [
       {
         "roman": "Tū",
@@ -3372,7 +3372,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū bhaktō̃ kī hai pyārī mā̃",
-    "english": "{0:You }{3:are }{4:beloved }{2:of the }{1:devotees, }{5:Mother}",
+    "english": "{0:You }{3:are }{1:your devotees’ }{2:own }{4:beloved, }{5:Mother.}",
     "words": [
       {
         "roman": "Tū",
@@ -3510,11 +3510,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō mujhē hō mujhē hō mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{0:O }{1:me, }{2:O }{3:me, }{4:O, }{9,10:take }{5:me }{6,8:into your }{7:refuge, }{11:Mother, }{12,13:take me, }{14:Mother}",
+    "english": "{0:O, }{1:me, }{2:O, }{3:me, }{4:O, }{9,10:take }{5:me }{6,8:into your }{7:shelter, }{11:Mother, }{12,13:take me in, }{14:Mother}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3526,7 +3526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3538,7 +3538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3556,7 +3556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3574,7 +3574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3592,7 +3592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3652,31 +3652,31 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3736,31 +3736,31 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3868,7 +3868,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3880,31 +3880,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3916,31 +3916,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4050,11 +4050,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō mā̃ kuch bhī nā cāhū̃ ab tumasē bhavānī caraṇō̃ mē̃ rahanē dō mujhē mahārānī",
-    "english": "{0:O }{1:Mother, }{5:I desire }{2,4:nothing }{3:at all }{7:from you }{6:now, }{8:Bhavani; }{12:let }{13:me }{11:remain }{10:at your }{9:feet, }{14:Great Queen}",
+    "english": "{0:O }{1:Mother, }{5:I want }{2,4:nothing }{3:at all }{7:from you }{6:now, }{8:Bhavānī; }{12:just let }{13:me }{11:stay }{10:at your }{9:feet, }{14:great Queen,}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4072,7 +4072,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "at all / even",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4084,7 +4084,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāhū̃",
-        "gloss": "I desire / want",
+        "gloss": "I desire",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4102,7 +4102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Pārvatī",
+        "gloss": "Bhava’s consort; the Mother; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4114,19 +4114,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahanē",
-        "gloss": "to remain / dwell",
+        "gloss": "to remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "allow / grant",
+        "gloss": "allow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4138,7 +4138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārānī",
-        "gloss": "Great Sovereign Queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4230,7 +4230,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Caraṇō̃ mē̃ rahanē dō mujhē mahārānī hō caraṇō̃ mē̃ rahanē dō mujhē mahārānī",
-    "english": "{3:Let }{4:me }{2:remain }{1:at your }{0:feet, }{5:Great Queen; }{6:O, }{10:let }{11:me }{9:remain }{8:at your }{7:feet, }{12:Great Queen}",
+    "english": "{3:just let }{4:me }{2:stay }{1:at your }{0:feet, }{5:great Queen. }{6:O, }{10:just let }{11:me }{9:stay }{8:at your }{7:feet, }{12:great Queen.}",
     "words": [
       {
         "roman": "Caraṇō̃",
@@ -4240,19 +4240,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahanē",
-        "gloss": "to remain / dwell",
+        "gloss": "to remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "allow / grant",
+        "gloss": "allow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4264,13 +4264,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārānī",
-        "gloss": "Great Sovereign Queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4282,19 +4282,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahanē",
-        "gloss": "to remain / dwell",
+        "gloss": "to remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "allow / grant",
+        "gloss": "allow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4306,7 +4306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārānī",
-        "gloss": "Great Sovereign Queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4398,7 +4398,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Caraṇō̃ mē̃ rahanē dō mujhē mahārānī mā̃ caraṇō̃ mē̃ rahanē dō mujhē mahārānī",
-    "english": "{3:Let }{4:me }{2:remain }{1:at your }{0:feet, }{5:Great Queen; }{6:Mother, }{10:let }{11:me }{9:remain }{8:at your }{7:feet, }{12:Great Queen}",
+    "english": "{3:just let }{4:me }{2:stay }{1:at your }{0:feet, }{5:great Queen. }{6:Mother, }{10:just let }{11:me }{9:stay }{8:at your }{7:feet, }{12:great Queen.}",
     "words": [
       {
         "roman": "Caraṇō̃",
@@ -4408,19 +4408,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahanē",
-        "gloss": "to remain / dwell",
+        "gloss": "to remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "allow / grant",
+        "gloss": "allow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4432,7 +4432,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārānī",
-        "gloss": "Great Sovereign Queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4450,19 +4450,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "at / in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahanē",
-        "gloss": "to remain / dwell",
+        "gloss": "to remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "allow / grant",
+        "gloss": "allow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4474,7 +4474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārānī",
-        "gloss": "Great Sovereign Queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4530,11 +4530,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō tērī līlā jag sē nyārī mā̃",
-    "english": "{0:O, }{1:your }{2:divine play }{5:is wondrous }{4:beyond the }{3:world, }{6:Mother}",
+    "english": "{0:O, }{1:your }{2:play }{5:is like nothing else }{4:in }{3:the world, }{6:Mother.}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4546,7 +4546,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līlā",
-        "gloss": "divine play / wondrous sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4558,13 +4558,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sē",
-        "gloss": "than / from",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nyārī",
-        "gloss": "wondrously unique / distinct",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4620,7 +4620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tērī līlā jag sē nyārī mā̃",
-    "english": "{0:Your }{1:divine play }{4:is wondrous }{3:beyond the }{2:world, }{5:Mother}",
+    "english": "{0:Your }{1:play }{4:is like nothing else }{3:in }{2:the world, }{5:Mother.}",
     "words": [
       {
         "roman": "Tērī",
@@ -4630,7 +4630,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līlā",
-        "gloss": "divine play / wondrous sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4642,13 +4642,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sē",
-        "gloss": "than / from",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nyārī",
-        "gloss": "wondrously unique / distinct",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4698,7 +4698,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū bhaktō̃ kī rakhavārī mā̃",
-    "english": "{0:You are }{3:the guardian }{2:of }{1:devotees, }{4:Mother}",
+    "english": "{0:You }{3:watch }{2:over }{1:your devotees, }{4:Mother.}",
     "words": [
       {
         "roman": "Tū",
@@ -4720,7 +4720,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhavārī",
-        "gloss": "protectress / guardian",
+        "gloss": "protectress",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4770,7 +4770,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū bhaktō̃ kī rakhavārī mā̃",
-    "english": "{0:You are }{3:the guardian }{2:of }{1:devotees, }{4:Mother}",
+    "english": "{0:You }{3:watch }{2:over }{1:your devotees, }{4:Mother.}",
     "words": [
       {
         "roman": "Tū",
@@ -4792,7 +4792,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhavārī",
-        "gloss": "protectress / guardian",
+        "gloss": "protectress",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4894,37 +4894,37 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4936,31 +4936,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5070,11 +5070,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō maĩ tō khaṛā hū̃ tērē dar pē maiyā bhakti kā mujhē var dō maiyā",
-    "english": "{0:O, }{1:I }{2:indeed }{3,4:stand }{7:at }{5:your }{6:door, }{8:Mother; }{13:grant }{11:me }{12:the boon }{10:of }{9:devotion, }{14:Mother}",
+    "english": "{0:O, }{1:here I }{3,4:stand, }{2:yes, }{7:at }{5:your }{6:door, }{8:Mother; }{13:give }{11:me }{12:the gift }{10:of }{9:devotion, }{14:Mother,}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5086,7 +5086,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tō",
-        "gloss": "indeed / truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5110,13 +5110,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door / threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pē",
-        "gloss": "at / on",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5128,7 +5128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving service",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5146,13 +5146,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon / blessing",
+        "gloss": "boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "grant / give",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5238,11 +5238,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakti kā mujhē var dō maiyā bhakti kā mujhē var dō",
-    "english": "{4:Grant }{2:me }{3:the boon }{1:of }{0:devotion, }{5:Mother; }{10:grant }{8:me }{9:the boon }{7:of }{6:devotion}",
+    "english": "{4:give }{2:me }{3:the gift }{1:of }{0:devotion, }{5:Mother, }{10:give }{8:me }{9:the gift }{7:of }{6:devotion.}",
     "words": [
       {
         "roman": "Bhakti",
-        "gloss": "devotion / loving service",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5260,13 +5260,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon / blessing",
+        "gloss": "boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "grant / give",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5278,7 +5278,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving service",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5296,13 +5296,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon / blessing",
+        "gloss": "boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "grant / give",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5412,11 +5412,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō mā̃ maĩ tō khaṛā hū̃ tērē dar pē maiyā bhakti kā mujhē var dō maiyā",
-    "english": "{0:O }{1:Mother, }{2:I }{3:indeed }{4,5:stand }{8:at }{6:your }{7:door, }{9:Mother; }{14:grant }{12:me }{13:the boon }{11:of }{10:devotion, }{15:Mother}",
+    "english": "{0:O }{1:Mother, }{2:here I }{4,5:stand, }{3:yes, }{8:at }{6:your }{7:door, }{9:Mother; }{14:give }{12:me }{13:the gift }{11:of }{10:devotion, }{15:Mother,}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5434,7 +5434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tō",
-        "gloss": "indeed / truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5458,13 +5458,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door / threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pē",
-        "gloss": "at / on",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5476,7 +5476,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving service",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5494,13 +5494,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon / blessing",
+        "gloss": "boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "grant / give",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5556,11 +5556,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakti kā mujhē var dō maiyā",
-    "english": "{4:Grant }{2:me }{3:the boon }{1:of }{0:devotion, }{5:Mother.}",
+    "english": "{4:give }{2:me }{3:the gift }{1:of }{0:devotion, }{5:Mother.}",
     "words": [
       {
         "roman": "Bhakti",
-        "gloss": "devotion / loving service",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5578,13 +5578,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon / blessing",
+        "gloss": "boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "grant / give",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5646,11 +5646,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō tērē nām kī caṛhē khumārī mā̃",
-    "english": "{0:O, }{5:may the intoxication }{3:of }{1:your }{2:name }{4:rise, }{6:Mother}",
+    "english": "{0:O, }{5:may the drunkenness }{3:of }{1:your }{2:name }{4:come over me, }{6:Mother.}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5674,13 +5674,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṛhē",
-        "gloss": "may rise / take hold",
+        "gloss": "may it rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khumārī",
-        "gloss": "intoxication / ecstatic absorption",
+        "gloss": "drunkenness, the lingering glow of wine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5736,7 +5736,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tērē nām kī caṛhē khumārī mā̃",
-    "english": "{4:May the intoxication }{2:of }{0:your }{1:name }{3:rise, }{5:Mother}",
+    "english": "{4:May the drunkenness }{2:of }{0:your }{1:name }{3:come over me, }{5:Mother.}",
     "words": [
       {
         "roman": "Tērē",
@@ -5758,13 +5758,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṛhē",
-        "gloss": "may rise / take hold",
+        "gloss": "may it rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khumārī",
-        "gloss": "intoxication / ecstatic absorption",
+        "gloss": "drunkenness, the lingering glow of wine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5820,7 +5820,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ hō jāū̃ āj tumhārī mā̃",
-    "english": "{0:May I }{1,2:become }{4:yours }{3:today, }{5:Mother}",
+    "english": "{0:Let me }{1,2:become }{4:yours }{3:today, }{5:Mother.}",
     "words": [
       {
         "roman": "Maĩ",
@@ -5836,13 +5836,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāū̃",
-        "gloss": "may I go / become",
+        "gloss": "may I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āj",
-        "gloss": "today / this day",
+        "gloss": "today",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5904,7 +5904,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ hō jāū̃ āj tumhārī mā̃",
-    "english": "{0:May I }{1,2:become }{4:yours }{3:today, }{5:Mother}",
+    "english": "{0:Let me }{1,2:become }{4:yours }{3:today, }{5:Mother.}",
     "words": [
       {
         "roman": "Maĩ",
@@ -5920,13 +5920,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāū̃",
-        "gloss": "may I go / become",
+        "gloss": "may I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āj",
-        "gloss": "today / this day",
+        "gloss": "today",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6024,7 +6024,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhē apanī śaraṇ mē̃ jay hō lē lō mā̃ lē lō mā̃",
-    "english": "{6,7:Take }{0:me }{1,3:into your }{2:refuge—}{4:victory }{5:be!—}{8:Mother, }{9,10:take me, }{11:Mother}",
+    "english": "{6,7:Take }{0:me }{1,3:into your }{2:shelter—}{4:victory }{5:to you!—}{8:Mother, }{9,10:take me in, }{11:Mother}",
     "words": [
       {
         "roman": "Mujhē",
@@ -6040,7 +6040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6070,7 +6070,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6088,7 +6088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6186,11 +6186,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ mujhē apanī śaraṇ mē̃ jay hō lē lō mā̃ lē lō mā̃",
-    "english": "{0:Yes, }{7,8:take }{1:me }{2,4:into your }{3:refuge—}{5:victory }{6:be!—}{9:Mother, }{10,11:take me, }{12:Mother}",
+    "english": "{0:Yes, }{7,8:take }{1:me }{2,4:into your }{3:shelter—}{5:victory }{6:to you!—}{9:Mother, }{10,11:take me in, }{12:Mother}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes / truly",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6208,7 +6208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6238,7 +6238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6256,7 +6256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6318,7 +6318,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhē apanī śaraṇ mē̃ lē lō mā̃",
-    "english": "{4,5:Take }{0:me }{1,3:into your }{2:refuge, }{6:Mother}",
+    "english": "{4,5:Take }{0:me }{1,3:into your }{2:shelter, }{6:Mother}",
     "words": [
       {
         "roman": "Mujhē",
@@ -6334,7 +6334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6352,7 +6352,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6450,23 +6450,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hō hō hō mujhē apanī śaraṇ mē̃ lē lō mā̃ lē lō mā̃",
-    "english": "{0:O, }{1:O, }{2:O, }{7,8:take }{3:me }{4,6:into your }{5:refuge, }{9:Mother, }{10,11:take me, }{12:Mother}",
+    "english": "{0:O, }{1:O, }{2:O, }{7,8:take }{3:me }{4,6:into your }{5:shelter, }{9:Mother, }{10,11:take me in, }{12:Mother}",
     "words": [
       {
         "roman": "Hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "O / ah",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6484,7 +6484,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter / refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6502,7 +6502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6520,7 +6520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6558,7 +6558,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lē lō mā̃",
-    "english": "{0,1:Take me, }{2:Mother}",
+    "english": "{0,1:Take me in, }{2:Mother}",
     "words": [
       {
         "roman": "Lē",
@@ -6568,7 +6568,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "receive",
+        "gloss": "and accept",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -68,23 +68,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lēkē bhēṣa faqīrī kā",
-    "english": "{0:Taking on }{1:the guise }{3:of }{2:a fakir,}",
+    "english": "{0:Wearing }{1:the robes }{3:of }{2:a fakir,}",
     "words": [
       {
         "roman": "Lēkē",
-        "gloss": "having taken; assuming",
+        "gloss": "taking on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhēṣa",
-        "gloss": "guise; garb",
+        "gloss": "dress, guise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "faqīrī",
-        "gloss": "mendicancy; fakir's ascetic life",
+        "gloss": "life of a holy beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -127,17 +127,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhikṣā māṅgē dvārē dvārē",
-    "english": "He {1:begs for }{0:alms }{2:from door }{3:to door,}",
+    "english": "{1:he begs }{0:his alms }{2:from door }{3:to door,}",
     "words": [
       {
         "roman": "Bhikṣā",
-        "gloss": "alms; alms-food",
+        "gloss": "alms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgē",
-        "gloss": "asks for; begs",
+        "gloss": "asks for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -186,29 +186,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ pyārē sabasē nyārē",
-    "english": "{1:Beloved }{0:Sai, }{3:unlike }{2:any other!}",
+    "english": "{1:dear }{0:Sāī, }{3:unlike }{2:anyone else!}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārē",
-        "gloss": "beloved; dear one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabasē",
-        "gloss": "than all; of all",
+        "gloss": "than all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nyārē",
-        "gloss": "distinct; singular; peerless",
+        "gloss": "different, unlike",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,11 +227,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (melodic vocalization)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -274,17 +274,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rahatē Sāī̃ masjida mē̃ para",
-    "english": "{1:Sai }{0:dwells }{3:in }{2:the mosque, }{4:yet}",
+    "english": "{1:Sāī }{0:lives }{3:in }{2:a mosque, }{4:and yet}",
     "words": [
       {
         "roman": "Rahatē",
-        "gloss": "dwells; lives",
+        "gloss": "dwells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -302,7 +302,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "but; yet",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -345,29 +345,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhajana karē̃ Śrī Rāma kā",
-    "english": "{1:He sings }{0:devotional songs }{4:of }{2:Shri }{3:Ram.}",
+    "english": "{1:he sings }{0:the praises }{4:of }{2:Śrī }{3:Rām.}",
     "words": [
       {
         "roman": "Bhajana",
-        "gloss": "devotional singing; praise",
+        "gloss": "songs of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karē̃",
-        "gloss": "performs; sings",
+        "gloss": "performs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śrī",
-        "gloss": "revered; holy",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -416,17 +416,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāta pāta kā bhēda miṭā'ō",
-    "english": "{4:Erase }{0,1,2:caste }{3:distinctions;}",
+    "english": "{4:Wipe out }{3:the divisions }{2:of }{0,1:caste;}",
     "words": [
       {
         "roman": "Jāta",
-        "gloss": "caste; hereditary social group",
+        "gloss": "caste",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāta",
-        "gloss": "rank or subdivision in the caste order; completes the idiom jat-pat",
+        "gloss": "with jāta, caste and rank",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,13 +438,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhēda",
-        "gloss": "distinction; division",
+        "gloss": "distinction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miṭā'ō",
-        "gloss": "erase; wipe away; eliminate",
+        "gloss": "erase",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -487,11 +487,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jhagaṛā hai kisa kāma kā",
-    "english": "{4:Of }{2:what }{3:use }{1:is }{0:strife?}",
+    "english": "{4:for }{2:what }{3:good }{1:is }{0:quarreling?}",
     "words": [
       {
         "roman": "Jhagaṛā",
-        "gloss": "quarrel; strife; dispute",
+        "gloss": "quarrel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāma",
-        "gloss": "use; purpose; work",
+        "gloss": "use",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -564,7 +564,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cōra bhī ā'ē sādhū bhī ā'ē",
-    "english": "{0:A thief }{2:comes }{1:too, }{3:an ascetic }{5:comes }{4:too;}",
+    "english": "{1:Both }{0:thief }{4:and }{3:holy man }{2,5:come,}",
     "words": [
       {
         "roman": "Cōra",
@@ -574,31 +574,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "also; even",
+        "gloss": "also",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā'ē",
-        "gloss": "comes; arrived",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhū",
-        "gloss": "ascetic; holy person",
+        "gloss": "holy man",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also; even",
+        "gloss": "also",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā'ē",
-        "gloss": "comes; arrived",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -635,11 +635,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ dētā hai sahārē",
-    "english": "{0:Sai }{1,2:gives }{3:support.}",
+    "english": "{0:and Sāī }{1,2:gives them }{3:shelter.}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -651,13 +651,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is (auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārē",
-        "gloss": "supports; shelter; refuge",
+        "gloss": "support, shelter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -700,11 +700,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhūkhō̃ kī vō bhūkha miṭātē",
-    "english": "{2:He }{4:appeases }{3:the hunger }{1:of }{0:the hungry;}",
+    "english": "{2:He }{4:takes away }{3:the hunger }{1:of }{0:the hungry;}",
     "words": [
       {
         "roman": "Bhūkhō̃",
-        "gloss": "of the hungry (people)",
+        "gloss": "of the hungry",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -728,7 +728,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭātē",
-        "gloss": "dispels; appeases; erases",
+        "gloss": "dispels",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vō tō dānī dātā haĩ",
-    "english": "{0:He }{4:is }{1:indeed }{2:a generous }{3:giver.}",
+    "english": "{0:he }{4:is }{1:truly }{2:an open-handed }{3:giver.}",
     "words": [
       {
         "roman": "Vō",
@@ -781,25 +781,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tō",
-        "gloss": "indeed; truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dānī",
-        "gloss": "generous; charitable",
+        "gloss": "open-handed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver; benefactor; bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "is; are (honorific copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -848,11 +848,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiraḍī kī isa pāvana bhū para",
-    "english": "{5:Upon }{2:this }{3:sacred }{4:soil }{1:of }{0:Shirdi,}",
+    "english": "{5:On }{2:this }{3:holy }{4:ground }{1:of }{0:Śirḍī}",
     "words": [
       {
         "roman": "Śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -870,19 +870,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvana",
-        "gloss": "sacred; holy; pure",
+        "gloss": "sacred",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhū",
-        "gloss": "land; soil; earth",
+        "gloss": "ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -925,17 +925,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kō'ī na bhūkhā sōtā hai",
-    "english": "{1:No }{0:one }{3,4:sleeps }{2:hungry.}",
+    "english": "{1:no }{0:one }{3,4:goes to sleep }{2:hungry.}",
     "words": [
       {
         "roman": "Kō'ī",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no one (with kō'ī)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -953,7 +953,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is (auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -990,7 +990,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hātha pakaṛakara khānā khilātē",
-    "english": "{1:Taking them by }{0:the hand, }{3:he gives them }{2:food;}",
+    "english": "{1:Taking them by }{0:the hand, }{3:he feeds them }{2:their meal;}",
     "words": [
       {
         "roman": "Hātha",
@@ -1000,19 +1000,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pakaṛakara",
-        "gloss": "having taken hold of; grasping",
+        "gloss": "having taken hold of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khānā",
-        "gloss": "food; meal",
+        "gloss": "food",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khilātē",
-        "gloss": "feeds; serves food to",
+        "gloss": "feeds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1049,7 +1049,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērē Sāī̃ haĩ dulārē",
-    "english": "{0:My }{1:Sai }{2:is }{3:dearly loved.}",
+    "english": "{0:my }{1:Sāī }{2:is }{3:so well loved.}",
     "words": [
       {
         "roman": "Mērē",
@@ -1059,19 +1059,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "is; are (honorific copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dulārē",
-        "gloss": "tenderly beloved; darling; cherished",
+        "gloss": "darling, dearly loved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1090,11 +1090,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ō...",
-    "english": "{0:Oh...}",
+    "english": "{0:O…}",
     "words": [
       {
         "roman": "Ō...",
-        "gloss": "oh (melodic vocalization)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1137,11 +1137,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hindū kō kahē̃ Sāī̃ salāma",
-    "english": "{1:To }{0:a Hindu, }{3:Sai }{2:says }{4:'Salaam,'}",
+    "english": "{1:To }{0:a Hindu }{3:Sāī }{2:says }{4:“Salaam,”}",
     "words": [
       {
         "roman": "Hindū",
-        "gloss": "follower of the dharma",
+        "gloss": "a Hindu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1153,19 +1153,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahē̃",
-        "gloss": "says; utters",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "salāma",
-        "gloss": "salaam; peace (Islamic greeting)",
+        "gloss": "peace, the Muslim greeting",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1214,7 +1214,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aura Muslima kō kahē̃ Rāma Rāma",
-    "english": "{0:And }{2:to }{1:a Muslim, }{3:he says }{4:'Ram }{5:Ram!'}",
+    "english": "{0:and }{2:to }{1:a Muslim }{3:he says }{4:“Rām }{5:Rām.”}",
     "words": [
       {
         "roman": "Aura",
@@ -1224,7 +1224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Muslima",
-        "gloss": "a Muslim; follower of Islam",
+        "gloss": "a Muslim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1236,19 +1236,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahē̃",
-        "gloss": "says; utters",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "Hindu greeting in the Lord’s name; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "Hindu greeting in the Lord’s name; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1291,7 +1291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hai yē kaisā ajaba tamāśā",
-    "english": "{2:What }{3:a wondrous }{4:spectacle }{1:this }{0:is!}",
+    "english": "{2:What }{3:a strange and wonderful }{4:show }{1:this }{0:is!}",
     "words": [
       {
         "roman": "Hai",
@@ -1307,19 +1307,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaisā",
-        "gloss": "what kind of; what a",
+        "gloss": "what kind of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ajaba",
-        "gloss": "strange; wondrous; curious",
+        "gloss": "strange and wonderful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tamāśā",
-        "gloss": "spectacle; marvel; divine play",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1362,7 +1362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Khuda hī jānē vō Ghanaśyāma",
-    "english": "{1:Only }{3:that }{4:Ghanshyam }{0:Himself }{2:knows!}",
+    "english": "{3:That }{4:Ghanaśyām }{0:himself }{1:alone }{2:knows.}",
     "words": [
       {
         "roman": "Khuda",
@@ -1372,7 +1372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; alone (emphatic)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1384,13 +1384,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vō",
-        "gloss": "that; he",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ghanaśyāma",
-        "gloss": "dark as a rain-cloud; Kṛṣṇa",
+        "gloss": "dark as a rain cloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1433,7 +1433,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ bhī māṅgū̃ thōṛī bhikṣā",
-    "english": "{0:I }{1:too }{2:ask for }{3:a little }{4:alms,}",
+    "english": "{0:I }{1:too }{2:am begging }{3:a little }{4:alms,}",
     "words": [
       {
         "roman": "Maĩ",
@@ -1443,25 +1443,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "also; too",
+        "gloss": "also",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgū̃",
-        "gloss": "ask for; beg; petition for",
+        "gloss": "ask for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thōṛī",
-        "gloss": "a little; some",
+        "gloss": "a little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhikṣā",
-        "gloss": "alms; grace-alms",
+        "gloss": "alms",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1498,11 +1498,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hātha dōnō̃ haĩ pasārē",
-    "english": "{1:Both }{0:my hands }{2:are }{3:outstretched.}",
+    "english": "{1:both }{0:my hands }{2,3:held out.}",
     "words": [
       {
         "roman": "Hātha",
-        "gloss": "hands; open palms",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1520,7 +1520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pasārē",
-        "gloss": "outstretched; spread open",
+        "gloss": "outstretched",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -44,7 +44,7 @@ window.SONG_LINES = {
     "source": "कैसे लगाऊँ तुमसे मैं प्रीत",
     "sourceLanguage": "hi",
     "roman": "Kaise lagāū̃ tumse maĩ prīt",
-    "english": "{0:How }{1,3:am I to join myself }{2:to You }{4:in love?}",
+    "english": "{0:How }{3:am I }{1:to give }{2:You }{4:my love?}",
     "words": [
       {
         "roman": "Kaise",
@@ -54,13 +54,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāū̃",
-        "gloss": "may I attach / form",
+        "gloss": "may I attach",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumse",
-        "gloss": "to You / with You",
+        "gloss": "to You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -72,7 +72,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prīt",
-        "gloss": "love / affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -115,17 +115,17 @@ window.SONG_LINES = {
     "source": "अस्थिर बुद्धि, मन चंचल चित",
     "sourceLanguage": "hi",
     "roman": "Asthira buddhi, mana cañcala cita",
-    "english": "{0:Unsteady }{1:intellect, }{3:restless }{2:mind }and {4:consciousness}",
+    "english": "{0:Unsteady }{1:my understanding, }{3:restless }{2:my mind, }{4:my heart.}",
     "words": [
       {
         "roman": "Asthira",
-        "gloss": "unsteady / unstable",
+        "gloss": "unsteady",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "buddhi,",
-        "gloss": "intellect; faculty of discernment",
+        "gloss": "understanding",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
@@ -137,13 +137,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cañcala",
-        "gloss": "restless / flickering",
+        "gloss": "restless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cita",
-        "gloss": "inner consciousness / heart",
+        "gloss": "heart, inner awareness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -186,7 +186,7 @@ window.SONG_LINES = {
     "source": "रामकृष्ण प्रभु, इस युग के नायक",
     "sourceLanguage": "hi",
     "roman": "Rāmakṛṣṇa prabhu, isa yuga ke nāyaka",
-    "english": "{1:Lord }{0:Rāmakṛṣṇa, }{5:leader }{4:of }{2:this }{3:age}",
+    "english": "{0:Rāmakṛṣṇa, }{1:Lord, }{5:guide }{4:of }{2:this }{3:age,}",
     "words": [
       {
         "roman": "Rāmakṛṣṇa",
@@ -196,7 +196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu,",
-        "gloss": "Lord / Master,",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yuga",
-        "gloss": "era / age",
+        "gloss": "age",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyaka",
-        "gloss": "leader / protagonist / hero",
+        "gloss": "leader",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -269,7 +269,7 @@ window.SONG_LINES = {
     "source": "मैं हूँ दास तेरा चरणाश्रित",
     "sourceLanguage": "hi",
     "roman": "Maĩ hū̃ dāsa terā caraṇāśrita",
-    "english": "{0:I }{1:am }{3:Your }{2:servant, }{4:sheltered at Your feet}",
+    "english": "{0:I }{1:am }{3:Your }{2:servant, }{4:sheltering at Your feet.}",
     "words": [
       {
         "roman": "Maĩ",
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsa",
-        "gloss": "servant / devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -297,7 +297,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇāśrita",
-        "gloss": "sheltered at [Your] feet / taking refuge at [Your] feet",
+        "gloss": "sheltered at the feet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -340,23 +340,23 @@ window.SONG_LINES = {
     "source": "हर पल होता जग में परिवर्तन",
     "sourceLanguage": "hi",
     "roman": "Hara pala hotā jaga mẽ parivartana",
-    "english": "{0:Every }{1:moment }{2:brings }{5:change }{4:in }{3:the world}",
+    "english": "{0:Every }{1:moment }{3:the world }{2,4,5:is changing;}",
     "words": [
       {
         "roman": "Hara",
-        "gloss": "every / each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pala",
-        "gloss": "moment / instant",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hotā",
-        "gloss": "occurs / takes place",
+        "gloss": "is, happens",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parivartana",
-        "gloss": "change / transformation",
+        "gloss": "change",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -423,17 +423,17 @@ window.SONG_LINES = {
     "source": "जड़ चेतन के तुम हो चेतन",
     "sourceLanguage": "hi",
     "roman": "Jaṛa cetana ke tuma ho cetana",
-    "english": "{3:You }{4:are }{5:the consciousness }{2:of both }{0:the inert }and {1:the sentient}",
+    "english": "{2:in }{0:the lifeless }{1:and the living }{3:You }{4:are }{5:the consciousness.}",
     "words": [
       {
         "roman": "Jaṛa",
-        "gloss": "inert / insentient",
+        "gloss": "lifeless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cetana",
-        "gloss": "sentient / living",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuma",
-        "gloss": "you",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cetana",
-        "gloss": "consciousness / animating life",
+        "gloss": "consciousness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -506,17 +506,17 @@ window.SONG_LINES = {
     "source": "बन आए अब चन्द्रमणि सुत",
     "sourceLanguage": "hi",
     "roman": "Bana āe aba Candramaṇi suta",
-    "english": "{2:Now }{1:You have come }{0:as }{3:Candramaṇi's }{4:son}",
+    "english": "{2:Now }{0,1:You have come }{3:as Candramaṇi’s }{4:son,}",
     "words": [
       {
         "roman": "Bana",
-        "gloss": "becoming / having become",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āe",
-        "gloss": "have come / arrived",
+        "gloss": "have come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -577,17 +577,17 @@ window.SONG_LINES = {
     "source": "अचिन्त्य लीला जीवन अद्भुत",
     "sourceLanguage": "hi",
     "roman": "Acintya līlā jīvana adbhuta",
-    "english": "{0:Inconceivable }{1:divine play, }{3:wondrous }{2:life}",
+    "english": "{1:Your play }{0:beyond all thought, }{2:Your life }{3:a wonder.}",
     "words": [
       {
         "roman": "Acintya",
-        "gloss": "inconceivable / beyond thought",
+        "gloss": "beyond thought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līlā",
-        "gloss": "divine play / sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -599,7 +599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "adbhuta",
-        "gloss": "wondrous / marvelous",
+        "gloss": "wonderful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -636,17 +636,17 @@ window.SONG_LINES = {
     "source": "सबके मन तुमको हैं अवगत",
     "sourceLanguage": "hi",
     "roman": "Sabke mana tumko haĩ avagata",
-    "english": "{1:The minds }{0:of all }{3:are }{4:known }{2:to You}",
+    "english": "{0:Everyone’s }{1:mind }{3,4:is known }{2:to You,}",
     "words": [
       {
         "roman": "Sabke",
-        "gloss": "of all / everyone's",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "minds / inner thoughts",
+        "gloss": "minds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -664,7 +664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avagata",
-        "gloss": "known / understood",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -707,7 +707,7 @@ window.SONG_LINES = {
     "source": "हृदय निवासी, साक्षी स्वरूपवत",
     "sourceLanguage": "hi",
     "roman": "Hṛdaya nivāsī, sākṣī svarūpavata",
-    "english": "{1:Dweller }{0:in the heart, }{3:embodied }{2:as the witness}",
+    "english": "{1:You who live }{0:in the heart, }{2:the witness }{3:in Your very being.}",
     "words": [
       {
         "roman": "Hṛdaya",
@@ -717,7 +717,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsī,",
-        "gloss": "dweller / resident,",
+        "gloss": "one who lives in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpavata",
-        "gloss": "as the essential nature / embodied in [Your] true form",
+        "gloss": "in one’s own true form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -766,23 +766,23 @@ window.SONG_LINES = {
     "source": "प्रगट हुए करने जग का हित",
     "sourceLanguage": "hi",
     "roman": "Pragaṭa hue karane jaga kā hita",
-    "english": "{0,1:You manifested }{2:for }{4,5:the welfare of }{3:the world}",
+    "english": "{0,1:You appeared }{2:to do }{3,4:the world }{5:good;}",
     "words": [
       {
         "roman": "Pragaṭa",
-        "gloss": "manifest / apparent",
+        "gloss": "visible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hue",
-        "gloss": "became / appeared",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karane",
-        "gloss": "to do / to accomplish",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hita",
-        "gloss": "welfare / good / benefit",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -849,29 +849,29 @@ window.SONG_LINES = {
     "source": "तन-मन-प्राण किए हो समर्पित",
     "sourceLanguage": "hi",
     "roman": "Tana-mana-prāṇa kie ho samarpita",
-    "english": "{2:You have }{1,3:dedicated }{0:body, mind, and life-breath}",
+    "english": "{0:body, mind and breath }{2:You have }{1,3:given away.}",
     "words": [
       {
         "roman": "Tana-mana-prāṇa",
-        "gloss": "body-mind-life breath (entire being)",
+        "gloss": "body, mind and breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kie",
-        "gloss": "have made / done",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "have [You]",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samarpita",
-        "gloss": "surrendered / dedicated / offered",
+        "gloss": "given in offering",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -908,11 +908,11 @@ window.SONG_LINES = {
     "source": "रूप तुम्हारा रहे चित में नित",
     "sourceLanguage": "hi",
     "roman": "Rūpa tumhārā rahe cita mẽ nita",
-    "english": "{2:May }{1:Your }{0:form }{2:abide }{5:constantly }{4:in }{3:consciousness}",
+    "english": "{2:May }{1:Your }{0:form }{2:stay }{5:always }{4:in }{3:my heart;}",
     "words": [
       {
         "roman": "Rūpa",
-        "gloss": "form / divine form",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -924,13 +924,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "may abide / remain",
+        "gloss": "may it stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cita",
-        "gloss": "inner consciousness / heart",
+        "gloss": "heart, inner awareness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -942,7 +942,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nita",
-        "gloss": "always / constantly",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -991,11 +991,11 @@ window.SONG_LINES = {
     "source": "सदा सेवा में रहूँ सेवारत",
     "sourceLanguage": "hi",
     "roman": "Sadā sevā mẽ rahū̃ sevārata",
-    "english": "{3:May I }{0:always }{3:remain }{4:absorbed in }{1,2:service}",
+    "english": "{0:always }{2:in }{1:service }{3:may I be, }{4:given over to service;}",
     "words": [
       {
         "roman": "Sadā",
-        "gloss": "always / ever",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1019,7 +1019,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sevārata",
-        "gloss": "absorbed in service / dedicated to service",
+        "gloss": "absorbed in service",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1062,11 +1062,11 @@ window.SONG_LINES = {
     "source": "प्रेम हृदय से गाऊँ तेरे गीत",
     "sourceLanguage": "hi",
     "roman": "Prema hṛdaya se gāū̃ tere gīta",
-    "english": "{2:From a }{0:loving }{1:heart, }{3:may I }{3:sing }{4:Your }{5:songs}",
+    "english": "{2:from }{0:a loving }{1:heart }{3:may I sing }{4:Your }{5:songs.}",
     "words": [
       {
         "roman": "Prema",
-        "gloss": "love / loving",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1078,7 +1078,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with / from",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1096,7 +1096,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gīta",
-        "gloss": "songs / praises",
+        "gloss": "songs",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
     "source": "मेरी जीत में होगी तेरी जीत",
     "sourceLanguage": "hi",
     "roman": "Merī jīta mẽ hogī terī jīta",
-    "english": "{2:In }{0:my }{1:victory }{3:will be }{4:Your }{5:victory}",
+    "english": "{2:In }{0:my }{1:victory }{4:Your }{5:victory }{3:will be.}",
     "words": [
       {
         "roman": "Merī",
@@ -1155,7 +1155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīta",
-        "gloss": "victory / triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1179,7 +1179,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīta",
-        "gloss": "victory / triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

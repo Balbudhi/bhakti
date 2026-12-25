@@ -69,7 +69,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dattā brahmacārī re brahmacārī",
-    "english": "{0:O Datta}, {1:Brahmacārī}, {2:O} {3:Brahmacārī}!",
+    "english": "{0:Datta,}{1: Brahmacārī,}{2: O}{3: Brahmacārī!}",
     "words": [
       {
         "roman": "dattā",
@@ -77,7 +77,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmacārī",
-        "gloss": "One whose life is in Brahman, the absolute reality; also a celibate disciple or ascetic devoted to sacred discipline."
+        "gloss": "one whose life is in Brahman, the absolute reality; a celibate ascetic"
       },
       {
         "roman": "re",
@@ -85,7 +85,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmacārī",
-        "gloss": "One whose life is in Brahman, the absolute reality; also a celibate disciple or ascetic devoted to sacred discipline."
+        "gloss": "one whose life is in Brahman, the absolute reality; a celibate ascetic"
       }
     ],
     "nameTable": false,
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tribhuvanāt tujhī pherī dattā",
-    "english": "{1:You} {2:make your rounds} {0:through the three worlds}, {3:O Datta}.",
+    "english": "{0:Through the three worlds}{1: you}{2: go your rounds,}{3: Datta.}",
     "words": [
       {
         "roman": "tribhuvanāt",
@@ -173,7 +173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tribhuvanāt tujhī pherī māṇikā",
-    "english": "{1:You} {2:make your rounds} {0:through the three worlds}, {3:O Māṇik}.",
+    "english": "{0:Through the three worlds}{1: you}{2: go your rounds,}{3: Māṇik.}",
     "words": [
       {
         "roman": "tribhuvanāt",
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tribhuvanāt tujhī pherī",
-    "english": "{1:You} {2:make your rounds} {0:through the three worlds}.",
+    "english": "{0:Through the three worlds}{1: you}{2: go your rounds.}",
     "words": [
       {
         "roman": "tribhuvanāt",
@@ -267,7 +267,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dattā tribhuvanāt tujhī pherī",
-    "english": "{0:O Datta}, {2:you} {3:make your rounds} {1:through the three worlds}.",
+    "english": "{0:Datta,}{1: through the three worlds}{2: you}{3: go your rounds.}",
     "words": [
       {
         "roman": "dattā",
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śeṣācalī āsan",
-    "english": "{1:Your seat is} {0:on Śeṣācala}.",
+    "english": "{0:On Śeṣācala}{1: you take your seat,}",
     "words": [
       {
         "roman": "śeṣācalī",
@@ -339,7 +339,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māhurgaḍāṃt nidrāsthān",
-    "english": "{1:Your sleeping place is} {0:in Māhur fort}.",
+    "english": "{0:in the fort of Māhur}{1: you sleep.}",
     "words": [
       {
         "roman": "māhurgaḍāṃt",
@@ -377,7 +377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāśīt snān karī",
-    "english": "{1,2:You bathe} {0:in Kāśī}.",
+    "english": "{0:In Kāśī}{1,2: you bathe,}",
     "words": [
       {
         "roman": "kāśīt",
@@ -419,7 +419,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candan lāvī paṃḍharapurī",
-    "english": "{1:You apply} {0:sandalwood paste} {2:in Paṇḍharpur}.",
+    "english": "{0:sandal paste}{1: you put on}{2: in Paṇḍharpur.}",
     "words": [
       {
         "roman": "candan",
@@ -461,7 +461,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kolhāpurī phire jhoḷī",
-    "english": "{2:The alms bag} {1:makes its rounds} {0:in Kolhapur}.",
+    "english": "{0:In Kolhapur}{2: your alms bag}{1: goes round,}",
     "words": [
       {
         "roman": "kolhāpurī",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhojan karīt purī pāṃcāḷī",
-    "english": "{0,1:You take your meal} {2,3:in Pāñcāḷī town}.",
+    "english": "{0,1:you take your meal}{3: in Pāñcāḷī}{2: town.}",
     "words": [
       {
         "roman": "bhojan",
@@ -555,7 +555,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuḷajāpurī dhuī hasta",
-    "english": "{1:You wash} {2:your hands} {0:in Tuljapur}.",
+    "english": "{0:In Tuljapur}{1: you wash}{2: your hands,}",
     "words": [
       {
         "roman": "tuḷajāpurī",
@@ -597,7 +597,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merū śikharī samādhista",
-    "english": "{2:Absorbed in meditation} {0,1:on Meru’s summit}.",
+    "english": "{0:on Meru’s}{1: peak}{2: you are lost in meditation.}",
     "words": [
       {
         "roman": "merū",
@@ -639,7 +639,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṇik sadguru nāthā",
-    "english": "{0:Māṇik’s} {1:true Guru}, {2:O Lord},",
+    "english": "{0:Māṇik’s}{1: true Guru,}{2: Lord}",
     "words": [
       {
         "roman": "māṇik",
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagavyāpak atrisutā",
-    "english": "{0:pervading the world}, {1:O son of Atri}!",
+    "english": "{0:who fills the world,}{1: son of Atri!}",
     "words": [
       {
         "roman": "jagavyāpak",

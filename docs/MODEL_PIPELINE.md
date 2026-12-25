@@ -92,7 +92,7 @@ interrupted adoption. Adoption changes local files only.
 `catalog-lookup`, `catalog-propose`, `catalog-review`, `catalog-check`, `catalog-supersede`,
 and `intake-catalog-export` / `-adopt` after a build. Each entry is bound to its passage and
 never becomes a global replacement or an owner approval. Agents look words up with
-`song.py meaning`, which reads the published library and the Sanskrit dictionaries.
+`song.py meaning`, which reads the published library and the dictionaries of the sung language.
 
 ## Maintaining the tools
 

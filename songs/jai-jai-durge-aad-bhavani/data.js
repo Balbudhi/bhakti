@@ -113,7 +113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of (Punjabi masculine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -161,7 +161,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bol",
-        "gloss": "say; call out (imperative)",
+        "gloss": "say; call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -179,7 +179,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -257,7 +257,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -329,7 +329,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,7 +383,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hā̃",
-        "gloss": "yes; affirmative sung interjection",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -413,7 +413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -455,13 +455,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -473,7 +473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -515,13 +515,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -533,7 +533,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -581,19 +581,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hā̃",
-        "gloss": "yes; affirmative sung interjection",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -605,7 +605,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -653,19 +653,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -677,7 +677,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -731,13 +731,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my (masculine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -749,7 +749,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -815,13 +815,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my (masculine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -845,7 +845,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -911,13 +911,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my (masculine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -929,7 +929,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -941,7 +941,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1007,25 +1007,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hā̃",
-        "gloss": "yes; affirmative sung interjection",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hā̃",
-        "gloss": "yes; affirmative sung interjection",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my (masculine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1037,7 +1037,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1049,7 +1049,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1109,19 +1109,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my (masculine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1133,7 +1133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1541,13 +1541,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "having [opened]; kar forms the conjunctive participle with the preceding verb",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke,",
-        "gloss": "conjunctive continuation after kar; links the completed action to the following exhortation",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1577,7 +1577,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; feminine possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1595,7 +1595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of; possessive linker",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1667,13 +1667,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "having [raised]; kar forms the conjunctive participle with the preceding verb",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "conjunctive continuation after kar; links the completed action to the following exhortation",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1691,13 +1691,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of; possessive linker",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet, plural oblique; here Mother’s feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1709,13 +1709,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "apnī-apnī",
-        "gloss": "each one’s own; feminine agreement with presence",
+        "gloss": "each one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāzirī",
-        "gloss": "presence; attendance; presenting oneself",
+        "gloss": "presence; attendance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1763,19 +1763,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktõ",
-        "gloss": "devotees, plural oblique",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; feminine possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāzirī",
-        "gloss": "presence; attendance; presenting oneself",
+        "gloss": "presence; attendance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1787,13 +1787,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karẽ,",
-        "gloss": "may do; respectful/subjunctive auxiliary",
+        "gloss": "may do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpkī",
-        "gloss": "your; feminine agreement",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1811,7 +1811,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpkī",
-        "gloss": "your; feminine agreement",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1829,13 +1829,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karẽ,",
-        "gloss": "may do; respectful/subjunctive auxiliary",
+        "gloss": "may do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpkā",
-        "gloss": "your; masculine agreement",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1865,7 +1865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de.",
-        "gloss": "give; completive auxiliary in the wish that she fill your life",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1915,17 +1915,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū śerāvālī jagajananī parvat dī mahārānī",
-    "english": "{0:You are}{1: the lion-rider}{2:, Mother of the world}{5:, sovereign queen}{4: of}{3: the mountain.}",
+    "english": "{0:You are}{1: the lion-rider}{2:, Mother of the world}{5:, great queen}{4: of}{3: the mountain.}",
     "words": [
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śerāvālī",
-        "gloss": "lion-rider; Goddess",
+        "gloss": "rider of the lion; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1943,13 +1943,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārānī",
-        "gloss": "great queen; sovereign queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2005,23 +2005,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho tū śerāvālī jagajananī parvat dī mahārānī",
-    "english": "{0:Oh}{1:, you are}{2: the lion-rider}{3:, Mother of the world}{6:, sovereign queen}{5: of}{4: the mountain.}",
+    "english": "{0:Oh}{1:, you are}{2: the lion-rider}{3:, Mother of the world}{6:, great queen}{5: of}{4: the mountain.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śerāvālī",
-        "gloss": "lion-rider; Goddess",
+        "gloss": "rider of the lion; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2039,13 +2039,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārānī",
-        "gloss": "great queen; sovereign queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2117,7 +2117,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2129,13 +2129,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāl",
-        "gloss": "through; by means of",
+        "gloss": "through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2147,19 +2147,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "madan",
-        "gloss": "a personal name; first element of Madan Dās in this verse",
+        "gloss": "the first part of the poet’s name, Madan Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dās",
-        "gloss": "servant or devotee; second element of the personal name Madan Dās",
+        "gloss": "servant; the second part of the poet’s name, Madan Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2243,13 +2243,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2261,13 +2261,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāl",
-        "gloss": "through; by means of",
+        "gloss": "through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2279,19 +2279,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "madan",
-        "gloss": "a personal name; first element of Madan Dās in this verse",
+        "gloss": "the first part of the poet’s name, Madan Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dās",
-        "gloss": "servant or devotee; second element of the personal name Madan Dās",
+        "gloss": "servant; the second part of the poet’s name, Madan Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2353,7 +2353,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ tū śerāvālī jagajananī parvat dī mahārānī",
-    "english": "{0:Mother}{1:, you are}{2: the lion-rider}{3:, Mother of the world}{6:, sovereign queen}{5: of}{4: the mountain.}",
+    "english": "{0:Mother}{1:, you are}{2: the lion-rider}{3:, Mother of the world}{6:, great queen}{5: of}{4: the mountain.}",
     "words": [
       {
         "roman": "mā̃",
@@ -2363,13 +2363,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śerāvālī",
-        "gloss": "lion-rider; Goddess",
+        "gloss": "rider of the lion; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2387,13 +2387,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārānī",
-        "gloss": "great queen; sovereign queen",
+        "gloss": "great queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2453,13 +2453,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bolā̃",
-        "gloss": "I may speak; I raise (first-person form)",
+        "gloss": "I may speak; I raise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2477,7 +2477,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2489,7 +2489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2555,19 +2555,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bolā̃",
-        "gloss": "I may speak; I raise (first-person form)",
+        "gloss": "I may speak; I raise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2585,7 +2585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2597,7 +2597,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2669,7 +2669,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2687,7 +2687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2705,19 +2705,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; object or dative marker",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāran",
-        "gloss": "ferrying across; bringing safely across",
+        "gloss": "ferrying across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālī",
-        "gloss": "she who does the preceding act: ferries across",
+        "gloss": "she who",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2789,7 +2789,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2807,7 +2807,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of (Punjabi feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2825,19 +2825,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; object or dative marker",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāran",
-        "gloss": "ferrying across; bringing safely across",
+        "gloss": "ferrying across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālī",
-        "gloss": "she who does the preceding act: ferries across",
+        "gloss": "she who",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2899,7 +2899,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "adbhut terā bhavan nirālā har thā̃ te hariyālī",
-    "english": "{0:Wondrous}{3: and incomparable}{1: is your}{2: shrine}{7:, with greenery}{4,5,6: everywhere.}",
+    "english": "{0:Wondrous }{1:is your }{2:shrine, }{3:like no other, }{7:with greenery }{4,5,6:everywhere.}",
     "words": [
       {
         "roman": "adbhut",
@@ -2909,7 +2909,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your (masculine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3007,7 +3007,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "adbhut terā bhavan nirālā har thā̃ te hariyālī",
-    "english": "{0:Wondrous}{3: and incomparable}{1: is your}{2: shrine}{7:, with greenery}{4,5,6: everywhere.}",
+    "english": "{0:Wondrous }{1:is your }{2:shrine, }{3:like no other, }{7:with greenery }{4,5,6:everywhere.}",
     "words": [
       {
         "roman": "adbhut",
@@ -3017,7 +3017,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your (masculine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3119,19 +3119,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "completing auxiliary with kar: bring about the crossing",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my (masculine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3149,7 +3149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3161,7 +3161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3227,19 +3227,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "completing auxiliary with kar: bring about the crossing",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3257,7 +3257,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3269,7 +3269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3325,7 +3325,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅkaṭ vic pukāryā jisne usdā kaṣṭ miṭāyā",
-    "english": "{3:Whoever}{2: called to you}{1: in}{0: distress}{6:—you took away}{4: their}{5: suffering.}",
+    "english": "{3:Whoever }{2:called to you }{0,1:in distress, }{6:you wiped away }{4:their }{5:pain.}",
     "words": [
       {
         "roman": "saṅkaṭ",
@@ -3341,13 +3341,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pukāryā",
-        "gloss": "called out; cried for help",
+        "gloss": "called out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jisne",
-        "gloss": "whoever; the one who (agent of the preceding perfect verb)",
+        "gloss": "whoever; the one who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3365,7 +3365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭāyā",
-        "gloss": "removed; wiped away",
+        "gloss": "wiped away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3427,11 +3427,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho saṅkaṭ vic pukāryā jisne usdā kaṣṭ miṭāyā",
-    "english": "{0:Oh}{4:, whoever}{3: called to you}{2: in}{1: distress}{7:—you took away}{5: their}{6: suffering.}",
+    "english": "{0:Oh, }{4:whoever }{3:called to you }{1,2:in distress, }{7:you wiped away }{5:their }{6:pain.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3449,13 +3449,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pukāryā",
-        "gloss": "called out; cried for help",
+        "gloss": "called out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jisne",
-        "gloss": "whoever; the one who (agent of the preceding perfect verb)",
+        "gloss": "whoever; the one who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3473,7 +3473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭāyā",
-        "gloss": "removed; wiped away",
+        "gloss": "wiped away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3539,43 +3539,43 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "baṛe",
-        "gloss": "great; very great when repeated",
+        "gloss": "great; very great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛe",
-        "gloss": "great; very great when repeated",
+        "gloss": "great; very great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ahaṅkāriyā̃",
-        "gloss": "the proud; arrogant people (plural oblique)",
+        "gloss": "the proud; arrogant people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nū̃",
-        "gloss": "to; object or dative marker",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "carṇī",
-        "gloss": "to your feet (directional form; the Mother is addressed)",
+        "gloss": "to your feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3653,49 +3653,49 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛe",
-        "gloss": "great; very great when repeated",
+        "gloss": "great; very great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛe",
-        "gloss": "great; very great when repeated",
+        "gloss": "great; very great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ahaṅkāriyā̃",
-        "gloss": "the proud; arrogant people (plural oblique)",
+        "gloss": "the proud; arrogant people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nū̃",
-        "gloss": "to; object or dative marker",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "you (intimate singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "carṇī",
-        "gloss": "to your feet (directional form; the Mother is addressed)",
+        "gloss": "to your feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3763,7 +3763,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ saṅkaṭ vic pukāryā jisne usdā kaṣṭ miṭāyā",
-    "english": "{0:Mother}{4:, whoever}{3: called to you}{2: in}{1: distress}{7:—you took away}{5: their}{6: suffering.}",
+    "english": "{0:Mother, }{4:whoever }{3:called to you }{1,2:in distress, }{7:you wiped away }{5:their }{6:pain.}",
     "words": [
       {
         "roman": "mā̃",
@@ -3785,13 +3785,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pukāryā",
-        "gloss": "called out; cried for help",
+        "gloss": "called out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jisne",
-        "gloss": "whoever; the one who (agent of the preceding perfect verb)",
+        "gloss": "whoever; the one who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3809,7 +3809,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭāyā",
-        "gloss": "removed; wiped away",
+        "gloss": "wiped away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3871,23 +3871,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "de ke supne vic dīdār durge ād bhavānī",
-    "english": "{0,1:By granting}{4: a vision of yourself}{3: in}{2: a dream}{5:, Durgā}{6:, primordial}{7: Bhavānī.}",
+    "english": "{0,1:You let us }{4:see you }{2,3:in a dream, }{5:Durgā, }{6:primordial }{7:Bhavānī.}",
     "words": [
       {
         "roman": "de",
-        "gloss": "give; grant",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having; by (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "supne",
-        "gloss": "dream; in a dream with vic",
+        "gloss": "dream",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3905,7 +3905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3917,7 +3917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3979,23 +3979,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "de ke supne vic dīdār durge ād bhavānī",
-    "english": "{0,1:By granting}{4: a vision of yourself}{3: in}{2: a dream}{5:, Durgā}{6:, primordial}{7: Bhavānī.}",
+    "english": "{0,1:You let us }{4:see you }{2,3:in a dream, }{5:Durgā, }{6:primordial }{7:Bhavānī.}",
     "words": [
       {
         "roman": "de",
-        "gloss": "give; grant",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having; by (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "supne",
-        "gloss": "dream; in a dream with vic",
+        "gloss": "dream",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4013,7 +4013,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4025,7 +4025,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4097,7 +4097,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāliye",
-        "gloss": "O one associated with (vocative feminine)",
+        "gloss": "O one associated with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4133,7 +4133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhulāve",
-        "gloss": "waves; swings",
+        "gloss": "waves",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4205,7 +4205,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4217,7 +4217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāliye",
-        "gloss": "O one associated with (vocative feminine)",
+        "gloss": "O one associated with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4253,7 +4253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhulāve",
-        "gloss": "waves; swings",
+        "gloss": "waves",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4325,7 +4325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karan",
-        "gloss": "do; perform (plural verb)",
+        "gloss": "do; perform",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4343,7 +4343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāle",
-        "gloss": "together; alongside; also",
+        "gloss": "alongside; also",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4433,7 +4433,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4445,7 +4445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karan",
-        "gloss": "do; perform (plural verb)",
+        "gloss": "do; perform",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4463,7 +4463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāle",
-        "gloss": "together; alongside; also",
+        "gloss": "alongside; also",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4547,13 +4547,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "carṇā̃",
-        "gloss": "feet (plural oblique)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāl",
-        "gloss": "for; toward (love directed to the feet)",
+        "gloss": "for; with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4565,7 +4565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4577,7 +4577,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4643,7 +4643,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4655,13 +4655,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "carṇā̃",
-        "gloss": "feet (plural oblique)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāl",
-        "gloss": "for; toward (love directed to the feet)",
+        "gloss": "for; with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4673,7 +4673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4685,7 +4685,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4747,7 +4747,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janam janam de mahāmūrakh kadar kī jānan terī",
-    "english": "{3:Utter fools}{0,1,2: through birth after birth}{5:—what}{6: can they know}{7: of your}{4: worth?}",
+    "english": "{3:Utter fools }{0,1,2:for birth after birth, }{5:what }{6:can they know }{7:of your }{4:worth?}",
     "words": [
       {
         "roman": "janam",
@@ -4763,7 +4763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; Punjabi plural genitive",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4781,19 +4781,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "what (Punjabi interrogative), not the Hindi genitive marker",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānan",
-        "gloss": "know; recognize (plural)",
+        "gloss": "know; recognize",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4855,7 +4855,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janam janam de mahāmūrakh kadar kī jānan terī",
-    "english": "{3:Utter fools}{0,1,2: through birth after birth}{5:—what}{6: can they know}{7: of your}{4: worth?}",
+    "english": "{3:Utter fools }{0,1,2:for birth after birth, }{5:what }{6:can they know }{7:of your }{4:worth?}",
     "words": [
       {
         "roman": "janam",
@@ -4871,7 +4871,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; Punjabi plural genitive",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4889,19 +4889,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "what (Punjabi interrogative), not the Hindi genitive marker",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānan",
-        "gloss": "know; recognize (plural)",
+        "gloss": "know; recognize",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4969,7 +4969,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hath joṛ ke bhagat pukāre suno araz ik merī",
-    "english": "{0,1,2:With folded hands}{3:, the devotee}{4: cries}{5:: hear}{7: this one}{6: plea}{8: of mine.}",
+    "english": "{0,1,2:With folded hands }{3:your devotee }{4:cries: }{5:hear }{7:this one }{6:plea }{8:of mine.}",
     "words": [
       {
         "roman": "hath",
@@ -4985,7 +4985,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding act to what follows",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5003,7 +5003,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suno",
-        "gloss": "listen; hear (imperative)",
+        "gloss": "listen; hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5021,7 +5021,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "merī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5095,11 +5095,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o hath joṛ ke bhagat pukāre suno araz ik merī",
-    "english": "{0:O}{1,2,3:, with folded hands}{4:, the devotee}{5: cries}{6:: hear}{8: this one}{7: plea}{9: of mine.}",
+    "english": "{0:Oh, }{1,2,3:with folded hands }{4:your devotee }{5:cries: }{6:hear }{8:this one }{7:plea }{9:of mine.}",
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5117,7 +5117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding act to what follows",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5135,7 +5135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suno",
-        "gloss": "listen; hear (imperative)",
+        "gloss": "listen; hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5153,7 +5153,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "merī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5221,7 +5221,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hath joṛ ke caman pukāre suno araz ik merī",
-    "english": "{0,1,2:With folded hands}{3:, Caman}{4: cries}{5:: hear}{7: this one}{6: plea}{8: of mine.}",
+    "english": "{0,1,2:With folded hands }{3:Caman }{4:cries: }{5:hear }{7:this one }{6:plea }{8:of mine.}",
     "words": [
       {
         "roman": "hath",
@@ -5237,13 +5237,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding act to what follows",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caman",
-        "gloss": "garden; here Caman, the name used in the verse",
+        "gloss": "garden; the poet’s name; Caman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5255,7 +5255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suno",
-        "gloss": "listen; hear (imperative)",
+        "gloss": "listen; hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5273,7 +5273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "merī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5347,11 +5347,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o hath joṛ ke caman pukāre suno araz ik merī",
-    "english": "{0:O}{1,2,3:, with folded hands}{4:, Caman}{5: cries}{6:: hear}{8: this one}{7: plea}{9: of mine.}",
+    "english": "{0:Oh, }{1,2,3:with folded hands }{4:Caman }{5:cries: }{6:hear }{8:this one }{7:plea }{9:of mine.}",
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5369,13 +5369,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding act to what follows",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caman",
-        "gloss": "garden; here Caman, the name used in the verse",
+        "gloss": "garden; the poet’s name; Caman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5387,7 +5387,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suno",
-        "gloss": "listen; hear (imperative)",
+        "gloss": "listen; hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5405,7 +5405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "merī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5477,19 +5477,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give; completive auxiliary with fill",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabnā",
-        "gloss": "everyone; all people (oblique)",
+        "gloss": "everyone; all people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "of; Punjabi plural genitive",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5501,7 +5501,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5513,7 +5513,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5585,7 +5585,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation, not the Hindi auxiliary are",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5597,19 +5597,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give; completive auxiliary with fill",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabnā",
-        "gloss": "everyone; all people (oblique)",
+        "gloss": "everyone; all people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "of; Punjabi plural genitive",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5621,7 +5621,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5633,7 +5633,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5687,7 +5687,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5705,7 +5705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5717,7 +5717,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5771,7 +5771,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "O; sung call",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5789,7 +5789,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5801,7 +5801,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5849,19 +5849,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hāy",
-        "gloss": "Ah; emotionally charged sung call",
+        "gloss": "Ah",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durge",
-        "gloss": "O inaccessible one; Goddess; Durgā",
+        "gloss": "unreachable one; Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5873,7 +5873,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Goddess",
+        "gloss": "consort of Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }

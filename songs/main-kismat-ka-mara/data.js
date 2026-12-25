@@ -95,7 +95,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maĩ kismat kā mārā sāī̃ kaise tere darśan pāū̃",
-    "english": "{0:I am}{1,2,3: beaten down by fate,}{4: O Sai;}{5: how}{8: may I receive}{6,7: the sight of you?}",
+    "english": "{0:I am }{1,2,3:struck down by fate, }{4:Sāī; }{5:how }{8:am I to have }{6,7:the sight of you?}",
     "words": [
       {
         "roman": "maĩ",
@@ -105,7 +105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kismat",
-        "gloss": "fate; destiny",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -117,13 +117,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārā",
-        "gloss": "struck; beaten (by); ruined",
+        "gloss": "struck down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -141,13 +141,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśan",
-        "gloss": "sacred sight; viewing",
+        "gloss": "sight of the holy one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāū̃",
-        "gloss": "may obtain; receive",
+        "gloss": "may I gain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -220,23 +220,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vinatī sun le o rakhavāle dvār tere maĩ kaise āū̃",
-    "english": "{1,2:Hear}{0: the plea,}{3: O }{4:protector,}{8: how}{7,9: may I come}{5,6: to your door?}",
+    "english": "{1,2:Hear }{0:my plea, }{3:O }{4:protector; }{8:how }{7,9:am I to come }{5,6:to your door?}",
     "words": [
       {
         "roman": "vinatī",
-        "gloss": "plea; supplication; prayer",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hear; listen",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; [auxiliary: heed]",
+        "gloss": "do listen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -248,13 +248,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhavāle",
-        "gloss": "protector; guardian",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvār",
-        "gloss": "door; doorstep; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -278,7 +278,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āū̃",
-        "gloss": "may come",
+        "gloss": "may I come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -321,11 +321,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvār tere maĩ kaise āū̃",
-    "english": "{3:How}{2,4: may I come}{0,1: to your door?}",
+    "english": "{3:How }{2,4:am I to come }{0,1:to your door?}",
     "words": [
       {
         "roman": "dvār",
-        "gloss": "door; doorstep; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -349,7 +349,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āū̃",
-        "gloss": "may come",
+        "gloss": "may I come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,17 +416,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dekhanā cāhū̃ terī sūrat par ā̃khõ se andhā hū̃",
-    "english": "{0,1:I wish to see}{2: your }{3:face,}{4: but}{5,6: my eyes}{7,8: are blind.}",
+    "english": "{1:I want }{0:to see }{2:your }{3:face, }{4:but }{5,6:my eyes }{7,8:are blind.}",
     "words": [
       {
         "roman": "dekhanā",
-        "gloss": "to see; behold",
+        "gloss": "to see",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhū̃",
-        "gloss": "I want; wish",
+        "gloss": "I want",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,13 +438,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūrat",
-        "gloss": "face; countenance; form",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "but; yet",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -456,7 +456,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from; with; in terms of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -541,11 +541,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man mẽ basī hai terī mūrat sāī̃ terā bandā hū̃",
-    "english": "{0,1:In my heart}{4: your }{5:image}{2,3: resides;}{6: O Sai,}{7,8,9: I am your servant.}",
+    "english": "{0,1:In my heart }{4:your }{5:image }{2,3:has made its home; }{6:Sāī, }{7,8,9:I am your servant.}",
     "words": [
       {
         "roman": "man",
-        "gloss": "heart; mind; inner sense",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basī",
-        "gloss": "residing; settled; dwelling",
+        "gloss": "settled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -575,13 +575,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrat",
-        "gloss": "image; form; idol",
+        "gloss": "image",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -593,13 +593,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandā",
-        "gloss": "servant; devotee; humble person",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -636,11 +636,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bābā terā bandā hū̃",
-    "english": "{0:O Baba,}{3: I am}{1: your}{2: servant.}",
+    "english": "{0:Bābā, }{3:I am }{1:your }{2:servant.}",
     "words": [
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -652,13 +652,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandā",
-        "gloss": "servant; devotee; humble person",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -737,35 +737,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "de sakate to de do ā̃khẽ rūp terā maĩ dekh sakū̃",
-    "english": "{0,1:If you can,}{2,3,4: give me}{5: eyes,}{8,9,10: so I may see}{7: your }{6:form.}",
+    "english": "{0,1:If you can give, }{2:then }{3,4:give me }{5:eyes, }{8,9,10:so I can see }{6,7:your form.}",
     "words": [
       {
         "roman": "de",
-        "gloss": "give",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakate",
-        "gloss": "can; are able to",
+        "gloss": "can",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; if so",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do",
-        "gloss": "give; [imperative marker]",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -777,7 +777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūp",
-        "gloss": "form; divine appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -795,13 +795,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekh",
-        "gloss": "see; behold",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakū̃",
-        "gloss": "may be able to; can",
+        "gloss": "I may be able",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -874,11 +874,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sunū̃ kaise maĩ terī kathāē̃ par kānõ se baharā hū̃",
-    "english": "{1:How}{0,2: can I hear}{3: your }{4:stories}{5: when}{6,7: my ears}{8,9: are deaf?}",
+    "english": "{1:How }{0,2:am I to hear }{3:your }{4:stories, }{5:when }{6,7:my ears }{8,9:are deaf?}",
     "words": [
       {
         "roman": "sunū̃",
-        "gloss": "may I hear; listen",
+        "gloss": "may I hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -902,13 +902,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kathāē̃",
-        "gloss": "stories; sacred narratives; legends",
+        "gloss": "stories",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "but; yet",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from; with; in terms of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -932,7 +932,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1017,23 +1017,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo kahā vā kā kuch to sunāe ās lie maĩ baiṭhā hū̃",
-    "english": "{8:Holding }{7:hope}{6: that someone will let me hear}{4,5: at least something}{2,3: of}{0,1: what was said,}{9,10,11: I sit waiting.}",
+    "english": "{6:That someone will tell me }{5:at least }{4:a little }{2,3:of }{0,1:what was said: }{8:holding }{7:this hope, }{9,10,11:I sit here.}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "what; whatever",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā",
-        "gloss": "was said; has been told",
+        "gloss": "was said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vā",
-        "gloss": "that (Braj oblique form of “that”)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1045,31 +1045,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "something; a little",
+        "gloss": "a little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "at least; surely",
+        "gloss": "at least",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāe",
-        "gloss": "might recite; tell; cause to hear",
+        "gloss": "may tell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ās",
-        "gloss": "hope; expectation; yearning",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "holding; taking; with",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1081,13 +1081,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhā",
-        "gloss": "seated; sitting; waiting",
+        "gloss": "sitting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1130,17 +1130,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ās lie maĩ baiṭhā hū̃",
-    "english": "{2,3,4:I sit waiting}{1: with }{0:hope.}",
+    "english": "{1:Holding }{0:this hope, }{2,3,4:I sit here.}",
     "words": [
       {
         "roman": "ās",
-        "gloss": "hope; expectation; yearning",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "holding; taking; with",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1152,13 +1152,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhā",
-        "gloss": "seated; sitting; waiting",
+        "gloss": "sitting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1225,35 +1225,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "de sakate to do varadān terī kathāē̃ sun pāū̃",
-    "english": "{0,1:If you can,}{2,3: grant me}{4: the boon}{7,8: of hearing}{5: your }{6:stories.}",
+    "english": "{0,1:If you can give, }{2:then }{3:grant me }{4:this gift: }{7,8:let me hear }{5:your }{6:stories.}",
     "words": [
       {
         "roman": "de",
-        "gloss": "give",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakate",
-        "gloss": "can; are able to",
+        "gloss": "can",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; if so",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do",
-        "gloss": "give; [imperative]",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varadān",
-        "gloss": "boon; blessing",
+        "gloss": "gift granted by a deity",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,19 +1265,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kathāē̃",
-        "gloss": "stories; sacred tales",
+        "gloss": "stories",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hear; listen",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāū̃",
-        "gloss": "may be able to; succeed in",
+        "gloss": "may I gain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1344,23 +1344,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ānā cāhū̃ dvār tumhāre pair nahī̃ maĩ laṅgaṛā hū̃",
-    "english": "{0,1:I wish to come}{2,3: to your door,}{4,5: I have no legs,}{6: I }{8:am }{7:crippled.}",
+    "english": "{1:I want }{0:to come }{2,3:to your door; }{4,5:I have no feet, }{6:I }{8:am }{7:lame.}",
     "words": [
       {
         "roman": "ānā",
-        "gloss": "to come; arrive",
+        "gloss": "to come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhū̃",
-        "gloss": "I want; wish",
+        "gloss": "I want",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvār",
-        "gloss": "door; doorstep; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1372,13 +1372,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pair",
-        "gloss": "feet; legs",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahī̃",
-        "gloss": "not; have no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1390,13 +1390,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "laṅgaṛā",
-        "gloss": "lame; crippled",
+        "gloss": "lame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1469,17 +1469,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kis janam kā pāp hai merā isīlie maĩ bichaṛā hū̃",
-    "english": "{0,1,2:From which birth}{3,4,5: is this sin of mine?}{6: That is why}{7: I }{9:am }{8:separated.}",
+    "english": "{0,1,2:From which birth }{3,4,5:is this sin of mine? }{6:That is why }{7:I }{9:am }{8:parted from you.}",
     "words": [
       {
         "roman": "kis",
-        "gloss": "which; what",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janam",
-        "gloss": "birth; lifetime",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1491,7 +1491,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāp",
-        "gloss": "sin; demerit; wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1503,13 +1503,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "merā",
-        "gloss": "my; mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isīlie",
-        "gloss": "for this very reason; that is why",
+        "gloss": "that is why",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1521,13 +1521,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bichaṛā",
-        "gloss": "separated; parted; estranged",
+        "gloss": "parted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1564,11 +1564,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "isīlie maĩ bichaṛā hū̃",
-    "english": "{0:That is why}{1: I }{3:am }{2:separated.}",
+    "english": "{0:That is why }{1:I }{3:am }{2:parted from you.}",
     "words": [
       {
         "roman": "isīlie",
-        "gloss": "for this very reason; that is why",
+        "gloss": "that is why",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1580,13 +1580,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bichaṛā",
-        "gloss": "separated; parted; estranged",
+        "gloss": "parted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1641,7 +1641,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāth baṛhāo pās bulāo dauṛā-dauṛā calā āū̃",
-    "english": "{0,1:Extend your hand,}{2,3: call me near,}{4,5,6: that I may come running.}",
+    "english": "{0,1:Reach out your hand, }{2,3:call me close, }{4,5,6:and I’ll come running, running.}",
     "words": [
       {
         "roman": "hāth",
@@ -1651,37 +1651,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛhāo",
-        "gloss": "extend; reach out; stretch",
+        "gloss": "reach out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pās",
-        "gloss": "near; close",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bulāo",
-        "gloss": "call; invite; summon",
+        "gloss": "call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dauṛā-dauṛā",
-        "gloss": "running-running; at a full run; swiftly",
+        "gloss": "running and running",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calā",
-        "gloss": "moving; setting forth",
+        "gloss": "setting off",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āū̃",
-        "gloss": "may come",
+        "gloss": "may I come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1748,7 +1748,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū rahamat kā dātā sāī̃ tū sabakā kalyāṇ kare",
-    "english": "{0:You }{3:are the giver }{2:of }{1:mercy,}{4: O Sai,}{5: you}{8: grant}{7: welfare }{6:to all.}",
+    "english": "{0:You }{3:are the giver }{2:of }{1:mercy, }{4:Sāī; }{5:you }{8:do }{7:good }{6:to everyone.}",
     "words": [
       {
         "roman": "tū",
@@ -1758,7 +1758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahamat",
-        "gloss": "mercy; grace; compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1770,13 +1770,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātā",
-        "gloss": "giver; bestower; donor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1788,19 +1788,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabakā",
-        "gloss": "of everyone; of all",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalyāṇ",
-        "gloss": "welfare; spiritual well-being; liberation",
+        "gloss": "good, well-being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does; brings about; grants",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1867,17 +1867,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃g rahā hū̃ tumase bhikṣā tere haĩ bhaṇḍār bhare",
-    "english": "{0,1,2:I am begging}{4: alms}{3: from you;}{5: your }{7:storehouses}{6: are }{8:full.}",
+    "english": "{0,1,2:I am begging }{4:alms }{3:from you; }{5:your }{7:storehouses }{6:are }{8:full.}",
     "words": [
       {
         "roman": "mā̃g",
-        "gloss": "begging; asking for",
+        "gloss": "begging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "[continuous auxiliary: staying/continuing]",
+        "gloss": "continuing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1895,7 +1895,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhikṣā",
-        "gloss": "alms; charitable offering",
+        "gloss": "alms",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1913,13 +1913,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍār",
-        "gloss": "treasuries; storehouses; pantries",
+        "gloss": "storehouses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhare",
-        "gloss": "full; filled; overflowing",
+        "gloss": "full",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1972,13 +1972,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍār",
-        "gloss": "treasuries; storehouses",
+        "gloss": "storehouses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhare",
-        "gloss": "full; filled; overflowing",
+        "gloss": "full",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2045,41 +2045,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kar do rahamat mujhapar sāī̃ caraṇ tumhāre chū pāū̃",
-    "english": "{0,1,2:Bestow mercy}{3: upon me,}{4: O Sai,}{7,8: that I may touch}{6: your }{5:feet.}",
+    "english": "{0,1,2:Have mercy }{3:on me, }{4:Sāī; }{7,8:let me touch }{5,6:your feet.}",
     "words": [
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do",
-        "gloss": "give; [imperative marker]",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahamat",
-        "gloss": "mercy; grace; compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhapar",
-        "gloss": "upon me",
+        "gloss": "on me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet; holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2091,13 +2091,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chū",
-        "gloss": "touch",
+        "gloss": "touching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāū̃",
-        "gloss": "may be able to; succeed in",
+        "gloss": "may I gain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2140,23 +2140,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadgurū sāī̃nāth mahārāj kī jay",
-    "english": "{3,4:Victory to}{0: the True Guru,}{1,2: Sainath Maharaj!}",
+    "english": "{3,4:Victory to }{0:the true guru, }{1:Sāīnāth }{2:Mahārāj!}",
     "words": [
       {
         "roman": "sadgurū",
-        "gloss": "true guru; authentic spiritual master",
+        "gloss": "the true guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃nāth",
-        "gloss": "master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Sāī the Lord; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāj",
-        "gloss": "great king; sovereign master",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2168,7 +2168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; glory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

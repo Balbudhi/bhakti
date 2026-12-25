@@ -60,11 +60,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sañjīvana giridhara pāhimāṃ",
-    "english": "{1:Bearer of the} {0:life-restoring} {1:mountain}, {2:protect me}.",
+    "english": "{1:Bearer of the}{0: life-restoring}{1: mountain,}{2: protect me.}",
     "words": [
       {
         "roman": "sañjīvana",
-        "gloss": "restoring life; reviving"
+        "gloss": "that brings back life"
       },
       {
         "roman": "giridhara",
@@ -96,7 +96,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāhimāṃ pāhimāṃ",
-    "english": "{0:Protect me}, {1:protect me}.",
+    "english": "{0:Protect me,}{1: protect me.}",
     "words": [
       {
         "roman": "pāhimāṃ",
@@ -146,11 +146,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sañjīvana giridhara pāhimāṃ pāhimāṃ pāhimāṃ",
-    "english": "{1:Bearer of the} {0:life-restoring} {1:mountain}, {2:protect me}, {3:protect me}, {4:protect me}.",
+    "english": "{1:Bearer of the}{0: life-restoring}{1: mountain,}{2: protect me,}{3: protect me,}{4: protect me.}",
     "words": [
       {
         "roman": "sañjīvana",
-        "gloss": "restoring life; reviving"
+        "gloss": "that brings back life"
       },
       {
         "roman": "giridhara",
@@ -244,7 +244,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cakratīrthavāsa śakrādyamarādhīśa vakrānana māruti pāhimāṃ",
-    "english": "{1:Dweller }{0:at Cakratīrtha}, {5:lord }{4:of the immortals }{3:headed by }{2:Indra}, {6:curved-}{7:faced} {8:Māruti}, {9:protect }{10:me}.",
+    "english": "{1:You who live}{0: at Cakratīrtha,}{5: lord}{4: of all the immortals,}{2: Indra}{3: and the rest,}{6: curved-}{7:faced}{8: Māruti,}{9: protect}{10: me.}",
     "words": [
       {
         "roman": "cakratīrtha",
@@ -256,27 +256,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakr",
-        "gloss": "mighty one; Indra; śakra joined a + ā"
+        "gloss": "mighty one; Indra"
       },
       {
         "roman": "ādy",
-        "gloss": "headed by; ādi, “beginning with”, before a vowel"
+        "gloss": "and the rest"
       },
       {
         "roman": "amar",
-        "gloss": "immortals, gods; amara joined a + a"
+        "gloss": "the immortals, the gods"
       },
       {
         "roman": "ādhīśa",
-        "gloss": "lord; adhīśa"
+        "gloss": "lord"
       },
       {
         "roman": "vakr",
-        "gloss": "curved, bent; vakra joined a + ā"
+        "gloss": "curved, bent"
       },
       {
         "roman": "ānana",
-        "gloss": "faced; having a face"
+        "gloss": "faced"
       },
       {
         "roman": "māruti",
@@ -284,7 +284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāhi",
-        "gloss": "protect; imperative"
+        "gloss": "protect"
       },
       {
         "roman": "māṃ",
@@ -354,11 +354,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mantramūlasthita kantupitana dūta yantrōddhāraka pāhimāṃ",
-    "english": "{2:You who abide }{1:at the root }{0:of sacred utterance}, {5:messenger} {4:of the father }{3:of Kāma}, {6:Yantroddhāraka}, {7:protect }{8:me}.",
+    "english": "{2:You who dwell}{1: at the root}{0: of the mantra,}{5: messenger}{4: of the father}{3: of Kāma,}{6: Yantroddhāraka,}{7: protect}{8: me.}",
     "words": [
       {
         "roman": "mantra",
-        "gloss": "sacred utterance"
+        "gloss": "mantra, sacred utterance"
       },
       {
         "roman": "mūla",
@@ -366,7 +366,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthita",
-        "gloss": "abiding, standing at"
+        "gloss": "dwelling at"
       },
       {
         "roman": "kantu",
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitana",
-        "gloss": "of the father, Viṣṇu; genitive"
+        "gloss": "of the father; Viṣṇu"
       },
       {
         "roman": "dūta",
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāhi",
-        "gloss": "protect; imperative"
+        "gloss": "protect"
       },
       {
         "roman": "māṃ",
@@ -444,11 +444,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōhana viṭhaladāsa pōṣaka māyā mōhaka bhañjana pāhimāṃ",
-    "english": "{2:Nourisher of the} {1:servants of} {0:Mōhana }{1:Viṭhala}, {5:destroyer of} {3:deception} {4:and delusion}, {6:protect me}.",
+    "english": "{2:You who nourish}{1: the servants}{0: of Mōhana}{1: Viṭhala}{5: and shatter}{3: deception}{4: and delusion,}{6: protect me.}",
     "words": [
       {
         "roman": "mōhana",
-        "gloss": "enchanting; Mohana Viṭṭhala, Kṛṣṇa"
+        "gloss": "enchanting; Mohana Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhaladāsa",
@@ -456,19 +456,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pōṣaka",
-        "gloss": "nourisher; sustainer"
+        "gloss": "nourisher"
       },
       {
         "roman": "māyā",
-        "gloss": "deception; deceptive appearances"
+        "gloss": "deception"
       },
       {
         "roman": "mōhaka",
-        "gloss": "delusion; false belief"
+        "gloss": "delusion"
       },
       {
         "roman": "bhañjana",
-        "gloss": "breaker; destroyer"
+        "gloss": "breaker"
       },
       {
         "roman": "pāhimāṃ",
@@ -502,11 +502,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōhana viṭhaladāsa pōṣaka",
-    "english": "{2:Nourisher of the} {1:servants of} {0:Mōhana }{1:Viṭhala}…",
+    "english": "{2:You who nourish}{1: the servants}{0: of Mōhana}{1: Viṭhala…}",
     "words": [
       {
         "roman": "mōhana",
-        "gloss": "enchanting; Mohana Viṭṭhala, Kṛṣṇa"
+        "gloss": "enchanting; Mohana Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhaladāsa",
@@ -514,7 +514,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pōṣaka",
-        "gloss": "nourisher; sustainer"
+        "gloss": "nourisher"
       }
     ],
     "nameTable": false,
@@ -538,7 +538,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāhimāṃ pāhimāṃ",
-    "english": "{0:Protect me}, {1:protect me}.",
+    "english": "{0:Protect me,}{1: protect me.}",
     "words": [
       {
         "roman": "pāhimāṃ",
@@ -632,10 +632,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 96.1,
-    "end": 111.0
+    "end": 111
   },
   {
-    "start": 111.0,
+    "start": 111,
     "end": 160.7
   },
   {

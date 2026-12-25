@@ -89,7 +89,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāhe re ban khojan jāī",
-    "english": "{0:Why, }{1:O seeker, }{4:do you go }{2:into the forest }{3:to search?}",
+    "english": "{0:Why, }{1:friend, }{4:do you go }{2:to the forest }{3:to search?}",
     "words": [
       {
         "roman": "Kāhe",
@@ -97,7 +97,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O one; familiar address"
+        "gloss": "O; a familiar call to the listener"
       },
       {
         "roman": "ban",
@@ -145,7 +145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sarab nivāsī sadā alepā",
-    "english": "{0,1:The One dwelling everywhere, }{2:ever }{3:unattached,}",
+    "english": "{0,1:He who lives in everything, }{2:ever }{3:unattached,}",
     "words": [
       {
         "roman": "Sarab",
@@ -191,7 +191,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tohī saṅg samāī",
-    "english": "{2:abides }{1:with }{0:you yourself.}",
+    "english": "{2:is there }{1:with }{0:you.}",
     "words": [
       {
         "roman": "tohī",
@@ -251,7 +251,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Puhap madh jiu bās basat hai",
-    "english": "{2:As }{3:fragrance }{4,5:dwells }{1:within }{0:a flower,}",
+    "english": "{2:As }{3:fragrance }{4,5:lives }{1:in }{0:a flower,}",
     "words": [
       {
         "roman": "Puhap",
@@ -271,11 +271,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "basat",
-        "gloss": "dwells"
+        "gloss": "lives, dwells"
       },
       {
         "roman": "hai",
-        "gloss": "is; present-tense auxiliary"
+        "gloss": "is"
       }
     ],
     "nameTable": false,
@@ -369,7 +369,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Taise hī har base nirantar",
-    "english": "{0,1:so indeed }{2:Har }{3:dwells, }{4:pervading all;}",
+    "english": "{0,1:just so }{2:Hari }{3:dwells }{4:in all without a break;}",
     "words": [
       {
         "roman": "Taise",
@@ -377,7 +377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed; emphasis"
+        "gloss": "indeed"
       },
       {
         "roman": "har",
@@ -425,7 +425,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭ hī khojahu bhāī",
-    "english": "{2:seek }{0,1:right in the heart, }{3:brother.}",
+    "english": "{2:look for him }{0,1:right in your heart, }{3:brother.}",
     "words": [
       {
         "roman": "ghaṭ",
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "right there; emphasis"
+        "gloss": "right there"
       },
       {
         "roman": "khojahu",
@@ -477,7 +477,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bāhar bhītar eko jānahu",
-    "english": "{3:Know }{2:the same One }{0:outside }and {1:within:}",
+    "english": "{0:Outside }{1:and within, }{3:know there is }{2:only One:}",
     "words": [
       {
         "roman": "Bāhar",
@@ -529,7 +529,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ih gur giān batāī",
-    "english": "{0:this }{2:understanding }{1:the spiritual teacher }{3:has taught.}",
+    "english": "{0:this }{2:wisdom }{1:the Guru }{3:has given.}",
     "words": [
       {
         "roman": "ih",
@@ -537,7 +537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gur",
-        "gloss": "the spiritual teacher"
+        "gloss": "the Guru; the enlightening teacher"
       },
       {
         "roman": "giān",
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jan Nānak bin āpā cīnai",
-    "english": "{0:Servant }{1:Nānak }says: {2:without }{4:knowing }{3:oneself,}",
+    "english": "{0:Servant }{1:Nānak says: }{2:unless }{4:you know }{3:your own self,}",
     "words": [
       {
         "roman": "Jan",
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "miṭai na bhram kī kāī",
-    "english": "{2,3:delusion’s }{4:moss }{1:does not }{0:clear.}",
+    "english": "{2,3:delusion’s }{4:moss }{0,1:will not clear.}",
     "words": [
       {
         "roman": "miṭai",
@@ -687,7 +687,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāhe",
-    "english": "{0:Why?}",
+    "english": "{0:Why}",
     "words": [
       {
         "roman": "Kāhe",
@@ -721,7 +721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ban khojan jāī",
-    "english": "{2:do you go }{0:into the forest }{1:to search?}",
+    "english": "{2:do you go }{0:to the forest }{1:to search?}",
     "words": [
       {
         "roman": "ban",
@@ -964,10 +964,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 91.6,
-    "end": 97.0
+    "end": 97
   },
   {
-    "start": 97.0,
+    "start": 97,
     "end": 138.3
   },
   {
@@ -976,10 +976,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 145.5,
-    "end": 158.0
+    "end": 158
   },
   {
-    "start": 158.0,
+    "start": 158,
     "end": 165.3
   },
   {
@@ -1004,10 +1004,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 259.8,
-    "end": 267.0
+    "end": 267
   },
   {
-    "start": 267.0,
+    "start": 267,
     "end": 279.2
   },
   {
@@ -1040,14 +1040,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 388.7,
-    "end": 401.0
+    "end": 401
   },
   {
-    "start": 401.0,
-    "end": 408.0
+    "start": 401,
+    "end": 408
   },
   {
-    "start": 408.0,
+    "start": 408,
     "end": 420.5
   },
   {

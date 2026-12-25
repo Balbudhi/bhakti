@@ -56,11 +56,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇembe vāṇi",
-    "english": "{0:I seek refuge}, {1:Vāṇi}.",
+    "english": "{0:I seek refuge,}{1: Vāṇi.}",
     "words": [
       {
         "roman": "śaraṇembe",
-        "gloss": "I say I seek refuge; I take refuge"
+        "gloss": "I say, “I seek refuge”"
       },
       {
         "roman": "vāṇi",
@@ -94,11 +94,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "poreyē kalyāṇi vāṇi",
-    "english": "{0:Protect me}, {1:auspicious} {2:Vāṇi}.",
+    "english": "{0:Protect me,}{1: auspicious}{2: Vāṇi.}",
     "words": [
       {
         "roman": "poreyē",
-        "gloss": "please protect or sustain me"
+        "gloss": "protect me"
       },
       {
         "roman": "kalyāṇi",
@@ -130,15 +130,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāgabhimāni varabrahmāṇi",
-    "english": "{0:Presiding goddess of speech}, {1:excellent consort of Brahmā}—",
+    "english": "{0:Goddess of speech,}{1: Brahmā’s noble wife,}",
     "words": [
       {
         "roman": "vāgabhimāni",
-        "gloss": "presiding goddess of speech"
+        "gloss": "the goddess who rules speech"
       },
       {
         "roman": "varabrahmāṇi",
-        "gloss": "O excellent consort of Brahmā"
+        "gloss": "excellent wife of Brahmā; Sarasvatī"
       }
     ],
     "nameTable": false,
@@ -162,7 +162,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundaravēṇi sucaritrāṇi",
-    "english": "{0:With beautifully braided hair}, {1:virtuous in conduct}.",
+    "english": "{0:with your beautiful braid}{1: and your blameless ways,}",
     "words": [
       {
         "roman": "sundaravēṇi",
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagadoḷu nimma pogaḷuvenamma",
-    "english": "{2:I shall praise} {1:you} {0:in the world}, {2:Mother}.",
+    "english": "{0:in this world}{2: I will praise}{1: you,}{2: Mother.}",
     "words": [
       {
         "roman": "jagadoḷu",
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nimma",
-        "gloss": "you, respectfully"
+        "gloss": "you"
       },
       {
         "roman": "pogaḷuvenamma",
@@ -248,23 +248,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hariya tōrisendu prārthipenamma",
-    "english": "{2:I pray}, {3:Mother}, {1:“Show me} {0:Hari}{1:.”}",
+    "english": "{2:I pray}{1: that you show me}{0: Hari,}{3: Mother.}",
     "words": [
       {
         "roman": "hariya",
-        "gloss": "remover of evil and sin; Viṣṇu; object of showing"
+        "gloss": "remover of evil and sin; Viṣṇu"
       },
       {
         "roman": "tōrisendu",
-        "gloss": "saying show me; asking to be shown"
+        "gloss": "asking, “show me”"
       },
       {
         "roman": "prārthipen",
-        "gloss": "I pray; prārthipenu"
+        "gloss": "I pray"
       },
       {
         "roman": "amma",
-        "gloss": "O Mother; vocative"
+        "gloss": "O Mother"
       }
     ],
     "nameTable": false,
@@ -300,15 +300,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāḍuve śrutiya bēḍuve matiya",
-    "english": "{0:I shall sing} {1:the Vedic revelation}; {2:I ask for} {3:understanding}.",
+    "english": "{0:I will sing}{1: the Veda;}{2: I ask}{3: for understanding,}",
     "words": [
       {
         "roman": "pāḍuve",
-        "gloss": "I shall sing or recite"
+        "gloss": "I will sing"
       },
       {
         "roman": "śrutiya",
-        "gloss": "the Vedic revelation"
+        "gloss": "the Veda, the revealed word"
       },
       {
         "roman": "bēḍuve",
@@ -316,7 +316,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "matiya",
-        "gloss": "understanding; discernment"
+        "gloss": "understanding"
       }
     ],
     "nameTable": false,
@@ -346,15 +346,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "purandaraviṭṭhalana hiriya soseya",
-    "english": "{2:O} {1:elder} {2:daughter-in-law} {0:of Purandara Viṭṭhala}!",
+    "english": "{1:elder}{2: daughter-in-law}{0: of Purandara Viṭṭhala!}",
     "words": [
       {
         "roman": "purandaraviṭṭhalana",
-        "gloss": "of the destroyer of strongholds; Purandara Dāsa’s signature deity; Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "hiriya",
-        "gloss": "elder; senior"
+        "gloss": "elder"
       },
       {
         "roman": "soseya",
@@ -501,15 +501,15 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 40.0,
+    "start": 40,
     "end": 43.7
   },
   {
     "start": 43.7,
-    "end": 48.0
+    "end": 48
   },
   {
-    "start": 48.0,
+    "start": 48,
     "end": 51.6
   },
   {
@@ -518,10 +518,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 55.7,
-    "end": 103.0
+    "end": 103
   },
   {
-    "start": 103.0,
+    "start": 103,
     "end": 122.7
   },
   {
@@ -562,10 +562,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 224.8,
-    "end": 229.0
+    "end": 229
   },
   {
-    "start": 229.0,
+    "start": 229,
     "end": 232.6
   },
   {

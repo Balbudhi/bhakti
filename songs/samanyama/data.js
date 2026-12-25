@@ -57,11 +57,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāmānyamā",
-    "english": "{0:Is it a trifling thing?}",
+    "english": "{0:Is it a small thing?}",
     "words": [
       {
         "roman": "sāmānyamā",
-        "gloss": "is it ordinary; is it a trifling thing?"
+        "gloss": "is it an ordinary, small thing?"
       }
     ],
     "nameTable": false,
@@ -97,23 +97,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāmānyamā pūrva saṅgrahambagu phalamu",
-    "english": "{0:Is} {3:the fruit} {2:of} {1:former} {2:accumulation} {0:a trifling thing?}",
+    "english": "{0:Is it a small thing, }{3:the fruit }{1,2:gathered in times gone by?}",
     "words": [
       {
         "roman": "sāmānyamā",
-        "gloss": "is it a trifling thing?"
+        "gloss": "is it an ordinary, small thing?"
       },
       {
         "roman": "pūrva",
-        "gloss": "former; previous"
+        "gloss": "former, from before"
       },
       {
         "roman": "saṅgrahambagu",
-        "gloss": "arising from accumulation"
+        "gloss": "gathered, stored up"
       },
       {
         "roman": "phalamu",
-        "gloss": "fruit; consequence"
+        "gloss": "fruit, consequence"
       }
     ],
     "nameTable": false,
@@ -155,27 +155,27 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāmānyamā pūrva saṅgrahambagu phalamu sāmānyamā",
-    "english": "{0:Is} {3:the fruit} {2:of} {1:former} {2:accumulation} {0:a trifling thing}—{4:is it a trifling thing?}",
+    "english": "{0:Is it a small thing, }{3:the fruit }{1,2:gathered in times gone by? }{4:Is it a small thing?}",
     "words": [
       {
         "roman": "sāmānyamā",
-        "gloss": "is it a trifling thing?"
+        "gloss": "is it an ordinary, small thing?"
       },
       {
         "roman": "pūrva",
-        "gloss": "former; previous"
+        "gloss": "former, from before"
       },
       {
         "roman": "saṅgrahambagu",
-        "gloss": "arising from accumulation"
+        "gloss": "gathered, stored up"
       },
       {
         "roman": "phalamu",
-        "gloss": "fruit; consequence"
+        "gloss": "fruit, consequence"
       },
       {
         "roman": "sāmānyamā",
-        "gloss": "is it a trifling thing?"
+        "gloss": "is it an ordinary, small thing?"
       }
     ],
     "nameTable": false,
@@ -235,7 +235,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagati prāṇulakella saṃsāra bandhaṃbu tagula bandhiñcu duritampu karmamuna",
-    "english": "{7:For the} {6:sinful} {7:act} {5:of binding} {1:all living beings} {0:in the world}, {4:fastening} {3:the bond} {2:of worldly life}…",
+    "english": "{7:For the }{6:harmful }{7:deed }{5:of binding }{1:every living being }{0:in the world, }{4:tying }{3:the knot }{2:of birth and death,}",
     "words": [
       {
         "roman": "jagati",
@@ -243,11 +243,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇulakella",
-        "gloss": "to all living beings"
+        "gloss": "all living beings"
       },
       {
         "roman": "saṃsāra",
-        "gloss": "worldly life; repeated embodied existence"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "bandhaṃbu",
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tagula",
-        "gloss": "so as to attach"
+        "gloss": "so as to hold fast"
       },
       {
         "roman": "bandhiñcu",
@@ -263,11 +263,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "duritampu",
-        "gloss": "sinful; harmful"
+        "gloss": "sinful, harmful"
       },
       {
         "roman": "karmamuna",
-        "gloss": "because of the act"
+        "gloss": "because of the deed"
       }
     ],
     "nameTable": false,
@@ -309,15 +309,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nēmamuna penagoniye nēḍu nīvanagā sāmānyamā",
-    "english": "{0:By its law}, {1:it has seized you} {2:today}, {3:even when it is you}—{4:is it a trifling thing?}",
+    "english": "{0:by its own law }{1:it has caught hold }{2:today, }{3:even of you. }{4:Is it a small thing?}",
     "words": [
       {
         "roman": "nēmamuna",
-        "gloss": "according to the rule; by its law"
+        "gloss": "by rule, by its law"
       },
       {
         "roman": "penagoniye",
-        "gloss": "has encompassed; has seized"
+        "gloss": "has wound around, caught hold"
       },
       {
         "roman": "nēḍu",
@@ -325,11 +325,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīvanagā",
-        "gloss": "when it is you; here even when it is you"
+        "gloss": "even when it is you"
       },
       {
         "roman": "sāmānyamā",
-        "gloss": "is it a trifling thing?"
+        "gloss": "is it an ordinary, small thing?"
       }
     ],
     "nameTable": false,
@@ -365,15 +365,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nēmamuna penagoniye nēḍu nīvanagā",
-    "english": "{0:By its law}, {1:it has seized you} {2:today}, {3:even when it is you}.",
+    "english": "{0:By its own law }{1:it has caught hold }{2:today, }{3:even of you.}",
     "words": [
       {
         "roman": "nēmamuna",
-        "gloss": "according to the rule; by its law"
+        "gloss": "by rule, by its law"
       },
       {
         "roman": "penagoniye",
-        "gloss": "has encompassed; has seized"
+        "gloss": "has wound around, caught hold"
       },
       {
         "roman": "nēḍu",
@@ -381,7 +381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīvanagā",
-        "gloss": "when it is you; here even when it is you"
+        "gloss": "even when it is you"
       }
     ],
     "nameTable": false,
@@ -459,7 +459,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maguḍa mārukumāru maguva nī yuramupai tegikaṭṭirevvarō dēvuṇḍavanagā",
-    "english": "{0:In return}, {1:repaying deed for deed}, {8:someone }{6:boldly }{7:bound} {2:a woman} {5:upon} {3:your} {4:chest}, {10:even when you are called }{9:God}.",
+    "english": "{0:In turn, }{1:deed for deed, }{8:someone }{6:has dared }{7:to bind }{2:a woman }{5:upon }{3:your }{4:chest, }{10:though they call you }{9:God.}",
     "words": [
       {
         "roman": "maguḍa",
@@ -479,7 +479,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yuramu",
-        "gloss": "chest; uramu with glide y"
+        "gloss": "chest"
       },
       {
         "roman": "pai",
@@ -487,11 +487,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tegi",
-        "gloss": "boldly; having dared"
+        "gloss": "boldly, daring"
       },
       {
         "roman": "kaṭṭir",
-        "gloss": "bound, tied; kaṭṭiri"
+        "gloss": "bound"
       },
       {
         "roman": "evvarō",
@@ -499,11 +499,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēvuṇḍav",
-        "gloss": "God; dēvuṇḍavu, “you are God”"
+        "gloss": "you are God"
       },
       {
         "roman": "anagā",
-        "gloss": "when you are called; here even when called"
+        "gloss": "even when called"
       }
     ],
     "nameTable": false,
@@ -575,11 +575,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṇḍanīyaka jīvanōpāyamuna mammu koṇḍalanu gobalatatigoni trippu phalamu",
-    "english": "{9:The fruit} {8:of making} {3:us} {8:roam} {2:for a livelihood}, {7:taking us through} {4:mountains} {6:and clusters }{5:of caves} {1:without letting us }{0:stay}…",
+    "english": "{9:The fruit }{8:of making }{3:us }{8:roam }{2:for a living, }{1:never letting us }{0:stay, }{7:through }{4:mountains }{6:and rows }{5:of caves:}",
     "words": [
       {
         "roman": "uṇḍan",
-        "gloss": "to stay, remain"
+        "gloss": "to stay"
       },
       {
         "roman": "īyaka",
@@ -607,15 +607,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "goni",
-        "gloss": "taking along, taking through"
+        "gloss": "taking along"
       },
       {
         "roman": "trippu",
-        "gloss": "making wander; sending roaming"
+        "gloss": "making us roam"
       },
       {
         "roman": "phalamu",
-        "gloss": "fruit; consequence"
+        "gloss": "fruit, consequence"
       }
     ],
     "nameTable": false,
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koṇḍalanu nelakonna kōnēṭipati vanaga",
-    "english": "{3:As} {2:Kōnēṭipati}, {1:settled} {0:in the mountains}…",
+    "english": "{0:in the mountains, }{1:settled there, }{3:as }{2:Kōnēṭipati…}",
     "words": [
       {
         "roman": "koṇḍalanu",
@@ -659,7 +659,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nelakonna",
-        "gloss": "settled; dwelling"
+        "gloss": "settled, dwelling"
       },
       {
         "roman": "kōnēṭipati",
@@ -721,7 +721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koṇḍalanu nelakonna kōnēṭipati vanaga nuṇḍavalasenu nīku nōpalēnanagā",
-    "english": "{5:You} {4:must remain} {3:as} {2:Kōnēṭipati}, {1:settled} {0:in the mountains}, {6:even when you say, “I cannot bear it.”}",
+    "english": "{5:you }{4:must stay }{0:in the mountains, }{1:settled there, }{3:as }{2:Kōnēṭipati, }{6:even when you say, “I cannot bear it.”}",
     "words": [
       {
         "roman": "koṇḍalanu",
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nelakonna",
-        "gloss": "settled; dwelling"
+        "gloss": "settled, dwelling"
       },
       {
         "roman": "kōnēṭipati",
@@ -741,15 +741,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "nuṇḍavalasenu",
-        "gloss": "must remain; have to dwell"
+        "gloss": "must stay"
       },
       {
         "roman": "nīku",
-        "gloss": "you; for you"
+        "gloss": "for you"
       },
       {
         "roman": "nōpalēnanagā",
-        "gloss": "when you say I cannot bear it; here even when you say it"
+        "gloss": "even when you say “I cannot bear it”"
       }
     ],
     "nameTable": false,
@@ -852,10 +852,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 66.1,
-    "end": 97.0
+    "end": 97
   },
   {
-    "start": 97.0,
+    "start": 97,
     "end": 112.6
   },
   {

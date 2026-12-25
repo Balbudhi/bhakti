@@ -1291,7 +1291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaumārī nigamārthagocarakarī oṅkārabījākṣarī",
-    "english": "{0:Maiden, }{4:who bring }{1:the Vedas’ }{2:meaning }{3:within reach, }{7:whose syllable, }{6:the seed, }{5:is Om,}",
+    "english": "{0:Maiden, }{4:who bring }{1:the Vedas’ }{2:meaning }{3:within reach, }{7:whose syllable, }{6:the seed, }{5:is Oṃ,}",
     "words": [
       {
         "roman": "kaumārī",

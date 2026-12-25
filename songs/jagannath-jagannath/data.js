@@ -64,7 +64,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagannātha Jagannātha anāthara nātha",
-    "english": "{0:Jagannātha, }{1:Jagannātha, }{3:protector }{2:of the shelterless,}",
+    "english": "{0:Jagannātha,}{1: Jagannātha,}{3: protector}{2: of those who have none,}",
     "words": [
       {
         "roman": "Jagannātha",
@@ -86,7 +86,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "Lord / protector",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Agatira gati Prabhu ati kṛpābanta",
-    "english": "{1:Refuge }{0:of those with nowhere to turn, }{2:O Lord, }{3:so }{4:merciful,}",
+    "english": "{1:refuge}{0: of those with nowhere to turn,}{2: Lord}{3: so full of}{4: mercy,}",
     "words": [
       {
         "roman": "Agatira",
@@ -139,7 +139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gati",
-        "gloss": "refuge / destination / path",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpābanta",
-        "gloss": "merciful / full of grace",
+        "gloss": "full of mercy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nīḷācaḷa kṣetre basi mahodadhi tīre",
-    "english": "{2:Seated }{1:in the sacred field }{0:of Nilachala, }{4:on the shore }{3:of the great ocean,}",
+    "english": "{2:seated}{1: in the holy place}{0: of Nīḷācaḷa}{4: on the shore}{3: of the great ocean,}",
     "words": [
       {
         "roman": "Nīḷācaḷa",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basi",
-        "gloss": "seated / residing",
+        "gloss": "seated",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -271,7 +271,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakata pāḷana kara ati sarāgare",
-    "english": "{1,2:You sustain }{0:the devotees }{3:with great }{4:affection.}",
+    "english": "{2:You}{1: care for}{0: Your devotees}{3: with such}{4: tender love.}",
     "words": [
       {
         "roman": "Bhakata",
@@ -281,13 +281,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāḷana",
-        "gloss": "sustaining / nurturing",
+        "gloss": "caring for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "[You] do / perform",
+        "gloss": "You do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -299,7 +299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarāgare",
-        "gloss": "fond affection / tender love",
+        "gloss": "tender love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Daḷa daḷa bhakata āsanti dūru dhāiṁ",
-    "english": "{0,1:Throngs upon throngs }{2:of devotees }{3:come }{5:rushing }{4:from afar,}",
+    "english": "{0:Throng}{1: upon throng}{2: of devotees}{3: come}{5: running}{4: from afar,}",
     "words": [
       {
         "roman": "Daḷa",
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāiṁ",
-        "gloss": "running / rushing",
+        "gloss": "running",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -460,11 +460,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Byākuḷita hrudayare to pāśe gosāiṁ",
-    "english": "{0:With yearning }{1:hearts }{2:to Your }{3:presence, }{4:O revered Lord.}",
+    "english": "{0:with longing}{1: hearts,}{3: to be near}{2: You,}{4: Lord.}",
     "words": [
       {
         "roman": "Byākuḷita",
-        "gloss": "yearning / anxious with longing",
+        "gloss": "yearning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāśe",
-        "gloss": "beside / to the presence of",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -531,17 +531,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhabakaṣaṇa muktira tume śeṣa ṭhāba",
-    "english": "{1:For liberation from }{0:worldly afflictions, }{2:You }{3:are the final }{4:haven,}",
+    "english": "{1:For freedom from}{0: the pain of this world}{2: You}{3: are the last}{4: haven;}",
     "words": [
       {
         "roman": "Bhabakaṣaṇa",
-        "gloss": "worldly afflictions / pains of existence",
+        "gloss": "the pain of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muktira",
-        "gloss": "of liberation / of release",
+        "gloss": "of liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -553,13 +553,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeṣa",
-        "gloss": "ultimate / final",
+        "gloss": "last",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhāba",
-        "gloss": "haven / resort / place",
+        "gloss": "haven",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -602,11 +602,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sabhiēṁ tuma āśrita āhe Bāsudeba",
-    "english": "{0:All }{2:are sheltered }{1:in You, }{3:O }{4:Vasudeva.}",
+    "english": "{0:all}{2: take shelter}{1: in You,}{3: O}{4: Vāsudeva.}",
     "words": [
       {
         "roman": "Sabhiēṁ",
-        "gloss": "all / everyone",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -618,7 +618,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśrita",
-        "gloss": "sheltered / dependent",
+        "gloss": "sheltered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -673,7 +673,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma sānnidhya diai sampūrṇa jībana",
-    "english": "{0:Your }{1:holy presence }{2:bestows }{3:a complete }{4:life,}",
+    "english": "{0:Your}{1: presence}{2: gives}{3: a complete}{4: life,}",
     "words": [
       {
         "roman": "Tuma",
@@ -683,19 +683,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sānnidhya",
-        "gloss": "proximity / holy presence",
+        "gloss": "holy presence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diai",
-        "gloss": "bestows / grants",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sampūrṇa",
-        "gloss": "complete / fulfilled",
+        "gloss": "complete",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -750,23 +750,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Atuṭa bhābara sāthe bhakti karma jñāna",
-    "english": "{2:Along with }{0:unbroken }{1:devotional feeling, }{3:devotion, }{4:action, }{5:and wisdom.}",
+    "english": "{2:and with it}{0: unbroken}{1: feeling,}{3: devotion,}{4: action}{5: and wisdom.}",
     "words": [
       {
         "roman": "Atuṭa",
-        "gloss": "unbroken / steadfast",
+        "gloss": "unbroken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhābara",
-        "gloss": "of devotional feeling",
+        "gloss": "of heartfelt feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthe",
-        "gloss": "along with / together with",
+        "gloss": "along with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -784,7 +784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jñāna",
-        "gloss": "spiritual wisdom / knowledge",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -833,11 +833,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āśrita hue ye thare tuma Śrīcaraṇe",
-    "english": "{2:Whoever }{0,1:takes refuge }{3:once }{4:at Your }{5:holy feet,}",
+    "english": "{2:Whoever}{1: comes}{0: for shelter}{3: just once}{4: at Your}{5: holy feet}",
     "words": [
       {
         "roman": "Āśrita",
-        "gloss": "sheltered / taking refuge",
+        "gloss": "taking shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -855,7 +855,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thare",
-        "gloss": "once / a single time",
+        "gloss": "once",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janma janmāntare āse tumari śaraṇe",
-    "english": "{2:Comes }{0,1:birth after birth }{3,4:to Your refuge alone.}",
+    "english": "{2:comes}{0: birth}{1: after birth}{3: to You alone}{4: for refuge.}",
     "words": [
       {
         "roman": "Janma",
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janmāntare",
-        "gloss": "after birth / across lifetimes",
+        "gloss": "after birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -932,7 +932,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tumari",
-        "gloss": "to Your very / to Your alone",
+        "gloss": "to Yours alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1140,10 +1140,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 226.85,
-    "end": 235.0
+    "end": 235
   },
   {
-    "start": 235.0,
+    "start": 235,
     "end": 242.795
   },
   {

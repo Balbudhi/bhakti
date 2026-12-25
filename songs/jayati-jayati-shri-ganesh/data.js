@@ -203,157 +203,157 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "o",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "melodic syllable (nom-tom)",
+        "gloss": "rhythm syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -403,35 +403,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jayati jayati śrī gaṇeśa",
-    "english": "{0:Victorious, }{1:victorious, }{2:victorious, }{3:victorious is }{4:Śrī }{5:Gaṇeśa!}",
+    "english": "{0:Victory, }{1:victory, }{2:victory, }{3:victory to }{4:Śrī }{5:Gaṇeśa!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -475,23 +475,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati śrī gaṇeśa",
-    "english": "{0:Victorious, }{1:victorious is }{2:Śrī }{3:Gaṇeśa!}",
+    "english": "{0:Victory, }{1:victory to }{2:Śrī }{3:Gaṇeśa,}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -529,23 +529,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara suta lambodara",
-    "english": "{0,1:Son of Śaṅkara, }{2:large-bellied one,}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2:the big-bellied one!}",
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -577,23 +577,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati gaṇādhīśa",
-    "english": "{0:Victorious, }{1:victorious is }{2:the Lord of the Gaṇas!}",
+    "english": "{0:Victory, }{1:victory to }{2:the Lord of Śiva’s hosts,}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇādhīśa",
-        "gloss": "sovereign master of the attendants / leader of the ganas",
+        "gloss": "Lord of Śiva’s attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -631,29 +631,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sura nara munivara pūjita",
-    "english": "{3:Worshiped by }{0:gods, }{1:mortals, }{2:and foremost sages,}",
+    "english": "{3:worshiped by }{0:gods, }{1:men }{2:and the best of sages,}",
     "words": [
       {
         "roman": "sura",
-        "gloss": "gods / deities",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals / humans",
+        "gloss": "men",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "munivara",
-        "gloss": "foremost sages / supreme ascetics",
+        "gloss": "the best of sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjita",
-        "gloss": "worshiped / revered",
+        "gloss": "worshiped",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -685,23 +685,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "umā tanaya siddhidhara",
-    "english": "{0,1:Son of Umā, }{2:bearer of spiritual attainments,}",
+    "english": "{0:Umā’s }{1:child, }{2:who holds all fulfillment!}",
     "words": [
       {
         "roman": "umā",
-        "gloss": "Pārvatī, Śiva’s consort",
+        "gloss": "Śiva’s consort; Gaṇeśa’s mother; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tanaya",
-        "gloss": "son / child",
+        "gloss": "child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhidhara",
-        "gloss": "bearer of attainments / holder of spiritual perfection",
+        "gloss": "holder of fulfillment",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -739,29 +739,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo namaḥ veda mahādeva",
-    "english": "{0:Salutations, }{1:salutations }{2:to the Veda }{3:and Mahādeva!}",
+    "english": "{0:I bow, }{1:I bow }{2:to the Veda, }{3:to Mahādeva.}",
     "words": [
       {
         "roman": "namo",
-        "gloss": "salutation / bow / obeisance",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutation / bow / obeisance",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "veda",
-        "gloss": "sacred wisdom / Veda",
+        "gloss": "the sacred knowledge; the Veda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādeva",
-        "gloss": "Great God; Śiva",
+        "gloss": "great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -805,11 +805,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta gajavadana kara sukha maṅgalamaya",
-    "english": "{0:One-tusked, }{1:elephant-faced one, }{2:make }{3:joy }{4:full of auspiciousness!}",
+    "english": "{0:One-tusked, }{1:elephant-faced, }{2:give us }{3:joy }{4:filled with blessing!}",
     "words": [
       {
         "roman": "ekadanta",
-        "gloss": "one-tusked one",
+        "gloss": "one-tusked one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -821,19 +821,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "make / bestow / bring about",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "joy / happiness / peace",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgalamaya",
-        "gloss": "full of auspiciousness / wholly auspicious",
+        "gloss": "full of blessing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -883,23 +883,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati śrī gaṇeśa śrī gaṇeśa",
-    "english": "{0:Victorious, }{1:victorious is }{2:Śrī }{3:Gaṇeśa, }{4:Śrī }{5:Gaṇeśa!}",
+    "english": "{0:Victory, }{1:victory to }{2:Śrī }{3:Gaṇeśa, }{4:Śrī }{5:Gaṇeśa!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -911,7 +911,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -973,47 +973,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jayati jayati jayati jayati jayati",
-    "english": "{0:Victorious, }{1:victorious, }{2:victorious, }{3:victorious, }{4:victorious, }{5:victorious, }{6:victorious!}",
+    "english": "{0:Victory, }{1:victory, }{2:victory, }{3:victory, }{4:victory, }{5:victory, }{6:victory!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1099,17 +1099,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati śrī gaṇeśa śaṅkara suta jaya jayati śrī gaṇeśa śaṅkara suta lambodara",
-    "english": "{0:Victorious is }{1:Śrī }{2:Gaṇeśa, }{3,4:son of Śaṅkara; }{5:victory, }{6:victorious is }{7:Śrī }{8:Gaṇeśa, }{9,10:son of Śaṅkara, }{11:large-bellied one!}",
+    "english": "{0:Victory to }{1:Śrī }{2:Gaṇeśa, }{3:Śaṅkara’s }{4:son! }{5:Hail, }{6:victory to }{7:Śrī }{8:Gaṇeśa, }{9:Śaṅkara’s }{10:son, }{11:the big-bellied one!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1121,31 +1121,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1157,19 +1157,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1285,41 +1285,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jaya jaya jayati śrī gaṇeśa śaṅkara suta lambodara jaya jaya jaya jaya jayati śrī gaṇeśa",
-    "english": "{0:Victorious, }{1:victorious, }{2:victory, }{3:victory, }{4:victorious is }{5:Śrī }{6:Gaṇeśa, }{7,8:son of Śaṅkara, }{9:large-bellied one; }{10:victory, }{11:victory, }{12:victory, }{13:victory, }{14:victorious is }{15:Śrī }{16:Gaṇeśa!}",
+    "english": "{0:Victory, }{1:victory, }{2:hail, }{3:hail, }{4:victory to }{5:Śrī }{6:Gaṇeśa, }{7:Śaṅkara’s }{8:son, }{9:the big-bellied one! }{10:Hail, }{11:hail, }{12:hail, }{13:hail, }{14:victory to }{15:Śrī }{16:Gaṇeśa!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1331,55 +1331,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1525,7 +1525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇeśa śaṅkara suta lambodara lambodara lambodara jaya jayati śrī gaṇeśa śaṅkara suta lambodara lambodara lambo jayati śrī gaṇeśa śaṅkara suta lambodara",
-    "english": "{0:Gaṇeśa, }{1,2:son of Śaṅkara, }{3:large-bellied one, }{4:large-bellied one, }{5:large-bellied one; }{6:victory, }{7:victorious is }{8:Śrī }{9:Gaṇeśa, }{10,11:son of Śaṅkara, }{12:large-bellied one, }{13:large-bellied one, }{14:large-bellied one; }{15:victorious is }{16:Śrī }{17:Gaṇeśa, }{18,19:son of Śaṅkara, }{20:large-bellied one!}",
+    "english": "{0:Gaṇeśa, }{1:Śaṅkara’s }{2:son, }{3:big-bellied, }{4:big-bellied, }{5:big-bellied! }{6:Hail, }{7:victory to }{8:Śrī }{9:Gaṇeśa, }{10:Śaṅkara’s }{11:son, }{12:big-bellied, }{13:big-bellied, }{14:big-bellied! }{15:Victory to }{16:Śrī }{17:Gaṇeśa, }{18:Śaṅkara’s }{19:son, }{20:the big-bellied one!}",
     "words": [
       {
         "roman": "gaṇeśa",
@@ -1535,49 +1535,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1589,43 +1589,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambo",
-        "gloss": "large-bellied one (truncated rhythmic form of lambodara)",
+        "gloss": "big-bellied one, sung short",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1637,19 +1637,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkara",
-        "gloss": "beneficent one; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son / offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lambodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "big-bellied one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1711,53 +1711,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jaya jaya jaya jaya jaya jayati",
-    "english": "{0:Victorious, }{1:victorious, }{2:victory, }{3:victory, }{4:victory, }{5:victory, }{6:victory, }{7:victorious!}",
+    "english": "{0:Victory, }{1:victory, }{2:hail, }{3:hail, }{4:hail, }{5:hail, }{6:hail, }{7:victory!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / be victorious",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1801,23 +1801,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati śrī gaṇeśa jayati",
-    "english": "{0:Victorious, }{1:victorious is }{2:Śrī }{3:Gaṇeśa, }{4:victorious!}",
+    "english": "{0:Victory, }{1:victory to }{2:Śrī }{3:Gaṇeśa, }{4:victory!}",
     "words": [
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1829,7 +1829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jayati",
-        "gloss": "is victorious / triumphs",
+        "gloss": "he is victorious",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -52,17 +52,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogiyā re...",
-    "english": "{1:O }{0,1:wandering ascetic...}",
+    "english": "{1:O }{0:wandering ascetic,}",
     "words": [
       {
         "roman": "yogiyā",
-        "gloss": "renunciant; wandering ascetic",
+        "gloss": "ascetic who has left his home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re...",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -123,53 +123,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ki'ām̐ yā'u dūra deśe ki'ām̐ yā'u yogī beśe",
-    "english": "{0,1:Why do you go }{2,3:to a distant land, }{4,5:why do you go }{6,7:in the garb of an ascetic?}",
+    "english": "{0,1:why are you going }{2,3:to a far-off land, }{4,5:why are you going }{6,7:in an ascetic’s dress?}",
     "words": [
       {
         "roman": "ki'ām̐",
-        "gloss": "why; for what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yā'u",
-        "gloss": "are you going; do you go",
+        "gloss": "you go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "distant; far-off",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deśe",
-        "gloss": "to the land; in the country",
+        "gloss": "to a land",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki'ām̐",
-        "gloss": "why; for what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yā'u",
-        "gloss": "are you going; do you go",
+        "gloss": "you go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogī",
-        "gloss": "ascetic; renunciant",
+        "gloss": "ascetic",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beśe",
-        "gloss": "in the attire; in the guise",
+        "gloss": "in the dress",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -222,7 +222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmaku",
-        "gloss": "the name (accusative)",
+        "gloss": "the name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -348,29 +348,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhiṭāmāṭi chāṛi saṃsāra ujāṛi",
-    "english": "{1:leaving behind }{0:your ancestral homestead, }{3:dismantling }{2:your household,}",
+    "english": "{1:leaving }{0:the soil of your home, }{3:breaking up }{2:your household,}",
     "words": [
       {
         "roman": "bhiṭāmāṭi",
-        "gloss": "ancestral homestead",
+        "gloss": "home ground, the family’s land",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāṛi",
-        "gloss": "leaving behind; forsaking",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsāra",
-        "gloss": "household; family life",
+        "gloss": "household",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "ujāṛi",
-        "gloss": "dismantling; uprooting",
+        "gloss": "laying waste, uprooting",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -472,23 +472,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parahite nija sukha ṭheli de'i",
-    "english": "{3,4:Pushing aside }{1:your own }{2:comfort }{0:for the welfare of others,}",
+    "english": "{3,4:Pushing aside }{1:your own }{2:comfort }{0:for the good of others,}",
     "words": [
       {
         "roman": "parahite",
-        "gloss": "for the welfare of others",
+        "gloss": "for the good of others",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nija",
-        "gloss": "one's own; your own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "happiness; comfort",
+        "gloss": "happiness, comfort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -500,7 +500,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de'i",
-        "gloss": "having pushed (auxiliary participle)",
+        "gloss": "away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -537,29 +537,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsāre bolā'ilu alekha yogā'i",
-    "english": "{0:in the world }{1:you became known as }{3:an ascetic of }{2:Alekha,}",
+    "english": "{0:you came to be }{1:called, }{0:in this world, }{3:an ascetic of }{2:Alekha;}",
     "words": [
       {
         "roman": "saṃsāre",
-        "gloss": "in the world; among people",
+        "gloss": "in the world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "bolā'ilu",
-        "gloss": "you had yourself called; you became known as",
+        "gloss": "you came to be called",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "alekha",
-        "gloss": "unwritten; Formless Divine; Alekha",
+        "gloss": "beyond describing; the formless divine; Alekha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogā'i",
-        "gloss": "ascetic; renunciant",
+        "gloss": "ascetic",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -602,23 +602,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nijaku ṭeki de'i prabhuṅka hātare",
-    "english": "{1,2:entrusting }{0:yourself }{4:to the hands }{3:of the Lord,}",
+    "english": "{1,2:giving }{0:yourself }{1,2:over }{4:into the hands }{3:of the Lord,}",
     "words": [
       {
         "roman": "nijaku",
-        "gloss": "oneself; yourself (accusative)",
+        "gloss": "yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭeki",
-        "gloss": "lifting up; entrusting",
+        "gloss": "lifting, offering up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de'i",
-        "gloss": "having given (auxiliary participle)",
+        "gloss": "having given",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -630,7 +630,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hātare",
-        "gloss": "into the hands; at the disposal",
+        "gloss": "into the hands",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -667,17 +667,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirmohī ātura helu re",
-    "english": "{3:O }{0:unattached one, }{2:you have grown }{1:restless with yearning!}",
+    "english": "{3:O }{0:you without attachment, }{2:you have grown }{1:restless with longing!}",
     "words": [
       {
         "roman": "nirmohī",
-        "gloss": "unattached one; free from worldly attachment",
+        "gloss": "free of attachment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātura",
-        "gloss": "yearning; deeply longing",
+        "gloss": "restless, longing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -689,7 +689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -732,17 +732,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karama sarile tora e'i jībanare",
-    "english": "{1:When }{2:your }{0:karma }{1:is exhausted }{3:in this }{4:life,}",
+    "english": "{1:When }{2:your }{0:karma }{1:runs out }{3:in this }{4:life,}",
     "words": [
       {
         "roman": "karama",
-        "gloss": "action and its consequences",
+        "gloss": "deeds and what they bring",
         "concept_key": "karma",
         "preserve_in_english": true
       },
       {
         "roman": "sarile",
-        "gloss": "when exhausted; upon ending",
+        "gloss": "when it runs out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -760,7 +760,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jībanare",
-        "gloss": "in life; in existence",
+        "gloss": "in life",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -809,41 +809,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāṭa sarigale khaṭa chāṛijiba tote re",
-    "english": "{0:when the path }{1:ends, }{2:the cot }{3:will abandon }{4:you}{5:!}",
+    "english": "{1:when }{0:the road }{1:ends, }{5:ah, }{2:even your cot }{3:will leave }{4:you.}",
     "words": [
       {
         "roman": "bāṭa",
-        "gloss": "the path; the road [of life]",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarigale",
-        "gloss": "when it ends; upon running out",
+        "gloss": "when it has ended",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khaṭa",
-        "gloss": "the cot; the bed / deathbed",
+        "gloss": "cot, bed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāṛijiba",
-        "gloss": "will abandon; will leave behind",
+        "gloss": "will leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tote",
-        "gloss": "you (accusative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -981,7 +981,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "e kathā bi tora mane nāhī̃ re",
-    "english": "{0,1:This thought }{5:has not }{2:even }{4:crossed }{3:your mind}{6:!}",
+    "english": "{6:Ah, }{0:this }{1:thought }{5:has not }{2:even }{4:crossed }{3:your mind!}",
     "words": [
       {
         "roman": "e",
@@ -991,25 +991,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kathā",
-        "gloss": "matter; reality; thought",
+        "gloss": "matter, thought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bi",
-        "gloss": "even; also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tora",
-        "gloss": "your; to you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mane",
-        "gloss": "in mind; in memory",
+        "gloss": "in the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1021,7 +1021,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }

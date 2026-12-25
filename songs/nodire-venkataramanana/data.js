@@ -59,15 +59,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nōḍire veṅkaṭaramaṇana",
-    "english": "{0:Behold} {1:Veṅkaṭaramaṇa}—",
+    "english": "{0:Look, all of you,}{1: at Veṅkaṭaramaṇa,}",
     "words": [
       {
         "roman": "nōḍire",
-        "gloss": "behold; look, addressed to the listeners"
+        "gloss": "look, all of you"
       },
       {
         "roman": "veṅkaṭaramaṇana",
-        "gloss": "beloved Lord of Veṅkaṭa; Viṣṇu"
+        "gloss": "beloved lord of Veṅkaṭa hill; Viṣṇu; Veṅkaṭaramaṇa"
       }
     ],
     "nameTable": false,
@@ -103,7 +103,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvāravāḍa grāmadi ninta dhīrana",
-    "english": "{3:the steadfast one} {2:standing} {1:in the village} {0:of Dvāravāḍa}.",
+    "english": "{3:the steadfast one}{2: who stands}{1: in the village}{0: of Dvāravāḍa.}",
     "words": [
       {
         "roman": "dvāravāḍa",
@@ -161,7 +161,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rūḍhipādāsarige niḍalu daruśana",
-    "english": "{2:To grant} {0:kings} {1:and devotees} {3:a sight of himself}—",
+    "english": "{2:To give}{0: kings}{1: and devotees}{3: the sight of him,}",
     "words": [
       {
         "roman": "rūḍhipā",
@@ -169,11 +169,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsarige",
-        "gloss": "to devotees; dative"
+        "gloss": "to devotees"
       },
       {
         "roman": "niḍalu",
-        "gloss": "to give; performed short vowel variant of nīḍalu"
+        "gloss": "to give"
       },
       {
         "roman": "daruśana",
@@ -207,7 +207,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gūḍhāpādriyiṃ banda mahātmana",
-    "english": "{2:the great-souled one} {1:who came} {0:from the serpent mountain}.",
+    "english": "{1:he came}{0: from the serpent mountain,}{2: that great soul.}",
     "words": [
       {
         "roman": "gūḍhāpādriyiṃ",
@@ -249,7 +249,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ītane vaikuṇṭhanāthanu",
-    "english": "{0:This very one is} {2:the Lord} {1:of Vaikuṇṭha},",
+    "english": "{0:This is he,}{2: the Lord}{1: of Vaikuṇṭha,}",
     "words": [
       {
         "roman": "ītane",
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthanu",
-        "gloss": "Lord; nominative"
+        "gloss": "Lord"
       }
     ],
     "nameTable": false,
@@ -297,7 +297,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nija śātakumbhōdara tātanu",
-    "english": "{0:truly} {3:the father of} {1:the golden-}{2:wombed Brahmā},",
+    "english": "{0:truly}{3: the father}{1: of golden-}{2:wombed Brahmā,}",
     "words": [
       {
         "roman": "nija",
@@ -305,7 +305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śātakumbh",
-        "gloss": "golden; śātakumbha, gold, joined a + u"
+        "gloss": "golden"
       },
       {
         "roman": "ōdara",
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātaṅgavaradāta",
-    "english": "{0:the elephant’s} {1:boon-}{2:giver},",
+    "english": "{2:the one who granted}{0: the elephant’s}{1: wish,}",
     "words": [
       {
         "roman": "mātaṅga",
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śvētavāhanasūta",
-    "english": "{2:the charioteer of} {0:white-}{1:horsed Arjuna},",
+    "english": "{2:charioteer}{0: of Arjuna of the white}{1: horses,}",
     "words": [
       {
         "roman": "śvēta",
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāhana",
-        "gloss": "horses, mount: Arjuna, whose horses are white"
+        "gloss": "horses; Arjuna, whose horses are white"
       },
       {
         "roman": "sūta",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jātarahita danujāta kulāntaka",
-    "english": "{0:unborn}, {2:destroyer of the lineage} {1:of Danu’s demon descendants}.",
+    "english": "{0:unborn,}{2: ender of the whole race}{1: of Danu’s demons.}",
     "words": [
       {
         "roman": "jātarahita",
@@ -469,11 +469,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toṇḍamānagolidātana",
-    "english": "{2:The one who} {1:was gracious} {0:to Toṇḍamān},",
+    "english": "{2:The one}{1: who was gracious}{0: to Toṇḍamān,}",
     "words": [
       {
         "roman": "toṇḍamānag",
-        "gloss": "to the devotee king Toṇḍamān; toṇḍamānage, dative"
+        "gloss": "to the devotee king Toṇḍamān; toṇḍamānage"
       },
       {
         "roman": "olid",
@@ -511,7 +511,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tanna toṇḍajanake sukhadātana",
-    "english": "{2:giver of happiness} {1:to} {0:his own} {1:servants},",
+    "english": "{2:who gives joy}{1: to those who serve}{0: him,}",
     "words": [
       {
         "roman": "tanna",
@@ -553,7 +553,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṇḍajātaprakāṇḍavārūḍha",
-    "english": "{2:mounted upon} {0,1:Garuḍa}, {1:foremost} {0:of birds},",
+    "english": "{2:riding on}{1: Garuḍa, greatest}{0: of birds,}",
     "words": [
       {
         "roman": "aṇḍajāta",
@@ -561,7 +561,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakāṇḍav",
-        "gloss": "foremost, here Garuḍa; v joins it to ārūḍha"
+        "gloss": "foremost; Garuḍa"
       },
       {
         "roman": "ārūḍha",
@@ -607,7 +607,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmāṇḍanāyakanāda pāṇḍavapakṣana",
-    "english": "{1,2:Lord} {0:of the universe} {4:and ally} {3:of the Pāṇḍavas}.",
+    "english": "{2:he is}{1: Lord}{0: of the universe}{4: and ally}{3: of the Pāṇḍavas.}",
     "words": [
       {
         "roman": "brahmāṇḍa",
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indudharāmaravandyana",
-    "english": "{3:Revered by} {0,1:Śiva}, {0:the moon-}{1:bearer}, {2:and the gods},",
+    "english": "{3:Revered by}{1: Śiva who wears}{0: the moon}{2: and by the gods,}",
     "words": [
       {
         "roman": "indu",
@@ -671,7 +671,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhar",
-        "gloss": "bearer; dhara: the moon-bearer Śiva, joined a + a"
+        "gloss": "bearer; dhara"
       },
       {
         "roman": "āmara",
@@ -709,7 +709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śyāmasundara viṭṭhala mukundana",
-    "english": "{0:Śyāmasundara} {1:Viṭṭhala}, {2:Mukunda}—",
+    "english": "{0:Śyāmasundara}{1: Viṭṭhala,}{2: Mukunda—}",
     "words": [
       {
         "roman": "śyāmasundara",
@@ -745,7 +745,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sandaruśana mātradi",
-    "english": "{1:through merely} {0:seeing him},",
+    "english": "{1:only}{0: see him,}",
     "words": [
       {
         "roman": "sandaruśana",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hinde māḍida dōṣa",
-    "english": "{2:the wrongs} {1:committed} {0:in the past}—",
+    "english": "{2:and the wrongs}{1: we did}{0: in the past,}",
     "words": [
       {
         "roman": "hinde",
@@ -837,7 +837,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vṛndavellavo indu bendu pōgudu ghana",
-    "english": "{0:the whole multitude} {2:burns} {3:away} {1:today}, {4:O mighty one}.",
+    "english": "{0:the whole crowd of them,}{2: burn up}{3: and are gone}{1: today,}{4: O mighty one.}",
     "words": [
       {
         "roman": "vṛndavellavo",
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghana",
-        "gloss": "great; mighty, addressing the Lord"
+        "gloss": "mighty one"
       }
     ],
     "nameTable": false,
@@ -1133,10 +1133,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 52.2,
-    "end": 60.0
+    "end": 60
   },
   {
-    "start": 60.0,
+    "start": 60,
     "end": 73.1
   },
   {
@@ -1169,10 +1169,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 138.7,
-    "end": 142.0
+    "end": 142
   },
   {
-    "start": 142.0,
+    "start": 142,
     "end": 145.2
   },
   {
@@ -1181,10 +1181,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 148.4,
-    "end": 152.0
+    "end": 152
   },
   {
-    "start": 152.0,
+    "start": 152,
     "end": 158.8
   },
   {
@@ -1205,10 +1205,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 217.3,
-    "end": 223.0
+    "end": 223
   },
   {
-    "start": 223.0,
+    "start": 223,
     "end": 230.5
   },
   {
@@ -1229,42 +1229,42 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 263.9,
-    "end": 269.0
+    "end": 269
   },
   {
-    "start": 269.0,
+    "start": 269,
     "end": 276.5
   },
   {
     "start": 276.5,
-    "end": 282.0
+    "end": 282
   },
   {
-    "start": 282.0,
+    "start": 282,
     "end": 309.1
   },
   {
     "start": 309.1,
-    "end": 315.0
+    "end": 315
   },
   {
-    "start": 315.0,
+    "start": 315,
     "end": 322.4
   },
   {
     "start": 322.4,
-    "end": 328.0
+    "end": 328
   },
   {
-    "start": 328.0,
+    "start": 328,
     "end": 335.3
   },
   {
     "start": 335.3,
-    "end": 339.0
+    "end": 339
   },
   {
-    "start": 339.0,
+    "start": 339,
     "end": 342.1
   },
   {
@@ -1273,10 +1273,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 345.3,
-    "end": 349.0
+    "end": 349
   },
   {
-    "start": 349.0,
+    "start": 349,
     "end": 355.8
   },
   {
@@ -1305,18 +1305,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 401.2,
-    "end": 407.0
+    "end": 407
   },
   {
-    "start": 407.0,
+    "start": 407,
     "end": 414.3
   },
   {
     "start": 414.3,
-    "end": 420.0
+    "end": 420
   },
   {
-    "start": 420.0,
+    "start": 420,
     "end": 430.374
   }
 ];

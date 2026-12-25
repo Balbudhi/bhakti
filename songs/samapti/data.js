@@ -89,23 +89,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādi deva oṅkāra kā kara ke mana meṁ dhyāna",
-    "english": "{4,5,8:Meditating}{6,7: in the mind}{0,3: upon the primordial}{1: Lord}{2: Omkara,}",
+    "english": "{4,5,8:Meditating }{6,7:in my heart }{3:on }{0:the first }{1:God, }{2:Oṃkāra,}",
     "words": [
       {
         "roman": "ādi",
-        "gloss": "primordial; primal",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "deity; divine lord",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṅkāra",
-        "gloss": "the sacred syllable Om; primal sound",
+        "gloss": "the sacred syllable Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -117,19 +117,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "doing; making",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; inner heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation; contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -196,11 +196,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caranana śīśa jhukāūm̐ maiṁ karo kṛpā bhagavāna",
-    "english": "{3:I }{2:bow}{1: my head}{0: at the feet;}{4: bestow}{5: grace,}{6: O Lord.}",
+    "english": "{3:I }{2:bow }{1:my head }{0:at your feet; }{4:show }{5:your grace, }{6:Blessed Lord.}",
     "words": [
       {
         "roman": "caranana",
-        "gloss": "at the holy feet",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -212,7 +212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhukāūm̐",
-        "gloss": "I bow; I bend down",
+        "gloss": "I bow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -224,19 +224,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; bestow (imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavāna",
-        "gloss": "O Lord; O Blessed One",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -279,7 +279,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighnaharaṇa pāvana parama maṅgalamaya sukhadhāma",
-    "english": "{0:Remover of obstacles,}{1: pure,}{2: supremely}{3: auspicious,}{4: abode of bliss,}",
+    "english": "{0:Remover of obstacles, }{2:most }{1:pure, }{3:full of blessing, }{4:home of joy,}",
     "words": [
       {
         "roman": "vighnaharaṇa",
@@ -289,25 +289,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvana",
-        "gloss": "pure; purifying",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "supreme; supremely",
+        "gloss": "supremely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgalamaya",
-        "gloss": "auspicious; full of benevolence",
+        "gloss": "full of blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadhāma",
-        "gloss": "abode of bliss; dwelling of peace",
+        "gloss": "home of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -350,35 +350,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pārabrahma jagadīśa he bārambāra praṇāma",
-    "english": "{2:O}{0: Supreme Reality,}{1: Lord of the universe,}{3: repeated}{4: salutations!}",
+    "english": "{2:O }{0:highest Brahman, }{1:Lord of the world, }{3:again and again }{4:I bow to you!}",
     "words": [
       {
         "roman": "pārabrahma",
-        "gloss": "Supreme Reality; ultimate Divine Spirit",
+        "gloss": "the supreme Brahman, highest reality",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadīśa",
-        "gloss": "Lord of the universe",
+        "gloss": "Lord of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bārambāra",
-        "gloss": "again and again; repeatedly",
+        "gloss": "again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "praṇāma",
-        "gloss": "reverent bow; salutation",
+        "gloss": "reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,17 +433,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karūm̐ sadā maiṁ vandanā he prabhu prāṇādhāra",
-    "english": "{2:I}{1: always}{0,3: offer homage,}{4: O}{5: Lord,}{6: support of life!}",
+    "english": "{1:Always }{2:I }{0,3:worship you, }{4:O }{5:Lord, }{6:on whom my life rests!}",
     "words": [
       {
         "roman": "karūm̐",
-        "gloss": "I perform; may I make",
+        "gloss": "I do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; continuously",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -455,25 +455,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "vandanā",
-        "gloss": "worship; homage; praise",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇādhāra",
-        "gloss": "support of life; foundation of vital breath",
+        "gloss": "support of life’s breath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -504,23 +504,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "premāñjalī arapaṇa karūm̐",
-    "english": "{1,2:I offer}{0: love in cupped hands,}",
+    "english": "{1,2:I offer you }{0:love in my cupped hands,}",
     "words": [
       {
         "roman": "premāñjalī",
-        "gloss": "cupped-hands offering of love; loving floral homage",
+        "gloss": "love offered in cupped hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arapaṇa",
-        "gloss": "dedication; offering",
+        "gloss": "offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūm̐",
-        "gloss": "I offer; I dedicate",
+        "gloss": "I do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -569,41 +569,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "premāñjalī arapaṇa karūm̐ karo nātha svīkāra",
-    "english": "{1,2:I offer}{0: love in cupped hands;}{3,5: accept it,}{4: O Lord.}",
+    "english": "{1,2:I offer you }{0:love in my cupped hands; }{4:Master, }{3,5:accept it.}",
     "words": [
       {
         "roman": "premāñjalī",
-        "gloss": "cupped-hands offering of love; loving floral homage",
+        "gloss": "love offered in cupped hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arapaṇa",
-        "gloss": "dedication; offering",
+        "gloss": "offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūm̐",
-        "gloss": "I offer; I dedicate",
+        "gloss": "I do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "please make; please do (imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "O Lord; O Master",
+        "gloss": "Master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svīkāra",
-        "gloss": "acceptance; receiving",
+        "gloss": "acceptance",
         "concept_key": "",
         "preserve_in_english": false
       }

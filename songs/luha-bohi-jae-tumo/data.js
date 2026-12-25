@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "luha bahi yāē tuma śrīmukha daraśanē",
-    "english": "{0:Tears}{1,2: stream forth}{5: at the sight of}{3: your}{4: holy face}",
+    "english": "{0:Tears }{1,2:stream down }{5:at the sight of }{3:your }{4:holy face.}",
     "words": [
       {
         "roman": "luha",
@@ -93,7 +93,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāē",
-        "gloss": "goes; streams forth",
+        "gloss": "go; keep on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -105,13 +105,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīmukha",
-        "gloss": "holy countenance; divine face",
+        "gloss": "holy face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daraśanē",
-        "gloss": "at the sight of; upon beholding",
+        "gloss": "at the sight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dēha thari uṭhē tuma pābana paraśē",
-    "english": "{0:The body}{2: starts }{1:trembling}{3: at your}{4: purifying}{5: touch}",
+    "english": "{0:My body }{1,2:starts to tremble }{3:at your }{4:pure }{5:touch.}",
     "words": [
       {
         "roman": "dēha",
@@ -170,13 +170,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "thari",
-        "gloss": "trembling; shuddering",
+        "gloss": "trembling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhē",
-        "gloss": "rises; starts up",
+        "gloss": "rises; starts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -188,13 +188,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pābana",
-        "gloss": "sacred; purifying",
+        "gloss": "pure; purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paraśē",
-        "gloss": "at the touch; upon contact",
+        "gloss": "at the touch",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -249,35 +249,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "antarē jāgē yē kōha śuṇi tuma gīta",
-    "english": "{0:Within,}{3: a choked sob}{1,2: awakens}{4: upon hearing}{5: your}{6: song}",
+    "english": "{0:Deep within, }{3:a sob }{1:wakes }{2:in me }{4:when I hear }{5:your }{6:song.}",
     "words": [
       {
         "roman": "antarē",
-        "gloss": "inside; within",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāgē",
-        "gloss": "awakens; wells up",
+        "gloss": "wakes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yē",
-        "gloss": "that; indeed",
+        "gloss": "that; oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōha",
-        "gloss": "pent-up weeping; choked sob",
+        "gloss": "pent-up sob",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śuṇi",
-        "gloss": "having heard; upon hearing",
+        "gloss": "on hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -338,17 +338,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāṇa pulakita huē tuma sāī nāmē",
-    "english": "{0:My spirit}{1,2: thrills}{3: at your}{5: name,}{4: Sāī}",
+    "english": "{0:My life }{2:is }{1:one thrill of joy }{3:at your }{5:name, }{4:Sāī.}",
     "words": [
       {
         "roman": "prāṇa",
-        "gloss": "life-breath; vital spirit",
+        "gloss": "life; breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pulakita",
-        "gloss": "thrilled; enraptured with goosebumps",
+        "gloss": "thrilled, every hair on end",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmē",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "at the name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -427,11 +427,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakati yē byathā diē nathilī mū̃ jāṇi",
-    "english": "{5:I}{4: did not}{6: know}{1: that}{0: devotion}{3: brings}{2: pain}",
+    "english": "{5:I }{4,6:never knew }{1:that }{0:devotion }{3:gives }{2:pain,}",
     "words": [
       {
         "roman": "bhakati",
-        "gloss": "devotion; loving adoration",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -443,13 +443,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "byathā",
-        "gloss": "pain; ache; anguish",
+        "gloss": "pain; ache",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diē",
-        "gloss": "gives; inflicts",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -516,7 +516,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tamaku lōḍuchi mū̃ yē prati muhūrttarē",
-    "english": "{2:I}{1: am seeking}{0: you}{3: indeed}{4: at every}{5: moment}",
+    "english": "{2,3:I who }{1:long for }{0:you }{4:every }{5:moment.}",
     "words": [
       {
         "roman": "tamaku",
@@ -526,7 +526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lōḍuchi",
-        "gloss": "am seeking; am longing for",
+        "gloss": "am longing for; am searching for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -538,19 +538,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yē",
-        "gloss": "indeed; that",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prati",
-        "gloss": "every; each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muhūrttarē",
-        "gloss": "in moment; at every moment",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -599,7 +599,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "snēha prēma rāga prīti saurāgaṭhu bēśī",
-    "english": "{0:Affection,}{1: love,}{2: passion,}{3: fondness—}{5:more}{4: than passionate yearning}",
+    "english": "{5:Beyond }{0:affection, }{1:love, }{2:passion }{3:and fondness, }{4:beyond all ardor,}",
     "words": [
       {
         "roman": "snēha",
@@ -609,31 +609,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "prēma",
-        "gloss": "love; divine love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāga",
-        "gloss": "passion; loving attachment",
+        "gloss": "passion",
         "concept_key": "raga",
         "preserve_in_english": false
       },
       {
         "roman": "prīti",
-        "gloss": "fondness; beloved love",
+        "gloss": "fondness; delight in someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saurāgaṭhu",
-        "gloss": "than passionate yearning; beyond deep love",
+        "gloss": "than ardent love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bēśī",
-        "gloss": "more; greater; exceeding",
+        "gloss": "more",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -676,35 +676,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karuṇāra bhāba jharē tumari nayanē",
-    "english": "{1:The feeling}{0: of compassion}{2: streams}{3: from your very}{4: eyes}",
+    "english": "{1:the feeling }{0:of compassion }{2:streams }{3:from your own }{4:eyes.}",
     "words": [
       {
         "roman": "karuṇāra",
-        "gloss": "of compassion; of mercy",
+        "gloss": "of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāba",
-        "gloss": "feeling; sentiment; mood",
+        "gloss": "feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jharē",
-        "gloss": "flows; trickles; streams",
+        "gloss": "streams; trickles down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumari",
-        "gloss": "your very; from your own",
+        "gloss": "your very own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nayanē",
-        "gloss": "in the eyes; from the eyes",
+        "gloss": "from the eyes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -747,7 +747,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janama maraṇa diē niṣṭhura samaya",
-    "english": "{3:Cruel}{4: time}{2: gives}{0: birth}{1: and death}",
+    "english": "{3:Pitiless }{4:time }{2:hands out }{0:birth }{1:and death,}",
     "words": [
       {
         "roman": "janama",
@@ -763,13 +763,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "diē",
-        "gloss": "gives; dispenses",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṣṭhura",
-        "gloss": "cruel; pitiless; unyielding",
+        "gloss": "cruel; pitiless",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -824,7 +824,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mō ātmārē nāhī̃ kintu tumari bilaya",
-    "english": "{3:But}{0,1: within my soul,}{4: you}{2: never}{5: fade away}",
+    "english": "{3:but }{0:in my }{1:soul }{2:there is no }{5:fading away }{4:of you.}",
     "words": [
       {
         "roman": "mō",
@@ -834,31 +834,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmārē",
-        "gloss": "in the soul; within the self",
+        "gloss": "in the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhī̃",
-        "gloss": "is not; does not occur",
+        "gloss": "is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kintu",
-        "gloss": "but; however",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumari",
-        "gloss": "your very; of you alone",
+        "gloss": "of you alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bilaya",
-        "gloss": "dissolution; erasure; destruction",
+        "gloss": "dissolving; vanishing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -913,17 +913,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kētē janma parē abā kētē kalpa parē",
-    "english": "{2:After}{0: so many}{1: births,}{3: or}{6: after}{4: so many}{5: aeons,}",
+    "english": "{2:After }{0:who knows how many }{1:births, }{3:or }{6:after }{4:who knows how many }{5:ages of the world,}",
     "words": [
       {
         "roman": "kētē",
-        "gloss": "how many; so many",
+        "gloss": "how many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janma",
-        "gloss": "births; lifetimes",
+        "gloss": "births",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -935,19 +935,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "abā",
-        "gloss": "or; or else",
+        "gloss": "or",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kētē",
-        "gloss": "how many; so many",
+        "gloss": "how many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalpa",
-        "gloss": "cosmic aeons; world cycles",
+        "gloss": "world-ages",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1002,7 +1002,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mō ātmārē thiba tumē āhē dayāmaya",
-    "english": "{3:You}{2: will abide}{0,1: in my soul,}{4: O}{5: Merciful One}",
+    "english": "{3:you }{2:will still be }{0:in my }{1:soul, }{4:O }{5:Merciful One.}",
     "words": [
       {
         "roman": "mō",
@@ -1012,13 +1012,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmārē",
-        "gloss": "in the soul; within my self",
+        "gloss": "in the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thiba",
-        "gloss": "will remain; will abide",
+        "gloss": "will remain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1030,13 +1030,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āhē",
-        "gloss": "O; oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayāmaya",
-        "gloss": "merciful one; embodiment of compassion",
+        "gloss": "merciful one",
         "concept_key": "",
         "preserve_in_english": false
       }

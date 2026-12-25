@@ -38,17 +38,17 @@ window.SONG_LINES = {
     "source": "ଭଙ୍ଗା କୁଡ଼ିଆ ମୋ ସଜାଇ ବସିଛି ଆସିବ କି ମୋର ଦ୍ୱାରେ",
     "sourceLanguage": "",
     "roman": "Bhaṅgā kuṛiā mo sajāi basichi āsiba ki mora dvāre",
-    "english": "{3:I have decorated }{2:my }{0:broken }{1:hut }{4:and sit waiting; }{5,6:will you come }{7,8:to my door?}",
+    "english": "{3:I have dressed up }{2:my }{0:broken }{1:hut }{4:and sit waiting: }{5,6:will you come }{7:to my }{8:door?}",
     "words": [
       {
         "roman": "Bhaṅgā",
-        "gloss": "broken / dilapidated",
+        "gloss": "broken; tumbledown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṛiā",
-        "gloss": "hut / cottage",
+        "gloss": "hut",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -60,25 +60,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sajāi",
-        "gloss": "having decorated / arranging",
+        "gloss": "having decorated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basichi",
-        "gloss": "I sit / I have sat",
+        "gloss": "I am sitting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsiba",
-        "gloss": "will [you] come",
+        "gloss": "you will come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki",
-        "gloss": "[interrogative particle] / will you?",
+        "gloss": "question word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvāre",
-        "gloss": "at [my] door / to [my] doorstep",
+        "gloss": "to the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -157,11 +157,11 @@ window.SONG_LINES = {
     "source": "ଝରିବ ତୁମର କୃପାର ବରଷା",
     "sourceLanguage": "",
     "roman": "Jhariba tumara kṛpāra baraṣā",
-    "english": "{3:The rain }{1:of your }{2:grace }{0:will fall,}",
+    "english": "{3:The rain }{1:of your }{2:grace }{0:will pour,}",
     "words": [
       {
         "roman": "Jhariba",
-        "gloss": "will shower / will pour down",
+        "gloss": "will pour down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -173,13 +173,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpāra",
-        "gloss": "of grace / of mercy",
+        "gloss": "of grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baraṣā",
-        "gloss": "rain / downpour",
+        "gloss": "rain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,11 +216,11 @@ window.SONG_LINES = {
     "source": "ଝରିବ ତୁମର କୃପାର ବରଷା ମୋ ହୃଦ ଅଗଣା ପରେ",
     "sourceLanguage": "",
     "roman": "Jhariba tumara kṛpāra baraṣā mo hṛda agaṇā pare",
-    "english": "{3:The rain }{1:of your }{2:grace }{0:will fall }{7:upon }{6:the courtyard }{4:of my }{5:heart.}",
+    "english": "{3:the rain }{1:of your }{2:grace }{0:will pour down }{7:on }{6:the courtyard }{4:of my }{5:heart.}",
     "words": [
       {
         "roman": "Jhariba",
-        "gloss": "will shower / will pour down",
+        "gloss": "will pour down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,13 +232,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpāra",
-        "gloss": "of grace / of mercy",
+        "gloss": "of grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baraṣā",
-        "gloss": "rain / downpour",
+        "gloss": "rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pare",
-        "gloss": "upon / over",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -323,11 +323,11 @@ window.SONG_LINES = {
     "source": "ନିତି ସକାଳରୁ ସଞ୍ଜ ଯାଏଁ ମୁଁ ଯେ ଖୋଲି ରଖିଥାଏ କୁଡ଼ିଆର ଦ୍ୱାର",
     "sourceLanguage": "",
     "roman": "Niti sakāḷaru sañja jāē̃ mũ je kholi rakhithāē kuṛiāra dvāra",
-    "english": "{0:Daily, }{1:from morning }{3:until }{2:evening, }{4,5:I }{7:keep }{9:the door }{8:of the hut }{6:open,}",
+    "english": "{0:Day after day, }{1:from morning }{3:until }{2:dusk, }{4,5:I }{7:keep }{9:the door }{8:of my hut }{6:open,}",
     "words": [
       {
         "roman": "Niti",
-        "gloss": "daily / constantly",
+        "gloss": "daily",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -339,13 +339,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sañja",
-        "gloss": "evening",
+        "gloss": "dusk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāē̃",
-        "gloss": "until / up to",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -357,19 +357,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "je",
-        "gloss": "indeed / [relational/emphatic particle]",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kholi",
-        "gloss": "having opened",
+        "gloss": "open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhithāē",
-        "gloss": "keep / keep stationed",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -454,29 +454,29 @@ window.SONG_LINES = {
     "source": "ତମରି ଅନନ୍ତ ପ୍ରତୀକ୍ଷାରେ ସାଈ",
     "sourceLanguage": "",
     "roman": "Tamari ananta pratīkṣāre sāī",
-    "english": "{1:In endless }{2:waiting }{0:for you alone, }{3:O Sai,}",
+    "english": "{1:in endless }{2:waiting }{0:for you alone, }{3:Sāī.}",
     "words": [
       {
         "roman": "Tamari",
-        "gloss": "in your alone / in waiting only for you",
+        "gloss": "for you alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "endless / boundless",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratīkṣāre",
-        "gloss": "in waiting / in anticipation",
+        "gloss": "in waiting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "O Sai",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -513,29 +513,29 @@ window.SONG_LINES = {
     "source": "କରୁଣା ହେବ କି ବାରେ",
     "sourceLanguage": "",
     "roman": "Karuṇā heba ki bāre",
-    "english": "{2:Will }{0:compassion }{1:be shown }{3:at least once?}",
+    "english": "{2:Will }{0:mercy }{1:come, }{3:just once?}",
     "words": [
       {
         "roman": "Karuṇā",
-        "gloss": "compassion / mercy",
+        "gloss": "mercy; pity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "heba",
-        "gloss": "will occur / will be granted",
+        "gloss": "will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki",
-        "gloss": "[interrogative particle] / will [it]?",
+        "gloss": "question word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāre",
-        "gloss": "just once / at least once",
+        "gloss": "once",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -572,53 +572,53 @@ window.SONG_LINES = {
     "source": "ଚିତା କାଟିଦେଇ ମୁରୁଜ ପକାଇ ଝୋଟି ପାରିଦେଇ ଗୋବର ଲିପାଇ",
     "sourceLanguage": "",
     "roman": "Citā kāṭidei muruja pakāi jhoṭi pāridei gobara lipāi",
-    "english": "{1:Having drawn }{0:patterns on the floor, }{3:scattered }{2:colored powder, }{5:painted }{4:designs in rice paste, }{7:and plastered the floor }{6:with cow dung,}",
+    "english": "{1:I have traced }{0:the floor with patterns, }{3:scattered }{2:colored powder, }{5:laid down }{4:designs in rice paste, }{7:plastered the ground }{6:with cow dung,}",
     "words": [
       {
         "roman": "Citā",
-        "gloss": "decorative floor-patterns / auspicious drawings",
+        "gloss": "auspicious patterns drawn on the floor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭidei",
-        "gloss": "having drawn / having sketched",
+        "gloss": "having drawn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muruja",
-        "gloss": "colored powder / rangoli powder",
+        "gloss": "powder for drawing on the floor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pakāi",
-        "gloss": "having poured / having scattered",
+        "gloss": "having scattered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhoṭi",
-        "gloss": "rice-paste floor art",
+        "gloss": "festive designs painted in rice paste",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāridei",
-        "gloss": "having laid down / having spread",
+        "gloss": "having laid out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gobara",
-        "gloss": "cow dung",
+        "gloss": "cow dung, spread to make the ground clean and holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lipāi",
-        "gloss": "having smeared / having plastered",
+        "gloss": "having plastered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -679,17 +679,17 @@ window.SONG_LINES = {
     "source": "ମନ ସଫା କରି ହୃଦୟ ରଙ୍ଗାଇ",
     "sourceLanguage": "",
     "roman": "Mana saphā kari hṛdaya raṅgāi",
-    "english": "{2:Having }{1:cleansed }{0:my mind }{4:and dyed }{3:my heart,}",
+    "english": "{2:swept }{0:my mind }{1:clean, }{4:dyed }{3:my heart }{4:with color,}",
     "words": [
       {
         "roman": "Mana",
-        "gloss": "mind / inner heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saphā",
-        "gloss": "clean / pure",
+        "gloss": "clean",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -707,7 +707,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅgāi",
-        "gloss": "having dyed / having colored in devotion",
+        "gloss": "having colored",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -750,23 +750,23 @@ window.SONG_LINES = {
     "source": "ଚାହିଁ ରହିଛି ଅଧୀରେ",
     "sourceLanguage": "",
     "roman": "Cāhī̃ rahichi adhīre",
-    "english": "{0,1:I keep gazing }{2:restlessly.}",
+    "english": "{0:and I watch }{1:and watch, }{2:restless.}",
     "words": [
       {
         "roman": "Cāhī̃",
-        "gloss": "having gazed / looking",
+        "gloss": "looking out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahichi",
-        "gloss": "I remain / I have continued",
+        "gloss": "keep on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhīre",
-        "gloss": "restlessly / with yearning impatience",
+        "gloss": "restlessly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -797,17 +797,17 @@ window.SONG_LINES = {
     "source": "ଲୋଡ଼େନା କିଛି ମୁଁ ତୁମ ଛଡ଼ା ସାଈ ଧନ ବା ଦରବ ସିଦ୍ଧି ବା ମୁକତି",
     "sourceLanguage": "",
     "roman": "Loṛenā kichi mũ tuma chaṛā sāī dhana bā daraba siddhi bā mukati",
-    "english": "{2:I }{0:seek }{1:nothing }{3,4:besides you, }{5:O Sai—}{6:wealth }{7:or }{8:possessions, }{9:spiritual powers }{10:or }{11:liberation.}",
+    "english": "{2:I }{0:want }{1:nothing }{4:but }{3:you, }{5:Sāī, }{6:not wealth }{7:or }{8:goods, }{9:not powers }{10:or }{11:liberation.}",
     "words": [
       {
         "roman": "Loṛenā",
-        "gloss": "I do not seek / I do not desire",
+        "gloss": "do not want",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kichi",
-        "gloss": "anything / nothing",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -825,13 +825,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chaṛā",
-        "gloss": "apart from / except",
+        "gloss": "except",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "O Sai",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -849,13 +849,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daraba",
-        "gloss": "material goods / possessions",
+        "gloss": "goods; property",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual attainments / occult power",
+        "gloss": "supernatural powers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukati",
-        "gloss": "liberation / release",
+        "gloss": "liberation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -952,7 +952,7 @@ window.SONG_LINES = {
     "source": "ମୋ ପ୍ରାଣ ଖୋଜଇ ଚରଣ ତୁମର",
     "sourceLanguage": "",
     "roman": "Mo prāṇa khojai caraṇa tumara",
-    "english": "{0:My }{1:life-breath }{2:seeks }{4:your }{3:feet,}",
+    "english": "{0:My }{1:very life }{2:goes searching for }{4:your }{3:feet;}",
     "words": [
       {
         "roman": "Mo",
@@ -962,19 +962,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇa",
-        "gloss": "life-breath / soul / vital spirit",
+        "gloss": "life; breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khojai",
-        "gloss": "searches for / seeks",
+        "gloss": "searches for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇa",
-        "gloss": "feet / holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1023,11 +1023,11 @@ window.SONG_LINES = {
     "source": "ଗତି ମୋର ତୁମ ଠାରେ",
     "sourceLanguage": "",
     "roman": "Gati mora tuma ṭhāre",
-    "english": "{1:My }{0:refuge }{2,3:is in you.}",
+    "english": "{1:my }{0:refuge }{2,3:is with you.}",
     "words": [
       {
         "roman": "Gati",
-        "gloss": "refuge / destination / ultimate goal",
+        "gloss": "refuge; the place one is bound for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1045,7 +1045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhāre",
-        "gloss": "in / with / at",
+        "gloss": "with; at",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1082,17 +1082,17 @@ window.SONG_LINES = {
     "source": "ଆସିବ କି ମୋର ଦ୍ୱାରେ",
     "sourceLanguage": "",
     "roman": "Āsiba ki mora dvāre",
-    "english": "{0,1:Will you come }{2,3:to my door?}",
+    "english": "{0,1:Will you come }{2:to my }{3:door?}",
     "words": [
       {
         "roman": "Āsiba",
-        "gloss": "will [you] come",
+        "gloss": "you will come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki",
-        "gloss": "[interrogative particle] / will you?",
+        "gloss": "question word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvāre",
-        "gloss": "at [my] door / to [my] doorstep",
+        "gloss": "to the door",
         "concept_key": "",
         "preserve_in_english": false
       }

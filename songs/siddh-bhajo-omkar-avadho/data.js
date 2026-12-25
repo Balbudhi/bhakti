@@ -49,17 +49,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siddha bhajo",
-    "english": "{1:Meditate on}{0: the Siddha,}",
+    "english": "{1:Sing to }{0:the Perfect One,}",
     "words": [
       {
         "roman": "siddha",
-        "gloss": "perfected master; adept",
+        "gloss": "perfect, accomplished",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajo",
-        "gloss": "worship; meditate upon",
+        "gloss": "worship in song",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -96,29 +96,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siddha bhajo oṅkāra avadho",
-    "english": "{1:Meditate on}{0: the Siddha}{2: and Omkara,}{3: O Avadhuta}",
+    "english": "{1:sing to }{0:the Perfect One, }{2:to Oṃ, }{3:O avadhūta,}",
     "words": [
       {
         "roman": "siddha",
-        "gloss": "perfected master; adept",
+        "gloss": "perfect, accomplished",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajo",
-        "gloss": "worship; meditate upon",
+        "gloss": "worship in song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṅkāra",
-        "gloss": "the sacred syllable Om; primal resonance",
+        "gloss": "the sacred syllable Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avadho",
-        "gloss": "O renunciant; O Avadhuta",
+        "gloss": "one who has shaken off the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -137,11 +137,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avadho",
-    "english": "{0:O Avadhuta}",
+    "english": "{0:O avadhūta,}",
     "words": [
       {
         "roman": "avadho",
-        "gloss": "O renunciant; O Avadhuta",
+        "gloss": "one who has shaken off the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -166,17 +166,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṅkāra avadho",
-    "english": "{0:Omkara,}{1: O Avadhuta}",
+    "english": "{0:to Oṃ, }{1:O avadhūta.}",
     "words": [
       {
         "roman": "oṅkāra",
-        "gloss": "the sacred syllable Om; primal resonance",
+        "gloss": "the sacred syllable Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avadho",
-        "gloss": "O renunciant; O Avadhuta",
+        "gloss": "one who has shaken off the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -219,35 +219,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāyā mañjana sāra jī ho",
-    "english": "{1:Cleansing}{0: the body}{2: is the essence,}{3,4: O revered one}",
+    "english": "{1:Scouring }{0:the body }{2:is the heart of it, }{3:friend, }{4:oh,}",
     "words": [
       {
         "roman": "kāyā",
-        "gloss": "body; bodily vessel",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mañjana",
-        "gloss": "cleansing; purifying; scouring",
+        "gloss": "scouring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāra",
-        "gloss": "essential; core essence",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful, loving word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "vocative / emphatic discourse particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -296,41 +296,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāyā mañjana sāra jī sāra jī",
-    "english": "{1:Cleansing}{0: the body}{2: is the essence,}{3: revered one,}{4: the essence,}{5: revered one}",
+    "english": "{1:scouring }{0:the body }{2:is the heart of it, }{3:friend, }{4:the heart of it, }{5:friend.}",
     "words": [
       {
         "roman": "kāyā",
-        "gloss": "body; bodily vessel",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mañjana",
-        "gloss": "cleansing; purifying; scouring",
+        "gloss": "scouring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāra",
-        "gloss": "essential; core essence",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful, loving word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāra",
-        "gloss": "essential; core essence",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful, loving word",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -379,41 +379,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śikhara bhītara nāda bāje nāda bāje",
-    "english": "{1:Inside}{0: the summit,}{2: the unstruck sound}{3: resounds,}{4: the unstruck sound}{5: resounds}",
+    "english": "{1:Inside }{0:the summit }{2:the sound }{3:is ringing, }{4:the sound }{5:is ringing,}",
     "words": [
       {
         "roman": "śikhara",
-        "gloss": "summit; cranial apex",
+        "gloss": "summit; here the crown of the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhītara",
-        "gloss": "inside; within",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāda",
-        "gloss": "unstruck sound; mystic resonance",
+        "gloss": "the inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "resounds; plays",
+        "gloss": "rings, plays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāda",
-        "gloss": "unstruck sound; mystic resonance",
+        "gloss": "the inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "resounds; plays",
+        "gloss": "rings, plays",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -474,53 +474,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śikhara bhītara nāda bāje nāda bāje nāda bāje",
-    "english": "{1:Inside}{0: the summit,}{2: the unstruck sound}{3: resounds,}{4: the unstruck sound}{5: resounds,}{6: the unstruck sound}{7: resounds}",
+    "english": "{1:inside }{0:the summit }{2:the sound }{3:is ringing, }{4:the sound }{5:is ringing, }{6:the sound }{7:is ringing.}",
     "words": [
       {
         "roman": "śikhara",
-        "gloss": "summit; cranial apex",
+        "gloss": "summit; here the crown of the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhītara",
-        "gloss": "inside; within",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāda",
-        "gloss": "unstruck sound; mystic resonance",
+        "gloss": "the inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "resounds; plays",
+        "gloss": "rings, plays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāda",
-        "gloss": "unstruck sound; mystic resonance",
+        "gloss": "the inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "resounds; plays",
+        "gloss": "rings, plays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāda",
-        "gloss": "unstruck sound; mystic resonance",
+        "gloss": "the inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "resounds; plays",
+        "gloss": "rings, plays",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -557,11 +557,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātmā dina raina sādhe",
-    "english": "{1:Day}{2: and night,}{3: one disciplines}{0: the self}",
+    "english": "{1:Day }{2:and night }{0:the soul }{3:is at its practice;}",
     "words": [
       {
         "roman": "ātmā",
-        "gloss": "self; soul",
+        "gloss": "soul, self",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -579,7 +579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sādhe",
-        "gloss": "disciplines; cultivates; refines",
+        "gloss": "practises, masters",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -628,11 +628,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāda suna suna lāgī ḍorī re",
-    "english": "{0,1,2:As one hears the sound again and again,}{4: the cord}{3,5: takes hold.}",
+    "english": "{1:hearing }{0:the sound, }{2:hearing it, }{4:the thread }{3:has caught, }{5:oh.}",
     "words": [
       {
         "roman": "nāda",
-        "gloss": "sound; inner resonance",
+        "gloss": "the inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -644,25 +644,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "suna",
-        "gloss": "hearing repeatedly",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāgī",
-        "gloss": "takes hold; becomes attached",
+        "gloss": "caught, attached",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍorī",
-        "gloss": "cord; thread",
+        "gloss": "thread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "vocative or discourse particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -711,11 +711,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātmā dina raina baurī baurī baurī",
-    "english": "{1:Day}{2: and night,}{0: the soul}{3: is crazed—}{4:crazed,}{5: crazed.}",
+    "english": "{1:Day }{2:and night }{0:the soul }{3:is mad, }{4:mad, }{5:mad.}",
     "words": [
       {
         "roman": "ātmā",
-        "gloss": "self; soul",
+        "gloss": "soul, self",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -733,19 +733,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "baurī",
-        "gloss": "crazed; maddened",
+        "gloss": "mad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baurī",
-        "gloss": "crazed; maddened",
+        "gloss": "mad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baurī",
-        "gloss": "crazed; maddened",
+        "gloss": "mad",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -776,23 +776,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṭho re haṁsā",
-    "english": "{0:Arise,}{1: O}{2: swan,}",
+    "english": "{0:Rise, }{1:O }{2:swan,}",
     "words": [
       {
         "roman": "uṭho",
-        "gloss": "arise; awaken",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁsā",
-        "gloss": "swan; soul; vital breath",
+        "gloss": "swan; the soul",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "piyo re pānī triveṇī ke ghāṭa jī ghāṭa jī",
-    "english": "{0,1:Drink}{2: the water}{3,4: at Triveni’s}{5,6: revered ghat}{7,8:—the revered ghat.}",
+    "english": "{0,1:drink }{2:the water }{5,6:at the landing }{3,4:of the three rivers, }{7,8:at the landing.}",
     "words": [
       {
         "roman": "piyo",
@@ -869,19 +869,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pānī",
-        "gloss": "water; nectar of immortality",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "triveṇī",
-        "gloss": "three-stream confluence (Ida, Pingala, Sushumna)",
+        "gloss": "meeting of three rivers; here the three channels of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -893,25 +893,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghāṭa",
-        "gloss": "landing place; riverbank steps",
+        "gloss": "landing steps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāṭa",
-        "gloss": "landing place; riverbank steps",
+        "gloss": "landing steps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful word",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -942,23 +942,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañca jāne niraṅkārā",
-    "english": "{2:The Formless One}{1: knows}{0: the five.}",
+    "english": "{2:The Formless }{1:knows }{0:the five,}",
     "words": [
       {
         "roman": "pañca",
-        "gloss": "the five (elements / senses / inner senses)",
+        "gloss": "the five; the senses or the elements",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "knows; realizes; discerns",
+        "gloss": "knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the Formless One; attributeless absolute",
+        "gloss": "the formless one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1001,35 +1001,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañca jāne niraṅkārā niraṅkārā niraṅkārā",
-    "english": "{2:The Formless One}{1: knows}{0: the five—}{3:Formless One,}{4: Formless One.}",
+    "english": "{2:the Formless }{1:knows }{0:the five, }{3:the Formless, }{4:the Formless.}",
     "words": [
       {
         "roman": "pañca",
-        "gloss": "the five (elements / senses / inner senses)",
+        "gloss": "the five; the senses or the elements",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "knows; realizes; discerns",
+        "gloss": "knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the Formless One; attributeless absolute",
+        "gloss": "the formless one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the Formless One; attributeless absolute",
+        "gloss": "the formless one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the Formless One; attributeless absolute",
+        "gloss": "the formless one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1078,41 +1078,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇa kauṇa caraṇa dhārā caraṇa dhārā",
-    "english": "{0,1:At whose feet}{2,3: were feet placed—}{4:feet }{5:placed?}",
+    "english": "{1:Whose }{0:feet, }{2:whose feet }{3:does he hold, }{4:whose feet }{5:does he hold?}",
     "words": [
       {
         "roman": "caraṇa",
-        "gloss": "feet; steps",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kauṇa",
-        "gloss": "which; whose; what",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇa",
-        "gloss": "feet; steps",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "placed; held; stream/path",
+        "gloss": "held",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇa",
-        "gloss": "feet; steps",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "placed; held; stream/path",
+        "gloss": "held",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1155,7 +1155,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mana auguna ko eka dvārā",
-    "english": "{0:The mind}{3: is one}{4: gateway}{2: of }{1:vice;}",
+    "english": "{0:The mind }{3:is the one }{4:door }{2:to }{1:every fault;}",
     "words": [
       {
         "roman": "mana",
@@ -1165,25 +1165,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "auguna",
-        "gloss": "fault; vice; moral defect",
+        "gloss": "fault, vice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of; relating to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "one; single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārā",
-        "gloss": "door; gateway",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1226,35 +1226,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo bhaje so oṅkārā oṁ",
-    "english": "{0:Whoever}{1: meditates,}{2: that one}{3: is Omkara,}{4: Om}",
+    "english": "{0:whoever }{1:sings in worship, }{2:he }{3:is Oṃkāra, }{4:Oṃ.}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "whoever; that which",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaje",
-        "gloss": "worships; meditates upon; chants",
+        "gloss": "worships in song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that very one; they",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṅkārā",
-        "gloss": "the sacred syllable Om; primal sound",
+        "gloss": "the sacred syllable Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṁ",
-        "gloss": "Om (primal sacred syllable)",
+        "gloss": "Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1297,7 +1297,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mana auguna ko eka dvārā",
-    "english": "{0:The mind}{3: is one}{4: gateway}{2: of }{1:vice.}",
+    "english": "{0:The mind }{3:is the one }{4:door }{2:to }{1:every fault;}",
     "words": [
       {
         "roman": "mana",
@@ -1307,25 +1307,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "auguna",
-        "gloss": "fault; vice; moral defect",
+        "gloss": "fault, vice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of; relating to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "one; single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārā",
-        "gloss": "door; gateway",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1410,23 +1410,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haṁsā re haṁsā piyo re pānī triveṇī ke ghāṭa jī ghāṭa jī",
-    "english": "{1:O }{0:swan,}{2: swan—}{3,4:drink}{5: the water}{6,7: at Triveni’s}{8,9: revered ghat}{10,11:—the revered ghat.}",
+    "english": "{0:Swan, }{1:O }{2:swan, }{3,4:drink }{5:the water }{8,9:at the landing }{6,7:of the three rivers, }{10,11:at the landing.}",
     "words": [
       {
         "roman": "haṁsā",
-        "gloss": "swan; soul; vital breath",
+        "gloss": "swan; the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁsā",
-        "gloss": "swan; soul; vital breath",
+        "gloss": "swan; the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1438,19 +1438,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pānī",
-        "gloss": "water; nectar of immortality",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "triveṇī",
-        "gloss": "three-stream confluence (Ida, Pingala, Sushumna)",
+        "gloss": "meeting of three rivers; here the three channels of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1462,25 +1462,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghāṭa",
-        "gloss": "landing place; riverbank steps",
+        "gloss": "landing steps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāṭa",
-        "gloss": "landing place; riverbank steps",
+        "gloss": "landing steps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful word",
         "concept_key": "",
         "preserve_in_english": false
       }

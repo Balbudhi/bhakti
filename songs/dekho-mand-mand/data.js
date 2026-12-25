@@ -101,7 +101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dēkhō mand mand muskāē rē sāī̃ mērō śiraḍī mē̃",
-    "english": "{0:Look, }{6:my }{5:Sai }{3:smiles }{1:softly }{2:and gently, }{4:oh, }{8:in }{7:Shirdi!}",
+    "english": "{0:Look, }{1:softly, }{2:so softly }{6:my }{5:Sāī }{3:smiles, }{4:oh, }{8:in }{7:Śirḍī!}",
     "words": [
       {
         "roman": "dēkhō",
@@ -111,13 +111,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mand",
-        "gloss": "gentle",
+        "gloss": "softly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mand",
-        "gloss": "gentle",
+        "gloss": "softly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -196,11 +196,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiraḍī mē̃ dēkhō śiraḍī mē̃",
-    "english": "{1:In }{0:Shirdi, }{2:look, }{4:in }{3:Shirdi!}",
+    "english": "{1:In }{0:Śirḍī, }{2:look, }{4:in }{3:Śirḍī!}",
     "words": [
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -218,7 +218,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -273,7 +273,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ kē sar par mukuṭ virājē",
-    "english": "{3:Upon }{0,1:Sai's }{2:head, }{4:a crown }{5:sits splendidly,}",
+    "english": "{3:On }{0,1:Sāī’s }{2:head }{4:a crown }{5:sits in splendor,}",
     "words": [
       {
         "roman": "sāī̃",
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "virājē",
-        "gloss": "sits splendidly",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,11 +356,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bābā kē sar par mukuṭ virājē",
-    "english": "{3:Upon }{0,1:Baba's }{2:head, }{4:a crown }{5:sits splendidly,}",
+    "english": "{3:on }{0,1:Bābā’s }{2:head }{4:a crown }{5:sits in splendor;}",
     "words": [
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "virājē",
-        "gloss": "sits splendidly",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -457,7 +457,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candan kā tilak lagāē rē sāī̃ mērō śiraḍī mē̃",
-    "english": "{6:My }{5:Sai }{3:wears }{0:a sandalwood }{1,2:forehead mark, }{4:oh, }{8:in }{7:Shirdi!}",
+    "english": "{6:my }{5:Sāī }{3:wears }{1,2:a mark }{0:of sandalwood, }{4:oh, }{8:in }{7:Śirḍī!}",
     "words": [
       {
         "roman": "candan",
@@ -473,13 +473,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tilak",
-        "gloss": "sacred forehead mark",
+        "gloss": "mark on the brow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāē",
-        "gloss": "applies",
+        "gloss": "puts on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -503,7 +503,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -546,11 +546,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvārakāmāī kē āṅgan mē̃",
-    "english": "{3:In }{2:the courtyard }{1:of }{0:Dwarakamayi,}",
+    "english": "{3:In }{2:the courtyard }{1:of }{0:Dvārakāmāī}",
     "words": [
       {
         "roman": "dvārakāmāī",
-        "gloss": "the mosque in Śirḍī where Sāī Bābā lived",
+        "gloss": "Mother Dvārakā; Sāī Bābā’s name for the mosque he lived in; Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -635,7 +635,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pānī sē dīp jalāē rē sāī̃ mērō śiraḍī mē̃",
-    "english": "{6:My }{5:Sai }{3:lights }{2:lamps }{1:with }{0:water, }{4:oh, }{8:in }{7:Shirdi!}",
+    "english": "{6:my }{5:Sāī }{3:lights }{2:lamps }{1:with }{0:water, }{4:oh, }{8:in }{7:Śirḍī!}",
     "words": [
       {
         "roman": "pānī",
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīp",
-        "gloss": "lamp",
+        "gloss": "lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -730,11 +730,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man kī murādē̃ pūrī karatā",
-    "english": "{3,4:He fulfills }{2:the wishes }{1:of the }{0:mind,}",
+    "english": "{4:He makes }{0,1:the heart’s }{2:longings }{3:come true,}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -746,7 +746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murādē̃",
-        "gloss": "wishes",
+        "gloss": "longings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,17 +819,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bigaṛī sabkī banāē rē sāī̃ mērō śiraḍī mē̃",
-    "english": "{2:He sets right }{1:everyone’s }{0:troubled affairs, }{3:oh, }{5:my }{4:Sai }{7:in }{6:Shirdi!}",
+    "english": "{2:he mends }{1:for everyone }{0:what has gone wrong, }{3:oh, }{5:my }{4:Sāī }{7:in }{6:Śirḍī!}",
     "words": [
       {
         "roman": "bigaṛī",
-        "gloss": "spoiled circumstances",
+        "gloss": "what has gone wrong",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabkī",
-        "gloss": "everyone's",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -908,17 +908,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru sāīnāth mahārāj kī jay",
-    "english": "{4:Victory }{3:to }{0:True Guru }{1:Sainath }{2:Maharaj!}",
+    "english": "{4:Victory }{3:to }{0:the true Guru, }{1:Sāīnātha }{2:Mahārāja!}",
     "words": [
       {
         "roman": "sadguru",
-        "gloss": "true guru",
+        "gloss": "true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnāth",
-        "gloss": "master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Lord Sāī; protecting master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

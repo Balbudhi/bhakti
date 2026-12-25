@@ -57,7 +57,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "re malhārī",
-    "english": "{0:O} {1:Malhārī}!",
+    "english": "{0:O}{1: Malhārī!}",
     "words": [
       {
         "roman": "re",
@@ -95,7 +95,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mhāḷasāpatī re malhārī",
-    "english": "{0:Mhāḷasāpatī}, {1:O} {2:Malhārī}!",
+    "english": "{0:Mhāḷasāpatī,}{1: O}{2: Malhārī!}",
     "words": [
       {
         "roman": "mhāḷasāpatī",
@@ -125,7 +125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mhāḷasāpatī",
-    "english": "{0:Mhāḷasāpatī}!",
+    "english": "{0:Mhāḷasāpatī!}",
     "words": [
       {
         "roman": "mhāḷasāpatī",
@@ -171,11 +171,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māgen mī tujhī vārī devā",
-    "english": "{1:I} {0:shall beg for} {3:alms} {2:in your name}, {4:O God}.",
+    "english": "{1:I}{0: will go begging}{2: in your name}{3: for alms,}{4: God.}",
     "words": [
       {
         "roman": "māgen",
-        "gloss": "shall beg for; first-person promise"
+        "gloss": "I will beg for"
       },
       {
         "roman": "mī",
@@ -183,7 +183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tujhī",
-        "gloss": "your; here in your name"
+        "gloss": "your; in your name"
       },
       {
         "roman": "vārī",
@@ -221,7 +221,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā māgen ho",
-    "english": "{0:O God}, {2:indeed}, {1:I shall beg}.",
+    "english": "{0:God,}{2: yes,}{1: I will go begging.}",
     "words": [
       {
         "roman": "devā",
@@ -229,11 +229,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "māgen",
-        "gloss": "shall beg for; first-person promise"
+        "gloss": "I will beg for"
       },
       {
         "roman": "ho",
-        "gloss": "emphatic call; yes, indeed"
+        "gloss": "yes"
       }
     ],
     "nameTable": false,
@@ -281,7 +281,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā māgen mī tujhī vārī devā",
-    "english": "{0:O God}, {2:I} {1:shall beg for} {4:alms} {3:in your name}, {5:O God}.",
+    "english": "{0:God,}{2: I}{1: will go begging}{3: in your name}{4: for alms,}{5: God.}",
     "words": [
       {
         "roman": "devā",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māgen",
-        "gloss": "shall beg for; first-person promise"
+        "gloss": "I will beg for"
       },
       {
         "roman": "mī",
@@ -297,7 +297,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tujhī",
-        "gloss": "your; here in your name"
+        "gloss": "your; in your name"
       },
       {
         "roman": "vārī",
@@ -341,11 +341,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dehaci he koṭūṃbā karunī",
-    "english": "{3:Making} {1:this} {0:very body} {2:a begging bowl},",
+    "english": "{3:I make}{1: this}{0: body itself}{2: my begging bowl,}",
     "words": [
       {
         "roman": "dehaci",
-        "gloss": "the body itself; ci emphasizes this very body"
+        "gloss": "the body itself"
       },
       {
         "roman": "he",
@@ -399,11 +399,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ajapā jap karī pherī devā",
-    "english": "{2,3:I make my rounds} {0,1:with unuttered repetition}, {4:O God}.",
+    "english": "{0:and with the unspoken}{1: chant}{2: I make}{3: my rounds,}{4: God.}",
     "words": [
       {
         "roman": "ajapā",
-        "gloss": "unuttered; repeated spontaneously without spoken recitation"
+        "gloss": "unspoken; the prayer that repeats itself with the breath"
       },
       {
         "roman": "jap",
@@ -411,11 +411,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "karī",
-        "gloss": "perform; do, within the speaker’s vow"
+        "gloss": "make, do"
       },
       {
         "roman": "pherī",
-        "gloss": "a round; circuit while begging"
+        "gloss": "a beggar’s round"
       },
       {
         "roman": "devā",
@@ -455,15 +455,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "moḍoni vāsanā cūrṇa haridrā",
-    "english": "{0:Grinding} {1:desires} {2:into} {3:turmeric} {2:powder},",
+    "english": "{0:I grind}{1: my desires}{2: to powder,}{3: to turmeric,}",
     "words": [
       {
         "roman": "moḍoni",
-        "gloss": "breaking; having broken"
+        "gloss": "crushing"
       },
       {
         "roman": "vāsanā",
-        "gloss": "desires; habitual impulses"
+        "gloss": "desires, old habits of wanting"
       },
       {
         "roman": "cūrṇa",
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haridrā",
-        "gloss": "turmeric"
+        "gloss": "turmeric, thrown on Khaṇḍobā in worship"
       }
     ],
     "nameTable": false,
@@ -507,7 +507,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "preme phekīn tujavarī devā",
-    "english": "{1:I shall scatter it} {2:upon you} {0:with love}, {3:O God}.",
+    "english": "{0:and with love}{1: I throw it}{2: over you,}{3: God.}",
     "words": [
       {
         "roman": "preme",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phekīn",
-        "gloss": "I shall scatter; cast"
+        "gloss": "I will throw"
       },
       {
         "roman": "tujavarī",
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā preme phekīn tujavarī devā",
-    "english": "{0:O God}, {2:I shall scatter it} {3:upon you} {1:with love}, {4:O God}.",
+    "english": "{0:God,}{1: with love}{2: I throw it}{3: over you,}{4: God.}",
     "words": [
       {
         "roman": "devā",
@@ -577,7 +577,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phekīn",
-        "gloss": "I shall scatter; cast"
+        "gloss": "I will throw"
       },
       {
         "roman": "tujavarī",
@@ -621,7 +621,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṇik mhaṇe houniyā śvān",
-    "english": "{0:Māṇik} {1:says}, “{2:Becoming} {3:a dog},",
+    "english": "{0:Māṇik}{1: says:}{2: I will become}{3: a dog}",
     "words": [
       {
         "roman": "māṇik",
@@ -673,11 +673,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paḍen tujhe mahādvārī devā",
-    "english": "{0:I shall lie} {2:at} {1:your} {2:great gateway}, {3:O God}.”",
+    "english": "{0:and lie}{1: at your}{2: great gate,}{3: God.}",
     "words": [
       {
         "roman": "paḍen",
-        "gloss": "I shall lie; remain prostrate"
+        "gloss": "I will lie"
       },
       {
         "roman": "tujhe",
@@ -731,7 +731,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā paḍen tujhe mahādvārī devā",
-    "english": "{0:O God}, {1:I shall lie} {3:at} {2:your} {3:great gateway}, {4:O God}.”",
+    "english": "{0:God,}{1: I will lie}{2: at your}{3: great gate,}{4: God.}",
     "words": [
       {
         "roman": "devā",
@@ -739,7 +739,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paḍen",
-        "gloss": "I shall lie; remain prostrate"
+        "gloss": "I will lie"
       },
       {
         "roman": "tujhe",
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā māgen",
-    "english": "{0:O God}, {1:I shall beg}.",
+    "english": "{0:God,}{1: I will go begging.}",
     "words": [
       {
         "roman": "devā",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māgen",
-        "gloss": "shall beg for; first-person promise"
+        "gloss": "I will beg for"
       }
     ],
     "nameTable": false,
@@ -1011,7 +1011,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.0,
+    "start": 0,
     "end": 6.589
   },
   {

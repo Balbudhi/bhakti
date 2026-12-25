@@ -83,11 +83,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jhare tuma krupā ghana pulakita mo parāṇa",
-    "english": "{1,2,3:Your dense cloud of grace}{0: showers down, }{5,6:my life-breath}{4: is thrilled.}",
+    "english": "{1,2,3:Your cloud of grace }{0:pours down, }{5,6:my very life }{4:thrills;}",
     "words": [
       {
         "roman": "Jhare",
-        "gloss": "showers; streams down",
+        "gloss": "pours down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -99,19 +99,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "krupā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense cloud; dense",
+        "gloss": "dense cloud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pulakita",
-        "gloss": "thrilled; filled with ecstatic joy",
+        "gloss": "thrilled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -123,7 +123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāṇa",
-        "gloss": "soul; life-breath",
+        "gloss": "life, breath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -155,29 +155,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nayanaru bahe luha dhāra",
-    "english": "{0:From my eyes}{1: flows }{2,3:a stream of tears.}",
+    "english": "{0:from my eyes }{1:flows }{2,3:a stream of tears.}",
     "words": [
       {
         "roman": "Nayanaru",
-        "gloss": "from [my] eyes",
+        "gloss": "from the eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahe",
-        "gloss": "flows; streams",
+        "gloss": "flows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "luha",
-        "gloss": "tear; tears",
+        "gloss": "tears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāra",
-        "gloss": "stream; torrent",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -226,41 +226,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karuṇā bigraha sāī krupā kalpataru chhāī",
-    "english": "{2:O Sai, }{0,1:embodiment of compassion, }{3,4,5:shade of the wish-fulfilling tree of grace,}",
+    "english": "{2:O Sāī, }{0,1:compassion in living form, }{5:shade of }{3,4:the wishing-tree of grace,}",
     "words": [
       {
         "roman": "Karuṇā",
-        "gloss": "compassion; tender mercy",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bigraha",
-        "gloss": "embodiment; form",
+        "gloss": "living form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krupā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalpataru",
-        "gloss": "wish-fulfilling tree",
+        "gloss": "wish-granting tree",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhāī",
-        "gloss": "shade; sheltering shadow",
+        "gloss": "shade",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -297,7 +297,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume mora jībana ādhāra",
-    "english": "{0:You} are {3:the support}{1: of my }{2:life.}",
+    "english": "{0:you are }{3:what holds up }{1:my }{2:life.}",
     "words": [
       {
         "roman": "Tume",
@@ -313,13 +313,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jībana",
-        "gloss": "life; life's",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhāra",
-        "gloss": "support; foundation; vessel",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -374,29 +374,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jebe gyāna helā mora tume saguṇa sākāra",
-    "english": "{0:When }{1:realization }{2,3:dawned in me }{4:that you }{5:are endowed with attributes }{6:and manifest form,}",
+    "english": "{0:When }{1:the knowledge }{2,3:dawned in me }{4:that you }{5:have qualities }{6:and a form,}",
     "words": [
       {
         "roman": "Jebe",
-        "gloss": "when; since",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gyāna",
-        "gloss": "knowledge; realization",
+        "gloss": "knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "helā",
-        "gloss": "occurred; arose",
+        "gloss": "arose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mora",
-        "gloss": "to me; my",
+        "gloss": "mine, in me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,13 +408,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saguṇa",
-        "gloss": "endowed with attributes; qualified",
+        "gloss": "having qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākāra",
-        "gloss": "having manifest form; embodied",
+        "gloss": "having a form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -445,23 +445,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhābagrāhī krupā abatāra",
-    "english": "{0:Receiver of devotional feeling, }{1,2:incarnation of mercy,}",
+    "english": "{0:you who feel what the heart feels, }{1,2:mercy come down to earth,}",
     "words": [
       {
         "roman": "Bhābagrāhī",
-        "gloss": "appreciator of inner devotion; one who perceives heart-intent",
+        "gloss": "one who receives the heart’s feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krupā",
-        "gloss": "grace; mercy",
+        "gloss": "mercy, grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abatāra",
-        "gloss": "incarnation; embodied descent",
+        "gloss": "divine descent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -516,23 +516,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saṁsāra lāgenā bhala tumaku jhure mo mana",
-    "english": "{0:Worldly life }{1,2:does not please me; }{5:my }{6:heart }{4:pines }{3:for you,}",
+    "english": "{0:this world }{1,2:does not please me; }{5:my }{6:heart }{4:pines }{3:for you,}",
     "words": [
       {
         "roman": "Saṁsāra",
-        "gloss": "worldly life; the world and its concerns",
+        "gloss": "worldly life",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "lāgenā",
-        "gloss": "does not feel; does not seem",
+        "gloss": "does not seem",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhala",
-        "gloss": "good; pleasing",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,7 +544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhure",
-        "gloss": "pines; yearns with tears",
+        "gloss": "pines, weeps with longing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -593,11 +593,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jībana mo byākula adhīra",
-    "english": "{1:my }{0:whole being }{2:yearns }{3:restlessly.}",
+    "english": "{1:my }{0:whole life }{2:aches, }{3:restless.}",
     "words": [
       {
         "roman": "Jībana",
-        "gloss": "life; existence",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -609,13 +609,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "byākula",
-        "gloss": "yearning; distressed with longing",
+        "gloss": "aching with longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhīra",
-        "gloss": "restless; impatient",
+        "gloss": "restless",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -664,29 +664,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūjā pāṭha chhāṛidei tumaku muṁ khojuthāi",
-    "english": "{2:Setting aside }{0:ritual worship }{1:and recitation, }{4:I }{5:keep searching }{3:for you,}",
+    "english": "{2:Leaving }{0:worship }{1:and scripture, }{4:I }{5:keep searching }{3:for you,}",
     "words": [
       {
         "roman": "Pūjā",
-        "gloss": "ritual worship; ceremonial offering",
+        "gloss": "ritual worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāṭha",
-        "gloss": "scriptural recitation; chanting",
+        "gloss": "reading of scripture",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhāṛidei",
-        "gloss": "having cast aside; having abandoned",
+        "gloss": "leaving aside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumaku",
-        "gloss": "you; for you",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -698,7 +698,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khojuthāi",
-        "gloss": "keep searching; continually seek",
+        "gloss": "keep searching",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -729,23 +729,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Byākule gopane antare",
-    "english": "{0:with yearning, }{1:secretly, }{2:within.}",
+    "english": "{0:aching, }{1:in secret, }{2:within.}",
     "words": [
       {
         "roman": "Byākule",
-        "gloss": "with yearning; anxiously",
+        "gloss": "with aching longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopane",
-        "gloss": "secretly; in private",
+        "gloss": "in secret",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "antare",
-        "gloss": "inside; within the heart",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -794,7 +794,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume ākāśe byāpichha tume phulare hasuchha",
-    "english": "{0:You }{2:have pervaded }{1:the sky, }{3:you }{5:are smiling }{4:in the flower,}",
+    "english": "{0:You }{2:fill }{1:the sky, }{3:you }{5:smile }{4:in the flower,}",
     "words": [
       {
         "roman": "Tume",
@@ -804,13 +804,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākāśe",
-        "gloss": "in the sky; across space",
+        "gloss": "in the sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "byāpichha",
-        "gloss": "have pervaded; are spread throughout",
+        "gloss": "have spread through",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -822,13 +822,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "phulare",
-        "gloss": "in the flower; through flowers",
+        "gloss": "in the flower",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hasuchha",
-        "gloss": "are smiling; blossom",
+        "gloss": "are smiling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -865,7 +865,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume dibya jyotirmaya ātmāra",
-    "english": "{0:you are }{1:the divine }{2:effulgence }{3:of the soul.}",
+    "english": "{0:you are }{1:the divine }{2:light }{3:of the soul.}",
     "words": [
       {
         "roman": "Tume",
@@ -875,19 +875,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dibya",
-        "gloss": "divine; celestial",
+        "gloss": "divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyotirmaya",
-        "gloss": "effulgent; radiant; full of light",
+        "gloss": "made of light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmāra",
-        "gloss": "of the soul; of the self",
+        "gloss": "of the soul",
         "concept_key": "",
         "preserve_in_english": false
       }

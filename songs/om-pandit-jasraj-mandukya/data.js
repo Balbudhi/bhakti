@@ -163,7 +163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prapañc",
-        "gloss": "the world of appearances; prapañca, joined a + u",
+        "gloss": "the world of appearances; prapañca",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "evamoṅkāraḥ",
-    "english": "{0:Thus Om is}",
+    "english": "{0:Thus Oṃ is}",
     "words": [
       {
         "roman": "evamoṅkāraḥ",
@@ -251,7 +251,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ātm",
-        "gloss": "the Self; ātmā, joined ā + e",
+        "gloss": "the Self; ātmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -269,13 +269,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmanā",
-        "gloss": "through oneself; instrumental",
+        "gloss": "through oneself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "''tmānam",
-        "gloss": "the Self; ātmānam, accusative, joined ā + ā",
+        "gloss": "the Self; ātmānam",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "om",
-    "english": "{0:Om.}",
+    "english": "{0:Oṃ.}",
     "words": [
       {
         "roman": "om",

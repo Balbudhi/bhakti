@@ -118,7 +118,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so daru kehā so gharu kehā",
-    "english": "{2:What sort of }{1:door }{0:is that, }{5:what sort of }{4:house }{3:is that,}",
+    "english": "{2:What kind of }{0,1:door is that, }{5:what kind of }{3,4:house,}",
     "words": [
       {
         "roman": "so",
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so daru kehā so gharu kehā",
-    "english": "{2:What sort of }{1:door }{0:is that, }{5:what sort of }{4:house }{3:is that,}",
+    "english": "{2:What kind of }{0,1:door is that, }{5:what kind of }{3,4:house,}",
     "words": [
       {
         "roman": "so",
@@ -274,7 +274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jitu bahi sarab samāle ॥",
-    "english": "{0:where, }{1:seated, }{3:You care for }{2:all?}",
+    "english": "{0:where }{1:You sit }{3:and care for }{2:all?}",
     "words": [
       {
         "roman": "jitu",
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jitu bahi sarab samāle ॥",
-    "english": "{0:where, }{1:seated, }{3:You care for }{2:all?}",
+    "english": "{0:where }{1:You sit }{3:and care for }{2:all?}",
     "words": [
       {
         "roman": "jitu",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāje nād anek asaṅkhā",
-    "english": "{2:Many, }{3:countless }{1:musical sounds }{0:resound,}",
+    "english": "{2:So many }{1:melodies }{0:sound there, }{3:beyond number,}",
     "words": [
       {
         "roman": "vāje",
@@ -454,7 +454,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāje nād anek asaṅkhā",
-    "english": "{2:Many, }{3:countless }{1:musical sounds }{0:resound,}",
+    "english": "{2:So many }{1:melodies }{0:sound there, }{3:beyond number,}",
     "words": [
       {
         "roman": "vāje",
@@ -502,7 +502,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kete vāvaṇahāre ॥",
-    "english": "{0:so many are }{1:the instrument players.}",
+    "english": "{0:and so many }{1:to play them.}",
     "words": [
       {
         "roman": "kete",
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kete rāg parī siu kahīani",
-    "english": "{0:So many }{1:melodic modes }{4:are named, }{3:along with }{2:their musical consorts,}",
+    "english": "{0:So many }{1:rāgas }{3:with }{2:their consorts }{4:are sung,}",
     "words": [
       {
         "roman": "kete",
@@ -566,13 +566,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāg",
-        "gloss": "melodic modes; rāgas",
+        "gloss": "rāgas; the modes of melody",
         "concept_key": "raga",
         "preserve_in_english": false
       },
       {
         "roman": "parī",
-        "gloss": "musical consorts of the rāgas; rāgiṇīs",
+        "gloss": "fairies; the rāgas’ consorts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -584,7 +584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahīani",
-        "gloss": "are named; are spoken of",
+        "gloss": "are named; are sung",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -628,7 +628,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kete rāg parī siu kahīani",
-    "english": "{0:So many }{1:melodic modes }{4:are named, }{3:along with }{2:their musical consorts,}",
+    "english": "{0:So many }{1:rāgas }{3:with }{2:their consorts }{4:are sung,}",
     "words": [
       {
         "roman": "kete",
@@ -638,13 +638,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāg",
-        "gloss": "melodic modes; rāgas",
+        "gloss": "rāgas; the modes of melody",
         "concept_key": "raga",
         "preserve_in_english": false
       },
       {
         "roman": "parī",
-        "gloss": "musical consorts of the rāgas; rāgiṇīs",
+        "gloss": "fairies; the rāgas’ consorts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -656,7 +656,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahīani",
-        "gloss": "are named; are spoken of",
+        "gloss": "are named; are sung",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -682,7 +682,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kete gāvaṇahāre ॥",
-    "english": "{0:so many are }{1:the singers.}",
+    "english": "{0:and so many }{1:to sing them.}",
     "words": [
       {
         "roman": "kete",
@@ -760,7 +760,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi tuhno pauṇu pāṇī baisantaru gāvai rājā dharamu duāre ॥",
-    "english": "{2:Wind, }{3:water, }{4:and fire }{0:sing }{1:unto You; }{6:King }{7:Dharma }{5:sings }{8:at the door.}",
+    "english": "{2:Wind, }{3:water }{4:and fire }{0:sing }{1:to You; }{6:King }{7:Dharma }{5:sings }{8:at Your door.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -770,13 +770,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuhno",
-        "gloss": "unto You; Your praise",
+        "gloss": "to You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pauṇu",
-        "gloss": "wind; air",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,19 +800,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājā",
-        "gloss": "king; ruler",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharamu",
-        "gloss": "righteousness and justice; judge of deeds; Dharma/Yama",
+        "gloss": "righteousness; judge of our deeds; Dharma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duāre",
-        "gloss": "at the door; at the threshold",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -880,7 +880,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi citu gupatu likhi jāṇahi likhi likhi dharamu vīcāre ॥",
-    "english": "{1:Citra }{2:and Gupta }{0:sing, }{4:knowing }{3:how to record; }{7:Dharma }{8:considers }{5,6:what they write, again and again.}",
+    "english": "{1:Citra }{2:and Gupta }{0:sing, }{4:who know how }{3:to write; }{5:what they write }{6:and write again }{7:Dharma }{8:weighs.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -932,7 +932,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīcāre",
-        "gloss": "deliberates; contemplates; evaluates",
+        "gloss": "weighs; ponders",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -970,7 +970,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "likhi likhi dharamu vīcāre ॥",
-    "english": "{2:Dharma }{3:considers }{0,1:what they write, again and again.}",
+    "english": "{0:What they write }{1:and write again }{2:Dharma }{3:weighs.}",
     "words": [
       {
         "roman": "likhi",
@@ -992,7 +992,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīcāre",
-        "gloss": "deliberates; contemplates; evaluates",
+        "gloss": "weighs; ponders",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1048,7 +1048,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi īsaru baramā devī sohani sadā savāre ॥",
-    "english": "{1:Śiva, }{2:Brahmā, }{3:and the goddesses }{0:sing, }{5:ever }{6:adorned }{4:and radiant.}",
+    "english": "{1:Śiva, }{2:Brahmā }{3:and the Goddess }{0:sing, }{4:radiant, }{5:forever }{6:adorned by You.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1070,7 +1070,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devī",
-        "gloss": "the goddesses",
+        "gloss": "the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1088,7 +1088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "savāre",
-        "gloss": "adorned; embellished; fashioned",
+        "gloss": "adorned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1120,7 +1120,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sohani sadā savāre ॥",
-    "english": "{1:Ever }{2:adorned }{0:and radiant.}",
+    "english": "{0:Radiant, }{1:forever }{2:adorned by You.}",
     "words": [
       {
         "roman": "sohani",
@@ -1136,7 +1136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "savāre",
-        "gloss": "adorned; embellished; fashioned",
+        "gloss": "adorned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1192,7 +1192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi ind idāsaṇi baiṭhe devatiā dari nāle ॥",
-    "english": "{1:Indras }{3:seated }{2:on Indra's throne }{0:sing, }{6:along with }{4:the deities }{5:at the door.}",
+    "english": "{1:Indras }{0:sing, }{3:seated }{2:on Indra’s throne, }{6:with }{4:the gods }{5:at Your door.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1264,7 +1264,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devatiā dari nāle ॥",
-    "english": "{2:along with }{0:the deities }{1:at the door.}",
+    "english": "{2:With }{0:the gods }{1:at Your door.}",
     "words": [
       {
         "roman": "devatiā",
@@ -1336,7 +1336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi sidh samādhī andari gāvani sādh bīcāre ॥",
-    "english": "{1:The adepts }{0:sing }{3:in }{2:meditative absorption; }{5:holy seekers }{4:sing }{6:in contemplation.}",
+    "english": "{1:The adepts }{0:sing, }{3:deep in }{2:their stillness; }{5:the holy }{4:sing }{6:as they reflect.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1346,19 +1346,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sidh",
-        "gloss": "adepts; accomplished practitioners",
+        "gloss": "adepts, perfected ones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samādhī",
-        "gloss": "meditative absorption",
+        "gloss": "deep absorption",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
       {
         "roman": "andari",
-        "gloss": "within; inside",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1370,13 +1370,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sādh",
-        "gloss": "holy seekers; saints",
+        "gloss": "holy ones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīcāre",
-        "gloss": "in contemplation; reflecting",
+        "gloss": "in reflection",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1432,7 +1432,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvani jatī satī santokhī gāvahi vīr karāre ॥",
-    "english": "{1:The celibate, }{2:the charitable }{3:and the contented }{0:sing; }{6:mighty }{5:heroes }{4:sing.}",
+    "english": "{1:The celibate, }{2:the generous }{3:and the contented }{0:sing; }{5:heroes }{6:of great might }{4:sing.}",
     "words": [
       {
         "roman": "gāvani",
@@ -1448,7 +1448,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "satī",
-        "gloss": "the charitable; those who give",
+        "gloss": "the generous; the true",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1504,7 +1504,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi vīr karāre ॥",
-    "english": "{2:Mighty }{1:heroes }{0:sing.}",
+    "english": "{1:Heroes }{2:of great might }{0:sing.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1552,7 +1552,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi vīr karāre ॥",
-    "english": "{2:Mighty }{1:heroes }{0:sing.}",
+    "english": "{1:Heroes }{2:of great might }{0:sing.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1630,7 +1630,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvani paṇḍit paṛani rakhīsar jugu jugu vedā nāle ॥",
-    "english": "{1:The scholars }{3:and great sages }{2:who recite }{0:sing, }{7:with }{6:the Vedas, }{4:age }{5:after age.}",
+    "english": "{1:The scholars }{3:and great sages }{0:sing, }{2:reciting, }{4:age }{5:after age, }{7:with }{6:their Vedas.}",
     "words": [
       {
         "roman": "gāvani",
@@ -1652,7 +1652,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhīsar",
-        "gloss": "great sages (ṛṣīśvaras)",
+        "gloss": "great sages; lords among the seers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1732,7 +1732,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi mohaṇīā manu mohani suragu macchu paiāle ॥",
-    "english": "{1:The enchanting maidens }{0:sing, }{3:captivating }{2:the mind }{4:in heaven, }{5:earth, }{6:and the netherworld.}",
+    "english": "{1:The enchantresses }{0:sing, }{3:charming }{2:the mind }{4:in heaven, }{5:on earth }{6:and below.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1772,7 +1772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paiāle",
-        "gloss": "the nether realm (pātāla)",
+        "gloss": "the world below",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1828,7 +1828,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvani ratan upāe tere aṭhasaṭhi tīrath nāle ॥",
-    "english": "{1:The jewels }{2:created }{3:by You }{0:sing, }{6:along with }{4:the sixty-eight }{5:sacred pilgrimage sites.}",
+    "english": "{1:The jewels }{3:You }{2:created }{0:sing, }{6:with }{4:the sixty-eight }{5:places of pilgrimage.}",
     "words": [
       {
         "roman": "gāvani",
@@ -1924,7 +1924,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi jodh mahābal sūrā gāvahi khāṇī cāre ॥",
-    "english": "{2:The mighty }{1:warriors }{3:and brave heroes }{0:sing; }{6:all four }{5:kinds of living beings }{4:sing.}",
+    "english": "{1:Warriors }{2:of great strength }{3:and heroes }{0:sing; }{6:the four }{5:springs of life }{4:sing.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1958,7 +1958,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khāṇī",
-        "gloss": "kinds of living beings, traditionally classified by four modes of birth",
+        "gloss": "sources of life: egg, womb, sweat and earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1996,7 +1996,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi khāṇī cāre ॥",
-    "english": "{2:All four }{1:kinds of living beings }{0:sing.}",
+    "english": "{2:The four }{1:springs of life }{0:sing.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -2006,7 +2006,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khāṇī",
-        "gloss": "kinds of living beings, traditionally classified by four modes of birth",
+        "gloss": "sources of life: egg, womb, sweat and earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2074,7 +2074,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi khaṇḍ maṇḍal varabhaṇḍā kari kari rakhe dhāre ॥",
-    "english": "{1:The realms, }{2:solar systems, }{3:and universes }{0:sing, }{4,5:which You have fashioned }{6,7:and upheld.}",
+    "english": "{1:Continents, }{2:spheres }{3:and universes }{0:sing, }{4:which You made }{5:and made, }{7:and hold }{6:in their place.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -2194,7 +2194,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "seī tudhuno gāvahi jo tudhu bhāvani rate tere bhagat rasāle ॥",
-    "english": "{0:They alone }{2:sing }{1:to You }{3:who }{4,5:please You—}{7:Your }{8:devotees, }{6:dyed in love }{9:and full of delight.}",
+    "english": "{0:They alone }{2:sing }{1:to You }{3:who }{4,5:please You, }{7:Your }{8:devotees, }{6:dyed in love }{9:and full of delight.}",
     "words": [
       {
         "roman": "seī",
@@ -2332,17 +2332,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hori kete gāvani se mai citi na āvani nānaku kiā vīcāre ॥",
-    "english": "{1:So many }{0:others }{2:sing }{3:who }{6:do not }{7:come }{4:into my }{5:mind—}{9:what }{8:can Nānak }{10:contemplate?}",
+    "english": "{1:So many }{0:others }{2:sing }{3:who }{6:do not }{7:even come }{4:into my }{5:mind; }{9:how }{8:could Nānak }{10:think of them all?}",
     "words": [
       {
         "roman": "hori",
-        "gloss": "others; so many others",
+        "gloss": "others",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kete",
-        "gloss": "how many; countlessly many",
+        "gloss": "so many",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2354,19 +2354,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "they; those",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mai",
-        "gloss": "to my; in my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citi",
-        "gloss": "conscious mind; awareness",
+        "gloss": "in mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2378,25 +2378,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvani",
-        "gloss": "come; enter",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānaku",
-        "gloss": "Nānak; poet and first Sikh Gurū",
+        "gloss": "poet of this hymn; Gurū Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiā",
-        "gloss": "what",
+        "gloss": "what, how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīcāre",
-        "gloss": "can contemplate; can deliberate",
+        "gloss": "weighs; ponders",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2428,23 +2428,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānaku kiā vīcāre ॥",
-    "english": "{1:What }{0:can Nānak }{2:contemplate?}",
+    "english": "{1:How }{0:could Nānak }{2:think of them all?}",
     "words": [
       {
         "roman": "nānaku",
-        "gloss": "Nānak; poet and first Sikh Gurū",
+        "gloss": "poet of this hymn; Gurū Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiā",
-        "gloss": "what",
+        "gloss": "what, how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīcāre",
-        "gloss": "can contemplate; can deliberate",
+        "gloss": "weighs; ponders",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2506,7 +2506,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "soī soī sadā sacu sāhibu sācā sācī nāī ॥",
-    "english": "{0:That One, }{1:that very One, }{2:is forever }{3:true; }{5:true is }{4:the Master, }{6:true is }{7:His glory.}",
+    "english": "{0:He, }{1:He alone }{2:is forever }{3:true; }{5:true is }{4:the Master, }{6:true is }{7:His name.}",
     "words": [
       {
         "roman": "soī",
@@ -2552,7 +2552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāī",
-        "gloss": "glory; renown",
+        "gloss": "name; renown",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2620,7 +2620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hai bhī hosī jāi na jāsī racanā jini racāī ॥",
-    "english": "{0:He is }{1:and }{2:shall be, }{4:neither }{3:born }{4:nor }{5:passing away—}{7:He who }{8:fashioned }{6:creation.}",
+    "english": "{0:He is, }{1:and }{2:He shall be; }{3:He is not born }{4:and will not }{5:pass away, }{7:He who }{8:made }{6:all creation.}",
     "words": [
       {
         "roman": "hai",
@@ -2740,7 +2740,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raṅgī raṅgī bhātī kari kari jinasī māiā jini upāī ॥",
-    "english": "{7:He }{8:brought forth }{6:the world of appearances, }{3,4:making it }{0,1:in many colors, }{2:forms }{5:and kinds.}",
+    "english": "{7:He }{8:brought forth }{6:this world of appearances }{0:in color }{1:upon color, }{3,4:made }{2:in every shape }{5:and kind.}",
     "words": [
       {
         "roman": "raṅgī",
@@ -2780,7 +2780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māiā",
-        "gloss": "the world of appearances; māyā in this account of creation",
+        "gloss": "the world of appearances; māyā",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -2860,7 +2860,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kari kari vekhai kītā āpaṇā jiv tis dī vaḍiāī ॥",
-    "english": "{0,1:Having created, }{2:He watches over }{4:His own }{3:creation, }{5:in keeping with }{6,7:His }{8:greatness.}",
+    "english": "{0:He makes }{1:and makes, }{2:and watches over }{4:His own }{3:handiwork, }{5:as befits }{6,7:His }{8:greatness.}",
     "words": [
       {
         "roman": "kari",
@@ -2980,7 +2980,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo tisu bhāvai soī karasī hukamu na karaṇā jāī ॥",
-    "english": "{0:Whatever }{2:pleases }{1:Him, }{3:that very thing }{4:He does; }{6:no }{5:command }{7,8:can be given to Him.}",
+    "english": "{0:Whatever }{2:pleases }{1:Him, }{3:that }{4:He will do; }{6:no one }{7,8:can give Him }{5:orders.}",
     "words": [
       {
         "roman": "jo",
@@ -3088,7 +3088,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so pātisāhu sāhā pātisāhibu nānak rahaṇu rajāī ॥",
-    "english": "{0:He is }{1:the Emperor, }{3:the Sovereign }{2:over kings; }{4:O Nānak, }{5:abide }{6:in His will.}",
+    "english": "{0:He is }{1:the Emperor, }{3:the King }{2:of kings; }{4:Nānak: }{5:live }{6:in His will.}",
     "words": [
       {
         "roman": "so",
@@ -3098,7 +3098,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pātisāhu",
-        "gloss": "the Emperor; Sovereign King",
+        "gloss": "emperor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3110,25 +3110,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pātisāhibu",
-        "gloss": "the Supreme Sovereign over kings",
+        "gloss": "lord and king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānak",
-        "gloss": "O Nānak; poet and first Sikh Gurū",
+        "gloss": "poet of this hymn; Gurū Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahaṇu",
-        "gloss": "to dwell; to abide (here, an exhortation to live)",
+        "gloss": "live; abide",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajāī",
-        "gloss": "in His divine will; within sovereign pleasure",
+        "gloss": "in His will",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3160,23 +3160,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak rahaṇu rajāī ॥",
-    "english": "{0:O Nānak, }{1:abide }{2:in His will.}",
+    "english": "{0:Nānak: }{1:live }{2:in His will.}",
     "words": [
       {
         "roman": "nānak",
-        "gloss": "O Nānak; poet and first Sikh Gurū",
+        "gloss": "the poet; Gurū Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahaṇu",
-        "gloss": "to dwell; to abide (here, an exhortation to live)",
+        "gloss": "live; abide",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajāī",
-        "gloss": "in His divine will; within sovereign pleasure",
+        "gloss": "in His will",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3214,7 +3214,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so pātisāhu sāhā pātisāhibu",
-    "english": "{0:He is }{1:the Emperor, }{3:the Sovereign }{2:over kings.}",
+    "english": "{0:He is }{1:the Emperor, }{3:the King }{2:of kings.}",
     "words": [
       {
         "roman": "so",
@@ -3224,7 +3224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pātisāhu",
-        "gloss": "the Emperor; Sovereign King",
+        "gloss": "emperor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3236,7 +3236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pātisāhibu",
-        "gloss": "the Supreme Sovereign over kings",
+        "gloss": "lord and king",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3268,23 +3268,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak rahaṇu rajāī ॥",
-    "english": "{0:O Nānak, }{1:abide }{2:in His will.}",
+    "english": "{0:Nānak: }{1:live }{2:in His will.}",
     "words": [
       {
         "roman": "nānak",
-        "gloss": "O Nānak; poet and first Sikh Gurū",
+        "gloss": "the poet; Gurū Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahaṇu",
-        "gloss": "to dwell; to abide (here, an exhortation to live)",
+        "gloss": "live; abide",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajāī",
-        "gloss": "in His divine will; within sovereign pleasure",
+        "gloss": "in His will",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3316,23 +3316,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak rahaṇu rajāī ॥",
-    "english": "{0:O Nānak, }{1:abide }{2:in His will.}",
+    "english": "{0:Nānak: }{1:live }{2:in His will.}",
     "words": [
       {
         "roman": "nānak",
-        "gloss": "O Nānak; poet and first Sikh Gurū",
+        "gloss": "the poet; Gurū Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahaṇu",
-        "gloss": "to dwell; to abide (here, an exhortation to live)",
+        "gloss": "live; abide",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajāī",
-        "gloss": "in His divine will; within sovereign pleasure",
+        "gloss": "in His will",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3722,10 +3722,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 177.05,
-    "end": 192.0
+    "end": 192
   },
   {
-    "start": 192.0,
+    "start": 192,
     "end": 200.2
   },
   {

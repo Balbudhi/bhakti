@@ -40,11 +40,11 @@ window.SONG_LINES = {
     "source": "शिरडी में जो महसूस किया",
     "sourceLanguage": "hi",
     "roman": "śirḍī mēṁ jō mahasūs kiyā",
-    "english": "{2:What }{3,4:I felt }{0,1:in Shirdi,}",
+    "english": "{2:What }{3,4:I felt }{0,1:in Śirḍī,}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "village in Mahārāṣṭra; Sāī Bābā’s home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -56,19 +56,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jō",
-        "gloss": "that which / what (relative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahasūs",
-        "gloss": "felt / experienced",
+        "gloss": "felt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyā",
-        "gloss": "did (past perfective masculine singular)",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -111,7 +111,7 @@ window.SONG_LINES = {
     "source": "मैं आज उसे दोहराता हूँ",
     "sourceLanguage": "hi",
     "roman": "maiṁ āj usē dōharātā hūṁ",
-    "english": "{0:I }{3,4:repeat }{2:it }{1:today,}",
+    "english": "{0:I }{2,3,4:tell again }{1:today;}",
     "words": [
       {
         "roman": "maiṁ",
@@ -127,19 +127,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "usē",
-        "gloss": "that / it (correlative object pronoun)",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dōharātā",
-        "gloss": "repeating / reiterating (present participle masculine)",
+        "gloss": "retelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hūṁ",
-        "gloss": "am (present auxiliary 1st person)",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -182,29 +182,29 @@ window.SONG_LINES = {
     "source": "शायद तुम समझो आखिर क्यों",
     "sourceLanguage": "hi",
     "roman": "śāyad tum samajhō ākhir kyōṁ",
-    "english": "{0:Perhaps }{1:you }{2:may understand }{4:why, }{3:after all,}",
+    "english": "{0:perhaps }{1:you }{2:will understand }{4:why, }{3:after all,}",
     "words": [
       {
         "roman": "śāyad",
-        "gloss": "perhaps / maybe",
+        "gloss": "perhaps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you (familiar 2nd person)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samajhō",
-        "gloss": "may understand / understand (subjunctive/optative 2nd person plural/honorific)",
+        "gloss": "may understand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākhir",
-        "gloss": "ultimately / after all",
+        "gloss": "after all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -253,7 +253,7 @@ window.SONG_LINES = {
     "source": "मैं साईं के गुण गाता हूँ",
     "sourceLanguage": "hi",
     "roman": "maiṁ sāīṁ kē guṇ gātā hūṁ",
-    "english": "{0:I }{4,5:sing }{3:the praises }{1,2:of Sai.}",
+    "english": "{0:I }{4,5:sing }{3:the praises }{1,2:of Sāī.}",
     "words": [
       {
         "roman": "maiṁ",
@@ -263,31 +263,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of (genitive postposition oblique/plural)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇ",
-        "gloss": "virtues; good qualities, here praised in song",
+        "gloss": "virtues, sung in praise",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "gātā",
-        "gloss": "singing (present participle masculine)",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hūṁ",
-        "gloss": "am (present auxiliary 1st person)",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -336,7 +336,7 @@ window.SONG_LINES = {
     "source": "जब सुबह की आरती ख़त्म हुई और बाबा ने स्नान किया",
     "sourceLanguage": "hi",
     "roman": "jab subah kī āratī k͟hatam huī aur bābā nē snān kiyā",
-    "english": "{0:When }{1,2:the morning }{3:worship with lights }{4,5:ended }{6:and }{7,8:Baba }{9,10:took his bath,}",
+    "english": "{0:When }{1,2:the morning }{3:āratī }{4,5:was over }{6:and }{7,8:Bābā }{9,10:had been bathed,}",
     "words": [
       {
         "roman": "jab",
@@ -352,25 +352,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive feminine singular)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of light before a deity; the hymn sung with it",
+        "gloss": "the waving of lamps before the deity; the hymn sung with it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "k͟hatam",
-        "gloss": "finished / completed",
+        "gloss": "ended",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huī",
-        "gloss": "became (past perfective feminine singular)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -382,25 +382,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "ergative case marker",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "snān",
-        "gloss": "bath / ritual ablution",
+        "gloss": "bath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyā",
-        "gloss": "performed / did (past perfective masculine singular)",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -479,41 +479,41 @@ window.SONG_LINES = {
     "source": "उसे देख के मेरे पाप धुले",
     "sourceLanguage": "hi",
     "roman": "usē dēkh kē mērē pāp dhulē",
-    "english": "{0,1,2:When I saw that, }{3:my }{4:sins }{5:were washed away,}",
+    "english": "{1,2:seeing }{0:him, }{3:my }{4:sins }{5:were washed away;}",
     "words": [
       {
         "roman": "usē",
-        "gloss": "that (sight / ritual ablution)",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēkh",
-        "gloss": "see (verb stem)",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērē",
-        "gloss": "my (possessive masculine plural)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāp",
-        "gloss": "sins / transgressions",
+        "gloss": "sins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhulē",
-        "gloss": "were washed clean (past perfective masculine plural intransitive/passive)",
+        "gloss": "were washed away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -562,7 +562,7 @@ window.SONG_LINES = {
     "source": "मैं पापी से इंसान बना",
     "sourceLanguage": "hi",
     "roman": "maiṁ pāpī sē insān banā",
-    "english": "{1,2:From a sinner, }{0:I }{4:became }{3:a human being.}",
+    "english": "{1,2:from a sinner }{0:I }{4:became }{3:a human being.}",
     "words": [
       {
         "roman": "maiṁ",
@@ -578,19 +578,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sē",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "insān",
-        "gloss": "human being / true human",
+        "gloss": "human being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banā",
-        "gloss": "became (past perfective masculine singular)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -633,23 +633,23 @@ window.SONG_LINES = {
     "source": "ॐ साईं ॐ",
     "sourceLanguage": "hi",
     "roman": "ōṁ sāīṁ ōṁ",
-    "english": "{0:Om }{1:Sai }{2:Om}",
+    "english": "{0:Oṃ }{1:Sāī }{2:Oṃ}",
     "words": [
       {
         "roman": "ōṁ",
-        "gloss": "Om (sacred syllable)",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ōṁ",
-        "gloss": "Om (sacred syllable)",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -680,7 +680,7 @@ window.SONG_LINES = {
     "source": "जब सुबह को साईं चरणों में जल दूध की धारा बहने लगी",
     "sourceLanguage": "hi",
     "roman": "jab subah kō sāīṁ caraṇōṁ mēṁ jal dūdh kī dhārā bahanē lagī",
-    "english": "{0:When }{1,2:in the morning }{9:a stream }{6,7,8:of water and milk }{10,11:began to flow }{3,4,5:over Sai's holy feet,}",
+    "english": "{0:When, }{1,2:in the morning, }{4,5:over the feet }{3:of Sāī, }{9:a stream }{6,7,8:of water and milk }{10,11:began to flow,}",
     "words": [
       {
         "roman": "jab",
@@ -696,25 +696,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "in / at (temporal postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇōṁ",
-        "gloss": "feet / holy feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in / at / over (locative postposition)",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -732,25 +732,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive feminine singular)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "stream / flow (feminine singular)",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahanē",
-        "gloss": "to flow (inflected infinitive)",
+        "gloss": "to flow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagī",
-        "gloss": "began (inceptive auxiliary feminine singular)",
+        "gloss": "began",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -835,35 +835,35 @@ window.SONG_LINES = {
     "source": "बह गई भावना बदले की",
     "sourceLanguage": "hi",
     "roman": "bah gaī bhāvanā badalē kī",
-    "english": "{2:The feeling }{4:of }{3:revenge }{0,1:was washed away,}",
+    "english": "{2:the feeling }{4:of }{3:revenge }{0,1:flowed away;}",
     "words": [
       {
         "roman": "bah",
-        "gloss": "flow / wash (verb stem)",
+        "gloss": "flowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "went (completive auxiliary feminine singular)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāvanā",
-        "gloss": "sentiment / feeling (feminine singular)",
+        "gloss": "feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badalē",
-        "gloss": "of revenge / retribution (oblique noun)",
+        "gloss": "revenge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive feminine singular postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -906,11 +906,11 @@ window.SONG_LINES = {
     "source": "मैंने दुश्मन को भी माफ़ किया",
     "sourceLanguage": "hi",
     "roman": "maiṁnē duśman kō bhī māf kiyā",
-    "english": "{0:I }{4,5:forgave }{3:even }{1,2:the enemy.}",
+    "english": "{0:I }{4,5:forgave }{3:even }{1,2:my enemy.}",
     "words": [
       {
         "roman": "maiṁnē",
-        "gloss": "I (1st person ergative)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -922,25 +922,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "to / accusative-dative postposition",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even / also (emphatic particle)",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māf",
-        "gloss": "forgiven / pardoned",
+        "gloss": "forgiven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyā",
-        "gloss": "did / made (past perfective masculine singular)",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -989,7 +989,7 @@ window.SONG_LINES = {
     "source": "जब सुबह सवेरे साईं को ओढ़ाई गई नई चादर",
     "sourceLanguage": "hi",
     "roman": "jab subah savērē sāīṁ kō ōṛhāī gaī naī cādar",
-    "english": "{0:When }{1,2:early in the morning }{7:a new }{8:ceremonial sheet }{5,6:was draped }{3,4:over Sai,}",
+    "english": "{0:When, }{1,2:early in the morning, }{7:a new }{8:sheet }{5,6:was draped }{3,4:over Sāī,}",
     "words": [
       {
         "roman": "jab",
@@ -1005,43 +1005,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "savērē",
-        "gloss": "early / in the early morning",
+        "gloss": "early",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to / upon (dative/accusative postposition)",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ōṛhāī",
-        "gloss": "draped / wrapped (causative stem / perfective participle feminine singular)",
+        "gloss": "draped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "went (passive auxiliary feminine singular)",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naī",
-        "gloss": "new (feminine singular)",
+        "gloss": "new",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cādar",
-        "gloss": "sheet / ceremonial cloth covering (feminine singular)",
+        "gloss": "sheet laid over the saint",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1108,35 +1108,35 @@ window.SONG_LINES = {
     "source": "मैंने सारे चोले फेंक दिए",
     "sourceLanguage": "hi",
     "roman": "maiṁnē sārē cōlē phēṁk diyē",
-    "english": "{0:I }{3,4:threw away }{1:all }{2:the robes,}",
+    "english": "{0:I }{3,4:threw off }{1:all }{2:my robes;}",
     "words": [
       {
         "roman": "maiṁnē",
-        "gloss": "I (1st person ergative)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārē",
-        "gloss": "all (masculine plural)",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cōlē",
-        "gloss": "robes / cloaks / worldly garbs (masculine plural)",
+        "gloss": "robes, outer selves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phēṁk",
-        "gloss": "throw (verb stem)",
+        "gloss": "throwing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyē",
-        "gloss": "gave (completive auxiliary masculine plural)",
+        "gloss": "gave away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1179,35 +1179,35 @@ window.SONG_LINES = {
     "source": "मैंने साईं चोला पहन लिया",
     "sourceLanguage": "hi",
     "roman": "maiṁnē sāīṁ cōlā pahan liyā",
-    "english": "{0:I }{3,4:put on }{1:Sai's }{2:robe.}",
+    "english": "{0:I }{3,4:put on }{1:Sāī’s }{2:robe.}",
     "words": [
       {
         "roman": "maiṁnē",
-        "gloss": "I (1st person ergative)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cōlā",
-        "gloss": "robe / ascetic garment (masculine singular)",
+        "gloss": "robe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahan",
-        "gloss": "wear / don (verb stem)",
+        "gloss": "putting on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "liyā",
-        "gloss": "took (self-benefactive completive auxiliary masculine singular)",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1250,7 +1250,7 @@ window.SONG_LINES = {
     "source": "जब सुबह सवेरे पहनाया साईं को मुकुट पुजारी ने",
     "sourceLanguage": "hi",
     "roman": "jab subah savērē pahnāyā sāīṁ kō mukuṭ pujārī nē",
-    "english": "{0:When }{1,2:early in the morning }{7,8:the priest }{3:placed }{6:the crown }{4,5:upon Sai,}",
+    "english": "{0:When, }{1,2:early in the morning, }{7,8:the priest }{3:set }{6:the crown }{4,5:on Sāī,}",
     "words": [
       {
         "roman": "jab",
@@ -1272,37 +1272,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "pahnāyā",
-        "gloss": "placed on / adorned (causative past perfective masculine singular)",
+        "gloss": "put on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to / on (dative/accusative postposition)",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukuṭ",
-        "gloss": "crown / diadem (masculine singular)",
+        "gloss": "crown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pujārī",
-        "gloss": "priest (masculine singular)",
+        "gloss": "priest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "ergative case marker",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1369,41 +1369,41 @@ window.SONG_LINES = {
     "source": "मैंने ख़ुद की शान मिटा डाली",
     "sourceLanguage": "hi",
     "roman": "maiṁnē k͟hud kī śān miṭā ḍālī",
-    "english": "{0:I }{4,5:completely erased }{1,2:my own }{3:pride,}",
+    "english": "{0:I }{4,5:wiped out }{1,2:my own }{3:grandeur;}",
     "words": [
       {
         "roman": "maiṁnē",
-        "gloss": "I (1st person ergative)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "k͟hud",
-        "gloss": "self / one's own (reflexive pronoun)",
+        "gloss": "self",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive feminine singular)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śān",
-        "gloss": "pride / dignity / sense of grandeur (feminine singular)",
+        "gloss": "grandeur",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miṭā",
-        "gloss": "erase / efface (verb stem)",
+        "gloss": "wiping out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍālī",
-        "gloss": "cast / threw (intensive completive auxiliary feminine singular)",
+        "gloss": "did completely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
     "source": "मैं अंदर-अंदर मुक्त हुआ",
     "sourceLanguage": "hi",
     "roman": "maiṁ andar-andar mukt huā",
-    "english": "{0:I }{3:became }{2:liberated }{1:within.}",
+    "english": "{1:deep, deep within, }{0:I }{3:became }{2:free.}",
     "words": [
       {
         "roman": "maiṁ",
@@ -1462,19 +1462,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "andar-andar",
-        "gloss": "inside inside / internally within (reduplicated adverb)",
+        "gloss": "deep within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukt",
-        "gloss": "freed / liberated / unburdened",
+        "gloss": "free",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huā",
-        "gloss": "became (past perfective masculine singular)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1511,7 +1511,7 @@ window.SONG_LINES = {
     "source": "जब चारों ओर से बाबा पर, बाबा पर, बाबा पर",
     "sourceLanguage": "hi",
     "roman": "jab cārōṁ ōr sē bābā par, bābā par, bābā par",
-    "english": "{0:When }{1,2,3:from all four directions, }{4,5:upon Baba, }{6,7:upon Baba, }{8,9:upon Baba,}",
+    "english": "{0:When, }{1,2,3:from every side, }{4,5:over Bābā, }{6,7:over Bābā, }{8,9:over Bābā,}",
     "words": [
       {
         "roman": "jab",
@@ -1527,49 +1527,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "ōr",
-        "gloss": "directions / sides",
+        "gloss": "sides",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par,",
-        "gloss": "upon, (locative postposition)",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par,",
-        "gloss": "upon, (locative postposition)",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon (locative postposition)",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1642,7 +1642,7 @@ window.SONG_LINES = {
     "source": "जब चारों ओर से बाबा पर फूलों की वर्षा होने लगी",
     "sourceLanguage": "hi",
     "roman": "jab cārōṁ ōr sē bābā par phūlōṁ kī varṣā hōnē lagī",
-    "english": "{0:When }{1,2,3:from all four directions }{8:a shower }{7:of }{6:flowers }{9,10:began to fall }{4,5:upon Baba,}",
+    "english": "{0:when, }{1,2,3:from every side, }{8:a rain }{7:of }{6:flowers }{9,10:began to fall }{4,5:over Bābā,}",
     "words": [
       {
         "roman": "jab",
@@ -1658,55 +1658,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "ōr",
-        "gloss": "directions / sides",
+        "gloss": "sides",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon (locative postposition)",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūlōṁ",
-        "gloss": "flowers (oblique plural)",
+        "gloss": "flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive feminine singular)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varṣā",
-        "gloss": "rain / shower (feminine singular)",
+        "gloss": "rain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōnē",
-        "gloss": "to happen / occur (inflected infinitive)",
+        "gloss": "to happen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagī",
-        "gloss": "began (inceptive auxiliary feminine singular)",
+        "gloss": "began",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1785,11 +1785,11 @@ window.SONG_LINES = {
     "source": "जाने क्यों मेरी आँखों से असुवन की बरखा होने लगी",
     "sourceLanguage": "hi",
     "roman": "jānē kyōṁ mērī āṅkhōṁ sē asuvan kī barakhā hōnē lagī",
-    "english": "{0,1:Who knows why, }{2:from my }{3,4:eyes }{7:a downpour }{6:of }{5:tears }{8,9:began to fall.}",
+    "english": "{0,1:who knows why, }{2:from my }{3,4:eyes }{7:a rain }{6:of }{5:tears }{8,9:began to fall.}",
     "words": [
       {
         "roman": "jānē",
-        "gloss": "knows / who knows (in fixed phrase jānē kyōṁ)",
+        "gloss": "who knows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1801,49 +1801,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "mērī",
-        "gloss": "my (possessive feminine plural/oblique)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅkhōṁ",
-        "gloss": "eyes (oblique plural)",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asuvan",
-        "gloss": "tears (Braj/Avadhi poetic plural)",
+        "gloss": "tears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive feminine singular)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barakhā",
-        "gloss": "rain / downpour (feminine singular tadbhava form)",
+        "gloss": "rain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōnē",
-        "gloss": "to happen / fall (inflected infinitive)",
+        "gloss": "to happen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagī",
-        "gloss": "began (inceptive auxiliary feminine singular)",
+        "gloss": "began",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1916,17 +1916,17 @@ window.SONG_LINES = {
     "source": "हैरान था मैं",
     "sourceLanguage": "hi",
     "roman": "hairān thā maiṁ",
-    "english": "{2:I }{1:was }{0:astonished,}",
+    "english": "{2:I }{1:was }{0:amazed,}",
     "words": [
       {
         "roman": "hairān",
-        "gloss": "astonished / bewildered / awestruck",
+        "gloss": "amazed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thā",
-        "gloss": "was (past auxiliary masculine singular)",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1963,17 +1963,17 @@ window.SONG_LINES = {
     "source": "हैरान था मैं साईं ने मुझे क्या सोच के मालामाल किया",
     "sourceLanguage": "hi",
     "roman": "hairān thā maiṁ sāīṁ nē mujhē kyā sōc kē mālāmāl kiyā",
-    "english": "{2:I }{1:was }{0:astonished—}{6:what }{3,4:did Sai }{7,8:have in mind, }{5,10:to bless me }{9:with such abundance?}",
+    "english": "{2:I }{1:was }{0:amazed: }{6:what }{3,4:was Sāī }{7,8:thinking, }{10:to make }{5:me }{9:so rich?}",
     "words": [
       {
         "roman": "hairān",
-        "gloss": "astonished / bewildered / awestruck",
+        "gloss": "amazed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thā",
-        "gloss": "was (past auxiliary masculine singular)",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1985,19 +1985,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "ergative case marker",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhē",
-        "gloss": "me / to me (1st person dative/accusative)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2009,25 +2009,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sōc",
-        "gloss": "think (verb stem)",
+        "gloss": "thinking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālāmāl",
-        "gloss": "rich / overflowing with wealth / immensely blessed",
+        "gloss": "rich, loaded with wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyā",
-        "gloss": "made / did (past perfective masculine singular)",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2106,7 +2106,7 @@ window.SONG_LINES = {
     "source": "मैं क्या-क्या मांगने आया था बिन मांगे क्या-क्या पा बैठा",
     "sourceLanguage": "hi",
     "roman": "maiṁ kyā-kyā māṅgnē āyā thā bin māṅgē kyā-kyā pā baiṭhā",
-    "english": "{1:So much }{4:had }{0:I }{2,3:come to ask for—}{7:and what riches }{8,9:I received }{5:without }{6:asking!}",
+    "english": "{1:All the things }{0:I }{4:had }{3:come }{2:to ask for, }{5:and without }{6:asking, }{7:all the things }{8,9:I was given!}",
     "words": [
       {
         "roman": "maiṁ",
@@ -2116,55 +2116,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā-kyā",
-        "gloss": "what-what / whatever various things (reduplicated interrogative/indefinite)",
+        "gloss": "what all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgnē",
-        "gloss": "to ask for / to petition (inflected infinitive of purpose)",
+        "gloss": "to ask for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "come (past participle masculine singular)",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thā",
-        "gloss": "had (past auxiliary masculine singular)",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bin",
-        "gloss": "without (privative preposition)",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgē",
-        "gloss": "asking / being asked (oblique past participle)",
+        "gloss": "asking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā-kyā",
-        "gloss": "what-what / so very many things (reduplicated)",
+        "gloss": "what all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pā",
-        "gloss": "find / receive / obtain (verb stem)",
+        "gloss": "receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhā",
-        "gloss": "sat (inadvertent/sudden completive auxiliary masculine singular)",
+        "gloss": "ended up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2237,35 +2237,35 @@ window.SONG_LINES = {
     "source": "बिन मांगे क्या-क्या पा बैठा",
     "sourceLanguage": "hi",
     "roman": "bin māṅgē kyā-kyā pā baiṭhā",
-    "english": "{2:What riches }{3,4:I received }{0:without }{1:asking!}",
+    "english": "{0:Without }{1:asking, }{2:all the things }{3,4:I was given!}",
     "words": [
       {
         "roman": "bin",
-        "gloss": "without (privative preposition)",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgē",
-        "gloss": "asking (oblique past participle)",
+        "gloss": "asking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā-kyā",
-        "gloss": "what-what / so very many things (reduplicated)",
+        "gloss": "what all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pā",
-        "gloss": "obtain / receive (verb stem)",
+        "gloss": "receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhā",
-        "gloss": "sat (inadvertent/sudden completive auxiliary masculine singular)",
+        "gloss": "ended up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2308,11 +2308,11 @@ window.SONG_LINES = {
     "source": "ॐ...",
     "sourceLanguage": "hi",
     "roman": "ōṁ...",
-    "english": "{0:Om...}",
+    "english": "{0:Oṃ...}",
     "words": [
       {
         "roman": "ōṁ...",
-        "gloss": "Om... (sacred syllable fading out)",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       }

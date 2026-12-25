@@ -42,11 +42,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "vocal syllable (introductory improvised ākāra)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -89,17 +89,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śrī śaṅkara suta gaṇeśa",
-    "english": "{0:Victory to }{1:revered }{2:Shiva's }{3:son, }{4:Ganesha!}",
+    "english": "{0:Victory to }{4:Gaṇeśa, }{3:son }{1:of holy }{2:Śaṅkara!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered Lord",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -166,23 +166,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya hē śrī śaṅkara suta gaṇeśa",
-    "english": "{0:Victory, }{1:O }{2:revered }{3:Shiva's }{4:son, }{5:Ganesha!}",
+    "english": "{0:Victory, }{1:O }{5:Gaṇeśa, }{4:son }{2:of holy }{3:Śaṅkara!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hē",
-        "gloss": "O (vocative particle of direct address)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -237,17 +237,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śrī śaṅkara suta",
-    "english": "{0:Victory to }{1:revered }{2:Shiva's }{3:son}",
+    "english": "{0:Victory to }{3:the son }{1:of holy }{2:Śaṅkara!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -290,11 +290,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī śaṅkara suta",
-    "english": "{0:Revered }{1:Shiva's }{2:son}",
+    "english": "{2:Son }{0:of holy }{1:Śaṅkara}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -337,7 +337,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara suta gaṇeśa",
-    "english": "{0:Shiva's }{1:son, }{2:Ganesha}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2:Gaṇeśa}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -353,7 +353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -408,7 +408,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara suta gaṇeśa jaya śrī śaṅkara suta",
-    "english": "{0:Shiva's }{1:son, }{2:Ganesha, }{3:victory to }{4:revered }{5:Shiva's }{6:son}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2:Gaṇeśa, }{3:victory to }{6:the son }{4:of holy }{5:Śaṅkara!}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -424,19 +424,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -521,7 +521,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara suta gaṇeśa śaṅkara suta gaṇeśa śrī śaṅkara suta gaṇeśa",
-    "english": "{0:Shiva's }{1:son }{2:Ganesha, }{3:Shiva's }{4:son }{5:Ganesha, }{6:revered }{7:Shiva's }{8:son }{9:Ganesha}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2:Gaṇeśa, }{3:Śaṅkara’s }{4:son, }{5:Gaṇeśa, }{8:son }{6:of holy }{7:Śaṅkara, }{9:Gaṇeśa}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -537,7 +537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -555,13 +555,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -579,7 +579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -634,23 +634,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāyaka dāyaka sukha jaya jaya siddhi pati",
-    "english": "{0:Leader, }{1:bestower of }{2:joy, }{3:victory, }{4:victory to }{6:the guardian-consort of }{5:Siddhi!}",
+    "english": "{0:Leader, }{1:giver of }{2:happiness, }{3:victory, }{4:victory to }{6:the husband of }{5:Siddhi!}",
     "words": [
       {
         "roman": "nāyaka",
-        "gloss": "leader; foremost guide",
+        "gloss": "leader",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāyaka",
-        "gloss": "bestower; granter",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "of happiness; of joy",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -662,19 +662,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory (reduplicated for intensity)",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "of spiritual attainment; Siddhi, Gaṇeśa’s consort",
+        "gloss": "success; Gaṇeśa’s wife; Siddhi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pati",
-        "gloss": "guardian; consort; sustaining partner",
+        "gloss": "husband",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -711,29 +711,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōdaka grāsana mūṣaka vāhana",
-    "english": "{1:Eater of }{0:modakas, }{3:whose vehicle is }{2:the mouse,}",
+    "english": "{1:You eat }{0:sweet modakas, }{2:a mouse }{3:is your mount;}",
     "words": [
       {
         "roman": "mōdaka",
-        "gloss": "sweet dumpling (modaka)",
+        "gloss": "sweet dumplings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "grāsana",
-        "gloss": "eater; consumer (one who takes morsels)",
+        "gloss": "one who eats",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūṣaka",
-        "gloss": "mouse; rodent",
+        "gloss": "mouse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāhana",
-        "gloss": "mount; vehicle",
+        "gloss": "mount",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -758,17 +758,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōdaka grāsana",
-    "english": "{1:Eater of }{0:modakas}",
+    "english": "{1:You eat }{0:sweet modakas}",
     "words": [
       {
         "roman": "mōdaka",
-        "gloss": "sweet dumpling (modaka)",
+        "gloss": "sweet dumplings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "grāsana",
-        "gloss": "eater; devourer",
+        "gloss": "one who eats",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -811,35 +811,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pālaka dāsana suta girijā jaya",
-    "english": "{0:Protector }{1:of devotees, }{2:son of }{3:Girija, }{4:victory!}",
+    "english": "{0:guardian }{1:of your servants, }{2:son }{3:of Girijā, }{4:victory!}",
     "words": [
       {
         "roman": "pālaka",
-        "gloss": "protector; guardian",
+        "gloss": "guardian",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsana",
-        "gloss": "of devotees; of servants",
+        "gloss": "of servants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son (of)",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girijā",
-        "gloss": "mountain-born; Pārvatī",
+        "gloss": "mountain-born; Gaṇeśa’s mother; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -882,23 +882,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candra bhāla bala bhuja viśāla",
-    "english": "{0:With the moon }{1:upon his brow, }{2:and mighty, }{4:broad }{3:arms,}",
+    "english": "{0:The moon }{1:on your brow, }{4:long }{3:arms }{2:of great strength,}",
     "words": [
       {
         "roman": "candra",
-        "gloss": "moon; crescent moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāla",
-        "gloss": "[on] forehead; brow",
+        "gloss": "on the brow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "mighty; strong (possessing strength)",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśāla",
-        "gloss": "broad; massive; expansive",
+        "gloss": "long, huge",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -959,41 +959,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "galē amara māla chabi jāla bharī",
-    "english": "{0:Around his neck }{2:is a garland }{1:of immortals, }{5:filled with }{4:an array of }{3:radiant beauty.}",
+    "english": "{0:and round your neck }{1:an unfading }{2:garland, }{5:brimming with }{4:a whole weave }{3:of beauty.}",
     "words": [
       {
         "roman": "galē",
-        "gloss": "on neck; around the throat",
+        "gloss": "on the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amara",
-        "gloss": "of the immortals (gods); unfading",
+        "gloss": "undying, unfading",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māla",
-        "gloss": "garland; necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chabi",
-        "gloss": "splendor; radiant beauty",
+        "gloss": "beauty, splendour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāla",
-        "gloss": "array; web; multitude",
+        "gloss": "web, mass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharī",
-        "gloss": "filled with; brimful",
+        "gloss": "filled",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1012,11 +1012,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "vocal syllable (melismatic tān improvisation)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1089,11 +1089,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī śaṅkara suta śrī śaṅkara suta śrī śaṅkara suta gaṇeśa",
-    "english": "{0:Revered }{1:Shiva's }{2:son, }{3:revered }{4:Shiva's }{5:son, }{6:revered }{7:Shiva's }{8:son, }{9:Ganesha!}",
+    "english": "{2:Son }{0:of holy }{1:Śaṅkara, }{5:son }{3:of holy }{4:Śaṅkara, }{8:son }{6:of holy }{7:Śaṅkara, }{9:Gaṇeśa!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1111,7 +1111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1129,7 +1129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious; revered",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1166,11 +1166,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇeśa",
-    "english": "{0:Ganesha!}",
+    "english": "{0:Gaṇeśa!}",
     "words": [
       {
         "roman": "gaṇeśa",
-        "gloss": "Lord of the attendant hosts; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }

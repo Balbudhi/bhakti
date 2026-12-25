@@ -72,29 +72,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jēhi sumirata sidhi hōī",
-    "english": "{1:By remembering }{0:him, }{2:perfection }{3:is attained,}",
+    "english": "{0:The one whose }{1:remembering }{3:brings }{2:success,}",
     "words": [
       {
         "roman": "Jēhi",
-        "gloss": "whom / by whom",
+        "gloss": "whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumirata",
-        "gloss": "upon remembering",
+        "gloss": "on remembering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sidhi",
-        "gloss": "perfection / accomplishment",
+        "gloss": "success",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōī",
-        "gloss": "comes to be / arises",
+        "gloss": "comes about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -125,11 +125,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaṇanāyaka karivara badanā",
-    "english": "{0:Leader of the divine attendants, }{2:having the face }{1:of a noble elephant,}",
+    "english": "{0:leader of Śiva’s hosts, }{2:with the face }{1:of a noble elephant,}",
     "words": [
       {
         "roman": "Gaṇanāyaka",
-        "gloss": "leader of the divine attendants; Gaṇeśa",
+        "gloss": "leader of Śiva’s attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "badanā",
-        "gloss": "one having the face of / face",
+        "gloss": "having the face of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -160,11 +160,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaṇanāyaka",
-    "english": "{0:Leader of the divine attendants,}",
+    "english": "{0:leader of Śiva’s hosts,}",
     "words": [
       {
         "roman": "Gaṇanāyaka",
-        "gloss": "leader of the divine attendants; Gaṇeśa",
+        "gloss": "leader of Śiva’s attendant hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -195,23 +195,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karau anugraha sōi",
-    "english": "{2:may that very one }{0:bestow }{1:grace,}",
+    "english": "{2:may he }{0:show us }{1:his grace,}",
     "words": [
       {
         "roman": "Karau",
-        "gloss": "may [he] bestow / make",
+        "gloss": "may he do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anugraha",
-        "gloss": "grace / favor",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sōi",
-        "gloss": "that very one / he",
+        "gloss": "that one, he",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -254,35 +254,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Buddhi rāsi subha guṇa sadanā",
-    "english": "{1:the repository }{0:of intellect, }{4:the abode }{2:of auspicious }{3:virtues.}",
+    "english": "{1:treasury }{0:of wisdom, }{4:home }{2:of every good }{3:virtue.}",
     "words": [
       {
         "roman": "Buddhi",
-        "gloss": "intellect; faculty of discernment",
+        "gloss": "wisdom, intelligence",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
       {
         "roman": "rāsi",
-        "gloss": "repository / treasure-trove",
+        "gloss": "heap, store",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subha",
-        "gloss": "auspicious / good",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇa",
-        "gloss": "virtues; good qualities",
+        "gloss": "virtues",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "sadanā",
-        "gloss": "abode / dwelling",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -313,11 +313,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūka hōi bācāla",
-    "english": "{0:The mute }{1:become }{2:eloquent,}",
+    "english": "{0:The mute }{1:grow }{2:eloquent}",
     "words": [
       {
         "roman": "Mūka",
-        "gloss": "mute person / speechless",
+        "gloss": "one who cannot speak",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -329,7 +329,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bācāla",
-        "gloss": "eloquent / articulate",
+        "gloss": "eloquent, full of talk",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -366,29 +366,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Paṅgu caṛhai girivara gahanā",
-    "english": "{0:and the lame }{1:climb }{3:the formidable, }{2:lofty mountain,}",
+    "english": "{0:and the lame }{1:climb }{3:steep, }{2:towering mountains,}",
     "words": [
       {
         "roman": "Paṅgu",
-        "gloss": "lame person / crippled",
+        "gloss": "one who cannot walk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṛhai",
-        "gloss": "climbs / scales",
+        "gloss": "climbs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girivara",
-        "gloss": "lofty mountain",
+        "gloss": "great mountain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gahanā",
-        "gloss": "dense / steep / formidable",
+        "gloss": "hard to pass, dense",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -396,7 +396,7 @@ window.SONG_LINES = {
     "grammarNote": "Subject 'paṅgu', verb 'caṛhai', direct object 'girivara' modified by postpositive adjective 'gahanā'."
   },
   "jasu-kripa": {
-    "source": "जासु कृपाँ सुदयाल",
+    "source": "जासु कृपाँ सो दयाल",
     "sourceLanguage": "",
     "sourceWords": [
       {
@@ -412,30 +412,42 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सुदयाल",
+        "text": "सो",
         "wordIndices": [
           2
         ]
+      },
+      {
+        "text": "दयाल",
+        "wordIndices": [
+          3
+        ]
       }
     ],
-    "roman": "Jāsu kṛpām̐ sudayāla",
-    "english": "{0:through whose }{1:grace, }{2:the profoundly compassionate one,}",
+    "roman": "Jāsu kṛpām̐ so dayāla",
+    "english": "{1:by the grace }{0:of }{2:that }{3:merciful one:}",
     "words": [
       {
         "roman": "Jāsu",
-        "gloss": "whose / of whom",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpām̐",
-        "gloss": "by grace / through mercy",
+        "gloss": "by grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sudayāla",
-        "gloss": "profoundly compassionate one",
+        "roman": "so",
+        "gloss": "most merciful",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dayāla",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -472,29 +484,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dravau sakala kalimala dahanā",
-    "english": "{0:may he melt with compassion, }{3:the burner }{1:of all }{2:impurities of the Kali age.}",
+    "english": "{0:may he melt with pity, }{3:he who burns away }{1:every }{2:stain of the Kali age.}",
     "words": [
       {
         "roman": "Dravau",
-        "gloss": "may [he] be moved to compassion / be gracious",
+        "gloss": "may he melt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all / whole",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalimala",
-        "gloss": "impurities of the Kali age",
+        "gloss": "stains of the Kali age",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dahanā",
-        "gloss": "burner / consumer",
+        "gloss": "one who burns",
         "concept_key": "",
         "preserve_in_english": false
       }

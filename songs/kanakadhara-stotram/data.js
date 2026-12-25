@@ -40,7 +40,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "अङ्गं हरेः पुलकभूषणमाश्रयन्ती",
     "roman": "aṅgaṃ hareḥ pulakabhūṣaṇamāśrayantī",
-    "english": "{4:Resting on }{1:Hari’s }{0:body, }{3:adorned with }{2:hairs rising in delight,}",
+    "english": "{4:Resting on }{1:Hari’s }{0:body, }{3:jewelled with }{2:the hairs that rise in delight,}",
     "words": [
       {
         "roman": "aṅgaṃ",
@@ -48,19 +48,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hareḥ",
-        "gloss": "of the remover of evil and sin; Viṣṇu"
+        "gloss": "who takes away sin; Viṣṇu; Hari"
       },
       {
         "roman": "pulaka",
-        "gloss": "hairs standing on end in delight"
+        "gloss": "hairs risen in delight"
       },
       {
         "roman": "bhūṣaṇam",
-        "gloss": "adorned with, having as ornament; describes the body"
+        "gloss": "whose ornament is"
       },
       {
         "roman": "āśrayantī",
-        "gloss": "resting upon; describes her glance"
+        "gloss": "resting on"
       }
     ],
     "sourceWords": [
@@ -101,7 +101,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "भृङ्गाङ्गनेव मुकुलाभरणं तमालम्",
     "roman": "bhṛṅgāṅganeva mukulābharaṇaṃ tamālam",
-    "english": "{2:like }{1:a female }{0:bee }{5:upon a tamāla tree }{4:adorned with }{3:buds,}",
+    "english": "{2:like }{0:a bee-}{1:maiden }{5:on a tamāla tree }{4:jewelled with }{3:buds,}",
     "words": [
       {
         "roman": "bhṛṅg",
@@ -109,11 +109,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṅgane",
-        "gloss": "female, “woman” (aṅganā)"
+        "gloss": "woman, maiden (aṅganā)"
       },
       {
         "roman": "va",
-        "gloss": "like (iva; ā + i = e)"
+        "gloss": "like (iva)"
       },
       {
         "roman": "mukul",
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābharaṇaṃ",
-        "gloss": "adorned with, having as ornament"
+        "gloss": "whose ornament is"
       },
       {
         "roman": "tamālam",
@@ -171,11 +171,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "अङ्गीकृताखिलविभूतिरपाङ्गलीला",
     "roman": "aṅgīkṛtākhilavibhūtirapāṅgalīlā",
-    "english": "{4:her playful }{3:sidelong glance }{0:holds }{1:every }{2:power and splendour.}",
+    "english": "{4:the playful }{3:sidelong glance }{0:holds }{1:every }{2:power and splendour.}",
     "words": [
       {
         "roman": "aṅgīkṛt",
-        "gloss": "possessing, having taken up (aṅgīkṛta)"
+        "gloss": "holding, having taken up (aṅgīkṛta)"
       },
       {
         "roman": "ākhila",
@@ -191,7 +191,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līlā",
-        "gloss": "play; subject of āśrayantī (resting) and māṅgalyadā astu (may it bring good fortune)"
+        "gloss": "play"
       }
     ],
     "sourceWords": [
@@ -231,11 +231,11 @@ window.SONG_LINES = {
   "l004": {
     "source": "माङ्गल्यदाऽस्तु मम मङ्गलदेवतायाः",
     "roman": "māṅgalyadā'stu mama maṅgaladevatāyāḥ",
-    "english": "{2:May it }{1:bring }{3:me }{0:good fortune—}the glance {5:of the goddess }{4:of good fortune.}",
+    "english": "{2:May it }{1:bring }{3:me }{0:good fortune, }{5:that glance of the goddess }{4:of good fortune.}",
     "words": [
       {
         "roman": "māṅgalya",
-        "gloss": "good fortune, auspicious well-being"
+        "gloss": "good fortune"
       },
       {
         "roman": "dā",
@@ -243,11 +243,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "may it be (astu, imperative)"
+        "gloss": "may it be"
       },
       {
         "roman": "mama",
-        "gloss": "upon me"
+        "gloss": "for me"
       },
       {
         "roman": "maṅgala",
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devatāyāḥ",
-        "gloss": "of the goddess, Lakṣmī (genitive)"
+        "gloss": "of the goddess; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -301,19 +301,19 @@ window.SONG_LINES = {
   "l005": {
     "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
     "roman": "mugdhā muhurvidadhatī vadane murāreḥ",
-    "english": "{0:Artless and lovely, }{2:making, }{1:again and again, }{3:over the face }{4:of Murāri,}",
+    "english": "{0:Shy and lovely, }{1:again and again }{2:they make their way }{3:across the face }{4:of Murāri,}",
     "words": [
       {
         "roman": "mugdhā",
-        "gloss": "artless and lovely; describes the garland of glances"
+        "gloss": "shy, innocent and lovely"
       },
       {
         "roman": "muhur",
-        "gloss": "again and again, repeatedly (muhuḥ)"
+        "gloss": "again and again (muhuḥ)"
       },
       {
         "roman": "vidadhatī",
-        "gloss": "making, performing; its object is the goings and comings of the next line"
+        "gloss": "making (the goings and comings of the next line)"
       },
       {
         "roman": "vadane",
@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "murāreḥ",
-        "gloss": "of the foe of Mura; Viṣṇu"
+        "gloss": "enemy of the demon Mura; Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -361,7 +361,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "प्रेमत्रपाप्रणिहितानि गतागतानि",
     "roman": "prematrapāpraṇihitāni gatāgatāni",
-    "english": "{3:goings }{4:and comings }{2:sent forth }{0:by love }{1:and bashfulness—}",
+    "english": "{3:going out }{4:and coming back }{2:as }{0:love }{1:and bashfulness }{2:send them,}",
     "words": [
       {
         "roman": "prema",
@@ -373,7 +373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "praṇihitāni",
-        "gloss": "sent forth, directed (accusative plural)"
+        "gloss": "sent, directed"
       },
       {
         "roman": "gat",
@@ -381,7 +381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āgatāni",
-        "gloss": "comings (āgatāni, accusative plural)"
+        "gloss": "comings (āgatāni)"
       }
     ],
     "sourceWords": [
@@ -421,7 +421,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "माला दृशोर्मधुकरीव महोत्पले या",
     "roman": "mālā dṛśormadhukarīva mahotpale yā",
-    "english": "{6:the }{0:garland }{1:of her glances }{3:that is like }{2:a female bee }{5:upon }{4:a great }{5:lotus—}",
+    "english": "{6:these }{1:glances }{0:in a garland, }{3:like }{2:a bee }{5:at }{4:a great }{5:lotus.}",
     "words": [
       {
         "roman": "mālā",
@@ -429,15 +429,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "dṛśor",
-        "gloss": "of her two eyes, their glances (dṛśoḥ, genitive dual)"
+        "gloss": "of her two eyes, their glances (dṛśoḥ)"
       },
       {
         "roman": "madhukarī",
-        "gloss": "a female bee"
+        "gloss": "a honey-gathering bee"
       },
       {
         "roman": "va",
-        "gloss": "like (iva; its i merges with ī)"
+        "gloss": "like (iva)"
       },
       {
         "roman": "mah",
@@ -445,11 +445,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "otpale",
-        "gloss": "upon a lotus (utpale, locative; ā + u = o)"
+        "gloss": "on a lotus (utpala)"
       },
       {
         "roman": "yā",
-        "gloss": "which; relative, answered by “that” in the next line"
+        "gloss": "which"
       }
     ],
     "sourceWords": [
@@ -501,11 +501,11 @@ window.SONG_LINES = {
   "l008": {
     "source": "सा मे श्रियं दिशतु सागरसम्भवायाः",
     "roman": "sā me śriyaṃ diśatu sāgarasambhavāyāḥ",
-    "english": "{3:may }{0:that garland }{5:of the }{4:ocean-}{5:born goddess }{3:grant }{2:prosperity }{1:to me.}",
+    "english": "{0:May they }{3:grant }{1:me }{2:prosperity, }{5:the glances of her who was born }{4:from the ocean.}",
     "words": [
       {
         "roman": "sā",
-        "gloss": "that; the garland of glances (nominative singular)"
+        "gloss": "that (garland)"
       },
       {
         "roman": "me",
@@ -517,7 +517,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "diśatu",
-        "gloss": "grant"
+        "gloss": "may it grant"
       },
       {
         "roman": "sāgara",
@@ -525,7 +525,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhavāyāḥ",
-        "gloss": "of her born from (genitive)"
+        "gloss": "of her born from it; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -571,7 +571,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "आमीलिताक्षमधिगम्य मुदा मुकुन्दम्",
     "roman": "āmīlitākṣamadhigamya mudā mukundam",
-    "english": "{2:Having found, }{3:with joy, }{4:Mukunda, }{1:whose eyes }{0:are closed—}",
+    "english": "{3:In joy }{2:they find }{4:Mukunda, }{1:his eyes }{0:closed,}",
     "words": [
       {
         "roman": "āmīlit",
@@ -579,11 +579,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣam",
-        "gloss": "him whose eyes (akṣa, accusative)"
+        "gloss": "eyes (akṣa)"
       },
       {
         "roman": "adhigamya",
-        "gloss": "having found, having reached"
+        "gloss": "finding, reaching"
       },
       {
         "roman": "mudā",
@@ -631,7 +631,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "आनन्दकन्दमनिमेषमनङ्गतन्त्रम्",
     "roman": "ānandakandamanimeṣamanaṅgatantram",
-    "english": "{1:the root }{0:of bliss—}{2:her gaze is unblinking, }{4:ruled }{3:by Anaṅga, the god of love,}",
+    "english": "{1:the root }{0:of all bliss, }{2:and there, unblinking, }{4:they are ruled }{3:by the bodiless god of love,}",
     "words": [
       {
         "roman": "ānanda",
@@ -639,19 +639,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kandam",
-        "gloss": "the root (Mukunda)"
+        "gloss": "the root"
       },
       {
         "roman": "animeṣam",
-        "gloss": "unblinking (her gaze)"
+        "gloss": "unblinking"
       },
       {
         "roman": "anaṅga",
-        "gloss": "by the bodiless one; God of Love; Kāma"
+        "gloss": "the bodiless one; god of love; Kāma"
       },
       {
         "roman": "tantram",
-        "gloss": "ruled by (her gaze)"
+        "gloss": "ruled by"
       }
     ],
     "sourceWords": [
@@ -691,11 +691,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "आकेकरस्थितकनीनिकपक्ष्मनेत्रं",
     "roman": "ākekarasthitakanīnikapakṣmanetraṃ",
-    "english": "{2:its pupil }{3:and lashes }{1:held }{0:in a sidelong, half-closed }{4:look.}",
+    "english": "{2:the pupil }{3:and lashes }{1:held }{4:in her eye’s }{0:sidelong look.}",
     "words": [
       {
         "roman": "ākekara",
-        "gloss": "sidelong, half-closed"
+        "gloss": "half-closed and sidelong"
       },
       {
         "roman": "sthita",
@@ -751,7 +751,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "भूत्यै भवेन्मम भुजङ्गशयाङ्गनायाः",
     "roman": "bhūtyai bhavenmama bhujaṅgaśayāṅganāyāḥ",
-    "english": "{1:May that gaze bring }{2:me }{0:prosperity—}the gaze {5:of the wife }{4:of the Lord who reclines }{3:on the serpent.}",
+    "english": "{1:May it bring }{2:me }{0:prosperity, }{5:that look from the wife }{4:of him who lies }{3:on the serpent.}",
     "words": [
       {
         "roman": "bhūtyai",
@@ -763,7 +763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mama",
-        "gloss": "for me, mine"
+        "gloss": "for me"
       },
       {
         "roman": "bhujaṅga",
@@ -771,11 +771,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śay",
-        "gloss": "reclining on (śaya); the serpent-reclining lord"
+        "gloss": "lying on (śaya); he who lies on the serpent; Viṣṇu"
       },
       {
         "roman": "āṅganāyāḥ",
-        "gloss": "of the wife (aṅganāyāḥ, genitive)"
+        "gloss": "of the wife (aṅganā)"
       }
     ],
     "sourceWords": [
@@ -821,19 +821,19 @@ window.SONG_LINES = {
   "l013": {
     "source": "बाह्वन्तरे मधुजितः श्रितकौस्तुभे या",
     "roman": "bāhvantare madhujitaḥ śritakaustubhe yā",
-    "english": "{5:Her glance, }{0:on the chest }{1:of Madhu’s }{2:conqueror, }{3:where }{4:the Kaustubha jewel }{3:rests,}",
+    "english": "{0:On the breast }{2:of the conqueror }{1:of Madhu, }{3:where }{4:the Kaustubha jewel }{3:rests, }{5:it}",
     "words": [
       {
         "roman": "bāhvantare",
-        "gloss": "in the space between the arms, the chest"
+        "gloss": "between the arms, on the chest"
       },
       {
         "roman": "madhu",
-        "gloss": "of Madhu, the demon"
+        "gloss": "the demon Madhu"
       },
       {
         "roman": "jitaḥ",
-        "gloss": "of the conqueror (genitive); the whole names Viṣṇu"
+        "gloss": "of the conqueror; Viṣṇu"
       },
       {
         "roman": "śrita",
@@ -841,7 +841,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaustubhe",
-        "gloss": "where the Kaustubha jewel (locative, with the chest)"
+        "gloss": "the Kaustubha, Viṣṇu’s jewel"
       },
       {
         "roman": "yā",
@@ -891,11 +891,11 @@ window.SONG_LINES = {
   "l014": {
     "source": "हारावलीव हरिनीलमयी विभाति",
     "roman": "hārāvalīva harinīlamayī vibhāti",
-    "english": "{2:shines }{0:like a string of necklaces }{1:made of sapphires,}",
+    "english": "{2:shines }{0:like a necklace }{1:strung with sapphires,}",
     "words": [
       {
         "roman": "hārāvalīva",
-        "gloss": "like a string of necklaces"
+        "gloss": "like a string of pearls, a necklace"
       },
       {
         "roman": "harinīlamayī",
@@ -931,15 +931,15 @@ window.SONG_LINES = {
   "l015": {
     "source": "कामप्रदा भगवतोऽपि कटाक्षमाला",
     "roman": "kāmapradā bhagavato'pi kaṭākṣamālā",
-    "english": "{2:a garland of sidelong glances, }{0:awakening desire }{1:even in the blessed Lord.}",
+    "english": "{2:the garland of her sidelong glances }{0:that wakes desire }{1:even in the Blessed Lord.}",
     "words": [
       {
         "roman": "kāmapradā",
-        "gloss": "awakening desire; bestowing desire in this intimate context"
+        "gloss": "giving desire"
       },
       {
         "roman": "bhagavato'pi",
-        "gloss": "even to the blessed Lord"
+        "gloss": "even of the blessed Lord"
       },
       {
         "roman": "kaṭākṣamālā",
@@ -971,7 +971,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "कल्याणमावहतु मे कमलालयायाः",
     "roman": "kalyāṇamāvahatu me kamalālayāyāḥ",
-    "english": "{1:May those glances }{4:of the }{3:lotus-}{4:dwelling goddess }{1:bring }{0:well-being }{2:to me.}",
+    "english": "{1:May it bring }{2:me }{0:happiness and well-being, }{4:the garland of her who lives in }{3:the lotus.}",
     "words": [
       {
         "roman": "kalyāṇam",
@@ -991,7 +991,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālayāyāḥ",
-        "gloss": "of her whose dwelling is (ālaya, genitive)"
+        "gloss": "of her whose home is (ālaya); Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -1031,7 +1031,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "कालाम्बुदालिललितोरसि कैटभारेः",
     "roman": "kālāmbudālilalitorasi kaiṭabhāreḥ",
-    "english": "{4:On the chest }{5:of Kaiṭabha’s }{6:foe, }{3:lovely as }{2:a bank }{0:of dark }{1:rainclouds,}",
+    "english": "{4:On the chest }{6:of the foe }{5:of Kaiṭabha, }{3:lovely as }{2:a bank }{0:of dark }{1:rainclouds,}",
     "words": [
       {
         "roman": "kāl",
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmbud",
-        "gloss": "rainclouds (ambuda, “water-giver”)"
+        "gloss": "rainclouds, “water-givers” (ambuda)"
       },
       {
         "roman": "āli",
@@ -1051,15 +1051,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "orasi",
-        "gloss": "on the chest (urasi, locative; a + u = o)"
+        "gloss": "on the chest (uras)"
       },
       {
         "roman": "kaiṭabh",
-        "gloss": "of Kaiṭabha, the demon"
+        "gloss": "the demon Kaiṭabha (kaiṭabha)"
       },
       {
         "roman": "āreḥ",
-        "gloss": "of the enemy (areḥ, genitive); the whole names Viṣṇu"
+        "gloss": "of the enemy (ari); Viṣṇu"
       }
     ],
     "sourceWords": [
@@ -1111,11 +1111,11 @@ window.SONG_LINES = {
   "l018": {
     "source": "धाराधरे स्फुरति या तडिदङ्गनेव",
     "roman": "dhārādhare sphurati yā taḍidaṅganeva",
-    "english": "{2:she }{1:flashes }{3:like lightning in a woman’s form }{0:against a raincloud:}",
+    "english": "{2:she }{1:flashes }{3:like a lightning-maiden }{0:in a cloud,}",
     "words": [
       {
         "roman": "dhārādhare",
-        "gloss": "upon the raincloud"
+        "gloss": "in the cloud"
       },
       {
         "roman": "sphurati",
@@ -1123,11 +1123,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yā",
-        "gloss": "which"
+        "gloss": "she who"
       },
       {
         "roman": "taḍidaṅganeva",
-        "gloss": "like lightning personified as a woman"
+        "gloss": "like lightning in the form of a woman"
       }
     ],
     "sourceWords": [
@@ -1161,11 +1161,11 @@ window.SONG_LINES = {
   "l019": {
     "source": "मातुस्समस्तजगतां महनीयमूर्तिः",
     "roman": "mātussamastajagatāṃ mahanīyamūrtiḥ",
-    "english": "{3:the venerable }{4:form }{0:of the mother }{1:of all }{2:worlds—}",
+    "english": "{3:the glorious }{4:form }{0:of the mother }{1:of all }{2:the worlds.}",
     "words": [
       {
         "roman": "mātus",
-        "gloss": "of the mother (mātuḥ, genitive)"
+        "gloss": "of the mother (mātuḥ)"
       },
       {
         "roman": "samasta",
@@ -1173,11 +1173,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagatāṃ",
-        "gloss": "of the worlds (genitive plural)"
+        "gloss": "of the worlds"
       },
       {
         "roman": "mahanīya",
-        "gloss": "venerable"
+        "gloss": "glorious, to be honoured"
       },
       {
         "roman": "mūrtiḥ",
@@ -1221,11 +1221,11 @@ window.SONG_LINES = {
   "l020": {
     "source": "भद्राणि मे दिशतु भार्गवनन्दनायाः",
     "roman": "bhadrāṇi me diśatu bhārgavanandanāyāḥ",
-    "english": "{2:May that form }{3:of Bhṛgu’s }{4:daughter }{2:grant }{0:blessings }{1:to me.}",
+    "english": "{2:May that form }{4:of the daughter }{3:of Bhṛgu’s line }{2:give }{1:me }{0:every good thing.}",
     "words": [
       {
         "roman": "bhadrāṇi",
-        "gloss": "good things; blessings"
+        "gloss": "good things, blessings"
       },
       {
         "roman": "me",
@@ -1237,11 +1237,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhārgava",
-        "gloss": "of Bhṛgu, belonging to Bhṛgu’s line"
+        "gloss": "of Bhṛgu’s line"
       },
       {
         "roman": "nandanāyāḥ",
-        "gloss": "of the daughter (genitive)"
+        "gloss": "of the daughter; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -1281,15 +1281,15 @@ window.SONG_LINES = {
   "l021": {
     "source": "प्राप्तं पदं प्रथमतः खलु यत्प्रभावात्",
     "roman": "prāptaṃ padaṃ prathamataḥ khalu yatprabhāvāt",
-    "english": "{4:Through its power }{1:a foothold }{0:was }{3:indeed }{2:first }{0:won}",
+    "english": "{4:By its power, }{2:first of all, }{3:surely, }{1:a place }{0:was won}",
     "words": [
       {
         "roman": "prāptaṃ",
-        "gloss": "was attained"
+        "gloss": "won, reached"
       },
       {
         "roman": "padaṃ",
-        "gloss": "a foothold or place"
+        "gloss": "a place, a foothold"
       },
       {
         "roman": "prathamataḥ",
@@ -1297,7 +1297,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khalu",
-        "gloss": "indeed"
+        "gloss": "surely"
       },
       {
         "roman": "yatprabhāvāt",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
   "l022": {
     "source": "माङ्गल्यभाजि मधुमाथिनि मन्मथेन",
     "roman": "māṅgalyabhāji madhumāthini manmathena",
-    "english": "{2:by Manmatha }{0:in the auspicious }{1:destroyer of Madhu;}",
+    "english": "{2:by the god of love }{0:in the blessed }{1:destroyer of Madhu.}",
     "words": [
       {
         "roman": "māṅgalyabhāji",
@@ -1349,11 +1349,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhumāthini",
-        "gloss": "in the destroyer of Madhu; Viṣṇu"
+        "gloss": "in the one who crushed Madhu; Viṣṇu"
       },
       {
         "roman": "manmathena",
-        "gloss": "by the mind-churner; God of Love; Kāma"
+        "gloss": "the one who churns the mind; god of love; Kāma"
       }
     ],
     "sourceWords": [
@@ -1381,11 +1381,11 @@ window.SONG_LINES = {
   "l023": {
     "source": "मय्यापतेत्तदिह मन्थरमीक्षणार्धं",
     "roman": "mayyāpatettadiha mantharamīkṣaṇārdhaṃ",
-    "english": "{1:May }{2:that }{4:slow }{6:half-}{5:glance }{1:fall }{0:upon me }{3:here,}",
+    "english": "{1:May }{2:that }{4:slow }{6:half-}{5:glance }{1:fall }{0:on me }{3:here,}",
     "words": [
       {
         "roman": "mayy",
-        "gloss": "upon me (mayi, locative)"
+        "gloss": "upon me (mayi)"
       },
       {
         "roman": "āpatet",
@@ -1462,7 +1462,7 @@ window.SONG_LINES = {
   "l024": {
     "source": "मन्दालसं च मकरालयकन्यकायाः",
     "roman": "mandālasaṃ ca makarālayakanyakāyāḥ",
-    "english": "{0:soft }{2:and }{1:languid—}the glance {5:of the daughter }{3,4:of the ocean, }{4:home }{3:of sea creatures.}",
+    "english": "{0:soft }{2:and }{1:languid, }{5:from the daughter }{4:of the ocean, home }{3:of sea creatures.}",
     "words": [
       {
         "roman": "mand",
@@ -1482,11 +1482,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālaya",
-        "gloss": "home; makarālaya, “home of sea creatures,” is the ocean"
+        "gloss": "home (ālaya); the home of sea creatures is the ocean"
       },
       {
         "roman": "kanyakāyāḥ",
-        "gloss": "of the daughter (genitive)"
+        "gloss": "of the daughter"
       }
     ],
     "sourceWords": [
@@ -1532,23 +1532,23 @@ window.SONG_LINES = {
   "l025": {
     "source": "विश्वामरेन्द्रपदविभ्रमदानदक्षम्",
     "roman": "viśvāmarendrapadavibhramadānadakṣam",
-    "english": "{6:Able }{5:to bestow }{4:the splendour }{2:of Indra’s }{3:rank }{2:as lord }{0:of all }{1:the gods,}",
+    "english": "{6:It is able }{5:to give }{4:the splendour }{3:of the throne }{2:of Indra, }{0:lord of all }{1:the gods;}",
     "words": [
       {
         "roman": "viśv",
-        "gloss": "all (viśva)"
+        "gloss": "all"
       },
       {
         "roman": "āmar",
-        "gloss": "the gods, immortals (amara)"
+        "gloss": "the deathless ones, the gods (amara)"
       },
       {
         "roman": "endra",
-        "gloss": "Indra, lord (a + i = e)"
+        "gloss": "king of the gods; Indra (indra)"
       },
       {
         "roman": "pada",
-        "gloss": "rank, station"
+        "gloss": "rank"
       },
       {
         "roman": "vibhrama",
@@ -1612,7 +1612,7 @@ window.SONG_LINES = {
   "l026": {
     "source": "आनन्दहेतुरधिकं मुरविद्विषोऽपि",
     "roman": "ānandaheturadhikaṃ muravidviṣo'pi",
-    "english": "{1:a cause }{2:of exceedingly great }{0:joy }{5:even }{4:to the foe }{3:of Mura,}",
+    "english": "{1:it brings }{2:boundless }{0:joy }{5:even }{4:to the foe }{3:of Mura.}",
     "words": [
       {
         "roman": "ānanda",
@@ -1620,23 +1620,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "hetur",
-        "gloss": "a cause (hetuḥ)"
+        "gloss": "a cause"
       },
       {
         "roman": "adhikaṃ",
-        "gloss": "exceedingly, in great measure"
+        "gloss": "beyond measure"
       },
       {
         "roman": "mura",
-        "gloss": "of Mura, the demon"
+        "gloss": "the demon Mura"
       },
       {
         "roman": "vidviṣo",
-        "gloss": "to the foe (vidviṣaḥ, genitive); the whole names Viṣṇu"
+        "gloss": "of the enemy; Viṣṇu"
       },
       {
         "roman": "'pi",
-        "gloss": "even (api)"
+        "gloss": "even"
       }
     ],
     "sourceWords": [
@@ -1682,7 +1682,7 @@ window.SONG_LINES = {
   "l027": {
     "source": "ईषन्निषीदतु मयि क्षणमीक्षणार्धम्",
     "roman": "īṣanniṣīdatu mayi kṣaṇamīkṣaṇārdham",
-    "english": "{1:may it rest }{0:lightly }{2:upon me }{3:for a moment, }{5:that half-}{4:glance—}",
+    "english": "{1:May it rest }{0:lightly }{2:on me }{3:for one moment, }{5:that half-}{4:glance}",
     "words": [
       {
         "roman": "īṣan",
@@ -1752,7 +1752,7 @@ window.SONG_LINES = {
   "l028": {
     "source": "इन्दीवरोदरसहोदरमिन्दिरायाः",
     "roman": "indīvarodarasahodaramindirāyāḥ",
-    "english": "{3:of Indirā, }{2:akin }{1:to the heart }{0:of a blue lotus.}",
+    "english": "{3:of Indirā, }{2:born sister }{1:to the heart }{0:of a blue lotus.}",
     "words": [
       {
         "roman": "indīvar",
@@ -1760,15 +1760,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "odara",
-        "gloss": "heart, inside (udara; a + u = o)"
+        "gloss": "heart, inside (udara)"
       },
       {
         "roman": "sahodaram",
-        "gloss": "akin to, “born of the same womb”"
+        "gloss": "born of the same womb"
       },
       {
         "roman": "indirāyāḥ",
-        "gloss": "of splendour personified; Lakṣmī"
+        "gloss": "splendour itself; goddess of fortune; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -1802,23 +1802,23 @@ window.SONG_LINES = {
   "l029": {
     "source": "इष्टाविशिष्टमतयोऽपि यया दयार्द्र दृष्ट्या त्रिविष्टपपदं सुलभं लभन्ते",
     "roman": "iṣṭāviśiṣṭamatayo'pi yayā dayārdra dṛṣṭyā triviṣṭapapadaṃ sulabhaṃ labhante",
-    "english": "{3:Even }{2:those whose understanding }{1:is not distinguished }{0:by sacrificial worship }{11:attain }{9:a place }{8:in heaven }{10:easily }{7:through }{4:her }{7:glance, }{6:moist }{5:with compassion.}",
+    "english": "{3:Even }{2:those whose minds }{0:no sacrifice }{1:has refined }{10:easily }{11:win }{9:a place }{8:in heaven }{4:by her }{7:glance, }{6:moist }{5:with compassion.}",
     "words": [
       {
         "roman": "iṣṭ",
-        "gloss": "by sacrificial worship (iṣṭa)"
+        "gloss": "by sacrifice"
       },
       {
         "roman": "āviśiṣṭa",
-        "gloss": "not distinguished (aviśiṣṭa)"
+        "gloss": "not distinguished"
       },
       {
         "roman": "matayo",
-        "gloss": "those whose understanding (matayaḥ, nominative plural)"
+        "gloss": "those whose understanding is"
       },
       {
         "roman": "'pi",
-        "gloss": "even (api)"
+        "gloss": "even"
       },
       {
         "roman": "yayā",
@@ -1826,15 +1826,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "day",
-        "gloss": "compassion (dayā)"
+        "gloss": "compassion"
       },
       {
         "roman": "ārdra",
-        "gloss": "moistened; the compound continues with “glance” in the following word"
+        "gloss": "moist"
       },
       {
         "roman": "dṛṣṭyā",
-        "gloss": "by the glance; instrumental singular, completing compassion-moistened"
+        "gloss": "by the glance"
       },
       {
         "roman": "triviṣṭapa",
@@ -1842,15 +1842,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "padaṃ",
-        "gloss": "the station, accusative"
+        "gloss": "a place"
       },
       {
         "roman": "sulabhaṃ",
-        "gloss": "easily attainable"
+        "gloss": "easy to win"
       },
       {
         "roman": "labhante",
-        "gloss": "obtain"
+        "gloss": "win"
       }
     ],
     "sourceWords": [
@@ -1933,7 +1933,7 @@ window.SONG_LINES = {
   "l030": {
     "source": "दृष्टिः प्रहृष्टकमलोदरदीप्तिरिष्टां पुष्टिं कृषीष्ट मम पुष्करविष्टरायाः",
     "roman": "dṛṣṭiḥ prahṛṣṭakamalodaradīptiriṣṭāṃ puṣṭiṃ kṛṣīṣṭa mama puṣkaraviṣṭarāyāḥ",
-    "english": "{7:May }{0:the glance }{10:of the }{9:lotus-}{10:seated goddess, }{4:bright as }{3:the heart }{1:of an opened }{2:lotus, }{7:bring about }{8:for me }{6:the flourishing }{5:I long for.}",
+    "english": "{0:May that glance, }{4:glowing like }{3:the heart }{1:of an open }{2:lotus, }{7:bring }{8:me }{5:the longed-for }{6:flourishing, }{10:the glance of her who sits }{9:on a lotus.}",
     "words": [
       {
         "roman": "dṛṣṭiḥ",
@@ -1949,7 +1949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odara",
-        "gloss": "heart, inside (udara; a + u = o)"
+        "gloss": "heart, inside (udara)"
       },
       {
         "roman": "dīptir",
@@ -1957,7 +1957,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iṣṭāṃ",
-        "gloss": "longed for; describes the flourishing"
+        "gloss": "longed for"
       },
       {
         "roman": "puṣṭiṃ",
@@ -1977,7 +1977,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṭarāyāḥ",
-        "gloss": "of her whose seat is (genitive)"
+        "gloss": "of her whose seat is; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -2053,11 +2053,11 @@ window.SONG_LINES = {
   "l031": {
     "source": "दद्याद्दयानुपवनो द्रविणाम्बुधारां",
     "roman": "dadyāddayānupavano draviṇāmbudhārāṃ",
-    "english": "{1:With compassion }{2:as its following breeze, }{0:may it pour }{4:a shower }{3:of wealth}",
+    "english": "{2:With }{1:compassion }{2:for its wind, }{0:may it pour down }{4:a rain }{3:of wealth}",
     "words": [
       {
         "roman": "dadyād",
-        "gloss": "may it give (dadyāt, optative)"
+        "gloss": "may it give"
       },
       {
         "roman": "day",
@@ -2065,7 +2065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānupavano",
-        "gloss": "with … as its following breeze (anu-pavana)"
+        "gloss": "with it as the wind behind"
       },
       {
         "roman": "draviṇ",
@@ -2073,7 +2073,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmbudhārāṃ",
-        "gloss": "a shower, stream of rainwater (ambu-dhārā, accusative)"
+        "gloss": "a stream of rain (ambu-dhārā)"
       }
     ],
     "sourceWords": [
@@ -2113,15 +2113,15 @@ window.SONG_LINES = {
   "l032": {
     "source": "अस्मिन्नकिञ्चनविहङ्गशिशौ विषण्णे",
     "roman": "asminnakiñcanavihaṅgaśiśau viṣaṇṇe",
-    "english": "{0:upon this }{1:destitute }{2,3:fledgling, }{4:downcast,}",
+    "english": "{0:on this }{3:little }{2:bird, }{1:who has nothing }{4:and has lost heart.}",
     "words": [
       {
         "roman": "asminn",
-        "gloss": "upon this (asmin, locative)"
+        "gloss": "upon this (asmin)"
       },
       {
         "roman": "akiñcana",
-        "gloss": "destitute, having nothing"
+        "gloss": "having nothing"
       },
       {
         "roman": "vihaṅga",
@@ -2129,11 +2129,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiśau",
-        "gloss": "upon the young one (locative); with vihaṅga, a fledgling"
+        "gloss": "on the young one"
       },
       {
         "roman": "viṣaṇṇe",
-        "gloss": "downcast"
+        "gloss": "dejected"
       }
     ],
     "sourceWords": [
@@ -2173,7 +2173,7 @@ window.SONG_LINES = {
   "l033": {
     "source": "दुष्कर्मघर्ममपनीय चिराय दूरं",
     "roman": "duṣkarmagharmamapanīya cirāya dūraṃ",
-    "english": "{2:driving }{1:the heat }{0:of evil deeds }{4:far away }{3:for a long time—}",
+    "english": "{2:May it drive }{1:the burning heat }{0:of my evil deeds }{4:far away }{3:for long years,}",
     "words": [
       {
         "roman": "duṣkarma",
@@ -2181,7 +2181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gharmam",
-        "gloss": "the heat, accusative"
+        "gloss": "heat"
       },
       {
         "roman": "apanīya",
@@ -2233,11 +2233,11 @@ window.SONG_LINES = {
   "l034": {
     "source": "नारायणप्रणयिनीनयनाम्बुवाहः",
     "roman": "nārāyaṇapraṇayinīnayanāmbuvāhaḥ",
-    "english": "{3:the raincloud that is }{2:the gaze }{0:of Nārāyaṇa’s }{1:beloved.}",
+    "english": "{3:the raincloud }{2:of the eyes }{0:of Nārāyaṇa’s }{1:beloved.}",
     "words": [
       {
         "roman": "nārāyaṇa",
-        "gloss": "of the refuge of living beings, resting upon the primordial waters; Viṣṇu"
+        "gloss": "the refuge of all beings, who rests on the waters; Viṣṇu"
       },
       {
         "roman": "praṇayinī",
@@ -2245,11 +2245,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nayan",
-        "gloss": "eye, gaze (nayana)"
+        "gloss": "eyes (nayana)"
       },
       {
         "roman": "āmbuvāhaḥ",
-        "gloss": "raincloud, “water-bearer” (ambuvāhaḥ, nominative)"
+        "gloss": "raincloud, “water-bearer”"
       }
     ],
     "sourceWords": [
@@ -2283,35 +2283,35 @@ window.SONG_LINES = {
   "l035": {
     "source": "गीर्देवतेति गरुडध्वजसुन्दरीति",
     "roman": "gīrdevateti garuḍadhvajasundarīti",
-    "english": "{2:Known as }{1:the goddess }{0:of speech, }{6:as }{5:the beautiful consort }{4:of the Lord whose banner }{3:bears Garuḍa,}",
+    "english": "{2:They call her }{1:the goddess }{0:of speech, }{5:the lovely bride }{4:of him whose banner }{3:bears Garuḍa,}{6: and}",
     "words": [
       {
         "roman": "gīr",
-        "gloss": "of speech (gīḥ)"
+        "gloss": "of speech"
       },
       {
         "roman": "devate",
-        "gloss": "the goddess (devatā; ā + i = e)"
+        "gloss": "the goddess"
       },
       {
         "roman": "ti",
-        "gloss": "as, known as (iti)"
+        "gloss": "so called (iti)"
       },
       {
         "roman": "garuḍa",
-        "gloss": "Garuḍa, the eagle mount"
+        "gloss": "the eagle who carries Viṣṇu; Garuḍa"
       },
       {
         "roman": "dhvaja",
-        "gloss": "whose banner bears; garuḍa-dhvaja is Viṣṇu"
+        "gloss": "whose banner is; Viṣṇu"
       },
       {
         "roman": "sundarī",
-        "gloss": "the beautiful consort"
+        "gloss": "the lovely woman"
       },
       {
         "roman": "ti",
-        "gloss": "as (iti; its i merges with ī)"
+        "gloss": "so called (iti)"
       }
     ],
     "sourceWords": [
@@ -2363,15 +2363,15 @@ window.SONG_LINES = {
   "l036": {
     "source": "शाकम्भरीति शशिशेखरवल्लभेति",
     "roman": "śākambharīti śaśiśekharavallabheti",
-    "english": "{1:as }{0:Śākambharī, }{5:as }{4:the beloved }{3:of the }{2:moon-}{3:crested lord,}",
+    "english": "{0:Śākambharī, }{1:the one who feeds us, }{5:and }{4:the beloved }{3:of him who wears }{2:the moon }{3:as his crest.}",
     "words": [
       {
         "roman": "śākambharī",
-        "gloss": "plant-bearing one; Goddess"
+        "gloss": "she who feeds the world with plants; the goddess"
       },
       {
         "roman": "ti",
-        "gloss": "as (iti; its i merges with ī)"
+        "gloss": "so called (iti)"
       },
       {
         "roman": "śaśi",
@@ -2379,15 +2379,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "crested; śaśi-śekhara is Śiva"
+        "gloss": "who wears it as a crest; Śiva"
       },
       {
         "roman": "vallabhe",
-        "gloss": "the beloved (vallabhā; ā + i = e)"
+        "gloss": "the beloved"
       },
       {
         "roman": "ti",
-        "gloss": "as (iti)"
+        "gloss": "so called (iti)"
       }
     ],
     "sourceWords": [
@@ -2433,7 +2433,7 @@ window.SONG_LINES = {
   "l037": {
     "source": "सृष्टिस्थितिप्रलयकेलिषु संस्थितायै",
     "roman": "sṛṣṭisthitipralayakeliṣu saṃsthitāyai",
-    "english": "{4:to her who dwells }{3:in the play }{0:of creation, }{1:preservation }{2:and dissolution,}",
+    "english": "{4:She is there }{3:in the play }{0:of creation, }{1:preservation }{2:and dissolution.}",
     "words": [
       {
         "roman": "sṛṣṭi",
@@ -2441,7 +2441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthiti",
-        "gloss": "continuance"
+        "gloss": "preservation"
       },
       {
         "roman": "pralaya",
@@ -2449,11 +2449,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "keliṣu",
-        "gloss": "in the plays (locative plural)"
+        "gloss": "in the games, the play"
       },
       {
         "roman": "saṃsthitāyai",
-        "gloss": "to her who is established"
+        "gloss": "to her who is present"
       }
     ],
     "sourceWords": [
@@ -2493,31 +2493,31 @@ window.SONG_LINES = {
   "l038": {
     "source": "तस्यै नमस्त्रिभुवनैकगुरोस्तरुण्यै",
     "roman": "tasyai namastribhuvanaikagurostaruṇyai",
-    "english": "{0:to that goddess, }{1:homage—}{5:to the young consort }{3:of the sole }{4:teacher }{2:of the three worlds.}",
+    "english": "{1:Homage }{0:to her, }{5:the young bride }{3:of the one }{4:teacher }{2:of the three worlds.}",
     "words": [
       {
         "roman": "tasyai",
-        "gloss": "to that goddess"
+        "gloss": "to her"
       },
       {
         "roman": "namas",
-        "gloss": "homage (namaḥ)"
+        "gloss": "homage"
       },
       {
         "roman": "tribhuvan",
-        "gloss": "of the three worlds (tribhuvana)"
+        "gloss": "of the three worlds"
       },
       {
         "roman": "aika",
-        "gloss": "sole, one (eka; a + e = ai)"
+        "gloss": "one, only (eka)"
       },
       {
         "roman": "guros",
-        "gloss": "of the teacher (guroḥ, genitive)"
+        "gloss": "of the teacher; Viṣṇu"
       },
       {
         "roman": "taruṇyai",
-        "gloss": "to the young consort (dative)"
+        "gloss": "to the young woman"
       }
     ],
     "sourceWords": [
@@ -2564,11 +2564,11 @@ window.SONG_LINES = {
   "l039": {
     "source": "श्रुत्यै नमोऽस्तु शुभकर्मफलप्रसूत्यै",
     "roman": "śrutyai namo'stu śubhakarmaphalaprasūtyai",
-    "english": "{1,2:Homage }{0:to Revelation, }{6:the source }{5:of the fruits }{3:of good }{4:actions;}",
+    "english": "{1,2:Homage }{0:to her who is Revelation, }{6:the source }{5:of the fruits }{3:of good }{4:deeds;}",
     "words": [
       {
         "roman": "śrutyai",
-        "gloss": "to Revelation, “what is heard”; the Veda"
+        "gloss": "to what is heard, the Veda"
       },
       {
         "roman": "namo",
@@ -2576,7 +2576,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "śubha",
@@ -2592,7 +2592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasūtyai",
-        "gloss": "to the source (dative)"
+        "gloss": "to the source"
       }
     ],
     "sourceWords": [
@@ -2644,11 +2644,11 @@ window.SONG_LINES = {
   "l040": {
     "source": "रत्यै नमोऽस्तु रमणीयगुणार्णवायै",
     "roman": "ratyai namo'stu ramaṇīyaguṇārṇavāyai",
-    "english": "{1,2:homage }{0:to Delight, }{5:the ocean }{3:of beautiful }{4:qualities;}",
+    "english": "{1,2:homage }{0:to her who is Delight, }{5:the ocean }{3:of lovely }{4:qualities;}",
     "words": [
       {
         "roman": "ratyai",
-        "gloss": "to Delight"
+        "gloss": "to delight, love’s pleasure"
       },
       {
         "roman": "namo",
@@ -2656,7 +2656,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "ramaṇīya",
@@ -2668,7 +2668,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārṇavāyai",
-        "gloss": "to the ocean (arṇavāyai, dative)"
+        "gloss": "to the ocean (arṇavāyai)"
       }
     ],
     "sourceWords": [
@@ -2714,11 +2714,11 @@ window.SONG_LINES = {
   "l041": {
     "source": "शक्त्यै नमोऽस्तु शतपत्रनिकेतनायै",
     "roman": "śaktyai namo'stu śatapatraniketanāyai",
-    "english": "{1,2:homage }{0:to Power, }{5:whose home is }{3:the hundred-}{4:petalled lotus;}",
+    "english": "{1,2:homage }{0:to her who is Power, }{5:at home in }{3:the hundred-}{4:petalled lotus;}",
     "words": [
       {
         "roman": "śaktyai",
-        "gloss": "to Power"
+        "gloss": "to power"
       },
       {
         "roman": "namo",
@@ -2726,7 +2726,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "śata",
@@ -2734,11 +2734,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "patra",
-        "gloss": "petalled; śata-patra is a lotus"
+        "gloss": "petals; “hundred-petalled” is the lotus"
       },
       {
         "roman": "niketanāyai",
-        "gloss": "to her whose home is (dative)"
+        "gloss": "to her whose home is"
       }
     ],
     "sourceWords": [
@@ -2784,11 +2784,11 @@ window.SONG_LINES = {
   "l042": {
     "source": "पुष्ट्यै नमोऽस्तु पुरुषोत्तमवल्लभायै",
     "roman": "puṣṭyai namo'stu puruṣottamavallabhāyai",
-    "english": "{1,2:homage }{0:to Nourishment, }{4:the beloved }{3:of Puruṣottama.}",
+    "english": "{1,2:homage }{0:to her who is Abundance, }{4:beloved }{3:of the Supreme Person.}",
     "words": [
       {
         "roman": "puṣṭyai",
-        "gloss": "to Nourishment"
+        "gloss": "to nourishment, abundance"
       },
       {
         "roman": "namo",
@@ -2796,15 +2796,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "puruṣottama",
-        "gloss": "of the Supreme Person; Viṣṇu"
+        "gloss": "the highest of persons; Viṣṇu"
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved (dative)"
+        "gloss": "to the beloved"
       }
     ],
     "sourceWords": [
@@ -2844,7 +2844,7 @@ window.SONG_LINES = {
   "l043": {
     "source": "नमोऽस्तु नालीकनिभाननायै",
     "roman": "namo'stu nālīkanibhānanāyai",
-    "english": "{0,1:Homage }{4:to her whose face }{3:resembles }{2:a lotus;}",
+    "english": "{0,1:Homage }{4:to her whose face }{3:is like }{2:a lotus;}",
     "words": [
       {
         "roman": "namo",
@@ -2852,7 +2852,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "nālīka",
@@ -2864,7 +2864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanāyai",
-        "gloss": "to her whose face (ānana, dative)"
+        "gloss": "to her whose face (ānana)"
       }
     ],
     "sourceWords": [
@@ -2904,7 +2904,7 @@ window.SONG_LINES = {
   "l044": {
     "source": "नमोऽस्तु दुग्धोदधिजन्मभूम्यै",
     "roman": "namo'stu dugdhodadhijanmabhūmyai",
-    "english": "{0,1:homage }{4:to her whose birthplace is }{2:the milk-}{3:ocean;}",
+    "english": "{0,1:homage }{4:to her who was born }{2:in the milk-}{3:ocean;}",
     "words": [
       {
         "roman": "namo",
@@ -2912,7 +2912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "dugdh",
@@ -2920,11 +2920,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "odadhi",
-        "gloss": "ocean (udadhi; a + u = o)"
+        "gloss": "ocean (udadhi)"
       },
       {
         "roman": "janmabhūmyai",
-        "gloss": "to her whose birthplace is (dative)"
+        "gloss": "to her whose birthplace is"
       }
     ],
     "sourceWords": [
@@ -2972,7 +2972,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "som",
@@ -2984,7 +2984,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sodarāyai",
-        "gloss": "to the sister, all born from the ocean (dative)"
+        "gloss": "to the sister; all three rose from the ocean"
       }
     ],
     "sourceWords": [
@@ -3032,15 +3032,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "of the refuge of living beings, resting upon the primordial waters; Viṣṇu"
+        "gloss": "the refuge of all beings, who rests on the waters; Viṣṇu"
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved (dative)"
+        "gloss": "to the beloved"
       }
     ],
     "sourceWords": [
@@ -3074,7 +3074,7 @@ window.SONG_LINES = {
   "l047": {
     "source": "नमोऽस्तु हेमाम्बुजपीठिकायै",
     "roman": "namo'stu hemāmbujapīṭhikāyai",
-    "english": "{0,1:Homage }{4:to her whose seat is }{2:a golden }{3:lotus;}",
+    "english": "{0,1:Homage }{4:to her who sits on }{2:a golden }{3:lotus;}",
     "words": [
       {
         "roman": "namo",
@@ -3082,7 +3082,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "hem",
@@ -3094,7 +3094,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīṭhikāyai",
-        "gloss": "to her whose seat is (dative)"
+        "gloss": "to her whose seat is"
       }
     ],
     "sourceWords": [
@@ -3134,27 +3134,27 @@ window.SONG_LINES = {
   "l048": {
     "source": "नमोऽस्तु भूमण्डलनायिकायै",
     "roman": "namo'stu bhūmaṇḍalanāyikāyai",
-    "english": "{0,1:homage }{4:to the sovereign }{2,3:of the earth;}",
+    "english": "{0,1:homage }{4:to the queen }{2,3:of the whole round earth;}",
     "words": [
       {
         "roman": "namo",
-        "gloss": "homage (namaḥ)"
+        "gloss": "homage"
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be"
       },
       {
         "roman": "bhū",
-        "gloss": "of earth"
+        "gloss": "earth"
       },
       {
         "roman": "maṇḍala",
-        "gloss": "circle"
+        "gloss": "round, circle"
       },
       {
         "roman": "nāyikāyai",
-        "gloss": "to the sovereign (dative)"
+        "gloss": "to the queen"
       }
     ],
     "sourceWords": [
@@ -3194,7 +3194,7 @@ window.SONG_LINES = {
   "l049": {
     "source": "नमोऽस्तु देवादिदयापरायै",
     "roman": "namo'stu devādidayāparāyai",
-    "english": "{0,1:homage }{5:to her devoted }{4:to showing compassion }{2:to gods }{3:and others;}",
+    "english": "{0,1:homage }{5:to her who lives }{4:for mercy }{2:to the gods }{3:and to all;}",
     "words": [
       {
         "roman": "namo",
@@ -3202,7 +3202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "dev",
@@ -3210,15 +3210,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādi",
-        "gloss": "and others, “beginning with”"
+        "gloss": "and the rest"
       },
       {
         "roman": "dayā",
-        "gloss": "compassion"
+        "gloss": "mercy"
       },
       {
         "roman": "parāyai",
-        "gloss": "to her intent on (dative)"
+        "gloss": "wholly given to"
       }
     ],
     "sourceWords": [
@@ -3264,7 +3264,7 @@ window.SONG_LINES = {
   "l050": {
     "source": "नमोऽस्तु शार्ङ्गायुधवल्लभायै",
     "roman": "namo'stu śārṅgāyudhavallabhāyai",
-    "english": "{0,1:homage }{4:to the beloved }{3:of the bearer }{2:of Śārṅga.}",
+    "english": "{0,1:homage }{4:to the beloved }{3:of him who wields }{2:the bow Śārṅga.}",
     "words": [
       {
         "roman": "namo",
@@ -3272,7 +3272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "śārṅg",
@@ -3280,11 +3280,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "āyudha",
-        "gloss": "of him whose weapon is"
+        "gloss": "whose weapon is; Viṣṇu"
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved (dative)"
+        "gloss": "to the beloved"
       }
     ],
     "sourceWords": [
@@ -3324,7 +3324,7 @@ window.SONG_LINES = {
   "l051": {
     "source": "नमोऽस्तु देव्यै भृगुनन्दनायै",
     "roman": "namo'stu devyai bhṛgunandanāyai",
-    "english": "{0,1:Homage }{2:to the goddess, }{3:Bhṛgu’s }{4:daughter;}",
+    "english": "{0,1:Homage }{2:to the goddess, }{4:daughter }{3:of Bhṛgu;}",
     "words": [
       {
         "roman": "namo",
@@ -3332,7 +3332,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "devyai",
@@ -3344,7 +3344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandanāyai",
-        "gloss": "to the daughter (dative)"
+        "gloss": "to the daughter"
       }
     ],
     "sourceWords": [
@@ -3384,7 +3384,7 @@ window.SONG_LINES = {
   "l052": {
     "source": "नमोऽस्तु विष्णोरुरसि स्थितायै",
     "roman": "namo'stu viṣṇorurasi sthitāyai",
-    "english": "{0:homage }{2:to her who dwells }{1:on Viṣṇu’s chest;}",
+    "english": "{0:homage }{2:to her who rests }{1:on Viṣṇu’s chest;}",
     "words": [
       {
         "roman": "namo'stu",
@@ -3396,7 +3396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthitāyai",
-        "gloss": "to her who abides or dwells there"
+        "gloss": "to her who stays there"
       }
     ],
     "sourceWords": [
@@ -3424,7 +3424,7 @@ window.SONG_LINES = {
   "l053": {
     "source": "नमोऽस्तु लक्ष्म्यै कमलालयायै",
     "roman": "namo'stu lakṣmyai kamalālayāyai",
-    "english": "{0:homage }{1:to Lakṣmī, }{2:the lotus-dwelling goddess;}",
+    "english": "{0:homage }{1:to Lakṣmī, }{2:who lives in the lotus;}",
     "words": [
       {
         "roman": "namo'stu",
@@ -3432,11 +3432,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmyai",
-        "gloss": "to fortune and prosperity personified; Lakṣmī"
+        "gloss": "fortune herself; goddess of prosperity; Lakṣmī"
       },
       {
         "roman": "kamalālayāyai",
-        "gloss": "to the lotus-dwelling goddess"
+        "gloss": "to her whose home is the lotus"
       }
     ],
     "sourceWords": [
@@ -3472,15 +3472,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "dāmodara",
-        "gloss": "of the one with a rope round his waist, bound by Yaśodā; Kṛṣṇa"
+        "gloss": "the one tied at the waist with a rope by his mother Yaśodā; Kṛṣṇa"
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved (dative)"
+        "gloss": "to the beloved"
       }
     ],
     "sourceWords": [
@@ -3514,7 +3514,7 @@ window.SONG_LINES = {
   "l055": {
     "source": "नमोऽस्तु कान्त्यै कमलेक्षणायै",
     "roman": "namo'stu kāntyai kamalekṣaṇāyai",
-    "english": "{0,1:Homage }{2:to Radiance, }{4:the }{3:lotus-}{4:eyed goddess;}",
+    "english": "{0,1:Homage }{2:to her who is Radiance, }{4:whose eyes are like }{3:the lotus;}",
     "words": [
       {
         "roman": "namo",
@@ -3522,11 +3522,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "kāntyai",
-        "gloss": "to Radiance"
+        "gloss": "to radiance, beauty"
       },
       {
         "roman": "kamal",
@@ -3534,7 +3534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ekṣaṇāyai",
-        "gloss": "to her whose eyes are like (īkṣaṇa, dative; a + ī = e)"
+        "gloss": "to her whose eyes are like (īkṣaṇa)"
       }
     ],
     "sourceWords": [
@@ -3574,7 +3574,7 @@ window.SONG_LINES = {
   "l056": {
     "source": "नमोऽस्तु भूत्यै भुवनप्रसूत्यै",
     "roman": "namo'stu bhūtyai bhuvanaprasūtyai",
-    "english": "{0,1:homage }{2:to Prosperity, }{4:the source }{3:of the world;}",
+    "english": "{0,1:homage }{2:to her who is Prosperity, }{4:from whom }{3:the world }{4:is born;}",
     "words": [
       {
         "roman": "namo",
@@ -3582,11 +3582,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "bhūtyai",
-        "gloss": "to Prosperity"
+        "gloss": "to prosperity"
       },
       {
         "roman": "bhuvana",
@@ -3594,7 +3594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasūtyai",
-        "gloss": "to the source (dative)"
+        "gloss": "to the source, the one who gives birth"
       }
     ],
     "sourceWords": [
@@ -3634,7 +3634,7 @@ window.SONG_LINES = {
   "l057": {
     "source": "नमोऽस्तु देवादिभिरर्चितायै",
     "roman": "namo'stu devādibhirarcitāyai",
-    "english": "{0,1:homage }{4:to her worshipped }{2:by gods }{3:and others;}",
+    "english": "{0,1:homage }{4:to her whom }{2:the gods }{3:and all others }{4:worship;}",
     "words": [
       {
         "roman": "namo",
@@ -3642,7 +3642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "dev",
@@ -3650,11 +3650,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādibhir",
-        "gloss": "by … and others (ādibhiḥ, instrumental plural)"
+        "gloss": "by them and the rest"
       },
       {
         "roman": "arcitāyai",
-        "gloss": "to her worshipped (dative)"
+        "gloss": "to her worshipped"
       }
     ],
     "sourceWords": [
@@ -3694,7 +3694,7 @@ window.SONG_LINES = {
   "l058": {
     "source": "नमोऽस्तु नन्दात्मजवल्लभायै",
     "roman": "namo'stu nandātmajavallabhāyai",
-    "english": "{0,1:homage }{4:to the beloved }{2:of Nanda’s }{3:son.}",
+    "english": "{0,1:homage }{4:to the beloved }{3:of the son }{2:of Nanda.}",
     "words": [
       {
         "roman": "namo",
@@ -3702,19 +3702,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be (astu, imperative)"
+        "gloss": "let there be (astu)"
       },
       {
         "roman": "nand",
-        "gloss": "of Nanda"
+        "gloss": "the cowherd chief who raised Kṛṣṇa; Nanda"
       },
       {
         "roman": "ātmaja",
-        "gloss": "son (Kṛṣṇa)"
+        "gloss": "son; Kṛṣṇa"
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved (dative)"
+        "gloss": "to the beloved"
       }
     ],
     "sourceWords": [
@@ -3754,7 +3754,7 @@ window.SONG_LINES = {
   "l059": {
     "source": "सम्पत्कराणि सकलेन्द्रियनन्दनानि",
     "roman": "sampatkarāṇi sakalendriyanandanāni",
-    "english": "{1:Producing }{0:prosperity, }{4:delighting }{2:all }{3:the senses,}",
+    "english": "{1:They bring }{0:prosperity, }{4:they gladden }{2:all }{3:the senses,}",
     "words": [
       {
         "roman": "sampat",
@@ -3762,7 +3762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāṇi",
-        "gloss": "producing (nominative plural)"
+        "gloss": "bringing"
       },
       {
         "roman": "sakal",
@@ -3770,11 +3770,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "endriya",
-        "gloss": "senses (indriya; a + i = e)"
+        "gloss": "senses (indriya)"
       },
       {
         "roman": "nandanāni",
-        "gloss": "delighting (nominative plural)"
+        "gloss": "gladdening"
       }
     ],
     "sourceWords": [
@@ -3814,27 +3814,27 @@ window.SONG_LINES = {
   "l060": {
     "source": "साम्राज्यदानविभवानि सरोरुहाक्षि",
     "roman": "sāmrājyadānavibhavāni saroruhākṣi",
-    "english": "{2:possessing the power }{1:to grant }{0:sovereignty, }{4:O }{3:lotus-}{4:eyed one—}",
+    "english": "{2:they have the power }{1:to give }{0:an empire, }{4:O you with eyes like }{3:the lotus—}",
     "words": [
       {
         "roman": "sāmrājya",
-        "gloss": "sovereignty"
+        "gloss": "empire"
       },
       {
         "roman": "dāna",
-        "gloss": "granting"
+        "gloss": "giving"
       },
       {
         "roman": "vibhavāni",
-        "gloss": "possessing the power (nominative plural)"
+        "gloss": "having the power"
       },
       {
         "roman": "saroruh",
-        "gloss": "lotus (saroruha, “lake-grown”)"
+        "gloss": "lotus, “lake-grown”"
       },
       {
         "roman": "ākṣi",
-        "gloss": "O you whose eyes are like (akṣi, vocative)"
+        "gloss": "O you whose eyes are like"
       }
     ],
     "sourceWords": [
@@ -3874,15 +3874,15 @@ window.SONG_LINES = {
   "l061": {
     "source": "त्वद्वन्दनानि दुरिताहरणोद्यतानि",
     "roman": "tvadvandanāni duritāharaṇodyatāni",
-    "english": "{1:acts of reverence }{0:to you, }{4:intent on }{3:taking away }{2:sin—}",
+    "english": "{1:these songs of reverence }{0:to you, }{4:so ready }{3:to take away }{2:our sins.}",
     "words": [
       {
         "roman": "tvad",
-        "gloss": "to you (tvat)"
+        "gloss": "to you"
       },
       {
         "roman": "vandanāni",
-        "gloss": "acts of reverence (nominative plural)"
+        "gloss": "songs and bows of reverence"
       },
       {
         "roman": "durit",
@@ -3894,7 +3894,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odyatāni",
-        "gloss": "intent on, ready for (udyatāni, nominative plural; a + u = o)"
+        "gloss": "ready for (udyata)"
       }
     ],
     "sourceWords": [
@@ -3934,11 +3934,11 @@ window.SONG_LINES = {
   "l062": {
     "source": "मामेव मातरनिशं कलयन्तु मान्ये",
     "roman": "māmeva mātaraniśaṃ kalayantu mānye",
-    "english": "{1:O mother }{3:worthy of honour, }{2:may they take hold }{0:of me alone, }{1:without ceasing.}",
+    "english": "{2:May they take hold }{0:of me, and me alone, }{1:Mother, without ceasing, }{3:O honoured one.}",
     "words": [
       {
         "roman": "māmeva",
-        "gloss": "me alone (mām, accusative + eva)"
+        "gloss": "me alone (mām)"
       },
       {
         "roman": "mātaraniśaṃ",
@@ -3946,11 +3946,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalayantu",
-        "gloss": "may they take hold of; may they possess [me]; acts of reverence are the subject"
+        "gloss": "may they take hold"
       },
       {
         "roman": "mānye",
-        "gloss": "O you worthy of honour (vocative)"
+        "gloss": "O you worthy of honour"
       }
     ],
     "sourceWords": [
@@ -3984,11 +3984,11 @@ window.SONG_LINES = {
   "l063": {
     "source": "यत्कटाक्षसमुपासनाविधिः",
     "roman": "yatkaṭākṣasamupāsanāvidhiḥ",
-    "english": "{2,3:Through worship of }{0:your }{1:sidelong glance,}",
+    "english": "{2:The worship }{0:of your }{1:sidelong glance }{3:is the rite}",
     "words": [
       {
         "roman": "yat",
-        "gloss": "whose (yat, in compound)"
+        "gloss": "whose"
       },
       {
         "roman": "kaṭākṣa",
@@ -3996,11 +3996,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "samupāsanā",
-        "gloss": "devotion to"
+        "gloss": "worship"
       },
       {
         "roman": "vidhiḥ",
-        "gloss": "the practice (nominative)"
+        "gloss": "the rite, the practice"
       }
     ],
     "sourceWords": [
@@ -4034,11 +4034,11 @@ window.SONG_LINES = {
   "l064": {
     "source": "सेवकस्य सकलार्थसम्पदः",
     "roman": "sevakasya sakalārthasampadaḥ",
-    "english": "{0:the worshipper’s }{3:fulfilment }{1:of every }{2:aim}",
+    "english": "{0:that gives its servant }{3:the riches }{1:of every }{2:aim}",
     "words": [
       {
         "roman": "sevakasya",
-        "gloss": "of the worshipper"
+        "gloss": "for the one who serves"
       },
       {
         "roman": "sakal",
@@ -4050,7 +4050,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sampadaḥ",
-        "gloss": "fulfilment, attainment"
+        "gloss": "riches, fulfilment"
       }
     ],
     "sourceWords": [
@@ -4084,15 +4084,15 @@ window.SONG_LINES = {
   "l065": {
     "source": "सन्तनोति वचनाङ्गमानसैः",
     "roman": "santanoti vacanāṅgamānasaiḥ",
-    "english": "{0:is brought forth. }{1:With speech, }{2:body }{3:and mind}",
+    "english": "{0:in full. }{1:With word, }{2:body }{3:and mind,}",
     "words": [
       {
         "roman": "santanoti",
-        "gloss": "extends or brings forth"
+        "gloss": "spreads out, brings about"
       },
       {
         "roman": "vacan",
-        "gloss": "speech (vacana)"
+        "gloss": "word (vacana)"
       },
       {
         "roman": "āṅga",
@@ -4100,7 +4100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānasaiḥ",
-        "gloss": "with mind (mānasa, instrumental plural for all three)"
+        "gloss": "with the mind"
       }
     ],
     "sourceWords": [
@@ -4134,7 +4134,7 @@ window.SONG_LINES = {
   "l066": {
     "source": "त्वां मुरारिहृदयेश्वरीं भजे",
     "roman": "tvāṃ murārihṛdayeśvarīṃ bhaje",
-    "english": "{4:I worship }{0:you, }{3:the sovereign }{1:of Murāri’s }{2:heart.}",
+    "english": "{4:I worship }{0:you, }{3:queen }{2:of the heart }{1:of Murāri.}",
     "words": [
       {
         "roman": "tvāṃ",
@@ -4142,15 +4142,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "murāri",
-        "gloss": "of Mura’s enemy; Kṛṣṇa/Viṣṇu"
+        "gloss": "enemy of the demon Mura; Viṣṇu"
       },
       {
         "roman": "hṛday",
-        "gloss": "of the heart (hṛdaya)"
+        "gloss": "of the heart"
       },
       {
         "roman": "eśvarīṃ",
-        "gloss": "the mistress, sovereign (īśvarīm, accusative; a + ī = e)"
+        "gloss": "queen"
       },
       {
         "roman": "bhaje",
@@ -4194,7 +4194,7 @@ window.SONG_LINES = {
   "l067": {
     "source": "सरसिजनिलये सरोजहस्ते",
     "roman": "sarasijanilaye sarojahaste",
-    "english": "{1:O you who dwell }{0:in the lotus, }{3:who hold }{2:a lotus }{3:in your hand,}",
+    "english": "{1:You live }{0:in the lotus, }{3:you hold }{2:a lotus in your hand,}",
     "words": [
       {
         "roman": "sarasija",
@@ -4202,7 +4202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nilaye",
-        "gloss": "O you whose dwelling is (vocative)"
+        "gloss": "you who live in"
       },
       {
         "roman": "saroja",
@@ -4210,7 +4210,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haste",
-        "gloss": "O you in whose hand is (vocative); saroja-hasta describes the lotus-bearing goddess"
+        "gloss": "you in whose hand it is"
       }
     ],
     "sourceWords": [
@@ -4244,7 +4244,7 @@ window.SONG_LINES = {
   "l068": {
     "source": "धवलतमांशुकगन्धमाल्यशोभे",
     "roman": "dhavalatamāṃśukagandhamālyaśobhe",
-    "english": "{4:radiant in }{0:the whitest }{1:garments, }{2:with fragrance }{3:and garlands,}",
+    "english": "{4:lovely in }{0:the whitest }{1:robes, }{2:in fragrance }{3:and garlands,}",
     "words": [
       {
         "roman": "dhavalatam",
@@ -4252,7 +4252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṃśuka",
-        "gloss": "cloth, garment (aṃśuka)"
+        "gloss": "robes (aṃśuka)"
       },
       {
         "roman": "gandha",
@@ -4264,7 +4264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śobhe",
-        "gloss": "O one radiant with (vocative)"
+        "gloss": "you who are lovely with"
       }
     ],
     "sourceWords": [
@@ -4305,7 +4305,7 @@ window.SONG_LINES = {
   "l069": {
     "source": "भगवति हरिवल्लभे मनोज्ञे",
     "roman": "bhagavati harivallabhe manojñe",
-    "english": "{0:O blessed goddess, }{1:beloved of Hari, }{2:captivating one,}",
+    "english": "{0:blessed goddess, }{1:Hari’s beloved, }{2:enchanting one.}",
     "words": [
       {
         "roman": "bhagavati",
@@ -4313,7 +4313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harivallabhe",
-        "gloss": "O beloved of Hari, the remover of evil and sin"
+        "gloss": "O beloved of Hari; Lakṣmī"
       },
       {
         "roman": "manojñe",
@@ -4345,7 +4345,7 @@ window.SONG_LINES = {
   "l070": {
     "source": "त्रिभुवनभूतिकरि प्रसीद मह्यम्",
     "roman": "tribhuvanabhūtikari prasīda mahyam",
-    "english": "{2:you who bring }{1:prosperity }{0:to the three worlds, }{3:be gracious }{4:to me.}",
+    "english": "{2:You make }{0:the three worlds }{1:prosper: }{3:be gracious }{4:to me.}",
     "words": [
       {
         "roman": "tribhuvana",
@@ -4357,7 +4357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "O maker (vocative)"
+        "gloss": "you who make"
       },
       {
         "roman": "prasīda",
@@ -4405,15 +4405,15 @@ window.SONG_LINES = {
   "l071": {
     "source": "दिग्घस्तिभिः कनककुम्भमुखावसृष्ट स्वर्वाहिनीविमलचारुजलप्लुताङ्गीम्",
     "roman": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭa svarvāhinīvimalacārujalaplutāṅgīm",
-    "english": "{12:Her limbs }{11:bathed }{8:in the clear }{9:beautiful }{10:water }{6:of the heavenly }{7:river, }{5:poured }{4:from the mouths }{2:of golden }{3:pitchers }{1:by the elephants }{0:of the directions—}",
+    "english": "{12:Her limbs }{11:are bathed }{9:in the lovely }{8:clear }{10:water }{6:of heaven’s }{7:river, }{5:poured by }{1:the elephants }{0:of the four quarters }{4:from the mouths }{3:of pitchers }{2:of gold.}",
     "words": [
       {
         "roman": "dig",
-        "gloss": "of the directions (dik)"
+        "gloss": "the quarters of the sky (dik)"
       },
       {
         "roman": "ghastibhiḥ",
-        "gloss": "by the elephants (hastibhiḥ, instrumental plural; g + h = ggh)"
+        "gloss": "by the elephants who hold up the quarters (hastin)"
       },
       {
         "roman": "kanaka",
@@ -4429,7 +4429,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvasṛṣṭa",
-        "gloss": "poured from (avasṛṣṭa); the compound continues with “water” in the following word"
+        "gloss": "poured from (avasṛṣṭa)"
       },
       {
         "roman": "svar",
@@ -4457,7 +4457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṅgīm",
-        "gloss": "her whose limbs (aṅga, accusative)"
+        "gloss": "her whose limbs (aṅga)"
       }
     ],
     "sourceWords": [
@@ -4545,7 +4545,7 @@ window.SONG_LINES = {
   "l072": {
     "source": "प्रातर्नमामि जगतां जननीमशेष लोकाधिनाथगृहिणीममृताब्धिपुत्रीम्",
     "roman": "prātarnamāmi jagatāṃ jananīmaśeṣa lokādhināthagṛhiṇīmamṛtābdhiputrīm",
-    "english": "{0:at dawn }{1:I bow to }{3:the mother }{2:of the worlds, }{7:the wife }{6:of the lord }{4:of all }{5:worlds, }{10:daughter }{8:of the nectar-}{9:ocean.}",
+    "english": "{0:At dawn }{1:I bow }{3:to the mother }{2:of the worlds, }{7:the wife }{6:of the Lord }{4:of every }{5:world, }{10:the daughter }{9:of the ocean }{8:of nectar.}",
     "words": [
       {
         "roman": "prātar",
@@ -4561,11 +4561,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jananīm",
-        "gloss": "the mother, accusative"
+        "gloss": "the mother"
       },
       {
         "roman": "aśeṣa",
-        "gloss": "of all, without remainder; the compound continues with “worlds” in the following word"
+        "gloss": "every, without remainder"
       },
       {
         "roman": "lok",
@@ -4573,11 +4573,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhinātha",
-        "gloss": "lord (adhinātha)"
+        "gloss": "the supreme lord (adhinātha); Viṣṇu"
       },
       {
         "roman": "gṛhiṇīm",
-        "gloss": "the wife, accusative"
+        "gloss": "the wife"
       },
       {
         "roman": "amṛt",
@@ -4589,7 +4589,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrīm",
-        "gloss": "daughter, accusative"
+        "gloss": "daughter"
       }
     ],
     "sourceWords": [
@@ -4665,11 +4665,11 @@ window.SONG_LINES = {
   "l073": {
     "source": "कमले कमलाक्षवल्लभे त्वं",
     "roman": "kamale kamalākṣavallabhe tvaṃ",
-    "english": "{0:O Kamalā, }{3:beloved }{2:of the }{1:lotus-}{2:eyed lord, }{4:you,}",
+    "english": "{0:Kamalā, }{3:beloved }{2:of him whose eyes }{1:are lotuses,}{4: turn}",
     "words": [
       {
         "roman": "kamale",
-        "gloss": "O lotus; Goddess; Lakṣmī"
+        "gloss": "lotus; goddess of fortune; Lakṣmī"
       },
       {
         "roman": "kamal",
@@ -4677,11 +4677,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣa",
-        "gloss": "eyed (akṣa); the lotus-eyed lord, Viṣṇu"
+        "gloss": "whose eyes are (akṣa); Viṣṇu"
       },
       {
         "roman": "vallabhe",
-        "gloss": "O beloved (vocative)"
+        "gloss": "O beloved"
       },
       {
         "roman": "tvaṃ",
@@ -4725,11 +4725,11 @@ window.SONG_LINES = {
   "l074": {
     "source": "करुणापूरतरङ्गितैरपाङ्गैः",
     "roman": "karuṇāpūrataraṅgitairapāṅgaiḥ",
-    "english": "{3:with sidelong glances }{2:rippling }{1:with a flood }{0:of compassion,}",
+    "english": "{3:those sidelong glances, }{2:rippling }{1:with a flood }{0:of compassion,}",
     "words": [
       {
         "roman": "karuṇā",
-        "gloss": "of compassion"
+        "gloss": "compassion"
       },
       {
         "roman": "pūra",
@@ -4737,11 +4737,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "taraṅgitair",
-        "gloss": "rippling with (taraṅgitaiḥ, instrumental plural)"
+        "gloss": "with rippling"
       },
       {
         "roman": "apāṅgaiḥ",
-        "gloss": "with sidelong glances (instrumental plural)"
+        "gloss": "with sidelong glances"
       }
     ],
     "sourceWords": [
@@ -4775,7 +4775,7 @@ window.SONG_LINES = {
   "l075": {
     "source": "अवलोकय मामकिञ्चनानां",
     "roman": "avalokaya māmakiñcanānāṃ",
-    "english": "{0:look upon }{1:me, }{2:among the destitute}",
+    "english": "{0:and look at }{1:me, }{2:of all who have nothing}",
     "words": [
       {
         "roman": "avalokaya",
@@ -4783,11 +4783,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mām",
-        "gloss": "me (accusative)"
+        "gloss": "me"
       },
       {
         "roman": "akiñcanānāṃ",
-        "gloss": "among the destitute (genitive plural)"
+        "gloss": "among those who have nothing"
       }
     ],
     "sourceWords": [
@@ -4815,19 +4815,19 @@ window.SONG_LINES = {
   "l076": {
     "source": "प्रथमं पात्रमकृत्रिमं दयायाः",
     "roman": "prathamaṃ pātramakṛtrimaṃ dayāyāḥ",
-    "english": "{0:the foremost, }{2:true }{1:vessel }{3:for your compassion.}",
+    "english": "{0:the very first, }{2:a true }{1:vessel }{3:for your mercy.}",
     "words": [
       {
         "roman": "prathamaṃ",
-        "gloss": "the foremost"
+        "gloss": "first, foremost"
       },
       {
         "roman": "pātram",
-        "gloss": "vessel, hence a worthy recipient"
+        "gloss": "a vessel, one fit to receive"
       },
       {
         "roman": "akṛtrimaṃ",
-        "gloss": "true, genuine, not contrived"
+        "gloss": "not made up, genuine"
       },
       {
         "roman": "dayāyāḥ",
@@ -4865,7 +4865,7 @@ window.SONG_LINES = {
   "l077": {
     "source": "स्तुवन्ति ये स्तुतिभिरमीभिरन्वहं",
     "roman": "stuvanti ye stutibhiramībhiranvahaṃ",
-    "english": "{1:Those who }{0:praise }{3:with these }{2:hymns }{4:day after day}",
+    "english": "{1:Those who }{4:day after day }{0:praise, }{3:with these }{2:hymns,}",
     "words": [
       {
         "roman": "stuvanti",
@@ -4877,7 +4877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "stutibhir",
-        "gloss": "with praises (stutibhiḥ, instrumental plural)"
+        "gloss": "with praises (stutibhiḥ)"
       },
       {
         "roman": "amībhir",
@@ -4925,7 +4925,7 @@ window.SONG_LINES = {
   "l078": {
     "source": "त्रयीमयीं त्रिभुवनमातरं रमाम्",
     "roman": "trayīmayīṃ tribhuvanamātaraṃ ramām",
-    "english": "{4:Ramā, }{1:embodiment }{0:of the three Vedas, }{3:mother }{2:of the three worlds—}",
+    "english": "{4:Ramā, }{1:who is }{0:the three Vedas, }{3:the mother }{2:of the three worlds,}",
     "words": [
       {
         "roman": "trayī",
@@ -4933,7 +4933,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mayīṃ",
-        "gloss": "her who consists of (accusative)"
+        "gloss": "her who consists of"
       },
       {
         "roman": "tribhuvana",
@@ -4941,11 +4941,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātaraṃ",
-        "gloss": "the mother, accusative"
+        "gloss": "the mother"
       },
       {
         "roman": "ramām",
-        "gloss": "fortune and splendour personified; Lakṣmī"
+        "gloss": "she who delights; goddess of fortune; Lakṣmī"
       }
     ],
     "sourceWords": [
@@ -4985,19 +4985,19 @@ window.SONG_LINES = {
   "l079": {
     "source": "गुणाधिका गुरुतरभाग्यभागिनो",
     "roman": "guṇādhikā gurutarabhāgyabhāgino",
-    "english": "{1:abundant }{0:in virtues, }{4:sharers }{2:in exceedingly great }{3:good fortune}",
+    "english": "{1:grow rich }{0:in virtue }{4:and share in }{2:the greatest }{3:good fortune.}",
     "words": [
       {
         "roman": "guṇ",
-        "gloss": "virtues (guṇa)"
+        "gloss": "virtues, good qualities (guṇa)"
       },
       {
         "roman": "ādhikā",
-        "gloss": "abundant in (adhikāḥ)"
+        "gloss": "rich in"
       },
       {
         "roman": "gurutara",
-        "gloss": "exceedingly great"
+        "gloss": "very great"
       },
       {
         "roman": "bhāgya",
@@ -5005,7 +5005,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāgino",
-        "gloss": "sharers in (bhāginaḥ, nominative plural)"
+        "gloss": "sharers in"
       }
     ],
     "sourceWords": [
@@ -5045,7 +5045,7 @@ window.SONG_LINES = {
   "l080": {
     "source": "भवन्ति ते भुवि बुधभाविताशयाः",
     "roman": "bhavanti te bhuvi budhabhāvitāśayāḥ",
-    "english": "{1:they }{0:become }{2:on earth, }{5:their intentions }{4:honored }{3:by the wise.}",
+    "english": "{1:Such people }{0:come to be }{4:honoured }{2:here on earth }{3:by the wise }{5:for what is in their hearts.}",
     "words": [
       {
         "roman": "bhavanti",
@@ -5069,7 +5069,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśayāḥ",
-        "gloss": "whose intentions (nominative plural)"
+        "gloss": "whose thoughts and hearts"
       }
     ],
     "sourceWords": [

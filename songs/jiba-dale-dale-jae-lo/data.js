@@ -376,29 +376,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāḷara ananta sattā bhitare pāṇi phoṭakā bhaḷi maṇiṣa jībana atyanta aḷīka. Sadaiba jībara bihita karma saribāra muhūrttaku kāḷa chāhī̃ basithāe. Kintu kauṇasi maṇiṣa kāḷara garbhare bilupta hebāku chāhēm̐ nāhī̃. Kāḷa o jībara ehi jaṭiḷa sambandha biṣayare mo dwārā rachita Gopyaru Agopya re kuhāyāichhi: Chāhānti sabhiēm̐ kāḷa na saru jībane, śeṣa yāēm̐ bañchibāra āśā thāe mane.",
-    "english": "{3:Within}{1: the infinite}{2: existence}{0: of Time,}{6: like}{4: a water}{5: bubble,}{7: human}{8: life}{9: is utterly}{10: fleeting.}{11: Constantly,}{17: Time}{19: sits }{18:watching}{16: for the moment}{12: the embodied soul's}{13: ordained}{14: karma}{15: ends.}{20: But}{21,28: no}{22: human being}{27: desires}{25,26: to vanish}{24: into the womb}{23: of Time.}{35: Regarding}{32: this}{33: intricate}{34: relationship}{29: between Time}{30: and}{31: the embodied soul,}{42: it has been stated}{41: in}{39: Gopyaru}{40: Agopya}{38: composed}{37: by}{36: me:}{44: Everyone}{43: wishes}{45: time}{46: may not}{47: end}{48: in life,}{50: until}{49: the end}{52: the hope}{51: of living}{53: remains}{54: in the mind.}",
+    "english": "{3:Within}{1: the endless}{2: being}{0: of Time,}{6: like}{4,5: a bubble on water,}{7: human}{8: life}{9: is so very}{10: fleeting.}{11: Always}{17: Time}{19: sits}{18: watching}{16: for the moment}{12: when the soul’s}{13: allotted}{14: karma}{15: runs out.}{20: But}{21,28: no}{22: human being}{27: wants}{25,26: to vanish}{24: into the womb}{23: of Time.}{35: Of}{32: this}{33: tangled}{34: relationship}{29: between Time}{30: and}{31: the soul,}{42: it is said}{41: in}{39: Gopyaru}{40: Agopya,}{37,38: which was written by}{36: me:}{44: Everyone}{43: wishes}{45: time}{46: would not}{47: run out}{48: in life;}{50: until}{49: the end}{52: the hope}{51: of living}{53: stays}{54: in the mind.}",
     "words": [
       {
         "roman": "Kāḷara",
-        "gloss": "of Time / Death",
+        "gloss": "of Time, of Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "infinite / endless",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sattā",
-        "gloss": "existence / being",
+        "gloss": "being, existence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhitare",
-        "gloss": "within / inside",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaḷi",
-        "gloss": "like / resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -434,43 +434,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "atyanta",
-        "gloss": "utterly / exceedingly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aḷīka.",
-        "gloss": "fleeting / transient / unreal.",
+        "gloss": "fleeting, unreal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sadaiba",
-        "gloss": "Always / constantly",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jībara",
-        "gloss": "of the embodied soul",
+        "gloss": "of the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bihita",
-        "gloss": "allotted / ordained",
+        "gloss": "allotted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "action and its consequences",
+        "gloss": "actions and their results",
         "concept_key": "karma",
         "preserve_in_english": true
       },
       {
         "roman": "saribāra",
-        "gloss": "of ending / expiring",
+        "gloss": "of running out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -482,19 +482,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāhī̃",
-        "gloss": "watching / awaiting",
+        "gloss": "watching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basithāe.",
-        "gloss": "sits waiting / remains expectant.",
+        "gloss": "sits waiting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -518,19 +518,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāḷara",
-        "gloss": "of Time / Death",
+        "gloss": "of Time, of Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garbhare",
-        "gloss": "in the womb / maw / depths",
+        "gloss": "in the womb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bilupta",
-        "gloss": "vanished / dissolved / extinct",
+        "gloss": "vanished",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -542,19 +542,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāhēm̐",
-        "gloss": "wants / desires",
+        "gloss": "wants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhī̃.",
-        "gloss": "not.",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jībara",
-        "gloss": "of the embodied soul",
+        "gloss": "of the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -578,19 +578,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaṭiḷa",
-        "gloss": "intricate / complex",
+        "gloss": "tangled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambandha",
-        "gloss": "relationship / nexus",
+        "gloss": "relationship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṣayare",
-        "gloss": "regarding / concerning",
+        "gloss": "about",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -608,19 +608,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rachita",
-        "gloss": "composed / authored",
+        "gloss": "written",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gopyaru",
-        "gloss": "from the Hidden (book title)",
+        "gloss": "“From the Hidden”, first half of a book’s title",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Agopya",
-        "gloss": "to the Revealed (book title)",
+        "gloss": "“to the Revealed”, second half of the title",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -632,25 +632,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuhāyāichhi:",
-        "gloss": "it has been stated:",
+        "gloss": "it is said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Chāhānti",
-        "gloss": "desire / wish",
+        "gloss": "wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhiēm̐",
-        "gloss": "all / everyone",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "time / death",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -662,13 +662,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saru",
-        "gloss": "may run out / may end",
+        "gloss": "run out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jībane,",
-        "gloss": "in life,",
+        "gloss": "in life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -680,31 +680,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāēm̐",
-        "gloss": "until / up to",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bañchibāra",
-        "gloss": "of surviving / living",
+        "gloss": "of living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśā",
-        "gloss": "hope / longing",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāe",
-        "gloss": "remains / abides",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mane.",
-        "gloss": "in the mind.",
+        "gloss": "in the mind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -747,11 +747,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jība ḍāḷe ḍāḷe yāe lo...",
-    "english": "{0:The soul}{3: goes}{1: from branch}{2: to branch,}{4: O...}",
+    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh,}",
     "words": [
       {
         "roman": "Jība",
-        "gloss": "embodied soul / creature",
+        "gloss": "the living soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -769,13 +769,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāe",
-        "gloss": "goes / flits",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo...",
-        "gloss": "O (vocative particle)...",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -818,11 +818,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jība ḍāḷe ḍāḷe yāe lo...",
-    "english": "{0:The soul}{3: goes}{1: from branch}{2: to branch,}{4: O...}",
+    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh,}",
     "words": [
       {
         "roman": "Jība",
-        "gloss": "embodied soul / creature",
+        "gloss": "the living soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -840,13 +840,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāe",
-        "gloss": "goes / flits",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo...",
-        "gloss": "O (vocative particle)...",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -913,11 +913,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jība ḍāḷe ḍāḷe yāe lo kāḷa patre patre yāe",
-    "english": "{0:The soul}{3: goes}{1: from branch}{2: to branch,}{4: O,}{5: Time}{8: goes}{6: from leaf}{7: to leaf.}",
+    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh, }{5:Time }{8:goes }{6:leaf }{7:by leaf;}",
     "words": [
       {
         "roman": "Jība",
-        "gloss": "embodied soul / creature",
+        "gloss": "the living soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -935,19 +935,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāe",
-        "gloss": "goes / flits",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -965,7 +965,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāe",
-        "gloss": "goes / tracks",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1002,29 +1002,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chhakāchhaki kheḷa chāle jībanare,",
-    "english": "{1:A game}{0: of mutual evasion}{2: goes on}{3: in life,}",
+    "english": "{0,1:a game of dodge and chase }{2:goes on }{3:all through life;}",
     "words": [
       {
         "roman": "Chhakāchhaki",
-        "gloss": "game of outwitting / mutual evasion / hide-and-seek",
+        "gloss": "dodging and outwitting each other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kheḷa",
-        "gloss": "game / play",
+        "gloss": "game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāle",
-        "gloss": "goes on / proceeds",
+        "gloss": "goes on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jībanare,",
-        "gloss": "in life,",
+        "gloss": "in life",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1121,89 +1121,89 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śeṣe kāḷa jiti yāe lo, śeṣe kāḷa jiti yāe lo, śeṣe kāḷa jiti yāe",
-    "english": "{0:In the end}{1: Time}{2,3: wins out,}{4: O,}{5: in the end}{6: Time}{7,8: wins out,}{9: O,}{10: in the end}{11: Time}{12,13: wins out.}",
+    "english": "{0:in the end }{1:Time }{2,3:wins, }{4:oh, }{5:in the end }{6:Time }{7,8:wins, }{9:oh, }{10:in the end }{11:Time }{12,13:wins.}",
     "words": [
       {
         "roman": "Śeṣe",
-        "gloss": "in the end / ultimately",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiti",
-        "gloss": "winning / triumphing",
+        "gloss": "winning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yāe",
-        "gloss": "goes / ends up",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeṣe",
-        "gloss": "in the end / ultimately",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiti",
-        "gloss": "winning / triumphing",
+        "gloss": "winning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yāe",
-        "gloss": "goes / ends up",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeṣe",
-        "gloss": "in the end / ultimately",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiti",
-        "gloss": "winning / triumphing",
+        "gloss": "winning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yāe",
-        "gloss": "goes / ends up",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1264,47 +1264,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāṭaru saudā sāri lo khusi mane jība phere",
-    "english": "{2:Having finished}{1: shopping}{0: at the marketplace,}{3: O,}{6: the soul}{7: returns}{4,5: with a glad heart.}",
+    "english": "{1:Its shopping }{2:done }{0:at the market, }{3:oh, }{6:the soul }{7:turns home }{4,5:with a happy heart;}",
     "words": [
       {
         "roman": "Hāṭaru",
-        "gloss": "from the marketplace / fair",
+        "gloss": "from the market",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saudā",
-        "gloss": "provisions / merchandise / purchases",
+        "gloss": "goods bought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāri",
-        "gloss": "having finished / completing",
+        "gloss": "having finished",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khusi",
-        "gloss": "joyful / happy",
+        "gloss": "happy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mane",
-        "gloss": "in mind / with glad heart",
+        "gloss": "in mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jība",
-        "gloss": "embodied soul / traveler",
+        "gloss": "the living soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1377,59 +1377,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Teṇe gohirī koṇaru hasuthāe kāḷa, gohirī koṇaru hasuthāe kāḷa",
-    "english": "{0:Yonder}{2: from the corner}{1: of the sunken lane}{4: Time}{3: keeps laughing,}{6: from the corner}{5: of the sunken lane}{8: Time}{7: keeps laughing.}",
+    "english": "{0:over there, }{2:at the bend }{1:of the sunken lane, }{4:Time }{3:is laughing, }{6:at the bend }{5:of the sunken lane, }{8:Time }{7:is laughing.}",
     "words": [
       {
         "roman": "Teṇe",
-        "gloss": "yonder / on the other side",
+        "gloss": "over there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gohirī",
-        "gloss": "sunken dirt lane / ditch-path",
+        "gloss": "sunken lane",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṇaru",
-        "gloss": "from the corner / bend of",
+        "gloss": "from the corner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hasuthāe",
-        "gloss": "keeps laughing / chuckles",
+        "gloss": "keeps laughing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa,",
-        "gloss": "Time / Death,",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gohirī",
-        "gloss": "sunken dirt lane / ditch-path",
+        "gloss": "sunken lane",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṇaru",
-        "gloss": "from the corner / bend of",
+        "gloss": "from the corner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hasuthāe",
-        "gloss": "keeps laughing / chuckles",
+        "gloss": "keeps laughing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1508,71 +1508,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Luṭibāku chhupi thāe lo, luṭibāku chhupi thāe lo, luṭibāku chhupi thāe",
-    "english": "{1,2:It lies hidden}{0: to plunder,}{3: O,}{5,6: it lies hidden}{4: to plunder,}{7: O,}{9,10: it lies hidden}{8: to plunder.}",
+    "english": "{1,2:It lies hidden }{0:to rob it, }{3:oh, }{5,6:it lies hidden }{4:to rob it, }{7:oh, }{9,10:it lies hidden }{8:to rob it.}",
     "words": [
       {
         "roman": "Luṭibāku",
-        "gloss": "to plunder / to rob",
+        "gloss": "to rob",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhupi",
-        "gloss": "concealing / hiding",
+        "gloss": "hiding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāe",
-        "gloss": "remains / stays",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "luṭibāku",
-        "gloss": "to plunder / to rob",
+        "gloss": "to rob",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhupi",
-        "gloss": "concealing / hiding",
+        "gloss": "hiding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāe",
-        "gloss": "remains / stays",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "luṭibāku",
-        "gloss": "to plunder / to rob",
+        "gloss": "to rob",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhupi",
-        "gloss": "concealing / hiding",
+        "gloss": "hiding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāe",
-        "gloss": "remains / stays",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1633,35 +1633,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṅkābaṅkā bāṭa dei lo jība gām̐ muṇḍe āse",
-    "english": "{2:Along}{0: the winding}{1: path,}{3: O,}{4: the soul}{7: arrives}{5: at the village}{6: edge.}",
+    "english": "{2:Along }{0:the winding }{1:road, }{3:oh, }{4:the soul }{7:comes }{6:to the edge }{5:of the village;}",
     "words": [
       {
         "roman": "Aṅkābaṅkā",
-        "gloss": "winding / zigzag / twisting",
+        "gloss": "winding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṭa",
-        "gloss": "path / road",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dei",
-        "gloss": "through / along / by way of",
+        "gloss": "along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jība",
-        "gloss": "embodied soul / traveler",
+        "gloss": "the living soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1673,13 +1673,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṇḍe",
-        "gloss": "at the head / entrance / border of",
+        "gloss": "at the edge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āse",
-        "gloss": "arrives / reaches",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1716,7 +1716,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śmaśāna padāra bāum̐śa bhitaru,",
-    "english": "{3:From within}{2: the bamboo}{0: of the cremation ground}{1: field,}",
+    "english": "{3:from inside }{2:the bamboo }{1:in the field }{0:of the burning ground}",
     "words": [
       {
         "roman": "Śmaśāna",
@@ -1726,19 +1726,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "padāra",
-        "gloss": "of the open field / clearing",
+        "gloss": "of the open field",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāum̐śa",
-        "gloss": "bamboo (grove / clump)",
+        "gloss": "bamboo",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhitaru,",
-        "gloss": "from within / inside,",
+        "gloss": "from inside",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1835,11 +1835,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāḷa hāta ṭhāri ḍāke lo, kāḷa hāta ṭhāri ḍāke lo, kāḷa hāta ṭhāri ḍāke",
-    "english": "{0:Time}{3: calls,}{2: beckoning}{1: with its hand,}{4: O,}{5: Time}{8: calls,}{7: beckoning}{6: with its hand,}{9: O,}{10: Time}{13: calls,}{12: beckoning}{11: with its hand.}",
+    "english": "{0:Time }{3:calls, }{1:its hand }{2:beckoning, }{4:oh, }{5:Time }{8:calls, }{6:its hand }{7:beckoning, }{9:oh, }{10:Time }{13:calls, }{11:its hand }{12:beckoning.}",
     "words": [
       {
         "roman": "Kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1851,25 +1851,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhāri",
-        "gloss": "gesturing / beckoning",
+        "gloss": "beckoning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāke",
-        "gloss": "calls / summons",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1881,25 +1881,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhāri",
-        "gloss": "gesturing / beckoning",
+        "gloss": "beckoning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāke",
-        "gloss": "calls / summons",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1911,13 +1911,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhāri",
-        "gloss": "gesturing / beckoning",
+        "gloss": "beckoning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāke",
-        "gloss": "calls / summons",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1978,7 +1978,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāgabata ṭuṅgi ghare lo guru dibya rūpa diśe",
-    "english": "{2:In the }{0:Bhāgavata }{1:prayer hall,}{3: O,}{4: the Guru’s}{5: divine}{6: form}{7: appears.}",
+    "english": "{2:In the hall }{1:where }{0:the Bhāgavata }{1:is read, }{3:oh, }{4:the Guru’s }{5:holy }{6:form }{7:appears;}",
     "words": [
       {
         "roman": "Bhāgabata",
@@ -1988,43 +1988,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭuṅgi",
-        "gloss": "village prayer hall",
+        "gloss": "village prayer house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghare",
-        "gloss": "in the room; in the hall",
+        "gloss": "in the room",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher / master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dibya",
-        "gloss": "divine / celestial / radiant",
+        "gloss": "divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "form / presence",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diśe",
-        "gloss": "is seen / shines / appears",
+        "gloss": "is seen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2067,11 +2067,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇa nie ye guruṅka charaṇe,",
-    "english": "{2:Whoever}{1: takes}{0: refuge}{3: at the Guru's}{4: feet,}",
+    "english": "{2:whoever }{1:takes }{0:refuge }{3:at the Guru’s }{4:feet,}",
     "words": [
       {
         "roman": "Śaraṇa",
-        "gloss": "refuge / shelter / surrender",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2083,19 +2083,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ye",
-        "gloss": "whoever / he who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guruṅka",
-        "gloss": "of the Guru / spiritual teacher",
+        "gloss": "of the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "charaṇe,",
-        "gloss": "at the feet of,",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2192,89 +2192,89 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāḷa hāre tāra pāśe re, kāḷa hāre tāra pāśe lo, kāḷa hāre tāra pāśe",
-    "english": "{0:Time}{1: is defeated}{2,3: before him,}{4: O,}{5: Time}{6: is defeated}{7,8: before him,}{9: O,}{10: Time}{11: is defeated}{12,13: before him.}",
+    "english": "{0:Time }{1:loses }{2,3:to them, }{4:oh, }{5:Time }{6:loses }{7,8:to them, }{9:oh, }{10:Time }{11:loses }{12,13:to them.}",
     "words": [
       {
         "roman": "Kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāre",
-        "gloss": "loses / is defeated",
+        "gloss": "loses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāra",
-        "gloss": "his / that person's",
+        "gloss": "that person’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāśe",
-        "gloss": "before / near / in the presence of",
+        "gloss": "before",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāre",
-        "gloss": "loses / is defeated",
+        "gloss": "loses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāra",
-        "gloss": "his / that person's",
+        "gloss": "that person’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāśe",
-        "gloss": "before / near / in the presence of",
+        "gloss": "before",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo,",
-        "gloss": "O (vocative particle),",
+        "gloss": "oh, said to a friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "Time / Death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāre",
-        "gloss": "loses / is defeated",
+        "gloss": "loses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāra",
-        "gloss": "his / that person's",
+        "gloss": "that person’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāśe",
-        "gloss": "before / near / in the presence of",
+        "gloss": "before",
         "concept_key": "",
         "preserve_in_english": false
       }

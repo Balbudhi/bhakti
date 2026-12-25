@@ -71,7 +71,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kie bā āmaku pāḷiba kuha",
-    "english": "{4:Tell me, }{0:who }{1:indeed }{3:will sustain }{2:us?}",
+    "english": "{4:Tell me, }{0:who }{1:then }{3:will look after }{2:us?}",
     "words": [
       {
         "roman": "Kie",
@@ -81,25 +81,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bā",
-        "gloss": "indeed; or (particle of rhetorical emphasis)",
+        "gloss": "then; indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āmaku",
-        "gloss": "us; to us",
+        "gloss": "us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāḷiba",
-        "gloss": "will nurture; will sustain",
+        "gloss": "will look after; will bring up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuha",
-        "gloss": "tell; say",
+        "gloss": "tell me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -142,7 +142,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kie se āmaku rakhiba kuha",
-    "english": "{4:Tell me, }{0:who }{1:is that one who }{3:will protect }{2:us?}",
+    "english": "{4:Tell me, }{0:who }{1:is it that }{3:will keep }{2:us }{3:safe}",
     "words": [
       {
         "roman": "Kie",
@@ -152,25 +152,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "that one; he",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āmaku",
-        "gloss": "us; to us",
+        "gloss": "us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhiba",
-        "gloss": "will protect; will keep safe",
+        "gloss": "will keep safe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuha",
-        "gloss": "tell; say",
+        "gloss": "tell me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -201,7 +201,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "E kāḷa kaḷijugare",
-    "english": "{0:In this }{1:dire }{2:age of Kali,}",
+    "english": "{0:in this }{1:deadly }{2:age of Kali,}",
     "words": [
       {
         "roman": "E",
@@ -211,13 +211,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāḷa",
-        "gloss": "dire; dark; fatal",
+        "gloss": "deadly; dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷijugare",
-        "gloss": "in the Kali age",
+        "gloss": "in the age of Kali, the age of strife",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -248,7 +248,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "E kāḷa kaḷijugare",
-    "english": "{0:In this }{1:dire }{2:age of Kali,}",
+    "english": "{0:in this }{1:deadly }{2:age of Kali?}",
     "words": [
       {
         "roman": "E",
@@ -258,13 +258,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāḷa",
-        "gloss": "dire; dark; fatal",
+        "gloss": "deadly; dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷijugare",
-        "gloss": "in the Kali age",
+        "gloss": "in the age of Kali, the age of strife",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -307,17 +307,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Se ta Sāī Bābā re",
-    "english": "{0:It is }{1:surely }{2:Sai }{3:Baba, }{4:O!}",
+    "english": "{4:Oh, }{0:it is he, }{1:surely: }{2:Sāī }{3:Bābā!}",
     "words": [
       {
         "roman": "Se",
-        "gloss": "that one; he",
+        "gloss": "he; that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "indeed; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -329,13 +329,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; revered holy man",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (exclamatory vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -372,29 +372,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaḷire sabhieṁ mātibe kaḷahe",
-    "english": "{0:In the Kali age, }{1:everyone }{2:will become maddened }{3:in strife,}",
+    "english": "{0:In Kali’s age }{1:all }{2:will go wild }{3:with quarreling,}",
     "words": [
       {
         "roman": "Kaḷire",
-        "gloss": "in the Kali age",
+        "gloss": "in the age of Kali",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhieṁ",
-        "gloss": "everyone; all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātibe",
-        "gloss": "will become engrossed; will become maddened",
+        "gloss": "will grow frenzied",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷahe",
-        "gloss": "in strife; in quarrel",
+        "gloss": "in quarrels",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -431,29 +431,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dharama karama nija swārthare",
-    "english": "{0:duties }and {1:deeds }{2:for one’s own }{3:selfish interest.}",
+    "english": "{0:their duty }{1:and their deeds }{2:for their own }{3:selfish ends.}",
     "words": [
       {
         "roman": "Dharama",
-        "gloss": "duties",
+        "gloss": "duty; what is right",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
       {
         "roman": "karama",
-        "gloss": "deeds; actions",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "nija",
-        "gloss": "one's own; personal",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "swārthare",
-        "gloss": "in selfish interest; for self-interest",
+        "gloss": "in self-interest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhala manda kichi dekhibe nāhiṁ",
-    "english": "{4:They will not }{3:distinguish }{0:good }{1:from bad }{2:at all,}",
+    "english": "{4:They will not }{3:see }{0:good }{1:or bad }{2:at all,}",
     "words": [
       {
         "roman": "Bhala",
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manda",
-        "gloss": "bad; evil",
+        "gloss": "bad",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekhibe",
-        "gloss": "will see; will discern",
+        "gloss": "will see",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -561,23 +561,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa gantāghara sariba nāhiṁ",
-    "english": "{1:The storehouse }{0:of sin }{3:will not }{2:run empty.}",
+    "english": "{1:and the storehouse }{0:of sin }{3:will never }{2:run empty.}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin; evil",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gantāghara",
-        "gloss": "storehouse; treasury",
+        "gloss": "storehouse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sariba",
-        "gloss": "will be exhausted; will end",
+        "gloss": "will run out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -626,17 +626,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru binā kie pahñcāiba kuha",
-    "english": "{4:Tell me, }{1:without }{0:the Guru, }{2:who }{3:will convey us?}",
+    "english": "{4:Tell me, }{1:without }{0:the Guru, }{2:who }{3:will get us there}",
     "words": [
       {
         "roman": "Guru",
-        "gloss": "spiritual guide; master",
+        "gloss": "spiritual master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "binā",
-        "gloss": "without; except",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,13 +648,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pahñcāiba",
-        "gloss": "will convey; will guide to the destination",
+        "gloss": "will bring to the destination",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuha",
-        "gloss": "tell; say",
+        "gloss": "tell me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -691,17 +691,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa arjane bharibe ghara",
-    "english": "{2:They will fill }{3:their house }{1:with the proceeds }{0:of sin,}",
+    "english": "{1:With the earnings }{0:of sin }{2:they will fill }{3:their house,}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin; sinful",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arjane",
-        "gloss": "by earning; through acquiring",
+        "gloss": "with earnings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -713,7 +713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghara",
-        "gloss": "house; home",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -762,7 +762,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Se ghara heba duḥkha rogara ghara",
-    "english": "{0:that }{1:house }{2:will become }{5:a house }{3:of sorrow }{4:and disease.}",
+    "english": "{0:and that }{1:house }{2:will become }{5:a house }{3:of sorrow }{4:and disease.}",
     "words": [
       {
         "roman": "Se",
@@ -772,7 +772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghara",
-        "gloss": "house; home",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -784,19 +784,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rogara",
-        "gloss": "of disease; of illness",
+        "gloss": "of disease",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghara",
-        "gloss": "house; abode",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Biḷāsare rahi śānti khojibe",
-    "english": "{1:Living }{0:in luxury, }{3:they will seek }{2:peace,}",
+    "english": "{1:Living }{0:in luxury, }{3:they will look for }{2:peace,}",
     "words": [
       {
         "roman": "Biḷāsare",
@@ -843,7 +843,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahi",
-        "gloss": "remaining; living",
+        "gloss": "living; staying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -855,7 +855,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khojibe",
-        "gloss": "will seek; will search for",
+        "gloss": "will look for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -898,7 +898,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Moti jāgāre tucchā sipa pāibe",
-    "english": "{1:in place }{0:of a pearl, }{4:they will receive }{2:a worthless }{3:shell.}",
+    "english": "{1:and instead }{0:of a pearl }{4:they will get }{2:an empty }{3:shell.}",
     "words": [
       {
         "roman": "Moti",
@@ -908,25 +908,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgāre",
-        "gloss": "in place of; instead of",
+        "gloss": "in place of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tucchā",
-        "gloss": "worthless; empty; mere",
+        "gloss": "empty; worthless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sipa",
-        "gloss": "oyster shell; shell",
+        "gloss": "oyster shell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāibe",
-        "gloss": "will get; will receive",
+        "gloss": "will get",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -969,7 +969,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī binā kie bāṭa batāiba",
-    "english": "{1:Without }{0:Sai, }{2:who }{4:will show }{3:the path?}",
+    "english": "{1:Without }{0:Sāī, }{2:who }{4:will show us }{3:the way}",
     "words": [
       {
         "roman": "Sāī",
@@ -979,7 +979,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "binā",
-        "gloss": "without; except",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -991,13 +991,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṭa",
-        "gloss": "path; way",
+        "gloss": "way; road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "batāiba",
-        "gloss": "will show; will guide",
+        "gloss": "will show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1040,35 +1040,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cāla re sabhieṁ Śiriḍi jibā",
-    "english": "{0:Come, }{1:O }{2:everyone, }{4:let us go }{3:to Shirdi,}",
+    "english": "{0,1:Come, }{2:everyone, }{4:let us go }{3:to Śirḍī}",
     "words": [
       {
         "roman": "Cāla",
-        "gloss": "come; let us go",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (hortative vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhieṁ",
-        "gloss": "everyone; all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiriḍi",
-        "gloss": "Shirdi (abode of Sai Baba)",
+        "gloss": "village in Maharashtra; home of Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jibā",
-        "gloss": "let us go; we will go",
+        "gloss": "let us go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1105,7 +1105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī caraṇare mathā thoibā",
-    "english": "{3:let us place }{2:our heads }{1:at the feet }{0:of Sai.}",
+    "english": "{3:and lay }{2:our heads }{1:at the feet }{0:of Sāī.}",
     "words": [
       {
         "roman": "Sāī",
@@ -1115,19 +1115,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇare",
-        "gloss": "at the holy feet of",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mathā",
-        "gloss": "head; forehead",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thoibā",
-        "gloss": "let us place; let us lay down",
+        "gloss": "let us lay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1164,17 +1164,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āśiṣa debe Sāī gurubara",
-    "english": "{2:Sai, }{3:the supreme Guru, }{1:will grant }{0:blessings,}",
+    "english": "{2:Sāī, }{3:best of Gurus, }{1:will give }{0:his blessing,}",
     "words": [
       {
         "roman": "Āśiṣa",
-        "gloss": "blessing; benediction",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "debe",
-        "gloss": "will grant; will give",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurubara",
-        "gloss": "supreme spiritual teacher; venerable master",
+        "gloss": "best of Gurus",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1223,29 +1223,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaḷira kheḷa hoiba dūra",
-    "english": "{1:the play }{0:of Kali }{2:will be }{3:dispelled.}",
+    "english": "{0:and Kali’s }{1:game }{2:will be }{3:driven far away.}",
     "words": [
       {
         "roman": "Kaḷira",
-        "gloss": "of the Kali age",
+        "gloss": "of Kali, spirit of the age of strife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kheḷa",
-        "gloss": "play; deceptive machination",
+        "gloss": "game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoiba",
-        "gloss": "will become",
+        "gloss": "will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "distant; dispelled",
+        "gloss": "far away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1294,7 +1294,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī binā āpaṇāra kie achi kuha",
-    "english": "{5:Tell me, }{1:without }{0:Sai, }{3:who }{4:is }{2:one's own?}",
+    "english": "{5:Tell me, }{1:apart from }{0:Sāī, }{3:who }{4:is there }{2:to call our own}",
     "words": [
       {
         "roman": "Sāī",
@@ -1304,13 +1304,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "binā",
-        "gloss": "without; except",
+        "gloss": "without; apart from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpaṇāra",
-        "gloss": "one's own; truly related to oneself",
+        "gloss": "one’s own; dear kin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1322,13 +1322,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "achi",
-        "gloss": "is; exists",
+        "gloss": "is there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuha",
-        "gloss": "tell; say",
+        "gloss": "tell me",
         "concept_key": "",
         "preserve_in_english": false
       }

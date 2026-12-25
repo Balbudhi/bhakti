@@ -56,23 +56,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dātā ēka rāma",
-    "english": "{1:The one }{0:giver }is {2:Rama}",
+    "english": "{2:Rāma }{1:is the one }{0:giver,}",
     "words": [
       {
         "roman": "Dātā",
-        "gloss": "giver; benefactor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēka",
-        "gloss": "one; sole",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -121,41 +121,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dātā ēka rāma bhikhārī sārī duniyā",
-    "english": "{1:The one }{0:giver }is {2:Rama, }{4:the whole }{5:world }{3:is a beggar.}",
+    "english": "{2:Rāma }{1:is the one }{0:giver, }{4:the whole }{5:world }{3:his beggar.}",
     "words": [
       {
         "roman": "Dātā",
-        "gloss": "giver; benefactor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēka",
-        "gloss": "one; sole",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhikhārī",
-        "gloss": "beggar; supplicant",
+        "gloss": "beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -204,41 +204,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma ēka dēvatā pujārī sārī duniyā",
-    "english": "{0:Rama }{1:is the one }{2:deity, }{4:the whole }{5:world }{3:is a worshiper.}",
+    "english": "{0:Rāma }{1:is the one }{2:deity, }{4:the whole }{5:world }{3:his worshiper,}",
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēka",
-        "gloss": "one; sole",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēvatā",
-        "gloss": "deity; object of worship",
+        "gloss": "deity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pujārī",
-        "gloss": "worshiper; devotee",
+        "gloss": "worshiper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -269,23 +269,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pujārī sārī duniyā",
-    "english": "{1:The whole }{2:world }{0:is a worshiper.}",
+    "english": "{1:the whole }{2:world }{0:his worshiper.}",
     "words": [
       {
         "roman": "Pujārī",
-        "gloss": "worshiper; devotee",
+        "gloss": "worshiper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -340,47 +340,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dvārē pē usakē jākē kōī bhī pukāratā",
-    "english": "{4,5:Whoever }{3:goes }{1:to }{2:His }{0:threshold }{6:and calls out,}",
+    "english": "{4,5:Whoever }{3:goes }{1:to }{2:his }{0:door }{6:and calls,}",
     "words": [
       {
         "roman": "Dvārē",
-        "gloss": "door; threshold; gate",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pē",
-        "gloss": "at; upon",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usakē",
-        "gloss": "His; of Him",
+        "gloss": "his",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jākē",
-        "gloss": "having gone; going",
+        "gloss": "having gone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōī",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even; also; at all",
+        "gloss": "at all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukāratā",
-        "gloss": "calls out; cries out for help",
+        "gloss": "calls out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -435,47 +435,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Parama kṛpā dē apanī bhava sē ubāratā",
-    "english": "{2:Bestowing }{3:His own }{0:supreme }{1:grace, }{6:He rescues them }{5:from }{4:worldly existence.}",
+    "english": "{2:he gives }{3:his }{0:highest }{1:grace }{6:and lifts them }{5:out of }{4:birth and death.}",
     "words": [
       {
         "roman": "Parama",
-        "gloss": "supreme; highest",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; compassion; favor",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dē",
-        "gloss": "giving; bestowing",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanī",
-        "gloss": "His own; one's own",
+        "gloss": "his own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence; the ocean of birth and death",
+        "gloss": "this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from; out of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubāratā",
-        "gloss": "rescues; delivers; liberates",
+        "gloss": "rescues",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -506,23 +506,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisē dīnānātha pē",
-    "english": "{2:Unto }{0:such a }{1:Lord of the humble,}",
+    "english": "{2:To }{0:such }{1:a Lord of the poor,}",
     "words": [
       {
         "roman": "Aisē",
-        "gloss": "such; unto such a",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnānātha",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pē",
-        "gloss": "upon; unto; for",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -571,41 +571,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisē dīnānātha pē balihārī sārī duniyā",
-    "english": "{2:Unto }{0:such a }{1:Lord of the humble, }{4:the whole }{5:world }{3:surrenders itself.}",
+    "english": "{2:to }{0:such }{1:a Lord of the poor }{4:the whole }{5:world }{3:gives itself away,}",
     "words": [
       {
         "roman": "Aisē",
-        "gloss": "such; unto such a",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnānātha",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pē",
-        "gloss": "upon; unto; for",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balihārī",
-        "gloss": "sacrificed; wholly devoted; surrendered",
+        "gloss": "offering itself in love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -636,23 +636,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Balihārī sārī duniyā",
-    "english": "{1:The whole }{2:world }{0:surrenders itself.}",
+    "english": "{1:the whole }{2:world }{0:gives itself away.}",
     "words": [
       {
         "roman": "Balihārī",
-        "gloss": "sacrificed; wholly devoted; surrendered",
+        "gloss": "offering itself in love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -719,7 +719,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dō dina kā jīvana prāṇī kara lē vicāra tū",
-    "english": "{4:O mortal}, {3:life }{2:lasts }{0:two }{1:days—}{5,7,8:reflect }{6:for yourself!}",
+    "english": "{3:Life }{2:is }{0:two }{1:days long, }{4:mortal; }{5,6:stop }{8:yourself }{7:and think.}",
     "words": [
       {
         "roman": "Dō",
@@ -729,43 +729,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "dina",
-        "gloss": "day; days",
+        "gloss": "day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of; lasting",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīvana",
-        "gloss": "life; lifespan",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇī",
-        "gloss": "O living creature; O mortal",
+        "gloss": "O living creature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take; adopt (for yourself)",
+        "gloss": "for yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicāra",
-        "gloss": "deliberation; reflection; contemplation",
+        "gloss": "deliberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -808,23 +808,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kara lē vicāra tū",
-    "english": "{0,2,3:Reflect }{1:for yourself!}",
+    "english": "{0,1:Stop }{3:yourself }{2:and think.}",
     "words": [
       {
         "roman": "Kara",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take; adopt (for yourself)",
+        "gloss": "for yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicāra",
-        "gloss": "deliberation; reflection; contemplation",
+        "gloss": "deliberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -891,47 +891,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pyārē prabhu kō apanē mana mē̃ nihāra tū",
-    "english": "{6,7:Behold }{0:your beloved }{1,2:Lord }{5:within }{3:your own }{4:mind!}",
+    "english": "{4,5:In }{3:your own }{4:heart }{6,7:turn your gaze }{2:upon }{0:the beloved }{1:Lord.}",
     "words": [
       {
         "roman": "Pyārē",
-        "gloss": "beloved; dear",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "accusative postposition",
+        "gloss": "marks whom one sees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanē",
-        "gloss": "your own; one's own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart; inner being",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mē̃",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāra",
-        "gloss": "gaze upon; behold; contemplate",
+        "gloss": "gaze upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -974,23 +974,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mana mē̃ nihāra tū",
-    "english": "{2,3:Look }{1:within }{0:your mind!}",
+    "english": "{1:In }{0:your heart }{2,3:turn your gaze on him.}",
     "words": [
       {
         "roman": "Mana",
-        "gloss": "mind; heart; inner being",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mē̃",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāra",
-        "gloss": "gaze upon; behold; contemplate",
+        "gloss": "gaze upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1033,29 +1033,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Binā hari nāma kē",
-    "english": "{0,3:Without }{2:the name }{1:of Hari,}",
+    "english": "{0,3:Without }{1:Hari’s }{2:name,}",
     "words": [
       {
         "roman": "Binā",
-        "gloss": "without; devoid of",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu",
+        "gloss": "remover of evil; Rāma; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "name; remembrance",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "postpositional linker used with binā",
+        "gloss": "goes with “without”",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1110,47 +1110,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Binā hari nāma kē dukhiyārī sārī duniyā",
-    "english": "{0,3:Without }{2:the name }{1:of Hari, }{5:the whole }{6:world }{4:is sorrowful.}",
+    "english": "{0,3:without }{1:Hari’s }{2:name }{5:the whole }{6:world }{4:is grieving,}",
     "words": [
       {
         "roman": "Binā",
-        "gloss": "without; devoid of",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu",
+        "gloss": "remover of evil; Rāma; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "name; remembrance",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "postpositional linker used with binā",
+        "gloss": "goes with “without”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhiyārī",
-        "gloss": "sorrowful; afflicted with grief; miserable",
+        "gloss": "grieving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1181,23 +1181,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dukhiyārī sārī duniyā",
-    "english": "{1:The whole }{2:world }{0:is sorrowful.}",
+    "english": "{1:the whole }{2:world }{0:is grieving.}",
     "words": [
       {
         "roman": "Dukhiyārī",
-        "gloss": "sorrowful; afflicted with grief",
+        "gloss": "grieving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1246,11 +1246,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāma kā prakāśa jaba andara jagāēgā",
-    "english": "{3:When }{5:you awaken }{2:the radiance }{0,1:of the Name }{4:inside,}",
+    "english": "{3:When }{5:you wake }{2:the light }{1:of }{0:the name }{4:inside,}",
     "words": [
       {
         "roman": "Nāma",
-        "gloss": "name (the divine Name)",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1262,7 +1262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakāśa",
-        "gloss": "light; radiance; illumination",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1274,13 +1274,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "andara",
-        "gloss": "inside; within",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagāēgā",
-        "gloss": "will awaken; will kindle",
+        "gloss": "will awaken",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1335,23 +1335,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pyārē śrī rāma kā tū darśana pāēgā",
-    "english": "{4:You }{6:will receive }{5:the sacred vision }{0:of beloved }{1:Shri }{2,3:Rama.}",
+    "english": "{4:you }{6:will have }{5:sight }{3:of }{0:beloved }{1:Śrī }{2:Rāma,}",
     "words": [
       {
         "roman": "Pyārē",
-        "gloss": "beloved; dear",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "revered; holy; glorious",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1369,13 +1369,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśana",
-        "gloss": "vision; sacred sight; direct perception",
+        "gloss": "sight of him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāēgā",
-        "gloss": "will attain; will receive; will find",
+        "gloss": "will find",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1412,23 +1412,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jyōti sē jisakī hai",
-    "english": "{1:By }{2:whose }{0:radiance }{3:is}",
+    "english": "{1:by }{2:whose }{0:flame }{3:is…}",
     "words": [
       {
         "roman": "Jyōti",
-        "gloss": "radiance; divine light; flame",
+        "gloss": "flame, light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "by; with; from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jisakī",
-        "gloss": "whose; of whom",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1489,23 +1489,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jyōti sē jisakī hai ujiyārī sārī duniyā",
-    "english": "{1:By }{2:whose }{0:radiance }{5:the whole }{6:world }{3:is }{4:illuminated.}",
+    "english": "{1:by }{2:whose }{0:flame }{5:the whole }{6:world }{3:is }{4:lit,}",
     "words": [
       {
         "roman": "Jyōti",
-        "gloss": "radiance; divine light; flame",
+        "gloss": "flame, light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "by; with; from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jisakī",
-        "gloss": "whose; of whom",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1517,19 +1517,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujiyārī",
-        "gloss": "illuminated; bright; radiant",
+        "gloss": "lit up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1560,23 +1560,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ujiyārī sārī duniyā",
-    "english": "{1:The whole }{2:world }{0:is illuminated.}",
+    "english": "{1:the whole }{2:world }{0:is lit.}",
     "words": [
       {
         "roman": "Ujiyārī",
-        "gloss": "illuminated; bright; radiant",
+        "gloss": "lit up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world; humankind",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }

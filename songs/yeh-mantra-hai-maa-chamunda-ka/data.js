@@ -80,7 +80,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; for [Punjabi genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 2
       }
     ],
@@ -127,7 +127,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bol",
-        "gloss": "call out; proclaim [imperative]",
+        "gloss": "call out",
         "sourceTokenIndex": 0
       },
       {
@@ -142,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 3
       },
       {
@@ -220,16 +220,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye mantra hai mā̃ cāmuṇḍā kā ismẽ mahāśakti samātī hai",
-    "english": "{0:This }{2:is }{3,4,5:Mother Cāmuṇḍā’s}{1: sacred formula; }{7:great power}{8,9: resides}{6: within it.}",
+    "english": "{0:This }{2:is }{3,4,5:Mother Cāmuṇḍā’s }{1:mantra; }{7:great power }{8,9:lives }{6:in it.}",
     "words": [
       {
         "roman": "ye",
-        "gloss": "this [colloquial demonstrative]",
+        "gloss": "this",
         "sourceTokenIndex": 0
       },
       {
         "roman": "mantra",
-        "gloss": "sacred formula for recitation",
+        "gloss": "mantra, sacred words for chanting",
         "sourceTokenIndex": 1
       },
       {
@@ -239,7 +239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; Goddess",
+        "gloss": "Mother",
         "sourceTokenIndex": 3
       },
       {
@@ -249,12 +249,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of [genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 5
       },
       {
         "roman": "ismẽ",
-        "gloss": "in this; within it",
+        "gloss": "in this",
         "sourceTokenIndex": 6
       },
       {
@@ -264,12 +264,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "samātī",
-        "gloss": "is contained; resides within",
+        "gloss": "is contained",
         "sourceTokenIndex": 8
       },
       {
         "roman": "hai",
-        "gloss": "is [with samātī, present habitual]",
+        "gloss": "is",
         "sourceTokenIndex": 9
       }
     ],
@@ -354,11 +354,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "har ek cintā har ek bādhā ise japne se miṭ jātī hai",
-    "english": "{0,1,2:Every worry, }{3,4,5:every obstacle }{9,10,11:is erased}{8: by }{7:chanting }{6:it.}",
+    "english": "{0,1,2:Every single worry, }{3,4,5:every single obstacle }{9,10,11:is wiped away }{8:by }{7:chanting }{6:it.}",
     "words": [
       {
         "roman": "har",
-        "gloss": "every; each",
+        "gloss": "every",
         "sourceTokenIndex": 0
       },
       {
@@ -368,12 +368,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "cintā",
-        "gloss": "worry; anxiety",
+        "gloss": "worry",
         "sourceTokenIndex": 2
       },
       {
         "roman": "har",
-        "gloss": "every; each",
+        "gloss": "every",
         "sourceTokenIndex": 3
       },
       {
@@ -383,37 +383,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "bādhā",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacle",
         "sourceTokenIndex": 5
       },
       {
         "roman": "ise",
-        "gloss": "this; it [object of chanting]",
+        "gloss": "this",
         "sourceTokenIndex": 6
       },
       {
         "roman": "japne",
-        "gloss": "chanting; reciting repeatedly",
+        "gloss": "chanting",
         "sourceTokenIndex": 7
       },
       {
         "roman": "se",
-        "gloss": "by; through",
+        "gloss": "by",
         "sourceTokenIndex": 8
       },
       {
         "roman": "miṭ",
-        "gloss": "is erased; disappears",
+        "gloss": "wiped away",
         "sourceTokenIndex": 9
       },
       {
         "roman": "jātī",
-        "gloss": "goes [with miṭ, marks becoming erased]",
+        "gloss": "goes",
         "sourceTokenIndex": 10
       },
       {
         "roman": "hai",
-        "gloss": "is [present habitual]",
+        "gloss": "is",
         "sourceTokenIndex": 11
       }
     ],
@@ -462,7 +462,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nahī̃ bāl bhī bā̃kā ho sakā",
-    "english": "{0:Not}{2: even}{1: a hair}{5: could }{4:be}{3: harmed.}",
+    "english": "{0,2:Not even }{1:a hair }{5:could }{4:be }{3:harmed.}",
     "words": [
       {
         "roman": "nahī̃",
@@ -476,22 +476,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "even; also",
+        "gloss": "even",
         "sourceTokenIndex": 2
       },
       {
         "roman": "bā̃kā",
-        "gloss": "bent; crooked; here, harmed [idiom: not even a hair harmed]",
+        "gloss": "bent, harmed",
         "sourceTokenIndex": 3
       },
       {
         "roman": "ho",
-        "gloss": "become; be",
+        "gloss": "be",
         "sourceTokenIndex": 4
       },
       {
         "roman": "sakā",
-        "gloss": "was able; could [completed form of saknā]",
+        "gloss": "could",
         "sourceTokenIndex": 5
       }
     ],
@@ -576,7 +576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nahī̃ bāl bhī bā̃kā ho sakā jo sumare ise man se sacce",
-    "english": "{0:Not}{2: even}{1: a hair}{6: of the one who}{7: remembers }{8:it}{9,10,11: with a sincere heart}{5: could }{4:be}{3: harmed.}",
+    "english": "{0,2:Not even }{1:a hair }{5:could }{4:be }{3:harmed }{6:of one who }{7:remembers }{8:it }{10:with }{11:a true }{9:heart.}",
     "words": [
       {
         "roman": "nahī̃",
@@ -590,52 +590,52 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "even; also",
+        "gloss": "even",
         "sourceTokenIndex": 2
       },
       {
         "roman": "bā̃kā",
-        "gloss": "bent; crooked; here, harmed [idiom: not even a hair harmed]",
+        "gloss": "bent, harmed",
         "sourceTokenIndex": 3
       },
       {
         "roman": "ho",
-        "gloss": "become; be",
+        "gloss": "be",
         "sourceTokenIndex": 4
       },
       {
         "roman": "sakā",
-        "gloss": "was able; could [completed form of saknā]",
+        "gloss": "could",
         "sourceTokenIndex": 5
       },
       {
         "roman": "jo",
-        "gloss": "who; the one who",
+        "gloss": "one who",
         "sourceTokenIndex": 6
       },
       {
         "roman": "sumare",
-        "gloss": "remembers; brings to mind [devotional recollection]",
+        "gloss": "remembers",
         "sourceTokenIndex": 7
       },
       {
         "roman": "ise",
-        "gloss": "this; it [the mantra]",
+        "gloss": "this",
         "sourceTokenIndex": 8
       },
       {
         "roman": "man",
-        "gloss": "heart; mind",
+        "gloss": "heart",
         "sourceTokenIndex": 9
       },
       {
         "roman": "se",
-        "gloss": "with; from",
+        "gloss": "with",
         "sourceTokenIndex": 10
       },
       {
         "roman": "sacce",
-        "gloss": "true; sincere [qualifies man, heart or mind]",
+        "gloss": "true",
         "sourceTokenIndex": 11
       }
     ],

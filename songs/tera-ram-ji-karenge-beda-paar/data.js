@@ -73,29 +73,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma nāma sohī jāniye",
-    "english": "{3:Know }{2:that alone }{0:as Rama’s }{1:Name,}",
+    "english": "{3:Know }{2:that alone }{0:as Rāma’s }{1:name}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "the one who delights; Lord within all; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "name; essential nature",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sohī",
-        "gloss": "that very [one]; only that",
+        "gloss": "that alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāniye",
-        "gloss": "know; understand [optative/polite imperative]",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -132,29 +132,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo ramatā sakala jahāna",
-    "english": "{0:which }{1:pervades }{2:the entire }{3:world,}",
+    "english": "{0:which }{1:runs }{2:through all }{3:the world;}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "who; that which",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramatā",
-        "gloss": "dwells; pervades; plays",
+        "gloss": "moves through, delights in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "entire; all",
+        "gloss": "entire",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jahāna",
-        "gloss": "world; universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -203,41 +203,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭa ghaṭa meṁ jo rama rahā",
-    "english": "{3:who }{5:is }{4:dwelling }{0,1,2:in each and every vessel,}",
+    "english": "{3:the one who }{4,5:is at home }{2:in }{0:every }{1:vessel,}",
     "words": [
       {
         "roman": "ghaṭa",
-        "gloss": "vessel; body; heart",
+        "gloss": "vessel, the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṭa",
-        "gloss": "vessel; body; heart [reduplicated for distribution]",
+        "gloss": "vessel, the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "who; that which",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rama",
-        "gloss": "pervading; dwelling",
+        "gloss": "dwelling in delight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "is [continuous aspect auxiliary]",
+        "gloss": "goes on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -268,23 +268,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "usako rāma pahacāna",
-    "english": "{2:recognize }{0:that one }{1:as Rama.}",
+    "english": "{2:recognize }{0:him }{1:as Rāma.}",
     "words": [
       {
         "roman": "usako",
-        "gloss": "that [one]; him [accusative/dative]",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "the one who delights; Lord within all; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahacāna",
-        "gloss": "recognize; identify [imperative]",
+        "gloss": "recognize",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -369,7 +369,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā rāma jī kareṅge beṛā pāra re, beṛā pāra re, beṛā pāra",
-    "english": "{2:Revered }{1:Rāma }{3:will ferry }{0:your }{4:boat }{5:across—}{6,7,8:your boat across, }{9,10,11:your boat across!}",
+    "english": "{1,2:Rāma }{3:will bring }{0:your }{4:boat }{5:across, }{6:oh, }{7:your boat }{8:across, }{9:oh, }{10:your boat }{11:across!}",
     "words": [
       {
         "roman": "terā",
@@ -379,67 +379,67 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "the one who delights; Lord within all; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered [honorific particle]",
+        "gloss": "respectful ending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareṅge",
-        "gloss": "will make; will do",
+        "gloss": "will make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beṛā",
-        "gloss": "boat; raft",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāra",
-        "gloss": "across; shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O [vocative particle],",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beṛā",
-        "gloss": "boat; raft",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāra",
-        "gloss": "across; shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O [vocative particle],",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beṛā",
-        "gloss": "boat; raft",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāra",
-        "gloss": "across; shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -488,7 +488,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā rāma jī kareṅge beṛā pāra",
-    "english": "{1,2:Revered Rama }{3:will ferry }{0:your }{4:boat }{5:across}",
+    "english": "{1,2:Rāma }{3:will bring }{0:your }{4:boat }{5:across.}",
     "words": [
       {
         "roman": "terā",
@@ -498,31 +498,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "the one who delights; Lord within all; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered [honorific particle]",
+        "gloss": "respectful ending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareṅge",
-        "gloss": "will make; will do",
+        "gloss": "will make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beṛā",
-        "gloss": "boat; raft",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāra",
-        "gloss": "across; shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -565,35 +565,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udāsī mana kāhe ko kare",
-    "english": "{1:O mind, }{2,3:why }{4:do you give way to }{0:sorrow?}",
+    "english": "{2,3:Why, }{1:my heart, }{4:do you give way to }{0:sadness?}",
     "words": [
       {
         "roman": "udāsī",
-        "gloss": "sorrow; gloom; dejection",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; inner heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhe",
-        "gloss": "why; what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "for [dative/purposive postposition]",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does; engages in [subjunctive/present]",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -642,41 +642,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udāsī mana kāhe ko kare re",
-    "english": "{5:O }{1:mind, }{2,3:why }{4:do you give way to }{0:sorrow?}",
+    "english": "{5:Oh, }{2,3:why, }{1:my heart, }{4:do you give way to }{0:sadness?}",
     "words": [
       {
         "roman": "udāsī",
-        "gloss": "sorrow; gloom; dejection",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; inner heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhe",
-        "gloss": "why; what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "for [dative/purposive postposition]",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does; engages in",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O [vocative particle]",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -731,11 +731,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāhe ko ḍare re, kāhe ko ḍare",
-    "english": "{0,1,3:Oh, why }{2:do you fear, }{4,5:why }{6:do you fear?}",
+    "english": "{3:Oh, }{0,1:why }{2:be afraid, }{4,5:why }{6:be afraid?}",
     "words": [
       {
         "roman": "kāhe",
-        "gloss": "why; what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -747,19 +747,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍare",
-        "gloss": "fears; trembles",
+        "gloss": "are you afraid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O [vocative particle],",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhe",
-        "gloss": "why; what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍare",
-        "gloss": "fears; trembles",
+        "gloss": "are you afraid",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -802,11 +802,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāhe ko ḍare",
-    "english": "{0,1:Why }{2:do you fear?}",
+    "english": "{0,1:Why }{2:be afraid?}",
     "words": [
       {
         "roman": "kāhe",
-        "gloss": "why; what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍare",
-        "gloss": "fears; trembles",
+        "gloss": "are you afraid",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -885,11 +885,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naiyā terī rāma havāle, lahara lahara hari āpa sambhāle",
-    "english": "{1:Your }{0:boat }{2:is in Rama’s }{3:care, }{4:wave }{5:after wave }{6:Hari }{7:Himself }{8:steadies it}",
+    "english": "{1:Your }{0:boat }{2:is in Rāma’s }{3:keeping; }{4:wave }{5:after wave, }{6:Hari }{7:himself }{8:holds it steady.}",
     "words": [
       {
         "roman": "naiyā",
-        "gloss": "boat; small vessel",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -901,13 +901,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "the one who delights; Lord within all; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "havāle,",
-        "gloss": "in the care of; entrusted to,",
+        "gloss": "in the care of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -919,25 +919,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lahara",
-        "gloss": "wave [reduplicated: wave after wave]",
+        "gloss": "wave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; all-pervading Rāma; Viṣṇu/Kṛṣṇa",
+        "gloss": "remover of evil; Rāma; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpa",
-        "gloss": "himself [honorific reflexive]",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhāle",
-        "gloss": "steadies; manages; supports",
+        "gloss": "steadies",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1016,23 +1016,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naiyā terī, naiyā terī rāma havāle, lahara lahara hari āpa sambhāle",
-    "english": "{1:Your }{0:boat, }{3:your }{2:boat }{4:is in Rama’s }{5:care, }{6:wave }{7:after wave }{8:Hari }{9:Himself }{10:steadies it}",
+    "english": "{1:Your }{0:boat, }{3:your }{2:boat, }{4:is in Rāma’s }{5:keeping; }{6:wave }{7:after wave, }{8:Hari }{9:himself }{10:holds it steady.}",
     "words": [
       {
         "roman": "naiyā",
-        "gloss": "boat; small vessel",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī,",
-        "gloss": "your,",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naiyā",
-        "gloss": "boat; small vessel",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1044,13 +1044,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "the one who delights; Lord within all; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "havāle,",
-        "gloss": "in the care of; entrusted to,",
+        "gloss": "in the care of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1062,25 +1062,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lahara",
-        "gloss": "wave [reduplicated: wave after wave]",
+        "gloss": "wave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; all-pervading Rāma; Viṣṇu/Kṛṣṇa",
+        "gloss": "remover of evil; Rāma; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpa",
-        "gloss": "himself [honorific reflexive]",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhāle",
-        "gloss": "steadies; manages; supports",
+        "gloss": "steadies",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1129,29 +1129,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari āpa hī uṭhāveṁ terā bhāra",
-    "english": "{0:Hari }{1,2:Himself }{3:lifts }{4:your }{5:burden}",
+    "english": "{0:Hari }{1,2:himself }{3:will lift }{4:your }{5:load.}",
     "words": [
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; all-pervading Rāma; Viṣṇu/Kṛṣṇa",
+        "gloss": "remover of evil; Rāma; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpa",
-        "gloss": "himself [honorific reflexive]",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed [emphatic particle]",
+        "gloss": "himself, no other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhāveṁ",
-        "gloss": "lifts; bears; carries",
+        "gloss": "lifts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1163,7 +1163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāra",
-        "gloss": "burden; weight; load",
+        "gloss": "burden",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,41 +1236,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kābū meṁ majhadhāra usī ke, hāthoṁ meṁ patavāra usī ke",
-    "english": "{1:Under }{3,4:His }{0:control }{2:is the midstream, }{6:in }{8,9:His }{5:hands }{7:is the rudder}",
+    "english": "{2:The midstream }{3,4:is his }{1:to }{0:command, }{8,9:his }{5:the hands }{6:that hold }{7:the rudder.}",
     "words": [
       {
         "roman": "kābū",
-        "gloss": "control; sway; mastery",
+        "gloss": "control",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; under",
+        "gloss": "under",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "majhadhāra",
-        "gloss": "midstream; whirlpool; mid-current",
+        "gloss": "midstream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usī",
-        "gloss": "his [emphatic: that very one's]",
+        "gloss": "his alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke,",
-        "gloss": "of [postposition],",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāthoṁ",
-        "gloss": "hands [locative plural]",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1282,19 +1282,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "patavāra",
-        "gloss": "rudder; steering oar",
+        "gloss": "rudder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usī",
-        "gloss": "his [emphatic: that very one's]",
+        "gloss": "his alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1379,53 +1379,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kābū meṁ, kābū meṁ majhadhāra usī ke, hāthoṁ meṁ patavāra usī ke",
-    "english": "{1:Under }{0:control, }{3:under }{5,6:His }{2:control }{4:is the midstream, }{8:in }{10,11:His }{7:hands }{9:is the rudder}",
+    "english": "{1:To }{0:command, }{3:to }{2:command }{4:the midstream }{5,6:is his, }{10,11:his }{7:the hands }{8:that hold }{9:the rudder.}",
     "words": [
       {
         "roman": "kābū",
-        "gloss": "control; sway; mastery",
+        "gloss": "control",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ,",
-        "gloss": "in; under,",
+        "gloss": "under",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kābū",
-        "gloss": "control; sway; mastery",
+        "gloss": "control",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; under",
+        "gloss": "under",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "majhadhāra",
-        "gloss": "midstream; whirlpool; mid-current",
+        "gloss": "midstream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usī",
-        "gloss": "his [emphatic: that very one's]",
+        "gloss": "his alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke,",
-        "gloss": "of [postposition],",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāthoṁ",
-        "gloss": "hands [locative plural]",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1437,19 +1437,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "patavāra",
-        "gloss": "rudder; steering oar",
+        "gloss": "rudder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usī",
-        "gloss": "his [emphatic: that very one's]",
+        "gloss": "his alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1504,7 +1504,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terī hāra bhī nahīṁ hai terī hāra",
-    "english": "{2:Even }{0:your }{1:defeat }{4:is }{3:not }{5:your }{6:defeat}",
+    "english": "{2:Even }{0:your }{1:defeat }{4:is }{3:no }{6:defeat }{5:of yours.}",
     "words": [
       {
         "roman": "terī",
@@ -1514,13 +1514,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāra",
-        "gloss": "defeat; loss",
+        "gloss": "defeat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even; also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1544,7 +1544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāra",
-        "gloss": "defeat; loss",
+        "gloss": "defeat",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1587,35 +1587,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sahaja kinārā mila jāyegā re",
-    "english": "{2,3,4:You will find }{1:the shore }{0:with ease!}",
+    "english": "{1:The shore }{2,3:will come to you }{0:easily, }{4:oh!}",
     "words": [
       {
         "roman": "sahaja",
-        "gloss": "easily; with ease",
+        "gloss": "easily",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kinārā",
-        "gloss": "shore; riverbank",
+        "gloss": "shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "found; met; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyegā",
-        "gloss": "will go [compound auxiliary indicating completion]",
+        "gloss": "will come to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O [vocative particle]",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1676,53 +1676,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mila jāyegā, mila jāyegā, parama sahārā mila jāyegā",
-    "english": "{0,1:You will find it, }{2,3:you will find it, }{6,7:you will find }{4:supreme }{5:support}",
+    "english": "{0,1:It will come, }{2,3:it will come, }{4:the greatest }{5:help of all }{6,7:will come.}",
     "words": [
       {
         "roman": "mila",
-        "gloss": "found; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyegā,",
-        "gloss": "will be attained [compound auxiliary],",
+        "gloss": "will come to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "found; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyegā,",
-        "gloss": "will be attained [compound auxiliary],",
+        "gloss": "will come to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "supreme; ultimate",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārā",
-        "gloss": "refuge; support; sustenance",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "found; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyegā",
-        "gloss": "will be attained [compound auxiliary]",
+        "gloss": "will come to be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1783,53 +1783,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sahaja kinārā mila jāyegā, parama sahārā mila jāyegā",
-    "english": "{2,3:You will reach }{1:the shore }{0:with ease, }{6,7:you will find }{4:supreme }{5:support}",
+    "english": "{1:The shore }{2,3:will come to you }{0:easily, }{4:the greatest }{5:help of all }{6,7:will come.}",
     "words": [
       {
         "roman": "sahaja",
-        "gloss": "easily; with ease",
+        "gloss": "easily",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kinārā",
-        "gloss": "shore; riverbank",
+        "gloss": "shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "found; reached",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyegā,",
-        "gloss": "will be attained [compound auxiliary],",
+        "gloss": "will come to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "supreme; ultimate",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārā",
-        "gloss": "refuge; support; sustenance",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "found; attained",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyegā",
-        "gloss": "will be attained [compound auxiliary]",
+        "gloss": "will come to be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1884,35 +1884,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍorī sauṁpa ke to dekha ika bāra",
-    "english": "{1,2:Hand over }{0:the cord }{3:just }{5,6:once }{4:and see}",
+    "english": "{3:Just }{1,2:hand over }{0:the rope }{5,6:once, }{4:and see!}",
     "words": [
       {
         "roman": "ḍorī",
-        "gloss": "cord; towing-rope; reins",
+        "gloss": "rope, reins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sauṁpa",
-        "gloss": "surrendering; handing over",
+        "gloss": "surrendering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done [conjunctive participle marker]",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "just; at least [emphatic particle]",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekha",
-        "gloss": "see; test; experience [imperative]",
+        "gloss": "see",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1924,7 +1924,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāra",
-        "gloss": "time; occasion",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       }

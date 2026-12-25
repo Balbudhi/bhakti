@@ -72,7 +72,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavamāna pavamāna pavamāna jagada prāṇa",
-    "english": "{0:Pavamāna}, {1:Pavamāna}, {2:Pavamāna}, {4:life-breath} {3:of the world}!",
+    "english": "{0:Pavamāna,}{1: Pavamāna,}{2: Pavamāna,}{4: breath}{3: of the world!}",
     "words": [
       {
         "roman": "pavamāna",
@@ -140,7 +140,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃkaruṣaṇa bhavabhayāraṇya dahana pavana",
-    "english": "{0:Saṃkaruṣaṇa}, {4:burner of} {3:the forest} {2:of fear} {1:of worldly existence}, {5:O Wind}!",
+    "english": "{0:Saṃkaruṣaṇa,}{4: fire}{3: to the forest}{2: of fears}{1: in this world,}{5: O Wind!}",
     "words": [
       {
         "roman": "saṃkaruṣaṇa",
@@ -148,11 +148,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence"
+        "gloss": "life in this world, birth after birth"
       },
       {
         "roman": "bhay",
-        "gloss": "fear; bhaya, joined a + a"
+        "gloss": "fear"
       },
       {
         "roman": "āraṇya",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dahana",
-        "gloss": "burner; one who burns"
+        "gloss": "one who burns"
       },
       {
         "roman": "pavana",
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śravaṇavē modalāda navavidha bhakutiya",
-    "english": "{3:Devotion} {2:in its nine forms}, {1:beginning with} {0:hearing}—",
+    "english": "{3:Devotion}{2: in its nine forms,}{1: beginning with}{0: hearing:}",
     "words": [
       {
         "roman": "śravaṇavē",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakutiya",
-        "gloss": "devotion, object of the following give"
+        "gloss": "devotion"
       }
     ],
     "nameTable": false,
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tavakadindali koḍu kavijana priya",
-    "english": "{0:Eagerly} {1:grant it}, {3:O beloved} {2:of poets}!",
+    "english": "{1:grant it to me}{0: soon,}{3: beloved}{2: of poets!}",
     "words": [
       {
         "roman": "tavakadindali",
@@ -310,7 +310,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hēma kaccuṭa upavīta dharipa māruta",
-    "english": "{4:O Māruta}, {3:wearing} {0:a golden} {1:loincloth} {3:and} {2:sacred thread},",
+    "english": "{4:Māruta,}{3: wearing}{0: a golden}{1: loincloth}{2: and the sacred thread,}",
     "words": [
       {
         "roman": "hēma",
@@ -354,7 +354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmādivarga rahita",
-    "english": "{1:free from} {0:desire and the passions that follow it},",
+    "english": "{1:free of}{0: desire and all its kin,}",
     "words": [
       {
         "roman": "kāmādivarga",
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyōmādi sarva vyāputa satata nirbhīta",
-    "english": "{2:pervading} {1:all} {0:space and the other elements}, {3:ever} {4:fearless},",
+    "english": "{2:spread through}{1: all things}{0: from space on down,}{3: forever}{4: unafraid,}",
     "words": [
       {
         "roman": "vyōmādi",
@@ -454,7 +454,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmacandrana nija dūta",
-    "english": "{2:the} {1:true} {2:messenger} {0:of Rāmacandra}.",
+    "english": "{0:Rāmacandra’s}{1: own true}{2: messenger.}",
     "words": [
       {
         "roman": "rāmacandrana",
@@ -502,7 +502,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yāma yāmake ninnārādhipudake",
-    "english": "{0,1:Hour after hour}, {3:to worship} {2:you}—",
+    "english": "{0:Hour}{1: upon hour}{3: to worship}{2: you:}",
     "words": [
       {
         "roman": "yāma",
@@ -514,11 +514,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninn",
-        "gloss": "you; ninna, object of worship"
+        "gloss": "you; ninna"
       },
       {
         "roman": "ārādhipudake",
-        "gloss": "to worship; verbal noun, dative"
+        "gloss": "to worship"
       }
     ],
     "nameTable": false,
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmipe enagidu nēmisi pratidina",
-    "english": "{0:I long for it}; {2:ordain} {1:this for me} {3:each day}.",
+    "english": "{0:that is my longing;}{2: appoint}{1: me to it}{3: every day.}",
     "words": [
       {
         "roman": "kāmipe",
@@ -562,7 +562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "enagidu",
-        "gloss": "for me, this; enage plus idu"
+        "gloss": "this, for me"
       },
       {
         "roman": "nēmisi",
@@ -612,7 +612,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī manasige sukha stōmava tōruta",
-    "english": "{4:Bringing} {1:to} {0:this} {1:heart} {3:an abundance of} {2:joy},",
+    "english": "{4:Show}{0: this}{1: heart}{3: a whole world of}{2: joy,}",
     "words": [
       {
         "roman": "ī",
@@ -668,7 +668,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāmara matiyanu nī māṇipuvudu",
-    "english": "{2,3:Put an end to} {0:ignorant} {1:thinking}.",
+    "english": "{2:and}{3: put an end to}{0: its ignorant}{1: thinking.}",
     "words": [
       {
         "roman": "pāmara",
@@ -676,7 +676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "matiyanu",
-        "gloss": "understanding; mentality, object"
+        "gloss": "understanding; mentality"
       },
       {
         "roman": "nī",
@@ -720,7 +720,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vajra śarīra gambhīra mukuṭadhara",
-    "english": "{0,1:With a body like a thunderbolt}, {2:majestic}, {3:crowned},",
+    "english": "{1:Body}{0: of thunderbolt,}{2: majestic,}{3: crowned,}",
     "words": [
       {
         "roman": "vajra",
@@ -766,7 +766,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durjana vana kuṭhāra",
-    "english": "{2:axe to} {1:the forest} {0:of the wicked},",
+    "english": "{2:axe to}{1: the forest}{0: of the wicked,}",
     "words": [
       {
         "roman": "durjana",
@@ -820,7 +820,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirjara maṇi dayāpāra vāra udāra",
-    "english": "{1:jewel} {0:among the immortals}, {2,3:ocean of compassion}, {4:generous one},",
+    "english": "{1:jewel}{0: of the immortals,}{2,3: shoreless sea of mercy,}{4: generous one,}",
     "words": [
       {
         "roman": "nirjara",
@@ -832,11 +832,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayāpāra",
-        "gloss": "compassion-ocean, first portion of dayā-pārāvāra"
+        "gloss": "of mercy without a farther shore"
       },
       {
         "roman": "vāra",
-        "gloss": "continuation of pārāvāra, ocean; not a separate boon"
+        "gloss": "ocean; the second half of the word"
       },
       {
         "roman": "udāra",
@@ -864,11 +864,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sajjanaragha parihāra",
-    "english": "{1:remover of} {0:the sins of the good}.",
+    "english": "{1:you clear away}{0: the sins of the good.}",
     "words": [
       {
         "roman": "sajjanaragha",
-        "gloss": "the sins of good people; sajjanara plus agha"
+        "gloss": "the sins of good people"
       },
       {
         "roman": "parihāra",
@@ -956,15 +956,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "arjunagolidandu dhvajavānisi nindu mūrjagavariyuvaṃte garjane māḍide",
-    "english": "{2:When} {1:you favored} {0:Arjuna}, {4:taking your place} {3:upon his banner} {5:and standing there}, {11:you uttered} {10:a roar} {9:for} {6:the three} {7:worlds} {8:to know}.",
+    "english": "{2:When}{1: you favoured}{0: Arjuna,}{4: you settled}{3: on his banner}{5: and stood there,}{11: and let out}{10: a roar}{9: so that}{6: all three}{7: worlds}{8: would know.}",
     "words": [
       {
         "roman": "arjunag",
-        "gloss": "Arjuna; arjunage, dative with “favored”"
+        "gloss": "Arjuna; arjunage"
       },
       {
         "roman": "olid",
-        "gloss": "you favored; olida, past participle"
+        "gloss": "you favored; olida"
       },
       {
         "roman": "andu",
@@ -972,7 +972,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhvajav",
-        "gloss": "banner; dhvaja with glide v"
+        "gloss": "banner"
       },
       {
         "roman": "ānisi",
@@ -1052,7 +1052,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hejje hejjege ninna abja pādada dhūḷi",
-    "english": "{0,1:At every step}, {5:the dust} {2:of your} {3:lotus} {4:feet}—",
+    "english": "{0:Step}{1: after step,}{5: the dust}{2: of your}{3: lotus}{4: feet—}",
     "words": [
       {
         "roman": "hejje",
@@ -1112,23 +1112,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "majjanadali bhavavarjitanenisō",
-    "english": "{0:through bathing in it}, {3:make me} {2:free} {1:of worldly existence}.",
+    "english": "{0:bathe me in it}{3: and set me}{2: free}{1: of this world.}",
     "words": [
       {
         "roman": "majjanadali",
-        "gloss": "through bathing; in immersion"
+        "gloss": "by bathing"
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence"
+        "gloss": "life in this world, birth after birth"
       },
       {
         "roman": "varjitan",
-        "gloss": "one free of; varjita, devoid of"
+        "gloss": "free of; varjita"
       },
       {
         "roman": "enisō",
-        "gloss": "make me be; cause me to be called, enisu"
+        "gloss": "make me be; enisu"
       }
     ],
     "nameTable": false,
@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāṇa apāna vyāna udāna samāna",
-    "english": "{0:Incoming breath}, {1:downward breath}, {2:pervading breath}, {3:upward breath}, {4:equalizing breath}—",
+    "english": "{0:The breath that comes in,}{1: the breath that goes down,}{2: that spreads,}{3: that rises,}{4: that holds the balance:}",
     "words": [
       {
         "roman": "prāṇa",
@@ -1214,7 +1214,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ānanda bhāratīramaṇa",
-    "english": "{0:O blissful one}, {1:beloved of Bhāratī}!",
+    "english": "{0:bliss itself,}{1: beloved of Bhāratī,}",
     "words": [
       {
         "roman": "ānanda",
@@ -1270,7 +1270,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīne śarvādi gīrvāṇādyamararige",
-    "english": "{0:You alone}, {5:to} {4:the }{3:heavenly} {5:gods} {2:beginning with} {1:Śarva},",
+    "english": "{0:you alone,}{1: to Śarva}{2: and the rest}{3: of heaven’s own}{4: and all}{5: the immortals,}",
     "words": [
       {
         "roman": "nīne",
@@ -1290,11 +1290,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādy",
-        "gloss": "and the rest; ādi before a vowel"
+        "gloss": "and the rest"
       },
       {
         "roman": "amararige",
-        "gloss": "to the immortals, the gods; dative plural"
+        "gloss": "to the immortals, the gods"
       }
     ],
     "nameTable": false,
@@ -1330,7 +1330,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jñāna dhana pālipa varēṇya",
-    "english": "{3:O most excellent one}, {2:bestow} {1:the wealth} {0:of knowledge}.",
+    "english": "{2:give}{0: knowledge}{1: for their wealth,}{3: most excellent one.}",
     "words": [
       {
         "roman": "jñāna",
@@ -1342,11 +1342,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālipa",
-        "gloss": "bestowing; granting"
+        "gloss": "who gives kindly"
       },
       {
         "roman": "varēṇya",
-        "gloss": "most excellent; worthy of choice and reverence"
+        "gloss": "most excellent"
       }
     ],
     "nameTable": false,
@@ -1412,7 +1412,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānu nirutadalli ēnēnesagida mānasādi karma ninagoppisidenō",
-    "english": "{0:I} {8:have entrusted} {7:to you} {6:all the actions} {4:of mind} {5:and the rest} {2:that} {3:I have done}, {1:at all times}.",
+    "english": "{2:Whatever}{3: I have done}{1: at any time,}{6: all the acts}{4: of my mind}{5: and the rest,}{0: I}{8: have given over}{7: to you.}",
     "words": [
       {
         "roman": "nānu",
@@ -1428,7 +1428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "esagida",
-        "gloss": "that I have done; past participle"
+        "gloss": "that I have done"
       },
       {
         "roman": "mānas",
@@ -1444,7 +1444,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninag",
-        "gloss": "to you; ninage, dative"
+        "gloss": "to you; ninage"
       },
       {
         "roman": "oppisidenō",
@@ -1484,7 +1484,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāṇanātha siri vijayaviṭhṭhalana",
-    "english": "{1:O Lord} {0:of life-breath}, {2:Śrī} {3:Vijayaviṭhṭhala}—",
+    "english": "{1:Lord}{0: of breath,}{2: Śrī}{3: Vijayaviṭhṭhala:}",
     "words": [
       {
         "roman": "prāṇa",
@@ -1492,7 +1492,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "lord; vocative, addressed to Vāyu"
+        "gloss": "lord"
       },
       {
         "roman": "siri",
@@ -1500,7 +1500,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vijayaviṭhṭhalana",
-        "gloss": "victorious; Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa; object of showing"
+        "gloss": "Vijaya Viṭṭhala, the poet’s own name for the Lord; Kṛṣṇa"
       }
     ],
     "nameTable": false,
@@ -1530,7 +1530,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāṇisi koḍuvudu bhānuprakāśa",
-    "english": "{0,1:grant me sight of him}, {2:O sun-bright one}!",
+    "english": "{0:let me see him,}{1: grant me that,}{2: you who shine like the sun!}",
     "words": [
       {
         "roman": "kāṇisi",
@@ -1560,7 +1560,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavamāna",
-    "english": "{0:Pavamāna}!",
+    "english": "{0:Pavamāna!}",
     "words": [
       {
         "roman": "pavamāna",
@@ -1821,10 +1821,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 99.1,
-    "end": 138.0
+    "end": 138
   },
   {
-    "start": 138.0,
+    "start": 138,
     "end": 143.7
   },
   {
@@ -1901,10 +1901,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 278.2,
-    "end": 284.0
+    "end": 284
   },
   {
-    "start": 284.0,
+    "start": 284,
     "end": 323.2
   },
   {

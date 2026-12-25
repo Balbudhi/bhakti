@@ -92,29 +92,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī vāle sāīṁ bābā ke jo dar pe jāegā",
-    "english": "{5:Whoever}{8: goes}{7: to}{6: the doorstep}{2,3,4: of Sai Baba}{0,1: of Shirdi}",
+    "english": "{5:Whoever }{8:goes }{7:to }{6:the door }{4:of }{2,3:Sāī Bābā }{1:of }{0:Śirḍī,}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "resident of",
+        "gloss": "belonging to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "doorstep",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -235,11 +235,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apnā tajurbā pakkā hai, apnā tajurbā pakkā hai, mũh mā̃gā phal vo pāegā",
-    "english": "{0,1:We know from experience, }{2,3:we are certain; }{4,5:we know from experience, }{6,7:we are certain: }{11:that person}{12: will receive}{10: the fruit}{8,9: they ask for}",
+    "english": "{0:I myself }{1:have lived it, }{2,3:it is sure, }{4:I myself }{5:have lived it, }{6,7:it is sure: }{10:the fruit }{8:his lips }{9:ask for, }{11:that }{12:he will have.}",
     "words": [
       {
         "roman": "apnā",
-        "gloss": "our",
+        "gloss": "my own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -251,19 +251,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pakkā",
-        "gloss": "certain",
+        "gloss": "sure, solid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "is,",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnā",
-        "gloss": "our",
+        "gloss": "my own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -275,13 +275,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pakkā",
-        "gloss": "certain",
+        "gloss": "sure, solid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "is,",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -299,19 +299,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "phal",
-        "gloss": "fruit",
+        "gloss": "fruit, reward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that person",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāegā",
-        "gloss": "will receive",
+        "gloss": "will get",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -366,29 +366,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī vāle sāīṁ bābā terī śān nirālī",
-    "english": "{2,3:Sai Baba }{0,1:of Shirdi, }{4:your}{5: glory}{6: is unique}",
+    "english": "{2,3:Sāī Bābā }{1:of }{0:Śirḍī, }{4:your }{5:splendor }{6:stands alone;}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "resident of",
+        "gloss": "belonging to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -400,13 +400,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śān",
-        "gloss": "glory",
+        "gloss": "splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirālī",
-        "gloss": "unique",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -479,11 +479,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dar pe tere jo bhī āyā lauṭā nā vo khālī",
-    "english": "{3,4:Whoever}{5: came}{0,1,2: to your doorstep, }{8:that person}{6,7: did not return}{9: empty-handed}",
+    "english": "{3,4:whoever }{5:has come }{1:to }{2:your }{0:door }{7,8:has not }{6:gone back }{9:empty-handed.}",
     "words": [
       {
         "roman": "dar",
-        "gloss": "doorstep",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -531,7 +531,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "that person",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -628,7 +628,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jag ke vālī, terā savālī, jag ke vālī, terā savālī, hardam mauj uṛāegā",
-    "english": "{0,1,2:Master of the world, }{3:your }{4:petitioner, }{5,6,7:Master of the world, }{8:your }{9:petitioner}{10: will always}{11,12: revel in joy}",
+    "english": "{2:Master }{1:of }{0:the world, }{3:your }{4:beggar, }{7:Master }{6:of }{5:the world, }{8:your }{9:beggar }{10:will always }{11,12:be making merry.}",
     "words": [
       {
         "roman": "jag",
@@ -644,7 +644,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vālī,",
-        "gloss": "master,",
+        "gloss": "master, guardian",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -656,7 +656,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "savālī,",
-        "gloss": "petitioner,",
+        "gloss": "one who asks, beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -674,7 +674,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vālī,",
-        "gloss": "master,",
+        "gloss": "master, guardian",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -686,7 +686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "savālī,",
-        "gloss": "petitioner,",
+        "gloss": "one who asks, beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -698,13 +698,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mauj",
-        "gloss": "joy",
+        "gloss": "delight; with the verb, to make merry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṛāegā",
-        "gloss": "will revel",
+        "gloss": "will revel in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sat sāīṁ kī dhun ho mere lab pe śām-savere",
-    "english": "{3,4:May the chant}{0,1,2: of true Sai}{5,6,7: be on my lips}{8: evening and morning}",
+    "english": "{4:Let }{3:the song }{2:of }{0:the true }{1:Sāī }{4:be }{7:on }{5:my }{6:lips }{8:evening and morning,}",
     "words": [
       {
         "roman": "sat",
@@ -781,7 +781,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -793,13 +793,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhun",
-        "gloss": "chant",
+        "gloss": "song, chant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -884,7 +884,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere mandir pe natmastak niśidin ho sāīṁ mere",
-    "english": "{3,5:May my head be bowed}{4: day and night}{2: at }{0:your }{1:temple, }{6,7:my Sai}",
+    "english": "{5:let }{3:my head be bowed }{2:at }{0:your }{1:temple }{4:night and day, }{7:my }{6:Sāī.}",
     "words": [
       {
         "roman": "tere",
@@ -906,7 +906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "natmastak",
-        "gloss": "bowed head",
+        "gloss": "with head bowed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -918,13 +918,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "may be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "doṣ ghanere par dar hū̃ tere, doṣ ghanere par dar hū̃ tere, tū hī pār lagāegā",
-    "english": "{0:Faults}{1: are manifold}{2: yet}{4: I am}{5: at your}{3: doorstep, }{6:faults}{7: are manifold}{8: yet}{10: I am}{11: at your}{9: doorstep, }{12:you }{13:alone}{14,15: will ferry me across}",
+    "english": "{0:My faults }{1:are many, }{2:but }{4:I am }{5:at your }{3:door, }{6:my faults }{7:are many, }{8:but }{10:I am }{11:at your }{9:door: }{12:you }{13:alone }{15:will bring me }{14:across.}",
     "words": [
       {
         "roman": "doṣ",
@@ -1049,7 +1049,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghanere",
-        "gloss": "numerous",
+        "gloss": "many",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1061,7 +1061,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "doorstep",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1073,7 +1073,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tere,",
-        "gloss": "at yours,",
+        "gloss": "at yours",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1085,7 +1085,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghanere",
-        "gloss": "numerous",
+        "gloss": "many",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1097,7 +1097,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "doorstep",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1109,7 +1109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tere,",
-        "gloss": "at yours,",
+        "gloss": "at yours",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1133,7 +1133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāegā",
-        "gloss": "will ferry",
+        "gloss": "will bring to shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1212,17 +1212,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiv sāīṁ sat sāīṁ raṭū̃ maiṁ, nāth mujhko ye var do",
-    "english": "{4,5:May I chant}{0,1: Shiv Sai, }{2,3:Sat Sai; }{6:O Lord, }{10:grant }{7:me}{8: this }{9:boon}",
+    "english": "{4,5:May I go on saying }{0:Śiv }{1:Sāī, }{2:Sat }{3:Sāī; }{6:Lord, }{10:grant }{7:me }{8:this }{9:gift.}",
     "words": [
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1234,19 +1234,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṭū̃",
-        "gloss": "may chant",
+        "gloss": "may I keep repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiṁ,",
-        "gloss": "I,",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1270,13 +1270,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon",
+        "gloss": "gift, boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do",
-        "gloss": "grant",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1349,7 +1349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere ūpar he mere sāīṁ bas itnī kṛpā kar do",
-    "english": "{0,1:Upon me, }{2,3,4:O my Sai, }{8,9:bestow}{5,6,7: just this much grace}",
+    "english": "{1:On }{0:me, }{2:O }{3:my }{4:Sāī, }{8,9:have }{5:just }{6:this much }{7:mercy.}",
     "words": [
       {
         "roman": "mere",
@@ -1377,7 +1377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1395,7 +1395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace",
+        "gloss": "mercy, grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1407,7 +1407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "grant",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1516,7 +1516,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisā var do, vipdā har do, aisā var do, vipdā har do, to ānand ā jāegā",
-    "english": "{0,1,2:Grant such a boon, }{3,4,5:take away calamity, }{6,7,8:grant such a boon, }{9,10,11:take away calamity, }{12:then}{13,14,15: bliss will arrive}",
+    "english": "{2:Give me }{0:such }{1:a gift, }{4,5:take away }{3:my troubles, }{8:give me }{6:such }{7:a gift, }{10,11:take away }{9:my troubles, }{12:and then }{13:joy }{14,15:will come.}",
     "words": [
       {
         "roman": "aisā",
@@ -1526,19 +1526,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon",
+        "gloss": "gift, boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do,",
-        "gloss": "grant,",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vipdā",
-        "gloss": "calamity",
+        "gloss": "trouble, calamity",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1550,7 +1550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do,",
-        "gloss": "completely,",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1562,19 +1562,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "var",
-        "gloss": "boon",
+        "gloss": "gift, boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do,",
-        "gloss": "grant,",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vipdā",
-        "gloss": "calamity",
+        "gloss": "trouble, calamity",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1586,7 +1586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do,",
-        "gloss": "completely,",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1598,7 +1598,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānand",
-        "gloss": "bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1610,7 +1610,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāegā",
-        "gloss": "will arrive",
+        "gloss": "will",
         "concept_key": "",
         "preserve_in_english": false
       }

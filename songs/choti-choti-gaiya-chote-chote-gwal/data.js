@@ -77,41 +77,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭī chhoṭī gaiyā̃, chhoṭe chhoṭe gwāl",
-    "english": "{0,1,2:Little cows, }{3,4,5:little cowherds}",
+    "english": "{0:Little, }{1:little }{2:cows, }{3:little, }{4:little }{5:cowherd boys,}",
     "words": [
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg./pl.)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg./pl., repeated for distributive/diminutive emphasis: all the little)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaiyā̃,",
-        "gloss": "cows (diminutive/affectionate plural)",
+        "gloss": "cows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭe",
-        "gloss": "little; small (masc. pl.)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭe",
-        "gloss": "little; small (masc. pl., repeated for distributive/diminutive emphasis: all the little)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gwāl",
-        "gloss": "cowherd boys; cowherds (masc. pl.)",
+        "gloss": "cowherd boys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -154,29 +154,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so mero madana gopāl",
-    "english": "{2:My }{1:dear }{0:little }{3,4:Madan Gopal}",
+    "english": "{0:and such a little one, }{1:so dear, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -231,41 +231,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭī chhoṭī gaiyā̃, chhoṭī chhoṭī gwāl",
-    "english": "{0,1,2:Little cows, }{3,4,5:little cowherds}",
+    "english": "{0:Little, }{1:little }{2:cows, }{3:little, }{4:little }{5:cowherd boys,}",
     "words": [
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg./pl.)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg./pl., repeated for distributive/diminutive emphasis: all the little)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaiyā̃,",
-        "gloss": "cows (diminutive/affectionate plural)",
+        "gloss": "cows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg./pl. vocal variation used rhythmically with gwāl)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg./pl., repeated for distributive/diminutive emphasis)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gwāl",
-        "gloss": "cowherd boys; cowherds (masc. pl.)",
+        "gloss": "cowherd boys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -308,29 +308,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so mero madana gopāl",
-    "english": "{2:My }{1:dear }{0:little }{3,4:Madan Gopal}",
+    "english": "{0:and such a little one, }{1:so dear, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -385,41 +385,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āge āge gaiyā̃, pīchhe pīchhe gwāl",
-    "english": "{0,1:Ahead }{2:are the cows, }{3,4:behind }{5:are the cowherds}",
+    "english": "{0,1:On ahead }{2:go the cows, }{3,4:on behind }{5:come the cowherd boys,}",
     "words": [
       {
         "roman": "āge",
-        "gloss": "in front; ahead",
+        "gloss": "in front",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āge",
-        "gloss": "in front; ahead (reduplicated: all the way in front / leading the procession)",
+        "gloss": "in front",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaiyā̃,",
-        "gloss": "cows (diminutive/affectionate plural)",
+        "gloss": "cows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīchhe",
-        "gloss": "behind; in back",
+        "gloss": "behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīchhe",
-        "gloss": "behind; in back (reduplicated: all the way behind / following in the rear)",
+        "gloss": "behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gwāl",
-        "gloss": "cowherd boys; cowherds (masc. pl.)",
+        "gloss": "cowherd boys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -462,29 +462,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bīch mẽ mero madana gopāl",
-    "english": "{0,1:In the middle }{2:is my }{3,4:Madan Gopal}",
+    "english": "{1:and in }{0:the middle, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "bīch",
-        "gloss": "middle; center",
+        "gloss": "middle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; inside",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -557,53 +557,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so, chhoṭo so, chhoṭo so mero madana gopāl",
-    "english": "{1:Dear }{0:little, }{3:dear }{2:little, }{5:dear }{4:little }{6:is my }{7,8:Madan Gopal}",
+    "english": "{0:Such a little, }{1:dear }{2:little, }{3:dear }{4:little, }{5:dear one, }{6:my }{7:Madan }{8:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so,",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so,",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -658,41 +658,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālī kālī gaiyā̃, gore gore gwāl",
-    "english": "{0,1,2:Black cows, }{3,4,5:fair cowherds}",
+    "english": "{0:Black, }{1:black }{2:cows, }{3:fair, }{4:fair }{5:cowherd boys,}",
     "words": [
       {
         "roman": "kālī",
-        "gloss": "black; dark (fem. sg./pl.)",
+        "gloss": "black",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī",
-        "gloss": "black; dark (fem. sg./pl., repeated for distributive/color emphasis: all the dark/black)",
+        "gloss": "black",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaiyā̃,",
-        "gloss": "cows (diminutive/affectionate plural)",
+        "gloss": "cows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gore",
-        "gloss": "fair; light-complexioned (masc. pl.)",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gore",
-        "gloss": "fair; light-complexioned (masc. pl., repeated for distributive/color emphasis: all the fair)",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gwāl",
-        "gloss": "cowherd boys; cowherds (masc. pl.)",
+        "gloss": "cowherd boys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -735,29 +735,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "shyāmā varaṇa mero madana gopāl",
-    "english": "{0,1:Dusky-complexioned }{2:is my }{3,4:Madan Gopal}",
+    "english": "{0:and dark }{1:of hue, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "shyāmā",
-        "gloss": "dark; dusky; dark-blue-complexioned (poetic/Braj form of shyāma)",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varaṇa",
-        "gloss": "complexion; hue; color",
+        "gloss": "hue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -830,53 +830,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so, chhoṭo so, chhoṭo so mero madana gopāl",
-    "english": "{1:Dear }{0:little, }{3:dear }{2:little, }{5:dear }{4:little }{6:is my }{7,8:Madan Gopal}",
+    "english": "{0:Such a little, }{1:dear }{2:little, }{3:dear }{4:little, }{5:dear one, }{6:my }{7:Madan }{8:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so,",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so,",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -931,41 +931,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭī chhoṭī lakuṭī, chhoṭe chhoṭe hāth",
-    "english": "{0,1,2:A tiny little staff, }{4:tiny }{3:little }{5:hands}",
+    "english": "{0:A little, }{1:little }{2:stick, }{3:little, }{4:little }{5:hands,}",
     "words": [
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg.)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭī",
-        "gloss": "little; small (fem. sg., repeated for diminutive emphasis: tiny little)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakuṭī,",
-        "gloss": "stick; cowherd's staff (fem. sg.)",
+        "gloss": "cowherd’s stick",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭe",
-        "gloss": "little; small (masc. pl.)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭe",
-        "gloss": "little; small (masc. pl., repeated for diminutive emphasis: tiny little)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāth",
-        "gloss": "hands (masc. pl.)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1008,29 +1008,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bansī bajāve mero madana gopāl",
-    "english": "{2:My }{3,4:Madan Gopal }{1:plays the }{0:flute}",
+    "english": "{0:and on the flute }{1:he plays, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "bansī",
-        "gloss": "flute; bamboo flute (fem. sg.)",
+        "gloss": "bamboo flute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajāve",
-        "gloss": "plays; causes to sound (3rd sg. Braj present)",
+        "gloss": "plays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1079,35 +1079,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭī chhoṭī sakhiyā̃, madhubana dhām",
-    "english": "{0,1,2:Little maiden companions, }{3,4:the sacred abode of Madhuban}",
+    "english": "{0:Little, }{1:little }{2:girls, his friends, }{3:in Madhuban, }{4:his home,}",
     "words": [
       {
         "roman": "chhoṭī",
-        "gloss": "little; young; small (fem. pl.)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭī",
-        "gloss": "little; young; small (fem. pl., repeated for distributive/diminutive emphasis: all the little)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakhiyā̃,",
-        "gloss": "female companions; gopis (fem. pl.)",
+        "gloss": "girl friends, milkmaids",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhubana",
-        "gloss": "the sweet forest grove of Vrindavan",
+        "gloss": "honey forest near Vṛndāvana, where Kṛṣṇa played",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhām",
-        "gloss": "abode; sacred dwelling / realm",
+        "gloss": "holy home",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1150,29 +1150,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāsa rachāve mero madana gopāl",
-    "english": "{2:My }{3,4:Madan Gopal }{1:enacts the }{0:dance with the cowherd maidens}",
+    "english": "{0:and the rāsa dance }{1:he leads, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "rāsa",
-        "gloss": "the dance of Kṛṣṇa and the cowherd maidens; rāsa",
+        "gloss": "Kṛṣṇa’s circle dance with the milkmaids",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rachāve",
-        "gloss": "arranges; enacts; performs (3rd sg. Braj present)",
+        "gloss": "stages, arranges",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1227,41 +1227,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghāsa khāve gaiyā̃, dūdh pīve gwāl",
-    "english": "{2:The cows }{1:eat }{0:grass, }{5:the cowherds }{4:drink }{3:milk}",
+    "english": "{0:Grass }{1:is what }{2:the cows eat, }{3:milk }{4:is what }{5:the cowherds drink,}",
     "words": [
       {
         "roman": "ghāsa",
-        "gloss": "grass (fem./masc. sg.)",
+        "gloss": "grass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāve",
-        "gloss": "eats; graze on (3rd sg./pl. Braj present)",
+        "gloss": "eats",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaiyā̃,",
-        "gloss": "cows (diminutive/affectionate plural)",
+        "gloss": "cows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūdh",
-        "gloss": "milk (masc. sg.)",
+        "gloss": "milk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīve",
-        "gloss": "drinks (3rd sg./pl. Braj present)",
+        "gloss": "drinks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gwāl",
-        "gloss": "cowherd boys; cowherds (masc. pl.)",
+        "gloss": "cowherd boys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1304,29 +1304,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mākhan khāve mero madana gopāl",
-    "english": "{2:My }{3,4:Madan Gopal }{1:eats }{0:butter}",
+    "english": "{0:and butter }{1:is what he eats, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "mākhan",
-        "gloss": "butter; freshly churned butter (masc. sg.)",
+        "gloss": "fresh butter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāve",
-        "gloss": "eats (3rd sg. Braj present)",
+        "gloss": "eats",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1381,35 +1381,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are chhoṭo so mero madana gopāl",
-    "english": "{0:Oh, }{3:my }{2:dear }{1:little }{4,5:Madan Gopal}",
+    "english": "{0:Oh, }{1:such a little one, }{2:so dear, }{3:my }{4:Madan }{5:Gopāl}",
     "words": [
       {
         "roman": "are",
-        "gloss": "oh!; hey! (exclamatory interjection of fondness/address)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1464,35 +1464,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are chhoṭo so mero madana gopāl",
-    "english": "{0:Oh, }{3:my }{2:dear }{1:little }{4,5:Madan Gopal}",
+    "english": "{0:Oh, }{1:such a little one, }{2:so dear, }{3:my }{4:Madan }{5:Gopāl}",
     "words": [
       {
         "roman": "are",
-        "gloss": "oh!; hey! (exclamatory interjection of fondness/address)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhoṭo",
-        "gloss": "little; small (masc. sg. Braj form)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "dear little; quite (enclitic diminutive / affectionate particle)",
+        "gloss": "dear, sweetly small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mero",
-        "gloss": "my; mine (Braj masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "enchanter; young Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -35,7 +35,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ஆயர்பாடி மாளிகையில் தாய் மடியில் கன்றினைப்போல் மாயக்கண்ணன் தூங்குகின்றான் தாலேலோ",
     "roman": "āyarpāṭi māḷikaiyil tāy maṭiyil kaṉṟiṉaippōl māyakkaṇṇaṉ tūṅkukiṉṟāṉ tālēlō",
-    "english": "{1:In the mansion} {0:of the cowherds’ village}, {4:like a calf} {3:in} {2:his mother’s} {3:lap}, {5:Wondrous Kaṇṇaṉ} {6:is sleeping}. {7:Tālēlō}.",
+    "english": "{1:In a mansion}{0: of the cowherds’ village,}{4: like a calf}{3: in}{2: his mother’s}{3: lap,}{5: wondrous Kaṇṇaṉ}{6: is sleeping.}{7: Tālēlō.}",
     "words": [
       {
         "roman": "āyarpāṭi",
@@ -47,7 +47,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāy",
-        "gloss": "mother; the mother whose lap shelters him"
+        "gloss": "mother"
       },
       {
         "roman": "maṭiyil",
@@ -63,11 +63,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūṅkukiṉṟāṉ",
-        "gloss": "is sleeping; masculine singular subject"
+        "gloss": "is sleeping"
       },
       {
         "roman": "tālēlō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [
@@ -125,11 +125,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "அவன் வாய் நிறைய மண்ணை உண்டு மண்டலத்தை காட்டிய பின்",
     "roman": "avaṉ vāy niṟaiya maṇṇai uṇṭu maṇṭalattai kāṭṭiya piṉ",
-    "english": "{7:After} {0:he} {4:ate} {3:earth} {2:until} {1:his mouth} {2:was full} and {6:showed} {5:the universe},",
+    "english": "{0:He}{4: ate}{3: earth}{2: till}{1: his mouth}{2: was full}{6: and showed}{5: the whole universe there,}{7: and after that,}",
     "words": [
       {
         "roman": "avaṉ",
-        "gloss": "he; Kaṇṇaṉ, continuing as subject of eating and showing"
+        "gloss": "he; Kaṇṇaṉ"
       },
       {
         "roman": "vāy",
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṇṇai",
-        "gloss": "earth; soil, as the object eaten"
+        "gloss": "earth"
       },
       {
         "roman": "uṇṭu",
@@ -215,7 +215,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "ஓய்வெடுத்து தூங்குகின்றான் ஆராரோ",
     "roman": "ōyveṭuttu tūṅkukiṉṟāṉ ārārō",
-    "english": "{0:taking rest}, {1:he is sleeping}. {2:Ārārō}.",
+    "english": "{0:taking his rest,}{1: he is sleeping.}{2: Ārārō.}",
     "words": [
       {
         "roman": "ōyveṭuttu",
@@ -223,11 +223,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūṅkukiṉṟāṉ",
-        "gloss": "is sleeping; Kaṇṇaṉ remains the subject"
+        "gloss": "is sleeping"
       },
       {
         "roman": "ārārō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [
@@ -255,11 +255,11 @@ window.SONG_LINES = {
   "l004": {
     "source": "பின்னலிட்ட கோபியரின் கன்னத்திலே கன்னமிட்டு மன்னவன் போல் லீலை செய்தான் தாலேலோ",
     "roman": "piṉṉaliṭṭa kōpiyariṉ kaṉṉattilē kaṉṉamiṭṭu maṉṉavaṉ pōl līlai ceytāṉ tālēlō",
-    "english": "{3:Pressing his cheek} {2:against the cheeks} {1:of the cowherd women} {0:with braided hair}, {6,7:he played} {5:like} {4:a king}. {8:Tālēlō}.",
+    "english": "{3:Cheek pressed}{2: to the cheeks}{1: of cowherd girls}{0: with braided hair,}{7: he played}{6: his games}{5: like}{4: a king.}{8: Tālēlō.}",
     "words": [
       {
         "roman": "piṉṉaliṭṭa",
-        "gloss": "having braided their hair; describing the cowherd women"
+        "gloss": "with braided hair"
       },
       {
         "roman": "kōpiyariṉ",
@@ -267,7 +267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṉṉattilē",
-        "gloss": "on the cheek; emphatic locative"
+        "gloss": "on the cheek"
       },
       {
         "roman": "kaṉṉamiṭṭu",
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tālēlō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [
@@ -355,11 +355,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "அந்த மந்திரத்தில் அவர் உறங்க மயக்கத்திலே இவன் உறங்க",
     "roman": "anta mantirattil avar uṟaṅka mayakkattilē ivaṉ uṟaṅka",
-    "english": "{2:They} {3:sleep} {1:under} {0:that} {1:spell}, {5:he} {6:sleeps} {4:in a daze},",
+    "english": "{1:Under}{0: that}{1: spell}{2: they}{3: fall asleep,}{5: he}{6: falls asleep}{4: in its daze,}",
     "words": [
       {
         "roman": "anta",
-        "gloss": "that; referring to his preceding captivating play"
+        "gloss": "that"
       },
       {
         "roman": "mantirattil",
@@ -367,7 +367,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avar",
-        "gloss": "they; the cowherd women just named"
+        "gloss": "they; the cowherd girls"
       },
       {
         "roman": "uṟaṅka",
@@ -379,7 +379,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ivaṉ",
-        "gloss": "this one; Kaṇṇaṉ, contrasted with those women"
+        "gloss": "he; Kaṇṇaṉ"
       },
       {
         "roman": "uṟaṅka",
@@ -435,19 +435,19 @@ window.SONG_LINES = {
   "l006": {
     "source": "மண்டலமே உறங்குதம்மா ஆராரோ",
     "roman": "maṇṭalamē uṟaṅkutammā ārārō",
-    "english": "{0:the universe itself} {1:is sleeping, mother}. {2:Ārārō}.",
+    "english": "{0:and the universe itself}{1: is asleep, mother.}{2: Ārārō.}",
     "words": [
       {
         "roman": "maṇṭalamē",
-        "gloss": "the whole universe itself; emphatic -ē"
+        "gloss": "the universe itself"
       },
       {
         "roman": "uṟaṅkutammā",
-        "gloss": "is sleeping, dear mother; uṟaṅkutu + ammā"
+        "gloss": "is sleeping, dear mother"
       },
       {
         "roman": "ārārō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [
@@ -475,7 +475,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "நாகபடம் மீதில் அவன் நர்த்தனங்கள் ஆடியதில் தாகமெல்லாம் தீர்த்துக்கொண்டான் தாலேலோ",
     "roman": "nākapaṭam mītil avaṉ narttaṉaṅkaḷ āṭiyatil tākamellām tīrttukkoṇṭāṉ tālēlō",
-    "english": "{3,4:By dancing} {1:upon} {0:the serpent’s hood}, {2:he} {6:quenched} {5:all his thirst}. {7:Tālēlō}.",
+    "english": "{4:Dancing}{3: and dancing}{1: upon}{0: the serpent’s hood,}{2: he}{6: slaked}{5: all his thirst.}{7: Tālēlō.}",
     "words": [
       {
         "roman": "nākapaṭam",
@@ -491,7 +491,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narttaṉaṅkaḷ",
-        "gloss": "dances; plural dance movements"
+        "gloss": "dances"
       },
       {
         "roman": "āṭiyatil",
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tākamellām",
-        "gloss": "all his thirst; tākam + ellām"
+        "gloss": "all his thirst"
       },
       {
         "roman": "tīrttukkoṇṭāṉ",
@@ -507,7 +507,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tālēlō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [
@@ -565,7 +565,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "அவன் மோகநிலை கூட ஒரு யோகநிலை போலிருக்கும்",
     "roman": "avaṉ mōkanilai kūṭa oru yōkanilai pōlirukkum",
-    "english": "{2:Even} {0:his} {1:state of enchantment} {5:seems like} {3:a} {4:state of meditative absorption}.",
+    "english": "{2:Even}{0: his}{1: trance of love}{5: seems like}{3: a}{4: yogi’s trance.}",
     "words": [
       {
         "roman": "avaṉ",
@@ -573,11 +573,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mōkanilai",
-        "gloss": "state of enchantment; entranced or enamoured condition"
+        "gloss": "a trance of love"
       },
       {
         "roman": "kūṭa",
-        "gloss": "even; also, giving emphasis"
+        "gloss": "even"
       },
       {
         "roman": "oru",
@@ -585,7 +585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yōkanilai",
-        "gloss": "state of meditative absorption; the yogic condition"
+        "gloss": "a trance of yoga"
       },
       {
         "roman": "pōlirukkum",
@@ -635,19 +635,19 @@ window.SONG_LINES = {
   "l009": {
     "source": "யாரவனை தூங்கவிட்டார் ஆராரோ",
     "roman": "yāravaṉai tūṅkaviṭṭār ārārō",
-    "english": "{0:Who} {1:let} {0:him} {1:sleep}? {2:Ārārō}.",
+    "english": "{0:Who let him}{1: fall asleep?}{2: Ārārō.}",
     "words": [
       {
         "roman": "yāravaṉai",
-        "gloss": "who him; yār + avaṉai"
+        "gloss": "who … him"
       },
       {
         "roman": "tūṅkaviṭṭār",
-        "gloss": "let sleep; allowed him to sleep, honorific verb ending"
+        "gloss": "let him sleep"
       },
       {
         "roman": "ārārō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [
@@ -675,7 +675,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "கண்ணனவன் தூங்கிவிட்டால் காசினியே தூங்கிவிடும் அன்னையரே துயிலெழுப்ப வாரீரோ",
     "roman": "kaṇṇaṉavaṉ tūṅkiviṭṭāl kāciṉiyē tūṅkiviṭum aṉṉaiyarē tuyileḻuppa vārīrō",
-    "english": "{1:If} {0:Kaṇṇaṉ} {1:falls asleep}, {2:the earth itself} {3:will fall asleep}. {4:O mothers}, {6:will you come} {5:to wake him}?",
+    "english": "{0:If Kaṇṇaṉ}{1: falls asleep,}{2: the earth itself}{3: will fall asleep.}{4: O mothers,}{6: won’t you come}{5: and wake him?}",
     "words": [
       {
         "roman": "kaṇṇaṉavaṉ",
@@ -687,7 +687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāciṉiyē",
-        "gloss": "the earth itself; emphatic form of kāciṉi"
+        "gloss": "the earth itself"
       },
       {
         "roman": "tūṅkiviṭum",
@@ -695,7 +695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṉṉaiyarē",
-        "gloss": "O mothers; plural address"
+        "gloss": "O mothers"
       },
       {
         "roman": "tuyileḻuppa",
@@ -703,7 +703,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vārīrō",
-        "gloss": "will you come; polite plural invitation"
+        "gloss": "won’t you come?"
       }
     ],
     "sourceWords": [
@@ -755,7 +755,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "அவன் பொன்னழகை பார்ப்பதற்கும் போதை முத்தம் பெறுவதற்கும்",
     "roman": "avaṉ poṉṉaḻakai pārppataṟkum pōtai muttam peṟuvataṟkum",
-    "english": "{2:To see} {0:his} {1:golden beauty}, {5:and to receive} {3:an intoxicating} {4:kiss},",
+    "english": "{2:To see}{0: his}{1: golden beauty}{5: and to win}{3: an intoxicating}{4: kiss,}",
     "words": [
       {
         "roman": "avaṉ",
@@ -763,15 +763,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "poṉṉaḻakai",
-        "gloss": "golden beauty; beauty likened to gold, as object"
+        "gloss": "golden beauty"
       },
       {
         "roman": "pārppataṟkum",
-        "gloss": "to see as well; for looking upon"
+        "gloss": "to see"
       },
       {
         "roman": "pōtai",
-        "gloss": "intoxicating; causing rapture, qualifying the kiss"
+        "gloss": "intoxicating"
       },
       {
         "roman": "muttam",
@@ -779,7 +779,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "peṟuvataṟkum",
-        "gloss": "and to receive; for receiving also"
+        "gloss": "and to receive"
       }
     ],
     "sourceWords": [
@@ -825,7 +825,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "கன்னியரே கோபியரே வாரீரோ",
     "roman": "kaṉṉiyarē kōpiyarē vārīrō",
-    "english": "{0:O maidens}, {1:O cowherd women}, {2:will you come}?",
+    "english": "{0:O maidens,}{1: O cowherd girls,}{2: won’t you come?}",
     "words": [
       {
         "roman": "kaṉṉiyarē",
@@ -837,7 +837,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vārīrō",
-        "gloss": "will you come; polite plural invitation"
+        "gloss": "won’t you come?"
       }
     ],
     "sourceWords": [
@@ -865,7 +865,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "மாயக்கண்ணன் தூங்குகின்றான் தாலேலோ",
     "roman": "māyakkaṇṇaṉ tūṅkukiṉṟāṉ tālēlō",
-    "english": "{0:Wondrous Kaṇṇaṉ} {1:is sleeping}. {2:Tālēlō}.",
+    "english": "{0:Wondrous Kaṇṇaṉ}{1: is sleeping.}{2: Tālēlō.}",
     "words": [
       {
         "roman": "māyakkaṇṇaṉ",
@@ -873,11 +873,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūṅkukiṉṟāṉ",
-        "gloss": "is sleeping; masculine singular subject"
+        "gloss": "is sleeping"
       },
       {
         "roman": "tālēlō",
-        "gloss": "a soothing lullaby refrain, without a separate propositional meaning"
+        "gloss": "a sound for singing a child to sleep"
       }
     ],
     "sourceWords": [

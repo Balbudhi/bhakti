@@ -105,7 +105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambe tū hai jagadambe kālī, jaya durge khappara vālī",
-    "english": "{0:Ambā, }{1:you }{2:are }{3:Jagadambā, }{4:Kālī. }{5:Hail }{6:Durgā, }{8:bearer }{8:of }{7:the }{7:skull-cup!}",
+    "english": "{0:Ambā, }{1:you }{2:are }{3:Jagadambā, }{4:Kālī! }{5:Hail, }{6:Durgā, }{8:bearer of }{7:the skull-cup!}",
     "words": [
       {
         "roman": "ambe",
@@ -201,7 +201,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere hī guṇa gāye bhāratī",
-    "english": "{4:Bhāratī }{3:sings }{0:your }{2:virtues }{1:alone.}",
+    "english": "{1:Only }{0:your }{2:virtues }{4:Bhāratī }{3:sings;}",
     "words": [
       {
         "roman": "tere",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; emphatic restriction on your",
+        "gloss": "alone; very",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāratī",
-        "gloss": "speech; singer of the Mother’s praises; Sarasvatī",
+        "gloss": "speech; Sarasvatī, who sings the Mother’s praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o maiyā, hama saba utārẽ terī āratī",
-    "english": "{0:O }{1:Mother, }{2:we }{3:all }{4:offer }{5:you }{6:worship }{4,6:with }{6:light.}",
+    "english": "{0:O }{1:Mother, }{2:we }{3:all }{4:wave }{6:the lamps }{5:for you.}",
     "words": [
       {
         "roman": "o",
@@ -313,7 +313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "utārẽ",
-        "gloss": "perform by waving the ritual light",
+        "gloss": "wave in worship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -325,7 +325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ceremony of offering light",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere bhakta janõ pe mātā bhīṛa paṛī hai bhārī",
-    "english": "{4:Mother, }{5:a }{8:heavy }{5:calamity }{7:has }{6:fallen }{3:upon }{0:your }{1,2:devotees.}",
+    "english": "{4:Mother, }{8:heavy }{5:trouble }{6,7:has fallen }{3:upon }{0:your }{1,2:devotees,}",
     "words": [
       {
         "roman": "tere",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhīṛa",
-        "gloss": "calamity; distress, in bhīṛa paṛnā",
+        "gloss": "trouble; distress",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has; auxiliary",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -483,11 +483,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhīṛa paṛī hai bhārī",
-    "english": "{0:A }{3:heavy }{0:calamity }{2:has }{1:fallen.}",
+    "english": "{3:heavy }{0:trouble }{1,2:has fallen.}",
     "words": [
       {
         "roman": "bhīṛa",
-        "gloss": "calamity; distress",
+        "gloss": "trouble; distress",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has; auxiliary",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -579,7 +579,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dānava dala para ṭūṭa paṛo mā̃ kara ke siṁha savārī",
-    "english": "{6,7,9:Ride }{8:your }{8:lion, }{5:Mother, }{7:and }{3,4:fall }{2:upon }{0,1:the }{0:demon }{1:host!}",
+    "english": "{3,4:Fall }{2:upon }{0:the demon }{1:host, }{5:Mother, }{9:riding }{6,7:on }{8:your lion,}",
     "words": [
       {
         "roman": "dānava",
@@ -601,13 +601,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭūṭa",
-        "gloss": "in ṭūṭa paṛo: swoop or fall upon forcefully",
+        "gloss": "swooping down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛo",
-        "gloss": "fall upon; imperative with ṭūṭa",
+        "gloss": "fall upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -619,13 +619,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "doing; with ke, having undertaken",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having; conjunctive marker",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -675,17 +675,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kara ke siṁha savārī",
-    "english": "{0,1,3:Riding }{2:the }{2:lion.}",
+    "english": "{3:riding }{0,1:on }{2:your lion!}",
     "words": [
       {
         "roman": "kara",
-        "gloss": "doing; with ke, having undertaken",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having; conjunctive marker",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -759,11 +759,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sau-sau siṁhõ sī balaśālī, hai dasa bhujāõ vālī",
-    "english": "{3:Mighty }{2:as }{0:hundreds }{0:of }{1:lions, }{4:you }{4:are }{7:the }{7:one }{7:with }{5:ten }{6:arms.}",
+    "english": "{3:Mighty }{2:as }{0:hundreds upon hundreds }{1:of lions, }{4:you are }{7:the one with }{5:ten }{6:arms;}",
     "words": [
       {
         "roman": "sau-sau",
-        "gloss": "hundreds; emphatically repeated hundred",
+        "gloss": "hundreds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sī",
-        "gloss": "like; comparative particle",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -787,7 +787,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "are; implied you",
+        "gloss": "you are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -843,11 +843,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dukhiyõ ke dukhaṛe nivāratī",
-    "english": "{3:You }{3:dispel }{2:the }{2:sorrows }{1:of }{0:those }{0:who }{0:suffer.}",
+    "english": "{3:you take away }{2:the sorrows }{1:of }{0:all who suffer.}",
     "words": [
       {
         "roman": "dukhiyõ",
-        "gloss": "suffering people",
+        "gloss": "those who suffer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -859,13 +859,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukhaṛe",
-        "gloss": "sorrows; troubles",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāratī",
-        "gloss": "removes; dispels",
+        "gloss": "takes away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -939,7 +939,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃-beṭe kā hai isa jaga mẽ baṛā hī nirmala nātā",
-    "english": "{5:In }{3:this }{4:world, }{9:the }{9:bond }{1:between }{0:mother }{0:and }{0:son }{2:is }{7:so }{6:very }{8:pure.}",
+    "english": "{5:In }{3:this }{4:world, }{9:the bond }{1:between }{0:mother and son }{2:is }{6,7:so very }{8:pure,}",
     "words": [
       {
         "roman": "mā̃-beṭe",
@@ -985,7 +985,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed; intensive",
+        "gloss": "alone; very",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṛā hī nirmala nātā",
-    "english": "{0,1:So very}{2: pure}{3: a bond.}",
+    "english": "{0,1:so very }{2:pure }{3:a bond.}",
     "words": [
       {
         "roman": "baṛā",
@@ -1045,7 +1045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed; intensive",
+        "gloss": "alone; very",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1125,7 +1125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pūta kapūta sune haĩ para nā mātā sunī kumātā",
-    "english": "{2,3:We have heard of}{0: sons}{1: who go astray,}{4: but}{5,7: never of}{6: a mother}{8: who fails her child.}",
+    "english": "{2,3:We have heard of }{0:sons }{1:who go wrong, }{4:but }{5,7:never of }{6:a mother }{8:who fails her child,}",
     "words": [
       {
         "roman": "pūta",
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "have been; auxiliary",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1159,7 +1159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nā",
-        "gloss": "not; never in this contrast",
+        "gloss": "never",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1209,7 +1209,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātā sunī kumātā",
-    "english": "{1:Never}{0: of a mother}{2: who is a bad mother.}",
+    "english": "{1:never of }{0:a mother }{2:who fails her child.}",
     "words": [
       {
         "roman": "mātā",
@@ -1219,13 +1219,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sunī",
-        "gloss": "heard of; under the preceding clause’s negation",
+        "gloss": "heard of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumātā",
-        "gloss": "bad mother",
+        "gloss": "bad mother; a mother who fails her child",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1287,7 +1287,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saba pe karuṇā darśāne vālī, amṛta barasāne vālī",
-    "english": "{4:You}{3: show}{2: compassion}{0,1: to all}{6,7: and shower}{5: the nectar of immortality.}",
+    "english": "{4:You }{3:show }{2:compassion }{0,1:to all }{6,7:and rain down }{5:the nectar of immortality;}",
     "words": [
       {
         "roman": "saba",
@@ -1401,7 +1401,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nahī̃ mā̃gate dhana aura daulata nā cā̃dī nā sonā",
-    "english": "{1:We}{1: ask for}{0,2: neither wealth}{3,4: nor riches,}{5,6: neither silver}{7: nor }{8:gold.}",
+    "english": "{1:We ask for }{0:neither }{2:wealth }{3:nor }{4:riches, }{5:not }{6:silver, }{7:not }{8:gold,}",
     "words": [
       {
         "roman": "nahī̃",
@@ -1491,7 +1491,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā cā̃dī nā sonā",
-    "english": "{0:Neither }{1:silver}{2: nor }{3:gold.}",
+    "english": "{0:not }{1:silver, }{2:not }{3:gold;}",
     "words": [
       {
         "roman": "nā",
@@ -1593,7 +1593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hama to mā̃gẽ mā̃ tere mana mẽ ika choṭā sā konā",
-    "english": "{1:All}{0: we}{2: ask,}{3: Mother,}{1: is}{7: one}{8,9: little}{10: corner}{6: in }{4:your }{5:heart.}",
+    "english": "{1:all }{0:we }{2:ask for, }{3:Mother, }{7:is one }{8,9:little }{10:corner }{6:in }{4:your }{5:heart,}",
     "words": [
       {
         "roman": "hama",
@@ -1603,7 +1603,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "as for us; emphatic restriction here",
+        "gloss": "then; only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1651,7 +1651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sā",
-        "gloss": "a little; diminutive modifier of small",
+        "gloss": "a little",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1695,7 +1695,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ika choṭā sā konā",
-    "english": "{0:One}{1,2: little}{3: corner.}",
+    "english": "{0:one }{1,2:little }{3:corner.}",
     "words": [
       {
         "roman": "ika",
@@ -1711,7 +1711,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sā",
-        "gloss": "a little; diminutive modifier",
+        "gloss": "a little",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1773,7 +1773,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabakī bigaṛī banāne vālī, lāja bacāne vālī",
-    "english": "{2,3:You set}{0: everyone’s}{1,2: troubles right}{5,6: and protect}{0: their}{4: honor.}",
+    "english": "{3:You }{2:put right }{0:what }{1:has gone wrong }{0:for us all }{5,6:and guard }{4:our honor;}",
     "words": [
       {
         "roman": "sabakī",
@@ -1783,7 +1783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigaṛī",
-        "gloss": "spoiled or troubled affairs",
+        "gloss": "what has gone wrong",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1801,7 +1801,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāja",
-        "gloss": "honor; dignity",
+        "gloss": "honor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1857,7 +1857,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "satiyõ ke sata ko sãvāratī",
-    "english": "{4:You}{4: cherish}{2,3: the virtue}{0,1: of faithful women.}",
+    "english": "{4:you cherish }{2,3:the virtue }{0,1:of faithful women.}",
     "words": [
       {
         "roman": "satiyõ",
@@ -1873,13 +1873,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sata",
-        "gloss": "virtue; integrity, here moral fidelity",
+        "gloss": "virtue; faithfulness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "direct-object marker",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },

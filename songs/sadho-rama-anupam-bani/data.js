@@ -58,29 +58,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sādho Rāma anupama bānī",
-    "english": "{0:O seekers, }{3:the word }{1:of Rama }{2:is incomparable.}",
+    "english": "{0:Seekers, }{3:the word }{1:“Rāma” }{2:is beyond compare.}",
     "words": [
       {
         "roman": "Sādho",
-        "gloss": "O seekers; O practitioners of truth",
+        "gloss": "O seekers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful; Divine Presence; Rāma",
+        "gloss": "he who delights all; the Lord within; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anupama",
-        "gloss": "incomparable; peerless",
+        "gloss": "beyond compare",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānī",
-        "gloss": "speech; utterance; word",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -129,17 +129,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrā milā to vaha pada pāyā",
-    "english": "{0,1:Meeting the Perfect One, }{2,5:one then attained }{3:that }{4:state,}",
+    "english": "{0:The Perfect One }{1:was met, }{2:and then }{5:I reached }{3:that }{4:state;}",
     "words": [
       {
         "roman": "Pūrā",
-        "gloss": "the complete one; the perfect master",
+        "gloss": "the Perfect One, the true guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milā",
-        "gloss": "was met; was encountered",
+        "gloss": "was met",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -157,13 +157,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pada",
-        "gloss": "state; supreme realm; spiritual status",
+        "gloss": "state",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāyā",
-        "gloss": "was attained; was found",
+        "gloss": "reached",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -194,23 +194,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Miṭa gaī khaiñcātānī",
-    "english": "{2:the tug-of-war }{0,1:came to an end.}",
+    "english": "{2:the tug-of-war }{0,1:was over.}",
     "words": [
       {
         "roman": "Miṭa",
-        "gloss": "erased; dissolved; ended",
+        "gloss": "wiped out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "went; completely became",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khaiñcātānī",
-        "gloss": "struggle; tug-of-war; inner tension",
+        "gloss": "tug-of-war",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -253,35 +253,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūla cāpa dṛḍha āsana baiṭhā",
-    "english": "{1:Locking }{0:the root, }{4:one sat }{2:firmly }{3:in posture,}",
+    "english": "{1:Pressing }{0:the root, }{4:I sat }{2:firm }{3:in my seat}",
     "words": [
       {
         "roman": "Mūla",
-        "gloss": "the base; the root center",
+        "gloss": "root, the lowest centre of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāpa",
-        "gloss": "pressing; contracting; locking",
+        "gloss": "pressing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dṛḍha",
-        "gloss": "firm; steady; unwavering",
+        "gloss": "firm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsana",
-        "gloss": "seat; meditative posture",
+        "gloss": "seat, yoga posture",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhā",
-        "gloss": "sat; seated oneself",
+        "gloss": "sat",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -318,29 +318,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhyāna dhanī se lāyā",
-    "english": "{3:and fixed }{0:his attention }{2:upon }{1:the Master.}",
+    "english": "{3:and fixed }{0:my mind }{2:on }{1:the Master;}",
     "words": [
       {
         "roman": "Dhyāna",
-        "gloss": "meditative attention; focused awareness",
+        "gloss": "attention",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhanī",
-        "gloss": "the Master; the inner Lord; the Sovereign",
+        "gloss": "owner, Master; the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with; upon; to",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāyā",
-        "gloss": "fixed; connected; applied",
+        "gloss": "fixed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,23 +383,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ulaṭā nāda kam̐vala ke māraga",
-    "english": "{0:The reversed }{1:sound, }{4:along the path }{3:of the }{2:lotuses,}",
+    "english": "{1:the sound, }{0:turned upward }{4:by the path }{3:of }{2:the lotuses,}",
     "words": [
       {
         "roman": "Ulaṭā",
-        "gloss": "reversed; turned upward",
+        "gloss": "turned back, upward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāda",
-        "gloss": "subtle sound; inner resonance",
+        "gloss": "inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kam̐vala",
-        "gloss": "lotuses; energy centers",
+        "gloss": "lotuses, the centres along the spine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māraga",
-        "gloss": "path; conduit; channel",
+        "gloss": "path",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -442,23 +442,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaganā māhi samānā",
-    "english": "{2:merged }{1:into }{0:the inner sky.}",
+    "english": "{2:merged }{1:into }{0:the sky.}",
     "words": [
       {
         "roman": "Gaganā",
-        "gloss": "the inner sky; the crown vault; the void of consciousness",
+        "gloss": "sky, the void within the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māhi",
-        "gloss": "in; inside; into",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samānā",
-        "gloss": "merged; dissolved; entered",
+        "gloss": "merged",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -507,11 +507,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru ke śabda kī kūñjī setī",
-    "english": "{5:With }{4:the key }{1,3:of the }{0:Guru's }{2:word,}",
+    "english": "{5:With }{4:the key }{3:of }{0,1:the guru’s }{2:word}",
     "words": [
       {
         "roman": "Guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -523,7 +523,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śabda",
-        "gloss": "sacred sound; spoken instruction; divine word",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -541,7 +541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "setī",
-        "gloss": "with; by means of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -572,23 +572,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ananta koṭharī kholī",
-    "english": "{2:one unlocked }{0:the infinite }{1:chamber.}",
+    "english": "{2:I opened }{0:the endless }{1:chamber;}",
     "words": [
       {
         "roman": "Ananta",
-        "gloss": "infinite; boundless; endless",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭharī",
-        "gloss": "chamber; inner room; vault",
+        "gloss": "chamber",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kholī",
-        "gloss": "opened; unlocked",
+        "gloss": "opened",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -637,11 +637,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhruva ke loka pai kalaśa birāje",
-    "english": "{3:Upon }{2:the realm }{1:of }{0:Dhruva, }{4:the crowning finial }{5:sits resplendent,}",
+    "english": "{3:above }{0:the pole star’s }{1,2:world }{4:the pinnacle }{5:sits in splendour,}",
     "words": [
       {
         "roman": "Dhruva",
-        "gloss": "the steadfast one; the eternal pole; Dhruva",
+        "gloss": "the fixed one; the pole star",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -653,25 +653,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "loka",
-        "gloss": "realm; plane; station",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pai",
-        "gloss": "upon; atop; at",
+        "gloss": "above",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalaśa",
-        "gloss": "spire-finial; crowning sacred vessel",
+        "gloss": "crowning pinnacle of a temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birāje",
-        "gloss": "shines; sits resplendent; is enthroned",
+        "gloss": "sits in splendour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -702,23 +702,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Raraṅkāra dhuna bolī",
-    "english": "{1:and the resonance }{0:of Rarankara }{2:rang out.}",
+    "english": "{1:and the ringing }{0:of Raraṅkāra }{2:broke into sound.}",
     "words": [
       {
         "roman": "Raraṅkāra",
-        "gloss": "the sound of Ra-ra; the primal syllable of Rama",
+        "gloss": "the sound “ra”, ringing of Rāma’s name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhuna",
-        "gloss": "melody; continuous resonance; tune",
+        "gloss": "ringing tone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bolī",
-        "gloss": "spoke; sounded; rang out",
+        "gloss": "sounded",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -761,35 +761,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jana Dariyāva prema guna gāyā",
-    "english": "{0:Servant }{1:Dariyāv }{4:sang }{3:the qualities }{2:of love,}",
+    "english": "{0:The servant }{1:Dariyāv }{4:sang }{2:love’s }{3:praises;}",
     "words": [
       {
         "roman": "Jana",
-        "gloss": "servant; devotee; humble person",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Dariyāva",
-        "gloss": "poet's signature-name",
+        "gloss": "the poet, naming himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prema",
-        "gloss": "love; devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guna",
-        "gloss": "virtues; qualities; praises",
+        "gloss": "praises",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "gāyā",
-        "gloss": "sang; celebrated",
+        "gloss": "sang",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -826,11 +826,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vaha merā araṭa calāyā",
-    "english": "{0:He }{3:set in motion }{1:my }{2:waterwheel,}",
+    "english": "{0:it was he }{3:who set }{1:my }{2:well-wheel }{3:turning.}",
     "words": [
       {
         "roman": "Vaha",
-        "gloss": "that; He",
+        "gloss": "he, that one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -842,13 +842,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "araṭa",
-        "gloss": "waterwheel; Persian wheel",
+        "gloss": "well-wheel, its chain of pots drawing water up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calāyā",
-        "gloss": "set in motion; operated; turned",
+        "gloss": "set turning",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -891,35 +891,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merudaṇḍa hoya nāla calī hai",
-    "english": "{0:the spinal column }{1:became }{2:a conduit }{3,4:through which the current flowed,}",
+    "english": "{0:My spine }{1:became }{2:the channel }{3,4:and it flowed}",
     "words": [
       {
         "roman": "Merudaṇḍa",
-        "gloss": "the spinal column; the central axis",
+        "gloss": "spine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoya",
-        "gloss": "becoming; acting as; via",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāla",
-        "gloss": "pipe; conduit; water-channel",
+        "gloss": "water-channel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calī",
-        "gloss": "flowed; moved; run",
+        "gloss": "flowed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has; is",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -956,11 +956,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gagana bāga jahām̐ pānī",
-    "english": "{1:into the garden }{0:of the sky, }{2:where }{3:the water flowed.}",
+    "english": "{1:to the garden }{0:of the sky, }{2:where }{3:the water is.}",
     "words": [
       {
         "roman": "Gagana",
-        "gloss": "the sky; the cranial vault; the void of consciousness",
+        "gloss": "sky, the void within the head",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -978,7 +978,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pānī",
-        "gloss": "water; nectar",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1009,17 +1009,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrā milā to",
-    "english": "{0:When the Perfect One }{1:was met, }{2:then—}",
+    "english": "{0:The Perfect One }{1:was met, }{2:and then...}",
     "words": [
       {
         "roman": "Pūrā",
-        "gloss": "the complete one; the perfect master",
+        "gloss": "the Perfect One, the true guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milā",
-        "gloss": "was met; was encountered",
+        "gloss": "was met",
         "concept_key": "",
         "preserve_in_english": false
       },

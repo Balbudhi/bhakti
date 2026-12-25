@@ -106,11 +106,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dev baṛe dātā baṛe saṅkar baṛe bhore",
-    "english": "{1:Great is}{0: the Lord,}{3: great is}{2: the giver;}{4: Shankara is}{5: exceedingly}{6: simple-hearted.}",
+    "english": "{1:Great is }{0:the God, }{3:great }{2:the giver, }{4:and Śaṅkara, }{5:so very }{6:guileless.}",
     "words": [
       {
         "roman": "Dev",
-        "gloss": "god / lord",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -122,7 +122,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātā",
-        "gloss": "giver / benefactor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -140,13 +140,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛe",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhore",
-        "gloss": "innocent / simple-hearted / easily pleased",
+        "gloss": "guileless; simple-hearted",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -189,29 +189,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kiye dūr dukh sabanī ke",
-    "english": "{0,1:He removed}{2: the sorrows}{4: of }{3:all,}",
+    "english": "{0,1:He drove away }{2:the sorrows }{4:of }{3:all}",
     "words": [
       {
         "roman": "Kiye",
-        "gloss": "made / put",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūr",
-        "gloss": "far away / removed",
+        "gloss": "far away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukh",
-        "gloss": "sorrows / afflictions",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabanī",
-        "gloss": "of everyone / of all",
+        "gloss": "of everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -254,17 +254,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jin jin kar jore",
-    "english": "{0,1:whoever}{3: folded}{2: their hands.}",
+    "english": "{0,1:who ever }{3:folded }{2:their hands to him.}",
     "words": [
       {
         "roman": "Jin",
-        "gloss": "whoever / all those who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jin",
-        "gloss": "whoever (reduplicated: each and every one who)",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jore",
-        "gloss": "joined / folded in prayer",
+        "gloss": "folded in prayer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -307,23 +307,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sevā sumiran pūjibo",
-    "english": "{0:Service,}{1: remembrance,}{2: and worship,}",
+    "english": "{0:For service, }{1:remembrance, }{2:worship,}",
     "words": [
       {
         "roman": "Sevā",
-        "gloss": "service / attendance",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance / recitation",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjibo",
-        "gloss": "worshiping / ritual adoration",
+        "gloss": "worshiping",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -354,23 +354,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāt ākhat thore",
-    "english": "{2:a few}{0: leaves}{1: and unbroken grains of rice—}",
+    "english": "{2:a few }{0:leaves }{1:and grains of rice,}",
     "words": [
       {
         "roman": "Pāt",
-        "gloss": "leaves (bilva leaves)",
+        "gloss": "leaves; the bilva leaves offered to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākhat",
-        "gloss": "unbroken rice grains (akṣata)",
+        "gloss": "unbroken grains of rice offered in worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thore",
-        "gloss": "a few / meager / scanty",
+        "gloss": "a few",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -413,35 +413,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Diyo jagat jaham̐ lāge sabai",
-    "english": "{0:He gave}{4: all,}{1: as far as the world}{2,3: extends:}",
+    "english": "{0:he gave }{4:everything, }{2,3:as far as }{1:the world extends:}",
     "words": [
       {
         "roman": "Diyo",
-        "gloss": "gave / bestowed",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagat",
-        "gloss": "in the world / of the world",
+        "gloss": "in the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaham̐",
-        "gloss": "wherever / whatever",
+        "gloss": "as far as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāge",
-        "gloss": "reaches / pertains / exists",
+        "gloss": "reaches; extends",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabai",
-        "gloss": "all / entirely",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -478,11 +478,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukh gaj rath ghore",
-    "english": "{0:comforts,}{1: elephants,}{2: chariots,}{3: and horses.}",
+    "english": "{0:comforts, }{1:elephants, }{2:chariots }{3:and horses.}",
     "words": [
       {
         "roman": "Sukh",
-        "gloss": "pleasures / comforts / happiness",
+        "gloss": "pleasures",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -531,17 +531,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāv basat vāmadeva",
-    "english": "{1:While dwelling}{0: in the city,}{2: O Vamadeva,}",
+    "english": "{1:I live }{0:in your town, }{2:Vāmadeva,}",
     "words": [
       {
         "roman": "Gāv",
-        "gloss": "in the village / city (Kashi)",
+        "gloss": "in your town, Kāśī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basat",
-        "gloss": "while dwelling / living",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -584,7 +584,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṁ kabahuṁ na nihore",
-    "english": "{0:I}{1,2: have never}{3: pleaded with anyone;}",
+    "english": "{0:and I }{1,2:have never }{3:asked you for a favour.}",
     "words": [
       {
         "roman": "Maiṁ",
@@ -594,7 +594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kabahuṁ",
-        "gloss": "ever / at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nihore",
-        "gloss": "flattered / pleaded with / supplicated others",
+        "gloss": "begged; asked a favour of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -643,29 +643,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ādhi bhautik bādhā bhaī",
-    "english": "{0,1:worldly}{2: affliction}{3: has arisen}",
+    "english": "{2:Trouble }{3:has come to me }{0,1:from living beings,}",
     "words": [
       {
         "roman": "Ādhi",
-        "gloss": "mental / distressful (or part of ādhibhautika)",
+        "gloss": "concerning; with the next word, caused by living beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhautik",
-        "gloss": "physical / caused by living beings",
+        "gloss": "from living beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bādhā",
-        "gloss": "affliction / trouble / hindrance",
+        "gloss": "affliction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "has occurred / has arisen",
+        "gloss": "has occurred",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -673,11 +673,11 @@ window.SONG_LINES = {
     "grammarNote": "'Ādhi bhautik' represents Sanskrit 'ādhibhautika'; 'bhaī' is feminine singular agreeing with 'bādhā'."
   },
   "verse-3-ten-kinkar": {
-    "source": "तें किंकर तोरे",
+    "source": "ते किंकर तोरे",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
-        "text": "तें",
+        "text": "ते",
         "wordIndices": [
           0
         ]
@@ -695,18 +695,18 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Teṁ kiṅkar tore",
-    "english": "{0:upon}{2: Your}{1: servant.}",
+    "roman": "te kiṅkar tore",
+    "english": "{0:and they are }{2:your own }{1:servants.}",
     "words": [
       {
-        "roman": "Teṁ",
-        "gloss": "to / upon / by",
+        "roman": "te",
+        "gloss": "they; those",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiṅkar",
-        "gloss": "servant / slave",
+        "gloss": "servants",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -749,29 +749,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Begi boli bali barajiye",
-    "english": "{0:Swiftly}{1: summon and}{3: restrain,}{2: I surrender to You—}",
+    "english": "{0:Quickly }{1:call them in }{3:and forbid it, }{2:I beg you:}",
     "words": [
       {
         "roman": "Begi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "boli",
-        "gloss": "summoning / having called",
+        "gloss": "summoning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bali",
-        "gloss": "I surrender myself / offering myself",
+        "gloss": "I offer myself to you; I beg you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barajiye",
-        "gloss": "please restrain / forbid / check",
+        "gloss": "please restrain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -796,17 +796,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karatūti kaṭhore",
-    "english": "{1:their cruel}{0: deeds;}",
+    "english": "{0:what they do }{1:is cruel.}",
     "words": [
       {
         "roman": "Karatūti",
-        "gloss": "deeds / conduct / actions",
+        "gloss": "deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭhore",
-        "gloss": "harsh / cruel / unyielding",
+        "gloss": "cruel; hard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -814,46 +814,58 @@ window.SONG_LINES = {
     "grammarNote": "'Karatūti' is feminine plural/singular noun qualified by the adjective 'kaṭhore'."
   },
   "verse-4-tulasidali": {
-    "source": "तुलसीदलि रूंध्यो चहैं",
+    "source": "तुलसी दलि रूँध्यो चहैं",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
-        "text": "तुलसीदलि",
+        "text": "तुलसी",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "रूंध्यो",
+        "text": "दलि",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "चहैं",
+        "text": "रूँध्यो",
         "wordIndices": [
           2
         ]
+      },
+      {
+        "text": "चहैं",
+        "wordIndices": [
+          3
+        ]
       }
     ],
-    "roman": "Tulasīdali rūṁdhyo cahaīṁ",
-    "english": "{2:they seek to}{1: crush}{0: the Tulsi leaf,}",
+    "roman": "Tulasī dali rūm̐dhyo cahaiṁ",
+    "english": "{1:They crush }{0:the tulasī }{3:and want }{2:to put up a hedge}",
     "words": [
       {
-        "roman": "Tulasīdali",
-        "gloss": "Tulsi sprig / tender basil leaf (the poet Tulsidas)",
+        "roman": "Tulasī",
+        "gloss": "tulasī, holy basil; the poet Tulasīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "rūṁdhyo",
-        "gloss": "to trample / crush / choke out",
+        "roman": "dali",
+        "gloss": "crushing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "cahaīṁ",
-        "gloss": "they want / seek to",
+        "roman": "rūm̐dhyo",
+        "gloss": "fence in; hedge round",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "cahaiṁ",
+        "gloss": "they want to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -884,23 +896,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saṭh sākhi sihore",
-    "english": "{0:these wicked}{2: sihora}{1: trees.}",
+    "english": "{2:of worthless sihor }{1:trees, }{0:the scoundrels.}",
     "words": [
       {
         "roman": "Saṭh",
-        "gloss": "wicked / vile / base",
+        "gloss": "wicked; scoundrels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākhi",
-        "gloss": "trees / branches / bushes",
+        "gloss": "trees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sihore",
-        "gloss": "of the sihora tree (a bitter, rough, thorny scrub)",
+        "gloss": "the sihor, a rough and useless scrub tree",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -937,11 +949,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dev baṛe dātā baṛe",
-    "english": "{1:Great is}{0: the Lord,}{3: great is}{2: the giver.}",
+    "english": "{1:Great is }{0:the God, }{3:great }{2:the giver.}",
     "words": [
       {
         "roman": "Dev",
-        "gloss": "god / lord",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -953,7 +965,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātā",
-        "gloss": "giver / benefactor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1094,10 +1106,10 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 5.7,
-    "end": 49.0
+    "end": 49
   },
   {
-    "start": 49.0,
+    "start": 49,
     "end": 71.3
   },
   {
@@ -1126,10 +1138,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 226.4,
-    "end": 234.0
+    "end": 234
   },
   {
-    "start": 234.0,
+    "start": 234,
     "end": 255.35
   },
   {

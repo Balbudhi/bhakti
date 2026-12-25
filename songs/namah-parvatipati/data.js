@@ -75,11 +75,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ pārvatīpati nutajanapara namō virūpākṣa",
-    "english": "{0:Homage}, {1:husband of Pārvatī}, {2:devoted to those who praise you}; {3:homage}, {4:Virūpākṣa}.",
+    "english": "{0:Homage,}{1: Pārvatī’s husband,}{2: ever on the side of those who praise you;}{3: homage,}{4: Virūpākṣa.}",
     "words": [
       {
         "roman": "namaḥ",
-        "gloss": "homage; salutation"
+        "gloss": "homage"
       },
       {
         "roman": "pārvatīpati",
@@ -91,7 +91,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "homage; salutation"
+        "gloss": "homage"
       },
       {
         "roman": "virūpākṣa",
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ramāramaṇanalamala bhakuti koḍu namō viśālākṣa",
-    "english": "{4:Grant} {2:pure} {3:devotion} {1:to} {0:Ramā’s} {1:beloved}; {5:homage}, {6:Viśālākṣa}.",
+    "english": "{4:Give me}{2: pure}{3: devotion}{1: to the beloved}{0: of Ramā;}{5: homage,}{6: Viśālākṣa.}",
     "words": [
       {
         "roman": "ramā",
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramaṇanal",
-        "gloss": "in the beloved; ramaṇanalli, its ending elided"
+        "gloss": "in the beloved; Viṣṇu"
       },
       {
         "roman": "amala",
@@ -173,7 +173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "homage; salutation"
+        "gloss": "homage"
       },
       {
         "roman": "viśālākṣa",
@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namō viśālākṣa",
-    "english": "{0:Homage}, {1:Viśālākṣa}.",
+    "english": "{0:Homage,}{1: Viśālākṣa.}",
     "words": [
       {
         "roman": "namō",
-        "gloss": "homage; salutation"
+        "gloss": "homage"
       },
       {
         "roman": "viśālākṣa",
@@ -251,7 +251,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṃṭha triśūla ḍamaru hastālaṃkṛta rakṣa",
-    "english": "{0:Blue-throated Lord}, {3:whose hands are adorned with} {1:the trident} {2:and drum}, {4:protect me}.",
+    "english": "{0:Blue-throated one,}{1: trident}{2: and drum}{3: gracing your hands,}{4: protect me,}",
     "words": [
       {
         "roman": "nīlakaṃṭha",
@@ -267,11 +267,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hastālaṃkṛta",
-        "gloss": "with adorned hands; the trident and drum adorn them"
+        "gloss": "whose hands are graced with"
       },
       {
         "roman": "rakṣa",
-        "gloss": "protect; guard, imperative"
+        "gloss": "protect"
       }
     ],
     "nameTable": false,
@@ -319,7 +319,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phālanētra kapāla ruṃḍa maṇimālā dhṛta vakṣa",
-    "english": "{0:Lord with an eye in your forehead}, {5:your chest} {4:bearing} {3:a bead-garland} {1:of skulls} {2:and heads},",
+    "english": "{0:an eye in your forehead,}{1: skulls}{2: and heads}{3: strung like beads}{4: across}{5: your chest,}",
     "words": [
       {
         "roman": "phālanētra",
@@ -327,11 +327,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapāla",
-        "gloss": "skull; part of the garland image"
+        "gloss": "skull"
       },
       {
         "roman": "ruṃḍa",
-        "gloss": "head; here a bead of the garland"
+        "gloss": "severed head"
       },
       {
         "roman": "maṇimālā",
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śīlaramya viśāla suguṇa saṃlīlā surādhyakṣa",
-    "english": "{0:Beautiful in character}, {1:abundant in} {2:good qualities}, {3:gracious in play}, {4:chief of the gods},",
+    "english": "{0:lovely in your ways,}{1: vast}{2: in goodness,}{3: graceful in play,}{4: chief of the gods,}",
     "words": [
       {
         "roman": "śīlaramya",
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃlīlā",
-        "gloss": "gracious play; noble sport, sung form corresponding to sallīla"
+        "gloss": "gracious play"
       },
       {
         "roman": "surādhyakṣa",
@@ -459,7 +459,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī lakumīśana volaisuva bhaktāvaḷigaḷa pakṣa",
-    "english": "{6:ally} {5:of the companies} {4:of devotees} {3:who please} {0:the revered} {2:Lord} {1:of Lakṣmī}.",
+    "english": "{6:you side with}{5: the companies}{4: of devotees}{3: who win the heart of}{0: Śrī}{1: Lakṣmī’s}{2: Lord.}",
     "words": [
       {
         "roman": "śrī",
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śana",
-        "gloss": "the Lord, Viṣṇu; īśana, object of pleasing"
+        "gloss": "the Lord; Viṣṇu"
       },
       {
         "roman": "volaisuva",
@@ -479,11 +479,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees; bhakta, joined a + ā"
+        "gloss": "devotees"
       },
       {
         "roman": "āvaḷigaḷa",
-        "gloss": "of the companies; āvaḷi, genitive plural"
+        "gloss": "of the companies; āvaḷi"
       },
       {
         "roman": "pakṣa",
@@ -511,11 +511,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namō virūpākṣa",
-    "english": "{0:Homage}, {1:Virūpākṣa}.",
+    "english": "{0:Homage,}{1: Virūpākṣa.}",
     "words": [
       {
         "roman": "namō",
-        "gloss": "homage; salutation"
+        "gloss": "homage"
       },
       {
         "roman": "virūpākṣa",
@@ -549,11 +549,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namō namō viśālākṣa",
-    "english": "{0:Homage}, {1:homage}, {2:Viśālākṣa}.",
+    "english": "{0:Homage,}{1: homage,}{2: Viśālākṣa.}",
     "words": [
       {
         "roman": "namō",
-        "gloss": "homage; salutation"
+        "gloss": "homage"
       },
       {
         "roman": "namō",
@@ -603,7 +603,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāsavanuta haridāsa īśa kailāsavāsa dēva",
-    "english": "{0:Praised by Indra}, {1:servant of Hari}, {2:Lord}, {4:god} {3:dwelling on Kailāsa},",
+    "english": "{0:Praised by Indra,}{1: servant of Hari,}{2: Lord,}{4: god}{3: at home on Kailāsa,}",
     "words": [
       {
         "roman": "vāsavanuta",
@@ -665,7 +665,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāśarathiya upāsaka sujanara pōṣipa prabhāva",
-    "english": "{1:worshipper} {0:of Daśaratha’s son}, {4:whose power} {3:nurtures} {2:the good},",
+    "english": "{1:worshipper}{0: of Daśaratha’s son,}{4: your power}{3: cares for}{2: the good.}",
     "words": [
       {
         "roman": "dāśarathiya",
@@ -727,7 +727,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāsisutihudu aśēṣa jīvarige īśaneṃba bhāva",
-    "english": "{4:The sense} {3:that you are Lord} {0:shines forth} {1,2:to all living beings}.",
+    "english": "{1:To every}{2: living being}{0: there shines out}{4: this sense}{3: that you are the Lord.}",
     "words": [
       {
         "roman": "bhāsisutihudu",
@@ -743,7 +743,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśaneṃba",
-        "gloss": "that you are Lord; īśa plus enba"
+        "gloss": "that you are the Lord"
       },
       {
         "roman": "bhāva",
@@ -789,7 +789,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīśanalli kīlaisu manava girijēśa mahādēva",
-    "english": "{1:Fasten} {2:my mind} {0:on the Lord of Śrī}, {3:Girijēśa}, {4:Mahādeva}.",
+    "english": "{1:Nail}{2: my mind}{0: to the Lord of Śrī,}{3: Girijēśa,}{4: Mahādeva.}",
     "words": [
       {
         "roman": "śrīśanalli",
@@ -797,11 +797,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīlaisu",
-        "gloss": "fasten; fix firmly, imperative"
+        "gloss": "nail, fasten"
       },
       {
         "roman": "manava",
-        "gloss": "the mind; my mind, object"
+        "gloss": "the mind; my mind"
       },
       {
         "roman": "girijēśa",
@@ -851,7 +851,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛtyuṃjaya ninnuttama padayuga bhṛtyanu sarvatra",
-    "english": "{0:Mṛtyuñjaya}, {4:wherever I am}, {3:I serve} {1:your blessed} {2:feet}.",
+    "english": "{0:Mṛtyuñjaya,}{4: everywhere and always}{3: I am a servant}{1: at your blessed}{2: feet.}",
     "words": [
       {
         "roman": "mṛtyuṃjaya",
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninnuttama",
-        "gloss": "your excellent; ninna plus uttama"
+        "gloss": "your excellent"
       },
       {
         "roman": "padayuga",
@@ -913,7 +913,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hattira karedu apatyanaṃte poreyuttirō trinētra",
-    "english": "{1:Call me} {0:close} {3:and keep protecting me} {2:like your child}, {4:three-eyed Lord}.",
+    "english": "{1:Call me}{0: close}{3: and keep me safe,}{2: like your own child,}{4: three-eyed Lord.}",
     "words": [
       {
         "roman": "hattira",
@@ -929,7 +929,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "poreyuttirō",
-        "gloss": "please keep protecting; solicitous imperative"
+        "gloss": "please keep protecting"
       },
       {
         "roman": "trinētra",
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tettiganaṃte kāyuttihe bāṇana satyadi sucaritra",
-    "english": "{4:Noble in deeds}, {3:faithfully} {1:you guard} {2:Bāṇa} {0:like a servant}.",
+    "english": "{0:Like a hired servant}{1: you stand guard}{3: faithfully}{2: over Bāṇa,}{4: noble in deeds.}",
     "words": [
       {
         "roman": "tettiganaṃte",
@@ -987,7 +987,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṇana",
-        "gloss": "Bāṇa, the devotee-king, object"
+        "gloss": "Bāṇa, the devotee-king"
       },
       {
         "roman": "satyadi",
@@ -1043,7 +1043,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kartṛ uḍupi sarvōttama kṛṣṇana pautra kṛpāpātra",
-    "english": "{4:Grandson} {0:of the creator}, {2:the supreme} {3:Kṛṣṇa} {1:of Uḍupi}, {5:recipient of his grace}.",
+    "english": "{4:Grandson}{0: of the Maker,}{2: highest of all,}{3: Kṛṣṇa}{1: of Uḍupi,}{5: you are the vessel of his grace.}",
     "words": [
       {
         "roman": "kartṛ",
@@ -1332,10 +1332,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 157.7,
-    "end": 161.0
+    "end": 161
   },
   {
-    "start": 161.0,
+    "start": 161,
     "end": 199.4
   },
   {
@@ -1348,10 +1348,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 213.2,
-    "end": 220.0
+    "end": 220
   },
   {
-    "start": 220.0,
+    "start": 220,
     "end": 226.8
   },
   {
@@ -1372,10 +1372,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 260.5,
-    "end": 264.0
+    "end": 264
   },
   {
-    "start": 264.0,
+    "start": 264,
     "end": 295.3
   },
   {

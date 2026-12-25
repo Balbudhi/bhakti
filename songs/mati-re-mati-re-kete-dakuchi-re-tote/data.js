@@ -49,17 +49,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māṭi re",
-    "english": "{1:O }{0:clay, }",
+    "english": "{0:The earth, }{1:ah,}",
     "words": [
       {
         "roman": "Māṭi",
-        "gloss": "earth; clay; soil",
+        "gloss": "earth, soil, clay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative address particle)",
+        "gloss": "ah, a call to the listener",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -96,29 +96,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kete ḍākuchi re tote",
-    "english": "{0:How earnestly }{1:I call }{3:to you}{2:,}",
+    "english": "{0:how }{1:it keeps calling }{3:you, }{2:ah,}",
     "words": [
       {
         "roman": "Kete",
-        "gloss": "how much; so much; how persistently",
+        "gloss": "how much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍākuchi",
-        "gloss": "is calling; am calling",
+        "gloss": "is calling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative / emphatic particle)",
+        "gloss": "ah, a call to the listener",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tote",
-        "gloss": "to you",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -149,23 +149,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sneha mamatā sāthere",
-    "english": "{2:with }{0:affection }and {1:attachment,}",
+    "english": "{2:with }{0:love }{1:and a mother’s tenderness.}",
     "words": [
       {
         "roman": "Sneha",
-        "gloss": "affection; love",
+        "gloss": "love, affection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mamatā",
-        "gloss": "maternal fondness; tender attachment",
+        "gloss": "motherly tenderness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthere",
-        "gloss": "along with; with (sāthe + emphatic -re)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -196,23 +196,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sneha mamatā sāthe",
-    "english": "{2:with }{0:affection }and {1:attachment,}",
+    "english": "{2:with }{0:love }{1:and a mother’s tenderness.}",
     "words": [
       {
         "roman": "Sneha",
-        "gloss": "affection; love",
+        "gloss": "love, affection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mamatā",
-        "gloss": "maternal fondness; tender attachment",
+        "gloss": "motherly tenderness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthe",
-        "gloss": "with; along with",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -255,17 +255,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māṭire janami tu māṭire baṛhilu",
-    "english": "{1:Born }{0:in clay, }{2:you }{4:grew up }{3:in clay,}",
+    "english": "{1:Born }{0:of the earth, }{3:on the earth }{2:you }{4:grew up,}",
     "words": [
       {
         "roman": "Māṭire",
-        "gloss": "in the earth; in the soil; from clay",
+        "gloss": "in the earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janami",
-        "gloss": "having taken birth; being born",
+        "gloss": "having been born",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -277,13 +277,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṭire",
-        "gloss": "in the earth; in the soil; upon clay",
+        "gloss": "on the earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛhilu",
-        "gloss": "you grew up; you developed",
+        "gloss": "you grew up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -320,11 +320,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māṭira koḷare jībana gaṛhilu",
-    "english": "{1:in the lap }{0:of clay }{3:you fashioned }{2:life,}",
+    "english": "{1:in the lap }{0:of the earth }{3:you built }{2:your life.}",
     "words": [
       {
         "roman": "Māṭira",
-        "gloss": "of the earth; of clay",
+        "gloss": "of the earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -342,7 +342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṛhilu",
-        "gloss": "you fashioned; you built; you shaped",
+        "gloss": "you built, you shaped",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -379,29 +379,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māṭi piṇḍaku chāṛi dine",
-    "english": "{2:leaving behind }{0:the clay }{1:body }{3:one day,}",
+    "english": "{3:One day, }{2:leaving }{0:this earthen }{1:body,}",
     "words": [
       {
         "roman": "Māṭi",
-        "gloss": "earth; clay",
+        "gloss": "earth, clay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piṇḍaku",
-        "gloss": "the physical body; the mortal lump/frame",
+        "gloss": "body, lump",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāṛi",
-        "gloss": "leaving behind; abandoning",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dine",
-        "gloss": "one day; someday",
+        "gloss": "one day",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -438,11 +438,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jibu tu ajaṇā pathe",
-    "english": "{1:you }{0:will go }{3:on an }{2:unknown }{3:path,}",
+    "english": "{1:you }{0:will go }{3:down a road }{2:you do not know.}",
     "words": [
       {
         "roman": "Jibu",
-        "gloss": "you will go; you shall depart",
+        "gloss": "you will go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -454,13 +454,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajaṇā",
-        "gloss": "unknown; unfamiliar",
+        "gloss": "unknown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pathe",
-        "gloss": "on the path; on the road",
+        "gloss": "on the road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -503,11 +503,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jibu tu ajaṇā pathe re",
-    "english": "{1:you }{0:will go }{3:along an }{2:unknown }{3:path}{4:,}",
+    "english": "{4:Ah, }{1:you }{0:will go }{3:down a road }{2:you do not know.}",
     "words": [
       {
         "roman": "Jibu",
-        "gloss": "you will go; you shall depart",
+        "gloss": "you will go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -519,19 +519,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajaṇā",
-        "gloss": "unknown; unfamiliar",
+        "gloss": "unknown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pathe",
-        "gloss": "on the path; on the road",
+        "gloss": "on the road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (emphatic vocative particle)",
+        "gloss": "ah, a call to the listener",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -568,7 +568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Duniyāra jete āpaṇāra jana",
-    "english": "{1:all }{2:of one's own }{3:people }{0:in the world,}",
+    "english": "{1:All }{3:the people }{2:you call your own }{0:in this world}",
     "words": [
       {
         "roman": "Duniyāra",
@@ -578,19 +578,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jete",
-        "gloss": "as many as; all the",
+        "gloss": "as many as there are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpaṇāra",
-        "gloss": "one's own; near and dear",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jana",
-        "gloss": "people; kin; relatives",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -633,11 +633,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chāṛijibe tote nāma jaśa dhana",
-    "english": "{0:will leave }{1:you }{0:behind—}{2:name, }{3:fame, }{4:and wealth,}",
+    "english": "{0:will leave }{1:you, }{2:and so will your name, }{3:your fame, }{4:your wealth.}",
     "words": [
       {
         "roman": "Chāṛijibe",
-        "gloss": "they will abandon; they will leave behind",
+        "gloss": "will leave",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,19 +649,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāma",
-        "gloss": "name; reputation",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaśa",
-        "gloss": "fame; renown",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhana",
-        "gloss": "wealth; riches",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -692,23 +692,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāṅgijiba dine tora",
-    "english": "{1:One day }{2:what is yours }{0:will collapse—}",
+    "english": "{1:One day }{0:it will fall, }{2:all that is yours,}",
     "words": [
       {
         "roman": "Bhāṅgijiba",
-        "gloss": "will break down; will collapse; will shatter",
+        "gloss": "will break, will fall apart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dine",
-        "gloss": "one day; someday",
+        "gloss": "one day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tora",
-        "gloss": "your; of you",
+        "gloss": "yours",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -755,7 +755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghara",
-        "gloss": "house; home; mortal dwelling",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -109,7 +109,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prem lago har tīr",
-    "english": "{2:Har’s }{0:love-}{3:arrow }{1:has lodged.}",
+    "english": "{2:Hari’s }{3:arrow }{0:of love }{1:has lodged.}",
     "words": [
       {
         "roman": "Prem",
@@ -179,7 +179,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har darasan kau merā man bahu tapatai",
-    "english": "{3:My }{4:heart }{6:burns }{5:fiercely }{2:for }{0:Har’s }{1:sight,}",
+    "english": "{3:My }{4:heart }{5,6:burns and burns }{1,2:for the sight }{0:of Hari,}",
     "words": [
       {
         "roman": "Har",
@@ -243,7 +243,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jiu trikhāvant bin nīr",
-    "english": "{0:like }{1:a thirsty person }{2:without }{3:water.}",
+    "english": "{0:like }{1:one who thirsts }{2:without }{3:water.}",
     "words": [
       {
         "roman": "jiu",
@@ -301,7 +301,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hamrī bedan har prabh jānai",
-    "english": "{2,3:Har, the Lord, }{4:knows }{0:my }{1:pain—}",
+    "english": "{2,3:Hari the Lord }{4:knows }{0:my }{1:pain,}",
     "words": [
       {
         "roman": "Hamrī",
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere man antar kī pīr",
-    "english": "{4:the ache }{2,3:within }{0:my }{1:heart.}",
+    "english": "{4:the ache }{2,3:inside }{0:my }{1:heart.}",
     "words": [
       {
         "roman": "mere",
@@ -437,7 +437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere har prītam kī koī bāt sunāvai",
-    "english": "{4:Whoever }{6:tells }{5:news }{3:of }{0:my }{1:Har, }{2:my Beloved—}",
+    "english": "{4:Whoever }{6:brings me }{5:word }{3:of }{0:my }{1:Hari, }{2:my Beloved,}",
     "words": [
       {
         "roman": "Mere",
@@ -507,11 +507,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so bhāī so merā bīr",
-    "english": "{0:that one }is {1:a brother, }{2:that one }{3:my }{4:dear brother.}",
+    "english": "{0:he is }{1:a brother, }{2:he is }{3:my }{4:own dear brother.}",
     "words": [
       {
         "roman": "so",
-        "gloss": "that person"
+        "gloss": "he; that one"
       },
       {
         "roman": "bhāī",
@@ -519,7 +519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "that person"
+        "gloss": "he; that one"
       },
       {
         "roman": "merā",
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mil mil sakhī guṇ kahahu mere prabh ke",
-    "english": "{0:Come together, }{1:come together, }{2:women companions; }{4:tell }{3:the virtues }{7:of }{5:my }{6:Lord,}",
+    "english": "{0:Come together, }{1:come together, }{2:my friends, }{4:and tell }{3:the virtues }{7:of }{5:my }{6:Lord,}",
     "words": [
       {
         "roman": "Mil",
@@ -595,11 +595,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mil",
-        "gloss": "meet; come together again"
+        "gloss": "meet; come together"
       },
       {
         "roman": "sakhī",
-        "gloss": "O woman companions"
+        "gloss": "women friends"
       },
       {
         "roman": "guṇ",
@@ -661,7 +661,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "le satigur kī mat dhīr",
-    "english": "{0:receiving }{1,2:the true spiritual teacher’s }{4:steadying }{3:instruction.}",
+    "english": "{0:taking }{1,2:the true Guru’s }{3:teaching, }{4:which steadies the heart.}",
     "words": [
       {
         "roman": "le",
@@ -669,7 +669,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "satigur",
-        "gloss": "the true spiritual teacher"
+        "gloss": "true guru; the enlightener"
       },
       {
         "roman": "kī",
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhīr",
-        "gloss": "steadfast; stabilizing"
+        "gloss": "steadying; giving courage"
       }
     ],
     "nameTable": false,
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jan Nānak kī har ās pujāvahu",
-    "english": "{3:O Har, }{5:fulfil }{0:servant }{1,2:Nānak’s }{4:hope;}",
+    "english": "{3:O Hari, }{5:fulfil }{0:your servant }{1,2:Nānak’s }{4:hope;}",
     "words": [
       {
         "roman": "Jan",
@@ -737,7 +737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nānak",
-        "gloss": "shared poetic signature; Gurū Rām Dās"
+        "gloss": "the poet’s signature; Gurū Rām Dās"
       },
       {
         "roman": "kī",
@@ -795,11 +795,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nānak kī har ās pujāvahu",
-    "english": "{2:O Har, }{4:fulfil }{0,1:Nānak’s }{3:hope;}",
+    "english": "{2:O Hari, }{4:fulfil }{0,1:Nānak’s }{3:hope;}",
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "shared poetic signature; Gurū Rām Dās"
+        "gloss": "the poet’s signature; Gurū Rām Dās"
       },
       {
         "roman": "kī",
@@ -851,7 +851,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "har darasan sāṃt sarīr",
-    "english": "{0,1:at the sight of you, Har, }{3:the body }finds {2:peace.}",
+    "english": "{1:at the sight }{0:of you, Hari, }{3:my body }{2:finds peace.}",
     "words": [
       {
         "roman": "har",
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarīr",
-        "gloss": "the body"
+        "gloss": "body"
       }
     ],
     "nameTable": false,
@@ -1024,10 +1024,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 26.5,
-    "end": 31.0
+    "end": 31
   },
   {
-    "start": 31.0,
+    "start": 31,
     "end": 38.2
   },
   {
@@ -1068,10 +1068,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 145.1,
-    "end": 160.0
+    "end": 160
   },
   {
-    "start": 160.0,
+    "start": 160,
     "end": 164.9
   },
   {
@@ -1108,10 +1108,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 260.5,
-    "end": 265.0
+    "end": 265
   },
   {
-    "start": 265.0,
+    "start": 265,
     "end": 270.4
   },
   {

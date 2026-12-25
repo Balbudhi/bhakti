@@ -32,11 +32,11 @@ window.SONG_LINES = {
   "refrain_a": {
     "source": "ईश्वर से कुछ माँगना हो तो सन्त कृपा ही माँगिये।",
     "roman": "Īśvar se kuch māṅgnā ho to, sant kṛpā hī māṅgiye",
-    "english": "{3:If you wish to ask}{2: for something}{1: from }{0:God,}{4: then}{8: ask}{7: only}{6: for the grace}{5: of saints.}",
+    "english": "{3:If you would beg }{2:something }{1:of }{0:God, }{4:then }{8:beg }{7:only }{5:a saint’s }{6:grace.}",
     "words": [
       {
         "roman": "Īśvar",
-        "gloss": "Sovereign Lord; God"
+        "gloss": "ruler of all; the one everyone prays to"
       },
       {
         "roman": "se",
@@ -48,7 +48,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṅgnā ho",
-        "gloss": "if [you] wish to ask"
+        "gloss": "would beg"
       },
       {
         "roman": "to",
@@ -60,15 +60,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace, mercy"
+        "gloss": "grace"
       },
       {
         "roman": "hī",
-        "gloss": "only, indeed"
+        "gloss": "only"
       },
       {
         "roman": "māṅgiye",
-        "gloss": "please ask, seek"
+        "gloss": "please beg"
       }
     ],
     "sourceWords": [
@@ -137,15 +137,15 @@ window.SONG_LINES = {
   "refrain_b": {
     "source": "ईश्वर से कुछ पूछना हो तो सद्गुरु का पता पूछिये।",
     "roman": "Īśvar se kuch pūchnā ho to, sadguru kā patā pūchiye",
-    "english": "{2,3:If you wish to ask something}{1: of }{0:God,}{4: then}{8: ask for}{7: the whereabouts}{5,6: of the True Guru.}",
+    "english": "{3:If you would ask }{1:of }{0:God }{2:one thing, }{4:then }{8:ask }{7:the way }{6:to }{5:the True Guru’s door.}",
     "words": [
       {
         "roman": "Īśvar",
-        "gloss": "Sovereign Lord; God"
+        "gloss": "ruler of all; the one everyone prays to"
       },
       {
         "roman": "se",
-        "gloss": "from; of (the person asked)"
+        "gloss": "of"
       },
       {
         "roman": "kuch",
@@ -153,7 +153,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūchnā ho",
-        "gloss": "if [you] wish to ask, inquire"
+        "gloss": "would ask"
       },
       {
         "roman": "to",
@@ -161,7 +161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadguru",
-        "gloss": "True Guru"
+        "gloss": "true teacher"
       },
       {
         "roman": "kā",
@@ -169,11 +169,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "patā",
-        "gloss": "address, whereabouts"
+        "gloss": "address"
       },
       {
         "roman": "pūchiye",
-        "gloss": "please ask, inquire"
+        "gloss": "please ask"
       }
     ],
     "sourceWords": [
@@ -242,7 +242,7 @@ window.SONG_LINES = {
   "v1a": {
     "source": "सन्त कृपा है पावन धारा, सद्गुरु हैं श्री दया सागर।",
     "roman": "Sant kṛpā hai pāvan dhārā, sadguru haiṃ śrī dayā-sāgar",
-    "english": "{1:The grace}{0: of saints}{2: is}{3: a sacred}{4: stream;}{5: the True Guru}{6: is}{7: a revered}{9: ocean}{8: of compassion.}",
+    "english": "{0:A saint’s }{1:grace }{2:is }{3:a purifying }{4:stream; }{5:the }{7:holy }{5:True Guru }{6:is }{9:an ocean }{8:of mercy.}",
     "words": [
       {
         "roman": "Sant",
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace, mercy"
+        "gloss": "grace"
       },
       {
         "roman": "hai",
@@ -258,27 +258,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvan",
-        "gloss": "sacred, pure"
+        "gloss": "purifying"
       },
       {
         "roman": "dhārā",
-        "gloss": "stream, flow"
+        "gloss": "stream"
       },
       {
         "roman": "sadguru",
-        "gloss": "True Guru"
+        "gloss": "true teacher"
       },
       {
         "roman": "haiṃ",
-        "gloss": "is (respectful plural)"
+        "gloss": "is"
       },
       {
         "roman": "śrī",
-        "gloss": "revered, auspicious"
+        "gloss": "holy"
       },
       {
         "roman": "dayā",
-        "gloss": "compassion, mercy"
+        "gloss": "mercy"
       },
       {
         "roman": "sāgar",
@@ -351,7 +351,7 @@ window.SONG_LINES = {
   "v1b": {
     "source": "एक नजर से कर दे जीवन, सुन्दर पावन पुण्यवान।",
     "roman": "Ek nazar se kar de jīvan, sundar pāvan puṇyavān",
-    "english": "{2:With}{0: a single}{1: glance,}{3: he makes}{4: life}{5: beautiful,}{6: sacred,}{7: and meritorious.}",
+    "english": "{2:With }{0:one }{1:glance }{3:he makes }{4:your life }{5:beautiful, }{6:pure }{7:and rich in good,}",
     "words": [
       {
         "roman": "Ek",
@@ -359,15 +359,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "nazar",
-        "gloss": "glance, sight"
+        "gloss": "glance"
       },
       {
         "roman": "se",
-        "gloss": "with, by"
+        "gloss": "with"
       },
       {
         "roman": "kar de",
-        "gloss": "make, render"
+        "gloss": "makes"
       },
       {
         "roman": "jīvan",
@@ -379,11 +379,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvan",
-        "gloss": "sacred, pure"
+        "gloss": "pure"
       },
       {
         "roman": "puṇyavān",
-        "gloss": "virtuous, meritorious"
+        "gloss": "full of merit"
       }
     ],
     "sourceWords": [
@@ -446,7 +446,7 @@ window.SONG_LINES = {
   "v1c": {
     "source": "सुन्दर पावन पुण्यवान।",
     "roman": "Sundar pāvan puṇyavān",
-    "english": "{0:Beautiful,}{1: sacred,}{2: and meritorious.}",
+    "english": "{0:beautiful, }{1:pure }{2:and rich in good.}",
     "words": [
       {
         "roman": "Sundar",
@@ -454,11 +454,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvan",
-        "gloss": "sacred, pure"
+        "gloss": "pure"
       },
       {
         "roman": "puṇyavān",
-        "gloss": "virtuous, meritorious"
+        "gloss": "full of merit"
       }
     ],
     "sourceWords": [
@@ -485,7 +485,7 @@ window.SONG_LINES = {
   "v2a": {
     "source": "पूजा पाठ में मन न लगे तो सन्त वचन ही सुनिये।",
     "roman": "Pūjā-pāṭh meṃ man na lage to, sant-vachan hī suniye",
-    "english": "{3:If the mind}{4: does not}{5: engage}{2: in }{0:worship}{1: and recitation,}{6: then}{10: listen}{9: only}{8: to the words}{7: of saints.}",
+    "english": "{3:If your heart }{4:will not }{5:settle }{2:to }{0:worship }{1:and recitation, }{6:then }{9:just }{10:listen to }{7:a saint’s }{8:words.}",
     "words": [
       {
         "roman": "Pūjā",
@@ -493,7 +493,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṭh",
-        "gloss": "recitation, scripture reading"
+        "gloss": "recitation"
       },
       {
         "roman": "meṃ",
@@ -501,7 +501,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind, heart"
+        "gloss": "heart"
       },
       {
         "roman": "na",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lage",
-        "gloss": "engages, is drawn"
+        "gloss": "settles, takes to"
       },
       {
         "roman": "to",
@@ -521,11 +521,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vachan",
-        "gloss": "word, teaching"
+        "gloss": "word"
       },
       {
         "roman": "hī",
-        "gloss": "only, indeed"
+        "gloss": "just"
       },
       {
         "roman": "suniye",
@@ -604,7 +604,7 @@ window.SONG_LINES = {
   "v2b": {
     "source": "हरि पूजा में मन न लगे तो सद्गुरु की पूजा कीजिये।",
     "roman": "Hari-pūjā meṃ man na lage to, sadguru kī pūjā kījiye",
-    "english": "{3:If the mind}{4: does not}{5: engage}{0,2: in Hari’s}{1: worship,}{6: then}{10: offer }{9:worship}{7,8: to the True Guru.}",
+    "english": "{3:If your heart }{4:will not }{5:settle }{2:to }{0:Hari’s }{1:worship, }{6:then }{10:give }{7,8:the True Guru }{9:your worship.}",
     "words": [
       {
         "roman": "Hari",
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind, heart"
+        "gloss": "heart"
       },
       {
         "roman": "na",
@@ -628,7 +628,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lage",
-        "gloss": "engages, is drawn"
+        "gloss": "settles, takes to"
       },
       {
         "roman": "to",
@@ -636,7 +636,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadguru",
-        "gloss": "True Guru"
+        "gloss": "true teacher"
       },
       {
         "roman": "kī",
@@ -648,7 +648,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kījiye",
-        "gloss": "please do, offer"
+        "gloss": "please do"
       }
     ],
     "sourceWords": [
@@ -723,11 +723,11 @@ window.SONG_LINES = {
   "v2c": {
     "source": "सद्गुरु की पूजा कीजिये।",
     "roman": "Sadguru kī pūjā kījiye",
-    "english": "{3:Offer }{2:worship}{0,1: to the True Guru.}",
+    "english": "{3:Give }{0,1:the True Guru }{2:your worship.}",
     "words": [
       {
         "roman": "Sadguru",
-        "gloss": "True Guru"
+        "gloss": "true teacher"
       },
       {
         "roman": "kī",
@@ -739,7 +739,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kījiye",
-        "gloss": "please do, offer"
+        "gloss": "please do"
       }
     ],
     "sourceWords": [
@@ -772,7 +772,7 @@ window.SONG_LINES = {
   "v3a": {
     "source": "धन्य धन्य श्री सद्गुरु मेरे, साईंनाथ श्री कृपा निधान।",
     "roman": "Dhanya dhanya śrī sadguru mere, Sāīnāth śrī kṛpā-nidhān",
-    "english": "{0:Blessed,}{1: blessed} is{4: my}{2: revered}{3: True Guru,}{5: Sāīnāth,}{6: the revered}{8: treasure-house}{7: of grace.}",
+    "english": "{0:Blessed, }{1:blessed }{4:is my }{2:holy }{3:True Guru, }{5:Lord Sāī, }{6:the holy }{8:treasure-house }{7:of grace.}",
     "words": [
       {
         "roman": "Dhanya",
@@ -784,11 +784,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "revered, auspicious"
+        "gloss": "holy"
       },
       {
         "roman": "sadguru",
-        "gloss": "True Guru"
+        "gloss": "true teacher"
       },
       {
         "roman": "mere",
@@ -800,15 +800,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "revered, auspicious"
+        "gloss": "holy"
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace, mercy"
+        "gloss": "grace"
       },
       {
         "roman": "nidhān",
-        "gloss": "treasure-house, abode"
+        "gloss": "treasure-house"
       }
     ],
     "sourceWords": [
@@ -871,7 +871,7 @@ window.SONG_LINES = {
   "v3b": {
     "source": "जन्म जन्म में अपने चरणों में इस सन्तान को दे दो स्थान।",
     "roman": "Janam janam meṃ apne charaṇoṃ meṃ is santān ko de do sthān",
-    "english": "{2:In }{0:birth}{1: after birth,}{9: grant}{6,7,8: this child}{10: a place}{5: at }{3:Your}{4: feet.}",
+    "english": "{2:In }{0:birth }{1:after birth, }{9:give }{6,7,8:this child }{10:a place }{5:at }{3:Your }{4:feet.}",
     "words": [
       {
         "roman": "Janam",
@@ -895,7 +895,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṃ",
-        "gloss": "in, at"
+        "gloss": "at"
       },
       {
         "roman": "is",
@@ -911,11 +911,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "de do",
-        "gloss": "give, grant"
+        "gloss": "give"
       },
       {
         "roman": "sthān",
-        "gloss": "place, abode"
+        "gloss": "place"
       }
     ],
     "sourceWords": [
@@ -996,7 +996,7 @@ window.SONG_LINES = {
   "v3c": {
     "source": "इस सन्तान को दे दो स्थान।",
     "roman": "Is santān ko de do sthān",
-    "english": "{3:Grant}{0,1,2: this child}{4: a place.}",
+    "english": "{3:Give }{0,1,2:this child }{4:a place.}",
     "words": [
       {
         "roman": "Is",
@@ -1012,11 +1012,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "de do",
-        "gloss": "give, grant"
+        "gloss": "give"
       },
       {
         "roman": "sthān",
-        "gloss": "place, abode"
+        "gloss": "place"
       }
     ],
     "sourceWords": [

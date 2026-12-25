@@ -70,11 +70,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāona gagane ghora ghanaghaṭā",
-    "english": "{0:In the monsoon}{1: sky,}{2: a dark}{3: mass of dense clouds,}",
+    "english": "{0:In the monsoon }{1:sky, }{2:dark, }{3:the massing clouds,}",
     "words": [
       {
         "roman": "śāona",
-        "gloss": "Shravana; the monsoon month",
+        "gloss": "the month of monsoon rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -86,13 +86,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghora",
-        "gloss": "dark; dense; menacing",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghanaghaṭā",
-        "gloss": "mass of dense clouds; cloud gathering",
+        "gloss": "gathered mass of clouds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -117,17 +117,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niśīthayāminī re",
-    "english": "{1:Ah, }{0:the dead of night!}",
+    "english": "{1:ah, }{0:and the dead of night!}",
     "words": [
       {
         "roman": "niśīthayāminī",
-        "gloss": "midnight; the deep of night",
+        "gloss": "the dead of night",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; ah (vocative particle)",
+        "gloss": "O; ah",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -164,29 +164,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuñjapathe sakhī kaise jāoba",
-    "english": "{1:O friend, }{2:how }{3:shall I go}{0: along the grove path—}",
+    "english": "{0:Down the forest path, }{1:friend, }{2:how }{3:shall I go,}",
     "words": [
       {
         "roman": "kuñjapathe",
-        "gloss": "on the bower path; along the grove pathway",
+        "gloss": "on the path through the groves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakhī",
-        "gloss": "O friend; O companion",
+        "gloss": "friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how; by what means",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāoba",
-        "gloss": "shall go; can I go",
+        "gloss": "shall go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -217,23 +217,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "abalā kāminī re",
-    "english": "{0:I, who am but a helpless }{1:maiden}{2:!}",
+    "english": "{0:I, a helpless }{1:woman}{2:?}",
     "words": [
       {
         "roman": "abalā",
-        "gloss": "powerless; frail woman",
+        "gloss": "helpless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāminī",
-        "gloss": "loving woman; maiden",
+        "gloss": "woman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; ah (exclamatory particle)",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -270,29 +270,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "unmada pabane yamunā tarjita",
-    "english": "{0:By the frenzied}{1: wind, }{2:the Yamuna }{3:is lashed;}",
+    "english": "{0:The wild }{1:wind }{3:lashes }{2:the Yamunā,}",
     "words": [
       {
         "roman": "unmada",
-        "gloss": "wild; frenzied; raging",
+        "gloss": "wild",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pabane",
-        "gloss": "by the wind; in the wind",
+        "gloss": "by the wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yamunā",
-        "gloss": "sacred river associated with Kṛṣṇa's Braj",
+        "gloss": "the river of Kṛṣṇa’s Braj",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tarjita",
-        "gloss": "threatened; assailed; agitated",
+        "gloss": "threatened, lashed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -329,29 +329,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghana ghana garjita meha",
-    "english": "{0,1:incessantly}{3: the clouds}{2: thunder,}",
+    "english": "{3:the clouds }{2:thunder }{0,1:on and on,}",
     "words": [
       {
         "roman": "ghana",
-        "gloss": "dense; incessant",
+        "gloss": "dense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense; incessant",
+        "gloss": "dense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garjita",
-        "gloss": "thundering; roaring",
+        "gloss": "thundering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meha",
-        "gloss": "cloud",
+        "gloss": "clouds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -394,11 +394,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "damakata bidyuta pathataruluṇṭhita",
-    "english": "{1:lightning}{0: flashes; }{2:the roadside }{3:trees }{4:are battered,}",
+    "english": "{1:lightning }{0:flashes, }{2:the wayside }{3:trees }{4:are flung down,}",
     "words": [
       {
         "roman": "damakata",
-        "gloss": "flashing; glittering",
+        "gloss": "flashing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patha",
-        "gloss": "roadside; road, path",
+        "gloss": "wayside",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -422,7 +422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "luṇṭhita",
-        "gloss": "torn down, battered; rolled to the ground",
+        "gloss": "flung to the ground",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -453,17 +453,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tharathara kampita deha",
-    "english": "{2:my body }{0:shudders}{1: and trembles.}",
+    "english": "{2:my body }{0:shudders }{1:and shakes.}",
     "words": [
       {
         "roman": "tharathara",
-        "gloss": "quivering; shuddering (onomatopoeic)",
+        "gloss": "shuddering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kampita",
-        "gloss": "trembling; shaken",
+        "gloss": "trembling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -512,35 +512,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghana ghana rimajhima rimajhima rimajhima",
-    "english": "{0,1:Incessantly,}{2: pitter-patter,}{3: pitter-patter,}{4: pitter-patter,}",
+    "english": "{0,1:On and on, }{2:pattering, }{3:pattering, }{4:pattering,}",
     "words": [
       {
         "roman": "ghana",
-        "gloss": "dense; incessant",
+        "gloss": "dense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense; incessant",
+        "gloss": "dense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rimajhima",
-        "gloss": "pitter-patter sound of rain",
+        "gloss": "patter of rain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rimajhima",
-        "gloss": "pitter-patter sound of rain",
+        "gloss": "patter of rain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rimajhima",
-        "gloss": "pitter-patter sound of rain",
+        "gloss": "patter of rain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -565,17 +565,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "barakhata nīradapuñja",
-    "english": "{1:the masses of rain clouds}{0: pour down,}",
+    "english": "{1:the banks of cloud }{0:pour down.}",
     "words": [
       {
         "roman": "barakhata",
-        "gloss": "rains; pours down",
+        "gloss": "rain down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīradapuñja",
-        "gloss": "masses of rain clouds; cloud clusters",
+        "gloss": "masses of rain clouds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -600,17 +600,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śālapīyāle tālatamāle",
-    "english": "{0:among sal and piyal,}{1: palm and tamal trees,}",
+    "english": "{0:With sāl and piyāl, }{1:with palm and tamāl,}",
     "words": [
       {
         "roman": "śālapīyāle",
-        "gloss": "among sal and piyal trees",
+        "gloss": "with sāl and piyāl trees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālatamāle",
-        "gloss": "among palm and tamal trees",
+        "gloss": "with palm and tamāl trees",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -641,23 +641,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nibiṛa timiramaya kuñja",
-    "english": "{2:the bower}{0: is dense}{1: and shrouded in darkness.}",
+    "english": "{2:the grove }{0:is thick }{1:and full of darkness.}",
     "words": [
       {
         "roman": "nibiṛa",
-        "gloss": "dense; impenetrable; thick",
+        "gloss": "thick",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "timiramaya",
-        "gloss": "filled with darkness; shrouded in gloom",
+        "gloss": "filled with darkness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuñja",
-        "gloss": "bower; grove",
+        "gloss": "grove",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -700,35 +700,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaha re sajanī e durayoge",
-    "english": "{0:Tell me,}{1: O}{2: companion,}{3: in this}{4: dire storm,}",
+    "english": "{1:Oh, }{0:tell me, }{2:friend, }{3:in this }{4:foul weather,}",
     "words": [
       {
         "roman": "kaha",
-        "gloss": "say; tell",
+        "gloss": "tell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; ah (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajanī",
-        "gloss": "companion; friend",
+        "gloss": "friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "e",
-        "gloss": "this; in this",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durayoge",
-        "gloss": "in foul weather; during this tempest",
+        "gloss": "foul weather",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -759,23 +759,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuñje niradaya kāna",
-    "english": "{0:in the bower,}{1: pitiless}{2: Krishna—}",
+    "english": "{0:in the grove, }{1:why does heartless }{2:Kāna}",
     "words": [
       {
         "roman": "kuñje",
-        "gloss": "in the bower; in the grove",
+        "gloss": "in the grove",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niradaya",
-        "gloss": "merciless; pitiless; unsparing",
+        "gloss": "without pity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāna",
-        "gloss": "dark-hued; Cowherd Lord; Kṛṣṇa",
+        "gloss": "dark one; Rādhā’s beloved, called by his village name; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -812,11 +812,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāruṇa bā̃śī kāhe bajāota",
-    "english": "{2:why}{3: does he play}{0: his cruel}{1: flute,}",
+    "english": "{3:keep playing }{0:that cruel }{1:flute }{2:of his,}",
     "words": [
       {
         "roman": "dāruṇa",
-        "gloss": "cruel; tormenting; relentless",
+        "gloss": "cruel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -828,13 +828,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāhe",
-        "gloss": "why; for what reason",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajāota",
-        "gloss": "plays; sounds",
+        "gloss": "plays",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -859,17 +859,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakaruṇa rādhānāma",
-    "english": "{0:plaintively sounding}{1: the name of Radha?}",
+    "english": "{0:so full of sorrow, }{1:sounding Rādhā’s name?}",
     "words": [
       {
         "roman": "sakaruṇa",
-        "gloss": "plaintively; mournfully; tenderly",
+        "gloss": "full of pathos",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhānāma",
-        "gloss": "name of Rādhā, prosperity and success; Kṛṣṇa’s beloved",
+        "gloss": "Rādhā’s name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -906,29 +906,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "motimahāre beśa banā de",
-    "english": "{1,2,3:Adorn me }{0:with a necklace of pearls;}",
+    "english": "{1,2,3:Dress me }{0:in a necklace of pearls;}",
     "words": [
       {
         "roman": "motimahāre",
-        "gloss": "with a pearl necklace; in a pearl garland",
+        "gloss": "with a pearl necklace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beśa",
-        "gloss": "dress; attire; adornment",
+        "gloss": "dress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banā",
-        "gloss": "make; prepare; fashion",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; do for me (auxiliary)",
+        "gloss": "do it for me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -965,29 +965,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sī̃thi lagā de bhāle",
-    "english": "{1,2:adorn }{0:the parting of my hair }{3:on my brow;}",
+    "english": "{1,2:set }{0:the jewel in my parting, }{3:here on my brow.}",
     "words": [
       {
         "roman": "sī̃thi",
-        "gloss": "parting ornament; forehead jewel",
+        "gloss": "jewel worn in the parting of the hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagā",
-        "gloss": "apply; affix; place",
+        "gloss": "set",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; do for me (auxiliary)",
+        "gloss": "do it for me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāle",
-        "gloss": "on the forehead",
+        "gloss": "on the brow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1030,7 +1030,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ūrahi biluṇṭhita lola cikura mama",
-    "english": "{4:My }{2:restless, }{1:scattered }{3:hair }{0:lies across my breast;}",
+    "english": "{4:My }{2:restless }{3:hair }{1:lies tumbled }{0:on my breast;}",
     "words": [
       {
         "roman": "ūrahi",
@@ -1040,19 +1040,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "biluṇṭhita",
-        "gloss": "disheveled; scattered; tossed",
+        "gloss": "tumbled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lola",
-        "gloss": "restless; loose; swaying",
+        "gloss": "restless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cikura",
-        "gloss": "hair; tresses",
+        "gloss": "hair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1083,17 +1083,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāndhaha campakamāle",
-    "english": "{0:bind it}{1: with a garland of champak flowers.}",
+    "english": "{0:bind it }{1:with a garland of champak.}",
     "words": [
       {
         "roman": "bāndhaha",
-        "gloss": "bind; tie; fasten",
+        "gloss": "bind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "campakamāle",
-        "gloss": "with a champak garland; in a garland of champak flowers",
+        "gloss": "with a champak garland",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1136,11 +1136,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gahana rāyaname na jāo, bālā",
-    "english": "{2:Do not }{3:go }{0:into the deep }{1:night, }{4:young girl,}",
+    "english": "{2:Do not }{3:go, }{4:girl, }{0:in the deep }{1:of night}",
     "words": [
       {
         "roman": "gahana",
-        "gloss": "deep; dense; dark",
+        "gloss": "deep",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1158,13 +1158,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāo,",
-        "gloss": "go; imperative form",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālā",
-        "gloss": "young maiden; young girl",
+        "gloss": "girl",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1195,23 +1195,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naola kiśoraka pāśa",
-    "english": "{2:to the side of}{0: that youthful}{1: lover.}",
+    "english": "{2:to }{0:that fresh }{1:youth’s }{2:side.}",
     "words": [
       {
         "roman": "naola",
-        "gloss": "fresh; youthful; ever-young",
+        "gloss": "fresh, new",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiśoraka",
-        "gloss": "of the youth [Krishna]",
+        "gloss": "of the youth, Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāśa",
-        "gloss": "near; to the side of; to the presence of",
+        "gloss": "beside",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1260,41 +1260,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "garaje ghana ghana bahu ḍara pāoba",
-    "english": "{0:Thunder rumbles}{1,2: again and again;}{5: you will feel}{3: great}{4: fear,}",
+    "english": "{0:It thunders }{1,2:on and on; }{5:you will be }{3:so }{4:afraid,}",
     "words": [
       {
         "roman": "garaje",
-        "gloss": "thunders; rumbles",
+        "gloss": "thunders",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense; incessant",
+        "gloss": "dense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense; incessant",
+        "gloss": "dense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahu",
-        "gloss": "much; great",
+        "gloss": "much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍara",
-        "gloss": "fear; dread; terror",
+        "gloss": "fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāoba",
-        "gloss": "will experience; will get",
+        "gloss": "will get",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1331,17 +1331,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahe bhānu taba dāsa",
-    "english": "{0:so says}{1: Bhanu,}{2: your}{3: servant.}",
+    "english": "{0:says }{1:Bhānu, }{2:your }{3:servant.}",
     "words": [
       {
         "roman": "kahe",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhānu",
-        "gloss": "the poet Bhanusingha",
+        "gloss": "sun; the poet’s pen name; Bhānusiṃha, Tagore",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1353,7 +1353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsa",
-        "gloss": "servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       }

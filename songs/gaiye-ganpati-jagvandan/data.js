@@ -54,11 +54,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (melodic vocalise / opening vocable)",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -89,23 +89,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāiye Gaṇapati jagavandana",
-    "english": "{0:Sing praise of }{1:Ganapati}{2:, adored by the world}",
+    "english": "{0:Sing of }{1:Gaṇapati, }{2:to whom the world bows,}",
     "words": [
       {
         "roman": "Gāiye",
-        "gloss": "sing [praises of]; celebrate (respectful imperative)",
+        "gloss": "let us sing of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇapati",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagavandana",
-        "gloss": "venerated by the whole world / universe-adored",
+        "gloss": "he to whom the world bows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -130,17 +130,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāiye Gaṇapati...",
-    "english": "{0:Sing praise of }{1:Ganapati...}",
+    "english": "{0:Sing of }{1:Gaṇapati…}",
     "words": [
       {
         "roman": "Gāiye",
-        "gloss": "sing [praises of]; celebrate (respectful imperative)",
+        "gloss": "let us sing of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇapati...",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -183,35 +183,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaṅkara suvana Bhavānī ke nandana",
-    "english": "{1:Son of }{0:Shankara}, {4:delight }{3:of }{2:Bhavani}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2,3:Bhavānī’s }{4:joy,}",
     "words": [
       {
         "roman": "Śaṅkara",
-        "gloss": "giver of well-being; Śiva",
+        "gloss": "giver of well-being; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suvana",
-        "gloss": "son; offspring",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Pārvatī",
+        "gloss": "wife of Bhava, Śiva; Gaṇeśa’s mother; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandana",
-        "gloss": "delight; son; gladdener",
+        "gloss": "joy, son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -248,29 +248,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Siddhi sadana gajavadana vināyaka",
-    "english": "{1:Abode of }{0:spiritual attainments}, {2:elephant-faced }{3:Vinayaka}",
+    "english": "{1:home of }{0:every power, }{2:elephant-faced }{3:Vināyaka,}",
     "words": [
       {
         "roman": "Siddhi",
-        "gloss": "spiritual perfection; supernatural attainment",
+        "gloss": "perfection, yogic power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadana",
-        "gloss": "abode; dwelling place; house",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced [one]",
+        "gloss": "elephant-faced",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināyaka",
-        "gloss": "guide and remover of obstacles; Gaṇeśa",
+        "gloss": "remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -307,29 +307,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṛpāsindhu sundara saba lāyaka",
-    "english": "{0:Ocean of mercy}, {1:beautiful}, {2,3:capable of all things}",
+    "english": "{0:ocean of mercy, }{1:beautiful, }{2,3:equal to every task,}",
     "words": [
       {
         "roman": "Kṛpāsindhu",
-        "gloss": "ocean of mercy / compassions",
+        "gloss": "ocean of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; charming",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāyaka",
-        "gloss": "capable; competent; worthy",
+        "gloss": "fit, able",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -366,29 +366,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Modaka priya mudamaṅgala dātā",
-    "english": "{1:Fond of }{0:sweet dumplings}, {3:giver of }{2:joy and auspiciousness}",
+    "english": "{1:fond of }{0:sweet modakas, }{3:giver of }{2:gladness and good fortune,}",
     "words": [
       {
         "roman": "Modaka",
-        "gloss": "sweet dumplings, a sweetmeat favored by Gaṇeśa",
+        "gloss": "sweet dumplings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "priya",
-        "gloss": "dear; fond of; beloved",
+        "gloss": "fond of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mudamaṅgala",
-        "gloss": "joy and auspiciousness / festive well-being",
+        "gloss": "gladness and good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver; bestower; granter",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -425,29 +425,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vidyā bāridhi buddhi vidhātā",
-    "english": "{1:Ocean of }{0:knowledge}, {3:dispenser of }{2:intellect}",
+    "english": "{1:ocean of }{0:learning, }{3:maker of }{2:wisdom.}",
     "words": [
       {
         "roman": "Vidyā",
-        "gloss": "learning; sacred knowledge",
+        "gloss": "learning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāridhi",
-        "gloss": "ocean; vast reservoir (vārīdhi)",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "buddhi",
-        "gloss": "intellect; faculty of discernment",
+        "gloss": "wisdom, understanding",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "dispenser; ordainer; creator",
+        "gloss": "maker, one who ordains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -484,29 +484,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māṅgata Tulasīdāsa kara jore",
-    "english": "{1:Tulsidas}{0: begs }{2,3:with folded hands}:",
+    "english": "{2:Hands }{3:joined, }{1:Tulsīdās }{0:begs:}",
     "words": [
       {
         "roman": "Māṅgata",
-        "gloss": "begs; requests; petitions (present imperfective participle)",
+        "gloss": "begs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "hands; palms",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jore",
-        "gloss": "joined; folded together (past participle / absolute)",
+        "gloss": "joined",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -549,35 +549,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "E māṅgata Tulasīdāsa kara jore",
-    "english": "{0:O, }{2:Tulsidas}{1: begs }{3,4:with folded hands}:",
+    "english": "{0:Oh, }{3:hands }{4:joined, }{2:Tulsīdās }{1:begs:}",
     "words": [
       {
         "roman": "E",
-        "gloss": "O; hey (exclamatory vocal pickup / vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgata",
-        "gloss": "begs; requests; petitions (present imperfective participle)",
+        "gloss": "begs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "hands; palms",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jore",
-        "gloss": "joined; folded together (past participle / absolute)",
+        "gloss": "joined",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -620,17 +620,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Basahiṁ Rāma Siya mānasa more",
-    "english": "{0:May }{1:Rama} and {2:Sita}{0: dwell in }{4:my }{3:mind.}",
+    "english": "{0:may }{1:Rāma }{2:and Sītā }{0:live in }{4:my }{3:heart.}",
     "words": [
       {
         "roman": "Basahiṁ",
-        "gloss": "may [they] dwell / abide (optative / subjunctive 3rd plural)",
+        "gloss": "may they live",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -642,13 +642,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānasa",
-        "gloss": "mind; heart (with resonance of the sacred lake Mānasa)",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "more",
-        "gloss": "my; in my (masculine locative / possessive)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -673,17 +673,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāiye Gaṇapati",
-    "english": "{0:Sing praise of }{1:Ganapati}",
+    "english": "{0:Sing of }{1:Gaṇapati…}",
     "words": [
       {
         "roman": "Gāiye",
-        "gloss": "sing [praises of]; celebrate (respectful imperative)",
+        "gloss": "let us sing of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇapati",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -708,17 +708,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāiye gaṇa",
-    "english": "{0:Sing praise of }{1:Gana...}",
+    "english": "{0:Sing of }{1:Gaṇa…}",
     "words": [
       {
         "roman": "Gāiye",
-        "gloss": "sing [praises of]; celebrate (respectful imperative)",
+        "gloss": "let us sing of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇa",
-        "gloss": "attendant hosts; opening of Gaṇapati, their Lord",
+        "gloss": "Śiva’s hosts; the name Gaṇapati broken off",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -749,23 +749,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāiye Gaṇapati jagavandana",
-    "english": "{0:Sing praise of }{1:Ganapati}{2:, adored by the world}",
+    "english": "{0:Sing of }{1:Gaṇapati, }{2:to whom the world bows,}",
     "words": [
       {
         "roman": "Gāiye",
-        "gloss": "sing [praises of]; celebrate (respectful imperative)",
+        "gloss": "let us sing of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇapati",
-        "gloss": "Lord of the attendant hosts; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagavandana",
-        "gloss": "venerated by the whole world / universe-adored",
+        "gloss": "he to whom the world bows",
         "concept_key": "",
         "preserve_in_english": false
       }

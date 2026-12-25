@@ -171,35 +171,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrī Saccidānanda Sadguru Sāīnātha Mahārāja kī jaya",
-    "english": "{5,6:Victory to }{0:revered }{3:Sāīnātha }{4:Mahārāja, }{2:the true spiritual teacher, }{1:whose nature is being, consciousness, and bliss!}",
+    "english": "{5,6:Victory to }{0:the revered }{3:Sāīnātha }{4:Mahārāja, }{2:the true Guru }{1:who is being, consciousness and joy!}",
     "words": [
       {
         "roman": "Śrī",
-        "gloss": "revered; auspicious honorific",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Saccidānanda",
-        "gloss": "being, consciousness, and bliss",
+        "gloss": "being, consciousness and joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sadguru",
-        "gloss": "true spiritual teacher",
+        "gloss": "the true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "Lord and spiritual master; Sāī Bābā",
+        "gloss": "Lord Sāī; revered master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mahārāja",
-        "gloss": "supreme king; great master",
+        "gloss": "great king; title of the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory; acclaim",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -260,11 +260,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ovāḷū āratī mājhyā sadgurunāthā mājhyā sāīnāthā",
-    "english": "{0:Let me wave }{1:the offering of light }{2:before my }{3:true spiritual teacher and Lord, }{4:my }{5:Lord Sāī.}",
+    "english": "{0:Let me wave }{1:this lamp of worship }{2:before my }{3:true Guru and Lord, }{4:before my }{5:Lord Sāī.}",
     "words": [
       {
         "roman": "Ovāḷū",
-        "gloss": "let me wave in circle; I wave",
+        "gloss": "let me wave in circle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -282,7 +282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadgurunāthā",
-        "gloss": "unto the true spiritual teacher and Lord",
+        "gloss": "true Guru and Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -294,7 +294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "to the Lord and spiritual master; Sāī Bābā",
+        "gloss": "Lord Sāī; revered master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -353,7 +353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīpa",
-        "gloss": "lamp; flame",
+        "gloss": "lamp",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -426,23 +426,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirguṇāce sthitī kaisī ākārā ālī bābā ākārā ālī",
-    "english": "{5:O Baba, }{2:how }{1:the state }{0:of the attributeless }{3,4:came into form, }{6,7:came into form!}",
+    "english": "{2:How did }{0:the formless one’s }{1:being }{4:come }{3:into form, }{5:Bābā, }{7:come }{6:into form?}",
     "words": [
       {
         "roman": "Nirguṇāce",
-        "gloss": "of the attributeless reality",
+        "gloss": "of the one without qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthitī",
-        "gloss": "state; nature",
+        "gloss": "state of being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "how; in what wondrous way",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -460,7 +460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -521,7 +521,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sarvāṁ ghaṭī bharūna uralī Sāī māulī",
-    "english": "{2:Having filled }{0:all }{1:vessels, }{5:Mother }{4:Sai }{3:remained overflowing.}",
+    "english": "{2:Filling }{0:every }{1:vessel, }{5:Mother }{4:Sāī }{3:still overflows.}",
     "words": [
       {
         "roman": "Sarvāṁ",
@@ -531,7 +531,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṭī",
-        "gloss": "in vessels; in individual bodies",
+        "gloss": "in the vessels, the bodies",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -543,13 +543,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "uralī",
-        "gloss": "remained over; transcended",
+        "gloss": "was left over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -622,23 +622,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Raja tama satva tighe māyā prasavalī bābā māyā prasavalī",
-    "english": "{4:Māyā }{5:brought forth }{3:all three—}{0:rajas, }{1:tamas, }{2:and sattva—}{6:O Baba, }{7:māyā }{8:brought them forth!}",
+    "english": "{0:Passion, }{1:darkness }{2:and clarity: }{4:Māyā }{5:gave birth }{3:to all three, }{6:Bābā, }{7:Māyā }{8:gave them birth.}",
     "words": [
       {
         "roman": "Raja",
-        "gloss": "passion; dynamism",
+        "gloss": "passion, the restless quality",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tama",
-        "gloss": "darkness; inertia",
+        "gloss": "darkness, the heavy quality",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "satva",
-        "gloss": "purity; lightness",
+        "gloss": "clarity, the pure quality",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -650,31 +650,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "a context-dependent power or condition of worldly appearance",
+        "gloss": "the power that makes the world appear",
         "concept_key": "maya",
         "preserve_in_english": true
       },
       {
         "roman": "prasavalī",
-        "gloss": "gave birth to; brought forth",
+        "gloss": "gave birth to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "a context-dependent power or condition of worldly appearance",
+        "gloss": "the power that makes the world appear",
         "concept_key": "maya",
         "preserve_in_english": true
       },
       {
         "roman": "prasavalī",
-        "gloss": "gave birth to; brought forth",
+        "gloss": "gave birth to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -717,35 +717,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māyeciyā poṭī kaisī māyā udbhavalī",
-    "english": "{2:How wondrously }{3:māyā }{4:arose }{1:from the womb }{0:of māyā!}",
+    "english": "{2:How }{3:did Māyā }{4:come to be born }{1:from the womb }{0:of Māyā?}",
     "words": [
       {
         "roman": "Māyeciyā",
-        "gloss": "of the power of worldly appearance",
+        "gloss": "of Māyā, the power that makes the world appear",
         "concept_key": "maya",
         "preserve_in_english": true
       },
       {
         "roman": "poṭī",
-        "gloss": "in the womb; from the belly",
+        "gloss": "in the womb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "how wondrously",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "a context-dependent power or condition of worldly appearance",
+        "gloss": "the power that makes the world appear",
         "concept_key": "maya",
         "preserve_in_english": true
       },
       {
         "roman": "udbhavalī",
-        "gloss": "arose; was born",
+        "gloss": "arose",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -806,7 +806,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sapta sāgarī kaisā kheḷa māṇḍilā bābā kheḷa māṇḍilā",
-    "english": "{5:O Baba, }{2:how }{3:the play }{4:was laid out }{0:across the seven }{1:oceans, }{6:the play }{7:was laid out!}",
+    "english": "{2:How }{3:the game }{4:was laid out }{0:on the seven }{1:seas, }{5:Bābā, }{6:the game }{7:laid out!}",
     "words": [
       {
         "roman": "Sapta",
@@ -816,43 +816,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāgarī",
-        "gloss": "in the oceans; across the oceans",
+        "gloss": "in the oceans",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisā",
-        "gloss": "how wondrously",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kheḷa",
-        "gloss": "game; cosmic play",
+        "gloss": "game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṇḍilā",
-        "gloss": "arranged; laid out",
+        "gloss": "laid out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kheḷa",
-        "gloss": "game; cosmic play",
+        "gloss": "game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṇḍilā",
-        "gloss": "arranged; laid out",
+        "gloss": "laid out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -895,7 +895,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kheḷoniyā kheḷa avaghā vistāra kelā",
-    "english": "{0,1:Through his play, }{4:he brought about }{2:the entire }{3:expanse.}",
+    "english": "{0:Playing }{1:the game, }{4:he made }{2:this whole }{3:wide expanse.}",
     "words": [
       {
         "roman": "Kheḷoniyā",
@@ -905,25 +905,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kheḷa",
-        "gloss": "the play; the game",
+        "gloss": "the play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avaghā",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vistāra",
-        "gloss": "expansion; vast display",
+        "gloss": "expansion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kelā",
-        "gloss": "made; effected",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -984,29 +984,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Brahmāṇḍīcī racanā kaisī dākhavilī ḍoḷāṁ bābā dākhavilī ḍoḷāṁ",
-    "english": "{5:O Baba, }{2:how }{1:the design }{0:of the cosmos }{3:was revealed }{4:to the eyes, }{6:revealed }{7:to the eyes!}",
+    "english": "{2:How }{4:our eyes }{3:were shown }{1:the making }{0:of the universe, }{5:Bābā, }{6:shown }{7:to our eyes!}",
     "words": [
       {
         "roman": "Brahmāṇḍīcī",
-        "gloss": "of the universe; of the cosmos",
+        "gloss": "of the universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "racanā",
-        "gloss": "creation; structural design",
+        "gloss": "creation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "how wondrously",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dākhavilī",
-        "gloss": "revealed; showed",
+        "gloss": "revealed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1018,13 +1018,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dākhavilī",
-        "gloss": "revealed; showed",
+        "gloss": "revealed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1079,11 +1079,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā mhaṇe mājhā svāmī kṛpāḷū bhoḷā",
-    "english": "{0:Tukā }{1:says, }{2:\"My }{3:Master }{4:is compassionate }{5:and guileless.\"}",
+    "english": "{0:Tukā }{1:says: }{2:my }{3:Master }{4:is kind }{5:and guileless.}",
     "words": [
       {
         "roman": "Tukā",
-        "gloss": "Marathi poet-saint; signature-name of Tukārām",
+        "gloss": "seventeenth-century Marathi poet-saint; signature; Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1101,19 +1101,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "master; Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpāḷū",
-        "gloss": "compassionate; merciful",
+        "gloss": "compassionate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhoḷā",
-        "gloss": "innocent; guileless; simple-hearted",
+        "gloss": "innocent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1162,17 +1162,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lopale jñāna jagī hita neṇatī koṇī",
-    "english": "{1:Wisdom }{0:vanished }{2:in the world; }{5:no one }{4:knew }{3:their true welfare.}",
+    "english": "{1:Wisdom }{0:had vanished }{2:from the world, }{5:and no one }{4:knew }{3:their own good.}",
     "words": [
       {
         "roman": "Lopale",
-        "gloss": "vanished; disappeared",
+        "gloss": "vanished",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñāna",
-        "gloss": "spiritual wisdom; knowledge",
+        "gloss": "spiritual wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1184,13 +1184,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hita",
-        "gloss": "spiritual welfare; true good",
+        "gloss": "true good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "neṇatī",
-        "gloss": "do not know; are ignorant of",
+        "gloss": "do not know",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1239,17 +1239,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Avatāra Pāṇḍuraṅga nāva ṭhevile jñānī",
-    "english": "{1:Lord Pāṇḍuraṅga }{0:descended as an incarnation; }{3:he was given }{2:the name }{4:Jñānī.}",
+    "english": "{1:Pāṇḍuraṅga }{0:came down to earth }{3:and was given }{2:the name }{4:Jñānī, the wise.}",
     "words": [
       {
         "roman": "Avatāra",
-        "gloss": "incarnation; descent",
+        "gloss": "incarnation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Pāṇḍuraṅga",
-        "gloss": "the pale/white-hued one; Viṭṭhala of Paṇḍharpur",
+        "gloss": "the pale-hued one; Lord of Paṇḍharpur; Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1261,13 +1261,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhevile",
-        "gloss": "placed; bestowed; was called",
+        "gloss": "placed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñānī",
-        "gloss": "the wise one; saint Jñāneśvara",
+        "gloss": "the wise one; saint of Āḷandī; Jñāneśvara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1292,7 +1292,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī Jñānarājā",
-    "english": "{0:An offering of light }{1:to Jñānarāja,}",
+    "english": "{0:I wave the lamp }{1:to Jñānarāja,}",
     "words": [
       {
         "roman": "Āratī",
@@ -1302,7 +1302,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jñānarājā",
-        "gloss": "to the King of Knowledge; saint Jñāneśvara",
+        "gloss": "king of knowledge; saint and poet; Jñāneśvara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1351,35 +1351,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahā kaivalya tejā sevitī sādhu santa",
-    "english": "{4:ascetics }{5:and saints }{3:worship }{0:the supreme }{2:radiance }{1:of absolute liberation;}",
+    "english": "{2:blazing light }{0:of the great }{1:liberation; }{4:holy men }{5:and saints }{3:serve you.}",
     "words": [
       {
         "roman": "Mahā",
-        "gloss": "supreme; great",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaivalya",
-        "gloss": "absolute liberation; unconditioned release",
+        "gloss": "absolute liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tejā",
-        "gloss": "unto the radiant splendor",
+        "gloss": "O blazing light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevitī",
-        "gloss": "serve; attend upon; worship",
+        "gloss": "serve",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "renunciates; seekers",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1416,17 +1416,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Manu vedhalā mājhā",
-    "english": "{2:my }{0:heart }{1:has been pierced.}",
+    "english": "{2:My }{0:heart }{1:is pierced through.}",
     "words": [
       {
         "roman": "Manu",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vedhalā",
-        "gloss": "has been captivated; pierced; seized",
+        "gloss": "pierced, captivated",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1481,7 +1481,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kanakāce tāṭa karī ubhyā gopikā nārī",
-    "english": "{0:With golden }{1:platters }{2:in hand, }{4:the cowherd }{5:women }{3:stand;}",
+    "english": "{0:Golden }{1:trays }{2:in hand, }{4:the cowherd }{5:women }{3:stand waiting.}",
     "words": [
       {
         "roman": "Kanakāce",
@@ -1491,13 +1491,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāṭa",
-        "gloss": "platter; worship tray",
+        "gloss": "plate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "in hands",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1509,7 +1509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gopikā",
-        "gloss": "cowherd maidens",
+        "gloss": "cowherd women",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1558,35 +1558,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nārada Tumbara ho sāmagāyana karī",
-    "english": "{0:Nārada }{1:and Tumburu }{2:indeed }{4:sing }{3:the chants of the Sāmaveda.}",
+    "english": "{0:Nārada }{1:and Tumburu, }{2:ah, }{4:are singing }{3:the Sāma chants.}",
     "words": [
       {
         "roman": "Nārada",
-        "gloss": "sage and divine minstrel",
+        "gloss": "sage and singer of the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tumbara",
-        "gloss": "celestial musician; Tumburu",
+        "gloss": "singer of the heavens; Tumburu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "indeed; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāmagāyana",
-        "gloss": "chanting of the Samaveda",
+        "gloss": "singing of the Sāma Veda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "perform; sing",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1617,23 +1617,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pragaṭa guhya bōlē",
-    "english": "{0:He openly }{2:revealed }{1:the secret,}",
+    "english": "{0:Openly }{2:he spoke }{1:the secret,}",
     "words": [
       {
         "roman": "Pragaṭa",
-        "gloss": "openly; manifestly",
+        "gloss": "openly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guhya",
-        "gloss": "the secret truth; hidden mystery",
+        "gloss": "the secret truth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bōlē",
-        "gloss": "spoke; revealed",
+        "gloss": "spoke",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1664,23 +1664,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Viśva brahmaci kēlē",
-    "english": "{2:and revealed }{0:the universe }{1:to be the absolute reality itself.}",
+    "english": "{2:and made }{0:the whole world }{1:the Absolute itself.}",
     "words": [
       {
         "roman": "Viśva",
-        "gloss": "the universe; the world",
+        "gloss": "the universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmaci",
-        "gloss": "the absolute reality itself",
+        "gloss": "the Absolute itself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kēlē",
-        "gloss": "made; revealed as",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1705,17 +1705,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma Janārdanī",
-    "english": "{0:Rama }{1:Janardani}",
+    "english": "{0:Rāma, }{1:Janārdana’s disciple,}",
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "Rāma Janārdanī, the poet signing this hymn",
+        "gloss": "delightful one; poet who signs this hymn; Rāmā Janārdana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Janārdanī",
-        "gloss": "of Janardan; disciple of Janardan",
+        "gloss": "of Janārdana, his Guru",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1746,7 +1746,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāyī mastaka ṭhēvilē",
-    "english": "{2:laid }{1:his head }{0:at the feet.}",
+    "english": "{2:has laid }{1:his head }{0:at your feet.}",
     "words": [
       {
         "roman": "Pāyī",
@@ -1756,13 +1756,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mastaka",
-        "gloss": "head; forehead",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhēvilē",
-        "gloss": "placed; laid down",
+        "gloss": "placed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1793,23 +1793,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahā kaivalya tējā",
-    "english": "{0:Unto the supreme }{2:radiance }{1:of absolute liberation,}",
+    "english": "{2:Blazing light }{0:of the great }{1:liberation,}",
     "words": [
       {
         "roman": "Mahā",
-        "gloss": "supreme; great",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaivalya",
-        "gloss": "absolute liberation; unconditioned release",
+        "gloss": "absolute liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tējā",
-        "gloss": "unto the radiant splendor",
+        "gloss": "O blazing light",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1840,17 +1840,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sēvitī sādhu santa",
-    "english": "{1:holy seekers }{2:and saints }{0:offer service.}",
+    "english": "{1:holy men }{2:and saints }{0:serve you.}",
     "words": [
       {
         "roman": "Sēvitī",
-        "gloss": "serve; attend upon; worship",
+        "gloss": "serve",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "renunciates; seekers",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1881,7 +1881,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī Tukārāmā",
-    "english": "{0:An offering of light }{1:unto Tukārām,}",
+    "english": "{0:I wave the lamp }{1:to Tukārām,}",
     "words": [
       {
         "roman": "Āratī",
@@ -1891,7 +1891,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Tukārāmā",
-        "gloss": "unto Saint Tukārām",
+        "gloss": "O Tukārām; poet-saint of Dehu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1922,23 +1922,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Svāmī sadguru dhāmā",
-    "english": "{0:O Master, }{2:abode }{1:of the true spiritual teacher,}",
+    "english": "{0:Master, }{2:home }{1:of the true Guru,}",
     "words": [
       {
         "roman": "Svāmī",
-        "gloss": "Master; Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadguru",
-        "gloss": "true spiritual teacher",
+        "gloss": "the true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāmā",
-        "gloss": "abode; dwelling place",
+        "gloss": "abode",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1963,17 +1963,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saccidānanda mūrtī",
-    "english": "{1:embodiment }{0:of existence-consciousness-bliss,}",
+    "english": "{1:very form }{0:of being, consciousness and joy,}",
     "words": [
       {
         "roman": "Saccidānanda",
-        "gloss": "existence-consciousness-bliss",
+        "gloss": "being, consciousness and joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūrtī",
-        "gloss": "embodiment; form",
+        "gloss": "embodiment",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2004,7 +2004,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāya dākhavī āmhā",
-    "english": "{1:reveal }{0:Your feet }{2:to us.}",
+    "english": "{1:show }{2:us }{0:your feet.}",
     "words": [
       {
         "roman": "Pāya",
@@ -2014,7 +2014,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dākhavī",
-        "gloss": "show; reveal",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2045,11 +2045,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāghavē sāgarāta",
-    "english": "{0:By Raghava }{1:in the ocean,}",
+    "english": "{0:As Rāghava, }{1:on the open sea,}",
     "words": [
       {
         "roman": "Rāghavē",
-        "gloss": "by Raghu’s descendant; Rāma",
+        "gloss": "by Raghu’s descendant; bridge-builder to Laṅkā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2080,17 +2080,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāṣāṇa tārilē",
-    "english": "{0:stones }{1:were caused to float,}",
+    "english": "{1:made }{0:stones }{1:float,}",
     "words": [
       {
         "roman": "Pāṣāṇa",
-        "gloss": "stones; rocks",
+        "gloss": "stones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tārilē",
-        "gloss": "caused to float; saved",
+        "gloss": "made to float",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2115,17 +2115,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Taisē Tukōbācē",
-    "english": "{0:in just that way, }{1:Tukoba's}",
+    "english": "{0:so }{1:Tukobā’s}",
     "words": [
       {
         "roman": "Taisē",
-        "gloss": "in just that way; so too",
+        "gloss": "in just that way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tukōbācē",
-        "gloss": "of Tukoba",
+        "gloss": "of Tukobā; affectionate name; Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2150,17 +2150,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Abhaṅga rakṣilē",
-    "english": "{0:devotional hymns }{1:were protected.}",
+    "english": "{0:songs }{1:were kept from harm.}",
     "words": [
       {
         "roman": "Abhaṅga",
-        "gloss": "devotional hymns",
+        "gloss": "unbroken; Marathi devotional songs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakṣilē",
-        "gloss": "protected; preserved unblemished",
+        "gloss": "were protected",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2185,17 +2185,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukitā tulanēsī",
-    "english": "{0:When weighed }{1:in comparison,}",
+    "english": "{0:When they weighed him }{1:in the balance,}",
     "words": [
       {
         "roman": "Tukitā",
-        "gloss": "when weighed; upon balancing",
+        "gloss": "when weighing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulanēsī",
-        "gloss": "in comparison; on the scale",
+        "gloss": "in the balance",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2226,23 +2226,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Brahma Tukāsī ālē",
-    "english": "{0:Absolute reality }{2:proved equal }{1:to Tukā.}",
+    "english": "{0:the Absolute }{2:came out equal }{1:to Tukā.}",
     "words": [
       {
         "roman": "Brahma",
-        "gloss": "the absolute reality",
+        "gloss": "the Absolute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tukāsī",
-        "gloss": "to Tukārām; equal to Tukā",
+        "gloss": "to Tukā; Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ālē",
-        "gloss": "came; measured equal to",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2267,17 +2267,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mhaṇōni Rāmēśvarī",
-    "english": "{0:Therefore, }{1:Rameshwar}",
+    "english": "{0:And so }{1:Rāmeśvara}",
     "words": [
       {
         "roman": "Mhaṇōni",
-        "gloss": "therefore; seeing this",
+        "gloss": "therefore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmēśvarī",
-        "gloss": "Rameshwar; Rameshwar Bhatt",
+        "gloss": "by Rāmeśvara Bhaṭṭ; critic who became Tukārām’s disciple",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2308,23 +2308,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Caraṇī mastaka ṭhēvilē",
-    "english": "{2:has placed }{1:his head }{0:at the holy feet.}",
+    "english": "{2:has laid }{1:his head }{0:at his feet.}",
     "words": [
       {
         "roman": "Caraṇī",
-        "gloss": "at the holy feet",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mastaka",
-        "gloss": "head; forehead",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhēvilē",
-        "gloss": "placed; laid down",
+        "gloss": "placed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2379,23 +2379,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya Sāīnātha ātā pahuḍāvē mandirī hō",
-    "english": "{0:Hail, }{1:hail, }{2:O Lord Sai, }{3:now }{4:please rest }{5:in the temple, }{6:O!}",
+    "english": "{0:Hail, }{1:hail }{2:Sāīnātha! }{3:Now }{4,6:come and rest }{5:in your temple.}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīnātha",
-        "gloss": "O Lord and spiritual master; Sāī Bābā",
+        "gloss": "Lord Sāī; revered master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2407,13 +2407,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pahuḍāvē",
-        "gloss": "please recline; please rest to sleep",
+        "gloss": "please lie down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mandirī",
-        "gloss": "in the temple; in the bedchamber",
+        "gloss": "in the temple",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2474,23 +2474,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āḷavitō saprēmē tujalā āratī ghēuna karī hō",
-    "english": "{0:I implore }{2:You }{1:with deep love, }{4:holding }{3:the offering-lamp }{5:in hand, }{6:O!}",
+    "english": "{0:I sing to coax }{2:you, }{1:full of love, }{3:the lamp of worship }{4,6:held }{5:in my hands.}",
     "words": [
       {
         "roman": "Āḷavitō",
-        "gloss": "I sing plaintively; I implore",
+        "gloss": "I sing to coax",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saprēmē",
-        "gloss": "with deep love; lovingly",
+        "gloss": "with deep love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujalā",
-        "gloss": "unto You",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2502,13 +2502,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghēuna",
-        "gloss": "having taken; holding",
+        "gloss": "having taken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "in hands",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2581,23 +2581,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rañjavisī tū madhura bōlunī māya jaśī nija mulā hō",
-    "english": "{1:You }{0:comfort }{3:by speaking }{2:sweetly, }{5:just as }{4:a mother }{6:her own }{7:child, }{8:O!}",
+    "english": "{1:You }{0:cheer us }{3:with your }{2:sweet }{3:talk, }{5:as }{4:a mother }{6:does her own }{7,8:child.}",
     "words": [
       {
         "roman": "Rañjavisī",
-        "gloss": "You comfort; You delight; You soothe",
+        "gloss": "you comfort",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhura",
-        "gloss": "sweetly; sweet words",
+        "gloss": "sweetly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2694,47 +2694,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhōgisī vyādhī tūca haruniyā nija sēvaka duḥkhālā hō",
-    "english": "{2:You Yourself }{0:suffer }{1:illness, }{3:having taken away }{6:the distress }{4:of Your own }{5:servants, }{7:O!}",
+    "english": "{2:You yourself }{0:suffer }{1:the sickness, }{3:taking away }{4:your own }{5:servants’ }{6,7:pain.}",
     "words": [
       {
         "roman": "Bhōgisī",
-        "gloss": "You undergo; You suffer; You bear",
+        "gloss": "you undergo",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vyādhī",
-        "gloss": "illness; disease; bodily pain",
+        "gloss": "illness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tūca",
-        "gloss": "You Yourself",
+        "gloss": "you yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haruniyā",
-        "gloss": "having taken away; having absorbed",
+        "gloss": "taking away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nija",
-        "gloss": "Your own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sēvaka",
-        "gloss": "servants; devotees",
+        "gloss": "servants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkhālā",
-        "gloss": "the suffering; the distress",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2795,41 +2795,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhāvunī bhaktavyasana harīsī darśana dēśī tyālā hō",
-    "english": "{0:Running swiftly, }{2:you take away }{1:the distress of devotees }{4:and grant }{3:vision }{5:to him, }{6:O!}",
+    "english": "{0:You come running, }{2:you lift }{1:your devotee’s trouble }{3:and let }{5,6:him }{4:see you.}",
     "words": [
       {
         "roman": "Dhāvunī",
-        "gloss": "having run; running swiftly",
+        "gloss": "having run",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktavyasana",
-        "gloss": "distress or affliction of devotees",
+        "gloss": "the devotee’s trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harīsī",
-        "gloss": "you dispel; you take away",
+        "gloss": "you dispel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "sacred sight; vision of oneself",
+        "gloss": "sight of you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēśī",
-        "gloss": "you grant; you give",
+        "gloss": "you give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tyālā",
-        "gloss": "to him; to the devotee",
+        "gloss": "to him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2896,29 +2896,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jhālē astatīla kaṣṭa atiśaya tumacē yā dēhālā hō",
-    "english": "{5:This }{4,6:body of yours }{0,1:must have endured }{3:immense }{2:toil, }{7:O!}",
+    "english": "{0,1:How very }{3:great }{2:the strain }{0:must have been }{5:on this }{6,7:body }{4:of yours!}",
     "words": [
       {
         "roman": "Jhālē",
-        "gloss": "occurred; happened",
+        "gloss": "has been",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "astatīla",
-        "gloss": "must have been; would be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṣṭa",
-        "gloss": "fatigue; exertion; toil",
+        "gloss": "strain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "atiśaya",
-        "gloss": "immense; extreme",
+        "gloss": "immense",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2997,17 +2997,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṣamāśayana sundara hī śōbhā sumanaseja tyāvari hō",
-    "english": "{0:The bed of forbearance }{2:is this }{1:beautiful }{3:splendor, }{4:with a couch of flowers }{5:upon it, }{6:O!}",
+    "english": "{0:Forbearance is your couch, }{2:and how }{1:beautiful }{3:it looks }{4:with a bed of flowers }{5,6:spread over it!}",
     "words": [
       {
         "roman": "Kṣamāśayana",
-        "gloss": "bed of forgiveness and patience",
+        "gloss": "couch of forbearance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; lovely",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3019,19 +3019,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śōbhā",
-        "gloss": "splendor; adornment; beauty",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumanaseja",
-        "gloss": "flower-bed; couch of blossoms",
+        "gloss": "bed of flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tyāvari",
-        "gloss": "upon it; upon that",
+        "gloss": "upon it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3086,35 +3086,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghyāvī thōḍī bhaktajanāñcī pūjanādi cākarī hō",
-    "english": "{0:Please accept }{1:a little of }{2:the devotees' }{4:service }{3:of worship and rites, }{5:O!}",
+    "english": "{0,5:Please accept }{1:a little }{4:service }{2:from your devotees, }{3:their worship and the rest.}",
     "words": [
       {
         "roman": "Ghyāvī",
-        "gloss": "please accept; should receive",
+        "gloss": "please accept",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thōḍī",
-        "gloss": "a little; some small",
+        "gloss": "a little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktajanāñcī",
-        "gloss": "of the devotee-folk; of devotees",
+        "gloss": "of the devotee-folk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjanādi",
-        "gloss": "worship and related rites",
+        "gloss": "worship and the rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākarī",
-        "gloss": "humble service; attendance",
+        "gloss": "humble service",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3169,35 +3169,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ōvāḷitō pañcaprāṇa jyōtī sumatī karī hō",
-    "english": "{0:I wave as an offering }{2:the flames }{1:of the five vital breaths, }{3:with pure understanding }{4:in hand, }{5:O!}",
+    "english": "{0:I wave before you }{2:the flames }{1:of my five breaths, }{3:a right mind }{4,5:in my hands.}",
     "words": [
       {
         "roman": "Ōvāḷitō",
-        "gloss": "I wave as an offering; I perform aarti with",
+        "gloss": "I wave as an offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pañcaprāṇa",
-        "gloss": "five vital breaths",
+        "gloss": "the five breaths",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyōtī",
-        "gloss": "flames; lamp-lights",
+        "gloss": "flames",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumatī",
-        "gloss": "pure intellect; wise understanding",
+        "gloss": "right mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "in hand",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3211,7 +3211,7 @@ window.SONG_LINES = {
     "grammarNote": "karī is locative of kara ('in the hand'). pañcaprāṇa functions adjectivally/appositionally to jyōtī."
   },
   "line-045": {
-    "source": "सेवा किंकर भक्त प्रीती अंतर परिमळ वारी हो",
+    "source": "सेवा किंकर भक्त प्रीती अत्तर परिमळ वारी हो",
     "sourceLanguage": "mr",
     "sourceWords": [
       {
@@ -3239,7 +3239,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "अंतर",
+        "text": "अत्तर",
         "wordIndices": [
           4
         ]
@@ -3263,18 +3263,18 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Sēvā kiṅkara bhakta prītī antara parimaḷa vārī hō",
-    "english": "{0:In service, }{1,2:the devotee-servant }{6:wafts }{4:the inner }{5:fragrance }{3:of love, }{7:O!}",
+    "roman": "Sēvā kiṅkara bhakta prītī attara parimaḷa vārī hō",
+    "english": "{1:Your servant, }{2:your devotee, }{0:serves you: }{3:love }{4:is his attar }{5:and his fragrant }{6,7:water.}",
     "words": [
       {
         "roman": "Sēvā",
-        "gloss": "service; attendance",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiṅkara",
-        "gloss": "servant; attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3286,25 +3286,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītī",
-        "gloss": "devotional love; deep affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "antara",
-        "gloss": "inner heart; interior",
+        "roman": "attara",
+        "gloss": "attar, perfume oil",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parimaḷa",
-        "gloss": "fragrance; sweet scent",
+        "gloss": "fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vārī",
-        "gloss": "wafts; waves away; spreads",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3365,41 +3365,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sōḍuni jāyā duḥkha vāṭatē Bābāñcyā caraṇāñśī hō",
-    "english": "{2,3:It pains me }{0,1:to leave }{4:Bābā’s }{5:feet, }{6:O!}",
+    "english": "{2,3:It hurts }{0,1:to leave }{4:Bābā’s }{5,6:feet.}",
     "words": [
       {
         "roman": "Sōḍuni",
-        "gloss": "leaving; parting from",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyā",
-        "gloss": "to go; to depart",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṭatē",
-        "gloss": "is felt; seems painful",
+        "gloss": "is felt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bābāñcyā",
-        "gloss": "of Baba",
+        "gloss": "of Bābā; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇāñśī",
-        "gloss": "at the feet; from the feet",
+        "gloss": "from the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3460,41 +3460,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sōḍuni jāyā duḥkha vāṭatē Sāīñcyā caraṇāñśī hō",
-    "english": "{2,3:It pains me }{0,1:to leave }{4:Sāī’s }{5:feet, }{6:O!}",
+    "english": "{2,3:It hurts }{0,1:to leave }{4:Sāī’s }{5,6:feet.}",
     "words": [
       {
         "roman": "Sōḍuni",
-        "gloss": "leaving; parting from",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyā",
-        "gloss": "to go; to depart",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṭatē",
-        "gloss": "is felt; seems painful",
+        "gloss": "is felt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīñcyā",
-        "gloss": "of the revered spiritual master; Sāī Bābā",
+        "gloss": "of Sāī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇāñśī",
-        "gloss": "at the feet; from the feet",
+        "gloss": "from the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3549,11 +3549,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ājñestava hā āśiraprasāda gheuna nijasadanāśī ho",
-    "english": "{0:By your command, }{3:taking }{1:this }{2:gift of blessing }{4:towards one's own home, }{5:O,}",
+    "english": "{0:At your word }{3:we take }{1:this }{2:blessing }{4,5:to our homes.}",
     "words": [
       {
         "roman": "ājñestava",
-        "gloss": "for the sake of your command; by your order",
+        "gloss": "by your order",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3565,19 +3565,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśiraprasāda",
-        "gloss": "blessing-gift; consecrated favor",
+        "gloss": "gift of blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gheuna",
-        "gloss": "having taken; receiving",
+        "gloss": "having taken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nijasadanāśī",
-        "gloss": "to one's own home; towards one's house",
+        "gloss": "to our own home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3644,11 +3644,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāto ātā yeu punarapī tava caraṇāṁce pāśī ho",
-    "english": "{0:I go }{1:now; }{2:we shall return }{3:once again }{6:to the presence of }{4:your }{5:feet, }{7:O!}",
+    "english": "{0:I go }{1:now; }{2:we will come }{3:back again, }{6,7:close to }{4:your }{5:feet.}",
     "words": [
       {
         "roman": "jāto",
-        "gloss": "I go; we depart",
+        "gloss": "I go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3660,13 +3660,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yeu",
-        "gloss": "we shall come; let us return",
+        "gloss": "we will come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "punarapī",
-        "gloss": "once again; again",
+        "gloss": "once again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3684,7 +3684,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāśī",
-        "gloss": "near; to the presence of",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3745,11 +3745,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāto ātā yeu punarapī tvaccaraṇāṁce pāśī ho",
-    "english": "{0:I go }{1:now; }{2:we shall return }{3:once again }{5:to the presence }{4:of your feet, }{6:O!}",
+    "english": "{0:I go }{1:now; }{2:we will come }{3:back again, }{5,6:close to }{4:your feet.}",
     "words": [
       {
         "roman": "jāto",
-        "gloss": "I go; we depart",
+        "gloss": "I go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3761,13 +3761,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yeu",
-        "gloss": "we shall come; let us return",
+        "gloss": "we will come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "punarapī",
-        "gloss": "once again; again",
+        "gloss": "once again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3779,7 +3779,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāśī",
-        "gloss": "near; to the presence of",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3840,11 +3840,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṭhavū tujalā sāī māule nijahita sādhāyāsī ho",
-    "english": "{0:We shall awaken }{1:you, }{3:Mother }{2:Sai, }{5:to attain }{4:our own true welfare, }{6:O!}",
+    "english": "{0:We will wake }{1:you, }{3:Mother }{2:Sāī, }{5,6:to win }{4:our own true good.}",
     "words": [
       {
         "roman": "uṭhavū",
-        "gloss": "we shall awaken",
+        "gloss": "we will awaken",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3856,25 +3856,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māule",
-        "gloss": "O mother; motherly one",
+        "gloss": "O mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nijahita",
-        "gloss": "our own true spiritual welfare",
+        "gloss": "our own true good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhāyāsī",
-        "gloss": "in order to accomplish; to attain",
+        "gloss": "in order to accomplish",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3935,17 +3935,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āḷavito sapreme tujalā āratī gheūna karī ho",
-    "english": "{0:I invoke }{2:you }{1:lovingly, }{4:holding }{3:the offering-lamp }{5:in hand, }{6:O!}",
+    "english": "{0:I sing to coax }{2:you, }{1:full of love, }{3:the lamp of worship }{4,6:held }{5:in my hands.}",
     "words": [
       {
         "roman": "āḷavito",
-        "gloss": "I entreat; I invoke songfully",
+        "gloss": "I sing to coax",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sapreme",
-        "gloss": "with love; lovingly",
+        "gloss": "with love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3963,13 +3963,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gheūna",
-        "gloss": "having taken; holding",
+        "gloss": "having taken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "in hand",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4042,7 +4042,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātā svāmī sukhe nidrā karā avadhūtā bābā karā sāīnāthā",
-    "english": "{0:Now, }{1:O Master, }{3,4:sleep }{2:peacefully, }{5:O Avadhuta, }{6:O Baba, }{7:sleep, }{8:O Lord Sai!}",
+    "english": "{0:Now, }{1:Master, }{3,4:sleep }{2:in peace, }{5:Avadhūta; }{6:Bābā, }{7:sleep, }{8:Lord Sāī.}",
     "words": [
       {
         "roman": "ātā",
@@ -4052,49 +4052,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "O Master; O Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhe",
-        "gloss": "in comfort; peacefully; blissfully",
+        "gloss": "in peace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nidrā",
-        "gloss": "sleep; slumber",
+        "gloss": "sleep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karā",
-        "gloss": "please do; enter into",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avadhūtā",
-        "gloss": "O unconditioned ascetic Master",
+        "gloss": "O ascetic who has shaken off the world; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karā",
-        "gloss": "please do; enter into",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O Lord and spiritual master; Sāī Bābā",
+        "gloss": "Lord Sāī; revered master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4143,11 +4143,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cinmaya he sukhadhāma jāunī pahuḍā ekāṁtā",
-    "english": "{3:Entering }{1:this }{2:abode of bliss }{0:formed of pure consciousness, }{4:recline }{5:in solitude.}",
+    "english": "{3:Go into }{1:this }{2:home of joy }{0:made of pure awareness, }{4:and lie down }{5:alone.}",
     "words": [
       {
         "roman": "cinmaya",
-        "gloss": "formed of pure consciousness",
+        "gloss": "made of pure awareness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4165,19 +4165,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāunī",
-        "gloss": "having gone; entering",
+        "gloss": "having gone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahuḍā",
-        "gloss": "recline; lie down to rest",
+        "gloss": "recline",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ekāṁtā",
-        "gloss": "in solitary seclusion; in solitude",
+        "gloss": "in solitude",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4238,29 +4238,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vairāgyācā kuṁcā gheuni cauka jhāḍīlā bābā cauka jhāḍīlā",
-    "english": "{1:The broom }{0:of dispassion }{2:was taken up; }{3:the courtyard }{4:was swept clean, }{5:O Bābā, }{6:the courtyard }{7:was swept clean.}",
+    "english": "{1:The broom }{0:of dispassion }{2:was taken up }{3:and the courtyard }{4:swept, }{5:Bābā, }{6:the courtyard }{7:swept,}",
     "words": [
       {
         "roman": "vairāgyācā",
-        "gloss": "of dispassion; of detachment",
+        "gloss": "of dispassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṁcā",
-        "gloss": "brush; broom; whisk",
+        "gloss": "broom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gheuni",
-        "gloss": "taking; taking up",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cauka",
-        "gloss": "courtyard; square quadrangle",
+        "gloss": "courtyard",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4272,13 +4272,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cauka",
-        "gloss": "courtyard; square quadrangle",
+        "gloss": "courtyard",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4321,11 +4321,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tayāvarī supremācā śiḍakāvā didhalā",
-    "english": "{1:Pure love }{3:was }{2:sprinkled }{0:upon it.}",
+    "english": "{0:and over it }{1:pure love }{3:was }{2:sprinkled.}",
     "words": [
       {
         "roman": "tayāvarī",
-        "gloss": "upon that; over it",
+        "gloss": "upon that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4337,13 +4337,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiḍakāvā",
-        "gloss": "sprinkling of water; mist",
+        "gloss": "sprinkling of water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "didhalā",
-        "gloss": "bestowed; sprayed; gave",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4404,29 +4404,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāyaghaḍyā ghātalyā suṁdara navavidhā bhaktī bābā navavidhā bhaktī",
-    "english": "{2:Beautiful }{0:carpets }{3:of ninefold }{4:devotion }{1:were spread, }{5:O Baba, }{6:of ninefold }{7:devotion.}",
+    "english": "{2:Beautiful }{0:carpets }{1:were laid }{3:of the nine kinds }{4:of devotion, }{5:Bābā, }{6:the nine kinds }{7:of devotion.}",
     "words": [
       {
         "roman": "pāyaghaḍyā",
-        "gloss": "runner-cloths; foot-carpets",
+        "gloss": "runner-cloths",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghātalyā",
-        "gloss": "laid down; spread",
+        "gloss": "laid down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suṁdara",
-        "gloss": "beautiful; fine",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navavidhā",
-        "gloss": "ninefold",
+        "gloss": "of nine kinds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4438,13 +4438,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navavidhā",
-        "gloss": "ninefold",
+        "gloss": "of nine kinds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4493,35 +4493,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jñānācyā samayā lāvunī ujaḷalyā jyotī",
-    "english": "{1:The pedestal-lamps }{0:of knowledge }{2:were set up; }{4:the flames }{3:were lit.}",
+    "english": "{1:The tall lamps }{0:of knowledge }{2:were lit, }{4:and their flames }{3:shone out.}",
     "words": [
       {
         "roman": "jñānācyā",
-        "gloss": "of spiritual knowledge; of wisdom",
+        "gloss": "of spiritual knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samayā",
-        "gloss": "brass pedestal-lamps",
+        "gloss": "tall standing lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāvunī",
-        "gloss": "having lit; setting up",
+        "gloss": "having lit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujaḷalyā",
-        "gloss": "illumined; shone bright; lit up",
+        "gloss": "shone out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyotī",
-        "gloss": "flames; lights",
+        "gloss": "flames",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4570,17 +4570,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāvārthācā maṁcaka hṛdayākāśī ṭāṁgilā hṛdayākāśī ṭāṁgilā",
-    "english": "{1:The bedstead }{0:of deep faith }{3:was suspended }{2:in the sky of the heart, }{5:suspended }{4:in the sky of the heart.}",
+    "english": "{1:The bed }{0:of heartfelt faith }{3:was hung }{2:in the sky of the heart, }{5:hung }{4:in the sky of the heart.}",
     "words": [
       {
         "roman": "bhāvārthācā",
-        "gloss": "of heartfelt faith and true meaning",
+        "gloss": "of heartfelt faith",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṁcaka",
-        "gloss": "bedstead; swing-cot",
+        "gloss": "bed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4592,7 +4592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭāṁgilā",
-        "gloss": "suspended; hung",
+        "gloss": "suspended",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4604,7 +4604,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭāṁgilā",
-        "gloss": "suspended; hung",
+        "gloss": "suspended",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4647,7 +4647,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manāce sumane karunī kele śejelā",
-    "english": "{1:Flowers }{2:were fashioned }{0:from the mind, }{3:and preparations made }{4:for the bed.}",
+    "english": "{0:The mind’s }{1:flowers }{2:were gathered }{3:and made ready }{4:for the bed.}",
     "words": [
       {
         "roman": "manāce",
@@ -4657,7 +4657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumane",
-        "gloss": "flowers; pure thoughts",
+        "gloss": "flowers, also good thoughts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4669,13 +4669,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kele",
-        "gloss": "prepared; made ready",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śejelā",
-        "gloss": "for the bedtime bed; for the couch",
+        "gloss": "to the bed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4736,53 +4736,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvaitāce kapāṭa lāvuna ekatra kele bābā ekatra kele",
-    "english": "{1:The doors }{0:of duality }{2:were shut }{3,4:and brought together, }{5:O Bābā, }{7:brought }{6:together.}",
+    "english": "{1:The doors }{0:of twoness }{2:were shut }{3,4:and made one, }{5:Bābā, }{6,7:made one.}",
     "words": [
       {
         "roman": "dvaitāce",
-        "gloss": "of duality; of division",
+        "gloss": "of twoness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapāṭa",
-        "gloss": "door-panels; shutters",
+        "gloss": "doors",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāvuna",
-        "gloss": "having closed; shutting",
+        "gloss": "having closed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ekatra",
-        "gloss": "together; as one",
+        "gloss": "into one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kele",
-        "gloss": "brought together; joined",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ekatra",
-        "gloss": "together; as one",
+        "gloss": "into one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kele",
-        "gloss": "brought together; joined",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4825,11 +4825,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durbuddhīcyā gāṭhī soḍunī paḍade soḍīle",
-    "english": "{1:The knots }{0:of flawed intellect }{2:were untied; }{3:the curtains }{4:were let down.}",
+    "english": "{1:The knots }{0:of crooked thinking }{2:were let loose }{3:and the curtains }{4:let down.}",
     "words": [
       {
         "roman": "durbuddhīcyā",
-        "gloss": "of flawed understanding; of perverse intellect",
+        "gloss": "of crooked thinking",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4841,19 +4841,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "soḍunī",
-        "gloss": "having untied; untying",
+        "gloss": "loosening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paḍade",
-        "gloss": "curtains; drapes",
+        "gloss": "curtains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soḍīle",
-        "gloss": "let down; loosened; unfurled",
+        "gloss": "let down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4914,53 +4914,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āśā tṛṣṇā kalpanecā soḍuni galabalā bābā sāṁḍuni galabalā",
-    "english": "{3:Leaving behind }{4:the clamor }{0:of desire, }{1:craving, }{2:and mental fancy, }{5:O Bābā, }{6:casting away }{7:the clamor.}",
+    "english": "{3:Leaving }{4:the uproar }{0:of hope, }{1:thirst }{2:and imagining, }{5:Bābā, }{6:leaving behind }{7:the uproar,}",
     "words": [
       {
         "roman": "āśā",
-        "gloss": "expectation; desire; worldly hope",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tṛṣṇā",
-        "gloss": "thirst; craving",
+        "gloss": "thirst",
         "concept_key": "trsna",
         "preserve_in_english": false
       },
       {
         "roman": "kalpanecā",
-        "gloss": "of mental fancy; of conceptual agitation",
+        "gloss": "of imagining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soḍuni",
-        "gloss": "leaving behind; abandoning",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galabalā",
-        "gloss": "clamor; noisy tumult",
+        "gloss": "uproar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāṁḍuni",
-        "gloss": "casting away; dropping",
+        "gloss": "casting away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galabalā",
-        "gloss": "clamor; noisy tumult",
+        "gloss": "uproar",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5009,41 +5009,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayā kṣamā śāṁtī dāsī ubhyā sevelā",
-    "english": "{0:Compassion, }{1:forgiveness, }{2:and peace }{3,4:stand as handmaidens }{5:for service.}",
+    "english": "{0:compassion, }{1:forgiveness }{2:and peace }{4:stand by }{3:as maids }{5:to serve you.}",
     "words": [
       {
         "roman": "dayā",
-        "gloss": "compassion; mercy",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣamā",
-        "gloss": "forgiveness; forbearance",
+        "gloss": "forgiveness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāṁtī",
-        "gloss": "peace; tranquility",
+        "gloss": "peace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsī",
-        "gloss": "maidservants; handmaidens",
+        "gloss": "maids",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubhyā",
-        "gloss": "standing attentive; present",
+        "gloss": "standing attentive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevelā",
-        "gloss": "for service; to attend",
+        "gloss": "for service",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5104,53 +5104,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "alakṣa unmanī gheunī nājūka duśśālā bābā nājūka duśśālā",
-    "english": "{2:Taking }{0:the imperceptible }{1:state beyond thought }{3:as a delicate }{4:shawl, }{5:O Baba, }{6:a delicate }{7:shawl.}",
+    "english": "{0:The unseen }{1:state beyond mind }{2:was brought }{3:for a soft }{4:shawl, }{5:Bābā, }{6:a soft }{7:shawl.}",
     "words": [
       {
         "roman": "alakṣa",
-        "gloss": "imperceptible; ungraspable; transcendental",
+        "gloss": "unseen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "unmanī",
-        "gloss": "trans-mental absorption; supra-conscious state",
+        "gloss": "state beyond the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gheunī",
-        "gloss": "taking; taking up",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nājūka",
-        "gloss": "delicate; fine; soft",
+        "gloss": "delicate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duśśālā",
-        "gloss": "double-shawl; fine wool covering",
+        "gloss": "shawl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nājūka",
-        "gloss": "delicate; fine; soft",
+        "gloss": "delicate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duśśālā",
-        "gloss": "double-shawl; fine wool covering",
+        "gloss": "shawl",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5193,35 +5193,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niraṁjane sadgurū svāmī nijavile śejelā",
-    "english": "{0:In spotless purity, }{1:the Sadguru }{2:Swami }{3:was laid to rest }{4:upon the bed.}",
+    "english": "{0:Nirañjana }{3:has laid }{1:the true Guru, }{2:his Master, }{3:to sleep }{4:upon the bed.}",
     "words": [
       {
         "roman": "niraṁjane",
-        "gloss": "in the stainless state; in the taintless void",
+        "gloss": "by the stainless one; poet’s signature; Nirañjana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadgurū",
-        "gloss": "true spiritual teacher",
+        "gloss": "the true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svāmī",
-        "gloss": "Master; Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nijavile",
-        "gloss": "laid to rest; put to sleep",
+        "gloss": "laid to rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śejelā",
-        "gloss": "upon the bed; upon the couch",
+        "gloss": "to the bed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5264,35 +5264,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru sāīnātha mahārāja kī jaya",
-    "english": "{4:Victory }{3:to }{0:the true spiritual teacher, }{1:Sāīnātha }{2:Mahārāja!}",
+    "english": "{4:Victory }{3:to }{0:the true Guru, }{1:Sāīnātha }{2:Mahārāja!}",
     "words": [
       {
         "roman": "sadguru",
-        "gloss": "the true spiritual teacher",
+        "gloss": "the true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord and spiritual master; Sāī Bābā",
+        "gloss": "Lord Sāī; revered master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "sovereign; great king",
+        "gloss": "great king; title of the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; to",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5327,19 +5327,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrī",
-        "gloss": "holy, revered",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurudeva",
-        "gloss": "the teacher who is God",
+        "gloss": "divine Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "datta",
-        "gloss": "given one; Atri and Anasūyā’s son; Dattātreya",
+        "gloss": "the given one; Atri and Anasūyā’s son; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5388,41 +5388,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāhe prasādācī vāṭa dyāve dhuvoniyā tāṭa",
-    "english": "{0,2:I await }{1:the consecrated food; }{4:having washed }{5:the dining plate, }{3:please give it.}",
+    "english": "{0,2:I am waiting }{1:for the food you bless; }{4:rinse }{5:your plate }{3:and give me that.}",
     "words": [
       {
         "roman": "pāhe",
-        "gloss": "looks for; waits for; awaits",
+        "gloss": "I look for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasādācī",
-        "gloss": "of the consecrated food",
+        "gloss": "of the blessed food",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṭa",
-        "gloss": "path; waiting",
+        "gloss": "the path; with pāhe, waiting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dyāve",
-        "gloss": "please give; should bestow",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhuvoniyā",
-        "gloss": "having washed; having rinsed",
+        "gloss": "having washed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṭa",
-        "gloss": "dining plate; platter",
+        "gloss": "plate",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5471,23 +5471,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śeṣa gheuni jāila tumace jhāliyā bhojana",
-    "english": "{1:Taking }{0:the remnants, }{2:I will depart }{3:once your }{5:meal }{4:is finished.}",
+    "english": "{1:I will take }{0:what is left }{2:and go }{3:when your }{5:meal }{4:is done.}",
     "words": [
       {
         "roman": "śeṣa",
-        "gloss": "remainder; leftover consecrated food",
+        "gloss": "what is left over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gheuni",
-        "gloss": "having taken; receiving",
+        "gloss": "having taken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāila",
-        "gloss": "will go; will depart",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5499,13 +5499,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhāliyā",
-        "gloss": "upon completing; when finished",
+        "gloss": "upon completing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhojana",
-        "gloss": "meal; dining",
+        "gloss": "meal",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5548,7 +5548,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jhālo ekasara tumhā āḷuniyā devā",
-    "english": "{0:I have become }{1:completely drained, }{3:crying out to }{2:You, }{4:O God.}",
+    "english": "{3:Calling }{2:you, }{4:O God, }{0:I have become }{1:single-hearted.}",
     "words": [
       {
         "roman": "jhālo",
@@ -5558,7 +5558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ekasara",
-        "gloss": "completely exhausted; single-minded; drained",
+        "gloss": "single, wholly one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5570,13 +5570,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āḷuniyā",
-        "gloss": "having called upon; crying out to",
+        "gloss": "calling to, coaxing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devā",
-        "gloss": "O God; O Lord",
+        "gloss": "O God",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5625,11 +5625,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe citta karuni rāhilo nivāṁta",
-    "english": "{0:Tukā }{1:says, }{3:having made }{2:the mind }{5:tranquil, }{4:I have remained still.}",
+    "english": "{0:Tukā }{1:says: }{3:I have made }{2:my mind }{5:quiet }{4:and stayed so.}",
     "words": [
       {
         "roman": "tukā",
-        "gloss": "Marathi poet-saint; signature-name of Tukārām",
+        "gloss": "seventeenth-century Marathi poet-saint; signature; Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5641,25 +5641,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "citta",
-        "gloss": "mind; consciousness",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuni",
-        "gloss": "having made; fixing",
+        "gloss": "having made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāhilo",
-        "gloss": "I have remained; I abide",
+        "gloss": "I have remained",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāṁta",
-        "gloss": "quiet; tranquil; still",
+        "gloss": "quiet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5720,17 +5720,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāvalā prasāda ātā uṭhoni jāve bābā ātā nijave",
-    "english": "{1:The consecrated food }{0:is received; }{2:now, }{3:rising, }{4:one should depart, }{5:O Bābā, }{6:now }{7:please rest.}",
+    "english": "{1:The blessed food }{0:has reached us; }{2:now }{3:it is time to rise }{4:and go. }{5:Bābā, }{6:now }{7:sleep.}",
     "words": [
       {
         "roman": "pāvalā",
-        "gloss": "is received; was obtained",
+        "gloss": "has reached",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasāda",
-        "gloss": "the consecrated food received as a grace-gift",
+        "gloss": "blessed food",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5742,19 +5742,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭhoni",
-        "gloss": "having risen; rising",
+        "gloss": "having risen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāve",
-        "gloss": "one should go; we shall leave",
+        "gloss": "one should go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5766,7 +5766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nijave",
-        "gloss": "please sleep; rest yourself",
+        "gloss": "please sleep",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5815,11 +5815,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āpulā to śrama kaḷo yetase bhāve",
-    "english": "{1:That }{2:weariness }{0:of Yours }{3,4:comes to be felt }{5:through devotion.}",
+    "english": "{5:Through love }{3,4:we come to know }{1:that }{2:weariness }{0:of yours.}",
     "words": [
       {
         "roman": "āpulā",
-        "gloss": "your (honorific)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5831,25 +5831,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrama",
-        "gloss": "fatigue; weariness; exertion",
+        "gloss": "fatigue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷo",
-        "gloss": "being felt; being perceived",
+        "gloss": "to be known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yetase",
-        "gloss": "comes to be; is realized",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāve",
-        "gloss": "through devotional feeling; in heart",
+        "gloss": "through love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5916,7 +5916,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātā svāmī sukhe nidrā karā gopāḷā bābā sāī dayāḷā",
-    "english": "{0:Now, }{1:O Master, }{3,4:sleep }{2:peacefully, }{5:O Gopāla, }{6:O Baba }{7:Sai, }{8:compassionate one.}",
+    "english": "{0:Now, }{1:Master, }{3,4:sleep }{2:in peace, }{5:Gopāla, }{6:Bābā }{7:Sāī, }{8:full of compassion.}",
     "words": [
       {
         "roman": "ātā",
@@ -5926,13 +5926,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "O Master; O Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhe",
-        "gloss": "peacefully; in bliss; comfortably",
+        "gloss": "in peace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5944,25 +5944,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "karā",
-        "gloss": "please do; enter into",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāḷā",
-        "gloss": "protector of cows; Kṛṣṇa",
+        "gloss": "protector of cows; beloved Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6011,35 +6011,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "purale manoratha jāto āpulyā sthaḷā",
-    "english": "{1:The desires of the heart }{0:are fulfilled; }{2:we depart }{3:to our own }{4:abode.}",
+    "english": "{1:Our hearts’ wishes }{0:are fulfilled; }{2:we go }{3:to our own }{4:place.}",
     "words": [
       {
         "roman": "purale",
-        "gloss": "are fulfilled; were satisfied",
+        "gloss": "are fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manoratha",
-        "gloss": "desires of the heart; inner wishes",
+        "gloss": "desires of the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāto",
-        "gloss": "we go; I depart",
+        "gloss": "we go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpulyā",
-        "gloss": "to our own",
+        "gloss": "our own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthaḷā",
-        "gloss": "place; abode; dwelling",
+        "gloss": "place",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6100,7 +6100,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumhāsī jāgavū āmhī āpulyā cāḍā bābā āpulyā cāḍā",
-    "english": "{2:We }{1:shall awaken }{0:You }{3:for our own }{4:need, }{5:O Baba, }{6:for our own }{7:need,}",
+    "english": "{2:We }{1:will wake }{0:you }{3:for our own }{4:need, }{5:Bābā, }{6:for our own }{7:need,}",
     "words": [
       {
         "roman": "tumhāsī",
@@ -6110,7 +6110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgavū",
-        "gloss": "we shall awaken",
+        "gloss": "we will awaken",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6122,31 +6122,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpulyā",
-        "gloss": "for our own",
+        "gloss": "our own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāḍā",
-        "gloss": "need; yearning; earnest purpose",
+        "gloss": "need, longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpulyā",
-        "gloss": "for our own",
+        "gloss": "our own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāḍā",
-        "gloss": "need; yearning; earnest purpose",
+        "gloss": "need, longing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6189,35 +6189,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śubhāśubha karme doṣī harāvayā pīḍā",
-    "english": "{3:to eradicate }{4:the affliction }{2:and faults }{0:of auspicious and inauspicious }{1:karma.}",
+    "english": "{3:to lift }{4:the pain }{1:of karma }{0:good and bad, }{2:and of our faults.}",
     "words": [
       {
         "roman": "śubhāśubha",
-        "gloss": "auspicious and inauspicious; good and evil",
+        "gloss": "good and bad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karme",
-        "gloss": "action and its consequences; deeds",
+        "gloss": "action and what follows from it",
         "concept_key": "karma",
         "preserve_in_english": true
       },
       {
         "roman": "doṣī",
-        "gloss": "tainted; producing faults; guilty",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harāvayā",
-        "gloss": "to remove; to eradicate",
+        "gloss": "to remove",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīḍā",
-        "gloss": "affliction; torment; suffering",
+        "gloss": "affliction",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6272,11 +6272,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe dile ucchiṣṭāce bhojana ucchiṣṭāce bhojana",
-    "english": "{0:Tukā }{1:says, }{2:[You] gave }{4:the meal }{3:of sacred remnants, }{6:the meal }{5:of sacred remnants.}",
+    "english": "{0:Tukā }{1:says: }{2:he gave us }{4:a meal }{3:left on his own plate, }{6:a meal }{5:left on his own plate.}",
     "words": [
       {
         "roman": "tukā",
-        "gloss": "Marathi poet-saint; signature-name of Tukārām",
+        "gloss": "seventeenth-century Marathi poet-saint; signature; Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6288,31 +6288,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "dile",
-        "gloss": "gave; bestowed",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucchiṣṭāce",
-        "gloss": "of the sacred food-remnants; of leftover grace-food",
+        "gloss": "of food left from his plate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhojana",
-        "gloss": "meal; feast",
+        "gloss": "meal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucchiṣṭāce",
-        "gloss": "of the sacred food-remnants; of leftover grace-food",
+        "gloss": "of food left from his plate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhojana",
-        "gloss": "meal; feast",
+        "gloss": "meal",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6355,7 +6355,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāhī nivaḍile āmhā āpulyā bhinna",
-    "english": "{0:He did not }{1,2:set us apart }{4:as distinct }{3:from Himself.}",
+    "english": "{0:He did not }{1:set }{2:us }{1:apart }{4:as other }{3:than his own.}",
     "words": [
       {
         "roman": "nāhī",
@@ -6365,7 +6365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivaḍile",
-        "gloss": "separated; distinguished; set apart",
+        "gloss": "sorted out, set apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6377,13 +6377,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpulyā",
-        "gloss": "oneself; one's own self",
+        "gloss": "from himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhinna",
-        "gloss": "different; distinct; separate from",
+        "gloss": "different",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6426,35 +6426,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājādhirāja yogirāja parabrahma sāīnātha mahārāja",
-    "english": "{0:King of kings, }{1:Master of yogins, }{2:Supreme Absolute, }{3:Lord Sai, }{4:Great King!}",
+    "english": "{0:King of kings, }{1:king of yogīs, }{2:supreme Absolute, }{3:Lord Sāī, }{4:Mahārāja!}",
     "words": [
       {
         "roman": "rājādhirāja",
-        "gloss": "king of kings; supreme sovereign over kings",
+        "gloss": "king of kings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogirāja",
-        "gloss": "king among yogins; master of yoga",
+        "gloss": "king of yogīs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parabrahma",
-        "gloss": "the Supreme Absolute; transcendent reality",
+        "gloss": "the supreme Absolute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnātha",
-        "gloss": "Lord and spiritual master; Sāī Bābā",
+        "gloss": "Lord Sāī; revered master; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "Great King; venerable sovereign",
+        "gloss": "great king; title of the Guru",
         "concept_key": "",
         "preserve_in_english": false
       }

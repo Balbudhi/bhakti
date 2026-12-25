@@ -47,11 +47,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (melodic vocalic invocation)",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -88,7 +88,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āsa Sāi pāśe mora",
-    "english": "{0:Come }{2:beside }{3:me, }{1:Sai}",
+    "english": "{0:Come }{2:close }{3:to me, }{1:Sāī;}",
     "words": [
       {
         "roman": "Āsa",
@@ -104,13 +104,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāśe",
-        "gloss": "beside; near",
+        "gloss": "beside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mora",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo śūnya hrudaye āji",
-    "english": "{2:In }{0:my }{1:empty }{2:heart }{3:today,}",
+    "english": "{2:into }{0:my }{1:empty }{2:heart }{3:today}",
     "words": [
       {
         "roman": "Mo",
@@ -157,13 +157,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śūnya",
-        "gloss": "empty; void",
+        "gloss": "empty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hrudaye",
-        "gloss": "in [the] heart",
+        "gloss": "in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -206,11 +206,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jharu tuma caraṇa dhūḷi",
-    "english": "{0:may }{3:the dust }{1:of your }{2:holy feet }{0:shower}",
+    "english": "{0:let }{3:the dust }{1:of your }{2:feet }{0:shower down.}",
     "words": [
       {
         "roman": "Jharu",
-        "gloss": "may [it] shower; stream down",
+        "gloss": "may it shower down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -222,7 +222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇa",
-        "gloss": "venerable feet; holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -265,7 +265,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume mora pāśe thāa",
-    "english": "{0,3:Stay }{2:beside }{1:me,}",
+    "english": "{0,3:Stay }{2:close }{1:to me,}",
     "words": [
       {
         "roman": "Tume",
@@ -275,19 +275,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mora",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāśe",
-        "gloss": "beside; near",
+        "gloss": "beside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāa",
-        "gloss": "stay; remain",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -324,11 +324,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hrudaye mo chupi thāa",
-    "english": "{3:remain }{2:hidden }{0:in }{1:my }{0:heart,}",
+    "english": "{3:stay }{2:hidden }{0:in }{1:my }{0:heart;}",
     "words": [
       {
         "roman": "Hrudaye",
-        "gloss": "in [the] heart",
+        "gloss": "in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -340,13 +340,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chupi",
-        "gloss": "hidden; concealed",
+        "gloss": "hidden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāa",
-        "gloss": "stay; remain",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,11 +383,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Antara mo kara ālokita",
-    "english": "{2,3:illuminate }{1:my }{0:inner self,}",
+    "english": "{2:make }{1:my }{0:inmost self }{3:bright,}",
     "words": [
       {
         "roman": "Antara",
-        "gloss": "inner self; interior",
+        "gloss": "inmost self",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -399,13 +399,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "make; render",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ālokita",
-        "gloss": "illuminated; radiant",
+        "gloss": "lit up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -442,29 +442,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāḷi dei prīti dīpāḷi",
-    "english": "{0,1:lighting }{3:a row of lamps }{2:of love}",
+    "english": "{0,1:lighting }{3:row on row of lamps }{2:of love.}",
     "words": [
       {
         "roman": "Jāḷi",
-        "gloss": "having kindled; lighting",
+        "gloss": "lighting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dei",
-        "gloss": "giving; [auxiliary: completely]",
+        "gloss": "having given",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prīti",
-        "gloss": "of love; loving devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīpāḷi",
-        "gloss": "row of lamps; festival of lights",
+        "gloss": "row of lamps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -495,7 +495,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume mora bhagabāna",
-    "english": "{0:You are }{1:my }{2:Supreme Lord,}",
+    "english": "{0:You are }{1:my }{2:Bhagavān,}",
     "words": [
       {
         "roman": "Tume",
@@ -505,13 +505,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mora",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagabāna",
-        "gloss": "Supreme Lord; God",
+        "gloss": "possessor of glory; the blessed Lord; Bhagavān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -536,17 +536,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gurudeba priyatama",
-    "english": "{1:dearest }{0:Gurudeva,}",
+    "english": "{1:dearest }{0:Gurudeva;}",
     "words": [
       {
         "roman": "Gurudeba",
-        "gloss": "divine spiritual teacher; Gurudeva",
+        "gloss": "divine guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "priyatama",
-        "gloss": "most beloved; dearest",
+        "gloss": "dearest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -583,11 +583,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāde tuma mauḷibi dine",
-    "english": "{3:One day }{2:I will wither }{0:at }{1:your }{0:feet,}",
+    "english": "{3:one day }{2:I will wither }{0:at }{1:your }{0:feet,}",
     "words": [
       {
         "roman": "Pāde",
-        "gloss": "at [the] feet",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -599,7 +599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mauḷibi",
-        "gloss": "I shall wither; I will fade",
+        "gloss": "I will wither",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -642,29 +642,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hoi eka jharā śephāḷi",
-    "english": "{0:having become }{1:a }{2:fallen }{3:night-flowering jasmine blossom}",
+    "english": "{0:become }{1:a single }{2:fallen }{3:flower of the night jasmine.}",
     "words": [
       {
         "roman": "Hoi",
-        "gloss": "having become; being",
+        "gloss": "having become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "a; one",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jharā",
-        "gloss": "fallen; shed",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śephāḷi",
-        "gloss": "night-flowering jasmine blossom",
+        "gloss": "night jasmine, whose flowers fall at dawn",
         "concept_key": "",
         "preserve_in_english": false
       }

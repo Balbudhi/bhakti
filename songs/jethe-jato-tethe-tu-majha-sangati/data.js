@@ -81,7 +81,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jethe jāto tethe tū mājhā sāṅgātī",
-    "english": "{0:Wherever} {1:I go}, {2:there} {3:you are} {4:my} {5:companion};",
+    "english": "{0:Wherever }{1:I go, }{2:there }{3:you are, }{4:my }{5:companion.}",
     "words": [
       {
         "roman": "jethe",
@@ -135,11 +135,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cālavisī hātī dharoniyā",
-    "english": "{2:taking me} {1:by the hand}, {0:you lead me}.",
+    "english": "{0:You lead me on, }{2:holding me }{1:by the hand.}",
     "words": [
       {
         "roman": "cālavisī",
-        "gloss": "you lead; cause me to walk"
+        "gloss": "you make me walk"
       },
       {
         "roman": "hātī",
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharoniyā",
-        "gloss": "having taken hold"
+        "gloss": "holding"
       }
     ],
     "nameTable": false,
@@ -189,7 +189,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cālo vāṭe āmhī tujhāci ādhār",
-    "english": "{2:We} {0:walk} {1:the path}, {3:you alone} {4:our support};",
+    "english": "{2:We }{0:walk }{1:the road }{3:with you alone }{4:to lean on,}",
     "words": [
       {
         "roman": "cālo",
@@ -197,7 +197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāṭe",
-        "gloss": "on the path"
+        "gloss": "along the road"
       },
       {
         "roman": "āmhī",
@@ -205,7 +205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tujhāci",
-        "gloss": "yours alone; only you"
+        "gloss": "you alone"
       },
       {
         "roman": "ādhār",
@@ -245,19 +245,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cālavisī bhār save mājhā",
-    "english": "{0:you carry} {3:my} {1:burden} {2:along with us}.",
+    "english": "{2:and beside us }{0:you carry }{3:my }{1:load.}",
     "words": [
       {
         "roman": "cālavisī",
-        "gloss": "you carry along; convey"
+        "gloss": "you carry along"
       },
       {
         "roman": "bhār",
-        "gloss": "burden"
+        "gloss": "load"
       },
       {
         "roman": "save",
-        "gloss": "along with; accompanying"
+        "gloss": "alongside"
       },
       {
         "roman": "mājhā",
@@ -309,19 +309,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolo jātāṃ baraḷ karisī teṃ nīṭ",
-    "english": "{0,1:When I try to speak} {2:and stumble over my words}, {3:you make} {4:them} {5:right};",
+    "english": "{0,1:When I start to speak }{2:and only babble, }{3:you set }{4:it }{5:straight;}",
     "words": [
       {
         "roman": "bolo",
-        "gloss": "when I try to speak"
+        "gloss": "speak"
       },
       {
         "roman": "jātāṃ",
-        "gloss": "on attempting; as I go to do so"
+        "gloss": "as I start to"
       },
       {
         "roman": "baraḷ",
-        "gloss": "confused or foolish speech"
+        "gloss": "babble; wild talk"
       },
       {
         "roman": "karisī",
@@ -333,7 +333,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīṭ",
-        "gloss": "right; orderly"
+        "gloss": "straight, right"
       }
     ],
     "nameTable": false,
@@ -375,19 +375,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nelī lāj dhīṭ kelo devā",
-    "english": "{0:you have taken away} {1:my shyness} {3:and made me} {2:bold}, {4:O God}.",
+    "english": "{0:you took away }{1:my shyness, }{4:O God, }{3:and made me }{2:bold.}",
     "words": [
       {
         "roman": "nelī",
-        "gloss": "you have taken away"
+        "gloss": "you took away"
       },
       {
         "roman": "lāj",
-        "gloss": "shyness; embarrassment"
+        "gloss": "shyness"
       },
       {
         "roman": "dhīṭ",
-        "gloss": "bold; confident"
+        "gloss": "bold"
       },
       {
         "roman": "kelo",
@@ -437,7 +437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe ātāṃ kheḷtoṃ kautukeṃ",
-    "english": "{0:Tukā} {1:says}, {2:now} {3:I play} {4:with delight};",
+    "english": "{0:Tukā }{1:says: }{2:now }{3:I play, }{4:full of delight,}",
     "words": [
       {
         "roman": "tukā",
@@ -493,11 +493,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jhāle tujhe sukh antarbāhī",
-    "english": "{1:Your} {2:joy} {0:has filled me} {3:inside and out}.",
+    "english": "{1:your }{2:joy }{0:come alive }{3:within me and all around me.}",
     "words": [
       {
         "roman": "jhāle",
-        "gloss": "has arisen; has come to be"
+        "gloss": "has come to be"
       },
       {
         "roman": "tujhe",

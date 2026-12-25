@@ -74,11 +74,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "Ah (introductory vocalized syllable / ālāp)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -121,11 +121,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Sāī Śaṅkara he karuṇākara",
-    "english": "{0:O }{1:Sai }{2:Shankara, }{3:O }{4:wellspring of compassion,}",
+    "english": "{0:O }{1:Sāī }{2:Śaṅkara, }{3:O }{4:fount of compassion,}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -143,13 +143,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇākara",
-        "gloss": "embodiment of compassion; mercy-maker",
+        "gloss": "fount of compassion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -174,17 +174,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Paramānanda Maheśvara",
-    "english": "{0:supreme bliss, }{1:Maheshwara,}",
+    "english": "{0:highest joy, }{1:great Lord,}",
     "words": [
       {
         "roman": "Paramānanda",
-        "gloss": "supreme bliss",
+        "gloss": "highest joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Maheśvara",
-        "gloss": "Great Lord; Śiva",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere bhītara tuma gāte ho",
-    "english": "{1:within }{0:me }{2:you }{3,4:sing;}",
+    "english": "{2:you }{4:are }{3:singing }{1:inside }{0:me;}",
     "words": [
       {
         "roman": "Mere",
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhītara",
-        "gloss": "inside; within",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -249,13 +249,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāte",
-        "gloss": "singing (masculine imperfective participle)",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (present auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -304,17 +304,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Suna lo tuma apanā ye svara",
-    "english": "{0,1:listen to }{4:this, }{2,3:your own }{5:voice.}",
+    "english": "{0,1:listen }{4:to this }{5:voice, }{2,3:your very own.}",
     "words": [
       {
         "roman": "Suna",
-        "gloss": "hear; listen (verb stem)",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "take; do (reflexive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -338,7 +338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svara",
-        "gloss": "voice; musical tone; melody",
+        "gloss": "voice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -375,29 +375,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rudra vīṇa jhaṅkāra tumhārī",
-    "english": "{2:The resonance }{3:of your }{0:Rudra }{1:Veena}",
+    "english": "{2:The ringing }{3:of your }{0:Rudra-}{1:vīṇā,}",
     "words": [
       {
         "roman": "Rudra",
-        "gloss": "roarer; Śiva; in the instrument name Rudra-vīṇā",
+        "gloss": "the roaring one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṇa",
-        "gloss": "veena (fretted stringed instrument)",
+        "gloss": "vīṇā, a stringed instrument",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhaṅkāra",
-        "gloss": "resonance; ringing vibration",
+        "gloss": "ringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārī",
-        "gloss": "your (feminine singular)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -434,29 +434,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rudra vīṇa jhaṅkāra... ā...",
-    "english": "{2:The resonance of the }{0:Rudra }{1:Veena... }{3:Ah...}",
+    "english": "{2:the ringing of }{0:the Rudra-}{1:vīṇā… }{3:ā…}",
     "words": [
       {
         "roman": "Rudra",
-        "gloss": "roarer; Śiva; in the instrument name Rudra-vīṇā",
+        "gloss": "the roaring one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṇa",
-        "gloss": "veena (fretted stringed instrument)",
+        "gloss": "vīṇā, a stringed instrument",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhaṅkāra...",
-        "gloss": "resonance...; ringing vibration...",
+        "gloss": "ringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah... (vocal improvisation / ālāp)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -499,35 +499,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṣudra janoṃ se rahī anasunī",
-    "english": "{3:remained }{4:unheard }{2:by }{0:petty }{1:mortals.}",
+    "english": "{3:has gone }{4:unheard }{2:by }{0:small }{1:people.}",
     "words": [
       {
         "roman": "Kṣudra",
-        "gloss": "petty; base; ordinary; mortal",
+        "gloss": "small, petty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janoṃ",
-        "gloss": "people; mortals (oblique plural)",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by; to (postposition)",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahī",
-        "gloss": "remained (feminine singular perfective)",
+        "gloss": "remained",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anasunī",
-        "gloss": "unheard; unheeded (feminine singular)",
+        "gloss": "unheard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -582,7 +582,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma hī bane ho tāna prāṇa kī",
-    "english": "{0:You }{1:alone }{3:have }{2:become }{4:the tune }{5,6:of life's breath;}",
+    "english": "{0:You }{1:alone }{2,3:have become }{4:the tune }{6:of }{5:my breath;}",
     "words": [
       {
         "roman": "Tuma",
@@ -592,37 +592,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; only (emphatic particle)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bane",
-        "gloss": "become (masculine perfective participle)",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "have / are (present auxiliary)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāna",
-        "gloss": "melodic phrase; tune; musical line",
+        "gloss": "run of melody",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇa",
-        "gloss": "vital breath; life",
+        "gloss": "breath of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -671,7 +671,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere mukha se suna apanā svara",
-    "english": "{3:listen to }{4:your own }{5:voice }{2:through }{0:my }{1:mouth.}",
+    "english": "{2:from }{0:my }{1:mouth }{3:hear }{4:your own }{5:voice.}",
     "words": [
       {
         "roman": "Mere",
@@ -681,19 +681,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukha",
-        "gloss": "mouth; face",
+        "gloss": "mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; through (instrumental/ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suna",
-        "gloss": "hear; listen (imperative)",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svara",
-        "gloss": "voice; tone; sound",
+        "gloss": "voice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -748,35 +748,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śraddhā sabūrī kā mantra sikhāyā",
-    "english": "{4:You taught }{3:the sacred teaching }{2:of }{0:faith }{1:and patience;}",
+    "english": "{4:You taught us }{3:the mantra }{2:of }{0:faith }{1:and patience,}",
     "words": [
       {
         "roman": "Śraddhā",
-        "gloss": "faith; trusting devotional commitment",
+        "gloss": "faith",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabūrī",
-        "gloss": "patience; steadfast forbearance",
+        "gloss": "patience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mantra",
-        "gloss": "sacred formula; teaching; guiding principle",
+        "gloss": "sacred words to live by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sikhāyā",
-        "gloss": "taught; imparted (masculine singular perfective)",
+        "gloss": "taught",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -825,17 +825,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śraddhā sabūrī kā mantra sikhāyā... ā...",
-    "english": "{4:You taught }{3:the sacred teaching }{2:of }{0:faith }{1:and patience... }{5:Ah...}",
+    "english": "{4:you taught us }{3:the mantra }{2:of }{0:faith }{1:and patience… }{5:ā…}",
     "words": [
       {
         "roman": "Śraddhā",
-        "gloss": "faith; trusting devotional commitment",
+        "gloss": "faith",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabūrī",
-        "gloss": "patience; steadfast forbearance",
+        "gloss": "patience",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -847,19 +847,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantra",
-        "gloss": "sacred formula; teaching",
+        "gloss": "sacred words to live by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sikhāyā...",
-        "gloss": "taught...; imparted...",
+        "gloss": "taught",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah... (vocal improvisation / ālāp)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -902,7 +902,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gyāraha vacana ko tumane batāyā",
-    "english": "{3:you }{4:revealed }{0,2:the eleven }{1:promises.}",
+    "english": "{3:and you }{4:gave us }{0,2:the eleven }{1:promises.}",
     "words": [
       {
         "roman": "Gyāraha",
@@ -912,25 +912,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "vacana",
-        "gloss": "promises; sacred words; vows",
+        "gloss": "promises",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "marks what is told",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumane",
-        "gloss": "you (ergative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "batāyā",
-        "gloss": "spoke; revealed; expounded (masculine singular perfective)",
+        "gloss": "told",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -973,35 +973,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṃ mujhako dūra nā karanā",
-    "english": "{0:Sai, }{3:do not }{4:cast }{1:me }{2:away,}",
+    "english": "{0:Sāī, }{3:do not }{4:put }{1:me }{2:far away,}",
     "words": [
       {
         "roman": "Sāīṃ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhako",
-        "gloss": "me (accusative/dative)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "away; distant; separated",
+        "gloss": "away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not; do not (prohibitive particle)",
+        "gloss": "do not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanā",
-        "gloss": "do; make (infinitive used as imperative)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1044,35 +1044,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bābā mujhako dūra nā karanā",
-    "english": "{0:Baba, }{3:do not }{4:cast }{1:me }{2:away;}",
+    "english": "{0:Bābā, }{3:do not }{4:put }{1:me }{2:far away;}",
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhako",
-        "gloss": "me (accusative/dative)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "away; distant; separated",
+        "gloss": "away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not; do not (prohibitive particle)",
+        "gloss": "do not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanā",
-        "gloss": "do; make (infinitive used as imperative)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1121,7 +1121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere tana mana ko pāvana kara",
-    "english": "{4,5:purify }{0:my }{1:body }{2,3:and mind.}",
+    "english": "{5:make }{0:my }{1:body }{2,3:and mind }{4:pure.}",
     "words": [
       {
         "roman": "Mere",
@@ -1137,25 +1137,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; inner self; heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "marks what is made pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvana",
-        "gloss": "pure; sanctified; sacred",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; do (imperative)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1186,11 +1186,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Sāī Śaṅkara",
-    "english": "{0:O }{1:Sai }{2:Shankara,}",
+    "english": "{0:O }{1:Sāī }{2:Śaṅkara,}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1227,17 +1227,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Sāīṃ...",
-    "english": "{0:O }{1:Sai...}",
+    "english": "{0:O }{1:Sāī…}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṃ...",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

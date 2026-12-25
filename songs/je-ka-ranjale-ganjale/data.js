@@ -69,7 +69,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "je kā rañjale gāñjale",
-    "english": "{0,1:Those who are} {2:afflicted} {3:and oppressed}—",
+    "english": "{0,1:Those who are}{2: weary}{3: and ground down—}",
     "words": [
       {
         "roman": "je",
@@ -77,15 +77,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "an emphatic particle accompanying the relative pronoun"
+        "gloss": "ever; adds force to “those who”"
       },
       {
         "roman": "rañjale",
-        "gloss": "afflicted; distressed"
+        "gloss": "weary, distressed"
       },
       {
         "roman": "gāñjale",
-        "gloss": "oppressed; worn down by troubles"
+        "gloss": "harassed, ground down"
       }
     ],
     "nameTable": false,
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tyāṃsī mhaṇe jo āpulī",
-    "english": "{2:one who} {1:calls} {0:them} {3:his own}:",
+    "english": "{2:whoever}{1: calls}{0: them}{3: his own,}",
     "words": [
       {
         "roman": "tyāṃsī",
@@ -167,7 +167,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toci sādhū oḷakhāvā",
-    "english": "{2:recognize} {0:him alone} {1:as a saint}.",
+    "english": "{0:him alone}{2: know}{1: for a saint,}",
     "words": [
       {
         "roman": "toci",
@@ -209,7 +209,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dev tetheci jāṇāvā",
-    "english": "{2:Know that} {0:God} {1:is there indeed}.",
+    "english": "{2:and know}{0: that God}{1: is right there.}",
     "words": [
       {
         "roman": "dev",
@@ -251,7 +251,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛdu sabāhya navanīt",
-    "english": "{2:Fresh butter} {0:is soft} {1:throughout};",
+    "english": "{2:Fresh butter}{0: is soft}{1: through and through;}",
     "words": [
       {
         "roman": "mṛdu",
@@ -293,7 +293,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taise sajjanāñce citta",
-    "english": "{0:such is} {2:the heart} {1:of good people}.",
+    "english": "{0:such}{2: is the heart}{1: of the good.}",
     "words": [
       {
         "roman": "taise",
@@ -335,15 +335,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jyāsi āpaṅgitā nāhī",
-    "english": "{0:Someone who has} {2:no} {1:protector}—",
+    "english": "{0:Anyone who has}{2: no one}{1: to care for them,}",
     "words": [
       {
         "roman": "jyāsi",
-        "gloss": "someone who has; dative possessor"
+        "gloss": "someone who has"
       },
       {
         "roman": "āpaṅgitā",
-        "gloss": "a protector; someone who supports and cares"
+        "gloss": "someone to look after them"
       },
       {
         "roman": "nāhī",
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tyāsi dharī jo hṛdayī",
-    "english": "{2:one who} {1:holds} {0:that person} {3:in his heart};",
+    "english": "{2:he}{1: takes}{0: that one}{3: to his heart.}",
     "words": [
       {
         "roman": "tyāsi",
@@ -435,7 +435,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayā karaṇe je putrāsī",
-    "english": "{2:The} {0:kindness} {1:shown} {3:to a son}—",
+    "english": "{2:The very}{0: kindness}{1: he shows}{3: to a son,}",
     "words": [
       {
         "roman": "dayā",
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "je",
-        "gloss": "that which; relative comparison"
+        "gloss": "that which"
       },
       {
         "roman": "putrāsī",
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayā",
-    "english": "{0:Kindness}…",
+    "english": "{0:the kindness…}",
     "words": [
       {
         "roman": "dayā",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "teci dāsā āṇi dāsī",
-    "english": "{0:that very same kindness} {1:to a male servant} {2:and} {3:a female servant}.",
+    "english": "{0:that same kindness is for}{1: his manservant}{2: and}{3: his maidservant.}",
     "words": [
       {
         "roman": "teci",
@@ -561,7 +561,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe sāṅgū kitī",
-    "english": "{0:Tukā} {1:says}, {3:how much} {2:can I say}?",
+    "english": "{0:Tukā}{1: says:}{3: how much}{2: can I tell?}",
     "words": [
       {
         "roman": "tukā",
@@ -607,11 +607,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tyāci bhagavantācyā mūrtī",
-    "english": "{0:Those very ones are} {2:embodiments} {1:of the Lord}.",
+    "english": "{0:Such ones are the very}{2: image}{1: of the Lord.}",
     "words": [
       {
         "roman": "tyāci",
-        "gloss": "those very ones; emphatic feminine plural referring to the embodiments"
+        "gloss": "those very ones"
       },
       {
         "roman": "bhagavantācyā",
@@ -817,22 +817,22 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 11.7,
-    "end": 17.0
+    "end": 17
   },
   {
-    "start": 17.0,
-    "end": 23.0
+    "start": 17,
+    "end": 23
   },
   {
-    "start": 23.0,
+    "start": 23,
     "end": 28.4
   },
   {
     "start": 28.4,
-    "end": 40.0
+    "end": 40
   },
   {
-    "start": 40.0,
+    "start": 40,
     "end": 45.3
   },
   {
@@ -869,10 +869,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 155.3,
-    "end": 177.0
+    "end": 177
   },
   {
-    "start": 177.0,
+    "start": 177,
     "end": 204.4
   },
   {

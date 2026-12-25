@@ -95,31 +95,31 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāṇḍuraṅg dhyānī pāṇḍuraṅg manī viṭhū rakhumāī",
-    "english": "{0:Pāṇḍuraṅg} {1:in meditation}, {2:Pāṇḍuraṅg} {3:in the heart}; {4:Viṭhū}, {5:Rakhumāī}.",
+    "english": "{0:Pāṇḍuraṅg }{1:in my meditation, }{2:Pāṇḍuraṅg }{3:in my mind; }{4:Viṭhū, }{5:Rakhumāī.}",
     "words": [
       {
         "roman": "pāṇḍuraṅg",
-        "gloss": "Lord of Paṇḍharpur; Pāṇḍuraṅga, Viṭṭhala"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Pāṇḍuraṅga"
       },
       {
         "roman": "dhyānī",
-        "gloss": "in meditation; in contemplation"
+        "gloss": "in meditation"
       },
       {
         "roman": "pāṇḍuraṅg",
-        "gloss": "Lord of Paṇḍharpur; Pāṇḍuraṅga, Viṭṭhala"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Pāṇḍuraṅga"
       },
       {
         "roman": "manī",
-        "gloss": "in the mind or heart"
+        "gloss": "in the mind"
       },
       {
         "roman": "viṭhū",
-        "gloss": "Beloved Lord of Paṇḍharpur; Viṭṭhala"
+        "gloss": "dear Viṭṭhala"
       },
       {
         "roman": "rakhumāī",
-        "gloss": "gold-adorned Mother; Viṭṭhala’s consort; Rukmiṇī"
+        "gloss": "Mother Rukmiṇī; Viṭṭhala’s wife"
       }
     ],
     "nameTable": false,
@@ -161,11 +161,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heci dān de gā devā",
-    "english": "{3:O }{4:God}, {2:give} {0:this alone} {1:as a gift}:",
+    "english": "{2:Give me }{0:this one }{1:gift, }{3:O }{4:God:}",
     "words": [
       {
         "roman": "heci",
-        "gloss": "this alone; emphatic ci"
+        "gloss": "just this"
       },
       {
         "roman": "dān",
@@ -177,7 +177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gā",
-        "gloss": "O; familiar masculine address"
+        "gloss": "O, said to someone close"
       },
       {
         "roman": "devā",
@@ -217,15 +217,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tujhā visar na vhāvā",
-    "english": "{3:May I} {2:never} {1:forget} {0:you}.",
+    "english": "{2:let me never }{3:come to }{1:forget }{0:you.}",
     "words": [
       {
         "roman": "tujhā",
-        "gloss": "of you; concerning you"
+        "gloss": "of you"
       },
       {
         "roman": "visar",
-        "gloss": "forgetting; lapse of remembrance"
+        "gloss": "forgetting"
       },
       {
         "roman": "na",
@@ -233,7 +233,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vhāvā",
-        "gloss": "may it happen; should arise"
+        "gloss": "may it happen"
       }
     ],
     "nameTable": false,
@@ -263,11 +263,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guṇ gāīn āvaḍī",
-    "english": "{1:I shall sing} {0:your virtues} {2:with delight};",
+    "english": "{1:I will sing }{0:your goodness }{2:with love;}",
     "words": [
       {
         "roman": "guṇ",
-        "gloss": "virtues; excellences"
+        "gloss": "good qualities"
       },
       {
         "roman": "gāīn",
@@ -275,7 +275,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvaḍī",
-        "gloss": "with delight; lovingly"
+        "gloss": "with love, gladly"
       }
     ],
     "nameTable": false,
@@ -311,11 +311,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heci mājhī sarva joḍī",
-    "english": "{0:This alone is} {1:my} {2:entire} {3:wealth}.",
+    "english": "{0:that alone is }{2:all }{3:the wealth }{1:I have.}",
     "words": [
       {
         "roman": "heci",
-        "gloss": "this alone; emphatic ci"
+        "gloss": "just this"
       },
       {
         "roman": "mājhī",
@@ -323,11 +323,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarva",
-        "gloss": "all; entire"
+        "gloss": "all"
       },
       {
         "roman": "joḍī",
-        "gloss": "accumulated wealth; gain"
+        "gloss": "wealth earned"
       }
     ],
     "nameTable": false,
@@ -369,7 +369,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na lage muktī āṇi sampadā",
-    "english": "{0,1:I do not need} {2:liberation} {3:or} {4:wealth}.",
+    "english": "{0,1:I need no }{2:liberation }{3:and no }{4:riches;}",
     "words": [
       {
         "roman": "na",
@@ -377,11 +377,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "lage",
-        "gloss": "is needed; is required"
+        "gloss": "is needed"
       },
       {
         "roman": "muktī",
-        "gloss": "liberation from worldly bondage"
+        "gloss": "liberation from rebirth"
       },
       {
         "roman": "āṇi",
@@ -389,7 +389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sampadā",
-        "gloss": "wealth; possessions"
+        "gloss": "riches"
       }
     ],
     "nameTable": false,
@@ -419,7 +419,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "santasaṅg deī sadā",
-    "english": "{1:Give me} {0:the company of saints} {2:always}.",
+    "english": "{1:give me }{0:the company of saints }{2:always.}",
     "words": [
       {
         "roman": "santasaṅg",
@@ -449,11 +449,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāṇḍuraṅg",
-    "english": "{0:Pāṇḍuraṅg}.",
+    "english": "{0:Pāṇḍuraṅg.}",
     "words": [
       {
         "roman": "pāṇḍuraṅg",
-        "gloss": "Lord of Paṇḍharpur; Pāṇḍuraṅga, Viṭṭhala"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Pāṇḍuraṅga"
       }
     ],
     "nameTable": false,
@@ -483,11 +483,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe garbhavāsī",
-    "english": "{0:Tukā} {1:says}: {2:into the womb again}—",
+    "english": "{0:Tukā }{1:says: }{2:then into the womb again}",
     "words": [
       {
         "roman": "tukā",
-        "gloss": "poet’s signature; Tukārām"
+        "gloss": "the poet Tukārām, signing his song"
       },
       {
         "roman": "mhaṇe",
@@ -495,7 +495,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "garbhavāsī",
-        "gloss": "into dwelling in a womb; into another birth"
+        "gloss": "into life in the womb, another birth"
       }
     ],
     "nameTable": false,
@@ -525,15 +525,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukhe ghālāve āmhāsī",
-    "english": "{1:let} {2:us} {0:gladly} {1:be placed}.",
+    "english": "{1:send }{2:us, }{0:and gladly.}",
     "words": [
       {
         "roman": "sukhe",
-        "gloss": "gladly; with contentment"
+        "gloss": "gladly"
       },
       {
         "roman": "ghālāve",
-        "gloss": "may you place; let be placed"
+        "gloss": "put, send"
       },
       {
         "roman": "āmhāsī",
@@ -723,10 +723,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 196.6,
-    "end": 202.0
+    "end": 202
   },
   {
-    "start": 202.0,
+    "start": 202,
     "end": 208.4
   },
   {

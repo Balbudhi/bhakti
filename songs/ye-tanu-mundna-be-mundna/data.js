@@ -42,7 +42,7 @@ window.SONG_LINES = {
     "source": "ये तनु मुँडना बे मुँडना",
     "sourceLanguage": "hi",
     "roman": "Ye tanu muṇḍanā be muṇḍanā",
-    "english": "{0:This }{1:body, }{2:shaven }{3,4:or unshaven—}",
+    "english": "{0:This }{1:body: }{2:shave it, }{3:hey, }{4:shave it;}",
     "words": [
       {
         "roman": "Ye",
@@ -58,19 +58,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṇḍanā",
-        "gloss": "shaven; a contextual rendering of being shaved",
+        "gloss": "to be shaved; shave it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "be",
-        "gloss": "without; read here with muṇḍanā as unshaven",
+        "gloss": "hey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muṇḍanā",
-        "gloss": "being shaved; with be-, read as unshaven",
+        "gloss": "to be shaved; shave it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -113,35 +113,35 @@ window.SONG_LINES = {
     "source": "आख़िर मिट्टी में मिल जाना",
     "sourceLanguage": "hi",
     "roman": "Ākhir miṭṭī meṁ mil jānā",
-    "english": "{0:in the end, }{3,4:it must mingle }{2:with }{1:the earth.}",
+    "english": "{0:in the end }{3,4:it must mingle }{2:with }{1:the earth.}",
     "words": [
       {
         "roman": "Ākhir",
-        "gloss": "ultimately / in the end",
+        "gloss": "ultimately",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miṭṭī",
-        "gloss": "dust / earth / clay",
+        "gloss": "dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mil",
-        "gloss": "mingle / merge",
+        "gloss": "mingle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "to go / to end up",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -184,11 +184,11 @@ window.SONG_LINES = {
     "source": "मिट्टी कहे कुम्भार को",
     "sourceLanguage": "hi",
     "roman": "Miṭṭī kahe kumbhār ko",
-    "english": "{0:The clay }{1:says }{3:to }{2:the potter,}",
+    "english": "{0:Clay }{1:says }{3:to }{2:the potter:}",
     "words": [
       {
         "roman": "Miṭṭī",
-        "gloss": "clay / earth",
+        "gloss": "clay",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -243,11 +243,11 @@ window.SONG_LINES = {
     "source": "बे तू क्यों खोदे मुझको",
     "sourceLanguage": "hi",
     "roman": "Be tū kyoṁ khode mujhko",
-    "english": "{0:“Hey, }{2:why do }{1:you }{3,4:dig me up?}",
+    "english": "{0:“Hey, }{1:you, }{2:why }{3,4:dig me up?}",
     "words": [
       {
         "roman": "Be",
-        "gloss": "O / hey",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -265,7 +265,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khode",
-        "gloss": "dig / dig up",
+        "gloss": "dig",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -318,19 +318,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Koī",
-        "gloss": "some / a certain",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bakhat",
-        "gloss": "time / moment",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisā",
-        "gloss": "such / like this",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -377,19 +377,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Koī",
-        "gloss": "some / a certain",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bakhat",
-        "gloss": "time / moment",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisā",
-        "gloss": "such / like this",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ki",
-        "gloss": "that / when",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -454,7 +454,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāḍūṅgī",
-        "gloss": "will bury / will entomb",
+        "gloss": "will bury",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -491,11 +491,11 @@ window.SONG_LINES = {
     "source": "लकड़ी कहे सुतार को",
     "sourceLanguage": "hi",
     "roman": "Lakaṛī kahe sutār ko",
-    "english": "{0:The wood }{1:says }{3:to }{2:the carpenter,}",
+    "english": "{0:Wood }{1:says }{3:to }{2:the carpenter:}",
     "words": [
       {
         "roman": "Lakaṛī",
-        "gloss": "wood / timber",
+        "gloss": "wood",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -550,11 +550,11 @@ window.SONG_LINES = {
     "source": "बे तू क्यों छेदे मुझको",
     "sourceLanguage": "hi",
     "roman": "Be tū kyoṁ chede mujhko",
-    "english": "{0:“Hey, }{2:why do }{1:you }{3:cut into }{4:me?}",
+    "english": "{0:“Hey, }{1:you, }{2:why }{3,4:saw me through?}",
     "words": [
       {
         "roman": "Be",
-        "gloss": "O / hey",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -572,7 +572,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chede",
-        "gloss": "pierce / saw / cut into",
+        "gloss": "pierce; saw into",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -625,19 +625,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Koī",
-        "gloss": "some / a certain",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bakhat",
-        "gloss": "time / moment",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisā",
-        "gloss": "such / like this",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ki",
-        "gloss": "that / when",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -702,7 +702,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jalāūṁ",
-        "gloss": "burn / will burn",
+        "gloss": "burn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -739,7 +739,7 @@ window.SONG_LINES = {
     "source": "कहत कबीरा सुनो भाई साधो",
     "sourceLanguage": "hi",
     "roman": "Kahat Kabīrā suno bhāī sādho",
-    "english": "{1:Kabīr }{0:says: }{2:listen, }{4:O seekers, }{3:my brothers:}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brother }{4:seekers,}",
     "words": [
       {
         "roman": "Kahat",
@@ -749,25 +749,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kabīrā",
-        "gloss": "poet-saint",
+        "gloss": "the poet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "listen / hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāī",
-        "gloss": "O brothers / brother",
+        "gloss": "O brothers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / O practitioners",
+        "gloss": "O seekers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -820,7 +820,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kabīrā",
-        "gloss": "poet-saint",
+        "gloss": "the poet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -849,7 +849,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sādho",
-        "gloss": "O seekers / O practitioners",
+        "gloss": "O seekers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -868,7 +868,7 @@ window.SONG_LINES = {
     "source": "देना नहीं कुछ लेना",
     "sourceLanguage": "hi",
     "roman": "Denā nahīṁ kucha lenā",
-    "english": "{1,2:Nothing }{0:to give, }{1,2:nothing }{3:to take;}",
+    "english": "{1:there is nothing }{0:to give, }{2:nothing }{3:to take;}",
     "words": [
       {
         "roman": "Denā",
@@ -878,13 +878,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nahīṁ",
-        "gloss": "not; the negation applies to giving and taking",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kucha",
-        "gloss": "anything (provisional reading; the sung word is unclear)",
+        "gloss": "anything; something",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -927,11 +927,11 @@ window.SONG_LINES = {
     "source": "भाव भगत से पार उतारो",
     "sourceLanguage": "hi",
     "roman": "Bhāva bhagata se pāra utāro",
-    "english": "{4:Carry }{3:across }{2:through }{0:heartfelt }{1:devotion;}",
+    "english": "{4:cross }{3:over }{2:by }{0:love }{1:and devotion,}",
     "words": [
       {
         "roman": "Bhāva",
-        "gloss": "heartfelt feeling",
+        "gloss": "heartfelt love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -955,7 +955,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "utāro",
-        "gloss": "carry across; ferry over (causative imperative)",
+        "gloss": "carry across; bring over",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -998,7 +998,7 @@ window.SONG_LINES = {
     "source": "राम नाम जप करना",
     "sourceLanguage": "hi",
     "roman": "Rāma nāma japa karanā",
-    "english": "{2,3:chant }{1:the Name of }{0:Rāma.}",
+    "english": "{2,3:and chant }{0:Rāma’s }{1:Name.}",
     "words": [
       {
         "roman": "Rāma",
@@ -1014,13 +1014,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "japa",
-        "gloss": "repetition / chanting",
+        "gloss": "repetition",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanā",
-        "gloss": "to do / to practice",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       }

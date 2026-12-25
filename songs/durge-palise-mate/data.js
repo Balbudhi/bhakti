@@ -63,7 +63,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durge pālise māte",
-    "english": "{0:Durgā}, {2:Mother}, {1:protect me}.",
+    "english": "{0:Durgā,}{2: Mother,}{1: protect me.}",
     "words": [
       {
         "roman": "durge",
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nambide brahma bhargādi sura vinute",
-    "english": "{0:I trust in you}, {4:praised by} {1:Brahmā}, {2:Śiva and the other} {3:gods}.",
+    "english": "{0:I trust in you,}{4: praised by}{1: Brahmā,}{2: Śiva and the other}{3: gods.}",
     "words": [
       {
         "roman": "nambide",
@@ -179,7 +179,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durgama bhavadinda nirgamagaisuhe",
-    "english": "{3:Lead me }{2:out} {1:of worldly existence}, {0:so hard to cross}, {4:O}…",
+    "english": "{3:Lead me }{2:out}{1: of this world,}{0: so hard to cross,}{4: O…}",
     "words": [
       {
         "roman": "durgama",
@@ -187,19 +187,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavadinda",
-        "gloss": "from worldly existence and rebirth"
+        "gloss": "from this world of birth and death"
       },
       {
         "roman": "nirgama",
-        "gloss": "going out, exit"
+        "gloss": "way out"
       },
       {
         "roman": "gaisu",
-        "gloss": "make, cause [me] to do; lead"
+        "gloss": "lead me"
       },
       {
         "roman": "he",
-        "gloss": "O: particle of address"
+        "gloss": "O"
       }
     ],
     "nameTable": false,
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhārgavi svargāpavarga pradāte",
-    "english": "{0:Bhārgavī}, {2:giver of} {1:heaven and liberation}.",
+    "english": "{0:Bhārgavī,}{2: giver of}{1: heaven and liberation.}",
     "words": [
       {
         "roman": "bhārgavi",
@@ -271,7 +271,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambara bhūmi vihāri",
-    "english": "{2:You who roam} {0:the sky} {1:and the earth}.",
+    "english": "{2:You who roam}{0: the sky}{1: and the earth.}",
     "words": [
       {
         "roman": "ambara",
@@ -344,23 +344,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭāyudhādivyāmbaradhāri asurāri",
-    "english": "{4:Bearing }{0:eight }{1:weapons }{2:and divine }{3:garments}, {6:enemy }{5:of demons}.",
+    "english": "{4:Bearing }{0:eight }{1:weapons }{2:and divine }{3:garments,}{6: enemy }{5:of demons.}",
     "words": [
       {
         "roman": "aṣṭ",
-        "gloss": "eight; aṣṭa, joined a + ā"
+        "gloss": "eight"
       },
       {
         "roman": "āyudhā",
-        "gloss": "weapons; āyudha"
+        "gloss": "weapons"
       },
       {
         "roman": "divy",
-        "gloss": "divine; divya, joined a + a"
+        "gloss": "divine"
       },
       {
         "roman": "āmbara",
-        "gloss": "garments; ambara"
+        "gloss": "garments"
       },
       {
         "roman": "dhāri",
@@ -368,11 +368,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "asur",
-        "gloss": "demons; asura, joined a + a"
+        "gloss": "demons"
       },
       {
         "roman": "āri",
-        "gloss": "enemy; ari"
+        "gloss": "enemy"
       }
     ],
     "nameTable": false,
@@ -414,7 +414,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nambide ninna pādāmbujayanna",
-    "english": "{0:I trust} {1:your} {3:lotus }{2:feet}. {4:Within my}…",
+    "english": "{0:I trust}{1: your}{3: lotus }{2:feet.}{4: Within my…}",
     "words": [
       {
         "roman": "nambide",
@@ -426,15 +426,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "pād",
-        "gloss": "feet; pāda, joined a + a"
+        "gloss": "feet"
       },
       {
         "roman": "āmbuja",
-        "gloss": "lotus; ambuja, water-born"
+        "gloss": "lotus"
       },
       {
         "roman": "yanna",
-        "gloss": "my, beginning the following heart image"
+        "gloss": "my"
       }
     ],
     "nameTable": false,
@@ -482,19 +482,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛdambaradalliha bimbana tōrisuyembe",
-    "english": "{0:heart’s }{1:sky}, {4:show me, }{5:I ask}, {3:the divine form} {2:that dwells there}.",
+    "english": "{0:heart’s }{1:sky,}{4: show me, }{5:I ask,}{3: the divine form}{2: that dwells there.}",
     "words": [
       {
         "roman": "hṛd",
-        "gloss": "heart; the heart-sky image continues the preceding my"
+        "gloss": "heart"
       },
       {
         "roman": "ambarada",
-        "gloss": "of the sky; ambara"
+        "gloss": "of the sky"
       },
       {
         "roman": "lliha",
-        "gloss": "being within; alli, in + iha, being"
+        "gloss": "being within"
       },
       {
         "roman": "bimbana",
@@ -502,11 +502,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōrisu",
-        "gloss": "show [me]: imperative"
+        "gloss": "show me"
       },
       {
         "roman": "yembe",
-        "gloss": "I ask, I say; embe, with linking y"
+        "gloss": "I ask"
       }
     ],
     "nameTable": false,
@@ -542,7 +542,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sunitambe jagadambe śubhaguṇa nikurumbe",
-    "english": "{0:You of lovely hips}, {1:Mother of the world}, {3:abounding in} {2:auspicious qualities}.",
+    "english": "{0:You of lovely hips,}{1: Mother of the world,}{2: every good quality}{3: gathered in one,}",
     "words": [
       {
         "roman": "sunitambe",
@@ -558,7 +558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nikurumbe",
-        "gloss": "O cluster or abundance"
+        "gloss": "gathered all together"
       }
     ],
     "nameTable": false,
@@ -582,7 +582,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nandagōpana kumāri",
-    "english": "{1:Daughter} {0:of the cowherd Nanda}.",
+    "english": "{1:Daughter}{0: of the cowherd Nanda.}",
     "words": [
       {
         "roman": "nandagōpana",
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "narasiṃhāṅka mandire sajjanōddhāri",
-    "english": "{1:You whose abode is} {0:Nṛsiṃha’s lap}, {2:uplifter of the good}.",
+    "english": "{1:You who live}{0: in Nṛsiṃha’s lap}{2: and lift up the good.}",
     "words": [
       {
         "roman": "narasiṃhāṅka",
@@ -668,7 +668,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indire ennaya indriya manasu",
-    "english": "{0:Indirā}, {1:my} {2:senses} {3:and mind}…",
+    "english": "{0:Indirā,}{1: my}{2: senses}{3: and mind—}",
     "words": [
       {
         "roman": "indire",
@@ -720,7 +720,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mukundana padadalli tandu nillisuyende",
-    "english": "{2:bring them} {1:to the feet} {0:of Mukunda} {3:and establish them there, I said}.",
+    "english": "{2:bring them}{1: to the feet}{0: of Mukunda}{3: and hold them there, I say.}",
     "words": [
       {
         "roman": "mukundana",
@@ -790,7 +790,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "enna hinde innu munde gati nīne ende",
-    "english": "{1:In the past} {2,3:and henceforth}, {5:you alone} {4:are the refuge} {0:for me}, {6:I said}.",
+    "english": "{1:In the past}{2: and always}{3: from here on,}{5: you alone}{4: are the refuge}{0: I have,}{6: I say.}",
     "words": [
       {
         "roman": "enna",
@@ -802,7 +802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "innu",
-        "gloss": "henceforth, with munde"
+        "gloss": "from now on"
       },
       {
         "roman": "munde",
@@ -848,7 +848,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siri narasiṃhana rāṇi",
-    "english": "{2:Queen} {0,1:of glorious Nṛsiṃha}.",
+    "english": "{2:Queen}{0: of glorious}{1: Nṛsiṃha,}",
     "words": [
       {
         "roman": "siri",
@@ -902,7 +902,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vara nīlavēṇi parama kalyāṇi guṇaśrēṇi",
-    "english": "{0:Beautiful}, {1:dark-tressed one}, {2:supremely} {3:auspicious}, {4:abounding in virtues}.",
+    "english": "{0:beautiful,}{1: dark-tressed,}{2: utterly}{3: blessed,}{4: with virtue upon virtue.}",
     "words": [
       {
         "roman": "vara",
@@ -922,7 +922,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇaśrēṇi",
-        "gloss": "a series or abundance of virtues"
+        "gloss": "a long row of virtues"
       }
     ],
     "nameTable": false,
@@ -982,7 +982,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paratara guru gōpāla viṭṭhalana caraṇa kamaladalli sthiravāda bhakutiya",
-    "english": "{6:Steadfast} {7:devotion} {4,5:at the lotus feet} {3:of} {0:the supreme} {1,2,3:Guru Gopāla Viṭṭhala}…",
+    "english": "{6:Steadfast}{7: devotion}{5: at the lotus }{4:feet}{0: of the supreme}{1: Guru}{2: Gopāla}{3: Viṭṭhala—}",
     "words": [
       {
         "roman": "paratara",
@@ -1014,7 +1014,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakutiya",
-        "gloss": "devotion, the object of grant in the next line"
+        "gloss": "devotion"
       }
     ],
     "nameTable": false,
@@ -1056,15 +1056,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīḍe ninagīḍe nalidāḍe dayamāḍi nōḍe",
-    "english": "{0:grant it}. {1:Who is your equal?} {2:Rejoice and dance}; {3:in mercy}, {4:look upon me}.",
+    "english": "{0:grant me that!}{1: Who is your equal?}{2: Rejoice and dance,}{3: be merciful}{4: and look upon me.}",
     "words": [
       {
         "roman": "nīḍe",
-        "gloss": "grant, addressing the goddess"
+        "gloss": "grant it"
       },
       {
         "roman": "ninagīḍe",
-        "gloss": "who is your equal?; ninage īḍe, an elliptical question of comparison"
+        "gloss": "who is your equal?"
       },
       {
         "roman": "nalidāḍe",
@@ -1353,14 +1353,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 83.7,
-    "end": 93.0
+    "end": 93
   },
   {
-    "start": 93.0,
-    "end": 97.0
+    "start": 93,
+    "end": 97
   },
   {
-    "start": 97.0,
+    "start": 97,
     "end": 132.4
   },
   {

@@ -40,7 +40,7 @@ window.SONG_LINES = {
     "source": "हे शिवशंकर हे करुणाकर परमानन्द महेश्वर",
     "sourceLanguage": "hi",
     "roman": "he śivaśaṅkara he karuṇākara paramānanda maheśvara",
-    "english": "{0,1:O Shiva-Shankara, }{2,3:O source of compassion, }{4:supreme bliss, }{5:Great Lord,}",
+    "english": "{0:O }{1:Śiva Śaṅkara, }{2:O }{3:fount of compassion, }{4:highest joy, }{5:great Lord,}",
     "words": [
       {
         "roman": "he",
@@ -50,7 +50,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaṅkara",
-        "gloss": "auspicious one and giver of well-being; Śiva",
+        "gloss": "the auspicious one, giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -62,19 +62,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇākara",
-        "gloss": "source of compassion",
+        "gloss": "fount of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramānanda",
-        "gloss": "supreme bliss",
+        "gloss": "highest joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśvara",
-        "gloss": "Great Lord",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -123,7 +123,7 @@ window.SONG_LINES = {
     "source": "हे शिवशंकर हे करुणाकर",
     "sourceLanguage": "hi",
     "roman": "he śivaśaṅkara he karuṇākara",
-    "english": "{0,1:O Shiva-Shankara, }{2,3:O source of compassion,}",
+    "english": "{0:O }{1:Śiva Śaṅkara, }{2:O }{3:fount of compassion,}",
     "words": [
       {
         "roman": "he",
@@ -133,7 +133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaśaṅkara",
-        "gloss": "auspicious one and giver of well-being; Śiva",
+        "gloss": "the auspicious one, giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -145,7 +145,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇākara",
-        "gloss": "source of compassion",
+        "gloss": "fount of compassion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -182,17 +182,17 @@ window.SONG_LINES = {
     "source": "परमानन्द महेश्वर",
     "sourceLanguage": "hi",
     "roman": "paramānanda maheśvara",
-    "english": "{0:Supreme bliss, }{1:Great Lord,}",
+    "english": "{0:highest joy, }{1:great Lord,}",
     "words": [
       {
         "roman": "paramānanda",
-        "gloss": "supreme bliss",
+        "gloss": "highest joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśvara",
-        "gloss": "Great Lord",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -217,7 +217,7 @@ window.SONG_LINES = {
     "source": "मेरे भीतर तुम गाते हो",
     "sourceLanguage": "hi",
     "roman": "mere bhītara tuma gāte ho",
-    "english": "{0,1:Inside me, }{2:you }{4:are }{3:singing;}",
+    "english": "{2:you }{4:are }{3:singing }{1:inside }{0:me;}",
     "words": [
       {
         "roman": "mere",
@@ -288,7 +288,7 @@ window.SONG_LINES = {
     "source": "सुन लो तुम अपना ये स्वर",
     "sourceLanguage": "hi",
     "roman": "suna lo tuma apanā ye svara",
-    "english": "{0,1:hear }{4:this }{5:voice }{2,3:of your own.}",
+    "english": "{0,1:listen }{4:to this }{5:voice, }{2,3:your very own.}",
     "words": [
       {
         "roman": "suna",
@@ -298,7 +298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "take / [imperative marker]",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -322,7 +322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svara",
-        "gloss": "voice / tone / sound",
+        "gloss": "voice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -371,7 +371,7 @@ window.SONG_LINES = {
     "source": "मौन गान का ध्यान जमाया",
     "sourceLanguage": "hi",
     "roman": "mauna gāna kā dhyāna jamāyā",
-    "english": "{4:I fixed }{3:my meditation }{2:on the }{0:silent }{1:song,}",
+    "english": "{4:I set }{3:my mind }{2:on }{0:the silent }{1:song}",
     "words": [
       {
         "roman": "mauna",
@@ -381,7 +381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāna",
-        "gloss": "song / singing",
+        "gloss": "song",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -393,13 +393,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / deep contemplation",
+        "gloss": "focused mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jamāyā",
-        "gloss": "established / focused / fixed",
+        "gloss": "fixed firmly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -442,35 +442,35 @@ window.SONG_LINES = {
     "source": "योग राग को ही माना",
     "sourceLanguage": "hi",
     "roman": "yoga rāga ko hī mānā",
-    "english": "{4:and regarded }{1,2,3:melody alone }{0:as spiritual discipline.}",
+    "english": "{4:and took }{1:melody }{2,3:itself }{0:for my yoga.}",
     "words": [
       {
         "roman": "yoga",
-        "gloss": "spiritual discipline",
+        "gloss": "yoga, the inner discipline",
         "concept_key": "yoga",
         "preserve_in_english": false
       },
       {
         "roman": "rāga",
-        "gloss": "melody; melodic mode",
+        "gloss": "melody",
         "concept_key": "raga",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative postposition]",
+        "gloss": "marks what is taken as yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / alone / indeed",
+        "gloss": "itself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānā",
-        "gloss": "accepted / considered / acknowledged",
+        "gloss": "held to be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -513,7 +513,7 @@ window.SONG_LINES = {
     "source": "तुम्हीं बने हो तान प्राण की",
     "sourceLanguage": "hi",
     "roman": "tumhīñ bane ho tāna prāṇa kī",
-    "english": "{0:You alone }{2:have }{1:become }{3:the melodic strain }{4,5:of my life-breath,}",
+    "english": "{0:You alone }{1,2:have become }{3:the tune }{5:of }{4:my breath;}",
     "words": [
       {
         "roman": "tumhīñ",
@@ -529,19 +529,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "have / are",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāna",
-        "gloss": "melodic extension / musical phrase",
+        "gloss": "run of melody",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇa",
-        "gloss": "vital breath / life",
+        "gloss": "breath of life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -596,7 +596,7 @@ window.SONG_LINES = {
     "source": "मेरे तन-मन को पावन कर",
     "sourceLanguage": "hi",
     "roman": "mere tana-mana ko pāvana kara",
-    "english": "{2,3,4:purify }{0:my }{1:body and mind.}",
+    "english": "{4:make }{0:my }{1,2:body and mind }{3:pure.}",
     "words": [
       {
         "roman": "mere",
@@ -612,19 +612,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "[accusative postposition]",
+        "gloss": "marks what is acted on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvana",
-        "gloss": "pure / sanctified",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; imperative, with pāvana: purify",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -667,17 +667,17 @@ window.SONG_LINES = {
     "source": "रुद्र वीण-झंकार तुम्हारी",
     "sourceLanguage": "hi",
     "roman": "rudra vīṇa-jhaṅkāra tumhārī",
-    "english": "{1:The resonance of }{2:your }{0,1:Rudra-vina}",
+    "english": "{1:The ringing }{2:of your }{0:Rudra-vīṇā}",
     "words": [
       {
         "roman": "rudra",
-        "gloss": "roaring one; deity of the Rudra-vīṇā’s name; Śiva",
+        "gloss": "the roaring one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṇa-jhaṅkāra",
-        "gloss": "vina-resonance / strumming vibration of the vina",
+        "gloss": "ringing of the vīṇā strings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -714,23 +714,23 @@ window.SONG_LINES = {
     "source": "क्षुद्र जनों से रही अनसुनी",
     "sourceLanguage": "hi",
     "roman": "kṣudra janoñ se rahī anasunī",
-    "english": "{3:remained }{4:unheard }{2:by }{0:petty }{1:mortals.}",
+    "english": "{3:has gone }{4:unheard }{2:by }{0:small }{1:people.}",
     "words": [
       {
         "roman": "kṣudra",
-        "gloss": "petty / small / base",
+        "gloss": "small, petty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janoñ",
-        "gloss": "people / mortals",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by / from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -742,7 +742,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anasunī",
-        "gloss": "unheard / unheeded",
+        "gloss": "unheard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -785,11 +785,11 @@ window.SONG_LINES = {
     "source": "धन्य तुम्हीं हो जागो सुरेश्वर",
     "sourceLanguage": "hi",
     "roman": "dhanya tumhīñ ho jāgo sureśvara",
-    "english": "{0:Blessed }{2:are }{1:you alone; }{3:awaken, }{4:O Lord of Gods,}",
+    "english": "{0:Blessed }{2:are }{1:you alone; }{3:awake, }{4:Lord of the gods,}",
     "words": [
       {
         "roman": "dhanya",
-        "gloss": "blessed / exalted",
+        "gloss": "blessed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -807,13 +807,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgo",
-        "gloss": "awaken / rise",
+        "gloss": "awaken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sureśvara",
-        "gloss": "Lord of Gods",
+        "gloss": "Lord of the gods; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -856,7 +856,7 @@ window.SONG_LINES = {
     "source": "अपने मुख से सुन अपना स्वर",
     "sourceLanguage": "hi",
     "roman": "apane mukha se suna apanā svara",
-    "english": "{3:listen to }{4,5:your own voice }{0,1,2:from your own mouth.}",
+    "english": "{2:from }{0:your own }{1:mouth }{3:hear }{4:your own }{5:voice.}",
     "words": [
       {
         "roman": "apane",
@@ -866,19 +866,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukha",
-        "gloss": "mouth / face",
+        "gloss": "mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from / through",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suna",
-        "gloss": "hear / listen",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svara",
-        "gloss": "voice / sound",
+        "gloss": "voice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -939,7 +939,7 @@ window.SONG_LINES = {
     "source": "नभ छाया घनघोर बिजुरिया दमके झमके",
     "sourceLanguage": "hi",
     "roman": "nabha chāyā ghanaghora bijuriyā damake jhamake",
-    "english": "{0:The sky is }{2:tempestuous }{1:and overcast; }{3:lightning }{4:flashes }{5:and gleams.}",
+    "english": "{0:The sky }{1:is overcast, }{2:black with storm, }{3:the lightning }{4:flashes }{5:and glitters;}",
     "words": [
       {
         "roman": "nabha",
@@ -949,13 +949,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāyā",
-        "gloss": "overcast / spread across",
+        "gloss": "overcast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghanaghora",
-        "gloss": "dense and terrible / tempestuous",
+        "gloss": "dense and terrible",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -973,7 +973,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhamake",
-        "gloss": "glitters / gleams",
+        "gloss": "glitters",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1022,7 +1022,7 @@ window.SONG_LINES = {
     "source": "अधरों की मुस्कान तुम्हारी चम-चम चमके",
     "sourceLanguage": "hi",
     "roman": "adharoñ kī muskāna tumhārī cama-cama camake",
-    "english": "{2:The smile }{0,1,3:on your lips }{5:shines }{4:brilliantly,}",
+    "english": "{2:the smile }{1:on }{3:your }{0:lips }{4:gleams }{5:and gleams.}",
     "words": [
       {
         "roman": "adharoñ",
@@ -1050,13 +1050,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cama-cama",
-        "gloss": "brilliantly / dazzlingly",
+        "gloss": "gleaming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "camake",
-        "gloss": "shines / radiates",
+        "gloss": "shines",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1105,17 +1105,17 @@ window.SONG_LINES = {
     "source": "आ... घिर-घिर आए मेघ भयंकर गरज-गरजते",
     "sourceLanguage": "hi",
     "roman": "ā... ghira-ghira āe megha bhayaṅkara garaja-garajate",
-    "english": "{0:Ah... }{4:fearsome }{3:clouds }{2:came }{1:gathering densely, }{5:thundering repeatedly;}",
+    "english": "{0:Ā… }{4:Fearsome }{3:clouds }{2:came }{1:crowding, crowding in, }{5:thundering and thundering;}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "ah...",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghira-ghira",
-        "gloss": "gathering repeatedly / densely closing in",
+        "gloss": "gathering from all sides",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1133,13 +1133,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhayaṅkara",
-        "gloss": "fearsome / terrifying",
+        "gloss": "fearsome",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garaja-garajate",
-        "gloss": "thundering repeatedly / roaring",
+        "gloss": "thundering again and again",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1188,17 +1188,17 @@ window.SONG_LINES = {
     "source": "गूँजा नूपुर-नाद तुम्हारा थिरक-थिरकते",
     "sourceLanguage": "hi",
     "roman": "gūñjā nūpura-nāda tumhārā thiraka-thirakate",
-    "english": "{2:the chime }{3:of your }{1:ankle-bells }{0:resounded }{4:as you stepped in rhythmic dance.}",
+    "english": "{3:your }{1:ankle bells }{0:rang out }{2:their chime }{4:as your quick feet danced and danced.}",
     "words": [
       {
         "roman": "gūñjā",
-        "gloss": "echoed / resounded",
+        "gloss": "echoed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nūpura",
-        "gloss": "anklets, ankle-bells",
+        "gloss": "ankle bells",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1216,7 +1216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thiraka-thirakate",
-        "gloss": "dancing rhythmically / stepping in sway",
+        "gloss": "dancing with quick, quivering steps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1259,41 +1259,41 @@ window.SONG_LINES = {
     "source": "झुक गया माथा कि तुमने हाँ कहा जिस पल उमापति",
     "sourceLanguage": "hi",
     "roman": "jhuka gayā māthā ki tumane hāñ kahā jisa pala umāpati",
-    "english": "{2:My head }{0,1:bowed }{3,7,8:the very moment }{4:you }{6:said }{5:yes, }{9:O cherisher of Umā,}",
+    "english": "{2:My head }{0,1:bowed down }{3:at }{7:the very }{8:moment }{4:you }{6:said }{5:yes, }{9:Umā’s Lord;}",
     "words": [
       {
         "roman": "jhuka",
-        "gloss": "bowed / bent",
+        "gloss": "bowed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "went / [completive marker]",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māthā",
-        "gloss": "forehead / head",
+        "gloss": "forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki",
-        "gloss": "that / when",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumane",
-        "gloss": "you [ergative]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāñ",
-        "gloss": "yes / assent",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1317,7 +1317,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umāpati",
-        "gloss": "Umā’s cherishing protector and consort; Śiva",
+        "gloss": "Umā’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1390,11 +1390,11 @@ window.SONG_LINES = {
     "source": "शीश की गंगा धरा पर उतर आई छलछलाती",
     "sourceLanguage": "hi",
     "roman": "śīśa kī gaṅgā dharā para utara āī chalachalātī",
-    "english": "{2:the Ganga }{0,1:from your head }{5,6,7:came surging down }{3,4:onto the earth.}",
+    "english": "{2:the Gaṅgā }{1:from }{0:your head }{5,6:came down }{7:splashing }{4:to }{3:the earth.}",
     "words": [
       {
         "roman": "śīśa",
-        "gloss": "head / crown",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1406,7 +1406,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river of heaven held in Śiva’s hair; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1418,7 +1418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "upon / onto",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1436,7 +1436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chalachalātī",
-        "gloss": "rippling / gushing / surging",
+        "gloss": "splashing, surging",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1501,79 +1501,79 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ga",
-        "gloss": "Ga (Gandhara)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "Ga (Gandhara)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "Re (Rishabha)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "Ni (Nishada)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "Re (Rishabha)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "Ga (Gandhara)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "Ma (Madhyama)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth note of the Indian scale",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "Ni (Nishada)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "Re (Rishabha)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "Ga (Gandhara)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "Re (Rishabha)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "Ga (Gandhara)",
+        "gloss": "note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1664,7 +1664,7 @@ window.SONG_LINES = {
     "source": "गीत की हर लहर पर तुम झूम कर नाचो नटेश्वर",
     "sourceLanguage": "hi",
     "roman": "gīta kī hara lahara para tuma jhūma kara nāco naṭeśvara",
-    "english": "{4:Upon }{2:every }{3:wave }{0,1:of the song, }{6,7:sway }{5,8:and dance, }{9:O Lord of the Dance,}",
+    "english": "{4:On }{2:every }{3:wave }{1:of }{0:the song }{5:may you }{6,7:sway }{8:and dance, }{9:Lord of the Dance;}",
     "words": [
       {
         "roman": "gīta",
@@ -1680,19 +1680,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "every / each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lahara",
-        "gloss": "wave / surge",
+        "gloss": "wave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "upon / on",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1710,7 +1710,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "having done / [conjunctive marker]",
+        "gloss": "and so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1722,7 +1722,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭeśvara",
-        "gloss": "Lord of Dancers; Śiva",
+        "gloss": "Lord of the Dance; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1795,7 +1795,7 @@ window.SONG_LINES = {
     "source": "आज इस आनंद वर्षा में नहावो तुम महेश्वर",
     "sourceLanguage": "hi",
     "roman": "āja isa ānanda varṣā meñ nahāvo tuma maheśvara",
-    "english": "{0:today, }{5,6:bathe }{4:in }{1:this }{3:downpour }{2:of bliss, }{7:O Great Lord.}",
+    "english": "{0:today, }{4:in }{1:this }{3:rain }{2:of joy, }{6:may you }{5:bathe, }{7:great Lord.}",
     "words": [
       {
         "roman": "āja",
@@ -1811,13 +1811,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanda",
-        "gloss": "bliss / joy",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varṣā",
-        "gloss": "rain / downpour",
+        "gloss": "rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1829,7 +1829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nahāvo",
-        "gloss": "bathe / immerse yourself",
+        "gloss": "bathe",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1841,7 +1841,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśvara",
-        "gloss": "Great Lord",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1902,17 +1902,17 @@ window.SONG_LINES = {
     "source": "शिवशंकर महेश्वर",
     "sourceLanguage": "hi",
     "roman": "śivaśaṅkara maheśvara",
-    "english": "{0:Shiva-Shankara, }{1:Great Lord,}",
+    "english": "{0:Śiva Śaṅkara, }{1:great Lord,}",
     "words": [
       {
         "roman": "śivaśaṅkara",
-        "gloss": "auspicious one and giver of well-being; Śiva",
+        "gloss": "the auspicious one, giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśvara",
-        "gloss": "Great Lord",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1937,17 +1937,17 @@ window.SONG_LINES = {
     "source": "शिवशंकर आ...",
     "sourceLanguage": "hi",
     "roman": "śivaśaṅkara ā...",
-    "english": "{0:Shiva-Shankara, }{1:ah...}",
+    "english": "{0:Śiva Śaṅkara, }{1:ā…}",
     "words": [
       {
         "roman": "śivaśaṅkara",
-        "gloss": "auspicious one and giver of well-being; Śiva",
+        "gloss": "the auspicious one, giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah...",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }

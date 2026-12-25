@@ -111,7 +111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahtā",
-        "gloss": "says / is saying",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "God / the Lord",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hote",
-        "gloss": "exist / are",
+        "gloss": "exist",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -214,23 +214,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vo to sadā bhaktõ ke dil mẽ rahte haĩ",
-    "english": "{0:He }{1:indeed }{2:always }{7,8:dwells }{5,6:in the heart }{4:of }{3:devotees.}",
+    "english": "{0:He }{1:has surely }{2:always }{7,8:lived }{6:in }{5:the hearts }{4:of }{3:his devotees.}",
     "words": [
       {
         "roman": "vo",
-        "gloss": "He / the Lord",
+        "gloss": "He",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed / in truth",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always / perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -260,13 +260,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahte",
-        "gloss": "dwells / resides",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "does / is",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -321,17 +321,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "doṣ dekar xudā ko ronā sunāte haĩ",
-    "english": "{0,1:Blaming }{2,3:God, }{5,6:they recount }{4:their tale of woe,}",
+    "english": "{0,1:Laying the blame }{3:on }{2:God, }{5,6:they wail out }{4:their woes;}",
     "words": [
       {
         "roman": "doṣ",
-        "gloss": "fault / blame",
+        "gloss": "blame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekar",
-        "gloss": "having given / casting",
+        "gloss": "having given",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -349,19 +349,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ronā",
-        "gloss": "weeping / tale of woe",
+        "gloss": "tale of woe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāte",
-        "gloss": "recite / narrate",
+        "gloss": "recite",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "do / are",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jab āyā bulāvā to bahāne banāte haĩ",
-    "english": "{0:when }{2:the summons }{1:comes, }{3:then }{5,6:they make }{4:excuses.}",
+    "english": "{0:when }{2:the call }{1:came, }{3:then }{5,6:they made }{4:excuses.}",
     "words": [
       {
         "roman": "jab",
@@ -426,13 +426,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āyā",
-        "gloss": "came / arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bulāvā",
-        "gloss": "call / summons / invitation",
+        "gloss": "call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -450,13 +450,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "banāte",
-        "gloss": "make / manufacture",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "do / are",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -523,29 +523,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ to bulāe par tū hī jā na pāe",
-    "english": "{0:Sai }{1:indeed }{2:calls, }{3:but }{4:you }{5:yourself }{6,7,8:cannot go,}",
+    "english": "{0:Sāī }{1:does }{2:call, }{3:but }{4:you }{5:yourself }{7,8:cannot }{6:go;}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed / on His part",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bulāe",
-        "gloss": "calls / summons",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "but / yet",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only / yourself",
+        "gloss": "yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -575,7 +575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāe",
-        "gloss": "can / manage to",
+        "gloss": "manage to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -642,29 +642,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bābā to bulāe par tū hī jā na pāe",
-    "english": "{0:Baba }{1:indeed }{2:calls, }{3:but }{4:you }{5:yourself }{6,7,8:cannot go,}",
+    "english": "{0:Bābā }{1:does }{2:call, }{3:but }{4:you }{5:yourself }{7,8:cannot }{6:go.}",
     "words": [
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed / on His part",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bulāe",
-        "gloss": "calls / summons",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "but / yet",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -676,7 +676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only / yourself",
+        "gloss": "yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāe",
-        "gloss": "can / manage to",
+        "gloss": "manage to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -761,59 +761,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "der ho na jāe cal der ho na jāe",
-    "english": "{2,1,3:Before it is }{0:too late, }{4:come on, }{7,6,8:before it is }{5:too late!}",
+    "english": "{2:Don’t }{1,3:let it be }{0:too late, }{4:come, }{7:don’t }{6,8:let it be }{5:too late!}",
     "words": [
       {
         "roman": "der",
-        "gloss": "delay / lateness",
+        "gloss": "late",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / lest",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "go / happen",
+        "gloss": "may become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cal",
-        "gloss": "come on / start moving",
+        "gloss": "come along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "der",
-        "gloss": "delay / lateness",
+        "gloss": "late",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / lest",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "go / happen",
+        "gloss": "may become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -874,7 +874,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yahā̃ to bhūle bhaṭkõ ko mañzil miltī hai",
-    "english": "{0:Here }{1:indeed, }{2,3,4:the lost wanderers }{6,7:find }{5:their destination,}",
+    "english": "{0:Here }{1:at last }{2:the lost }{3,4:and straying }{6,7:find }{5:their journey’s end;}",
     "words": [
       {
         "roman": "yahā̃",
@@ -884,7 +884,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed / in truth",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -896,25 +896,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṭkõ",
-        "gloss": "wanderers / those who strayed",
+        "gloss": "those who have strayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to",
+        "gloss": "marks who finds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mañzil",
-        "gloss": "destination / goal",
+        "gloss": "journey’s end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miltī",
-        "gloss": "is attained / is found",
+        "gloss": "is found",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -987,11 +987,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ ke dil se karuṇā kī gaṅgā bahtī hai",
-    "english": "{3:from }{0,1:Sai's }{2:heart }{7,8:flows }{4,5,6:the Ganges of compassion;}",
+    "english": "{3:from }{0,1:Sāī’s }{2:heart }{7,8:flows }{6:a Gaṅgā }{5:of }{4:compassion.}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1027,7 +1027,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "sacred river and Goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1106,7 +1106,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūkhõ kī bhūkh ho pyāsõ kī pyās miṭtī hai",
-    "english": "{2:The hunger }{0,1:of the hungry }{3:or }{6:the thirst }{4,5:of the thirsty }{7,8:is satisfied;}",
+    "english": "{3:Be it }{2:the hunger }{1:of }{0:the hungry, }{6:the thirst }{5:of }{4:the thirsty, }{7,8:it is ended.}",
     "words": [
       {
         "roman": "bhūkhõ",
@@ -1128,7 +1128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "or / whether",
+        "gloss": "be it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1152,7 +1152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭtī",
-        "gloss": "is quenched / is erased",
+        "gloss": "is ended",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1219,7 +1219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabhī santõ mẽ haĩ nirāle duniyā kahtī hai",
-    "english": "{3:He is }{4:peerless }{2:among }{0:all }{1:saints, }{5:the world }{6,7:says;}",
+    "english": "{2:Among }{0:all }{1:the saints }{3:he is }{4:like no other, }{5:the world }{6,7:says;}",
     "words": [
       {
         "roman": "sabhī",
@@ -1229,7 +1229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "santõ",
-        "gloss": "saints / holy beings",
+        "gloss": "saints",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1241,13 +1241,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "is / are",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirāle",
-        "gloss": "unique / peerless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1320,47 +1320,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ās lagāe baiṭhe ki dīdār ho jāe",
-    "english": "{2:we sit }{0,1:in hope }{3:that }{5,6:we may receive }{4:a blessed vision,}",
+    "english": "{2:we sit }{1:holding }{0:to the hope }{3:that }{5,6:we may have }{4:a sight of him.}",
     "words": [
       {
         "roman": "ās",
-        "gloss": "hope / longing",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāe",
-        "gloss": "having fixed / keeping",
+        "gloss": "holding fixed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhe",
-        "gloss": "seated / waiting",
+        "gloss": "seated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki",
-        "gloss": "that / so that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīdār",
-        "gloss": "blessed vision / sight",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / occur",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "may happen",
+        "gloss": "may become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1415,11 +1415,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāhõ mẽ āē̃ gar tere lākhõ dīvārē̃",
-    "english": "{3:If }{5:hundreds of thousands of }{6:walls }{2:should arise }{1:in }{4:your }{0:paths,}",
+    "english": "{3:If }{1:in }{4:your }{0:path }{5:a hundred thousand }{6:walls }{2:should rise,}",
     "words": [
       {
         "roman": "rāhõ",
-        "gloss": "paths / ways",
+        "gloss": "paths",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1431,7 +1431,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āē̃",
-        "gloss": "should come / appear",
+        "gloss": "should come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1449,13 +1449,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lākhõ",
-        "gloss": "hundreds of thousands / countless",
+        "gloss": "hundreds of thousands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīvārē̃",
-        "gloss": "walls / barriers",
+        "gloss": "walls",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1516,7 +1516,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toṛ ke usko baṛh āge cal tū pyāre",
-    "english": "{0,1:Break through }{2:them }{3,4:and press on, }{5,6:keep going, }{7:dear one!}",
+    "english": "{0,1:break through }{2:them, }{3:push }{4:on ahead, }{5,6:keep walking, }{7:dear friend!}",
     "words": [
       {
         "roman": "toṛ",
@@ -1532,25 +1532,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "usko",
-        "gloss": "that / them",
+        "gloss": "them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛh",
-        "gloss": "advance / forge",
+        "gloss": "advance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āge",
-        "gloss": "forward / ahead",
+        "gloss": "forward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cal",
-        "gloss": "walk / move",
+        "gloss": "walk on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1629,11 +1629,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ ke dar se nā māyūs koī lauṭā re",
-    "english": "{0,1:From Sai's }{2,3:threshold, }{4,6:no one }{7:returned }{5:disappointed, }{8:O!}",
+    "english": "{3:From }{0,1:Sāī’s }{2:door }{4,6:no one }{7,8:has turned back }{5:without hope.}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1645,7 +1645,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door / threshold / court",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1657,19 +1657,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nā",
-        "gloss": "not / never",
+        "gloss": "never",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyūs",
-        "gloss": "disappointed / despondent",
+        "gloss": "without hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1681,7 +1681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1742,17 +1742,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āyā hai tujhko jo bulāvā kyõ soce re",
-    "english": "{3:Since }{4:the summons }{1:has }{0:come }{2:to you, }{5:why }{6:do you hesitate, }{7:O?}",
+    "english": "{4:The call }{3:that }{0,1:has come }{2:to you, }{5:why }{6,7:stop to think it over?}",
     "words": [
       {
         "roman": "āyā",
-        "gloss": "come / arrived",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has / is",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1764,13 +1764,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "the / since / which",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bulāvā",
-        "gloss": "call / summons",
+        "gloss": "call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1782,13 +1782,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "soce",
-        "gloss": "ponder / hesitate / deliberate",
+        "gloss": "ponder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1855,7 +1855,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yah sāī̃ kā dar hai sabke bhāg khul jāe",
-    "english": "{0:This }{4:is }{1,2:Sai’s }{3:threshold; }{5:everyone’s }{6,7,8:fortunes open up!}",
+    "english": "{0:This }{4:is }{1,2:Sāī’s }{3:door; }{5:everyone’s }{6:luck }{7,8:opens here!}",
     "words": [
       {
         "roman": "yah",
@@ -1865,7 +1865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1877,7 +1877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door / threshold / court",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1895,19 +1895,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāg",
-        "gloss": "fortune / destiny",
+        "gloss": "luck, fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khul",
-        "gloss": "open / unlock",
+        "gloss": "open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes / happens",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1932,17 +1932,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ bābā",
-    "english": "{0:Sai }{1:Baba}",
+    "english": "{0:Sāī }{1:Bābā}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

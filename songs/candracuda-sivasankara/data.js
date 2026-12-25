@@ -56,7 +56,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candracūḍa",
-    "english": "{0:O moon-crested one}.",
+    "english": "{0:Moon-crested one!}",
     "words": [
       {
         "roman": "candracūḍa",
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śivaśaṅkara pārvatīramaṇa ninage",
-    "english": "{0:Śivaśaṅkara}, {1:Pārvatī’s beloved}—{2:to you}…",
+    "english": "{0:Śivaśaṅkara,}{1: Pārvatī’s beloved,}{2: to you}",
     "words": [
       {
         "roman": "śivaśaṅkara",
@@ -126,15 +126,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namō namō",
-    "english": "{0:homage}, {1:homage}.",
+    "english": "{0:I bow,}{1: I bow.}",
     "words": [
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       }
     ],
     "nameTable": false,
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śivaśaṅkara pārvatīramaṇa ninage namō namō",
-    "english": "{0:Śivaśaṅkara}, {1:Pārvatī’s beloved}, {2:to you} {3:homage}, {4:homage}.",
+    "english": "{0:Śivaśaṅkara,}{1: Pārvatī’s beloved,}{2: to you}{3: I bow,}{4: I bow.}",
     "words": [
       {
         "roman": "śivaśaṅkara",
@@ -192,11 +192,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       }
     ],
     "nameTable": false,
@@ -250,11 +250,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā candracūḍa śivaśaṅkara pārvatīramaṇa ninage namō namō",
-    "english": "{0:That} {1:moon-crested one}, {2:Śivaśaṅkara}, {3:Pārvatī’s beloved}—{4:to you} {5:homage}, {6:homage}.",
+    "english": "{0:Ah,}{1: moon-crested one,}{2: Śivaśaṅkara,}{3: Pārvatī’s beloved,}{4: to you}{5: I bow,}{6: I bow.}",
     "words": [
       {
         "roman": "ā",
-        "gloss": "that; pointing to the praised deity"
+        "gloss": "ah"
       },
       {
         "roman": "candracūḍa",
@@ -274,11 +274,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       }
     ],
     "nameTable": false,
@@ -314,7 +314,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundara mṛgadhara pināka dhanukara",
-    "english": "{0:Beautiful one}, {1:bearing a deer}, {2,3:with the bow Pināka in hand}.",
+    "english": "{0:Beautiful,}{1: holding a deer,}{2: the bow Pināka}{3: in your hand,}",
     "words": [
       {
         "roman": "sundara",
@@ -330,7 +330,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhanukara",
-        "gloss": "having the bow in hand"
+        "gloss": "with the bow in hand"
       }
     ],
     "nameTable": false,
@@ -378,7 +378,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgā śira gajacarmāmbaradhara",
-    "english": "{0:Gaṅgā} {1:upon your head}, {5:wearing} {2:elephant} {3:skin} {4:as your garment}.",
+    "english": "{0:the Gaṅgā}{1: on your head,}{2: an elephant’s}{3: hide}{5: worn}{4: for your robe:}",
     "words": [
       {
         "roman": "gaṅgā",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "carm",
-        "gloss": "skin, hide; carma, vowel joined to ambara"
+        "gloss": "skin, hide; carma"
       },
       {
         "roman": "āmbara",
@@ -450,7 +450,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candracūḍa śivaśaṅkara pārvatīramaṇa ninage namō namō",
-    "english": "{0:O moon-crested one}, {1:Śivaśaṅkara}, {2:Pārvatī’s beloved}, {3:to you} {4:homage}, {5:homage}.",
+    "english": "{0:Moon-crested one,}{1: Śivaśaṅkara,}{2: Pārvatī’s beloved,}{3: to you}{4: I bow,}{5: I bow.}",
     "words": [
       {
         "roman": "candracūḍa",
@@ -470,11 +470,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       }
     ],
     "nameTable": false,
@@ -504,7 +504,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nandivāhana ānandadinda mūrjagadi",
-    "english": "{0:Mounted on Nandi}, {1:with joy}, {2:in the three worlds}…",
+    "english": "{0:On Nandī’s back,}{1: in joy,}{2: through the three worlds}",
     "words": [
       {
         "roman": "nandivāhana",
@@ -540,7 +540,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mereva nīne",
-    "english": "{1:you alone} {0:shine}.",
+    "english": "{0:you shine,}{1: you alone.}",
     "words": [
       {
         "roman": "mereva",
@@ -548,7 +548,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīne",
-        "gloss": "you alone; emphatic you"
+        "gloss": "you alone"
       }
     ],
     "nameTable": false,
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nandivāhana ānandadinda mūrjagadi mereva nīne",
-    "english": "{0:Mounted on Nandi}, {1:with joy}, {2:in the three worlds}… {4:you alone} {3:shine}.",
+    "english": "{0:On Nandī’s back,}{1: in joy,}{2: through the three worlds}{3: you shine,}{4: you alone.}",
     "words": [
       {
         "roman": "nandivāhana",
@@ -610,7 +610,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīne",
-        "gloss": "you alone; emphatic you"
+        "gloss": "you alone"
       }
     ],
     "nameTable": false,
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "andu amṛta ghaṭadinda udisida",
-    "english": "{0:Then}, {3:arising} {1,2:from the nectar-pot}…",
+    "english": "{0:Then,}{3: when there rose}{1: from the nectar}{2: jar}",
     "words": [
       {
         "roman": "andu",
@@ -698,7 +698,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṣa tandu bhujisidava nīne",
-    "english": "{0:The poison}—{3:you alone} {1:brought it} and {2:consumed it}.",
+    "english": "{0:the poison,}{1: you took it}{2: and drank it down,}{3: you alone.}",
     "words": [
       {
         "roman": "viṣa",
@@ -774,7 +774,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "andu amṛta ghaṭadinda udisida viṣa tandu bhujisidava nīne",
-    "english": "{0:Then}, {7:you alone} {5:brought} and {6:consumed} {4:the poison} {3:that arose} {1,2:from the nectar-pot}.",
+    "english": "{0:Then,}{3: when there rose}{1: from the nectar}{2: jar}{4: the poison,}{5: you took it}{6: and drank it down,}{7: you alone.}",
     "words": [
       {
         "roman": "andu",
@@ -836,11 +836,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kandarpana krōdhadinda kaṇteredu",
-    "english": "{2:Opening your eye} {1:in anger}, {0:Kandarpa}…",
+    "english": "{0:Kandarpa,}{1: in your anger,}{2: your eye flung open,}",
     "words": [
       {
         "roman": "kandarpana",
-        "gloss": "the god of desire; object of killing in the continuation"
+        "gloss": "the god of love; Kāma"
       },
       {
         "roman": "krōdhadinda",
@@ -878,7 +878,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "konda ugranu nīne",
-    "english": "{2:You alone} are {1:the fierce one} {0:who killed him}.",
+    "english": "{0:you killed,}{1: fierce one,}{2: you alone.}",
     "words": [
       {
         "roman": "konda",
@@ -938,11 +938,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kandarpana krōdhadinda kaṇteredu konda ugranu nīne",
-    "english": "{5:You alone} are {4:the fierce one} who, {2:opening your eye} {1:in anger}, {3:killed} {0:Kandarpa}.",
+    "english": "{0:Kandarpa,}{1: in your anger,}{2: your eye flung open,}{3: you killed,}{4: fierce one,}{5: you alone.}",
     "words": [
       {
         "roman": "kandarpana",
-        "gloss": "the god of desire; object of killing in the continuation"
+        "gloss": "the god of love; Kāma"
       },
       {
         "roman": "krōdhadinda",
@@ -992,7 +992,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indirēśa śrīrāmana nāmava",
-    "english": "{2:The name} {1:of Śrīrāma}, {0:Lord of Indirā}…",
+    "english": "{2:The name}{1: of Śrīrāma,}{0: Lord of Indirā,}",
     "words": [
       {
         "roman": "indirēśa",
@@ -1004,7 +1004,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmava",
-        "gloss": "the name; object of praising"
+        "gloss": "the name"
       }
     ],
     "nameTable": false,
@@ -1034,7 +1034,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candadi pogaḷuva nīne",
-    "english": "{2:you alone} {1:praise it} {0:beautifully}.",
+    "english": "{0:so beautifully}{1: you praise,}{2: you alone.}",
     "words": [
       {
         "roman": "candadi",
@@ -1094,7 +1094,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indirēśa śrīrāmana nāmava candadi hogaḷuva nīne",
-    "english": "{5:You alone} {4:praise} {3:beautifully} {2:the name} {1:of Śrīrāma}, {0:Lord of Indirā}.",
+    "english": "{2:The name}{1: of Śrīrāma,}{0: Lord of Indirā,}{3: so beautifully}{4: you praise,}{5: you alone.}",
     "words": [
       {
         "roman": "indirēśa",
@@ -1106,7 +1106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmava",
-        "gloss": "the name; object of praising"
+        "gloss": "the name"
       },
       {
         "roman": "candadi",
@@ -1154,7 +1154,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāla mṛkaṇḍana kālanu eḷevāga",
-    "english": "{3:When} {2:Death} {3:was dragging away} {0:the young} {1:Mārkaṇḍeya}…",
+    "english": "{0:The boy}{1: Mārkaṇḍeya,}{3: as}{2: Death}{3: was dragging him off,}",
     "words": [
       {
         "roman": "bāla",
@@ -1166,7 +1166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālanu",
-        "gloss": "Death; Yama, agent of dragging"
+        "gloss": "Death; Yama"
       },
       {
         "roman": "eḷevāga",
@@ -1194,7 +1194,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pālisidava nīne",
-    "english": "{1:You alone} {0:protected him}.",
+    "english": "{0:you saved,}{1: you alone.}",
     "words": [
       {
         "roman": "pālisidava",
@@ -1250,7 +1250,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāla mṛkaṇḍana kālanu eḷevāga pālisidava nīne",
-    "english": "{3:When} {2:Death} {3:was dragging away} {0:the young} {1:Mārkaṇḍeya}, {5:you alone} {4:protected him}.",
+    "english": "{0:The boy}{1: Mārkaṇḍeya,}{3: as}{2: Death}{3: was dragging him off,}{4: you saved,}{5: you alone.}",
     "words": [
       {
         "roman": "bāla",
@@ -1262,7 +1262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālanu",
-        "gloss": "Death; Yama, agent of dragging"
+        "gloss": "Death; Yama"
       },
       {
         "roman": "eḷevāga",
@@ -1304,11 +1304,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālakūṭavanu pāna māḍida",
-    "english": "{1,2:Who drank} {0:Kālakūṭa}…",
+    "english": "{0:Kālakūṭa}{1,2: you drank,}",
     "words": [
       {
         "roman": "kālakūṭavanu",
-        "gloss": "the deadly poison Kālakūṭa; object of drinking"
+        "gloss": "the deadly poison Kālakūṭa"
       },
       {
         "roman": "pāna",
@@ -1316,7 +1316,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍida",
-        "gloss": "who did; who performed the preceding drinking"
+        "gloss": "who did"
       }
     ],
     "nameTable": false,
@@ -1358,11 +1358,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālakūṭavanu pāna māḍida nīlakaṇṭhanu nīne",
-    "english": "{4:You alone} are {3:the blue-throated one} {1,2:who drank} {0:Kālakūṭa}.",
+    "english": "{0:Kālakūṭa}{1,2: you drank,}{3: blue-throated one,}{4: you alone.}",
     "words": [
       {
         "roman": "kālakūṭavanu",
-        "gloss": "the deadly poison Kālakūṭa; object of drinking"
+        "gloss": "the deadly poison Kālakūṭa"
       },
       {
         "roman": "pāna",
@@ -1370,7 +1370,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍida",
-        "gloss": "who did; who performed the preceding drinking"
+        "gloss": "who did"
       },
       {
         "roman": "nīlakaṇṭhanu",
@@ -1408,7 +1408,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "valayadi kapāla piḍidu",
-    "english": "{0:In the world}, {2:holding} {1:a skull}…",
+    "english": "{0:Through the world,}{1: a skull}{2: in your hand,}",
     "words": [
       {
         "roman": "valayadi",
@@ -1456,7 +1456,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhikṣe bēḍō digambara nīne",
-    "english": "{3:You alone} are {2:the sky-clad one}, {1:begging} {0:alms}.",
+    "english": "{0:for alms}{1: you beg,}{2: sky-clad one,}{3: you alone.}",
     "words": [
       {
         "roman": "bhikṣe",
@@ -1526,7 +1526,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "valayadi kapāla piḍidu bhikṣe bēḍō digambara nīne",
-    "english": "{0:In the world}, {2:holding} {1:a skull}, {6:you alone} are {5:the sky-clad one}, {4:begging} {3:alms}.",
+    "english": "{0:Through the world,}{1: a skull}{2: in your hand,}{3: for alms}{4: you beg,}{5: sky-clad one,}{6: you alone.}",
     "words": [
       {
         "roman": "valayadi",
@@ -1590,7 +1590,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chala māḍida gōpālanemba heṇṇige",
-    "english": "{3:The woman} {2:called Gopāla}, {0,1:who employed trickery}…",
+    "english": "{3:By the woman}{2: called Gopāla,}{1: who played}{0: her trick,}",
     "words": [
       {
         "roman": "chala",
@@ -1598,7 +1598,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍida",
-        "gloss": "who performed; who employed the preceding trickery"
+        "gloss": "who did"
       },
       {
         "roman": "gōpālanemba",
@@ -1606,7 +1606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "heṇṇige",
-        "gloss": "by the woman; to the woman as object of infatuation"
+        "gloss": "by the woman"
       }
     ],
     "nameTable": false,
@@ -1630,11 +1630,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maruḷādava nīne",
-    "english": "{1:You alone} {0:were enchanted}.",
+    "english": "{0:you were enchanted,}{1: you alone.}",
     "words": [
       {
         "roman": "maruḷādava",
-        "gloss": "the one who became infatuated; was enchanted"
+        "gloss": "the one who was enchanted"
       },
       {
         "roman": "nīne",
@@ -1686,7 +1686,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chala māḍida gōpālanemba heṇṇige maruḷādava nīne",
-    "english": "{5:You alone} {4:were enchanted by} {3:the woman} {2:called Gopāla}, {0,1:who employed trickery}.",
+    "english": "{3:By the woman}{2: called Gopāla,}{1: who played}{0: her trick,}{4: you were enchanted,}{5: you alone.}",
     "words": [
       {
         "roman": "chala",
@@ -1694,7 +1694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍida",
-        "gloss": "who performed; who employed the preceding trickery"
+        "gloss": "who did"
       },
       {
         "roman": "gōpālanemba",
@@ -1702,11 +1702,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "heṇṇige",
-        "gloss": "by the woman; to the woman as object of infatuation"
+        "gloss": "by the woman"
       },
       {
         "roman": "maruḷādava",
-        "gloss": "the one who became infatuated; was enchanted"
+        "gloss": "the one who was enchanted"
       },
       {
         "roman": "nīne",
@@ -1746,7 +1746,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharege dakṣiṇa kāvēri tīra",
-    "english": "{0:On earth}, {1:in the south}, {2,3:on Kāvēri’s bank}…",
+    "english": "{0:On this earth,}{1: in the south,}{3: on the bank}{2: of the Kāvēri…}",
     "words": [
       {
         "roman": "dharege",
@@ -1816,7 +1816,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharege dakṣiṇa kāvēri tīra kumbhapuravāsanu nīne",
-    "english": "{0:On earth}, {1:in the south}, {3:on} {2:Kāvēri’s} {3:bank}, {6:you alone} are {5:the dweller} {4:of Kumbhapura}.",
+    "english": "{0:On this earth,}{1: in the south,}{3: on the bank}{2: of the Kāvēri,}{4: in Kumbhapura}{5: you live,}{6: you alone.}",
     "words": [
       {
         "roman": "dharege",
@@ -1840,7 +1840,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsanu",
-        "gloss": "the dweller; nominative"
+        "gloss": "the dweller"
       },
       {
         "roman": "nīne",
@@ -1880,7 +1880,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karadalli vīṇeya gānava māḍuva",
-    "english": "{3:Playing} {2:music} {1:on the vīṇā} {0:in your hand}…",
+    "english": "{1:On the vīṇā}{0: in your hand}{3: you make}{2: music,}",
     "words": [
       {
         "roman": "karadalli",
@@ -1892,11 +1892,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gānava",
-        "gloss": "music; song"
+        "gloss": "music"
       },
       {
         "roman": "māḍuva",
-        "gloss": "making; performing"
+        "gloss": "making"
       }
     ],
     "nameTable": false,
@@ -1920,11 +1920,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uragabhūṣaṇa nīne",
-    "english": "{1:You alone} are {0:adorned with serpents}.",
+    "english": "{0:serpents for your jewels,}{1: you alone.}",
     "words": [
       {
         "roman": "uragabhūṣaṇa",
-        "gloss": "one adorned with serpents"
+        "gloss": "one whose jewels are serpents"
       },
       {
         "roman": "nīne",
@@ -1976,27 +1976,27 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karadalli vīṇeya gānava māḍuva uragabhūṣaṇa nīne",
-    "english": "{5:You alone}, {4:adorned with serpents}, {3:play} {2:music} {1:on the vīṇā} {0:in your hand}.",
+    "english": "{1:On the vīṇā}{0: in your hand}{3: you make}{2: music,}{4: serpents for your jewels,}{5: you alone.}",
     "words": [
       {
         "roman": "karadalli",
-        "gloss": "in the hand; with the hand"
+        "gloss": "in the hand"
       },
       {
         "roman": "vīṇeya",
-        "gloss": "of the vīṇā, a stringed instrument"
+        "gloss": "of the vīṇā"
       },
       {
         "roman": "gānava",
-        "gloss": "music; song"
+        "gloss": "music"
       },
       {
         "roman": "māḍuva",
-        "gloss": "making; performing"
+        "gloss": "making"
       },
       {
         "roman": "uragabhūṣaṇa",
-        "gloss": "one adorned with serpents"
+        "gloss": "one whose jewels are serpents"
       },
       {
         "roman": "nīne",
@@ -2054,7 +2054,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koraḷali bhasma rudrākṣava dharisida parama vaiṣṇava nīne",
-    "english": "{6:You alone}, {3:wearing} {1:ash} and {2:rudrākṣa beads} {0:on your neck}, are {4:the foremost} {5:devotee of Viṣṇu}.",
+    "english": "{0:At your throat}{3: you wear}{1: ash}{2: and rudrākṣa beads,}{4: the greatest}{5: devotee of Viṣṇu,}{6: you alone.}",
     "words": [
       {
         "roman": "koraḷali",
@@ -2136,7 +2136,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "garuḍagamana śrī purandaraviṭhalage prāṇapriyanu nīne",
-    "english": "{6:You alone} are {5:dear} {4:as life itself} {3:to} {2:Śrī} {3:Purandara Viṭṭhala}, {1:who rides} {0:Garuḍa}.",
+    "english": "{2:To Śrī}{3: Purandara Viṭṭhala}{1: who rides}{0: Garuḍa}{5: you are dear}{4: as life itself,}{6: you alone.}",
     "words": [
       {
         "roman": "garuḍa",
@@ -2144,7 +2144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gamana",
-        "gloss": "one who travels on; describes Viṣṇu"
+        "gloss": "one who travels on him; Viṣṇu"
       },
       {
         "roman": "śrī",
@@ -2152,7 +2152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandaraviṭhalage",
-        "gloss": "to the destroyer of strongholds; Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "prāṇa",
@@ -2160,7 +2160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyanu",
-        "gloss": "dear one; nominative"
+        "gloss": "dear one"
       },
       {
         "roman": "nīne",
@@ -2248,7 +2248,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundara mṛgadhara pināka dhanukara gaṅgā śira gajacarmāmbaradhara",
-    "english": "{0:Beautiful one}, {2:bearing} {1:a deer}, {4:with the bow} {3:Pināka} {5:in hand}. {6:Gaṅgā} {7:upon your head}, {11:wearing} {8:elephant} {9:skin} {10:as your garment}.",
+    "english": "{0:Beautiful,}{2: holding}{1: a deer,}{4: the bow}{3: Pināka}{5: in your hand,}{6: the Gaṅgā}{7: on your head,}{8: an elephant’s}{9: hide}{11: worn}{10: for your robe:}",
     "words": [
       {
         "roman": "sundara",
@@ -2288,7 +2288,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "carm",
-        "gloss": "skin, hide; carma, vowel joined to ambara"
+        "gloss": "skin, hide; carma"
       },
       {
         "roman": "āmbara",
@@ -2332,11 +2332,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ramaṇa ninage namō namō",
-    "english": "{0:Beloved}, {1:to you} {2:homage}, {3:homage}.",
+    "english": "{0:Beloved,}{1: to you}{2: I bow,}{3: I bow.}",
     "words": [
       {
         "roman": "ramaṇa",
-        "gloss": "beloved; clipped continuation of Pārvatīramaṇa"
+        "gloss": "beloved; Pārvatī’s beloved"
       },
       {
         "roman": "ninage",
@@ -2344,11 +2344,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "homage"
+        "gloss": "I bow, homage"
       }
     ],
     "nameTable": false,
@@ -2396,11 +2396,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ramaṇa ninage namō namō namō namō",
-    "english": "{0:Beloved}, {1:to you} {2:homage}, {3:homage}, {4:homage}, {5:homage}.",
+    "english": "{0:Beloved,}{1: to you}{2: I bow,}{3: I bow,}{4: I bow,}{5: I bow.}",
     "words": [
       {
         "roman": "ramaṇa",
-        "gloss": "beloved; clipped continuation of Pārvatīramaṇa"
+        "gloss": "beloved; Pārvatī’s beloved"
       },
       {
         "roman": "ninage",
@@ -2408,19 +2408,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       },
       {
         "roman": "namō",
-        "gloss": "salutation; homage"
+        "gloss": "I bow, homage"
       }
     ],
     "nameTable": false,
@@ -2732,10 +2732,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 63.9,
-    "end": 70.0
+    "end": 70
   },
   {
-    "start": 70.0,
+    "start": 70,
     "end": 76.8
   },
   {
@@ -2792,10 +2792,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 198.5,
-    "end": 211.0
+    "end": 211
   },
   {
-    "start": 211.0,
+    "start": 211,
     "end": 218.2
   },
   {
@@ -2820,18 +2820,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 261.05,
-    "end": 286.0
+    "end": 286
   },
   {
-    "start": 286.0,
+    "start": 286,
     "end": 298.7
   },
   {
     "start": 298.7,
-    "end": 323.0
+    "end": 323
   },
   {
-    "start": 323.0,
+    "start": 323,
     "end": 335.8
   },
   {

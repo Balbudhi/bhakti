@@ -82,7 +82,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahodadhi kūḷe kalpabaṭa mūḷe bijaye kāḷiā mūrati",
-    "english": "{1:On the shore }{0:of the great ocean, }{3:at the foot of }{2:the Kalpabata tree, }{4:is seated in majesty }{5:the dark }{6:divine form.}",
+    "english": "{1:On the shore}{0: of the great ocean,}{3: at the foot of}{2: the Kalpabaṭa tree,}{4: in splendour sits}{5: the Dark One}{6: in His holy form.}",
     "words": [
       {
         "roman": "Mahodadhi",
@@ -110,13 +110,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bijaye",
-        "gloss": "is seated in majesty",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷiā",
-        "gloss": "the dark-complexioned Lord",
+        "gloss": "the dark one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ādikāḷu bhakta rakṣaṇe magana birājita krupāmūrati",
-    "english": "{0:From the beginning of time, }{3:absorbed }{2:in protecting }{1:devotees, }{4:seated in glory }{5:is the embodiment of mercy.}",
+    "english": "{0:Since time began,}{3: rapt}{2: in guarding}{1: His devotees,}{4: there shines}{5: mercy in living form.}",
     "words": [
       {
         "roman": "Ādikāḷu",
@@ -199,13 +199,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "birājita",
-        "gloss": "seated in glory",
+        "gloss": "shines, is present in glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krupāmūrati",
-        "gloss": "embodiment of mercy",
+        "gloss": "the living form of mercy; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -236,7 +236,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho... birājita krupāmūrati",
-    "english": "{0:O... }{1:seated in glory }{2:is the embodiment of mercy.}",
+    "english": "{0:O…}{1: there shines}{2: mercy in living form.}",
     "words": [
       {
         "roman": "Ho...",
@@ -246,13 +246,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "birājita",
-        "gloss": "seated in glory",
+        "gloss": "shines, is present in glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krupāmūrati",
-        "gloss": "embodiment of mercy",
+        "gloss": "the living form of mercy; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -295,17 +295,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koṭi koṭi prāṇa goṭiku ḍākaï",
-    "english": "{0,1:Millions upon millions of }{2:living souls }{4:call out }{3:to the One alone,}",
+    "english": "{0:Millions}{1: upon millions}{2: of living souls}{4: call out}{3: to the One;}",
     "words": [
       {
         "roman": "Koṭi",
-        "gloss": "crores of",
+        "gloss": "tens of millions",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭi",
-        "gloss": "crores of",
+        "gloss": "tens of millions",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -354,7 +354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dīnadukhī kare ārati",
-    "english": "{0:The poor and suffering }{1:offer }{2:their prayer of distress.}",
+    "english": "{0:the poor and the suffering}{1: raise}{2: their cry of distress.}",
     "words": [
       {
         "roman": "Dīnadukhī",
@@ -407,7 +407,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho... dīnadukhī kare ārati",
-    "english": "{0:O... }{1:the poor and suffering }{2:offer }{3:their prayer of distress.}",
+    "english": "{0:O…}{1: the poor and the suffering}{2: raise}{3: their cry of distress.}",
     "words": [
       {
         "roman": "Ho...",
@@ -466,7 +466,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaga mahāprāṇa jagata jībana",
-    "english": "{1:Supreme life-breath }{0:of the universe, }{3:life }{2:of the world,}",
+    "english": "{1:Great life-breath}{0: of the universe,}{3: life}{2: of the world,}",
     "words": [
       {
         "roman": "Jaga",
@@ -519,7 +519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Akhiḷa brahmāṇḍapati ho...",
-    "english": "{1:Guardian of the }{0:entire }{1:universe, }{2:O...}",
+    "english": "{1:Lord of}{0: the whole}{1: universe,}{2: O…}",
     "words": [
       {
         "roman": "Akhiḷa",
@@ -529,7 +529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmāṇḍapati",
-        "gloss": "guardian-ruler of the universe",
+        "gloss": "Lord and guardian of the universe",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -572,7 +572,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho... bijaye kāḷiā mūrati",
-    "english": "{0:O... }{1:seated in majesty is }{2:the dark }{3:divine form.}",
+    "english": "{0:O…}{1: in splendour sits}{2: the Dark One}{3: in His holy form.}",
     "words": [
       {
         "roman": "Ho...",
@@ -582,13 +582,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bijaye",
-        "gloss": "is seated in majesty",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷiā",
-        "gloss": "the dark-complexioned Lord",
+        "gloss": "the dark one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -637,7 +637,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kete kete bhakta uddhāra karanti",
-    "english": "{0,1:So many }{2:devotees }{3,4:He delivers,}",
+    "english": "{0:So many,}{1: so many}{2: devotees}{4: He}{3: sets free,}",
     "words": [
       {
         "roman": "Kete",
@@ -696,7 +696,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nandighoṣa rathe rahi",
-    "english": "{2:Staying }{0:upon the Nandighosha }{1:chariot,}",
+    "english": "{2:staying}{1: on His chariot,}{0: Nandighoṣa;}",
     "words": [
       {
         "roman": "Nandighoṣa",
@@ -755,7 +755,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhābagrāhī se je kṣamāra mūrati",
-    "english": "{1:He }{0:receives the heart’s devotion, }{2:truly }{4:the embodiment }{3:of forgiveness,}",
+    "english": "{1:He}{0: who receives the heart’s own feeling}{2: is truly}{4: the living form}{3: of forgiveness,}",
     "words": [
       {
         "roman": "Bhābagrāhī",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrati",
-        "gloss": "divine form",
+        "gloss": "living form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -814,7 +814,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagatajanaṅka pati ho...",
-    "english": "{1:Guardian }{0:of the people of the world, }{2:O...}",
+    "english": "{1:Lord}{0: of all the people of the world,}{2: O…}",
     "words": [
       {
         "roman": "Jagatajanaṅka",
@@ -824,7 +824,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pati",
-        "gloss": "guardian and sustaining protector",
+        "gloss": "lord and guardian",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -861,17 +861,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bijaye kāḷiā mūrati",
-    "english": "{0:Seated in majesty is }{1:the dark }{2:divine form.}",
+    "english": "{0:In splendour sits}{1: the Dark One}{2: in His holy form.}",
     "words": [
       {
         "roman": "Bijaye",
-        "gloss": "is seated in majesty",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷiā",
-        "gloss": "the dark-complexioned Lord",
+        "gloss": "the dark one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },

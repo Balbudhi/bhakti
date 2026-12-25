@@ -50,7 +50,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "[Ālāp]",
-        "gloss": "unmetered vocal melodic improvisation",
+        "gloss": "slow opening sung without words",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -99,41 +99,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahā̃ ke pathik kahā̃ kīnhe gavanavā̃",
-    "english": "{2:Travelers, }{0,1:where are you from, }{3:and where }{4,5:are you going?}",
+    "english": "{2:Travellers, }{0,1:where are you from? }{3:Where }{4,5:are you going?}",
     "words": [
       {
         "roman": "Kahā̃",
-        "gloss": "where / of where",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of / from",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pathik",
-        "gloss": "travelers / wayfarers",
+        "gloss": "travellers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā̃",
-        "gloss": "where / whereto",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnhe",
-        "gloss": "have made / done",
+        "gloss": "have made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavanavā̃",
-        "gloss": "journey / departure",
+        "gloss": "journey",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -182,11 +182,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaun grām ke dhām ke vāsī",
-    "english": "{0:Which }{1,2:village }{4:is your }{3,5:home?}",
+    "english": "{0:In which }{1:village }{2,3,4:is the home }{5:where you live?}",
     "words": [
       {
         "roman": "Kaun",
-        "gloss": "which / what",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -204,7 +204,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhām",
-        "gloss": "dwelling / abode / sacred place",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsī",
-        "gloss": "residents / dwellers",
+        "gloss": "those who live there",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -265,17 +265,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kehi kāran tum tajyo he bhuvanavā̃",
-    "english": "{0:For what }{1:reason }{2:have you }{3,4:abandoned }{5:your home?}",
+    "english": "{0:For what }{1:reason }{2:did you }{3,4:leave }{5:your home?}",
     "words": [
       {
         "roman": "Kehi",
-        "gloss": "what / which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāran",
-        "gloss": "reason / cause",
+        "gloss": "reason",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -287,19 +287,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tajyo",
-        "gloss": "abandoned / left",
+        "gloss": "left behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O / indeed",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhuvanavā̃",
-        "gloss": "home / palace / dwelling",
+        "gloss": "home, palace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -342,35 +342,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uttar desi ek nagarī ayodhyā",
-    "english": "{0:In the northern }{1:land }{2:is a }{3:city, }{4:Ayodhya;}",
+    "english": "{0:In the north }{1:country }{2:is a }{3:city, }{4:Ayodhyā;}",
     "words": [
       {
         "roman": "Uttar",
-        "gloss": "north / northern",
+        "gloss": "north",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "desi",
-        "gloss": "land / country / direction",
+        "gloss": "country",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ek",
-        "gloss": "one / a",
+        "gloss": "one, a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nagarī",
-        "gloss": "city / town",
+        "gloss": "city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ayodhyā",
-        "gloss": "Rāma's royal city",
+        "gloss": "Rāma’s royal city; Ayodhyā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -419,7 +419,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rājā daśarath nṛp vāhā he bhuvanavā̃",
-    "english": "{0:King }{1:Dasharatha, }{2:the sovereign, }{4:is }{3:there }{5:in that palace;}",
+    "english": "{0:King }{1:Daśaratha }{4:is }{2:its lord, }{3:and there }{5:is his palace.}",
     "words": [
       {
         "roman": "Rājā",
@@ -429,31 +429,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "daśarath",
-        "gloss": "king of Ayodhyā; father of Rāma",
+        "gloss": "king of Ayodhyā; Rāma’s father; Daśaratha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nṛp",
-        "gloss": "monarch / sovereign",
+        "gloss": "lord of men, king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāhā",
-        "gloss": "there / in that place",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O / is",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhuvanavā̃",
-        "gloss": "palace / domain",
+        "gloss": "home, palace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -496,11 +496,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Unahī̃ ke ham donõ kũvaravā̃",
-    "english": "{2:we }{3:both }{4:are the princes }{0,1:of that very king;}",
+    "english": "{2:We }{3:two }{4:are the sons }{0,1:of that very king;}",
     "words": [
       {
         "roman": "Unahī̃",
-        "gloss": "his / that very person's",
+        "gloss": "that very one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -524,7 +524,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kũvaravā̃",
-        "gloss": "princes / young sons",
+        "gloss": "young princes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -573,41 +573,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mātu vacan suni tajyo he bhuvanavā̃",
-    "english": "{2:hearing }{0:mother's }{1:words, }{3,4:we abandoned }{5:our home.}",
+    "english": "{2:at }{0:our mother’s }{1:word }{3,4:we left }{5:our home.}",
     "words": [
       {
         "roman": "Mātu",
-        "gloss": "mother's",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vacan",
-        "gloss": "word / command",
+        "gloss": "word, command",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suni",
-        "gloss": "having heard / hearing",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tajyo",
-        "gloss": "abandoned / left",
+        "gloss": "left behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O / indeed",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhuvanavā̃",
-        "gloss": "home / palace",
+        "gloss": "home, palace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -644,17 +644,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Grāmbadhū pūchẽ siyā se",
-    "english": "{0:The village women }{1,3:ask }{2:Sita:}",
+    "english": "{0:The village women }{1:ask }{2,3:Sītā:}",
     "words": [
       {
         "roman": "Grāmbadhū",
-        "gloss": "village women / village brides",
+        "gloss": "young wives of the village",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūchẽ",
-        "gloss": "ask / inquire",
+        "gloss": "ask",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -666,7 +666,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from / of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -709,35 +709,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaun so prītam kaun devaravā̃",
-    "english": "{0:“Which }{1:one }{2:is your beloved, }{3:and which one }{4:is your brother-in-law?”}",
+    "english": "{0,1:“Which one }{2:is your love, }{3:and which }{4:is his brother?”}",
     "words": [
       {
         "roman": "Kaun",
-        "gloss": "which / who",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that / which one",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam",
-        "gloss": "beloved / husband",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaun",
-        "gloss": "which / who",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devaravā̃",
-        "gloss": "brother-in-law",
+        "gloss": "husband’s younger brother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -780,7 +780,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Siyā musakāī bolat mṛdu bānī",
-    "english": "{1:Smiling, }{0:Sita }{2:speaks }{3:in gentle }{4:words:}",
+    "english": "{0:Sītā }{1:smiled, }{2:and speaks }{3:in a soft }{4:voice:}",
     "words": [
       {
         "roman": "Siyā",
@@ -790,25 +790,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "musakāī",
-        "gloss": "smiled / smiling",
+        "gloss": "smiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bolat",
-        "gloss": "speaks / uttering",
+        "gloss": "speaks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mṛdu",
-        "gloss": "soft / gentle",
+        "gloss": "soft",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānī",
-        "gloss": "speech / voice / words",
+        "gloss": "voice, words",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -845,29 +845,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sā̃varo prītam gor devaravā̃",
-    "english": "{0:“The dark one }{1:is my beloved, }{2:and the fair one }{3:is my brother-in-law.”}",
+    "english": "{0:“The dark one }{1:is my love, }{2:the fair one }{3:is his brother.”}",
     "words": [
       {
         "roman": "Sā̃varo",
-        "gloss": "dark-complexioned one",
+        "gloss": "dark one; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam",
-        "gloss": "beloved / husband",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gor",
-        "gloss": "fair-complexioned one",
+        "gloss": "fair one; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devaravā̃",
-        "gloss": "brother-in-law",
+        "gloss": "husband’s younger brother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -910,29 +910,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tulasīdās prabhu ās caran kī",
-    "english": "{0:Tulsidas's }{2:hope }{4:is in the }{1:Lord's }{3:feet;}",
+    "english": "{0:Tulsīdās }{4:has }{2:his hope }{3:at the feet }{1:of the Lord;}",
     "words": [
       {
         "roman": "Tulasīdās",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet named in the song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord / Lord's",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ās",
-        "gloss": "hope / reliance / refuge",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caran",
-        "gloss": "feet / lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -961,7 +961,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "[Ālāp]",
-        "gloss": "unmetered vocal melodic improvisation",
+        "gloss": "slow opening sung without words",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1010,7 +1010,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mero man har līnhō jānakī ramanavā̃",
-    "english": "{4:Janaki's }{5:beloved }{2,3:has stolen }{0:my }{1:heart.}",
+    "english": "{4:Jānakī’s }{5:beloved }{2,3:has stolen }{0:my }{1:heart.}",
     "words": [
       {
         "roman": "Mero",
@@ -1020,31 +1020,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "heart / mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "har",
-        "gloss": "stealing / captivating",
+        "gloss": "stealing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līnhō",
-        "gloss": "took / has taken",
+        "gloss": "has taken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakī",
-        "gloss": "of Janaka’s daughter; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramanavā̃",
-        "gloss": "beloved / delighter / consort",
+        "gloss": "beloved; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

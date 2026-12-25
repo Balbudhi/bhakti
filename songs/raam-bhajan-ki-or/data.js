@@ -63,7 +63,7 @@ window.SONG_LINES = {
   "l02": {
     "source": "राम को जाने, राम को माने",
     "roman": "rām ko jāne rām ko māne",
-    "english": "One {2:knows} {0,1:Rāma}, {5:acknowledges} {3,4:Rāma}.",
+    "english": "{2:Knowing }{0,1:Rāma, }{5:trusting }{3,4:Rāma:}",
     "words": [
       {
         "roman": "rām",
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māne",
-        "gloss": "acknowledges, accepts"
+        "gloss": "trusts, honours"
       }
     ],
     "sourceWords": [
@@ -133,7 +133,7 @@ window.SONG_LINES = {
   "l03": {
     "source": "राम नाम का रोग",
     "roman": "rām nām kā rog",
-    "english": "The {3:affliction} {2:of} {0:Rāma’s} {1:name}.",
+    "english": "{3:the sweet sickness }{2:of }{0:Rāma’s }{1:name.}",
     "words": [
       {
         "roman": "rām",
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the holy Name"
       },
       {
         "roman": "kā",
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rog",
-        "gloss": "affliction, figuratively consuming devotion"
+        "gloss": "sickness; here, consuming love"
       }
     ],
     "sourceWords": [
@@ -183,7 +183,7 @@ window.SONG_LINES = {
   "l04": {
     "source": "राम से रूठे, राम से माने",
     "roman": "rām se rūṭhe rām se māne",
-    "english": "One {2:is displeased} {1:with} {0:Rāma}, then {5:is reconciled} {4:with} {3:Rāma}.",
+    "english": "{2:Falling out }{1:with }{0:Rāma, }{5:making up }{4:with }{3:Rāma:}",
     "words": [
       {
         "roman": "rām",
@@ -195,7 +195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūṭhe",
-        "gloss": "sulks, is displeased"
+        "gloss": "falls out, sulks"
       },
       {
         "roman": "rām",
@@ -207,7 +207,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māne",
-        "gloss": "relents, is reconciled"
+        "gloss": "makes up"
       }
     ],
     "sourceWords": [
@@ -253,7 +253,7 @@ window.SONG_LINES = {
   "l05": {
     "source": "राम धराये जोग",
     "roman": "rām dharāye jog",
-    "english": "{0:Rāma} {1:causes one to take up} {2:spiritual discipline}.",
+    "english": "{0:Rāma }{1:turns us }{2:into yogis.}",
     "words": [
       {
         "roman": "rām",
@@ -261,11 +261,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharāye",
-        "gloss": "causes one to take up"
+        "gloss": "makes one take up"
       },
       {
         "roman": "jog",
-        "gloss": "spiritual discipline"
+        "gloss": "yoga"
       }
     ],
     "sourceWords": [
@@ -293,7 +293,7 @@ window.SONG_LINES = {
   "l06": {
     "source": "राम नाम ने थाम रखे हैं",
     "roman": "rām nām ne thām rakhe haĩ",
-    "english": "{0,1,2:Rāma’s name} {3,4,5:has held}…",
+    "english": "{0:Rāma’s }{1,2:name }{3:holds }{4,5:up}",
     "words": [
       {
         "roman": "rām",
@@ -301,7 +301,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the holy Name"
       },
       {
         "roman": "ne",
@@ -309,11 +309,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "thām",
-        "gloss": "hold"
+        "gloss": "holding up"
       },
       {
         "roman": "rakhe",
-        "gloss": "kept"
+        "gloss": "has kept"
       },
       {
         "roman": "haĩ",
@@ -363,11 +363,11 @@ window.SONG_LINES = {
   "l07": {
     "source": "सगरे जगत के छोर",
     "roman": "sagre jagat ke chor",
-    "english": "…the {3:ends} {2:of} the {0:entire} {1:world}.",
+    "english": "{0:the whole }{1:world, }{2:from }{3:end to end.}",
     "words": [
       {
         "roman": "sagre",
-        "gloss": "entire"
+        "gloss": "whole"
       },
       {
         "roman": "jagat",
@@ -379,7 +379,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chor",
-        "gloss": "ends"
+        "gloss": "ends, edges"
       }
     ],
     "sourceWords": [
@@ -413,7 +413,7 @@ window.SONG_LINES = {
   "l08": {
     "source": "राम के रंग में रंग ले मन फिर",
     "roman": "rām ke raṅg mẽ raṅg le man phir",
-    "english": "{4,5:Dye} the {6:mind} {3:in} {0,1:Rāma’s} {2:color}; {7:then}…",
+    "english": "{4,5:Dye }{6:your heart }{0,1:in Rāma’s }{2,3:colour, }{7:and then}",
     "words": [
       {
         "roman": "rām",
@@ -425,7 +425,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅg",
-        "gloss": "color"
+        "gloss": "colour"
       },
       {
         "roman": "mẽ",
@@ -437,11 +437,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "le",
-        "gloss": "complete for oneself"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "man",
-        "gloss": "mind"
+        "gloss": "heart"
       },
       {
         "roman": "phir",
@@ -503,7 +503,7 @@ window.SONG_LINES = {
   "l09": {
     "source": "नाहि चले है जोर",
     "roman": "nāhi cale hai zor",
-    "english": "…{3:force} {0,1,2:does not prevail}.",
+    "english": "{3:no force }{0,1,2:has power over it.}",
     "words": [
       {
         "roman": "nāhi",
@@ -511,7 +511,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale",
-        "gloss": "works"
+        "gloss": "works, prevails"
       },
       {
         "roman": "hai",
@@ -553,43 +553,43 @@ window.SONG_LINES = {
   "l10": {
     "source": "चले रे चले रे चले रे चले रे मनवा",
     "roman": "cale re cale re cale re cale re manvā",
-    "english": "{0,1:Go}, {2,3:go}, {4,5:go}, {6:go}, {7:O} {8:dear mind}.",
+    "english": "{0,1:On it goes, }{2,3:on it goes, }{4,5:on it goes, }{6,7:on goes }{8:my heart,}",
     "words": [
       {
         "roman": "cale",
-        "gloss": "go; an exhortation to the mind"
+        "gloss": "goes"
       },
       {
         "roman": "re",
-        "gloss": "addressing particle"
+        "gloss": "oh"
       },
       {
         "roman": "cale",
-        "gloss": "go; an exhortation to the mind"
+        "gloss": "goes"
       },
       {
         "roman": "re",
-        "gloss": "addressing particle"
+        "gloss": "oh"
       },
       {
         "roman": "cale",
-        "gloss": "go; an exhortation to the mind"
+        "gloss": "goes"
       },
       {
         "roman": "re",
-        "gloss": "addressing particle"
+        "gloss": "oh"
       },
       {
         "roman": "cale",
-        "gloss": "go; an exhortation to the mind"
+        "gloss": "goes"
       },
       {
         "roman": "re",
-        "gloss": "O"
+        "gloss": "oh"
       },
       {
         "roman": "manvā",
-        "gloss": "dear mind"
+        "gloss": "dear heart"
       }
     ],
     "sourceWords": [
@@ -653,7 +653,7 @@ window.SONG_LINES = {
   "l11": {
     "source": "राम भजन की ओर",
     "roman": "rām bhajan kī or",
-    "english": "{2,3:Toward} {1:devotional singing} in praise of {0:Rāma}.",
+    "english": "{3:toward }{1,2:the singing of }{0:Rāma.}",
     "words": [
       {
         "roman": "rām",
@@ -661,7 +661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajan",
-        "gloss": "devotional singing"
+        "gloss": "singing in praise"
       },
       {
         "roman": "kī",
@@ -703,7 +703,7 @@ window.SONG_LINES = {
   "l12": {
     "source": "बस एक नाम से मिट जाती है",
     "roman": "bas ek nām se miṭ jātī hai",
-    "english": "{3:Through} {0:just} {1:one} {2:name}, {4,5,6:vanishes}…",
+    "english": "{0:Just }{1:one }{2:Name, }{3:and with it }{4,5,6:is quenched}",
     "words": [
       {
         "roman": "bas",
@@ -715,19 +715,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the holy Name"
       },
       {
         "roman": "se",
-        "gloss": "through"
+        "gloss": "by"
       },
       {
         "roman": "miṭ",
-        "gloss": "be erased"
+        "gloss": "wiped out"
       },
       {
         "roman": "jātī",
-        "gloss": "becomes completely"
+        "gloss": "goes"
       },
       {
         "roman": "hai",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
   "l13": {
     "source": "जनम जनम की प्यास",
     "roman": "janam janam kī pyās",
-    "english": "…the {3:thirst} {2:of} {0,1:birth after birth}.",
+    "english": "{3:the thirst }{2:of }{0:birth }{1:after birth.}",
     "words": [
       {
         "roman": "janam",
@@ -791,7 +791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janam",
-        "gloss": "birth, repetition gives successive births"
+        "gloss": "birth"
       },
       {
         "roman": "kī",
@@ -833,7 +833,7 @@ window.SONG_LINES = {
   "l14": {
     "source": "अब तो बस इन अँखियन में है",
     "roman": "ab to bas in ãkhiyan mẽ hai",
-    "english": "{0:Now}, {1:indeed}, {5:in} {3:these} {4:eyes} {6:is} {2:only}…",
+    "english": "{0,1:Now }{5:in }{3:these }{4:eyes }{6:there is }{2:only}",
     "words": [
       {
         "roman": "ab",
@@ -853,7 +853,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ãkhiyan",
-        "gloss": "eyes, dialectal plural"
+        "gloss": "eyes"
       },
       {
         "roman": "mẽ",
@@ -913,7 +913,7 @@ window.SONG_LINES = {
   "l15": {
     "source": "राम मिलन की आस",
     "roman": "rām milan kī ās",
-    "english": "…the {3:hope} {2:of} {1:meeting} {0:Rāma}.",
+    "english": "{3:the hope }{2:of }{1:meeting }{0:Rāma.}",
     "words": [
       {
         "roman": "rām",
@@ -963,11 +963,11 @@ window.SONG_LINES = {
   "l16": {
     "source": "कि अब ना देर करो भगवन",
     "roman": "ki ab nā der karo bhagavan",
-    "english": "{0:So}, {1:now}, {2:do not} {3,4:delay}, {5:O Lord}.",
+    "english": "{0,1:Now }{2:do not }{3,4:delay, }{5:Lord;}",
     "words": [
       {
         "roman": "ki",
-        "gloss": "introductory particle"
+        "gloss": "so"
       },
       {
         "roman": "ab",
@@ -983,11 +983,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "make, imperative"
+        "gloss": "make"
       },
       {
         "roman": "bhagavan",
-        "gloss": "O Lord"
+        "gloss": "Blessed Lord"
       }
     ],
     "sourceWords": [
@@ -1033,11 +1033,11 @@ window.SONG_LINES = {
   "l17": {
     "source": "कि हम पर कृपा करो भगवन",
     "roman": "ki ham par kṛpā karo bhagavan",
-    "english": "{0:So} {4:bestow} {3:grace} {2:upon} {1:us}, {5:O Lord}.",
+    "english": "{0,3:have mercy }{4,1,2:on us, }{5:Lord.}",
     "words": [
       {
         "roman": "ki",
-        "gloss": "introductory particle"
+        "gloss": "so"
       },
       {
         "roman": "ham",
@@ -1045,19 +1045,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon"
+        "gloss": "on"
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace"
+        "gloss": "mercy"
       },
       {
         "roman": "karo",
-        "gloss": "bestow"
+        "gloss": "do, show"
       },
       {
         "roman": "bhagavan",
-        "gloss": "O Lord"
+        "gloss": "Blessed Lord"
       }
     ],
     "sourceWords": [
@@ -1103,7 +1103,7 @@ window.SONG_LINES = {
   "l18": {
     "source": "तुमसे चलती है ये श्वास",
     "roman": "tumse caltī hai ye śvās",
-    "english": "{0:Through you}, {3:this} {4:breath} {1,2:continues}.",
+    "english": "{0:By you }{3:this }{4:breath }{1,2:moves;}",
     "words": [
       {
         "roman": "tumse",
@@ -1111,7 +1111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caltī",
-        "gloss": "continues"
+        "gloss": "moves"
       },
       {
         "roman": "hai",
@@ -1163,7 +1163,7 @@ window.SONG_LINES = {
   "l19": {
     "source": "सबके तुमने काज सँवारे",
     "roman": "sabke tumne kāj sãvāre",
-    "english": "{1:You} have {3:set right} {0:everyone’s} {2:affairs}.",
+    "english": "{1:you }{3:have set right }{0:everyone’s }{2:troubles.}",
     "words": [
       {
         "roman": "sabke",
@@ -1171,11 +1171,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tumne",
-        "gloss": "you, agent"
+        "gloss": "you"
       },
       {
         "roman": "kāj",
-        "gloss": "affairs or tasks"
+        "gloss": "affairs"
       },
       {
         "roman": "sãvāre",
@@ -1213,7 +1213,7 @@ window.SONG_LINES = {
   "l20": {
     "source": "हम भी खड़े हैं आज",
     "roman": "ham bhī khaṛe haĩ āj",
-    "english": "{0:We} {1:too} {3:are} {2:standing} {4:today}.",
+    "english": "{0:We }{1:too }{3:are }{2:standing here }{4:today;}",
     "words": [
       {
         "roman": "ham",
@@ -1273,7 +1273,7 @@ window.SONG_LINES = {
   "l21": {
     "source": "हमको अपनी शरण में ले लो",
     "roman": "hamko apnī śaraṇ mẽ le lo",
-    "english": "{4,5:Take} {0:us} {3:into} {1:your own} {2:refuge}.",
+    "english": "{4,5:take }{0:us }{3:into }{1:your own }{2:shelter.}",
     "words": [
       {
         "roman": "hamko",
@@ -1285,7 +1285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge"
+        "gloss": "shelter"
       },
       {
         "roman": "mẽ",
@@ -1297,7 +1297,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "complete the requested action"
+        "gloss": "do it for us"
       }
     ],
     "sourceWords": [
@@ -1343,7 +1343,7 @@ window.SONG_LINES = {
   "l22": {
     "source": "हम हैं तुम्हारे दास",
     "roman": "ham haĩ tumhāre dās",
-    "english": "{0:We} {1:are} {2:your} {3:servants}.",
+    "english": "{0:We }{1:are }{2:your }{3:servants.}",
     "words": [
       {
         "roman": "ham",
@@ -1574,10 +1574,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 48.3,
-    "end": 54.0
+    "end": 54
   },
   {
-    "start": 54.0,
+    "start": 54,
     "end": 58.9
   },
   {
@@ -1586,10 +1586,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 64.6,
-    "end": 70.0
+    "end": 70
   },
   {
-    "start": 70.0,
+    "start": 70,
     "end": 74.5
   },
   {
@@ -1618,10 +1618,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 117.8,
-    "end": 123.0
+    "end": 123
   },
   {
-    "start": 123.0,
+    "start": 123,
     "end": 127.5
   },
   {
@@ -1646,10 +1646,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 149.8,
-    "end": 155.0
+    "end": 155
   },
   {
-    "start": 155.0,
+    "start": 155,
     "end": 160.8
   },
   {
@@ -1678,10 +1678,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 192.1,
-    "end": 198.0
+    "end": 198
   },
   {
-    "start": 198.0,
+    "start": 198,
     "end": 218.433
   }
 ];

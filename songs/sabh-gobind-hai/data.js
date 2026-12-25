@@ -138,7 +138,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gobind binu nahī koī",
-    "english": "{2,3:Nothing }exists {1:apart from }{0:Gobind.}",
+    "english": "{2,3:Nothing }{1:exists apart from }{0:Gobind.}",
     "words": [
       {
         "roman": "gobind",
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūtu eku maṇi sat sahans jaise",
-    "english": "{5:Like }{1:a single }{0:thread }through {3:hundreds }and {4:thousands }of {2:beads,}",
+    "english": "{5:Like }{1:a single }{0:thread }{3:through hundreds }{4:and thousands }{2:of beads,}",
     "words": [
       {
         "roman": "sūtu",
@@ -282,7 +282,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oti poti prabhu soī",
-    "english": "{3:that very }{2:Lord }is interwoven, {0:warp }and {1:weft.}",
+    "english": "{3:he, }{2:the Lord, }{0:is woven through all, warp }{1:and weft.}",
     "words": [
       {
         "roman": "oti",
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "soī",
-        "gloss": "that very One; He Himself",
+        "gloss": "he himself",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -402,7 +402,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jat dekhau tat soī",
-    "english": "{0:wherever }{1:I look, }{2:there }is {3:that very One.}",
+    "english": "{0:wherever }{1:I look, }{2:there }{3:he is.}",
     "words": [
       {
         "roman": "jat",
@@ -462,11 +462,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māiā citr bicitr bimohit",
-    "english": "People are {3:bewitched }by the {2:wondrous, many-colored }{1:pictures }{0:of worldly appearance;}",
+    "english": "{0:The world’s illusion }{2:paints such wondrous }{1:pictures }{3:that all are bewitched;}",
     "words": [
       {
         "roman": "māiā",
-        "gloss": "power of worldly appearance",
+        "gloss": "the illusion of the world’s appearances",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -516,11 +516,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "birlā būjhai koī",
-    "english": "{0,2:Only a rare person }{1:understands.}",
+    "english": "{0,2:hardly anyone }{1:understands.}",
     "words": [
       {
         "roman": "birlā",
-        "gloss": "rare [person]; scarce one",
+        "gloss": "rare; scarcely any",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -576,7 +576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jal taraṅg aru phen budbudā",
-    "english": "{1:Waves }{0:of water, }{2:and }{3:foam, }and {4:bubbles—}",
+    "english": "{1:Waves }{0:on water, }{3:foam }{2:and }{4:bubbles}",
     "words": [
       {
         "roman": "jal",
@@ -648,7 +648,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jal te bhinn na hoī",
-    "english": "{4:are }{3:not }{2:distinct }{1:from }{0:water.}",
+    "english": "{4:are }{3:nothing }{2:other }{1:than }{0:water.}",
     "words": [
       {
         "roman": "jal",
@@ -720,7 +720,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ihu parpañcu pārbrahm kī līlā",
-    "english": "{0:This }{1:manifest world }is {4:the play }{3:of }{2:Pārbrahm;}",
+    "english": "{0:This }{1:whole wide world }{4:is the play }{3:of }{2:Pārbrahm;}",
     "words": [
       {
         "roman": "ihu",
@@ -730,13 +730,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parpañcu",
-        "gloss": "manifest world; visible creation",
+        "gloss": "the wide world, spread out in all its variety",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pārbrahm",
-        "gloss": "supreme, boundless reality; Pārbrahm",
+        "gloss": "the supreme, boundless reality",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -748,7 +748,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līlā",
-        "gloss": "play; divine sport",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -786,7 +786,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bicrat ān na hoī",
-    "english": "{0:on reflection, }{3:it is }{2:not }{1:separate.}",
+    "english": "{0:think it over, }{3:and it is }{2:not }{1:apart from him.}",
     "words": [
       {
         "roman": "bicrat",
@@ -852,7 +852,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mithiā bharamu aru supan manorath",
-    "english": "{0:False }{1:beliefs }{2:and }{4:things longed for }{3:in dreams—}",
+    "english": "{0:False }{1:notions }{2:and }{3:the dreams }{4:we longed for:}",
     "words": [
       {
         "roman": "mithiā",
@@ -912,7 +912,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sati padārathu jāniā",
-    "english": "{2:were taken to be }{0:lasting }{1:things.}",
+    "english": "{2:we took them for }{0:lasting }{1:things.}",
     "words": [
       {
         "roman": "sati",
@@ -966,7 +966,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukrit mansā gur updesī",
-    "english": "Through the {2:spiritual teacher’s }{3:instruction }comes {0:good }{1:understanding;}",
+    "english": "{2:The Guru }{3:taught me }{0:good }{1:understanding;}",
     "words": [
       {
         "roman": "sukrit",
@@ -982,7 +982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gur",
-        "gloss": "the spiritual teacher's",
+        "gloss": "the Guru; the enlightening teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1026,7 +1026,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāgat hī manu māniā",
-    "english": "{1:as soon as }{0:it awoke, }{2:the mind }{3:was convinced.}",
+    "english": "{0:the moment I woke, }{1,2:my mind }{3:was sure.}",
     "words": [
       {
         "roman": "jāgat",
@@ -1092,7 +1092,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahat nāmdeu hari kī racnā",
-    "english": "{0:Says }{1:Nāmdev, }{4:the creation }{3:of }{2:Hari—}",
+    "english": "{0:Says }{1:Nāmdev: }{4:this is the creation }{3:of }{2:Hari;}",
     "words": [
       {
         "roman": "kahat",
@@ -1152,11 +1152,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dekhahu ridai bīcārī",
-    "english": "{0:behold, }{2:reflecting }{1:within the heart:}",
+    "english": "{0:look, }{2:and ponder it }{1:in your heart.}",
     "words": [
       {
         "roman": "dekhahu",
-        "gloss": "behold; look and see",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1168,7 +1168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīcārī",
-        "gloss": "having deliberated; reflecting",
+        "gloss": "pondering",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1212,7 +1212,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭ ghaṭ antari sarab nirantari",
-    "english": "{2:within }{0:each }{1:and every vessel, }{4:pervading }{3:all,}",
+    "english": "{2:Within }{0:each }{1:and every vessel, }{3:in everything, }{4:without a break,}",
     "words": [
       {
         "roman": "ghaṭ",
@@ -1240,7 +1240,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirantari",
-        "gloss": "pervading; uniformly present in all",
+        "gloss": "without a break; everywhere",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1272,7 +1272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "keval ek murārī",
-    "english": "is {0:only }{1:the One, }{2:Murārī.}",
+    "english": "{0:there is only }{1:the One, }{2:Murārī.}",
     "words": [
       {
         "roman": "keval",

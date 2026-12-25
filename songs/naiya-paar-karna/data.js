@@ -89,23 +89,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ō śirḍī kē sāīṁ bābā sun fariyād hamārī",
-    "english": "{0:O }{3,4:Sai Baba }{1,2:of Shirdi, }{5:hear }{7:our }{6:plea}",
+    "english": "{0:O }{3,4:Sāī Bābā }{1,2:of Śirḍī, }{5:hear }{7:our }{6:cry.}",
     "words": [
       {
         "roman": "ō",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of (postposition, masc. obl.)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -117,25 +117,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hear; listen to (imperative 2sg)",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "fariyād",
-        "gloss": "plea; cry for help; petition (fem. sg.)",
+        "gloss": "cry for help",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārī",
-        "gloss": "our; my (possessive adj. fem. sg.)",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -208,65 +208,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jab tak dam mēṁ hai mērē dam sēvā karūm̐ tumhārī",
-    "english": "{0,1:As long as }{2,6:life }{4:remains }{3,5:in me, }{8:I will }{7:serve }{9:you.}",
+    "english": "{0,1:As long as }{4:there is }{6:life }{3:in }{5:my }{2:breath, }{8:I will }{7:serve }{9:you.}",
     "words": [
       {
         "roman": "jab",
-        "gloss": "when",
+        "gloss": "while",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tak",
-        "gloss": "until; as long as (temporal postposition)",
+        "gloss": "as long as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dam",
-        "gloss": "life; in dam meṁ dam honā, to remain alive or keep breathing",
+        "gloss": "breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3sg copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērē",
-        "gloss": "my (possessive masc. obl. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dam",
-        "gloss": "breath; in dam meṁ dam honā, to remain alive or keep breathing",
+        "gloss": "life, breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sēvā",
-        "gloss": "service; devotional attendance (fem. sg.)",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūm̐",
-        "gloss": "I shall do; may I perform (1sg subjunctive/habitual)",
+        "gloss": "I will do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārī",
-        "gloss": "your (possessive fem. sg.)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -321,47 +321,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naiyā pār karnā, ō naiyā pār karnā",
-    "english": "{0,1,2:Ferry the boat across, }{3:O }{4,5,6:ferry the boat across}",
+    "english": "{0,1,2:Take my boat across, }{3:O, }{4,5,6:take my boat across.}",
     "words": [
       {
         "roman": "naiyā",
-        "gloss": "boat (fem. sg.)",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across; over to the shore (adverb/noun)",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā,",
-        "gloss": "ferry across; steer across (infinitive used as polite imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ō",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naiyā",
-        "gloss": "boat (fem. sg.)",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across; over to the shore (adverb/noun)",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "ferry across; steer across (infinitive used as polite imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,47 +416,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naiyā pār karnā, ō naiyā pār karnā",
-    "english": "{0,1,2:Ferry the boat across, }{3:O }{4,5,6:ferry the boat across}",
+    "english": "{0,1,2:Take my boat across, }{3:O, }{4,5,6:take my boat across.}",
     "words": [
       {
         "roman": "naiyā",
-        "gloss": "boat (fem. sg.)",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across; over to the shore (adverb/noun)",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā,",
-        "gloss": "ferry across; steer across (infinitive used as polite imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ō",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naiyā",
-        "gloss": "boat (fem. sg.)",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across; over to the shore (adverb/noun)",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "ferry across; steer across (infinitive used as polite imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -523,59 +523,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahtē haiṁ tērī caukhaṭ sē kōī gayā na khālī",
-    "english": "{0,1:They say }{4:from }{2:your }{3:threshold }{5,7:no one }{6:went }{8:empty-handed}",
+    "english": "{0,1:They say }{5,7:no one }{6:ever left }{2:your }{3,4:doorstep }{8:empty-handed.}",
     "words": [
       {
         "roman": "kahtē",
-        "gloss": "saying (masc. pl. imperfective participle)",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are; [people] say (present 3pl auxiliary)",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tērī",
-        "gloss": "your (possessive fem. sg.)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caukhaṭ",
-        "gloss": "threshold; doorway (fem. sg.)",
+        "gloss": "threshold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōī",
-        "gloss": "anyone; someone (indefinite pronoun)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "went; departed (perfective 3masc. sg.)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not (negative particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khālī",
-        "gloss": "empty-handed; unfulfilled; empty (adjective)",
+        "gloss": "empty",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -642,59 +642,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab camanōṁ mēṁ phūl bahārēṁ mērī bagiyā hai khālī",
-    "english": "{2:In }{0:all }{1:gardens }{3,4:are flowers and spring blooms; }{5,6:my little garden }{7:is }{8:empty}",
+    "english": "{2:In }{0:every }{1:garden }{3:there are flowers, }{4:there is spring; }{5:my }{6:little garden }{7:is }{8:bare.}",
     "words": [
       {
         "roman": "sab",
-        "gloss": "all (quantifier)",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "camanōṁ",
-        "gloss": "gardens (masc. pl. obl.)",
+        "gloss": "gardens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūl",
-        "gloss": "flowers; blossoms (masc. pl.)",
+        "gloss": "flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahārēṁ",
-        "gloss": "spring blooms; flourishes; season of blossom (fem. pl.)",
+        "gloss": "spring blossoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērī",
-        "gloss": "my (possessive fem. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bagiyā",
-        "gloss": "small garden; courtyard garden (fem. sg.)",
+        "gloss": "small garden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3sg copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khālī",
-        "gloss": "empty; barren; devoid of bloom (adjective)",
+        "gloss": "empty",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -761,59 +761,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kar dō ēk upkār mujh par karz rahēgā bāqī",
-    "english": "{0,1:Show }{4,5:me }{2,3:this one kindness; }{6:I will owe you a debt }{7,8:forever}",
+    "english": "{0,1:Do }{4,5:me }{2:just one }{3:kindness; }{6:the debt }{7:will stay }{8:unpaid forever.}",
     "words": [
       {
         "roman": "kar",
-        "gloss": "do; make (verb stem)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "give; grant (imperative 2pl compound auxiliary)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēk",
-        "gloss": "one; a single (numeral/indefinite determiner)",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upkār",
-        "gloss": "act of kindness; favor; benevolence (masc. sg.)",
+        "gloss": "kindness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujh",
-        "gloss": "me (1sg pronoun obl.)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon (postposition)",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karz",
-        "gloss": "debt; obligation (masc. sg.)",
+        "gloss": "debt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahēgā",
-        "gloss": "will remain (future 3masc. sg.)",
+        "gloss": "will remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāqī",
-        "gloss": "outstanding; remaining (adjective)",
+        "gloss": "left unpaid",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -886,65 +886,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khil jāē mērā bhī āṅgan bas ēk phūl hai kāfī",
-    "english": "{1:May }{2:my }{4:courtyard }{3:also }{0:blossom; }{5:just }{6:one }{7:flower }{8:is }{9:enough}",
+    "english": "{1:Let }{2:my }{4:courtyard }{3:too }{0:blossom; }{5:only }{6:one }{7:flower }{8:is }{9:enough.}",
     "words": [
       {
         "roman": "khil",
-        "gloss": "bloom; blossom (verb stem)",
+        "gloss": "bloom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāē",
-        "gloss": "may blossom; go into bloom (3sg optative/subjunctive auxiliary)",
+        "gloss": "may it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērā",
-        "gloss": "my (possessive masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also; even (emphatic particle)",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅgan",
-        "gloss": "courtyard (masc. sg.)",
+        "gloss": "courtyard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bas",
-        "gloss": "only; just (adverb)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēk",
-        "gloss": "one; a single (numeral)",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūl",
-        "gloss": "flower; blossom (masc. sg.)",
+        "gloss": "flower",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3sg copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāfī",
-        "gloss": "sufficient; enough (adjective)",
+        "gloss": "sufficient",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1011,59 +1011,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāt andhērī path na sūjhē dūr bahut hai kinārā",
-    "english": "{0,1:The night is dark; }{2:the path }{3,4:is nowhere in sight, }and {8:the shore }{7:lies }{5,6:very far away.}",
+    "english": "{0:The night }{1:is dark, }{2:the path }{3:is not }{4:to be seen, }{5:far away, }{6:so far, }{7:is }{8:the shore.}",
     "words": [
       {
         "roman": "rāt",
-        "gloss": "night (fem. sg.)",
+        "gloss": "night",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "andhērī",
-        "gloss": "dark (adj. fem. sg.)",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "path",
-        "gloss": "path; road (masculine singular)",
+        "gloss": "way ahead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not (negative particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūjhē",
-        "gloss": "is visible; is discerned (present 3sg)",
+        "gloss": "can be seen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūr",
-        "gloss": "far; distant (adverb/adjective)",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahut",
-        "gloss": "very; exceedingly (intensifier/adverb)",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3sg copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kinārā",
-        "gloss": "shore; bank; edge (masc. sg.)",
+        "gloss": "shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1136,65 +1136,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bīc bhaṁvar mēṁ nāv paṛī hai kōī na mērā sahārā",
-    "english": "{0:In the midst }{1,2:of the whirlpool }{3:the boat }{4,5:lies stranded; }{6,7:no one }{8,9:is my support}",
+    "english": "{0:Midway, }{2:in }{1:the whirlpool, }{3:my boat }{4,5:lies stranded; }{8:I have }{6,7:no one }{9:to hold on to.}",
     "words": [
       {
         "roman": "bīc",
-        "gloss": "middle; midst (noun/postpositional modifier)",
+        "gloss": "in the middle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṁvar",
-        "gloss": "whirlpool; eddy; vortex (masc. sg. obl.)",
+        "gloss": "whirlpool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāv",
-        "gloss": "boat (fem. sg.)",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛī",
-        "gloss": "stranded; fallen; trapped (perfective fem. sg. participle)",
+        "gloss": "stranded",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3sg auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōī",
-        "gloss": "anyone; any (indefinite pronoun)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no (negative particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērā",
-        "gloss": "my (possessive masc. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārā",
-        "gloss": "support; refuge; helper (masc. sg.)",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1255,53 +1255,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍagmag ḍōlē ṭūṭī naiyā kaun hai pār utārē",
-    "english": "{2,3:The broken boat }{1:sways }{0:unsteadily; }{4,5:who is there }{6,7:to ferry it across?}",
+    "english": "{2:This broken }{3:boat }{0:rocks }{1:and sways; }{4:who }{5:is there }{7:to bring it }{6:across?}",
     "words": [
       {
         "roman": "ḍagmag",
-        "gloss": "unsteadily; falteringly; rocking (adverb)",
+        "gloss": "unsteadily",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍōlē",
-        "gloss": "sways; rocks; wobbles (present 3sg)",
+        "gloss": "sways",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭūṭī",
-        "gloss": "broken; battered (adj. fem. sg.)",
+        "gloss": "broken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naiyā",
-        "gloss": "boat (fem. sg.)",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaun",
-        "gloss": "who (interrogative pronoun)",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is [there] (present 3sg copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across; to the other shore (adverb/noun)",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utārē",
-        "gloss": "would ferry across; bring ashore; deliver (3sg subjunctive/habitual)",
+        "gloss": "would bring to shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1380,71 +1380,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jō bhī hai ab tērē bas mēṁ tū tārē yā mārē",
-    "english": "{0,1,2:Everything }{3:is now }{6:in }{4:your }{5:power: }{7:you may }{8:save me }{9:or }{10:slay me}",
+    "english": "{0,1:Whatever }{2:there is }{3:is now }{6:in }{4:your }{5:hands; }{7:you may }{8:save me }{9:or }{10:strike me down.}",
     "words": [
       {
         "roman": "jō",
-        "gloss": "whatever; what (relative pronoun)",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also; -ever (emphatic particle)",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3sg copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ab",
-        "gloss": "now (temporal adverb)",
+        "gloss": "now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tērē",
-        "gloss": "your (possessive masc. obl. sg.)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bas",
-        "gloss": "control; power; grasp (masc. sg. obl.)",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "you (2sg pronoun, intimate/devotional)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tārē",
-        "gloss": "deliver; save; ferry across (2sg subjunctive/habitual)",
+        "gloss": "deliver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yā",
-        "gloss": "or (disjunctive conjunction)",
+        "gloss": "or",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mārē",
-        "gloss": "slay; let perish; strike down (2sg subjunctive/habitual)",
+        "gloss": "slay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1505,53 +1505,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabkē saṅkaṭ harnē vālē dvār sē na ṭhukrāō",
-    "english": "{2,3:O dispeller }{0:of everyone's }{1:distress, }{6,7:do not spurn me }{4,5:from your door}",
+    "english": "{2,3:You who take away }{0:everyone’s }{1:troubles, }{6,7:do not turn me away }{5:from }{4:your door.}",
     "words": [
       {
         "roman": "sabkē",
-        "gloss": "of all; everyone's (possessive masc. pl. obl.)",
+        "gloss": "of all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkaṭ",
-        "gloss": "distresses; troubles; calamities (masc. pl.)",
+        "gloss": "distresses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harnē",
-        "gloss": "taking away; dispelling; removing (oblique infinitive)",
+        "gloss": "taking away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālē",
-        "gloss": "O one who does (vocative agentive suffix/adjective)",
+        "gloss": "one who does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvār",
-        "gloss": "door; doorstep; threshold (masc. sg. obl.)",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; do not (prohibitive particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhukrāō",
-        "gloss": "spurn; turn away; reject (imperative 2pl)",
+        "gloss": "kick away, spurn",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1618,59 +1618,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āp kā sēvak hūm̐ maiṁ bābā bām̐hēṁ āgē baṛhāō",
-    "english": "{4:I }{3:am }{0,1,2:your servant, }{5:Baba; }{8:extend }{6:your arms }{7:forward}",
+    "english": "{4:I }{3:am }{0,1:your }{2:servant, }{5:Bābā; }{8:stretch }{7:out }{6:your arms to me.}",
     "words": [
       {
         "roman": "āp",
-        "gloss": "your (2pl formal pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (possessive masc. sg.)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sēvak",
-        "gloss": "servant; devotee (masc. sg.)",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hūm̐",
-        "gloss": "am (present 1sg copula)",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiṁ",
-        "gloss": "I (1sg pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered father; Śirḍī Sāī Bābā",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bām̐hēṁ",
-        "gloss": "arms (fem. pl.)",
+        "gloss": "arms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āgē",
-        "gloss": "forward; ahead (adverb)",
+        "gloss": "forward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛhāō",
-        "gloss": "extend; stretch forward; reach out (imperative 2pl)",
+        "gloss": "extend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1731,29 +1731,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raham karō ō mērē sāīṁ jāgē bhāg hamārē",
-    "english": "{1:Show }{0:mercy, }{2,3,4:O my Sai, }{6,7:so that our fortune }{5:may awaken}",
+    "english": "{1:Have }{0:mercy, }{2:O }{3:my }{4:Sāī, }{5:let }{7:our }{6:sleeping luck }{5:awaken.}",
     "words": [
       {
         "roman": "raham",
-        "gloss": "mercy; compassion; grace (masc. sg.)",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karō",
-        "gloss": "do; bestow; show (imperative 2pl)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ō",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērē",
-        "gloss": "my (possessive masc. obl. sg.)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1765,19 +1765,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgē",
-        "gloss": "may awaken; wake up (3sg/pl subjunctive)",
+        "gloss": "may wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāg",
-        "gloss": "destiny; fortune; luck (masc. pl.)",
+        "gloss": "fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārē",
-        "gloss": "our; my (possessive masc. pl.)",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1850,65 +1850,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aur kisī kē āgē maiṁ bhī phir kyōṁ hāth pasārē",
-    "english": "{7:Why }{6:then }{4:would I }{5:also }{8,9:stretch out my hands }{3:before }{0,1,2:anyone else?}",
+    "english": "{7:Why }{6:then }{4:should I, }{5:of all people, }{9:hold out }{8:my hands }{3:before }{0:another, }{1,2:before anyone?}",
     "words": [
       {
         "roman": "aur",
-        "gloss": "other; else (adjective)",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisī",
-        "gloss": "anyone; someone (indefinite pronoun obl.)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of (postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āgē",
-        "gloss": "before; in front of (locative postposition/noun)",
+        "gloss": "in front of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiṁ",
-        "gloss": "I (1sg pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also; even (emphatic particle)",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phir",
-        "gloss": "then; anymore; again (adverb)",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyōṁ",
-        "gloss": "why (interrogative adverb)",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāth",
-        "gloss": "hands; open palms [in begging] (masc. pl.)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pasārē",
-        "gloss": "would stretch out; extend (3sg/1sg subjunctive/habitual)",
+        "gloss": "would stretch out",
         "concept_key": "",
         "preserve_in_english": false
       }

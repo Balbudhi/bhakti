@@ -298,95 +298,95 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dukhiyõ par kṛpā karne vāle bholenāth ke nām ke sumiran se hī sārā vātāvaraṇ sugandhit ho jātā hai. sundartā ke apār sāgar ha͠i bhagvān śaṅkar, sṛṣṭi ke pālanhār ha͠i bhagvān śaṅkar, siddh tapasvī aur mahān yogī ha͠i nīlkaṇṭh mahādev bhagvān śaṅkar.",
-    "english": "{10:By}{11: the mere}{9: remembrance}{7,8: of the name}{5,6: of Bholenath,}{2,3,4: who extends grace}{0,1: upon the suffering,}{12,13: the entire atmosphere}{15,16,17: becomes}{14: fragrant.}{23,24: Lord Shankar}{22: is}{20: a boundless}{21: ocean}{19: of }{18:beauty,}{29,30: Lord Shankar}{27,28: is the sustainer}{26: of }{25:creation,}{37: Neelkanth}{38: Mahadev}{39,40: Lord Shankar}{36: is}{31: a perfected}{32: ascetic}{33,34,35: and great yogi.}",
+    "english": "{10,11:Merely by }{9:remembering }{7,8:the name }{5,6:of Bholenāth, }{2,3,4:who shows grace }{0,1:to all who suffer, }{12,13:the very air }{15,16,17:grows }{14:fragrant. }{23,24:Lord Śaṅkara }{22:is }{20:a shoreless }{21:ocean }{19:of }{18:beauty, }{29,30:Lord Śaṅkara }{27,28:sustains }{25,26:creation, }{37:Nīlkaṇṭh }{38:Mahādev, }{39,40:Lord Śaṅkara, }{36:is }{31:a perfected }{32:ascetic }{33,34,35:and a great yogi.}",
     "words": [
       {
         "roman": "dukhiyõ",
-        "gloss": "suffering ones; distressed people",
+        "gloss": "the suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon; on",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karne",
-        "gloss": "doing; extending",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "one who does [inflected agentive participle]",
+        "gloss": "one who does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bholenāth",
-        "gloss": "innocent Protector; Śiva",
+        "gloss": "simple-hearted Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "divine name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance; mindful recitation",
+        "gloss": "remembering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by; through; from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; alone; merely [emphatic]",
+        "gloss": "merely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārā",
-        "gloss": "all; entire; whole",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vātāvaraṇ",
-        "gloss": "atmosphere; ambient environment",
+        "gloss": "air, surroundings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sugandhit",
-        "gloss": "fragrant; perfumed",
+        "gloss": "fragrant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -398,103 +398,103 @@ window.SONG_LINES = {
       },
       {
         "roman": "jātā",
-        "gloss": "goes [aspectual auxiliary: becomes completely]",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai.",
-        "gloss": "is [present tense copula]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundartā",
-        "gloss": "beauty; loveliness",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apār",
-        "gloss": "boundless; shoreless; fathomless",
+        "gloss": "shoreless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāgar",
-        "gloss": "ocean; sea",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha͠i",
-        "gloss": "is [honorific present copula]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "Blessed Lord",
+        "gloss": "blessed lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar,",
-        "gloss": "giver of well-being; Śiva",
+        "gloss": "giver of well-being; Śiva; Śaṅkara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sṛṣṭi",
-        "gloss": "creation; manifested world",
+        "gloss": "creation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālanhār",
-        "gloss": "sustainer; nourisher; protector",
+        "gloss": "sustainer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha͠i",
-        "gloss": "is [honorific present copula]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "Blessed Lord",
+        "gloss": "blessed lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar,",
-        "gloss": "giver of well-being; Śiva",
+        "gloss": "giver of well-being; Śiva; Śaṅkara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddh",
-        "gloss": "perfected; accomplished",
+        "gloss": "perfected",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tapasvī",
-        "gloss": "ascetic; practitioner of austerities",
+        "gloss": "ascetic",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -506,43 +506,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahān",
-        "gloss": "great; supreme",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogī",
-        "gloss": "practitioner of yoga; ascetic adept",
+        "gloss": "master of yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha͠i",
-        "gloss": "is [honorific present copula]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīlkaṇṭh",
-        "gloss": "blue-throated one; Śiva",
+        "gloss": "blue-throated one; Śiva; Nīlkaṇṭh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "Blessed Lord",
+        "gloss": "blessed lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkar.",
-        "gloss": "giver of well-being; Śiva",
+        "gloss": "giver of well-being; Śiva; Śaṅkara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -574,7 +574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlkaṇṭh mahādev dayālu",
-    "english": "{2:Merciful }{0:Neelkanth }{1:Mahadev,}",
+    "english": "{2:Merciful }{0:Nīlkaṇṭh }{1:Mahādev,}",
     "words": [
       {
         "roman": "nīlkaṇṭh",
@@ -584,7 +584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,7 +640,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kamal nayan se tej kiraṇ do",
-    "english": "{2:From }{0:your lotus }{1:eyes, }{5:grant }{4:a ray }{3:of radiance,}",
+    "english": "{2:from }{0:your lotus }{1:eyes }{5:send us }{4:a ray }{3:of light;}",
     "words": [
       {
         "roman": "kamal",
@@ -674,7 +674,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "give; grant [imperative]",
+        "gloss": "give; grant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -718,7 +718,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āśāẽ sab pūrṇ karo tum",
-    "english": "{2,3,4:Fulfill }{1:all }{0:hopes,}",
+    "english": "{2,3,4:fulfil }{1:all }{0:our hopes.}",
     "words": [
       {
         "roman": "āśāẽ",
@@ -740,13 +740,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "make; do [imperative]",
+        "gloss": "make; do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you [mid-level honorific pronoun]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -784,7 +784,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay bholenāth jay mahādev",
-    "english": "{0:Victory to }{1:Bholenath, }{2:victory to }{3:Mahadev!}",
+    "english": "{0:Victory to }{1:Bholenāth, }{2:victory to }{3:Mahādev!}",
     "words": [
       {
         "roman": "jay",
@@ -794,7 +794,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "innocent Protector; Śiva",
+        "gloss": "simple-hearted Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -806,7 +806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -850,7 +850,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay śiv śaṅkar jay avināśī",
-    "english": "{0:Victory to }{1:Shiva }{2:Shankar, }{3:victory to }{4:the Imperishable One!}",
+    "english": "{0:Victory to }{1:Śiva }{2:Śaṅkara, }{3:victory to }{4:the Imperishable One!}",
     "words": [
       {
         "roman": "jay",
@@ -922,11 +922,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere mukuṭ mẽ nirmal gaṅgā",
-    "english": "{2:In }{0:your }{1:crown }{3:is the pure }{4:Ganga,}",
+    "english": "{2:In }{0:your }{1:crown }{3:flows the pure }{4:Gaṅgā,}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "your [intimate/devotional possessive]",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -994,35 +994,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mastak par candā śobhit hai",
-    "english": "{1:Upon }{0:your brow, }{2:the moon }{3,4:shines resplendent,}",
+    "english": "{1:on }{0:your brow }{2:the moon }{3,4:shines in beauty,}",
     "words": [
       {
         "roman": "mastak",
-        "gloss": "forehead; brow; head",
+        "gloss": "brow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "candā",
-        "gloss": "moon; crescent moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śobhit",
-        "gloss": "adorned; resplendent; looking beautiful",
+        "gloss": "shining in beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is [present tense copula]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1072,11 +1072,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gale mẽ sohe sarp kī mālā",
-    "english": "{1:Around }{0:your neck, }{5:a garland }{3,4:of serpents }{2:shines,}",
+    "english": "{1:around }{0:your neck }{2:gleams }{5:a garland }{3,4:of snakes;}",
     "words": [
       {
         "roman": "gale",
-        "gloss": "throat; neck [oblique]",
+        "gloss": "throat; neck",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1100,7 +1100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1150,7 +1150,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundartā ke tum sāgar ho",
-    "english": "{2:You }{4:are }{3:an ocean }{1:of }{0:beauty,}",
+    "english": "{2:you }{4:are }{3:an ocean }{1:of }{0:beauty.}",
     "words": [
       {
         "roman": "sundartā",
@@ -1160,13 +1160,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of [possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you [mid-level honorific pronoun]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1178,7 +1178,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "are [present tense copula with tum]",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1228,7 +1228,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pal kī bhakti pal mẽ mukti",
-    "english": "{2:Devotion }{0,1:of a moment }{5:brings liberation }{3,4:in an instant,}",
+    "english": "{0,1:A moment’s }{2:devotion, }{3,4:and in a moment }{5:freedom:}",
     "words": [
       {
         "roman": "pal",
@@ -1238,7 +1238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1306,7 +1306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anant karuṇā kā sāgar ho",
-    "english": "{4:You are }{3:an ocean }{0:of infinite }{1,2:compassion,}",
+    "english": "{4:you are }{3:an ocean }{0:of endless }{1,2:compassion.}",
     "words": [
       {
         "roman": "anant",
@@ -1322,7 +1322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of [masculine possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1334,7 +1334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "are [present copula with implied tum]",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1384,7 +1384,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tīnõ lok kī śakti tum ho",
-    "english": "{4:You }{5:are }{3:the power }{0:of all three }{1,2:worlds,}",
+    "english": "{4:You }{5:are }{3:the power }{0,1,2:of all three worlds,}",
     "words": [
       {
         "roman": "tīnõ",
@@ -1400,7 +1400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1412,13 +1412,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tum",
-        "gloss": "you [mid-level honorific pronoun]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are [present tense copula with tum]",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1468,7 +1468,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sṛṣṭi kā kāraṇ bhī tum ho",
-    "english": "{4:You }{5:are }{3:also }{2:the cause }{1:of }{0:creation,}",
+    "english": "{4:you }{5:are }{2:the cause }{0,1:of creation }{3:too.}",
     "words": [
       {
         "roman": "sṛṣṭi",
@@ -1478,7 +1478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of [masculine possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1490,19 +1490,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "also; even [emphatic particle]",
+        "gloss": "also; even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you [mid-level honorific pronoun]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are [present tense copula with tum]",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1568,13 +1568,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "are [present tense copula with tum]",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you [mid-level honorific pronoun]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1618,7 +1618,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dev janõ ke rakhvāle ho",
-    "english": "{4:You are }{3:the guardian }{0:of the divine }{1,2:beings,}",
+    "english": "{4:you are }{3:the guardian }{0,1,2:of the gods.}",
     "words": [
       {
         "roman": "dev",
@@ -1628,13 +1628,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "janõ",
-        "gloss": "beings; people; gods [oblique plural]",
+        "gloss": "beings; people; gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of [possessive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1646,7 +1646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "are [present copula with implied tum]",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1690,7 +1690,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mand sugandh bahe vāyu mẽ",
-    "english": "{0:A gentle }{1:fragrance }{2:wafts }{3,4:in the breeze,}",
+    "english": "{0:A gentle }{1:fragrance }{2:drifts }{3,4:on the breeze}",
     "words": [
       {
         "roman": "mand",
@@ -1762,23 +1762,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jahā̃ jahā̃ terā sumiran ho",
-    "english": "{0,1:wherever }{2:you }{3,4:are remembered,}",
+    "english": "{0,1:wherever }{2:you }{3,4:are remembered.}",
     "words": [
       {
         "roman": "jahā̃",
-        "gloss": "wherever [relative adverb of place]",
+        "gloss": "wherever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jahā̃",
-        "gloss": "wherever [reduplicated for spatial distribution/universality]",
+        "gloss": "wherever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "your [possessive pronoun]",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1790,7 +1790,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "takes place; occurs; is done [subjunctive/present]",
+        "gloss": "takes place; occurs; is done",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1816,7 +1816,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay bholenāth",
-    "english": "{0:Victory to }{1:Bholenath!}",
+    "english": "{0:Victory to }{1:Bholenāth!}",
     "words": [
       {
         "roman": "jay",
@@ -1826,7 +1826,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "innocent Protector; Śiva",
+        "gloss": "simple-hearted Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1852,7 +1852,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay mahādev",
-    "english": "{0:Victory to }{1:Mahadev!}",
+    "english": "{0:Victory to }{1:Mahādev!}",
     "words": [
       {
         "roman": "jay",
@@ -1862,7 +1862,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

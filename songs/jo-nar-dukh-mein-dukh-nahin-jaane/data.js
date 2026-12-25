@@ -102,7 +102,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jo",
-        "gloss": "that; who [relative pronoun]",
+        "gloss": "that; who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -266,7 +266,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukh sanehu aru bhai nahī jā kai",
-    "english": "{5,6:One who }{4:has neither }{1:attachment }{0:to pleasure }{2:nor }{3:fear,}",
+    "english": "{5,6:in whom }{4:there is no }{1:clinging }{0:to comfort }{2:and no }{3:fear,}",
     "words": [
       {
         "roman": "sukh",
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sanehu",
-        "gloss": "attachment; fondness",
+        "gloss": "fondness; clinging",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -338,7 +338,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kañcan māṭī mānai",
-    "english": "{2:Regards }{0:gold }{1:as clay,}",
+    "english": "{2:who looks on }{0:gold }{1:as clay,}",
     "words": [
       {
         "roman": "kañcan",
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nah nindiā nah ustati jā kai",
-    "english": "{5:In }{4:whom }{0:there is neither }{1:slander }{2:nor }{3:flattery,}",
+    "english": "{4,5:in whom }{0:there is no }{1:slander }{2:and no }{3:flattery,}",
     "words": [
       {
         "roman": "nah",
@@ -470,7 +470,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lobhu mohu abhimānā",
-    "english": "{0:Nor greed, }{1:delusional attachment, }{2:or pride,}",
+    "english": "{0:no greed, }{1:no infatuation, }{2:no pride,}",
     "words": [
       {
         "roman": "lobhu",
@@ -480,7 +480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohu",
-        "gloss": "delusional attachment; infatuation",
+        "gloss": "infatuation; the delusion that binds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -530,7 +530,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harakh sog te rahai niārau",
-    "english": "Who {3:remains }{4:aloof }{2:from }{0:joy }{1:and sorrow,}",
+    "english": "{3:who stays }{4:apart }{2:from }{0:joy }{1:and sorrow,}",
     "words": [
       {
         "roman": "harakh",
@@ -716,7 +716,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āsā mansā sagal tiāgai",
-    "english": "{3:Renounces }{2:all }{0:hopes }{1:and desires,}",
+    "english": "{3:who lets go of }{2:every }{0:hope }{1:and craving}",
     "words": [
       {
         "roman": "āsā",
@@ -776,7 +776,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jag te rahai nirāsā",
-    "english": "And {2:remains }{3:free of expectation }{1:from }{0:the world,}",
+    "english": "{2:and lives }{3:asking nothing }{1:of }{0:the world,}",
     "words": [
       {
         "roman": "jag",
@@ -786,13 +786,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "te",
-        "gloss": "from",
+        "gloss": "from; of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahai",
-        "gloss": "remains; stays",
+        "gloss": "remains; lives on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -842,11 +842,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kām krodh jih parsai nāhan",
-    "english": "{2:Whom }{0:sensual desire }{1:and anger }{4:do not }{3:touch,}",
+    "english": "{2:whom }{0:lust }{1:and anger }{4:do not }{3:touch:}",
     "words": [
       {
         "roman": "kām",
-        "gloss": "sensual desire; longing",
+        "gloss": "lust; desire",
         "concept_key": "kama",
         "preserve_in_english": false
       },
@@ -858,7 +858,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jih",
-        "gloss": "whom [relative pronoun oblique]",
+        "gloss": "whom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -908,7 +908,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tih ghaṭ braham nivāsā",
-    "english": "{1:Within }{0:that }{1:vessel, }{2:Brahman }{3:dwells.}",
+    "english": "{1:in the heart }{0:of such a one }{2:Brahman }{3:lives.}",
     "words": [
       {
         "roman": "tih",
@@ -918,13 +918,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṭ",
-        "gloss": "in the vessel; here, in that person’s heart",
+        "gloss": "in the vessel; in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "braham",
-        "gloss": "the vast or great; supreme Divine Reality; Brahman",
+        "gloss": "the vast; the boundless divine reality",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -990,7 +990,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jo",
-        "gloss": "that; who [relative pronoun]",
+        "gloss": "that; who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1082,7 +1082,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukh sanehu ar bhai nahī jā kai",
-    "english": "{5,6:One who }{4:has neither }{1:attachment }{0:to pleasure }{2:nor }{3:fear,}",
+    "english": "{5,6:in whom }{4:there is no }{1:clinging }{0:to comfort }{2:and no }{3:fear,}",
     "words": [
       {
         "roman": "sukh",
@@ -1092,7 +1092,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sanehu",
-        "gloss": "attachment; fondness",
+        "gloss": "fondness; clinging",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1154,7 +1154,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kañcan māṭī mānai",
-    "english": "{2:Regards }{0:gold }{1:as clay,}",
+    "english": "{2:who looks on }{0:gold }{1:as clay,}",
     "words": [
       {
         "roman": "kañcan",
@@ -1220,41 +1220,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gur kirpā jih nar kau kīnī",
-    "english": "{3:The person }{4:upon }{2:whom }{0:the Guru }{5:has bestowed }{1:grace,}",
+    "english": "{2,3,4:The one to whom }{0:the Guru }{5:has shown }{1:grace}",
     "words": [
       {
         "roman": "gur",
-        "gloss": "spiritual teacher; Guru",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kirpā",
-        "gloss": "grace; mercy; compassion",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jih",
-        "gloss": "which; whom [relative pronoun oblique]",
+        "gloss": "whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nar",
-        "gloss": "person; human being",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "unto; upon [dative/accusative postposition]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnī",
-        "gloss": "bestowed; showed; made",
+        "gloss": "has shown",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1292,11 +1292,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tih ih jugat pachānī",
-    "english": "{0:That person }{3:has recognized }{1:this }{2:way,}",
+    "english": "{0:is the one }{3:who has come to know }{1:this }{2:way.}",
     "words": [
       {
         "roman": "tih",
-        "gloss": "that person; he [oblique/ergative pronoun]",
+        "gloss": "that person; he",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1358,7 +1358,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak līn bhaio gobind sio",
-    "english": "{0:O Nānak, }{2:that person has become }{1:merged }{4:with }{3:Gobind,}",
+    "english": "{0:Nānak: }{2:such a one is }{1:merged }{4:in }{3:Gobind}",
     "words": [
       {
         "roman": "nānak",
@@ -1412,7 +1412,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak līn",
-    "english": "{0:O Nānak—}{1:merged,}",
+    "english": "{0:Nānak: }{1:merged,}",
     "words": [
       {
         "roman": "nānak",
@@ -1442,7 +1442,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak",
-    "english": "{0:O Nānak,}",
+    "english": "{0:Nānak…}",
     "words": [
       {
         "roman": "nānak",
@@ -1478,7 +1478,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak līn līn",
-    "english": "{0:O Nānak—}{1:merged, }{2:merged,}",
+    "english": "{0:Nānak: }{1:merged, }{2:merged,}",
     "words": [
       {
         "roman": "nānak",
@@ -1532,7 +1532,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jio pānī saṅgi pānī",
-    "english": "{0:Just as }{1:water }merges {2:with }{3:water.}",
+    "english": "{0:as }{1:water }{2:merges with }{3:water.}",
     "words": [
       {
         "roman": "jio",
@@ -1614,7 +1614,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jo",
-        "gloss": "that; who [relative pronoun]",
+        "gloss": "that; who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1778,7 +1778,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha sanehu aru bhai nahī jā kai",
-    "english": "{5,6:One who }{4:has neither }{1:attachment }{0:to pleasure }{2:nor }{3:fear,}",
+    "english": "{5,6:in whom }{4:there is no }{1:clinging }{0:to comfort }{2:and no }{3:fear,}",
     "words": [
       {
         "roman": "sukha",
@@ -1788,7 +1788,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sanehu",
-        "gloss": "attachment; fondness",
+        "gloss": "fondness; clinging",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1850,7 +1850,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kañcana māṭī mānai",
-    "english": "{2:Regards }{0:gold }{1:as clay,}",
+    "english": "{2:who looks on }{0:gold }{1:as clay,}",
     "words": [
       {
         "roman": "kañcana",
@@ -1916,7 +1916,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nah nindiā nah usatati jā kai",
-    "english": "{5:In }{4:whom }{0:there is neither }{1:slander }{2:nor }{3:flattery,}",
+    "english": "{4,5:in whom }{0:there is no }{1:slander }{2:and no }{3:flattery,}",
     "words": [
       {
         "roman": "nah",
@@ -1994,7 +1994,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harakha soga te rahai niāro",
-    "english": "Who {3:remains }{4:aloof }{2:from }{0:joy }{1:and sorrow,}",
+    "english": "{3:who stays }{4:apart }{2:from }{0:joy }{1:and sorrow,}",
     "words": [
       {
         "roman": "harakha",

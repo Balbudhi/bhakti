@@ -53,7 +53,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ਦੇਹ ਸਿਵਾ ਬਰ ਮੋਹਿ",
     "roman": "Deh Śivā bar mohi",
-    "english": "{0:Grant }{3:me }a {2:boon, }{1:Śivā.}",
+    "english": "{0:Grant }{3:me }{2:a boon, }{1:Śivā.}",
     "words": [
       {
         "roman": "Deh",
@@ -223,7 +223,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "ਨ ਡਰੋਂ ਅਰਿ ਸੋਂ ਜਬ ਜਾਇ ਲਰੋਂ ਨਿਸਚੈ ਕਰਿ ਅਪਨੀ ਜੀਤ ਕਰੋਂ",
     "roman": "Na ḍaroṃ ari soṃ jab jāi laroṃ niscai kari apanī jīt karoṃ",
-    "english": "{0:May I not }{1:be afraid }{2,3:of the enemy }{4:when }{5:I go }{6:to fight; }{7,8:with firm resolve, }{11:may I achieve }{9,10:my victory.}",
+    "english": "{0:May I not }{1:fear }{2,3:the enemy }{4:when }{5:I go }{6:to fight, }{7,8:and with firm resolve }{11:may I make }{10:victory }{9:my own.}",
     "words": [
       {
         "roman": "Na",
@@ -353,7 +353,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ਅਰੁ ਸਿਖ ਹੋਂ ਅਪਨੇ ਹੀ ਮਨ ਕੌ ਇਹ ਲਾਲਚ ਹਉ ਗੁਨ ਤਉ ਉਚਰੋਂ",
     "roman": "Aru sikh hoṃ apane hī man kau ih lālac hau gun tau ucaroṃ",
-    "english": "{0:And }{2:may I }{1:teach }{3,4:my own }{5,6:mind }{7:this }{8:longing—}{9:that I }{12:may utter }{11:your }{10:virtues.}",
+    "english": "{0:And }{7:this is }{8:the longing }{2:I would }{1:teach }{3,4:my own }{5,6:mind: }{9,12:to speak }{11:your }{10:virtues.}",
     "words": [
       {
         "roman": "Aru",
@@ -361,7 +361,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sikh",
-        "gloss": "teach; instruct"
+        "gloss": "teach"
       },
       {
         "roman": "hoṃ",
@@ -373,7 +373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "very; emphatic"
+        "gloss": "very"
       },
       {
         "roman": "man",
@@ -381,7 +381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "to; object marker"
+        "gloss": "to"
       },
       {
         "roman": "ih",
@@ -493,7 +493,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ਜਬ ਆਵ ਕੀ ਅਉਧ ਨਿਦਾਨ ਬਨੈ ਅਤਿ ਹੀ ਰਨ ਮੈ ਤਬ ਜੂਝ ਮਰੋਂ",
     "roman": "Jab āv kī audh nidān banai ati hī ran mai tab jūjh maroṃ",
-    "english": "{0:When }{1,2:life’s }{3:span }{5:comes }{4:to its end, }{10:then }{11:fighting }{6,7:fiercely }{9:in }{8:battle, }{12:may I die.}",
+    "english": "{0:When }{1,2:my life’s }{3:span }{5:comes }{4:to its end, }{10:then }{12:may I die }{11:fighting, }{6,7:fierce }{9:in }{8:battle.}",
     "words": [
       {
         "roman": "Jab",
@@ -525,7 +525,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed; emphatic"
+        "gloss": "indeed"
       },
       {
         "roman": "ran",
@@ -633,7 +633,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ਬੋਲੇ ਸੋ ਨਿਹਾਲ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
     "roman": "Bole so nihāl sat srī akāl",
-    "english": "{1,2:Blessed is the one }{0:who proclaims: }“{3:True }is {4:the revered }{5:Timeless One}!”",
+    "english": "{1,2:Blessed is the one }{0:who proclaims: “}{3:True }{4:is the revered }{5:Timeless One!”}",
     "words": [
       {
         "roman": "Bole",
@@ -641,7 +641,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "that one; correlative to whoever speaks"
+        "gloss": "that one"
       },
       {
         "roman": "nihāl",
@@ -852,10 +852,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 205.3,
-    "end": 221.0
+    "end": 221
   },
   {
-    "start": 221.0,
+    "start": 221,
     "end": 261.5
   },
   {
@@ -868,10 +868,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 296.3,
-    "end": 312.0
+    "end": 312
   },
   {
-    "start": 312.0,
+    "start": 312,
     "end": 330.6
   },
   {

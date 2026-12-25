@@ -90,41 +90,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vasudeva-sutaṁ devaṁ kaṁsa-cāṇūra-mardanam",
-    "english": "{1:To the son }{0:of Vasudeva, }{2:the divine Lord, }{5:the crusher }{3:of Kamsa }{4:and Chanura,}",
+    "english": "{1:Son }{0:of Vasudeva, }{2:God, }{5:crusher }{3:of Kaṃsa }{4:and Cāṇūra,}",
     "words": [
       {
         "roman": "vasudeva",
-        "gloss": "Vasudeva, Kṛṣṇa’s father",
+        "gloss": "Kṛṣṇa’s father; Vasudeva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sutaṁ",
-        "gloss": "son; accusative",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devaṁ",
-        "gloss": "the divine lord",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṁsa",
-        "gloss": "Kaṁsa, the tyrant of Mathurā",
+        "gloss": "tyrant king of Mathurā; Kaṃsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāṇūra",
-        "gloss": "Cāṇūra, Kaṁsa’s wrestler",
+        "gloss": "Kaṃsa’s champion wrestler; Cāṇūra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mardanam",
-        "gloss": "crusher; accusative",
+        "gloss": "crusher",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -179,47 +179,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devakī-paramānandaṁ kṛṣṇaṁ vande jagadgurum",
-    "english": "{2:The }{1:supreme }{2:joy }{0:of Devaki, }{3:to Krishna, }{6:teacher }{5:of the world, }{4:I bow.}",
+    "english": "{1:highest }{2:joy }{0:of Devakī, }{6:teacher }{5:of the world, }{3:Kṛṣṇa, }{4:to you I bow.}",
     "words": [
       {
         "roman": "devakī",
-        "gloss": "daughter of Devaka; Kṛṣṇa’s mother; Devakī",
+        "gloss": "Kṛṣṇa’s mother; Devakī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "param",
-        "gloss": "supreme; parama, vowel joined to ānanda",
+        "gloss": "highest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandaṁ",
-        "gloss": "joy; accusative",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇaṁ",
-        "gloss": "to the dark-hued one; Divine Cowherd; Kṛṣṇa",
+        "gloss": "dark one; Vasudeva’s son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vande",
-        "gloss": "I praise; I bow",
+        "gloss": "I bow to, I praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagad",
-        "gloss": "of the world; jagat before g",
+        "gloss": "of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurum",
-        "gloss": "teacher; accusative",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -280,17 +280,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āratī kuñjabihārī kī, śrī giridhara kṛṣṇa murārī kī",
-    "english": "{0:Worship with lights }{1,2:to Kuñjabihārī, }{7:to }{3:Śrī }{4:Giridhara }{5:Kṛṣṇa }{6:Murārī,}",
+    "english": "{0:Wave the lights }{2:for }{1:Kuñjabihārī, }{7:for }{3:holy }{4:Giridhara, }{5:Kṛṣṇa }{6:Murārī.}",
     "words": [
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship with waving lights",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuñjabihārī",
-        "gloss": "wanderer of the forest groves",
+        "gloss": "he who roams the groves; Rādhā’s lover; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -302,25 +302,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "radiant; venerable",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain",
+        "gloss": "he who held up the mountain; protector of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
+        "gloss": "dark one; cowherd god of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of the demon Mura; Kṛṣṇa",
+        "gloss": "enemy of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -369,23 +369,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gale meṁ baijantī mālā, mālā",
-    "english": "{0,1:Around his neck }{2:is the vaijayanti }{3:garland, }{4:the garland,}",
+    "english": "{1:Round }{0:his neck, }{2:a victory-}{3:garland, }{4:a garland,}",
     "words": [
       {
         "roman": "gale",
-        "gloss": "on the neck",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "around; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baijantī",
-        "gloss": "vaijayanti; victory / forest-flower",
+        "gloss": "vaijayantī, Kṛṣṇa’s long garland of forest flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -397,7 +397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "garland (refrain repetition)",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -440,7 +440,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bajāve muralī madhura bālā, bālā",
-    "english": "{3:The youth }{0:plays }{2:the sweet }{1:flute, }{4:the youth,}",
+    "english": "{0:playing }{2:sweetly }{1:on his flute, }{3:the boy, }{4:the boy,}",
     "words": [
       {
         "roman": "bajāve",
@@ -456,19 +456,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhura",
-        "gloss": "sweet; melodious",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālā,",
-        "gloss": "youth; boy",
+        "gloss": "boy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālā",
-        "gloss": "youth; boy (refrain repetition)",
+        "gloss": "boy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -511,35 +511,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śravaṇa meṁ kuṇḍala jhalakālā, jhalakālā",
-    "english": "{0,1:In his ears }{2:the earrings }{3:glisten, }{4:glisten,}",
+    "english": "{1:at }{0:his ears }{2:the earrings }{3:flashing, }{4:flashing,}",
     "words": [
       {
         "roman": "śravaṇa",
-        "gloss": "ear; ears",
+        "gloss": "ears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; on",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṇḍala",
-        "gloss": "earring; ear-pendant",
+        "gloss": "earrings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhalakālā,",
-        "gloss": "glistening; radiant",
+        "gloss": "flashing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhalakālā",
-        "gloss": "glistening (refrain repetition)",
+        "gloss": "flashing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -594,11 +594,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nanda ke nanda, śrī ānandakanda, mohana brijacanda",
-    "english": "{2:Son }{0,1:of Nanda, }{3:Śrī }{4:source of bliss, }{5:Mohana, }{6:moon of Braj,}",
+    "english": "{0,1:Nanda’s }{2:own son, }{3:radiant }{4:root of joy, }{5:Mohana, }{6:moon of Braj,}",
     "words": [
       {
         "roman": "nanda",
-        "gloss": "joy; Kṛṣṇa’s foster father; Nanda",
+        "gloss": "Kṛṣṇa’s foster father; Nanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -610,31 +610,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nanda,",
-        "gloss": "son; here Kṛṣṇa",
+        "gloss": "son, joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "radiant; venerable",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandakanda,",
-        "gloss": "root of bliss",
+        "gloss": "root of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohana",
-        "gloss": "enchanter",
+        "gloss": "enchanter; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brijacanda",
-        "gloss": "moon of Braj",
+        "gloss": "moon of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -701,23 +701,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rādhikā ramaṇa bihārī kī, śrī giridhara kṛṣṇa murārī kī",
-    "english": "{3:Of }{0:Radhika's }{1:beloved }{2:Bihari, }{8:of }{4:Sri }{5:Giridhar }{6:Krishna }{7:Murari,}",
+    "english": "{3:for }{0:Rādhikā’s }{1:lover, }{2:Bihārī, }{8:for }{4:holy }{5:Giridhara, }{6:Kṛṣṇa }{7:Murārī.}",
     "words": [
       {
         "roman": "rādhikā",
-        "gloss": "prosperity; Kṛṣṇa’s Beloved; Rādhikā",
+        "gloss": "dear Rādhā; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramaṇa",
-        "gloss": "delighter; beloved spouse",
+        "gloss": "lover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bihārī",
-        "gloss": "playful dweller; Kṛṣṇa",
+        "gloss": "he who roams at play; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,25 +729,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "radiant; venerable",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain",
+        "gloss": "he who held up the mountain; protector of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
+        "gloss": "dark one; cowherd god of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura; Kṛṣṇa",
+        "gloss": "enemy of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -802,41 +802,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gagana sama aṅga kānti kālī, kālī",
-    "english": "{1:Like }{0:the sky, }{3:the luster }{2:of his limbs }{4:is dark, }{5:dark,}",
+    "english": "{1:Like }{0:the sky }{2:his body’s }{3:glow }{4:is dark, }{5:dark;}",
     "words": [
       {
         "roman": "gagana",
-        "gloss": "sky; celestial expanse",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sama",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṅga",
-        "gloss": "body; limbs",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kānti",
-        "gloss": "luster; bodily radiance",
+        "gloss": "glow, lustre",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī,",
-        "gloss": "dark; black",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī",
-        "gloss": "dark; black",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -879,35 +879,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rādhikā camaka rahīṁ ālī, ālī",
-    "english": "{0:Radhika }{2:is }{1:shining, }{3:O friend, }{4:O friend,}",
+    "english": "{0:Rādhikā }{2:is }{1:flashing beside him, }{3:my friend, }{4:my friend;}",
     "words": [
       {
         "roman": "rādhikā",
-        "gloss": "prosperity; Kṛṣṇa’s Beloved; Rādhikā",
+        "gloss": "dear Rādhā; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "camaka",
-        "gloss": "shining; radiant",
+        "gloss": "flashing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahīṁ",
-        "gloss": "is (continuous auxiliary)",
+        "gloss": "keeps on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ālī,",
-        "gloss": "O friend; companion (sakhi)",
+        "gloss": "woman friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ālī",
-        "gloss": "O friend (refrain repetition)",
+        "gloss": "woman friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -950,17 +950,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "latana meṁ ṭhāṛhe banamālī, banamālī",
-    "english": "{1:Amidst }{0:the vines }{2:stands }{3:Banamali, }{4:Banamali,}",
+    "english": "{1:among }{0:the vines }{2:he stands, }{3:garlanded with wildflowers, }{4:with wildflowers,}",
     "words": [
       {
         "roman": "latana",
-        "gloss": "creepers; vines",
+        "gloss": "vines",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "among; amidst",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -972,13 +972,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "banamālī,",
-        "gloss": "wearer of a forest-flower garland; Kṛṣṇa",
+        "gloss": "garlanded with wildflowers; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banamālī",
-        "gloss": "wearer of a forest-flower garland; Kṛṣṇa",
+        "gloss": "garlanded with wildflowers; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhramara sī alaka, kastūrī tilaka, candra sī jhalaka",
-    "english": "{2:Locks of hair }{1:like }{0:a black bee, }{3:a musk }{4:tilak, }{7:a glimmer }{6:like }{5:the moon,}",
+    "english": "{2:curls }{1:like }{0:black bees, }{3:a musk }{4:tilak, }{7:a gleam }{6:like }{5:the moon,}",
     "words": [
       {
         "roman": "bhramara",
@@ -1049,13 +1049,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sī",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "alaka,",
-        "gloss": "lock of hair; ringlet",
+        "gloss": "curls",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1067,7 +1067,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tilaka,",
-        "gloss": "forehead mark",
+        "gloss": "mark on the forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1079,13 +1079,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sī",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhalaka",
-        "gloss": "glimmer; luster",
+        "gloss": "gleam",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1158,23 +1158,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lalita chavi śyāmā pyārī kī, śrī giridhara kṛṣṇa murārī kī",
-    "english": "{4:Of }{0:the lovely }{1:beauty }{3:of beloved }{2:Shyama, }{9:of }{5:Sri }{6:Giridhar }{7:Krishna }{8:Murari,}",
+    "english": "{4:for }{0:the graceful }{1:beauty }{3:of his beloved }{2:Śyāmā, }{9:for }{5:holy }{6:Giridhara, }{7:Kṛṣṇa }{8:Murārī.}",
     "words": [
       {
         "roman": "lalita",
-        "gloss": "charming; lovely",
+        "gloss": "graceful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chavi",
-        "gloss": "radiance; beauty",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāmā",
-        "gloss": "dark-hued one; Kṛṣṇa’s Beloved; Rādhā",
+        "gloss": "dark, lovely woman; Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1192,25 +1192,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "radiant; venerable",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain",
+        "gloss": "he who held up the mountain; protector of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
+        "gloss": "dark one; cowherd god of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura; Kṛṣṇa",
+        "gloss": "enemy of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,11 +1265,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jahāṁ te pragaṭa bhaī gaṅgā, gaṅgā",
-    "english": "{1:From }{0:where }{4:the Ganga }{3:became }{2:manifest, }{5:the Ganga,}",
+    "english": "{0:There, where }{4:Gaṅgā }{2,3:sprang }{1:from, }{5:Gaṅgā,}",
     "words": [
       {
         "roman": "jahāṁ",
-        "gloss": "where; whence",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1281,25 +1281,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pragaṭa",
-        "gloss": "manifest; emerged",
+        "gloss": "visible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "became; arose",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā,",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river that flows from Viṣṇu’s feet; river goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river that flows from Viṣṇu’s feet; river goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1348,41 +1348,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaluṣa kali hāriṇī śrī gaṅgā, gaṅgā",
-    "english": "{0,2:Dispeller of the sins }{1:of the Kali age, }{3:the holy }{4:Ganga, }{5:the Ganga,}",
+    "english": "{2:who takes away }{1:the Kali age’s }{0:stains, }{3:holy }{4:Gaṅgā, }{5:Gaṅgā,}",
     "words": [
       {
         "roman": "kaluṣa",
-        "gloss": "impurities; sins",
+        "gloss": "stain, sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "the age of strife",
+        "gloss": "the present age of strife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāriṇī",
-        "gloss": "destroyer; dispeller",
+        "gloss": "she who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "holy; sacred",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā,",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river that flows from Viṣṇu’s feet; river goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river that flows from Viṣṇu’s feet; river goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1431,41 +1431,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "smaraṇa te hota moha bhaṅgā, bhaṅgā",
-    "english": "{1:Through }{0:remembrance, }{3:delusion }{2,4:is shattered, }{5:shattered,}",
+    "english": "{1:by }{0:whose remembrance }{3:delusion }{2:is }{4:shattered, }{5:shattered,}",
     "words": [
       {
         "roman": "smaraṇa",
-        "gloss": "remembrance; mindful recall",
+        "gloss": "remembering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "from; through",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hota",
-        "gloss": "occurs; happens",
+        "gloss": "happens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "moha",
-        "gloss": "delusion; worldly attachment",
+        "gloss": "delusion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṅgā,",
-        "gloss": "shattering; breaking",
+        "gloss": "breaking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṅgā",
-        "gloss": "shattering (refrain repetition)",
+        "gloss": "breaking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1532,17 +1532,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "basī śiva sīsa, jaṭā ke bīca, harai agha kīca",
-    "english": "{0:Dwelling }{1:on Shiva's }{2:head, }{5:within }{3,4:his matted locks, }{6:she removes }{8:the mire }{7:of sin,}",
+    "english": "{0:who lives }{1:on Śiva’s }{2:head, }{5:deep in }{3,4:his matted hair, }{6:and washes off }{8:the mud }{7:of sin—}",
     "words": [
       {
         "roman": "basī",
-        "gloss": "settled; dwelt",
+        "gloss": "having settled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1554,7 +1554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaṭā",
-        "gloss": "matted locks",
+        "gloss": "matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1566,25 +1566,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīca,",
-        "gloss": "midst; within",
+        "gloss": "amid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harai",
-        "gloss": "removes; washes away",
+        "gloss": "takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agha",
-        "gloss": "sin; evil",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīca",
-        "gloss": "mud; mire",
+        "gloss": "mud",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1657,29 +1657,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇa chavi śrī banavārī kī, śrī giridhara kṛṣṇa murārī kī",
-    "english": "{4:Of }{1:the beauty }{0:of the feet }{2:of Sri }{3:Banawari, }{9:of }{5:Sri }{6:Giridhar }{7:Krishna }{8:Murari,}",
+    "english": "{4:for }{1:the beauty }{0:of those feet, }{2:holy }{3:Banavārī’s, }{9:for }{5:holy }{6:Giridhara, }{7:Kṛṣṇa }{8:Murārī.}",
     "words": [
       {
         "roman": "caraṇa",
-        "gloss": "feet; lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chavi",
-        "gloss": "splendor; beauty",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "holy; venerable",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banavārī",
-        "gloss": "forest-dweller; Kṛṣṇa",
+        "gloss": "garlanded with wildflowers; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1691,25 +1691,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "radiant; venerable",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain",
+        "gloss": "he who held up the mountain; protector of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; Divine Cowherd; Kṛṣṇa",
+        "gloss": "dark one; cowherd god of Braj; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura; Kṛṣṇa",
+        "gloss": "enemy of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

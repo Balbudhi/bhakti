@@ -102,65 +102,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "om... rā nā... rī nā ra na te ta rā...",
-    "english": "{0:Om... }{1:rā }{2:nā... }{3:rī }{4:nā }{5:ra }{6:na }{7:te }{8:ta }{9:rā...}",
+    "english": "{0:Oṃ… }{1:rā }{2:nā… }{3:rī }{4:nā }{5:ra }{6:na }{7:te }{8:ta }{9:rā…}",
     "words": [
       {
         "roman": "om...",
-        "gloss": "sacred syllable; nom-tom vocable",
+        "gloss": "sacred sound that opens the singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā...",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā...",
-        "gloss": "nom-tom vocable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -203,23 +203,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghuvara dūrī jāi mriga māryo",
-    "english": "{0:Raghuvara, }{2:having gone }{1:far away, }{4:killed }{3:the deer.}",
+    "english": "{0:Raghuvara }{2:went }{1:far off }{4:and killed }{3:the deer.}",
     "words": [
       {
         "roman": "raghuvara",
-        "gloss": "chief of the Raghus",
+        "gloss": "best of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūrī",
-        "gloss": "far; at a distance",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāi",
-        "gloss": "having gone",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -231,7 +231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māryo",
-        "gloss": "struck; killed",
+        "gloss": "killed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -274,35 +274,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakhana pukārī rāma haruve kahi",
-    "english": "{1:Calling out }{0:“Lakshmana!”, }{4:saying }{2:“Rama” }{3:softly,}",
+    "english": "{1:It cried out }{0:“Lakṣmaṇa!”, }{4:said }{2:“Rāma” }{3:under its breath,}",
     "words": [
       {
         "roman": "lakhana",
-        "gloss": "O one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukārī",
-        "gloss": "having called out",
+        "gloss": "calling out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haruve",
-        "gloss": "softly; faintly; in a low voice",
+        "gloss": "softly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahi",
-        "gloss": "having said; saying",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -333,23 +333,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maratahū̃ baira sambhāryo",
-    "english": "{0:even while dying, }{2:he maintained }{1:his enmity.}",
+    "english": "{0:and even dying }{2:it held to }{1:its hatred.}",
     "words": [
       {
         "roman": "maratahū̃",
-        "gloss": "even while dying; at the point of death",
+        "gloss": "even while dying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baira",
-        "gloss": "enmity; hostility",
+        "gloss": "hatred, enmity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhāryo",
-        "gloss": "maintained; held fast; kept up",
+        "gloss": "kept up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -392,17 +392,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sunahu tāta kou tumhahi pukārata",
-    "english": "{0:“Listen, }{1:dear brother, }{2:someone }{4:is calling out }{3:to you,}",
+    "english": "{0:“Listen, }{1:dear brother, }{2:someone }{4:is calling }{3:you}",
     "words": [
       {
         "roman": "sunahu",
-        "gloss": "listen; hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāta",
-        "gloss": "dear brother; dear one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -420,7 +420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pukārata",
-        "gloss": "is calling; calls out",
+        "gloss": "is calling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -451,11 +451,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prānanātha ke nāī̃",
-    "english": "{1,2:in the voice of }{0:the lord of my life.”}",
+    "english": "{2:in a voice like }{1:that of }{0:the lord of my life.”}",
     "words": [
       {
         "roman": "prānanātha",
-        "gloss": "Lord of My Life; Sītā’s beloved husband; Rāma",
+        "gloss": "lord of my breath; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāī̃",
-        "gloss": "like; in the manner of; in the voice of",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -475,7 +475,7 @@ window.SONG_LINES = {
     "grammarNote": "Ke nāī̃ means 'like/in the manner of', here referring to a voice. Sītā calls Rāma prānanātha, the lord of her life and her beloved husband; 'my' supplies the speaker’s implicit relation."
   },
   "verse-1-c": {
-    "source": "कह्यो लखन हत्या हरिन कपट सीय हठि पठ्यो बरियाईँ",
+    "source": "कह्यो लखन हत्यो हरिन कोपि सीय हठि पठ्यो बरियाईँ",
     "sourceLanguage": "",
     "sourceWords": [
       {
@@ -491,7 +491,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "हत्या",
+        "text": "हत्यो",
         "wordIndices": [
           2
         ]
@@ -503,7 +503,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कपट",
+        "text": "कोपि",
         "wordIndices": [
           4
         ]
@@ -533,24 +533,24 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "kahyo lakhana hatyā harina kapaṭa sīya haṭhi paṭhyo bariyāī̃",
-    "english": "{1:Lakshmana }{0:said, }{4:“The deceitful }{3:deer }{2:is slain.” }{5:Sita }{6:stubbornly }{7:sent him }{8:by force.}",
+    "roman": "kahyo lakhana hatyo harina kopi sīya haṭhi paṭhyo bariyāī̃",
+    "english": "{1:Lakṣmaṇa }{0:said, }{3:“The deer }{2:is dead.” }{4:Angry, }{5:Sītā }{6:insisted }{7:and sent him }{8:against his will.}",
     "words": [
       {
         "roman": "kahyo",
-        "gloss": "said; spoke",
+        "gloss": "said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "hatyā",
-        "gloss": "slain; killed; destruction",
+        "roman": "hatyo",
+        "gloss": "has been killed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -561,20 +561,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "kapaṭa",
-        "gloss": "fraud; trickery; deceitful",
+        "roman": "kopi",
+        "gloss": "growing angry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīya",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṭhi",
-        "gloss": "stubbornly; with insistence",
+        "gloss": "insisting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bariyāī̃",
-        "gloss": "by force; forcibly; against his will",
+        "gloss": "by force",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -629,35 +629,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bandhu biloki kahata tulasī prabhu",
-    "english": "{1:Beholding }{0:his brother, }{3:Tulsidas’s }{4:Lord }{2:says:}",
+    "english": "{1:Seeing }{0:his brother, }{3:Tulsī’s }{4:Lord }{2:says:}",
     "words": [
       {
         "roman": "bandhu",
-        "gloss": "brother (Lakshmana)",
+        "gloss": "brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biloki",
-        "gloss": "seeing; beholding",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahata",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord (Rama)",
+        "gloss": "Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāī bhalī na kīnhī",
-    "english": "{0:“Brother, }{3:you did }{2:not }{1:do well;}",
+    "english": "{0:“Brother, }{3:you have }{2:not }{3:done }{1:well.}",
     "words": [
       {
         "roman": "bhāī",
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhalī",
-        "gloss": "good; proper thing; right action",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -716,7 +716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīnhī",
-        "gloss": "did; acted",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -759,7 +759,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere jāna jānakī kāhū khala",
-    "english": "{0:to my }{1:reckoning, }{2:Janaki, }{3:by some }{4:villain,}",
+    "english": "{0:My }{1:heart tells me }{2:Jānakī, }{3:by some }{4:villain,}",
     "words": [
       {
         "roman": "mere",
@@ -769,25 +769,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāna",
-        "gloss": "knowing; reckoning; judgment",
+        "gloss": "knowing, judgement",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakī",
-        "gloss": "Janaka’s daughter; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhū",
-        "gloss": "some; by some",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khala",
-        "gloss": "villain; rogue; wicked demon",
+        "gloss": "villain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -824,29 +824,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chala kari hari līnhī",
-    "english": "{2,3:has been carried off }{0,1:through deceit.”}",
+    "english": "{0,1:was tricked }{2,3:and carried away.”}",
     "words": [
       {
         "roman": "chala",
-        "gloss": "deceit; trick; guile",
+        "gloss": "trick, deceit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kari",
-        "gloss": "having done; employing",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "carried off; abducted",
+        "gloss": "carrying off",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līnhī",
-        "gloss": "taken; has taken",
+        "gloss": "has taken",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -881,7 +881,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māryo",
-        "gloss": "struck; killed",
+        "gloss": "killed",
         "concept_key": "",
         "preserve_in_english": false
       }

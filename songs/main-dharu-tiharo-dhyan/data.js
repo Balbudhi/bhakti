@@ -87,7 +87,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sphaṭika-racita-pīṭhe ramya-kailāsa-śṛṅge",
-    "english": "{2:On a seat }{1:fashioned }{0:from crystal, }{5:on }{3:the charming }{5:peak }{4:of Kailāsa,}",
+    "english": "{2:On a seat}{1: carved}{0: of crystal,}{5: on the}{3: lovely}{5: peak}{4: of Kailāsa,}",
     "words": [
       {
         "roman": "Sphaṭika",
@@ -103,7 +103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīṭhe",
-        "gloss": "on a seat (locative)",
+        "gloss": "on a seat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śṛṅge",
-        "gloss": "on the summit (locative)",
+        "gloss": "on the summit",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -164,7 +164,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vikacakamalapatrairarcayantī maheśam",
-    "english": "{3:worshipping }{4:the Great Lord }{2:with the petals }{0:of fully blossomed }{1:lotuses,}",
+    "english": "{3:worshipping}{4: the Great Lord}{2: with petals}{0: of full-blown}{1: lotus,}",
     "words": [
       {
         "roman": "Vikaca",
@@ -180,19 +180,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "patrair",
-        "gloss": "with the petals (patraiḥ, instrumental plural)",
+        "gloss": "with petals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arcayantī",
-        "gloss": "worshipping: feminine nominative",
+        "gloss": "worshipping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśam",
-        "gloss": "Great Lord; Śiva: accusative",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kara-dhṛta-ghana-vādyā",
-    "english": "{1:holding }{2,3:cymbals }{0:in her hands,}",
+    "english": "{2,3:cymbals}{1: held}{0: in her hands,}",
     "words": [
       {
         "roman": "Kara",
@@ -288,7 +288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pītavarṇāyatākṣī",
-    "english": "{0:golden-}{1:complexioned }{2:with wide, elongated }{3:eyes,}",
+    "english": "{0:golden}{1: of skin,}{2: with long, wide}{3: eyes,}",
     "words": [
       {
         "roman": "Pīta",
@@ -298,13 +298,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇ",
-        "gloss": "complexioned (varṇā)",
+        "gloss": "complexioned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyat",
-        "gloss": "wide, elongated (āyata)",
+        "gloss": "wide, elongated",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -347,7 +347,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukavibhir-iyam-uktā",
-    "english": "{0:Noble }{1:poets }{3:call }{2:her}",
+    "english": "{0:fine}{1: poets}{3: name}{2: her}",
     "words": [
       {
         "roman": "Su",
@@ -357,13 +357,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kavibhir",
-        "gloss": "by poets (kavibhiḥ, instrumental plural)",
+        "gloss": "by poets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iyam",
-        "gloss": "this [goddess]",
+        "gloss": "she",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -394,17 +394,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhairavī bhairava-strī",
-    "english": "{0:Bhairavī, }{1:the consort of Bhairava.}",
+    "english": "{0:Bhairavī, }{1:the wife of Bhairava.}",
     "words": [
       {
         "roman": "Bhairavī",
-        "gloss": "the fierce goddess; Bhairava’s consort; the rāgiṇī Bhairavī",
+        "gloss": "the fierce goddess; Bhairava’s wife; the rāgiṇī Bhairavī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhairava-strī",
-        "gloss": "consort of the formidable Bhairava",
+        "gloss": "wife of the fearsome Bhairava, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -441,7 +441,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ dharū̃ tihāro dhyān",
-    "english": "{0:I }{1,3:meditate }{2:upon you,}",
+    "english": "{0:I}{1,3: meditate}{2: on you;}",
     "words": [
       {
         "roman": "Maĩ",
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhyān maĩ dharū̃ tihāro dhyān",
-    "english": "{0:Meditation—}{1:I }{2,4:meditate }{3:upon you,}",
+    "english": "{0:meditation,}{1: I}{2,4: meditate}{3: on you;}",
     "words": [
       {
         "roman": "Dhyān",
@@ -577,11 +577,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jñān mohi dījai he Kālī",
-    "english": "{2:Grant }{0:knowledge }{1:unto me, }{3:O }{4:Kālī!}",
+    "english": "{2:give}{1: me}{0: knowledge,}{3: O}{4: Kālī!}",
     "words": [
       {
         "roman": "Jñān",
-        "gloss": "knowledge; spiritual insight",
+        "gloss": "knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dījai",
-        "gloss": "please grant; please give",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -666,11 +666,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mukh mẽ bīṛā pān birāje mukh sohe lālī",
-    "english": "{2,3:A betel quid }{4:graces }{0,1:your mouth; }{7:its redness }{6:adorns }{5:your face,}",
+    "english": "{2,3:A betel quid}{4: graces}{0,1: your mouth;}{7: its red}{6: is lovely on}{5: your lips.}",
     "words": [
       {
         "roman": "Mukh",
-        "gloss": "in the mouth / on the face",
+        "gloss": "the mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -700,7 +700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukh",
-        "gloss": "on the mouth / face",
+        "gloss": "the mouth, the lips",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -749,7 +749,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nākan mẽ nakbesara sohe",
-    "english": "{1:Upon }{0:the nose }{3:shines }{2:the nose ring,}",
+    "english": "{1:On}{0: your nose}{2: the nose-ring}{3: gleams,}",
     "words": [
       {
         "roman": "Nākan",
@@ -826,7 +826,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nākan mẽ nakbesara sohe karan phūl vālī",
-    "english": "{1:Upon }{0:the nose }{3:shines }{2:the nose ring, }{6:O Lady }{5:with flower-studs }{4:in your ears!}",
+    "english": "{1:on}{0: your nose}{2: the nose-ring}{3: gleams,}{6: O Lady}{5: with flower-studs}{4: in your ears!}",
     "words": [
       {
         "roman": "Nākan",
@@ -909,7 +909,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ maĩ dharū̃ tihāro dhyān",
-    "english": "{0:Yes, }{1:I }{2,4:meditate }{3:upon you,}",
+    "english": "{0:Yes,}{1: I}{2,4: meditate}{3: on you;}",
     "words": [
       {
         "roman": "Hā̃",
@@ -986,7 +986,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ū̃ce parbat bās tihāro Dhaulāgaṛh vālī",
-    "english": "{0:Upon the high }{1:mountain }{3:is your }{2:abode, }{5:O Lady }{4:of Dhaulāgaṛh,}",
+    "english": "{0:On the high}{1: mountain}{3: is your}{2: home,}{5: O Lady}{4: of Dhaulāgaṛh;}",
     "words": [
       {
         "roman": "Ū̃ce",
@@ -1075,7 +1075,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nīce śahar basāyā jāme bijalī kī ujiyārī",
-    "english": "{0:Below, }{1:the city }{2:has been established, }{4,5:and electric light }{3,6:glows within it,}",
+    "english": "{0:down below}{1: a city}{2: has been settled,}{3: and in it}{4,5: electric}{6: light is glowing.}",
     "words": [
       {
         "roman": "Nīce",
@@ -1103,7 +1103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bijalī",
-        "gloss": "of electricity / lightning",
+        "gloss": "electricity",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisā tumhārā rūp bhayaṅkar śyām varan vālī",
-    "english": "{0:So }{3:fearsome }{1:is your }{2:form, }{6:O Lady }{4:of dark }{5:complexion!}",
+    "english": "{0:So}{3: fearsome}{1: is your}{2: form,}{6: O Lady}{4: of dark}{5: skin!}",
     "words": [
       {
         "roman": "Aisā",
@@ -1241,7 +1241,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śyām varan vālī",
-    "english": "{2:O Lady }{0:of dark }{1:complexion!}",
+    "english": "{2:O Lady}{0: of dark}{1: skin!}",
     "words": [
       {
         "roman": "Śyām",

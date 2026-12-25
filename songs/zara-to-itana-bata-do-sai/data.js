@@ -757,7 +757,7 @@ window.SONG_LINES = {
   "verse_2_3": {
     "source": "तुम्ही को लेकर",
     "roman": "Tumhī ko lekar",
-    "english": "{1:Taking }{0:You alone }{1:along, }",
+    "english": "{1:Carrying }{0:only You }{1:with me,}",
     "words": [
       {
         "roman": "Tumhī ko",
@@ -792,7 +792,7 @@ window.SONG_LINES = {
   "verse_2_4": {
     "source": "तुम्ही को ढूँढूँ ये कैसी रीति चला रहे हो",
     "roman": "Tumhī ko ḍhūṇḍhūṃ ye kaisī rīti chalā rahe ho",
-    "english": "{1:I seek }{0:You alone—}{3:what }{4:way }{2:is this }{5:You have of doing things?}",
+    "english": "{1:I search }{0:for only You—}{3:what }{4:way }{2:is this }{5:You have with me?}",
     "words": [
       {
         "roman": "Tumhī ko",
@@ -812,7 +812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rīti",
-        "gloss": "way; manner"
+        "gloss": "way"
       },
       {
         "roman": "chalā rahe ho",

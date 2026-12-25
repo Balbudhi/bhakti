@@ -36,11 +36,11 @@ window.SONG_LINES = {
   "l001": {
     "source": "ಇಷ್ಟು ದಿನ ಈ ವೈಕುಂಠ ಎಷ್ಟು ದೂರವೋ ಎನ್ನುತ್ತಲಿದ್ದೆ",
     "roman": "iṣṭu dina ī vaikuṇṭha eṣṭu dūravō ennuttalidde",
-    "english": "{0,1:All these days} {6:I kept saying}, “{4,5:How far away} is {2:this} {3:Vaikuṇṭha}?”",
+    "english": "{0:All}{1: these days}{6: I kept saying,}{4,5: “How far away}{2: is this}{3: Vaikuṇṭha?”}",
     "words": [
       {
         "roman": "iṣṭu",
-        "gloss": "so many; all these"
+        "gloss": "so many; all"
       },
       {
         "roman": "dina",
@@ -56,11 +56,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṣṭu",
-        "gloss": "how much; how far"
+        "gloss": "how"
       },
       {
         "roman": "dūravō",
-        "gloss": "distant; with wondering or questioning force"
+        "gloss": "far away"
       },
       {
         "roman": "ennuttalidde",
@@ -116,11 +116,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "ದೃಷ್ಟಿಯಿಂದಲಿ ನಾನು ಕಂಡೆ",
     "roman": "dṛṣṭiyindali nānu kaṇḍe",
-    "english": "{1:I} {2:beheld it} {0:with my eyes}.",
+    "english": "{0:With my own eyes}{1: I}{2: have seen it.}",
     "words": [
       {
         "roman": "dṛṣṭiyindali",
-        "gloss": "with sight; with my eyes"
+        "gloss": "with my eyes"
       },
       {
         "roman": "nānu",
@@ -128,7 +128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇḍe",
-        "gloss": "saw; beheld"
+        "gloss": "saw"
       }
     ],
     "sourceWords": [
@@ -156,7 +156,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಸೃಷ್ಟಿಗೀಶನೆ ಶ್ರೀರಂಗಶಾಯಿ",
     "roman": "sṛṣṭigīśane śrīraṅgaśāyi",
-    "english": "{0:O Lord of creation}, {1:Śrīraṅgaśāyi}!",
+    "english": "{0:O Lord of creation,}{1: Śrīraṅgaśāyi!}",
     "words": [
       {
         "roman": "sṛṣṭigīśane",
@@ -186,23 +186,23 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಎಂಟು ಏಳನು ಕಳೆದುದರಿಂದೆ ಬಂಟರೈವರ ತುಳಿದುದರಿಂದೆ",
     "roman": "eṇṭu ēḷanu kaḷedudarinde baṇṭaraivara tuḷidudarinde",
-    "english": "{2:Because I cast off} the {0:eight} and {1:seven}, {4:because I trampled down} the {3:five attendants},",
+    "english": "{2:Because I threw off}{0: the eight}{1: and the seven,}{4: because I trampled}{3: the five henchmen,}",
     "words": [
       {
         "roman": "eṇṭu",
-        "gloss": "eight; interpreted here as eight forms of pride"
+        "gloss": "eight; taken to be the eight kinds of pride"
       },
       {
         "roman": "ēḷanu",
-        "gloss": "seven; interpreted here as seven vices"
+        "gloss": "seven; taken to be the seven vices"
       },
       {
         "roman": "kaḷedudarinde",
-        "gloss": "because I cast off; because I got rid of"
+        "gloss": "because I threw off"
       },
       {
         "roman": "baṇṭaraivara",
-        "gloss": "the five attendants; interpreted here as the five senses"
+        "gloss": "the five henchmen; taken to be the five senses"
       },
       {
         "roman": "tuḷidudarinde",
@@ -246,23 +246,23 @@ window.SONG_LINES = {
   "l005": {
     "source": "ತುಂಟಕನೊಬ್ಬನ ತರಿದುದರಿಂದೆ",
     "roman": "tuṇṭakanobbana taridudarinde",
-    "english": "{3:Because }{2:I cut down} {1:one }{0:mischievous fellow}.",
+    "english": "{3:because }{2:I cut down}{1: that one}{0: rogue,}",
     "words": [
       {
         "roman": "tuṇṭakan",
-        "gloss": "mischievous fellow; interpreted here as desire (kāma)"
+        "gloss": "rogue; taken to be desire"
       },
       {
         "roman": "obbana",
-        "gloss": "one [person]: accusative"
+        "gloss": "that one"
       },
       {
         "roman": "taridudar",
-        "gloss": "my cutting down; having severed"
+        "gloss": "I cut down"
       },
       {
         "roman": "inde",
-        "gloss": "because of; from: instrumental"
+        "gloss": "because"
       }
     ],
     "sourceWords": [
@@ -296,7 +296,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಬಂಟನಾಗಿ ಬಂದೆನೋ ರಂಗಶಾಯಿ",
     "roman": "baṇṭanāgi bandenō raṅgaśāyi",
-    "english": "{0:As a servant} {1:I have come}, {2:Raṅgaśāyi}.",
+    "english": "{1:I have come}{0: as a servant,}{2: Raṅgaśāyi.}",
     "words": [
       {
         "roman": "baṇṭanāgi",
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandenō",
-        "gloss": "I have come; first-person past with expressive final vowel"
+        "gloss": "I have come"
       },
       {
         "roman": "raṅgaśāyi",
@@ -336,7 +336,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ವಜ್ರ ವೈಢೂರ್ಯದ ತೊಲೆಗಳ ಕಂಡೆ ಪ್ರಜ್ವಲಿಪ ಮಹಾದ್ವಾರವ ಕಂಡೆ",
     "roman": "vajra vaiḍhūryada tolegaḷa kaṇḍe prajvalipa mahādvārava kaṇḍe",
-    "english": "{3:I saw} {2:beams} {0,1:of diamond and lapis lazuli}; {6:I saw} the {4:blazing} {5:great gateway}.",
+    "english": "{3:I saw}{2: beams}{0,1: of diamond and lapis lazuli;}{6: I saw}{5: the great gateway}{4: ablaze with light.}",
     "words": [
       {
         "roman": "vajra",
@@ -344,11 +344,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiḍhūryada",
-        "gloss": "of lapis lazuli; the gem name, performed spelling with ḍh retained"
+        "gloss": "of lapis lazuli"
       },
       {
         "roman": "tolegaḷa",
-        "gloss": "beams; structural roof supports"
+        "gloss": "beams"
       },
       {
         "roman": "kaṇḍe",
@@ -416,15 +416,15 @@ window.SONG_LINES = {
   "l008": {
     "source": "ನಿರ್ಜರಾದಿ ಮುನಿಗಳ ನಾ ಕಂಡೆ",
     "roman": "nirjarādi munigaḷa nā kaṇḍe",
-    "english": "{2:I} {3:saw} the {0:immortals and} {1:sages}.",
+    "english": "{2:I}{3: saw}{0: the immortals and}{1: sages.}",
     "words": [
       {
         "roman": "nirjarādi",
-        "gloss": "the immortals and others; the deathless gods"
+        "gloss": "the immortals and others"
       },
       {
         "roman": "munigaḷa",
-        "gloss": "sages; object form"
+        "gloss": "sages"
       },
       {
         "roman": "nā",
@@ -466,15 +466,15 @@ window.SONG_LINES = {
   "l009": {
     "source": "ದುರ್ಜನಾಂತಕನೆ ಶ್ರೀರಂಗಶಾಯಿ",
     "roman": "durjanāntakane śrīraṅgaśāyi",
-    "english": "{1:O destroyer }{0:of the wicked}, {2:Śrīraṅgaśāyi}!",
+    "english": "{1:O destroyer }{0:of the wicked,}{2: Śrīraṅgaśāyi!}",
     "words": [
       {
         "roman": "durjan",
-        "gloss": "the wicked; durjana, joined a + a"
+        "gloss": "the wicked"
       },
       {
         "roman": "āntakane",
-        "gloss": "O destroyer; antaka, one who ends: vocative"
+        "gloss": "O destroyer"
       },
       {
         "roman": "śrīraṅgaśāyi",
@@ -506,7 +506,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "ರಂಭೆ ಊರ್ವಶಿ ಮೇಳವ ಕಂಡೆ ತುಂಬುರು ಮುನಿ ನಾರದರನು ಕಂಡೆ",
     "roman": "rambhe ūrvaśi mēḷava kaṇḍe tumburu muni nāradaranu kaṇḍe",
-    "english": "{3:I saw} the {2:company} of {0:Rambhe} and {1:Ūrvaśi}; {7:I saw} {4:Tumburu} and the {5:sage} {6:Nārada}.",
+    "english": "{3:I saw}{2: the troupe}{0: of Rambhe}{1: and Ūrvaśi;}{7: I saw}{4: Tumburu}{5: and the sage}{6: Nārada.}",
     "words": [
       {
         "roman": "rambhe",
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mēḷava",
-        "gloss": "company; gathering"
+        "gloss": "troupe"
       },
       {
         "roman": "kaṇḍe",
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāradaranu",
-        "gloss": "the divine sage; object of seeing"
+        "gloss": "the divine sage; Nārada"
       },
       {
         "roman": "kaṇḍe",
@@ -596,7 +596,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "ಅಂಬುಜೋದ್ಭವ ರುದ್ರರ ಕಂಡೆ",
     "roman": "ambujōdbhava rudrara kaṇḍe",
-    "english": "{2:I saw} the {0:lotus-born one} and {1:Rudra}.",
+    "english": "{2:I saw}{0: the lotus-born one}{1: and Rudra.}",
     "words": [
       {
         "roman": "ambujōdbhava",
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrara",
-        "gloss": "the fierce Lord; Śiva; object of seeing"
+        "gloss": "the fierce Lord; Śiva"
       },
       {
         "roman": "kaṇḍe",
@@ -636,7 +636,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "ಶಂಬರಾರಿ ಪಿತನೆ ರಂಗಶಾಯಿ",
     "roman": "śambarāri pitane raṅgaśāyi",
-    "english": "{1:O father} of {0:Śambara’s slayer}, {2:Raṅgaśāyi}!",
+    "english": "{1:O father}{0: of Śambara’s slayer,}{2: Raṅgaśāyi!}",
     "words": [
       {
         "roman": "śambarāri",
@@ -676,15 +676,15 @@ window.SONG_LINES = {
   "l013": {
     "source": "ನಾಗಶಯನನ ಮೂರುತಿ ಕಂಡೆ ಭೋಗಿಭೂಷಣ ಶಿವನನು ಕಂಡೆ",
     "roman": "nāgaśayanana mūruti kaṇḍe bhōgibhūṣaṇa śivananu kaṇḍe",
-    "english": "{2:I saw} the {1:form} {0:of the serpent-reclining one}; {5:I saw} {4:Śiva}, {3:adorned with serpents}.",
+    "english": "{2:I saw }{1:the form }{0:of the One who lies on the serpent; }{5:I saw }{4:Śiva, }{3:with serpents as jewels.}",
     "words": [
       {
         "roman": "nāgaśayanana",
-        "gloss": "of the one reclining on the serpent; Viṣṇu"
+        "gloss": "of the one who lies on the serpent; Viṣṇu"
       },
       {
         "roman": "mūruti",
-        "gloss": "form; visible divine form"
+        "gloss": "form"
       },
       {
         "roman": "kaṇḍe",
@@ -692,11 +692,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhōgibhūṣaṇa",
-        "gloss": "adorned with serpents; having a serpent as ornament"
+        "gloss": "one whose jewels are serpents"
       },
       {
         "roman": "śivananu",
-        "gloss": "auspicious Lord adorned with serpents; Śiva; object of seeing"
+        "gloss": "auspicious one; Śiva"
       },
       {
         "roman": "kaṇḍe",
@@ -746,7 +746,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "ಭಾಗವತರ ಸಮ್ಮೇಳವ ಕಂಡೆ",
     "roman": "bhāgavatara sammēḷava kaṇḍe",
-    "english": "{2:I saw} the {1:gathering} {0:of the Lord’s devotees}.",
+    "english": "{2:I saw}{1: the gathering}{0: of the Lord’s devotees.}",
     "words": [
       {
         "roman": "bhāgavatara",
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sammēḷava",
-        "gloss": "gathering; assembly"
+        "gloss": "gathering"
       },
       {
         "roman": "kaṇḍe",
@@ -786,15 +786,15 @@ window.SONG_LINES = {
   "l015": {
     "source": "ಕಾಗಿನೆಲೆಯಾದಿ ಕೇಶವನ ನಾ ಕಂಡೆ",
     "roman": "kāgineleyādi kēśavana nā kaṇḍe",
-    "english": "{2:I} {3:saw} {0,1:Ādikeśava of Kāginele}.",
+    "english": "{2:I}{3: saw}{0,1: Ādikeśava of Kāginele.}",
     "words": [
       {
         "roman": "kāgineleyādi",
-        "gloss": "of Kāginele, joined to Ādi: primordial; first part of the deity’s local name"
+        "gloss": "of Kāginele, the poet’s town; primordial"
       },
       {
         "roman": "kēśavana",
-        "gloss": "fine-haired one; Viṣṇu; object of seeing"
+        "gloss": "fine-haired one; Ādikeśava of Kāginele; Viṣṇu"
       },
       {
         "roman": "nā",

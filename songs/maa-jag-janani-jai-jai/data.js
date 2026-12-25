@@ -70,17 +70,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bolo ambe māt kī jai",
-    "english": "{0:Proclaim }{3,4:victory to }{2:Mother }{1:Amba!}",
+    "english": "{0:Call out }{3,4:victory to }{2:Mother }{1:Ambā!}",
     "words": [
       {
         "roman": "Bolo",
-        "gloss": "proclaim; speak; call out",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambe",
-        "gloss": "O Mother [Amba]",
+        "gloss": "mother; the Goddess called on here; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -98,7 +98,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -135,29 +135,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaga jananī jaya jaya",
-    "english": "{0,1:Mother of the universe, }{2:victory, }{3:victory!}",
+    "english": "{0,1:Mother of the world, }{2:victory, }{3:victory!}",
     "words": [
       {
         "roman": "Jaga",
-        "gloss": "universe; world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jananī",
-        "gloss": "mother; progenitor; begetter",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mā̃ jaga jananī jaya jaya",
-    "english": "{0:Mother, }{1,2:Mother of the universe, }{3:victory, }{4:victory!}",
+    "english": "{0:Mother, }{1,2:Mother of the world, }{3:victory, }{4:victory!}",
     "words": [
       {
         "roman": "Mā̃",
@@ -210,25 +210,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaga",
-        "gloss": "universe; world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jananī",
-        "gloss": "mother; progenitor",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -283,47 +283,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhayahāriṇi bhavatāriṇi bhayahāriṇi bhavatāriṇi bhavabhāmini jaya jaya",
-    "english": "{0:O remover of fear, }{1:O deliverer from worldly existence, }{2:O remover of fear, }{3:O deliverer from worldly existence, }{4:O radiant queen of existence, }{5:victory, }{6:victory!}",
+    "english": "{0:You who take away fear, }{1:who carry us across this world, }{2:who take away fear, }{3:who carry us across this world, }{4:radiant wife of Bhava, }{5:victory, }{6:victory!}",
     "words": [
       {
         "roman": "Bhayahāriṇi",
-        "gloss": "O remover/destroyer of fear",
+        "gloss": "one who takes away fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavatāriṇi",
-        "gloss": "O deliverer/ferrier across worldly existence",
+        "gloss": "one who carries across worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayahāriṇi",
-        "gloss": "O remover/destroyer of fear",
+        "gloss": "one who takes away fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavatāriṇi",
-        "gloss": "O deliverer/ferrier across worldly existence",
+        "gloss": "one who carries across worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavabhāmini",
-        "gloss": "O radiant consort of Śiva; Pārvatī",
+        "gloss": "radiant wife of Bhava, Śiva; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū hī sat cit sukhamaya śuddha brahma rūpā",
-    "english": "{0:You }{1:alone }{2:are being, }{3:consciousness, }{4:and bliss, }{7:the embodiment of }{5:pure }{6:absolute reality.}",
+    "english": "{0:You }{1:alone }{2:are being, }{3:consciousness }{4:and bliss, }{5:pure }{6:Brahman’s }{7:own form.}",
     "words": [
       {
         "roman": "Tū",
@@ -394,43 +394,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed; emphatically",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sat",
-        "gloss": "existence; truth; being",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cit",
-        "gloss": "consciousness; awareness",
+        "gloss": "consciousness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhamaya",
-        "gloss": "composed of bliss; blissful",
+        "gloss": "full of bliss",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śuddha",
-        "gloss": "pure; unconditioned",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahma",
-        "gloss": "the absolute reality",
+        "gloss": "the absolute reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpā",
-        "gloss": "form; embodiment of",
+        "gloss": "having the form of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā śuddha brahma rūpā",
-    "english": "{0:O Mother, }{3:embodiment of }{1:pure }{2:absolute reality.}",
+    "english": "{0:Mother, }{1:pure }{2:Brahman’s }{3:own form.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -477,19 +477,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śuddha",
-        "gloss": "pure; unconditioned",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahma",
-        "gloss": "the absolute reality",
+        "gloss": "the absolute reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpā",
-        "gloss": "form; embodiment of",
+        "gloss": "having the form of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -556,59 +556,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Satya sanātana sundara satya sanātana sundara paraśiva sura bhūpā",
-    "english": "{0:True, }{1:eternal, }{2:beautiful, }{3:true, }{4:eternal, }{5:beautiful, }{6:Supreme Śiva, }{7,8:sovereign of the gods.}",
+    "english": "{0:True, }{1:eternal, }{2:beautiful, }{3:true, }{4:eternal, }{5:beautiful, }{6:highest Śiva, }{8:ruler }{7:of the gods.}",
     "words": [
       {
         "roman": "Satya",
-        "gloss": "truth; real",
+        "gloss": "truth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sanātana",
-        "gloss": "eternal; beginningless",
+        "gloss": "eternal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; auspiciously lovely",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "satya",
-        "gloss": "truth; real",
+        "gloss": "truth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sanātana",
-        "gloss": "eternal; beginningless",
+        "gloss": "eternal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; auspiciously lovely",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paraśiva",
-        "gloss": "supremely auspicious; transcendent Śiva",
+        "gloss": "supremely auspicious; the highest Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "gods; divinities",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūpā",
-        "gloss": "sovereign; ruler; king",
+        "gloss": "ruler",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -651,35 +651,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ādi anādi anāmaya avicala avināśī",
-    "english": "{0:Primordial origin, }{1:beginningless, }{2:free from affliction, }{3:unshakeable, }{4:imperishable.}",
+    "english": "{0:The beginning }{1:without beginning, }{2:untouched by ill, }{3:unmoving, }{4:undying;}",
     "words": [
       {
         "roman": "Ādi",
-        "gloss": "primordial origin; beginning",
+        "gloss": "beginning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anādi",
-        "gloss": "beginningless; unoriginated",
+        "gloss": "without beginning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anāmaya",
-        "gloss": "free from disease/affliction; immaculate",
+        "gloss": "free from all ill",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avicala",
-        "gloss": "unmoving; unshakeable; immovable",
+        "gloss": "unmoving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable; indestructible",
+        "gloss": "undying",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -710,7 +710,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā avicala avināśī",
-    "english": "{0:O Mother, }{1:unshakeable, }{2:imperishable.}",
+    "english": "{0:Mother, }{1:unmoving, }{2:undying;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -720,13 +720,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "avicala",
-        "gloss": "unmoving; unshakeable",
+        "gloss": "unmoving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable; indestructible",
+        "gloss": "undying",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -787,53 +787,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Amala ananta agocara amala ananta agocara aja ānandarāśī",
-    "english": "{0:Stainless, }{1:infinite, }{2:imperceptible, }{3:stainless, }{4:infinite, }{5:imperceptible, }{6:unborn }{7:mass of supreme bliss.}",
+    "english": "{0:stainless, }{1:endless, }{2:past all sensing, }{3:stainless, }{4:endless, }{5:past all sensing, }{6:unborn, }{7:bliss upon bliss.}",
     "words": [
       {
         "roman": "Amala",
-        "gloss": "stainless; pure; spotless",
+        "gloss": "stainless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "endless; infinite; boundless",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agocara",
-        "gloss": "imperceptible to the senses; ungraspable",
+        "gloss": "beyond the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amala",
-        "gloss": "stainless; pure; spotless",
+        "gloss": "stainless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "endless; infinite; boundless",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agocara",
-        "gloss": "imperceptible to the senses; ungraspable",
+        "gloss": "beyond the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aja",
-        "gloss": "unborn; birthless",
+        "gloss": "unborn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandarāśī",
-        "gloss": "mass/treasury of supreme bliss",
+        "gloss": "a great heap of bliss",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -870,29 +870,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Avikārī aghahārī akala kalādhārī",
-    "english": "{0:Changeless, }{1:destroyer of sins, }{2:partless, }{3:bearer of all arts and forms.}",
+    "english": "{0:Unchanging, }{1:you carry sin away; }{2:without parts, }{3:you hold every art and form.}",
     "words": [
       {
         "roman": "Avikārī",
-        "gloss": "changeless; devoid of modification",
+        "gloss": "unchanging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aghahārī",
-        "gloss": "destroyer/remover of sins and impurities",
+        "gloss": "one who takes away sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akala",
-        "gloss": "partless; undivided; whole",
+        "gloss": "without parts, whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalādhārī",
-        "gloss": "bearer/wielder of arts, aspects, and manifestations",
+        "gloss": "holder of every art and aspect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -923,7 +923,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā akala kalādhārī",
-    "english": "{0:O Mother, }{1:partless, }{2:bearer of all arts and forms.}",
+    "english": "{0:Mother, }{1:without parts, }{2:you hold every art and form.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -933,13 +933,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "akala",
-        "gloss": "partless; undivided",
+        "gloss": "without parts, whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalādhārī",
-        "gloss": "bearer/wielder of arts and cosmic aspects",
+        "gloss": "holder of every art and aspect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1012,11 +1012,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kartā vidhi bhartā hari kartā vidhi bhartā hari hara saṃhārakārī",
-    "english": "{0:Creator as }{1:Brahma, }{2:sustainer as }{3:Hari, }{4:creator as }{5:Brahma, }{6:sustainer as }{7:Hari, }{8:and Hara }{9:the agent of dissolution.}",
+    "english": "{1:Brahmā }{0:who makes, }{3:Hari }{2:who sustains, }{5:Brahmā }{4:who makes, }{7:Hari }{6:who sustains, }{8:Hara }{9:who gathers all back in.}",
     "words": [
       {
         "roman": "Kartā",
-        "gloss": "creator; maker",
+        "gloss": "maker",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1028,7 +1028,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhartā",
-        "gloss": "sustainer; nourisher",
+        "gloss": "sustainer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1040,7 +1040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kartā",
-        "gloss": "creator; maker",
+        "gloss": "maker",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1052,7 +1052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhartā",
-        "gloss": "sustainer; nourisher",
+        "gloss": "sustainer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1070,7 +1070,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃhārakārī",
-        "gloss": "agent/performer of cosmic dissolution",
+        "gloss": "one who dissolves the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1135,13 +1135,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhi",
-        "gloss": "of the ordainer; Creator; Brahmā",
+        "gloss": "ordainer; the Creator, whose bride she is; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vadhū",
-        "gloss": "consort; bride [Saraswati]",
+        "gloss": "bride",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāmāyā",
-        "gloss": "the supreme power of cosmic appearance; Mahamaya",
+        "gloss": "the great power that makes the world appear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1196,7 +1196,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā umā mahāmāyā",
-    "english": "{0:O Mother, }{1:Uma, }{2:Mahamaya.}",
+    "english": "{0:Mother, }{1:Umā }{2:and Mahāmāyā.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1212,7 +1212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāmāyā",
-        "gloss": "supreme power of cosmic appearance; Mahamaya",
+        "gloss": "the great power that makes the world appear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1291,23 +1291,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūla prakṛti vidyā tū mūla prakṛti vidyā tū tū jananī jāyā",
-    "english": "{0:Primordial }{1:nature }{2:and wisdom }{3:are you, }{4:primordial }{5:nature }{6:and wisdom }{7:are you, }{8:you are }{9:mother }{10:and consort.}",
+    "english": "{3:You are }{0:primal }{1:Nature }{2:and Wisdom, }{7:you are }{4:primal }{5:Nature }{6:and Wisdom, }{8:you are }{9:mother }{10:and wife.}",
     "words": [
       {
         "roman": "Mūla",
-        "gloss": "root; primordial",
+        "gloss": "primal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakṛti",
-        "gloss": "nature; primal material matrix",
+        "gloss": "nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyā",
-        "gloss": "wisdom; liberating knowledge",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1319,19 +1319,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūla",
-        "gloss": "root; primordial",
+        "gloss": "primal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakṛti",
-        "gloss": "nature; primal material matrix",
+        "gloss": "nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyā",
-        "gloss": "wisdom; liberating knowledge",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1349,13 +1349,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jananī",
-        "gloss": "mother; progenitor",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyā",
-        "gloss": "consort; wife; female partner",
+        "gloss": "wife",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1410,7 +1410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma kṛṣṇa tū sītā braja rānī rādhā",
-    "english": "{2:You are }{0:Rama, }{1:Krishna, }{3:Sita, }{6:and Radha, }{4,5:Queen of Braj.}",
+    "english": "{2:You are }{0:Rāma }{1:and Kṛṣṇa, }{3:Sītā, }{6:and Rādhā, }{5:Queen }{4:of Braj.}",
     "words": [
       {
         "roman": "Rāma",
@@ -1438,13 +1438,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "braja",
-        "gloss": "Kṛṣṇa's pastoral homeland",
+        "gloss": "land of Kṛṣṇa’s childhood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rānī",
-        "gloss": "queen; sovereign lady",
+        "gloss": "queen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1487,7 +1487,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā braja rānī rādhā",
-    "english": "{0:O Mother, }{3:Radha, }{1,2:Queen of Braj.}",
+    "english": "{0:Mother, }{3:Rādhā, }{2:Queen }{1:of Braj.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1497,7 +1497,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "braja",
-        "gloss": "Kṛṣṇa's pastoral homeland",
+        "gloss": "land of Kṛṣṇa’s childhood",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1576,7 +1576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū vāñchā kalpadruma tū vāñchā kalpadruma hāriṇī saba bādhā",
-    "english": "{0:You are }{1,2:the wish-fulfilling tree, }{3:you are }{4,5:the wish-fulfilling tree, }{6:the remover of }{7:all }{8:obstacles.}",
+    "english": "{0:You are }{2:the tree that grants }{1:every wish, }{3:you are }{5:the tree that grants }{4:every wish, }{6:you who clear away }{7:every }{8:hardship.}",
     "words": [
       {
         "roman": "Tū",
@@ -1586,13 +1586,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāñchā",
-        "gloss": "desire; wishing",
+        "gloss": "wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalpadruma",
-        "gloss": "wish-fulfilling celestial tree",
+        "gloss": "the wish-granting tree of heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1604,31 +1604,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāñchā",
-        "gloss": "desire; wishing",
+        "gloss": "wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalpadruma",
-        "gloss": "wish-fulfilling celestial tree",
+        "gloss": "the wish-granting tree of heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāriṇī",
-        "gloss": "remover; dispeller; eliminator",
+        "gloss": "one who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bādhā",
-        "gloss": "obstacles; afflictions; distresses",
+        "gloss": "hardship",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1683,7 +1683,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Daśa vidyā nava durgā nānā śastra karā",
-    "english": "{0:The Ten }{1:Mahavidyas, }{2:the Nine }{3:Durgas, }{4:bearing diverse }{5:weapons }{6:in your hands.}",
+    "english": "{0:The Ten }{1:Mahāvidyās, }{2:the Nine }{3:Durgās, }{4:many }{5:weapons }{6:in your hands;}",
     "words": [
       {
         "roman": "Daśa",
@@ -1693,7 +1693,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidyā",
-        "gloss": "Mahavidyas; wisdom goddesses",
+        "gloss": "wisdom goddesses, the Mahāvidyās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1705,25 +1705,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "durgā",
-        "gloss": "the difficult-to-reach, protective one; form of the Goddess",
+        "gloss": "one hard to reach; the nine forms of the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānā",
-        "gloss": "diverse; manifold; varied",
+        "gloss": "many kinds of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śastra",
-        "gloss": "weapons; sacred arms",
+        "gloss": "weapons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karā",
-        "gloss": "in hands; hands bearing weapons",
+        "gloss": "in the hands",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1760,7 +1760,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā nānā śastra karā",
-    "english": "{0:O Mother, }{1:bearing diverse }{2:weapons }{3:in your hands.}",
+    "english": "{0:Mother, }{1:many }{2:weapons }{3:in your hands;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1770,19 +1770,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānā",
-        "gloss": "diverse; manifold",
+        "gloss": "many kinds of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śastra",
-        "gloss": "weapons; arms",
+        "gloss": "weapons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karā",
-        "gloss": "in hands; bearing in hands",
+        "gloss": "in the hands",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1855,7 +1855,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṣṭa mātṛkā yogini aṣṭa mātṛkā yogini nava nava rūpa dharā",
-    "english": "{0:The Eight }{1:Matrikas }{2:and Yoginis, }{3:the Eight }{4:Matrikas }{5:and Yoginis, }{9:assuming }{6,7:ever-new }{8:forms.}",
+    "english": "{0:the Eight }{1:Mothers, }{2:the Yoginīs, }{3:the Eight }{4:Mothers, }{5:the Yoginīs: }{9:you wear }{6,7:ever-new }{8:forms.}",
     "words": [
       {
         "roman": "Aṣṭa",
@@ -1865,13 +1865,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātṛkā",
-        "gloss": "Matrikas; mother goddesses",
+        "gloss": "mother goddesses, the Mātṛkās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogini",
-        "gloss": "attendants",
+        "gloss": "the Goddess’s mystic attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1883,37 +1883,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātṛkā",
-        "gloss": "Matrikas; mother goddesses",
+        "gloss": "mother goddesses, the Mātṛkās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogini",
-        "gloss": "attendants",
+        "gloss": "the Goddess’s mystic attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nava",
-        "gloss": "ever-new; fresh",
+        "gloss": "new",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nava",
-        "gloss": "ever-new; fresh",
+        "gloss": "new",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "forms; manifestations",
+        "gloss": "forms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharā",
-        "gloss": "bearer; one who assumes",
+        "gloss": "one who wears, takes on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1956,7 +1956,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū paradhāma nivāsini mahāvilāsini tū",
-    "english": "{0:You }{1,2:dwell in the supreme abode; }{4:you are }{3:the supreme reveler in cosmic play.}",
+    "english": "{0:You }{2:live }{1:in the highest realm, }{4:you are }{3:the great Lady of play.}",
     "words": [
       {
         "roman": "Tū",
@@ -1966,19 +1966,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "paradhāma",
-        "gloss": "supreme abode; highest celestial realm",
+        "gloss": "highest realm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāsini",
-        "gloss": "dweller; resident of",
+        "gloss": "one who lives in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāvilāsini",
-        "gloss": "great player; reveler in cosmic play / supreme sportive goddess",
+        "gloss": "great one who delights in play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2015,7 +2015,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā mahāvilāsini tū",
-    "english": "{0:O Mother, }{2:you are }{1:the supreme reveler in cosmic play.}",
+    "english": "{0:Mother, }{2:you are }{1:the great Lady of play.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -2025,7 +2025,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāvilāsini",
-        "gloss": "great reveler in cosmic play",
+        "gloss": "great one who delights in play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2110,7 +2110,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū hī śmaśāna vihāriṇi tū hī śmaśāna vihāriṇi tāṇḍava lāsini tū",
-    "english": "{0:You }{1:alone }{2,3:roam the cremation grounds, }{4:you }{5:alone }{6,7:roam the cremation grounds; }{10:you are }{8,9:a dancer of the Tandava.}",
+    "english": "{0,1:You }{3:roam }{2:the burning grounds, }{4,5:you }{7:roam }{6:the burning grounds, }{10:you }{9:dance }{8:the Tāṇḍava.}",
     "words": [
       {
         "roman": "Tū",
@@ -2120,7 +2120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "the very one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2132,7 +2132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vihāriṇi",
-        "gloss": "roamer; one who delights in",
+        "gloss": "one who roams",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2144,7 +2144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "the very one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2156,19 +2156,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vihāriṇi",
-        "gloss": "roamer; one who delights in",
+        "gloss": "one who roams",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṇḍava",
-        "gloss": "vigorous dance, especially Śiva's cosmic dance",
+        "gloss": "Śiva’s fierce dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāsini",
-        "gloss": "graceful dancer; dancer in cosmic movement",
+        "gloss": "one who dances",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2229,29 +2229,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura muni mohinī saumyā tū śobhā dhārā",
-    "english": "{2:Enchantress of }{0:gods }{1:and sages, }{3:serene one, }{4:you are }{6:a stream of }{5:radiant beauty.}",
+    "english": "{2:Enchantress }{0:of gods }{1:and sages, }{3:gentle, }{4:you are }{6:a stream }{5:of beauty;}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods; celestials",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages; silent ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohinī",
-        "gloss": "enchantress; captivator",
+        "gloss": "enchantress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saumyā",
-        "gloss": "gentle; serene; benevolent",
+        "gloss": "gentle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2263,13 +2263,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śobhā",
-        "gloss": "splendor; radiant beauty",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "stream; torrential flood; continuous flow",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2306,7 +2306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā tū śobhā dhārā",
-    "english": "{0:O Mother, }{1:you are }{3:a stream of }{2:radiant beauty.}",
+    "english": "{0:Mother, }{1:you are }{3:a stream }{2:of beauty;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -2322,13 +2322,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śobhā",
-        "gloss": "splendor; radiant beauty",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "stream; continuous flow",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2389,53 +2389,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vivasana vikaṭa svarūpā vivasana vikaṭa svarūpā pralayamayī dhārā",
-    "english": "{0:Sky-clad }{1:and formidable }{2:in form, }{3:sky-clad }{4:and formidable }{5:in form, }{7:a deluge }{6:of cosmic dissolution.}",
+    "english": "{0:naked, }{1:terrible }{2:of form, }{3:naked, }{4:terrible }{5:of form, }{7:the flood }{6:that ends the world.}",
     "words": [
       {
         "roman": "Vivasana",
-        "gloss": "unclothed; sky-clad; naked",
+        "gloss": "unclothed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vikaṭa",
-        "gloss": "formidable; awe-inspiring; fierce",
+        "gloss": "terrible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpā",
-        "gloss": "whose essential form is; embodiment",
+        "gloss": "of form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vivasana",
-        "gloss": "unclothed; sky-clad; naked",
+        "gloss": "unclothed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vikaṭa",
-        "gloss": "formidable; awe-inspiring; fierce",
+        "gloss": "terrible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpā",
-        "gloss": "whose essential form is; embodiment",
+        "gloss": "of form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pralayamayī",
-        "gloss": "composed of cosmic dissolution; cataclysmic",
+        "gloss": "made of the world’s dissolution",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "stream; torrential deluge; current",
+        "gloss": "torrent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2496,7 +2496,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū hī sneha sudhāmayī tū ati garala manā",
-    "english": "{0:You }{1:alone }{3:are filled with the nectar of }{2:love; }{4:your }{7:heart }{5:is full }{6:of deadly venom.}",
+    "english": "{0,1:You are }{3:all the nectar }{2:of tenderness, }{4:you are }{5:deadly }{6:poison }{7:at heart;}",
     "words": [
       {
         "roman": "Tū",
@@ -2506,19 +2506,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "the very one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sneha",
-        "gloss": "affection; maternal tenderness; love",
+        "gloss": "tenderness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhāmayī",
-        "gloss": "composed of nectar; ambrosial",
+        "gloss": "made of nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2530,19 +2530,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly; intensely",
+        "gloss": "exceedingly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garala",
-        "gloss": "venom; poison",
+        "gloss": "poison",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manā",
-        "gloss": "minded; disposed; inclined in mind",
+        "gloss": "of such a mind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2585,7 +2585,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā tū ati garala manā",
-    "english": "{0:O Mother, }{1:your }{4:heart }{2:is full }{3:of deadly venom.}",
+    "english": "{0:Mother, }{1:you are }{2:deadly }{3:poison }{4:at heart;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -2601,19 +2601,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly; intensely",
+        "gloss": "exceedingly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garala",
-        "gloss": "venom; poison",
+        "gloss": "poison",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manā",
-        "gloss": "minded; disposed",
+        "gloss": "of such a mind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2698,17 +2698,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ratna vibhūṣita tū hī ratna vibhūṣita tū hī tū hī asthi tanā",
-    "english": "{0,1:Adorned with jewels }{2,3:are you alone, }{4,5:adorned with jewels }{6,7:are you alone, }{8:you }{9:alone }{10,11:have a body of bones.}",
+    "english": "{2,3:you are }{1:adorned }{0:with jewels, }{6,7:you are }{5:adorned }{4:with jewels, }{8,9:and you }{11:wear a body }{10:of bones.}",
     "words": [
       {
         "roman": "Ratna",
-        "gloss": "jewels; precious gems",
+        "gloss": "jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vibhūṣita",
-        "gloss": "adorned; ornamented",
+        "gloss": "decked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2720,19 +2720,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ratna",
-        "gloss": "jewels; precious gems",
+        "gloss": "jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vibhūṣita",
-        "gloss": "adorned; ornamented",
+        "gloss": "decked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2744,7 +2744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2756,19 +2756,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asthi",
-        "gloss": "bones; skeletal garlands",
+        "gloss": "bones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tanā",
-        "gloss": "body; framed with / having body of",
+        "gloss": "having a body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2817,41 +2817,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūlādhāra nivāsini iha para siddhi prade",
-    "english": "{1:O dweller in the }{0:root centre at the base of the spine, }{5:bestower of }{4:attainments }{2:in this world }{3:and the beyond.}",
+    "english": "{1:Dweller }{0:at the base of the spine, }{5:giver of }{4:fulfilment }{2:in this world }{3:and the next,}",
     "words": [
       {
         "roman": "Mūlādhāra",
-        "gloss": "root support; the yogic centre at the base of the spine",
+        "gloss": "the yogic centre at the base of the spine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāsini",
-        "gloss": "dweller; resident of",
+        "gloss": "one who dwells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iha",
-        "gloss": "here; in this world",
+        "gloss": "this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "in the hereafter; in the beyond; supreme",
+        "gloss": "the next world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual perfections; attainments; success",
+        "gloss": "fulfilment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prade",
-        "gloss": "O bestower; O giver of",
+        "gloss": "one who gives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2894,7 +2894,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā iha para siddhi prade",
-    "english": "{0:O Mother, }{4:bestower of }{3:attainments }{1:in this world }{2:and the beyond.}",
+    "english": "{0:Mother, }{4:giver of }{3:fulfilment }{1:in this world }{2:and the next,}",
     "words": [
       {
         "roman": "Maiyā",
@@ -2904,25 +2904,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "iha",
-        "gloss": "here; in this world",
+        "gloss": "this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "in the hereafter; beyond",
+        "gloss": "the next world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "perfections; attainments",
+        "gloss": "fulfilment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prade",
-        "gloss": "O bestower",
+        "gloss": "one who gives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2977,11 +2977,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kālātītā kālī kālātītā kālī kamalā tū varade",
-    "english": "{0:Time-transcending }{1:Kali, }{2:time-transcending }{3:Kali, }{4:Kamala, }{5:you are }{6:the giver of boons.}",
+    "english": "{1:Kālī }{0:beyond time, }{3:Kālī }{2:beyond time, }{4:Kamalā, }{5:you }{6:grant our prayers.}",
     "words": [
       {
         "roman": "Kālātītā",
-        "gloss": "transcending time; beyond temporal bounds",
+        "gloss": "beyond time",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2993,7 +2993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālātītā",
-        "gloss": "transcending time; beyond temporal bounds",
+        "gloss": "beyond time",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3017,7 +3017,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varade",
-        "gloss": "O giver of boons; O gracious bestower",
+        "gloss": "O giver of boons",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3066,17 +3066,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śakti śaktidhara tū hī nitya abhedamayī",
-    "english": "{0:Power }{1:and the wielder of power }{2,3:are you alone, }{4:eternally }{5:undivided in essence.}",
+    "english": "{0:The power }{1:and the one who holds the power: }{2:you are }{3:both, }{4:forever }{5:undivided.}",
     "words": [
       {
         "roman": "Śakti",
-        "gloss": "power; dynamic primal energy; Shakti",
+        "gloss": "power; the Goddess herself; Śakti",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaktidhara",
-        "gloss": "bearer of power; Śiva",
+        "gloss": "holder of the power; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3088,19 +3088,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "the very one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nitya",
-        "gloss": "eternally; ever",
+        "gloss": "forever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhedamayī",
-        "gloss": "undifferentiated; of non-dual essence",
+        "gloss": "without any division",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3131,7 +3131,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā nitya abhedamayī",
-    "english": "{0:O Mother, }{1:eternally }{2:undivided in essence.}",
+    "english": "{0:Mother, }{1:forever }{2:undivided.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -3141,13 +3141,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nitya",
-        "gloss": "eternally; ever",
+        "gloss": "forever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhedamayī",
-        "gloss": "undifferentiated; of non-dual essence",
+        "gloss": "without any division",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3208,53 +3208,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bheda pradarśinī vāṇī bheda pradarśinī vāṇī vimale vedatrayī",
-    "english": "{2:Speech }{1:revealing }{0:distinctions, }{5:speech }{4:revealing }{3:distinctions, }{6:O spotless one, }{7:embodiment of the three Vedas.}",
+    "english": "{2:The voice }{1:that shows }{0:each thing apart, }{5:the voice }{4:that shows }{3:each thing apart, }{6:O spotless one, }{7:the three Vedas.}",
     "words": [
       {
         "roman": "Bheda",
-        "gloss": "distinction; differentiation; diversity",
+        "gloss": "difference",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradarśinī",
-        "gloss": "revealer; demonstrator; shower of",
+        "gloss": "one who shows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṇī",
-        "gloss": "speech; Goddess of learning; Sarasvatī",
+        "gloss": "speech; the Goddess of learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bheda",
-        "gloss": "distinction; differentiation; diversity",
+        "gloss": "difference",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradarśinī",
-        "gloss": "revealer; demonstrator; shower of",
+        "gloss": "one who shows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṇī",
-        "gloss": "speech; Goddess of learning; Sarasvatī",
+        "gloss": "speech; the Goddess of learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vimale",
-        "gloss": "O spotless one; O immaculate goddess",
+        "gloss": "O spotless one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vedatrayī",
-        "gloss": "the threefold Veda [Rig, Yajur, Sama]",
+        "gloss": "the three Vedas",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3315,7 +3315,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hama ati dīna dukhī mā̃ vipata jāla ghere",
-    "english": "{0:We are }{1:deeply }{2:helpless }{3:and sorrowful, }{4:O Mother, }{7:ensnared in }{6:a net of }{5:calamities.}",
+    "english": "{0:We are }{1:so }{2:helpless, }{3:so full of sorrow, }{4:Mother, }{7:hemmed in }{6:by a net }{5:of troubles.}",
     "words": [
       {
         "roman": "Hama",
@@ -3325,19 +3325,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ati",
-        "gloss": "extremely; deeply",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīna",
-        "gloss": "wretched; helpless; humble",
+        "gloss": "helpless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhī",
-        "gloss": "suffering; sorrowful",
+        "gloss": "sorrowful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3349,19 +3349,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipata",
-        "gloss": "calamity; misfortune; distress",
+        "gloss": "trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāla",
-        "gloss": "net; snare; trap",
+        "gloss": "net",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghere",
-        "gloss": "surrounded [by]; encircled; trapped",
+        "gloss": "hemmed in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3398,7 +3398,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā vipata jāla ghere",
-    "english": "{0:O Mother, }{3:we are ensnared in }{2:a net of }{1:calamities.}",
+    "english": "{0:Mother, }{3:hemmed in }{2:by a net }{1:of troubles.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -3408,19 +3408,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipata",
-        "gloss": "calamity; misfortune",
+        "gloss": "trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāla",
-        "gloss": "net; snare",
+        "gloss": "net",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghere",
-        "gloss": "surrounded; trapped [by]",
+        "gloss": "hemmed in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3499,7 +3499,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Haĩ kapūta ati kapaṭī haĩ kapūta ati kapaṭī para bālaka tere",
-    "english": "{0:We are }{1:unworthy children, }{2:deeply }{3:deceitful, }{4:we are }{5:unworthy children, }{6:deeply }{7:deceitful, }{8:yet }{10:we are your }{9:children.}",
+    "english": "{0:We are }{1:bad children, }{2:such }{3:cheats, }{4:we are }{5:bad children, }{6:such }{7:cheats, }{8:but }{10:we are your }{9:children.}",
     "words": [
       {
         "roman": "Haĩ",
@@ -3509,19 +3509,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapūta",
-        "gloss": "unworthy sons; wayward children",
+        "gloss": "bad sons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "extremely; deeply",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapaṭī",
-        "gloss": "deceitful; crooked; hypocritical",
+        "gloss": "deceitful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3533,37 +3533,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapūta",
-        "gloss": "unworthy sons; wayward children",
+        "gloss": "bad sons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "extremely; deeply",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapaṭī",
-        "gloss": "deceitful; crooked; hypocritical",
+        "gloss": "deceitful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "yet; but; nevertheless",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālaka",
-        "gloss": "children; sons",
+        "gloss": "children",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your; belonging to you",
+        "gloss": "yours",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3612,17 +3612,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nija svabhāvavaśa janani dayā dṛṣṭi kījai",
-    "english": "{2:O Mother, }{0:by your own }{1:nature, }{4,5:look upon us with }{3:mercy.}",
+    "english": "{2:Mother, }{0:it is your own }{1:nature: }{5:turn }{3:a merciful }{4:eye on us.}",
     "words": [
       {
         "roman": "Nija",
-        "gloss": "your own; innate",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svabhāvavaśa",
-        "gloss": "by force of innate nature; out of inherent character",
+        "gloss": "by force of nature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3634,19 +3634,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dṛṣṭi",
-        "gloss": "gaze; sight; glance",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "please do; please grant; please look upon",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3683,7 +3683,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā dayā dṛṣṭi kījai",
-    "english": "{0:O Mother, }{2,3:look upon us with }{1:mercy.}",
+    "english": "{0:Mother, }{3:turn }{1:a merciful }{2:eye on us.}",
     "words": [
       {
         "roman": "Maiyā",
@@ -3693,19 +3693,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dṛṣṭi",
-        "gloss": "gaze; glance; sight",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "please grant; please look upon",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3760,47 +3760,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karuṇākara karuṇāmayī karuṇākara karuṇāmayī caraṇa śaraṇa dījai",
-    "english": "{0:O treasury of compassion, }{1:full of mercy, }{2:treasury of compassion, }{3:full of mercy, }{6:please grant }{5:refuge }{4:at your feet.}",
+    "english": "{0:Have mercy, }{1:merciful one, }{2:have mercy, }{3:merciful one, }{6:give us }{5:shelter }{4:at your feet.}",
     "words": [
       {
         "roman": "Karuṇākara",
-        "gloss": "mine/treasury of compassion; fountain of mercy",
+        "gloss": "showing mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇāmayī",
-        "gloss": "O full of compassion; O embodiment of mercy",
+        "gloss": "O one made of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇākara",
-        "gloss": "mine/treasury of compassion; fountain of mercy",
+        "gloss": "showing mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇāmayī",
-        "gloss": "O full of compassion; O embodiment of mercy",
+        "gloss": "O one made of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇa",
-        "gloss": "feet; lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge; shelter; sanctuary",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dījai",
-        "gloss": "please give; please grant; please bestow",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -82,23 +82,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī saccidānanda sadguru sāīnātha mahārāja kī jaya",
-    "english": "{5,6:Victory to }{0:the holy }{2:True Guru }{1:of existence-consciousness-bliss, }{3:Lord Sai, }{4:the Great King!}",
+    "english": "{5,6:Victory to }{0:the holy }{2:True Guru, }{1:who is being, awareness and bliss: }{3:Lord Sāī, }{4:the Great King!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "holy; venerable; blessed",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saccidānanda",
-        "gloss": "existence-consciousness-bliss",
+        "gloss": "being, awareness and bliss",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadguru",
-        "gloss": "true spiritual teacher",
+        "gloss": "true teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -110,7 +110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārāja",
-        "gloss": "great king; sovereign",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -122,7 +122,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory; glory; triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -165,23 +165,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājādhirāja yogirāja parabrahma sāīnātha mahārāja",
-    "english": "{0:King of kings, }{1:King of yogis, }{2:Supreme Reality, }{3:Lord Sai, }{4:the Great King!}",
+    "english": "{0:King of kings, }{1:king of yogis, }{2:highest Brahman, }{3:Lord Sāī, }{4:the Great King!}",
     "words": [
       {
         "roman": "rājādhirāja",
-        "gloss": "king of kings; supreme sovereign",
+        "gloss": "king of kings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogirāja",
-        "gloss": "king of yogis; supreme ascetic",
+        "gloss": "king of yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parabrahma",
-        "gloss": "Supreme Reality; Transcendent Brahman",
+        "gloss": "the supreme reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -193,7 +193,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārāja",
-        "gloss": "great king; sovereign",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       }

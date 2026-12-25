@@ -40,31 +40,31 @@ window.SONG_LINES = {
     "source": "सुन सुन साधो जी साधो जी",
     "sourceLanguage": "hi",
     "roman": "suna suna sādho jī sādho jī",
-    "english": "{0,1:Listen, listen, }{2,3:O revered seekers, }{4,5:O revered seekers!}",
+    "english": "{0,1:Listen, listen, }{2,3:dear seekers, }{4,5:dear seekers!}",
     "words": [
       {
         "roman": "suna",
-        "gloss": "listen (imperative)"
+        "gloss": "listen"
       },
       {
         "roman": "suna",
-        "gloss": "listen (repeated for emphasis)"
+        "gloss": "listen"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / sadhus (vocative plural)"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / sadhus (vocative plural)"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       }
     ],
     "grammarNote": "Reduplicated bare imperative verb 'suna' followed by vocative plural noun 'sādho' with honorific enclitic 'jī'.",
@@ -111,39 +111,39 @@ window.SONG_LINES = {
     "source": "सुन सुन साधो जी साधो जी सुन सुन",
     "sourceLanguage": "hi",
     "roman": "suna suna sādho jī sādho jī suna suna",
-    "english": "{0,1:Listen, listen, }{2,3:O revered seekers, }{4,5:O revered seekers, }{6,7:listen, listen!}",
+    "english": "{0,1:Listen, listen, }{2,3:dear seekers, }{4,5:dear seekers, }{6,7:listen, listen!}",
     "words": [
       {
         "roman": "suna",
-        "gloss": "listen (imperative)"
+        "gloss": "listen"
       },
       {
         "roman": "suna",
-        "gloss": "listen (repeated for emphasis)"
+        "gloss": "listen"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / sadhus (vocative plural)"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / sadhus (vocative plural)"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       },
       {
         "roman": "suna",
-        "gloss": "listen (imperative)"
+        "gloss": "listen"
       },
       {
         "roman": "suna",
-        "gloss": "listen (repeated for emphasis)"
+        "gloss": "listen"
       }
     ],
     "grammarNote": "Choral repetition of the bare imperative with sandwiched vocative phrases.",
@@ -202,23 +202,23 @@ window.SONG_LINES = {
     "source": "सुन सुन साधो जी",
     "sourceLanguage": "hi",
     "roman": "suna suna sādho jī",
-    "english": "{0,1:Listen, listen, }{2,3:O revered seekers!}",
+    "english": "{0,1:Listen, listen, }{2,3:dear seekers!}",
     "words": [
       {
         "roman": "suna",
-        "gloss": "listen (imperative)"
+        "gloss": "listen"
       },
       {
         "roman": "suna",
-        "gloss": "listen (repeated for emphasis)"
+        "gloss": "listen"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / sadhus (vocative plural)"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       }
     ],
     "grammarNote": "Imperative phrase with vocative complement.",
@@ -253,15 +253,15 @@ window.SONG_LINES = {
     "source": "साधो जी",
     "sourceLanguage": "hi",
     "roman": "sādho jī",
-    "english": "{0,1:O revered seekers!}",
+    "english": "{0,1:Dear seekers!}",
     "words": [
       {
         "roman": "sādho",
-        "gloss": "O seekers / sadhus (vocative plural)"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       }
     ],
     "grammarNote": "Vocative plural noun with honorific clitic.",
@@ -284,7 +284,7 @@ window.SONG_LINES = {
     "source": "राजाराम कहो जी कहो जी",
     "sourceLanguage": "hi",
     "roman": "rājārāma kaho jī kaho jī",
-    "english": "{1,2:Chant }{0:King Rāma—}{3,4:chant it!}",
+    "english": "{1,2:Say it: }{0:King Rāma! }{3,4:Say it!}",
     "words": [
       {
         "roman": "rājārāma",
@@ -292,19 +292,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaho",
-        "gloss": "say / chant / utter (imperative plural/honorific)"
+        "gloss": "say"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       },
       {
         "roman": "kaho",
-        "gloss": "say / chant / utter (imperative plural/honorific)"
+        "gloss": "say"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       }
     ],
     "grammarNote": "Compound proper noun 'rājārāma' as direct object of the repeated honorific imperative verb 'kaho'.",
@@ -345,7 +345,7 @@ window.SONG_LINES = {
     "source": "राजाराम कहो जी",
     "sourceLanguage": "hi",
     "roman": "rājārāma kaho jī",
-    "english": "{1,2:Chant }{0:King Rāma.}",
+    "english": "{1,2:Say it: }{0:King Rāma!}",
     "words": [
       {
         "roman": "rājārāma",
@@ -353,11 +353,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaho",
-        "gloss": "say / chant / utter (imperative plural/honorific)"
+        "gloss": "say"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       }
     ],
     "grammarNote": "Direct object plus imperative verb with honorific clitic.",
@@ -386,27 +386,27 @@ window.SONG_LINES = {
     "source": "भाव भक्ति का भूखा साईं",
     "sourceLanguage": "hi",
     "roman": "bhāva bhakti kā bhūkhā sāīṁ",
-    "english": "{4:The Master }{3:is hungry }{0:for heartfelt }{1,2:devotion.}",
+    "english": "{4:The Master }{3:is hungry }{2:for }{0:love }{1:and devotion,}",
     "words": [
       {
         "roman": "bhāva",
-        "gloss": "heartfelt feeling / loving emotion"
+        "gloss": "love; heartfelt feeling"
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / devotional surrender"
+        "gloss": "devotion"
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular genitive postposition)"
+        "gloss": "of"
       },
       {
         "roman": "bhūkhā",
-        "gloss": "hungry / yearning (masculine singular adjective)"
+        "gloss": "hungry"
       },
       {
         "roman": "sāīṁ",
-        "gloss": "Lord / Master (masculine singular noun)"
+        "gloss": "Lord"
       }
     ],
     "grammarNote": "Dvandva-like pair 'bhāva bhakti' governed by genitive postposition 'kā', modifying predicate adjective 'bhūkhā' which agrees with subject 'sāīṁ'. Copula 'hai' is elided.",
@@ -447,19 +447,19 @@ window.SONG_LINES = {
     "source": "भाव भक्ति का",
     "sourceLanguage": "hi",
     "roman": "bhāva bhakti kā",
-    "english": "{2:For }{0:heartfelt }{1:devotion...}",
+    "english": "{2:for }{0:love }{1:and devotion…}",
     "words": [
       {
         "roman": "bhāva",
-        "gloss": "heartfelt feeling / loving emotion"
+        "gloss": "love; heartfelt feeling"
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / devotional surrender"
+        "gloss": "devotion"
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular genitive postposition)"
+        "gloss": "of"
       }
     ],
     "grammarNote": "Elliptical genitive noun phrase serving as musical lead-in to the predicate in the next line.",
@@ -488,15 +488,15 @@ window.SONG_LINES = {
     "source": "भूखा साईं",
     "sourceLanguage": "hi",
     "roman": "bhūkhā sāīṁ",
-    "english": "{1:...the Master }{0:is hungry.}",
+    "english": "{1:the Master }{0:is hungry.}",
     "words": [
       {
         "roman": "bhūkhā",
-        "gloss": "hungry / yearning (masculine singular adjective)"
+        "gloss": "hungry"
       },
       {
         "roman": "sāīṁ",
-        "gloss": "Lord / Master (masculine singular noun)"
+        "gloss": "Lord"
       }
     ],
     "grammarNote": "Predicate adjective 'bhūkhā' with subject noun 'sāīṁ'; copula elided.",
@@ -519,23 +519,23 @@ window.SONG_LINES = {
     "source": "जोग जुगत नहिं पावे",
     "sourceLanguage": "hi",
     "roman": "joga jugata nahiṁ pāve",
-    "english": "{0:Ascetic discipline }{1:and technique }{2:cannot }{3:attain Him.}",
+    "english": "{0:Yoga }{1:and clever ways }{2:do not }{3:reach Him.}",
     "words": [
       {
         "roman": "joga",
-        "gloss": "ascetic discipline"
+        "gloss": "yoga, ascetic discipline"
       },
       {
         "roman": "jugata",
-        "gloss": "skill / contrivance / technique (feminine noun, Skt. yukti)"
+        "gloss": "method; clever means"
       },
       {
         "roman": "nahiṁ",
-        "gloss": "not (negative particle)"
+        "gloss": "not"
       },
       {
         "roman": "pāve",
-        "gloss": "attains / obtains / reaches (3rd person singular present/habitual)"
+        "gloss": "reaches"
       }
     ],
     "grammarNote": "Alliterative paired nominals 'joga jugata' functioning as instrumental means or topic; transitive verb 'pāve' negated by 'nahiṁ' with elided divine object.",
@@ -570,19 +570,19 @@ window.SONG_LINES = {
     "source": "भगत भूल गये राम दिवाने",
     "sourceLanguage": "hi",
     "roman": "bhagata bhūla gaye rāma divāne",
-    "english": "{0:Devotees }{3,4:enraptured by Rāma }{1,2:forget themselves;}",
+    "english": "{0:Devotees }{4:mad for }{3:Rāma }{1,2:forget themselves;}",
     "words": [
       {
         "roman": "bhagata",
-        "gloss": "devotee / devotees (masculine noun, Skt. bhakta)"
+        "gloss": "devotee"
       },
       {
         "roman": "bhūla",
-        "gloss": "forget / lose self-awareness (verb stem)"
+        "gloss": "forget"
       },
       {
         "roman": "gaye",
-        "gloss": "went / became (3rd person plural masculine perfective auxiliary)"
+        "gloss": "went"
       },
       {
         "roman": "rāma",
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "divāne",
-        "gloss": "ecstatic / enraptured / intoxicated (plural masculine adjective)"
+        "gloss": "mad with love"
       }
     ],
     "grammarNote": "Compound verb 'bhūla gaye' (stem + jānā in perfective) agreeing with plural subject 'bhagata'. 'rāma divāne' is an appositive adjectival phrase.",
@@ -631,23 +631,23 @@ window.SONG_LINES = {
     "source": "निज पद वाको देवे",
     "sourceLanguage": "hi",
     "roman": "nija pada vāko deve",
-    "english": "{3:He bestows }{0:His own }{1:abode }{2:upon that one.}",
+    "english": "{2:to such as these }{3:He gives }{0:His own }{1:abode.}",
     "words": [
       {
         "roman": "nija",
-        "gloss": "His own / one's own (reflexive possessive adjective)"
+        "gloss": "His own"
       },
       {
         "roman": "pada",
-        "gloss": "abode / spiritual state / rank (masculine noun)"
+        "gloss": "state; abode"
       },
       {
         "roman": "vāko",
-        "gloss": "to him / to that one (Braj oblique 3rd person pronoun + dative -ko)"
+        "gloss": "to that one"
       },
       {
         "roman": "deve",
-        "gloss": "gives / bestows (3rd person singular present/habitual verb)"
+        "gloss": "gives"
       }
     ],
     "grammarNote": "Transitive verb 'deve' takes direct object 'nija pada' and Braj dative indirect object 'vāko' (vah + ko).",
@@ -682,23 +682,23 @@ window.SONG_LINES = {
     "source": "क्या मरदूमी उग्रसेन की",
     "sourceLanguage": "hi",
     "roman": "kyā maradūmī ugrasena kī",
-    "english": "{0:What }{1:valor }{2,3:did Ugrasena possess?}",
+    "english": "{0:What }{1:valor }{2,3:did Ugrasena have?}",
     "words": [
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun used rhetorically: 'what valor was there? None.')"
+        "gloss": "what"
       },
       {
         "roman": "maradūmī",
-        "gloss": "valor / prowess / manliness (feminine noun, from Persian mardumī)"
+        "gloss": "valor; manliness"
       },
       {
         "roman": "ugrasena",
-        "gloss": "King Ugrasena (masculine proper noun)"
+        "gloss": "King of Mathurā, whom Kṛṣṇa restored to his throne; Ugrasena"
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine singular genitive postposition)"
+        "gloss": "of"
       }
     ],
     "grammarNote": "Genitive construction 'ugrasena kī maradūmī' inverted with fronted rhetorical 'kyā'; copula elided.",
@@ -733,23 +733,23 @@ window.SONG_LINES = {
     "source": "सूरत क्या कुब्जे की",
     "sourceLanguage": "hi",
     "roman": "sūrata kyā kubje kī",
-    "english": "{1:What }{0:beauty }{2,3:did Kubjā possess?}",
+    "english": "{1:What }{0:beauty }{2,3:did Kubjā have?}",
     "words": [
       {
         "roman": "sūrata",
-        "gloss": "physical beauty / countenance / form (feminine noun)"
+        "gloss": "beauty; looks"
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun used rhetorically: 'what beauty was there? None.')"
+        "gloss": "what"
       },
       {
         "roman": "kubje",
-        "gloss": "of the hunchbacked woman; Kubjā"
+        "gloss": "the hunchbacked woman Kṛṣṇa loved; Kubjā"
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine singular genitive postposition)"
+        "gloss": "of"
       }
     ],
     "grammarNote": "Feminine noun 'sūrata' modified by genitive phrase 'kubje kī' with embedded rhetorical interrogative 'kyā'.",
@@ -784,27 +784,27 @@ window.SONG_LINES = {
     "source": "धन भारी से राम मिलत",
     "sourceLanguage": "hi",
     "roman": "dhana bhārī se rāma milata",
-    "english": "{3,4:If Rāma could be attained }{2:through }{1:immense }{0:wealth,}",
+    "english": "{3,4:If Rāma could be won }{2:with }{1:great }{0:wealth,}",
     "words": [
       {
         "roman": "dhana",
-        "gloss": "wealth / riches (masculine noun)"
+        "gloss": "wealth"
       },
       {
         "roman": "bhārī",
-        "gloss": "immense / heavy / vast (adjective)"
+        "gloss": "great, heavy"
       },
       {
         "roman": "se",
-        "gloss": "by means of / through (instrumental postposition)"
+        "gloss": "with"
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
+        "gloss": "delightful one; the Divine; Rāma"
       },
       {
         "roman": "milata",
-        "gloss": "is attained / met (masculine singular imperfective participle)"
+        "gloss": "is met, gained"
       }
     ],
     "grammarNote": "Instrumental phrase 'dhana bhārī se' modifying the passive/intransitive construction 'rāma milata [hote]' (if Ram were attained).",
@@ -845,47 +845,47 @@ window.SONG_LINES = {
     "source": "धन भारी से राम मिलत पत जाने सुदाम जी की",
     "sourceLanguage": "hi",
     "roman": "dhana bhārī se rāma milata pata jāne sudāma jī kī",
-    "english": "{3,4:If Rāma could be attained }{2:through }{1:immense }{0:wealth, }{7,8,9:revered Sudāmā's }{5:honor }{6:would be lost.}",
+    "english": "{3,4:If Rāma could be won }{2:with }{1:great }{0:wealth, }{7,8,9:dear Sudāmā’s }{5:honor }{6:would be gone.}",
     "words": [
       {
         "roman": "dhana",
-        "gloss": "wealth / riches (masculine noun)"
+        "gloss": "wealth"
       },
       {
         "roman": "bhārī",
-        "gloss": "immense / vast (adjective)"
+        "gloss": "great, heavy"
       },
       {
         "roman": "se",
-        "gloss": "by means of / through (instrumental postposition)"
+        "gloss": "with"
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
+        "gloss": "delightful one; the Divine; Rāma"
       },
       {
         "roman": "milata",
-        "gloss": "is attained / met (imperfective participle)"
+        "gloss": "is met, gained"
       },
       {
         "roman": "pata",
-        "gloss": "honor / prestige / dignity (feminine noun, Skt. pratiṣṭhā / pat)"
+        "gloss": "honor"
       },
       {
         "roman": "jāne",
-        "gloss": "would be lost / goes (subjunctive/habitual 3rd person singular)"
+        "gloss": "would go"
       },
       {
         "roman": "sudāma",
-        "gloss": "impoverished devotee and friend of Kṛṣṇa"
+        "gloss": "Kṛṣṇa’s penniless friend; Sudāmā"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine singular genitive postposition)"
+        "gloss": "of"
       }
     ],
     "grammarNote": "Counterfactual conditional compound sentence: protasis 'dhana bhārī se rāma milata [to]', apodosis '[to] sudāma jī kī pata jāne' (with verb 'jāne' agreeing with feminine subject 'pata').",
@@ -956,27 +956,27 @@ window.SONG_LINES = {
     "source": "कहत कबीर सुनो भाई साधो",
     "sourceLanguage": "hi",
     "roman": "kahata kabīra suno bhāī sādho",
-    "english": "{0,1:Kabīr says: }{2:listen, }{3:O fellow }{4:seekers.}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brother }{4:seekers,}",
     "words": [
       {
         "roman": "kahata",
-        "gloss": "says / declares (masculine singular present participle)"
+        "gloss": "says"
       },
       {
         "roman": "kabīra",
-        "gloss": "poet-saint"
+        "gloss": "the poet"
       },
       {
         "roman": "suno",
-        "gloss": "listen / hear (imperative plural/honorific)"
+        "gloss": "listen"
       },
       {
         "roman": "bhāī",
-        "gloss": "brother / brothers (vocative noun)"
+        "gloss": "brother"
       },
       {
         "roman": "sādho",
-        "gloss": "seekers / sadhus (vocative plural noun)"
+        "gloss": "seekers; holy ones"
       }
     ],
     "grammarNote": "Standard bhaṇitā line: signature formula with subject 'kabīra', participle 'kahata', followed by vocative clause 'suno bhāī sādho'.",
@@ -1017,23 +1017,23 @@ window.SONG_LINES = {
     "source": "राम मिलत है भक्ति",
     "sourceLanguage": "hi",
     "roman": "rāma milata hai bhakti",
-    "english": "{0:Rāma }{2:is }{1:attained }{3:through devotion.}",
+    "english": "{0:Rāma }{1,2:is won }{3:by devotion;}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful one; Divine Beloved, with Kṛṣṇa evoked through Kubjā and Sudāmā; Rāma"
+        "gloss": "delightful one; the Divine; Rāma"
       },
       {
         "roman": "milata",
-        "gloss": "meets / is attained (masculine singular present participle)"
+        "gloss": "is met, gained"
       },
       {
         "roman": "hai",
-        "gloss": "is (present 3rd person singular auxiliary verb)"
+        "gloss": "is"
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving surrender (feminine noun)"
+        "gloss": "devotion"
       }
     ],
     "grammarNote": "Present imperfective construction 'milata hai' with subject 'rāma'; 'bhakti' stands in elliptical instrumental case ('bhakti [se]').",
@@ -1068,23 +1068,23 @@ window.SONG_LINES = {
     "source": "जंतर मंतर लटपट होवे",
     "sourceLanguage": "hi",
     "roman": "jantara mantara laṭapaṭa hove",
-    "english": "{0:Charms }{1:and incantations }{3:prove }{2:powerless.}",
+    "english": "{0:charms }{1:and spells }{3:come to }{2:nothing.}",
     "words": [
       {
         "roman": "jantara",
-        "gloss": "mystical diagrams / amulets / occult devices (masculine noun, Skt. yantra)"
+        "gloss": "charms; amulets"
       },
       {
         "roman": "mantara",
-        "gloss": "incantations / spells / mantras (masculine noun, Skt. mantra)"
+        "gloss": "spells"
       },
       {
         "roman": "laṭapaṭa",
-        "gloss": "powerless; ineffectual here (latpat also means unsteady or disordered)"
+        "gloss": "shaky; of no use"
       },
       {
         "roman": "hove",
-        "gloss": "becomes / turns out (3rd person singular/plural present verb)"
+        "gloss": "becomes"
       }
     ],
     "grammarNote": "Rhyming dvandva pair 'jantara mantara' acting as subject to the intransitive verb 'hove' with predicate adjective 'laṭapaṭa'.",
@@ -1119,7 +1119,7 @@ window.SONG_LINES = {
     "source": "राम भजन से ए मुक्ति",
     "sourceLanguage": "hi",
     "roman": "rāma bhajana se e mukti",
-    "english": "{3:This }{4:liberation }{2:comes through }{0,1:singing praise of Rāma.}",
+    "english": "{3:This }{4:liberation }{2:comes by }{1:worship }{0:of Rāma.}",
     "words": [
       {
         "roman": "rāma",
@@ -1127,19 +1127,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajana",
-        "gloss": "devotional singing / remembrance / adoration (masculine noun)"
+        "gloss": "worship; devotion in song"
       },
       {
         "roman": "se",
-        "gloss": "from / through / by means of (instrumental/ablative postposition)"
+        "gloss": "from"
       },
       {
         "roman": "e",
-        "gloss": "this / indeed (dialectal demonstrative / emphatic particle, 'ye / ehi')"
+        "gloss": "this"
       },
       {
         "roman": "mukti",
-        "gloss": "liberation / spiritual release (feminine noun)"
+        "gloss": "liberation"
       }
     ],
     "grammarNote": "Instrumental phrase 'rāma bhajana se' preceding demonstrative/copular nominal clause 'e mukti [hai]'.",
@@ -1180,15 +1180,15 @@ window.SONG_LINES = {
     "source": "कहो जी",
     "sourceLanguage": "hi",
     "roman": "kaho jī",
-    "english": "{0,1:Chant.}",
+    "english": "{0,1:Say it!}",
     "words": [
       {
         "roman": "kaho",
-        "gloss": "say / chant / utter (imperative plural/honorific)"
+        "gloss": "say"
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle"
+        "gloss": "dear; revered"
       }
     ],
     "grammarNote": "Honorific imperative phrase acting as musical coda.",

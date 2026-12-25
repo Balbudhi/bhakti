@@ -83,11 +83,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dehare mo lāgilāṇi samayara ui, samayara ui",
-    "english": "{3,4:The termites of time }{2:have begun to infest }{1:my }{0:body—}{5,6:the termites of time}",
+    "english": "{3,4:The termites of time }{2:have got into }{1:my }{0:body, }{5,6:the termites of time.}",
     "words": [
       {
         "roman": "dehare",
-        "gloss": "on [the] body",
+        "gloss": "on the body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -99,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgilāṇi",
-        "gloss": "have set upon; have begun infesting",
+        "gloss": "have set upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -111,7 +111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ui,",
-        "gloss": "termites,",
+        "gloss": "termites",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -178,11 +178,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manare mo jamilāṇi kaḷuṣara kāī, kaḷuṣara kāī",
-    "english": "{0,1:In my mind }{2:has gathered }{3,4:the verdigris of impurity, }{5,6:the verdigris of impurity}",
+    "english": "{3,4:The scum of impurity }{2:has settled }{0:on }{1:my }{0:mind, }{5,6:the scum of impurity.}",
     "words": [
       {
         "roman": "manare",
-        "gloss": "in [the] mind",
+        "gloss": "on the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -194,31 +194,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jamilāṇi",
-        "gloss": "has gathered; has crusted",
+        "gloss": "has gathered; has set",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷuṣara",
-        "gloss": "of impurity; of defilement",
+        "gloss": "of impurity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāī,",
-        "gloss": "verdigris; tarnish; moss,",
+        "gloss": "green scum; slime on still water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷuṣara",
-        "gloss": "of impurity; of defilement",
+        "gloss": "of impurity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāī",
-        "gloss": "verdigris; tarnish; moss",
+        "gloss": "green scum; slime on still water",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -267,41 +267,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pokakhiā kāṭha bhaḷi śeṣa hebā āgũ",
-    "english": "{5:Before }{3,4:I come to an end }{2:like }{0:insect-eaten }{1:wood,}",
+    "english": "{5:Before }{3,4:I am finished }{2:like }{0:worm-eaten }{1:wood,}",
     "words": [
       {
         "roman": "pokakhiā",
-        "gloss": "insect-eaten; worm-eaten",
+        "gloss": "eaten by insects",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭha",
-        "gloss": "wood; timber",
+        "gloss": "wood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaḷi",
-        "gloss": "like; as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeṣa",
-        "gloss": "perished; finished",
+        "gloss": "finished; at an end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hebā",
-        "gloss": "becoming; being",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āgũ",
-        "gloss": "before; prior to",
+        "gloss": "before",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -362,7 +362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mote tume rakṣā kara kṛpāsindhu sāī, kṛpāsindhu sāī",
-    "english": "{1:You, }{4:ocean of mercy }{5:Sai, }{2,3:protect }{0:me—}{6:ocean of mercy }{7:Sai}",
+    "english": "{2,3:save }{0:me, }{1:you, }{4:ocean of mercy, }{5:Sāī, }{6:ocean of mercy, }{7:Sāī.}",
     "words": [
       {
         "roman": "mote",
@@ -378,13 +378,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣā",
-        "gloss": "protection; rescue",
+        "gloss": "rescue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do; grant",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī,",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,7 +408,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -457,11 +457,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chāi āsilāṇi naĩ sañja ye helāṇi",
-    "english": "{0:The shadow }{1:has come }{2:bending low, }{3:evening }{4:indeed }{5:has fallen}",
+    "english": "{0:The shadow }{1:has come }{2:bending low; }{4:oh, }{3:evening }{5:is here.}",
     "words": [
       {
         "roman": "chāi",
-        "gloss": "shadow; shade",
+        "gloss": "shadow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -473,25 +473,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "naĩ",
-        "gloss": "bending down; slanting low",
+        "gloss": "bending down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sañja",
-        "gloss": "evening; dusk",
+        "gloss": "evening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "indeed; truly",
+        "gloss": "that; oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "helāṇi",
-        "gloss": "has already fallen; has become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāta dharādhari hoi sabhiẽ galeṇi",
-    "english": "{1,2:Holding }{0:hands }{1:with one another, }{3:everyone }{4:has departed}",
+    "english": "{0:Hand }{1,2:in hand, }{3:everyone }{4:has gone,}",
     "words": [
       {
         "roman": "hāta",
@@ -544,25 +544,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharādhari",
-        "gloss": "holding each other's [hands]",
+        "gloss": "holding one another",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoi",
-        "gloss": "becoming; having been",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhiẽ",
-        "gloss": "everyone; all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galeṇi",
-        "gloss": "have already departed; have gone",
+        "gloss": "have already gone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -605,35 +605,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍakāḍaki hoi sei apherā pathare",
-    "english": "{0,1:Calling out to one another }{4:on }{2:that }{3,4:road of no return,}",
+    "english": "{0,1:calling to one another }{4:along }{2:that }{4:road }{3:of no return,}",
     "words": [
       {
         "roman": "ḍakāḍaki",
-        "gloss": "calling out to one another",
+        "gloss": "calling to one another",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoi",
-        "gloss": "becoming; being",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sei",
-        "gloss": "that [very]",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apherā",
-        "gloss": "non-returning; of no return",
+        "gloss": "with no coming back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pathare",
-        "gloss": "on the road; on the path",
+        "gloss": "along the road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -706,17 +706,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāṇa haḷiā mo dhāẽ śeṣa ṭhāba pāī̃, śeṣa ṭhāba pāī̃",
-    "english": "{2:my }{0:life’s }{1:plowman }{3:runs }{6:toward }{4:the final }{5:resting place, }{9:toward }{7:the final }{8:resting place.}",
+    "english": "{2:and my }{0:life, }{1:that plowman, }{3:runs }{6:for }{4:his last }{5:home, }{9:for }{7:his last }{8:home.}",
     "words": [
       {
         "roman": "prāṇa",
-        "gloss": "life; life-breath",
+        "gloss": "life; breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haḷiā",
-        "gloss": "plowman; field hand",
+        "gloss": "plowman; hired hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -734,37 +734,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeṣa",
-        "gloss": "final; last",
+        "gloss": "last",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhāba",
-        "gloss": "place; resting place",
+        "gloss": "place; dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāī̃,",
-        "gloss": "for; toward",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeṣa",
-        "gloss": "final; last",
+        "gloss": "last",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhāba",
-        "gloss": "place; resting place",
+        "gloss": "place; dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāī̃",
-        "gloss": "for; toward",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -807,7 +807,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "smṛtira bālire kete pādacihna paṛichi",
-    "english": "{2:So many }{3:footprints }{4:lie }{1:on the sand }{0:of memory,}",
+    "english": "{1:In the sand }{0:of memory }{4:lie }{2:so many }{3:footprints}",
     "words": [
       {
         "roman": "smṛtira",
@@ -817,7 +817,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bālire",
-        "gloss": "on the sand",
+        "gloss": "in the sand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -829,13 +829,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādacihna",
-        "gloss": "footprints; foot-marks",
+        "gloss": "footprints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛichi",
-        "gloss": "have been imprinted; lie fallen",
+        "gloss": "have fallen; lie",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māā bāpā bhāi bandhu strī āu pilāra",
-    "english": "{6:Of }{0:mother, }{1:father, }{2:brother, }{3:friend, }{4:wife, }{5:and }{6:child,}",
+    "english": "{6:of }{0:mother, }{1:father, }{2:brother, }{3:friend, }{4:wife }{5:and }{6:children.}",
     "words": [
       {
         "roman": "māā",
@@ -918,7 +918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "strī",
-        "gloss": "wife; woman",
+        "gloss": "wife",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -930,7 +930,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pilāra",
-        "gloss": "of child; of children",
+        "gloss": "of children",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -983,13 +983,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabu",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dine",
-        "gloss": "one day; someday",
+        "gloss": "one day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1001,7 +1001,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛhire",
-        "gloss": "in the flood; in the surge",
+        "gloss": "in the river flood",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1050,41 +1050,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛdayare rahijiba pādacihna tumara, pādacihna tumara",
-    "english": "{0:In the heart }{1:will remain }{3:your }{2:footprints, }{5:your }{4:footprints}",
+    "english": "{0:but in my heart }{3:your }{2:footprints }{1:will stay, }{5:your }{4:footprints.}",
     "words": [
       {
         "roman": "hṛdayare",
-        "gloss": "in [the] heart",
+        "gloss": "in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahijiba",
-        "gloss": "will remain; will endure",
+        "gloss": "will stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pādacihna",
-        "gloss": "footprints; foot-marks",
+        "gloss": "footprints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumara,",
-        "gloss": "your; of yours,",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pādacihna",
-        "gloss": "footprints; foot-marks",
+        "gloss": "footprints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumara",
-        "gloss": "your; of yours",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1109,7 +1109,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛpāsindhu sāī...",
-    "english": "{0:Ocean of mercy, }{1:Sai...}",
+    "english": "{0:Ocean of mercy, }{1:Sāī...}",
     "words": [
       {
         "roman": "kṛpāsindhu",
@@ -1119,7 +1119,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī...",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }

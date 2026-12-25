@@ -77,23 +77,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṁ namaḥ śivāya",
-    "english": "{0:Om, }{1,2:salutations to Shiva.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Śiva.}",
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred primordial syllable",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -148,47 +148,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṁ namaḥ śivāya namaḥ śivāya namaḥ śivāya",
-    "english": "{0:Om, }{1,2:salutations to Shiva, }{3,4:salutations to Shiva, }{5,6:salutations to Shiva.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Śiva, }{3:homage }{4:to Śiva, }{5:homage }{6:to Śiva.}",
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred primordial syllable",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -249,17 +249,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū pāṇi śūla pāṇi he naṭarājana namo namo",
-    "english": "{0,1:Damaru in hand, }{2,3:trident in hand, }{4,5:O King of Dancers, }{6:salutations, }{7:salutations.}",
+    "english": "{0:Drum }{1:in hand, }{2:trident }{3:in hand, }{4:O }{5:King of Dancers, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "ḍamarū",
-        "gloss": "hourglass-drum",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāṇi",
-        "gloss": "[in whose] hand",
+        "gloss": "in hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -271,7 +271,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇi",
-        "gloss": "[in whose] hand",
+        "gloss": "in hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -283,19 +283,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭarājana",
-        "gloss": "King of dancers; Naṭarāja, Śiva",
+        "gloss": "king of dancers; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -320,17 +320,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo namo",
-    "english": "{0:Salutations, }{1:salutations.}",
+    "english": "{0:Homage, }{1:homage!}",
     "words": [
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -379,17 +379,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śīśa gaṅga bhasma aṅga karate dhāraṇa",
-    "english": "{4,5:Bearing }{1:the Ganga }{0:on his head, }{2:sacred ash }{3:on his limbs.}",
+    "english": "{4,5:You wear }{1:the Gaṅgā }{0:on your head, }{2:sacred ash }{3:on your limbs.}",
     "words": [
       {
         "roman": "śīśa",
-        "gloss": "on [his] head",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅga",
-        "gloss": "the river Ganga",
+        "gloss": "the sacred river; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -401,19 +401,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṅga",
-        "gloss": "on [his] limbs / body",
+        "gloss": "limbs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karate",
-        "gloss": "does / performs",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāraṇa",
-        "gloss": "bearing / wearing / holding",
+        "gloss": "wearing, bearing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -474,17 +474,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū pāṇi śūla pāṇi he naṭarājana namo namo",
-    "english": "{0,1:Damaru in hand, }{2,3:trident in hand, }{4,5:O King of Dancers, }{6:salutations, }{7:salutations.}",
+    "english": "{0:Drum }{1:in hand, }{2:trident }{3:in hand, }{4:O }{5:King of Dancers, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "ḍamarū",
-        "gloss": "hourglass-drum",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāṇi",
-        "gloss": "[in whose] hand",
+        "gloss": "in hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇi",
-        "gloss": "[in whose] hand",
+        "gloss": "in hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -508,19 +508,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭarājana",
-        "gloss": "King of dancers; Naṭarāja, Śiva",
+        "gloss": "king of dancers; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma ādi deva anādi ho tuma antahīna ananta ho",
-    "english": "{0:You }{4:are }{1,2:the primal God, }{3:beginningless; }{5:you }{8:are }{6:endless }{7:and infinite.}",
+    "english": "{0:You }{4:are }{1:the first }{2:God, }{3:without beginning; }{5:you }{8:are }{6:without end, }{7:infinite.}",
     "words": [
       {
         "roman": "tuma",
@@ -597,19 +597,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādi",
-        "gloss": "primal / beginning",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "deity / god",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anādi",
-        "gloss": "beginningless",
+        "gloss": "without beginning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -627,13 +627,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antahīna",
-        "gloss": "endless / without end",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "infinite / boundless",
+        "gloss": "infinite",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -670,23 +670,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṁ namaḥ śivāya",
-    "english": "{0:Om, }{1,2:salutations to Shiva.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Śiva.}",
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred primordial syllable",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -753,11 +753,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīmanta ho bhagavanta ho he nātha girijā kanta ho",
-    "english": "{0,1:You are all-glorious, }{2,3:you are the Supreme Lord; }{4,5:O Lord, }{8:you are }{6,7:the beloved consort of Girija.}",
+    "english": "{1:You are }{0:the splendid one, }{3:you are }{2:the Blessed Lord; }{4:O }{5:Master, }{8:you are }{6:Girijā’s }{7:beloved.}",
     "words": [
       {
         "roman": "śrīmanta",
-        "gloss": "all-glorious / endowed with majesty",
+        "gloss": "splendid",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -769,7 +769,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavanta",
-        "gloss": "possessor of glory and good fortune; Supreme Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -787,19 +787,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "guardian / protector",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girijā",
-        "gloss": "of the mountain’s daughter; Pārvatī",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanta",
-        "gloss": "beloved husband / consort",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -866,29 +866,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaśi lalāṭa tana virāṭa he trilocana namo namo",
-    "english": "{0,1:The moon on your forehead, }{2,3:cosmic in form, }{4,5:O three-eyed one, }{6:salutations, }{7:salutations.}",
+    "english": "{0:Moon }{1:on your brow, }{2:body }{3:vast as the cosmos, }{4:O }{5:three-eyed one, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "śaśi",
-        "gloss": "the moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalāṭa",
-        "gloss": "on [whose] forehead",
+        "gloss": "forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tana",
-        "gloss": "whose body / form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virāṭa",
-        "gloss": "[is] cosmic / immense",
+        "gloss": "vast as the cosmos",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -900,19 +900,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "trilocana",
-        "gloss": "three-eyed one",
+        "gloss": "three-eyed one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -979,11 +979,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niḥsāra isa saṁsāra meṁ śiva nāma kevala sāra hai",
-    "english": "{3:In }{1:this }{0:substanceless }{2:worldly existence, }{4,5:the name of Śiva }{6:alone }{8:is }{7:the essence.}",
+    "english": "{3:In }{1:this }{2:world }{0:without substance, }{4:Śiva’s }{5:name }{6:alone }{8:is }{7:substance.}",
     "words": [
       {
         "roman": "niḥsāra",
-        "gloss": "substanceless / without essence",
+        "gloss": "without substance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -995,7 +995,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsāra",
-        "gloss": "worldly existence; the world of conditioned life",
+        "gloss": "world of birth and death",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
@@ -1007,25 +1007,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "of the auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kevala",
-        "gloss": "only / alone",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāra",
-        "gloss": "the true essence / substance",
+        "gloss": "substance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1110,17 +1110,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiva śakti hai śiva bhakti hai śiva mukti kā ādhāra hai",
-    "english": "{0,1,2:Shiva is power, }{3,4,5:Shiva is devotion, }{6:Shiva }{10:is }{9:the foundation }{8:of }{7:liberation.}",
+    "english": "{0:Śiva }{2:is }{1:power, }{3:Śiva }{5:is }{4:devotion, }{6:Śiva }{10:is }{9:the foundation }{8:of }{7:liberation.}",
     "words": [
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Lord of transformation and yogic asceticism; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakti",
-        "gloss": "primal power / energy",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1132,13 +1132,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Lord of transformation and yogic asceticism; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1150,13 +1150,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Lord of transformation and yogic asceticism; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukti",
-        "gloss": "spiritual liberation / release",
+        "gloss": "liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1168,7 +1168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhāra",
-        "gloss": "foundation / ground",
+        "gloss": "foundation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1241,59 +1241,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṁ namaḥ śivāya namaḥ śivāya namaḥ śivāya namaḥ śivāya",
-    "english": "{0:Om, }{1,2:salutations to Shiva, }{3,4:salutations to Shiva, }{5,6:salutations to Shiva, }{7,8:salutations to Shiva.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Śiva, }{3:homage }{4:to Śiva, }{5:homage }{6:to Śiva, }{7:homage }{8:to Śiva.}",
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred primordial syllable",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1354,29 +1354,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "roma roma oṁ oṁ he aghanāśana namo namo",
-    "english": "{0,1:In every pore, }{2,3:Om, Om; }{4,5:O destroyer of sins, }{6:salutations, }{7:salutations.}",
+    "english": "{0,1:In every pore, }{2:Oṃ, }{3:Oṃ; }{4:O }{5:destroyer of sin, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "roma",
-        "gloss": "pore / bodily hair",
+        "gloss": "pore, hair of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roma",
-        "gloss": "[every] pore / bodily hair",
+        "gloss": "pore, hair of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṁ",
-        "gloss": "the sacred syllable Om",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṁ",
-        "gloss": "the sacred syllable Om",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1388,19 +1388,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aghanāśana",
-        "gloss": "destroyer of sins / impurities",
+        "gloss": "destroyer of sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1449,23 +1449,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṁ namaḥ śambhavāya ca mayobhavāya ca",
-    "english": "{0:Om, }{1:salutations }{2,3:to the source of peace }{4,5:and to the source of joy.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to the source of well-being }{3,5:and }{4:to the source of joy,}",
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred primordial syllable",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śambhavāya",
-        "gloss": "to the source of peace and well-being; Śiva",
+        "gloss": "to the source of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1477,7 +1477,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mayobhavāya",
-        "gloss": "to the one who is the source of happiness / delight",
+        "gloss": "to the source of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1526,17 +1526,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śaṅkarāya ca mayaskarāya ca",
-    "english": "{0:Salutations }{1,2:to the creator of peace }{3,4:and to the creator of joy.}",
+    "english": "{0:homage }{1:to the maker of well-being }{2,4:and }{3:to the maker of joy,}",
     "words": [
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkarāya",
-        "gloss": "to the maker of peace and well-being; Śiva",
+        "gloss": "to the maker of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1548,7 +1548,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mayaskarāya",
-        "gloss": "to the creator of happiness / joy",
+        "gloss": "to the maker of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1597,17 +1597,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śivāya ca śivatarāya ca",
-    "english": "{0:Salutations }{1,2:to the auspicious one }{3,4:and to the supremely auspicious one.}",
+    "english": "{0:homage }{1:to the auspicious one }{2,4:and }{3:to the more auspicious still.}",
     "words": [
       {
         "roman": "namaḥ",
-        "gloss": "salutations / bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1619,7 +1619,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivatarāya",
-        "gloss": "to the supremely auspicious one; Śiva",
+        "gloss": "to the more auspicious still",
         "concept_key": "",
         "preserve_in_english": false
       },

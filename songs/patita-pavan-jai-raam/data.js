@@ -67,29 +67,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Patita pāvana jaya rāmābhirāma",
-    "english": "{0,1:Purifier of the fallen, }{2:victory to }{3:Rama, the delightful one!}",
+    "english": "{1:Purifier }{0:of the fallen, }{2:hail, }{3:lovely Rāma!}",
     "words": [
       {
         "roman": "Patita",
-        "gloss": "fallen; morally or spiritually degraded",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvana",
-        "gloss": "purifier; sanctifier",
+        "gloss": "purifier",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmābhirāma",
-        "gloss": "Rama, the delightful one; Rama, the source of supreme joy",
+        "gloss": "Rāma, lovely to behold",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -126,29 +126,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saguṇa svarūpa sāīṁ rāma",
-    "english": "{0:Manifest }{1:embodiment, }{2:Sai }{3:Ram!}",
+    "english": "{0:Visible }{1:in form, }{2:Sāī }{3:Rām!}",
     "words": [
       {
         "roman": "Saguṇa",
-        "gloss": "endowed with attributes; having manifest form",
+        "gloss": "with visible qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpa",
-        "gloss": "embodiment; essential form; true nature",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -197,41 +197,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya saguṇa svarūpa sāīṁ rāma",
-    "english": "{0:Victory, }{1:victory, }{2:manifest }{3:embodiment, }{4:Sai }{5:Ram!}",
+    "english": "{0:Hail, }{1:hail, }{2:visible }{3:in form, }{4:Sāī }{5:Rām!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saguṇa",
-        "gloss": "endowed with attributes; having manifest form",
+        "gloss": "with visible qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpa",
-        "gloss": "embodiment; essential form; true nature",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -280,41 +280,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya prema svarūpa sāīṁ rāma",
-    "english": "{0:Victory, }{1:victory, }{3:embodiment of }{2:love, }{4:Sai }{5:Ram!}",
+    "english": "{0:Hail, }{1:hail, }{2:love }{3:in form, }{4:Sāī }{5:Rām!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prema",
-        "gloss": "divine love; supreme affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpa",
-        "gloss": "embodiment; essential form; true nature",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -351,29 +351,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śabarī pūjita jānakī jīvana",
-    "english": "{1:Worshiped }{0:by Shabari, }{3:life-breath of }{2:Janaki,}",
+    "english": "{0:Śabarī }{1:worshiped you, }{2:Jānakī’s }{3:very life,}",
     "words": [
       {
         "roman": "Śabarī",
-        "gloss": "the devoted ascetic woman",
+        "gloss": "forest woman who waited all her life for Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjita",
-        "gloss": "worshiped; revered; honored",
+        "gloss": "worshiped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakī",
-        "gloss": "Janaka’s daughter; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīvana",
-        "gloss": "life; life-breath; life-giver",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -404,23 +404,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ahilyoddhāraka rāma",
-    "english": "{1:Liberator} {0:of Ahalya, }{2:Rama!}",
+    "english": "{0:Ahalyā’s }{1:rescuer, }{2:Rāma!}",
     "words": [
       {
         "roman": "Ahily",
-        "gloss": "of Ahalya; ahilyā, joined ā + u",
+        "gloss": "Gautama’s wife, freed from stone by Rāma’s foot; Ahalyā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oddhāraka",
-        "gloss": "liberator; uddhāraka",
+        "gloss": "rescuer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -445,17 +445,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jānakī jīvana",
-    "english": "{1:Life-breath of }{0:Janaki!}",
+    "english": "{0:Jānakī’s }{1:very life!}",
     "words": [
       {
         "roman": "Jānakī",
-        "gloss": "Janaka’s daughter; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīvana",
-        "gloss": "life; life-breath; life-giver",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -486,23 +486,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya sāīṁ rāma",
-    "english": "{0:Victory to }{1:Sai }{2:Ram, }",
+    "english": "{0:Hail }{1:Sāī }{2:Rām!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

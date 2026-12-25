@@ -307,23 +307,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gurubhaktira eka uccasthiti ebaṁ atyāntika bhābare upanīta hebā pare bhakta guruprāṇagata hoiyāe. Se kebaḷa guruṅkara kṛpāra chāyā taḷe hĩ bañci rahibāku cāhẽ. Sāthire gurukṛpāra amṛta ānandaku madhya anubhaba karibāku byākuḷita hue. Guru ebaṁ śiṣyaṅka madhyare thibā ehi tādātmya bhābara biḷāsa ei gītara antaḥswara.",
-    "english": "{8:After }{6,7:arriving at }{1:an }{2:exalted station }{3:and }{4:consummate }{5:state }{0:of devotion to the Guru, }{9:the devotee }{11:becomes }{10:dedicated life and soul to the Guru. }{12:He }{21:longs }{19,20:to live }{13,18:solely }{17:beneath }{16:the shade }{14:of the Guru's }{15:grace. }{22:Along with that, }{30:he becomes }{29:deeply eager }{28:to }{26:also }{27:experience }{24:the ambrosial }{25:bliss }{23:of the Guru's grace. }{39:The play }{36:of this }{37,38:feeling of oneness }{35:existing }{34:between }{31:the Guru }{32:and }{33:the disciple }{42:is the inner voice }{40:of this }{41:song.}",
+    "english": "{8:After }{6,7:reaching }{1:a }{2:high place }{3:and }{4:the deepest }{5:feeling }{0:of devotion to the Guru, }{9:the devotee }{11:comes }{10:to live only for the Guru. }{12:He }{21:wants }{19,20:to live }{13,18:only }{17:under }{16:the shade }{14:of the Guru’s }{15:grace. }{22:And with that }{30:he grows }{29:restless }{28:to }{27:taste, }{26:too, }{24:the nectar-sweet }{25:joy }{23:of the Guru’s grace. }{39:The play }{36:of this }{37,38:feeling of oneness }{35:that lives }{34:between }{31:Guru }{32:and }{33:disciple }{42:is the inner voice }{40:of this }{41:song.}",
     "words": [
       {
         "roman": "Gurubhaktira",
-        "gloss": "of devotion to the spiritual teacher",
+        "gloss": "of devotion to the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "a; one",
+        "gloss": "a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uccasthiti",
-        "gloss": "exalted station; high state",
+        "gloss": "high state",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -335,25 +335,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "atyāntika",
-        "gloss": "ultimate; consummate",
+        "gloss": "utmost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhābare",
-        "gloss": "in feeling; in devotional state",
+        "gloss": "feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upanīta",
-        "gloss": "arrived; led into",
+        "gloss": "arrived",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hebā",
-        "gloss": "becoming; being",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -371,7 +371,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruprāṇagata",
-        "gloss": "dedicated life-and-soul to the guru",
+        "gloss": "whose life is the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -383,13 +383,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Se",
-        "gloss": "he; that devotee",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kebaḷa",
-        "gloss": "only; solely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -407,43 +407,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāyā",
-        "gloss": "shade; shelter",
+        "gloss": "shade",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taḷe",
-        "gloss": "beneath; under",
+        "gloss": "under",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hĩ",
-        "gloss": "only; indeed",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bañci",
-        "gloss": "living; surviving",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahibāku",
-        "gloss": "to remain; to live",
+        "gloss": "to remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhẽ.",
-        "gloss": "wishes; longs.",
+        "gloss": "wants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāthire",
-        "gloss": "along with that; at the same time",
+        "gloss": "along with that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -455,37 +455,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "amṛta",
-        "gloss": "nectar-like; ambrosial",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandaku",
-        "gloss": "bliss; joy (accusative)",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhya",
-        "gloss": "also; as well",
+        "gloss": "also",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anubhaba",
-        "gloss": "experience; perception",
+        "gloss": "experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karibāku",
-        "gloss": "to do; to experience",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "byākuḷita",
-        "gloss": "yearning; deeply eager",
+        "gloss": "restless, eager",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -515,13 +515,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhyare",
-        "gloss": "between; amidst",
+        "gloss": "between",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thibā",
-        "gloss": "existing; being",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -533,19 +533,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tādātmya",
-        "gloss": "oneness; complete identity",
+        "gloss": "oneness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhābara",
-        "gloss": "of the devotional state; of the mood",
+        "gloss": "of feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biḷāsa",
-        "gloss": "manifestation; playful expression",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -563,7 +563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antaḥswara.",
-        "gloss": "inner voice; underlying resonance.",
+        "gloss": "inner voice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -582,7 +582,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Oṁ",
-    "english": "{0:Om}",
+    "english": "{0:Oṃ}",
     "words": [
       {
         "roman": "Oṁ",
@@ -641,23 +641,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrīgurudeba gurudeba prāṇa mo khoje pāda taba",
-    "english": "{0:O revered divine Guru, }{1:divine Guru, }{3:my }{2:soul }{4:seeks }{6:your }{5:feet,}",
+    "english": "{0:Holy Guru, }{1:divine Guru, }{3:my }{2:very life }{4:is searching for }{6:your }{5:feet;}",
     "words": [
       {
         "roman": "Śrīgurudeba",
-        "gloss": "O venerable divine guru",
+        "gloss": "holy, divine Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurudeba",
-        "gloss": "O divine guru",
+        "gloss": "divine Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇa",
-        "gloss": "life-breath; soul",
+        "gloss": "life, breath",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -669,7 +669,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khoje",
-        "gloss": "seeks; longs for",
+        "gloss": "searches for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -712,7 +712,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma śrīpayara dhyānare",
-    "english": "{2:In meditation on }{0:your }{1:holy feet,}",
+    "english": "{2:when I meditate on }{0:your }{1:holy feet,}",
     "words": [
       {
         "roman": "Tuma",
@@ -722,13 +722,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīpayara",
-        "gloss": "revered holy feet",
+        "gloss": "holy feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyānare",
-        "gloss": "in contemplation; in meditation",
+        "gloss": "in meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -759,17 +759,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ekāgratā āse manare",
-    "english": "{0:One-pointed focus }{1:enters }{2:the mind.}",
+    "english": "{2:my mind }{1:comes }{0:to a single point.}",
     "words": [
       {
         "roman": "Ekāgratā",
-        "gloss": "one-pointed concentration; focus",
+        "gloss": "single-pointedness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āse",
-        "gloss": "comes; arises",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -824,7 +824,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He gurudeba gurubara rakṣaka tume bhaktaṅkara",
-    "english": "{0:O }{1:divine Guru, }{2:supreme Guru, }{4:you are }{3:the protector }{5:of devotees,}",
+    "english": "{0:O }{1:divine Guru, }{2:best of Gurus, }{4:you are }{3:the protector }{5:of your devotees;}",
     "words": [
       {
         "roman": "He",
@@ -834,19 +834,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurudeba",
-        "gloss": "divine guru",
+        "gloss": "divine Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurubara",
-        "gloss": "supreme guru; foremost teacher",
+        "gloss": "best of Gurus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakṣaka",
-        "gloss": "protector; guardian",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -895,29 +895,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa jālaru mukta kara",
-    "english": "{2,3:Liberate }me {1:from the snare }{0:of sin,}",
+    "english": "{2,3:set me free }{1:from the net }{0:of sin,}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin; demerit",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jālaru",
-        "gloss": "from the snare; from the net",
+        "gloss": "from the net",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukta",
-        "gloss": "liberated; free",
+        "gloss": "free",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; render",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -948,23 +948,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhabapīḍāru rakṣā kara",
-    "english": "{1,2:Protect }me {0:from the torment of worldly existence.}",
+    "english": "{1,2:guard me }{0:from the pain of this world.}",
     "words": [
       {
         "roman": "Bhabapīḍāru",
-        "gloss": "from the torment of worldly existence",
+        "gloss": "from the pain of worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakṣā",
-        "gloss": "protection; rescue",
+        "gloss": "protection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do; grant",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1019,7 +1019,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhaktara sarba pāpa puṇya deha manara abaguṇa",
-    "english": "{1:All }{2:the sins }{3:and merits }{0:of the devotee, }{6:the flaws }{4:of body }{5:and mind,}",
+    "english": "{0:The devotee’s }{1:every }{2:sin }{3:and merit, }{6:the faults }{4:of body }{5:and mind,}",
     "words": [
       {
         "roman": "Bhaktara",
@@ -1029,19 +1029,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarba",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sin; demerit",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṇya",
-        "gloss": "merit; virtue",
+        "gloss": "merit",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1059,7 +1059,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abaguṇa",
-        "gloss": "faults; flaws; vices",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1102,7 +1102,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūkṣma bā sthūḷa pāpa puṇya",
-    "english": "{0:Subtle }{1:or }{2:gross }{3:sins }{4:and merits,}",
+    "english": "{3:sin }{4:and merit, }{0:subtle }{1:or }{2:plain:}",
     "words": [
       {
         "roman": "Sūkṣma",
@@ -1118,19 +1118,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthūḷa",
-        "gloss": "gross; overt",
+        "gloss": "gross, obvious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sin; demerit",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṇya",
-        "gloss": "merit; virtue",
+        "gloss": "merit",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1161,23 +1161,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrīguru karanti śodhana",
-    "english": "{0:The revered Guru }{1,2:purifies.}",
+    "english": "{0:the holy Guru }{1,2:washes them clean.}",
     "words": [
       {
         "roman": "Śrīguru",
-        "gloss": "the revered guru",
+        "gloss": "holy Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanti",
-        "gloss": "performs; does",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śodhana",
-        "gloss": "purification; cleansing",
+        "gloss": "cleansing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1226,7 +1226,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guruṅka bātsalya madhura guruṅka parīkṣā kaṭhora",
-    "english": "{0:The Guru's }{1:tender love }{2:is sweet, }{3:the Guru's }{4:trial }{5:is stern;}",
+    "english": "{0:The Guru’s }{1:tenderness }{2:is sweet, }{3:the Guru’s }{4:tests }{5:are hard;}",
     "words": [
       {
         "roman": "Guruṅka",
@@ -1236,13 +1236,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bātsalya",
-        "gloss": "parental affection; tender love",
+        "gloss": "a parent’s tenderness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhura",
-        "gloss": "sweet; gentle",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1254,13 +1254,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parīkṣā",
-        "gloss": "testing; trial",
+        "gloss": "testing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭhora",
-        "gloss": "stern; rigorous; severe",
+        "gloss": "hard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1297,7 +1297,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakta kare jete pragati",
-    "english": "{2:The more }{3:progress }{0:the devotee }{1:makes,}",
+    "english": "{2:the further }{0:the devotee }{1:goes, }{3:the more he grows,}",
     "words": [
       {
         "roman": "Bhakta",
@@ -1307,19 +1307,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "makes; does",
+        "gloss": "makes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jete",
-        "gloss": "as much; the more",
+        "gloss": "as much as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pragati",
-        "gloss": "progress; advancement",
+        "gloss": "progress",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1356,29 +1356,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sete parīkṣā hue nīti",
-    "english": "{0:the more }{1:trials }{2:come }{3:each day.}",
+    "english": "{0:the more }{1:the tests }{2:come, }{3:day after day.}",
     "words": [
       {
         "roman": "Sete",
-        "gloss": "that much; all the more",
+        "gloss": "that much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parīkṣā",
-        "gloss": "testing; trial",
+        "gloss": "testing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hue",
-        "gloss": "occurs; happens",
+        "gloss": "happens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīti",
-        "gloss": "constantly; daily",
+        "gloss": "daily",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1427,7 +1427,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He gurudeba mahārāja bapana kara jñānabīja",
-    "english": "{0:O }{1:divine Guru, }{2:great Sovereign, }{3,4:sow }{5:the seed of wisdom;}",
+    "english": "{0:O }{1:divine Guru, }{2:great king, }{3,4:sow }{5:the seed of knowledge:}",
     "words": [
       {
         "roman": "He",
@@ -1437,31 +1437,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurudeba",
-        "gloss": "divine guru",
+        "gloss": "divine Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "great king; supreme master",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bapana",
-        "gloss": "sowing; planting",
+        "gloss": "sowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñānabīja",
-        "gloss": "the seed of wisdom; seed of spiritual knowledge",
+        "gloss": "seed of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1498,29 +1498,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Grantharu miḷe bāhya jñāna",
-    "english": "{0:From scriptures }{2:external }{3:knowledge }{1:is obtained,}",
+    "english": "{0:from books }{1:comes }{2:outer }{3:knowledge,}",
     "words": [
       {
         "roman": "Grantharu",
-        "gloss": "from scriptures; from books",
+        "gloss": "from scriptures",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷe",
-        "gloss": "is obtained; is found",
+        "gloss": "is found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhya",
-        "gloss": "external; outward",
+        "gloss": "outer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñāna",
-        "gloss": "knowledge; intellectual learning",
+        "gloss": "knowledge",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1551,7 +1551,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumaṭhu āntarika jñāna",
-    "english": "{0:From you, }{1:inner }{2:wisdom.}",
+    "english": "{0:from you, }{2:the knowledge }{1:within.}",
     "words": [
       {
         "roman": "Tumaṭhu",
@@ -1561,13 +1561,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āntarika",
-        "gloss": "inner; internal",
+        "gloss": "inner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñāna",
-        "gloss": "wisdom; direct spiritual realization",
+        "gloss": "knowledge",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1616,11 +1616,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sarbarūpe guru samartha kāṭibāku bhaktara pāpa",
-    "english": "{0:In every way }{1:the Guru }{2:is capable of }{3:severing }{4:the devotee's }{5:sins;}",
+    "english": "{0:In every way }{1:the Guru }{2:has the power }{3:to cut away }{4:the devotee’s }{5:sins;}",
     "words": [
       {
         "roman": "Sarbarūpe",
-        "gloss": "in every way; wholly",
+        "gloss": "in every way",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1632,13 +1632,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samartha",
-        "gloss": "capable; fully empowered",
+        "gloss": "able",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭibāku",
-        "gloss": "to sever; to cut away",
+        "gloss": "to cut away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1650,7 +1650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāpa",
-        "gloss": "sin; demerit",
+        "gloss": "sins",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1681,23 +1681,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sabhiē̃ jadi chāḍijibe",
-    "english": "{1:Even if }{0:everyone }{2:walks away,}",
+    "english": "{1:even if }{0:everyone }{2:walks away,}",
     "words": [
       {
         "roman": "Sabhiē̃",
-        "gloss": "all; everyone",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jadi",
-        "gloss": "if; even if",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāḍijibe",
-        "gloss": "will abandon; walk away",
+        "gloss": "will leave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1734,7 +1734,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru hĩ sāthire rahibe",
-    "english": "{0:The Guru }{1:alone }{3:will remain }{2:by one's side.}",
+    "english": "{0:the Guru }{1:alone }{3:will stay }{2:beside you.}",
     "words": [
       {
         "roman": "Guru",
@@ -1744,19 +1744,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hĩ",
-        "gloss": "alone; only; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthire",
-        "gloss": "alongside; by one's side",
+        "gloss": "alongside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahibe",
-        "gloss": "will remain; will stay",
+        "gloss": "will stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1817,17 +1817,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Patha pradarśaka jībane guru hĩ je sāthi maraṇe",
-    "english": "{1:A guide }{0:on the path }{2:in life, }{3:the Guru }{4,5:indeed }{6:is the companion }{7:in death;}",
+    "english": "{2:In life }{3:the Guru }{1:shows }{0:the way, }{5:and he }{4:himself }{6:is the companion }{7:in death;}",
     "words": [
       {
         "roman": "Patha",
-        "gloss": "route or way",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradarśaka",
-        "gloss": "shower; guide",
+        "gloss": "one who shows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1845,13 +1845,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hĩ",
-        "gloss": "indeed; only",
+        "gloss": "himself, none other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "who; verily",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1900,7 +1900,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru kāṭi prārabdha ṛṇa",
-    "english": "{0:The Guru, }{1:clearing }{3:the debt }{2:of past deeds now bearing fruit,}",
+    "english": "{0:the Guru, }{1:cutting away }{3:the debt }{2:of past deeds now ripening,}",
     "words": [
       {
         "roman": "Guru",
@@ -1910,19 +1910,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāṭi",
-        "gloss": "having severed; cutting away",
+        "gloss": "cutting away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prārabdha",
-        "gloss": "past deeds whose consequences are now bearing fruit",
+        "gloss": "past deeds now bearing fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṛṇa",
-        "gloss": "debt; karmic obligation",
+        "gloss": "debt",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1953,11 +1953,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karānti prabhuṅka darśana",
-    "english": "{0:Grants }{2:the vision }{1:of the Lord.}",
+    "english": "{0:gives you }{2:the sight }{1:of the Lord.}",
     "words": [
       {
         "roman": "Karānti",
-        "gloss": "causes to have; grants",
+        "gloss": "causes to have",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1969,7 +1969,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśana",
-        "gloss": "direct sight; vision",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2024,7 +2024,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume sākṣī mo antarara dibyajyoti mora ātmāra",
-    "english": "{0:You are }{1:the witness }{2:of my }{3:inner heart, }{4:the divine light }{5:of my }{6:soul,}",
+    "english": "{0:You are }{1:the witness }{2:of my }{3:inmost heart, }{4:the holy light }{5:of my }{6:soul,}",
     "words": [
       {
         "roman": "Tume",
@@ -2034,7 +2034,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sākṣī",
-        "gloss": "witness; conscious observer",
+        "gloss": "witness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2046,13 +2046,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antarara",
-        "gloss": "of the inner heart; of the inner being",
+        "gloss": "of the inner heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dibyajyoti",
-        "gloss": "divine light; celestial radiance",
+        "gloss": "divine light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2064,7 +2064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmāra",
-        "gloss": "of the soul; of the self",
+        "gloss": "of the soul",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2101,7 +2101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sārathi mo ātmā rathare",
-    "english": "{0:The charioteer }{3:in the chariot }{1:of my }{2:soul,}",
+    "english": "{0:the charioteer }{3:in the chariot }{1:of my }{2:soul,}",
     "words": [
       {
         "roman": "Sārathi",
@@ -2117,7 +2117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmā",
-        "gloss": "soul; self",
+        "gloss": "soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2154,11 +2154,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ārādhya mana mandirare",
-    "english": "{0:The worshipful Lord }{2:in the temple }{1:of the mind.}",
+    "english": "{0:the one I worship }{2:in the temple }{1:of my mind.}",
     "words": [
       {
         "roman": "Ārādhya",
-        "gloss": "worshipful deity; object of adoration",
+        "gloss": "the one to be worshipped",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -51,15 +51,15 @@ window.SONG_LINES = {
   "l001": {
     "source": "கொத்தார் மலர்க்குழலாள் ஒரு கூறாய்",
     "roman": "kottār malarkkuḻalāḷ oru kūṟāy",
-    "english": "{3:Of him whose} {2:one} {3:half is} {1:the lady with} {0:clusters of} {1:flowers in her hair}—",
+    "english": "{1:The lady with flowers }{0:clustered in her hair }{2:is one }{3:half of him,}",
     "words": [
       {
         "roman": "kottār",
-        "gloss": "filled with clusters"
+        "gloss": "in clusters"
       },
       {
         "roman": "malarkkuḻalāḷ",
-        "gloss": "the lady whose hair holds flowers; Umā"
+        "gloss": "lady with flowers in her hair; Umā"
       },
       {
         "roman": "oru",
@@ -67,7 +67,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kūṟāy",
-        "gloss": "being a part; one half of Śiva"
+        "gloss": "being half; a part of Śiva’s own body"
       }
     ],
     "sourceWords": [
@@ -101,11 +101,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "அடியவர்பால்",
     "roman": "aṭiyavarpāl",
-    "english": "{0:toward his devotees}—",
+    "english": "{0:and to his servants}",
     "words": [
       {
         "roman": "aṭiyavarpāl",
-        "gloss": "toward his servants; the devotees"
+        "gloss": "to his servants, the devotees"
       }
     ],
     "sourceWords": [
@@ -121,15 +121,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "மெய்த்தாயினும் இனியானை",
     "roman": "meyttāyiṉum iṉiyāṉai",
-    "english": "{1:the one sweeter} {0:than even a birth mother}—",
+    "english": "{1:he is sweeter }{0:than their own true mother;}",
     "words": [
       {
         "roman": "meyttāyiṉum",
-        "gloss": "than even a real mother; one’s birth mother"
+        "gloss": "than one’s true mother"
       },
       {
         "roman": "iṉiyāṉai",
-        "gloss": "the sweeter one, as object of praise"
+        "gloss": "him who is sweeter"
       }
     ],
     "sourceWords": [
@@ -151,19 +151,19 @@ window.SONG_LINES = {
   "l004": {
     "source": "அவ்வியன் நாவலர் பெருமான்",
     "roman": "avviyaṉ nāvalar perumāṉ",
-    "english": "{0:that great} {2:lord} {1:of Nāvalūr}—",
+    "english": "{0:of him that great }{2:lord }{1:of Nāvalūr,}",
     "words": [
       {
         "roman": "avviyaṉ",
-        "gloss": "that great; av + viyaṉ"
+        "gloss": "that great"
       },
       {
         "roman": "nāvalar",
-        "gloss": "of Nāvalūr; Sundarar’s home-town association"
+        "gloss": "of Nāvalūr, the poet’s birthplace"
       },
       {
         "roman": "perumāṉ",
-        "gloss": "the eminent lord; here Sundarar"
+        "gloss": "lord; Cuntarar, the poet"
       }
     ],
     "sourceWords": [
@@ -191,11 +191,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "பித்தாப் பிறைசூடி",
     "roman": "pittāp piṟaicūṭi",
-    "english": "“{0:O mad one}, {1:crescent-wearer}”—",
+    "english": "{0:“O Madman, }{1:crowned with the crescent,”}",
     "words": [
       {
         "roman": "pittāp",
-        "gloss": "mad one; Śiva"
+        "gloss": "madman; Śiva, who wanders beyond all custom"
       },
       {
         "roman": "piṟaicūṭi",
@@ -221,19 +221,19 @@ window.SONG_LINES = {
   "l006": {
     "source": "எனப் பெரிதாம் திருப்பதிகம்",
     "roman": "eṉap peritām tiruppatikam",
-    "english": "{2:the sacred hymn} {1:of such greatness}, {0:beginning thus}—",
+    "english": "{0:beginning so, }{1:a mighty }{2:sacred hymn,}",
     "words": [
       {
         "roman": "eṉap",
-        "gloss": "thus; with those words"
+        "gloss": "saying thus"
       },
       {
         "roman": "peritām",
-        "gloss": "great; mighty"
+        "gloss": "mighty; great"
       },
       {
         "roman": "tiruppatikam",
-        "gloss": "sacred ten-verse hymn"
+        "gloss": "sacred hymn of ten verses"
       }
     ],
     "sourceWords": [
@@ -261,15 +261,15 @@ window.SONG_LINES = {
   "l007": {
     "source": "பெரிதாம் திருப்பதிகம் இத்தரணி முதலாம் உலகெல்லாம் உய்ய",
     "roman": "peritām tiruppatikam ittaraṇi mutalām ulakellām uyya",
-    "english": "{0:the great} {1:sacred hymn}, for {4:all the worlds}, {3:beginning with} {2:this earth}, {5:to be saved}—",
+    "english": "{0:a mighty }{1:sacred hymn }{5:to save }{4:all the worlds, }{2:this earth }{3:and every other,}",
     "words": [
       {
         "roman": "peritām",
-        "gloss": "great; mighty"
+        "gloss": "mighty; great"
       },
       {
         "roman": "tiruppatikam",
-        "gloss": "sacred ten-verse hymn"
+        "gloss": "sacred hymn of ten verses"
       },
       {
         "roman": "ittaraṇi",
@@ -277,7 +277,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mutalām",
-        "gloss": "beginning with; first among"
+        "gloss": "beginning with"
       },
       {
         "roman": "ulakellām",
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uyya",
-        "gloss": "so that they may be saved; flourish"
+        "gloss": "to be saved; to live"
       }
     ],
     "sourceWords": [
@@ -331,11 +331,11 @@ window.SONG_LINES = {
   "l008": {
     "source": "எடுத்த",
     "roman": "eṭutta",
-    "english": "{0:he took up}.",
+    "english": "{0:raised in song.}",
     "words": [
       {
         "roman": "eṭutta",
-        "gloss": "took up; began the hymn"
+        "gloss": "took up; began to sing"
       }
     ],
     "sourceWords": [
@@ -351,11 +351,11 @@ window.SONG_LINES = {
   "l009": {
     "source": "பித்தாப் பிறை சூடீ",
     "roman": "pittāp piṟai cūṭī",
-    "english": "{0:O mad one}, {1,2:crescent-wearer}!",
+    "english": "{0:O Madman }{2:crowned }{1:with the crescent moon!}",
     "words": [
       {
         "roman": "pittāp",
-        "gloss": "mad one; Śiva"
+        "gloss": "madman; Śiva, who wanders beyond all custom"
       },
       {
         "roman": "piṟai",
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cūṭī",
-        "gloss": "O wearer; the one wearing the crescent"
+        "gloss": "wearer"
       }
     ],
     "sourceWords": [
@@ -391,15 +391,15 @@ window.SONG_LINES = {
   "l010": {
     "source": "பெருமானே அருளாளா",
     "roman": "perumāṉē aruḷāḷā",
-    "english": "{0:Great Lord}, {1:gracious one}!",
+    "english": "{0:Great Lord, }{1:full of grace!}",
     "words": [
       {
         "roman": "perumāṉē",
-        "gloss": "O great Lord"
+        "gloss": "great lord"
       },
       {
         "roman": "aruḷāḷā",
-        "gloss": "one who possesses grace"
+        "gloss": "one full of grace"
       }
     ],
     "sourceWords": [
@@ -421,11 +421,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "எத்தான் மறவாதே",
     "roman": "ettāṉ maṟavātē",
-    "english": "{0:Whatever happens,} {1:never forgetting you}—",
+    "english": "{0:Come what may, }{1:I never forget:}",
     "words": [
       {
         "roman": "ettāṉ",
-        "gloss": "whatever happens; for any reason (negative context: not for any reason)"
+        "gloss": "whatever happens; for any reason"
       },
       {
         "roman": "maṟavātē",
@@ -451,15 +451,15 @@ window.SONG_LINES = {
   "l012": {
     "source": "நினைக்கின்றேன் மனத்துன்னை",
     "roman": "niṉaikkiṉṟēṉ maṉattuṉṉai",
-    "english": "{0:I remember} {1:you in my mind}.",
+    "english": "{0:I keep }{1:you in my mind.}",
     "words": [
       {
         "roman": "niṉaikkiṉṟēṉ",
-        "gloss": "I think; I remember"
+        "gloss": "I think of; I remember"
       },
       {
         "roman": "maṉattuṉṉai",
-        "gloss": "in the mind; you as object; yourself with the following second-person verb"
+        "gloss": "you, in the mind"
       }
     ],
     "sourceWords": [
@@ -481,31 +481,31 @@ window.SONG_LINES = {
   "l013": {
     "source": "வைத்தாய் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள்",
     "roman": "vaittāy peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ",
-    "english": "{0:You placed yourself in my mind}. O you— {5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {1:the Peṇṇai}—",
+    "english": "{0:You set yourself there. }{5:In Aruṭṭuṟai }{3,4:at Veṇṇeynallūr, }{2:on the south bank }{1:of the Peṇṇai,}",
     "words": [
       {
         "roman": "vaittāy",
-        "gloss": "you placed yourself in my mind; object and location carried from the previous phrase"
+        "gloss": "you placed; you settled yourself in my mind"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       }
     ],
     "sourceWords": [
@@ -551,19 +551,19 @@ window.SONG_LINES = {
   "l014": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள்",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}—",
+    "english": "{2:in Aruṭṭuṟai }{0,1:at Veṇṇeynallūr,}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       }
     ],
     "sourceWords": [
@@ -591,19 +591,19 @@ window.SONG_LINES = {
   "l015": {
     "source": "அத்தா உனக்காளாய் இனி",
     "roman": "attā uṉakkāḷāy iṉi",
-    "english": "{0:O Father}, {1:having become your servant}, {2:now}—",
+    "english": "{0:Father, }{1:bound to you as your servant, }{2:now...}",
     "words": [
       {
         "roman": "attā",
-        "gloss": "Father; Śiva"
+        "gloss": "father; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       }
     ],
     "sourceWords": [
@@ -631,19 +631,19 @@ window.SONG_LINES = {
   "l016": {
     "source": "அத்தா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "attā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:O Father}, {1:having become your servant}, {4:can} I {2:now} {4:say}, “{3:I am not}”?",
+    "english": "{0:Father, }{1:bound to you as your servant, }{4:how can I say }{2:now, }{3:“I am not”?}",
     "words": [
       {
         "roman": "attā",
-        "gloss": "Father; Śiva"
+        "gloss": "father; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -691,23 +691,23 @@ window.SONG_LINES = {
   "l017": {
     "source": "நாயேன் பல நாளும் நினைப்பின்றி",
     "roman": "nāyēṉ pala nāḷum niṉaippiṉṟi",
-    "english": "{0:I, a dog}, {1,2:for many days}, {3:without} {3:remembrance}—",
+    "english": "{0:I, a dog, }{1:so many }{2:days }{3:without one thought of you,}",
     "words": [
       {
         "roman": "nāyēṉ",
-        "gloss": "I, a dog; self-abasing devotional expression"
+        "gloss": "I, no better than a dog"
       },
       {
         "roman": "pala",
-        "gloss": "for many days"
+        "gloss": "many"
       },
       {
         "roman": "nāḷum",
-        "gloss": "for many days"
+        "gloss": "days"
       },
       {
         "roman": "niṉaippiṉṟi",
-        "gloss": "thought; remembrance; without"
+        "gloss": "without a thought; without remembering"
       }
     ],
     "sourceWords": [
@@ -741,15 +741,15 @@ window.SONG_LINES = {
   "l018": {
     "source": "மனத்துன்னை நினைப்பின்றி",
     "roman": "maṉattuṉṉai niṉaippiṉṟi",
-    "english": "{0:in my mind}, {1:without} {1:thought} of {0:you}—",
+    "english": "{1:without one thought }{0:of you in my mind,}",
     "words": [
       {
         "roman": "maṉattuṉṉai",
-        "gloss": "in the mind; you as object of remembrance"
+        "gloss": "you, in the mind"
       },
       {
         "roman": "niṉaippiṉṟi",
-        "gloss": "thought; remembrance; without"
+        "gloss": "without a thought; without remembering"
       }
     ],
     "sourceWords": [
@@ -771,19 +771,19 @@ window.SONG_LINES = {
   "l019": {
     "source": "பேயாய்த் திரிந்தெய்த்தேன் பெறலாகா அருள் பெற்றேன்",
     "roman": "pēyāyt tirinteyttēṉ peṟalākā aruḷ peṟṟēṉ",
-    "english": "{1:I wandered} {0:like a ghost} and {1:grew weary}; {4:I obtained} {3:grace} {2:hard to obtain}.",
+    "english": "{1:wandered }{0:like a ghost }{1:till I was worn out; }{4:and I have won }{3:the grace }{2:that cannot be won.}",
     "words": [
       {
         "roman": "pēyāyt",
-        "gloss": "being like a ghost"
+        "gloss": "like a ghost"
       },
       {
         "roman": "tirinteyttēṉ",
-        "gloss": "having wandered; I grew weary"
+        "gloss": "wandered and grew weary"
       },
       {
         "roman": "peṟalākā",
-        "gloss": "obtaining; not possible; difficult"
+        "gloss": "impossible to obtain"
       },
       {
         "roman": "aruḷ",
@@ -831,43 +831,43 @@ window.SONG_LINES = {
   "l020": {
     "source": "வேயார் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆயா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "vēyār peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ āyā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the bamboo-filled} {1:Peṇṇai}— {6:O herdsman}, {7:having become your servant}, {10:can} I {8:now} {10:say}, “{9:I am not}”?",
+    "english": "{5:In Aruṭṭuṟai }{3,4:at Veṇṇeynallūr, }{2:on the south bank }{1:of the Peṇṇai }{0:thick with bamboo, }{6:Cowherd, }{7:bound to you as your servant, }{10:how can I say }{8:now, }{9:“I am not”?}",
     "words": [
       {
         "roman": "vēyār",
-        "gloss": "filled with bamboo"
+        "gloss": "full of bamboo"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āyā",
-        "gloss": "herdsman; guardian of living beings in this address"
+        "gloss": "cowherd, keeper of all living souls; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -875,7 +875,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -951,11 +951,11 @@ window.SONG_LINES = {
   "l021": {
     "source": "மன்னே மறவாதே நினைக்கின்றேன் மனத்துன்னை",
     "roman": "maṉṉē maṟavātē niṉaikkiṉṟēṉ maṉattuṉṉai",
-    "english": "{0:O King}, {2:I remember} {3:you} {3:in my mind} {1:without forgetting}.",
+    "english": "{0:O King, }{1:I never forget: }{2:I keep }{3:you in my mind.}",
     "words": [
       {
         "roman": "maṉṉē",
-        "gloss": "O king; lord"
+        "gloss": "king"
       },
       {
         "roman": "maṟavātē",
@@ -963,11 +963,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṉaikkiṉṟēṉ",
-        "gloss": "I think; remember"
+        "gloss": "I think of; I remember"
       },
       {
         "roman": "maṉattuṉṉai",
-        "gloss": "in the mind; you as object"
+        "gloss": "you, in the mind"
       }
     ],
     "sourceWords": [
@@ -1001,23 +1001,23 @@ window.SONG_LINES = {
   "l022": {
     "source": "பொன்னே மணிதானே வைரமே பொருதுந்தி",
     "roman": "poṉṉē maṇitāṉē vairamē porutunti",
-    "english": "The river {3:strikes} and {3:pushes along} {0:gold}, {1:gems themselves} and {2:diamonds}.",
+    "english": "{3:Tossing and rolling }{0:gold, }{1:pure gems }{2:and diamonds }{3:along,}",
     "words": [
       {
         "roman": "poṉṉē",
-        "gloss": "gold, with emphasis"
+        "gloss": "gold"
       },
       {
         "roman": "maṇitāṉē",
-        "gloss": "gems themselves; tāṉ and ē are emphatic"
+        "gloss": "gems themselves"
       },
       {
         "roman": "vairamē",
-        "gloss": "diamonds, with emphasis"
+        "gloss": "diamonds"
       },
       {
         "roman": "porutunti",
-        "gloss": "dashing against; striking; pushing along"
+        "gloss": "dashing against and pushing along"
       }
     ],
     "sourceWords": [
@@ -1051,31 +1051,31 @@ window.SONG_LINES = {
   "l023": {
     "source": "மின்னார் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள்",
     "roman": "miṉṉār peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ",
-    "english": "{5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the glittering} {1:Peṇṇai}—",
+    "english": "{0:the glittering }{1:Peṇṇai flows; }{2:on its south bank, }{5:in Aruṭṭuṟai }{3,4:at Veṇṇeynallūr,}",
     "words": [
       {
         "roman": "miṉṉār",
-        "gloss": "abundant in brilliance; glittering"
+        "gloss": "flashing; full of light"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       }
     ],
     "sourceWords": [
@@ -1121,11 +1121,11 @@ window.SONG_LINES = {
   "l024": {
     "source": "அன்னே",
     "roman": "aṉṉē",
-    "english": "{0:O Mother}!",
+    "english": "{0:Mother!}",
     "words": [
       {
         "roman": "aṉṉē",
-        "gloss": "Mother; Śiva"
+        "gloss": "mother; Śiva"
       }
     ],
     "sourceWords": [
@@ -1141,19 +1141,19 @@ window.SONG_LINES = {
   "l025": {
     "source": "அன்னே உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "aṉṉē uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:O Mother}, {1:having become your servant}, {4:can} I {2:now} {4:say}, “{3:I am not}”?",
+    "english": "{0:Mother, }{1:bound to you as your servant, }{4:how can I say }{2:now, }{3:“I am not”?}",
     "words": [
       {
         "roman": "aṉṉē",
-        "gloss": "Mother; Śiva"
+        "gloss": "mother; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -1161,7 +1161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -1201,27 +1201,27 @@ window.SONG_LINES = {
   "l026": {
     "source": "முடியேன் இனிப் பிறவேன் பெறின் மூவேன் பெற்றம் ஊர்தி",
     "roman": "muṭiyēṉ iṉip piṟavēṉ peṟiṉ mūvēṉ peṟṟam ūrti",
-    "english": "{0:I shall not perish}; {2:I shall not be born} {1:again}; {3:if I am born}, {4:I shall not grow old}, {6:O rider} of {5:the bull}!",
+    "english": "{0:I will not perish; }{2:I will not be born }{1:again; }{3:if I am, }{4:I will not grow old, }{6:O Rider }{5:of the bull.}",
     "words": [
       {
         "roman": "muṭiyēṉ",
-        "gloss": "I shall not come to an end; perish"
+        "gloss": "I will not come to an end"
       },
       {
         "roman": "iṉip",
-        "gloss": "hereafter"
+        "gloss": "again; hereafter"
       },
       {
         "roman": "piṟavēṉ",
-        "gloss": "I shall not be born"
+        "gloss": "I will not be born"
       },
       {
         "roman": "peṟiṉ",
-        "gloss": "if I obtain it; birth understood from the previous verb"
+        "gloss": "if that comes to me"
       },
       {
         "roman": "mūvēṉ",
-        "gloss": "I shall not grow old"
+        "gloss": "I will not grow old"
       },
       {
         "roman": "peṟṟam",
@@ -1229,7 +1229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ūrti",
-        "gloss": "O rider; one who rides"
+        "gloss": "one who rides"
       }
     ],
     "sourceWords": [
@@ -1281,7 +1281,7 @@ window.SONG_LINES = {
   "l027": {
     "source": "கொடியேன் பல பொய்யே உரைப்பேனைக் குறிக்கொள் நீ",
     "roman": "koṭiyēṉ pala poyyē uraippēṉaik kuṟikkoḷ nī",
-    "english": "{5:You}, {4:take heed of} {0:wicked me}, {3:who speaks} {1:many} {2:lies}.",
+    "english": "{0:Wicked as I am, }{3:telling }{1:so many }{2:lies, }{5:you must }{4:keep me in your care.}",
     "words": [
       {
         "roman": "koṭiyēṉ",
@@ -1293,15 +1293,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "poyyē",
-        "gloss": "lies; falsehoods, emphatic"
+        "gloss": "lies"
       },
       {
         "roman": "uraippēṉaik",
-        "gloss": "me who speaks, marked as object"
+        "gloss": "me who tell"
       },
       {
         "roman": "kuṟikkoḷ",
-        "gloss": "take heed of; keep in regard"
+        "gloss": "take notice of; keep in mind"
       },
       {
         "roman": "nī",
@@ -1351,43 +1351,43 @@ window.SONG_LINES = {
   "l028": {
     "source": "செடியார் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள் அடிகேள் உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "ceṭiyār peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ aṭikēḷ uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the flourishing} {1:Peṇṇai}— {6:O Lord}, {7:having become your servant}, {10:can} I {8:now} {10:say}, “{9:I am not}”?",
+    "english": "{5:In Aruṭṭuṟai }{3,4:at Veṇṇeynallūr, }{2:on the south bank }{0:of the green, overgrown }{1:Peṇṇai, }{6:my Lord, }{7:bound to you as your servant, }{10:how can I say }{8:now, }{9:“I am not”?}",
     "words": [
       {
         "roman": "ceṭiyār",
-        "gloss": "abundant in growth or flourishing richness; contextual river epithet"
+        "gloss": "full of shrubs and growth"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "aṭikēḷ",
-        "gloss": "honorific address to the Lord"
+        "gloss": "my lord; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -1395,7 +1395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -1471,27 +1471,27 @@ window.SONG_LINES = {
   "l029": {
     "source": "பாதம் பணிவார்கள் பெறு பண்டம்மது பணியாய்",
     "roman": "pātam paṇivārkaḷ peṟu paṇṭammatu paṇiyāy",
-    "english": "{4:Grant} {3:that} {3:gift} {2:received by} {1:those who bow to} your {0:feet}.",
+    "english": "{4:Grant me }{3:that treasure }{2:won by }{1:those who bow }{0:at your feet.}",
     "words": [
       {
         "roman": "pātam",
-        "gloss": "feet; the addressed Lord’s feet"
+        "gloss": "feet"
       },
       {
         "roman": "paṇivārkaḷ",
-        "gloss": "those who bow to or worship"
+        "gloss": "those who bow"
       },
       {
         "roman": "peṟu",
-        "gloss": "obtain; receive"
+        "gloss": "obtained"
       },
       {
         "roman": "paṇṭammatu",
-        "gloss": "valuable thing; gift; that"
+        "gloss": "that precious thing"
       },
       {
         "roman": "paṇiyāy",
-        "gloss": "ordain; command to be given"
+        "gloss": "grant; command"
       }
     ],
     "sourceWords": [
@@ -1531,15 +1531,15 @@ window.SONG_LINES = {
   "l030": {
     "source": "ஆதன் பொருளானேன் அறிவில்லேன் அருளாளா",
     "roman": "ātaṉ poruḷāṉēṉ aṟivillēṉ aruḷāḷā",
-    "english": "{1:I am the very definition of} {0:a fool}; {2:I have no understanding}, {3:O gracious one}.",
+    "english": "{1:I am what is meant }{0:by “fool”; }{2:I have no sense, }{3:O you who are full of grace,}",
     "words": [
       {
         "roman": "ātaṉ",
-        "gloss": "fool; ignorant person"
+        "gloss": "fool; one who knows nothing"
       },
       {
         "roman": "poruḷāṉēṉ",
-        "gloss": "meaning; that which a word denotes; I became; I am"
+        "gloss": "I have become the meaning of the word"
       },
       {
         "roman": "aṟivillēṉ",
@@ -1547,7 +1547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aruḷāḷā",
-        "gloss": "one who possesses grace"
+        "gloss": "one full of grace"
       }
     ],
     "sourceWords": [
@@ -1581,11 +1581,11 @@ window.SONG_LINES = {
   "l031": {
     "source": "அருளாளா",
     "roman": "aruḷāḷā",
-    "english": "{0:O gracious one}!",
+    "english": "{0:full of grace!}",
     "words": [
       {
         "roman": "aruḷāḷā",
-        "gloss": "one who possesses grace"
+        "gloss": "one full of grace"
       }
     ],
     "sourceWords": [
@@ -1601,39 +1601,39 @@ window.SONG_LINES = {
   "l032": {
     "source": "தாதார்பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆதீ உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "tātārpeṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ ātī uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{4:in Aruṭṭuṟai}, {2,3:Veṇṇeynallūr}, {1:on the southern bank} of {0:the pollen-filled} {0:Peṇṇai}— {5:O first one}, {6:having become your servant}, {9:can} I {7:now} {9:say}, “{8:I am not}”?",
+    "english": "{4:In Aruṭṭuṟai }{2,3:at Veṇṇeynallūr, }{1:on the south bank }{0:of the pollen-dusted Peṇṇai, }{5:O Beginning, }{6:bound to you as your servant, }{9:how can I say }{7:now, }{8:“I am not”?}",
     "words": [
       {
         "roman": "tātārpeṇṇait",
-        "gloss": "filled with pollen; an attested river image; the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river, full of pollen"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "ātī",
-        "gloss": "the first; primal origin, addressed directly"
+        "gloss": "first of all, the beginning; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -1641,7 +1641,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -1711,19 +1711,19 @@ window.SONG_LINES = {
   "l033": {
     "source": "ஆதீ உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "ātī uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:O first one}, {1:having become your servant}, {4:can} I {2:now} {4:say}, “{3:I am not}”?",
+    "english": "{0:O Beginning, }{1:bound to you as your servant, }{4:how can I say }{2:now, }{3:“I am not”?}",
     "words": [
       {
         "roman": "ātī",
-        "gloss": "the first; primal origin, addressed directly"
+        "gloss": "first of all, the beginning; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -1731,7 +1731,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -1771,11 +1771,11 @@ window.SONG_LINES = {
   "l034": {
     "source": "தண்ணார் மதிசூடீ தழல்போலும் திருமேனி",
     "roman": "taṇṇār maticūṭī taḻalpōlum tirumēṉi",
-    "english": "{1:O wearer of the} {0:cool} {1:moon}, {3:whose sacred body} {2:resembles} {2:flame}!",
+    "english": "{1:Crowned with the }{0:cool }{1:moon, }{3:your holy body }{2:is like fire!}",
     "words": [
       {
         "roman": "taṇṇār",
-        "gloss": "abundant in coolness"
+        "gloss": "cool"
       },
       {
         "roman": "maticūṭī",
@@ -1783,11 +1783,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "taḻalpōlum",
-        "gloss": "flame; fire; resembling"
+        "gloss": "like fire"
       },
       {
         "roman": "tirumēṉi",
-        "gloss": "O one whose body is sacred"
+        "gloss": "sacred body"
       }
     ],
     "sourceWords": [
@@ -1821,15 +1821,15 @@ window.SONG_LINES = {
   "l035": {
     "source": "எண்ணார் புரம் மூன்றும் எரியுண்ண நகை செய்தாய்",
     "roman": "eṇṇār puram mūṉṟum eriyuṇṇa nakai ceytāy",
-    "english": "{4,5:You smiled}, for {3:fire} {3:to consume} {2:all three} {1:cities} of {0:those who disregarded you}.",
+    "english": "{4,5:One smile from you, }{3:and fire ate }{2:all three }{1:cities }{0:of those who scorned you.}",
     "words": [
       {
         "roman": "eṇṇār",
-        "gloss": "those who do not regard or esteem you"
+        "gloss": "those who gave you no thought; enemies"
       },
       {
         "roman": "puram",
-        "gloss": "fortified cities"
+        "gloss": "cities; forts"
       },
       {
         "roman": "mūṉṟum",
@@ -1837,15 +1837,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "eriyuṇṇa",
-        "gloss": "fire; to eat; consume"
+        "gloss": "for fire to eat"
       },
       {
         "roman": "nakai",
-        "gloss": "smile; laughter"
+        "gloss": "smile; laugh"
       },
       {
         "roman": "ceytāy",
-        "gloss": "you made; did"
+        "gloss": "you made"
       }
     ],
     "sourceWords": [
@@ -1891,31 +1891,31 @@ window.SONG_LINES = {
   "l036": {
     "source": "மண்ணார் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள்",
     "roman": "maṇṇār peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ",
-    "english": "{5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the cleansing} {1:Peṇṇai}—",
+    "english": "{5:In Aruṭṭuṟai }{3,4:at Veṇṇeynallūr, }{2:on the south bank }{0:of the cleansing }{1:Peṇṇai,}",
     "words": [
       {
         "roman": "maṇṇār",
-        "gloss": "rich in cleansing; traditional river epithet, selected over earth-filled"
+        "gloss": "washing clean"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       }
     ],
     "sourceWords": [
@@ -1961,19 +1961,19 @@ window.SONG_LINES = {
   "l037": {
     "source": "அண்ணா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "aṇṇā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:O revered elder}, {1:having become your servant}, {4:can} I {2:now} {4:say}, “{3:I am not}”?",
+    "english": "{0:Revered Elder, }{1:bound to you as your servant, }{4:how can I say }{2:now, }{3:“I am not”?}",
     "words": [
       {
         "roman": "aṇṇā",
-        "gloss": "elder; lord addressed with reverence"
+        "gloss": "revered elder; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -1981,7 +1981,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -2021,7 +2021,7 @@ window.SONG_LINES = {
   "l038": {
     "source": "ஊனாய் உயிரானாய் உடலானாய் உலகானாய்",
     "roman": "ūṉāy uyirāṉāy uṭalāṉāy ulakāṉāy",
-    "english": "{0:You are flesh}, {1:you are life}, {2:you are the body}, {3:you are the world}.",
+    "english": "{0:You are flesh, }{1:you are breath, }{2:you are the body, }{3:you are the world,}",
     "words": [
       {
         "roman": "ūṉāy",
@@ -2029,15 +2029,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "uyirāṉāy",
-        "gloss": "you became or are life"
+        "gloss": "you are life; you are breath"
       },
       {
         "roman": "uṭalāṉāy",
-        "gloss": "you became or are the body"
+        "gloss": "you are the body"
       },
       {
         "roman": "ulakāṉāy",
-        "gloss": "you became or are the world"
+        "gloss": "you are the world"
       }
     ],
     "sourceWords": [
@@ -2071,7 +2071,7 @@ window.SONG_LINES = {
   "l039": {
     "source": "வானாய் நிலனானாய் கடலானாய் மலையானாய்",
     "roman": "vāṉāy nilaṉāṉāy kaṭalāṉāy malaiyāṉāy",
-    "english": "{0:You are the sky}, {1:you are the earth}, {2:you are the sea}, {3:you are the mountain}.",
+    "english": "{0:you are the sky, }{1:you are the earth, }{2:you are the sea, }{3:you are the mountain.}",
     "words": [
       {
         "roman": "vāṉāy",
@@ -2121,27 +2121,27 @@ window.SONG_LINES = {
   "l040": {
     "source": "தேனார் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர்",
     "roman": "tēṉār peṇṇait teṉpāl veṇṇey nallūr",
-    "english": "{3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the honey-filled} {1:Peṇṇai}—",
+    "english": "{3,4:At Veṇṇeynallūr, }{2:on the south bank }{0:of the honeyed }{1:Peṇṇai,}",
     "words": [
       {
         "roman": "tēṉār",
-        "gloss": "filled with honey"
+        "gloss": "full of honey"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       }
     ],
     "sourceWords": [
@@ -2181,35 +2181,35 @@ window.SONG_LINES = {
   "l041": {
     "source": "தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆனாய் உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ āṉāy uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{3:in Aruṭṭuṟai}, {1,2:Veṇṇeynallūr}, {0:on the southern bank}— {4:O you who dwell there}, {5:having become your servant}, {8:can} I {6:now} {8:say}, “{7:I am not}”?",
+    "english": "{0:on the south bank, }{3:in Aruṭṭuṟai }{1,2:at Veṇṇeynallūr, }{4:you who are there, }{5:bound to you as your servant, }{8:how can I say }{6:now, }{7:“I am not”?}",
     "words": [
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āṉāy",
-        "gloss": "you who are; continuing the locative address"
+        "gloss": "you who are there; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -2217,7 +2217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -2281,19 +2281,19 @@ window.SONG_LINES = {
   "l042": {
     "source": "ஆனாய் உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "āṉāy uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:O you who dwell there}, {1:having become your servant}, {4:can} I {2:now} {4:say}, “{3:I am not}”?",
+    "english": "{0:You who are there, }{1:bound to you as your servant, }{4:how can I say }{2:now, }{3:“I am not”?}",
     "words": [
       {
         "roman": "āṉāy",
-        "gloss": "you who are; continuing the locative address"
+        "gloss": "you who are there; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -2301,7 +2301,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -2341,15 +2341,15 @@ window.SONG_LINES = {
   "l043": {
     "source": "ஏற்றார் புரம் மூன்றும் எரியுண்ணச் சிலை தொட்டாய்",
     "roman": "ēṟṟār puram mūṉṟum eriyuṇṇac cilai toṭṭāy",
-    "english": "{5:You took up} {4:the bow} for {3:fire} {3:to consume} {2:all three} {1:cities} of {0:your opponents}.",
+    "english": "{5:You touched }{4:the bow, }{3:and fire ate }{2:all three }{1:cities }{0:of those who stood against you.}",
     "words": [
       {
         "roman": "ēṟṟār",
-        "gloss": "those who opposed you"
+        "gloss": "enemies"
       },
       {
         "roman": "puram",
-        "gloss": "fortified cities"
+        "gloss": "cities; forts"
       },
       {
         "roman": "mūṉṟum",
@@ -2357,7 +2357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eriyuṇṇac",
-        "gloss": "fire; to consume"
+        "gloss": "for fire to eat"
       },
       {
         "roman": "cilai",
@@ -2365,7 +2365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toṭṭāy",
-        "gloss": "you touched; took up"
+        "gloss": "you touched; you took up"
       }
     ],
     "sourceWords": [
@@ -2411,27 +2411,27 @@ window.SONG_LINES = {
   "l044": {
     "source": "தேற்றாதன சொல்லித் திரிவேனோ செக்கர் வானீர்",
     "roman": "tēṟṟātaṉa collit tirivēṉō cekkar vāṉīr",
-    "english": "{2:Shall I wander}, {1:speaking} {0:things I do not understand}? {4:The water}, {3,4:upon locks like the red sky}—",
+    "english": "{2:Must I roam about }{1:saying }{0:what I do not understand? }{3:On hair red as the evening sky }{4:the water of heaven}",
     "words": [
       {
         "roman": "tēṟṟātaṉa",
-        "gloss": "things not understood; ignorant words"
+        "gloss": "things not understood"
       },
       {
         "roman": "collit",
-        "gloss": "having spoken; saying"
+        "gloss": "saying"
       },
       {
         "roman": "tirivēṉō",
-        "gloss": "shall I wander?; interrogative"
+        "gloss": "must I wander?"
       },
       {
         "roman": "cekkar",
-        "gloss": "red; ruddy, describing the sky-like colour of Śiva’s locks"
+        "gloss": "the red sky of evening; the color of Śiva’s hair"
       },
       {
         "roman": "vāṉīr",
-        "gloss": "sky and water, joined across the compound boundary; the sky likeness belongs to the locks, the water is received there"
+        "gloss": "water of the sky; Gaṅgā"
       }
     ],
     "sourceWords": [
@@ -2471,15 +2471,15 @@ window.SONG_LINES = {
   "l045": {
     "source": "ஏற்றாய் பெண்ணைத்",
     "roman": "ēṟṟāy peṇṇait",
-    "english": "{0:you received}— {1:the Peṇṇai}—",
+    "english": "{0:you caught. }{1:The Peṇṇai...}",
     "words": [
       {
         "roman": "ēṟṟāy",
-        "gloss": "you received; bore"
+        "gloss": "you received; you caught"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       }
     ],
     "sourceWords": [
@@ -2501,43 +2501,43 @@ window.SONG_LINES = {
   "l046": {
     "source": "ஏற்றாய் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆற்றாய் உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "ēṟṟāy peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ āṟṟāy uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:you received}. {5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {1:the Peṇṇai}— {6:O guide}, {7:having become your servant}, {10:can} I {8:now} {10:say}, “{9:I am not}”?",
+    "english": "{0:you caught. }{5:In Aruṭṭuṟai }{3,4:at Veṇṇeynallūr, }{2:on the south bank }{1:of the Peṇṇai, }{6:you who are the Way, }{7:bound to you as your servant, }{10:how can I say }{8:now, }{9:“I am not”?}",
     "words": [
       {
         "roman": "ēṟṟāy",
-        "gloss": "you received; bore"
+        "gloss": "you received; you caught"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āṟṟāy",
-        "gloss": "guide; one who shows the way"
+        "gloss": "you who are the way; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -2545,7 +2545,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -2621,7 +2621,7 @@ window.SONG_LINES = {
   "l047": {
     "source": "மழுவாள் வலனேந்தீ மறையோதீ மங்கை பங்கா",
     "roman": "maḻuvāḷ valaṉēntī maṟaiyōtī maṅkai paṅkā",
-    "english": "{1:O bearer} of {0:the battle-axe} {1:on your right}, {2:reciter of the Veda}, {3,4:one whose half is the Lady}!",
+    "english": "{1:Bearer }{0:of the battle-axe }{1:in your right hand, }{2:chanter of the Veda, }{4:one half of you }{3:the Lady!}",
     "words": [
       {
         "roman": "maḻuvāḷ",
@@ -2629,19 +2629,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "valaṉēntī",
-        "gloss": "on the right side; O bearer"
+        "gloss": "bearing on the right"
       },
       {
         "roman": "maṟaiyōtī",
-        "gloss": "reciter of the Veda"
+        "gloss": "one who chants the Veda"
       },
       {
         "roman": "maṅkai",
-        "gloss": "Lady; consort of Śiva; Umā"
+        "gloss": "the lady; Umā"
       },
       {
         "roman": "paṅkā",
-        "gloss": "one who has her as one half of himself"
+        "gloss": "having as half of himself"
       }
     ],
     "sourceWords": [
@@ -2681,19 +2681,19 @@ window.SONG_LINES = {
   "l048": {
     "source": "தொழுவாரவர் துயராயின தீர்த்தல் உன தொழிலே",
     "roman": "toḻuvāravar tuyarāyiṉa tīrttal uṉa toḻilē",
-    "english": "{2:Removing} {1:the sufferings} of {0:those} {0:who worship} is {3:your} {4:very work}.",
+    "english": "{2:To end }{1:the sorrows }{0:of all who worship you }{3:is your }{4:very work.}",
     "words": [
       {
         "roman": "toḻuvāravar",
-        "gloss": "those who worship; they; those people"
+        "gloss": "of those who worship"
       },
       {
         "roman": "tuyarāyiṉa",
-        "gloss": "what has become their suffering; their troubles"
+        "gloss": "sorrows"
       },
       {
         "roman": "tīrttal",
-        "gloss": "removing; ending"
+        "gloss": "ending"
       },
       {
         "roman": "uṉa",
@@ -2701,7 +2701,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toḻilē",
-        "gloss": "very work; function"
+        "gloss": "work itself"
       }
     ],
     "sourceWords": [
@@ -2741,31 +2741,31 @@ window.SONG_LINES = {
   "l049": {
     "source": "செழுவார் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள்",
     "roman": "ceḻuvār peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ",
-    "english": "{5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the abundant} {1:Peṇṇai}—",
+    "english": "{5:In Aruṭṭuṟai }{3,4:at Veṇṇeynallūr, }{2:on the south bank }{0:of the bountiful }{1:Peṇṇai,}",
     "words": [
       {
         "roman": "ceḻuvār",
-        "gloss": "abundant in richness; flourishing"
+        "gloss": "rich; abundant"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       }
     ],
     "sourceWords": [
@@ -2811,39 +2811,39 @@ window.SONG_LINES = {
   "l050": {
     "source": "பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள் அழகா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ aḻakā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{4:in Aruṭṭuṟai}, {2,3:Veṇṇeynallūr}, {1:on the southern bank} of {0:the Peṇṇai}— {5:O beautiful one}, {6:having become your servant}, {9:can} I {7:now} {9:say}, “{8:I am not}”?",
+    "english": "{4:In Aruṭṭuṟai }{2,3:at Veṇṇeynallūr, }{1:on the south bank }{0:of the Peṇṇai, }{5:Beautiful One, }{6:bound to you as your servant, }{9:how can I say }{7:now, }{8:“I am not”?}",
     "words": [
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "aḻakā",
-        "gloss": "O beautiful one"
+        "gloss": "beautiful one; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -2851,7 +2851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -2921,15 +2921,15 @@ window.SONG_LINES = {
   "l051": {
     "source": "காரூர் புனல் எய்திக் கரைகல்லித் திரைக்கையால்",
     "roman": "kārūr puṉal eytik karaikallit tiraikkaiyāl",
-    "english": "The river {2:receives} {0:cloud-borne} {1:water}, {3:digs into} {3:the banks} {4:with its wave-hands},",
+    "english": "{2:Drinking in }{0:the clouds’ }{1:water, }{3:digging at its banks }{4:with hands of waves,}",
     "words": [
       {
         "roman": "kārūr",
-        "gloss": "coming from clouds; clouds spread overhead"
+        "gloss": "from the clouds"
       },
       {
         "roman": "puṉal",
-        "gloss": "water; flowing water"
+        "gloss": "water"
       },
       {
         "roman": "eytik",
@@ -2937,11 +2937,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "karaikallit",
-        "gloss": "banks; riverbanks; digging; eroding"
+        "gloss": "digging away the banks"
       },
       {
         "roman": "tiraikkaiyāl",
-        "gloss": "with waves as hands"
+        "gloss": "with waves for hands"
       }
     ],
     "sourceWords": [
@@ -2981,11 +2981,11 @@ window.SONG_LINES = {
   "l052": {
     "source": "பாரூர் புகழ் எய்தித் திகழ் பன்மாமணி யுந்திச்",
     "roman": "pārūr pukaḻ eytit tikaḻ paṉmāmaṇi yuntic",
-    "english": "{2:gains} {0:world-spreading} {1:fame}, and {5:pushes along} {4:many great gems} {3:that shine}.",
+    "english": "{2:winning }{1:a fame }{0:that fills the world, }{5:rolling along }{4:many a great gem }{3:that shines,}",
     "words": [
       {
         "roman": "pārūr",
-        "gloss": "spreading through the world"
+        "gloss": "spread through the world"
       },
       {
         "roman": "pukaḻ",
@@ -2993,7 +2993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eytit",
-        "gloss": "having attained"
+        "gloss": "having won"
       },
       {
         "roman": "tikaḻ",
@@ -3051,31 +3051,31 @@ window.SONG_LINES = {
   "l053": {
     "source": "சீரூர் பெண்ணைத் தென்பால் வெண்ணெய் நல்லூர் அருட்டுறையுள்",
     "roman": "cīrūr peṇṇait teṉpāl veṇṇey nallūr aruṭṭuṟaiyuḷ",
-    "english": "{5:in Aruṭṭuṟai}, {3,4:Veṇṇeynallūr}, {2:on the southern bank} of {0:the renowned} {1:Peṇṇai}—",
+    "english": "{0:the splendid }{1:Peṇṇai flows; }{2:on its south bank, }{5:in Aruṭṭuṟai }{3,4:at Veṇṇeynallūr,}",
     "words": [
       {
         "roman": "cīrūr",
-        "gloss": "filled with excellence or renown"
+        "gloss": "full of excellence"
       },
       {
         "roman": "peṇṇait",
-        "gloss": "the Peṇṇai river; linking -t before the following word"
+        "gloss": "the Peṇṇai river"
       },
       {
         "roman": "teṉpāl",
-        "gloss": "on the southern side"
+        "gloss": "on the south side"
       },
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       }
     ],
     "sourceWords": [
@@ -3121,15 +3121,15 @@ window.SONG_LINES = {
   "l054": {
     "source": "ஆரூரன் எம்பெருமாற்காள் அல்லேன் எனலாமே",
     "roman": "ārūraṉ emperumāṟkāḷ allēṉ eṉalāmē",
-    "english": "{3:Can} {0:I, Ārūraṉ}, {3:say}, “{2:I am not} {1:a servant} {1:of our Lord}”?",
+    "english": "{3:how can }{0:I, Ārūraṉ, }{3:say, }{2:“I am not }{1:our Lord’s servant”?}",
     "words": [
       {
         "roman": "ārūraṉ",
-        "gloss": "Sundarar, named for his association with Ārūr"
+        "gloss": "the man of Ārūr; Cuntarar, the poet"
       },
       {
         "roman": "emperumāṟkāḷ",
-        "gloss": "to our great Lord; servant"
+        "gloss": "servant to our Lord"
       },
       {
         "roman": "allēṉ",
@@ -3137,7 +3137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3171,31 +3171,31 @@ window.SONG_LINES = {
   "l055": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் அத்தா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ attā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O Father}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:Father, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "attā",
-        "gloss": "Father; Śiva"
+        "gloss": "father; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3203,7 +3203,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3261,31 +3261,31 @@ window.SONG_LINES = {
   "l056": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆயா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ āyā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O herdsman}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:Cowherd, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āyā",
-        "gloss": "herdsman; guardian of living beings in this address"
+        "gloss": "cowherd, keeper of all living souls; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3293,7 +3293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3351,31 +3351,31 @@ window.SONG_LINES = {
   "l057": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் அன்னே உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ aṉṉē uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O Mother}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:Mother, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "aṉṉē",
-        "gloss": "Mother; Śiva"
+        "gloss": "mother; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3383,7 +3383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3441,31 +3441,31 @@ window.SONG_LINES = {
   "l058": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் அடிகேள் உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ aṭikēḷ uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O Lord}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:my Lord, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "aṭikēḷ",
-        "gloss": "honorific address to the Lord"
+        "gloss": "my lord; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3473,7 +3473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3531,31 +3531,31 @@ window.SONG_LINES = {
   "l059": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆதீ உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ ātī uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O first one}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:O Beginning, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "ātī",
-        "gloss": "the first; primal origin, addressed directly"
+        "gloss": "first of all, the beginning; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3563,7 +3563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3621,31 +3621,31 @@ window.SONG_LINES = {
   "l060": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் அண்ணா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ aṇṇā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O revered elder}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:revered Elder, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "aṇṇā",
-        "gloss": "elder; lord addressed with reverence"
+        "gloss": "revered elder; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3653,7 +3653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3711,23 +3711,23 @@ window.SONG_LINES = {
   "l061": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆனாய்",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ āṉāy",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O you who dwell there}—",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:you who are there,}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āṉāy",
-        "gloss": "you who are; continuing the locative address"
+        "gloss": "you who are there; Śiva"
       }
     ],
     "sourceWords": [
@@ -3761,15 +3761,15 @@ window.SONG_LINES = {
   "l062": {
     "source": "உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{0:having become your servant}, {3:can} I {1:now} {3:say}, “{2:I am not}”?",
+    "english": "{0:bound to you as your servant, }{3:how can I say }{1:now, }{2:“I am not”?}",
     "words": [
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3777,7 +3777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3811,31 +3811,31 @@ window.SONG_LINES = {
   "l063": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆனாய் உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ āṉāy uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O you who dwell there}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:you who are there, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āṉāy",
-        "gloss": "you who are; continuing the locative address"
+        "gloss": "you who are there; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3843,7 +3843,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3901,31 +3901,31 @@ window.SONG_LINES = {
   "l064": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆற்றா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ āṟṟā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O guide}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:you who are the Way, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "āṟṟā",
-        "gloss": "guide; one who shows the way"
+        "gloss": "you who are the way; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -3933,7 +3933,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -3991,31 +3991,31 @@ window.SONG_LINES = {
   "l065": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் அழகா உனக்காளாய் இனி அல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ aḻakā uṉakkāḷāy iṉi allēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {3:O beautiful one}, {4:having become your servant}, {7:can} I {5:now} {7:say}, “{6:I am not}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{3:Beautiful One, }{4:bound to you as your servant, }{7:how can I say }{5:now, }{6:“I am not”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "aḻakā",
-        "gloss": "O beautiful one"
+        "gloss": "beautiful one; Śiva"
       },
       {
         "roman": "uṉakkāḷāy",
-        "gloss": "to you; your; having become a servant"
+        "gloss": "having become your servant, your bondsman"
       },
       {
         "roman": "iṉi",
-        "gloss": "now; henceforth"
+        "gloss": "now; from now on"
       },
       {
         "roman": "allēṉ",
@@ -4023,7 +4023,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -4081,35 +4081,35 @@ window.SONG_LINES = {
   "l066": {
     "source": "வெண்ணெய் நல்லூர் அருட்டுறையுள் ஆரூரன் எம்பெருமாற்கு ஆளல்லேன் எனலாமே",
     "roman": "veṇṇey nallūr aruṭṭuṟaiyuḷ ārūraṉ emperumāṟku āḷallēṉ eṉalāmē",
-    "english": "{2:in Aruṭṭuṟai}, {0,1:Veṇṇeynallūr}— {6:Can} {3:I, Ārūraṉ}, {6:say}, “{5:I am not} {5:a servant} {4:of our Lord}”?",
+    "english": "{2:In Aruṭṭuṟai }{0,1:at Veṇṇeynallūr, }{6:how can }{3:I, Ārūraṉ, }{6:say, }{5:“I am not the servant }{4:of our Lord”?}",
     "words": [
       {
         "roman": "veṇṇey",
-        "gloss": "first part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; first half of the name"
       },
       {
         "roman": "nallūr",
-        "gloss": "second part of the temple-town name Veṇṇeynallūr"
+        "gloss": "Veṇṇeynallūr, the temple town; second half of the name"
       },
       {
         "roman": "aruṭṭuṟaiyuḷ",
-        "gloss": "within Aruṭṭuṟai, the Śiva temple at Veṇṇeynallūr"
+        "gloss": "in Aruṭṭuṟai, “landing of grace”; Śiva’s temple at Veṇṇeynallūr"
       },
       {
         "roman": "ārūraṉ",
-        "gloss": "Sundarar, named for his association with Ārūr"
+        "gloss": "the man of Ārūr; Cuntarar, the poet"
       },
       {
         "roman": "emperumāṟku",
-        "gloss": "to our great Lord"
+        "gloss": "to our Lord"
       },
       {
         "roman": "āḷallēṉ",
-        "gloss": "servant; I am not"
+        "gloss": "I am not the servant"
       },
       {
         "roman": "eṉalāmē",
-        "gloss": "saying; to say; can it be fitting?; rhetorical question"
+        "gloss": "can I say? is it right to say?"
       }
     ],
     "sourceWords": [
@@ -4566,10 +4566,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 101.8,
-    "end": 106.0
+    "end": 106
   },
   {
-    "start": 106.0,
+    "start": 106,
     "end": 111.7
   },
   {
@@ -4582,22 +4582,22 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 125.63,
-    "end": 136.0
+    "end": 136
   },
   {
-    "start": 136.0,
-    "end": 141.0
+    "start": 136,
+    "end": 141
   },
   {
-    "start": 141.0,
-    "end": 145.0
+    "start": 141,
+    "end": 145
   },
   {
-    "start": 145.0,
-    "end": 150.0
+    "start": 145,
+    "end": 150
   },
   {
-    "start": 150.0,
+    "start": 150,
     "end": 166.6
   },
   {
@@ -4610,10 +4610,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 187.5,
-    "end": 220.0
+    "end": 220
   },
   {
-    "start": 220.0,
+    "start": 220,
     "end": 223.8
   },
   {

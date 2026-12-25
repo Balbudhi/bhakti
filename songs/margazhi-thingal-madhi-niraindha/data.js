@@ -79,11 +79,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mārkaḻit tiṅkaḷ mati niṟainta nannāḷāl",
-    "english": "{4:On this auspicious day} {2,3:when the moon is full,} {1:in the month} {0:of Mārgaḻi,}",
+    "english": "{0:In Mārgaḻi’s}{1: month,}{2: the moon}{3: at its full,}{4: on this blessed day,}",
     "words": [
       {
         "roman": "mārkaḻit",
-        "gloss": "of Mārgaḻi (the ninth solar month, Dec–Jan)",
+        "gloss": "of Mārgaḻi, the month from mid-December to mid-January",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -101,13 +101,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṟainta",
-        "gloss": "full; here, describing the moon",
+        "gloss": "full",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nannāḷāl",
-        "gloss": "on this auspicious day",
+        "gloss": "on this good day",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -145,7 +145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīrāṭap pōtuvīr pōtumiṉō nēriḻaiyīr",
-    "english": "{3:O maidens adorned with fine jewels,} {1:you who will go} {0:to bathe,} {2:step forth!}",
+    "english": "{3:girls in your fine jewels,}{1: all who would go}{0: to bathe,}{2: come along!}",
     "words": [
       {
         "roman": "nīrāṭap",
@@ -155,19 +155,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pōtuvīr",
-        "gloss": "you who intend to go / set out",
+        "gloss": "you who will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pōtumiṉō",
-        "gloss": "step forth / come along",
+        "gloss": "come out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nēriḻaiyīr",
-        "gloss": "O women adorned with fine jewelry",
+        "gloss": "girls wearing fine jewels",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -205,11 +205,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sīrmalkum āyppāṭi ā... ā...",
-    "english": "{1:In the cowherd settlement} {0:overflowing with prosperity,} {2,3:ah... ah...}",
+    "english": "{1:In the cowherds’ village}{0: brimming with plenty,}{2: ā…}{3: ā…}",
     "words": [
       {
         "roman": "sīrmalkum",
-        "gloss": "overflowing with prosperity and beauty",
+        "gloss": "overflowing with plenty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -221,13 +221,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā...",
-        "gloss": "expressive vocal elongation",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "expressive vocal elongation",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -265,11 +265,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sīrmalkum āyppāṭic celvac ciṟumīrkāḷ",
-    "english": "{2:O cherished} {3:young maidens} {1:of the cowherd settlement} {0:overflowing with prosperity,}",
+    "english": "{2:Dear}{3: young girls}{1: of the cowherds’ village}{0: brimming with plenty,}",
     "words": [
       {
         "roman": "sīrmalkum",
-        "gloss": "overflowing with prosperity and beauty",
+        "gloss": "overflowing with plenty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -281,13 +281,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "celvac",
-        "gloss": "cherished and wealthy",
+        "gloss": "dear, precious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ciṟumīrkāḷ",
-        "gloss": "O young maidens / little girls",
+        "gloss": "young girls",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -325,17 +325,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kūrvēl koṭuntoḻilaṉ nantakōpaṉ kumaraṉ",
-    "english": "{3:The young son} {2:of Nandagopa,} {0:the sharp-spear bearer} {1:of fierce deeds,}",
+    "english": "{3:the son}{2: of Nandagopa,}{0: whose spear is sharp}{1: and whose deeds are fierce,}",
     "words": [
       {
         "roman": "kūrvēl",
-        "gloss": "having a sharp spear / lance",
+        "gloss": "with a sharp spear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭuntoḻilaṉ",
-        "gloss": "one of fierce deeds; here the vigilant protector Nandagopa",
+        "gloss": "he of fierce deeds, always on guard",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -347,7 +347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumaraṉ",
-        "gloss": "young son; Kṛṣṇa",
+        "gloss": "son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -391,7 +391,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ērārnta kaṇṇi yaśōtai iḷam siṅkam",
-    "english": "{3:the young} {4:lion} {2:of Yaśodā,} {1:whose eyes} {0:are full of beauty,}",
+    "english": "{3:the young}{4: lion}{2: of Yaśodā,}{1: whose eyes}{0: are full of beauty,}",
     "words": [
       {
         "roman": "ērārnta",
@@ -401,25 +401,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇi",
-        "gloss": "she who has eyes; here, the beautiful-eyed mother",
+        "gloss": "she who has such eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yaśōtai",
-        "gloss": "of Yaśodā (Kṛṣṇa's foster mother)",
+        "gloss": "giver of glory; Kṛṣṇa’s foster mother; Yaśodā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iḷam",
-        "gloss": "young / youthful",
+        "gloss": "young",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siṅkam",
-        "gloss": "lion cub / lion-like youth",
+        "gloss": "lion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṇi",
-        "gloss": "she who has eyes; here, the beautiful-eyed mother",
+        "gloss": "she who has such eyes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kārmēṉic ceṅkaṇ katirmatiyam pōl mukattāṉ",
-    "english": "{0:he whose body is dark as a raincloud,} {1:whose eyes are red,} {4:and whose face is} {3:like} {2:the sun and the moon,}",
+    "english": "{0:his body dark as a raincloud,}{1: his eyes red,}{4: his face}{3: like}{2: the sun and the moon,}",
     "words": [
       {
         "roman": "kārmēṉic",
@@ -521,13 +521,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pōl",
-        "gloss": "resembling / like",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukattāṉ",
-        "gloss": "one who has a face",
+        "gloss": "he whose face is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nārāyaṇaṉē namakkē ā... ā...",
-    "english": "{0:Nārāyaṇa alone,} {1:to us alone,} {2,3:ah... ah...}",
+    "english": "{0:Nārāyaṇa himself,}{1: to us, to us alone,}{2: ā…}{3: ā…}",
     "words": [
       {
         "roman": "nārāyaṇaṉē",
@@ -575,19 +575,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "namakkē",
-        "gloss": "unto us alone",
+        "gloss": "to us alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "expressive vocal elongation",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "expressive vocal elongation",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -625,7 +625,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nārāyaṇaṉē namakkē paṟai taruvāṉ",
-    "english": "{0:Nārāyaṇa alone} {3:will give} {2:the drum} {1:to us alone,}",
+    "english": "{0:Nārāyaṇa himself}{3: will give}{2: the drum}{1: to us, to us alone.}",
     "words": [
       {
         "roman": "nārāyaṇaṉē",
@@ -635,7 +635,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namakkē",
-        "gloss": "unto us alone",
+        "gloss": "to us alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -685,29 +685,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pārōr pukaḻap paṭintēlōr empāvāy",
-    "english": "{2:Let us bathe,} {0:so that the people of the world} {1:may praise us—}{2:heed this,} {3:O our maiden.}",
+    "english": "{0:So that the whole world}{1: may praise us,}{2: let us go down into the water. Hear this,}{3: O maiden of ours!}",
     "words": [
       {
         "roman": "pārōr",
-        "gloss": "the people of this earth / the whole world",
+        "gloss": "the people of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukaḻap",
-        "gloss": "so that they praise / extol",
+        "gloss": "so that they praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṭintēlōr",
-        "gloss": "let us bathe; ēlōr is the refrain exhortation, rendered “heed this”",
+        "gloss": "let us plunge in; and “hear this”, the call of the refrain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "empāvāy",
-        "gloss": "O our maiden",
+        "gloss": "O maiden of ours",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -737,7 +737,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mārkaḻit",
-        "gloss": "of Mārgaḻi (the ninth solar month, Dec–Jan)",
+        "gloss": "of Mārgaḻi, the month from mid-December to mid-January",
         "concept_key": "",
         "preserve_in_english": false
       },

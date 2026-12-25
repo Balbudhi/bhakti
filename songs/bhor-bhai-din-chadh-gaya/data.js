@@ -204,7 +204,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho rahī jai jaikār mandar vic āratī jai mā̃",
-    "english": "{3:Cries }{3:of }{2:victory }{0:ring }{1:out }{6:as light is offered }{5:in }{4:the temple}{7:—hail, }{8:Mother!}",
+    "english": "{2,3:Cries of victory }{0,1:ring out }{6:as the lamps are waved }{5:in }{4:the temple: }{7:hail, }{8:Mother!}",
     "words": [
       {
         "roman": "ho",
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; triumph",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,13 +244,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,11 +306,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he darabārā̃ vālī āratī jai mā̃",
-    "english": "{0:O }{2:Lady of }{1:the }{1:royal courts}{3:, an offering of light}{4:—hail, }{5:Mother!}",
+    "english": "{0:O }{2:Lady of }{1:the great court, }{3:we wave the lamps for you: }{4:hail, }{5:Mother!}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O; vocative particle",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -322,19 +322,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vālī",
-        "gloss": "she of; Sovereign of",
+        "gloss": "she of; Lady of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāhe dī maiyā terī āratī banāvā̃",
-    "english": "{2:Mother, }{0:what }{5:shall I make }{3:your }{4:offering tray }{1:of?}",
+    "english": "{2:Mother, }{0:what }{5:shall I make }{3:your }{4:lamp }{1:of?}",
     "words": [
       {
         "roman": "kāhe",
@@ -412,19 +412,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "Your; of You",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "ritual lamp-tray; waving lamp",
+        "gloss": "the lamp for the āratī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāvā̃",
-        "gloss": "should I fashion; may I make",
+        "gloss": "shall I make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -498,7 +498,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāhe dī pāvā̃ vic bātī mandar vic āratī jai mā̃",
-    "english": "{0:What }{2:should }{4:the wick }{2:I place }{3:inside }{1:be made of? }{7:An offering of light }{6:in }{5:the temple}{8:—hail, }{9:Mother!}",
+    "english": "{0,1:What }{2:shall I set }{3:in it }{4:for a wick? }{7:The lamps are waved }{6:in }{5:the temple: }{8:hail, }{9:Mother!}",
     "words": [
       {
         "roman": "kāhe",
@@ -514,7 +514,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvā̃",
-        "gloss": "should I place; should I put",
+        "gloss": "shall I set; put",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,13 +544,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūhe coliyā̃ vālī āratī jai mā̃",
-    "english": "{2:You who wear }{0:crimson }{1:robes, }{3:an offering of light}{4:—hail, }{5:Mother!}",
+    "english": "{2:Lady }{0:in crimson }{1:robes, }{3:we wave the lamps for you: }{4:hail, }{5:Mother!}",
     "words": [
       {
         "roman": "sūhe",
@@ -616,25 +616,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "coliyā̃",
-        "gloss": "robes; devotional garments",
+        "gloss": "bodices; robes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālī",
-        "gloss": "she who wears; Mistress of",
+        "gloss": "she of; Lady of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -690,7 +690,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarva sone dī terī āratī banāvā̃",
-    "english": "{5:I shall fashion }{3:your }{4:offering tray }{0:all }{2:of }{1:gold.}",
+    "english": "{5:I shall make }{3:your }{4:lamp }{0:all }{2:of }{1:gold;}",
     "words": [
       {
         "roman": "sarva",
@@ -712,19 +712,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "Your; of You",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "ritual lamp-tray; waving lamp",
+        "gloss": "the lamp for the āratī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāvā̃",
-        "gloss": "I shall fashion; may I make",
+        "gloss": "shall I make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -792,7 +792,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agar kapūr pāvā̃ bātī mandar vic āratī jai mā̃",
-    "english": "{2:I shall place }{3:a wick }{0:of agarwood }{1:and camphor. }{6:An offering of light }{5:in }{4:the temple}{7:—hail, }{8:Mother!}",
+    "english": "{2:I shall set in it }{3:a wick }{0:of agarwood }{1:and camphor. }{6:The lamps are waved }{5:in }{4:the temple: }{7:hail, }{8:Mother!}",
     "words": [
       {
         "roman": "agar",
@@ -808,7 +808,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvā̃",
-        "gloss": "I shall place; I put",
+        "gloss": "shall I set; put",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -832,13 +832,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -900,11 +900,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he mā̃ piṇḍī rānī āratī jai mā̃",
-    "english": "{0:O }{1:Mother, }{3:Queen }{2:in your sacred stone form, }{4:an offering of light}{5:—hail, }{6:Mother!}",
+    "english": "{0:O }{1:Mother, }{3:Queen }{2:in the sacred stone, }{4:we wave the lamps for you: }{5:hail, }{6:Mother!}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O; vocative particle",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -916,7 +916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piṇḍī",
-        "gloss": "sacred stone form; aniconic emblem",
+        "gloss": "sacred stone in which the Goddess dwells",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -928,13 +928,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -990,11 +990,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he pahāṛā̃ vālī āratī jai mā̃",
-    "english": "{0:O }{2:Lady of }{1:the }{1:mountains}{3:, an offering of light}{4:—hail, }{5:Mother!}",
+    "english": "{0:O }{2:Lady of }{1:the mountains, }{3:we wave the lamps for you: }{4:hail, }{5:Mother!}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O; vocative particle",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1006,19 +1006,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vālī",
-        "gloss": "she of; Sovereign of",
+        "gloss": "she of; Lady of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1080,11 +1080,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he mā̃ ambe rānī āratī jai mā̃",
-    "english": "{0:O }{1:Mother }{2:Ambā, }{3:Queen, }{4:an offering of light}—{5:hail, }{6:Mother!}",
+    "english": "{0:O }{1:Mother }{2:Ambā, }{3:Queen, }{4:we wave the lamps for you: }{5:hail, }{6:Mother!}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O; vocative particle",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1108,13 +1108,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho rahī jai jaikār mandar vic āratī jai",
-    "english": "{2,3:Cries of victory }{0,1:ring out }as {6:light is offered }{5:in }{4:the temple}—{7:hail!}",
+    "english": "{2,3:Cries of victory }{0,1:ring out }{6:as the lamps are waved }{5:in }{4:the temple: }{7:hail!}",
     "words": [
       {
         "roman": "ho",
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; triumph",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1222,13 +1222,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "ritual waving of lamps; hymn of worship",
+        "gloss": "āratī; worship with waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory to; hail",
+        "gloss": "victory; hail",
         "concept_key": "",
         "preserve_in_english": false
       }

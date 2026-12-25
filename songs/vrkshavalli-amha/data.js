@@ -50,11 +50,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ā...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "non-lexical vocalic sound / aalap",
+        "gloss": "a long sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -91,7 +91,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vṛkṣavallī āmhāṁ sōyarīṁ vanacarēṁ",
-    "english": "{0:Trees and creepers }{2:are kin }{1:to us, }{3:and forest-dwelling creatures,}",
+    "english": "{0:Trees and creepers}{2: are family}{1: to us,}{3: and the creatures of the forest;}",
     "words": [
       {
         "roman": "Vṛkṣavallī",
@@ -101,13 +101,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmhāṁ",
-        "gloss": "to us / our",
+        "gloss": "to us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sōyarīṁ",
-        "gloss": "kin / relatives",
+        "gloss": "kin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -150,7 +150,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pakṣī hī susvarēṁ āḷavitī",
-    "english": "{0:birds }{1:too }{3:sing melodiously }{2:in sweet tones.}",
+    "english": "{0:the birds}{1: too}{3: sing out}{2: in sweet notes.}",
     "words": [
       {
         "roman": "Pakṣī",
@@ -160,19 +160,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "also / too",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "susvarēṁ",
-        "gloss": "in sweet tones / with melodious voices",
+        "gloss": "in sweet tones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āḷavitī",
-        "gloss": "sing melodiously / call out",
+        "gloss": "sing out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -215,35 +215,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yēṇēṁ sukhēṁ rucē ēkāntācā vāsa",
-    "english": "{0:With this }{1:joy, }{4:life }{3:in solitude }{2:is sweet,}",
+    "english": "{0:With such}{1: joy}{4: living}{3: in solitude}{2: tastes sweet;}",
     "words": [
       {
         "roman": "Yēṇēṁ",
-        "gloss": "by this / through this",
+        "gloss": "by this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhēṁ",
-        "gloss": "happiness / bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rucē",
-        "gloss": "is pleasing / appeals / tastes sweet",
+        "gloss": "tastes sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēkāntācā",
-        "gloss": "of solitude / of seclusion",
+        "gloss": "of solitude",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāsa",
-        "gloss": "abiding / dwelling / residence",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -286,35 +286,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāhīṁ guṇa dōṣa aṅgā yēta",
-    "english": "{1:Virtues }{2:and faults }{0:do not }{4:attach }{3:to us.}",
+    "english": "{0:neither}{1: merit}{2: nor fault}{4: clings}{3: to us.}",
     "words": [
       {
         "roman": "Nāhīṁ",
-        "gloss": "not / do not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇa",
-        "gloss": "virtues; good qualities",
+        "gloss": "merit, good quality",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "dōṣa",
-        "gloss": "fault / defect / blemish",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṅgā",
-        "gloss": "to the body / onto oneself",
+        "gloss": "to oneself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yēta",
-        "gloss": "come / attach",
+        "gloss": "comes, clings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -351,17 +351,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ākāśa maṇḍapa pṛthivī āsana",
-    "english": "{0:The sky }{1:is the canopy, }{2:the earth }{3:the seat,}",
+    "english": "{0:The sky}{1: is the canopy,}{2: the earth}{3: the seat;}",
     "words": [
       {
         "roman": "Ākāśa",
-        "gloss": "the sky / open space",
+        "gloss": "the sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṇḍapa",
-        "gloss": "canopy / open pavilion",
+        "gloss": "canopy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -373,7 +373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsana",
-        "gloss": "seat / meditation mat",
+        "gloss": "seat",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,17 +416,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ramē tēthēṁ mana krīḍā karī",
-    "english": "{1:there }{2:the mind }{0:delights }{3,4:and plays,}",
+    "english": "{1:there}{2: the mind}{0: delights}{4: and has}{3: its play.}",
     "words": [
       {
         "roman": "Ramē",
-        "gloss": "delights / takes joy / rests peacefully",
+        "gloss": "delights",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tēthēṁ",
-        "gloss": "there / in that place",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,13 +438,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "krīḍā",
-        "gloss": "play / sporting",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "does / engages in",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -481,7 +481,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kanthākamaṇḍalu dēha upacārā",
-    "english": "{0:a patched cloak }{1:and water-pot }{3:for the care }{2:of the body,}",
+    "english": "{0:A patched cloak}{1: and a water-pot}{3: look after}{2: the body,}",
     "words": [
       {
         "roman": "Kanthā",
@@ -497,13 +497,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēha",
-        "gloss": "body / of the body",
+        "gloss": "the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upacārā",
-        "gloss": "for the care / attendance / sustenance",
+        "gloss": "for the care",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -534,23 +534,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāṇavitō vārā avasarū",
-    "english": "{1:the wind }{0:makes known }{2:the hour.}",
+    "english": "{1:and the wind}{0: tells}{2: the hour.}",
     "words": [
       {
         "roman": "Jāṇavitō",
-        "gloss": "makes known / signals / informs",
+        "gloss": "makes known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vārā",
-        "gloss": "the wind / breeze",
+        "gloss": "the wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avasarū",
-        "gloss": "the hour / passing time / opportune moment",
+        "gloss": "the hour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -587,29 +587,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Harikathā bhōjana paravaḍī vistāra",
-    "english": "{0:Discourse on Hari }{1:is a feast, }{3:a lavish spread }{2:of assorted delicacies,}",
+    "english": "{0:Tales of Hari}{1: are the meal,}{3: a spread}{2: of every kind;}",
     "words": [
       {
         "roman": "Harikathā",
-        "gloss": "discourse on Hari, remover of evil and suffering",
+        "gloss": "the telling of Hari’s story",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhōjana",
-        "gloss": "meal / feast / food",
+        "gloss": "meal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paravaḍī",
-        "gloss": "variety of delicious courses / sumptuous arrangement",
+        "gloss": "variety, many kinds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vistāra",
-        "gloss": "lavish expanse / wide spread",
+        "gloss": "a wide spread",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -628,11 +628,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Harikathā",
-    "english": "{0:Discourse on Hari,}",
+    "english": "{0:Tales of Hari…}",
     "words": [
       {
         "roman": "Harikathā",
-        "gloss": "discourse on Hari, remover of evil and suffering",
+        "gloss": "the telling of Hari’s story",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -669,29 +669,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karōnī prakāra sēvūṁ rucī",
-    "english": "{0:having prepared }{1:diverse dishes, }{2:we savor them }{3:with relish.}",
+    "english": "{0:we make}{1: dish after dish}{2: and eat them}{3: with relish.}",
     "words": [
       {
         "roman": "Karōnī",
-        "gloss": "having made / preparing",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāra",
-        "gloss": "varieties / diverse dishes",
+        "gloss": "many kinds of dish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sēvūṁ",
-        "gloss": "we partake of / we savor",
+        "gloss": "we eat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rucī",
-        "gloss": "with relish / savor / delightful taste",
+        "gloss": "with relish",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -734,11 +734,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā mhaṇē hōya manāsī saṁvāda",
-    "english": "{0:Tukā }{1:says: }{2:I enter }{4:into dialogue }{3:with my mind—}",
+    "english": "{0:Tukā}{1: says:}{4: a conversation}{2: goes on}{3: with my mind,}",
     "words": [
       {
         "roman": "Tukā",
-        "gloss": "Sant Tukaram",
+        "gloss": "Marathi poet-saint; signature-name of Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -750,7 +750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hōya",
-        "gloss": "occurs / happens / takes place",
+        "gloss": "takes place",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -762,7 +762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁvāda",
-        "gloss": "dialogue / converse / communion",
+        "gloss": "conversation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -793,7 +793,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āpulācī vāda āpaṇāsī",
-    "english": "{0:my own }{1:debate }{2:with myself.}",
+    "english": "{0:my own}{1: debate}{2: with myself.}",
     "words": [
       {
         "roman": "Āpulācī",
@@ -803,7 +803,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāda",
-        "gloss": "discussion / debate / discourse",
+        "gloss": "debate",
         "concept_key": "",
         "preserve_in_english": false
       },

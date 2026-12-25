@@ -61,23 +61,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukhakaraṇa prabhu nārāyaṇa he",
-    "english": "{3:O }{1:Lord }{2:Nārāyaṇa, }{0:bestower of joy,}",
+    "english": "{3:O }{1:Lord }{2:Nārāyaṇa, }{0:maker of joy,}",
     "words": [
       {
         "roman": "sukhakaraṇa",
-        "gloss": "bestower of joy; cause of happiness",
+        "gloss": "maker of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; sovereign master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "refuge of living beings; resting upon the primordial waters; Viṣṇu",
+        "gloss": "refuge of all beings; the one who rests on the waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -120,23 +120,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dukhaharaṇa prabhu nārāyaṇa he",
-    "english": "{3:O }{1:Lord }{2:Nārāyaṇa, }{0:remover of sorrow,}",
+    "english": "{3:O }{1:Lord }{2:Nārāyaṇa, }{0:taker of sorrow,}",
     "words": [
       {
         "roman": "dukhaharaṇa",
-        "gloss": "remover of sorrow; dispeller of suffering",
+        "gloss": "taker away of sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "refuge of living beings; resting upon the primordial waters; Viṣṇu",
+        "gloss": "refuge of all beings; the one who rests on the waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -173,23 +173,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trilokapati dātā sukhadhāma",
-    "english": "{0:Sovereign of the three realms, }{1:giver, }{2:abode of happiness,}",
+    "english": "{0:Master of the three worlds, }{1:giver, }{2:home of happiness,}",
     "words": [
       {
         "roman": "trilokapati",
-        "gloss": "sovereign of the three realms",
+        "gloss": "master of the three worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver; benefactor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadhāma",
-        "gloss": "abode of happiness; sanctuary of peace",
+        "gloss": "home of happiness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -220,11 +220,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svīkāro mere paranāma",
-    "english": "{0:Accept }{1:my }{2:salutations.}",
+    "english": "{0:accept }{1:my }{2:bow.}",
     "words": [
       {
         "roman": "svīkāro",
-        "gloss": "accept; receive favorably",
+        "gloss": "accept",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -236,7 +236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paranāma",
-        "gloss": "salutations; reverent prostrations",
+        "gloss": "bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svīkāro mere paranāma prabhu svīkāro mere paranāma",
-    "english": "{0:Accept }{1:my }{2:salutations, }{3:O Lord, }{4:accept }{5:my }{6:salutations.}",
+    "english": "{0:Accept }{1:my }{2:bow, }{3:Lord, }{4:accept }{5:my }{6:bow.}",
     "words": [
       {
         "roman": "svīkāro",
@@ -307,13 +307,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paranāma",
-        "gloss": "salutations; reverent prostrations",
+        "gloss": "bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -331,7 +331,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paranāma",
-        "gloss": "salutations; reverent prostrations",
+        "gloss": "bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,17 +416,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mana vāṇī meṁ vo śakti kahāṁ jo mahimā tumharī gāna kare he",
-    "english": "{11:O Lord, }{5:where }{2:in }{0:mind }{1:and speech }{3:is the }{4:power }{6:that }{9,10:could sing }{8:your }{7:glory?}",
+    "english": "{11:O Lord, }{5:where }{2:in }{0:mind }{1:or speech }{3:is there }{4:the strength }{6:that }{9,10:could sing }{8:your }{7:greatness?}",
     "words": [
       {
         "roman": "mana",
-        "gloss": "sensory and deliberative mind",
+        "gloss": "mind",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "vāṇī",
-        "gloss": "speech; voice",
+        "gloss": "speech",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -444,25 +444,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakti",
-        "gloss": "power; capacity",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahāṁ",
-        "gloss": "where (implying 'nowhere')",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "which; that",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahimā",
-        "gloss": "glory; greatness",
+        "gloss": "glory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -474,13 +474,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāna",
-        "gloss": "singing; celebration in song",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "may do; can perform",
+        "gloss": "may do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -553,29 +553,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agama agocara avikārī nirlepa ho hara śakti se pare",
-    "english": "{0:Unfathomable, }{1:imperceptible, }{2:changeless, }{3:untainted, }{4:you are }{7,8:beyond }{5:every }{6:power.}",
+    "english": "{0:Beyond reach, }{1:beyond sight, }{2:unchanging, }{3:unstained, }{4:you are }{8:past }{7:all }{5,6:power.}",
     "words": [
       {
         "roman": "agama",
-        "gloss": "unfathomable; unapproachable",
+        "gloss": "beyond reach",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agocara",
-        "gloss": "beyond sense perception; imperceptible",
+        "gloss": "beyond the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avikārī",
-        "gloss": "changeless; without modification",
+        "gloss": "changeless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirlepa",
-        "gloss": "untainted; untouched by matter",
+        "gloss": "unstained",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -587,25 +587,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "every; all",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakti",
-        "gloss": "power; force; finite capacity",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; than",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pare",
-        "gloss": "beyond; transcendent",
+        "gloss": "beyond",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -690,23 +690,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hama aura to kucha bhī jāneṁ nā kevala gāte haiṁ pāvana nāma",
-    "english": "{0:We }{5:know }{3,6:nothing }{1:else }{2,4:at all; }{7:we only }{8,9:sing }{10:the sacred }{11:name.}",
+    "english": "{0:We }{5:know }{3,6:nothing }{1:else }{2,4:at all; }{7:we only }{8,9:sing }{11:the name }{10:that makes us pure.}",
     "words": [
       {
         "roman": "hama",
-        "gloss": "we; I",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aura",
-        "gloss": "other; else",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; as for",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -718,7 +718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "even; at all",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -736,7 +736,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kevala",
-        "gloss": "only; solely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvana",
-        "gloss": "purifying; sacred",
+        "gloss": "purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -833,17 +833,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādi madhya aura aṁta tumhīṁ aura tumhīṁ ātma adhāre ho",
-    "english": "{0:Beginning, }{1:middle, }{2:and }{3:end }{4:are you alone, }{5:and }{6:you alone }{9:are }{8:the support }{7:of the soul.}",
+    "english": "{0:Beginning, }{1:middle }{2:and }{3:end }{4:are you alone, }{5:and }{6:you alone }{9:are }{8:the ground }{7:of the soul.}",
     "words": [
       {
         "roman": "ādi",
-        "gloss": "beginning; origin",
+        "gloss": "beginning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhya",
-        "gloss": "middle; continuance",
+        "gloss": "middle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -855,13 +855,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṁta",
-        "gloss": "end; dissolution",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhīṁ",
-        "gloss": "you alone; you indeed",
+        "gloss": "you alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -879,13 +879,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātma",
-        "gloss": "soul; self",
+        "gloss": "soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhāre",
-        "gloss": "support; foundation",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -964,7 +964,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktoṁ ke tuma prāṇa prabhu isa jīvana ke rakhavāre ho",
-    "english": "{2:You }{3,9:are the life-breath }{1:of }{0:devotees, }{4:O Lord, }{8:the protector }{7:of }{5:this }{6:life.}",
+    "english": "{2:You }{9:are }{3:the breath of life }{1:to }{0:your devotees, }{4:Lord, }{8:the guardian }{7:of }{5:this }{6:life.}",
     "words": [
       {
         "roman": "bhaktoṁ",
@@ -986,13 +986,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇa",
-        "gloss": "vital life-breath; soul's life",
+        "gloss": "breath of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1004,7 +1004,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvana",
-        "gloss": "life; existence",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1016,7 +1016,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhavāre",
-        "gloss": "protector; guardian",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1107,7 +1107,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma meṁ jiyeṁ janameṁ tuma meṁ aura aṁta kareṁ tuma meṁ viśrāma",
-    "english": "{2:May we live }{1:in }{0:you, }{3:be born }{5:in }{4:you, }{6:and }{7:in the end }{8:take }{11:rest }{10:in }{9:you.}",
+    "english": "{1:In }{0:you }{2:let us live, }{5:in }{4:you }{3:be born, }{6:and }{7:at the end }{10:in }{9:you }{8:take }{11:our rest.}",
     "words": [
       {
         "roman": "tuma",
@@ -1123,13 +1123,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jiyeṁ",
-        "gloss": "may live; live",
+        "gloss": "may live",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janameṁ",
-        "gloss": "may be born; take birth",
+        "gloss": "may be born",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1153,13 +1153,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṁta",
-        "gloss": "in the end; at last",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareṁ",
-        "gloss": "may do; make",
+        "gloss": "may do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1177,7 +1177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśrāma",
-        "gloss": "repose; final rest",
+        "gloss": "rest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1250,7 +1250,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇa kamala kā dhyāna dharūṁ aura prāṇa kareṁ sumirana terā",
-    "english": "{4:May I }{3:meditate }{2:upon }{1:your lotus }{0:feet, }{5:and }{6,7:may my life-breath }{8:remember }{9:you.}",
+    "english": "{4:Let me keep }{3:my mind }{2:on }{0,1:your lotus feet, }{5:and }{6:let my breath }{7,8:remember }{9:you.}",
     "words": [
       {
         "roman": "caraṇa",
@@ -1272,13 +1272,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation; inward focus",
+        "gloss": "attention, meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharūṁ",
-        "gloss": "I may fix; I hold",
+        "gloss": "may I hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1290,25 +1290,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇa",
-        "gloss": "vital life-breath",
+        "gloss": "breath of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareṁ",
-        "gloss": "may perform; does",
+        "gloss": "may perform",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumirana",
-        "gloss": "reverent remembrance; meditative recollection",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "your",
+        "gloss": "of you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1363,35 +1363,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnāśraya dīnānātha prabhu bhava-bandhana kāṭo hari merā",
-    "english": "{0:Refuge of the humble, }{1:Lord of the humble, }{2:O Lord, }{4:sever }{6:my }{3:bonds of worldly existence, }{5:O Hari.}",
+    "english": "{0:Shelter of the poor, }{1:Lord of the poor, }{2:Master, }{4:cut }{6:my }{3:bonds of birth and death, }{5:Hari.}",
     "words": [
       {
         "roman": "dīnāśraya",
-        "gloss": "refuge of the humble and helpless",
+        "gloss": "shelter of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnānātha",
-        "gloss": "Lord and protector of the humble",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava-bandhana",
-        "gloss": "bonds of worldly existence; fetters of transmigration",
+        "gloss": "bonds of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭo",
-        "gloss": "sever; cut away",
+        "gloss": "sever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1476,11 +1476,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇāgata ke śyāma hari he nātha mujhe tuma lenā thāma",
-    "english": "{2:Śyāma }{3:Hari}, {0,1:Lord of those who seek refuge}, {4:O }{5:Master}, {7,8:take }{9:hold of }{6:me}.",
+    "english": "{2:Śyāma, }{3:Hari }{1:of }{0:all who come for shelter, }{4:O }{5:Lord, }{7,8:catch }{6:me }{9:and hold me.}",
     "words": [
       {
         "roman": "śaraṇāgata",
-        "gloss": "one who has approached for refuge; surrendered",
+        "gloss": "those who have come for shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1492,7 +1492,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāma",
-        "gloss": "the dark-complexioned Lord",
+        "gloss": "the dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1510,7 +1510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "Master; Guardian",
+        "gloss": "Lord, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1534,7 +1534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thāma",
-        "gloss": "hold; grasp; support",
+        "gloss": "hold fast",
         "concept_key": "",
         "preserve_in_english": false
       }

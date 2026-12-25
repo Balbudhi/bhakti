@@ -61,7 +61,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tirucciṟṟampalam",
-        "gloss": "sacred little hall of consciousness at Chidambaram",
+        "gloss": "the sacred little hall; Śiva’s shrine at Chidambaram",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -123,41 +123,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēyuṟu tōḷi paṅkaṉ viṭamuṇṭa kaṇṭaṉ mikanalla vīṇai taṭavi",
-    "english": "{2:He who has as His half}{1: the woman whose shoulders}{0: resemble bamboo,}{3,4: the One whose throat swallowed poison,}{7: strumming}{5: the exceedingly sweet}{6: lute,}",
+    "english": "{2:He whose half is}{1: the woman with shoulders}{0: smooth as bamboo,}{4: whose throat}{3: took in the poison,}{7: whose fingers play}{5: the sweetest}{6: of lutes,}",
     "words": [
       {
         "roman": "vēyuṟu",
-        "gloss": "resembling bamboo",
+        "gloss": "like bamboo",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tōḷi",
-        "gloss": "one with shapely shoulders",
+        "gloss": "she of lovely shoulders",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṅkaṉ",
-        "gloss": "He who shares His half with",
+        "gloss": "he whose half is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṭamuṇṭa",
-        "gloss": "poison-consumed",
+        "gloss": "poison he swallowed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṭaṉ",
-        "gloss": "throat-possessor",
+        "gloss": "he whose throat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikanalla",
-        "gloss": "exceedingly sweet",
+        "gloss": "very sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -169,7 +169,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taṭavi",
-        "gloss": "strumming / caressing",
+        "gloss": "playing with his fingers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -231,11 +231,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mācaṟu tiṅkaḷ kaṅkai muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{4:having adorned}{3: His crown with}{0: the spotless}{1: moon}{2: and Gaṅgā,}{6: entered}{4: into my}{5: heart;}{7: therefore,}",
+    "english": "{4:with}{0: the spotless}{1: moon}{2: and the Gaṅgā}{4: set}{3: upon His crown,}{6: has entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "mācaṟu",
-        "gloss": "spotless / fault-free",
+        "gloss": "spotless, without flaw",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -253,19 +253,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon [His] matted crown",
+        "gloss": "upon the crown; His matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned + my",
+        "gloss": "having set there as ornament; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "inner heart / mind",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -277,7 +277,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ñāyiṟu tiṅkaḷ cevvāy putaṉ viyāḻaṉ veḷḷi caṉi pāmpiraṇṭum uṭaṉē",
-    "english": "{0:Sun,}{1: Moon,}{2: Mars,}{3: Mercury,}{4: Jupiter,}{5: Venus,}{6: Saturn,}{7: and both serpents}{8: together}",
+    "english": "{0:Sun,}{1: Moon,}{2: Mars,}{3: Mercury,}{4: Jupiter,}{5: Venus,}{6: Saturn}{7: and the two serpents,}{8: all together}",
     "words": [
       {
         "roman": "ñāyiṟu",
@@ -391,13 +391,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāmpiraṇṭum",
-        "gloss": "the two serpents [Rāhu and Ketu]",
+        "gloss": "the two serpents; Rāhu and Ketu, who swallow Sun and Moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭaṉē",
-        "gloss": "together / all alike",
+        "gloss": "all together",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -465,59 +465,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ācaṟu nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:are free of harm,}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}",
+    "english": "{0:are free of harm,}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "ācaṟu",
-        "gloss": "faultless / harmless",
+        "gloss": "free of harm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they [the planets]",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly / abundantly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -567,7 +567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eṉpoṭu kompoṭāmai ivai mārpilaṅka erutēṟi ēḻaiyuṭaṉē",
-    "english": "{0:With bones,}{1: tusk, and tortoise shell,}{2: these}{3: shining upon His chest,}{4: riding the bull}{5: together with the delicate maiden,}",
+    "english": "{0:Bone,}{1: tusk and tortoise shell,}{2: all these}{3: shining on His chest,}{4: riding the bull}{5: with His delicate maiden,}",
     "words": [
       {
         "roman": "eṉpoṭu",
@@ -583,13 +583,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ivai",
-        "gloss": "these",
+        "gloss": "all these",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mārpilaṅka",
-        "gloss": "shining on [His] chest",
+        "gloss": "shining on His chest",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -601,7 +601,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ēḻaiyuṭaṉē",
-        "gloss": "together with the delicate maiden [Pārvatī]",
+        "gloss": "together with the delicate maiden; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -657,11 +657,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "poṉpoti mattamālai puṉalcūṭi vanteṉ uḷamē pukunta ataṉāl",
-    "english": "{2:wearing}{1: a garland of datura flowers}{0: with golden centers}{2: and the waters of Gaṅgā,}{3: He came}{5: and entered}{3: my}{4: heart;}{6: therefore,}",
+    "english": "{2:crowned with}{1: a garland of datura}{0: golden at the heart}{2: and the waters of the Gaṅgā,}{3: He came}{5: and entered}{3: my}{4: heart;}{6: and so}",
     "words": [
       {
         "roman": "poṉpoti",
-        "gloss": "containing gold; said of the flowers’ golden interiors",
+        "gloss": "holding gold within, as the flowers do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -673,19 +673,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "puṉalcūṭi",
-        "gloss": "wearing the waters [of Gaṅgā]",
+        "gloss": "wearing the waters; the river Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vanteṉ",
-        "gloss": "having come + my",
+        "gloss": "having come; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "inner heart / mind",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -697,7 +697,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -759,53 +759,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṉpato ṭoṉṟoṭēḻu patiṉeṭṭoṭāṟum uṭaṉāya nāḷka ḷavaitām",
-    "english": "{7:those}{6: asterisms}{7: themselves—}{0:the ninth,}{1: the tenth}{2: and sixteenth,}{3: the eighteenth}{4: and sixth,}{5: and those associated with them—}",
+    "english": "{6:those stars}{7: themselves,}{0: the ninth,}{1: the tenth}{2: and sixteenth,}{3: the eighteenth}{4: and sixth,}{5: and all that go with them,}",
     "words": [
       {
         "roman": "oṉpato",
-        "gloss": "the ninth asterism, with the following numbered ones",
+        "gloss": "the ninth star, with the ones numbered after it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭoṉṟo",
-        "gloss": "one: nine plus one, the tenth asterism (oṉṟu + oṭu, “with”)",
+        "gloss": "one more than nine; the tenth star",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭēḻu",
-        "gloss": "seven: nine plus seven, the sixteenth asterism (ēḻu)",
+        "gloss": "seven more than nine; the sixteenth star",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patiṉeṭṭo",
-        "gloss": "the eighteenth asterism (patiṉeṭṭu + oṭu, “with”)",
+        "gloss": "the eighteenth star",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭāṟum",
-        "gloss": "the sixth also (āṟu + um)",
+        "gloss": "the sixth star too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭaṉāya",
-        "gloss": "those accompanying or associated with them",
+        "gloss": "those that go along with them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāḷka",
-        "gloss": "asterisms; stellar days",
+        "gloss": "stars; the star-days of the moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḷavaitām",
-        "gloss": "those themselves; initial ḷ completes the preceding plural noun",
+        "gloss": "those very ones",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -873,59 +873,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṉpoṭu nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:are lovingly}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}",
+    "english": "{0:are lovingly}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "aṉpoṭu",
-        "gloss": "with love / affectionately",
+        "gloss": "with love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they [the asterisms]",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly / abundantly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -963,29 +963,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nalla aṭiyā ravarkku mikavē",
-    "english": "{0:Good}{1,2: for His devotees—}{3:exceedingly so.}",
+    "english": "{0:Good}{1,2: for His devotees—}{3:good beyond measure.}",
     "words": [
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uruvaḷar pavaḷamēṉi oḷinīṟaṇintu umaiyōṭum veḷḷai viṭaimēl",
-    "english": "{1:His coral body}{0: radiant in form,}{2: smeared with glowing sacred ash,}{3: together with Umā}{4: upon the white}{5: bull,}",
+    "english": "{1:His body coral,}{0: glowing in its beauty,}{2: bright ash smeared upon it,}{3: with Umā beside Him}{4: on the white}{5: bull,}",
     "words": [
       {
         "roman": "uruvaḷar",
@@ -1057,7 +1057,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "umaiyōṭum",
-        "gloss": "together with Umā [Pārvatī]",
+        "gloss": "together with Umā; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1131,7 +1131,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "murukalar koṉṟai tiṅkaḷ muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{4:having adorned}{3: His crown with}{0: fragrant blooming}{1: golden shower blossoms}{2: and the crescent moon,}{6: He entered}{4: into my}{5: heart;}{7: therefore,}",
+    "english": "{4:with}{0: fragrant, open}{1: golden shower blossoms}{2: and the crescent moon}{4: set}{3: upon His crown,}{6: He has entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "murukalar",
@@ -1153,19 +1153,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon [His] matted crown",
+        "gloss": "upon the crown; His matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned + my",
+        "gloss": "having set there as ornament; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "inner heart / mind",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1177,7 +1177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1233,17 +1233,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tirumakaḷ kalaiyatūrti ceyamātu pūmi ticai teyvamāṉa palavum",
-    "english": "{0:the Goddess of Fortune,}{1: the stag-mounted}{2: goddess of victory,}{3: the Earth,}{6: and the many}{4,5: directional deities,}",
+    "english": "{0:the Goddess of Fortune,}{1: She who rides the stag,}{2: Victory,}{3: Earth,}{6: and all the many}{5: gods}{4: of the directions}",
     "words": [
       {
         "roman": "tirumakaḷ",
-        "gloss": "Goddess of Prosperity [Lakṣmī]",
+        "gloss": "Lady of Fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalaiyatūrti",
-        "gloss": "she whose mount is the stag (Durgā)",
+        "gloss": "she whose mount is the stag; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1255,19 +1255,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūmi",
-        "gloss": "Earth Goddess [Bhūmīdevī]",
+        "gloss": "the Earth as goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ticai",
-        "gloss": "cardinal directions",
+        "gloss": "the directions of space",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "teyvamāṉa",
-        "gloss": "being deities / the presiding deities of",
+        "gloss": "the deities who preside there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1341,59 +1341,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aruneti nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:like precious wealth, are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}",
+    "english": "{0:are precious wealth, are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "aruneti",
-        "gloss": "rare, precious wealth; here an image of their benefit",
+        "gloss": "rare, precious wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they [the deities]",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly / abundantly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1443,7 +1443,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "matinutaṉ maṅkaiyōṭu vaṭāliruntu maṟaiyōtum eṅkaḷ paramaṉ",
-    "english": "{4:Our}{5: Supreme Lord who,}{2: seated beneath the banyan tree}{0: with the moon-browed}{1: maiden,}{3: expounds the Vedas,}",
+    "english": "{4:Our}{5: Supreme Lord,}{2: seated beneath the banyan}{0: with the moon-browed}{1: maiden,}{3: teaching the Vedas,}",
     "words": [
       {
         "roman": "matinutaṉ",
@@ -1453,7 +1453,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅkaiyōṭu",
-        "gloss": "along with the maiden [Pārvatī]",
+        "gloss": "along with the maiden; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1533,11 +1533,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "natiyoṭu koṉṟaimālai muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{3:having adorned}{2: His crown with}{0: the river}{1: and a garland of golden shower blossoms,}{5: entered}{3: into my}{4: heart;}{6: therefore,}",
+    "english": "{3:with}{0: the river}{1: and a garland of golden shower blossoms}{3: set}{2: upon His crown,}{5: has entered}{3: my}{4: heart;}{6: and so}",
     "words": [
       {
         "roman": "natiyoṭu",
-        "gloss": "along with the sacred river [Gaṅgā]",
+        "gloss": "along with the river; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1549,19 +1549,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon [His] matted crown",
+        "gloss": "upon the crown; His matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned + my",
+        "gloss": "having set there as ornament; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "inner heart / mind",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1573,7 +1573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1635,23 +1635,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kotiyuṟu kālaṉ aṅki namaṉōṭu tūtar koṭunōyka ḷāṉa palavum",
-    "english": "{0:wrathful}{1: Death,}{2: fire,}{3: Yama along with his}{4: messengers,}{6,7: and all the many}{5: severe afflictions}",
+    "english": "{0:raging}{1: Death,}{2: fire,}{3: Yama and his}{4: messengers,}{7: and all the many}{5: cruel diseases}{6: there are}",
     "words": [
       {
         "roman": "kotiyuṟu",
-        "gloss": "furious / boiling with wrath",
+        "gloss": "boiling with rage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālaṉ",
-        "gloss": "Kāla [the god of death/time]",
+        "gloss": "Time as death; Kāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṅki",
-        "gloss": "Agni [fire]",
+        "gloss": "fire",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1663,19 +1663,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūtar",
-        "gloss": "messengers [of death]",
+        "gloss": "messengers of death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭunōyka",
-        "gloss": "dreadful afflictions / severe diseases",
+        "gloss": "cruel diseases",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḷāṉa",
-        "gloss": "that are / which have become",
+        "gloss": "that there are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1749,59 +1749,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "atikuṇam nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:are supremely beneficial,}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}",
+    "english": "{0:are of the highest goodness,}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "atikuṇam",
-        "gloss": "supreme goodness / highest virtue",
+        "gloss": "the highest goodness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they [the dreaded forces]",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly / abundantly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1863,17 +1863,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nañjaṇi kaṇṭaṉ entai maṭavāḷ taṉōṭum viṭaiyēṟum eṅkaḷ paramaṉ",
-    "english": "{2:Our Father}{6,7: and Supreme Lord,}{1: whose throat}{0: is adorned with poison,}{5: who mounts the bull}{4: along with}{3: the gentle maiden,}",
+    "english": "{2:Our Father,}{6: our}{7: Supreme Lord,}{1: His throat}{0: jewelled with poison,}{5: riding the bull}{4: beside}{3: His gentle maiden,}",
     "words": [
       {
         "roman": "nañjaṇi",
-        "gloss": "poison-adorned",
+        "gloss": "adorned with poison",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṭaṉ",
-        "gloss": "throat-possessor",
+        "gloss": "he whose throat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1885,19 +1885,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṭavāḷ",
-        "gloss": "gentle maiden [Pārvatī]",
+        "gloss": "gentle maiden; Śiva’s wife; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṉōṭum",
-        "gloss": "along with Her",
+        "gloss": "along with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṭaiyēṟum",
-        "gloss": "mounting the sacred bull",
+        "gloss": "who rides the bull",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1909,7 +1909,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paramaṉ",
-        "gloss": "Supreme Lord",
+        "gloss": "supreme one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1971,17 +1971,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuñjiruḷ vaṉṉi koṉṟai muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{4:having adorned}{3: His crown with}{0: dark, dense}{1: Indian mesquite}{2: and golden shower blossoms,}{6: entered}{4: my}{5: heart;}{7: therefore,}",
+    "english": "{4:with}{0: dark, dense}{1: vanni leaves}{2: and golden shower blossoms}{4: set}{3: upon His crown,}{6: has entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "tuñjiruḷ",
-        "gloss": "dark and dense (qualifying the vanni)",
+        "gloss": "dark and dense, said of the leaves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaṉṉi",
-        "gloss": "Indian mesquite",
+        "gloss": "vanni, the Indian mesquite, a tree sacred to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1993,19 +1993,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon [His] matted crown",
+        "gloss": "upon the crown; His matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned + my",
+        "gloss": "having set there as ornament; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "inner heart / mind",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2017,7 +2017,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2067,17 +2067,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "veñciṉa avuṇarōṭum urumiṭiyum miṉṉum mikaiyāṉa pūtamavaiyum",
-    "english": "{2:roaring thunder, }{3:lightning, }and {5:those }{4:formidable }{5:elemental spirits, }{1:along with }{0:fiercely wrathful }{1:demons,}",
+    "english": "{0:the furious}{1: demons,}{2: the crash of thunder,}{3: the lightning,}{5: and those}{4: overpowering}{5: spirits}",
     "words": [
       {
         "roman": "veñciṉa",
-        "gloss": "cruel-wrath / fierce-angered",
+        "gloss": "burning with cruel anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avuṇarōṭum",
-        "gloss": "along with the asuras / demons",
+        "gloss": "along with the demons",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2095,13 +2095,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mikaiyāṉa",
-        "gloss": "excessive / formidable",
+        "gloss": "overpowering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūtamavaiyum",
-        "gloss": "those elemental spirits / beings as well",
+        "gloss": "those spirits as well",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2169,59 +2169,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "añciṭum nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:shrink in dread }and are {1:good, }{2:good}—{3:they }are {4:good, }{5:good}, {8:exceedingly }so for {6,7:His devotees.}",
+    "english": "{0:shrink in fear}{1: and are good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "añciṭum",
-        "gloss": "will be filled with dread / will fear",
+        "gloss": "are filled with dread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they / those forces",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2277,35 +2277,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāḷvari yataḷatāṭai vari kōvaṇattar maṭavāḷ taṉōṭum uṭaṉāy",
-    "english": "{0:Clad in radiant-striped }{1:skin as His garment, }{3:the wearer of a }{2:bound }{3:loincloth, }{6:united together }{5:with }{4:the tender woman,}",
+    "english": "{0:In a bright-striped}{1: tiger skin,}{2: with a tight-bound}{3: loincloth,}{6: one}{5: with}{4: His tender lady,}",
     "words": [
       {
         "roman": "vāḷvari",
-        "gloss": "radiant-striped / sharp-striped (tiger)",
+        "gloss": "with bright stripes, as a tiger has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yataḷatāṭai",
-        "gloss": "skin of that as His garment",
+        "gloss": "the hide that is His garment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vari",
-        "gloss": "striped / strapped",
+        "gloss": "bound tight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvaṇattar",
-        "gloss": "the one who wears a loincloth",
+        "gloss": "he who wears a loincloth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṭavāḷ",
-        "gloss": "tender-natured woman (Pārvatī)",
+        "gloss": "gentle lady; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2317,7 +2317,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭaṉāy",
-        "gloss": "being united / together",
+        "gloss": "being together as one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2379,7 +2379,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāṇmalar vaṉṉi koṉṟai naticūṭi vanteṉ uḷamē pukunta ataṉāl",
-    "english": "{3:wearing }{0:fresh blossoms, }{1:Indian mesquite, }{2:golden shower, }{3:and the river, }{4:came }{6:and entered }{4:my }{5:very heart; }{7:therefore,}",
+    "english": "{3:crowned with}{0: fresh flowers,}{1: vanni leaves,}{2: golden shower blossoms}{3: and the river,}{4: He came}{6: and entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "nāṇmalar",
@@ -2389,7 +2389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaṉṉi",
-        "gloss": "Indian mesquite leaves",
+        "gloss": "vanni, the Indian mesquite, a tree sacred to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2401,7 +2401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naticūṭi",
-        "gloss": "wearing the river (Gaṅgā)",
+        "gloss": "wearing the river; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2413,7 +2413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uḷamē",
-        "gloss": "into the heart itself",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2425,7 +2425,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2481,11 +2481,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōḷari yuḻuvaiyōṭu kolaiyāṉai kēḻal koṭunāka mōṭu karaṭi",
-    "english": "{0:the predatory lion }{1:along with the tiger, }{2:the murderous elephant, }{3:the wild boar, }{5:along with }{4:the deadly serpent, }{6:and the bear,}",
+    "english": "{0:the killer lion}{1: and the tiger,}{2: the murderous elephant,}{3: the wild boar,}{4: the deadly cobra}{5: along with}{6: the bear}",
     "words": [
       {
         "roman": "kōḷari",
-        "gloss": "predatory lion",
+        "gloss": "the killer lion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2497,7 +2497,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kolaiyāṉai",
-        "gloss": "deadly elephant / rogue elephant",
+        "gloss": "the killer elephant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2509,7 +2509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koṭunāka",
-        "gloss": "deadly serpent / venomous snake",
+        "gloss": "deadly cobra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2589,7 +2589,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āḷari nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:and the male lion }are {1:good, }{2:good}—{3:they }are {4:good, }{5:good}, {8:exceedingly }so for {6,7:His devotees.}",
+    "english": "{0:and the great maned lion}{1: are good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "āḷari",
@@ -2599,49 +2599,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they / those creatures",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2722,17 +2722,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ceppiḷa mulaiṉaṉmaṅkai orupāka māka viṭaiyēṟu celvaṉaṭaivār",
-    "english": "With the {3:noble maiden }of {1:youthful }{0:cup-like }{2:breasts }{6:as }{4:one }{5:half, }{9:the prosperous Lord }{8:who mounts }{7:the bull}{10:—reached by}",
+    "english": "{3:With the noble maiden}{1: of young,}{0: rounded}{2: breasts}{6: as}{4: one}{5: half of Him,}{9: the Lord of riches}{8: rides}{7: the bull;}{10: those that came to Him,}",
     "words": [
       {
         "roman": "cepp",
-        "gloss": "cup-like, round (ceppu)",
+        "gloss": "like a small round casket",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iḷa",
-        "gloss": "youthful, young",
+        "gloss": "young",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2744,7 +2744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṉaṉmaṅkai",
-        "gloss": "noble maiden (naṉ + maṅkai; Pārvatī)",
+        "gloss": "noble maiden; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2756,13 +2756,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāka",
-        "gloss": "half, side (pākam)",
+        "gloss": "half",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māka",
-        "gloss": "as / becoming",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2774,19 +2774,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yēṟu",
-        "gloss": "riding, mounting (ēṟu)",
+        "gloss": "riding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "celvaṉ",
-        "gloss": "the prosperous Lord",
+        "gloss": "one rich in grace; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭaivār",
-        "gloss": "reaching or settling upon Him (continuing with the waters in the next line)",
+        "gloss": "that came to him, of the moon and the waters",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2848,11 +2848,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oppiḷa matiyum appum muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{2:the waters—}{4:wearing them, }with the {0:peerless young }{1:moon, }{3:upon His crown, }{6:entered }{4:my }{5:very heart; }{7:therefore,}",
+    "english": "{0:the lovely young}{1: moon}{2: and the waters,}{3: on His crown}{4: He wears, and my}{5: very heart}{6: He has entered;}{7: and so}",
     "words": [
       {
         "roman": "oppiḷa",
-        "gloss": "peerless young / matchless crescent",
+        "gloss": "matchless and young",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2864,25 +2864,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "appum",
-        "gloss": "water (Gaṅgā) also",
+        "gloss": "and the waters; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon the crown / matted hair",
+        "gloss": "on the crown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned, my",
+        "gloss": "wearing; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "into the heart itself",
+        "gloss": "heart itself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2894,7 +2894,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2956,53 +2956,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "veppoṭu kuḷirum vātam mikaiyāṉa pittum viṉaiyāṉa vantu naliyā",
-    "english": "{0:fever along with }{1:chills, }{2:wind-humor afflictions, }{3:excessive }{4:bile-humor afflictions, }{5:and distresses born of deeds }{7:will not }{6:come }{7:and cause harm;}",
+    "english": "{0:fever}{1: and chills,}{2: disorders of wind,}{3: raging}{4: bile,}{5: and the griefs our deeds have made}{7: will not}{6: come}{7: and torment them;}",
     "words": [
       {
         "roman": "veppoṭu",
-        "gloss": "along with burning fever / heat",
+        "gloss": "along with burning fever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuḷirum",
-        "gloss": "chills / cold ague also",
+        "gloss": "chills too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vātam",
-        "gloss": "wind-humor affliction / vāta",
+        "gloss": "illness from the bodily humour of wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikaiyāṉa",
-        "gloss": "excessive / aggravated",
+        "gloss": "aggravated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pittum",
-        "gloss": "bile-humor affliction / pitta also",
+        "gloss": "illness from the bodily humour of bile",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṉaiyāṉa",
-        "gloss": "those born of past deeds / karmic distresses",
+        "gloss": "those that come of past deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vantu",
-        "gloss": "having approached / coming",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naliyā",
-        "gloss": "will not afflict; will not cause harm",
+        "gloss": "will not torment",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3070,59 +3070,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "appaṭi nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:thus they are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}",
+    "english": "{0:thus they are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "appaṭi",
-        "gloss": "in that same manner / likewise",
+        "gloss": "in that way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they / those conditions",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3184,23 +3184,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēḷpaṭa viḻicey taṉṟu viṭaimē liruntu maṭavāḷ taṉōṭum uṭaṉāy",
-    "english": "{1:Having opened His eye }{2:on that day }{0:so that Kāma would perish, }{4:seated }{3:upon the bull }{7:together }{6:with }{5:the tender woman,}",
+    "english": "{2:He who long ago}{1: opened His eye}{0: and felled Kāma,}{4: seated}{3: upon the bull,}{7: one}{6: with}{5: His tender lady,}",
     "words": [
       {
         "roman": "vēḷpaṭa",
-        "gloss": "for Kāma (the god of desire) to perish / fall",
+        "gloss": "so that Kāma, god of desire, falls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viḻicey",
-        "gloss": "opening the (fiery third) eye",
+        "gloss": "opening the third eye, which burns",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṉṟu",
-        "gloss": "on that past day",
+        "gloss": "on that day long ago",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3212,13 +3212,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "liruntu",
-        "gloss": "seated / mounted",
+        "gloss": "seated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṭavāḷ",
-        "gloss": "tender lady (Pārvatī)",
+        "gloss": "gentle lady; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3230,7 +3230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭaṉāy",
-        "gloss": "being united / together",
+        "gloss": "being together as one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3292,7 +3292,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṇmati vaṉṉi koṉṟai malarcūṭi vanteṉ uḷamē pukunta ataṉāl",
-    "english": "{3:wearing }{0:the radiant moon, }{1:Indian mesquite, }{2:and golden shower }{3:blossoms, }{4:He came }{6:and entered }{4:my }{5:very heart; }{7:therefore,}",
+    "english": "{3:crowned with}{0: the radiant moon,}{1: vanni leaves}{2: and golden shower}{3: blossoms,}{4: He came}{6: and entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "vāṇmati",
@@ -3302,7 +3302,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaṉṉi",
-        "gloss": "Indian mesquite leaves",
+        "gloss": "vanni, the Indian mesquite, a tree sacred to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3326,7 +3326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uḷamē",
-        "gloss": "into the heart itself",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3338,7 +3338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3394,7 +3394,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ēḻkaṭal cūḻilaṅkai araiyaṉta ṉōṭum iṭarāṉa vantu naliyā",
-    "english": "{2:the king }{1:of Laṅkā }{1:surrounded by }{0:seven oceans }{3:along with }{4:all distresses }{6:will not }{5:come }{6:and cause harm;}",
+    "english": "{2:the king}{1: of Laṅkā,}{1: ringed by}{0: seven seas,}{3: and with him}{4: every trouble,}{6: will not}{5: come}{6: and torment them;}",
     "words": [
       {
         "roman": "ēḻkaṭal",
@@ -3404,37 +3404,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "cūḻilaṅkai",
-        "gloss": "surrounded Laṅkā",
+        "gloss": "Laṅkā, encircled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "araiyaṉta",
-        "gloss": "the king (Rāvaṇa)",
+        "gloss": "the king; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṉōṭum",
-        "gloss": "along with (him)",
+        "gloss": "along with him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iṭarāṉa",
-        "gloss": "all distresses / obstacles",
+        "gloss": "all troubles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vantu",
-        "gloss": "having approached / coming",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naliyā",
-        "gloss": "will not afflict; will not cause harm",
+        "gloss": "will not torment",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3502,7 +3502,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āḻkaṭal nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:the deep oceans }are {1:good, }{2:good}—{3:they }are {4:good, }{5:good}, {8:exceedingly }so for {6,7:His devotees.}",
+    "english": "{0:the deep seas}{1: are good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "āḻkaṭal",
@@ -3512,49 +3512,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they / those (vast waters and powers)",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3616,35 +3616,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "palapala vēṭa mākum paraṉāri pākaṉ pacuvēṟum eṅkaḷ paramaṉ",
-    "english": "{3:The Supreme One,}{2: assuming}{0: manifold}{1: guises,}{4: having}{3: the woman}{4: as His half,}{6: our}{7: Supreme Lord}{5: who rides the bull,}",
+    "english": "{2:He who wears}{0: many and many}{1: a guise,}{3: the Supreme, the woman}{4: half of Him,}{6: our}{7: Supreme Lord}{5: who rides the bull,}",
     "words": [
       {
         "roman": "palapala",
-        "gloss": "manifold / many and various",
+        "gloss": "many and various",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vēṭa",
-        "gloss": "guises / forms",
+        "gloss": "guises",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mākum",
-        "gloss": "who assumes / becoming",
+        "gloss": "who takes on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paraṉāri",
-        "gloss": "the Supreme One; the woman (in nāri-pākaṉ, woman-as-half)",
+        "gloss": "the Supreme One; and the woman, who is half of Him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pākaṉ",
-        "gloss": "one who has as His half",
+        "gloss": "he who has as His half",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3724,41 +3724,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "calamaka ḷōṭu erukku muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{4:wearing }{3:upon His crown }{0:the daughter of the waters }{1:along with }{2:crown flowers, }{6:entered }{4:my }{5:very heart; }{7:therefore,}",
+    "english": "{4:with}{0: the daughter of the waters}{1: and}{2: milkweed blossoms}{4: set}{3: upon His crown,}{6: has entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "calamaka",
-        "gloss": "water-daughter / river-maiden (Gaṅgā)",
+        "gloss": "daughter of the waters; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḷōṭu",
-        "gloss": "along with (her)",
+        "gloss": "along with her",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "erukku",
-        "gloss": "crown flowers",
+        "gloss": "crown flower, a wild milkweed offered to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon the crown / matted hair",
+        "gloss": "upon the crown; His matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned, my",
+        "gloss": "having set there as ornament; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "into the heart itself",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3770,7 +3770,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that / therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3832,7 +3832,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "malarmicai yōṉum mālum maṟaiyōṭu tēvar varukāla māṉa palavum",
-    "english": "{1:He }{0:upon the lotus }{1:and }{2:Viṣṇu, }{3:along with }{3:the Vedas, }{4:the gods, }{7:and all the manifold things }{6:that constitute }{5:the future,}",
+    "english": "{1:He who sits}{0: upon the lotus,}{2: Viṣṇu,}{3: the Vedas,}{4: the gods,}{7: and all the many things}{5: that times to come}{6: will bring,}",
     "words": [
       {
         "roman": "malarmicai",
@@ -3842,7 +3842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yōṉum",
-        "gloss": "the one who sits (Brahmā) also",
+        "gloss": "he who sits there; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3860,25 +3860,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tēvar",
-        "gloss": "gods / celestial beings",
+        "gloss": "the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varukāla",
-        "gloss": "future time / times to come",
+        "gloss": "times to come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṉa",
-        "gloss": "that become / constituting",
+        "gloss": "that will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "palavum",
-        "gloss": "all the manifold entities as well",
+        "gloss": "all the many things",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3946,11 +3946,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "alaikaṭal mēru nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:the surging sea }and {1:Mount Meru }are {2:good; }{3:they }are {4:good, }{5:good}, {8:exceedingly }so for {6,7:His devotees.}",
+    "english": "{0:the surging sea }{1:and Mount Meru }{2:are good; }{3:they are }{4:good, }{5:good—}{8:good beyond measure }{6,7:for His devotees.}",
     "words": [
       {
         "roman": "alaikaṭal",
-        "gloss": "wavy ocean / surging sea",
+        "gloss": "surging sea",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3962,43 +3962,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avai",
-        "gloss": "they / all those cosmic powers",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4090,83 +4090,83 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṭiyā ravarkku mikavē nalla nalla aṭiyā ravarkku mikavē nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0,1:For His devotees, }they are {3:good, }{4:good—}{2:exceedingly so; }{5,6:for His devotees, }they are {8:good, }{9:good—}{7:exceedingly so; }{10,11:for His devotees—}{12:exceedingly so!}",
+    "english": "{0,1:For His devotees }{3:they are good, }{4:good—}{2:good beyond measure; }{5,6:for His devotees }{8:they are good, }{9:good—}{7:good beyond measure; }{10,11:for His devotees, }{12:good beyond measure!}",
     "words": [
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṭiyā",
-        "gloss": "devotees / servants",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravarkku",
-        "gloss": "to them / for those",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "greatly / exceedingly",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4228,23 +4228,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kottalar kuḻali yōṭu vicayaṟku nalku kuṇamāya vēṭa vikirtaṉ",
-    "english": "{2:Along with }{1:Her of }{0:blossoming flower-cluster }{1:tresses, }{7:the Transcendent Lord of varied forms }who in {5:gracious }{6:hunter }{6:guise }{4:bestowed grace }{3:upon Arjuna,}",
+    "english": "{2:With}{1: Her whose long hair is full of}{0: clustered blossoms,}{7: the Lord of many forms,}{6: who came as a hunter}{5: and graciously}{4: gave His gift}{3: to Arjuna,}",
     "words": [
       {
         "roman": "kottalar",
-        "gloss": "blossoming cluster / bunch of flowers",
+        "gloss": "clusters of blossoms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuḻali",
-        "gloss": "she with adorned tresses (Pārvatī)",
+        "gloss": "she of lovely tresses; Śiva’s wife; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yōṭu",
-        "gloss": "along with (her)",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4256,25 +4256,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalku",
-        "gloss": "bestowing (the divine weapon / grace)",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṇamāya",
-        "gloss": "gracious / beneficent",
+        "gloss": "graciously",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vēṭa",
-        "gloss": "hunter (guise)",
+        "gloss": "hunter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vikirtaṉ",
-        "gloss": "the Transcendent Lord of varied forms",
+        "gloss": "the Lord of many forms; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4336,7 +4336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mattamum matiyum nākam muṭimē laṇinteṉ uḷamē pukunta ataṉāl",
-    "english": "{4:wearing}{0: datura,}{1: the crescent moon,}{2: and the serpent}{3: upon His crest,}{6: entered}{4: my}{5: very heart;}{7: therefore,}",
+    "english": "{4:with}{0: datura,}{1: the crescent moon}{2: and the serpent}{4: set}{3: upon His crown,}{6: has entered}{4: my}{5: heart;}{7: and so}",
     "words": [
       {
         "roman": "mattamum",
@@ -4358,19 +4358,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṭimē",
-        "gloss": "upon [His] crest",
+        "gloss": "upon the crown; His matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṇinteṉ",
-        "gloss": "having adorned, [into] my",
+        "gloss": "having set there as ornament; my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḷamē",
-        "gloss": "heart indeed",
+        "gloss": "the heart within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4382,7 +4382,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ataṉāl",
-        "gloss": "because of that; therefore",
+        "gloss": "because of that",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4508,7 +4508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṇṇal",
-        "gloss": "exalted Lord [Śiva]",
+        "gloss": "exalted Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4526,7 +4526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tiṭamē",
-        "gloss": "is indeed assured",
+        "gloss": "is certain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4544,7 +4544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tiṭamē",
-        "gloss": "is indeed assured",
+        "gloss": "is certain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4562,7 +4562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tiṭamē",
-        "gloss": "is indeed assured",
+        "gloss": "is certain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4630,23 +4630,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "attaku nalla nalla avai nalla nalla aṭiyā ravarkku mikavē",
-    "english": "{0:Such things are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:exceedingly so}{6,7: for His devotees.}",
+    "english": "{0:Such things are}{1: good,}{2: good;}{3: they are}{4: good,}{5: good—}{8:good beyond measure}{6,7: for His devotees.}",
     "words": [
       {
         "roman": "attaku",
-        "gloss": "of such nature",
+        "gloss": "of that kind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4658,13 +4658,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4676,13 +4676,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ravarkku",
-        "gloss": "unto them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly indeed",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4762,7 +4762,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṭiyā ravarkku mikavē nalla nalla aṭiyā ravarkku mikavē aṭiyā ravarkku mikavē",
-    "english": "{0,1:For His devotees, }they are {3:good, }{4:good—}{2:exceedingly so; }{5,6:for His devotees—}{7:exceedingly so; }{8,9:for His devotees—}{10:exceedingly so!}",
+    "english": "{0,1:For His devotees }{3:they are good, }{4:good—}{2:good beyond measure; }{5,6:for His devotees, }{7:good beyond measure; }{8,9:for His devotees, }{10:good beyond measure!}",
     "words": [
       {
         "roman": "aṭiyā",
@@ -4772,25 +4772,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ravarkku",
-        "gloss": "unto them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly indeed",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nalla",
-        "gloss": "good; beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4802,13 +4802,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ravarkku",
-        "gloss": "unto them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly indeed",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4820,13 +4820,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ravarkku",
-        "gloss": "unto them",
+        "gloss": "for them",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mikavē",
-        "gloss": "exceedingly indeed",
+        "gloss": "in great measure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4888,17 +4888,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tēṉamar poḻilkoḷ ālai viḷaicennel tuṉṉi vaḷarcempoṉ eṅkum nikaḻa",
-    "english": "Amid {0:honey-rich }{1:groves, }{2:sugarcane mills, }and {3:ripening red rice }{4:clustered together, }{5:fine gold abounding }{6:everywhere }{7:in sight,}",
+    "english": "{0:Where the groves drip honey,}{1: where there are gardens,}{2: sugarcane mills}{3: and ripening red rice}{4: crowded close,}{5: where fine gold grows}{7: and gleams}{6: on every side,}",
     "words": [
       {
         "roman": "tēṉamar",
-        "gloss": "honey-abounding",
+        "gloss": "flowing with honey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "poḻilkoḷ",
-        "gloss": "groves-holding",
+        "gloss": "with their gardens",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4916,13 +4916,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṉṉi",
-        "gloss": "densely crowding",
+        "gloss": "crowding close",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaḷarcempoṉ",
-        "gloss": "fine gold increasing or abounding",
+        "gloss": "fine gold in plenty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4934,7 +4934,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nikaḻa",
-        "gloss": "manifesting",
+        "gloss": "plain to see",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4996,23 +4996,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāṉmukaṉ āti yāya piramā purattu maṟaiñāṉa ñāṉa muṉivaṉ",
-    "english": "{6:the wise }{7:sage, }{5:versed in Vedic knowledge, }{3,4:of Brahmapuram, }{1,2:which takes its name from }{0:the Four-faced One,}",
+    "english": "{3,4:in Brahmapuram,}{1,2: which took its first name from}{0: the Four-faced One,}{6: the wise}{7: sage}{5: who knows the Vedas}",
     "words": [
       {
         "roman": "nāṉmukaṉ",
-        "gloss": "Four-faced One [Brahmā]",
+        "gloss": "Four-faced One; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āti",
-        "gloss": "origin or beginning; here, the origin of the city’s name",
+        "gloss": "the beginning; the first of the city’s names",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yāya",
-        "gloss": "being or becoming; linking the origin to Brahmapuram",
+        "gloss": "being; joins the first name to the city",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5024,7 +5024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purattu",
-        "gloss": "of the city [Brahmapuram]",
+        "gloss": "in the city; Brahmapuram",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5042,7 +5042,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muṉivaṉ",
-        "gloss": "sage [Sambandar]",
+        "gloss": "sage; Sambandar, the poet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5104,23 +5104,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāṉuṟu kōḷum nāḷum aṭiyārai vantu naliyāta vaṇṇam uraicey",
-    "english": "{7:spoke }{6:so that }{1:planets }{2:and asterisms, }{0:as they take their course, }{5:may not }{4:come }{5:and afflict }{3:devotees.}",
+    "english": "{7:has spoken,}{6: so that}{1: the planets}{2: and the stars}{0: along their courses}{5: may never}{4: come}{5: and torment}{3: His devotees.}",
     "words": [
       {
         "roman": "tāṉuṟu",
-        "gloss": "occurring in course",
+        "gloss": "moving in their courses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōḷum",
-        "gloss": "planets and",
+        "gloss": "the planets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāḷum",
-        "gloss": "asterisms and",
+        "gloss": "the stars",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5138,7 +5138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naliyāta",
-        "gloss": "not afflicting",
+        "gloss": "without tormenting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5150,7 +5150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uraicey",
-        "gloss": "spoke or composed; here, the sage’s utterance that forms the following word-garland",
+        "gloss": "has spoken; this hymn",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5212,7 +5212,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āṉacol mālai yōtum aṭiyārkaḷ vāṉil aracāḷvar āṇai namatē",
-    "english": "{3:Devotees }{2:who recite }{1:this garland }{0:of potent words }{5:shall reign }{4:in heaven; }{7:this is our }{6:solemn decree!}",
+    "english": "{3:Devotees }{2:who recite }{1:this garland }{0:of potent words }{5:will reign }{4:in heaven; }{7:this is our own}{6: solemn decree!}",
     "words": [
       {
         "roman": "āṉacol",

@@ -6,6 +6,7 @@ correct; raw extraction and independent review remain in private assessment cach
 """
 from __future__ import annotations
 
+from contextlib import contextmanager
 import copy
 import hashlib
 import song_moves
@@ -83,7 +84,34 @@ def _unique_object(pairs):
     return result
 
 
+_read_once = None
+
+
+@contextmanager
+def reading_once():
+    """Parse each unchanged registry file once inside this block. Its readers must not modify what they get."""
+    global _read_once
+    outer, _read_once = _read_once, {} if _read_once is None else _read_once
+    try:
+        yield
+    finally:
+        _read_once = outer
+
+
+def _once(kind, paths, make):
+    if _read_once is None:
+        return make()
+    key = (kind, *((str(p), (s := p.stat()).st_mtime_ns, s.st_size, s.st_ino) for p in paths))
+    if key not in _read_once:
+        _read_once[key] = make()
+    return _read_once[key]
+
+
 def read_json(path: Path):
+    return _once('json', [Path(path)], lambda: _read_json(path))
+
+
+def _read_json(path: Path):
     return json.loads(path.read_text(), object_pairs_hook=_unique_object,
                       parse_constant=lambda value: (_ for _ in ()).throw(ValueError(f'nonfinite JSON: {value}')))
 
@@ -758,6 +786,11 @@ def project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record, *
 
 
 def _configuration(root):
+    root = Path(root)
+    return _once('configuration', [root / path for path in (POLICY, REVIEWS, TAXONOMY)], lambda: _read_configuration(root))
+
+
+def _read_configuration(root):
     policy, reviews, taxonomy = (read_json(root / path) for path in (POLICY, REVIEWS, TAXONOMY))
     if (policy.get('schemaVersion') != 1 or not isinstance(policy.get('legacySongs'), dict)
             or reviews.get('schemaVersion') != 1 or not isinstance(reviews.get('profiles'), dict)

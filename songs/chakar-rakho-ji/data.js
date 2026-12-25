@@ -104,59 +104,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cākara rākho jī prabhu jī mhāne cākara rākho jī",
-    "english": "{1,2:Keep me }{0:as a servant, }{3,4:O Lord, }{7,8:keep }{5:me }{6:as a servant.}",
+    "english": "{1,2:Keep me }{0:as your servant, }{3,4:my Lord, }{7,8:keep }{5:me }{6:as your servant.}",
     "words": [
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -235,71 +235,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cākara rākho cākara rākho cākara rākho cākara rākho cākara rākho jī",
-    "english": "{0,1:Keep me as a servant, }{2,3:keep me as a servant, }{4,5:keep me as a servant, }{6,7:keep me as a servant, }{8,9,10:keep me as a servant.}",
+    "english": "{0,1:Keep me as your servant, }{2,3:keep me as your servant, }{4,5:keep me as your servant, }{6,7:keep me as your servant, }{8,9,10:keep me as your servant.}",
     "words": [
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -348,41 +348,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu jī mhāne cākara rākho jī",
-    "english": "{0,1:O Lord, }{4,5:keep }{2:me }{3:as a servant.}",
+    "english": "{0,1:My Lord, }{4,5:keep }{2:me }{3:as your servant.}",
     "words": [
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -443,53 +443,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cākara rahasū̃ bāga lagāsū̃ nita uṭha darasaṇa pāsū̃",
-    "english": "{0,1:I will remain a servant, }{2,3:I will plant a garden; }{4,5:rising each day, }{6,7:I will behold you.}",
+    "english": "{0,1:I will be your servant, }{2,3:I will plant a garden; }{4,5:rising every day, }{6,7:I will see you.}",
     "words": [
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahasū̃",
-        "gloss": "I will remain; I will stay",
+        "gloss": "I will stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāga",
-        "gloss": "garden; orchard",
+        "gloss": "garden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāsū̃",
-        "gloss": "I will plant; I will lay out",
+        "gloss": "I will plant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nita",
-        "gloss": "daily; constantly",
+        "gloss": "every day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭha",
-        "gloss": "rising; having arisen",
+        "gloss": "rising",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darasaṇa",
-        "gloss": "the sight of the Lord; beholding him; an audience with him",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāsū̃",
-        "gloss": "I will obtain; I will receive",
+        "gloss": "I will have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -514,17 +514,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cākara rahasū̃",
-    "english": "{0,1:I will remain a servant.}",
+    "english": "{0,1:I will be your servant,}",
     "words": [
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahasū̃",
-        "gloss": "I will remain; I will stay",
+        "gloss": "I will stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -567,35 +567,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bindrābana kī kuñja galina mẽ",
-    "english": "{4:In the }{2,3:bower-lanes }{1:of }{0:Vrindavan,}",
+    "english": "{4:In the }{2:bower }{3:lanes }{1:of }{0:Vṛndāvana}",
     "words": [
       {
         "roman": "bindrābana",
-        "gloss": "Vrindavan (the sacred pastoral grove)",
+        "gloss": "“forest of holy basil”; Kṛṣṇa’s childhood home; Vṛndāvana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuñja",
-        "gloss": "arbor; bower; grove",
+        "gloss": "bower",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galina",
-        "gloss": "lanes; alleyways (oblique plural)",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -662,17 +662,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "govinda līlā gāsū̃ prabhu jī mhāne cākara rākho jī",
-    "english": "{2:I will sing }{0:Govinda's }{1:divine play; }{3,4:O Lord, }{7,8:keep }{5:me }{6:as a servant.}",
+    "english": "{2:I will sing }{0:Govinda’s }{1:play; }{3,4:my Lord, }{7,8:keep }{5:me }{6:as your servant.}",
     "words": [
       {
         "roman": "govinda",
-        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder of the cows; Kṛṣṇa; Govinda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līlā",
-        "gloss": "divine play; pastimes",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -684,37 +684,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -769,7 +769,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mora mukuṭa pītāmbara sohe gale baijantī mālā",
-    "english": "{0,1:The peacock crown }{2,3:and yellow garment look splendid; }{4:on his neck }{5,6:is the Vaijayanti garland.}",
+    "english": "{0,1:The peacock crown }{2:and yellow silk }{3:become him, }{4:and at his neck }{5,6:the Vaijayantī garland;}",
     "words": [
       {
         "roman": "mora",
@@ -785,31 +785,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pītāmbara",
-        "gloss": "yellow garment; yellow silken attire",
+        "gloss": "yellow silk robe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sohe",
-        "gloss": "looks splendid; adorns; shines",
+        "gloss": "looks lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gale",
-        "gloss": "on the neck; around the throat",
+        "gloss": "at the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baijantī",
-        "gloss": "Vaijayanti (garland of forest flowers)",
+        "gloss": "Kṛṣṇa’s long garland of flowers; Vaijayantī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālā",
-        "gloss": "garland; necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -834,7 +834,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mora mukuṭa",
-    "english": "{0:Peacock }{1:crown.}",
+    "english": "{0:The peacock }{1:crown,}",
     "words": [
       {
         "roman": "mora",
@@ -881,29 +881,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bindrābana mẽ dhenu carāve",
-    "english": "{1:In }{0:Vrindavan }{2,3:he pastures the cows,}",
+    "english": "{1:in }{0:Vṛndāvana }{2,3:he grazes the cows,}",
     "words": [
       {
         "roman": "bindrābana",
-        "gloss": "Vrindavan (the sacred pastoral grove)",
+        "gloss": "“forest of holy basil”; Kṛṣṇa’s childhood home; Vṛndāvana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhenu",
-        "gloss": "cows; milch cows",
+        "gloss": "cows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "carāve",
-        "gloss": "causes to graze; pasturing; herds",
+        "gloss": "takes to graze",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -970,59 +970,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mohana muralī vālā prabhu jī mhāne cākara rākho jī",
-    "english": "{0:Mohan, }{1,2:the flute player; }{3,4:O Lord, }{7,8:keep }{5:me }{6:as a servant.}",
+    "english": "{0:Mohana }{1,2:with the flute. }{3,4:My Lord, }{7,8:keep }{5:me }{6:as your servant.}",
     "words": [
       {
         "roman": "mohana",
-        "gloss": "enchanting one; Kṛṣṇa",
+        "gloss": "enchanter; Kṛṣṇa; Mohana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muralī",
-        "gloss": "flute; transverse reed flute",
+        "gloss": "flute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālā",
-        "gloss": "possessor; player of; one with",
+        "gloss": "one with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1089,7 +1089,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hare hare nita bāga lagāū̃ bica bica rākhū̃ kyārī",
-    "english": "{2,4:I will constantly plant }{0,1,3:lush green gardens, }{5,6:and in between }{7,8:I will make flowerbeds.}",
+    "english": "{2:Every day }{4:I will plant }{0:green, }{1:green }{3:gardens }{5,6:and here and there among them }{7,8:keep flowerbeds;}",
     "words": [
       {
         "roman": "hare",
@@ -1099,49 +1099,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "green (reduplicated: lush green)",
+        "gloss": "green",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nita",
-        "gloss": "daily; constantly",
+        "gloss": "every day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāga",
-        "gloss": "garden; orchard",
+        "gloss": "gardens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāū̃",
-        "gloss": "I will plant; I will lay out",
+        "gloss": "I will plant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bica",
-        "gloss": "in the middle; between",
+        "gloss": "between",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bica",
-        "gloss": "in between (reduplicated: interspersed)",
+        "gloss": "between",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākhū̃",
-        "gloss": "I will make; I will maintain",
+        "gloss": "I will keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyārī",
-        "gloss": "flowerbed; garden plot",
+        "gloss": "flowerbed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1172,7 +1172,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hare hare nita",
-    "english": "{1:Lush }{0:green, }{2:constantly.}",
+    "english": "{0:Green, }{1:green, }{2:every day,}",
     "words": [
       {
         "roman": "hare",
@@ -1182,13 +1182,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "green (reduplicated: lush green)",
+        "gloss": "green",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nita",
-        "gloss": "daily; constantly",
+        "gloss": "every day",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1225,29 +1225,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sā̃variyā ke darasaṇa pāū̃",
-    "english": "{2,3:I will behold }{0,1:the Dark Beloved,}",
+    "english": "{2,3:I will see }{0,1:my dark beloved,}",
     "words": [
       {
         "roman": "sā̃variyā",
-        "gloss": "dark-complexioned one; Divine Beloved; Kṛṣṇa",
+        "gloss": "dark beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darasaṇa",
-        "gloss": "the sight of the Lord; beholding him; an audience with him",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāū̃",
-        "gloss": "I will obtain; I will receive",
+        "gloss": "I will have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1308,53 +1308,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pahara kusumbī sārī prabhu mhāne cākara rākho jī",
-    "english": "{0:Wearing }{1:a safflower-red }{2:sari; }{3:O Lord, }{6,7:keep }{4:me }{5:as a servant.}",
+    "english": "{0:dressed in }{1:a safflower-red }{2:sari. }{3:Lord, }{6,7:keep }{4:me }{5:as your servant.}",
     "words": [
       {
         "roman": "pahara",
-        "gloss": "donning; having worn; wearing",
+        "gloss": "wearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kusumbī",
-        "gloss": "safflower-dyed; reddish-saffron",
+        "gloss": "dyed red with safflower",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "garment",
+        "gloss": "long garment wrapped around the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1415,53 +1415,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jogī āyā joga karaṇa ko tapa karaṇe sannyāsī",
-    "english": "{0,1:Yogis have come }{2,3,4:to practice yoga, }{7:and renunciants }{5,6:to perform austerities;}",
+    "english": "{0:The yogis }{1:came }{2,3,4:to practice yoga, }{7:the renunciants }{5,6:to do penance;}",
     "words": [
       {
         "roman": "jogī",
-        "gloss": "yogis; ascetic practitioners",
+        "gloss": "yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; have come (plural/honorific)",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joga",
-        "gloss": "yogic discipline; ascetic practice",
+        "gloss": "yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karaṇa",
-        "gloss": "doing; to perform (verbal noun)",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "for; in order to (purposive postposition)",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tapa",
-        "gloss": "austerity; penance; ascetic heat",
+        "gloss": "penance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karaṇe",
-        "gloss": "to perform; to do (inflected verbal noun)",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sannyāsī",
-        "gloss": "renunciants; wandering ascetics",
+        "gloss": "those who have given up the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1486,17 +1486,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jogī āyā",
-    "english": "{0,1:Yogis have come.}",
+    "english": "{0:The yogis }{1:came,}",
     "words": [
       {
         "roman": "jogī",
-        "gloss": "yogis; ascetic practitioners",
+        "gloss": "yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; have come (plural/honorific)",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1539,35 +1539,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harī bhajana ko sādhū āyā",
-    "english": "{3:Holy seekers }{4:have come }{2:for }{1:the worship }{0:of Hari,}",
+    "english": "{3:holy men }{4:came }{2:for }{0:Hari’s }{1:worship,}",
     "words": [
       {
         "roman": "harī",
-        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "gloss": "remover of sorrow; Kṛṣṇa; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajana",
-        "gloss": "adoration; devotional worship; praise-singing",
+        "gloss": "worship, singing his praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "for; in order to (purposive postposition)",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhū",
-        "gloss": "holy seekers",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; have come (plural/honorific)",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1628,53 +1628,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bindrābana ke bāsī prabhu mhāne cākara rākho jī",
-    "english": "{3:O Lord }{0,1,2:who dwells in Vṛndāvana, }{6,7:keep }{4:me }{5:as Your servant.}",
+    "english": "{0,1,2:O you who live in Vṛndāvana, }{3:Lord, }{6,7:keep }{4:me }{5:as your servant.}",
     "words": [
       {
         "roman": "bindrābana",
-        "gloss": "Vrindavan (the sacred pastoral grove)",
+        "gloss": "“forest of holy basil”; Kṛṣṇa’s childhood home; Vṛndāvana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāsī",
-        "gloss": "dweller; resident (here addressing Kṛṣṇa)",
+        "gloss": "one who lives there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1741,59 +1741,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mīrā ke prabhu gahira gambhīrā sadā raho jī dhīrā",
-    "english": "{0,1:Mira's }{2:Lord }{3:is deep }{4:and profound; }{5:always }{6,7:remain }{8:patient.}",
+    "english": "{0,1:Mīrā’s }{2:Lord }{3:is deep, }{4:unfathomable; }{5:always }{6,7:stay }{8:patient.}",
     "words": [
       {
         "roman": "mīrā",
-        "gloss": "the devotee-poet",
+        "gloss": "the poet, signing her song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gahira",
-        "gloss": "deep; profound",
+        "gloss": "deep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gambhīrā",
-        "gloss": "unfathomable; grave; serene",
+        "gloss": "grave, unfathomable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; constantly; ever",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raho",
-        "gloss": "remain; be (polite imperative)",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhīrā",
-        "gloss": "patient; steadfast; composed",
+        "gloss": "patient, steady",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1824,23 +1824,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mīrā ke prabhu",
-    "english": "{0,1,2:Mira's Lord.}",
+    "english": "{0,1,2:Mīrā’s Lord,}",
     "words": [
       {
         "roman": "mīrā",
-        "gloss": "the devotee-poet",
+        "gloss": "the poet, signing her song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1883,11 +1883,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādhī rāta prabhu darasaṇa dīnhe",
-    "english": "{0,1:At midnight }{2:the Lord }{3,4:granted me the sight of himself,}",
+    "english": "{0,1:At midnight }{2:the Lord }{4:let me }{3:see him}",
     "words": [
       {
         "roman": "ādhī",
-        "gloss": "half; middle",
+        "gloss": "half",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1899,19 +1899,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darasaṇa",
-        "gloss": "the sight of the Lord; beholding him; an audience with him",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnhe",
-        "gloss": "gave; granted (perfective past honorific)",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1978,11 +1978,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prema nadī ke tīrā prabhu mhāne cākara rākho jī",
-    "english": "{3:On the bank }{1,2:of the river }{0:of love; }{4:O Lord, }{7,8:keep }{5:me }{6:as a servant.}",
+    "english": "{3:on the bank }{1,2:of the river }{0:of love. }{4:Lord, }{7,8:keep }{5:me }{6:as your servant.}",
     "words": [
       {
         "roman": "prema",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1994,43 +1994,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tīrā",
-        "gloss": "bank; shore (oblique/locative)",
+        "gloss": "on the bank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhāne",
-        "gloss": "me (Rajasthani 1st person object)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cākara",
-        "gloss": "servant; household attendant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "keep; engage (polite imperative)",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       }

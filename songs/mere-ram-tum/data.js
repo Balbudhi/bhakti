@@ -75,17 +75,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere Rām tum mere Śyām tum",
-    "english": "{2:You are }{0:my }{1:Rama, }{5:you are }{3:my }{4:Shyama.}",
+    "english": "{2:You are }{0:my }{1:Rāma, }{5:you are }{3:my }{4:Śyāma;}",
     "words": [
       {
         "roman": "Mere",
-        "gloss": "my / of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -97,13 +97,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mere",
-        "gloss": "my / of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śyām",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "the dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -152,11 +152,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhagavān tum Sāī̃ Rām tum",
-    "english": "{1:You are }{0:the Lord, }{4:you are }{2:Sai }{3:Ram.}",
+    "english": "{1:you are }{0:the Blessed Lord, }{4:you are }{2:Sāī }{3:Rām.}",
     "words": [
       {
         "roman": "Bhagavān",
-        "gloss": "Lord / Supreme Being",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -168,13 +168,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -211,17 +211,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere Rām tum",
-    "english": "{2:You are }{0:my }{1:Rama.}",
+    "english": "{2:You are }{0:my }{1:Rāma.}",
     "words": [
       {
         "roman": "Mere",
-        "gloss": "my / of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -276,41 +276,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Nāth ham par dayā karo",
-    "english": "{0:O }{1:Lord, }{4,5:have mercy }{3:upon }{2:us.}",
+    "english": "{0:O }{1:Master, }{4,5:have mercy }{3:on }{2:us;}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nāth",
-        "gloss": "Lord / Master / Protector",
+        "gloss": "Master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "us / me",
+        "gloss": "us",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "mercy / compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "do / grant / bestow (imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -365,47 +365,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yū̃ hī man mẽ mere basā karo",
-    "english": "{1:Ever }{5,6:abide }{0:thus }{3:in }{4:my }{2:heart.}",
+    "english": "{5,6:go on living }{3:in }{4:my }{2:heart }{0,1:just like this.}",
     "words": [
       {
         "roman": "Yū̃",
-        "gloss": "thus / in this way",
+        "gloss": "just like this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "just / ever / alone (emphatic particle)",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind / heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in / within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "my / of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basā",
-        "gloss": "abide / dwell / reside (habitual imperfective stem)",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "do / keep doing (habitual auxiliary imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -448,17 +448,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiv nām tum Ghanaśyām tum",
-    "english": "{2:You are }{1:the name of }{0:Shiva, }{4:you are }{3:Ghanshyam.}",
+    "english": "{2:You are }{0:Śiva’s }{1:name, }{4:you are }{3:Ghanaśyāma.}",
     "words": [
       {
         "roman": "Śiv",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -525,7 +525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prem jñān bhakti kā sāth ho",
-    "english": "{5:May }{0:love, }{1:wisdom }{2:and devotion }{3,4:be my companions.}",
+    "english": "{5:Let }{0:love, }{1:wisdom }{2:and devotion }{3,4:keep me company;}",
     "words": [
       {
         "roman": "Prem",
@@ -535,31 +535,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jñān",
-        "gloss": "spiritual knowledge / wisdom",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāth",
-        "gloss": "companionship / company / presence",
+        "gloss": "company",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be / let there be (optative / subjunctive)",
+        "gloss": "let there be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -614,11 +614,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere sar pe terā hī hāth ho",
-    "english": "{6:May }{3:your }{5:hand }{4:alone }{2:be upon }{0:my }{1:head.}",
+    "english": "{6:let }{5:the hand }{2:on }{0:my }{1:head }{3:be yours }{4:alone.}",
     "words": [
       {
         "roman": "Mere",
-        "gloss": "my / of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -630,31 +630,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "on / upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "your / of yours",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / alone / indeed (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāth",
-        "gloss": "hand (of blessing/protection)",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be / let there be (optative / subjunctive)",
+        "gloss": "let there be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -703,17 +703,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiv nām tum Śiv dhām tum",
-    "english": "{2:You are }{1:the name of }{0:Shiva, }{5:you are }{4:the abode of }{3:Shiva.}",
+    "english": "{2:You are }{0:Śiva’s }{1:name, }{5:you are }{3:Śiva’s }{4:home.}",
     "words": [
       {
         "roman": "Śiv",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -725,13 +725,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śiv",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhām",
-        "gloss": "abode / sacred realm",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -792,11 +792,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is tan mẽ Sāī̃ jo prāṇ hai",
-    "english": "{3:O Sai, }{5:the life-breath }{4:that }{6:is }{2:within }{0:this }{1:body,}",
+    "english": "{5:The breath of life }{4:that }{6:is }{2:in }{0:this }{1:body, }{3:Sāī,}",
     "words": [
       {
         "roman": "Is",
-        "gloss": "this (oblique singular)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -808,31 +808,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "in / within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "which / that (relative pronoun)",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇ",
-        "gloss": "vital breath / life-force / life",
+        "gloss": "breath of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (3rd person singular present)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -875,35 +875,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Terī bhakti kā vardān hai",
-    "english": "{4:is }{3:a boon }{2:of }{0,1:devotion to you.}",
+    "english": "{4:is }{2:the }{3:gift }{2:of }{1:devotion }{0:to you.}",
     "words": [
       {
         "roman": "Terī",
-        "gloss": "your / of yours (feminine genitive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vardān",
-        "gloss": "boon / blessing / gift",
+        "gloss": "gift granted by a deity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (3rd person singular present)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -946,17 +946,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere Rām tum Rahmān tum",
-    "english": "{2:You are }{0:my }{1:Rama, }{4:you are }{3:the Merciful.}",
+    "english": "{2:You are }{0:my }{1:Rāma, }{4:you are }{3:Rahmān.}",
     "words": [
       {
         "roman": "Mere",
-        "gloss": "my / of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -968,7 +968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rahmān",
-        "gloss": "Merciful One; Allāh",
+        "gloss": "the Merciful; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1011,11 +1011,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhagavān tum Sāī̃ Rām...",
-    "english": "{1:You are }{0:the Lord, }{2:Sai }{3:Ram...}",
+    "english": "{1:You are }{0:the Blessed Lord, }{2:Sāī }{3:Rām...}",
     "words": [
       {
         "roman": "Bhagavān",
-        "gloss": "Lord / Supreme Being",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1027,13 +1027,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām...",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

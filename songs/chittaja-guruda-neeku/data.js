@@ -75,15 +75,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cittaja guruḍā nīku śrīmaṃgaḷaṃ",
-    "english": "{0,1:O father of the mind-born god of love}, {3:blessed auspiciousness} {2:to you}!",
+    "english": "{1:Father}{0: of Love, the mind-born god,}{3: every blessing}{2: to you!}",
     "words": [
       {
         "roman": "cittaja",
-        "gloss": "of the mind-born one; god of love; Cittaja/Manmatha"
+        "gloss": "born in the mind; Kāma, god of love"
       },
       {
         "roman": "guruḍā",
-        "gloss": "O father; guru in the parental sense"
+        "gloss": "father, elder"
       },
       {
         "roman": "nīku",
@@ -91,7 +91,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; a benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -133,7 +133,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā cittamulō hari nīku śrīmaṃgaḷaṃ",
-    "english": "{2:Hari}, {1:within} {0:my} {1:heart}, {4:blessed auspiciousness} {3:to you}!",
+    "english": "{2:Hari, }{0,1:within my heart, }{4:every blessing }{3:to you!}",
     "words": [
       {
         "roman": "nā",
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cittamulō",
-        "gloss": "within the heart; in the mind"
+        "gloss": "within the heart"
       },
       {
         "roman": "hari",
@@ -153,7 +153,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -201,7 +201,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṃgāru bomma vaṃṭi paḍati nuramu mīda",
-    "english": "{3:The lady}, {2:like} {0:a golden} {1:figurine}, {4,5:upon your breast}—",
+    "english": "{3:With the lady}{2: like}{0: a golden}{1: figurine}{5: upon}{4: your breast,}",
     "words": [
       {
         "roman": "baṃgāru",
@@ -209,23 +209,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "bomma",
-        "gloss": "an image; a figurine"
+        "gloss": "figurine"
       },
       {
         "roman": "vaṃṭi",
-        "gloss": "like; resembling"
+        "gloss": "like"
       },
       {
         "roman": "paḍati",
-        "gloss": "a woman; a lady"
+        "gloss": "lady"
       },
       {
         "roman": "nuramu",
-        "gloss": "the breast; linking n plus uramu"
+        "gloss": "breast"
       },
       {
         "roman": "mīda",
-        "gloss": "upon; on"
+        "gloss": "upon"
       }
     ],
     "nameTable": false,
@@ -255,11 +255,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siṃgāriṃcina nīku śrīmaṃgaḷaṃ",
-    "english": "{2:blessed auspiciousness} {1:to you} {0:who have adorned yourself thus}!",
+    "english": "{0:so beautifully adorned,}{2: every blessing}{1: to you!}",
     "words": [
       {
         "roman": "siṃgāriṃcina",
-        "gloss": "who has adorned himself; having decorated"
+        "gloss": "who has adorned himself"
       },
       {
         "roman": "nīku",
@@ -267,7 +267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -297,19 +297,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raṃgumīra pītāṃbaramu molagaṭṭukoni",
-    "english": "{2:Having tied around your waist} {1:a yellow garment} {0:of surpassing splendor},",
+    "english": "{1:The yellow silk}{2: tied at your waist}{0: in surpassing splendour,}",
     "words": [
       {
         "roman": "raṃgumīra",
-        "gloss": "with surpassing splendor; raṅgu plus mīra"
+        "gloss": "with surpassing splendour"
       },
       {
         "roman": "pītāṃbaramu",
-        "gloss": "yellow garment"
+        "gloss": "yellow silk garment"
       },
       {
         "roman": "molagaṭṭukoni",
-        "gloss": "having tied around the waist; mola plus kaṭṭukoni"
+        "gloss": "tied around the waist"
       }
     ],
     "nameTable": false,
@@ -345,11 +345,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caṃgaliṃcē hari nīku śrīmaṃgaḷaṃ",
-    "english": "{1:Hari}, {0:shining thus}, {3:blessed auspiciousness} {2:to you}!",
+    "english": "{1:Hari,}{0: how you shine:}{3: every blessing}{2: to you!}",
     "words": [
       {
         "roman": "caṃgaliṃcē",
-        "gloss": "who shines; gleams in splendor"
+        "gloss": "who shines"
       },
       {
         "roman": "hari",
@@ -361,7 +361,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -397,23 +397,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aridi paccalavaṃṭi aṃgana śirasumīda",
-    "english": "{3:Upon the head} {2:of the lady} {1:like} {0:rare} {1:emeralds},",
+    "english": "{3:Upon the head}{2: of the lady}{1: like}{0: rare}{1: emeralds,}",
     "words": [
       {
         "roman": "aridi",
-        "gloss": "rare; uncommon"
+        "gloss": "rare"
       },
       {
         "roman": "paccalavaṃṭi",
-        "gloss": "like emeralds; paccalu plus vaṇṭi"
+        "gloss": "like emeralds"
       },
       {
         "roman": "aṃgana",
-        "gloss": "the woman; the lady"
+        "gloss": "lady"
       },
       {
         "roman": "śirasumīda",
-        "gloss": "upon the head; śirasu plus mīda"
+        "gloss": "upon the head"
       }
     ],
     "nameTable": false,
@@ -449,15 +449,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sirula dālcina nīku śrīmaṃgaḷaṃ",
-    "english": "{3:blessed auspiciousness} {2:to you} {1:who bear} {0:splendors}!",
+    "english": "{1:you who wear}{0: such splendours,}{3: every blessing}{2: to you!}",
     "words": [
       {
         "roman": "sirula",
-        "gloss": "riches; splendors"
+        "gloss": "splendors"
       },
       {
         "roman": "dālcina",
-        "gloss": "who bears; who wears"
+        "gloss": "who wears"
       },
       {
         "roman": "nīku",
@@ -465,7 +465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -513,11 +513,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "garima śrīvēṃkaṭēśa ghanasaṃpadatōḍi",
-    "english": "{0:Majestic} {1:Śrī} {2:Veṅkaṭeśa}, {5:with} {3:abundant} {4:wealth},",
+    "english": "{0:Majestic}{1: Śrī}{2: Veṅkaṭeśa,}{5: with}{3: riches}{4: in abundance,}",
     "words": [
       {
         "roman": "garima",
-        "gloss": "in greatness; in majesty"
+        "gloss": "in majesty"
       },
       {
         "roman": "śrī",
@@ -529,15 +529,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghana",
-        "gloss": "abundant; great"
+        "gloss": "abundant"
       },
       {
         "roman": "saṃpada",
-        "gloss": "wealth; splendor"
+        "gloss": "riches"
       },
       {
         "roman": "tōḍi",
-        "gloss": "with; together with"
+        "gloss": "with"
       }
     ],
     "nameTable": false,
@@ -573,11 +573,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sirivarā nīku nidē śrīmaṃgaḷaṃ",
-    "english": "{0:O consort of Śrī}, {2:here is} {3:blessed auspiciousness} {1:for you}!",
+    "english": "{0:husband of Śrī,}{2: here is}{3: every blessing}{1: to you!}",
     "words": [
       {
         "roman": "sirivarā",
-        "gloss": "O consort of Śrī (Lakṣmī); Viṣṇu"
+        "gloss": "Śrī’s husband; Viṣṇu"
       },
       {
         "roman": "nīku",
@@ -585,11 +585,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidē",
-        "gloss": "here is; linking n plus idē"
+        "gloss": "here is"
       },
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -607,11 +607,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīmaṃgaḷaṃ",
-    "english": "{0:Blessed auspiciousness}!",
+    "english": "{0:Every blessing!}",
     "words": [
       {
         "roman": "śrīmaṃgaḷaṃ",
-        "gloss": "blessed auspiciousness; benediction"
+        "gloss": "blessing and good fortune"
       }
     ],
     "nameTable": false,
@@ -802,18 +802,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 61.8,
-    "end": 67.0
+    "end": 67
   },
   {
-    "start": 67.0,
+    "start": 67,
     "end": 72.3
   },
   {
     "start": 72.3,
-    "end": 77.0
+    "end": 77
   },
   {
-    "start": 77.0,
+    "start": 77,
     "end": 81.9
   },
   {
@@ -866,18 +866,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 154.6,
-    "end": 159.0
+    "end": 159
   },
   {
-    "start": 159.0,
+    "start": 159,
     "end": 164.6
   },
   {
     "start": 164.6,
-    "end": 169.0
+    "end": 169
   },
   {
-    "start": 169.0,
+    "start": 169,
     "end": 173.6
   },
   {

@@ -55,7 +55,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "[Ālāp]",
-        "gloss": "unmetered melodic vocal prelude; melodic improvisation",
+        "gloss": "slow opening sung without words",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -63,7 +63,7 @@ window.SONG_LINES = {
     "grammarNote": "Bracketed performance indicator noun designating vocal improvisation."
   },
   "refrain-1": {
-    "source": "शिव शिव होइ प्रसन्न करुनाया",
+    "source": "शिव शिव होइ प्रसन्न करु दाया",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
@@ -91,42 +91,54 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "करुनाया",
+        "text": "करु",
         "wordIndices": [
           4
         ]
+      },
+      {
+        "text": "दाया",
+        "wordIndices": [
+          5
+        ]
       }
     ],
-    "roman": "śiva śiva hoi prasanna karunāyā",
-    "english": "{0,1:Shiva, Shiva,}{2: be }{3:pleased,}{4: O compassionate one!}",
+    "roman": "śiva śiva hoi prasanna karu dāyā",
+    "english": "{0:Śiva, }{1:Śiva, }{2:be }{3:pleased }{4:and show }{5:mercy.}",
     "words": [
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoi",
-        "gloss": "be; become",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasanna",
-        "gloss": "pleased; propitious; gracious",
+        "gloss": "pleased",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "karunāyā",
-        "gloss": "O compassionate one; O repository of mercy",
+        "roman": "karu",
+        "gloss": "do, show",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dāyā",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -157,23 +169,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karunāmaya udāra kīrati",
-    "english": "{0:Embodiment of compassion,}{1: of generous}{2: renown,}",
+    "english": "{0:You are made of compassion, }{1:your generosity }{2:is famous;}",
     "words": [
       {
         "roman": "karunāmaya",
-        "gloss": "embodiment of compassion; full of mercy",
+        "gloss": "made of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udāra",
-        "gloss": "generous; noble; magnanimous",
+        "gloss": "generous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīrati",
-        "gloss": "fame; renown; glory",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,23 +228,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bali jāu harahu nija māyā",
-    "english": "{0,1:I surrender to You;}{2: take away}{3: Your own}{4: deluding power.}",
+    "english": "{0,1:I give myself to you; }{2:take away }{3:your own }{4:illusion.}",
     "words": [
       {
         "roman": "bali",
-        "gloss": "surrender; dedicated offering",
+        "gloss": "offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāu",
-        "gloss": "I go; I offer myself",
+        "gloss": "I go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harahu",
-        "gloss": "take away!; dispel!; remove!",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,7 +256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "deluding power; here, Śiva’s own",
+        "gloss": "illusion that hides the truth",
         "concept_key": "maya",
         "preserve_in_english": false
       }
@@ -287,35 +299,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jalaja nayana guna ayana mayana-ripu",
-    "english": "{0,1:Lotus-eyed,}{2,3: abode of virtues,}{4: foe of Madana,}",
+    "english": "{0:Lotus-}{1:eyed, }{3:home }{2:of virtues, }{4:enemy of Madana,}",
     "words": [
       {
         "roman": "jalaja",
-        "gloss": "lotus; water-born blossom",
+        "gloss": "lotus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nayana",
-        "gloss": "eyes; lotus-eyed one",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guna",
-        "gloss": "virtues; noble qualities",
+        "gloss": "virtues",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "ayana",
-        "gloss": "abode; dwelling place; repository",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mayana-ripu",
-        "gloss": "enemy of Madana, the god of desire; Śiva",
+        "gloss": "enemy of Madana, the love god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -352,29 +364,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahimā jāna na koī",
-    "english": "{2,3:No one}{1: knows}{0: Your greatness.}",
+    "english": "{2,3:no one }{1:knows }{0:your greatness.}",
     "words": [
       {
         "roman": "mahimā",
-        "gloss": "greatness; majesty; transcendent glory",
+        "gloss": "greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāna",
-        "gloss": "knows; comprehends",
+        "gloss": "knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -382,7 +394,7 @@ window.SONG_LINES = {
     "grammarNote": "Indefinite pronoun 'koī' functions as subject with negated 3rd person singular present verb 'jāna na' and fronted direct object 'mahimā'."
   },
   "verse1-3": {
-    "source": "बिनु तब कृपा राम पद पंकज",
+    "source": "बिनु तव कृपा राम पद पंकज",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
@@ -392,7 +404,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "तब",
+        "text": "तव",
         "wordIndices": [
           1
         ]
@@ -422,30 +434,30 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "binu taba kṛpā rāma pada paṅkaja",
-    "english": "{0:Without}{1: Your}{2: grace,}{3: toward Rama's}{5: lotus}{4: feet,}",
+    "roman": "binu tava kṛpā rāma pada paṅkaja",
+    "english": "{0:Without }{1:your }{2:kindness, }{5:for the lotus }{4:feet }{3:of Rāma}",
     "words": [
       {
         "roman": "binu",
-        "gloss": "without; except for",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "taba",
-        "gloss": "your (Awadhi tava)",
+        "roman": "tava",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy; compassion",
+        "gloss": "kindness, grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Śiva’s own beloved Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṅkaja",
-        "gloss": "lotus; mud-born blossom",
+        "gloss": "lotus",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -494,17 +506,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sapanehuṁ bhagati na hoī",
-    "english": "{0:even in a dream}{1: devotion}{2: does not}{3: arise.}",
+    "english": "{1:love }{2:does not }{3:come }{0:even in a dream.}",
     "words": [
       {
         "roman": "sapanehuṁ",
-        "gloss": "even in a dream; even while dreaming",
+        "gloss": "even in a dream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion; loving surrender (bhakti)",
+        "gloss": "devotion, love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -516,7 +528,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoī",
-        "gloss": "arises; comes to be; occurs",
+        "gloss": "comes to be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -559,35 +571,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ahibhūṣana dūṣanaripusevaka",
-    "english": "{1:Adorned }{0:with serpents,}{4: servant }{3:to the foe }{2:of Dūṣaṇa,}",
+    "english": "{0:Snakes }{1:are your jewels; }{4:you serve }{3:the foe }{2:of Dūṣaṇa,}",
     "words": [
       {
         "roman": "ahi",
-        "gloss": "serpents",
+        "gloss": "snakes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūṣana",
-        "gloss": "adorned with; ornament",
+        "gloss": "ornament",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūṣana",
-        "gloss": "Dushana, the demon",
+        "gloss": "demon killed by Rāma; Dūṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ripu",
-        "gloss": "foe; here Rama",
+        "gloss": "enemy; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevaka",
-        "gloss": "servant, devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -624,29 +636,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devadeva tripurārī tripurārī tripurārī",
-    "english": "{0:God of gods,}{1: destroyer of Tripura,}{2: destroyer of Tripura,}{3: destroyer of Tripura,}",
+    "english": "{0:God of gods, }{1:foe of the Three Cities, }{2:foe of the Three Cities, }{3:foe of the Three Cities,}",
     "words": [
       {
         "roman": "devadeva",
-        "gloss": "God of gods; supreme Lord of all deities",
+        "gloss": "God of gods; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tripurārī",
-        "gloss": "destroyer of the three cities; Śiva",
+        "gloss": "destroyer of the demons’ three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tripurārī",
-        "gloss": "destroyer of the three cities; Śiva",
+        "gloss": "destroyer of the demons’ three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tripurārī",
-        "gloss": "destroyer of the three cities; Śiva",
+        "gloss": "destroyer of the demons’ three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -677,23 +689,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mohanihāra divākara sundara",
-    "english": "{2:splendid}{1: sun}{0: to the mist of delusion,}",
+    "english": "{2:lovely }{1:sun }{0:that melts delusion’s fog,}",
     "words": [
       {
         "roman": "mohanihāra",
-        "gloss": "fog of delusion; mist of spiritual infatuation",
+        "gloss": "fog of delusion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "divākara",
-        "gloss": "sun; day-maker",
+        "gloss": "maker of day, the sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful; radiant; splendid",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -718,17 +730,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarana sokabhayahārī",
-    "english": "{0:refuge}{1: that removes grief and fear,}",
+    "english": "{0:shelter }{1:that takes away sorrow and fear,}",
     "words": [
       {
         "roman": "sarana",
-        "gloss": "refuge; shelter; protection",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sokabhayahārī",
-        "gloss": "remover of sorrow and fear",
+        "gloss": "taking away sorrow and fear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -759,23 +771,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "girijāmana mānasa marāla",
-    "english": "{2:swan}{1: on the Mānasa lake}{0: of Girijā's mind,}",
+    "english": "{2:swan }{1:on the Mānasa lake }{0:of Girijā’s mind,}",
     "words": [
       {
         "roman": "girijāmana",
-        "gloss": "mind of the mountain-born one; Girijā, Pārvatī",
+        "gloss": "the mind of mountain-born Girijā, Śiva’s wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānasa",
-        "gloss": "Lake Manasarovar; reflective heart-mind",
+        "gloss": "sacred lake of the swans; Mānasa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marāla",
-        "gloss": "swan; royal hamsa",
+        "gloss": "swan",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -783,17 +795,17 @@ window.SONG_LINES = {
     "grammarNote": "Sleṣa (double meaning) on 'mānasa' (Lake Manasarovar and mind/manas); the entire line forms a cascading metaphorical compound 'girijā-mana-mānasa-marāla' in vocative apposition."
   },
   "verse3-2": {
-    "source": "कासी समसाननिवासी",
+    "source": "कासीस मसान निवासी",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
-        "text": "कासी",
+        "text": "कासीस",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "समसान",
+        "text": "मसान",
         "wordIndices": [
           1
         ]
@@ -805,24 +817,24 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "kāsī samasānanivāsī",
-    "english": "{2:dweller in}{0: Kāśī}{1: and the cremation grounds,}",
+    "roman": "kāsīsa masāna nivāsī",
+    "english": "{0:lord of Kāśī, }{2:at home }{1:in the burning ground:}",
     "words": [
       {
-        "roman": "kāsī",
-        "gloss": "Varanasi, city of liberation",
+        "roman": "kāsīsa",
+        "gloss": "lord of the holy city Kāśī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "samasāna",
-        "gloss": "cremation grounds",
+        "roman": "masāna",
+        "gloss": "cremation ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāsī",
-        "gloss": "dweller in",
+        "gloss": "one who lives in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -865,17 +877,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tulasīdāsa hari caranakamalavara",
-    "english": "{0:to Tulsidas,}{1: at Hari's}{4: noble }{3:lotus }{2:feet,}",
+    "english": "{0:to Tulsīdās, }{4:for the beautiful }{3:lotus }{2:feet }{1:of Hari,}",
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Rāma, Viṣṇu",
+        "gloss": "he who takes away sorrow; Rāma, Viṣṇu; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -893,7 +905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vara",
-        "gloss": "noble, exalted",
+        "gloss": "excellent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -924,23 +936,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dehu bhagati abināsī",
-    "english": "{0:grant}{2: imperishable}{1: devotion.}",
+    "english": "{0:give }{1:a love }{2:that never dies.}",
     "words": [
       {
         "roman": "dehu",
-        "gloss": "grant!; bestow!; give!",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion; loving service (bhakti)",
+        "gloss": "devotion, love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abināsī",
-        "gloss": "imperishable; indestructible; eternal",
+        "gloss": "undying",
         "concept_key": "",
         "preserve_in_english": false
       }

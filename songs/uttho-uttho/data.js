@@ -67,17 +67,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṭho uṭho sakala janā",
-    "english": "{0:Arise, }{1:arise, }{2:all }{3:people,}",
+    "english": "{0:Rise, }{1:rise, }{2:all }{3:you people,}",
     "words": [
       {
         "roman": "uṭho",
-        "gloss": "arise",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭho",
-        "gloss": "arise",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṇī se sumireṁ gajānanā",
-    "english": "{1:with }{0:the voice }{2:let us remember }{3:Gajanana,}",
+    "english": "{1:with }{0:our voices }{2:let us remember }{3:Gajānana,}",
     "words": [
       {
         "roman": "vāṇī",
@@ -148,7 +148,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajānanā",
-        "gloss": "the elephant-faced lord",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -185,17 +185,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "girijā śiva kā nandanā",
-    "english": "{3:the son }{2:of }{0:Girija }{1:and Shiva,}",
+    "english": "{3:the son }{2:of }{0:Girijā }{1:and Śiva,}",
     "words": [
       {
         "roman": "girijā",
-        "gloss": "mountain-born one; Pārvatī",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gajavadanā gaṇapati",
-    "english": "{0:elephant-faced }{1:Ganapati.}",
+    "english": "{0:elephant-faced }{1:Gaṇapati.}",
     "words": [
       {
         "roman": "gajavadanā",
@@ -242,7 +242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇapati",
-        "gloss": "leader and guardian of the attendants; Gaṇeśa",
+        "gloss": "lord of the gaṇas; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhyāna meṁ dhara ke sukha mūrti",
-    "english": "{2,3:Holding }{5:the embodiment }{4:of joy }{1:in }{0:meditation,}",
+    "english": "{2,3:Holding }{5:the image }{4:of joy }{1:in }{0:meditation,}",
     "words": [
       {
         "roman": "dhyāna",
@@ -325,7 +325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrti",
-        "gloss": "embodiment",
+        "gloss": "image",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -368,7 +368,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eka citta karate haiṁ bhaktī",
-    "english": "{2,3:they offer }{4:devotion }{0:with a single }{1:mind.}",
+    "english": "{0:with one }{1:mind }{2,3:they give }{4:their devotion.}",
     "words": [
       {
         "roman": "eka",
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karate",
-        "gloss": "doing",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktī",
-        "gloss": "devotion",
+        "gloss": "worship, devotion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ajñāna harate jñāna mūrti",
-    "english": "{3:The embodiment }{2:of knowledge }{1:removes }{0:ignorance,}",
+    "english": "{3:The image }{2:of knowledge }{1:takes away }{0:ignorance;}",
     "words": [
       {
         "roman": "ajñāna",
@@ -443,7 +443,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harate",
-        "gloss": "removes",
+        "gloss": "takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrti",
-        "gloss": "embodiment",
+        "gloss": "image",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -492,7 +492,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mokṣa kī ho prāptī",
-    "english": "{2:may }{0,1:liberation }{3:be attained.}",
+    "english": "{2:may }{0,1:liberation }{2,3:be won.}",
     "words": [
       {
         "roman": "mokṣa",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "may there be; may occur",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -545,23 +545,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siddhi vināyaka sukhadātā",
-    "english": "{0:Siddhi }{1:Vinayaka, }{2:bestower of joy,}",
+    "english": "{0:Siddhi }{1:Vināyaka, }{2:giver of joy:}",
     "words": [
       {
         "roman": "siddhi",
-        "gloss": "accomplishment",
+        "gloss": "success, fulfilment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināyaka",
-        "gloss": "guide and remover of obstacles; Gaṇeśa",
+        "gloss": "he who leads away obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadātā",
-        "gloss": "bestower of joy",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakala sura nara jaba dhyātā",
-    "english": "{3:when }{0:all }{1:gods }{2:and mortals }{4:meditate upon him,}",
+    "english": "{3:when }{0:all, }{1:gods }{2:and humans, }{4:meditate on him,}",
     "words": [
       {
         "roman": "sakala",
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nara",
-        "gloss": "mortals",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -632,7 +632,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyātā",
-        "gloss": "meditates upon",
+        "gloss": "meditates on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "unakī miṭatī bhava bhaya cintā",
-    "english": "{0:their }{4:anxiety }{3:from the fear }{2:of worldly existence }{1:is erased,}",
+    "english": "{3:the fear }{4:and worry }{0:they have }{2:of this world }{1:are wiped away;}",
     "words": [
       {
         "roman": "unakī",
@@ -685,13 +685,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭatī",
-        "gloss": "is erased",
+        "gloss": "is wiped away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence",
+        "gloss": "this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -703,7 +703,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cintā",
-        "gloss": "anxiety",
+        "gloss": "worry",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -734,7 +734,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna bādhā nivāratā",
-    "english": "{2:he wards off }{0:obstacles }{1:and hindrances.}",
+    "english": "{2:he turns aside }{0:obstacles }{1:and hindrances.}",
     "words": [
       {
         "roman": "vighna",
@@ -750,7 +750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāratā",
-        "gloss": "wards off",
+        "gloss": "turns aside",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -787,7 +787,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha siddhi kā sāgara",
-    "english": "{3:An ocean }{2:of }{0:joy }{1:and fulfillment,}",
+    "english": "{3:Ocean }{2:of }{0:joy }{1:and success,}",
     "words": [
       {
         "roman": "sukha",
@@ -797,7 +797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhi",
-        "gloss": "fulfillment",
+        "gloss": "success, fulfilment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -840,23 +840,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī gaṇarāja vighneśvara",
-    "english": "{0:venerable }{1:Ganaraja, }{2:Vighneshvara,}",
+    "english": "{0:Śrī }{1:Gaṇarāja, }{2:Vighneśvara:}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇarāja",
-        "gloss": "king of attendants",
+        "gloss": "king of the gaṇas; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighneśvara",
-        "gloss": "lord of obstacles",
+        "gloss": "lord over obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -899,7 +899,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāva se lījo vandana kara",
-    "english": "{0,1:with heartfelt devotion }{2:offer }{3,4:salutations,}",
+    "english": "{1:with }{0:feeling }{2,3,4:bow down to him,}",
     "words": [
       {
         "roman": "bhāva",
@@ -915,13 +915,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lījo",
-        "gloss": "take",
+        "gloss": "please take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vandana",
-        "gloss": "salutation",
+        "gloss": "bow, salutation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -964,7 +964,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "legā re saṅkaṭa hara",
-    "english": "{0,3:he will take away }{2:distress, }{1:O friend.}",
+    "english": "{0,3:he will take away }{2:your trouble, }{1:my friend.}",
     "words": [
       {
         "roman": "legā",
@@ -974,19 +974,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O",
+        "gloss": "dear friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkaṭa",
-        "gloss": "distress",
+        "gloss": "trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "removing",
+        "gloss": "taking away",
         "concept_key": "",
         "preserve_in_english": false
       }

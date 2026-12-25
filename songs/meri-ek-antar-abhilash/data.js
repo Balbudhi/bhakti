@@ -61,7 +61,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī ēk antar abhilāṣ",
-    "english": "{0:My }{1:one }{2:inner }{3:longing}",
+    "english": "{0:My }{1:one }{3:longing }{2:of the heart}",
     "words": [
       {
         "roman": "Mērī",
@@ -77,13 +77,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antar",
-        "gloss": "inner / heart's",
+        "gloss": "inner, of the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhilāṣ",
-        "gloss": "desire / longing",
+        "gloss": "longing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -106,7 +106,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Abhilāṣ",
-        "gloss": "desire / longing",
+        "gloss": "longing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -137,7 +137,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēk antar abhilāṣ",
-    "english": "{0:One }{1:inner }{2:longing}",
+    "english": "{0:One }{2:longing }{1:of the heart}",
     "words": [
       {
         "roman": "Ēk",
@@ -147,13 +147,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antar",
-        "gloss": "inner / heart's",
+        "gloss": "inner, of the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhilāṣ",
-        "gloss": "desire / longing",
+        "gloss": "longing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -172,11 +172,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō",
-    "english": "{0:Fulfill it}",
+    "english": "{0:Fulfil it}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill / make full",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō maiyā",
-    "english": "{0:Fulfill it, }{1:Mother}",
+    "english": "{0:Fulfil it, }{1:Mother}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill / make full",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -283,11 +283,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō maiyā bēgi āo daras dikhāo",
-    "english": "{0:Fulfill it, }{1:Mother, }{3:come }{2:swiftly, }{4,5:let me see you}",
+    "english": "{0:Fulfil it, }{1:Mother, }{3:come }{2:quickly, }{4,5:let me see you}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -299,7 +299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēgi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -311,13 +311,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daras",
-        "gloss": "sight; here, the sight of the Mother being addressed",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāo",
-        "gloss": "show; reveal; in daras dikhāo, let me see you",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī antar abhilāṣ",
-    "english": "{0:My }{1:inner }{2:longing}",
+    "english": "{0:My }{2:longing }{1:of the heart}",
     "words": [
       {
         "roman": "Mērī",
@@ -358,13 +358,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antar",
-        "gloss": "inner / heart's",
+        "gloss": "inner, of the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhilāṣ",
-        "gloss": "desire / longing",
+        "gloss": "longing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -407,7 +407,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā bēgi āo daras dikhāo",
-    "english": "{0:Mother, }{2:come }{1:swiftly, }{3,4:let me see you}",
+    "english": "{0:Mother, }{2:come }{1:quickly, }{3,4:let me see you}",
     "words": [
       {
         "roman": "Maiyā",
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēgi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -429,13 +429,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daras",
-        "gloss": "sight; here, the sight of the Mother being addressed",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāo",
-        "gloss": "show; reveal; in daras dikhāo, let me see you",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -460,7 +460,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā mērī",
-    "english": "{0:Mother }{1:of mine}",
+    "english": "{0:Mother, }{1:my own}",
     "words": [
       {
         "roman": "Maiyā",
@@ -501,7 +501,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī maiyā mērī",
-    "english": "{0:My }{1:Mother, }{2:mine}",
+    "english": "{0:My }{1:Mother, }{2:my own}",
     "words": [
       {
         "roman": "Mērī",
@@ -542,7 +542,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī mērī",
-    "english": "{0:Mine, }{1:mine}",
+    "english": "{0:My own, }{1:my own}",
     "words": [
       {
         "roman": "Mērī",
@@ -571,7 +571,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī",
-    "english": "{0:Mine}",
+    "english": "{0:My own}",
     "words": [
       {
         "roman": "Mērī",
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī hē mērī",
-    "english": "{0:Mine, }{1:O }{2:mine}",
+    "english": "{0:My own, }{1:O }{2:my own}",
     "words": [
       {
         "roman": "Mērī",
@@ -653,7 +653,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kyō̃ nahī̃ āvat",
-    "english": "{0:Why }do You {1:not }{2:come?}",
+    "english": "{0:Why }{1:don’t you }{2:come?}",
     "words": [
       {
         "roman": "Kyō̃",
@@ -669,7 +669,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvat",
-        "gloss": "comes / come",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -700,7 +700,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hērī maiyā mērī",
-    "english": "{0:O }{1:Mother }{2:of mine}",
+    "english": "{0:O }{1:Mother, }{2:my own}",
     "words": [
       {
         "roman": "Hērī",
@@ -741,7 +741,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē mērī",
-    "english": "{0:O }{1:mine}",
+    "english": "{0:O }{1:my own}",
     "words": [
       {
         "roman": "Hē",
@@ -782,7 +782,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē maiyā mērī",
-    "english": "{0:O }{1:Mother }{2:of mine}",
+    "english": "{0:O }{1:Mother, }{2:my own}",
     "words": [
       {
         "roman": "Hē",
@@ -835,7 +835,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē kyō̃ nahī̃ āvat",
-    "english": "{0:O, }{1:why }do You {2:not }{3:come?}",
+    "english": "{0:Oh, }{1:why }{2:don’t you }{3:come?}",
     "words": [
       {
         "roman": "Hē",
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvat",
-        "gloss": "comes / come",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -900,11 +900,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bichhuṛā bālak rō rō pukārat",
-    "english": "A {0:separated }{1:child, }{2:weeping }{3:and weeping, }{4:cries out}",
+    "english": "{1:A child }{0:torn from you, }{2:crying }{3:and crying, }{4:calls out}",
     "words": [
       {
         "roman": "Bichhuṛā",
-        "gloss": "separated / parted",
+        "gloss": "separated, lost",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -916,19 +916,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rō",
-        "gloss": "weeping",
+        "gloss": "crying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rō",
-        "gloss": "weeping",
+        "gloss": "crying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukārat",
-        "gloss": "cries out / calls",
+        "gloss": "calls out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -971,7 +971,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhē auran sō nahī̃ ās",
-    "english": "{0:I place }{3:no }{4:hope }{2:in }{1:others}",
+    "english": "{0:I have }{3:no }{4:hope }{2:of }{1:anyone else}",
     "words": [
       {
         "roman": "Mujhē",
@@ -987,19 +987,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sō",
-        "gloss": "from / with",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahī̃",
-        "gloss": "no / not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ās",
-        "gloss": "hope / expectation",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1030,17 +1030,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō pūrō maiyā",
-    "english": "{0:Fulfill it, }{1:fulfill it, }{2:Mother}",
+    "english": "{0:Fulfil it, }{1:fulfil it, }{2:Mother}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1107,11 +1107,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō maiyā pūrō maiyā bēgi āo daras dikhāo",
-    "english": "{0:Fulfill it, }{1:Mother, }{2:fulfill it, }{3:Mother, }{5:come }{4:swiftly, }{6,7:let me see you}",
+    "english": "{0:Fulfil it, }{1:Mother, }{2:fulfil it, }{3:Mother, }{5:come }{4:quickly, }{6,7:let me see you}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1123,7 +1123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1135,7 +1135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēgi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1147,13 +1147,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daras",
-        "gloss": "sight; here, the sight of the Mother being addressed",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāo",
-        "gloss": "show; reveal; in daras dikhāo, let me see you",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1190,11 +1190,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō maiyā bēgi āo",
-    "english": "{0:Fulfill it, }{1:Mother, }{3:come }{2:swiftly}",
+    "english": "{0:Fulfil it, }{1:Mother, }{3:come }{2:quickly}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1206,7 +1206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēgi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1237,7 +1237,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā maiyā",
-    "english": "{0:Mother, }{1:Mother, }",
+    "english": "{0:Mother, }{1:Mother}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1290,7 +1290,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā mērī kyō̃ nahī̃ āvat",
-    "english": "{0:Mother }{1:of mine, }{2:why }do You {3:not }{4:come?}",
+    "english": "{0:Mother, }{1:my own, }{2:why }{3:don’t you }{4:come?}",
     "words": [
       {
         "roman": "Maiyā",
@@ -1318,7 +1318,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvat",
-        "gloss": "comes / come",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1361,11 +1361,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrō maiyā bēgi āo daras",
-    "english": "{0:Fulfill it, }{1:Mother, }{3:come }{2:swiftly, }{4:a sight of you}",
+    "english": "{0:Fulfil it, }{1:Mother, }{3:come }{2:quickly, }{4:the sight of you}",
     "words": [
       {
         "roman": "Pūrō",
-        "gloss": "fulfill",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1377,7 +1377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēgi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1389,7 +1389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daras",
-        "gloss": "sight; here, the sight of the Mother being addressed",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1426,11 +1426,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bēgi āo daras dikhāo",
-    "english": "{1:Come }{0:swiftly, }{2,3:let me see you}",
+    "english": "{1:Come }{0:quickly, }{2,3:let me see you}",
     "words": [
       {
         "roman": "Bēgi",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1442,13 +1442,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daras",
-        "gloss": "sight; here, the sight of the Mother being addressed",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāo",
-        "gloss": "show; reveal; in daras dikhāo, let me see you",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       }

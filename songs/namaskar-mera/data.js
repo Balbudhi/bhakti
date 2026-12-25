@@ -86,29 +86,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaivalya dātā munirāja rāṇā",
-    "english": "{1:Bestower of }{0:absolute liberation, }{3:sovereign }{2:king among sages,}",
+    "english": "{1:Giver of }{0:final freedom, }{2:king of sages, }{3:sovereign,}",
     "words": [
       {
         "roman": "kaivalya",
-        "gloss": "absolute liberation; unconditioned release",
+        "gloss": "final freedom, the Self standing alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver; bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "munirāja",
-        "gloss": "king among sages; foremost ascetic",
+        "gloss": "king of sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāṇā",
-        "gloss": "sovereign; ruler",
+        "gloss": "sovereign",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -145,29 +145,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṅkāra rūpī śrī sāīnāthā",
-    "english": "{1:Embodiment of }{0:the sacred syllable Om, }{2:venerable }{3:Lord Sai,}",
+    "english": "{1:whose form is }{0:Oṃ, }{2:revered }{3:Lord Sāī,}",
     "words": [
       {
         "roman": "oṅkāra",
-        "gloss": "the sacred syllable Om; primordial vibration",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpī",
-        "gloss": "having the form of; embodying",
+        "gloss": "having the form of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; auspicious",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Lord Sāī; protecting master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -204,29 +204,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo namastu paramahaṃsa rāṇā",
-    "english": "{0:Salutations, }{1:let there be salutations to the }{2:supreme renunciant, }{3:the sovereign ruler,}",
+    "english": "{0:I bow, }{1:I bow to you, }{2:supreme swan, }{3:sovereign,}",
     "words": [
       {
         "roman": "namo",
-        "gloss": "salutations; bowing",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namastu",
-        "gloss": "let there be salutations (namaḥ + astu)",
+        "gloss": "let there be a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramahaṃsa",
-        "gloss": "supreme swan; highest class of renunciant",
+        "gloss": "supreme swan; highest kind of renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāṇā",
-        "gloss": "sovereign; ruler",
+        "gloss": "sovereign",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -257,23 +257,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogeśvarā śrī sāīnāthā",
-    "english": "{0:O Lord of spiritual discipline, }{1:venerable }{2:Lord Sāī,}",
+    "english": "{0:Lord of yoga, }{1:revered }{2:Lord Sāī,}",
     "words": [
       {
         "roman": "yogeśvarā",
-        "gloss": "O Lord of spiritual discipline; yogeśvara",
+        "gloss": "O Lord of yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; auspicious",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Lord Sāī; protecting master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -322,7 +322,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari om gaṇeśā hari om śaṅkara",
-    "english": "{0:Hari }{1:Om }{2:Ganesha, }{3:Hari }{4:Om }{5:Shankara,}",
+    "english": "{0:Hari }{1:Oṃ }{2:Gaṇeśa, }{3:Hari }{4:Oṃ }{5:Śaṅkara,}",
     "words": [
       {
         "roman": "hari",
@@ -332,7 +332,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "om",
-        "gloss": "the sacred syllable Om",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -350,7 +350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "om",
-        "gloss": "the sacred syllable Om",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -399,7 +399,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he bhakta vatsala he dīnanāthā",
-    "english": "{0:O you }{2:who tenderly love }{1:your devotees, }{3:O }{4:Lord of the humble,}",
+    "english": "{0:O you }{2:so tender }{1:to your devotees, }{3:O }{4:Lord of the poor,}",
     "words": [
       {
         "roman": "he",
@@ -409,13 +409,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakta",
-        "gloss": "to devotees; of worshippers",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vatsala",
-        "gloss": "tenderly affectionate; loving as a mother to a calf",
+        "gloss": "tender, as a cow to her calf",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -464,11 +464,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaskāra merā śrī sāīnāthā",
-    "english": "{1:My }{0:reverent salutations, }{2:venerable }{3:Lord Sai,}",
+    "english": "{1:my }{0:bow to you, }{2:revered }{3:Lord Sāī.}",
     "words": [
       {
         "roman": "namaskāra",
-        "gloss": "reverent bow; salutation",
+        "gloss": "reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -480,13 +480,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; auspicious",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnāthā",
-        "gloss": "O master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Lord Sāī; protecting master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -535,7 +535,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari om brahmā hari om viṣṇu",
-    "english": "{0:Hari }{1:Om }{2:Brahma, }{3:Hari }{4:Om }{5:Vishnu,}",
+    "english": "{0:Hari }{1:Oṃ }{2:Brahmā, }{3:Hari }{4:Oṃ }{5:Viṣṇu,}",
     "words": [
       {
         "roman": "hari",
@@ -545,13 +545,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "om",
-        "gloss": "the sacred syllable Om",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "the creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -563,13 +563,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "om",
-        "gloss": "the sacred syllable Om",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣṇu",
-        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
+        "gloss": "the all-pervading one; preserver of the worlds; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -612,11 +612,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī rāma sītā gopāla kṛṣṇā",
-    "english": "{0:Venerable }{1:Rama, }{2:Sita, }{3:Gopala }{4:Krishna,}",
+    "english": "{0:revered }{1:Rāma, }{2:Sītā, }{3:Gopāla }{4:Kṛṣṇa,}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "venerable; auspicious",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -677,7 +677,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hanumāna rakṣaka he dīnanāthā",
-    "english": "{0:Hanuman }{1:the protector, }{2:O }{3:Lord of the humble,}",
+    "english": "{0:Hanumān }{1:the protector, }{2:O }{3:Lord of the poor,}",
     "words": [
       {
         "roman": "hanumāna",
@@ -687,7 +687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣaka",
-        "gloss": "protector; guardian",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -699,7 +699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -736,7 +736,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dattā digambara śrīpāda vallabha",
-    "english": "{0:Dattātreya }{1:the sky-clad, }{2:Śrīpāda }{3:Vallabha,}",
+    "english": "{0:Datta }{1:clothed in the sky, }{2:Śrīpāda }{3:Vallabha,}",
     "words": [
       {
         "roman": "dattā",
@@ -746,19 +746,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "digambara",
-        "gloss": "sky-clad; one whose garment is the sky/directions",
+        "gloss": "clothed in the sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīpāda",
-        "gloss": "auspicious feet; Śrīpāda Vallabha, Dattātreya’s incarnation",
+        "gloss": "blessed feet; first name of Datta’s incarnation; Śrīpāda Śrīvallabha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vallabha",
-        "gloss": "beloved; here part of the name Śrīpāda Vallabha",
+        "gloss": "beloved; second name of Datta’s incarnation; Śrīpāda Śrīvallabha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -789,17 +789,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māyā machindara gorakṣanāthā",
-    "english": "{0:Māyā }{1:Matsyendranath, }{2:Lord Gorakshanatha,}",
+    "english": "{1:Matsyendra }{0:of the Māyā tale, }{2:Lord Gorakṣa,}",
     "words": [
       {
         "roman": "māyā",
-        "gloss": "a context-dependent power or condition of worldly appearance",
+        "gloss": "enchantment; from the tale that made Matsyendra famous",
         "concept_key": "maya",
         "preserve_in_english": true
       },
       {
         "roman": "machindara",
-        "gloss": "Lord of Fishes; Nātha teacher Matsyendranātha",
+        "gloss": "lord of fishes; Nātha teacher; Matsyendranātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -848,35 +848,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya tryambakeśvara jaya ho mahākāla",
-    "english": "{0:Glory to }{1:Tryambakeshwara, }{2:victory }{3:be to }{4:Mahakala,}",
+    "english": "{0:hail }{1:Tryambakeśvara, }{2:hail }{3:to }{4:Mahākāla,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tryambakeśvara",
-        "gloss": "three-eyed Lord; Śiva of Tryambakeśvara",
+        "gloss": "the three-eyed Lord; Śiva at Tryambaka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahākāla",
-        "gloss": "Great Time; Śiva of Ujjayinī",
+        "gloss": "great Time; Śiva at Ujjain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -919,7 +919,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he bhakta vatsala oṅkāra nāthā",
-    "english": "{0:O you }{2:who tenderly love }{1:your devotees, }{4:Lord }{3:of Oṃ,}",
+    "english": "{0:O you }{2:so tender }{1:to your devotees, }{4:Lord }{3:of Oṃ,}",
     "words": [
       {
         "roman": "he",
@@ -929,25 +929,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakta",
-        "gloss": "to devotees",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vatsala",
-        "gloss": "tenderly affectionate",
+        "gloss": "tender, as a cow to her calf",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṅkāra",
-        "gloss": "Omkara (the primordial sound / Omkareshwar)",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāthā",
-        "gloss": "Lord; master (vocative)",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -996,11 +996,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya sūrya candrā jaya navagrahoṃ kī",
-    "english": "{0:Glory to the }{1:Sun }{2:and Moon, }{3:victory }{4,5:to the nine planetary deities,}",
+    "english": "{0:hail }{1:Sun }{2:and Moon, }{3:hail }{4,5:to the nine planets,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1012,25 +1012,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "candrā",
-        "gloss": "the Moon (vocative/lengthened)",
+        "gloss": "the Moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navagrahoṃ",
-        "gloss": "of the nine planetary deities",
+        "gloss": "the nine planets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1073,23 +1073,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī gaṅgā jamunā he dīnanāthā",
-    "english": "{0:Sacred }{1:Ganga }{2:and Yamuna, }{3:O }{4:Lord of the humble,}",
+    "english": "{0:sacred }{1:Gaṅgā }{2:and Yamunā, }{3:O }{4:Lord of the poor,}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "sacred; venerable",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "sacred river and Goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jamunā",
-        "gloss": "the river Yamuna (Jamuna)",
+        "gloss": "the river Yamunā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1144,17 +1144,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya vaiṣṇo devī jaya bhadrakālī",
-    "english": "{0:Glory to }{1:Vaishno }{2:Devi, }{3:glory to }{4:Bhadrakali,}",
+    "english": "{0:hail }{1:Vaiṣṇo }{2:Devī, }{3:hail }{4:Bhadrakālī,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaiṣṇo",
-        "gloss": "Goddess of the Vaiṣṇo Devī shrine at Katra",
+        "gloss": "the Goddess of the cave shrine at Katra; Vaiṣṇo Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1166,7 +1166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1215,11 +1215,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya lakṣmī mātā he dīnanāthā",
-    "english": "{0:Glory to }{2:Mother }{1:Lakshmi, }{3:O }{4:Lord of the humble,}",
+    "english": "{0:hail }{2:Mother }{1:Lakṣmī, }{3:O }{4:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1231,7 +1231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1243,7 +1243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1292,29 +1292,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya ho bhavānī jaya kālī mātā",
-    "english": "{0:Victory }{1:be to }{2:Bhavani, }{3:glory to }{5:Mother }{4:Kali,}",
+    "english": "{0:hail }{1:to }{2:Bhavānī, }{3:hail }{5:Mother }{4:Kālī,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Pārvatī",
+        "gloss": "consort of Bhava; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,7 +1326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1369,11 +1369,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya durge mātā he dīnanāthā",
-    "english": "{0:Glory to }{2:Mother }{1:Durga, }{3:O }{4:Lord of the humble,}",
+    "english": "{0:hail }{2:Mother }{1:Durgā, }{3:O }{4:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1385,7 +1385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1397,7 +1397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1428,17 +1428,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jñānarājā nivṛttināthā",
-    "english": "{0:Glory to }{1:Jñānarāja }{2:and Nivṛttinātha,}",
+    "english": "{0:hail }{1:Jñānarāja }{2:and Nivṛttinātha,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñānarājā",
-        "gloss": "King of Knowledge; saint Jñāneśvara",
+        "gloss": "king of knowledge; saint and poet; Jñāneśvara",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1475,11 +1475,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sopānadevā he dīnanāthā",
-    "english": "{0:Sopandeva, }{1:O }{2:Lord of the humble,}",
+    "english": "{0:Sopānadeva, }{1:O }{2:Lord of the poor,}",
     "words": [
       {
         "roman": "sopānadevā",
-        "gloss": "Sant Sopandeva (younger brother of Jnaneshwar)",
+        "gloss": "Jñāneśvara’s younger brother; poet-saint; Sopānadeva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1491,7 +1491,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1534,29 +1534,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "om guru nānaka svāmī gajānana",
-    "english": "{0:Om, }{1:Guru }{2:Nanak, }{3:Swami }{4:Gajanan,}",
+    "english": "{0:Oṃ, }{1:Guru }{2:Nānak, }{3:Svāmī }{4:Gajānana,}",
     "words": [
       {
         "roman": "om",
-        "gloss": "the sacred syllable Om",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānaka",
-        "gloss": "Guru Nanak (founder of Sikhism)",
+        "gloss": "founder of the Sikh path; Guru Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svāmī",
-        "gloss": "spiritual lord; master",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1599,17 +1599,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya rāmadāsā he dīnanāthā",
-    "english": "{0:Glory to }{1:Ramdasa, }{2:O }{3:Lord of the humble,}",
+    "english": "{0:hail }{1:Rāmadāsa, }{2:O }{3:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmadāsā",
-        "gloss": "O servant of Rāma; saint Samartha Rāmadāsa",
+        "gloss": "servant of Rāma; Marathi saint; Samartha Rāmadāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1621,7 +1621,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1670,41 +1670,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya ho jalārāma jaya ho tukārāma",
-    "english": "{0:Victory }{1:be to }{2:Jalaram, }{3:victory }{4:be to }{5:Tukaram,}",
+    "english": "{0:hail }{1:to }{2:Jalārāma, }{3:hail }{4:to }{5:Tukārāma,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalārāma",
-        "gloss": "Sant Jalaram (Jalaram Bapa of Virpur)",
+        "gloss": "saint of Vīrpur in Gujarat; Jalārāma Bāpā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tukārāma",
-        "gloss": "Sant Tukaram (of Dehu)",
+        "gloss": "Marathi poet-saint of Dehu; Tukārāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1741,11 +1741,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya dhūnīvāle he dīnanāthā",
-    "english": "{0:Glory to }{1:Dhuniwale, }{2:O }{3:Lord of the humble,}",
+    "english": "{0:hail }{1:Dhūnīvāle, }{2:O }{3:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1763,7 +1763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1812,41 +1812,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya santa mīrā jaya ho kabīrā",
-    "english": "{0:Glory to }{1:Sant }{2:Mira, }{3:victory }{4:be to }{5:Kabir,}",
+    "english": "{0:hail }{1:the saint }{2:Mīrā, }{3:hail }{4:to }{5:Kabīra,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santa",
-        "gloss": "saint; holy devotee",
+        "gloss": "saint",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mīrā",
-        "gloss": "poet-saint devoted to Kṛṣṇa",
+        "gloss": "poet-saint who loved Kṛṣṇa; Mīrābāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabīrā",
-        "gloss": "Sant Kabir (vocative/lengthened)",
+        "gloss": "weaver and poet-saint of Kāśī; Kabīra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1883,17 +1883,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya tulasīdāsā he ekanāthā",
-    "english": "{0:Glory to }{1:Tulsidasa, }{2:O }{3:Eknatha,}",
+    "english": "{0:hail }{1:Tulasīdāsa, }{2:O }{3:Ekanātha,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasīdāsā",
-        "gloss": "O servant of Tulasī, the holy basil; saint Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of Rāma; Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1942,11 +1942,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru nityānandā nānā mahārāja",
-    "english": "{0:Guru }{1:Nityananda, }{2:Nana }{3:Maharaj,}",
+    "english": "{0:Guru }{1:Nityānanda, }{2:Nānā }{3:Mahārāja,}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1958,13 +1958,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānā",
-        "gloss": "honorific personal name",
+        "gloss": "affectionate name of a saint; Nānā Mahārāja",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "great master; venerable king",
+        "gloss": "great king; title of a saint",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2001,11 +2001,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya puṇḍalīkā he dīnanāthā",
-    "english": "{0:Glory to }{1:Pundalika, }{2:O }{3:Lord of the humble,}",
+    "english": "{0:hail }{1:Puṇḍalīka, }{2:O }{3:Lord of the poor.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory; victory",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2023,7 +2023,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīnanāthā",
-        "gloss": "Lord of the humble; protector of the destitute",
+        "gloss": "Lord of the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2066,7 +2066,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātā pitā tum he paṇḍharīnāthā",
-    "english": "{2:You are }{0:mother }{1:and father, }{3:O }{4:Lord of Pandharpur,}",
+    "english": "{2:You are }{0:mother }{1:and father, }{3:O }{4:Lord of Paṇḍharī;}",
     "words": [
       {
         "roman": "mātā",
@@ -2094,7 +2094,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṇḍharīnāthā",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa",
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2131,29 +2131,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "puṣpāñjalī caraṇoṃ meṃ anantā",
-    "english": "{0:An offering of flowers }{1,2:at the feet, }{3:O Infinite One,}",
+    "english": "{0:a handful of flowers }{1,2:at your feet, }{3:Anantā.}",
     "words": [
       {
         "roman": "puṣpāñjalī",
-        "gloss": "floral tribute; offering of flowers in cupped hands",
+        "gloss": "flowers offered in cupped hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇoṃ",
-        "gloss": "at the feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṃ",
-        "gloss": "in; at; upon",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anantā",
-        "gloss": "O Infinite One; boundless Lord (vocative)",
+        "gloss": "the infinite one; poet’s signature; Anant Thorat",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2202,41 +2202,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sadguru sāīnātha mahārāja kī jaya!",
-    "english": "{4,5:Victory to }{0:venerable }{1:Sadguru }{2:Sai Natha }{3:Maharaja!}",
+    "english": "{4,5:Victory to }{0:the revered }{1:true Guru, }{2:Sāīnātha }{3:Mahārāja!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "venerable; auspicious",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadguru",
-        "gloss": "true spiritual master; authentic guru",
+        "gloss": "true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnātha",
-        "gloss": "master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Lord Sāī; protecting master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "supreme king; sovereign master",
+        "gloss": "great king; title of a saint",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya!",
-        "gloss": "victory!; glory!",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }

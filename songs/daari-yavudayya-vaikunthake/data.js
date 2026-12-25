@@ -37,7 +37,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ದಾರಿ ಯಾವುದಯ್ಯ ವೈಕುಂಠಕೆ ದಾರಿ ತೋರಿಸಯ್ಯ",
     "roman": "dāri yāvudayya vaikuṇṭhake dāri tōrisayya",
-    "english": "{0,1:Which is the way, O lord}, {2:to Vaikuṇṭha}? {4:Show me, O lord}, {3:the way}.",
+    "english": "{0,1:Which is the way, O lord,}{2: to Vaikuṇṭha?}{4: Show me, O lord,}{3: the way.}",
     "words": [
       {
         "roman": "dāri",
@@ -97,7 +97,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "ದಾರಿ ಯಾವುದಯ್ಯ ದಾರಿ ತೋರಿಸಯ್ಯ",
     "roman": "dāri yāvudayya dāri tōrisayya",
-    "english": "{0,1:Which is the way, O lord}? {3:Show me, O lord}, {2:the way}.",
+    "english": "{0,1:Which is the way, O lord?}{3: Show me, O lord,}{2: the way.}",
     "words": [
       {
         "roman": "dāri",
@@ -147,7 +147,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಆಧಾರಮೂರುತಿ ನಿನ್ನ ಪಾದ ಸೇರುವುದಕೆ",
     "roman": "ādhāramūruti ninna pāda sēruvudake",
-    "english": "{0:O support of all}, {3:to reach} {1:your} {2:feet}.",
+    "english": "{0:Sustainer of all,}{3: to reach}{1: your}{2: feet…}",
     "words": [
       {
         "roman": "ādhāramūruti",
@@ -197,27 +197,27 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಬಲು ಭವದನುಭವದಿ ಕತ್ತಲೆಯೊಳು ಬಲು ಅಂಜುತೆ ನಡುಗಿ",
     "roman": "balu bhavadanubhavadi kattaleyoḷu balu añjute naḍugi",
-    "english": "{2:Amid the experience} {1:of worldly existence}, {0:deep} {3:in darkness}, {4,5:terrified} and {6:trembling}…",
+    "english": "{0:Deep}{3: in the darkness}{2: of life}{1: in this world,}{4,5: terrified,}{6: trembling…}",
     "words": [
       {
         "roman": "balu",
-        "gloss": "greatly; much"
+        "gloss": "deep"
       },
       {
         "roman": "bhavad",
-        "gloss": "of worldly existence; bhavada"
+        "gloss": "of this world of birth and death"
       },
       {
         "roman": "anubhavadi",
-        "gloss": "in the experience; locative"
+        "gloss": "in the experience, the living"
       },
       {
         "roman": "kattaleyoḷu",
-        "gloss": "within darkness"
+        "gloss": "in darkness"
       },
       {
         "roman": "balu",
-        "gloss": "greatly; very much"
+        "gloss": "very much"
       },
       {
         "roman": "añjute",
@@ -277,7 +277,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ಬಳಲುತ ತಿರುಗಿದೆ ಹಾದಿಯ ಕಾಣದೆ",
     "roman": "baḷaluta tirugide hādiya kāṇade",
-    "english": "{0:Weary}, {1:I wandered}, {3:without seeing} {2:the path}.",
+    "english": "{0:weary,}{1: I wandered}{3: and never saw}{2: the path.}",
     "words": [
       {
         "roman": "baḷaluta",
@@ -327,7 +327,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಹೊಳೆವಂತ ದಾರಿಯ ತೋರೊ ನಾರಾಯಣ",
     "roman": "hoḷevanta dāriya tōro nārāyaṇa",
-    "english": "{2:Show me} {0:the shining} {1:path}, {3:Nārāyaṇa}.",
+    "english": "{2:Show me}{0: the shining}{1: path,}{3: Nārāyaṇa.}",
     "words": [
       {
         "roman": "hoḷevanta",
@@ -377,7 +377,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಪಾಪ ಪೂರ್ವದಲಿ ಮಾಡಿದುದಕೆ ಲೇಪವಾಗಿದೆ ಕರ್ಮ",
     "roman": "pāpa pūrvadali māḍidudake lēpavāgide karma",
-    "english": "{2:Because I committed} {0:sin} {1:before}, {4:the consequences of my actions} {3:cling to me}.",
+    "english": "{2:Because I did}{0: wrong}{1: before,}{4: my deeds}{3: cling to me.}",
     "words": [
       {
         "roman": "pāpa",
@@ -393,11 +393,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "lēpavāgide",
-        "gloss": "has become a coating; has adhered"
+        "gloss": "has stuck like a coating"
       },
       {
         "roman": "karma",
-        "gloss": "action and its binding consequence"
+        "gloss": "my deeds and what follows from them"
       }
     ],
     "sourceWords": [
@@ -437,7 +437,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "ಈ ಪರಿಯಿಂದಲಿ ನಿನ್ನ ನೆನೆಸಿಕೊಂಬೆ",
     "roman": "ī pariyindali ninna nenesikombe",
-    "english": "{0,1:In this condition}, {3:I remember} {2:you}.",
+    "english": "{0:In this}{1: state}{3: I remember}{2: you.}",
     "words": [
       {
         "roman": "ī",
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninna",
-        "gloss": "you; object of remembering"
+        "gloss": "you"
       },
       {
         "roman": "nenesikombe",
@@ -487,23 +487,23 @@ window.SONG_LINES = {
   "l009": {
     "source": "ಶ್ರೀಪತಿ ಸಲಹೆನ್ನ ಭೂಪ ನಾರಾಯಣ",
     "roman": "śrīpati salahenna bhūpa nārāyaṇa",
-    "english": "{0:Lord of Śrī}, {1:protect me}, {2:O sovereign} {3:Nārāyaṇa}.",
+    "english": "{0:Lord of Śrī,}{1: protect me,}{2: O king}{3: Nārāyaṇa.}",
     "words": [
       {
         "roman": "śrīpati",
-        "gloss": "Lord of Śrī, the goddess Lakṣmī"
+        "gloss": "Lakṣmī’s husband; Viṣṇu"
       },
       {
         "roman": "salahenna",
-        "gloss": "protect me; nurture me"
+        "gloss": "protect me"
       },
       {
         "roman": "bhūpa",
-        "gloss": "king; sovereign lord"
+        "gloss": "king"
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "O refuge of living beings; resting upon the primordial waters; Viṣṇu"
+        "gloss": "refuge of living beings; Viṣṇu; Nārāyaṇa"
       }
     ],
     "sourceWords": [
@@ -537,11 +537,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "ಇನ್ನು ನಾ ಜನಿಸಲಾರೆ ಭೂಮಿಯ ಮೇಲೆ ನಿನ್ನ ದಾಸನಾದೆನೊ",
     "roman": "innu nā janisalāre bhūmiya mēle ninna dāsanādeno",
-    "english": "{1:I} {2:cannot be born} {0:again} {4:on }{3:earth}; {6:I have become} {5:your} {6:servant}.",
+    "english": "{1:I}{2: cannot be born}{4: on}{3: this earth}{0: any more;}{6: I have become}{5: your}{6: servant.}",
     "words": [
       {
         "roman": "innu",
-        "gloss": "any longer; again"
+        "gloss": "any more"
       },
       {
         "roman": "nā",
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsanādeno",
-        "gloss": "I have become a servant; emphatic first-person declaration"
+        "gloss": "I have become a servant"
       }
     ],
     "sourceWords": [
@@ -617,7 +617,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "ಪನ್ನಗಶಯನ ಶ್ರೀ ಪುರಂದರ ವಿಠ್ಠಲ",
     "roman": "pannagaśayana śrī purandara viṭhṭhala",
-    "english": "{1,2,3:Śrī Purandara Viṭṭhala}, {0:you who recline upon the serpent}.",
+    "english": "{0:You who lie upon the serpent,}{1: Śrī}{2: Purandara}{3: Viṭṭhala,}",
     "words": [
       {
         "roman": "pannagaśayana",
@@ -629,7 +629,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandara",
-        "gloss": "destroyer of strongholds; poet’s signature Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhṭhala",
@@ -667,15 +667,15 @@ window.SONG_LINES = {
   "l012": {
     "source": "ಇನ್ನು ಹುಟ್ಟಿಸದಿರೊ ಎನ್ನ ನಾರಾಯಣ",
     "roman": "innu huṭṭisadiro enna nārāyaṇa",
-    "english": "{1:Do not bring} {2:me} {1:to birth} {0:again}, {3:Nārāyaṇa}.",
+    "english": "{1:do not bring}{2: me}{1: to birth}{0: again,}{3: Nārāyaṇa.}",
     "words": [
       {
         "roman": "innu",
-        "gloss": "again; any longer"
+        "gloss": "any more"
       },
       {
         "roman": "huṭṭisadiro",
-        "gloss": "do not cause to be born; respectful negative imperative"
+        "gloss": "do not cause to be born"
       },
       {
         "roman": "enna",
@@ -717,7 +717,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "ದಾರಿ ತೋರಿಸಯ್ಯ",
     "roman": "dāri tōrisayya",
-    "english": "{1:Show me, O lord}, {0:the way}.",
+    "english": "{1:Show me, O lord,}{0: the way.}",
     "words": [
       {
         "roman": "dāri",
@@ -853,10 +853,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 128.9,
-    "end": 144.0
+    "end": 144
   },
   {
-    "start": 144.0,
+    "start": 144,
     "end": 151.9
   },
   {
@@ -881,10 +881,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 231.5,
-    "end": 273.0
+    "end": 273
   },
   {
-    "start": 273.0,
+    "start": 273,
     "end": 288.3
   },
   {

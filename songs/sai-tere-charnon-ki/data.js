@@ -81,29 +81,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ tere caraṇõ kī",
-    "english": "{0:Sai, }{3:of }{1:your }{2:feet,}",
+    "english": "{0:Sāī, }{3:from }{1:your }{2:feet,}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one whose feet are longed for; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your (intimate/honorific)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet (reverential plural oblique)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -140,29 +140,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bābā tere caraṇõ kī",
-    "english": "{0:Baba, }{3:of }{1:your }{2:feet,}",
+    "english": "{0:Bābā, }{3:from }{1:your }{2:feet,}",
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your (intimate/honorific)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet (reverential plural oblique)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -205,11 +205,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bas dhūl jo mil jāe",
-    "english": "{2:If }{0:only }{3,4:I could receive }{1:the dust,}",
+    "english": "{2:if }{3,4:I could have }{0:just }{1:the dust,}",
     "words": [
       {
         "roman": "Bas",
-        "gloss": "only; merely; just",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -221,19 +221,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "if (conditional relative)",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mil",
-        "gloss": "be received; be obtained (verb stem)",
+        "gloss": "be received",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "should become / should go (subjunctive auxiliary)",
+        "gloss": "should",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sac kahtā hū̃ bas apnī",
-    "english": "{0,1,2:Truly, }{3:then }{4:my}",
+    "english": "{0,1,2:I tell you truly, }{3:then }{4:my}",
     "words": [
       {
         "roman": "Sac",
@@ -286,25 +286,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahtā",
-        "gloss": "saying; speaking (masculine singular present participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "am (1st person singular auxiliary)",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bas",
-        "gloss": "simply; truly; just",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnī",
-        "gloss": "one's own / my own (reflexive feminine possessive)",
+        "gloss": "my own",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -335,23 +335,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Taqdīr badal jāe",
-    "english": "{0:Destiny }{1,2:would be transformed.}",
+    "english": "{0:fate }{1,2:would change.}",
     "words": [
       {
         "roman": "Taqdīr",
-        "gloss": "destiny; fate",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badal",
-        "gloss": "change; transform (verb stem)",
+        "gloss": "change",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "should become / would go (subjunctive auxiliary)",
+        "gloss": "would",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -423,29 +423,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sunte haĩ terī rahmat",
-    "english": "{1:We }{0:hear }that {2:your }{3:mercy}",
+    "english": "{0,1:We hear }{2:your }{3:mercy}",
     "words": [
       {
         "roman": "Sunte",
-        "gloss": "hearing; hear (present participle)",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "are / [we] do (present plural auxiliary)",
+        "gloss": "we do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine possessive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahmat",
-        "gloss": "grace; mercy; compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Din rāt barastī hai",
-    "english": "{2,3:Pours down }{0:day }{1:and night;}",
+    "english": "{2,3:rains down }{0:day }{1:and night;}",
     "words": [
       {
         "roman": "Din",
@@ -498,13 +498,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "barastī",
-        "gloss": "raining down; showering (feminine singular present participle)",
+        "gloss": "raining down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -547,35 +547,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is dayā ke sāgar se",
-    "english": "{4:From }{0:this }{3:ocean }{2:of }{1:mercy,}",
+    "english": "{4:from }{0:this }{3:ocean }{2:of }{1:mercy,}",
     "words": [
       {
         "roman": "Is",
-        "gloss": "this (oblique demonstrative)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "mercy; compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine oblique genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāgar",
-        "gloss": "ocean; sea",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; out of (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -618,11 +618,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ik bū̃d jo mil jāe",
-    "english": "{2:If }{3,4:I could receive }{0:one }{1:drop,}",
+    "english": "{2:if }{3,4:I could have }{0:one }{1:drop…}",
     "words": [
       {
         "roman": "Ik",
-        "gloss": "one; a single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -634,19 +634,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "if (conditional relative)",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mil",
-        "gloss": "be obtained; be received (verb stem)",
+        "gloss": "be received",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "should become / should go (subjunctive auxiliary)",
+        "gloss": "should",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -689,7 +689,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ye man baṛā cañcal hai",
-    "english": "{0:This }{1:mind }{4:is }{2:exceedingly }{3:restless,}",
+    "english": "{0:This }{1:mind }{4:is }{2:so }{3:restless;}",
     "words": [
       {
         "roman": "Ye",
@@ -699,25 +699,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind; inner heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛā",
-        "gloss": "very; exceedingly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cañcal",
-        "gloss": "restless; wavering; fickle",
+        "gloss": "restless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -754,29 +754,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ise kaise maĩ samjhāū̃",
-    "english": "{1:How }{2:do I }{3:reason with }{0:it?}",
+    "english": "{1:how }{2:do I }{3:reason with }{0:it?}",
     "words": [
       {
         "roman": "Ise",
-        "gloss": "to this / this (dative/accusative singular pronoun)",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how (interrogative adverb)",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maĩ",
-        "gloss": "I (1st person singular nominative pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samjhāū̃",
-        "gloss": "persuade; counsel; pacify (1st person singular subjunctive)",
+        "gloss": "may reason with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -811,19 +811,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Jitnā",
-        "gloss": "the more; as much as (relative quantifier)",
+        "gloss": "as much as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ise",
-        "gloss": "this / to this (accusative/dative pronoun)",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samjhāū̃",
-        "gloss": "I counsel; I pacify (1st person singular subjunctive)",
+        "gloss": "I reason with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -860,29 +860,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Utnā hī macal jāe",
-    "english": "{0,1:All the more }{2,3:it grows obstinate.}",
+    "english": "{0,1:the more }{2,3:it throws a tantrum.}",
     "words": [
       {
         "roman": "Utnā",
-        "gloss": "that much; so much more (correlative quantifier)",
+        "gloss": "that much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "even; indeed; only (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "macal",
-        "gloss": "act obstinately; throw a tantrum; waver (verb stem)",
+        "gloss": "throw a tantrum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes / becomes (habitual/subjunctive auxiliary)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -919,29 +919,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nazrõ se girānā nā",
-    "english": "{3:Do not }{2:let me fall }{1:from }{0:your favor,}",
+    "english": "{3:Do not }{2:let me fall }{0,1:in your eyes,}",
     "words": [
       {
         "roman": "Nazrõ",
-        "gloss": "sight; gaze; esteem (plural oblique)",
+        "gloss": "eyes, regard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girānā",
-        "gloss": "drop; cast down; lower (infinitive as polite imperative)",
+        "gloss": "let fall",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not; do not (negative prohibitive particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -984,35 +984,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cāhe jo bhī sazā denā",
-    "english": "{4:Give }{1,2:whatever }{3:punishment }{0:you will,}",
+    "english": "{1,2:whatever }{3:punishment }{0:you choose }{4:to give;}",
     "words": [
       {
         "roman": "Cāhe",
-        "gloss": "whether; even if; though (concessive conjunction)",
+        "gloss": "if you like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whatever (relative pronoun)",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even; also (emphatic/inclusive particle)",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sazā",
-        "gloss": "punishment; penalty",
+        "gloss": "punishment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "denā",
-        "gloss": "give (infinitive as polite imperative)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1055,35 +1055,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nazrõ se jo gir jāe",
-    "english": "{2:Whoever }{3,4:falls }{1:from }{0:your favor,}",
+    "english": "{2:one who }{3,4:falls }{0,1:in your eyes}",
     "words": [
       {
         "roman": "Nazrõ",
-        "gloss": "sight; gaze; favor (plural oblique)",
+        "gloss": "eyes, regard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever; one who (relative pronoun)",
+        "gloss": "one who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gir",
-        "gloss": "fall (verb stem)",
+        "gloss": "fall",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes / falls (subjunctive/potential auxiliary)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1120,29 +1120,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Muśkil vo sambhal pāe",
-    "english": "{1:they }{3:can }{0:scarcely }{2:find their footing again.}",
+    "english": "{0,3:can hardly }{1,2:stand again.}",
     "words": [
       {
         "roman": "Muśkil",
-        "gloss": "with difficulty; hardly; scarcely",
+        "gloss": "with difficulty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that one; he/she (correlative pronoun)",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhal",
-        "gloss": "steady oneself; recover balance (verb stem)",
+        "gloss": "steady oneself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāe",
-        "gloss": "is able to / manages to (potential subjunctive auxiliary)",
+        "gloss": "is able to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1179,29 +1179,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bas ik tamannā hai",
-    "english": "{3:There is }{0:just }{1:one }{2:longing:}",
+    "english": "{3:I have }{0:just }{1:one }{2:longing:}",
     "words": [
       {
         "roman": "Bas",
-        "gloss": "only; merely; just",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ik",
-        "gloss": "one; a single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tamannā",
-        "gloss": "longing; desire; heartfelt wish",
+        "gloss": "longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1238,29 +1238,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum sāmne ho mere",
-    "english": "{0:May you }{2:be }{1:before }{3:me,}",
+    "english": "{0:that you }{2:be }{1:before }{3:me}",
     "words": [
       {
         "roman": "Tum",
-        "gloss": "you (intimate/honorific 2nd person pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāmne",
-        "gloss": "in front; before (postpositional adverb)",
+        "gloss": "in front",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are / be (2nd person present/subjunctive copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "me / my (1st person oblique pronoun/possessive)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1303,35 +1303,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merā dam hī nikal jāe",
-    "english": "{2:just as }{0:I }{1,3,4:breathe my last.}",
+    "english": "{0:when my }{1,2:last breath }{3,4:leaves me.}",
     "words": [
       {
         "roman": "Merā",
-        "gloss": "my (masculine possessive)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dam",
-        "gloss": "breath; life-breath",
+        "gloss": "breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; indeed (emphatic particle)",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikal",
-        "gloss": "exit; depart; leave (verb stem)",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "should go / depart (subjunctive auxiliary)",
+        "gloss": "should",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1368,29 +1368,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gar tumko pānā hai",
-    "english": "{0:If }{2,3:one is to attain }{1:you,}",
+    "english": "{0:If }{2,3:we are to find }{1:you,}",
     "words": [
       {
         "roman": "Gar",
-        "gloss": "if (conditional conjunction)",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumko",
-        "gloss": "you (dative/accusative 2nd person pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pānā",
-        "gloss": "to attain; to realize; to find (infinitive)",
+        "gloss": "to find",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / must (modal auxiliary of necessity)",
+        "gloss": "is to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1433,35 +1433,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hamne to ye jānā hai",
-    "english": "{0:We }{1:have indeed }{3,4:understood }{2:this:}",
+    "english": "{0:we }{4:have }{3:understood }{1,2:this much:}",
     "words": [
       {
         "roman": "Hamne",
-        "gloss": "we (1st person plural ergative pronoun)",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; at least; certainly (emphatic topic marker)",
+        "gloss": "at least",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "this (demonstrative pronoun)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "known; understood; realized (perfective participle)",
+        "gloss": "understood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "have / is (present auxiliary)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1498,29 +1498,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śraddhā aur sabūrī ko",
-    "english": "{0:Faith }{1:and }{2,3:patience}",
+    "english": "{0:faith }{1:and }{2,3:patience}",
     "words": [
       {
         "roman": "Śraddhā",
-        "gloss": "faith; trusting devotional commitment",
+        "gloss": "faith",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aur",
-        "gloss": "and (conjunction)",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabūrī",
-        "gloss": "patience; steadfast forbearance; endurance",
+        "gloss": "patience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "accusative/dative postposition",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1551,7 +1551,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jīvan mẽ utārẽge",
-    "english": "{2:We will bring }{1:into }{0:our life.}",
+    "english": "{2:we will bring }{1:into }{0:our life.}",
     "words": [
       {
         "roman": "Jīvan",
@@ -1561,13 +1561,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utārẽge",
-        "gloss": "will bring down; will embody; will assimilate (1st person plural future)",
+        "gloss": "we will bring down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1604,29 +1604,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī ik tamannā hai",
-    "english": "{0:My }{1:one }{2:longing }{3:is:}",
+    "english": "{3:I have }{1:one }{2:longing }{0:of my own:}",
     "words": [
       {
         "roman": "Merī",
-        "gloss": "my (feminine possessive)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ik",
-        "gloss": "one; a single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tamannā",
-        "gloss": "longing; desire; heartfelt wish",
+        "gloss": "longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1663,29 +1663,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpõ se bacā lenā",
-    "english": "{2,3:Save me }{1:from }{0:sins,}",
+    "english": "{2,3:keep me }{1:from }{0:sin,}",
     "words": [
       {
         "roman": "Pāpõ",
-        "gloss": "sins; transgressions (plural oblique)",
+        "gloss": "sins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacā",
-        "gloss": "save; rescue; protect (verb stem)",
+        "gloss": "save",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lenā",
-        "gloss": "take / do protective act (compound auxiliary)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1722,29 +1722,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Qadmõ mẽ dam nikle",
-    "english": "{2:May my breath }{3:depart }{1:at }{0:your feet,}",
+    "english": "{2:let my last breath }{3:go }{1:at }{0:your feet,}",
     "words": [
       {
         "roman": "Qadmõ",
-        "gloss": "feet; footsteps (plural oblique)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "at; in (locative postposition)",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dam",
-        "gloss": "breath; life-breath",
+        "gloss": "breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikle",
-        "gloss": "should depart; exits (3rd person singular subjunctive/optative)",
+        "gloss": "should leave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1781,29 +1781,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāthõ mẽ uṭhā lenā",
-    "english": "{2,3:And lift me up }{1:into }{0:your hands.}",
+    "english": "{2,3:and lift me up }{1:in }{0:your hands.}",
     "words": [
       {
         "roman": "Hāthõ",
-        "gloss": "hands; open hands / arms (plural oblique)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhā",
-        "gloss": "lift up; raise (verb stem)",
+        "gloss": "lift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lenā",
-        "gloss": "take / gather into care (compound auxiliary)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }

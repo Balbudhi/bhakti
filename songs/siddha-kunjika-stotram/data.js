@@ -206,7 +206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śṛṇu devi pravakṣyāmi kuñjikāstotramuttamam",
-    "english": "{0:Listen,}{1: Goddess:}{2: I shall declare}{5: the supreme}{4: Hymn}{3: of the Little Key.}",
+    "english": "{0:Listen, }{1:Goddess: }{2:I shall tell you }{5:the supreme }{4:Hymn }{3:of the Little Key,}",
     "words": [
       {
         "roman": "śṛṇu",
@@ -222,7 +222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pravakṣyāmi",
-        "gloss": "I shall declare",
+        "gloss": "I shall tell",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -296,7 +296,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yena mantraprabhāveṇa caṇḍījāpaḥ śubho bhavet",
-    "english": "{2:Through}{0: its}{1: mantric}{2: power,}{4: the recitation}{3: of Caṇḍī}{6: becomes}{5: auspicious.}",
+    "english": "{2:by the power }{0:of whose }{1:mantras }{4:the recitation }{3:of Caṇḍī }{6:becomes }{5:full of blessing.}",
     "words": [
       {
         "roman": "yena",
@@ -306,13 +306,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantra",
-        "gloss": "sacred formula, mantra",
+        "gloss": "mantra, sacred words",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhāveṇa",
-        "gloss": "by the power: instrumental",
+        "gloss": "by the power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -633,7 +633,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuñjikāpāṭhamātreṇa durgāpāṭhaphalaṁ labhet",
-    "english": "{1:By reciting}{0: the Little Key}{2: alone,}{6: one may obtain}{5: the fruit}{4: of reciting}{3: the Durgā text.}",
+    "english": "{1:By reciting }{0:the Little Key }{2:alone, }{6:one may gain }{5:the fruit }{4:of reciting }{3:the Durgā text.}",
     "words": [
       {
         "roman": "kuñjikā",
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātreṇa",
-        "gloss": "by it alone: instrumental",
+        "gloss": "by it alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -667,13 +667,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "phalaṁ",
-        "gloss": "the fruit: accusative",
+        "gloss": "the fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "labhet",
-        "gloss": "one may obtain",
+        "gloss": "one may gain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -711,11 +711,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "atiguhyataraṁ devi devānāmapi durlabham",
-    "english": "{0:It is exceedingly secret,}{1: Goddess,}{2,3: hard even for the gods to obtain.}",
+    "english": "{0:It is a secret most deeply kept, }{1:Goddess, }{2,3:hard even for the gods to win.}",
     "words": [
       {
         "roman": "atiguhyataraṁ",
-        "gloss": "exceedingly secret",
+        "gloss": "most secret of all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -733,7 +733,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durlabham",
-        "gloss": "hard to obtain",
+        "gloss": "hard to win",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -958,7 +958,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātreṇa",
-        "gloss": "through it alone: instrumental",
+        "gloss": "through it alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1036,25 +1036,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aiṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hrīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "klīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1120,37 +1120,37 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "glauṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "klīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saḥ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1306,19 +1306,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aiṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hrīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "klīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1330,7 +1330,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vicce",
-        "gloss": "a mantric termination; preserve sound",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1396,37 +1396,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "haṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phaṭ",
-        "gloss": "mantric explosive utterance, preserved as phaṭ",
+        "gloss": "the sharp cry that closes a mantra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svāhā",
-        "gloss": "oblation/acclamation formula, preserved as svāhā",
+        "gloss": "the offering cry that closes a mantra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1566,7 +1566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāriṇyai",
-        "gloss": "to her who takes away, destroys: dative",
+        "gloss": "to her who takes away, destroys",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1590,7 +1590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārdini",
-        "gloss": "O tormentor, slayer: ardinī, vocative",
+        "gloss": "O tormentor, slayer: ardinī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1682,7 +1682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hantryai",
-        "gloss": "to the slayer: dative",
+        "gloss": "to the slayer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1706,7 +1706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghātini",
-        "gloss": "O slayer: vocative",
+        "gloss": "O slayer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1762,11 +1762,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāgrataṁ hi mahādevi japaṁ siddhaṁ kuruṣva me",
-    "english": "{2:Great Goddess,}{5: make}{6: my}{3: recitation}{1: truly}{0: awake}{4: and effective.}",
+    "english": "{2:Great Goddess, }{5:make }{6:my }{3:chanting }{1:truly }{0:wake }{4:and bear fruit.}",
     "words": [
       {
         "roman": "jāgrataṁ",
-        "gloss": "awake; masculine accusative singular of jāgrat-, describing japaṁ, the recitation",
+        "gloss": "awake",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1784,25 +1784,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "japaṁ",
-        "gloss": "recitation; repeated mantra",
+        "gloss": "chanting of the mantra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhaṁ",
-        "gloss": "accomplished; effective",
+        "gloss": "accomplished, fruitful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuruṣva",
-        "gloss": "make; bring about, second-person middle imperative",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "me",
-        "gloss": "for me; my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2054,7 +2054,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vicce",
-        "gloss": "mantric vicce, preserved as sound",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2126,19 +2126,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dhāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2188,29 +2188,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṁ vīṁ vūṁ vāgadhīśvarī",
-    "english": "{0:Vāṃ}{1: vīṃ}{2: vūṃ—}{3:sovereign of speech.}",
+    "english": "{0:Vāṃ }{1:vīṃ }{2:vūṃ—}{3:Queen of speech.}",
     "words": [
       {
         "roman": "vāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāgadhīśvarī",
-        "gloss": "sovereign of speech: vāc + adhīśvarī",
+        "gloss": "queen of speech: vāc + adhīśvarī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2258,19 +2258,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "krāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2336,19 +2336,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2408,13 +2408,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "huṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2426,7 +2426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpiṇyai",
-        "gloss": "to her whose form is: dative",
+        "gloss": "to her whose form is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2468,19 +2468,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2534,19 +2534,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhrāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhrīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhrūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2720,85 +2720,85 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aiṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣaṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2828,13 +2828,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dhijāgraṁ",
-        "gloss": "mantric utterance, retained as sound; no secure ordinary lexical parse",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhijāgraṁ",
-        "gloss": "mantric utterance, retained as sound; no secure ordinary lexical parse",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2978,19 +2978,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3050,19 +3050,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "khāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3122,19 +3122,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sāṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3146,7 +3146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devyā",
-        "gloss": "of the Goddess; genitive devyāḥ joined to the following mantra-",
+        "gloss": "of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3178,17 +3178,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mantrasiddhiṁ kuruṣva me",
-    "english": "{1:bring}{0: the sacred formula to fulfilment}{2: for me.}",
+    "english": "{1:bring }{0:the mantra to fulfilment }{2:for me.}",
     "words": [
       {
         "roman": "mantrasiddhiṁ",
-        "gloss": "accomplishment/effectiveness of the sacred formula",
+        "gloss": "fulfilment of the mantra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuruṣva",
-        "gloss": "bring about; make, imperative middle",
+        "gloss": "bring about",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3290,7 +3290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hetave",
-        "gloss": "for the purpose of: dative",
+        "gloss": "for the purpose of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3566,7 +3566,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "mantric syllable, retained as sound without an ordinary lexical translation",
+        "gloss": "a mantra syllable, kept as sound",
         "concept_key": "",
         "preserve_in_english": false
       }

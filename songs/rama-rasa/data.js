@@ -107,7 +107,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ mērā ghara jāḷiyā rē jōgiyā jiyō, dīyā palītā hātha",
-    "english": "{0:I }{3:burned }{1:my }{2:house, }{4:O }{6:revered }{5:ascetic, }{7:putting }{8:the torch }{9:in hand.}",
+    "english": "{0:I }{3:burned down }{1:my own }{2:house, }{4,5,6:dear yogi, }{7:holding }{8:the torch }{9:in my hand.}",
     "words": [
       {
         "roman": "maiṁ",
@@ -135,25 +135,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīyā",
-        "gloss": "applied; gave",
+        "gloss": "put; set",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -165,7 +165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hātha",
-        "gloss": "in hand; with the hand",
+        "gloss": "in hand",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -238,7 +238,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōī jāḷō ghara āpaṇō rē jōgiyā jiyō, calō hamārē sātha",
-    "english": "{0:Whoever you are, }{1:burn }{3:your own }{2:house, }{4:O }{6:revered }{5:ascetic; }{7:walk }{9:with }{8:us.}",
+    "english": "{0:Whoever }{1:will burn }{3:their own }{2:house, }{4,5,6:dear yogi, }{7:let them walk }{9:along with }{8:us.}",
     "words": [
       {
         "roman": "kōī",
@@ -266,19 +266,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -327,11 +327,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kai rāma rasa",
-    "english": "{0:Indeed, }{2:the nectar }{1:of Rāma—}",
+    "english": "{0:Oh, }{2:the nectar }{1:of Rāma—}",
     "words": [
       {
         "roman": "kai",
-        "gloss": "indeed; behold",
+        "gloss": "oh; what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasa",
-        "gloss": "nectar; literally juice or essence, here the sweet drink of Rāma that makes the drinker deathless",
+        "gloss": "nectar; the sweet drink of Rāma that makes one deathless",
         "concept_key": "rasa",
         "preserve_in_english": false
       }
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mīṭhō ghaṇō rē jōgiyā jiyō, pīyē amara hōya jāya",
-    "english": "{1:it is exceedingly }{0:sweet, }{2:O }{4:revered }{3:ascetic; }{5:whoever drinks it }{7,8:becomes }{6:immortal.}",
+    "english": "{1:it is so very }{0:sweet, }{2,3,4:dear yogi; }{5:whoever drinks it }{7,8:becomes }{6:deathless.}",
     "words": [
       {
         "roman": "mīṭhō",
@@ -420,49 +420,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṇō",
-        "gloss": "exceedingly; very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīyē",
-        "gloss": "upon drinking; whoever drinks",
+        "gloss": "whoever drinks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amara",
-        "gloss": "immortal; deathless",
+        "gloss": "immortal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōya",
-        "gloss": "becomes",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāya",
-        "gloss": "turns into; goes",
+        "gloss": "becomes; is lost",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -541,7 +541,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghara jāḷyō ghara ūbharē rē jōgiyā jiyō, ghara rākhō ghara jāya",
-    "english": "{0:If the house }{1:is burned, }{2:the home }{3:is saved, }{4:O }{6:revered }{5:ascetic; }{7:if the house }{8:is kept, }{9:the home }{10:is lost.}",
+    "english": "{1:Burn }{0:the house }{2:and the home }{3:is saved, }{4,5,6:dear yogi; }{8:keep }{7:the house }{9:and the home }{10:is lost.}",
     "words": [
       {
         "roman": "ghara",
@@ -569,19 +569,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -605,7 +605,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāya",
-        "gloss": "is lost; perishes",
+        "gloss": "is lost",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -684,7 +684,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ēka acambhō maiṁ dēkhiyō rē jōgiyā jiyō, maḍhō kāla nē khāya",
-    "english": "{2:I }{3:saw }{0:a }{1:wonder, }{4:O }{6:revered }{5:ascetic: }{7:a corpse }{10:devours }{8,9:Death.}",
+    "english": "{2:I }{3:saw }{0:a }{1:wonder, }{4,5,6:dear yogi: }{7:a corpse }{10:was eating }{8,9:Death.}",
     "words": [
       {
         "roman": "ēka",
@@ -712,19 +712,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -742,7 +742,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nē",
-        "gloss": "accusative marker; [upon]",
+        "gloss": "to; the one eaten",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āgē āgē dhāva jaḷē rē jōgiyā jiyō, pīchē hariyā hōya",
-    "english": "{0:Ahead, }{1:ever ahead, }{2:the wildfire }{3:burns, }{4:O }{6:revered }{5:ascetic; }{7:behind, }{9:it turns }{8:green.}",
+    "english": "{0:Ahead, }{1:still ahead, }{2:the wildfire }{3:burns, }{4,5,6:dear yogi; }{7:behind it }{9:all turns }{8:green.}",
     "words": [
       {
         "roman": "āgē",
@@ -872,19 +872,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -975,11 +975,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "balihārī una rūkhaṛī rē jōgiyā jiyō, jaṛa kāṭō phala hōya",
-    "english": "{0:I offer myself }{1:to that }{2:little tree, }{3:O }{5:revered }{4:ascetic: }{6,7:cut its root, }{9:and it bears }{8:fruit.}",
+    "english": "{0:I give myself }{1:to that }{2:little tree, }{3,4,5:dear yogi: }{7:cut }{6:its root, }{9:and it bears }{8:fruit.}",
     "words": [
       {
         "roman": "balihārī",
-        "gloss": "I offer myself in devotion; an expression of self-surrender",
+        "gloss": "I give myself in love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -997,19 +997,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1106,7 +1106,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhruva piyō prahlāda piyō rē jōgiyā jiyō, pīyē rahyō ravidāsa",
-    "english": "{0:Dhruva }{1:drank, }{2:Prahlāda }{3:drank, }{4:O }{6:revered }{5:ascetic, }{9:and Ravidās }{8:kept on }{7:drinking.}",
+    "english": "{0:Dhruva }{1:drank, }{2:Prahlāda }{3:drank, }{4,5,6:dear yogi, }{9:and Ravidās }{7,8:drank on and on.}",
     "words": [
       {
         "roman": "dhruva",
@@ -1134,19 +1134,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1158,7 +1158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahyō",
-        "gloss": "remained; continues",
+        "gloss": "kept on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1249,7 +1249,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagata kabīra rasa pīyē rahyō rē jōgiyā jiyō, phēra pīvaṇa rī āsa",
-    "english": "{0:Devotee }{1:Kabīr }{3,4:kept drinking }{2:the nectar, }{5:O }{7:revered }{6:ascetic, }{10,11:with longing }{9:to drink }{8:again.}",
+    "english": "{0:The devotee }{1:Kabīr }{3,4:drank on and on }{2:of the nectar, }{5,6,7:dear yogi, }{11:longing }{9,10:to drink it }{8:once more.}",
     "words": [
       {
         "roman": "bhagata",
@@ -1265,7 +1265,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasa",
-        "gloss": "nectar; literally juice or essence, here the sweet drink of Rāma that makes the drinker deathless",
+        "gloss": "nectar; the sweet drink of Rāma that makes one deathless",
         "concept_key": "rasa",
         "preserve_in_english": false
       },
@@ -1277,25 +1277,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahyō",
-        "gloss": "remained; continues",
+        "gloss": "kept on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "vocative particle; O",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgiyā",
-        "gloss": "ascetic; renunciant (direct address)",
+        "gloss": "yogi; renunciant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiyō,",
-        "gloss": "revered one; an affectionate honorific in the address to the ascetic",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1313,7 +1313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rī",
-        "gloss": "of; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1350,11 +1350,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kai rāma rasa",
-    "english": "{0:Indeed, }{2:the nectar }{1:of Rāma!}",
+    "english": "{0:Oh, }{2:the nectar }{1:of Rāma!}",
     "words": [
       {
         "roman": "kai",
-        "gloss": "indeed; behold",
+        "gloss": "oh; what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1366,7 +1366,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasa",
-        "gloss": "nectar; literally juice or essence, here the sweet drink of Rāma that makes the drinker deathless",
+        "gloss": "nectar; the sweet drink of Rāma that makes one deathless",
         "concept_key": "rasa",
         "preserve_in_english": false
       }

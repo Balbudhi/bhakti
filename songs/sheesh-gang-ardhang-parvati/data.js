@@ -74,7 +74,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karpūragauraṁ karuṇāvatāram",
-    "english": "{1:White }{0:as camphor, }{3:the incarnation }{2:of compassion,}",
+    "english": "{1:White }{0:as camphor, }{2:compassion }{3:come to earth,}",
     "words": [
       {
         "roman": "karpūra",
@@ -84,19 +84,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gauraṁ",
-        "gloss": "white: accusative",
+        "gloss": "white",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇ",
-        "gloss": "compassion (karuṇā)",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvatāram",
-        "gloss": "incarnation (avatāra): accusative",
+        "gloss": "descent in bodily form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -139,35 +139,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṁsārasāraṁ bhujagendrahāram",
-    "english": "{1:The quintessence }{0:of worldly existence,} {4:wearing }{3:the king }{2:of serpents }{4:as a garland,}",
+    "english": "{1:the essence }{0:of this world, }{3:the king }{2:of snakes }{4:for his garland,}",
     "words": [
       {
         "roman": "saṁsāra",
-        "gloss": "worldly existence",
+        "gloss": "this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāraṁ",
-        "gloss": "quintessence, essence; accusative",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhujag",
-        "gloss": "serpents; bhujaga joined a + i",
+        "gloss": "snakes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "endra",
-        "gloss": "king; indra",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāram",
-        "gloss": "wearing as a garland; accusative",
+        "gloss": "garland, necklace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -204,29 +204,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadāvasantaṁ hṛdayāravinde",
-    "english": "{0:Ever }{1:dwelling }{3:in the lotus }{2:of the heart,}",
+    "english": "{0:for ever }{1:living }{3:in the lotus }{2:of the heart—}",
     "words": [
       {
         "roman": "sadā",
-        "gloss": "ever",
+        "gloss": "for ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vasantaṁ",
-        "gloss": "dwelling: accusative",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛday",
-        "gloss": "heart (hṛdaya)",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āravinde",
-        "gloss": "in the lotus (aravinda): locative",
+        "gloss": "in the lotus",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -263,29 +263,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavaṁ bhavānīsahitaṁ namāmi",
-    "english": "{3:I bow}{0: to Bhava,}{2: accompanied }{1:by Bhavānī.}",
+    "english": "{0:to Bhava, }{2:with }{1:Bhavānī, }{3:I bow.}",
     "words": [
       {
         "roman": "bhavaṁ",
-        "gloss": "to the source of existence; Śiva",
+        "gloss": "source of all being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava (Śiva); Pārvatī",
+        "gloss": "wife of Bhava; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahitaṁ",
-        "gloss": "accompanied by; accusative",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namāmi",
-        "gloss": "I bow down / I salute",
+        "gloss": "I bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -340,47 +340,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śīśa gaṅga aradhaṅga pārvatī sadā virājata kailāsī",
-    "english": "{0:Upon his head} {1:Ganga,} {2:in half his body} {3:Pārvatī,} {6:the Lord of Kailash} {4:eternally} {5:resides in splendor.}",
+    "english": "{0:On his head }{1:Gaṅgā, }{2:half his body }{3:Pārvatī, }{6:the lord of Kailāsa }{4:for ever }{5:sits in glory.}",
     "words": [
       {
         "roman": "śīśa",
-        "gloss": "on [whose] head",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅga",
-        "gloss": "the river Ganga",
+        "gloss": "river of the gods; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aradhaṅga",
-        "gloss": "in half [whose] body",
+        "gloss": "half of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pārvatī",
-        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s wife; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always / eternally",
+        "gloss": "for ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virājata",
-        "gloss": "shines / resides splendidly",
+        "gloss": "sits in glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kailāsī",
-        "gloss": "dweller of Kailāsa; Śiva",
+        "gloss": "he who lives on Kailāsa; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -447,17 +447,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nandī bhṛṅgī nṛtya karata haiṁ dharata dhyāna sura sukharāsī",
-    "english": "{0:Nandi} and {1:Bhringi} {2,3,4:are dancing;} {7:the gods} {5,6:meditate} {8:upon the treasury of bliss.}",
+    "english": "{0:Nandī }{1:and Bhṛṅgī }{4:are }{2,3:dancing; }{7:the gods }{5:hold }{6:in meditation }{8:that treasury of joy.}",
     "words": [
       {
         "roman": "nandī",
-        "gloss": "the sacred bull attendant",
+        "gloss": "Śiva’s bull and doorkeeper; Nandī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhṛṅgī",
-        "gloss": "Bhringi (the ascetic attendant)",
+        "gloss": "Śiva’s lean devoted attendant; Bhṛṅgī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karata",
-        "gloss": "performing / doing",
+        "gloss": "make, do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -481,25 +481,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharata",
-        "gloss": "holding / focusing",
+        "gloss": "hold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / deep contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "the gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukharāsī",
-        "gloss": "upon the treasury of bliss; Śiva",
+        "gloss": "treasury of joy; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -542,7 +542,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śītala manda sugandha pavana baha",
-    "english": "{0:A cool,} {1:gentle,} {2:fragrant} {3:breeze} {4:blows,}",
+    "english": "{0:Cool, }{1:gentle, }{2:fragrant, }{3:the breeze }{4:blows}",
     "words": [
       {
         "roman": "śītala",
@@ -552,7 +552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manda",
-        "gloss": "gentle / slow",
+        "gloss": "gentle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -564,13 +564,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pavana",
-        "gloss": "breeze / wind",
+        "gloss": "breeze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baha",
-        "gloss": "blows / flows",
+        "gloss": "blows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -607,7 +607,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baiṭhe haiṁ śiva avināśī",
-    "english": "{3:Imperishable} {2:Shiva} {1:is }{0:seated.}",
+    "english": "{1:where }{2:Śiva }{0:sits, }{3:who never perishes.}",
     "words": [
       {
         "roman": "baiṭhe",
@@ -617,19 +617,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "haiṁ",
-        "gloss": "is / are [honorific]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avināśī",
-        "gloss": "the indestructible / imperishable",
+        "gloss": "imperishable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -696,17 +696,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karata gāna gandharva sapta svara rāga rāginī madhu rāsī",
-    "english": "{2:The Gandharvas} {0,1:sing} {3:the seven} {4:notes,} {7:a sweet} {8:treasury} of {5:rāga} and {6:rāginī.}",
+    "english": "{2:The gandharvas }{0,1:are singing }{3:the seven }{4:notes, }{5:rāga }{6:and rāginī, }{7:honey-sweet, }{8:in abundance.}",
     "words": [
       {
         "roman": "karata",
-        "gloss": "perform / make",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāna",
-        "gloss": "singing / song",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -724,31 +724,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "svara",
-        "gloss": "musical notes",
+        "gloss": "notes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāga",
-        "gloss": "melodic framework or musical mode",
+        "gloss": "musical mode",
         "concept_key": "raga",
         "preserve_in_english": true
       },
       {
         "roman": "rāginī",
-        "gloss": "melodic mode; traditionally the feminine counterpart of a rāga",
+        "gloss": "a rāga’s feminine companion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhu",
-        "gloss": "sweet / honey-like",
+        "gloss": "honey, sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāsī",
-        "gloss": "storehouse / abundance",
+        "gloss": "heap, store",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -791,23 +791,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yakṣa rakṣa bhairava jahāṁ ḍolata",
-    "english": "{3:Where} {0:Yakshas,} {1:Rakshas,} and {2:Bhairavas} {4:wander,}",
+    "english": "{3:Where }{0:yakṣas, }{1:rākṣasas }{2:and bhairavas }{4:roam,}",
     "words": [
       {
         "roman": "yakṣa",
-        "gloss": "nature spirits",
+        "gloss": "spirits who guard treasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakṣa",
-        "gloss": "rākṣasas; fierce supernatural beings",
+        "gloss": "fierce night beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhairava",
-        "gloss": "fierce attendant spirits",
+        "gloss": "Śiva’s terrible attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,7 +819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍolata",
-        "gloss": "wander / roam freely",
+        "gloss": "roam",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -862,11 +862,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolata haiṁ vana ke vāsī",
-    "english": "{4:The dwellers} {2,3:of the forest} {0,1:call out.}",
+    "english": "{4:the creatures }{2,3:of the forest }{0,1:are calling.}",
     "words": [
       {
         "roman": "bolata",
-        "gloss": "call out / vocalize",
+        "gloss": "call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsī",
-        "gloss": "dwellers / inhabitants",
+        "gloss": "those who live in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -951,41 +951,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koyala śabda sunāvata sundara bhramara karata haiṁ guñjāsī",
-    "english": "{0:The koel} {2:sings} {3:sweet} {1:notes;} {4:the black bees} {5,6,7:hum.}",
+    "english": "{0:The cuckoo }{2:lets us hear }{3:her lovely }{1:call; }{4:the black bees }{5,6:keep up }{7:their humming.}",
     "words": [
       {
         "roman": "koyala",
-        "gloss": "the cuckoo / koel bird",
+        "gloss": "Indian cuckoo",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śabda",
-        "gloss": "melody / vocal sound",
+        "gloss": "call, sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāvata",
-        "gloss": "sings / makes heard",
+        "gloss": "makes heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful / sweet",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhramara",
-        "gloss": "black bees / bumblebees",
+        "gloss": "black bees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "perform / make",
+        "gloss": "make, do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -997,7 +997,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guñjāsī",
-        "gloss": "humming / buzzing resonance",
+        "gloss": "humming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1020,7 +1020,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "guñjāsī",
-        "gloss": "humming resonance",
+        "gloss": "humming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1057,29 +1057,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūryakānta sama parvata śobhita",
-    "english": "{1:Resembling} {0:the sun-gem,} {2:the mountain} {3:shines splendidly,}",
+    "english": "{1:Like }{0:the sunstone }{2:the mountain }{3:glows,}",
     "words": [
       {
         "roman": "sūryakānta",
-        "gloss": "the sun-stone (luminous mythic gem)",
+        "gloss": "sunstone, a gem said to blaze in sunlight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sama",
-        "gloss": "like / resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parvata",
-        "gloss": "the mountain",
+        "gloss": "mountain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śobhita",
-        "gloss": "radiant / adorned",
+        "gloss": "shining, beautiful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1110,23 +1110,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candrakānta sama himarāśī",
-    "english": "{1:Like} {0:the moon-gem} {2:are the masses of snow.}",
+    "english": "{1:like }{0:the moonstone }{2:its drifts of snow.}",
     "words": [
       {
         "roman": "candrakānta",
-        "gloss": "the moon-stone (luminous cool gem)",
+        "gloss": "moonstone, a gem said to melt in moonlight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sama",
-        "gloss": "like / resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "himarāśī",
-        "gloss": "the masses of snow",
+        "gloss": "masses of snow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1193,11 +1193,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nitya chahoṁ ritu rahata suśobhita sevata sadā prakṛti dāsī",
-    "english": "{0:Eternally} {1:all six} {2:seasons} {3:abide} {4:in splendor;} {7:Nature} {6:perpetually} {5:serves} {8:as a handmaiden.}",
+    "english": "{0:Always }{1:all six }{2:seasons }{3:stay }{4:in their beauty, }{7:and Nature }{6:for ever }{5:serves }{8:as his maid.}",
     "words": [
       {
         "roman": "nitya",
-        "gloss": "constantly / eternally",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1215,37 +1215,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahata",
-        "gloss": "remain / abide",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suśobhita",
-        "gloss": "splendidly adorned / beautifully manifest",
+        "gloss": "beautifully adorned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevata",
-        "gloss": "serves / attends upon",
+        "gloss": "serves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always / perpetually",
+        "gloss": "for ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakṛti",
-        "gloss": "Nature (the cosmic creative matrix)",
+        "gloss": "Nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsī",
-        "gloss": "as a maidservant / handmaiden",
+        "gloss": "maidservant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1276,23 +1276,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śīśa gaṅga aradhaṅga",
-    "english": "{0:Upon his head} {1:Ganga,} {2:in half his body...}",
+    "english": "{0:On his head }{1:Gaṅgā, }{2:half his body…}",
     "words": [
       {
         "roman": "śīśa",
-        "gloss": "on [whose] head",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅga",
-        "gloss": "the river Ganga",
+        "gloss": "river of the gods; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aradhaṅga",
-        "gloss": "in half [whose] body",
+        "gloss": "half of the body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1329,29 +1329,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śīśa gaṅga aradhaṅga pārvatī",
-    "english": "{0:Upon his head} {1:Ganga,} {2:in half his body} {3:Pārvatī...}",
+    "english": "{0:On his head }{1:Gaṅgā, }{2:half his body }{3:Pārvatī…}",
     "words": [
       {
         "roman": "śīśa",
-        "gloss": "on [whose] head",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅga",
-        "gloss": "the river Ganga",
+        "gloss": "river of the gods; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aradhaṅga",
-        "gloss": "in half [whose] body",
+        "gloss": "half of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pārvatī",
-        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s wife; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

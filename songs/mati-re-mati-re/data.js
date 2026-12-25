@@ -53,17 +53,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī re",
-    "english": "{1:O }{0:dust, }",
+    "english": "{0:Dust, }{1:oh,}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; mortal clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -88,17 +88,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī re",
-    "english": "{1:O }{0:dust}",
+    "english": "{0:Dust, }{1:oh}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; mortal clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -147,41 +147,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī re māṭī re ākhir mẽ",
-    "english": "{1:O }{0:dust, }{3:O }{2:dust, }{5:in }{4:the end,}",
+    "english": "{0:Dust, }{1:oh, }{4,5:in the end }{2:the dust, }{3:oh,}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; mortal clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; mortal clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākhir",
-        "gloss": "end; conclusion",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; at",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -206,17 +206,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tujhe pukāre",
-    "english": "{1:Calls out to }{0:you}",
+    "english": "{1:calls out to }{0:you.}",
     "words": [
       {
         "roman": "tujhe",
-        "gloss": "you (accusative/dative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukāre",
-        "gloss": "calls; summons; calls out to",
+        "gloss": "calls out to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -263,7 +263,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -275,13 +275,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āyā",
-        "gloss": "come; originated",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / auxiliary present",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -318,11 +318,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī mẽ jīegā",
-    "english": "{1:In }{0:dust }{2:you will live,}",
+    "english": "{1:in }{0:dust }{2:you will live,}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; mortal clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -365,11 +365,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī mẽ soegā",
-    "english": "{1:In }{0:dust }{2:you will sleep,}",
+    "english": "{1:in }{0:dust }{2:you will sleep,}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; earth",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -412,23 +412,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī mẽ milegā",
-    "english": "{1:Into }{0:dust }{2:you will merge,}",
+    "english": "{1:into }{0:dust }{2:you will melt;}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; earth",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "into; with",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milegā",
-        "gloss": "will merge; will dissolve; will blend",
+        "gloss": "will mingle",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -459,17 +459,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī hogā jīvan",
-    "english": "{2:Life }{1:will become }{0:dust;}",
+    "english": "{2:life }{1:will turn to }{0:dust.}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; clay; of no lasting worth",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "will become; will be",
+        "gloss": "will become",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -512,7 +512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kyū̃ soctā nahī̃ re",
-    "english": "{3:O, }{0:why }{2:do you not }{1:reflect?}",
+    "english": "{3:Oh, }{0:why }{2:do you not }{1:think?}",
     "words": [
       {
         "roman": "kyū̃",
@@ -522,7 +522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "soctā",
-        "gloss": "thinking; reflecting; contemplating",
+        "gloss": "thinking",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -571,11 +571,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru terā māṭī nahī̃",
-    "english": "{1:Your }{0:Guru }{3:is not }{2:dust,}",
+    "english": "{1:Your }{0:Guru }{3:is not }{2:dust;}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṭī",
-        "gloss": "dust; mortal clay; physical earth",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -630,23 +630,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru to ākāś hai",
-    "english": "{0:The Guru }{3:is }{1:indeed }{2:the sky;}",
+    "english": "{0,1:the Guru }{3:is }{2:the sky.}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; on the contrary",
+        "gloss": "as for him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākāś",
-        "gloss": "sky; uncontained space; ether",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -689,11 +689,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru terā jīvan hai",
-    "english": "{0:The Guru }{3:is }{1:your }{2:life,}",
+    "english": "{0:The Guru }{3:is }{1:your }{2:life;}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvan",
-        "gloss": "life; true life-breath",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -754,29 +754,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru to apnā hī hai",
-    "english": "{0:The Guru }{4:is }{1:indeed }{2,3:your very own.}",
+    "english": "{0,1:the Guru }{4:is }{2,3:your very own.}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely",
+        "gloss": "as for him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnā",
-        "gloss": "one's own; your very own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "truly; solely (emphatic particle)",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,7 +819,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kyū̃ nā ḍhū̃ḍhe unko",
-    "english": "{0:Why }{1:do you not }{2:seek }{3:him,}",
+    "english": "{0:Why }{1:do you not }{2:look for }{3:him}",
     "words": [
       {
         "roman": "kyū̃",
@@ -835,13 +835,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhū̃ḍhe",
-        "gloss": "seek; search for",
+        "gloss": "look for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "unko",
-        "gloss": "him (honorific 3rd person objective)",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -884,17 +884,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo pyār se bulāe re",
-    "english": "{0:Who }{3,4:calls out }{2:with }{1:love?}",
+    "english": "{0:who }{3:calls you }{2:with }{1:love, }{4:oh?}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "who; the one who",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyār",
-        "gloss": "love; affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -906,13 +906,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bulāe",
-        "gloss": "calls; summons; invites",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative/exclamatory particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -990,11 +990,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māṭī ke ye riśte sāre",
-    "english": "{4:All }{2:these }{3:bonds }{1:of }{0:dust,}",
+    "english": "{4:All }{2:these }{3:ties }{1:of }{0:dust,}",
     "words": [
       {
         "roman": "māṭī",
-        "gloss": "dust; soil; mortal clay",
+        "gloss": "earth, dust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1012,7 +1012,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "riśte",
-        "gloss": "relationships; bonds; ties",
+        "gloss": "ties",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1049,23 +1049,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab chūṭ jāẽge",
-    "english": "{0:All }{1,2:will slip away;}",
+    "english": "{0:all }{1,2:will slip away;}",
     "words": [
       {
         "roman": "sab",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūṭ",
-        "gloss": "be released; slip away; be left behind",
+        "gloss": "slip away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāẽge",
-        "gloss": "will go; will completely (auxiliary future)",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1108,23 +1108,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nām dhan ghar ye sāre",
-    "english": "{0:Name, }{1:wealth, }{2:home—}{4:all }{3:these}",
+    "english": "{0:name, }{1:wealth, }{2:home, }{4:all }{3:of these}",
     "words": [
       {
         "roman": "nām",
-        "gloss": "name; reputation; renown",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhan",
-        "gloss": "wealth; riches; possessions",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghar",
-        "gloss": "house; home; property",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1167,7 +1167,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pīche rah jāẽge",
-    "english": "{2:Will }{1:remain }{0:behind.}",
+    "english": "{1,2:will stay }{0:behind.}",
     "words": [
       {
         "roman": "pīche",
@@ -1177,13 +1177,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rah",
-        "gloss": "remain; stay",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāẽge",
-        "gloss": "will go; will (auxiliary future)",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1243,7 +1243,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere janmõ ke sāthī",
-    "english": "{3:The companion }{2:of }{0:your }{1:lifetimes,}",
+    "english": "{3:The companion }{2:of }{0:all your }{1:births,}",
     "words": [
       {
         "roman": "tere",
@@ -1253,7 +1253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janmõ",
-        "gloss": "births; lifetimes; incarnations",
+        "gloss": "births",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,7 +1265,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāthī",
-        "gloss": "companion; friend; eternal partner",
+        "gloss": "companion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1302,29 +1302,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru ko pukāre re",
-    "english": "{2:Call out to }{0,1:the Guru}{3:!}",
+    "english": "{0,1:the Guru, }{2:call out to him, }{3:oh!}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; [accusative marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukāre",
-        "gloss": "calls out to; call out to; summons",
+        "gloss": "call out to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1355,23 +1355,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru ko pukāre",
-    "english": "{2:Calls out to }{0,1:the Guru.}",
+    "english": "{0,1:the Guru, }{2:call out to him.}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; [accusative marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukāre",
-        "gloss": "calls out to; call out to",
+        "gloss": "call out to",
         "concept_key": "",
         "preserve_in_english": false
       }

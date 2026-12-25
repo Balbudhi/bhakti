@@ -59,7 +59,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "भर्जनं भवबीजानाम्",
     "roman": "bharjanaṃ bhavabījānām",
-    "english": "{0:It roasts }{1:the seeds of worldly existence and rebirth,}",
+    "english": "{0:It roasts }{1:the seeds of birth and rebirth,}",
     "words": [
       {
         "roman": "bharjanaṃ",
@@ -67,7 +67,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavabījānām",
-        "gloss": "of the seeds of worldly existence and rebirth"
+        "gloss": "of the seeds of the round of birth and rebirth"
       }
     ],
     "sourceWords": [
@@ -153,7 +153,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "राम रामेति गर्जनम्",
     "roman": "rāma rāmeti garjanam",
-    "english": "“{0:Rāma, }{1:Rāma}”— {2:the roaring cry.}",
+    "english": "{2:the thunder of }“{0:Rāma, }{1:Rāma.”}",
     "words": [
       {
         "roman": "rāma",
@@ -165,7 +165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "garjanam",
-        "gloss": "roaring; the resounding cry"
+        "gloss": "roaring"
       }
     ],
     "sourceWords": [
@@ -213,7 +213,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "राम नाम की खूंटी से टांग दे उल्टे काम",
     "roman": "rām nām kī khūṃṭī se ṭāṃg de ulṭe kām",
-    "english": "{4:From }{3:the peg }{2:of }{0:Rāma’s }{1:name,} {5:hang }{6:up }{7:wrong }{8:deeds.}",
+    "english": "{4:On }{3:the peg }{2:of }{0:Rāma’s }{1:name }{5,6:hang up }{7:your crooked }{8:deeds.}",
     "words": [
       {
         "roman": "rām",
@@ -221,15 +221,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       },
       {
         "roman": "kī",
-        "gloss": "of; possessive relation to the peg"
+        "gloss": "of"
       },
       {
         "roman": "khūṃṭī",
-        "gloss": "peg for hanging objects"
+        "gloss": "peg"
       },
       {
         "roman": "se",
@@ -241,11 +241,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "completing the imperative hang up"
+        "gloss": "do it, a command"
       },
       {
         "roman": "ulṭe",
-        "gloss": "wrong; perverse"
+        "gloss": "crooked, upside down"
       },
       {
         "roman": "kām",
@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "le",
-        "gloss": "take; utter, as an imperative"
+        "gloss": "take; utter"
       },
       {
         "roman": "nām",
@@ -483,7 +483,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "जय हो बजरंग बांका घेर ल्यो चारों नाका",
     "roman": "jay ho bajraṅg bāṃkā gher lyo cāroṃ nākā",
-    "english": "{0,1:Hail, }{3:valiant }{2:Bajraṅg!} {4,5:Encircle }{6:all four }{7:approaches.}",
+    "english": "{0,1:Hail, }{3:valiant }{2:Bajraṅg! }{4,5:Block }{6:all four }{7:roads in.}",
     "words": [
       {
         "roman": "jay",
@@ -491,7 +491,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "may there be; with jay forms an acclamation"
+        "gloss": "may there be"
       },
       {
         "roman": "bajraṅg",
@@ -503,11 +503,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gher",
-        "gloss": "surround; encircle"
+        "gloss": "surround, close off"
       },
       {
         "roman": "lyo",
-        "gloss": "complete the act; dialectal auxiliary imperative"
+        "gloss": "do it, a command"
       },
       {
         "roman": "cāroṃ",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nākā",
-        "gloss": "approaches; entry points"
+        "gloss": "approach, road in"
       }
     ],
     "sourceWords": [
@@ -573,7 +573,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "बांध द्यो अगाड़ी पिछाड़ी जिसने धर्म की राह बिगाड़ी",
     "roman": "bāṃdh dyo agāṛī pichāṛī jisne dharm kī rāh bigāṛī",
-    "english": "{0,1:Bind him }{2:in front }and {3:behind}, {4:the one who }{8:spoiled }{7:the path }{6:of }{5:righteousness.}",
+    "english": "{0,1:Tie him up }{2:front }{3:and back, }{4:the one who }{8:wrecked }{7:the path }{6:of }{5:righteousness.}",
     "words": [
       {
         "roman": "bāṃdh",
@@ -581,15 +581,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "dyo",
-        "gloss": "complete the act of binding; imperative auxiliary"
+        "gloss": "do it, a command"
       },
       {
         "roman": "agāṛī",
-        "gloss": "in front"
+        "gloss": "at the front"
       },
       {
         "roman": "pichāṛī",
-        "gloss": "behind"
+        "gloss": "at the back"
       },
       {
         "roman": "jisne",
@@ -609,7 +609,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigāṛī",
-        "gloss": "spoiled; corrupted"
+        "gloss": "ruined"
       }
     ],
     "sourceWords": [
@@ -673,15 +673,15 @@ window.SONG_LINES = {
   "l012": {
     "source": "धर रगड़ उसी को जो ना माने किसी को",
     "roman": "dhar ragaṛ usī ko jo nā māne kisī ko",
-    "english": "{0:Seize }and {1:grind down }{2,3:that very one}, {4:who }{5:does not }{6:heed }{7,8:anyone.}",
+    "english": "{0:Grab him }{1:and grind him down, }{2,3:that very one }{4:who }{5:will not }{6:heed }{7,8:anyone.}",
     "words": [
       {
         "roman": "dhar",
-        "gloss": "seize; take hold of"
+        "gloss": "seize"
       },
       {
         "roman": "ragaṛ",
-        "gloss": "grind down; rub down forcefully"
+        "gloss": "grind down"
       },
       {
         "roman": "usī",
@@ -689,7 +689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "marks the object of seizing and grinding down"
+        "gloss": "to"
       },
       {
         "roman": "jo",
@@ -701,7 +701,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māne",
-        "gloss": "heeds; acknowledges"
+        "gloss": "heeds"
       },
       {
         "roman": "kisī",
@@ -709,7 +709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "marks the person heeded"
+        "gloss": "to"
       }
     ],
     "sourceWords": [
@@ -773,11 +773,11 @@ window.SONG_LINES = {
   "l013": {
     "source": "रस बरसे है",
     "roman": "ras barse hai",
-    "english": "{0:Sweetness }{1,2:is raining down.}",
+    "english": "{0:Sweetness }{1,2:is raining down;}",
     "words": [
       {
         "roman": "ras",
-        "gloss": "devotional sweetness; experienced as a liquid shower"
+        "gloss": "sweetness, the taste of devotion"
       },
       {
         "roman": "barse",
@@ -785,7 +785,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; present auxiliary"
+        "gloss": "is"
       }
     ],
     "sourceWords": [
@@ -813,7 +813,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "क्यूं तरसे है",
     "roman": "kyūṃ tarse hai",
-    "english": "{0:Why }{2:are you }{1:yearning?}",
+    "english": "{0:why }{1,2:go thirsty?}",
     "words": [
       {
         "roman": "kyūṃ",
@@ -821,11 +821,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tarse",
-        "gloss": "yearn; thirst for what is absent"
+        "gloss": "thirst, pine"
       },
       {
         "roman": "hai",
-        "gloss": "are; present auxiliary"
+        "gloss": "are"
       }
     ],
     "sourceWords": [
@@ -853,7 +853,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "भर ले दोनों कान",
     "roman": "bhar le donoṃ kān",
-    "english": "{0,1:Fill }{2:both }{3:your ears.}",
+    "english": "{0,1:Fill }{2:both }{3:your ears,}",
     "words": [
       {
         "roman": "bhar",
@@ -861,7 +861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "le",
-        "gloss": "for yourself; completing the imperative fill"
+        "gloss": "for yourself"
       },
       {
         "roman": "donoṃ",
@@ -903,15 +903,15 @@ window.SONG_LINES = {
   "l016": {
     "source": "जप ले जय राम",
     "roman": "jap le jay rām",
-    "english": "{0,1:Chant }“{2:Hail }{3:Rāma}.”",
+    "english": "{0,1:chant }{2:“Hail, }{3:Rāma.”}",
     "words": [
       {
         "roman": "jap",
-        "gloss": "chant; repeat devotionally"
+        "gloss": "chant"
       },
       {
         "roman": "le",
-        "gloss": "for yourself; imperative auxiliary"
+        "gloss": "for yourself"
       },
       {
         "roman": "jay",
@@ -953,7 +953,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "संत बड़े परमारथी भेष धरें अवधूत",
     "roman": "sant baṛe paramārathī bheṣ dhareṃ avadhūt",
-    "english": "{0:Saints }are {1:deeply }{2:devoted to others’ welfare}, {4:wearing }{3:the garb }of {5:wandering ascetics.}",
+    "english": "{0:Saints }{1:are great }{2:workers for the good of others, }{4:wearing }{3:the garb }{5:of wandering ascetics;}",
     "words": [
       {
         "roman": "sant",
@@ -961,23 +961,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛe",
-        "gloss": "greatly; very"
+        "gloss": "great"
       },
       {
         "roman": "paramārathī",
-        "gloss": "beneficent; devoted to others’ welfare"
+        "gloss": "working for others’ highest good"
       },
       {
         "roman": "bheṣ",
-        "gloss": "the guise; outward appearance"
+        "gloss": "garb"
       },
       {
         "roman": "dhareṃ",
-        "gloss": "assume; wear"
+        "gloss": "wear"
       },
       {
         "roman": "avadhūt",
-        "gloss": "renunciant ascetics"
+        "gloss": "ascetics who have let everything go"
       }
     ],
     "sourceWords": [
@@ -1023,7 +1023,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "राम नाम के गोला छूटें",
     "roman": "rām nām ke golā chūṭeṃ",
-    "english": "{3:Cannon-shots }{2:of }{0:Rāma’s }{1:name }{4:are fired},",
+    "english": "{3:the cannons }{2:of }{0:Rāma’s }{1:name }{4:go off}",
     "words": [
       {
         "roman": "rām",
@@ -1039,11 +1039,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "golā",
-        "gloss": "cannon-shot; projectiles"
+        "gloss": "cannon-shot"
       },
       {
         "roman": "chūṭeṃ",
-        "gloss": "are fired; are let loose"
+        "gloss": "are fired"
       }
     ],
     "sourceWords": [
@@ -1083,19 +1083,19 @@ window.SONG_LINES = {
   "l019": {
     "source": "भाग जाएं यमदूत",
     "roman": "bhāg jāeṃ yamdūt",
-    "english": "{2:Yama’s messengers }{0,1:flee.}",
+    "english": "{2:and Yama’s messengers }{0,1:run away.}",
     "words": [
       {
         "roman": "bhāg",
-        "gloss": "flee; run away"
+        "gloss": "run"
       },
       {
         "roman": "jāeṃ",
-        "gloss": "go; completing the departure"
+        "gloss": "go"
       },
       {
         "roman": "yamdūt",
-        "gloss": "messengers of Yama, the restrainer and judge of the dead"
+        "gloss": "messengers of Yama, judge of the dead"
       }
     ],
     "sourceWords": [

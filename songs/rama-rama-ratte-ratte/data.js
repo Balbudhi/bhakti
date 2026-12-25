@@ -96,17 +96,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ās bhare mere do nainā palak nahī̃ jhapkāte haĩ",
-    "english": "{2:My }{3:two }{4:eyes, }{1:full of }{0:hope, }{6:do not }{5,7,8:blink.}",
+    "english": "{1:Full of }{0:hope, }{2:my }{3:two }{4:eyes }{6:do not }{5,7,8:blink.}",
     "words": [
       {
         "roman": "Ās",
-        "gloss": "hope; expectant longing",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhare",
-        "gloss": "filled [with]; full of",
+        "gloss": "full of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -130,7 +130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "palak",
-        "gloss": "eyelid; blink",
+        "gloss": "eyelid",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -142,13 +142,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhapkāte",
-        "gloss": "blink; flutter",
+        "gloss": "blink",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "do; are",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -221,11 +221,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pyāse haĩ bas tere daras ke nām japte jāte haĩ",
-    "english": "{0,1:Thirsty }{2:only }{5:for }{3:Your }{4:sight, }{8,9:they go on }{7:chanting }{6:the Name.}",
+    "english": "{0,1:Thirsty }{2:only }{5:for }{3:the sight }{4:of You, }{8,9:they go on }{7:repeating }{6:Your name.}",
     "words": [
       {
         "roman": "Pyāse",
-        "gloss": "thirsty; longing",
+        "gloss": "thirsty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bas",
-        "gloss": "only; solely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -249,31 +249,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "daras",
-        "gloss": "vision; beholding; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "for; of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japte",
-        "gloss": "repeating; chanting continuously",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāte",
-        "gloss": "going on; continuing",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -316,7 +316,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Raghunandan kab āoge",
-    "english": "{0:O }{1:Raghunandan, }{2:when }{3:will You come}",
+    "english": "{0:O }{1:joy of the Raghus, }{2:when }{3:will You come}",
     "words": [
       {
         "roman": "He",
@@ -326,7 +326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Raghunandan",
-        "gloss": "delighter of the Raghu lineage (Rama)",
+        "gloss": "joy of the Raghu line; the prince awaited here; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -367,13 +367,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hamrī",
-        "gloss": "our; my",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duvariyā",
-        "gloss": "doorway; threshold; doorstep",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -398,7 +398,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā Rāmā",
-    "english": "{0:Rama, }{1:Rama,}",
+    "english": "{0:Rāma, }{1:Rāma,}",
     "words": [
       {
         "roman": "Rāmā",
@@ -463,47 +463,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā Rāmā raṭate raṭate bītī re umariyā",
-    "english": "{2,3:Chanting }{0:Rāma, }{1:Rāma, }{6:a lifetime }{4:has slipped by, }{5:O.}",
+    "english": "{2:Repeating }{0:Rāma, }{1:Rāma, }{3:over and over, }{6:a whole life }{4:has gone by, }{5:oh.}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "the delightful one; Viṣṇu’s avatāra",
+        "gloss": "delightful one; the one awaited; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "the delightful one; Viṣṇu’s avatāra",
+        "gloss": "delightful one; the one awaited; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṭate",
-        "gloss": "reciting; chanting repeatedly",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṭate",
-        "gloss": "reciting; chanting repeatedly",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bītī",
-        "gloss": "passed; elapsed",
+        "gloss": "gone by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O! (emotive particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "umariyā",
-        "gloss": "lifetime; lifespan; life",
+        "gloss": "lifetime",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -540,29 +540,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāmā Rāmā raṭate raṭate",
-    "english": "{2,3:Chanting }{0:Rāma, }{1:Rāma,}",
+    "english": "{2:Repeating }{0:Rāma, }{1:Rāma, }{3:over and over,}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "the delightful one; Viṣṇu’s avatāra",
+        "gloss": "delightful one; the one awaited; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmā",
-        "gloss": "the delightful one; Viṣṇu’s avatāra",
+        "gloss": "delightful one; the one awaited; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṭate",
-        "gloss": "reciting; chanting repeatedly",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṭate",
-        "gloss": "reciting; chanting repeatedly",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -630,35 +630,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gīt bhajan sandhyā kar ke Prabhu barasõ baras bitāye haĩ",
-    "english": "{3,4:In }{0:song, }{1:devotional song, }{2:and evening prayer, }{5:O Lord, }{8,9:we have spent }{6,7:years upon years.}",
+    "english": "{3,4:Singing }{0:songs }{1:and bhajans, }{2:keeping evening prayer, }{5:Lord, }{8,9:we have passed }{6:year }{7:upon year.}",
     "words": [
       {
         "roman": "Gīt",
-        "gloss": "songs; hymns",
+        "gloss": "songs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajan",
-        "gloss": "devotional singing; praise-hymns",
+        "gloss": "songs of worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sandhyā",
-        "gloss": "evening prayer; dusk worship",
+        "gloss": "evening prayer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "doing; performing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive marker)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -670,7 +670,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "barasõ",
-        "gloss": "years (in plural oblique)",
+        "gloss": "years",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -682,13 +682,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bitāye",
-        "gloss": "spent; passed",
+        "gloss": "passed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "have [we/I]",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Raghurāī ā bhī jāo rāh pe nain bichhāye haĩ",
-    "english": "{0:O }{1:Lord of Raghu, }{3:do }{2,4:come—}{8,9:we have laid }{7:our eyes }{6:upon }{5:the path.}",
+    "english": "{0:O }{1:King of the Raghus, }{3:do }{2,4:come: }{8,9:we have spread }{7:our eyes }{6:along }{5:Your path.}",
     "words": [
       {
         "roman": "He",
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Raghurāī",
-        "gloss": "King of Raghu’s Lineage; Rāma",
+        "gloss": "king of the Raghu line; the one awaited; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -783,25 +783,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "even; please; indeed (emphatic)",
+        "gloss": "do, please",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāo",
-        "gloss": "come (compound verb auxiliary)",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāh",
-        "gloss": "path; road",
+        "gloss": "path",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -813,13 +813,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bichhāye",
-        "gloss": "spread out; laid",
+        "gloss": "spread out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "have [we/I]",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -868,11 +868,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho kā̃ṭe kaṅkar chun ke hamne",
-    "english": "{0:Oh, }{5:we }{3,4:picked away }{1:the thorns }{2:and pebbles...}",
+    "english": "{0:Oh, }{5:we }{3,4:picked out }{1:the thorns }{2:and stones…}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; Ah",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -884,25 +884,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṅkar",
-        "gloss": "pebbles; gravel; small stones",
+        "gloss": "small stones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chun",
-        "gloss": "picking; gathering",
+        "gloss": "picking out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive marker)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamne",
-        "gloss": "we; I (ergative)",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -963,7 +963,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kā̃ṭe kaṅkar chun ke hamne sāf kī ḍagariyā",
-    "english": "{4:We }{2,3:picked away }{0:the thorns }{1:and pebbles }and {5,6:cleared }{7:the path,}",
+    "english": "{4:We }{2,3:picked out }{0:the thorns }{1:and stones, }{5,6:and swept clean }{7:the path,}",
     "words": [
       {
         "roman": "Kā̃ṭe",
@@ -973,43 +973,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṅkar",
-        "gloss": "pebbles; gravel; small stones",
+        "gloss": "small stones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chun",
-        "gloss": "picking; gathering",
+        "gloss": "picking out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive marker)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamne",
-        "gloss": "we; I (ergative)",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāf",
-        "gloss": "clean; clear",
+        "gloss": "clean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "made; cleaned",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍagariyā",
-        "gloss": "path; pathway; lane",
+        "gloss": "path",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1111,7 +1111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chandan kī chaukī kā āsan tere lie banāyā hai",
-    "english": "{4:A seat }{3:on }{0,1:a sandalwood }{2:stool }{7,8:has been prepared }{5,6:for You,}",
+    "english": "{3,4:Your seat }{7,8:is laid }{5,6:for You }{2:on a stool }{0,1:of sandalwood;}",
     "words": [
       {
         "roman": "Chandan",
@@ -1121,25 +1121,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (fem.)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chaukī",
-        "gloss": "low wooden stool; square seat",
+        "gloss": "low wooden stool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masc.)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsan",
-        "gloss": "seat; sitting-place",
+        "gloss": "seat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1151,19 +1151,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lie",
-        "gloss": "for; for the sake of",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāyā",
-        "gloss": "made; fashioned; prepared",
+        "gloss": "made ready",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has been; is",
+        "gloss": "has been",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,17 +1236,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rolī kumkum aur phūlõ se man kā thāl sajāyā hai",
-    "english": "{4:With }{0:ritual red powder, }{1:kumkum, }{2:and }{3:flowers, }{7:the platter }{5,6:of the heart }{9:is }{8:adorned.}",
+    "english": "{4:with }{0:rolī, }{1:kumkum }{2:and }{3:flowers }{5,6:the heart’s }{7:platter }{9:is }{8:dressed.}",
     "words": [
       {
         "roman": "Rolī",
-        "gloss": "sacred red powder; vermilion-turmeric mixture",
+        "gloss": "red powder for the forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumkum",
-        "gloss": "saffron-red auspicious powder",
+        "gloss": "red saffron powder",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1264,37 +1264,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with (instrumental)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "heart; mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masc.)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāl",
-        "gloss": "worship platter; ceremonial plate",
+        "gloss": "platter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajāyā",
-        "gloss": "decorated; adorned; arranged",
+        "gloss": "decorated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has been; is",
+        "gloss": "has been",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1331,29 +1331,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ān padhāro Raghukul nandan",
-    "english": "{0:Come and }{1:grace us with Your presence, }{3:O Delighter }{2:of Raghu's clan,}",
+    "english": "{0:Come, }{1:step in, }{3:joy }{2:of Raghu’s line,}",
     "words": [
       {
         "roman": "Ān",
-        "gloss": "having come; arriving",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padhāro",
-        "gloss": "grace [us] with your presence; enter; arrive",
+        "gloss": "honour us by coming in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Raghukul",
-        "gloss": "Raghu dynasty; Raghu lineage",
+        "gloss": "Raghu’s line",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandan",
-        "gloss": "delighter; son",
+        "gloss": "joy, son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1402,41 +1402,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ān padhāro Raghukul nandan hamrī jhopaṛiyā",
-    "english": "{0:Come and }{1:grace }{4:our }{5:humble hut }{1:with Your presence, }{3:O Delighter }{2:of Raghu's clan.}",
+    "english": "{0:come, }{3:joy }{2:of Raghu’s line, }{1:step into }{4:our }{5:little hut.}",
     "words": [
       {
         "roman": "Ān",
-        "gloss": "having come; arriving",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padhāro",
-        "gloss": "grace [us] with your presence; enter; arrive",
+        "gloss": "honour us by coming in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Raghukul",
-        "gloss": "Raghu dynasty; Raghu lineage",
+        "gloss": "Raghu’s line",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandan",
-        "gloss": "delighter; son",
+        "gloss": "joy, son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamrī",
-        "gloss": "our; my",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhopaṛiyā",
-        "gloss": "humble hut; small cottage",
+        "gloss": "little hut",
         "concept_key": "",
         "preserve_in_english": false
       }

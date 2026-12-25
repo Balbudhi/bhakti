@@ -383,17 +383,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagavāna śiva śaṅkara sāre devõ mẽ nirāle ha͠i. sāgara manthana mẽ jaba viṣa nikalā, to sabhī deva aura dānava ghabarā gae the. parantu bholenātha ne svayaṁ viṣapāna karake saba ko cintāmukta kara diyā thā. bhagavāna śrī rāma ne bhī sāgara taṭa para jinakī pūjā arcanā kī, vo nīlakaṇṭha bhagavān śiva hī to ha͠i.",
-    "english": "{0:Lord }{1:Shiva }{2:Shankara}{7: is }{6:peerless}{5: among }{3:all }{4:the gods.}{10: In }{8:the ocean's }{9:churning,}{11: when }{12:poison }{13:emerged,}{14: then }{15:all }{16:the gods }{17:and }{18:demons}{21: were }{19,20:panic-stricken.}{22: But }{23,24:Bholenath,}{25: Himself }{27,28:drinking }{26:the poison, }{33,34,35:freed }{29,30:everyone }{32:from }{31:anxiety.}{44: The One whose }{45:worship }{46:and adoration}{40: even }{36:Lord }{37:Shri }{38,39:Rama }{47:performed }{43:upon }{41:the ocean }{42:shore, }{48:He }{54:is }{52,53:indeed }{48:that }{49:Blue-throated }{50:Lord }{51:Shiva.}",
+    "english": "{0:Lord }{1:Śiva }{2:Śaṅkara }{7:is }{6:like no other }{5:among }{3:all }{4:the gods. }{11:When }{12:poison }{13:came up }{10:from }{9:the churning }{8:of the ocean, }{14:then }{15:all }{16:the gods }{17:and }{18:demons }{19,20,21:took fright. }{22:But }{23,24:Bholenātha, }{25:He Himself }{27,28:drinking down }{26:the poison, }{33,34,35:set }{29,30:everyone }{32:free }{31:from fear. }{44:He whom }{40:even }{36:Lord }{37:Śrī }{38,39:Rāma }{45:worshiped }{46,47:and adored }{43:on }{41:the ocean }{42:shore, }{48:He }{52,53:indeed }{54:is }{49:the Blue-Throated }{50:Lord }{51:Śiva.}",
     "words": [
       {
         "roman": "bhagavāna",
-        "gloss": "Blessed Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,25 +411,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "devõ",
-        "gloss": "gods / deities",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "among",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirāle",
-        "gloss": "unique / peerless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha͠i.",
-        "gloss": "are.",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "in / during",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -465,13 +465,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nikalā,",
-        "gloss": "emerged,",
+        "gloss": "emerged",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -501,133 +501,133 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghabarā",
-        "gloss": "panicked / frightened",
+        "gloss": "panicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gae",
-        "gloss": "became / went",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "the.",
-        "gloss": "had (past auxiliary).",
+        "gloss": "had",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parantu",
-        "gloss": "however / but",
+        "gloss": "however",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bholenātha",
-        "gloss": "the innocent Lord",
+        "gloss": "the guileless Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "[ergative marker]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svayaṁ",
-        "gloss": "Himself / personally",
+        "gloss": "Himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣa",
-        "gloss": "poison (viṣa-, the poison)",
+        "gloss": "poison",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāna",
-        "gloss": "drinking (pāna)",
+        "gloss": "drinking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karake",
-        "gloss": "having done / by doing",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative/dative marker]",
+        "gloss": "marks whom he freed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cintā",
-        "gloss": "anxiety; worry (cintā)",
+        "gloss": "anxiety",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukta",
-        "gloss": "free; freed from (mukta)",
+        "gloss": "free",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make / do",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave (completive auxiliary)",
+        "gloss": "completed the act",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thā.",
-        "gloss": "had (past auxiliary).",
+        "gloss": "had",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavāna",
-        "gloss": "Blessed Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerated / holy",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "[ergative marker]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even / also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,19 +639,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "taṭa",
-        "gloss": "shore / bank",
+        "gloss": "shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "upon / at",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jinakī",
-        "gloss": "whose [feminine relative pronoun]",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,55 +663,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "arcanā",
-        "gloss": "adoration / ritual offering",
+        "gloss": "adoration",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī,",
-        "gloss": "performed / did,",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that One / He",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīlakaṇṭha",
-        "gloss": "blue-throated one; Śiva",
+        "gloss": "blue-throated one; drinker of the poison; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavān",
-        "gloss": "Blessed Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed / alone",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "[emphatic particle]",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha͠i.",
-        "gloss": "is.",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -742,11 +742,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śaṅkara bhole",
-    "english": "{0:Victory to }{1:Shankara, }{2:O innocent One!}",
+    "english": "{0:Hail }{1:Śaṅkara, }{2:guileless one!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -758,7 +758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent / simple-hearted Lord",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -777,11 +777,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "ah (melodic vocalization)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -902,17 +902,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śiva śaṅkara jaya śiva śaṅkara jaya śaṅkara bhole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:Victory to }{1:Shiva }{2:Shankara, }{3:victory to }{4:Shiva }{5:Shankara, }{6:victory to }{7:Shankara, }{8:O innocent One!\n}{13: Peerless }{12:God }{11:among }{9:all }{10:gods, }{14:victory, }{15:Bam }{16:Bam }{17:Bhole!}",
+    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:Śiva }{5:Śaṅkara, }{6:hail }{8:guileless }{7:Śaṅkara! }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -924,13 +924,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -942,7 +942,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -954,7 +954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent One",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -972,43 +972,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "among",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "God / deity",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirāle",
-        "gloss": "unique / peerless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "Bam (Shaiva sound invocation)",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "Bam (Shaiva sound invocation)",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent One",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1027,11 +1027,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "ah (melodic vocalization)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1152,29 +1152,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahādeva tūne hī to saba devõ kā saṁtāpa harā\nsāgara manthana mẽ nikalā viṣa tūne apane kaṇṭha dharā",
-    "english": "{0:O Mahadeva, }{1:You }{2,3:alone }{8:dispelled }{7:the anguish }{6:of }{4:all }{5:the gods;\n}{13: The poison }{12:that emerged }{11:in }{10:the churning }{9:of the ocean, }{14:You }{17:held }{15:in Your own }{16:throat.}",
+    "english": "{0:Mahādeva, }{1:You }{2,3:alone }{8:took away }{7:the burning pain }{6:of }{4:all }{5:the gods; }{13:the poison }{12:that came up }{11:from }{10:the churning }{9:of the ocean }{14:You }{17:held }{15:in Your own }{16:throat.}",
     "words": [
       {
         "roman": "mahādeva",
-        "gloss": "Great God; Śiva",
+        "gloss": "great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tūne",
-        "gloss": "You [ergative]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone / indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "[emphatic particle]",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devõ",
-        "gloss": "gods'",
+        "gloss": "the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1198,13 +1198,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁtāpa",
-        "gloss": "anguish / burning affliction",
+        "gloss": "burning pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harā",
-        "gloss": "removed / dispelled",
+        "gloss": "took away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1228,7 +1228,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nikalā",
-        "gloss": "emerged / arisen",
+        "gloss": "emerged",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1240,13 +1240,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūne",
-        "gloss": "You [ergative]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apane",
-        "gloss": "Your own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1258,7 +1258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharā",
-        "gloss": "placed / retained",
+        "gloss": "held",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1361,11 +1361,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "isīlie hara prāṇī tujhako nīlakaṇṭha bole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:That is why }{1:every }{2:living being }{5:calls }{3:You }{4:Nilakantha;\n}{10: Peerless }{9:God }{8:among }{6:all }{7:gods, }{11:victory, }{12:Bam }{13:Bam }{14:Bhole!}",
+    "english": "{0:That is why }{1:every }{2:living thing }{5:calls }{3:You }{4:the Blue-Throated. }{8:Among }{6:all }{7:the gods, }{9:a god }{10:like no other: }{11:hail, }{12:bam }{13:bam }{14:Bhole!}",
     "words": [
       {
         "roman": "isīlie",
-        "gloss": "for this reason / therefore",
+        "gloss": "for this reason",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1377,25 +1377,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇī",
-        "gloss": "living creature / being",
+        "gloss": "living creature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhako",
-        "gloss": "to You",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīlakaṇṭha",
-        "gloss": "blue-throated one; Śiva",
+        "gloss": "blue-throated one; drinker of the poison; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bole",
-        "gloss": "calls / addresses",
+        "gloss": "calls",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1413,7 +1413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "among",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1425,31 +1425,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirāle",
-        "gloss": "unique / peerless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent One",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1546,11 +1546,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere nāma anekõ bābā terī mahimā nyārī\ntere bheda anokhe sabase kyā jāne saṁsārī",
-    "english": "{0:Your }{1:names }{2:are countless, }{3:O Baba, }{4:Your }{5:glory }{6:is singular;\n }{7:Your }{8:mysteries }{9:are unique }{10:beyond all—}{11:how }{12:could }{13:a worldly person }{12:know them?}",
+    "english": "{0:Your }{1:names }{2:are countless, }{3:Bābā; }{4:Your }{5:greatness }{6:stands alone. }{7:Your }{8:secrets }{9:are stranger }{10:than all; }{11:what }{12:can }{13:a man of the world }{12:know?}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "Your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1562,73 +1562,73 @@ window.SONG_LINES = {
       },
       {
         "roman": "anekõ",
-        "gloss": "countless / numerous",
+        "gloss": "countless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Holy Ascetic; Śiva",
+        "gloss": "father; loving address; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahimā",
-        "gloss": "glory / majesty",
+        "gloss": "greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nyārī",
-        "gloss": "singular / wondrous",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "Your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bheda",
-        "gloss": "mysteries / deep secrets",
+        "gloss": "secrets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anokhe",
-        "gloss": "wondrous / beyond ordinary grasp",
+        "gloss": "strange, uncommon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabase",
-        "gloss": "beyond all / than all",
+        "gloss": "than all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "how / what",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "could know / understand",
+        "gloss": "could know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsārī",
-        "gloss": "a worldly person / dweller in mundane life",
+        "gloss": "a man of the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1749,17 +1749,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū hī hai kailāśa pati tū parvata para dole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:You }{1:alone }{2:are }{4:guardian }{3:of Kailāśa, }{5:You }{8:roam }{7:upon }{6:the mountain;\n}{13: Peerless }{12:God }{11:among }{9:all }{10:gods, }{14:victory, }{15:Bam }{16:Bam }{17:Bhole!}",
+    "english": "{0:You }{1:alone }{2:are }{4:the Lord }{3:of Kailāśa, }{5:You }{8:roam }{7:upon }{6:the mountain. }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "tū",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone / indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1771,19 +1771,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kailāśa",
-        "gloss": "Mount Kailāśa, Śiva's Himalayan abode",
+        "gloss": "Mount Kailāśa, Śiva’s home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pati",
-        "gloss": "guardian-ruler; protector",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1801,7 +1801,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dole",
-        "gloss": "roams / wanders",
+        "gloss": "roams",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1819,7 +1819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "among",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1831,31 +1831,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirāle",
-        "gloss": "unique / peerless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent One",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1970,23 +1970,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śīśa tumhāre gaṅgā maiyā candraśikhara pe sohe\ntana pe sarpa vicarate rahate bhaktõ ke mana mohe",
-    "english": "{1:Upon Your }{0:head }{3:Mother }{2:Ganga }{7:shines gracefully }{6:on Your }{4:crescent-moon }{5:crest;\n}{10: Serpents }{12:keep }{11:slithering }{9:upon }{8:Your body, }{16:captivating }{15:the hearts }{14:of }{13:devotees.}",
+    "english": "{1:On Your }{0:head }{2:is Gaṅgā, }{3:our Mother; }{4:the moon }{7:shines }{6:on }{5:its crest. }{10:Snakes }{11,12:go gliding }{9:over }{8:Your body }{16:and charm }{15:the hearts }{14:of }{13:Your devotees.}",
     "words": [
       {
         "roman": "śīśa",
-        "gloss": "head / crown",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhāre",
-        "gloss": "Your / upon Your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river of heaven caught in Śiva’s hair; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1998,13 +1998,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "candra",
-        "gloss": "moon; crescent (candra)",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śikhara",
-        "gloss": "crest; peak (śikhara)",
+        "gloss": "crest",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2016,7 +2016,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sohe",
-        "gloss": "looks radiant / shines gracefully",
+        "gloss": "shines",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2034,25 +2034,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarpa",
-        "gloss": "serpents / snakes",
+        "gloss": "serpents",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicarate",
-        "gloss": "moving / slithering",
+        "gloss": "gliding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahate",
-        "gloss": "continue / keep (durative aspect)",
+        "gloss": "keep on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktõ",
-        "gloss": "devotees'",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2064,13 +2064,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "minds / hearts",
+        "gloss": "hearts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohe",
-        "gloss": "captivates / enchants",
+        "gloss": "captivates",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2191,23 +2191,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "usako kaisā kaṣṭa jagata mẽ nāma terā jo le\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{1:What }{2:distress }{1:could there be }{4:in }{3:the world }{0:for }{7:whoever }{8:chants }{6:Your }{5:name?\n}{13: Peerless }{12:God }{11:among }{9:all }{10:gods, }{14:victory, }{15:Bam }{16:Bam }{17:Bhole!}",
+    "english": "{1:What }{2:trouble }{4:in }{3:the world }{0:could touch one }{7:who }{8:takes }{6:Your }{5:name? }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "usako",
-        "gloss": "to him / for that person",
+        "gloss": "to him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisā",
-        "gloss": "what / how could there be",
+        "gloss": "what sort of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṣṭa",
-        "gloss": "distress / suffering",
+        "gloss": "distress",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2231,19 +2231,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "Your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever / who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "utters / takes",
+        "gloss": "takes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2261,7 +2261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "among",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2273,31 +2273,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirāle",
-        "gloss": "unique / peerless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent One",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2334,29 +2334,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bama bama bhole",
-    "english": "{0:Victory, }{1,2,3:Bam Bam Bhole!}",
+    "english": "{0:Hail, }{1:bam }{2:bam }{3:Bhole!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bama",
-        "gloss": "sacred sound invoking Śiva",
+        "gloss": "sacred sound that calls Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "O innocent One",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2633,17 +2633,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisā deva kahā̃ hai tīnõ lokõ mẽ, jo apane bhaktõ ko sukha, samṛddhi, dhana-dhānya, yaśa-vaibhava saba kucha pradāna karake bhī, svayaṁ jaṅgalõ, parvatõ aura vīrāna śamaśānõ mẽ vicaratā rahe. aise deva to eka hī ha͠i, devõ mẽ deva mahādeva, bhagavāna śiva śaṅkara.",
-    "english": "{2:Where }{6:in }{4:the three }{5:worlds }{3:is there }{0:such a }{1:god }{7:who, }{21:even }{20:after }{19:bestowing }{11:happiness, }{12:prosperity, }{13:wealth }{14:and grain, }{15:fame }{16:and splendour—}{17,18:everything—}{10:upon }{8:His }{9:devotees, }{22:Himself }{30:continues to }{29:wander }{28:in }{23:forests, }{24:mountains, }{25:and }{26:desolate }{27:cremation grounds? }{36:There is }{33:truly }{35:only }{34:one }{31:such }{32:god: }{39:the God }{38:of }{37:gods, }{40:Mahadeva, }{41:Lord }{42:Shiva }{43:Shankara.}",
+    "english": "{2:Where }{6:in }{4:the three }{5:worlds }{3:is there }{0:such }{1:a god, }{7:one who }{19,20:gives }{10:to }{8:His }{9:devotees }{11:happiness, }{12:plenty, }{13:wealth }{14:and grain, }{15:fame }{16:and splendor, }{17,18:everything, }{21:and yet }{22:Himself }{29,30:goes on wandering }{28:in }{23:forests, }{24:mountains }{25:and }{26:desolate }{27:cremation grounds? }{33:Truly }{36:there is }{35:only }{34:one }{31:such }{32:god: }{39:the God }{38:among }{37:gods, }{40:Mahādeva, }{41:Lord }{42:Śiva }{43:Śaṅkara.}",
     "words": [
       {
         "roman": "aisā",
-        "gloss": "such a",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "god / deity",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2655,7 +2655,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is [there]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2673,7 +2673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ,",
-        "gloss": "in,",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2703,37 +2703,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukha,",
-        "gloss": "happiness / joy,",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samṛddhi,",
-        "gloss": "prosperity,",
+        "gloss": "plenty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhana-",
-        "gloss": "wealth (dhana)",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhānya,",
-        "gloss": "grain; grain-wealth (dhānya)",
+        "gloss": "grain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yaśa-",
-        "gloss": "renown; fame (yaśas)",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaibhava",
-        "gloss": "splendour; glory",
+        "gloss": "splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2745,25 +2745,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kucha",
-        "gloss": "everything",
+        "gloss": "whatever there is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāna",
-        "gloss": "bestowal / granting",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karake",
-        "gloss": "having done / after giving",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī,",
-        "gloss": "even / yet,",
+        "gloss": "even so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2775,7 +2775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaṅgalõ,",
-        "gloss": "forests,",
+        "gloss": "forests",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2793,7 +2793,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīrāna",
-        "gloss": "desolate / deserted",
+        "gloss": "desolate",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2811,31 +2811,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "vicaratā",
-        "gloss": "roaming / wandering",
+        "gloss": "roaming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahe.",
-        "gloss": "continues / remains.",
+        "gloss": "continues",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aise",
-        "gloss": "such a",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "god / deity",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed / truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2847,13 +2847,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only / alone",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha͠i,",
-        "gloss": "is,",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2865,7 +2865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "among",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2877,19 +2877,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādeva,",
-        "gloss": "Great God; Śiva",
+        "gloss": "great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavāna",
-        "gloss": "Blessed Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

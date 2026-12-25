@@ -91,19 +91,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amṛtāhunī goḍ nām tujhe devā",
-    "english": "{3:Your} {2:name} is {1:sweeter} {0:than nectar}, {4:O God};",
+    "english": "{1:Sweeter }{0:than nectar }{3:is your }{2:name, }{4:O God,}",
     "words": [
       {
         "roman": "amṛtāhunī",
-        "gloss": "than nectar; ablative comparison"
+        "gloss": "than nectar"
       },
       {
         "roman": "goḍ",
-        "gloss": "sweet; sweeter in this comparison"
+        "gloss": "sweet"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       },
       {
         "roman": "tujhe",
@@ -141,11 +141,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nām tujhe devā",
-    "english": "{1:your} {0:name}, {2:O God}.",
+    "english": "{1:your }{0:name, }{2:O God.}",
     "words": [
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       },
       {
         "roman": "tujhe",
@@ -183,7 +183,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man mājhe keśavā",
-    "english": "{1:My} {0:mind}, {2:O Keśava}—",
+    "english": "{1:This }{0:mind of }{1:mine, }{2:Keśava,}",
     "words": [
       {
         "roman": "man",
@@ -195,7 +195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keśavā",
-        "gloss": "O fine-haired one; Viṣṇu/Kṛṣṇa"
+        "gloss": "he of the beautiful hair; Kṛṣṇa, whom the poet calls; Keśava"
       }
     ],
     "nameTable": false,
@@ -231,7 +231,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kā bā na ghe",
-    "english": "{0:why}, {1:dear one}, does it {2:not} {3:take up your name}?",
+    "english": "{0:why, }{1:dear one, }{2:will it not }{3:take it up?}",
     "words": [
       {
         "roman": "kā",
@@ -239,7 +239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bā",
-        "gloss": "affectionate address; dear one"
+        "gloss": "dear one, father"
       },
       {
         "roman": "na",
@@ -247,7 +247,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghe",
-        "gloss": "takes up; receives"
+        "gloss": "takes"
       }
     ],
     "nameTable": false,
@@ -289,15 +289,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅg paṇḍharīrāyā kāy karū yāsī",
-    "english": "{0:Tell me}, {1:O king of Paṇḍharī}, {2:what} {3:shall I do} {4:with it}?",
+    "english": "{0:Tell me, }{1:king of Paṇḍharī, }{2:what }{3:am I to do }{4:with it?}",
     "words": [
       {
         "roman": "sāṅg",
-        "gloss": "tell; imperative"
+        "gloss": "tell"
       },
       {
         "roman": "paṇḍharīrāyā",
-        "gloss": "O king of Paṇḍharī, Viṭṭhal"
+        "gloss": "O king of Paṇḍharī; Viṭṭhala"
       },
       {
         "roman": "kāy",
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāsī",
-        "gloss": "to this; with it, referring to the mind"
+        "gloss": "with it, this mind"
       }
     ],
     "nameTable": false,
@@ -339,7 +339,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kā rūp dhyānāsī",
-    "english": "{2:In meditation, }{0:why }does {1:that form }",
+    "english": "{0:Why, }{2:when I meditate, }{1:does that form}",
     "words": [
       {
         "roman": "kā",
@@ -351,7 +351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyānāsī",
-        "gloss": "into meditation; into focused contemplation"
+        "gloss": "to meditation"
       }
     ],
     "nameTable": false,
@@ -381,7 +381,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na ye tujhe",
-    "english": "{2:of yours }{0:not }{1:appear?}",
+    "english": "{2:of yours }{0:not }{1:come to me?}",
     "words": [
       {
         "roman": "na",
@@ -429,11 +429,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīrtanī baisatā nidre nāgavile",
-    "english": "{1:While I sit} {0:at devotional singing}, {2:sleep} {3:robs me};",
+    "english": "{1:When I sit down }{0:to sing your praise, }{2:sleep }{3:robs me;}",
     "words": [
       {
         "roman": "kīrtanī",
-        "gloss": "at devotional singing"
+        "gloss": "in kīrtan, singing his praise"
       },
       {
         "roman": "baisatā",
@@ -441,11 +441,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidre",
-        "gloss": "by sleep; sleep as agent"
+        "gloss": "by sleep"
       },
       {
         "roman": "nāgavile",
-        "gloss": "stripped; robbed or deprived"
+        "gloss": "robbed, stripped bare"
       }
     ],
     "nameTable": false,
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man mājhe guntale",
-    "english": "{1:my} {0:mind} {2:is entangled}…",
+    "english": "{1:my }{0:mind }{2:is tangled}",
     "words": [
       {
         "roman": "man",
@@ -487,7 +487,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guntale",
-        "gloss": "has become entangled"
+        "gloss": "has become tangled"
       }
     ],
     "nameTable": false,
@@ -505,7 +505,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṣayasukhā",
-    "english": "{0:in the pleasures of the senses}.",
+    "english": "{0:in the pleasures of the senses.}",
     "words": [
       {
         "roman": "viṣayasukhā",
@@ -545,23 +545,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haridās garjatī harināmācyā kīrtī",
-    "english": "{0:Hari’s devotees} {1:roar} {3:the praises} {2:of his name};",
+    "english": "{0:Hari’s servants }{1:roar out }{3:the glories }{2:of Hari’s name;}",
     "words": [
       {
         "roman": "haridās",
-        "gloss": "devotees who serve and sing Hari, the remover of evil and sin"
+        "gloss": "servants of Hari, who sing his praise"
       },
       {
         "roman": "garjatī",
-        "gloss": "roar; proclaim loudly"
+        "gloss": "roar, thunder"
       },
       {
         "roman": "harināmācyā",
-        "gloss": "of the name of Hari, the remover of evil and sin"
+        "gloss": "of the name of Hari"
       },
       {
         "roman": "kīrtī",
-        "gloss": "praises; glory"
+        "gloss": "glories"
       }
     ],
     "nameTable": false,
@@ -609,7 +609,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na ye mājhyā cittī nāmā mhaṇe",
-    "english": "{4:Nāmā} {5:says}, “It does {0:not} {1:enter} {2:my} {3:mind}.”",
+    "english": "{0:it will not }{1:come into }{2:my }{3:heart, }{5:says }{4:Nāmā.}",
     "words": [
       {
         "roman": "na",
@@ -617,7 +617,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ye",
-        "gloss": "comes; enters"
+        "gloss": "comes"
       },
       {
         "roman": "mājhyā",
@@ -625,11 +625,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "cittī",
-        "gloss": "into the mind; into consciousness"
+        "gloss": "into the heart"
       },
       {
         "roman": "nāmā",
-        "gloss": "the poet Nāmdev signing the poem"
+        "gloss": "the poet Nāmdev, signing his song"
       },
       {
         "roman": "mhaṇe",
@@ -779,10 +779,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 20.9,
-    "end": 24.0
+    "end": 24
   },
   {
-    "start": 24.0,
+    "start": 24,
     "end": 30.9
   },
   {
@@ -791,10 +791,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 37.4,
-    "end": 44.0
+    "end": 44
   },
   {
-    "start": 44.0,
+    "start": 44,
     "end": 53.6
   },
   {
@@ -815,10 +815,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 104.485,
-    "end": 111.0
+    "end": 111
   },
   {
-    "start": 111.0,
+    "start": 111,
     "end": 124.6
   },
   {
@@ -851,10 +851,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 176.845,
-    "end": 180.0
+    "end": 180
   },
   {
-    "start": 180.0,
+    "start": 180,
     "end": 185.5
   },
   {

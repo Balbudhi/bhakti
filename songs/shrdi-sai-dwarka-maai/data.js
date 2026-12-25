@@ -65,11 +65,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "an opening nonlexical vowel",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -131,11 +131,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jisne likhī apne hāthoṁ se duniyā kī taqdīr",
-    "english": "{0:The one who }{1:wrote }{7:the destiny }{5,6:of the world }{2,3,4:with his own hands,}",
+    "english": "{0:He who }{1:wrote }{6:the }{5:world’s }{7:destiny }{4:with }{2:his own }{3:hands,}",
     "words": [
       {
         "roman": "jisne",
-        "gloss": "the one who; subject of wrote",
+        "gloss": "he who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -159,7 +159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with; marks the instrument",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; connects the world to its destiny",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -245,11 +245,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī meṁ vo āyā dekho ban kar ek faqīr",
-    "english": "{4:Look, }{2:he }{3:came }{0,1:into Śirḍī, }{5,6:having become }{7:a }{8:mendicant.}",
+    "english": "{4:look, }{2:he }{3:came }{1:to }{0:Śirḍī }{5,6:as }{7:a }{8:fakir.}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "he; the same one who wrote the world’s destiny",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -279,25 +279,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ban",
-        "gloss": "having become; used with kar",
+        "gloss": "having become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "completes having become with ban",
+        "gloss": "having done so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ek",
-        "gloss": "a; one",
+        "gloss": "a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "faqīr",
-        "gloss": "a mendicant",
+        "gloss": "holy beggar",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -347,41 +347,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī sāīṁ dvārakāmāī sarvāntaryāmī sāīṁ rām",
-    "english": "{0,1:Śirḍī Sāī, }{2:Dvārakāmāī, }{3:all-indwelling }{4,5:Sāī Rām.}",
+    "english": "{0:Śirḍī }{1:Sāī, }{2:Dvārakāmāī, }{3:living in every heart, }{4:Sāī }{5:Rām,}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārakāmāī",
-        "gloss": "the mosque dwelling of Sai Baba in Shirdi",
+        "gloss": "Mother Dvārakā; Sāī Bābā’s name for the mosque he lived in; Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvāntaryāmī",
-        "gloss": "indwelling in all",
+        "gloss": "dwelling within all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -443,29 +443,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ rām rādhe śyām megh śyām sundar nām",
-    "english": "{0,1:Sāī Rām, }{2,3:Rādhe Śyām, }{4,5:cloud-dark, }{6:beautiful }{7:name.}",
+    "english": "{0:Sāī }{1:Rām, }{2:Rādhe }{3:Śyām, }{5:dark }{4:as a rain cloud, }{6:beautiful }{7:name,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -477,7 +477,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyām",
-        "gloss": "dark; together with megh, dark like a rain-cloud",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -489,7 +489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -551,53 +551,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "allāh īśvar sāīṁ rām śirḍīpurī ke he bhagvān",
-    "english": "{0:Allāh, }{1:Lord, }{2,3:Sāī Rām, }{6:O }{7:Lord }{4,5:of the town of Śirḍī!}",
+    "english": "{0:Allāh, }{1:Īśvar, }{2:Sāī }{3:Rām, }{6:O }{7:Lord }{5:of }{4:Śirḍī town,}",
     "words": [
       {
         "roman": "allāh",
-        "gloss": "God; Islamic tradition",
+        "gloss": "the one God, in Islam",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "īśvar",
-        "gloss": "the supreme Lord",
+        "gloss": "the ruler of all; the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍīpurī",
-        "gloss": "the town of Shirdi",
+        "gloss": "the town of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of; connects the town to its Lord",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O; marks direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "Blessed Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -665,7 +665,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayā karo kṛpā karo kṣamā karo he sāīṁ rām",
-    "english": "{0,1:Bestow mercy, }{3:grant }{2:grace, }{5:grant }{4:forgiveness, }{6,7,8:O Sāī Rām!}",
+    "english": "{1:have }{0:mercy, }{3:show }{2:your grace, }{5:grant }{4:forgiveness, }{6:O }{7:Sāī }{8:Rām!}",
     "words": [
       {
         "roman": "dayā",
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; imperative request",
+        "gloss": "do, grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -687,7 +687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; imperative request",
+        "gloss": "do, grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -699,25 +699,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; imperative request",
+        "gloss": "do, grant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O; marks direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -767,41 +767,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍīnivāsā sāīṁ rām dvārakāmāī sāīṁ rām",
-    "english": "{0:Dweller of Śirḍī, }{1,2:Sāī Rām, }{3:Dvārakāmāī }{4,5:Sāī Rām!}",
+    "english": "{0:At home in Śirḍī, }{1:Sāī }{2:Rām, }{3:Dvārakāmāī, }{4:Sāī }{5:Rām,}",
     "words": [
       {
         "roman": "śirḍīnivāsā",
-        "gloss": "the one dwelling in Shirdi",
+        "gloss": "dweller in Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārakāmāī",
-        "gloss": "the mosque dwelling of Sai Baba in Shirdi",
+        "gloss": "Mother Dvārakā; Sāī Bābā’s name for the mosque he lived in; Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -863,7 +863,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛṣṇa rām rādhe śyām sabkā mālik sāīṁ rām",
-    "english": "{0:Kṛṣṇa, }{1:Rām, }{2,3:Rādhe Śyām, }{4,5:Master of all, }{6,7:Sāī Rām.}",
+    "english": "{0:Kṛṣṇa, }{1:Rām, }{2:Rādhe }{3:Śyām, }{4:everyone’s }{5:Master, }{6:Sāī }{7:Rām.}",
     "words": [
       {
         "roman": "kṛṣṇa",
@@ -873,25 +873,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabkā",
-        "gloss": "of everyone",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -903,13 +903,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -959,41 +959,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī sāīṁ dvārakāmāī sarvāntaryāmī sāīṁ rām",
-    "english": "{0,1:Śirḍī Sāī, }{2:Dvārakāmāī, }{3:all-indwelling }{4,5:Sāī Rām.}",
+    "english": "{0:Śirḍī }{1:Sāī, }{2:Dvārakāmāī, }{3:living in every heart, }{4:Sāī }{5:Rām.}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārakāmāī",
-        "gloss": "the mosque dwelling of Sai Baba in Shirdi",
+        "gloss": "Mother Dvārakā; Sāī Bābā’s name for the mosque he lived in; Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvāntaryāmī",
-        "gloss": "indwelling in all",
+        "gloss": "dwelling within all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1031,29 +1031,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍīpurī ke he bhagvān",
-    "english": "{2:O }{3:Lord }{0,1:of the town of Śirḍī,}",
+    "english": "{2:O }{3:Lord }{1:of }{0:Śirḍī town,}",
     "words": [
       {
         "roman": "śirḍīpurī",
-        "gloss": "the town of Shirdi",
+        "gloss": "the town of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of; connects the town to its Lord",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O; marks direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "Blessed Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1091,7 +1091,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayā karo kṛpā karo",
-    "english": "{0,1:Bestow mercy, }{3:grant }{2:grace,}",
+    "english": "{1:have }{0:mercy, }{3:show }{2:your grace,}",
     "words": [
       {
         "roman": "dayā",
@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; imperative request",
+        "gloss": "do, grant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; imperative request",
+        "gloss": "do, grant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1157,7 +1157,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṣamā karo he sāī rām",
-    "english": "{1:grant }{0:forgiveness, }{2,3,4:O Sāī Rām!}",
+    "english": "{1:grant }{0:forgiveness, }{2:O }{3:Sāī }{4:Rām!}",
     "words": [
       {
         "roman": "kṣamā",
@@ -1167,25 +1167,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "grant; imperative request",
+        "gloss": "do, grant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O; marks direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1223,29 +1223,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī rām rādhe śyām",
-    "english": "{0,1:Sāī Rām, }{2,3:Rādhe Śyām,}",
+    "english": "{0:Sāī }{1:Rām, }{2:Rādhe }{3:Śyām,}",
     "words": [
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1283,7 +1283,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "megh śyām sundar nām",
-    "english": "{0,1:cloud-dark, }{2:beautiful }{3:name.}",
+    "english": "{1:dark }{0:as a rain cloud, }{2:beautiful }{3:name.}",
     "words": [
       {
         "roman": "megh",
@@ -1293,7 +1293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyām",
-        "gloss": "dark; together with megh, dark like a rain-cloud",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1305,7 +1305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1337,23 +1337,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī sāī dvārakāmāī",
-    "english": "{0,1:Śirḍī Sāī, }{2:Dvārakāmāī,}",
+    "english": "{0:Śirḍī }{1:Sāī, }{2:Dvārakāmāī,}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārakāmāī",
-        "gloss": "the mosque dwelling of Sai Baba in Shirdi",
+        "gloss": "Mother Dvārakā; Sāī Bābā’s name for the mosque he lived in; Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1385,23 +1385,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvāntaryāmī sāī rām",
-    "english": "{0:all-indwelling }{1,2:Sāī Rām.}",
+    "english": "{0:living in every heart, }{1:Sāī }{2:Rām.}",
     "words": [
       {
         "roman": "sarvāntaryāmī",
-        "gloss": "indwelling in all",
+        "gloss": "dwelling within all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1439,11 +1439,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī nivāsā sāī rām",
-    "english": "{0,1:Dweller of Śirḍī, }{2,3:Sāī Rām,}",
+    "english": "{1:At home }{0:in Śirḍī, }{2:Sāī }{3:Rām,}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1455,13 +1455,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1493,23 +1493,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvārakāmāī sāī rām",
-    "english": "{0:Dvārakāmāī }{1,2:Sāī Rām,}",
+    "english": "{0:Dvārakāmāī, }{1:Sāī }{2:Rām,}",
     "words": [
       {
         "roman": "dvārakāmāī",
-        "gloss": "the mosque dwelling of Sai Baba in Shirdi",
+        "gloss": "Mother Dvārakā; Sāī Bābā’s name for the mosque he lived in; Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1547,7 +1547,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛṣṇa rām rādhe śyām",
-    "english": "{0:Kṛṣṇa, }{1:Rām, }{2,3:Rādhe Śyām,}",
+    "english": "{0:Kṛṣṇa, }{1:Rām, }{2:Rādhe }{3:Śyām,}",
     "words": [
       {
         "roman": "kṛṣṇa",
@@ -1557,19 +1557,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyām",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1607,11 +1607,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabkā mālik sāī rām",
-    "english": "{0,1:Master of all, }{2,3:Sāī Rām.}",
+    "english": "{0:everyone’s }{1:Master, }{2:Sāī }{3:Rām.}",
     "words": [
       {
         "roman": "sabkā",
-        "gloss": "of everyone",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1623,13 +1623,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1667,29 +1667,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "allāh īśvar sāī rām",
-    "english": "{0:Allāh, }{1:Lord, }{2,3:Sāī Rām,}",
+    "english": "{0:Allāh, }{1:Īśvar, }{2:Sāī }{3:Rām,}",
     "words": [
       {
         "roman": "allāh",
-        "gloss": "God; Islamic tradition",
+        "gloss": "the one God, in Islam",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "īśvar",
-        "gloss": "the supreme Lord",
+        "gloss": "the ruler of all; the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Lord of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1721,7 +1721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "meghśyām sundar nām",
-    "english": "{0:cloud-dark, }{1:beautiful }{2:name.}",
+    "english": "{0:dark as a rain cloud, }{1:beautiful }{2:name.}",
     "words": [
       {
         "roman": "meghśyām",
@@ -1737,7 +1737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the divine name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2758,10 +2758,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 98.25,
-    "end": 121.0
+    "end": 121
   },
   {
-    "start": 121.0,
+    "start": 121,
     "end": 136.4
   },
   {
@@ -3050,10 +3050,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 850.2,
-    "end": 854.0
+    "end": 854
   },
   {
-    "start": 854.0,
+    "start": 854,
     "end": 857.8
   },
   {
@@ -3322,10 +3322,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1326.1,
-    "end": 1330.0
+    "end": 1330
   },
   {
-    "start": 1330.0,
+    "start": 1330,
     "end": 1333.8
   },
   {
@@ -3458,10 +3458,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1502.4,
-    "end": 1517.0
+    "end": 1517
   },
   {
-    "start": 1517.0,
+    "start": 1517,
     "end": 1531.7
   },
   {

@@ -31,22 +31,23 @@ def refresh(root, slugs, *, apply=False):
     for name in (profiles.POLICY, profiles.TAXONOMY, profiles.REVIEWS,
                  profiles.TEXT_REPAIRS, 'data/song_tag_overrides.json', 'data/media.json'):
         snapshot(root / name)
-    policy, reviews, taxonomy = profiles._configuration(root)
-    updated = copy.deepcopy(reviews)
-    for slug in slugs:
-        source = snapshot(root / 'songs' / slug / 'data.js').decode('utf-8')
-        reader = profiles.parse_javascript_sources({slug: source})[slug]
-        queue_id = song_moves.queue_id(slug)
-        stored = reviews['profiles'].get(queue_id)
-        amendment = profiles.reviewed_editorial_text_revision(root, slug, reader, stored)
-        record = copy.deepcopy(stored)
-        record['semantic']['editorialTextRevision'] = amendment
-        media_hash = profiles.recording_sha256(root, slug, reader)
-        public = profiles.project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record,
-                                               required=True, qualification=policy, root=root)
-        if any(key in json.dumps(public) for key in ('priorLines', 'editorialTextRevision', 'lineEvidence')):
-            raise ValueError('private text review evidence leaked into public profile')
-        updated['profiles'][queue_id] = record
+    with profiles.reading_once():
+        policy, reviews, taxonomy = profiles._configuration(root)
+        updated = copy.deepcopy(reviews)
+        for slug in slugs:
+            source = snapshot(root / 'songs' / slug / 'data.js').decode('utf-8')
+            reader = profiles.parse_javascript_sources({slug: source})[slug]
+            queue_id = song_moves.queue_id(slug)
+            stored = reviews['profiles'].get(queue_id)
+            amendment = profiles.reviewed_editorial_text_revision(root, slug, reader, stored)
+            record = copy.deepcopy(stored)
+            record['semantic']['editorialTextRevision'] = amendment
+            media_hash = profiles.recording_sha256(root, slug, reader)
+            public = profiles.project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record,
+                                                   required=True, qualification=policy, root=root)
+            if any(key in json.dumps(public) for key in ('priorLines', 'editorialTextRevision', 'lineEvidence')):
+                raise ValueError('private text review evidence leaked into public profile')
+            updated['profiles'][queue_id] = record
     with boundary_transaction(root / 'data'):
         for path, expected in snapshots.items():
             if path.read_bytes() != expected:

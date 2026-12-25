@@ -90,11 +90,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu ham pe kṛpā karnā dayā karnā kṛpā karnā",
-    "english": "{0:Lord, }{4:bestow }{3:grace }{2:upon }{1:us, }{5,6:show compassion, }{8:bestow }{7:grace.}",
+    "english": "{0:Lord, }{3,4:be gracious }{1,2:to us; }{5,6:have mercy, }{7,8:be gracious.}",
     "words": [
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -106,43 +106,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "bestow; do",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; pity",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "bestow; do",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "bestow; do",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -185,11 +185,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu ham pe kṛpā karnā",
-    "english": "{0:Lord, }{4:bestow }{3:grace }{2:upon }{1:us,}",
+    "english": "{0:Lord, }{3,4:be gracious }{1,2:to us;}",
     "words": [
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,19 +201,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "bestow; do",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -256,11 +256,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu ham pe dayā karnā",
-    "english": "{0:Lord, }{3,4:show compassion }{2:upon }{1:us,}",
+    "english": "{0:Lord, }{3,4:have mercy }{1,2:on us.}",
     "words": [
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -272,19 +272,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "bestow; do",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -321,23 +321,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaikuṇṭh to yahī hai",
-    "english": "{0:Vaikuntha }{3:is }{1:indeed }{2:right here,}",
+    "english": "{0:Vaikuṇṭha }{3:is }{2:right here: }{1:only}",
     "words": [
       {
         "roman": "vaikuṇṭh",
-        "gloss": "celestial abode of Vishnu; heavenly realm",
+        "gloss": "Viṣṇu’s heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely",
+        "gloss": "indeed, only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yahī",
-        "gloss": "this very place; right here",
+        "gloss": "right here",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -380,7 +380,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛday meṁ rahā karnā",
-    "english": "{2,3:dwell continually }{0,1:within the heart.}",
+    "english": "{2,3:live always }{1:within }{0:the heart.}",
     "words": [
       {
         "roman": "hṛday",
@@ -390,19 +390,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṁ",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "dwelling; staying",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "habitually do; continue to",
+        "gloss": "keep doing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,23 +433,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gūñjeṅge rāg bankar",
-    "english": "{0:We will resound }{2:as a }{1:melody,}",
+    "english": "{0:We will ring out }{2:as }{1:a rāga,}",
     "words": [
       {
         "roman": "gūñjeṅge",
-        "gloss": "will resound; will echo",
+        "gloss": "will ring out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāg",
-        "gloss": "melodic mode",
+        "gloss": "melody",
         "concept_key": "raga",
         "preserve_in_english": false
       },
       {
         "roman": "bankar",
-        "gloss": "becoming; in the form of",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -486,11 +486,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vīṇā kī tār banke",
-    "english": "{3:as }{2:a string }{0,1:of the vīṇā.}",
+    "english": "{3:as }{2:the string }{1:of }{0:a vīṇā;}",
     "words": [
       {
         "roman": "vīṇā",
-        "gloss": "veena; Indian lute",
+        "gloss": "lute",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -502,13 +502,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tār",
-        "gloss": "string; wire",
+        "gloss": "string",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banke",
-        "gloss": "becoming; as",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -539,17 +539,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prakaṭoge nāth mere",
-    "english": "{0:You will manifest, }{2:my }{1:Lord,}",
+    "english": "{0:you will appear, }{2:my }{1:Lord,}",
     "words": [
       {
         "roman": "prakaṭoge",
-        "gloss": "will appear; will manifest",
+        "gloss": "will appear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; Master",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛday meṁ pyār banke",
-    "english": "{3:as }{2:love }{0,1:within the heart.}",
+    "english": "{3:as }{2:love }{1:in }{0:the heart.}",
     "words": [
       {
         "roman": "hṛday",
@@ -602,19 +602,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṁ",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyār",
-        "gloss": "love; affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banke",
-        "gloss": "becoming; in the form of",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -657,17 +657,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "har rāginī kī dhun par",
-    "english": "{3,4:To the tune }{2:of }{0:every }{1:melodic mode,}",
+    "english": "{4:To }{0:every }{1:rāginī’s }{2,3:tune}",
     "words": [
       {
         "roman": "har",
-        "gloss": "each; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāginī",
-        "gloss": "melodic mode; traditionally the feminine counterpart of a rāga",
+        "gloss": "melody, a rāga’s companion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -679,13 +679,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhun",
-        "gloss": "tune; melody",
+        "gloss": "tune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon; to",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -722,29 +722,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svar banke uṭhā karnā",
-    "english": "{2,3:rise again and again }{1:as }{0:a note.}",
+    "english": "{2,3:rise, again and again, }{1:as }{0:its note.}",
     "words": [
       {
         "roman": "svar",
-        "gloss": "musical note; sound; tone",
+        "gloss": "note",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banke",
-        "gloss": "becoming; as",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhā",
-        "gloss": "rising; surging",
+        "gloss": "rising",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "habitually do; continue to",
+        "gloss": "keep doing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāceṅge mor bankar",
-    "english": "{0:We will dance }{2:as }{1:peacocks,}",
+    "english": "{0:We will dance, }{2:turned into }{1:peacocks,}",
     "words": [
       {
         "roman": "nāceṅge",
@@ -791,7 +791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bankar",
-        "gloss": "becoming; in the guise of",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -828,7 +828,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he śyām tere dvāre",
-    "english": "{0:O }{1:Shyam, }{2:at your }{3:threshold.}",
+    "english": "{0:O }{1:Śyāma, }{2:at your }{3:door.}",
     "words": [
       {
         "roman": "he",
@@ -850,7 +850,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvāre",
-        "gloss": "at the door; at the threshold",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -881,7 +881,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghanaśyām chāye rahnā",
-    "english": "{0:O Ghanaśyāma, }{1,2:spread out above us,}",
+    "english": "{0:Ghanaśyāma, }{2:stay }{1:spread above us,}",
     "words": [
       {
         "roman": "ghanaśyām",
@@ -891,13 +891,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāye",
-        "gloss": "overcast; hovering; spread out",
+        "gloss": "spread over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahnā",
-        "gloss": "remain; continue to be",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -934,7 +934,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bankar ke megh kāre",
-    "english": "{0,1:as }{3:dark }{2:clouds,}",
+    "english": "{0,1:become }{3:dark }{2:rainclouds;}",
     "words": [
       {
         "roman": "bankar",
@@ -944,19 +944,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having (reinforcing participle)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "megh",
-        "gloss": "cloud; raincloud",
+        "gloss": "raincloud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāre",
-        "gloss": "dark; black",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -993,11 +993,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amṛt kī dhār bankar",
-    "english": "{3:as }{2:a stream }{1:of }{0:nectar,}",
+    "english": "{3:become }{2:a stream }{1:of }{0:nectar}",
     "words": [
       {
         "roman": "amṛt",
-        "gloss": "nectar; immortal essence",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1009,13 +1009,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhār",
-        "gloss": "stream; shower; flow",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bankar",
-        "gloss": "becoming; as",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1052,29 +1052,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pyāsoṁ pe dayā karnā",
-    "english": "{3:show }{2:compassion }{1:upon }{0:the thirsty ones.}",
+    "english": "{3:and have }{2:mercy }{1:on }{0:the thirsty.}",
     "words": [
       {
         "roman": "pyāsoṁ",
-        "gloss": "thirsty ones; longing souls",
+        "gloss": "the thirsty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "bestow; show",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1111,7 +1111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere viyog meṁ ham",
-    "english": "{2:In }{1:separation }{0:from you, }{3:we}",
+    "english": "{1,2:Parted }{0:from you, }{3:we}",
     "words": [
       {
         "roman": "tere",
@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "din rāt haiṁ udāsī",
-    "english": "{2:are }{3:sorrowful }{0:day }{1:and night.}",
+    "english": "{2:are }{3:desolate }{0:day }{1:and night.}",
     "words": [
       {
         "roman": "din",
@@ -1192,7 +1192,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "udāsī",
-        "gloss": "sorrowful; dejected",
+        "gloss": "sad, desolate",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1235,7 +1235,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apnī śaraṇ meṁ le lo",
-    "english": "{3,4:take us }{2:into }{0:your own }{1:refuge,}",
+    "english": "{3,4:Take us }{2:into }{0:your own }{1:shelter,}",
     "words": [
       {
         "roman": "apnī",
@@ -1245,13 +1245,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; into",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1263,7 +1263,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "take (imperative auxiliary)",
+        "gloss": "do it for us",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1306,7 +1306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he nāth braj ke vāsī",
-    "english": "{0:O }{1:Lord, }{4:dweller }{2,3:of Braj,}",
+    "english": "{0:O }{1:Lord }{4:who lives }{2,3:in Braj.}",
     "words": [
       {
         "roman": "he",
@@ -1316,13 +1316,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; Master",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "braj",
-        "gloss": "sacred pastoral realm of Krishna",
+        "gloss": "land of Kṛṣṇa’s childhood",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1334,7 +1334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsī",
-        "gloss": "resident; dweller",
+        "gloss": "one who lives there",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1371,7 +1371,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum soham śabd bankar",
-    "english": "{0:You, }{3:as }{2:the sacred utterance }{1:“I am That”,}",
+    "english": "{3:Become }{2:the word }{1:“I am That” }{0:yourself,}",
     "words": [
       {
         "roman": "tum",
@@ -1381,19 +1381,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "soham",
-        "gloss": "'I am That' (sacred Vedantic sound)",
+        "gloss": "I am That, the breath’s own mantra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śabd",
-        "gloss": "word; sacred sound; primordial vibration",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bankar",
-        "gloss": "becoming; manifesting as",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1430,29 +1430,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāṇoṁ meṁ ramā karnā",
-    "english": "{2,3:dwell always }{1:in our }{0:breath.}",
+    "english": "{2,3:and move forever }{1:in our }{0:breath.}",
     "words": [
       {
         "roman": "prāṇoṁ",
-        "gloss": "life-breaths; vital energies",
+        "gloss": "life-breaths",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramā",
-        "gloss": "permeating; delighting; dwelling",
+        "gloss": "moving through, delighting in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "habitually do; continue to",
+        "gloss": "keep doing",
         "concept_key": "",
         "preserve_in_english": false
       }

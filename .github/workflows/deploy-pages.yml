@@ -70,6 +70,9 @@ jobs:
           python3 scripts/test_song.py
           python3 scripts/test_song_moves.py
           python3 scripts/test_song_check.py
+          python3 scripts/test_kosha.py
+          python3 scripts/test_lexicon.py
+          python3 scripts/lexicon.py check
           python3 scripts/test_song_ui_contract.py
           python3 scripts/test_automatic_semantic_repair.py
           python3 scripts/audit_bhakti_contract.py

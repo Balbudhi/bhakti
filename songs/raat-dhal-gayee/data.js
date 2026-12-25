@@ -49,11 +49,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "vocal intonation; melodic syllable introducing the morning rāga",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -84,7 +84,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāt ḍhal gaī",
-    "english": "{0:The night}{1,2: has passed}",
+    "english": "{0:The night }{1,2:has gone,}",
     "words": [
       {
         "roman": "Rāt",
@@ -94,13 +94,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhal",
-        "gloss": "pass; decline (verb stem)",
+        "gloss": "decline, pass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "went; has (perfective auxiliary)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāt ḍhal gaī huā savērā",
-    "english": "{0:The night}{1,2: has passed, }{4:morning}{3: has come}",
+    "english": "{0:the night }{1,2:has gone, }{4:morning }{3:is here.}",
     "words": [
       {
         "roman": "Rāt",
@@ -153,25 +153,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhal",
-        "gloss": "pass; decline (verb stem)",
+        "gloss": "decline, pass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "went; has (perfective auxiliary)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huā",
-        "gloss": "happened; came to be (perfective)",
+        "gloss": "came to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "savērā",
-        "gloss": "morning; dawn",
+        "gloss": "morning",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -202,23 +202,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgō Sāīṁ prabhu,",
-    "english": "{0:Awake, }{2:Lord }{1:Sai, }",
+    "english": "{0:Wake, }{2:Lord }{1:Sāī,}",
     "words": [
       {
         "roman": "Jāgō",
-        "gloss": "awake; wake up (imperative)",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "O holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one being woken; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu,",
-        "gloss": "Lord; Master (vocative)",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -261,35 +261,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhaktōṁ kō darśan dēnē kō",
-    "english": "{4:to }{3:grant }{2:sight of yourself }{0,1:to the devotees}",
+    "english": "{3,4:and let }{0,1:your devotees }{2:see you.}",
     "words": [
       {
         "roman": "Bhaktōṁ",
-        "gloss": "devotees (oblique plural)",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to (dative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśan",
-        "gloss": "sacred sight of the addressed deity",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēnē",
-        "gloss": "to give (oblique infinitive)",
+        "gloss": "to give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "for; in order to (purposive postposition)",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -344,17 +344,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgō jāgō Sāīnāth prabhu darśan dēnē kō",
-    "english": "{0:Awake, }{1:awake, }{2,3:Lord Sāīnāth, }{6:to }{5:grant }{4:sight of yourself}",
+    "english": "{0:Wake, }{1:wake, }{3:Lord }{2:Sāī, }{5,6:and let us }{4:see you.}",
     "words": [
       {
         "roman": "Jāgō",
-        "gloss": "awake; wake up (imperative)",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāgō",
-        "gloss": "awake; wake up (imperative)",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -366,25 +366,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśan",
-        "gloss": "sacred sight of the addressed deity",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēnē",
-        "gloss": "to give (oblique infinitive)",
+        "gloss": "to give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "for; in order to",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -445,29 +445,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāg uṭhē haiṁ mānav sārē, sārē vanacar prāṇī",
-    "english": "{4:All }{3:humankind }{0,1,2:has awakened, }{5:all }{6,7:the forest creatures}",
+    "english": "{4:All }{3:humankind }{0,1,2:has woken, }{5:all }{6:the forest }{7:creatures;}",
     "words": [
       {
         "roman": "Jāg",
-        "gloss": "wake (verb stem)",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhē",
-        "gloss": "risen (perfective participle)",
+        "gloss": "risen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "have; are (present auxiliary)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānav",
-        "gloss": "humans; humankind",
+        "gloss": "humans",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -485,13 +485,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vanacar",
-        "gloss": "forest-dwelling; wild",
+        "gloss": "living in the forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇī",
-        "gloss": "creatures; living beings",
+        "gloss": "creatures",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -552,53 +552,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kīṭ pataṅgē jāg uṭhē haiṁ, jāgē jalacar prāṇī",
-    "english": "{0:Insects }{1:and moths }{2,3,4:have awakened, }{6:the water }{7:creatures }{5:have awakened}",
+    "english": "{0:insects }{1:and moths }{2,3,4:have woken, }{6:the water }{7:creatures }{5:have woken.}",
     "words": [
       {
         "roman": "Kīṭ",
-        "gloss": "insects; crawling bugs",
+        "gloss": "insects",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pataṅgē",
-        "gloss": "moths; winged insects",
+        "gloss": "moths",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāg",
-        "gloss": "wake (verb stem)",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhē",
-        "gloss": "risen (perfective participle)",
+        "gloss": "risen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ,",
-        "gloss": "have; are (present auxiliary)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāgē",
-        "gloss": "awoke; have awakened (perfective participle)",
+        "gloss": "woke",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalacar",
-        "gloss": "water-dwelling; aquatic",
+        "gloss": "living in water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇī",
-        "gloss": "creatures; living beings",
+        "gloss": "creatures",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -665,59 +665,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahatē uṭhō rē, kahatē uṭhō rē bhakt kē vatsal",
-    "english": "{0:They say, “}{2:Oh, }{1:arise!” }{3:They say, “}{4:Arise, }{5:O }{8:tender lover }{7:of }{6:devotees}!”",
+    "english": "{1:“Rise,” }{0:they say, }{2:“oh, }{4:rise,” }{3:they say, }{5:“O }{8:you who dote on }{6,7:your devotees!”}",
     "words": [
       {
         "roman": "Kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē,",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakt",
-        "gloss": "devotee; devotees",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vatsal",
-        "gloss": "affectionate one; tender lover (vocative)",
+        "gloss": "tenderly loving",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -766,11 +766,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Parvatmālā nadī sarōvar, saptaraṅgī ākāś manōhar",
-    "english": "{0:Mountain ranges, }{1:rivers, }{2:lakes, }{3:the seven-colored }{4:sky}—{5:all enchanting}",
+    "english": "{0:Range upon range of mountains, }{1:rivers, }{2:lakes, }{3:the seven-coloured }{4:sky, }{5:all steal the heart;}",
     "words": [
       {
         "roman": "Parvatmālā",
-        "gloss": "mountain range; chain of mountains",
+        "gloss": "range of mountains",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -782,13 +782,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarōvar,",
-        "gloss": "lake; sacred pool",
+        "gloss": "lake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saptaraṅgī",
-        "gloss": "seven-colored; iridescent",
+        "gloss": "seven-coloured",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manōhar",
-        "gloss": "enchanting; captivating to the mind",
+        "gloss": "heart-stealing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -843,7 +843,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pēṛ phūlōṁ kā sugandh mahakā",
-    "english": "{3:The fragrance }{2:of }{0:trees }{1:and flowers }{4:fills the air}",
+    "english": "{3:the scent }{2:of }{0:trees }{1:and flowers }{4:is in the air;}",
     "words": [
       {
         "roman": "Pēṛ",
@@ -853,25 +853,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "phūlōṁ",
-        "gloss": "flowers (oblique plural)",
+        "gloss": "flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sugandh",
-        "gloss": "fragrance; sweet scent",
+        "gloss": "scent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahakā",
-        "gloss": "wafted; became fragrant (perfective)",
+        "gloss": "spread its fragrance",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -914,35 +914,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṭhaṇḍī pavan bahatī hai sar-sar",
-    "english": "{0:The cool }{1:breeze }{2,3:blows }{4:with a rustling sound}",
+    "english": "{0:the cool }{1:wind }{2,3:goes by, }{4:whispering.}",
     "words": [
       {
         "roman": "Ṭhaṇḍī",
-        "gloss": "cool (feminine adjective)",
+        "gloss": "cool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pavan",
-        "gloss": "wind; breeze",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahatī",
-        "gloss": "blowing; flowing (feminine participle)",
+        "gloss": "blowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sar-sar",
-        "gloss": "with a rustling sound; whooshing (onomatopoeia)",
+        "gloss": "with a rustling sound",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1009,59 +1009,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahatē uṭhō rē, kahatē uṭhō rē dayā kē sāgar",
-    "english": "{0:They say, “}{2:Oh, }{1:arise!” }{3:They say, “}{4:Arise, }{5:O }{8:ocean }{7:of }{6:compassion}!”",
+    "english": "{1:“Rise,” }{0:they say, }{2:“oh, }{4:rise,” }{3:they say, }{5:“O }{8:ocean }{7:of }{6:mercy!”}",
     "words": [
       {
         "roman": "Kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē,",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of (genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāgar",
-        "gloss": "ocean; sea (vocative)",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1122,7 +1122,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gāy bachṛē śōr macāē, cahak rahē haiṁ pañchī",
-    "english": "{0:Cows }{1:and calves }{3:raise }{2:a clamor, }{7:the birds }{4,5,6:are chirping}",
+    "english": "{0:Cows }{1:and calves }{3:are }{2:calling out, }{7:the birds }{4,5,6:are chirping;}",
     "words": [
       {
         "roman": "Gāy",
@@ -1138,31 +1138,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "śōr",
-        "gloss": "noise; clamor",
+        "gloss": "noise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "macāē,",
-        "gloss": "make; raise (present / habitual verb)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cahak",
-        "gloss": "chirp; twitter (verb stem)",
+        "gloss": "chirp",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahē",
-        "gloss": "are (continuous auxiliary participle)",
+        "gloss": "keeping on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are (present auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1229,29 +1229,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mīṭhē svar mēṁ kōyal mainā, apnā gān sunāē",
-    "english": "{2:In }{0:sweet }{1:tones, }{3:the cuckoo }{4:and myna }{7:sing }{5:their own }{6:song}",
+    "english": "{2:in }{0:sweet }{1:voices }{3:the koel }{4:and the myna }{7:sing out }{5:their own }{6:song.}",
     "words": [
       {
         "roman": "Mīṭhē",
-        "gloss": "sweet (oblique masculine adjective)",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svar",
-        "gloss": "voice; tone; melody",
+        "gloss": "voice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōyal",
-        "gloss": "cuckoo; koel",
+        "gloss": "koel, the Indian cuckoo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1263,7 +1263,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apnā",
-        "gloss": "their own (reflexive possessive)",
+        "gloss": "their own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1275,7 +1275,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sunāē",
-        "gloss": "sing; let hear (present / habitual verb)",
+        "gloss": "let be heard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1336,53 +1336,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahatē uṭhō rē, kahatē uṭhō rē Sāīṁ anantā",
-    "english": "{0:They say, “}{2:Oh, }{1:arise!” }{3:They say, “}{4:Arise, }{5:O }{7:infinite }{6:Sāī}!”",
+    "english": "{1:“Rise,” }{0:they say, }{2:“oh, }{4:rise,” }{3:they say, }{5:“O }{7:infinite }{6:Sāī!”}",
     "words": [
       {
         "roman": "Kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē,",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "O holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one being woken; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anantā",
-        "gloss": "infinite one; boundless Lord (vocative)",
+        "gloss": "infinite; also the poet’s own name, Anant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1449,7 +1449,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hār puṣp hāthōṁ mēṁ lēkar, bhakt khaṛē haiṁ sārē",
-    "english": "{4:Holding }{0:garlands }{1:and flowers }{2,3:in their hands, }{8:all }{5:the devotees }{7:are }{6:standing}",
+    "english": "{4:Holding }{0:garlands }{1:and flowers }{2,3:in their hands, }{8:all }{5:your devotees }{7:are }{6:standing here;}",
     "words": [
       {
         "roman": "Hār",
@@ -1465,19 +1465,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāthōṁ",
-        "gloss": "hands (oblique plural)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēkar,",
-        "gloss": "having taken; holding (conjunctive participle)",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1489,13 +1489,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "khaṛē",
-        "gloss": "standing (masculine plural participle)",
+        "gloss": "standing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are (present auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1544,35 +1544,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Taras rahē haiṁ arpaṇ karnē",
-    "english": "{0,1,2:They yearn }{3,4:to offer}",
+    "english": "{0,1,2:they are longing }{3,4:to offer you}",
     "words": [
       {
         "roman": "Taras",
-        "gloss": "yearn; long eagerly (verb stem)",
+        "gloss": "long",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahē",
-        "gloss": "are (continuous auxiliary participle)",
+        "gloss": "keeping on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are (present auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arpaṇ",
-        "gloss": "offering; dedicating",
+        "gloss": "offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnē",
-        "gloss": "to make; to do (oblique infinitive)",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1609,11 +1609,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Apnā tan man sārē",
-    "english": "{0:their own }{1:bodies }{2:and minds }{3:entirely}",
+    "english": "{0:their own }{1:body }{2:and mind, }{3:the whole of them.}",
     "words": [
       {
         "roman": "Apnā",
-        "gloss": "their own (reflexive possessive)",
+        "gloss": "their own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1625,13 +1625,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind; inner self",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārē",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1692,53 +1692,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahatē uṭhō rē, kahatē uṭhō rē patit pāvan",
-    "english": "{0:They say, “}{2:Oh, }{1:arise!” }{3:They say, “}{4:Arise, }{5:O }{7:purifier }{6:of the fallen}!”",
+    "english": "{1:“Rise,” }{0:they say, }{2:“oh, }{4:rise,” }{3:they say, }{5:“O }{7:you who make pure }{6:the fallen!”}",
     "words": [
       {
         "roman": "Kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē,",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahatē",
-        "gloss": "saying; they say (imperfective participle)",
+        "gloss": "saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhō",
-        "gloss": "arise; wake up (imperative)",
+        "gloss": "rise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "oh (vocative vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patit",
-        "gloss": "fallen; lowly",
+        "gloss": "the fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "purifier; uplifter (vocative)",
+        "gloss": "one who makes pure",
         "concept_key": "",
         "preserve_in_english": false
       }

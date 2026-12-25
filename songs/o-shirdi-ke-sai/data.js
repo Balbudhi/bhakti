@@ -68,7 +68,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ Rām Sāīṁ Śyām",
-    "english": "{0,1:Sai Ram, }{2,3:Sai Shyam, }",
+    "english": "{0:Sāī }{1:Rām, }{2:Sāī }{3:Śyām,}",
     "words": [
       {
         "roman": "Sāīṁ",
@@ -151,23 +151,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O Śiraḍī ke Sāīṁ tūne kaisī duniyā banāī",
-    "english": "{0:O }{3:Sai }{2:of }{1:Shirdi, }{5:what a }{6:world }{4,7:you have made!}",
+    "english": "{0:O }{3:Sāī }{2:of }{1:Śirḍī, }{5:what a }{6:world }{4,7:you have made!}",
     "words": [
       {
         "roman": "O",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiraḍī",
-        "gloss": "Shirdi (proper noun)",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (honorific masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -179,25 +179,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūne",
-        "gloss": "you (second-person singular intimate pronoun + ergative marker ne)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "what kind of / what a strange (interrogative/exclamatory feminine singular adjective)",
+        "gloss": "what a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duniyā",
-        "gloss": "world (feminine noun)",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāī",
-        "gloss": "made / fashioned (perfective feminine singular verb)",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -228,23 +228,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kisko kyā de",
-    "english": "{1:What }{2:you give }{0:to whom, }",
+    "english": "{1:What }{2:do you give, }{0:and to whom?}",
     "words": [
       {
         "roman": "Kisko",
-        "gloss": "to whom (interrogative dative/accusative pronoun)",
+        "gloss": "to whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; may give (you, in this address)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -317,65 +317,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kisko kyā de kisko kyā de vāh re terī khudāī",
-    "english": "{1:What }{2:you give }{0:to whom, }{4:what }{5:you give }{3:to whom—}{7:O, }{6:how wondrous }{8:is your }{9:divine governance!}",
+    "english": "{1:What }{2:do you give, }{0:and to whom? }{4:What }{5:do you give, }{3:and to whom? }{6,7:Bravo }{8:for your }{9:godhood!}",
     "words": [
       {
         "roman": "Kisko",
-        "gloss": "to whom (interrogative dative/accusative pronoun)",
+        "gloss": "to whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; may give (you, in this address)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisko",
-        "gloss": "to whom (interrogative dative/accusative pronoun)",
+        "gloss": "to whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; may give (you, in this address)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāh",
-        "gloss": "bravo / how marvelous / how strange (interjection)",
+        "gloss": "bravo",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative/exclamatory particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (second-person intimate feminine genitive pronoun)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khudāī",
-        "gloss": "divine governance / godhood / divine power (feminine noun)",
+        "gloss": "godhood",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -436,53 +436,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Iṅsānoṁ kī bhakti dekho svārath hī unkī dukān",
-    "english": "{3:Look at }{2:the devotion }{0,1:of human beings: }{4:self-interest }{5:alone }{6:is their }{7:shop!}",
+    "english": "{3:Look at }{2:the devotion }{0,1:of human beings: }{4:self-interest }{5:is all }{6:their }{7:shop sells!}",
     "words": [
       {
         "roman": "Iṅsānoṁ",
-        "gloss": "of human beings / humans (oblique plural noun)",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / worship (feminine noun)",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekho",
-        "gloss": "behold / look at (familiar imperative plural verb)",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svārath",
-        "gloss": "selfishness / self-interest (masculine noun)",
+        "gloss": "self-interest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / alone (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "unkī",
-        "gloss": "their (third-person plural feminine genitive pronoun)",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukān",
-        "gloss": "shop / marketplace / trade (feminine noun)",
+        "gloss": "shop",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -519,29 +519,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Svārath hī unkī dukān",
-    "english": "{0:Self-interest }{1:alone }{2:is their }{3:shop, }",
+    "english": "{0:Self-interest }{1:is all }{2:their }{3:shop sells;}",
     "words": [
       {
         "roman": "Svārath",
-        "gloss": "self-interest / selfishness (masculine noun)",
+        "gloss": "self-interest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / alone (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "unkī",
-        "gloss": "their (third-person plural feminine genitive pronoun)",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukān",
-        "gloss": "shop / trade (feminine noun)",
+        "gloss": "shop",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -608,59 +608,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jīne ke lie usko cāhie roṭī kapaṛā aur makān",
-    "english": "{0,1,2:To live, }{3:one }{4:needs }{5:food, }{6:clothing, }{7:and }{8:shelter!}",
+    "english": "{0,1,2:to live, }{3:a person }{4:needs }{5:bread, }{6:clothes }{7:and }{8:a roof!}",
     "words": [
       {
         "roman": "Jīne",
-        "gloss": "living / to live (oblique infinitive verb)",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "for (postposition component)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "the sake of / for (postposition, ke lie = for)",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usko",
-        "gloss": "to him / to a person (third-person singular dative pronoun)",
+        "gloss": "to a person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhie",
-        "gloss": "is needed / requires (modal verb of necessity)",
+        "gloss": "is needed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roṭī",
-        "gloss": "bread / food (feminine noun)",
+        "gloss": "bread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapaṛā",
-        "gloss": "clothing / cloth (masculine noun)",
+        "gloss": "clothes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aur",
-        "gloss": "and (conjunction)",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "makān",
-        "gloss": "house / shelter (masculine noun)",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -697,29 +697,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Roṭī kapaṛā aur makān",
-    "english": "{0:Food, }{1:clothing, }{2:and }{3:shelter; }",
+    "english": "{0:Bread, }{1:clothes }{2:and }{3:a roof;}",
     "words": [
       {
         "roman": "Roṭī",
-        "gloss": "bread / food (feminine noun)",
+        "gloss": "bread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapaṛā",
-        "gloss": "clothing (masculine noun)",
+        "gloss": "clothes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aur",
-        "gloss": "and (conjunction)",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "makān",
-        "gloss": "shelter / house (masculine noun)",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -774,47 +774,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āj bhī dekho har ek māṁ kī",
-    "english": "{2:Look, }{1:even }{0:today, }{3:every }{4:single }{5,6:mother’s...}",
+    "english": "{2:look, }{1:even }{0:today }{3:every }{4:single }{5,6:mother’s…}",
     "words": [
       {
         "roman": "Āj",
-        "gloss": "today (temporal adverb)",
+        "gloss": "today",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even / still (additive/emphatic particle)",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekho",
-        "gloss": "look / see (familiar imperative plural verb)",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "har",
-        "gloss": "every / each (distributive adjective)",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ek",
-        "gloss": "single / one (numeral/determiner)",
+        "gloss": "single",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṁ",
-        "gloss": "mother (feminine noun)",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -887,65 +887,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āj bhī dekho har ek māṁ kī tumne āṅkh rulāī",
-    "english": "{2:Look, }{1:even }{0:today, }{7:you }{9:have made }{3:every }{4:single }{5,6:mother’s }{8:eyes }{9:weep!}",
+    "english": "{2:look, }{1:even }{0:today }{7:you }{9:make }{3:every }{4:single }{5,6:mother’s }{8:eyes }{9:weep!}",
     "words": [
       {
         "roman": "Āj",
-        "gloss": "today (temporal adverb)",
+        "gloss": "today",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even / still (additive/emphatic particle)",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekho",
-        "gloss": "look / see (familiar imperative plural verb)",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "har",
-        "gloss": "every / each (distributive adjective)",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ek",
-        "gloss": "single / one (numeral/determiner)",
+        "gloss": "single",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṁ",
-        "gloss": "mother (feminine noun)",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumne",
-        "gloss": "you (second-person familiar pronoun + ergative marker ne)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅkh",
-        "gloss": "eye (feminine noun)",
+        "gloss": "eye",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rulāī",
-        "gloss": "made weep / caused to cry (causative perfective feminine singular verb)",
+        "gloss": "made weep",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1012,59 +1012,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhanvānoṁ ko detā dhan par kaisī lat ye lagāī",
-    "english": "{2:You give }{3:wealth }{0,1:to the rich, }{4:but }{5:what kind of }{6:addiction }{7:is this }{8:that you have instilled?}",
+    "english": "{0,1:To the rich }{2:you give }{3:wealth, }{4:but }{5:what }{6:a craving }{7:this is }{8:that you have given them!}",
     "words": [
       {
         "roman": "Dhanvānoṁ",
-        "gloss": "to the rich / wealthy people (oblique plural noun)",
+        "gloss": "the rich",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to (dative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "detā",
-        "gloss": "give (habitual; addressed to you)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhan",
-        "gloss": "wealth / riches (masculine noun)",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "but / yet (adversative conjunction)",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "what kind of / what a strange (interrogative/exclamatory feminine singular adjective)",
+        "gloss": "what kind of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lat",
-        "gloss": "addiction / compulsive craving (feminine noun)",
+        "gloss": "craving, bad habit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "this (proximal demonstrative)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāī",
-        "gloss": "inflicted / attached / instilled (causative perfective feminine singular verb)",
+        "gloss": "fastened on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1101,29 +1101,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaisī lat ye lagāī",
-    "english": "{0:What kind of }{1:addiction }{2:is this }{3:that you have instilled?}",
+    "english": "{0:What }{1:a craving }{2:this is }{3:that you have given them!}",
     "words": [
       {
         "roman": "Kaisī",
-        "gloss": "what kind of / what a strange (feminine singular interrogative adjective)",
+        "gloss": "what kind of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lat",
-        "gloss": "addiction / craving (feminine noun)",
+        "gloss": "craving, bad habit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "this (proximal demonstrative)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāī",
-        "gloss": "instilled / attached (perfective feminine singular verb)",
+        "gloss": "fastened on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1202,71 +1202,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cain se bhī vo so nā pāe āṅkhoṁ se nīnd curāī",
-    "english": "{3:They }{5,6:cannot }{2:even }{4:sleep }{1:in }{0:peace; }{9:sleep }{10:has been stolen }{7,8:from their eyes!}",
+    "english": "{3:They }{5,6:cannot }{2:even }{4:sleep }{0,1:in peace: }{9:sleep }{10:has been stolen }{7,8:from their eyes!}",
     "words": [
       {
         "roman": "Cain",
-        "gloss": "peace / ease / rest (masculine noun)",
+        "gloss": "peace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / in (modal postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even (emphatic particle)",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "they (third-person plural pronoun, referring to the rich)",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "sleep (verb root)",
+        "gloss": "sleep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not (negative particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāe",
-        "gloss": "manage to / are able to (potential auxiliary verb)",
+        "gloss": "are able to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅkhoṁ",
-        "gloss": "eyes (oblique plural noun)",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīnd",
-        "gloss": "sleep / slumber (feminine noun)",
+        "gloss": "sleep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "curāī",
-        "gloss": "stole / robbed (perfective feminine singular verb)",
+        "gloss": "stole",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1303,29 +1303,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āṅkhoṁ se nīnd curāī",
-    "english": "{2:Sleep }{3:has been stolen }{0,1:from their eyes, }",
+    "english": "{2:Sleep }{3:has been stolen }{0,1:from their eyes;}",
     "words": [
       {
         "roman": "Āṅkhoṁ",
-        "gloss": "eyes (oblique plural noun)",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīnd",
-        "gloss": "sleep / slumber (feminine noun)",
+        "gloss": "sleep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "curāī",
-        "gloss": "stole / robbed (perfective feminine singular verb)",
+        "gloss": "stole",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1362,29 +1362,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rūkhī sūkhī khāne vāle",
-    "english": "{3:Those who }{2:eat }{0:dry, }{1:plain food...}",
+    "english": "{2,3:those who eat }{0,1:dry crusts…}",
     "words": [
       {
         "roman": "Rūkhī",
-        "gloss": "dry / plain / unbuttered (feminine singular adjective)",
+        "gloss": "plain, without butter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūkhī",
-        "gloss": "dry / withered (feminine singular adjective)",
+        "gloss": "dry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāne",
-        "gloss": "eating / consuming (oblique infinitive verb)",
+        "gloss": "eating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "those who / ones who (agentive masculine plural postposition)",
+        "gloss": "those who",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1439,47 +1439,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rūkhī sūkhī khāne vāle dekho dete badhāī",
-    "english": "{4:Look, }{3:those who }{2:eat }{0:dry, }{1:plain food }{5:offer }{6:blessings of joy!}",
+    "english": "{2,3:those who eat }{0,1:dry crusts, }{4:look, }{5:are the ones wishing }{6:others joy!}",
     "words": [
       {
         "roman": "Rūkhī",
-        "gloss": "dry / plain (feminine singular adjective)",
+        "gloss": "plain, without butter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūkhī",
-        "gloss": "dry / withered (feminine singular adjective)",
+        "gloss": "dry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāne",
-        "gloss": "eating (oblique infinitive verb)",
+        "gloss": "eating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "those who (agentive masculine plural postposition)",
+        "gloss": "those who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekho",
-        "gloss": "look / behold (familiar imperative plural verb)",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dete",
-        "gloss": "giving / offering (masculine plural habitual/present verb)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badhāī",
-        "gloss": "greetings / congratulations / blessings of joy (feminine noun)",
+        "gloss": "good wishes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1558,71 +1558,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pyār kare nā koī kisī se paisoṁ se hī prīt lagāī",
-    "english": "{2,3:No one }{0,1:loves }{4,5:anyone else; }{10:they have set }{9:their hearts }{8:only }{6,7:on money!}",
+    "english": "{2,3:No one }{0,1:loves }{4,5:anyone; }{8:it is only }{6,7:money }{9,10:they have given their hearts to!}",
     "words": [
       {
         "roman": "Pyār",
-        "gloss": "love / affection (masculine noun)",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does / offers (third-person singular subjunctive/habitual verb)",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not (negative particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone (indefinite pronoun)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisī",
-        "gloss": "anyone / someone (oblique indefinite pronoun)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / towards (postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paisoṁ",
-        "gloss": "money / coins (oblique plural noun)",
+        "gloss": "money",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / to (postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / alone (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prīt",
-        "gloss": "love / affection / emotional bonding (feminine noun)",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāī",
-        "gloss": "attached / formed (perfective feminine singular verb)",
+        "gloss": "attached",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1665,35 +1665,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Paisoṁ se hī prīt lagāī",
-    "english": "{4:They have set }{3:their hearts }{2:only }{0,1:on money, }",
+    "english": "{2:It is only }{0,1:money }{3,4:they have given their hearts to;}",
     "words": [
       {
         "roman": "Paisoṁ",
-        "gloss": "money / coins (oblique plural noun)",
+        "gloss": "money",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / to (postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / alone (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prīt",
-        "gloss": "love / affection (feminine noun)",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāī",
-        "gloss": "attached / formed (perfective feminine singular verb)",
+        "gloss": "attached",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1766,65 +1766,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is dhan daulat ne hī kar dī iṅsānoṁ meṁ judāī",
-    "english": "{0:This }{4:very }{1:wealth }{2,3:and riches }{5,6:have caused }{9:division }{7,8:among human beings!}",
+    "english": "{4:and it is }{0:this }{1:wealth, }{2,3:these riches, }{5,6:that have parted }{7,8:people from }{9:one another!}",
     "words": [
       {
         "roman": "Is",
-        "gloss": "this (proximal demonstrative oblique)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhan",
-        "gloss": "wealth (masculine noun)",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daulat",
-        "gloss": "riches / fortune (feminine noun)",
+        "gloss": "riches",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "ergative marker (postposition)",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / precisely / itself (emphatic particle)",
+        "gloss": "the very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make (verb stem)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dī",
-        "gloss": "rendered / caused (light/auxiliary verb in perfective feminine singular)",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iṅsānoṁ",
-        "gloss": "humans / human beings (oblique plural noun)",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "among / between (locative postposition)",
+        "gloss": "among",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "judāī",
-        "gloss": "separation / estrangement (feminine noun)",
+        "gloss": "separation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1855,23 +1855,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Iṅsānoṁ meṁ judāī",
-    "english": "{2:Division }{0,1:among human beings, }",
+    "english": "{0,1:People }{2:parted from one another;}",
     "words": [
       {
         "roman": "Iṅsānoṁ",
-        "gloss": "humans / human beings (oblique plural noun)",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "among / between (locative postposition)",
+        "gloss": "among",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "judāī",
-        "gloss": "separation / estrangement (feminine noun)",
+        "gloss": "separation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1914,35 +1914,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhalā karoge tum kisī kā",
-    "english": "{2:You }{1:will do }{0:good }{3,4:for someone...}",
+    "english": "{2:If you }{1:do }{0:good }{3,4:to someone…}",
     "words": [
       {
         "roman": "Bhalā",
-        "gloss": "good / welfare / benefit (masculine noun / adjective)",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karoge",
-        "gloss": "you will do (second-person familiar future masculine plural verb)",
+        "gloss": "will do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you (second-person familiar pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisī",
-        "gloss": "someone / anyone (oblique indefinite pronoun)",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2003,35 +2003,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhalā karoge tum kisī kā Sāīṁ deṅge duhāī",
-    "english": "{2:You }{1:will do }{0:good }{3,4:for someone; }{5:Sai }{6,7:will vouch for you!}",
+    "english": "{2:If you }{1:do }{0:good }{3,4:to someone, }{5:Sāī }{6,7:will speak up for you!}",
     "words": [
       {
         "roman": "Bhalā",
-        "gloss": "good / welfare (masculine noun / adjective)",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karoge",
-        "gloss": "you will do (second-person familiar future masculine plural verb)",
+        "gloss": "will do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you (second-person familiar pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisī",
-        "gloss": "someone (oblique indefinite pronoun)",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2043,13 +2043,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "deṅge",
-        "gloss": "will give (third-person honorific future masculine verb)",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duhāī",
-        "gloss": "assurance of justice / solemn testimony / intercession (feminine noun)",
+        "gloss": "a plea on your behalf",
         "concept_key": "",
         "preserve_in_english": false
       }

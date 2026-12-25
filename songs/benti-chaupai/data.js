@@ -90,17 +90,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pātisāhī 10 || Kabyō Bāc Bēnatī || Caupaī ||",
-    "english": "{0,1:The Tenth Guru. }{2,3:The poet’s words: }{4:a supplication. }{5:Quatrains.}",
+    "english": "{0,1:The Tenth Guru. }{2,3:The poet’s words: }{4:a plea. }{5:Quatrains.}",
     "words": [
       {
         "roman": "Pātisāhī",
-        "gloss": "sovereignty; here the rubric identifying the Guru",
+        "gloss": "sovereign, the title of a Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "10",
-        "gloss": "tenth; identifies Guru Gobind Singh",
+        "gloss": "the tenth; Gurū Gobind Siṅgh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -118,13 +118,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bēnatī",
-        "gloss": "supplication",
+        "gloss": "plea, prayer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Caupaī",
-        "gloss": "quatrain meter; the caupaī verse form",
+        "gloss": "the caupaī, a verse of four parts",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -167,7 +167,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hamrī karō hāth dai racchā.",
-    "english": "{2,3:Extend Your hand }{0,1,4:and protect me,}",
+    "english": "{2,3:Reach out Your hand }{0,1,4:and keep me safe;}",
     "words": [
       {
         "roman": "Hamrī",
@@ -189,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dai",
-        "gloss": "giving; extending",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -238,7 +238,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūran hōi citt kī icchā.",
-    "english": "{1:May }{4:the desire }{2,3:of the mind }{1:be }{0:fulfilled.}",
+    "english": "{1:may }{4:the wish }{2,3:of my heart }{1:be }{0:fulfilled.}",
     "words": [
       {
         "roman": "Pūran",
@@ -254,7 +254,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "citt",
-        "gloss": "mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tav carnan man rahai hamārā.",
-    "english": "{3:May }{4:my }{2:mind }{3:remain }{0:at Your }{1:feet;}",
+    "english": "{3:May }{4:my }{2:mind }{3:stay }{0:at Your }{1:feet;}",
     "words": [
       {
         "roman": "Tav",
@@ -331,7 +331,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahai",
-        "gloss": "may remain",
+        "gloss": "may stay",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Apnā jān karō pratipārā.",
-    "english": "{1:Knowing me as }{0:Your own, }{2,3:care for me.}",
+    "english": "{1:know me as }{0:Your own }{2,3:and care for me.}",
     "words": [
       {
         "roman": "Apnā",
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pratipārā.",
-        "gloss": "care; nurture; protection",
+        "gloss": "care",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hamrē dushṭ sabhai tum ghāvahu.",
-    "english": "{3,4:Strike down }{2:all }{0:my }{1:wicked foes,}",
+    "english": "{3,4:Strike down }{2:all }{0:my }{1:wicked enemies;}",
     "words": [
       {
         "roman": "Hamrē",
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dushṭ",
-        "gloss": "wicked foes",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -510,7 +510,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āp hāth dai mōhi bacāvahu.",
-    "english": "{2:extend }{0:Your own }{1:hand }{4:and rescue }{3:me.}",
+    "english": "{2:reach out }{0:Your own }{1:hand }{4:and save }{3:me.}",
     "words": [
       {
         "roman": "Āp",
@@ -526,7 +526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dai",
-        "gloss": "giving; extending",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -538,7 +538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bacāvahu.",
-        "gloss": "rescue",
+        "gloss": "save",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -575,17 +575,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukhī basai mōrō parivārā.",
-    "english": "{1:May }{2:my }{3:family }{1:dwell }{0:in peace,}",
+    "english": "{1:Let }{2:my }{3:family }{1:live }{0:in happiness,}",
     "words": [
       {
         "roman": "Sukhī",
-        "gloss": "in peace",
+        "gloss": "happy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basai",
-        "gloss": "may dwell",
+        "gloss": "may live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -634,7 +634,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sēvak sikkh sabhai kartārā.",
-    "english": "{2:all }{0:servants }{1:and disciples, }{3:O Creator.}",
+    "english": "{2:with every }{0:servant }{1:and disciple, }{3:O Creator.}",
     "words": [
       {
         "roman": "Sēvak",
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mō racchā nij kar dai kariyai.",
-    "english": "{4:Extend }{2:Your own }{3:hand }{0,1,5:and protect me;}",
+    "english": "{4:Give me }{2:Your own }{3:hand }{0,1,5:and protect me;}",
     "words": [
       {
         "roman": "Mō",
@@ -733,7 +733,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dai",
-        "gloss": "giving; extending",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -782,7 +782,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sabh bairan kō āj saṅghariyai.",
-    "english": "{4:please destroy }{0:all }{1,2:enemies }{3:today.}",
+    "english": "{4:destroy }{0:all }{1,2:my enemies }{3:today.}",
     "words": [
       {
         "roman": "Sabh",
@@ -798,7 +798,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "unto",
+        "gloss": "marks “enemies”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -810,7 +810,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅghariyai.",
-        "gloss": "please destroy",
+        "gloss": "destroy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -847,7 +847,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūran hōi hamārī āsā.",
-    "english": "{1:May }{2:my }{3:hope }{1:be }{0:fulfilled,}",
+    "english": "{1:Let }{2:my }{3:hope }{1:be }{0:fulfilled;}",
     "words": [
       {
         "roman": "Pūran",
@@ -912,7 +912,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tōri bhajan kī rahai piyāsā.",
-    "english": "{3:may }{4:my thirst }{1,2:to worship }{0:You }{3:remain.}",
+    "english": "{3:let }{4:my thirst }{1,2:to worship }{0:You }{3:never leave me.}",
     "words": [
       {
         "roman": "Tōri",
@@ -934,7 +934,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahai",
-        "gloss": "may remain",
+        "gloss": "may it stay",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -989,7 +989,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumahi chāḍ kōī avar na dhyāū̃.",
-    "english": "{0,1:Apart from You, }{5:may I contemplate }{4:no }{2,3:other;}",
+    "english": "{1:Leaving }{0:You, }{5:may I think }{4:of no }{3:other }{2:at all;}",
     "words": [
       {
         "roman": "Tumahi",
@@ -1023,7 +1023,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāū̃.",
-        "gloss": "I contemplate",
+        "gloss": "may I hold in mind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1078,7 +1078,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jō bar cahō̃ su tum tē pāū̃.",
-    "english": "{0:whatever }{1:boon }{2:I desire, }{3:that }{6:may I obtain }{5:from }{4:You.}",
+    "english": "{0:whatever }{1:gift }{2:I want, }{3,6:let me have it }{5:from }{4:You.}",
     "words": [
       {
         "roman": "Jō",
@@ -1088,13 +1088,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bar",
-        "gloss": "boon",
+        "gloss": "gift, boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cahō̃",
-        "gloss": "I desire",
+        "gloss": "I want",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1118,7 +1118,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāū̃.",
-        "gloss": "I may obtain",
+        "gloss": "may I get",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1155,7 +1155,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sēvak sikkh hamārē tārīahi.",
-    "english": "{3:Please ferry across }{2:my }{0:servants }{1:and disciples,}",
+    "english": "{3:Carry }{2:my }{0:servants }{1:and disciples }{3:across;}",
     "words": [
       {
         "roman": "Sēvak",
@@ -1177,7 +1177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tārīahi.",
-        "gloss": "please ferry across",
+        "gloss": "please carry across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1220,7 +1220,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cun cun satr hamārē mārīahi.",
-    "english": "{4:Please slay }{3:my }{2:enemies, }{0,1:one by one.}",
+    "english": "{0:seek out, }{1:one by one, }{3:my }{2:enemies }{4:and strike them dead.}",
     "words": [
       {
         "roman": "Cun",
@@ -1248,7 +1248,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārīahi.",
-        "gloss": "please slay",
+        "gloss": "please kill",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1291,7 +1291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āp hāth dai mujhai ubariyai.",
-    "english": "{2:Extend }{0:Your own }{1:hand }{4:and deliver }{3:me;}",
+    "english": "{2:Give me }{0:Your own }{1:hand }{3:and lift me }{4:out;}",
     "words": [
       {
         "roman": "Āp",
@@ -1307,7 +1307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dai",
-        "gloss": "giving; extending",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1319,7 +1319,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ubariyai.",
-        "gloss": "please deliver",
+        "gloss": "please rescue",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1362,7 +1362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maran kāl kā trās nivariyai.",
-    "english": "{4:Please dispel }{3:the terror }{0,1,2:of death.}",
+    "english": "{4:drive away }{3:the dread }{2:of }{1:the hour }{0:of death.}",
     "words": [
       {
         "roman": "Maran",
@@ -1372,7 +1372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time",
+        "gloss": "time, hour",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1384,13 +1384,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "trās",
-        "gloss": "terror",
+        "gloss": "dread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivariyai.",
-        "gloss": "please dispel",
+        "gloss": "please drive away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1449,7 +1449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pacchā.",
-        "gloss": "support",
+        "gloss": "side, support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1492,29 +1492,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Srī asidhuj jū kariyahu racchā.",
-    "english": "{0:O Venerable }{1,2:Sword-Bannered Lord, }{3:please grant }{4:protection.}",
+    "english": "{0:glorious }{1,2:Lord of the sword banner; }{3:give me }{4:Your protection.}",
     "words": [
       {
         "roman": "Srī",
-        "gloss": "venerable; glorious",
+        "gloss": "glorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asidhuj",
-        "gloss": "sword-bannered one; Divine Protector",
+        "gloss": "the one whose banner bears the sword; the Divine as protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jū",
-        "gloss": "honorific particle; O revered Lord",
+        "gloss": "a word of honour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kariyahu",
-        "gloss": "please do; please grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1557,17 +1557,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rākh lēhu muhi rākhanhārē.",
-    "english": "{0,1:Protect }{2:me, }{3:O Protector!}",
+    "english": "{0,1:Keep }{2:me }{0,1:safe, }{3:O Protector,}",
     "words": [
       {
         "roman": "Rākh",
-        "gloss": "protect; save",
+        "gloss": "protect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēhu",
-        "gloss": "take; accept; do (auxiliary of completion)",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1579,7 +1579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākhanhārē.",
-        "gloss": "O Protector / Preserver",
+        "gloss": "O Protector",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1616,23 +1616,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāhib sant sahāi piyārē.",
-    "english": "{0:O Sovereign Master, }{3:beloved }{1,2:Helper of the saints!}",
+    "english": "{0:Master, }{3:beloved }{2:helper }{1:of the saints,}",
     "words": [
       {
         "roman": "Sāhib",
-        "gloss": "Master; Sovereign Lord",
+        "gloss": "Master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sant",
-        "gloss": "of the saintly; of the righteous",
+        "gloss": "saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāi",
-        "gloss": "helper; patron; ally",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1681,23 +1681,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dīn bandhu dushtan kē hantā.",
-    "english": "{1:Friend }{0:of the humble, }{4:Slayer }{2,3:of the wicked,}",
+    "english": "{1:Friend }{0:of the humble, }{4:slayer }{2,3:of the wicked:}",
     "words": [
       {
         "roman": "Dīn",
-        "gloss": "of the humble; of the meek and distressed",
+        "gloss": "the humble, the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandhu",
-        "gloss": "friend; kinsman; protector",
+        "gloss": "friend, kinsman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dushtan",
-        "gloss": "of the wicked; of the villainous",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1709,7 +1709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hantā.",
-        "gloss": "slayer; destroyer",
+        "gloss": "slayer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1758,7 +1758,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum hō purī catur das kantā.",
-    "english": "{0:You }{1:are }{5:the Lord }{3,4:of the fourteen }{2:realms.}",
+    "english": "{0:You }{1:are }{5:the Lord }{3,4:of the fourteen }{2:worlds.}",
     "words": [
       {
         "roman": "Tum",
@@ -1774,7 +1774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purī",
-        "gloss": "realms; worlds; cosmological cities",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1792,7 +1792,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kantā.",
-        "gloss": "Master; Sovereign Lord; ruler",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1835,35 +1835,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl pāi brahmā bapu dharā.",
-    "english": "{0,1:Under the sway of Time, }{2:Brahmā }{4:assumed }{3:a body.}",
+    "english": "{0,1:Through Time }{2:Brahmā }{4:took on }{3:a body;}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Time; the Supreme Temporal Order / Destructive Power",
+        "gloss": "Time, the power behind all things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāi",
-        "gloss": "having obtained; coming under the sway of; upon the arrival of",
+        "gloss": "obtaining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmā",
-        "gloss": "the demiurge/creator deity",
+        "gloss": "the creator of the world; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bapu",
-        "gloss": "physical body; form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharā.",
-        "gloss": "assumed; took on",
+        "gloss": "took on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1900,29 +1900,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl pāi sivjū avatarā.",
-    "english": "{0,1:Under the sway of Time, }{2:revered Śiva }{3:incarnated.}",
+    "english": "{0,1:through Time }{2:Lord Śiva }{3:came down to earth;}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Time; the Supreme Temporal Order",
+        "gloss": "Time, the power behind all things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāi",
-        "gloss": "having obtained; coming under the sway of",
+        "gloss": "obtaining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sivjū",
-        "gloss": "revered auspicious one; Śiva/Mahādeva",
+        "gloss": "the auspicious one, with a word of honour; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avatarā.",
-        "gloss": "descended; incarnated; manifested",
+        "gloss": "came down, took birth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1965,35 +1965,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl pāi kar bisan prakāsā.",
-    "english": "{1,2:Under the sway }{0:of Time, }{3:Viṣṇu }{4:was manifested.}",
+    "english": "{0,1,2:through Time }{3:Viṣṇu }{4:appeared.}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Time; the Supreme Temporal Order",
+        "gloss": "Time, the power behind all things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāi",
-        "gloss": "having obtained; coming under the sway of",
+        "gloss": "obtaining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "having made; by",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisan",
-        "gloss": "all-pervading one; Preserver; Viṣṇu",
+        "gloss": "the all-pervading one; preserver of the world; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāsā.",
-        "gloss": "shone forth; was manifested",
+        "gloss": "appeared, shone forth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2036,17 +2036,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakal kāl kā kīyā tamāsā.",
-    "english": "{0:All is }{4:the spectacle }{3:enacted }{1,2:by Time.}",
+    "english": "{0:All this }{4:is the play }{1,2:that Time }{3:has made.}",
     "words": [
       {
         "roman": "Sakal",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāl",
-        "gloss": "of Time",
+        "gloss": "Time",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2058,13 +2058,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīyā",
-        "gloss": "made; enacted; created",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tamāsā.",
-        "gloss": "spectacle; play; cosmic drama",
+        "gloss": "spectacle, play",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2107,11 +2107,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Javan kāl jōgī siv kīyō.",
-    "english": "{0,1:That Time which }{4:made }{3:Śiva }{2:an ascetic,}",
+    "english": "{0,1:The Time that }{4:made }{3:Śiva }{2:a yogi,}",
     "words": [
       {
         "roman": "Javan",
-        "gloss": "which; that very",
+        "gloss": "that which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2123,19 +2123,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jōgī",
-        "gloss": "ascetic; practitioner of yoga",
+        "gloss": "yogi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siv",
-        "gloss": "auspicious one; great ascetic; Śiva/Mahādeva",
+        "gloss": "the auspicious one; the great ascetic; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīyō.",
-        "gloss": "made; fashioned",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2178,7 +2178,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bēd rāj brahmā jū thīyō.",
-    "english": "{4:and established }{2,3:revered Brahmā }{1:as the king }{0:of the Vedas,}",
+    "english": "{4:and set }{2,3:Lord Brahmā }{1:as king }{0:of the Vedas,}",
     "words": [
       {
         "roman": "Bēd",
@@ -2188,25 +2188,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāj",
-        "gloss": "king; monarch; sovereign master",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "the creator of the world; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jū",
-        "gloss": "revered",
+        "gloss": "a word of honour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thīyō.",
-        "gloss": "was established; was made; became",
+        "gloss": "was set, was made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2249,11 +2249,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Javan kāl sabh lōk savārā.",
-    "english": "{0,1:that Time which }{4:fashioned }{2:all }{3:the worlds—}",
+    "english": "{0,1:the Time that }{4:shaped }{2:all }{3:the worlds:}",
     "words": [
       {
         "roman": "Javan",
-        "gloss": "which; that very",
+        "gloss": "that which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2271,13 +2271,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lōk",
-        "gloss": "worlds; realms",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "savārā.",
-        "gloss": "fashioned; organized; embellished",
+        "gloss": "shaped, made fine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2314,11 +2314,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Namaskār hai tāhi hamārā.",
-    "english": "{3:I }{0,1:bow }{2:to That One.}",
+    "english": "{2:to that One }{3:I }{0,1:bow.}",
     "words": [
       {
         "roman": "Namaskār",
-        "gloss": "salutation; reverent bow; obeisance",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2330,13 +2330,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāhi",
-        "gloss": "unto That (One / Time)",
+        "gloss": "to that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārā.",
-        "gloss": "my; our",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2379,11 +2379,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Javan kāl sabh jagat banāyō.",
-    "english": "{0,1:That Time which }{4:created }{2:the entire }{3:universe,}",
+    "english": "{0,1:The Time that }{4:made }{2:the whole }{3:world,}",
     "words": [
       {
         "roman": "Javan",
-        "gloss": "which; that very",
+        "gloss": "that which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2395,19 +2395,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabh",
-        "gloss": "all; the entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagat",
-        "gloss": "world; universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāyō.",
-        "gloss": "made; created; fashioned",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2444,29 +2444,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dēv dait jicchan upjāyō.",
-    "english": "{3:and brought forth }{0:gods, }{1:demons, }{2:and nature spirits,}",
+    "english": "{3:that brought forth }{0:gods, }{1:demons }{2:and spirits,}",
     "words": [
       {
         "roman": "Dēv",
-        "gloss": "gods; celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dait",
-        "gloss": "demons; titans",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jicchan",
-        "gloss": "nature spirits (yakṣas)",
+        "gloss": "yakṣas, spirits of wild places",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upjāyō.",
-        "gloss": "generated; produced; brought forth",
+        "gloss": "brought forth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2503,29 +2503,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ād anti ēkai avatārā.",
-    "english": "{0:from beginning }{1:to end, }{2:the one sole }{3:manifestation—}",
+    "english": "{0:who from beginning }{1:to end }{2:is the one and only }{3:incarnation:}",
     "words": [
       {
         "roman": "Ād",
-        "gloss": "in the beginning; from the origin",
+        "gloss": "beginning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anti",
-        "gloss": "at the end; unto the conclusion",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēkai",
-        "gloss": "only one; the singular alone",
+        "gloss": "one alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avatārā.",
-        "gloss": "manifestation; incarnate form; presence",
+        "gloss": "incarnation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2562,11 +2562,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sōī gurū samjhiyahu hamārā.",
-    "english": "{2:know }{0:That very One }{3:as my }{1:spiritual teacher.}",
+    "english": "{2:know }{0:that One }{2:to be }{3:my }{1:Guru.}",
     "words": [
       {
         "roman": "Sōī",
-        "gloss": "That very One alone",
+        "gloss": "that very one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2578,13 +2578,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samjhiyahu",
-        "gloss": "understand; know; recognize",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārā.",
-        "gloss": "my; our",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2627,35 +2627,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Namaskār tis hī kō hamārī.",
-    "english": "{4:My }{0:obeisance is }{1,3:unto That One }{2:alone,}",
+    "english": "{4:My }{0:homage is }{1,3:to Him, }{2:to Him alone,}",
     "words": [
       {
         "roman": "Namaskār",
-        "gloss": "salutation; obeisance; reverent bow",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tis",
-        "gloss": "That (One)",
+        "gloss": "That",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "unto; to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārī.",
-        "gloss": "my; our",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2698,35 +2698,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakal prajā jin āp savārī.",
-    "english": "{2:who }{3:personally }{4:fashioned }{0:all }{1:creation,}",
+    "english": "{2:who }{3:Himself }{4:shaped }{0:all }{1:living beings,}",
     "words": [
       {
         "roman": "Sakal",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prajā",
-        "gloss": "creation; subjects; populace; beings",
+        "gloss": "living beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jin",
-        "gloss": "Who; by Whom",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āp",
-        "gloss": "Himself; personally",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "savārī.",
-        "gloss": "fashioned; adorned; cared for",
+        "gloss": "shaped, made fine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2769,35 +2769,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sivkan kō sivgun sukh dīyō.",
-    "english": "{4:and bestowed }{3:the bliss }{2:of auspicious virtues }{0,1:upon His servants,}",
+    "english": "{4:who gave }{0,1:His servants }{2:blessed virtues }{3:and joy}",
     "words": [
       {
         "roman": "Sivkan",
-        "gloss": "unto disciples / servants / devotees",
+        "gloss": "servants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to; unto",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sivgun",
-        "gloss": "auspicious virtues; beneficent qualities",
+        "gloss": "blessed virtues",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "peace; happiness; supreme bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīyō.",
-        "gloss": "gave; bestowed",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2846,7 +2846,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Satrun kō pal mō badh kīyō.",
-    "english": "{4,5:He slew }{0,1:the enemies }{2,3:in an instant.}",
+    "english": "{4,5:and struck down }{0,1:their enemies }{2,3:in a moment.}",
     "words": [
       {
         "roman": "Satrun",
@@ -2856,13 +2856,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "[objective marker]",
+        "gloss": "marks “enemies”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pal",
-        "gloss": "instant; moment",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2874,13 +2874,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "badh",
-        "gloss": "slaying; destruction",
+        "gloss": "killing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīyō.",
-        "gloss": "did; carried out",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2929,17 +2929,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghaṭ ghaṭ kē antar kī jānat.",
-    "english": "{5:He knows }{3,4:what is within }{0,1,2:each and every heart.}",
+    "english": "{5:He knows }{3,4:what lies inside }{0,1,2:each and every heart;}",
     "words": [
       {
         "roman": "Ghaṭ",
-        "gloss": "vessel; heart",
+        "gloss": "vessel, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṭ",
-        "gloss": "vessel; heart",
+        "gloss": "vessel, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2951,13 +2951,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antar",
-        "gloss": "inside; interior",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; [feminine genitive marker]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3006,17 +3006,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhalē burē kī pīr pachānat.",
-    "english": "{4:He recognizes }{3:the pain }{0,2:of the good }{1:and the bad.}",
+    "english": "{4:He understands }{3:the pain }{0,2:of the good }{1:and the bad;}",
     "words": [
       {
         "roman": "Bhalē",
-        "gloss": "of the good; virtuous",
+        "gloss": "the good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "burē",
-        "gloss": "and the bad; wicked",
+        "gloss": "the bad",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3028,13 +3028,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīr",
-        "gloss": "pain; distress",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachānat.",
-        "gloss": "recognizes; perceives",
+        "gloss": "recognizes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3071,7 +3071,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cīṭī tē kuncar asthūlā.",
-    "english": "{1:From }{0:the ant }{3:to the massive }{2:elephant,}",
+    "english": "{1:from }{0:the ant }{3:to the enormous }{2:elephant,}",
     "words": [
       {
         "roman": "Cīṭī",
@@ -3093,7 +3093,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "asthūlā.",
-        "gloss": "massive; large-bodied",
+        "gloss": "huge",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3142,7 +3142,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sabh par kripā drishṭ kar phūlā.",
-    "english": "{4:looking }{1:upon }{0:all }{2,3:with mercy, }{5:He blossoms with joy.}",
+    "english": "{4:He looks }{1:on }{0:all }{2,3:with mercy }{5:and blossoms with joy.}",
     "words": [
       {
         "roman": "Sabh",
@@ -3158,25 +3158,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kripā",
-        "gloss": "mercy; grace",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "drishṭ",
-        "gloss": "glance; gaze",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "having made; casting",
+        "gloss": "casting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūlā.",
-        "gloss": "blossoms; rejoices",
+        "gloss": "blossoms",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3219,35 +3219,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Santan dukh pāē tē dukhī.",
-    "english": "{0:When the saints }{1,2,3:experience sorrow, }{4:He is sorrowful;}",
+    "english": "{1,2,3:When sorrow comes }{0:to the saints, }{4:He is sorrowful;}",
     "words": [
       {
         "roman": "Santan",
-        "gloss": "saints; the holy ones",
+        "gloss": "saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukh",
-        "gloss": "sorrow; distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāē",
-        "gloss": "experiencing; upon receiving",
+        "gloss": "receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tē",
-        "gloss": "by; upon",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhī.",
-        "gloss": "distressed; sorrowful",
+        "gloss": "sorrowful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3290,35 +3290,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukh pāē sādhun kē sukhī.",
-    "english": "{2,3:when the righteous }{0,1:find joy, }{4:He is joyful.}",
+    "english": "{0,1:when happiness comes }{2,3:to the good, }{4:He is happy.}",
     "words": [
       {
         "roman": "Sukh",
-        "gloss": "happiness; joy",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāē",
-        "gloss": "experiencing; upon receiving",
+        "gloss": "receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhun",
-        "gloss": "of the righteous; saints",
+        "gloss": "the good, the saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of; upon",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhī.",
-        "gloss": "joyful; happy",
+        "gloss": "happy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3361,7 +3361,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēk ēk kī pīr pachānai.",
-    "english": "{4:He recognizes }{3:the pain }{2:of }{0,1:each and every one;}",
+    "english": "{4:He knows }{3:the pain }{2:of }{0,1:each and every one;}",
     "words": [
       {
         "roman": "Ēk",
@@ -3383,13 +3383,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīr",
-        "gloss": "pain; distress",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachānai.",
-        "gloss": "recognizes; knows",
+        "gloss": "recognizes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3444,17 +3444,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghaṭ ghaṭ kē paṭ paṭ kī jānai.",
-    "english": "{6:He knows }{5:what is behind }{3,4:every veil }{0,1,2:of every heart.}",
+    "english": "{6:He knows }{5:what is behind }{3,4:every curtain }{0,1,2:in every heart.}",
     "words": [
       {
         "roman": "Ghaṭ",
-        "gloss": "vessel; body; heart",
+        "gloss": "vessel, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṭ",
-        "gloss": "vessel; body; heart",
+        "gloss": "vessel, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3466,19 +3466,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭ",
-        "gloss": "curtain; veil; fold",
+        "gloss": "curtain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṭ",
-        "gloss": "curtain; veil; fold",
+        "gloss": "curtain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; [feminine genitive marker]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3521,7 +3521,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jab udkarakh karā kartārā.",
-    "english": "{0:When }{3:the Creator }{2:causes }{1:expansion,}",
+    "english": "{0:When }{3:the Creator }{2:sends }{1:everything outward,}",
     "words": [
       {
         "roman": "Jab",
@@ -3531,13 +3531,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "udkarakh",
-        "gloss": "expansion; projection; emanation",
+        "gloss": "drawing outward, expansion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karā",
-        "gloss": "does; makes",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3586,17 +3586,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prajā dharat tab dēh apārā.",
-    "english": "{0:creation }{2:then }{1:assumes }{4:innumerable }{3:bodies.}",
+    "english": "{0:creation }{2:then }{1:takes on }{4:endless }{3:bodies;}",
     "words": [
       {
         "roman": "Prajā",
-        "gloss": "creation; creatures; subjects",
+        "gloss": "living beings, creation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharat",
-        "gloss": "assumes; takes on",
+        "gloss": "takes on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3608,13 +3608,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēh",
-        "gloss": "body; physical form",
+        "gloss": "bodies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apārā.",
-        "gloss": "boundless; innumerable",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3657,7 +3657,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jab ākarakh karat hō kabahū̃.",
-    "english": "{0,4:Whenever }{3:You }{2:cause }{1:contraction,}",
+    "english": "{0,4:whenever }{3:You }{2:draw }{1:it back in,}",
     "words": [
       {
         "roman": "Jab",
@@ -3667,25 +3667,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākarakh",
-        "gloss": "contraction; drawing in; reabsorption",
+        "gloss": "drawing in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karat",
-        "gloss": "doing; making",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "you are / you do",
+        "gloss": "you are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabahū̃.",
-        "gloss": "ever; at any time",
+        "gloss": "at any time",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3734,7 +3734,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum mai milat dēh dhar sabhhū̃.",
-    "english": "{5:all }{3,4:embodied beings }{2:merge }{1:into }{0:You.}",
+    "english": "{5:all }{3,4:who wear a body }{2:melt }{1:into }{0:You.}",
     "words": [
       {
         "roman": "Tum",
@@ -3744,13 +3744,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mai",
-        "gloss": "in; into",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milat",
-        "gloss": "merge; dissolve",
+        "gloss": "merge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3762,13 +3762,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhar",
-        "gloss": "bearer; embodied one",
+        "gloss": "wearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhhū̃.",
-        "gloss": "all; all of them",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3811,23 +3811,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jētē badan srishṭ sabh dhārai.",
-    "english": "{0:All the }{1:forms }{2,3:creation }{4:bears—}",
+    "english": "{0:As many }{1:mouths }{3:as all }{2:creation }{4:bears,}",
     "words": [
       {
         "roman": "Jētē",
-        "gloss": "as many as; whatever number of",
+        "gloss": "as many as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badan",
-        "gloss": "bodies; physical forms",
+        "gloss": "mouths, faces",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "srishṭ",
-        "gloss": "creation; universe",
+        "gloss": "creation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3839,7 +3839,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhārai.",
-        "gloss": "bears; holds; sustains",
+        "gloss": "bears",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3876,29 +3876,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āp āpunī būjh ucārai.",
-    "english": "{0:each }{3:describes You }{1:according to its own }{2:understanding.}",
+    "english": "{0:each }{3:speaks of You }{1:by its own }{2:understanding.}",
     "words": [
       {
         "roman": "Āp",
-        "gloss": "each; self",
+        "gloss": "each, itself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpunī",
-        "gloss": "one's own",
+        "gloss": "its own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "būjh",
-        "gloss": "understanding; intellect",
+        "gloss": "understanding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucārai.",
-        "gloss": "proclaims; utters; describes",
+        "gloss": "speaks",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3941,7 +3941,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum sabhhī tē rahat nirālam.",
-    "english": "Yet {0:You }{3:remain }{4:detached }{2:from }{1:all,}",
+    "english": "{0:You }{3:stay }{4:apart }{2:from }{1:them all;}",
     "words": [
       {
         "roman": "Tum",
@@ -3951,25 +3951,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabhhī",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tē",
-        "gloss": "from; beyond",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahat",
-        "gloss": "remain; dwell",
+        "gloss": "stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirālam.",
-        "gloss": "unattached; independent; aloof",
+        "gloss": "apart, untouched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4012,7 +4012,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jānat bēd bhēd ar ālam.",
-    "english": "as {1:the Vedas }{3:and }{4:the learned }{0:know }{2:this mystery.}",
+    "english": "{1:the Vedas }{3:and }{4:the learned }{0:know }{2:this secret.}",
     "words": [
       {
         "roman": "Jānat",
@@ -4022,13 +4022,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēd",
-        "gloss": "Vedas; scriptures",
+        "gloss": "the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhēd",
-        "gloss": "mystery; secret; distinction",
+        "gloss": "secret",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4040,7 +4040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālam.",
-        "gloss": "scholars; learned ones",
+        "gloss": "the learned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4071,7 +4071,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirankār nribikār nirlambh.",
-    "english": "{0:Formless, }{1:changeless, }{2:self-sustaining,}",
+    "english": "{0:Formless, }{1:changeless, }{2:resting on nothing,}",
     "words": [
       {
         "roman": "Nirankār",
@@ -4081,13 +4081,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nribikār",
-        "gloss": "changeless; without blemish",
+        "gloss": "changeless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirlambh.",
-        "gloss": "unsupported; self-sustaining",
+        "gloss": "without support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4124,17 +4124,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ād anīl anād asambh.",
-    "english": "{0:primal, }{1:spotless, }{2:beginningless, }{3:unborn—}",
+    "english": "{0:first of all, }{1:without stain, }{2:without beginning, }{3:unborn:}",
     "words": [
       {
         "roman": "Ād",
-        "gloss": "primal; origin",
+        "gloss": "first, the origin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anīl",
-        "gloss": "spotless; immaculate; untinged",
+        "gloss": "spotless",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4146,7 +4146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "asambh.",
-        "gloss": "unborn; not brought into existence",
+        "gloss": "unborn",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4189,11 +4189,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tā kā mūṛh ucārat bhēdā.",
-    "english": "{2:the fool }{3:presumes to declare }{0,1:His }{4:mystery,}",
+    "english": "{2:only a fool }{3:claims to tell }{0,1:His }{4:secret,}",
     "words": [
       {
         "roman": "Tā",
-        "gloss": "that [Divine] One's; His",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4205,19 +4205,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūṛh",
-        "gloss": "fool; ignorant person",
+        "gloss": "fool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucārat",
-        "gloss": "proclaims; presumes to declare",
+        "gloss": "declares",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhēdā.",
-        "gloss": "secret; mystery; distinct limit",
+        "gloss": "secret",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4266,7 +4266,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jā kō bhēv na pāvat bēdā.",
-    "english": "{0,1:Whose }{2:mystery }{5:the Vedas }{3:do not }{4:comprehend.}",
+    "english": "{0,1:whose }{2:secret }{5:the Vedas themselves }{3:do not }{4:find.}",
     "words": [
       {
         "roman": "Jā",
@@ -4276,13 +4276,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "of; accusative-genitive marker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhēv",
-        "gloss": "secret; mystery",
+        "gloss": "secret",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4294,13 +4294,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvat",
-        "gloss": "find; attain; comprehend",
+        "gloss": "find",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bēdā.",
-        "gloss": "the Vedas; sacred scriptures",
+        "gloss": "the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4343,35 +4343,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tā kau kar pāhan anumānat.",
-    "english": "{4:They imagine }{0,1:Him }{2:to be }{3:stone,}",
+    "english": "{4:They suppose }{0,1:Him }{2:to be }{3:a stone,}",
     "words": [
       {
         "roman": "Tā",
-        "gloss": "that; Him",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "accusative marker; as",
+        "gloss": "marks “him”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "taking as; deeming",
+        "gloss": "taking as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāhan",
-        "gloss": "stone; rock",
+        "gloss": "stone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anumānat.",
-        "gloss": "infer; reckon; imagine",
+        "gloss": "suppose",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4420,29 +4420,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahā mūṛh kach bhēd na jānat.",
-    "english": "{0,1:utter fools }{4,5:who do not understand }{2:any of }{3:His mystery.}",
+    "english": "{0:great }{1:fools }{5:who know }{2,4:nothing }{3:of His secret.}",
     "words": [
       {
         "roman": "Mahā",
-        "gloss": "great; utter; completely",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūṛh",
-        "gloss": "fool; deluded person",
+        "gloss": "fools",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kach",
-        "gloss": "any; at all",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhēd",
-        "gloss": "mystery; inner nature (continuing bhēdā/bhēv in the preceding lines)",
+        "gloss": "secret",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4454,7 +4454,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānat.",
-        "gloss": "know; understand",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4497,35 +4497,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahādēv kau kahat sadā siv.",
-    "english": "{2:They call }{0,1:Mahādeva }{3,4:Sadāśiva,}",
+    "english": "{2:They say }{0:Mahādeva }{1:is }{3:the eternal }{4:Śiva,}",
     "words": [
       {
         "roman": "Mahādēv",
-        "gloss": "great god; Śiva",
+        "gloss": "the great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "accusative-dative marker; to",
+        "gloss": "marks “Mahādeva”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahat",
-        "gloss": "call; designate",
+        "gloss": "say, call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "ever; eternally (with siv: Sadāśiva)",
+        "gloss": "always; with the next word, Sadāśiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siv.",
-        "gloss": "auspicious; with sadā, ever-auspicious; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4568,23 +4568,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirankār kā cīnat nahi bhiv.",
-    "english": "{3:and do not }{2:recognize }{4:the mystery }{0,1:of the Formless One.}",
+    "english": "{3:and do not }{2:discern }{4:the secret }{0,1:of the Formless One.}",
     "words": [
       {
         "roman": "Nirankār",
-        "gloss": "the Formless One; the Formless Lord",
+        "gloss": "the Formless One",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of; genitive marker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cīnat",
-        "gloss": "recognize; discern",
+        "gloss": "recognize",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4596,7 +4596,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhiv.",
-        "gloss": "secret; mystery; true nature",
+        "gloss": "secret",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4639,35 +4639,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āp āpunī budh hai jētī.",
-    "english": "{4:As far as }{0:each person’s }{1:own }{2:understanding }{3:reaches,}",
+    "english": "{4:As much as }{0:each one }{3:has }{2:understanding }{1:of his own,}",
     "words": [
       {
         "roman": "Āp",
-        "gloss": "self; each person",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpunī",
-        "gloss": "own",
+        "gloss": "his own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "budh",
-        "gloss": "understanding; intellect; faculty of discernment",
+        "gloss": "understanding",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; exists",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jētī.",
-        "gloss": "as much as; to whatever extent",
+        "gloss": "as much as",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4710,35 +4710,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Barnat bhinn bhinn tuhi tētī.",
-    "english": "{4:to that extent }{0:they describe }{3:You }{1,2:in differing ways.}",
+    "english": "{4:so much, }{1,2:each differently, }{0:they tell of }{3:You.}",
     "words": [
       {
         "roman": "Barnat",
-        "gloss": "describe; portray",
+        "gloss": "describe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhinn",
-        "gloss": "differently; diverse",
+        "gloss": "different",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhinn",
-        "gloss": "differently; distinct",
+        "gloss": "different",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tuhi",
-        "gloss": "You; of You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tētī.",
-        "gloss": "to that extent; in that measure",
+        "gloss": "that much",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4781,7 +4781,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumrā lakhā na jāi pasārā.",
-    "english": "{0:Your }{4:expanse }{2,3:cannot }{1:be comprehended,}",
+    "english": "{0:Your }{4:vastness }{2,3:cannot }{1:be seen,}",
     "words": [
       {
         "roman": "Tumrā",
@@ -4791,7 +4791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakhā",
-        "gloss": "perceived; comprehended",
+        "gloss": "seen, perceived",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4803,13 +4803,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāi",
-        "gloss": "is able to be; goes (passive auxiliary)",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pasārā.",
-        "gloss": "expanse; cosmic unfolding",
+        "gloss": "expanse",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4852,35 +4852,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kih bidh sajā pratham sansārā.",
-    "english": "{0,1:how }{4:the world }{3:was first }{2:fashioned.}",
+    "english": "{0,1:nor how }{4:the world }{3:was first }{2:made.}",
     "words": [
       {
         "roman": "Kih",
-        "gloss": "what; which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidh",
-        "gloss": "way; manner; method",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajā",
-        "gloss": "created; fashioned",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratham",
-        "gloss": "first; originally; in the beginning",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sansārā.",
-        "gloss": "world; created existence",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       }
@@ -4917,29 +4917,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēkai rūp anūp sarūpā.",
-    "english": "{0:One }{1:form, }{2:a matchless }{3:form—}",
+    "english": "{0:One }{1:form, }{2:one matchless }{3:nature:}",
     "words": [
       {
         "roman": "Ēkai",
-        "gloss": "one alone; single",
+        "gloss": "one alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form; appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anūp",
-        "gloss": "incomparable; matchless",
+        "gloss": "matchless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarūpā.",
-        "gloss": "form; own form; nature",
+        "gloss": "own form, nature",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4982,35 +4982,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rank bhayō rāv kahī bhūpā.",
-    "english": "{1:He became }{0:a pauper, }{3:and somewhere }{2:a lord }{4:and monarch.}",
+    "english": "{1:He became }{0:the beggar }{2:and the chief }{3:and, somewhere else, }{4:the king.}",
     "words": [
       {
         "roman": "Rank",
-        "gloss": "pauper; beggar",
+        "gloss": "beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayō",
-        "gloss": "became; manifests as",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāv",
-        "gloss": "chieftain; nobleman; king",
+        "gloss": "chief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahī",
-        "gloss": "somewhere; in some place",
+        "gloss": "somewhere",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūpā.",
-        "gloss": "sovereign ruler; monarch",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5047,29 +5047,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anḍaj jēraj sētaj kīnī.",
-    "english": "{3:He created }{0:the egg-born, }{1:the womb-born, }{2:and the moisture-born,}",
+    "english": "{3:He made }{0:the life born from eggs, }{1:from wombs, }{2:from sweat,}",
     "words": [
       {
         "roman": "Anḍaj",
-        "gloss": "egg-born beings",
+        "gloss": "born from eggs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jēraj",
-        "gloss": "womb-born beings; placental life",
+        "gloss": "born from the womb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sētaj",
-        "gloss": "sweat-born / moisture-born beings",
+        "gloss": "born from sweat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnī.",
-        "gloss": "created; made",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5112,35 +5112,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Utbhuj khān bahur rac dīnī.",
-    "english": "{2:and then }{3,4:created }{1:the forms }{0:of life that sprout from the earth.}",
+    "english": "{2:and then }{3,4:He created }{1:the whole store }{0:of all that sprouts from the earth.}",
     "words": [
       {
         "roman": "Utbhuj",
-        "gloss": "earth-sprouting / plant life",
+        "gloss": "that which sprouts from the earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khān",
-        "gloss": "source; mine; category of creation",
+        "gloss": "mine, source",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahur",
-        "gloss": "then; furthermore; also",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rac",
-        "gloss": "fashioning; creating",
+        "gloss": "creating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnī.",
-        "gloss": "gave; bestowed (compound verb auxiliary)",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5183,35 +5183,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahū̃ phūl rājā hvai baiṭhā.",
-    "english": "{0:Somewhere, }{3:having become }{2:a king, }{4:He sits }{1:exultant,}",
+    "english": "{0:Somewhere }{4:He sits }{1:in full flower }{3:as }{2:a king;}",
     "words": [
       {
         "roman": "Kahū̃",
-        "gloss": "somewhere; in some place",
+        "gloss": "somewhere",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūl",
-        "gloss": "exulting; blooming; swelling with pride",
+        "gloss": "blossoming, swelling with joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rājā",
-        "gloss": "king; sovereign",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hvai",
-        "gloss": "becoming; having become",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhā.",
-        "gloss": "sits; sits enthroned",
+        "gloss": "sits",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5254,17 +5254,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahū̃ simaṭ bhayō sankariṭhā.",
-    "english": "{0:Elsewhere, }{1:gathered inward, }{2:He became }{3:Śaṅkara, drawn into Himself.}",
+    "english": "{0:somewhere }{1:He draws inward }{2:and becomes }{3:Śaṅkara, gathered into one.}",
     "words": [
       {
         "roman": "Kahū̃",
-        "gloss": "somewhere; in some place",
+        "gloss": "somewhere",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simaṭ",
-        "gloss": "contracting; gathering inward",
+        "gloss": "drawing in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5276,7 +5276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sankariṭhā.",
-        "gloss": "giver of well-being, gathered inward; Śaṅkara/Śiva",
+        "gloss": "the giver of well-being; Śiva, gathered together; Śaṅkara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5313,29 +5313,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sagri srishṭ dikhāi acambhav.",
-    "english": "{2:He displayed }{0:the entire }{1:creation }{3:as a wondrous marvel,}",
+    "english": "{2:He showed us }{0:all }{1:creation }{3:as a wonder;}",
     "words": [
       {
         "roman": "Sagri",
-        "gloss": "entire; whole; all",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "srishṭ",
-        "gloss": "creation; universe",
+        "gloss": "creation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāi",
-        "gloss": "displayed; revealed",
+        "gloss": "showed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "acambhav.",
-        "gloss": "wondrous; wondrous spectacle; marvel",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5372,29 +5372,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ād jugād sarūp suyambhav.",
-    "english": "{0:Primordial, }{1:throughout all ages, }{3:self-existent }{2:in essential nature.}",
+    "english": "{0:He is the First, }{1:there through all the ages, }{2:by His own nature }{3:self-born.}",
     "words": [
       {
         "roman": "Ād",
-        "gloss": "primordial; from the beginning",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jugād",
-        "gloss": "through all ages; across the eons",
+        "gloss": "through the ages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarūp",
-        "gloss": "essential nature; true form",
+        "gloss": "own nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suyambhav.",
-        "gloss": "self-existent; self-manifest",
+        "gloss": "self-born",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5437,7 +5437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab racchā mērī tum karō.",
-    "english": "{0:Now, }{3:You }{1,2,4:protect me;}",
+    "english": "{0:Now }{4:give }{2:me }{3:Your }{1:protection;}",
     "words": [
       {
         "roman": "Ab",
@@ -5447,13 +5447,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "racchā",
-        "gloss": "protection; shelter",
+        "gloss": "protection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērī",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5465,7 +5465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karō.",
-        "gloss": "grant; make; perform",
+        "gloss": "do, give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5502,29 +5502,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sikkh ubār asikkh saṅgharō.",
-    "english": "{1:Deliver }{0:the disciples }{3:and vanquish }{2:the adversaries.}",
+    "english": "{1:save }{0:Your disciples }{3:and destroy }{2:those who stand against them.}",
     "words": [
       {
         "roman": "Sikkh",
-        "gloss": "disciples; the devoted followers",
+        "gloss": "disciples",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubār",
-        "gloss": "uplift; deliver; save",
+        "gloss": "save",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asikkh",
-        "gloss": "unfaithful ones; non-disciples; adversaries",
+        "gloss": "those who are not disciples, their enemies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅgharō.",
-        "gloss": "slay; destroy; vanquish",
+        "gloss": "destroy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5561,29 +5561,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dushṭ jitē uṭhvat utpātā.",
-    "english": "{1:All }{0:the wicked }{2:who rise up stirring }{3:turmoil,}",
+    "english": "{1:All }{0:the wicked }{2:who rise up }{3:in violence,}",
     "words": [
       {
         "roman": "Dushṭ",
-        "gloss": "wicked ones; villains; tyrants",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jitē",
-        "gloss": "as many as; whoever",
+        "gloss": "as many as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhvat",
-        "gloss": "rise up; stir up",
+        "gloss": "rise up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utpātā.",
-        "gloss": "havoc; turmoil; violence",
+        "gloss": "havoc",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5626,35 +5626,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakal malēch karō ran ghātā.",
-    "english": "{2,4:slay }{0:all }{1:the barbarians }{3:in battle.}",
+    "english": "{0:all }{1:the barbarians, }{2,4:slay }{3:in battle.}",
     "words": [
       {
         "roman": "Sakal",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malēch",
-        "gloss": "barbarians; a hostile term for the enemies described in the preceding line",
+        "gloss": "barbarians, a hostile word for the enemy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karō",
-        "gloss": "do; carry out (with ghātā: slay)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ran",
-        "gloss": "battle; battlefield",
+        "gloss": "battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghātā.",
-        "gloss": "destruction; slaughter.",
+        "gloss": "slaughter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5697,17 +5697,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jē asidhuj tav sarnī parē.",
-    "english": "{0:Those who }{4:have sought }{2:Your }{3:refuge, }{1:O Sword-Bannered Lord,}",
+    "english": "{0:When people }{4:came }{2:to Your }{3:shelter, }{1:Lord of the sword banner,}",
     "words": [
       {
         "roman": "Jē",
-        "gloss": "whoever; those who",
+        "gloss": "those who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asidhuj",
-        "gloss": "O Sword-Bannered Lord",
+        "gloss": "the one whose banner bears the sword; the Divine as protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5719,13 +5719,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarnī",
-        "gloss": "refuge; sanctuary",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parē.",
-        "gloss": "fell into; sought refuge.",
+        "gloss": "fell, came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5774,7 +5774,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tin kē dushṭ dukhit hvai marē.",
-    "english": "{0,1:their} {2:wicked enemies} {5:perished} {3,4:in distress.}",
+    "english": "{0,1:their }{2:wicked enemies }{5:died }{3,4:in misery.}",
     "words": [
       {
         "roman": "Tin",
@@ -5790,25 +5790,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dushṭ",
-        "gloss": "evil adversaries; wicked enemies",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhit",
-        "gloss": "distressed; tormented",
+        "gloss": "miserable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hvai",
-        "gloss": "becoming; having become",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marē.",
-        "gloss": "perished; died.",
+        "gloss": "died",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5851,17 +5851,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Purakh javan pag parē tihārē.",
-    "english": "{1:Whichever} {0:mortal} {3:fell at} {4:Your} {2:feet,}",
+    "english": "{1:When }{0:people }{3:fell at }{4:Your }{2:feet,}",
     "words": [
       {
         "roman": "Purakh",
-        "gloss": "person; human",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "javan",
-        "gloss": "whichever; who",
+        "gloss": "whichever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5873,13 +5873,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parē",
-        "gloss": "fell at; prostrated at",
+        "gloss": "fell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihārē.",
-        "gloss": "Your.",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5928,7 +5928,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tin kē tum saṅkaṭ sabh ṭārē.",
-    "english": "{2:You} {5:averted} {4:all} {0,1:their} {3:hardships.}",
+    "english": "{2:You }{5:turned away }{4:all }{0,1:their }{3:troubles.}",
     "words": [
       {
         "roman": "Tin",
@@ -5950,7 +5950,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkaṭ",
-        "gloss": "hardships; perils; distresses",
+        "gloss": "troubles",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5962,7 +5962,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭārē.",
-        "gloss": "averted; dispelled; warded off.",
+        "gloss": "turned away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6011,23 +6011,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jō kal kau ik bār dhiai-hai.",
-    "english": "{0:Whoever }{2,5:meditates upon }{1:Time }{3,4:even once,}",
+    "english": "{0:Whoever }{3,4:even once }{5:meditates }{2:on }{1:Time,}",
     "words": [
       {
         "roman": "Jō",
-        "gloss": "whoever; who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kal",
-        "gloss": "Time, addressed as the divine power Kāla; distinguished from death in the next line",
+        "gloss": "Time, the divine power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "upon; towards",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6039,13 +6039,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bār",
-        "gloss": "time; single instance",
+        "gloss": "time, occasion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhiai-hai.",
-        "gloss": "will meditate upon; will contemplate.",
+        "gloss": "will meditate",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6094,11 +6094,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tā kē kāl nikaṭ nahi ai-hai.",
-    "english": "{2:Death} {4:will not} {5:come} {0,1,3:near him.}",
+    "english": "{2:Death }{4:will not }{5:come }{3:near }{0,1:them;}",
     "words": [
       {
         "roman": "Tā",
-        "gloss": "that one's; his",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6110,13 +6110,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "Death; mortality; demise",
+        "gloss": "Death, the same word as “Time”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭ",
-        "gloss": "near; close",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6128,7 +6128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ai-hai.",
-        "gloss": "will come.",
+        "gloss": "will come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6171,23 +6171,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Racchā hōi tāhi sabh kālā.",
-    "english": "{0:Protection} {1:is granted} {2:to him} {3,4:at all times,}",
+    "english": "{3,4:at every hour }{2:they }{1:are given }{0:protection,}",
     "words": [
       {
         "roman": "Racchā",
-        "gloss": "protection; defense",
+        "gloss": "protection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōi",
-        "gloss": "takes place; is granted",
+        "gloss": "comes to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāhi",
-        "gloss": "to him; to that one",
+        "gloss": "to that one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6199,7 +6199,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālā.",
-        "gloss": "times; seasons.",
+        "gloss": "times",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6236,29 +6236,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dushṭ arishṭ ṭaraĩ tatkālā.",
-    "english": "{0:wicked enemies} {1:and calamities} {2:are warded off} {3:instantly.}",
+    "english": "{0:and the wicked }{1:and all misfortune }{2:flee }{3:at once.}",
     "words": [
       {
         "roman": "Dushṭ",
-        "gloss": "wicked enemies; villains",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arishṭ",
-        "gloss": "calamities; misfortunes",
+        "gloss": "misfortunes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭaraĩ",
-        "gloss": "are averted; turn away; flee",
+        "gloss": "turn away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tatkālā.",
-        "gloss": "instantly; immediately.",
+        "gloss": "at once",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6301,35 +6301,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kripā drishṭ tan jāhi niharihō.",
-    "english": "{2,3:Whomever} {4:You look upon} {0,1:with a gaze of grace,}",
+    "english": "{2,3:Whomever }{4:You look on }{1:with eyes }{0:of mercy,}",
     "words": [
       {
         "roman": "Kripā",
-        "gloss": "grace; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "drishṭ",
-        "gloss": "glance; gaze; sight",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tan",
-        "gloss": "towards; upon",
+        "gloss": "towards",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāhi",
-        "gloss": "whom; whomever",
+        "gloss": "whomever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niharihō.",
-        "gloss": "You look upon; You behold.",
+        "gloss": "you look on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6378,11 +6378,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tā kē tāp tanak mō harihō.",
-    "english": "{5:You remove} {0,1:his} {2:afflictions} {3,4:in an instant.}",
+    "english": "{5:You take away }{0,1:their }{2:burning pain }{3,4:in an instant;}",
     "words": [
       {
         "roman": "Tā",
-        "gloss": "that one's; his",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6394,25 +6394,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāp",
-        "gloss": "afflictions; sufferings; fevers",
+        "gloss": "fever, burning pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tanak",
-        "gloss": "a moment; a fraction",
+        "gloss": "a moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mō",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harihō.",
-        "gloss": "You dispel; You remove; You take away.",
+        "gloss": "you take away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6461,29 +6461,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Riddhi siddhi ghar mō sabh hōī.",
-    "english": "{4:All} {0:prosperity} {1:and spiritual masteries} {5:manifest} {2,3:within his home,}",
+    "english": "{4:all }{0:prosperity }{1:and power }{5:come }{2,3:into their homes,}",
     "words": [
       {
         "roman": "Riddhi",
-        "gloss": "spiritual wealth; prosperity",
+        "gloss": "prosperity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual accomplishments; masteries",
+        "gloss": "spiritual power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghar",
-        "gloss": "home; household",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mō",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6495,7 +6495,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hōī.",
-        "gloss": "manifests; comes to be.",
+        "gloss": "comes to be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6544,11 +6544,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dushṭ chāh chvai sakai na kōī.",
-    "english": "{4,5:and no} {0:wicked enemy} {3:can} {2:touch} {1:his shadow.}",
+    "english": "{4,5:and no }{0:wicked man }{3:can }{2:touch }{1:even their shadow.}",
     "words": [
       {
         "roman": "Dushṭ",
-        "gloss": "wicked person; evil adversary",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6566,7 +6566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakai",
-        "gloss": "can; is able to",
+        "gloss": "can",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6578,7 +6578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōī.",
-        "gloss": "anyone; any.",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6621,7 +6621,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēk bār jin tumai sambhārā.",
-    "english": "{2:Whoever} {4:remembered} {3:You} {0,1:even once,}",
+    "english": "{2:Whoever }{0,1:even once }{4:remembered }{3:You,}",
     "words": [
       {
         "roman": "Ēk",
@@ -6631,25 +6631,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bār",
-        "gloss": "time; instance",
+        "gloss": "time, occasion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jin",
-        "gloss": "whoever; those who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumai",
-        "gloss": "You; upon You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhārā.",
-        "gloss": "remembered; cherished in mind.",
+        "gloss": "remembered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6692,17 +6692,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl phās tē tāhi ubārā.",
-    "english": "{4:You delivered} {3:him} {2:from} {0,1:the snare of Death.}",
+    "english": "{4:You rescued }{3:them }{2:from }{0:Death’s }{1:noose;}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Death; Time",
+        "gloss": "Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phās",
-        "gloss": "noose; snare",
+        "gloss": "noose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6714,13 +6714,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāhi",
-        "gloss": "him; that one",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubārā.",
-        "gloss": "rescued; delivered; saved.",
+        "gloss": "rescued",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6763,23 +6763,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jin nar nām tihārō kahā.",
-    "english": "{0:Whichever} {1:mortal} {4:recited} {3:Your} {2:Name,}",
+    "english": "{0:any }{1:person }{4:who spoke }{3:Your }{2:Name}",
     "words": [
       {
         "roman": "Jin",
-        "gloss": "whichever; whoever",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nar",
-        "gloss": "person; mortal",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "the divine Name uttered here",
+        "gloss": "the divine Name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6791,7 +6791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahā.",
-        "gloss": "uttered; recited; spoken.",
+        "gloss": "spoke",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6834,23 +6834,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dārid dushṭ dōkh tē rahā.",
-    "english": "{4:remained free} {3:from} {0:poverty,} {1:wicked enemies,} {2:and afflictions.}",
+    "english": "{4:stayed free }{3:from }{0:poverty, }{1:from the wicked }{2:and from harm.}",
     "words": [
       {
         "roman": "Dārid",
-        "gloss": "poverty; destitution",
+        "gloss": "poverty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dushṭ",
-        "gloss": "wicked enemies; villains",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dōkh",
-        "gloss": "afflictions; blemishes; harms",
+        "gloss": "harm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6862,7 +6862,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahā.",
-        "gloss": "remained free; was spared.",
+        "gloss": "stayed free",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6905,17 +6905,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Khaṛag kēt mai saran tihārī.",
-    "english": "{0,1:O Sword-Bannered One, }{2:I} am in {4:Your }{3:refuge;}",
+    "english": "{0,1:Lord of the sword banner, }{2:I am }{4:in Your }{3:shelter;}",
     "words": [
       {
         "roman": "Khaṛag",
-        "gloss": "Sword",
+        "gloss": "sword",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kēt",
-        "gloss": "banner; emblem (with khaṛag: the One whose banner bears a sword)",
+        "gloss": "banner; with “sword,” the Divine as protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6927,13 +6927,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saran",
-        "gloss": "refuge; sanctuary",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihārī.",
-        "gloss": "Your.",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6976,7 +6976,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āp hāth dai lēhu ubārī.",
-    "english": "{2:extend} {0:Your own} {1:hand}{3,4: and rescue me.}",
+    "english": "{2:give me }{0:Your own }{1:hand }{3,4:and lift me out.}",
     "words": [
       {
         "roman": "Āp",
@@ -6992,19 +6992,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dai",
-        "gloss": "giving; extending",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēhu",
-        "gloss": "take; do",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubārī.",
-        "gloss": "rescue; deliverance.",
+        "gloss": "rescuing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7047,35 +7047,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sarab ṭhaur mō hōhu sahāī.",
-    "english": "{3:Be} {4:my helper} {2:in }{0:all }{1:places,}",
+    "english": "{2:In }{0:every }{1:place }{3:be }{4:my helper;}",
     "words": [
       {
         "roman": "Sarab",
-        "gloss": "all; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhaur",
-        "gloss": "places; locations",
+        "gloss": "place",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mō",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōhu",
-        "gloss": "be; become",
+        "gloss": "be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāī.",
-        "gloss": "helper; ally; protector.",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7118,17 +7118,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dushṭ dōkh tē lēhu bacāī.",
-    "english": "{3,4:Save me }{2:from }{0:the wicked }and {1:harm.}",
+    "english": "{3,4:save me }{2:from }{0:the wicked }{1:and from harm.}",
     "words": [
       {
         "roman": "Dushṭ",
-        "gloss": "wicked ones; evil",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dōkh",
-        "gloss": "harm; malice; affliction",
+        "gloss": "harm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7140,13 +7140,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lēhu",
-        "gloss": "take; do [auxiliary imperative]",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacāī.",
-        "gloss": "protecting; saving",
+        "gloss": "saving",
         "concept_key": "",
         "preserve_in_english": false
       }

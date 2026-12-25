@@ -79,17 +79,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mhāre ghara āo prītama pyārā",
-    "english": "{2:Come }{0:to my }{1:home, }{4:dear }{3:beloved}",
+    "english": "{2:Come }{1:home }{0:to me, }{4:my dear }{3:love}",
     "words": [
       {
         "roman": "Mhāre",
-        "gloss": "my; to my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghara",
-        "gloss": "home; house",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -101,13 +101,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītama",
-        "gloss": "beloved",
+        "gloss": "most loved one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārā",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -132,17 +132,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prītama pyārā",
-    "english": "{1:Dear }{0:beloved, }",
+    "english": "{1:My dear }{0:love}",
     "words": [
       {
         "roman": "Prītama",
-        "gloss": "beloved",
+        "gloss": "most loved one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārā",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -191,7 +191,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tana mana dhana saba bheṇṭa dharūṅgī",
-    "english": "{0:Body, }{1:mind, }{2:and wealth, }{3:all }{5:I will lay down }{4:as an offering}",
+    "english": "{0:Body, }{1:mind, }{2:riches, }{3:all }{4:my gifts }{5:I will lay before you;}",
     "words": [
       {
         "roman": "Tana",
@@ -201,31 +201,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhana",
-        "gloss": "wealth; worldly possessions",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bheṇṭa",
-        "gloss": "offering; gift of surrender",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharūṅgī",
-        "gloss": "I will place; I shall offer",
+        "gloss": "I will set down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -256,23 +256,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhajana karūṅgī tumhārā",
-    "english": "{1:I will sing }{2:your }{0:praises}",
+    "english": "{1:I will sing }{2:your }{0:songs.}",
     "words": [
       {
         "roman": "Bhajana",
-        "gloss": "devotional singing; praise; worship",
+        "gloss": "song of worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūṅgī",
-        "gloss": "I will do; I shall perform",
+        "gloss": "I will do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārā",
-        "gloss": "your; of you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma guṇavanta susāhiba kahiye",
-    "english": "{0:You }{3:are called }{1:the virtuous, }{2:noble Master}",
+    "english": "{0:You }{3:they call }{1:rich in virtue, }{2:the good master;}",
     "words": [
       {
         "roman": "Tuma",
@@ -319,19 +319,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇavanta",
-        "gloss": "virtuous; full of noble qualities",
+        "gloss": "full of virtue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "susāhiba",
-        "gloss": "noble Lord; gracious master",
+        "gloss": "good master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahiye",
-        "gloss": "are called; are said to be",
+        "gloss": "are called",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -368,11 +368,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo meṁ auguṇa sārā",
-    "english": "{0:I }{1,3:am full of }{2:faults}",
+    "english": "{1:in }{0:me }{3:is every }{2:fault.}",
     "words": [
       {
         "roman": "Mo",
-        "gloss": "me; my being",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -384,13 +384,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "auguṇa",
-        "gloss": "faults; vices; shortcomings",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārā",
-        "gloss": "all; entirely",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṁ niguṇī kachu guṇa nahīṁ jānūṁ",
-    "english": "{0:I am }{1:without virtue; }{5:I know }{4:no }{3:virtue }{2:at all}",
+    "english": "{0:I am }{1:without virtue, }{5:I know }{4:no }{3:virtue }{2:at all;}",
     "words": [
       {
         "roman": "Maiṁ",
@@ -449,19 +449,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "niguṇī",
-        "gloss": "virtueless; devoid of merit",
+        "gloss": "without virtue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "any; at all",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇa",
-        "gloss": "virtue; merit; skill",
+        "gloss": "virtue",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -473,7 +473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānūṁ",
-        "gloss": "I know; I possess",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -504,7 +504,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma cho bakhasaṇahārā",
-    "english": "{0:You }{1:are }{2:the one who forgives}",
+    "english": "{0:you }{1:are }{2:the one who forgives.}",
     "words": [
       {
         "roman": "Tuma",
@@ -520,7 +520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bakhasaṇahārā",
-        "gloss": "the forgiver; the one who pardons and bestows grace",
+        "gloss": "forgiver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -569,11 +569,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mīrā kahe prabhu kaba re miloge",
-    "english": "{0:Mira }{1:says: }{2:O Lord, }{3:when, }{4:O when, }{5:will you meet me?}",
+    "english": "{0:Mīrā }{1:says: }{2:Lord, }{3:when, }{4:oh }{3:when }{5:will you meet me?}",
     "words": [
       {
         "roman": "Mīrā",
-        "gloss": "poet-saint devoted to Kṛṣṇa",
+        "gloss": "poet in love with Kṛṣṇa; Mīrābāī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -585,7 +585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -597,13 +597,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (emotive vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miloge",
-        "gloss": "will you meet; will you unite with me",
+        "gloss": "will you meet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -640,7 +640,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma bina naiṇa dukhārā",
-    "english": "{1:Without }{0:you, }{2:my eyes }{3:are aching}",
+    "english": "{1:Without }{0:you }{2:my eyes }{3:are full of pain.}",
     "words": [
       {
         "roman": "Tuma",
@@ -662,7 +662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukhārā",
-        "gloss": "pained; sorrowful; aching",
+        "gloss": "sorrowful, in pain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -693,17 +693,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mhāre ghara āo",
-    "english": "{2:Come }{0:to my }{1:home}",
+    "english": "{2:Come }{1:home }{0:to me}",
     "words": [
       {
         "roman": "Mhāre",
-        "gloss": "my; to my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghara",
-        "gloss": "home; house",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -734,17 +734,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prītama pyārā",
-    "english": "{1:Dear }{0:beloved}",
+    "english": "{1:My dear }{0:love}",
     "words": [
       {
         "roman": "Prītama",
-        "gloss": "beloved",
+        "gloss": "most loved one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārā",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       }

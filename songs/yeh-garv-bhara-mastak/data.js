@@ -481,7 +481,7 @@ window.SONG_LINES = {
   },
   "v1d": {
     "roman": "Main premī hūṅ, itnā na jhukā",
-    "english": "{0:I }{2:am }{1:a lover, }yet I {4:did not }{5:bow }{3:even this much.}",
+    "english": "{0:I }{2:am }{1:a lover, }{4:yet I never }{5:bowed }{3:even this much.}",
     "words": [
       {
         "roman": "Main",
@@ -701,7 +701,7 @@ window.SONG_LINES = {
   },
   "v2b": {
     "roman": "Aur karm-hīn paṛhkar soyā",
-    "english": "{0:And, }{1:without action, }{2:I read }{3:and slept.}",
+    "english": "{0:And }{1:doing nothing, }{2:I read }{3:and fell asleep.}",
     "words": [
       {
         "roman": "Aur",
@@ -709,7 +709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karm-hīn",
-        "gloss": "devoid of action"
+        "gloss": "without action"
       },
       {
         "roman": "paṛhkar",
@@ -881,7 +881,7 @@ window.SONG_LINES = {
   },
   "v3a": {
     "roman": "Jaisā hūṅ main khoṭā yā kharā",
-    "english": "{0:However }{2:I }{1:am — }{3:base }{4:or }{5:genuine…}",
+    "english": "{0:Whatever }{2:I }{1:am, }{3:base }{4:or }{5:genuine,}",
     "words": [
       {
         "roman": "Jaisā",
@@ -951,11 +951,11 @@ window.SONG_LINES = {
   },
   "v3b": {
     "roman": "Nirdoṣ śaraṇ mein ā to gayā",
-    "english": "{5:I have }{4:at least }{3:come }{2:into }{1:the refuge }{0:of the Faultless One.}",
+    "english": "{0:Nirdoṣ }{4:has at least }{3,5:come }{2:into }{1:Your refuge.}",
     "words": [
       {
         "roman": "nirdoṣ",
-        "gloss": "faultless, blameless"
+        "gloss": "faultless; the poet’s pen name; Balbir Nirdoṣ"
       },
       {
         "roman": "śaraṇ",
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gayā",
-        "gloss": "went; have come"
+        "gloss": "went"
       }
     ],
     "source": "निर्दोष शरण में आ तो गया",
@@ -1021,7 +1021,7 @@ window.SONG_LINES = {
   },
   "v3c": {
     "roman": "Hāṅ, ā to gayā",
-    "english": "{0:Yes — }{1,3:I have come }{2:indeed.}",
+    "english": "{0:Yes, }{2:at least }{1,3:he has come.}",
     "words": [
       {
         "roman": "Hāṅ",
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "come"
+        "gloss": "come, arrived"
       },
       {
         "roman": "to",
@@ -1037,7 +1037,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gayā",
-        "gloss": "went; have come"
+        "gloss": "has gone and done it"
       }
     ],
     "source": "हाँ, आ तो गया",
@@ -1071,7 +1071,7 @@ window.SONG_LINES = {
   },
   "v3d": {
     "roman": "Ik bār yeh keh de, khālī jā",
-    "english": "{0:Just }{1:once, }{2,3,4:tell me: }{6:'Go }{5:empty-handed.'}",
+    "english": "{0:Just }{1:once, }{4:do }{3:tell me }{2:this: }{6:“Go }{5:empty-handed,”}",
     "words": [
       {
         "roman": "Ik",
@@ -1091,7 +1091,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give; please do"
+        "gloss": "give"
       },
       {
         "roman": "khālī",
@@ -1151,7 +1151,7 @@ window.SONG_LINES = {
   },
   "v3e": {
     "roman": "Yā prīt kī rīt jhalakne de",
-    "english": "{0:Or }{4,5:let shine forth }{3:the way }{2:of }{1:love.}",
+    "english": "{0:or }{4,5:let }{3:the way }{2:of }{1:love }{4:shine through.}",
     "words": [
       {
         "roman": "Yā",

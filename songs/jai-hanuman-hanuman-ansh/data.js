@@ -59,11 +59,11 @@ window.SONG_LINES = {
   "l01": {
     "source": "मंगल की मूरत हो तुम",
     "roman": "Maṅgal kī mūrat ho tum",
-    "english": "{4:You }{3:are }{2:the embodied form }{1:of }{0:auspiciousness.}",
+    "english": "{4:You }{3:are }{2:the living image }{1:of }{0:blessing.}",
     "words": [
       {
         "roman": "Maṅgal",
-        "gloss": "auspiciousness; well-being"
+        "gloss": "blessing, good fortune"
       },
       {
         "roman": "kī",
@@ -71,7 +71,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrat",
-        "gloss": "embodied form; image"
+        "gloss": "image"
       },
       {
         "roman": "ho",
@@ -119,11 +119,11 @@ window.SONG_LINES = {
   "l02": {
     "source": "सबका करते हो शुभ मंगल",
     "roman": "Sabkā karte ho śubh maṅgal",
-    "english": "{1,2:You bring about }{3:good }{4:fortune }{0:for everyone.}",
+    "english": "{1,2:You bring }{3:good }{4:fortune }{0:to everyone.}",
     "words": [
       {
         "roman": "Sabkā",
-        "gloss": "of everyone; for everyone"
+        "gloss": "of everyone"
       },
       {
         "roman": "karte",
@@ -131,7 +131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "are; auxiliary of करते"
+        "gloss": "are"
       },
       {
         "roman": "śubh",
@@ -139,7 +139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅgal",
-        "gloss": "well-being; good fortune"
+        "gloss": "well-being"
       }
     ],
     "sourceWords": [
@@ -179,7 +179,7 @@ window.SONG_LINES = {
   "l03": {
     "source": "जो भी नाम राम का लेता",
     "roman": "Jo bhī nām Rām kā letā",
-    "english": "{0,1:Whoever }{5:utters }{3,4:Rāma’s }{2:name,}",
+    "english": "{0,1:Whoever }{5:takes }{3,4:Rāma’s }{2:name,}",
     "words": [
       {
         "roman": "Jo",
@@ -187,11 +187,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "ever; any at all with jo"
+        "gloss": "ever"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       },
       {
         "roman": "Rām",
@@ -203,7 +203,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "letā",
-        "gloss": "takes; utters with nām"
+        "gloss": "takes"
       }
     ],
     "sourceWords": [
@@ -299,11 +299,11 @@ window.SONG_LINES = {
   "l05": {
     "source": "दीन-दुखी के दुख-भंजन हो",
     "roman": "Dīn-dukhī ke dukh-bhañjan ho",
-    "english": "{3:You }{2:dispel the sorrows }{1:of }{0:the needy and suffering.}",
+    "english": "{2,3:You break the sorrow }{1:of }{0:the poor and suffering,}",
     "words": [
       {
         "roman": "Dīn-dukhī",
-        "gloss": "the needy, suffering person; singular form used generically"
+        "gloss": "the poor and suffering"
       },
       {
         "roman": "ke",
@@ -311,7 +311,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukh-bhañjan",
-        "gloss": "destroyer of sorrow"
+        "gloss": "breaker of sorrow"
       },
       {
         "roman": "ho",
@@ -349,7 +349,7 @@ window.SONG_LINES = {
   "l06": {
     "source": "करुणा के सागर अविरत",
     "roman": "Karuṇā ke sāgar avirat",
-    "english": "{3:an unceasing }{2:ocean }{1:of }{0:compassion.}",
+    "english": "{2:an ocean }{1:of }{0:compassion }{3:without end.}",
     "words": [
       {
         "roman": "Karuṇā",
@@ -365,7 +365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avirat",
-        "gloss": "unceasing; uninterrupted"
+        "gloss": "unbroken, never ceasing"
       }
     ],
     "sourceWords": [
@@ -459,11 +459,11 @@ window.SONG_LINES = {
   "l08": {
     "source": "शिव के तुम हो स्वरूप",
     "roman": "Śiv ke tum ho svarūp",
-    "english": "{2:You }{3:are }{4:the embodied form }{1:of }{0:Śiva.}",
+    "english": "{2:You }{3:are }{0,1:Śiva’s }{4:own form.}",
     "words": [
       {
         "roman": "Śiv",
-        "gloss": "auspicious one; embodied in Hanumān; Śiva"
+        "gloss": "the auspicious one; the god embodied in Hanumān; Śiva"
       },
       {
         "roman": "ke",
@@ -479,7 +479,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūp",
-        "gloss": "embodied form; manifestation"
+        "gloss": "own form"
       }
     ],
     "sourceWords": [
@@ -613,7 +613,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Svīkāro",
-        "gloss": "accept; imperative"
+        "gloss": "accept"
       },
       {
         "roman": "ab",
@@ -659,7 +659,7 @@ window.SONG_LINES = {
   "l12": {
     "source": "कष्टों को तुम हर लो भगवान",
     "roman": "Kaṣṭoṃ ko tum har lo Bhagavān",
-    "english": "{5:Lord, }{2,3,4:take away }{0,1:hardships.}",
+    "english": "{5:Lord, }{2,3,4:take away }{0,1:our hardships.}",
     "words": [
       {
         "roman": "Kaṣṭoṃ",
@@ -667,7 +667,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "marks the object"
+        "gloss": "to"
       },
       {
         "roman": "tum",
@@ -679,11 +679,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "do completely; completive imperative"
+        "gloss": "do it fully"
       },
       {
         "roman": "Bhagavān",
-        "gloss": "O possessor of glory and good fortune; Blessed Lord"
+        "gloss": "blessed Lord"
       }
     ],
     "sourceWords": [
@@ -733,7 +733,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Svīkāro",
-        "gloss": "accept; imperative"
+        "gloss": "accept"
       },
       {
         "roman": "ye",
@@ -769,7 +769,7 @@ window.SONG_LINES = {
   "l14": {
     "source": "भक्त की सुन लो पुकार हनुमान",
     "roman": "Bhakt kī sun lo pukār Hanumān",
-    "english": "{5:Hanumān, }{2,3:hear }{0,1:the devotee’s }{4:cry.}",
+    "english": "{5:Hanumān, }{2,3:hear }{0,1:your devotee’s }{4:cry.}",
     "words": [
       {
         "roman": "Bhakt",
@@ -781,15 +781,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sun",
-        "gloss": "hear; listen to"
+        "gloss": "hear"
       },
       {
         "roman": "lo",
-        "gloss": "do fully; completive imperative"
+        "gloss": "do it fully"
       },
       {
         "roman": "pukār",
-        "gloss": "call; cry"
+        "gloss": "cry, call"
       },
       {
         "roman": "Hanumān",
@@ -839,11 +839,11 @@ window.SONG_LINES = {
   "l15": {
     "source": "जय हनुमान जय हनुमान कष्टों से दो निदान",
     "roman": "Jai Hanumān jai Hanumān Kaṣṭoṃ se do nidān",
-    "english": "{0:Hail }{1:Hanumān! }{2:Hail }{3:Hanumān!} {6:Give }{7:relief }{5:from }{4:hardships.}",
+    "english": "{0:Hail, }{1:Hanumān! }{2:Hail, }{3:Hanumān! }{6:Give us }{7:release }{5:from }{4:hardship.}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "victory; hail as an acclamation"
+        "gloss": "hail"
       },
       {
         "roman": "Hanumān",
@@ -851,7 +851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail as an acclamation"
+        "gloss": "hail"
       },
       {
         "roman": "Hanumān",
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kaṣṭoṃ",
-        "gloss": "hardships; sufferings"
+        "gloss": "hardships"
       },
       {
         "roman": "se",
@@ -867,11 +867,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "give; imperative"
+        "gloss": "give"
       },
       {
         "roman": "nidān",
-        "gloss": "relief; remedy"
+        "gloss": "remedy, release"
       }
     ],
     "sourceWords": [
@@ -929,11 +929,11 @@ window.SONG_LINES = {
   "l16": {
     "source": "जय हनुमान जय हनुमान स्वीकारो ये प्रणाम",
     "roman": "Jai Hanumān jai Hanumān Svīkāro ye praṇām",
-    "english": "{0:Hail }{1:Hanumān! }{2:Hail }{3:Hanumān!} {4:Accept }{5:this }{6:bow.}",
+    "english": "{0:Hail, }{1:Hanumān! }{2:Hail, }{3:Hanumān! }{4:Accept }{5:this }{6:bow.}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "victory; hail as an acclamation"
+        "gloss": "hail"
       },
       {
         "roman": "Hanumān",
@@ -941,7 +941,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail as an acclamation"
+        "gloss": "hail"
       },
       {
         "roman": "Hanumān",
@@ -949,15 +949,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "Svīkāro",
-        "gloss": "accept; imperative"
+        "gloss": "accept"
       },
       {
         "roman": "ye",
-        "gloss": "this; colloquial demonstrative"
+        "gloss": "this"
       },
       {
         "roman": "praṇām",
-        "gloss": "bow; respectful salutation"
+        "gloss": "bow"
       }
     ],
     "sourceWords": [
@@ -1009,7 +1009,7 @@ window.SONG_LINES = {
   "l17": {
     "source": "सौ योजन के सागर को",
     "roman": "Sau yojan ke sāgar ko",
-    "english": "{4:The }{3:ocean }{0:a hundred }{1:yojanas }{2:across,}",
+    "english": "{3,4:The ocean, }{0:a hundred }{1:yojanas }{2:wide,}",
     "words": [
       {
         "roman": "Sau",
@@ -1017,11 +1017,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yojan",
-        "gloss": "a traditional unit of distance"
+        "gloss": "old measure of distance, several miles"
       },
       {
         "roman": "ke",
-        "gloss": "of; describing extent"
+        "gloss": "of"
       },
       {
         "roman": "sāgar",
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "marks the object"
+        "gloss": "to"
       }
     ],
     "sourceWords": [
@@ -1209,7 +1209,7 @@ window.SONG_LINES = {
   "l21": {
     "source": "आए हैं हम शरण तुम्हारे",
     "roman": "Āe haiṃ ham śaraṇ tumhāre",
-    "english": "{2:We }{1:have }{0:come }{3:for refuge }{4:with you.}",
+    "english": "{2:We }{1:have }{0:come }{4:to you }{3:for refuge;}",
     "words": [
       {
         "roman": "Āe",
@@ -1217,7 +1217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haiṃ",
-        "gloss": "have; auxiliary"
+        "gloss": "have"
       },
       {
         "roman": "ham",
@@ -1229,7 +1229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tumhāre",
-        "gloss": "your; to you"
+        "gloss": "your"
       }
     ],
     "sourceWords": [
@@ -1269,7 +1269,7 @@ window.SONG_LINES = {
   "l22": {
     "source": "नैन कृपा की राह निहारे",
     "roman": "Nain kṛpā kī rāh nihāre",
-    "english": "{0:Our eyes }{4:watch }{3:the path }{2:of }{1:grace.}",
+    "english": "{0:our eyes }{4:watch }{3:the road }{2:for }{1:your grace.}",
     "words": [
       {
         "roman": "Nain",
@@ -1285,11 +1285,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāh",
-        "gloss": "path; way"
+        "gloss": "road"
       },
       {
         "roman": "nihāre",
-        "gloss": "gaze at; watch expectantly"
+        "gloss": "watch, gaze at"
       }
     ],
     "sourceWords": [
@@ -1329,19 +1329,19 @@ window.SONG_LINES = {
   "l23": {
     "source": "दर्शन दो भगवान",
     "roman": "Darśan do Bhagavān",
-    "english": "{2:Lord, }{1:grant }{0:the sight of you.}",
+    "english": "{2:Lord, }{1:let us }{0:see you.}",
     "words": [
       {
         "roman": "Darśan",
-        "gloss": "sight of you; seeing the deity addressed"
+        "gloss": "sight of the holy one"
       },
       {
         "roman": "do",
-        "gloss": "give; grant"
+        "gloss": "give"
       },
       {
         "roman": "Bhagavān",
-        "gloss": "O possessor of glory and good fortune; Blessed Lord"
+        "gloss": "blessed Lord"
       }
     ],
     "sourceWords": [

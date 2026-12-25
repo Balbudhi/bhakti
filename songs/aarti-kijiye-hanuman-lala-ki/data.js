@@ -100,59 +100,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āratī kījai hanumāna lalā kī । duṣṭa dalana raghunātha kalā kī ॥",
-    "english": "{0,1:Offer worship with lights}{4: to }{3:beloved }{2:Hanumān, }{5,6:crusher of the wicked and }{8:radiant manifestation }{7,9:of Raghunātha.}",
+    "english": "{0,1:Wave the lamps }{4:for }{3:beloved }{2:Hanumān, }{5,6:crusher of the wicked, }{8:a living spark }{7,9:of Raghunātha.}",
     "words": [
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "offer; perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, devoted helper of Rāma; Hanumān",
+        "gloss": "son of the Wind; Rāma’s helper; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalā",
-        "gloss": "beloved son; dear child",
+        "gloss": "darling, beloved child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; marks the recipient of the worship",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duṣṭa",
-        "gloss": "wicked; evil-doers",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dalana",
-        "gloss": "crusher; destroying",
+        "gloss": "crusher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghu line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalā",
-        "gloss": "radiant power; divine manifestation",
+        "gloss": "a portion of divine power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,35 +201,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āratī kījai hanumāna lalā kī ॥",
-    "english": "{0,1:Offer worship with lights}{4: to }{3:beloved }{2:Hanumān.}",
+    "english": "{0,1:Wave the lamps }{4:for }{3:beloved }{2:Hanumān.}",
     "words": [
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "offer; perform",
+        "gloss": "let us do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, devoted helper of Rāma; Hanumān",
+        "gloss": "son of the Wind; Rāma’s helper; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalā",
-        "gloss": "beloved son; dear child",
+        "gloss": "darling, beloved child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; marks the recipient of the worship",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -272,35 +272,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāke bala se girivara kām̐pai ।",
-    "english": "{2:By }{0:whose }{1:might }{3:the greatest of mountains }{4:tremble,}",
+    "english": "{2:At }{0:his }{1:might }{3:the great mountains }{4:tremble;}",
     "words": [
       {
         "roman": "jāke",
-        "gloss": "whose; by whose",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "might; strength",
+        "gloss": "might",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by; from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girivara",
-        "gloss": "greatest of mountains",
+        "gloss": "great mountains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām̐pai",
-        "gloss": "trembles; shakes",
+        "gloss": "tremble",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -349,29 +349,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "roga doṣa jāke nikaṭa na jhām̐pai ॥",
-    "english": "{0:Disease }{1:and affliction }{4:do not }{5:come }{2,3:near him,}",
+    "english": "{0:disease }{1:and affliction }{4:never }{5:peer }{2,3:near him;}",
     "words": [
       {
         "roman": "roga",
-        "gloss": "disease; illness",
+        "gloss": "disease",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣa",
-        "gloss": "faults; afflictions; evils",
+        "gloss": "afflictions",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāke",
-        "gloss": "whose; near whom",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭa",
-        "gloss": "near; proximity",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhām̐pai",
-        "gloss": "comes near; peeks; encroaches",
+        "gloss": "peer in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -444,7 +444,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "añjanī putra mahābaladāī । santana ke prabhu sadā sahāī ॥",
-    "english": "{1:Son }{0:of Anjana, }{2:giver of immense strength, }{5:the Lord, }{6:ever }{7:the helper }{3,4:of the saints.}",
+    "english": "{1:son }{0:of Añjanī, }{2:giver of great strength, }{5:the Lord }{6:who is always }{7:the helper }{3,4:of the saints.}",
     "words": [
       {
         "roman": "añjanī",
@@ -460,13 +460,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahābaladāī",
-        "gloss": "bestower of immense strength",
+        "gloss": "giver of great strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santana",
-        "gloss": "of the saints; of devotees",
+        "gloss": "saints",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -478,19 +478,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāī",
-        "gloss": "helper; ally; protector",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -527,17 +527,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "de bīrā raghunātha paṭhāe ।",
-    "english": "{0:Handing him }{1:the ceremonial betel-leaf pledge, }{2:Raghunātha }{3:sent him forth.}",
+    "english": "{2:Raghunātha }{0:gave him }{1:the betel leaf of the quest }{3:and sent him out.}",
     "words": [
       {
         "roman": "de",
-        "gloss": "having given; giving",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīrā",
-        "gloss": "betel pledge; formal commission/challenge",
+        "gloss": "betel leaf, taken up as a pledge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -549,7 +549,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭhāe",
-        "gloss": "sent; dispatched",
+        "gloss": "sent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laṅkā jāri sīya sudhi lāe ॥",
-    "english": "{1:Having burned }{0:Laṅkā, }{4:Hanumān brought back }{3:tidings }{2:of Sītā.}",
+    "english": "{0:Laṅkā }{1:he burned, }{4:and brought back }{3:news }{2:of Sītā.}",
     "words": [
       {
         "roman": "laṅkā",
@@ -608,13 +608,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sīya",
-        "gloss": "furrow; of Rāma’s wife, Sītā",
+        "gloss": "furrow-born; the queen he went to find; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhi",
-        "gloss": "news; tidings; whereabouts",
+        "gloss": "news",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -699,7 +699,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laṅkā so koṭa samudra sī khāī । jāta pavanasuta bāra na lāī ॥",
-    "english": "{1:Though }{0:Lanka }{2:was a fortress }{4:with }{3:the ocean }{5:for its moat, }{7:the son of the Wind }{9:lost no }{8,10:time }{6:in going.}",
+    "english": "{2:A fortress }{1:like }{0:Laṅkā, }{4:with }{3:the ocean }{4:for }{5:its moat: }{7:the son of the Wind }{6:went, }{9,10:and lost no }{8:time.}",
     "words": [
       {
         "roman": "laṅkā",
@@ -709,61 +709,61 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "like; such as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭa",
-        "gloss": "fortress; citadel",
+        "gloss": "fortress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samudra",
-        "gloss": "ocean; sea",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sī",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāī",
-        "gloss": "moat; ditch",
+        "gloss": "moat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāta",
-        "gloss": "in going; while travelling",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pavanasuta",
-        "gloss": "son of the Wind; Hanumān",
+        "gloss": "son of the Wind; Rāma’s messenger; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāra",
-        "gloss": "delay; time",
+        "gloss": "delay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāī",
-        "gloss": "made; took",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laṅkā jāri asura saṁhāre ।",
-    "english": "{1:Having burned }{0:Lanka, }{3:he destroyed }{2:the demons,}",
+    "english": "{0:Laṅkā }{1:he burned, }{2:the demons }{3:he slew,}",
     "words": [
       {
         "roman": "laṅkā",
@@ -816,13 +816,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "asura",
-        "gloss": "demons; asuras",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁhāre",
-        "gloss": "destroyed; slayed",
+        "gloss": "slew",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -859,7 +859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sītārāmajī ke kāja sam̐vāre ॥",
-    "english": "{3:and accomplished }{2:the tasks }{0,1:of Sita and Rama.}",
+    "english": "{0:and Sītā and Rāma’s }{1,2:work }{3:he set right.}",
     "words": [
       {
         "roman": "sītārāmajī",
@@ -875,13 +875,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāja",
-        "gloss": "works; affairs; tasks",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sam̐vāre",
-        "gloss": "accomplished; perfected; set right",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -942,7 +942,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmaṇa mūrchita paṛe sakāre । āni sajīvana prāṇa ubāre ॥",
-    "english": "{0:When Lakshmana }{2:lay }{1:unconscious }{3:at daybreak, }{4:Hanuman brought }{5:the Sanjivani and }{7:saved }{6:his life.}",
+    "english": "{0:Lakṣmaṇa }{2:lay }{1:senseless }{3:as dawn came on; }{4:he brought }{5:the life-giving herb }{7:and saved }{6:Lakṣmaṇa’s life.}",
     "words": [
       {
         "roman": "lakṣmaṇa",
@@ -952,19 +952,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrchita",
-        "gloss": "fainted; unconscious",
+        "gloss": "unconscious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛe",
-        "gloss": "lay; fallen",
+        "gloss": "lay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakāre",
-        "gloss": "in the early morning; at daybreak",
+        "gloss": "at daybreak",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -976,19 +976,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sajīvana",
-        "gloss": "Sanjivani herb; life-restorer",
+        "gloss": "life-giving herb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇa",
-        "gloss": "life; vital breath",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubāre",
-        "gloss": "saved; rescued; revived",
+        "gloss": "saved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1025,29 +1025,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paiṭhi patāla tori jamakāre ।",
-    "english": "{0:Entering }{1:Patala, }{2:breaking }{3:the bonds of death,}",
+    "english": "{0:Plunging into }{1:the underworld, }{2:he broke }{3:Death’s prison;}",
     "words": [
       {
         "roman": "paiṭhi",
-        "gloss": "having entered; penetrating",
+        "gloss": "having entered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patāla",
-        "gloss": "netherworld; Patala",
+        "gloss": "the underworld",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tori",
-        "gloss": "having shattered; breaking",
+        "gloss": "having broken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jamakāre",
-        "gloss": "chains of death; bonds/fort of Yama/Ahiravana",
+        "gloss": "prison of Yama, god of death",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1084,11 +1084,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ahirāvana kī bhujā ukhāre ॥",
-    "english": "{3:he tore out }{2:the arms }{0,1:of Ahiravana.}",
+    "english": "{0,1:Ahirāvaṇa’s }{2:arms }{3:he tore away.}",
     "words": [
       {
         "roman": "ahirāvana",
-        "gloss": "underworld demon defeated by Hanumān",
+        "gloss": "the underworld demon who had seized Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1106,7 +1106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ukhāre",
-        "gloss": "tore out; ripped off; uprooted",
+        "gloss": "tore out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāem̐ bhujā asura dala māre । dāhine bhujā santajana tāre ॥",
-    "english": "{0:With the left }{1:arm }{4:he slays }{2:the demon }{3:hordes; }{5:with the right }{6:arm }{8:he delivers }{7:the devotees.}",
+    "english": "{0:With his left }{1:arm }{4:he strikes down }{2:the demon }{3:hordes; }{5:with his right }{6:arm }{8:he carries }{7:the saints }{8:across.}",
     "words": [
       {
         "roman": "bāem̐",
@@ -1189,19 +1189,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "asura",
-        "gloss": "demon",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dala",
-        "gloss": "army; hordes; host",
+        "gloss": "horde",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māre",
-        "gloss": "slays; smites",
+        "gloss": "strikes down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1219,13 +1219,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "santajana",
-        "gloss": "saints; devotees",
+        "gloss": "saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāre",
-        "gloss": "delivers; rescues; ferries across",
+        "gloss": "carries across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1268,35 +1268,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sura nara muni āratī utāreṁ ।",
-    "english": "{0:Gods, }{1:mortals, }{2:and sages }{4:perform }{3:worship with lights,}",
+    "english": "{0:Gods, }{1:mortals, }{2:and sages }{4:wave }{3:the lamps,}",
     "words": [
       {
         "roman": "sura",
-        "gloss": "gods; celestials",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals; humans",
+        "gloss": "mortals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages; ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utāreṁ",
-        "gloss": "perform; circle [the lamp]",
+        "gloss": "circle the lamp",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1339,7 +1339,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya hanumāna ucāreṁ ॥",
-    "english": "{4:and proclaim, }{0:“Victory, }{1:victory, }{2:victory }{3:to Hanuman!”}",
+    "english": "{4:and proclaim, }{0:“Victory, }{1:victory, }{2:victory }{3:to Hanumān!”}",
     "words": [
       {
         "roman": "jaya",
@@ -1434,7 +1434,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kañcana thāra kapūra lau chāī । āratī karata añjanā māī ॥",
-    "english": "{0:On a golden }{1:platter, }{2:the camphor }{3:flame }{4:radiates; }{8:mother }{7:Añjanā }{6:performs }{5:worship with lights.}",
+    "english": "{0:On a golden }{1:plate }{2:the camphor }{3:flame }{4:glows; }{8:mother }{7:Añjanā }{6:waves }{5:the lamps.}",
     "words": [
       {
         "roman": "kañcana",
@@ -1444,7 +1444,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thāra",
-        "gloss": "platter; plate",
+        "gloss": "plate",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1456,31 +1456,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "lau",
-        "gloss": "flame; radiant light",
+        "gloss": "flame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāī",
-        "gloss": "spreads; glows; radiates",
+        "gloss": "spreads, glows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī",
-        "gloss": "worship with lights",
+        "gloss": "worship by waving lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performs; doing",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "añjanā",
-        "gloss": "mother of Hanumān",
+        "gloss": "mother of Hanumān; Añjanā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1529,11 +1529,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo hanumānajī kī āratī gāvai ।",
-    "english": "{0:Whoever }{4:sings }{3:the hymn of worship }{2:of }{1:Hanumān,}",
+    "english": "{0:Whoever }{4:sings }{1:Hanumān’s }{2,3:āratī}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "whoever; one who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1551,13 +1551,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "hymn sung during worship with lights",
+        "gloss": "song of worship with lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāvai",
-        "gloss": "sings; recites",
+        "gloss": "sings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1600,35 +1600,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "basi baikuṇṭha parama pada pāvai ॥",
-    "english": "{4:attains }{2:the supreme }{3:abode and }{0:dwells }{1:in Vaikuntha.}",
+    "english": "{0:lives }{1:in Vaikuṇṭha }{4:and reaches }{2:the highest }{3:state.}",
     "words": [
       {
         "roman": "basi",
-        "gloss": "dwelling; residing",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baikuṇṭha",
-        "gloss": "celestial abode of Viṣṇu; Vaikuṇṭha",
+        "gloss": "Viṣṇu’s heaven; Vaikuṇṭha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "supreme; highest",
+        "gloss": "highest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pada",
-        "gloss": "state; abode; realm",
+        "gloss": "state",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvai",
-        "gloss": "attains; reaches",
+        "gloss": "reaches",
         "concept_key": "",
         "preserve_in_english": false
       }

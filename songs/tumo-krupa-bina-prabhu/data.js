@@ -431,23 +431,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "keuṁṭhi sariba bāṭa āme ta jāṇinu",
-    "english": "{0:Where }{2:the road }{1:will end, }{3:we }{4:indeed }{5:do not know,}",
+    "english": "{3:We }{5:do not know, }{4:truly, }{0:where }{2:the road }{1:will end,}",
     "words": [
       {
         "roman": "keuṁṭhi",
-        "gloss": "where; at what place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sariba",
-        "gloss": "will end; will run out",
+        "gloss": "will end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṭa",
-        "gloss": "the way; the road; journey",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -459,13 +459,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ta",
-        "gloss": "indeed; surely",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāṇinu",
-        "gloss": "do not know; have not known",
+        "gloss": "do not know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -514,7 +514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na jāṇu ki ujāgare kebe śoijibu",
-    "english": "{0,1,2:we do not know }{4:when }{3:in wakefulness }{5:we will fall asleep,}",
+    "english": "{0,1,2:nor do we know }{4:when, }{3:wide awake, }{5:we will fall asleep,}",
     "words": [
       {
         "roman": "na",
@@ -530,25 +530,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ki",
-        "gloss": "whether; or",
+        "gloss": "whether",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujāgare",
-        "gloss": "in wakefulness; in sleepless vigil",
+        "gloss": "while awake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kebe",
-        "gloss": "when; at what moment",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śoijibu",
-        "gloss": "we will fall asleep; go to sleep",
+        "gloss": "we will fall asleep",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -703,7 +703,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "duniāra hāte nāci nāci gīta gāu",
-    "english": "{1:in the hands }{0:of the world, }{2,3:dancing and dancing, }{5:we sing }{4:songs,}",
+    "english": "{1:in the hands }{0:of the world, }{2,3:dancing and dancing, }{5:we sing }{4:our songs.}",
     "words": [
       {
         "roman": "duniāra",
@@ -713,25 +713,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāte",
-        "gloss": "in the hands; by the hand",
+        "gloss": "in the hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāci",
-        "gloss": "dancing; having danced",
+        "gloss": "dancing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāci",
-        "gloss": "dancing; continually dancing",
+        "gloss": "dancing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gīta",
-        "gloss": "song; songs",
+        "gloss": "songs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -786,7 +786,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āme je nimitta tume karuacha sabu",
-    "english": "{0:we }{1:are merely }{2:an instrument, }{3:you }{4:are doing }{5:everything,}",
+    "english": "{0:We }{1:are only }{2:the instrument, }{3:you }{4:do }{5:it all;}",
     "words": [
       {
         "roman": "āme",
@@ -796,13 +796,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "je",
-        "gloss": "merely; indeed; only",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nimitta",
-        "gloss": "instrument; pretext; cause",
+        "gloss": "instrument",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -814,13 +814,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuacha",
-        "gloss": "are doing; do",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabu",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -875,7 +875,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma kṛpā binā kebe mukti na pāibu",
-    "english": "{2:without }{0:your }{1:grace, }{3,5,6:we will never obtain }{4:liberation,}",
+    "english": "{2:without }{0:your }{1:grace }{3,5,6:we will never find }{4:freedom,}",
     "words": [
       {
         "roman": "tuma",
@@ -885,7 +885,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -897,13 +897,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kebe",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukti",
-        "gloss": "liberation; release",
+        "gloss": "liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -915,7 +915,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāibu",
-        "gloss": "shall obtain; will receive",
+        "gloss": "will find",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -946,11 +946,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mukti na pāibu",
-    "english": "{1,2:we will not obtain }{0:liberation.}",
+    "english": "{1,2:we will not find }{0:freedom.}",
     "words": [
       {
         "roman": "mukti",
-        "gloss": "liberation; release",
+        "gloss": "liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,7 +962,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāibu",
-        "gloss": "shall obtain; will receive",
+        "gloss": "will find",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1189,10 +1189,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 193.125,
-    "end": 197.0
+    "end": 197
   },
   {
-    "start": 197.0,
+    "start": 197,
     "end": 204.7
   },
   {
@@ -1201,10 +1201,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 212.34,
-    "end": 220.0
+    "end": 220
   },
   {
-    "start": 220.0,
+    "start": 220,
     "end": 234.45
   },
   {

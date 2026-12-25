@@ -51,7 +51,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ratha gaṛi jāe",
-    "english": "{0:The chariot }{1,2:rolls on}",
+    "english": "{0:The chariot }{1:rolls }{2:on,}",
     "words": [
       {
         "roman": "ratha",
@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caka gaṛi jāe",
-    "english": "{0:The wheel }{1,2:rolls on}",
+    "english": "{0:the wheel }{1:rolls }{2:on.}",
     "words": [
       {
         "roman": "caka",
@@ -135,17 +135,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bēḷa gaṛi jāe",
-    "english": "{0:The hour }{1,2:slips by}",
+    "english": "{0:The day }{1:rolls }{2:on,}",
     "words": [
       {
         "roman": "bēḷa",
-        "gloss": "daylight hour; time",
+        "gloss": "daytime; the hours",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṛi",
-        "gloss": "rolling past; slipping by",
+        "gloss": "rolling by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -177,17 +177,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāḷa sari jāe",
-    "english": "{0:Lifespan }{1,2:runs out}",
+    "english": "{0:time }{1:runs }{2:out.}",
     "words": [
       {
         "roman": "kāḷa",
-        "gloss": "cosmic time; lifespan",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sari",
-        "gloss": "running out; being exhausted",
+        "gloss": "coming to an end",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -230,29 +230,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "narara karama cāli sāthirē...",
-    "english": "{0:A person’s }{1:deeds and their consequences }{2:walk }{3:alongside...}",
+    "english": "{0:Our human }{1:deeds }{2:go walking }{3:beside us...}",
     "words": [
       {
         "roman": "narara",
-        "gloss": "of man; of mortal human",
+        "gloss": "of man; of a human being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karama",
-        "gloss": "deeds and their consequences",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "cāli",
-        "gloss": "walking; traveling",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthirē...",
-        "gloss": "alongside; as companion",
+        "gloss": "alongside; for company",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -289,29 +289,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "narara karama cāli sāthirē",
-    "english": "{0:A person’s }{1:deeds and their consequences }{2:walk }{3:alongside}",
+    "english": "{0:Our human }{1:deeds }{2:go walking }{3:beside us.}",
     "words": [
       {
         "roman": "narara",
-        "gloss": "of man; of mortal human",
+        "gloss": "of man; of a human being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karama",
-        "gloss": "deeds and their consequences",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "cāli",
-        "gloss": "walking; traveling",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthirē",
-        "gloss": "alongside; as companion",
+        "gloss": "alongside; for company",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -337,17 +337,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhana miḷi jāe",
-    "english": "{0:Wealth }{1,2:is gained}",
+    "english": "{0:Wealth }{1,2:is won,}",
     "words": [
       {
         "roman": "dhana",
-        "gloss": "wealth; riches",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷi",
-        "gloss": "being obtained; being acquired",
+        "gloss": "being gained",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -379,17 +379,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jami miḷi jāe",
-    "english": "{0:Land }{1,2:is gained}",
+    "english": "{0:land }{1,2:is won,}",
     "words": [
       {
         "roman": "jami",
-        "gloss": "land; landed property",
+        "gloss": "land",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷi",
-        "gloss": "being obtained; being acquired",
+        "gloss": "being gained",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -421,17 +421,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jana miḷi jāe",
-    "english": "{0:Companions }{1,2:are found}",
+    "english": "{0:people }{1,2:are won,}",
     "words": [
       {
         "roman": "jana",
-        "gloss": "people; kin; followers",
+        "gloss": "people; one’s own circle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷi",
-        "gloss": "being obtained; being found",
+        "gloss": "being gained",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -463,17 +463,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yaśa miḷi jāe",
-    "english": "{0:Fame }{1,2:is gained}",
+    "english": "{0:fame }{1,2:is won}",
     "words": [
       {
         "roman": "yaśa",
-        "gloss": "fame; renown",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷi",
-        "gloss": "being obtained; being attained",
+        "gloss": "being gained",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -510,23 +510,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prārabdha karmara khēḷarē...",
-    "english": "{2:In the play }{1:of past deeds }{0:whose consequences are now unfolding...}",
+    "english": "{2:in the game }{1:of past deeds }{0:now bearing fruit...}",
     "words": [
       {
         "roman": "prārabdha",
-        "gloss": "already begun; here past deeds whose consequences are now unfolding",
+        "gloss": "already begun; of past deeds, those whose results have started",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karmara",
-        "gloss": "of past deeds",
+        "gloss": "of deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "khēḷarē...",
-        "gloss": "in the play; in the game",
+        "gloss": "in the game",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -557,23 +557,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prārabdha karmara khēḷarē",
-    "english": "{2:In the play }{1:of past deeds }{0:whose consequences are now unfolding}",
+    "english": "{2:in the game }{1:of past deeds }{0:now bearing fruit.}",
     "words": [
       {
         "roman": "prārabdha",
-        "gloss": "already begun; here past deeds whose consequences are now unfolding",
+        "gloss": "already begun; of past deeds, those whose results have started",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karmara",
-        "gloss": "of past deeds",
+        "gloss": "of deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "khēḷarē",
-        "gloss": "in the play; in the game",
+        "gloss": "in the game",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -599,17 +599,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "duḥkha baṛhi jāe",
-    "english": "{0:Sorrow }{1,2:increases}",
+    "english": "{0:Sorrow }{1,2:grows,}",
     "words": [
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; grief; pain",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛhi",
-        "gloss": "increasing; expanding",
+        "gloss": "growing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -641,17 +641,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha kami jāe",
-    "english": "{0:Happiness }{1,2:decreases}",
+    "english": "{0:happiness }{1,2:shrinks,}",
     "words": [
       {
         "roman": "sukha",
-        "gloss": "happiness; pleasure; ease",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kami",
-        "gloss": "decreasing; lessening",
+        "gloss": "lessening",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -683,17 +683,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āyu baṛhi jāe",
-    "english": "{0:Age }{1,2:advances}",
+    "english": "{0:the years }{1,2:mount up,}",
     "words": [
       {
         "roman": "āyu",
-        "gloss": "age; elapsed lifespan",
+        "gloss": "years of life; age",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛhi",
-        "gloss": "advancing; piling up",
+        "gloss": "growing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -725,17 +725,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baḷa kami jāe",
-    "english": "{0:Strength }{1,2:wanes}",
+    "english": "{0:strength }{1,2:ebbs.}",
     "words": [
       {
         "roman": "baḷa",
-        "gloss": "strength; physical vigor",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kami",
-        "gloss": "waning; decreasing",
+        "gloss": "lessening",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -778,29 +778,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āsē bēḷa jibāku ghāṭarē...",
-    "english": "{1:The time }{0:comes }{2:to go }{3:to the crossing-place...}",
+    "english": "{1:The hour }{0:comes }{2:to go }{3:to the river’s edge...}",
     "words": [
       {
         "roman": "āsē",
-        "gloss": "comes; arrives",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bēḷa",
-        "gloss": "the time; the appointed hour",
+        "gloss": "time; hour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jibāku",
-        "gloss": "to go; for departing",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāṭarē...",
-        "gloss": "at the riverbank; to the crossing-place",
+        "gloss": "to the riverbank, where one crosses over and where the dead are burned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -837,29 +837,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āsē bēḷa jibāku ghāṭarē",
-    "english": "{1:The time }{0:comes }{2:to go }{3:to the crossing-place}",
+    "english": "{1:The hour }{0:comes }{2:to go }{3:to the river’s edge.}",
     "words": [
       {
         "roman": "āsē",
-        "gloss": "comes; arrives",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bēḷa",
-        "gloss": "the time; the appointed hour",
+        "gloss": "time; hour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jibāku",
-        "gloss": "to go; for departing",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāṭarē",
-        "gloss": "at the riverbank; to the crossing-place",
+        "gloss": "to the riverbank, where one crosses over and where the dead are burned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -885,17 +885,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "piṇḍa chuṭi jāe",
-    "english": "{0:The mortal body }{1,2:falls away}",
+    "english": "{0:The body }{1,2:drops away,}",
     "words": [
       {
         "roman": "piṇḍa",
-        "gloss": "mortal body; physical form",
+        "gloss": "lump of flesh; the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chuṭi",
-        "gloss": "being released; breaking free; parting",
+        "gloss": "coming loose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -927,17 +927,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāma rahi jāe",
-    "english": "{0:The name }{1,2:remains behind}",
+    "english": "{0:the name }{1,2:stays behind,}",
     "words": [
       {
         "roman": "nāma",
-        "gloss": "name; reputation",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahi",
-        "gloss": "remaining; lingering",
+        "gloss": "staying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -974,23 +974,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāpa sāthē jāe",
-    "english": "{0:Sin }{2:goes }{1:along}",
+    "english": "{0:sin }{2:goes }{1:with us,}",
     "words": [
       {
         "roman": "pāpa",
-        "gloss": "sin; unrighteous deed",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthē",
-        "gloss": "along with; together with",
+        "gloss": "along with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes; departs",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1021,23 +1021,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "puṇya sāthē jāe",
-    "english": "{0:Merit }{2:goes }{1:along}",
+    "english": "{0:merit }{2:goes }{1:with us}",
     "words": [
       {
         "roman": "puṇya",
-        "gloss": "spiritual merit; righteous deed",
+        "gloss": "merit; good done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthē",
-        "gloss": "along with; together with",
+        "gloss": "along with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes; departs",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1068,11 +1068,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karama ṛṇara khēḷarē...",
-    "english": "{2:In the play }{1:of debt }{0:incurred by one’s deeds...}",
+    "english": "{2:in the game }{1:of the debts }{0:our deeds have made...}",
     "words": [
       {
         "roman": "karama",
-        "gloss": "deeds; here the source of the debt",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
@@ -1084,7 +1084,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khēḷarē...",
-        "gloss": "in the play; in the game",
+        "gloss": "in the game",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1115,11 +1115,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karama ṛṇara khēḷarē",
-    "english": "{2:In the play }{1:of debt }{0:incurred by one’s deeds}",
+    "english": "{2:in the game }{1:of the debts }{0:our deeds have made...}",
     "words": [
       {
         "roman": "karama",
-        "gloss": "deeds; here the source of the debt",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
@@ -1131,7 +1131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khēḷarē",
-        "gloss": "in the play; in the game",
+        "gloss": "in the game",
         "concept_key": "",
         "preserve_in_english": false
       }

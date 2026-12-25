@@ -99,7 +99,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so satiguru piārā merai nāli hai",
-    "english": "{0:That }{2:beloved }{1:true spiritual teacher }{5:is }{3,4:with me.}",
+    "english": "{0:That }{2:dear }{1:true Guru }{5:is }{3,4:with me;}",
     "words": [
       {
         "roman": "so",
@@ -109,7 +109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "satiguru",
-        "gloss": "true spiritual teacher",
+        "gloss": "true guru; the enlightener",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -177,7 +177,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jithai kithai mainūṃ lae chaḍāī",
-    "english": "{0,1:Wherever I am, }{3,4:he sets }{2:me }{3,4:free.}",
+    "english": "{0,1:wherever I am, }{3,4:he sets }{2:me }{3,4:free.}",
     "words": [
       {
         "roman": "jithai",
@@ -205,7 +205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chaḍāī",
-        "gloss": "and delivers; frees",
+        "gloss": "sets free",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tisu gur kau hau vāriā jini hari kī hari kathā suṇāī",
-    "english": "{3:I }{4:offer myself in sacrifice }{2:to }{0:that }{1:spiritual teacher, }{5:who }{10:told me }{9:the story }{7,6:of Hari}{8:—of Hari.}",
+    "english": "{3:I }{4:give myself }{2:for }{0:that }{1:Guru }{5:who }{10:told me }{9:the story }{7:of }{6:Hari, }{8:of Hari.}",
     "words": [
       {
         "roman": "tisu",
@@ -295,13 +295,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gur",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru; enlightening teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "unto",
+        "gloss": "to; for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -313,7 +313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāriā",
-        "gloss": "offered as sacrifice",
+        "gloss": "gave myself up, as a loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tisu gur kau sad balihāraṇai",
-    "english": "I {3:forever }{4:offer myself in sacrifice }{2:to }{0:that }{1:spiritual teacher,}",
+    "english": "{3:Forever }{4:I give myself }{2:for }{0:that }{1:Guru}",
     "words": [
       {
         "roman": "tisu",
@@ -403,13 +403,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gur",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru; enlightening teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "unto",
+        "gloss": "to; for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -421,7 +421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "balihāraṇai",
-        "gloss": "a sacrificial offering",
+        "gloss": "self given up in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -465,7 +465,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jini hari sevā baṇat baṇāī",
-    "english": "{0:who }{4:established }{3:the practice }{2:of service }{1:to Hari.}",
+    "english": "{0:who }{4:made for me }{3:a way }{2:to serve }{1:Hari.}",
     "words": [
       {
         "roman": "jini",
@@ -487,7 +487,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṇat",
-        "gloss": "arrangement; established practice",
+        "gloss": "arrangement; way",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -561,7 +561,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tisu gur kau sābāsi hai jini hari sojhī pāī",
-    "english": "{3,4:Praise }{2:to }{0:that }{1:spiritual teacher, }{5:who }{8:gave me }{7:understanding }{6:of Hari.}",
+    "english": "{3,4:All praise }{2:to }{0:that }{1:Guru }{5:who }{8:gave me }{7:understanding }{6:of Hari.}",
     "words": [
       {
         "roman": "tisu",
@@ -571,13 +571,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gur",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru; enlightening teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kau",
-        "gloss": "unto",
+        "gloss": "to; for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -705,17 +705,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānaku gur viṭahu vāriā jini hari nāmu dīā mere man kī ās purāī",
-    "english": "{0:I, Nānak, }{3:offer myself in sacrifice }{2:to }{1:the spiritual teacher, }{4:who }{7:gave }{5:Hari’s }{6:name }{12:and fulfilled }{11:the yearning }{10:of }{8:my }{9:mind.}",
+    "english": "{0:I, Nānak, }{3:give myself }{2:for }{1:the Guru }{4:who }{7:gave me }{5:Hari’s }{6:Name }{12:and fulfilled }{8:my }{9:heart’s }{10,11:longing.}",
     "words": [
       {
         "roman": "nānaku",
-        "gloss": "poetic signature used by the Sikh Gurus; here Guru Rām Dās",
+        "gloss": "the poet’s signature; Gurū Rām Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gur",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru; enlightening teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -727,7 +727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāriā",
-        "gloss": "offered as sacrifice",
+        "gloss": "gave myself up, as a loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -825,7 +825,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere man kī ās purāī",
-    "english": "{4:He fulfilled }{3:the yearning }{2:of }{0:my }{1:mind.}",
+    "english": "{4:He fulfilled }{0:my }{1:heart’s }{2,3:longing.}",
     "words": [
       {
         "roman": "mere",

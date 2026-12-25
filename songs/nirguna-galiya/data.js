@@ -99,11 +99,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirguṇ galiyā̃ sāṅkarī mhārī helī, vahā̃ caṛhyo nahī̃ jāy",
-    "english": "{1:The lanes }{0:of the formless Divine }{2:are narrow, }{3:my }{4:friend—}{7,8:you cannot }{6:climb }{5:there.}",
+    "english": "{1:The lanes }{0:of the Formless }{2:are narrow, }{3:my }{4:friend; }{6:climbing }{5:up there }{7,8:cannot be done.}",
     "words": [
       {
         "roman": "Nirguṇ",
-        "gloss": "attributeless; formless Divine",
+        "gloss": "without qualities or form; the formless Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -133,13 +133,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vahā̃",
-        "gloss": "there",
+        "gloss": "up there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṛhyo",
-        "gloss": "climbed; ascended",
+        "gloss": "climbed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāy",
-        "gloss": "goes; is possible (passive potential)",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -212,7 +212,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ vahā̃ caṛhe to piyā mile mhārī helī",
-    "english": "{0:Yes, }{2:if you climb }{1:there, }{3:then }{5:you meet }{4:the beloved, }{6:my }{7:friend.}",
+    "english": "{0:Yes, }{2:if you climb }{1:up there, }{3:then }{5:you meet }{4:the Beloved, }{6:my }{7:friend.}",
     "words": [
       {
         "roman": "Hā̃",
@@ -222,13 +222,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vahā̃",
-        "gloss": "there",
+        "gloss": "up there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṛhe",
-        "gloss": "if one climbs; ascends",
+        "gloss": "if one climbs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -240,7 +240,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piyā",
-        "gloss": "Beloved; Divine Beloved addressed in the language of love",
+        "gloss": "Beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -313,17 +313,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vahā̃ caṛhe to piyā mile mhārī helī",
-    "english": "{1:If you climb }{0:there, }{2:then }{4:you meet }{3:the beloved, }{5:my }{6:friend.}",
+    "english": "{1:If you climb }{0:up there, }{2:then }{4:you meet }{3:the Beloved, }{5:my }{6:friend.}",
     "words": [
       {
         "roman": "Vahā̃",
-        "gloss": "there",
+        "gloss": "up there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṛhe",
-        "gloss": "if one climbs; ascends",
+        "gloss": "if one climbs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -335,7 +335,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piyā",
-        "gloss": "Beloved; Divine Beloved addressed in the language of love",
+        "gloss": "Beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -347,7 +347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -420,11 +420,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āvāgaman miṭ jāy mhārī helī re, cālo mhārā deś",
-    "english": "{0:The cycle of birth and death }{1,2:ends, }{5:O }{3:my }{4:friend; }{6:let us go }{7:to our }{8:land.}",
+    "english": "{0:All coming and going }{1,2:ends, }{5:O }{3:my }{4:friend; }{6:come, let us go }{7:to our own }{8:land.}",
     "words": [
       {
         "roman": "Āvāgaman",
-        "gloss": "the cycle of birth and death; literally, coming and going",
+        "gloss": "coming and going; birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -436,13 +436,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāy",
-        "gloss": "goes; becomes completely",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -454,19 +454,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -551,23 +551,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lyo to āvāgaman miṭ jāy mhārī helī re, cālo mhārā deś",
-    "english": "{0:See, }{1:then, }{2:the cycle of birth and death }{3,4:ends, }{7:O }{5:my }{6:friend; }{8:let us go }{9:to our }{10:land.}",
+    "english": "{0:See }{1:now, }{2:all coming and going }{3,4:ends, }{7:O }{5:my }{6:friend; }{8:come, let us go }{9:to our own }{10:land.}",
     "words": [
       {
         "roman": "Lyo",
-        "gloss": "see; behold (an invitation to attend)",
+        "gloss": "see; look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvāgaman",
-        "gloss": "the cycle of birth and death; literally, coming and going",
+        "gloss": "coming and going; birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -579,13 +579,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāy",
-        "gloss": "goes; becomes completely",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -597,19 +597,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -682,7 +682,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahā̃ uge kahā̃ āsate mhārī helī, kahā̃ ujālā hoy",
-    "english": "{0:Where }{1:does it rise, }{2:where }{3:does it set, }{4:my }{5:friend, }{6:where }{7:does light }{8:shine?}",
+    "english": "{0:Where }{1:does it rise, }{2:where }{3:does it set, }{4:my }{5:friend, }{6:where }{8:is there }{7:light?}",
     "words": [
       {
         "roman": "Kahā̃",
@@ -710,7 +710,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -728,13 +728,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujālā",
-        "gloss": "light; radiance",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "happens; shines / occurs",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -823,7 +823,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -906,7 +906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -979,7 +979,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yahī̃ ujālā hoy mhārī helī re, cālo mhārā deś",
-    "english": "{0:Right here }{1:light }{2:shines, }{5:O }{3:my }{4:friend, }{6:let us go }{7:to our }{8:land.}",
+    "english": "{0:Right here }{2:there is }{1:light, }{5:O }{3:my }{4:friend; }{6:come, let us go }{7:to our own }{8:land.}",
     "words": [
       {
         "roman": "Yahī̃",
@@ -989,19 +989,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujālā",
-        "gloss": "light; radiance",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "happens; shines / occurs",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1013,19 +1013,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1110,17 +1110,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lyo to yahī̃ ujālā hoy mhārī helī re, cālo mhārā deś",
-    "english": "{0:See, }{1:then, }{2:right here }{3:light }{4:shines, }{7:O }{5:my }{6:friend, }{8:let us go }{9:to our }{10:land.}",
+    "english": "{0:See }{1:now, }{2:right here }{4:there is }{3:light, }{7:O }{5:my }{6:friend; }{8:come, let us go }{9:to our own }{10:land.}",
     "words": [
       {
         "roman": "Lyo",
-        "gloss": "see; behold (an invitation to attend)",
+        "gloss": "see; look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1132,19 +1132,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujālā",
-        "gloss": "light; radiance",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "happens; shines / occurs",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1156,19 +1156,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1269,7 +1269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "which / of (emphatic interrogative marker)",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1293,7 +1293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1311,25 +1311,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūkhā",
-        "gloss": "dried up; withered",
+        "gloss": "withered; dry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "into / of (transition marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hariyā",
-        "gloss": "green; lush / renewed",
+        "gloss": "green; lush",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "becomes; happens",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1418,7 +1418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1501,7 +1501,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1586,7 +1586,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yahī̃ sūkhā kā hariyā hoy mhārī helī o, cālo mhārā deś",
-    "english": "{0:Right here }{1:what was withered }{2,4:turns }{3:green, }{7:O }{5:my }{6:friend, }{8:let us go }{9:to our }{10:land.}",
+    "english": "{0:Right here }{1:the withered }{2,4:turns }{3:green, }{7:O }{5:my }{6:friend; }{8:come, let us go }{9:to our own }{10:land.}",
     "words": [
       {
         "roman": "Yahī̃",
@@ -1596,31 +1596,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūkhā",
-        "gloss": "dried up; withered",
+        "gloss": "withered; dry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "into / of (transition marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hariyā",
-        "gloss": "green; lush / renewed",
+        "gloss": "green; lush",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "becomes; happens",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1632,19 +1632,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "o,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1735,17 +1735,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lyo to lāgyā bhajan vālā bāṇ mhārī helī o, cālo mhārā deś",
-    "english": "{0:See, }{1:then, }{5:the arrow }{3,4:of devotion }{2:has struck, }{8:O }{6:my }{7:friend, }{9:let us go }{10:to our }{11:land.}",
+    "english": "{0:See }{1:now, }{5:the arrow }{3,4:of devotion }{2:has struck, }{8:O }{6:my }{7:friend; }{9:come, let us go }{10:to our own }{11:land.}",
     "words": [
       {
         "roman": "Lyo",
-        "gloss": "see; behold (an invitation to attend)",
+        "gloss": "see; look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1757,7 +1757,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajan",
-        "gloss": "devotional absorption; contemplation",
+        "gloss": "devotion; worship in song",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1775,7 +1775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1787,19 +1787,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "o,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1878,11 +1878,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirguṇ kā bājār mẽ mhārī helī, hīrõ ko hove vyāpār",
-    "english": "{3:In }{2:the marketplace }{0,1:of the formless Divine, }{4:my }{5:friend, }{6,7:diamonds }{8,9:are traded.}",
+    "english": "{3:In }{2:the market }{0,1:of the Formless, }{4:my }{5:friend, }{6,7:diamonds }{8,9:are bought and sold.}",
     "words": [
       {
         "roman": "Nirguṇ",
-        "gloss": "attributeless Divine; formless realm",
+        "gloss": "without qualities or form; the formless Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1906,7 +1906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1924,7 +1924,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "of (Rajasthani genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2015,7 +2015,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ nirguṇ kā bājār mẽ mhārī helī, hīrõ ko hove vyāpār",
-    "english": "{0:Yes, }{4:in }{3:the marketplace }{1,2:of the formless Divine, }{5:my }{6:friend, }{7,8:diamonds }{9,10:are traded.}",
+    "english": "{0:Yes, }{4:in }{3:the market }{1,2:of the Formless, }{5:my }{6:friend, }{7,8:diamonds }{9,10:are bought and sold.}",
     "words": [
       {
         "roman": "Hā̃",
@@ -2025,7 +2025,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirguṇ",
-        "gloss": "attributeless Divine; formless realm",
+        "gloss": "without qualities or form; the formless Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2049,7 +2049,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2067,7 +2067,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "of (Rajasthani genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2140,7 +2140,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ sugurā mānav to saudo karai mhārī helī",
-    "english": "{0:Yes, }{2:a person }{1:with a spiritual teacher }{3:indeed }{4,5:makes the trade, }{6:my }{7:friend.}",
+    "english": "{0:Yes, }{2:whoever }{1:has a guru }{3,5:strikes }{4:the bargain, }{6:my }{7:friend.}",
     "words": [
       {
         "roman": "Hā̃",
@@ -2150,25 +2150,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugurā",
-        "gloss": "one who has a spiritual teacher",
+        "gloss": "one who has a guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānav",
-        "gloss": "human being; person",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; however",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saudo",
-        "gloss": "deal; spiritual transaction",
+        "gloss": "bargain; trade",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2180,7 +2180,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2307,29 +2307,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sugurā mānav to saudo karai mhārī helī, ī to nugurā mūl gam̐vāy mhārī helī o, cālo mhārā deś",
-    "english": "{1:A person }{0:with a spiritual teacher }{2:indeed }{3,4:makes the trade, }{5:my }{6:friend; }{8:but }{7:the one }{9:without a spiritual teacher }{11:loses }{10:their capital. }{14:O }{12:my }{13:friend, }{15:let us go }{16:to our }{17:land.}",
+    "english": "{1:Whoever }{0:has a guru }{2,4:strikes }{3:the bargain, }{5:my }{6:friend; }{7,8:but whoever }{9:has none }{11:loses }{10:even the capital. }{14:O }{12:my }{13:friend, }{15:come, let us go }{16:to our own }{17:land.}",
     "words": [
       {
         "roman": "Sugurā",
-        "gloss": "one who has a spiritual teacher",
+        "gloss": "one who has a guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānav",
-        "gloss": "human being; person",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; however",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saudo",
-        "gloss": "deal; spiritual transaction",
+        "gloss": "bargain; trade",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2341,7 +2341,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2353,19 +2353,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ī",
-        "gloss": "this; these (demonstrative)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "whereas; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nugurā",
-        "gloss": "one without a spiritual teacher",
+        "gloss": "one who has no guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2383,7 +2383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2395,19 +2395,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "o,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2504,23 +2504,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O ho anhad kā maidān mẽ mhārī helī, mhārā sāhib jī kī sej",
-    "english": "{0,1:O, }{5:in }{2,3:the boundless }{4:plain, }{6:my }{7:friend, }{12:is the bed }{11:of }{8:our }{9,10:revered Master.}",
+    "english": "{0,1:Oh, }{5:on }{2,3:the boundless }{4:plain, }{6:my }{7:friend, }{12:is the bed }{11:of }{8:our }{9,10:Master.}",
     "words": [
       {
         "roman": "O",
-        "gloss": "O (exclamation)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "O (exclamation)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anhad",
-        "gloss": "boundless; also evokes the unstruck inner sound in Sant poetry",
+        "gloss": "boundless; the unstruck inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2544,7 +2544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2556,19 +2556,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhib",
-        "gloss": "Master; Divine Beloved whose bed awaits in the boundless plain",
+        "gloss": "Master; the Divine Beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "reverential honorific",
+        "gloss": "revered one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2580,7 +2580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sej",
-        "gloss": "bed; the intimate resting place of the beloved",
+        "gloss": "bed; where the Beloved waits",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2665,7 +2665,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ anhad kā maidān mẽ mhārī helī, mhārā sāhib jī kī sej",
-    "english": "{0:Yes, }{4:in }{1,2:the boundless }{3:plain, }{5:my }{6:friend, }{11:is the bed }{10:of }{7:our }{8,9:revered Master.}",
+    "english": "{0:Yes, }{4:on }{1,2:the boundless }{3:plain, }{5:my }{6:friend, }{11:is the bed }{10:of }{7:our }{8,9:Master.}",
     "words": [
       {
         "roman": "Hā̃",
@@ -2675,7 +2675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anhad",
-        "gloss": "boundless; also evokes the unstruck inner sound in Sant poetry",
+        "gloss": "boundless; the unstruck inner sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2699,7 +2699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2711,19 +2711,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhib",
-        "gloss": "Master; Divine Beloved whose bed awaits in the boundless plain",
+        "gloss": "Master; the Divine Beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "reverential honorific",
+        "gloss": "revered one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2735,7 +2735,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sej",
-        "gloss": "bed; the intimate resting place of the beloved",
+        "gloss": "bed; where the Beloved waits",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2824,7 +2824,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2957,7 +2957,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ kahai Kabīr Dharmadās se mhārī helī, na to mare na būṛhā hoy mhārī helī o, cālo mhārā deś",
-    "english": "{0:Yes, }{2:Kabīr }{1:says }{3,4:to Dharmadās, }{5:my }{6:friend: }{7,8:one neither }{9:dies }{10:nor }{12:grows }{11:old, }{15:O }{13:my }{14:friend, }{16:let us go }{17:to our }{18:land.}",
+    "english": "{0:Yes, }{2:Kabīr }{1:says }{3,4:to Dharmadās, }{5:my }{6:friend: }{7,8:no one }{9:dies }{10:and no one }{12:grows }{11:old. }{15:O }{13:my }{14:friend, }{16:come, let us go }{17:to our own }{18:land.}",
     "words": [
       {
         "roman": "Hā̃",
@@ -2991,7 +2991,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3009,7 +3009,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3033,13 +3033,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoy",
-        "gloss": "becomes; grows",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3051,19 +3051,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "o,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3148,17 +3148,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lyo to yahī̃ ujālā hoy mhārī helī o, cālo mhārā deś",
-    "english": "{0:See, }{1:then, }{2:right here }{3:light }{4:shines, }{7:O }{5:my }{6:friend, }{8:let us go }{9:to our }{10:land.}",
+    "english": "{0:See }{1:now, }{2:right here }{4:there is }{3:light, }{7:O }{5:my }{6:friend; }{8:come, let us go }{9:to our own }{10:land.}",
     "words": [
       {
         "roman": "Lyo",
-        "gloss": "see; behold (an invitation to attend)",
+        "gloss": "see; look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3170,19 +3170,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujālā",
-        "gloss": "light; radiance",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "happens; shines / occurs",
+        "gloss": "is; becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3194,19 +3194,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "o,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3303,17 +3303,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yā to lāgyā bhajan vālā bāṇ mhārī helī o, cālo gurujī re deś",
-    "english": "{0,1:Truly }{5:the arrow }{3,4:of devotion }{2:has struck, }{8:O }{6:my }{7:friend, }{9:let us go }{10,11:to the revered Guru's }{12:land.}",
+    "english": "{0,1:Truly, }{5:the arrow }{3,4:of devotion }{2:has struck, }{8:O }{6:my }{7:friend; }{9:come, let us go }{10,11:to the Guru’s }{12:land.}",
     "words": [
       {
         "roman": "Yā",
-        "gloss": "this; truly (emphatic demonstrative)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3325,7 +3325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajan",
-        "gloss": "devotional absorption; contemplation",
+        "gloss": "devotion; worship in song",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3343,7 +3343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mhārī",
-        "gloss": "my; addressing the speaker’s friend here",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3355,25 +3355,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "o,",
-        "gloss": "O; a particle of direct address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurujī",
-        "gloss": "revered Guru; spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "of (Rajasthani genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3416,7 +3416,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ cālo mhārā deś",
-    "english": "{0:Yes, }{1:let us go }{2:to our }{3:land.}",
+    "english": "{0:Yes, }{1:come, let us go }{2:to our own }{3:land.}",
     "words": [
       {
         "roman": "Hā̃",
@@ -3426,13 +3426,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3481,29 +3481,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lyo to cālo mhārā deś",
-    "english": "{0:See, }{1:then, }{2:let us go }{3:to our }{4:land.}",
+    "english": "{0:See }{1:now, }{2:come, let us go }{3:to our own }{4:land.}",
     "words": [
       {
         "roman": "Lyo",
-        "gloss": "see; behold (an invitation to attend)",
+        "gloss": "see; look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālo",
-        "gloss": "let us go; walk",
+        "gloss": "come, let us go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mhārā",
-        "gloss": "our; also used for “my” in Rajasthani; here the shared land or Master",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       },

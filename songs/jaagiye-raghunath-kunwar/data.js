@@ -84,35 +84,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādideva namastubhyaṁ prasīda mama bhāskara |",
-    "english": "{0:O primordial deity, }{1:salutations unto you; }{2:be gracious }{3:unto me, }{4:O maker of light.}",
+    "english": "{0:First of the gods, }{1:homage to you; }{2:be kind }{3:to me, }{4:maker of light.}",
     "words": [
       {
         "roman": "ādideva",
-        "gloss": "O primordial deity",
+        "gloss": "first of the gods; the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namastubhyaṁ",
-        "gloss": "salutations unto you",
+        "gloss": "homage to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasīda",
-        "gloss": "be gracious / be pleased",
+        "gloss": "be kind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mama",
-        "gloss": "to me / towards me",
+        "gloss": "to me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāskara",
-        "gloss": "O light-maker / sun",
+        "gloss": "maker of light; the Sun",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -156,35 +156,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "divākara namastubhyaṁ prabhākara namo'stu te ||",
-    "english": "{0:O maker of day, }{1:salutations unto you; }{2:O maker of radiance, }{3:let there be salutations }{4:unto you.}",
+    "english": "{0:Maker of the day, }{1:homage to you; }{2:maker of radiance, }{3:let homage }{4:be yours.}",
     "words": [
       {
         "roman": "divākara",
-        "gloss": "O day-maker / sun",
+        "gloss": "maker of the day; the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namastubhyaṁ",
-        "gloss": "salutations unto you",
+        "gloss": "homage to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhākara",
-        "gloss": "O radiance-maker / sun",
+        "gloss": "maker of radiance; the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo'stu",
-        "gloss": "let there be salutation",
+        "gloss": "may there be homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "unto you",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -234,23 +234,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāgiye raghunātha kũvara pañchī bana bole",
-    "english": "{0:Please awaken, }{1:Lord of Raghu's line, }{2:O Prince; }{3:the birds }{4:in the forest }{5:call out.}",
+    "english": "{0:Wake up, }{2:Prince }{1:Raghunātha: }{4:in the forest }{3:the birds }{5:are calling.}",
     "words": [
       {
         "roman": "jāgiye",
-        "gloss": "please awaken",
+        "gloss": "please wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kũvara",
-        "gloss": "prince / youth",
+        "gloss": "prince",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -262,13 +262,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bana",
-        "gloss": "in the woods / forest",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bole",
-        "gloss": "call out / sing",
+        "gloss": "are calling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -330,47 +330,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chanda kirana sītala bhaī chakaī piyā milana gaī",
-    "english": "{1:The rays }{0:of the moon }{2,3:have become cool; }{4:the chakwi bird }{7:has gone }{6:to meet }{5:her beloved.}",
+    "english": "{0:The moon’s }{1:rays }{3:have grown }{2:cold, }{4:the cakaī bird }{7:has gone }{6:to meet }{5:her love.}",
     "words": [
       {
         "roman": "chanda",
-        "gloss": "of the moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kirana",
-        "gloss": "rays / beams",
+        "gloss": "rays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītala",
-        "gloss": "cool / faded",
+        "gloss": "cold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "have become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chakaī",
-        "gloss": "chakwi bird / female shelduck",
+        "gloss": "female ruddy shelduck, said to be parted from her mate each night",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyā",
-        "gloss": "beloved / mate",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milana",
-        "gloss": "to meet",
+        "gloss": "meeting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -432,47 +432,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trividha manda chalata pawana pallava druma ḍole",
-    "english": "{0:The threefold }{3:breeze }{2:blows }{1:gently, }{4:and the tender shoots }{5:of the trees }{6:sway.}",
+    "english": "{0:Cool and sweet, }{1:softly }{2:blows }{3:the breeze; }{4:the leaves }{5:on the trees }{6:are swaying.}",
     "words": [
       {
         "roman": "trividha",
-        "gloss": "threefold (cool, fragrant, gentle)",
+        "gloss": "of three kinds: cool, gentle and fragrant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manda",
-        "gloss": "softly / gently",
+        "gloss": "softly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chalata",
-        "gloss": "blows / moves",
+        "gloss": "moves, blows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pawana",
-        "gloss": "breeze / wind",
+        "gloss": "breeze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pallava",
-        "gloss": "leaves / tender shoots",
+        "gloss": "young leaves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "druma",
-        "gloss": "of trees / tree",
+        "gloss": "trees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍole",
-        "gloss": "sway / tremble",
+        "gloss": "sway",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -534,11 +534,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāta bhānu pragaṭa bhayo rajanī ko timira gayo",
-    "english": "{0:At dawn }{1:the sun }{2,3:has appeared, }{6:and the darkness }{4,5:of the night }{7:has departed.}",
+    "english": "{0:It is morning, }{1:the sun }{3:has come }{2:into view, }{4,5:night’s }{6:darkness }{7:is gone.}",
     "words": [
       {
         "roman": "prāta",
-        "gloss": "at dawn / in the morning",
+        "gloss": "morning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -550,19 +550,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pragaṭa",
-        "gloss": "manifest / visible",
+        "gloss": "visible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "has become / has appeared",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajanī",
-        "gloss": "of the night",
+        "gloss": "night",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -580,7 +580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gayo",
-        "gloss": "has departed / vanished",
+        "gloss": "has gone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -636,35 +636,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhṛṅga karata gū̃ja gāna kamalana dala khole",
-    "english": "{0:The bees }{1,2:hum }{3:their song, }{5:and the petals }{4:of the lotuses }{6:unfold.}",
+    "english": "{0:The bees }{1:are making }{2:their humming }{3:song, }{4:the lotuses }{6:open }{5:their petals.}",
     "words": [
       {
         "roman": "bhṛṅga",
-        "gloss": "black bees / honeybees",
+        "gloss": "black bees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "make / perform",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gū̃ja",
-        "gloss": "humming / buzzing",
+        "gloss": "humming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāna",
-        "gloss": "song / melody",
+        "gloss": "song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamalana",
-        "gloss": "of lotuses",
+        "gloss": "of the lotuses",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -676,7 +676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khole",
-        "gloss": "unfold / open",
+        "gloss": "have opened",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -738,53 +738,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmādika dharata dhyāna sura nara muni karata gāna",
-    "english": "{0:Brahmā and the celestial beings }{1,2:meditate; }{3:gods, }{4:mortals, }{5:and sages }{6:sing }{7:praises.}",
+    "english": "{0:Brahmā and the great gods }{1:are deep in }{2:meditation; }{3:gods, }{4:mortals }{5:and sages }{6,7:are singing.}",
     "words": [
       {
         "roman": "brahmādika",
-        "gloss": "Brahmā and the other gods",
+        "gloss": "Brahmā and the other great gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharata",
-        "gloss": "hold / maintain",
+        "gloss": "hold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals / humans",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages / ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "make / perform",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāna",
-        "gloss": "singing / hymns of praise",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -840,11 +840,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāgana kī bera bhaī nayana palaka khole",
-    "english": "{2:The hour }{0,1:for waking }{3:has arrived; }{6:please open }{4,5:your eyes.}",
+    "english": "{2:The time }{1:for }{0:waking }{3:has come: }{6:open }{4,5:your eyes.}",
     "words": [
       {
         "roman": "jāgana",
-        "gloss": "of waking / awakening",
+        "gloss": "waking",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -856,19 +856,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bera",
-        "gloss": "time / hour",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "has arrived / has become",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nayana",
-        "gloss": "of the eyes",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -880,7 +880,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khole",
-        "gloss": "open / please open",
+        "gloss": "open",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -930,35 +930,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tulasīdāsa ati ananda nirakhi ke mukhārabinda",
-    "english": "{0:Tulsidas feels }{1:immense }{2:bliss, }{3,4:having gazed upon }{5:your lotus face.}",
+    "english": "{0:Tulsīdās }{1:is full }{2:of joy, }{3,4:gazing on }{5:your lotus face.}",
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceeding / immense",
+        "gloss": "very much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananda",
-        "gloss": "bliss / joy",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirakhi",
-        "gloss": "beholding / gazing upon",
+        "gloss": "gazing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (done)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1020,47 +1020,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnana ko deta dāna bhūṣana bahu mole",
-    "english": "{2:He bestows }{3:gifts }{0,1:unto the humble, }{4:ornaments }{5:of great }{6:value.}",
+    "english": "{1:To }{0:the poor }{2:he gives }{3:gifts, }{4:jewels }{5:of great }{6:price.}",
     "words": [
       {
         "roman": "dīnana",
-        "gloss": "to the humble / destitute",
+        "gloss": "the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to / unto",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deta",
-        "gloss": "gives / bestows",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāna",
-        "gloss": "charity / gifts",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūṣana",
-        "gloss": "ornaments / jewels",
+        "gloss": "ornaments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahu",
-        "gloss": "great / much",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mole",
-        "gloss": "value / price",
+        "gloss": "price",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1092,23 +1092,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāgiye raghunātha kũvara",
-    "english": "{0:Please awaken, }{1:Lord of Raghu's line, }{2:O Prince.}",
+    "english": "{0:Wake up, }{2:Prince }{1:Raghunātha.}",
     "words": [
       {
         "roman": "jāgiye",
-        "gloss": "please awaken",
+        "gloss": "please wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kũvara",
-        "gloss": "prince / youth",
+        "gloss": "prince",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,14 +1236,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 333.8,
-    "end": 415.0
+    "end": 415
   },
   {
-    "start": 415.0,
-    "end": 454.0
+    "start": 415,
+    "end": 454
   },
   {
-    "start": 454.0,
+    "start": 454,
     "end": 468.36
   },
   {
@@ -1256,10 +1256,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 570.65,
-    "end": 585.0
+    "end": 585
   },
   {
-    "start": 585.0,
+    "start": 585,
     "end": 600.385
   },
   {

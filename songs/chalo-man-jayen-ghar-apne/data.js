@@ -55,11 +55,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (vocal exclamation/elaboration)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -102,11 +102,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Calō mana jāyē̃ ghara apanē",
-    "english": "{0:Come, }{1:O mind, }{2:let us go }{4:to our own }{3:home,}",
+    "english": "{0:Come, }{1:my mind, }{2:let us go }{4:to our own }{3:home.}",
     "words": [
       {
         "roman": "Calō",
-        "gloss": "come / let us go",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -130,7 +130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apanē",
-        "gloss": "our own / one's own",
+        "gloss": "our own",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -179,7 +179,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Isa paradēsa mē̃, ō paradēsa mē̃",
-    "english": "{2:In }{0:this }{1:foreign land, }{3:oh, }{5:in }{4:a foreign land,}",
+    "english": "{2:In }{0:this }{1:foreign land, }{3:oh, }{5:in }{4:this foreign land,}",
     "words": [
       {
         "roman": "Isa",
@@ -189,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paradēsa",
-        "gloss": "foreign land / alien country",
+        "gloss": "foreign land",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,13 +201,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ō",
-        "gloss": "O / oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paradēsa",
-        "gloss": "foreign land / alien country",
+        "gloss": "foreign land",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,7 +244,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kyō̃ paradēsī rahē̃",
-    "english": "{0:Why }{2:should we remain }{1:as strangers?}",
+    "english": "{0:why }{2:should we live }{1:as strangers?}",
     "words": [
       {
         "roman": "Kyō̃",
@@ -254,13 +254,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paradēsī",
-        "gloss": "as a foreigner / stranger",
+        "gloss": "strangers, foreigners",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahē̃",
-        "gloss": "should [we] remain / stay",
+        "gloss": "should we live",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā̃kha jō bhāyē vō kōrā sapanā",
-    "english": "{1:Whatever }{2:pleases }{0:the eye }{3,4:is only }{5:a dream,}",
+    "english": "{1:Whatever }{2:charms }{0:the eye, }{3,4:it is an empty }{5:dream;}",
     "words": [
       {
         "roman": "Ā̃kha",
@@ -319,13 +319,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jō",
-        "gloss": "whatever / that which",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāyē",
-        "gloss": "pleases / appears attractive",
+        "gloss": "pleases",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -337,7 +337,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōrā",
-        "gloss": "mere / blank / empty",
+        "gloss": "blank, empty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -392,17 +392,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sārē parāyē haĩ kōī nā apanā",
-    "english": "{0:All }{2:are }{1:strangers, }{3,4:no one }{5:is one's own,}",
+    "english": "{0:they }{2:are }{0:all }{1:strangers, }{3,4:not one }{5:our own.}",
     "words": [
       {
         "roman": "Sārē",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāyē",
-        "gloss": "strangers / alien / belonging to others",
+        "gloss": "not our own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -414,19 +414,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanā",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -499,23 +499,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisē jhūṭhē prēma mē̃ paṛa nā bhūla mē̃ kāhē jiyē̃",
-    "english": "{5:Do not }{4:fall }{3:into }{0:such }{1:false }{2:love; }{8:why }{9:should we live }{7:in }{6:delusion?}",
+    "english": "{5:Do not }{4:fall }{3:into }{0:such }{1:false }{2:love; }{8:why }{9:should we live }{7:in }{6:a mistake?}",
     "words": [
       {
         "roman": "Aisē",
-        "gloss": "such / this kind of",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhūṭhē",
-        "gloss": "false / deceptive",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prēma",
-        "gloss": "love / attachment",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -527,19 +527,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṛa",
-        "gloss": "falling / getting trapped",
+        "gloss": "fall",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not / do not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūla",
-        "gloss": "delusion / error / forgetfulness",
+        "gloss": "mistake, forgetting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jiyē̃",
-        "gloss": "should [we] live",
+        "gloss": "should we live",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -606,11 +606,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sā̃cē prēma kī jyōta jalā kē",
-    "english": "{4,5:Having kindled }{3:the flame }{2:of }{0:true }{1:love,}",
+    "english": "{4,5:Light }{3:the flame }{2:of }{0:true }{1:love;}",
     "words": [
       {
         "roman": "Sā̃cē",
-        "gloss": "true / genuine",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -628,19 +628,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jyōta",
-        "gloss": "flame / light",
+        "gloss": "flame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalā",
-        "gloss": "kindling / lighting",
+        "gloss": "lighting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having / after",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -689,7 +689,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mana suna mērī kāna lagā kē",
-    "english": "{0:O mind, }{1:listen }{4,5:closely, }{3:give ear }{2:to my words,}",
+    "english": "{0:my mind, }{1:listen }{2:to me, }{4,5:lend }{3:your ear.}",
     "words": [
       {
         "roman": "Mana",
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mērī",
-        "gloss": "to my [words / counsel]",
+        "gloss": "what I say",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -717,13 +717,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "applying / lending",
+        "gloss": "lending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having / with",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -796,11 +796,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa aura puṇya kī gaṭharī uṭhā kē apanī rāha calē̃",
-    "english": "{5,6:Having lifted }{4:the bundle }{3:of }{0:sin }{1:and }{2:virtue, }{9:let us walk }{7:our own }{8:path.}",
+    "english": "{5,6:Shoulder }{4:the bundle }{3:of }{0:sin }{1:and }{2:virtue, }{9:and let us walk }{7:our own }{8:road.}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin / demerit",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -812,7 +812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puṇya",
-        "gloss": "virtue / merit",
+        "gloss": "virtue",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -830,31 +830,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭhā",
-        "gloss": "lifting / picking up",
+        "gloss": "lifting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having / after",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanī",
-        "gloss": "one's own",
+        "gloss": "our own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāha",
-        "gloss": "path / way",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calē̃",
-        "gloss": "let us walk / go",
+        "gloss": "let us walk",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1009,10 +1009,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 143.6,
-    "end": 178.0
+    "end": 178
   },
   {
-    "start": 178.0,
+    "start": 178,
     "end": 191.65
   },
   {

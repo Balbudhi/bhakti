@@ -48,7 +48,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ਮੈ ਬਨਜਾਰਨਿ ਰਾਮ ਕੀ",
     "roman": "Maiṃ banajāran Rām kī",
-    "english": "{0:I am }{2,3:Rām’s }{1:merchant.}",
+    "english": "{0:I am }{2,3:Rām’s }{1:own trader.}",
     "words": [
       {
         "roman": "Maiṃ",
@@ -56,7 +56,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banajāran",
-        "gloss": "merchant (feminine); the speaker presents herself as a woman trading in the divine name"
+        "gloss": "a trading woman, dealing in the divine name"
       },
       {
         "roman": "Rām",
@@ -98,7 +98,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "ਤੇਰਾ ਨਾਮੁ ਵਖਰੁ ਵਾਪਾਰੁ ਜੀ",
     "roman": "Terā nām vakhar vāpār jī",
-    "english": "{0:Your }{1:name }is my {2:merchandise }and my {3:trade, }{4:dear one.}",
+    "english": "{0:Your }{1:name }{2:is my merchandise }{3:and my trade, }{4:dear one.}",
     "words": [
       {
         "roman": "Terā",
@@ -158,11 +158,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "ਹਰਣੀ ਹੋਵਾ ਬਨਿ ਬਸਾ",
     "roman": "Haraṇī hovāṃ ban basāṃ",
-    "english": "{0,1:May I become a doe }and {3:dwell }{2:in the forest.}",
+    "english": "{0,1:Let me be a doe }{3:and live }{2:in the forest,}",
     "words": [
       {
         "roman": "Haraṇī",
-        "gloss": "doe; female deer"
+        "gloss": "doe"
       },
       {
         "roman": "hovāṃ",
@@ -174,7 +174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basāṃ",
-        "gloss": "may I dwell"
+        "gloss": "may I live"
       }
     ],
     "sourceWords": [
@@ -208,7 +208,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ਕੰਦ ਮੂਲ ਚੁਣਿ ਖਾਉ",
     "roman": "kand mūl cuṇ khāuṃ",
-    "english": "May I {2:gather }and {3:eat }{0:tubers }and {1:roots.}",
+    "english": "{2:gather }{0:wild tubers }{1:and roots }{3:and eat.}",
     "words": [
       {
         "roman": "kand",
@@ -258,7 +258,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ਗੁਰ ਪਰਸਾਦੀ ਮੇਰਾ ਸਹੁ ਮਿਲੈ",
     "roman": "Gur parasādī merā sah milai",
-    "english": "{1:By the grace of }{0:the Guru, }{2:my }{3:husband }{4:meets me.}",
+    "english": "{0,1:By the Guru’s grace }{2:my }{3:husband }{4:meets me.}",
     "words": [
       {
         "roman": "Gur",
@@ -318,15 +318,15 @@ window.SONG_LINES = {
   "l006": {
     "source": "ਵਾਰਿ ਵਾਰਿ ਹਉ ਜਾਉ ਜੀਉ",
     "roman": "vār vār hau jāuṃ jīu",
-    "english": "{2:I }{3:give myself }{0:as an offering, }{1:again and again, }{4:dear one.}",
+    "english": "{2:I }{3:give myself }{0:up to him }{1:again and again, }{4:dear one.}",
     "words": [
       {
         "roman": "vār",
-        "gloss": "as an offering"
+        "gloss": "in loving sacrifice"
       },
       {
         "roman": "vār",
-        "gloss": "as an offering, repeated"
+        "gloss": "again"
       },
       {
         "roman": "hau",
@@ -378,7 +378,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ਕੋਕਿਲ ਹੋਵਾ ਅੰਬਿ ਬਸਾ",
     "roman": "Kokil hovāṃ amb basāṃ",
-    "english": "{0,1:May I become a cuckoo }and {3:dwell }{2:in a mango tree.}",
+    "english": "{0,1:Let me be a cuckoo }{3:and live }{2:in a mango tree,}",
     "words": [
       {
         "roman": "Kokil",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basāṃ",
-        "gloss": "may I dwell"
+        "gloss": "may I live"
       }
     ],
     "sourceWords": [
@@ -428,11 +428,11 @@ window.SONG_LINES = {
   "l008": {
     "source": "ਸਹਜਿ ਸਬਦ ਬੀਚਾਰੁ",
     "roman": "sahaj sabad bīcār",
-    "english": "May I {2:contemplate }{1:the Guru’s word }{0:in unforced stillness.}",
+    "english": "{2:pondering }{1:the Guru’s word }{0:in quiet ease.}",
     "words": [
       {
         "roman": "sahaj",
-        "gloss": "in unforced stillness"
+        "gloss": "in natural, quiet ease"
       },
       {
         "roman": "sabad",
@@ -440,7 +440,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīcār",
-        "gloss": "contemplation"
+        "gloss": "pondering"
       }
     ],
     "sourceWords": [
@@ -468,11 +468,11 @@ window.SONG_LINES = {
   "l009": {
     "source": "ਸਹਜਿ ਸੁਭਾਇ ਮੇਰਾ ਸਹੁ ਮਿਲੈ",
     "roman": "Sahaj subhāi merā sah milai",
-    "english": "{0:In unforced stillness, }{1:in love, }{2:my }{3:husband }{4:meets me.}",
+    "english": "{0:In quiet ease, }{1:in love, }{2:my }{3:husband }{4:meets me,}",
     "words": [
       {
         "roman": "Sahaj",
-        "gloss": "in unforced stillness"
+        "gloss": "in natural, quiet ease"
       },
       {
         "roman": "subhāi",
@@ -528,15 +528,15 @@ window.SONG_LINES = {
   "l010": {
     "source": "ਦਰਸਨਿ ਰੂਪਿ ਅਪਾਰੁ",
     "roman": "darasan rūp apār",
-    "english": "{2:Boundless, }{0,1:beautiful in form.}",
+    "english": "{0:lovely to see, }{2:of boundless }{1:beauty.}",
     "words": [
       {
         "roman": "darasan",
-        "gloss": "beautiful to behold"
+        "gloss": "sight; lovely to behold"
       },
       {
         "roman": "rūp",
-        "gloss": "having a beautiful form"
+        "gloss": "beauty; form"
       },
       {
         "roman": "apār",
@@ -568,7 +568,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "ਮਛੁਲੀ ਹੋਵਾ ਜਲਿ ਬਸਾ",
     "roman": "Machulī hovāṃ jal basāṃ",
-    "english": "{0,1:May I become a fish }and {3:dwell }{2:in water.}",
+    "english": "{0,1:Let me be a fish }{3:and live }{2:in water;}",
     "words": [
       {
         "roman": "Machulī",
@@ -584,7 +584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basāṃ",
-        "gloss": "may I dwell"
+        "gloss": "may I live"
       }
     ],
     "sourceWords": [
@@ -618,7 +618,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "ਜੀਅ ਜੰਤ ਸਭਿ ਸਾਰਿ",
     "roman": "jīa jant sabh sār",
-    "english": "He {3:cares for }{2:all }{0:living beings }and {1:creatures.}",
+    "english": "{3:he watches over }{2:every }{0:living being }{1:and creature.}",
     "words": [
       {
         "roman": "jīa",
@@ -634,7 +634,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sār",
-        "gloss": "cares for"
+        "gloss": "takes care of"
       }
     ],
     "sourceWords": [
@@ -668,7 +668,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "ਉਰਵਾਰਿ ਪਾਰਿ ਮੇਰਾ ਸਹੁ ਵਸੈ",
     "roman": "Uravār pār merā sah vasai",
-    "english": "{2:My }{3:husband }{4:dwells }{0:on this shore }and {1:on the farther shore.}",
+    "english": "{2:My }{3:husband }{4:lives }{0:on this shore }{1:and on the other;}",
     "words": [
       {
         "roman": "Uravār",
@@ -728,7 +728,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "ਹਉ ਮਿਲਉਗੀ ਬਾਹ ਪਸਾਰਿ",
     "roman": "hau milaugī bāh pasār",
-    "english": "{0:I }{1:will meet him, }{3:stretching out }my {2:arms.}",
+    "english": "{0:I }{1:will meet him }{2:with arms }{3:outstretched.}",
     "words": [
       {
         "roman": "hau",
@@ -736,7 +736,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "milaugī",
-        "gloss": "will meet him, feminine speaker"
+        "gloss": "will meet"
       },
       {
         "roman": "bāh",
@@ -778,11 +778,11 @@ window.SONG_LINES = {
   "l015": {
     "source": "ਨਾਗਨਿ ਹੋਵਾ ਧਰ ਵਸਾ",
     "roman": "Nāgan hovāṃ dhar vasāṃ",
-    "english": "{0,1:May I become a female serpent }and {3:dwell }{2:in the earth.}",
+    "english": "{0,1:Let me be a serpent }{3:and live }{2:in the earth;}",
     "words": [
       {
         "roman": "Nāgan",
-        "gloss": "female serpent"
+        "gloss": "she-serpent"
       },
       {
         "roman": "hovāṃ",
@@ -794,7 +794,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vasāṃ",
-        "gloss": "may I dwell"
+        "gloss": "may I live"
       }
     ],
     "sourceWords": [
@@ -828,11 +828,11 @@ window.SONG_LINES = {
   "l016": {
     "source": "ਨਾਗਨਿ ਹੋਵਾ",
     "roman": "Nāgan hovāṃ",
-    "english": "{0,1:May I become a female serpent.}",
+    "english": "{0,1:let me be a serpent;}",
     "words": [
       {
         "roman": "Nāgan",
-        "gloss": "female serpent"
+        "gloss": "she-serpent"
       },
       {
         "roman": "hovāṃ",
@@ -858,7 +858,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "ਸਬਦੁ ਵਸੈ ਭਉ ਜਾਇ",
     "roman": "sabad vasai bhau jāi",
-    "english": "{0:The Guru’s word }{1:dwells within, }and {2:fear }{3:departs.}",
+    "english": "{0:the Guru’s word }{1:lives within, }{2:and fear }{3:is gone.}",
     "words": [
       {
         "roman": "sabad",
@@ -874,7 +874,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāi",
-        "gloss": "departs"
+        "gloss": "goes"
       }
     ],
     "sourceWords": [
@@ -908,11 +908,11 @@ window.SONG_LINES = {
   "l018": {
     "source": "ਨਾਨਕ ਸਦਾ ਸੋਹਾਗਣੀ",
     "roman": "Nānak sadā sohāgaṇī",
-    "english": "{0:O Nānak, }{1:forever }{2:blessed are the brides}",
+    "english": "{0:Nānak: }{1:forever }{2:blessed are the brides}",
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "the hymn’s poet and first Sikh Guru, addressed in its closing verse"
+        "gloss": "the poet; Gurū Nānak"
       },
       {
         "roman": "sadā",
@@ -948,7 +948,7 @@ window.SONG_LINES = {
   "l019": {
     "source": "ਜਿਨ ਜੋਤੀ ਜੋਤਿ ਸਮਾਇ",
     "roman": "jin jotī jot samāi",
-    "english": "{0:whose }{2:light }{3:merges }{1:in the divine light.}",
+    "english": "{0:whose }{2:light }{3:merges }{1:in his light.}",
     "words": [
       {
         "roman": "jin",
@@ -1312,10 +1312,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 365.36,
-    "end": 387.0
+    "end": 387
   },
   {
-    "start": 387.0,
+    "start": 387,
     "end": 401.02
   },
   {
@@ -1360,10 +1360,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 556.32,
-    "end": 570.0
+    "end": 570
   },
   {
-    "start": 570.0,
+    "start": 570,
     "end": 577.02
   },
   {

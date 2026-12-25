@@ -42,15 +42,15 @@ window.SONG_LINES = {
   "l001": {
     "source": "ದಾಸನ ಮಾಡಿಕೊ ಎನ್ನ",
     "roman": "dāsana māḍiko enna",
-    "english": "{1:Make} {2:me} {0:your servant}.",
+    "english": "{1:Make}{2: me}{0: your servant.}",
     "words": [
       {
         "roman": "dāsana",
-        "gloss": "a servant; a devotee in service"
+        "gloss": "a servant"
       },
       {
         "roman": "māḍiko",
-        "gloss": "make for yourself; take as your own"
+        "gloss": "make me your own"
       },
       {
         "roman": "enna",
@@ -82,19 +82,19 @@ window.SONG_LINES = {
   "l002": {
     "source": "ಸ್ವಾಮಿ ದಾಸನ ಮಾಡಿಕೊ ಎನ್ನ",
     "roman": "svāmi dāsana māḍiko enna",
-    "english": "{0:Lord}, {2:make} {3:me} {1:your servant}.",
+    "english": "{0:Lord,}{2: make}{3: me}{1: your servant.}",
     "words": [
       {
         "roman": "svāmi",
-        "gloss": "Lord; direct address"
+        "gloss": "Lord"
       },
       {
         "roman": "dāsana",
-        "gloss": "a servant; a devotee in service"
+        "gloss": "a servant"
       },
       {
         "roman": "māḍiko",
-        "gloss": "make for yourself; take as your own"
+        "gloss": "make me your own"
       },
       {
         "roman": "enna",
@@ -132,11 +132,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಸ್ವಾಮಿ ಸಾಸಿರನಾಮದ ವೆಂಕಟರಮಣ",
     "roman": "svāmi sāsiranāmada veṅkaṭaramaṇa",
-    "english": "{0:Lord} {2:Veṅkaṭaramaṇa}, {1:bearer of a thousand names}!",
+    "english": "{0:Lord}{2: Veṅkaṭaramaṇa}{1: of a thousand names!}",
     "words": [
       {
         "roman": "svāmi",
-        "gloss": "Lord; direct address"
+        "gloss": "Lord"
       },
       {
         "roman": "sāsiranāmada",
@@ -172,15 +172,15 @@ window.SONG_LINES = {
   "l004": {
     "source": "ದುರುಬುದ್ಧಿಗಳನೆಲ್ಲ ಬಿಡಿಸೊ",
     "roman": "durubuddhigaḷanella biḍiso",
-    "english": "{3:Free me from} {2:all my} {0:corrupt} {1:thoughts}.",
+    "english": "{3:Free me from}{2: every}{0: crooked}{1: thought.}",
     "words": [
       {
         "roman": "duru",
-        "gloss": "corrupt; bad"
+        "gloss": "crooked; bad"
       },
       {
         "roman": "buddhigaḷan",
-        "gloss": "thoughts, dispositions; buddhigaḷannu, object"
+        "gloss": "thoughts"
       },
       {
         "roman": "ella",
@@ -188,7 +188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biḍiso",
-        "gloss": "free me from; cause to leave"
+        "gloss": "free me from"
       }
     ],
     "sourceWords": [
@@ -222,7 +222,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ನಿನ್ನ ಕರುಣಕವಚವೆನ್ನ ಹರಣಕೆ ತೊಡಿಸೊ",
     "roman": "ninna karuṇakavacavenna haraṇake toḍiso",
-    "english": "{5:Clothe} {3:my} {4:soul} {5:in} {0:your} {2:armour} {1:of compassion}.",
+    "english": "{5:Clothe}{3: my}{4: soul}{5: in}{0: your}{2: armour}{1: of compassion.}",
     "words": [
       {
         "roman": "ninna",
@@ -234,19 +234,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kavacav",
-        "gloss": "armour; kavacavannu, object"
+        "gloss": "armour"
       },
       {
         "roman": "enna",
-        "gloss": "my; belongs with the following soul"
+        "gloss": "my"
       },
       {
         "roman": "haraṇake",
-        "gloss": "upon my soul or living self"
+        "gloss": "upon my soul"
       },
       {
         "roman": "toḍiso",
-        "gloss": "clothe me with; put on"
+        "gloss": "clothe me in"
       }
     ],
     "sourceWords": [
@@ -292,7 +292,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಚರಣಸೇವೆ ಎನಗೆ ಕೊಡಿಸೊ",
     "roman": "caraṇasēve enage koḍiso",
-    "english": "{2:Let} {1:me} {0:serve at your feet}.",
+    "english": "{2:Let}{1: me}{0: serve at your feet.}",
     "words": [
       {
         "roman": "caraṇasēve",
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koḍiso",
-        "gloss": "grant; cause to be given"
+        "gloss": "grant"
       }
     ],
     "sourceWords": [
@@ -332,7 +332,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಅಭಯ ಕರಪುಷ್ಪವ ಎನ್ನ ಶಿರದಲ್ಲಿ ಮುಡಿಸೊ",
     "roman": "abhaya karapuṣpava enna śiradalli muḍiso",
-    "english": "{4:Crown} {2:my} {3:head with} {1:the flower of your hand}, {0:which gives freedom from fear}.",
+    "english": "{4:Set}{1: the flower of your hand,}{0: which frees from fear,}{3: upon}{2: my}{3: head.}",
     "words": [
       {
         "roman": "abhaya",
@@ -352,7 +352,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muḍiso",
-        "gloss": "place as an adornment; crown with"
+        "gloss": "set there like a flower"
       }
     ],
     "sourceWords": [
@@ -392,7 +392,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "ದೃಢಭಕ್ತಿ ನಿನ್ನಲ್ಲಿ ಬೇಡಿ",
     "roman": "dṛḍhabhakti ninnalli bēḍi",
-    "english": "{2:Asking for} {0:steadfast devotion} {1:to you},",
+    "english": "{2:Begging}{0: for unshaken devotion}{1: to you,}",
     "words": [
       {
         "roman": "dṛḍhabhakti",
@@ -400,11 +400,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninnalli",
-        "gloss": "in you; towards you"
+        "gloss": "to you"
       },
       {
         "roman": "bēḍi",
-        "gloss": "asking for; begging"
+        "gloss": "begging for"
       }
     ],
     "sourceWords": [
@@ -432,7 +432,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "ನಾ ಅಡಿಗೆರಗುವೆನಯ್ಯ ಅನುದಿನ ಪಾಡಿ",
     "roman": "nā aḍigeraguvenayya anudina pāḍi",
-    "english": "{0:I} {2:will bow} {1:at your feet}, {3:Lord}, {5:singing} {4:every day}.",
+    "english": "{0:I}{2: will bow}{1: at your feet,}{3: Lord,}{5: singing}{4: every day.}",
     "words": [
       {
         "roman": "nā",
@@ -440,15 +440,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "aḍig",
-        "gloss": "at your feet; aḍige, dative"
+        "gloss": "at your feet"
       },
       {
         "roman": "eraguven",
-        "gloss": "will bow; eraguvenu, first person"
+        "gloss": "I will bow"
       },
       {
         "roman": "ayya",
-        "gloss": "O Lord; respectful address"
+        "gloss": "O Lord"
       },
       {
         "roman": "anudina",
@@ -502,11 +502,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "ಕಡೆಗಣ್ಣಿಲೆ ಎನ್ನ ನೋಡಿ",
     "roman": "kaḍegaṇṇile enna nōḍi",
-    "english": "{2:Will you look at} {1:me} {0:from the corner of your eye}—",
+    "english": "{2:Would you only glance at}{1: me}{0: from the corner of your eye}",
     "words": [
       {
         "roman": "kaḍegaṇṇile",
-        "gloss": "with a sidelong glance; locative/instrumental phrase"
+        "gloss": "from the corner of the eye"
       },
       {
         "roman": "enna",
@@ -514,7 +514,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nōḍi",
-        "gloss": "looking; having looked"
+        "gloss": "looking"
       }
     ],
     "sourceWords": [
@@ -542,23 +542,23 @@ window.SONG_LINES = {
   "l011": {
     "source": "ಬಿಡುವೆ ಕೊಡು ನಿನ್ನ ಧ್ಯಾನವ ಮನಶುಚಿ ಮಾಡಿ",
     "roman": "biḍuve koḍu ninna dhyānava manaśuci māḍi",
-    "english": "{0:will you leave me}? {5:Make} {4:my mind pure} {1:and grant} {3:contemplation} {2:of you}.",
+    "english": "{0:and leave me?}{5: Make}{4: my mind pure}{1: and give me}{3: the thought}{2: of you.}",
     "words": [
       {
         "roman": "biḍuve",
-        "gloss": "will you leave me; a pleading question"
+        "gloss": "will you leave me"
       },
       {
         "roman": "koḍu",
-        "gloss": "give; grant"
+        "gloss": "give"
       },
       {
         "roman": "ninna",
-        "gloss": "of you; your"
+        "gloss": "of you"
       },
       {
         "roman": "dhyānava",
-        "gloss": "meditation; contemplation"
+        "gloss": "thought held steadily; meditation"
       },
       {
         "roman": "manaśuci",
@@ -612,7 +612,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "ಮೊರೆಹೊಕ್ಕವರ ಕಾಯ್ವ ಬಿರುದು",
     "roman": "morehokkavara kāyva birudu",
-    "english": "{2:You are renowned for} {1:protecting} {0:those who seek refuge}.",
+    "english": "{2:Your fame is}{1: that you guard}{0: all who come for refuge.}",
     "words": [
       {
         "roman": "morehokkavara",
@@ -620,11 +620,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāyva",
-        "gloss": "protecting; guarding"
+        "gloss": "protecting"
       },
       {
         "roman": "birudu",
-        "gloss": "renown; a title of honour"
+        "gloss": "your title of honour"
       }
     ],
     "sourceWords": [
@@ -652,7 +652,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "ಎನ್ನ ಮರೆಯದೆ ರಕ್ಷಣೆ ಮಾಡಯ್ಯ ಪೊರೆದು",
     "roman": "enna mareyade rakṣaṇe māḍayya poredu",
-    "english": "{1:Do not forget} {0:me}; {3:Lord}, {2,3:protect me} {4:and keep me in your care}.",
+    "english": "{1:Do not forget}{0: me;}{2: be my protection,}{3: Lord,}{4: and shelter me.}",
     "words": [
       {
         "roman": "enna",
@@ -668,11 +668,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍayya",
-        "gloss": "provide, O Lord"
+        "gloss": "give, O Lord"
       },
       {
         "roman": "poredu",
-        "gloss": "sheltering; caring for"
+        "gloss": "sheltering"
       }
     ],
     "sourceWords": [
@@ -712,19 +712,19 @@ window.SONG_LINES = {
   "l014": {
     "source": "ದುರಿತಗಳೆಲ್ಲವ ತರಿದು",
     "roman": "duritagaḷellava taridu",
-    "english": "{2:Cut away} {1:all my} {0:afflictions},",
+    "english": "{2:Cutting away}{1: all my}{0: evils,}",
     "words": [
       {
         "roman": "duritagaḷ",
-        "gloss": "evils, afflictions; plural"
+        "gloss": "evils"
       },
       {
         "roman": "ellava",
-        "gloss": "all; object form"
+        "gloss": "all"
       },
       {
         "roman": "taridu",
-        "gloss": "cutting away; removing"
+        "gloss": "cutting away"
       }
     ],
     "sourceWords": [
@@ -752,15 +752,15 @@ window.SONG_LINES = {
   "l015": {
     "source": "ಸಿರಿ ಪುರಂದರವಿಠ್ಠಲ ಎನ್ನನು ಪೊರೆದು",
     "roman": "siri purandaraviṭhṭhala ennanu poredu",
-    "english": "{0:glorious} {1:Purandara Viṭṭhala}, {3:protect} {2:me}.",
+    "english": "{0:glorious}{1: Purandara Viṭṭhala,}{3: keep}{2: me}{3: safe.}",
     "words": [
       {
         "roman": "siri",
-        "gloss": "glorious; venerable"
+        "gloss": "glorious"
       },
       {
         "roman": "purandaraviṭhṭhala",
-        "gloss": "destroyer of strongholds; Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "ennanu",
@@ -768,7 +768,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "poredu",
-        "gloss": "caring for; protect"
+        "gloss": "protect"
       }
     ],
     "sourceWords": [

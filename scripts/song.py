@@ -4,7 +4,8 @@
   todo                     local bhajans that are not on the site yet
   new SLUG AUDIO           bring in audio, print credit evidence, write song.txt
   draft SLUG [SLUG ...]    transcribe through OpenRouter, in parallel (about $0.01 a minute)
-  meaning WORD [WORD ...]  how the library already explains a word, then the Sanskrit dictionaries
+  meaning [LANGUAGE] WORD ...  how the library explains a word, then the dictionaries of that
+                           language (Hindi, Awadhi, Braj, Marathi, Bengali, Odia, Tamil ...); Sanskrit if none
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.25)
@@ -311,6 +312,8 @@ def compile_song(slug):
     unused = set(lines) - {r["ref"] for r in sequence}
     if unused:
         problems.append(f"order: never sung: {', '.join(sorted(unused))}")
+    import lexicon
+    problems += lexicon.problems(readers)
     if problems:
         fail("song.txt\n  " + "\n  ".join(problems))
     people = [meta.get(k, "") for k in ("writer", "singer", "composer", "musicDirector", "ensemble")]
@@ -512,6 +515,12 @@ def plain(word):
 
 def meaning(words):
     """Print reviewed meanings from published readers and dictionary entries; both are evidence, not replacements."""
+    import kosha
+    import lexicon
+    language = kosha.language(words[0])
+    words = words[1:] if language else words
+    if not words:
+        fail("give at least one word after the language")
     pair = re.compile(r'"roman":\s*"([^"]*)",\s*"gloss":\s*"([^"]*)"')
     if not all(map(plain, words)):
         fail("give each word in IAST or plain Roman letters")
@@ -522,9 +531,15 @@ def meaning(words):
                 seen[plain(roman)].setdefault((roman.strip(" ,.!?|"), gloss), []).append(path.parent.name)
     for word in words:
         print(f"== {word}")
+        print("".join(line + "\n" for line in lexicon.describe(word, language)), end="")
         for (roman, gloss), slugs in sorted(seen[plain(word)].items(), key=lambda item: -len(item[1]))[:12]:
             print(f"  library  {roman}: {gloss}  [{len(slugs)}x, {slugs[0]}]")
-        if (PRAKRIYA / "scripts/lookup/lookup.py").exists():
+        if language and language != "sa":
+            if not kosha.INDEX.exists():
+                fail(f"no dictionary index; run scripts/kosha.py build ({kosha.HOME})")
+            for name, head, body, exact in kosha.entries(word, language):
+                print(f"  {name:11} {head}{'' if exact else ' (base form)'}: {body[:420]}")
+        elif (PRAKRIYA / "scripts/lookup/lookup.py").exists():
             found = subprocess.run([sys.executable, "scripts/lookup/lookup.py", "kosha", word, "--dict", "skd,vcp,ap90"],
                                    cwd=PRAKRIYA, capture_output=True, text=True).stdout
             for entry in json.loads(found or "[]")[:6]:

@@ -66,29 +66,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṅgala mūrati rāma dulāre",
-    "english": "{1:Embodiment }{0:of auspiciousness, }{3:beloved }{2:of Rama,}",
+    "english": "{1:Image }{0:of blessing, }{2:Rāma’s }{3:darling,}",
     "words": [
       {
         "roman": "maṅgala",
-        "gloss": "auspiciousness; blessing",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūrati",
-        "gloss": "embodiment; form",
+        "gloss": "image",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dulāre",
-        "gloss": "beloved one; dear child",
+        "gloss": "darling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -131,17 +131,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āna paṛā aba tere dvāre",
-    "english": "{0,1:I have come and fallen}{2: now}{3: at your}{4: door,}",
+    "english": "{2:now }{0,1:I have come and fallen }{3:at your }{4:door,}",
     "words": [
       {
         "roman": "āna",
-        "gloss": "having arrived; coming",
+        "gloss": "having come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛā",
-        "gloss": "fallen; rested; stayed",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -159,7 +159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvāre",
-        "gloss": "at the doorstep; at the gate",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -190,7 +190,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he bajaraṅgabalī hanumāna",
-    "english": "{0:O }{1:Bajrangbali }{2:Hanuman,}",
+    "english": "{0:O }{1:Bajaraṅgabalī }{2:Hanumān,}",
     "words": [
       {
         "roman": "he",
@@ -200,13 +200,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bajaraṅgabalī",
-        "gloss": "one of diamond-hard/thunderbolt limbs and mighty strength",
+        "gloss": "mighty one with limbs like the thunderbolt; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+        "gloss": "he of the strong jaw; son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -243,7 +243,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he mahāvīra karo kalyāṇa",
-    "english": "{0:O }{1:Mahāvīra, }{2,3:bless me.}",
+    "english": "{0:O }{1:Mahāvīra, }{2,3:make all well.}",
     "words": [
       {
         "roman": "he",
@@ -253,19 +253,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāvīra",
-        "gloss": "Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "make; bestow; grant",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalyāṇa",
-        "gloss": "welfare; auspicious good; liberation",
+        "gloss": "good, well-being",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -302,7 +302,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tīnoṁ loka terā ujiyārā",
-    "english": "{2:Your }{3:radiance fills }{0:all three }{1:worlds;}",
+    "english": "{2:Your }{3:light }{0:fills all three }{1:worlds;}",
     "words": [
       {
         "roman": "tīnoṁ",
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "loka",
-        "gloss": "worlds; cosmic realms",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -324,7 +324,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujiyārā",
-        "gloss": "radiance; light; illumination",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -367,11 +367,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dukhiyoṁ kā tūne kāja sam̐vārā",
-    "english": "{2:you have }{4:set }{3:the affairs }{0,1:of the distressed right.}",
+    "english": "{2:you }{4:set right }{3:the work }{0,1:of those who suffer.}",
     "words": [
       {
         "roman": "dukhiyoṁ",
-        "gloss": "of the suffering ones; of the distressed",
+        "gloss": "those who suffer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -383,19 +383,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūne",
-        "gloss": "you (ergative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāja",
-        "gloss": "work; affairs; tasks",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sam̐vārā",
-        "gloss": "adorned; mended; resolved; perfected",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -438,7 +438,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he jaga vandana kesarī nandana",
-    "english": "{0:O }{1,2:you whom the world reveres, }{3,4:son of Kesari,}",
+    "english": "{0:O }{2:you to whom }{1:the world }{2:bows, }{3:Kesarī’s }{4:son,}",
     "words": [
       {
         "roman": "he",
@@ -448,25 +448,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaga",
-        "gloss": "world; universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vandana",
-        "gloss": "revered one; object of adoration",
+        "gloss": "one bowed to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kesarī",
-        "gloss": "Hanuman's father",
+        "gloss": "Hanumān’s father",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandana",
-        "gloss": "son; delight",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -503,17 +503,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṣṭa haro he kṛpānidhāna",
-    "english": "{1:dispel }{0:distress, }{2:O }{3:treasury of grace.}",
+    "english": "{1:take away }{0:my pain, }{2:O }{3:treasury of grace.}",
     "words": [
       {
         "roman": "kaṣṭa",
-        "gloss": "distress; suffering; affliction",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haro",
-        "gloss": "dispel; take away; remove",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -525,7 +525,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpānidhāna",
-        "gloss": "treasury of compassion; abode of grace",
+        "gloss": "treasury of grace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -568,7 +568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere dvāre jo bhī āyā",
-    "english": "{2,3:Whoever }{4:came }{0:to your }{1:door,}",
+    "english": "{2,3:Of all }{4:who came }{0:to your }{1:door,}",
     "words": [
       {
         "roman": "tere",
@@ -578,25 +578,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvāre",
-        "gloss": "at the door; to the threshold",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever; who",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "ever; also; at all",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; has arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -633,11 +633,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khālī nahīṁ koī lauṭāyā",
-    "english": "{1,2:no one }{3:was turned back }{0:empty-handed.}",
+    "english": "{1,2:not one }{3:was sent back }{0:empty-handed.}",
     "words": [
       {
         "roman": "khālī",
-        "gloss": "empty; empty-handed; unfulfilled",
+        "gloss": "empty-handed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,13 +649,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "anyone; any person",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "returned; sent back",
+        "gloss": "sent back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -686,23 +686,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durgama kāja banāvanahāre",
-    "english": "{2:O accomplisher of }{0:difficult }{1:tasks,}",
+    "english": "{2:You who make }{0:hard }{1:tasks }{2:come right,}",
     "words": [
       {
         "roman": "durgama",
-        "gloss": "inaccessible; formidable; difficult",
+        "gloss": "hard to reach, difficult",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāja",
-        "gloss": "tasks; undertakings",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāvanahāre",
-        "gloss": "one who accomplishes; maker; bringer of fruition",
+        "gloss": "you who make things come right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -733,23 +733,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṅgalamaya dījo varadāna",
-    "english": "{1:grant }{0:an auspicious }{2:boon.}",
+    "english": "{1:grant me }{0:a blessed }{2:gift.}",
     "words": [
       {
         "roman": "maṅgalamaya",
-        "gloss": "auspicious; filled with blessing",
+        "gloss": "full of blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dījo",
-        "gloss": "please give; grant",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varadāna",
-        "gloss": "boon; benediction",
+        "gloss": "gift granted by a deity",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -786,7 +786,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā sumirana hanumata bīrā",
-    "english": "{1:Remembrance of }{0:you, }{3:O heroic }{2:Hanuman,}",
+    "english": "{1:Remembering }{0:you, }{3:brave }{2:Hanumān,}",
     "words": [
       {
         "roman": "terā",
@@ -796,19 +796,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumirana",
-        "gloss": "remembrance; mindful recitation; contemplation",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumata",
-        "gloss": "O prominent-jawed one; Rāma’s devoted servant; Hanumān",
+        "gloss": "he of the strong jaw; Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīrā",
-        "gloss": "valiant hero; brave one",
+        "gloss": "brave one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -851,23 +851,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāsai roga harai saba pīrā",
-    "english": "{0:destroys }{1:disease }{2:and removes }{3:all }{4:pain.}",
+    "english": "{0:destroys }{1:disease, }{2:and takes away }{3:all }{4:pain.}",
     "words": [
       {
         "roman": "nāsai",
-        "gloss": "destroys; eradicates",
+        "gloss": "destroys",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roga",
-        "gloss": "disease; illness",
+        "gloss": "disease",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harai",
-        "gloss": "removes; carries off",
+        "gloss": "takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -879,7 +879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīrā",
-        "gloss": "pain; distress; suffering",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -922,17 +922,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma lakhana sītā mana basiyā",
-    "english": "{0:Rama, }{1:Lakshmana, }{2:and Sita }{4:dwell }{3:in your heart;}",
+    "english": "{0:Rāma, }{1:Lakṣmaṇa }{2:and Sītā }{4:live }{3:in your heart;}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "he who bears lucky marks; Rāma’s brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -944,13 +944,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "heart; mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basiyā",
-        "gloss": "dweller; one who resides",
+        "gloss": "one who dwells",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -993,17 +993,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇa paṛe kā kījai dhyāna",
-    "english": "{3:care }{4:for }{1,2:the one who has sought }{0:your refuge.}",
+    "english": "{3,4:take thought }{2:for }{1:one who has fallen }{0:into your shelter.}",
     "words": [
       {
         "roman": "śaraṇa",
-        "gloss": "refuge; shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛe",
-        "gloss": "fallen; surrendered; taken",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1015,13 +1015,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kījai",
-        "gloss": "please take; please pay; please do",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "mindful care; heed; attention",
+        "gloss": "thought, care",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1046,17 +1046,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karo kalyāṇa",
-    "english": "{0:Bless }{1:me.}",
+    "english": "{0,1:Make all well.}",
     "words": [
       {
         "roman": "karo",
-        "gloss": "make; bestow; grant",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalyāṇa",
-        "gloss": "welfare; benediction; ultimate good",
+        "gloss": "good, well-being",
         "concept_key": "",
         "preserve_in_english": false
       }

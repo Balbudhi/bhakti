@@ -74,7 +74,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mā̃ karālī kālī mā̃ mā̃",
-    "english": "{0:Mother, }{1:fierce }{2:Kali, }{3:Mother, }{4:Mother}",
+    "english": "{0:Mother, }{1:fearsome }{2:Kālī, }{3:Mother, }{4:Mother}",
     "words": [
       {
         "roman": "Mā̃",
@@ -84,13 +84,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karālī",
-        "gloss": "fierce one",
+        "gloss": "fearsome one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī",
-        "gloss": "dark one; Goddess; Kālī",
+        "gloss": "the dark one, Time; fierce form of the Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -133,11 +133,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahāśaktiśālī mā̃ mā̃",
-    "english": "{0:Supremely powerful }{1:Mother, }{2:Mother}",
+    "english": "{0:Vast in power, }{1:Mother, }{2:Mother}",
     "words": [
       {
         "roman": "Mahāśaktiśālī",
-        "gloss": "supremely powerful one",
+        "gloss": "she of vast power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -186,17 +186,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karālī kālī mā̃ mā̃",
-    "english": "{0:Fierce }{1:Kali, }{2:Mother, }{3:Mother}",
+    "english": "{0:Fearsome }{1:Kālī, }{2:Mother, }{3:Mother}",
     "words": [
       {
         "roman": "Karālī",
-        "gloss": "fierce one",
+        "gloss": "fearsome one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī",
-        "gloss": "dark one; Goddess; Kālī",
+        "gloss": "the dark one, Time; fierce form of the Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -233,17 +233,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karālī kālī",
-    "english": "{0:Fierce }{1:Kali}",
+    "english": "{0:Fearsome }{1:Kālī}",
     "words": [
       {
         "roman": "Karālī",
-        "gloss": "fierce one",
+        "gloss": "fearsome one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī",
-        "gloss": "dark one; Goddess; Kālī",
+        "gloss": "the dark one, Time; fierce form of the Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -280,29 +280,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhayaṅkarī vināśinī duṣṭajana nāśinī",
-    "english": "{0:Terrifying one, }{1:all-destroying one, }{3:destroyer }{2:of wicked people}",
+    "english": "{0:You who strike fear, }{1:destroyer, }{3:slayer }{2:of the wicked,}",
     "words": [
       {
         "roman": "Bhayaṅkarī",
-        "gloss": "terrifying one",
+        "gloss": "she who strikes fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināśinī",
-        "gloss": "all-destroying one",
+        "gloss": "destroyer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duṣṭajana",
-        "gloss": "of wicked people",
+        "gloss": "wicked people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāśinī",
-        "gloss": "destroyer",
+        "gloss": "slayer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -327,17 +327,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhaktajana rakṣādāyinī",
-    "english": "{1:Protector }{0:of devotees, }",
+    "english": "{1:giver of protection }{0:to your devotees,}",
     "words": [
       {
         "roman": "Bhaktajana",
-        "gloss": "to devotees",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakṣādāyinī",
-        "gloss": "protection-giver",
+        "gloss": "giver of protection",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -368,11 +368,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya mā̃ bhavatāriṇī",
-    "english": "{0:Hail }{1:Mother }{2:Bhavatāriṇī, }",
+    "english": "{0:hail, }{1:Mother }{2:who carries us across this world,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory be to",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavatāriṇī",
-        "gloss": "deliverer across worldly existence",
+        "gloss": "she who carries us across this world; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mā̃ mā̃ karālī kālī mā̃ mā̃",
-    "english": "{0:Mother, }{1:Mother, }{2:fierce }{3:Kali, }{4:Mother, }{5:Mother}",
+    "english": "{0:Mother, }{1:Mother, }{2:fearsome }{3:Kālī, }{4:Mother, }{5:Mother}",
     "words": [
       {
         "roman": "Mā̃",
@@ -449,13 +449,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karālī",
-        "gloss": "fierce one",
+        "gloss": "fearsome one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālī",
-        "gloss": "dark one; Goddess; Kālī",
+        "gloss": "the dark one, Time; fierce form of the Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },

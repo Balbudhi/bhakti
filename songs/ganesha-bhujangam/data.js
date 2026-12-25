@@ -1668,7 +1668,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paraṃ pāram oṅkāram āmnāyagarbhaṃ",
-    "english": "{0:the supreme }{1:far shore, }{2:Om, }{4:pregnant with }{3:the Veda,}",
+    "english": "{0:the supreme }{1:far shore, }{2:Oṃ, }{4:pregnant with }{3:the Veda,}",
     "words": [
       {
         "roman": "paraṃ",
@@ -2619,10 +2619,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 105.22,
-    "end": 110.0
+    "end": 110
   },
   {
-    "start": 110.0,
+    "start": 110,
     "end": 115.26
   },
   {

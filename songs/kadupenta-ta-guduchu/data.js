@@ -79,27 +79,27 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaḍupeṃta tā guḍucu guḍupeṃta dīnikai",
-    "english": "{0:How large is the belly}, {3:how much food} {1:does one} {2:eat}? {4:For this,}",
+    "english": "{0:How big is a belly?}{3: How much food}{1: does one}{2: eat?}{4: For this,}",
     "words": [
       {
         "roman": "kaḍupeṃta",
-        "gloss": "how much is the belly; how large a stomach"
+        "gloss": "how big is the belly"
       },
       {
         "roman": "tā",
-        "gloss": "oneself; one"
+        "gloss": "one"
       },
       {
         "roman": "guḍucu",
-        "gloss": "eats; consumes"
+        "gloss": "eats"
       },
       {
         "roman": "guḍupeṃta",
-        "gloss": "how much food; guḍupu plus enta"
+        "gloss": "how much food"
       },
       {
         "roman": "dīnikai",
-        "gloss": "for this; for its sake"
+        "gloss": "for this"
       }
     ],
     "nameTable": false,
@@ -135,23 +135,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paḍani pāṭlanella baḍi poralanēlā",
-    "english": "{3:why writhe about}, {2:suffering} {1:all those} {0:unendurable} {1:hardships}?",
+    "english": "{3:why writhe,}{2: going through}{1: hardship after hardship}{0: past bearing?}",
     "words": [
       {
         "roman": "paḍani",
-        "gloss": "not normally undergone; unendurable in this rhetorical phrase"
+        "gloss": "past bearing"
       },
       {
         "roman": "pāṭlanella",
-        "gloss": "all the hardships; pāṭlu plus ella"
+        "gloss": "all the hardships"
       },
       {
         "roman": "baḍi",
-        "gloss": "having undergone; suffering"
+        "gloss": "going through"
       },
       {
         "roman": "poralanēlā",
-        "gloss": "why roll about; why writhe"
+        "gloss": "why writhe"
       }
     ],
     "nameTable": false,
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parula manasunaku āpadalu kalugagajēya paritāpakaramaina bratukēlā",
-    "english": "{7:What use is }{6:a life} {5:that brings }{4:anguish}, {3:causing} {2:distress} {1:in the hearts} {0:of others}?",
+    "english": "{7:What use is}{6: a life}{5: that breeds}{4: torment,}{3: bringing}{2: trouble}{1: into the hearts}{0: of others?}",
     "words": [
       {
         "roman": "parula",
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manasunaku",
-        "gloss": "to the mind; to their hearts"
+        "gloss": "to their hearts"
       },
       {
         "roman": "āpadalu",
@@ -231,15 +231,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "paritāpa",
-        "gloss": "anguish, torment"
+        "gloss": "torment"
       },
       {
         "roman": "karamaina",
-        "gloss": "causing, that brings"
+        "gloss": "that causes"
       },
       {
         "roman": "bratuk",
-        "gloss": "life; bratuku"
+        "gloss": "life"
       },
       {
         "roman": "ēlā",
@@ -285,19 +285,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "soridi nitarula mēlu cūci saipagalēka",
-    "english": "{0:Continually} {3:seeing} {1:others’} {2:well-being} {4:and unable to bear it},",
+    "english": "{0:Always}{3: seeing}{1: others}{2: do well}{4: and unable to bear it,}",
     "words": [
       {
         "roman": "soridi",
-        "gloss": "continually; repeatedly"
+        "gloss": "always"
       },
       {
         "roman": "nitarula",
-        "gloss": "of others; connecting n plus itarula"
+        "gloss": "of others"
       },
       {
         "roman": "mēlu",
-        "gloss": "well-being; prosperity"
+        "gloss": "well-being"
       },
       {
         "roman": "cūci",
@@ -305,7 +305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saipagalēka",
-        "gloss": "unable to bear; unable to tolerate"
+        "gloss": "unable to bear it"
       }
     ],
     "nameTable": false,
@@ -335,7 +335,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tirugucuṃḍē kaṣṭa dēhamidiyēlā",
-    "english": "{2:what use is this} {1:afflicted} {2:body} {0:that keeps roaming}?",
+    "english": "{2:what use is this}{1: wretched}{2: body}{0: that goes on roaming?}",
     "words": [
       {
         "roman": "tirugucuṃḍē",
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṣṭa",
-        "gloss": "troubled; afflicted"
+        "gloss": "wretched"
       },
       {
         "roman": "dēhamidiyēlā",
@@ -407,11 +407,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "edirikeppuḍu jēyu hitamella tanadanucu cadivi ceppani yaṭṭi caduvēlā",
-    "english": "{7:What use is} {6:such} {4,7:study} {5:if it does not teach} {3:that one’s own good is} {2:all the good} {1:one does} {0:for another, at any time}?",
+    "english": "{7:What use is learning,}{6: the kind}{4: one studies}{5: that never teaches}{2: that all the good}{1: we do}{0: for another, at any time,}{3: is our own?}",
     "words": [
       {
         "roman": "edirikeppuḍu",
-        "gloss": "to another at any time; ediri plus eppuḍu"
+        "gloss": "to another, at any time"
       },
       {
         "roman": "jēyu",
@@ -419,19 +419,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hitamella",
-        "gloss": "all the good; all the benefit"
+        "gloss": "all the good"
       },
       {
         "roman": "tanadanucu",
-        "gloss": "saying it is one’s own; tanadi plus anucu"
+        "gloss": "saying it is one’s own"
       },
       {
         "roman": "cadivi",
-        "gloss": "having studied; reading"
+        "gloss": "having studied"
       },
       {
         "roman": "ceppani",
-        "gloss": "that does not teach or tell"
+        "gloss": "that does not teach"
       },
       {
         "roman": "yaṭṭi",
@@ -475,19 +475,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "podigonna āśalō buṃguḍai satataṃbu",
-    "english": "{3:Continually} {2:sunk} {1:in desires} {0:that crowd upon one},",
+    "english": "{3:Forever}{2: drowned}{1: in cravings}{0: piled one on another,}",
     "words": [
       {
         "roman": "podigonna",
-        "gloss": "that have piled up; crowded upon one"
+        "gloss": "piled up"
       },
       {
         "roman": "āśalō",
-        "gloss": "in desire; in craving"
+        "gloss": "in craving"
       },
       {
         "roman": "buṃguḍai",
-        "gloss": "having sunk; submerged"
+        "gloss": "having sunk"
       },
       {
         "roman": "satataṃbu",
@@ -527,23 +527,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadamadaṃbai paḍayu cavulu tanakēlā",
-    "english": "{3:what use are} {2:sensual pleasures} {1:obtained} {0:by wearing oneself down}?",
+    "english": "{3:what use are}{2: the pleasures}{1: one wins}{0: by wearing oneself out?}",
     "words": [
       {
         "roman": "sadamadaṃbai",
-        "gloss": "being battered; worn down"
+        "gloss": "being worn down"
       },
       {
         "roman": "paḍayu",
-        "gloss": "that one obtains"
+        "gloss": "that one wins"
       },
       {
         "roman": "cavulu",
-        "gloss": "tastes; pleasures of the senses"
+        "gloss": "tastes, pleasures of the senses"
       },
       {
         "roman": "tanakēlā",
-        "gloss": "what use are they to oneself"
+        "gloss": "what use are they"
       }
     ],
     "nameTable": false,
@@ -615,7 +615,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī vēṃkaṭēśvaruni sēvāratiki gāka jīvana bhrāṃti baḍu sirulēlā",
-    "english": "{9:What use are }{8:riches} {5:for a life} {7:caught} {6:in delusion}, {4:rather than} {3:for delight }{2:in serving} {0:Śrī }{1:Veṅkaṭeśvara}?",
+    "english": "{9:What use are}{8: riches}{7: that catch us}{6: in the delusion}{5: of making a living,}{4: and not}{3: in the joy}{2: of serving}{0: Śrī}{1: Veṅkaṭeśvara?}",
     "words": [
       {
         "roman": "śrī",
@@ -631,27 +631,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratiki",
-        "gloss": "for delight: dative"
+        "gloss": "for the joy"
       },
       {
         "roman": "gāka",
-        "gloss": "other than; except for"
+        "gloss": "other than"
       },
       {
         "roman": "jīvana",
-        "gloss": "about living; worldly subsistence"
+        "gloss": "making a living"
       },
       {
         "roman": "bhrāṃti",
-        "gloss": "delusion; confused fixation"
+        "gloss": "delusion"
       },
       {
         "roman": "baḍu",
-        "gloss": "falling into; becoming caught in"
+        "gloss": "caught in"
       },
       {
         "roman": "sirul",
-        "gloss": "riches; sirulu"
+        "gloss": "riches"
       },
       {
         "roman": "ēlā",
@@ -683,11 +683,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ēlā",
-        "gloss": "what use; why"
+        "gloss": "what use"
       },
       {
         "roman": "ēlā",
-        "gloss": "what use; why"
+        "gloss": "what use"
       }
     ],
     "nameTable": false,
@@ -723,19 +723,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dēvōttamuni yātma deliyanollaka pikku",
-    "english": "{2:Unwilling to know} {0:the supreme Lord} {1:within oneself}; {3:many}",
+    "english": "{2:Refusing to know}{0: the highest of gods}{1: within,}{3: many}",
     "words": [
       {
         "roman": "dēvōttamuni",
-        "gloss": "the highest of the gods; the supreme Lord, object of knowing"
+        "gloss": "the highest of the gods"
       },
       {
         "roman": "yātma",
-        "gloss": "within oneself; in the heart, connecting y plus ātma"
+        "gloss": "within oneself"
       },
       {
         "roman": "deliyanollaka",
-        "gloss": "unwilling to know; teliya plus ollaka"
+        "gloss": "unwilling to know"
       },
       {
         "roman": "pikku",
@@ -775,23 +775,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trōvalēgina dēhi doratanamu vēlā",
-    "english": "{0:paths traversed}—{3:what use is} {2:lordship} {1:to such an embodied person}?",
+    "english": "{0:roads wandered down—}{3: what use is}{2: lordship}{1: to such a mortal?}",
     "words": [
       {
         "roman": "trōvalēgina",
-        "gloss": "paths one has gone; trōvalu plus ēgina"
+        "gloss": "paths one has gone down"
       },
       {
         "roman": "dēhi",
-        "gloss": "the embodied person"
+        "gloss": "one who lives in a body; a mortal"
       },
       {
         "roman": "doratanamu",
-        "gloss": "lordship; authority"
+        "gloss": "lordship"
       },
       {
         "roman": "vēlā",
-        "gloss": "what use; rhetorical ēlā with linking v"
+        "gloss": "what use"
       }
     ],
     "nameTable": false,
@@ -930,10 +930,10 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 29.1,
-    "end": 34.0
+    "end": 34
   },
   {
-    "start": 34.0,
+    "start": 34,
     "end": 40.8
   },
   {
@@ -942,10 +942,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 45.3,
-    "end": 52.0
+    "end": 52
   },
   {
-    "start": 52.0,
+    "start": 52,
     "end": 56.5
   },
   {
@@ -1014,10 +1014,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 205.5,
-    "end": 210.0
+    "end": 210
   },
   {
-    "start": 210.0,
+    "start": 210,
     "end": 216.5
   },
   {

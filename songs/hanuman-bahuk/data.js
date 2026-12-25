@@ -65,23 +65,23 @@ window.SONG_LINES = {
     "source": "श्री गणेशाय नमः",
     "sourceLanguage": "sa",
     "roman": "śrī gaṇeśāya namaḥ",
-    "english": "{2:Salutations unto }{0:auspicious }{1:Ganesha.}",
+    "english": "{2:Homage to }{0:holy }{1:Gaṇeśa.}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "auspicious; sacred; venerable",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇeśāya",
-        "gloss": "to the Lord of the attendant hosts; remover of obstacles; Gaṇeśa",
+        "gloss": "to the lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence; homage",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -112,17 +112,17 @@ window.SONG_LINES = {
     "source": "श्री जानकीवल्लभो विजयते",
     "sourceLanguage": "sa",
     "roman": "śrī jānakīvallabho vijayate",
-    "english": "{0:The glorious }{2:Beloved }{1:of Janaki }{3:reigns victorious.}",
+    "english": "{0:The radiant }{2:beloved }{1:of Jānakī }{3:is victorious.}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "divine; sacred; glorious",
+        "gloss": "radiant, holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakī",
-        "gloss": "daughter of Janaka; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -134,7 +134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vijayate",
-        "gloss": "is victorious; reigns supreme",
+        "gloss": "is victorious",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -171,29 +171,29 @@ window.SONG_LINES = {
     "source": "श्रीमद्गोस्वामी तुलसीदासकृत",
     "sourceLanguage": "bra",
     "roman": "śrīmadgosvāmī tulasīdāsakṛta",
-    "english": "{3:Composed by }{0:the venerable }{1:Gosvami }{2:Tulsidas.}",
+    "english": "{3:Composed by }{0:the honoured }{1:Gosvāmī }{2:Tulsīdās.}",
     "words": [
       {
         "roman": "śrīmad",
-        "gloss": "venerable",
+        "gloss": "honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gosvāmī",
-        "gloss": "Gosvami, spiritual master",
+        "gloss": "master, a title of saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this hymn; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛta",
-        "gloss": "composed by",
+        "gloss": "composed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -230,17 +230,17 @@ window.SONG_LINES = {
     "source": "हनुमान बाहुक",
     "sourceLanguage": "bra",
     "roman": "hanumāna bāhuka",
-    "english": "{0:Hanuman }{1:Bahuka.}",
+    "english": "{0:Hanumān }{1:Bāhuk}",
     "words": [
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhuka",
-        "gloss": "pertaining to the arm; the arm-hymn",
+        "gloss": "hymn of the arm",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -265,7 +265,7 @@ window.SONG_LINES = {
     "source": "सिंधु तरन सिय सोच हरन रबि बाल बरन तनु",
     "sourceLanguage": "bra",
     "roman": "sindhu tarana siya soca harana rabi bāla barana tanu",
-    "english": "{1:Crosser of }{0:the ocean, }{4:dispeller of }{2:Sita's }{3:sorrow, }{8:with a body }{7:of the hue of }{6:the morning }{5:sun,}",
+    "english": "{1:He crossed }{0:the ocean }{4:and took away }{2:Sītā’s }{3:grief, }{8:his body }{7:the colour of }{6:the newborn }{5:sun,}",
     "words": [
       {
         "roman": "sindhu",
@@ -275,25 +275,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tarana",
-        "gloss": "crosser; one who leaps across",
+        "gloss": "one who crosses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siya",
-        "gloss": "furrow; of Rāma’s wife; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soca",
-        "gloss": "sorrow; deep anguish",
+        "gloss": "grief, worry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harana",
-        "gloss": "remover; dispeller",
+        "gloss": "one who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -305,19 +305,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāla",
-        "gloss": "morning; newly risen; young",
+        "gloss": "young, just risen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barana",
-        "gloss": "hue; color",
+        "gloss": "colour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tanu",
-        "gloss": "body; physique",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -384,7 +384,7 @@ window.SONG_LINES = {
     "source": "भुज बिसाल मूरति कराल कालहु को काल जनु",
     "sourceLanguage": "bra",
     "roman": "bhuja bisāla mūrati karāla kālahu ko kāla janu",
-    "english": "{1:With colossal }{0:arms }{3:and a dread }{2:form, }{7:as if }{6:death }{5:to }{4:Death itself,}",
+    "english": "{0:his arms }{1:immense, }{2:his form }{3:so dread, }{7:as if }{6:he were death }{5:to }{4:Death itself;}",
     "words": [
       {
         "roman": "bhuja",
@@ -394,43 +394,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "bisāla",
-        "gloss": "vast; colossal; mighty",
+        "gloss": "immense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūrati",
-        "gloss": "form; appearance; embodiment",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāla",
-        "gloss": "formidable; terrifying; dread",
+        "gloss": "dreadful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālahu",
-        "gloss": "even unto Death/Time (kāla + emphatic particle -hu)",
+        "gloss": "even of Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of; unto",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāla",
-        "gloss": "Death; Destroyer; end-time",
+        "gloss": "death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janu",
-        "gloss": "as if; like",
+        "gloss": "as if",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -491,47 +491,47 @@ window.SONG_LINES = {
     "source": "गहन दहन निरदहन लंक निहसंक बंक भुअ",
     "sourceLanguage": "bra",
     "roman": "gahana dahana niradahana laṅka nihasaṅka baṅka bhua",
-    "english": "{1:Burner of }{0:the dense thicket, }{2:utter incinerator of }{3:Lanka, }{4:fearless, }{5:with arched }{6:eyebrows,}",
+    "english": "{1:he burned }{0:the deep forest, }{2:burned }{3:Laṅkā }{2:to ash, }{4:unafraid, }{5:with arching }{6:brows;}",
     "words": [
       {
         "roman": "gahana",
-        "gloss": "dense forest; thicket (Ashoka Vatika)",
+        "gloss": "dense forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dahana",
-        "gloss": "destroyer by fire; burner",
+        "gloss": "burner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niradahana",
-        "gloss": "consuming utterly; incinerator",
+        "gloss": "one who burns completely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṅka",
-        "gloss": "island kingdom of Rāvaṇa",
+        "gloss": "Rāvaṇa’s island city; Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihasaṅka",
-        "gloss": "fearless; without hesitation",
+        "gloss": "fearless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṅka",
-        "gloss": "curved; arched; formidable",
+        "gloss": "arched",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhua",
-        "gloss": "eyebrows",
+        "gloss": "brows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -586,41 +586,41 @@ window.SONG_LINES = {
     "source": "जातुधान बलवान मान मद दवन पवन सुअ",
     "sourceLanguage": "bra",
     "roman": "jātudhāna balavāna māna mada davana pavana sua",
-    "english": "{4:Crusher of }{2:the pride }{3:and conceit of }{1:mighty }{0:demons, }{6:Son of the }{5:Wind—}",
+    "english": "{4:he crushes }{1:mighty }{0:demons, }{2:their pride, }{3:their frenzy, }{6:the son of }{5:the Wind.}",
     "words": [
       {
         "roman": "jātudhāna",
-        "gloss": "demons; rakshasas",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balavāna",
-        "gloss": "mighty; powerful",
+        "gloss": "mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māna",
-        "gloss": "pride; arrogance",
+        "gloss": "pride",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mada",
-        "gloss": "conceit; haughtiness; insolence",
+        "gloss": "drunken arrogance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "davana",
-        "gloss": "crusher; subduer; trampler",
+        "gloss": "one who crushes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pavana",
-        "gloss": "purifying wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -681,53 +681,53 @@ window.SONG_LINES = {
     "source": "कह तुलसिदास सेवत सुलभ सेवक हित संतत निकट",
     "sourceLanguage": "bra",
     "roman": "kaha tulasīdāsa sevata sulabha sevaka hita santata nikaṭa",
-    "english": "{1:Tulsidas }{0:says: }{3:easily won }{2:through service, }{6:he remains perpetually }{7:near }{4:for the devotee's }{5:welfare,}",
+    "english": "{1:Tulsīdās }{0:says: }{2:serve him }{3:and he is easily won, }{7:near }{6:always }{5:for the good of }{4:his servant;}",
     "words": [
       {
         "roman": "kaha",
-        "gloss": "says; declares",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this hymn; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevata",
-        "gloss": "when served; upon being worshipped",
+        "gloss": "being served",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sulabha",
-        "gloss": "easily attainable; readily gracious",
+        "gloss": "easily won",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevaka",
-        "gloss": "servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hita",
-        "gloss": "for the welfare / benefit of",
+        "gloss": "good, benefit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santata",
-        "gloss": "constantly; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭa",
-        "gloss": "near; close at hand",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -788,41 +788,41 @@ window.SONG_LINES = {
     "source": "गुन गनत नमत सुमिरत जपत समन सकल संकट बिकट",
     "sourceLanguage": "bra",
     "roman": "guna ganata namata sumirata japata samana sakala saṅkaṭa bikaṭa",
-    "english": "{5:Dispeller of }{6:all }{8:dire }{7:calamities }{1:as one recounts his }{0:virtues, }{2:bows, }{3:remembers, }{4:and chants.}",
+    "english": "{1:to count }{0:his virtues, }{2:bow, }{3:remember him, }{4:repeat his name }{5:puts an end to }{6:every }{8:dreadful }{7:danger.}",
     "words": [
       {
         "roman": "guna",
-        "gloss": "virtues; praiseworthy qualities",
+        "gloss": "virtues",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "ganata",
-        "gloss": "while recounting; while praising",
+        "gloss": "counting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namata",
-        "gloss": "while bowing; while prostrating",
+        "gloss": "bowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumirata",
-        "gloss": "while remembering; while meditating",
+        "gloss": "remembering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japata",
-        "gloss": "while repeating / chanting (his name)",
+        "gloss": "repeating a name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samana",
-        "gloss": "dispeller; destroyer; quencher",
+        "gloss": "one who ends",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -834,13 +834,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkaṭa",
-        "gloss": "calamities; perils; afflictions",
+        "gloss": "danger, trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bikaṭa",
-        "gloss": "dread; formidable; dire",
+        "gloss": "dreadful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -907,29 +907,29 @@ window.SONG_LINES = {
     "source": "स्वर्न सैल संकास कोटि रबि तरुन तेज घन",
     "sourceLanguage": "bra",
     "roman": "svarna saila saṅkāsa koṭi rabi taruna teja ghana",
-    "english": "{2:Resembling }{1:a mountain }{0:of gold, }{7:a dense mass of }{5:the blazing }{6:radiance of }{3:ten million }{4:suns,}",
+    "english": "{2:Like }{1:a mountain }{0:of gold, }{7:one mass of }{6:fire }{3:from ten million }{5:young }{4:suns,}",
     "words": [
       {
         "roman": "svarna",
-        "gloss": "gold; golden",
+        "gloss": "gold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saila",
-        "gloss": "mountain (Mount Meru)",
+        "gloss": "mountain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkāsa",
-        "gloss": "resembling; like; radiant as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭi",
-        "gloss": "ten million; myriad",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -941,19 +941,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "taruna",
-        "gloss": "midday; blazing young",
+        "gloss": "young, burning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "teja",
-        "gloss": "radiance; splendor; fiery brilliance",
+        "gloss": "fiery light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense mass; cloud; embodiment",
+        "gloss": "dense mass",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1014,53 +1014,53 @@ window.SONG_LINES = {
     "source": "उर बिसाल भुजदंड चंड नख बज्र बज्र तन",
     "sourceLanguage": "bra",
     "roman": "ura bisāla bhujadaṇḍa caṇḍa nakha bajra bajra tana",
-    "english": "{1:With a broad }{0:chest, }{3:fierce }{2:staff-like arms, }{5:adamantine }{4:claws, }{6:and an adamantine }{7:body,}",
+    "english": "{1:broad }{0:of chest, }{3:fierce }{2:arms like clubs, }{5:thunderbolt }{4:claws, }{6:a thunderbolt }{7:body,}",
     "words": [
       {
         "roman": "ura",
-        "gloss": "chest; breast",
+        "gloss": "chest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisāla",
-        "gloss": "broad; massive",
+        "gloss": "broad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhujadaṇḍa",
-        "gloss": "staff-like arms; club-like arms",
+        "gloss": "arms like clubs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṇḍa",
-        "gloss": "fierce; formidable",
+        "gloss": "fierce",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nakha",
-        "gloss": "claws; nails",
+        "gloss": "claws",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajra",
-        "gloss": "adamantine; hard as thunderbolt",
+        "gloss": "thunderbolt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajra",
-        "gloss": "adamantine; invulnerable",
+        "gloss": "thunderbolt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tana",
-        "gloss": "body; physique",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1121,11 +1121,11 @@ window.SONG_LINES = {
     "source": "पिंग नयन भृकुटी कराल रसना दसनानन",
     "sourceLanguage": "bra",
     "roman": "piṅga nayana bhṛkuṭī karāla rasanā dasanānana",
-    "english": "{0:With tawny }{1:eyes, }{3:a terrifying }{2:knitted brow, }{4:tongue, }{5:and teeth in his mouth,}",
+    "english": "{0:tawny }{1:eyes, }{3:a terrible }{2:frowning brow, }{4:the tongue }{5:and the teeth in his mouth,}",
     "words": [
       {
         "roman": "piṅga",
-        "gloss": "tawny; reddish-yellow",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1137,13 +1137,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhṛkuṭī",
-        "gloss": "eyebrows; knitted brow",
+        "gloss": "brows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāla",
-        "gloss": "dread; terrifying",
+        "gloss": "terrible",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1155,7 +1155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dasanānana",
-        "gloss": "teeth and face / mouth with teeth",
+        "gloss": "teeth and mouth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1204,23 +1204,23 @@ window.SONG_LINES = {
     "source": "कपिस केस कर्कस लँगूर खल दल बल भानन",
     "sourceLanguage": "bra",
     "roman": "kapisa kesa karkasa laṅgūra khala dala bala bhānana",
-    "english": "{0:With tawny }{1:hair }{2:and an unyielding }{3:tail, }{7:shatterer of }{6:the might of }{4:the wicked }{5:hordes—}",
+    "english": "{0:tawny }{1:hair, }{2:a rough, hard }{3:tail, }{7:he breaks }{6:the strength }{4:of wicked }{5:armies.}",
     "words": [
       {
         "roman": "kapisa",
-        "gloss": "tawny; brownish-red",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kesa",
-        "gloss": "hair; mane",
+        "gloss": "hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karkasa",
-        "gloss": "rough; tough; unyielding",
+        "gloss": "rough, hard",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1232,25 +1232,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "khala",
-        "gloss": "wicked; vile enemies",
+        "gloss": "wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dala",
-        "gloss": "hordes; armies; hosts",
+        "gloss": "armies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "strength; might",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhānana",
-        "gloss": "destroyer; shatterer; crusher",
+        "gloss": "one who breaks",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1311,35 +1311,35 @@ window.SONG_LINES = {
     "source": "कह तुलसिदास बस जासु उर मारुतसुत मूरति बिकट",
     "sourceLanguage": "bra",
     "roman": "kaha tulasīdāsa basa jāsu ura mārutasuta mūrati bikaṭa",
-    "english": "{1:Tulsidas }{0:says: }{3:in whose }{4:heart }{2:dwells }{7:the formidable }{6:form of }{5:the Son of the Wind,}",
+    "english": "{1:Tulsīdās }{0:says: }{3:the one in whose }{4:heart }{2:lives }{5:the Son of the Wind, }{7:this awesome }{6:form,}",
     "words": [
       {
         "roman": "kaha",
-        "gloss": "says; declares",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this hymn; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basa",
-        "gloss": "dwells; resides",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāsu",
-        "gloss": "in whose; of whom",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ura",
-        "gloss": "heart; chest",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1351,13 +1351,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrati",
-        "gloss": "form; image; embodiment",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bikaṭa",
-        "gloss": "formidable; dread; awe-inspiring",
+        "gloss": "awesome",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1418,59 +1418,59 @@ window.SONG_LINES = {
     "source": "संताप पाप तेहि पुरुष पहिं सपनेहुँ नहिं आवत निकट",
     "sourceLanguage": "bra",
     "roman": "santāpa pāpa tehi puruṣa pahiṁ sapanehuṁ nahiṁ āvata nikaṭa",
-    "english": "{0:Torments }{1:and sins }{6:never }{7:come }{8:near }{4:to }{2:that }{3:person, }{5:even in a dream.}",
+    "english": "{0:no torment, }{1:no sin }{6:ever }{7:comes }{4,8:near }{2:that }{3:person, }{5:even in a dream.}",
     "words": [
       {
         "roman": "santāpa",
-        "gloss": "torments; burning agonies; afflictions",
+        "gloss": "torment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sins; evil deeds",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tehi",
-        "gloss": "that; unto that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puruṣa",
-        "gloss": "person; man",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahiṁ",
-        "gloss": "near; to; unto",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sapanehuṁ",
-        "gloss": "even in a dream (sapane + emphatic -huṁ)",
+        "gloss": "even in a dream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahiṁ",
-        "gloss": "not; never",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvata",
-        "gloss": "come; approach",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭa",
-        "gloss": "near; close",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1537,7 +1537,7 @@ window.SONG_LINES = {
     "source": "पंचमुख छमुख भृगुमुख्य भट असुर सुर सर्व सरी समर समरथ सूरो",
     "sourceLanguage": "bra",
     "roman": "pañcamukha chamukha bhṛgumukhya bhaṭa asura sura sarva sarī samara samaratha sūro",
-    "english": "{9:An all-capable }{10:hero }{8:in battle, }{7:the peer of }{0:the five-faced Shiva, }{1:the six-faced Kartikeya, }{2:the foremost of the Bhṛgus, Paraśurāma, }{6:and all }{3:warriors }{4:among demons }{5:and gods,}",
+    "english": "{0:Five-faced Śiva, }{1:six-faced Kārtikeya, }{2:the greatest of the Bhṛgus, }{6:all }{3:the champions }{4:of demons }{5:and gods: }{7:he is their equal }{8:in battle, }{9:a mighty }{10:hero,}",
     "words": [
       {
         "roman": "pañcamukha",
@@ -1547,31 +1547,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "chamukha",
-        "gloss": "six-faced one; Kārttikeya",
+        "gloss": "six-faced one; Kārtikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhṛgumukhya",
-        "gloss": "foremost of Bhṛgu’s lineage; Paraśurāma",
+        "gloss": "foremost of the Bhṛgus; Paraśurāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṭa",
-        "gloss": "warriors; champions",
+        "gloss": "champions",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asura",
-        "gloss": "demons; anti-gods",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "gods; celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1583,25 +1583,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarī",
-        "gloss": "equal; peer; matching",
+        "gloss": "equal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samara",
-        "gloss": "in battle; in warfare",
+        "gloss": "in battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samaratha",
-        "gloss": "all-capable; competent; powerful",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūro",
-        "gloss": "warrior; hero",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1680,29 +1680,29 @@ window.SONG_LINES = {
     "source": "बाँकुरो बीर बिरुदैत बिरुदावली बेद बंदी बदत पैजपूरो",
     "sourceLanguage": "bra",
     "roman": "bām̐kuro bīra birudaita birudāvalī beda bandī badata paijapūro",
-    "english": "{0:A gallant }{1:hero }{2:of glorious renown, }{7:fulfiller of vows, }{3:whose rolls of praise }{4:the Vedas }{6:proclaim }{5:as bards,}",
+    "english": "{0:a dashing }{1:warrior }{2:of high title, }{7:true to every vow, }{3:his roll of honours }{6:sung by }{4:the Vedas }{5:as his bards.}",
     "words": [
       {
         "roman": "bām̐kuro",
-        "gloss": "valiant; daring; gallant",
+        "gloss": "dashing, brave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "hero; brave warrior",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birudaita",
-        "gloss": "renowned; bearer of glorious titles",
+        "gloss": "of high title",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birudāvalī",
-        "gloss": "panegyric verses; roll of glorious titles",
+        "gloss": "roll of titles",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1714,19 +1714,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandī",
-        "gloss": "bards; praise-singers",
+        "gloss": "bards",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badata",
-        "gloss": "recite; proclaim; sing",
+        "gloss": "recite",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paijapūro",
-        "gloss": "fulfiller of pledges; steadfast to his vow",
+        "gloss": "one who fulfils his vow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1787,7 +1787,7 @@ window.SONG_LINES = {
     "source": "जासु गुनगाथ रघुनाथ कह जासु बल बिपुल जल भरित जग जलधि झूरो",
     "sourceLanguage": "bra",
     "roman": "jāsu gunagātha raghunātha kaha jāsu bala bipula jala bharita jaga jaladhi jhūro",
-    "english": "{0:Whose }{1:praises }{2:Raghunatha }{3:recounts, }{4:by whose }{5:might }{9:the world's }{10:ocean, }{8:brimful }{6:with vast }{7:waters, }{11:dried up,}",
+    "english": "{2:Raghunātha }{3:tells }{0:his }{1:story; }{4,5:his strength }{11:dried up }{9:the world’s }{10:ocean, }{8:brimming }{6:with vast }{7:waters.}",
     "words": [
       {
         "roman": "jāsu",
@@ -1797,55 +1797,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "gunagātha",
-        "gloss": "song of virtues; narrative of glories",
+        "gloss": "story of his virtues",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaha",
-        "gloss": "speaks; proclaims",
+        "gloss": "tells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāsu",
-        "gloss": "by whose",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "might; power",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bipula",
-        "gloss": "immense; vast",
+        "gloss": "vast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jala",
-        "gloss": "water",
+        "gloss": "waters",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharita",
-        "gloss": "filled; brimful",
+        "gloss": "filled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "world; earthly realm",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1857,7 +1857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhūro",
-        "gloss": "withered; dried up; evaporated",
+        "gloss": "dried up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1942,23 +1942,23 @@ window.SONG_LINES = {
     "source": "दुवन दल दमन को कौन तुलसीस है पवन को पूत रजपूत रूरो",
     "sourceLanguage": "bra",
     "roman": "duvana dala damana ko kauna tulasīsa hai pavana ko pūta rajapūta rūro",
-    "english": "{4:Who else }{6:is there }{2,3:to crush }{0:the demon }{1:hosts }{5:but the Lord of Tulsi, }{9:the son }{7,8:of the Wind, }{11:the splendid }{10:prince of warriors?}",
+    "english": "{4:Who else }{6:is there }{2,3:to crush }{0:the enemy }{1:hordes }{5:but Tulsī’s lord, }{7,8:the Wind’s }{9:son, }{11:splendid }{10:prince of warriors?}",
     "words": [
       {
         "roman": "duvana",
-        "gloss": "demons; evil enemies",
+        "gloss": "enemy, wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dala",
-        "gloss": "armies; hosts",
+        "gloss": "armies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "damana",
-        "gloss": "subduing; crushing; conquering",
+        "gloss": "crushing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1970,13 +1970,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kauna",
-        "gloss": "who else",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasīsa",
-        "gloss": "Tulasīdāsa’s Lord; Hanumān",
+        "gloss": "Tulsī’s lord; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1988,7 +1988,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pavana",
-        "gloss": "purifying wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2006,13 +2006,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rajapūta",
-        "gloss": "noble warrior; prince of warriors",
+        "gloss": "king’s son, warrior",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūro",
-        "gloss": "splendid; handsome; distinguished",
+        "gloss": "splendid",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2097,29 +2097,29 @@ window.SONG_LINES = {
     "source": "भानु सो पढ़न हनुमान गए भानु मन अनुमानि सिसुकेलि कियो फेरफार सो",
     "sourceLanguage": "bra",
     "roman": "bhānu so paṛhana hanumāna gaye bhānu mana anumāni sisukeli kiyo pheraphāra so",
-    "english": "{3:Hanuman }{4:went }{2:to learn }{0,1:from the Sun; }{5:the Sun, }{7:reckoning it }{8:child’s play }{6:in his mind, }{9:made }{11:such an evasive }{10:turn,}",
+    "english": "{3:Hanumān }{4:went }{0,1:to the Sun }{2:to study; }{5:the Sun, }{7:supposing }{6:in his mind }{8:it was a child’s game, }{9:gave him }{11:a sort of }{10:runaround.}",
     "words": [
       {
         "roman": "bhānu",
-        "gloss": "radiance; Sun God; Sūrya",
+        "gloss": "the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "from; with",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛhana",
-        "gloss": "to study; for learning",
+        "gloss": "to study",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2131,43 +2131,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhānu",
-        "gloss": "radiance; Sun God; Sūrya",
+        "gloss": "the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "in mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anumāni",
-        "gloss": "considering; reckoning; suspecting",
+        "gloss": "supposing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sisukeli",
-        "gloss": "child's play; juvenile frolic",
+        "gloss": "child’s game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyo",
-        "gloss": "made; performed",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pheraphāra",
-        "gloss": "evasive pretext; endless turning motion",
+        "gloss": "evasion, going round and round",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "a kind of; such",
+        "gloss": "a sort of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2252,47 +2252,47 @@ window.SONG_LINES = {
     "source": "पाछिले पगनि गम गगन मगन मन क्रम को न भ्रम कपि बालक बिहार सो",
     "sourceLanguage": "bra",
     "roman": "pāchile pagani gama gagana magana mana krama ko na bhrama kapi bālaka bihāra so",
-    "english": "{1:Stepping }{0:backward }{2:in flight }{3:across the sky }{4:with a delighted }{5:mind, }{8:without }{9:confusion }{6,7:in the sequence of his lessons, }{10,11,13:like a monkey-child }{12:at play,}",
+    "english": "{1:Walking }{0:backward, }{2:he moved }{3:through the sky, }{4:happy }{5:in mind, }{8:without a }{9:slip }{6,7:in the order of his lessons, }{13:like }{10:a monkey }{11:child }{12:at play.}",
     "words": [
       {
         "roman": "pāchile",
-        "gloss": "backward; reverse",
+        "gloss": "backward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pagani",
-        "gloss": "with feet; with steps",
+        "gloss": "with steps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gama",
-        "gloss": "movement; flight; traverse",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gagana",
-        "gloss": "in the sky",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "magana",
-        "gloss": "absorbed; delighted; enraptured",
+        "gloss": "absorbed, happy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krama",
-        "gloss": "order; sequence (of Vedic lessons)",
+        "gloss": "order of the lessons",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2304,13 +2304,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "no; not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhrama",
-        "gloss": "confusion; lapse; error",
+        "gloss": "error",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2328,13 +2328,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bihāra",
-        "gloss": "playful strolling; wandering; sport",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "like; as if",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2431,41 +2431,41 @@ window.SONG_LINES = {
     "source": "कौतुक बिलोकि लोकपाल हरि हर बिधि लोचननि चकाचौंधी चित्तनि खभार सो",
     "sourceLanguage": "bra",
     "roman": "kautuka biloki lokapāla hari hara bidhi locanani cakācaundhī cittani khabhāra so",
-    "english": "{1:Beholding }{0:the spectacle, }{2:the world-guardians, }{3:Hari, }{4:Hara, }{5:and Bidhi }{7:were dazzled }{6:in their eyes }{9,10:and stirred }{8:in their minds,}",
+    "english": "{1:Seeing }{0:the marvel, }{2:the guardians of the world, }{3:Hari, }{4:Hara }{5:and Brahmā }{6:had their eyes }{7:dazzled }{8:and their minds }{9,10:in a stir:}",
     "words": [
       {
         "roman": "kautuka",
-        "gloss": "marvel; wondrous feat; spectacle",
+        "gloss": "marvel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biloki",
-        "gloss": "beholding; seeing",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lokapāla",
-        "gloss": "guardians of the world directions",
+        "gloss": "guardians of the world’s quarters",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "remover, destroyer; Śiva",
+        "gloss": "he who takes away, destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidhi",
-        "gloss": "ordainer; Creator; Brahmā",
+        "gloss": "Brahmā the creator",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2477,25 +2477,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakācaundhī",
-        "gloss": "dazzle; bedazzlement; blinding glare",
+        "gloss": "dazzle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cittani",
-        "gloss": "in the minds; in the hearts",
+        "gloss": "in the minds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khabhāra",
-        "gloss": "astonishment; stir; commotion",
+        "gloss": "stir, alarm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "a kind of; as if",
+        "gloss": "a sort of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2574,29 +2574,29 @@ window.SONG_LINES = {
     "source": "बल कैधौं बीररस धीरज कै साहस कै तुलसि सरीर धरे सबनी को सार सो",
     "sourceLanguage": "bra",
     "roman": "bala kaidhauṁ bīrarasa dhīraja kai sāhasa kai tulasi sarīra dhare sabanī ko sāra so",
-    "english": "{7:Tulsidas asks: }{0:is he strength, }{1:or }{2:the heroic mood, }{4:or }{3:fortitude, }{6:or }{5:courage—}{13:as if }{12:the quintessence }{10,11:of all these }{8,9:assuming a bodily form?}",
+    "english": "{1:“Is it }{0:strength, }{2:the spirit of heroes, }{3:courage}{4:, or }{5:daring? }{6:Or }{12:the essence }{10,11:of them all, }{13:as if }{9:wearing }{8:a body?” }{7:asks Tulsī.}",
     "words": [
       {
         "roman": "bala",
-        "gloss": "strength; cosmic might",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaidhauṁ",
-        "gloss": "whether; or",
+        "gloss": "whether",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīrarasa",
-        "gloss": "heroic aesthetic mood; essence of heroism",
+        "gloss": "the heroic mood of poetry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhīraja",
-        "gloss": "fortitude; steadfast patience",
+        "gloss": "steadfast courage",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2608,7 +2608,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhasa",
-        "gloss": "daring; courage",
+        "gloss": "daring",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2620,25 +2620,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasi",
-        "gloss": "Tulsidas (says)",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarīra",
-        "gloss": "body; physical form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhare",
-        "gloss": "having assumed; embodied",
+        "gloss": "having taken on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabanī",
-        "gloss": "of all these",
+        "gloss": "of all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2650,13 +2650,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāra",
-        "gloss": "quintessence; supreme essence",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "as if; like",
+        "gloss": "as it were",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2753,11 +2753,11 @@ window.SONG_LINES = {
     "source": "भारत में पारथ के रथ केतु कपिराज गाज्यो सुनि कुरुराज दल हलभल भो",
     "sourceLanguage": "bra",
     "roman": "bhārata meṁ pāratha ke ratha ketu kapirāja gājyo suni kururāja dala halabhala bho",
-    "english": "{1:In }{0:the Mahabharata battle, }{6:the monkey king }{7:roared }{5:from the banner }{2,3:of Partha's }{4:chariot; }{8:hearing it, }{11:panic }{12:arose }{10:in the army }{9:of the Kuru king,}",
+    "english": "{1:In }{0:the Bhārata war, }{5:from the banner }{2,3:of Pārtha’s }{4:chariot, }{6:the monkey king }{7:roared; }{8:at the sound }{9:the Kuru king’s }{10:army }{12:fell into }{11:panic.}",
     "words": [
       {
         "roman": "bhārata",
-        "gloss": "the Mahabharata battle",
+        "gloss": "the great war of the Bhāratas",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2769,7 +2769,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāratha",
-        "gloss": "of Pṛthā’s son; Arjuna",
+        "gloss": "Pṛthā’s son; Arjuna",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2787,25 +2787,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ketu",
-        "gloss": "banner; ensign",
+        "gloss": "banner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapirāja",
-        "gloss": "King of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gājyo",
-        "gloss": "roared; thundered",
+        "gloss": "roared",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suni",
-        "gloss": "hearing (which)",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2817,19 +2817,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dala",
-        "gloss": "army; host",
+        "gloss": "army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "halabhala",
-        "gloss": "tumult; panic; pandemonium",
+        "gloss": "panic, uproar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became; arose",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2920,23 +2920,23 @@ window.SONG_LINES = {
     "source": "कह्यो द्रोन भीषम समीरसुत महाबीर बीररस बारिनिधि जाको बल जल भो",
     "sourceLanguage": "bra",
     "roman": "kahyo drona bhīṣama samīrasuta mahābīra bīrarasa bārinidhi jāko bala jala bho",
-    "english": "{1:Drona }{2:and Bhishma }{0:declared: }{3:the Son of the Wind }{4:is the supreme hero, }{6:an ocean }{5:of the heroic mood }{7:whose }{8:strength }{10:is }{9:the water,}",
+    "english": "{1:Droṇa }{2:and Bhīṣma }{0:said: }{3:“The Son of the Wind }{4:is the great hero, }{6:an ocean }{5:of heroism, }{7:whose }{8:strength }{10:is }{9:its water.}",
     "words": [
       {
         "roman": "kahyo",
-        "gloss": "said; proclaimed",
+        "gloss": "said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "drona",
-        "gloss": "Kuru teacher and warrior named with Bhīṣma",
+        "gloss": "the Kurus’ teacher of arms; Droṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhīṣama",
-        "gloss": "fearsome; Kuru elder and warrior; Bhīṣma",
+        "gloss": "grandsire of the Kurus; Bhīṣma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2948,19 +2948,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahābīra",
-        "gloss": "the supreme hero",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīrarasa",
-        "gloss": "heroic sentiment; essence of heroism",
+        "gloss": "the heroic mood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bārinidhi",
-        "gloss": "ocean; reservoir of waters",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2972,7 +2972,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bala",
-        "gloss": "strength; might",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2984,7 +2984,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bho",
-        "gloss": "is; became",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3063,7 +3063,7 @@ window.SONG_LINES = {
     "source": "बानर सुभाय बालकेलि भूमि भानु लागि फलंग फलांग हूँ ते घाटि नभतल भो",
     "sourceLanguage": "bra",
     "roman": "bānara subhāya bālakeli bhūmi bhānu lāgi phalaṅga phalāṅga hūṁ te ghāṭi nabhatala bho",
-    "english": "{0:By monkey }{1:nature }{2:and in child's play, }{6:leaping }{3:from earth }{4,5:unto the sun, }{11:the vault of the sky }{12:became }{10:less }{9:than }{8:even }{7:a single bound,}",
+    "english": "{1:By nature }{0:a monkey, }{2:in a child’s game, }{6:he leapt }{3:from the earth }{5:to }{4:the sun, }{11:and the whole sky }{12:came to }{10:less }{9:than }{7,8:one stride.”}",
     "words": [
       {
         "roman": "bānara",
@@ -3073,19 +3073,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "subhāya",
-        "gloss": "natural disposition; inborn nature",
+        "gloss": "nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālakeli",
-        "gloss": "childhood sport; child's play",
+        "gloss": "child’s game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūmi",
-        "gloss": "from earth",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3097,19 +3097,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgi",
-        "gloss": "up to; unto",
+        "gloss": "as far as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phalaṅga",
-        "gloss": "leap; jump",
+        "gloss": "leap",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phalāṅga",
-        "gloss": "a single stride / bound",
+        "gloss": "stride",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3121,25 +3121,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "te",
-        "gloss": "than; compared to",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāṭi",
-        "gloss": "less; smaller; narrower",
+        "gloss": "less",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nabhatala",
-        "gloss": "vault of the sky; firmament",
+        "gloss": "vault of the sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3230,17 +3230,17 @@ window.SONG_LINES = {
     "source": "नाई नाई माथ जोरि जोरि हाथ जोधा जोहैं हनुमान देखे जगजीवन को फल भो",
     "sourceLanguage": "bra",
     "roman": "nāī nāī mātha jori jori hātha jodhā johaiṁ hanumāna dekhe jagajīvana ko phala bho",
-    "english": "{0:Bowing }{2:their heads }{1:again and again }{3:and joining }{5:their hands }{4:repeatedly, }{6:the warriors }{7:gaze upon }{8:Hanuman; }{9:upon beholding him, }{12:the fruit }{10,11:of life in this world }{13:was attained.}",
+    "english": "{0:Bowing }{1:and bowing }{2:their heads, }{3:joining }{4:and joining }{5:their hands, }{6:the warriors }{7:gaze; }{9:to see }{8:Hanumān }{13:was }{12:the fruit }{10,11:of living in this world.}",
     "words": [
       {
         "roman": "nāī",
-        "gloss": "bowing (first element of reduplication)",
+        "gloss": "bowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāī",
-        "gloss": "bowing repeatedly (second element of reduplication)",
+        "gloss": "bowing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3252,49 +3252,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "jori",
-        "gloss": "folding / joining (first element of reduplication)",
+        "gloss": "joining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jori",
-        "gloss": "folding hands repeatedly (second element of reduplication)",
+        "gloss": "joining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "hands",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jodhā",
-        "gloss": "warriors; champions",
+        "gloss": "warriors",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "johaiṁ",
-        "gloss": "gaze upon with reverence; behold",
+        "gloss": "gaze at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhe",
-        "gloss": "upon beholding / seeing",
+        "gloss": "on seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagajīvana",
-        "gloss": "life in this world; earthly existence",
+        "gloss": "life in the world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3306,13 +3306,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "phala",
-        "gloss": "fruit; supreme reward",
+        "gloss": "fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became; was realized",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3406,14 +3406,14 @@ window.SONG_LINES = {
     ]
   },
   "line-028": {
-    "source": "गोपद पयोधि करि होलिका जुलाई लंक निपट निसंक परपुर गलबल भो",
+    "source": "गोपद पयोधि करि होलिका ज्यों लाई लंक निपट निसंक परपुर गलबल भो",
     "sourceLanguage": "bra",
-    "roman": "gopada payodhi kari holikā julāī laṅka nipaṭa nisaṅka parapura galabala bho",
-    "english": "{2:Making }{1:the ocean }{0:like a cow's footprint, }{6:utterly }{7:fearless }{4:he burned }{5:Lanka }{3:like a Holi bonfire; }{9:uproar }{10:arose }{8:in the enemy city,}",
+    "roman": "gopada payodhi kari holikā jyoṁ lāī laṅka nipaṭa nisaṅka parapura galabala bho",
+    "english": "{2:He made }{1:the ocean }{0:a puddle in a cow’s hoofprint, }{5:set alight }{6:Laṅkā }{4:like }{3:Holī’s bonfire, }{7:utterly }{8:unafraid, }{10:and uproar }{11:broke out }{9:in the enemy city.}",
     "words": [
       {
         "roman": "gopada",
-        "gloss": "a cow's footprint",
+        "gloss": "cow’s hoofprint",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3425,55 +3425,61 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "making; treating as",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "holikā",
-        "gloss": "the bonfire of Holi",
+        "gloss": "the Holī bonfire",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "julāī",
-        "gloss": "burned; set ablaze",
+        "roman": "jyoṁ",
+        "gloss": "like",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "lāī",
+        "gloss": "set fire to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṅka",
-        "gloss": "island kingdom of Rāvaṇa",
+        "gloss": "Rāvaṇa’s island city; Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nipaṭa",
-        "gloss": "completely; utterly",
+        "gloss": "utterly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nisaṅka",
-        "gloss": "fearless; unhesitating",
+        "gloss": "unafraid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parapura",
-        "gloss": "in the enemy city",
+        "gloss": "enemy city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galabala",
-        "gloss": "clamor; uproar; panic",
+        "gloss": "uproar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "arose; became",
+        "gloss": "arose",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3505,45 +3511,51 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "जुलाई",
+        "text": "ज्यों",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "लंक",
+        "text": "लाई",
         "wordIndices": [
           5
         ]
       },
       {
-        "text": "निपट",
+        "text": "लंक",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "निसंक",
+        "text": "निपट",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "परपुर",
+        "text": "निसंक",
         "wordIndices": [
           8
         ]
       },
       {
-        "text": "गलबल",
+        "text": "परपुर",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "भो",
+        "text": "गलबल",
         "wordIndices": [
           10
+        ]
+      },
+      {
+        "text": "भो",
+        "wordIndices": [
+          11
         ]
       }
     ]
@@ -3552,17 +3564,17 @@ window.SONG_LINES = {
     "source": "द्रोन सो पहार लियो ख्याल ही उखारि कर कंदुक ज्यों कपिखेल बेल कैसो फल भो",
     "sourceLanguage": "bra",
     "roman": "drona so pahāra liyo khyāla hī ukhāri kara kanduka jyoṁ kapikhela bela kaiso phala bho",
-    "english": "{6:Uprooting }{2:a mountain }{0,1:like Dronagiri }{5:in mere }{3,4:play, }{7:in his hand }{14:it became }{8,9:like a ball, }{11,12:like a wood-apple }{13:fruit }{10:in monkey sport,}",
+    "english": "{2:A mountain }{1:like }{0:Droṇa }{6:he uprooted }{4,5:in mere play }{3:and took }{7:in his hand: }{14:it was }{9:like }{8:a ball, }{12:like }{11:a wood-apple }{13:fruit }{10:in a monkey’s game.}",
     "words": [
       {
         "roman": "drona",
-        "gloss": "the healing mountain",
+        "gloss": "mountain of healing herbs; Droṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "like; massive as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3574,61 +3586,61 @@ window.SONG_LINES = {
       },
       {
         "roman": "liyo",
-        "gloss": "took; seized",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khyāla",
-        "gloss": "sport; play; mere game",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "in indeed; just in",
+        "gloss": "just, only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ukhāri",
-        "gloss": "uprooting; plucking out",
+        "gloss": "uprooting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in the palm/hand",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanduka",
-        "gloss": "a play-ball",
+        "gloss": "ball",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyoṁ",
-        "gloss": "just like; as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapikhela",
-        "gloss": "in monkey sport; monkey game",
+        "gloss": "monkey’s game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bela",
-        "gloss": "wood-apple (bilva fruit)",
+        "gloss": "wood-apple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaiso",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3640,7 +3652,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bho",
-        "gloss": "became",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3743,53 +3755,53 @@ window.SONG_LINES = {
     "source": "संकट समाज असमंजस भो रामराज काज जुग पूगनि को करतल पल भो",
     "sourceLanguage": "bra",
     "roman": "saṅkaṭa samāja asamañjasa bho rāmarāja kāja juga pūgani ko karatala pala bho",
-    "english": "{1:When a host }{0:of perils }{3:brought }{2:perplexity, }{4:King Rāma’s }{5:task, }{7,8:requiring countless }{6:ages, }{11:became }{10:a moment’s work }{9:in his hands,}",
+    "english": "{0:Troubles }{1:crowded in, }{4:King Rāma }{3:was }{2:at a loss: }{5:the task }{7,8:of long }{6:ages }{11:became }{10:a moment’s work }{9:in his palm.}",
     "words": [
       {
         "roman": "saṅkaṭa",
-        "gloss": "crisis; peril; danger",
+        "gloss": "danger, trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāja",
-        "gloss": "multitude; company; assemblage",
+        "gloss": "crowd",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asamañjasa",
-        "gloss": "perplexity; deadlock; crisis",
+        "gloss": "perplexity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "arose; occurred",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāja",
-        "gloss": "delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāja",
-        "gloss": "task; mission; work",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "juga",
-        "gloss": "ages; yugas",
+        "gloss": "ages of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūgani",
-        "gloss": "of spans; of multitudes / heaps",
+        "gloss": "of heaps, great numbers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3801,13 +3813,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karatala",
-        "gloss": "palm of the hand; immediate grasp",
+        "gloss": "palm of the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pala",
-        "gloss": "a moment; an instant",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3898,23 +3910,23 @@ window.SONG_LINES = {
     "source": "साहसी समत्थ तुलसी को नाह जाकी बाँह लोकपाल पालन को फिर थिर थल भो",
     "sourceLanguage": "bra",
     "roman": "sāhasī samattha tulasī ko nāha jākī bā̃ha lokapāla pālana ko phira thira thala bho",
-    "english": "{0:The courageous }{1:and almighty }{4:master }{3:of }{2:Tulsi, }{5:whose }{6:arm }{10:once again }{13:became }{11:a steadfast }{12:refuge }{9:for }{8:sustaining }{7:the world-guardians.}",
+    "english": "{0:Daring }{1:and mighty }{4:is the master }{2,3:of Tulsī, }{5:whose }{6:arm }{13:became }{10:once more }{11:firm }{12:ground }{9:for }{8:the keeping }{7:of the world’s guardians.}",
     "words": [
       {
         "roman": "sāhasī",
-        "gloss": "courageous; daring",
+        "gloss": "daring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samattha",
-        "gloss": "all-capable; almighty",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsi",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3926,7 +3938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāha",
-        "gloss": "master; protector; lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3938,19 +3950,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bā̃ha",
-        "gloss": "arm; protective might",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lokapāla",
-        "gloss": "world-guardians",
+        "gloss": "guardians of the world’s quarters",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālana",
-        "gloss": "protecting; sustaining",
+        "gloss": "keeping, protecting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3962,19 +3974,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "phira",
-        "gloss": "again; once more",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thira",
-        "gloss": "firm; stable; steadfast",
+        "gloss": "firm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thala",
-        "gloss": "abode; refuge; firm ground",
+        "gloss": "ground",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4077,11 +4089,11 @@ window.SONG_LINES = {
     "source": "कमठ की पीठि जाके गोड़नि की गाड़ैं मानो नाप के भाजन भरी जलनिधि जल भो",
     "sourceLanguage": "bra",
     "roman": "kamaṭha kī pīṭhi jāke goṛani kī gāṛaiṁ māno nāpa ke bhājana bharī jalanidhi jala bho",
-    "english": "{6:In the deep hollows }{3:his }{4,5:feet left }{2:in the shell }{0,1:of the cosmic tortoise, }{12:the ocean’s }{13:water }{14:became, }{7:as it were, }{8,9:the measured }{11:fill }{10:of a vessel;}",
+    "english": "{2:On the back }{0,1:of the Tortoise, }{6:the pits pressed }{3:by his }{4,5:feet }{7:were like }{8,9:measuring }{10:bowls, }{11:and filling them }{14:took }{12:the ocean’s }{13:water.}",
     "words": [
       {
         "roman": "kamaṭha",
-        "gloss": "cosmic tortoise; Kūrma, Viṣṇu’s avatāra",
+        "gloss": "the Tortoise who bears the world; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4093,19 +4105,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīṭhi",
-        "gloss": "back; shell",
+        "gloss": "back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāke",
-        "gloss": "whose; here, Hanuman’s",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "goṛani",
-        "gloss": "of feet; of legs",
+        "gloss": "of the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4117,43 +4129,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāṛaiṁ",
-        "gloss": "deep ruts; hollows; depressions",
+        "gloss": "pits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māno",
-        "gloss": "as if; as though",
+        "gloss": "as if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāpa",
-        "gloss": "measure; measuring",
+        "gloss": "measure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of; for",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhājana",
-        "gloss": "vessel; vessels",
+        "gloss": "bowls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharī",
-        "gloss": "fill; -ful (as in “vesselful”)",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalanidhi",
-        "gloss": "ocean (treasury of waters)",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4268,23 +4280,23 @@ window.SONG_LINES = {
     "source": "जातुधान दावन परावन को दुर्ग भयो महामीन बास तिमि तोमनी को थल भो",
     "sourceLanguage": "bra",
     "roman": "jātudhāna dāvana parāvana ko durga bhayo mahāmīna bāsa timi tomanī ko thala bho",
-    "english": "{5:it became }{4:a stronghold }{2,3:for those fleeing }{1:the crushing }{0:of the demons, }{12:and became }{7,11:a dwelling place }{6:for giant fish }{9,10:and swarms }{8:of sea-monsters,}",
+    "english": "{1:As he crushed }{0:the demons, }{5:they became }{4:a fort }{3:for }{2:the fleeing, }{7:a home }{6:for great fish, }{12:and }{11:a dwelling }{10:for }{9:shoals }{8:of whales.}",
     "words": [
       {
         "roman": "jātudhāna",
-        "gloss": "demons; rakshasas",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāvana",
-        "gloss": "crushing; subduing",
+        "gloss": "crushing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāvana",
-        "gloss": "fleeing; flight",
+        "gloss": "fleeing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4296,7 +4308,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durga",
-        "gloss": "fortress; stronghold",
+        "gloss": "fort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4308,25 +4320,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāmīna",
-        "gloss": "great fish; whales; giant aquatic creatures",
+        "gloss": "great fish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāsa",
-        "gloss": "abode; dwelling",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "timi",
-        "gloss": "large sea-creature; whale or great fish",
+        "gloss": "whales",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tomanī",
-        "gloss": "of swarms; of multitudes",
+        "gloss": "masses, shoals",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4338,7 +4350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thala",
-        "gloss": "place; dwelling place (with bāsa)",
+        "gloss": "place",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4435,29 +4447,29 @@ window.SONG_LINES = {
     "source": "कुंभकरन रावन पयोदनाद ईंधन को तुलसी प्रताप जाको प्रबल अनल भो",
     "sourceLanguage": "bra",
     "roman": "kumbhakarana rāvana payodanāda īndhana ko tulasī pratāpa jāko prabala anala bho",
-    "english": "{5:Tulsidas says: }{3,4:for the firewood }{0:of Kumbhakarna, }{1:Ravana, }{2:and Meghanada, }{7:whose }{6:blazing majesty }{10:became }{8:a raging }{9:fire,}",
+    "english": "{0:Kumbhakarṇa, }{1:Rāvaṇa }{2:and Meghanāda }{4:were }{3:the firewood, }{5:says Tulsī; }{7:his }{6:glory }{10:was }{8:the raging }{9:fire.}",
     "words": [
       {
         "roman": "kumbhakarana",
-        "gloss": "pot-eared; Rāvaṇa’s brother; Kumbhakarṇa",
+        "gloss": "pot-eared; Rāvaṇa’s giant brother; Kumbhakarṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "payodanāda",
-        "gloss": "raincloud-roar; Rāvaṇa’s son; Meghanāda/Indrajit",
+        "gloss": "thunder-voiced; Rāvaṇa’s son; Meghanāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "īndhana",
-        "gloss": "firewood; fuel",
+        "gloss": "firewood",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4469,13 +4481,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas (says)",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratāpa",
-        "gloss": "majesty; blazing glory; prowess",
+        "gloss": "glory, burning power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4487,7 +4499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabala",
-        "gloss": "fierce; raging; all-consuming",
+        "gloss": "raging",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4499,7 +4511,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bho",
-        "gloss": "became",
+        "gloss": "was",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4578,71 +4590,71 @@ window.SONG_LINES = {
     "source": "भीषम कहत मेरे अनुमान हनुमान सारिखो त्रिकाल न त्रिलोक महाबल भो",
     "sourceLanguage": "bra",
     "roman": "bhīṣama kahata mere anumāna hanumāna sārikho trikāla na triloka mahābala bho",
-    "english": "{0:Bhishma }{1:declares: }{2:in my }{3:estimation, }{6,7:neither in the three times }{8:nor in the three worlds }{10:has there existed }{9:a champion of supreme might }{5:like }{4:Hanuman.}",
+    "english": "{0:Bhīṣma }{1:says: }{2:“To my }{3:mind, }{9:no strength }{5:like }{4:Hanumān’s }{10:has been, }{7:not }{6:in all three times, }{8:nor in the three worlds.”}",
     "words": [
       {
         "roman": "bhīṣama",
-        "gloss": "fearsome; Kuru elder and warrior; Bhīṣma",
+        "gloss": "grandsire of the Kurus; Bhīṣma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahata",
-        "gloss": "says; declares",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "in my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anumāna",
-        "gloss": "estimation; reckoning; judgment",
+        "gloss": "judgement",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārikho",
-        "gloss": "like; equal to; matching",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "trikāla",
-        "gloss": "in the three divisions of time (past, present, future)",
+        "gloss": "past, present and future",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "never; not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "triloka",
-        "gloss": "in the three worlds",
+        "gloss": "the three worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābala",
-        "gloss": "one of supreme might; mighty champion",
+        "gloss": "great strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "has been; existed",
+        "gloss": "has been",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4721,17 +4733,17 @@ window.SONG_LINES = {
     "source": "दूत रामराय को सपूत पूत पौन को तू अंजनी को नंदन प्रताप भूरि भानु सो",
     "sourceLanguage": "bra",
     "roman": "dūta rāmarāya ko sapūta pūta pauna ko tū añjanī ko nandana pratāpa bhūri bhānu so",
-    "english": "{7:You are }{0:the envoy }{1,2:of King Rama, }{3,4:the noble son }{5,6:of the Wind, }{10:the delighter }{9:of }{8:Anjana, }{11:with majesty }{14:like }{12:the boundless }{13:sun,}",
+    "english": "{0:Messenger }{2:of }{1:King Rāma, }{3:worthy }{4:son }{5,6:of the Wind, }{7:you are }{8,9:Añjanī’s }{10:joy, }{11:your glory }{14:like }{12:a mighty }{13:sun;}",
     "words": [
       {
         "roman": "dūta",
-        "gloss": "messenger; envoy",
+        "gloss": "messenger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāya",
-        "gloss": "of the delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4743,7 +4755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sapūta",
-        "gloss": "worthy son; noble son",
+        "gloss": "worthy son",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4755,7 +4767,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pauna",
-        "gloss": "of the wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4773,7 +4785,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "añjanī",
-        "gloss": "of Hanumān’s mother; Añjanā",
+        "gloss": "Hanumān’s mother; Añjanī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4785,19 +4797,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandana",
-        "gloss": "son; delighter",
+        "gloss": "joy, son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratāpa",
-        "gloss": "majesty; radiant power",
+        "gloss": "glory, burning power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūri",
-        "gloss": "immense; boundless",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4809,7 +4821,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4909,86 +4921,86 @@ window.SONG_LINES = {
     ]
   },
   "line-037": {
-    "source": "सीय सोच समन दुरित दोष दमन सरन आय अवनि लखन प्रिय प्रान सो",
+    "source": "सीय सोच समन दुरित दोष दमन सरन आये अवन लखन प्रिय प्रान सो",
     "sourceLanguage": "bra",
-    "roman": "sīya soca samana durita doṣa damana sarana āya avani lakhana priya prāna so",
-    "english": "{2:Dispeller of }{0:Sita's }{1:sorrow, }{5:crusher of }{3:sins }{4:and faults, }{8:a protective shelter }{7:for those who come }{6:for refuge, }{10:dear }{9:to Lakshmana }{12:as }{11:his life-breath,}",
+    "roman": "sīya soca samana durita doṣa damana sarana āye avana lakhana priya prāna so",
+    "english": "{2:you quiet }{0:Sītā’s }{1:grief, }{5:crush }{3:sin }{4:and wrong, }{8:shelter }{6,7:all who come to you, }{10:dear }{9:to Lakṣmaṇa }{12:as }{11:his own breath;}",
     "words": [
       {
         "roman": "sīya",
-        "gloss": "furrow; of Rāma’s wife; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soca",
-        "gloss": "sorrow; grief",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samana",
-        "gloss": "dispeller; quencher",
+        "gloss": "one who quiets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durita",
-        "gloss": "sins; wicked misfortunes",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣa",
-        "gloss": "faults; afflictions",
+        "gloss": "wrong, fault",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "damana",
-        "gloss": "crusher; subduer",
+        "gloss": "one who crushes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarana",
-        "gloss": "to refuge; to shelter",
+        "gloss": "to shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "āya",
-        "gloss": "for those who come",
+        "roman": "āye",
+        "gloss": "those who come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "avani",
-        "gloss": "protector; earth-shelter",
+        "roman": "avana",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "to the one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "priya",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāna",
-        "gloss": "life-breath; vital breath",
+        "gloss": "life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "like; as",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5038,13 +5050,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "आय",
+        "text": "आये",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "अवनि",
+        "text": "अवन",
         "wordIndices": [
           8
         ]
@@ -5079,29 +5091,29 @@ window.SONG_LINES = {
     "source": "दसमुख दुसह दरिद्र दरिबे को भयो प्रगट तिलोक ओक तुलसी निधान सो",
     "sourceLanguage": "bra",
     "roman": "dasamukha dusaha daridra daribe ko bhayo pragaṭa tiloka oka tulasī nidhāna so",
-    "english": "{5,6:Manifested }{3,4:to tear apart }{1:unbearable }{2:poverty—}{0:the ten-headed demon—}{8:an abode }{7:for the three worlds, }{10,11:like a treasure-store }{9:for Tulsī,}",
+    "english": "{3,4:to tear apart }{1:unbearable }{2:poverty, }{0:that ten-headed demon, }{5,6:you appeared, }{8:a home }{7:for the three worlds, }{10,11:a very treasure }{9:for Tulsī;}",
     "words": [
       {
         "roman": "dasamukha",
-        "gloss": "ten-headed Rāvaṇa; here, poverty pictured as the demon",
+        "gloss": "ten-headed demon, Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dusaha",
-        "gloss": "intolerable; unbearable",
+        "gloss": "unbearable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daridra",
-        "gloss": "poverty; wretched misery; affliction",
+        "gloss": "poverty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daribe",
-        "gloss": "to tear apart; to shatter; to eradicate",
+        "gloss": "tearing apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5113,43 +5125,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhayo",
-        "gloss": "became; was born; manifested",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pragaṭa",
-        "gloss": "manifest; incarnate",
+        "gloss": "visible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tiloka",
-        "gloss": "of the three worlds (tri-loka)",
+        "gloss": "the three worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oka",
-        "gloss": "abode; dwelling; shelter",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "for Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nidhāna",
-        "gloss": "treasury; fountainhead; supreme storehouse",
+        "gloss": "treasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "like; as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5234,71 +5246,71 @@ window.SONG_LINES = {
     "source": "ग्यान गुनवान बलवान सेवा सावधान साहिब सुजान उर आनु हनुमान सो",
     "sourceLanguage": "bra",
     "roman": "gyāna gunavāna balavāna sevā sāvadhāna sāhiba sujāna ura ānu hanumāna so",
-    "english": "{0:Endowed with wisdom, }{1:virtuous, }{2:mighty, }{4:ever vigilant }{3:in service, }{6:a discerning }{5:master—}{8:bring }{10:such a }{9:Hanuman }{7:into your heart.}",
+    "english": "{0:wise, }{1:gifted, }{2:strong, }{4:watchful }{3:in service, }{5:a master }{6:who understands: }{8:bring }{10:such a }{9:Hanumān }{7:into your heart.}",
     "words": [
       {
         "roman": "gyāna",
-        "gloss": "knowledge; wisdom",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gunavāna",
-        "gloss": "virtuous; endowed with noble qualities",
+        "gloss": "gifted, virtuous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balavāna",
-        "gloss": "mighty; strong",
+        "gloss": "strong",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevā",
-        "gloss": "in devotional service",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāvadhāna",
-        "gloss": "diligent; alert; ever-vigilant",
+        "gloss": "watchful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhiba",
-        "gloss": "master; lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sujāna",
-        "gloss": "all-wise; discerning; gracious",
+        "gloss": "wise, understanding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ura",
-        "gloss": "in the heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānu",
-        "gloss": "bring; install; meditate upon",
+        "gloss": "bring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "such a; upon him",
+        "gloss": "such a",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5377,41 +5389,41 @@ window.SONG_LINES = {
     "source": "दावन दुवन दल भुवन बिदित बल बेद जस गावत बिबुध बंदिछोर को",
     "sourceLanguage": "bra",
     "roman": "dāvana duvana dala bhuvana bidita bala beda jasa gāvata bibudha bandichora ko",
-    "english": "{5:Whose might }{0:to crush }{1:demon }{2:hosts }{3,4:is renowned across the worlds, }{6:the Vedas }{9:and the gods }{8:sing }{7:the glory }{10,11:of the deliverer from bondage.}",
+    "english": "{5:His strength, }{0:which crushes }{1:the enemy }{2:hordes, }{4:is known }{3:in all worlds; }{6:the Vedas }{8:sing }{7:the fame }{10,11:of him who freed }{9:the captive gods.}",
     "words": [
       {
         "roman": "dāvana",
-        "gloss": "subduing; crushing",
+        "gloss": "crushing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duvana",
-        "gloss": "demons; enemies",
+        "gloss": "enemy, wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dala",
-        "gloss": "armies; hosts",
+        "gloss": "armies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhuvana",
-        "gloss": "in the worlds",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidita",
-        "gloss": "renowned; widely known",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "might; strength",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5423,7 +5435,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jasa",
-        "gloss": "glory; fame",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5435,13 +5447,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bibudha",
-        "gloss": "the gods; wise immortals",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandichora",
-        "gloss": "the releaser of captives; deliverer from bondage",
+        "gloss": "he who frees captives",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5532,17 +5544,17 @@ window.SONG_LINES = {
     "source": "पाप ताप तिमिर तुहिन विघटन पटु सेवक सरोरुह सुखद भानु भोर को",
     "sourceLanguage": "bra",
     "roman": "pāpa tāpa timira tuhina vighaṭana paṭu sevaka saroruha sukhada bhānu bhora ko",
-    "english": "{4,5:Adept at dispelling }{2:the darkness }{0:of sin }{3:and frost }{1:of suffering, }{10:a morning }{9,11:sun }{8:bringing joy }{6,7:to the lotus of his devotee.}",
+    "english": "{4,5:Skilled at scattering }{0:sin’s }{2:darkness }{1:and torment’s }{3:frost, }{9:he is the sun }{10,11:of morning, }{8:joy }{6:to his servants’ }{7:lotus.}",
     "words": [
       {
         "roman": "pāpa",
-        "gloss": "sins; evil deeds",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpa",
-        "gloss": "torments; afflictions",
+        "gloss": "torment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5554,37 +5566,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuhina",
-        "gloss": "frost; cold snow",
+        "gloss": "frost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighaṭana",
-        "gloss": "shattering; dispelling; dissolving",
+        "gloss": "scattering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṭu",
-        "gloss": "expert; adept; capable",
+        "gloss": "skilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevaka",
-        "gloss": "of the servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saroruha",
-        "gloss": "lotus (growing in a lake)",
+        "gloss": "lotus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhada",
-        "gloss": "delighting; joy-giving",
+        "gloss": "joy-giving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5596,7 +5608,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhora",
-        "gloss": "of dawn; morning",
+        "gloss": "dawn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5687,7 +5699,7 @@ window.SONG_LINES = {
     "source": "लोक परलोक तें बिसोकु सपने न सोकु तुलसी के हिये है भरोसो एक ओर को",
     "sourceLanguage": "bra",
     "roman": "loka paraloka teṁ bisoku sapane na soku tulasī ke hiye hai bharoso eka ora ko",
-    "english": "{7,8:Tulsīdās }{10,11:trusts }{9:in his heart }{12:in one }{13,14:alone; }{3:he is free from sorrow }{0,2:for this world }{1:and the next, }{5:without }{6:grief }{4:even in a dream.}",
+    "english": "{3:No grief }{2:from }{0:this world }{1:or the next, }{5:no }{6:grief }{4:even in dreams: }{7,8:Tulsī’s }{9:heart }{10:has }{11:its trust }{12:in one }{13,14:side alone.}",
     "words": [
       {
         "roman": "loka",
@@ -5703,13 +5715,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "teṁ",
-        "gloss": "from; regarding",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisoku",
-        "gloss": "free from sorrow; griefless",
+        "gloss": "free from grief",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5721,19 +5733,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "not; nor",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soku",
-        "gloss": "grief; sorrow",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5757,19 +5769,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharoso",
-        "gloss": "reliance; trust; assurance",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "one; single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ora",
-        "gloss": "side; direction",
+        "gloss": "side",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5878,11 +5890,11 @@ window.SONG_LINES = {
     "source": "राम को दुलारो दास बामदेव को निवास नाम कलि कामतरु केसरी किसोर को",
     "sourceLanguage": "bra",
     "roman": "rāma ko dulāro dāsa bāmadeva ko nivāsa nāma kali kāmataru kesarī kisora ko",
-    "english": "{2:The beloved }{3:servant }{0,1:of Rama, }{6:the dwelling }{5:of }{4:Vāmadeva, }{7:the name }{10:of Kesari's }{11,12:son }{9:is a wish-fulfilling tree }{8:in the Kali age.}",
+    "english": "{0,1:Rāma’s }{2:darling }{3:servant, }{6:the dwelling }{4,5:of Vāmadeva, }{10,11,12:young son of Kesarī: }{7:his name }{9:is the wishing-tree }{8:of the Kali age.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5894,7 +5906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dulāro",
-        "gloss": "beloved; darling",
+        "gloss": "darling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5906,7 +5918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāmadeva",
-        "gloss": "Shiva (Vāmadeva)",
+        "gloss": "the lovely god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5918,37 +5930,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsa",
-        "gloss": "abode; incarnation; dwelling",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "the age of strife",
+        "gloss": "the present age of strife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāmataru",
-        "gloss": "wish-fulfilling tree",
+        "gloss": "tree that grants every wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kesarī",
-        "gloss": "of Hanumān’s father; Kesarī",
+        "gloss": "monkey chief, Hanumān’s father; Kesarī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisora",
-        "gloss": "son; youth",
+        "gloss": "young son",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6045,7 +6057,7 @@ window.SONG_LINES = {
     "source": "महाबल सीम महाभीम महाबानइत महाबीर बिदित बरायो रघुबीर को",
     "sourceLanguage": "bra",
     "roman": "mahābala sīma mahābhīma mahābānaita mahābīra bidita barāyo raghubīra ko",
-    "english": "{1:Pinnacle }{0:of immense strength, }{2:colossal, }{3:supreme weapon-wielder, }{4:the great hero }{5:renowned }{6:as the chosen champion }{7,8:of Raghu's hero.}",
+    "english": "{1:The furthest reach }{0:of great strength, }{2:great and terrible, }{3:great at arms, }{4:the great hero }{5:is known }{6:as the chosen man }{7,8:of Raghuvīra;}",
     "words": [
       {
         "roman": "mahābala",
@@ -6055,43 +6067,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "sīma",
-        "gloss": "limit; boundary; zenith",
+        "gloss": "limit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābhīma",
-        "gloss": "immensely formidable; colossal",
+        "gloss": "great and terrible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābānaita",
-        "gloss": "supreme weapon-wielder; foremost archer-warrior",
+        "gloss": "great archer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābīra",
-        "gloss": "Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidita",
-        "gloss": "widely renowned; celebrated",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barāyo",
-        "gloss": "chosen champion; groom; exalted hero",
+        "gloss": "chosen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghubīra",
-        "gloss": "of the hero of Raghu’s lineage; Rāma",
+        "gloss": "hero of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6164,17 +6176,17 @@ window.SONG_LINES = {
     "source": "कुलिस कठोर तनु जोर परै रोर रन करुना कलित मन धारमिक धीर को",
     "sourceLanguage": "bra",
     "roman": "kulisa kaṭhora tanu jora parai rora rana karunā kalita mana dhāramika dhīra ko",
-    "english": "{11:The steadfast }{10,12:righteous one }{0:has a thunderbolt-}{1:hard, }{3:mighty }{2:body }{5:when clamor }{4:breaks out }{6:in battle, }and {9:a mind }{8:filled with }{7:compassion.}",
+    "english": "{0:thunderbolt-}{1:hard }{2:of body }{3:when the press }{5:and roar }{6:of battle }{4:fall, }{8:tender with }{7:mercy }{9:in heart, }{10,12:righteous }{11:and steadfast;}",
     "words": [
       {
         "roman": "kulisa",
-        "gloss": "thunderbolt; adamantine rock",
+        "gloss": "thunderbolt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭhora",
-        "gloss": "hard; unyielding",
+        "gloss": "hard",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6186,55 +6198,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "jora",
-        "gloss": "force; power",
+        "gloss": "force",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parai",
-        "gloss": "falls; breaks out",
+        "gloss": "falls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rora",
-        "gloss": "clamor; tumult; battle-cry",
+        "gloss": "roar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rana",
-        "gloss": "in battle",
+        "gloss": "battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karunā",
-        "gloss": "compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalita",
-        "gloss": "imbued with; filled with",
+        "gloss": "filled with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind, heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "dhāramika",
-        "gloss": "righteous; upholder of virtue",
+        "gloss": "righteous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhīra",
-        "gloss": "steadfast; resolute",
+        "gloss": "steadfast",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6331,71 +6343,71 @@ window.SONG_LINES = {
     "source": "दुरजन को काल सो कराल पाल सज्जन को सुमिरे हरनहार तुलसी की पीर को",
     "sourceLanguage": "bra",
     "roman": "durjana ko kāla so karāla pāla sajjana ko sumire haranahāra tulasī kī pīra ko",
-    "english": "{4:Dreadful }{2,3:as Death }{0,1:to the wicked, }{5:protector }{6,7:of the virtuous, }{8:upon remembrance }{9:the remover }{10,11:of Tulsidas's }{12,13:pain.}",
+    "english": "{2,3:like Death, }{4:dreadful }{0,1:to the wicked, }{5:guardian }{6,7:to the good; }{8:remembered, }{9:he takes away }{10,11:Tulsī’s }{12,13:pain.}",
     "words": [
       {
         "roman": "durjana",
-        "gloss": "the wicked; villains",
+        "gloss": "wicked people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāla",
-        "gloss": "Death; Time",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "like; resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāla",
-        "gloss": "terrible; dread",
+        "gloss": "dreadful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāla",
-        "gloss": "protector; guardian",
+        "gloss": "guardian",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajjana",
-        "gloss": "the virtuous; good people",
+        "gloss": "good people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of; for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumire",
-        "gloss": "upon remembering; when recalled",
+        "gloss": "on being remembered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haranahāra",
-        "gloss": "the remover; one who dispels",
+        "gloss": "one who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6407,13 +6419,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīra",
-        "gloss": "pain; affliction",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[objective marker]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6510,29 +6522,29 @@ window.SONG_LINES = {
     "source": "सीय सुखदायक दुलारो रघुनायक को सेवक सहायक है साहसी समीर को",
     "sourceLanguage": "bra",
     "roman": "sīya sukhadāyaka dulāro raghunāyaka ko sevaka sahāyaka hai sāhasī samīra ko",
-    "english": "{1:Delighter }{0:of Sita, }{2:beloved }{3,4:of the Lord of Raghus, }{8:the courageous }{9,10:son of the Wind }{7:is }{6:the helper }{5:of servants.}",
+    "english": "{1:Giver of joy }{0:to Sītā, }{2:darling }{3,4:of the Raghus’ lord, }{6:helper }{5:of his servants }{7:is }{9,10:the Wind’s }{8:daring son.}",
     "words": [
       {
         "roman": "sīya",
-        "gloss": "furrow; to Rāma’s wife; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadāyaka",
-        "gloss": "giver of joy; delighting",
+        "gloss": "joy-giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dulāro",
-        "gloss": "beloved; darling",
+        "gloss": "darling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunāyaka",
-        "gloss": "of the Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6544,13 +6556,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sevaka",
-        "gloss": "of servants; devotees",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāyaka",
-        "gloss": "helper; ally; succor",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6562,19 +6574,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhasī",
-        "gloss": "courageous; valiant",
+        "gloss": "daring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samīra",
-        "gloss": "of the wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[son] of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6653,11 +6665,11 @@ window.SONG_LINES = {
     "source": "रचिबे को बिधि जैसे पालिबे को हरिहर मीच मारिबे को जियाइबे को सुधापान भो",
     "sourceLanguage": "bra",
     "roman": "racibe ko bidhi jaise pālibe ko harihara mīca māribe ko jiyāibe ko sudhāpāna bho",
-    "english": "{1:For }{0:creating, }{3:he is like }{2:Brahmā; }{5:for }{4:sustaining, }{6:Hari; }{9:for }{8:slaying, }{6:Hara }{7:and Death; }{11:for }{10:reviving, }{13:he has become }{12:a draught of nectar.}",
+    "english": "{0,1:To create, }{3:he is like }{2:Brahmā; }{4,5:to keep, }{6:Hari and Hara; }{8,9:to kill, }{7:Death; }{10,11:to give life, }{13:he is }{12:a drink of nectar;}",
     "words": [
       {
         "roman": "racibe",
-        "gloss": "for creating; in creating",
+        "gloss": "creating",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6669,19 +6681,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bidhi",
-        "gloss": "ordainer; Creator; Brahmā",
+        "gloss": "Brahmā the creator",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaise",
-        "gloss": "just as; like",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālibe",
-        "gloss": "for protecting; sustaining",
+        "gloss": "keeping",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6693,19 +6705,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "harihara",
-        "gloss": "remover of evil and destroyer; sustaining and slaying; Viṣṇu and Śiva",
+        "gloss": "Viṣṇu and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mīca",
-        "gloss": "Death (Mṛtyu)",
+        "gloss": "Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māribe",
-        "gloss": "for slaying; destroying",
+        "gloss": "killing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6717,7 +6729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jiyāibe",
-        "gloss": "for reviving; bringing to life",
+        "gloss": "giving life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6729,13 +6741,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudhāpāna",
-        "gloss": "drinking of nectar; draught of ambrosia",
+        "gloss": "drink of nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became; has been",
+        "gloss": "became, is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6832,11 +6844,11 @@ window.SONG_LINES = {
     "source": "धरिबे को धरनि तरनि तम दलिबे को सोखिबे कृसानु पोषिबे को हिम भानु भो",
     "sourceLanguage": "bra",
     "roman": "dharibe ko dharani tarani tama dalibe ko sokhibe kṛsānu poṣibe ko hima bhānu bho",
-    "english": "{1:For }{0:supporting, }{2:the earth, }{6:for }{5:dispelling }{4:darkness, }{3:the sun, }{7:for drying up, }{8:fire, }{9,10:and for nourishing, }{13:he became }{11,12:the cool-rayed moon.}",
+    "english": "{0,1:to hold, }{2:the earth; }{5,6:to scatter }{4:the dark, }{3:the sun; }{7:to dry up, }{8:fire; }{9,10:to nourish, }{13:he is }{11,12:the cool moon;}",
     "words": [
       {
         "roman": "dharibe",
-        "gloss": "for bearing; supporting",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6848,13 +6860,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharani",
-        "gloss": "the earth",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tarani",
-        "gloss": "the sun",
+        "gloss": "sun",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6866,7 +6878,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dalibe",
-        "gloss": "for crushing; dispelling",
+        "gloss": "crushing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6878,7 +6890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sokhibe",
-        "gloss": "for drying up; consuming moisture",
+        "gloss": "drying up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6890,7 +6902,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "poṣibe",
-        "gloss": "for nourishing; sustaining",
+        "gloss": "nourishing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6902,19 +6914,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hima",
-        "gloss": "cool-rayed; snow-cool",
+        "gloss": "cold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhānu",
-        "gloss": "luminary; the moon (himabhānu)",
+        "gloss": "shining one; with ‘cold’, the moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became; has been",
+        "gloss": "became, is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7011,23 +7023,23 @@ window.SONG_LINES = {
     "source": "खल दुख दोषिबे को जन परितोषिबे को माँगिबो मलीनता को मोदक सुदान भो",
     "sourceLanguage": "bra",
     "roman": "khala dukha doṣibe ko jana paritoṣibe ko mā̃gibo malīnatā ko modaka sudāna bho",
-    "english": "{3:For }{1:paining }{2:and shaming }{0:the wicked, }{5,6:for fully satisfying }{4:the devotees, }{8,9:against the wretchedness }{7:of begging, }{12:he became }{11:a noble gift }{10:of sweets.}",
+    "english": "{1:to pain }{2,3:and shame }{0:the wicked, }{5,6:to content }{4:his people, }{12:he is }{11:the good gift }{10:of sweets }{7:for begging’s }{8,9:grimy shame;}",
     "words": [
       {
         "roman": "khala",
-        "gloss": "the wicked; villains",
+        "gloss": "wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukha",
-        "gloss": "pain; paining",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣibe",
-        "gloss": "for faulting; for shaming",
+        "gloss": "blaming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7039,13 +7051,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jana",
-        "gloss": "devotees; humble servants",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paritoṣibe",
-        "gloss": "for completely delighting; satisfying",
+        "gloss": "contenting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7057,37 +7069,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃gibo",
-        "gloss": "begging; supplication",
+        "gloss": "begging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malīnatā",
-        "gloss": "wretchedness; degradation; taint",
+        "gloss": "dirt, lowliness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "modaka",
-        "gloss": "sweetmeat; delight",
+        "gloss": "sweets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudāna",
-        "gloss": "noble gift; generous bestowal",
+        "gloss": "good gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became; has been",
+        "gloss": "became, is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7178,11 +7190,11 @@ window.SONG_LINES = {
     "source": "आरत की आरति निवारिबे को तिहूँ पुर",
     "sourceLanguage": "bra",
     "roman": "ārata kī ārati nivāribe ko tihū̃ pura",
-    "english": "{4:For }{3:dispelling }{2:the distress }{0,1:of the afflicted }{5,6:in all three worlds,}",
+    "english": "{3,4:to turn back }{2:the pain }{0,1:of those in pain }{5,6:in all three worlds,}",
     "words": [
       {
         "roman": "ārata",
-        "gloss": "the afflicted; those in distress",
+        "gloss": "those in pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7194,13 +7206,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārati",
-        "gloss": "distress; suffering",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāribe",
-        "gloss": "dispelling; warding off",
+        "gloss": "turning back",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7218,7 +7230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pura",
-        "gloss": "cities; worlds",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7273,11 +7285,11 @@ window.SONG_LINES = {
     "source": "तुलसी को साहिब हठीलो हनुमान भो ॥",
     "sourceLanguage": "bra",
     "roman": "tulasī ko sāhiba haṭhīlo hanumāna bho ॥",
-    "english": "{3:resolute }{4:Hanuman, }{2:master }{1:of }{0:Tulsidas, }{5:came to be.}",
+    "english": "{5:there is }{0,1:Tulsī’s }{2:master, }{3:unyielding }{4:Hanumān.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7289,25 +7301,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhiba",
-        "gloss": "master; sovereign lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṭhīlo",
-        "gloss": "resolute; unyielding; tenacious",
+        "gloss": "unyielding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bho",
-        "gloss": "became; is",
+        "gloss": "became, is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7356,41 +7368,41 @@ window.SONG_LINES = {
     "source": "सीवक स्योकाई जानी जानकीस मानै कानि",
     "sourceLanguage": "bra",
     "roman": "sīvaka syokāī jānī jānakīsa mānai kāni",
-    "english": "{2:Knowing }{1:the service }{0:of his servant, }{3:the Lord of Janaki }{4:holds him }{5:in high regard.}",
+    "english": "{2:Knowing }{0:his servant’s }{1:service, }{3:Jānakī’s Lord }{4:holds himself }{5:in his debt;}",
     "words": [
       {
         "roman": "sīvaka",
-        "gloss": "of the servant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "syokāī",
-        "gloss": "service; devotion",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānī",
-        "gloss": "having recognized; knowing",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakīsa",
-        "gloss": "husband of Janaka’s daughter Sītā; Rāma",
+        "gloss": "Jānakī’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānai",
-        "gloss": "honors; observes; heeds",
+        "gloss": "honours",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāni",
-        "gloss": "regard; deference; obligation; honor",
+        "gloss": "regard, obligation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7439,35 +7451,35 @@ window.SONG_LINES = {
     "source": "सानुकूल सूलपानी नवै नाथ नाक को ।",
     "sourceLanguage": "bra",
     "roman": "sānukūla sūlapānī navai nātha nāka ko ।",
-    "english": "{0:Favorably disposed }{1:is the trident-wielder, }{3:and the lord }{5:of }{4:heaven }{2:bows down.}",
+    "english": "{1:the trident-bearer }{0:favours him, }{3:the lord }{4,5:of heaven }{2:bows;}",
     "words": [
       {
         "roman": "sānukūla",
-        "gloss": "favorably disposed; gracious",
+        "gloss": "favourable, kind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūlapānī",
-        "gloss": "trident-bearer; Śiva",
+        "gloss": "trident in hand; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navai",
-        "gloss": "bows; bends down",
+        "gloss": "bows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "the lord",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāka",
-        "gloss": "of heaven",
+        "gloss": "heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7519,10 +7531,10 @@ window.SONG_LINES = {
     ]
   },
   "line-054": {
-    "source": "देवी देव दानव दयावने वै जोरैं हाथ",
+    "source": "देवी देव दानव दयावने ह्वै जोरैं हाथ",
     "sourceLanguage": "bra",
-    "roman": "devī deva dānava dayāvane vai joraĩ hātha",
-    "english": "{0:Goddesses, }{1:gods, }{2:and demons, }{3:becoming humble, }{4:they }{5:join }{6:their hands.}",
+    "roman": "devī deva dānava dayāvane hvai joraĩ hātha",
+    "english": "{0:goddesses, }{1:gods }{2:and demons, }{4:turning }{3:humble, }{5:join }{6:their hands.}",
     "words": [
       {
         "roman": "devī",
@@ -7544,25 +7556,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayāvane",
-        "gloss": "humble; seeking mercy; pitiable",
+        "gloss": "humble, asking mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "vai",
-        "gloss": "they",
+        "roman": "hvai",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joraĩ",
-        "gloss": "join; fold",
+        "gloss": "join",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "hands (palms)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7594,7 +7606,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "वै",
+        "text": "ह्वै",
         "wordIndices": [
           4
         ]
@@ -7617,23 +7629,23 @@ window.SONG_LINES = {
     "source": "बापुरे बराक कहा और राजा रांक को ॥",
     "sourceLanguage": "bra",
     "roman": "bāpure barāka kahā aura rājā rāṅka ko ॥",
-    "english": "{2,6:Of what account }{3:are other }{0:wretched, }{1:pitiable }{4:kings }{5:and paupers?}",
+    "english": "{2,6:What then of }{3:the rest, }{0:poor }{1:wretches, }{4:kings }{5:and paupers?}",
     "words": [
       {
         "roman": "bāpure",
-        "gloss": "poor; wretched; helpless",
+        "gloss": "helpless, poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barāka",
-        "gloss": "pitiable; insignificant; wretched",
+        "gloss": "wretched",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā",
-        "gloss": "what; what account",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7651,7 +7663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāṅka",
-        "gloss": "pauper; beggar",
+        "gloss": "pauper",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7712,41 +7724,41 @@ window.SONG_LINES = {
     "source": "जागत सोवत बैठे बागत बिनोद मोद",
     "sourceLanguage": "bra",
     "roman": "jāgata sovata baiṭhe bāgata binoda moda",
-    "english": "{0:Waking, }{1:sleeping, }{2:sitting, }{3:walking, }{4:delight }{5:and gladness abound.}",
+    "english": "{0:Waking, }{1:sleeping, }{2:sitting, }{3:walking, }{4:in delight }{5:and gladness:}",
     "words": [
       {
         "roman": "jāgata",
-        "gloss": "while awake; waking",
+        "gloss": "waking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sovata",
-        "gloss": "while asleep; sleeping",
+        "gloss": "sleeping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhe",
-        "gloss": "while seated; sitting",
+        "gloss": "sitting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāgata",
-        "gloss": "while moving; walking; roaming",
+        "gloss": "wandering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "binoda",
-        "gloss": "delight; amusement; joy",
+        "gloss": "delight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "moda",
-        "gloss": "gladness; happiness",
+        "gloss": "gladness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7795,53 +7807,53 @@ window.SONG_LINES = {
     "source": "ताके जो अनरथ सो समर्थ एक आंक को ।",
     "sourceLanguage": "bra",
     "roman": "tāke jo anartha so samartha eka āṅka ko ।",
-    "english": "{7:Who, }{5,6:for certain, }{3:is so }{4:powerful }{1:as }{0:to aim }{2:harm at him?}",
+    "english": "{7:who }{4:is so strong, }{5,6:for certain, }{3:that }{1:he }{0:would look }{2:to harm him?}",
     "words": [
       {
         "roman": "tāke",
-        "gloss": "would look toward; would aim",
+        "gloss": "looks at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "who; whoever",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anartha",
-        "gloss": "misfortune; calamity; harm",
+        "gloss": "harm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that one; such a one",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samartha",
-        "gloss": "capable; competent",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "one; a single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅka",
-        "gloss": "mark; with eka: for certain, a settled thing",
+        "gloss": "certain mark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "who?",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7902,7 +7914,7 @@ window.SONG_LINES = {
     "source": "सब दिन रूरो परै पूरो जहाँ तहाँ ताही",
     "sourceLanguage": "bra",
     "roman": "saba dina rūro parai pūro jahā̃ tahā̃ tāhī",
-    "english": "{7:For that very one, }{0:every }{1:day }{2,3:is auspicious }{4:and fulfilling, }{5,6:wherever he goes,}",
+    "english": "{0:Every }{1:day }{3:turns out }{2:well, }{5,6:and everywhere }{4:all is full }{7:for the one}",
     "words": [
       {
         "roman": "saba",
@@ -7918,37 +7930,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūro",
-        "gloss": "fair; auspicious; excellent",
+        "gloss": "fair, good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parai",
-        "gloss": "falls out; turns out; fares",
+        "gloss": "falls out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūro",
-        "gloss": "complete; fulfilled; abundant",
+        "gloss": "full, fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jahā̃",
-        "gloss": "wherever",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tahā̃",
-        "gloss": "everywhere; there",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāhī",
-        "gloss": "for him; unto that very one",
+        "gloss": "for that one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8009,7 +8021,7 @@ window.SONG_LINES = {
     "source": "जाके है भरोसो हिये हनुमान हाक को ॥",
     "sourceLanguage": "bra",
     "roman": "jāke hai bharoso hiye hanumāna hāka ko ॥",
-    "english": "{0:in whose }{3:heart }{1:is }{2:reliance }{4:on Hanuman's }{5,6:roar.}",
+    "english": "{0:in whose }{3:heart }{1:is }{2:trust }{4:in Hanumān’s }{5,6:roar.}",
     "words": [
       {
         "roman": "jāke",
@@ -8025,25 +8037,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharoso",
-        "gloss": "reliance; trust; confidence",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hiye",
-        "gloss": "in the heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "of the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāka",
-        "gloss": "battle-cry; roar; call",
+        "gloss": "roar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8104,35 +8116,35 @@ window.SONG_LINES = {
     "source": "सानुग सगौरी सानुकूल सूलपानि ताहि",
     "sourceLanguage": "bra",
     "roman": "sānuga sagaurī sānukūla sūlapāni tāhi",
-    "english": "{0:With his attendants }{1:and with Gauri, }{3:the trident-wielder }{2:is gracious }{4:unto him,}",
+    "english": "{0:With his attendants, }{1:with Gaurī, }{3:the trident-bearer }{2:is kind }{4:to him,}",
     "words": [
       {
         "roman": "sānuga",
-        "gloss": "along with his attendants (gaṇas)",
+        "gloss": "with his attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sagaurī",
-        "gloss": "with the fair one; Gaurī, Pārvatī",
+        "gloss": "with the fair Goddess Gaurī, his wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sānukūla",
-        "gloss": "favorably disposed; gracious",
+        "gloss": "favourable, kind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūlapāni",
-        "gloss": "trident-bearer; Śiva",
+        "gloss": "trident in hand; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāhi",
-        "gloss": "unto him; to that one",
+        "gloss": "to him",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8175,11 +8187,11 @@ window.SONG_LINES = {
     "source": "लोकपाल सकल लखन राम जानकी ।",
     "sourceLanguage": "bra",
     "roman": "lokapāla sakala lakhana rāma jānakī ।",
-    "english": "{1:as are all }{0:the world-guardians, }{2:Lakshmana, }{3:Rama, }{4:and Janaki.}",
+    "english": "{1:and all }{0:the guardians of the world, }{2:Lakṣmaṇa, }{3:Rāma, }{4:Jānakī.}",
     "words": [
       {
         "roman": "lokapāla",
-        "gloss": "guardians of the world; directional deities",
+        "gloss": "guardians of the world’s quarters",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8191,19 +8203,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakhana",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakī",
-        "gloss": "daughter of Janaka; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8246,7 +8258,7 @@ window.SONG_LINES = {
     "source": "लोक परलोक को बिसोक सो तिलोक ताहि",
     "sourceLanguage": "bra",
     "roman": "loka paraloka ko bisoka so tiloka tāhi",
-    "english": "{4:He }{3:is free from sorrow }{0,2:regarding this world }{1:and the next; }{5:in all three worlds, }{6:for him,}",
+    "english": "{4:He }{3:has no grief }{2:for }{0:this world }{1:or the next; }{5:in the three worlds, }{6:for him,}",
     "words": [
       {
         "roman": "loka",
@@ -8262,31 +8274,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "in; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisoka",
-        "gloss": "free from sorrow; griefless",
+        "gloss": "free from grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that one; he",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tiloka",
-        "gloss": "in the three worlds",
+        "gloss": "the three worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāhi",
-        "gloss": "unto him; for him",
+        "gloss": "for him",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8341,41 +8353,41 @@ window.SONG_LINES = {
     "source": "तुलसी तमाई कहा काहू बीर आन की ॥",
     "sourceLanguage": "bra",
     "roman": "tulasī tamāī kahā kāhū bīra āna kī ॥",
-    "english": "{0:O Tulsidas, }{2:what }{1:expectation is there }{3:from any }{5:other }{4,6:hero?}",
+    "english": "{0:Tulsī, }{2:what }{1:craving is there }{3,6:for any }{5:other }{4:hero?}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tamāī",
-        "gloss": "expectation; coveting; desire; reliance",
+        "gloss": "craving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā",
-        "gloss": "what; why",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhū",
-        "gloss": "of any; from anyone",
+        "gloss": "of any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "hero; warrior",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āna",
-        "gloss": "other; another",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8436,23 +8448,23 @@ window.SONG_LINES = {
     "source": "केसरीकिसोर बंदीछोरके निवाजे सब",
     "sourceLanguage": "bra",
     "roman": "kesarīkisora bandīchorake nivāje saba",
-    "english": "{3:All }{2:are favored }{0:by Kesari's son, }{1:the deliverer from bondage,}",
+    "english": "{0:Kesarī’s son, }{1:who frees the captive, }{2:has raised up }{3:everyone;}",
     "words": [
       {
         "roman": "kesarīkisora",
-        "gloss": "son of Kesarī; Hanumān",
+        "gloss": "Kesarī’s son; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandīchorake",
-        "gloss": "by the releaser of captives; deliverer from bondage",
+        "gloss": "he who frees captives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāje",
-        "gloss": "cherished; exalted; blessed with favor",
+        "gloss": "favoured, raised up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8495,29 +8507,29 @@ window.SONG_LINES = {
     "source": "कीरति बिमल कपि करुनानिधान की ।",
     "sourceLanguage": "bra",
     "roman": "kīrati bimala kapi karunānidhāna kī ।",
-    "english": "{1:spotless }{0:is the fame }{2:of the monkey-lord, }{3,4:the treasure of compassion.}",
+    "english": "{1:stainless }{0:is the fame }{2:of the monkey, }{3,4:that treasury of compassion.}",
     "words": [
       {
         "roman": "kīrati",
-        "gloss": "renown; fame; glory",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bimala",
-        "gloss": "pure; stainless; spotless",
+        "gloss": "stainless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapi",
-        "gloss": "of the monkey hero; Hanumān",
+        "gloss": "monkey; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karunānidhāna",
-        "gloss": "treasure of compassion; ocean of mercy",
+        "gloss": "treasury of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8566,47 +8578,47 @@ window.SONG_LINES = {
     "source": "बालक ज्यों पालिहैं कृपालु मुनि सिद्ध ताको",
     "sourceLanguage": "bra",
     "roman": "bālaka jyõ pālihaĩ kṛpālu muni siddha tāko",
-    "english": "{3:Compassionate }{4:sages }{5:and perfected adepts }{2:will nurture }{6:him }{1:like }{0:a child,}",
+    "english": "{3:Kind }{4:sages }{5:and siddhas }{2:will bring up }{1:like }{0:a child }{6:the one}",
     "words": [
       {
         "roman": "bālaka",
-        "gloss": "a child",
+        "gloss": "child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyõ",
-        "gloss": "just as; like",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālihaĩ",
-        "gloss": "will protect; will nurture",
+        "gloss": "will rear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpālu",
-        "gloss": "compassionate; merciful",
+        "gloss": "kind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages; ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddha",
-        "gloss": "perfected beings; adepts",
+        "gloss": "perfected yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāko",
-        "gloss": "him; that person",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8661,7 +8673,7 @@ window.SONG_LINES = {
     "source": "जाके हिये हुलसति हाक हनुमान की ॥",
     "sourceLanguage": "bra",
     "roman": "jāke hiye hulasati hāka hanumāna kī ॥",
-    "english": "{0:in whose }{1:heart }{2:thrills }{3:the roar }{5:of }{4:Hanuman.}",
+    "english": "{0:in whose }{1:heart }{2:leaps }{3:the roar }{4,5:of Hanumān.}",
     "words": [
       {
         "roman": "jāke",
@@ -8677,19 +8689,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hulasati",
-        "gloss": "gladdens; rejoices; thrills with joy",
+        "gloss": "leaps with joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāka",
-        "gloss": "the roar; battle-cry",
+        "gloss": "roar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "of the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8744,23 +8756,23 @@ window.SONG_LINES = {
     "source": "करुनानिधान बल बुद्धि के निधान मोद-",
     "sourceLanguage": "bra",
     "roman": "karunānidhāna bala buddhi ke nidhāna moda-",
-    "english": "{0:Treasure of compassion, }{4:treasury }{1:of strength }{2,3:and understanding, }{5:of joy}",
+    "english": "{0:Treasury of compassion, }{4:treasury }{1:of strength }{2,3:and wisdom, }{5:treasury of joy}",
     "words": [
       {
         "roman": "karunānidhāna",
-        "gloss": "O treasure of compassion; ocean of mercy",
+        "gloss": "treasury of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "of strength",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "buddhi",
-        "gloss": "intellect; faculty of discernment",
+        "gloss": "understanding",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
@@ -8772,13 +8784,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhāna",
-        "gloss": "abode; treasury; repository",
+        "gloss": "treasury",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "moda-",
-        "gloss": "of joy-",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8827,17 +8839,17 @@ window.SONG_LINES = {
     "source": "-महिमा-निधान गुनग्यान के निधान हौ ।",
     "sourceLanguage": "bra",
     "roman": "-mahimā-nidhāna gunagyāna ke nidhāna hau ।",
-    "english": "{0:and of majesty; }{4:you are }{3:the treasury }{1,2:of virtue and knowledge.}",
+    "english": "{0:and of greatness, }{3:treasury }{1,2:of virtue and knowledge }{4:you are;}",
     "words": [
       {
         "roman": "-mahimā-nidhāna",
-        "gloss": "-treasure of majesty and glory",
+        "gloss": "treasury of greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gunagyāna",
-        "gloss": "of virtues and knowledge",
+        "gloss": "virtue and knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8849,7 +8861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhāna",
-        "gloss": "abode; treasury",
+        "gloss": "treasury",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8898,23 +8910,23 @@ window.SONG_LINES = {
     "source": "बामदेव-रूप भूप राम के सनेही नाम-",
     "sourceLanguage": "bra",
     "roman": "bāmadeva-rūpa bhūpa rāma ke sanehī nāma-",
-    "english": "{0:Embodiment of Vāmadeva, }{4:beloved }{1:of King }{2,3:Rāma—}{5:when your name}",
+    "english": "{0:Vāmadeva in form, }{4:devoted }{2,3:to Rāma }{1:the king: }{5:your name,}",
     "words": [
       {
         "roman": "bāmadeva-rūpa",
-        "gloss": "the form/incarnation of Vāmadeva (Shiva)",
+        "gloss": "in form Vāmadeva, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūpa",
-        "gloss": "King",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8926,13 +8938,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sanehī",
-        "gloss": "beloved; loving devotee",
+        "gloss": "loving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma-",
-        "gloss": "name-",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8981,41 +8993,41 @@ window.SONG_LINES = {
     "source": "-लेत देत अरथ धरम काम निरबान हौ ॥",
     "sourceLanguage": "bra",
     "roman": "-leta deta aratha dharama kāma nirabāna hau ॥",
-    "english": "{0:is spoken, }{1,6:you grant }{2:wealth, }{3:righteousness, }{4:desire’s fulfillment, }{5:and liberation.}",
+    "english": "{0:when spoken, }{1,6:gives }{2:wealth, }{3:right, }{4:desire }{5:and release.}",
     "words": [
       {
         "roman": "-leta",
-        "gloss": "-taking; on uttering",
+        "gloss": "taking, saying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deta",
-        "gloss": "you bestow; you give",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aratha",
-        "gloss": "wealth; purpose (artha)",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharama",
-        "gloss": "righteousness; right conduct; dharma, one of the four aims of life",
+        "gloss": "right living",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "desire and its fulfillment; kāma, one of the four aims of life",
+        "gloss": "desire",
         "concept_key": "kama",
         "preserve_in_english": false
       },
       {
         "roman": "nirabāna",
-        "gloss": "liberation; final release (nirvāṇa)",
+        "gloss": "final release",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9076,23 +9088,23 @@ window.SONG_LINES = {
     "source": "आपने प्रभाव सीतानाथ के सुभावसील",
     "sourceLanguage": "bra",
     "roman": "āpane prabhāva sītānātha ke subhāvasīla",
-    "english": "{0:By your own }{1:power, }{4:possessing the gentle nature and virtue }{2,3:of Sita's Lord,}",
+    "english": "{0:In your own }{1:power, }{4:in a gentle nature }{2,3:like that of Sītā’s Lord,}",
     "words": [
       {
         "roman": "āpane",
-        "gloss": "by your own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhāva",
-        "gloss": "power; majesty; glory",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītānātha",
-        "gloss": "of Sītā’s husband; Rāma",
+        "gloss": "Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9104,7 +9116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "subhāvasīla",
-        "gloss": "naturally virtuous nature; gentle disposition",
+        "gloss": "gentle nature",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9147,35 +9159,35 @@ window.SONG_LINES = {
     "source": "लोक-बेद-बिधिके बिदूष हनुमान हौ ।",
     "sourceLanguage": "bra",
     "roman": "loka-beda-bidhike bidūṣa hanumāna hau ।",
-    "english": "{5:you are }{4:Hanuman, }{3:well versed }{0:in worldly }{2:ways }{1:and Vedic }{2:injunctions.}",
+    "english": "{2:in the ways }{0:of the world }{1:and the Vedas }{3:deeply learned, }{4:Hanumān, }{5:you are.}",
     "words": [
       {
         "roman": "loka",
-        "gloss": "the world; worldly",
+        "gloss": "this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beda",
-        "gloss": "the Vedas; Vedic",
+        "gloss": "the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidhike",
-        "gloss": "of the ways, ordinances; bidhi + ke, of",
+        "gloss": "ways, rules",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidūṣa",
-        "gloss": "the learned knower; supreme adept; scholar",
+        "gloss": "learned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9230,53 +9242,53 @@ window.SONG_LINES = {
     "source": "मन की बचन की करम की तिहूँ प्रकार",
     "sourceLanguage": "bra",
     "roman": "mana kī bacana kī karama kī tihū̃ prakāra",
-    "english": "{1:In }{0:mind, }{3:in }{2:speech, }{5:in }{4:deed, }{6:in all three }{7:ways,}",
+    "english": "{0,1:In mind, }{2,3:in word, }{4,5:in deed, }{6:all three }{7:ways,}",
     "words": [
       {
         "roman": "mana",
-        "gloss": "mind; thought",
+        "gloss": "mind, heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; in",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacana",
-        "gloss": "speech; word",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; in",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karama",
-        "gloss": "deed; action",
+        "gloss": "deed",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; in",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihū̃",
-        "gloss": "in all three",
+        "gloss": "all three",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāra",
-        "gloss": "ways; manners",
+        "gloss": "ways",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9337,17 +9349,17 @@ window.SONG_LINES = {
     "source": "तुलसी तिहारो तुम साहिब सुजान हौ ॥",
     "sourceLanguage": "bra",
     "roman": "tulasī tihāro tuma sāhiba sujāna hau ॥",
-    "english": "{0:Tulsidas }{1:is yours, }{2:and you }{5:are }{4:the all-knowing }{3:master.}",
+    "english": "{0:Tulsī }{1:is yours, }{2:and you }{5:are }{3:the master }{4:who knows him.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihāro",
-        "gloss": "is yours; your servant",
+        "gloss": "yours",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9359,13 +9371,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhiba",
-        "gloss": "master; lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sujāna",
-        "gloss": "all-knowing; wise; discerning",
+        "gloss": "wise, knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9420,47 +9432,47 @@ window.SONG_LINES = {
     "source": "मन को अगम तन सुगम किये कपीस",
     "sourceLanguage": "bra",
     "roman": "mana ko agama tana sugama kiye kapīsa",
-    "english": "{6:O Lord of Monkeys, }{3:with your body }{5:you made }{4:easy }{2:what was beyond }{0,1:the mind’s reach—}",
+    "english": "{2:What was out of reach }{0,1:even for the mind, }{3:your body }{5:made }{4:easy, }{6:lord of monkeys;}",
     "words": [
       {
         "roman": "mana",
-        "gloss": "mind; thought",
+        "gloss": "mind, heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agama",
-        "gloss": "inaccessible; inconceivable; unapproachable",
+        "gloss": "beyond reach",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tana",
-        "gloss": "by body; through physical exertion",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sugama",
-        "gloss": "easy; accessible; accomplished",
+        "gloss": "easy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiye",
-        "gloss": "made; accomplished",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapīsa",
-        "gloss": "O Lord of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9515,17 +9527,17 @@ window.SONG_LINES = {
     "source": "काजु महाराज के समाज साज साजे हैं ।",
     "sourceLanguage": "bra",
     "roman": "kāju mahārāja ke samāja sāja sāje haĩ ।",
-    "english": "{0:the tasks }{1,2:of the great King, }{3:with all their }{4:preparations }{5,6:put in order.}",
+    "english": "{0:the work }{1,2:of the great King, }{3:with all }{4:its array, }{5,6:you set in order.}",
     "words": [
       {
         "roman": "kāju",
-        "gloss": "tasks; missions; works",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "of the great King (Rama)",
+        "gloss": "great king; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9537,25 +9549,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "samāja",
-        "gloss": "entire host; multitude; assembly",
+        "gloss": "whole company",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāja",
-        "gloss": "equipments; preparations; arrangements",
+        "gloss": "array, equipment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāje",
-        "gloss": "equipped; arranged; accomplished",
+        "gloss": "set in order",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "have; are",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9610,29 +9622,29 @@ window.SONG_LINES = {
     "source": "देवबंदी छोर रनरोर केसरीकिसोर",
     "sourceLanguage": "bra",
     "roman": "devabandī chora ranarora kesarīkisora",
-    "english": "{1:Releaser }{0:of captive gods, }{2:roaring in battle, }{3:O son of Kesari,}",
+    "english": "{1:You free }{0:the captive gods, }{2:you roar in battle, }{3:son of Kesarī;}",
     "words": [
       {
         "roman": "devabandī",
-        "gloss": "imprisoned gods; captive deities",
+        "gloss": "captive gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chora",
-        "gloss": "releaser; liberator",
+        "gloss": "one who frees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ranarora",
-        "gloss": "roaring in battle; clamor of war",
+        "gloss": "roaring in battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kesarīkisora",
-        "gloss": "O son of Kesarī; Hanumān",
+        "gloss": "Kesarī’s son; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9669,23 +9681,23 @@ window.SONG_LINES = {
     "source": "जुग जुग जग तेरे बिरद बिराजे हैं ॥",
     "sourceLanguage": "bra",
     "roman": "juga juga jaga tere birada birāje haĩ ॥",
-    "english": "{0:age }{1:after age }{2:in the world }{3:your }{4:heroic titles }{5,6:shine resplendent.}",
+    "english": "{0:age }{1:after age }{3:your }{4:titles }{5,6:shine }{2:in the world.}",
     "words": [
       {
         "roman": "juga",
-        "gloss": "age; epoch",
+        "gloss": "age",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "juga",
-        "gloss": "after age; in every epoch",
+        "gloss": "age",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "in the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9697,13 +9709,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "birada",
-        "gloss": "heroic titles; banners of renown; glorious fame",
+        "gloss": "titles of honour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birāje",
-        "gloss": "shine resplendent; are manifest; reign",
+        "gloss": "shine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9764,35 +9776,35 @@ window.SONG_LINES = {
     "source": "बीर बरजोर घटि जोर तुलसी की ओर",
     "sourceLanguage": "bra",
     "roman": "bīra barajora ghaṭi jora tulasī kī ora",
-    "english": "{1:O mighty }{0:hero, }{3:your might }{2:has waned }{5,6:toward }{4:Tulsi,}",
+    "english": "{1:Mighty }{0:hero, }{3:your strength }{2:has lessened }{6:on }{4,5:Tulsī’s side;}",
     "words": [
       {
         "roman": "bīra",
-        "gloss": "hero; valiant warrior",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barajora",
-        "gloss": "mighty; immensely powerful",
+        "gloss": "mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṭi",
-        "gloss": "having diminished; lessened",
+        "gloss": "lessening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jora",
-        "gloss": "might; protective power",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9804,7 +9816,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ora",
-        "gloss": "toward; on the side of",
+        "gloss": "side",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9859,35 +9871,35 @@ window.SONG_LINES = {
     "source": "सुनि सकुचानि साधु खलगन गाजे हैं ।",
     "sourceLanguage": "bra",
     "roman": "suni sakucāni sādhu khalagana gāje haĩ ।",
-    "english": "{0:Hearing this, }{2:the virtuous }{1:shrank in dismay, }{3:and the wicked hordes }{4,5:have roared in triumph.}",
+    "english": "{0:hearing it, }{2:the good }{1:shrink back, }{3:and the wicked crowd }{4,5:is roaring.}",
     "words": [
       {
         "roman": "suni",
-        "gloss": "hearing; having heard",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakucāni",
-        "gloss": "felt dismayed; shrank back in sorrow",
+        "gloss": "shrank back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "the virtuous; holy devotees",
+        "gloss": "good people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khalagana",
-        "gloss": "the assembly of villains; wicked people",
+        "gloss": "crowd of the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāje",
-        "gloss": "roared in triumph; gloated",
+        "gloss": "have roared",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9942,35 +9954,35 @@ window.SONG_LINES = {
     "source": "बिगरी सँवार अंजनीकुमार कीजे मोहि",
     "sourceLanguage": "bra",
     "roman": "bigarī sam̐vāra añjanīkumāra kīje mohi",
-    "english": "{2:O son of Anjanī, }{1,3:please mend }{0:what is ruined }{4:for me,}",
+    "english": "{2:Son of Añjanī, }{1,3:mend }{0:what has gone wrong }{4:for me,}",
     "words": [
       {
         "roman": "bigarī",
-        "gloss": "what is ruined; spoiled state",
+        "gloss": "what is spoiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sam̐vāra",
-        "gloss": "mending; putting in order",
+        "gloss": "mending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "añjanīkumāra",
-        "gloss": "O son of Añjanā; Hanumān",
+        "gloss": "Añjanī’s son; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīje",
-        "gloss": "please make; render",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohi",
-        "gloss": "me",
+        "gloss": "for me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10013,41 +10025,41 @@ window.SONG_LINES = {
     "source": "जैसे होत आये हनुमान के निवाजे हैं ॥",
     "sourceLanguage": "bra",
     "roman": "jaise hota āye hanumāna ke nivāje haĩ ॥",
-    "english": "{0:as }{1,2,6:you have always done for }{5:those favored }{4:by }{3:Hanumān.}",
+    "english": "{0:as }{1,2,6:it has always been }{3,4:for those Hanumān }{5:has raised up.}",
     "words": [
       {
         "roman": "jaise",
-        "gloss": "just as; in the manner that",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hota",
-        "gloss": "becoming; happening",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "have come [to be]",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "of the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "by; of",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāje",
-        "gloss": "those favored; cherished ones",
+        "gloss": "favoured, raised up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10108,11 +10120,11 @@ window.SONG_LINES = {
     "source": "जानसिरोमनि हौ हनुमान सदा जन के मन बास तिहारो ।",
     "sourceLanguage": "bra",
     "roman": "jānasiromani hau hanumāna sadā jana ke mana bāsa tihāro ।",
-    "english": "{1:You are }{0:the crest-jewel of the knowing, }{2:O Hanuman; }{8:your }{7:dwelling }{3:is always }{5,6:in the heart }{4:of your servant.}",
+    "english": "{1:You are }{0:the crown jewel of the wise, }{2:Hanumān; }{8:your }{7:home is }{3:always }{5,6:in the heart }{4:of your servant.}",
     "words": [
       {
         "roman": "jānasiromani",
-        "gloss": "crest-jewel among the knowing; omniscient",
+        "gloss": "crown jewel of the wise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10124,7 +10136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "O one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10136,7 +10148,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jana",
-        "gloss": "of the servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10148,13 +10160,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāsa",
-        "gloss": "residence; dwelling",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10227,17 +10239,17 @@ window.SONG_LINES = {
     "source": "ढारो बिगारो मैं काको कहा केहि कारन खीझत हौ तो तिहारो ॥",
     "sourceLanguage": "bra",
     "roman": "ḍhāro bigāro maĩ kāko kahā kehi kārana khījhata hau to tihāro ॥",
-    "english": "{3:Whose }{4:work }{2:have I }{0:torn down }{1:or ruined? }{5,6:Why }{7,8:are you angry }{9:with me, }{10:your own servant?}",
+    "english": "{3:Whose }{4:work have }{2:I }{0:pulled down }{1:or spoiled? }{5:For what }{6:reason }{7,8:are you angry }{9:with me, }{10:who am yours?}",
     "words": [
       {
         "roman": "ḍhāro",
-        "gloss": "demolished; torn down",
+        "gloss": "threw down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bigāro",
-        "gloss": "ruined; spoiled",
+        "gloss": "spoiled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10261,19 +10273,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kehi",
-        "gloss": "for what",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kārana",
-        "gloss": "reason; cause",
+        "gloss": "reason",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khījhata",
-        "gloss": "are vexed; angry",
+        "gloss": "being angry",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10285,13 +10297,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "then; indeed",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihāro",
-        "gloss": "yours; your own [servant]",
+        "gloss": "yours",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10370,7 +10382,7 @@ window.SONG_LINES = {
     "source": "साहिब सेवक नाते ते हातो कियो सो तहां तुलसी को न चारो",
     "sourceLanguage": "bra",
     "roman": "sāhiba sevaka nāte te hāto kiyo so tahāṁ tulasī ko na cāro",
-    "english": "{4,5:If I am cast out }{3:from }{2:the bond }{0:of master }{1:and servant, }{6:then }{7:there }{8:Tulsi }{9,10:has no }{11:recourse.}",
+    "english": "{4,5:If you put me out }{3:of }{2:the bond }{0:of master }{1:and servant, }{6,7:there }{8,9:Tulsī }{10:has no }{11:remedy.}",
     "words": [
       {
         "roman": "sāhiba",
@@ -10386,7 +10398,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāte",
-        "gloss": "relationship; bond",
+        "gloss": "bond",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10398,49 +10410,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāto",
-        "gloss": "cast aside; excluded; set apart",
+        "gloss": "apart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyo",
-        "gloss": "made; did",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that; therefore",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tahāṁ",
-        "gloss": "there; in that situation",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "for Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "no; not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāro",
-        "gloss": "recourse; remedy; way out",
+        "gloss": "remedy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10525,29 +10537,29 @@ window.SONG_LINES = {
     "source": "दोष सुनाये ते आगेहुं को हुसियार ह्वै हौं मन तौ हिय हारो",
     "sourceLanguage": "bra",
     "roman": "doṣa sunāye te āgehuṁ ko husiyāra hvai hauṁ mana tau hiya hāro",
-    "english": "{0:If my faults }{1,2:are pointed out, }{6,7:I will be }{5:careful }{3,4:in future, }{9:though }{8:my mind }{10,11:has lost heart.}",
+    "english": "{1,2:Tell me }{0:my faults, }{3:and from now on }{4,6,7:I will be }{5:careful; }{8:but my mind, }{9:truly, }{10,11:has lost heart.}",
     "words": [
       {
         "roman": "doṣa",
-        "gloss": "faults; errors",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāye",
-        "gloss": "upon being pointed out; spoken",
+        "gloss": "on telling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "by; from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āgehuṁ",
-        "gloss": "for the future as well",
+        "gloss": "in future too",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10559,43 +10571,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "husiyāra",
-        "gloss": "careful; alert; vigilant",
+        "gloss": "careful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hvai",
-        "gloss": "having become",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ",
-        "gloss": "I will be",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "the mind; my mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tau",
-        "gloss": "indeed; though",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hiya",
-        "gloss": "heart; courage",
+        "gloss": "courage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāro",
-        "gloss": "has lost (with hiya: has lost heart)",
+        "gloss": "has lost",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10680,23 +10692,23 @@ window.SONG_LINES = {
     "source": "तेरे थपे उथपै न महेस थपे थिर को कपि जे घर घाले",
     "sourceLanguage": "bra",
     "roman": "tere thape uthapai na mahesa thape thira ko kapi je ghara ghāle",
-    "english": "{1:One established }{0:by you }{4:Mahesha }{3:cannot }{2:overthrow; }{7:who }{6:remains firmly }{5:established, }{8:O monkey, }{9:whose }{10:house }{11:you have ruined?}",
+    "english": "{1:Whom }{0:you set up, }{4:Maheśa }{3:does not }{2:pull down; }{7:who }{5:can set }{6:firm, }{8:monkey, }{9:the one whose }{10:house }{11:you have wrecked?}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "by you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thape",
-        "gloss": "those established; installed",
+        "gloss": "set up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uthapai",
-        "gloss": "uproots; overthrows",
+        "gloss": "pulls down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10708,19 +10720,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahesa",
-        "gloss": "Great Lord; Śiva",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thape",
-        "gloss": "established [by others]",
+        "gloss": "sets up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thira",
-        "gloss": "firm; enduring",
+        "gloss": "firm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10732,25 +10744,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapi",
-        "gloss": "O monkey hero; Hanumān",
+        "gloss": "monkey; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "whose; those whom",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghara",
-        "gloss": "home; lineage; position",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāle",
-        "gloss": "destroyed; ruined",
+        "gloss": "wrecked",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10835,35 +10847,35 @@ window.SONG_LINES = {
     "source": "तेरे निवाजे गरीबनिवाज बिराजत बैरिन के उर साले",
     "sourceLanguage": "bra",
     "roman": "tere nivāje garībanivāja birājata bairina ke ura sāle",
-    "english": "{1:Those favored }{0:by you, }{2:O cherisher of the poor, }{3:shine in glory, }{7:piercing }{5,6:the hearts }{4:of their enemies.}",
+    "english": "{1:Those favoured }{0:by you, }{2:friend of the poor, }{3:sit in glory, }{7:a thorn }{5,6:in the hearts }{4:of their enemies.}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "by you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāje",
-        "gloss": "those favored; protected",
+        "gloss": "favoured, raised up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garībanivāja",
-        "gloss": "O cherisher of the poor",
+        "gloss": "friend of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birājata",
-        "gloss": "shine gloriously; dwell exalted",
+        "gloss": "sits in glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bairina",
-        "gloss": "of enemies",
+        "gloss": "enemies",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10875,13 +10887,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ura",
-        "gloss": "in the hearts",
+        "gloss": "hearts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāle",
-        "gloss": "rankling as thorns; piercing",
+        "gloss": "pain like thorns",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10942,17 +10954,17 @@ window.SONG_LINES = {
     "source": "संकट सोच सबै तुलसी लिये नाम फटै मकरी के से जाले",
     "sourceLanguage": "bra",
     "roman": "saṅkaṭa soca sabai tulasī liye nāma phaṭai makarī ke se jāle",
-    "english": "{3:Tulsi says, }{4:upon taking }{5:your name, }{2:all }{0:distress }{1:and sorrow }{6:tear apart }{8,9:like }{7:spider}{10: webs.}",
+    "english": "{2:Every }{0:danger }{1:and worry, }{3:says Tulsī, }{4:when he takes }{5:your name, }{6:tears }{8,9:like }{7:a spider’s }{10:web.}",
     "words": [
       {
         "roman": "saṅkaṭa",
-        "gloss": "distress; perils",
+        "gloss": "danger, trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soca",
-        "gloss": "grief; anxieties",
+        "gloss": "grief, worry",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10964,31 +10976,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas [says]",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "liye",
-        "gloss": "upon taking",
+        "gloss": "on taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phaṭai",
-        "gloss": "tear apart; dissolve",
+        "gloss": "tears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "makarī",
-        "gloss": "of a spider",
+        "gloss": "spider",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11085,35 +11097,35 @@ window.SONG_LINES = {
     "source": "बूढ़ भये बलि मेरिहि बार कि हारि परे बहुतै नतपाले",
     "sourceLanguage": "bra",
     "roman": "būḍha bhaye bali merihi bāra ki hāri pare bahutai natapāle",
-    "english": "{1:Have you grown }{0:old }{3:at my very }{4:turn, }{2:I implore you, }{5:or }{7:have you become }{6:exhausted }{8:by protecting so many }{9:who bow?}",
+    "english": "{1:Have you grown }{0:old, }{2:bless you, }{3:just at my }{4:turn, }{5:or }{6,7:are you worn out }{9:from keeping }{8:so many who bow to you?}",
     "words": [
       {
         "roman": "būḍha",
-        "gloss": "aged; senile; old",
+        "gloss": "old",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaye",
-        "gloss": "have you become",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bali",
-        "gloss": "I offer myself; I surrender",
+        "gloss": "I give myself for you, bless you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merihi",
-        "gloss": "at my very",
+        "gloss": "just mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāra",
-        "gloss": "turn; time",
+        "gloss": "turn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11125,25 +11137,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāri",
-        "gloss": "exhausted; defeated",
+        "gloss": "exhausted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pare",
-        "gloss": "have you fallen; become",
+        "gloss": "have fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahutai",
-        "gloss": "so many; countless",
+        "gloss": "very many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "natapāle",
-        "gloss": "by protecting those who bow",
+        "gloss": "having kept those who bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11216,11 +11228,11 @@ window.SONG_LINES = {
     "source": "सिंधु तरे बड़े बीर दले खल जारे हैं लंक से बंक मवासे",
     "sourceLanguage": "bra",
     "roman": "siṁdhu tare baḍe bīra dale khala jāre haiṁ laṅka se baṅka mavāse",
-    "english": "{1:You crossed }{0:the ocean, }{4:crushed }{2:great }{5:wicked }{3:warriors, }{6,7:and have burned }{10:formidable }{11:strongholds }{9:like }{8:Lankā.}",
+    "english": "{1:You crossed }{0:the ocean, }{4:crushed }{2:great }{5:evil }{3:warriors, }{6,7:and burned }{11:strongholds }{10:as grim }{9:as }{8:Laṅkā.}",
     "words": [
       {
         "roman": "siṁdhu",
-        "gloss": "the ocean",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11232,25 +11244,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "baḍe",
-        "gloss": "great; formidable",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "warriors",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dale",
-        "gloss": "crushed; destroyed",
+        "gloss": "crushed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khala",
-        "gloss": "wicked demons; villains",
+        "gloss": "wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11268,7 +11280,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "laṅka",
-        "gloss": "island kingdom of Rāvaṇa",
+        "gloss": "Rāvaṇa’s island city; Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11280,13 +11292,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅka",
-        "gloss": "impregnable; formidable; crooked",
+        "gloss": "crooked, hard to take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mavāse",
-        "gloss": "strongholds; mountain forts",
+        "gloss": "strongholds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11371,7 +11383,7 @@ window.SONG_LINES = {
     "source": "तैं रन केहरि केहरि के बिदले अरिकुंजर छैल छवासे",
     "sourceLanguage": "bra",
     "roman": "taiṁ rana kehari kehari ke bidale arikuñjara chaila chavāse",
-    "english": "{0:You, }{2:a lion }{1:in battle, }{4:O son }{3:of Kesarī, }{5:ripped to pieces }{6:the elephant-like foes }{7:and dashing }{8:young warriors.}",
+    "english": "{2:Lion }{1:of battle, }{4:child of }{3:the lion, }{0:you }{5:tore apart }{6:the elephants of the enemy }{8:as if they were }{7:frisky }{8:calves.}",
     "words": [
       {
         "roman": "taiṁ",
@@ -11381,7 +11393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rana",
-        "gloss": "in battle",
+        "gloss": "battle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11393,37 +11405,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "kehari",
-        "gloss": "of Kesari",
+        "gloss": "lion; Hanumān’s father Kesarī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of; son of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidale",
-        "gloss": "ripped apart; tore to pieces",
+        "gloss": "tore apart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arikuñjara",
-        "gloss": "enemy-elephants",
+        "gloss": "enemies who are elephants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chaila",
-        "gloss": "dashing; proud",
+        "gloss": "dashing, showy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chavāse",
-        "gloss": "youthful warriors; brave champions",
+        "gloss": "like young animals",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11490,53 +11502,53 @@ window.SONG_LINES = {
     "source": "तोसों समत्थ सुसाहिब सेइ सहै तुलसी दुख दोष दवा से",
     "sourceLanguage": "bra",
     "roman": "tosoṁ samattha susāhiba sei sahai tulasī dukha doṣa davā se",
-    "english": "{3:Serving }{1:an all-powerful }{2:noble master }{0:such as you, }{5:Tulsi }{4:suffers }{6:pain }{7:and afflictions }{9:like }{8:a forest fire.}",
+    "english": "{3:Serving }{2:a good master }{1:as mighty }{0:as you, }{5:Tulsī }{4:still bears }{6:pain }{7:and wrong }{9:like }{8:a forest fire.}",
     "words": [
       {
         "roman": "tosoṁ",
-        "gloss": "such as you",
+        "gloss": "like you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samattha",
-        "gloss": "all-powerful; capable",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "susāhiba",
-        "gloss": "noble master",
+        "gloss": "good master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sei",
-        "gloss": "having served; serving",
+        "gloss": "serving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahai",
-        "gloss": "endures; suffers",
+        "gloss": "bears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukha",
-        "gloss": "pain; sorrow",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣa",
-        "gloss": "afflictions; maladies",
+        "gloss": "wrong, harm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11621,7 +11633,7 @@ window.SONG_LINES = {
     "source": "बानर बाज बढ़े खल खेचर लीजत क्यों न लपेटी लवा से",
     "sourceLanguage": "bra",
     "roman": "bānara bāja baḍhe khala khecara lījata kyoṁ na lapeṭī lavā se",
-    "english": "{0:O monkey-}{1:falcon, }{3:the wicked }{4:birds }{2:have grown arrogant; }{6:why }{7:do you not }{5,8:swoop and seize them }{10:like }{9:quails?}",
+    "english": "{0:Monkey }{1:falcon! }{3:The wicked }{4:birds }{2:have grown bold; }{6:why }{7:don’t you }{8:swoop }{5:and take them }{10:like }{9:quail?}",
     "words": [
       {
         "roman": "bānara",
@@ -11631,31 +11643,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāja",
-        "gloss": "hawk; falcon",
+        "gloss": "falcon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baḍhe",
-        "gloss": "have grown swollen; multiplied",
+        "gloss": "have grown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khala",
-        "gloss": "wicked ones",
+        "gloss": "wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khecara",
-        "gloss": "birds; sky-flyers",
+        "gloss": "creatures of the air",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lījata",
-        "gloss": "take; seize",
+        "gloss": "are taken",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11673,13 +11685,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lapeṭī",
-        "gloss": "swooping upon; trapping",
+        "gloss": "wrapping, seizing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lavā",
-        "gloss": "quails",
+        "gloss": "quail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11761,38 +11773,38 @@ window.SONG_LINES = {
     ]
   },
   "line-096": {
-    "source": "अच्छ बिमर्दन कानन भानि दसानन आनन भान निहारो",
+    "source": "अच्छ बिमर्दन कानन भानि दसानन आनन भा न निहारो",
     "sourceLanguage": "bra",
-    "roman": "accha bimardana kānana bhāni dasānana ānana bhāna nihāro",
-    "english": "{1:Crusher }{0:of Aksha, }{3:destroying }{2:the grove, }{7:you gazed upon }{6:the fiery pride }{5:on the faces }{4:of the ten-headed Daśānana.}",
+    "roman": "accha bimardana kānana bhāni dasānana ānana bhā na nihāro",
+    "english": "{1:Crusher }{0:of Akṣa, }{3:wrecker }{2:of the grove, }{7:you gave no }{8:glance }{6:to the glare }{5:on the faces }{4:of ten-headed Rāvaṇa;}",
     "words": [
       {
         "roman": "accha",
-        "gloss": "Aksha (Akshayakumara)",
+        "gloss": "Rāvaṇa’s young son; Akṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bimardana",
-        "gloss": "crusher; slayer",
+        "gloss": "crusher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kānana",
-        "gloss": "the Ashok grove",
+        "gloss": "grove",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāni",
-        "gloss": "destroying; laying waste",
+        "gloss": "wrecking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dasānana",
-        "gloss": "of the ten-headed one; Rāvaṇa",
+        "gloss": "ten-faced one; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11803,14 +11815,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "bhāna",
-        "gloss": "splendor; fiery pride",
+        "roman": "bhā",
+        "gloss": "glare, radiance",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "na",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāro",
-        "gloss": "gazed upon; confronted fearlessly",
+        "gloss": "looked at",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11854,15 +11872,21 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "भान",
+        "text": "भा",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "निहारो",
+        "text": "न",
         "wordIndices": [
           7
+        ]
+      },
+      {
+        "text": "निहारो",
+        "wordIndices": [
+          8
         ]
       }
     ]
@@ -11871,23 +11895,23 @@ window.SONG_LINES = {
     "source": "बारिदनाद अकंपन कुंभकरन से कुंजर केहरि बारो",
     "sourceLanguage": "bra",
     "roman": "bāridanāda akampana kumbhakarana se kuñjara kehari bāro",
-    "english": "{4:Against elephant-}{3:like warriors such as }{0:Bāridanāda, }{1:Akampana, }{2:and Kumbhakarṇa, }{6:you are a vigorous young }{5:lion.}",
+    "english": "{3:to such }{4:elephants }{0:as Meghanāda, }{1:Akampana }{2:and Kumbhakarṇa, }{6:the young }{5:lion;}",
     "words": [
       {
         "roman": "bāridanāda",
-        "gloss": "raincloud-roar; Rāvaṇa’s son; Meghanāda/Indrajit",
+        "gloss": "thunder-voiced; Rāvaṇa’s son; Meghanāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akampana",
-        "gloss": "Rākṣasa warrior; literally “unshaken”",
+        "gloss": "unshaken; demon warrior; Akampana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumbhakarana",
-        "gloss": "pot-eared; Rāvaṇa’s brother; Kumbhakarṇa",
+        "gloss": "pot-eared; Rāvaṇa’s giant brother; Kumbhakarṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11911,7 +11935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāro",
-        "gloss": "young; cub; vigorous",
+        "gloss": "young",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11966,17 +11990,17 @@ window.SONG_LINES = {
     "source": "राम प्रताप हुतासन कच्छ बिपच्छ समीर समीर दुलारो",
     "sourceLanguage": "bra",
     "roman": "rāma pratāpa hutāsana kaccha bipaccha samīra samīra dulāro",
-    "english": "{2:To the fire }{0:of Rāma's }{1:glory }{3:consuming the dry brush }{4:of adversaries, }{5:you are the fanning wind, }{7:O beloved son }{6:of the Wind.}",
+    "english": "{2:to the fire }{0:of Rāma’s }{1:glory, }{4:with his enemies }{3:the dry brush, }{5:you are the wind, }{7:darling }{6:of the Wind.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratāpa",
-        "gloss": "glory; fiery power",
+        "gloss": "glory, burning power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11988,13 +12012,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaccha",
-        "gloss": "dry riverbank-brushwood; grass",
+        "gloss": "dry brush",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bipaccha",
-        "gloss": "adversaries; enemies",
+        "gloss": "enemies",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12006,13 +12030,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samīra",
-        "gloss": "of the wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dulāro",
-        "gloss": "beloved child",
+        "gloss": "darling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12073,7 +12097,7 @@ window.SONG_LINES = {
     "source": "पाप ते सापतें ताप तिहूं ते सदा तुलसी कहं सो रखवारो",
     "sourceLanguage": "bra",
     "roman": "pāpa te sāpateṁ tāpa tihūṁ te sadā tulasī kahaṁ so rakhavāro",
-    "english": "{9:That very one }{6:always }{10:guards }{7,8:Tulsi }{1:from }{0:sin, }{2:from curses, }{4,5:and from the threefold }{3:torments.}",
+    "english": "{1:From }{0:sin, }{2:from curses, }{4,5:from the three }{3:torments, }{6:always }{9:he }{10:is guardian }{8:over }{7:Tulsī.}",
     "words": [
       {
         "roman": "pāpa",
@@ -12095,13 +12119,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāpa",
-        "gloss": "torments; afflictions",
+        "gloss": "torment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihūṁ",
-        "gloss": "threefold",
+        "gloss": "all three",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12119,25 +12143,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahaṁ",
-        "gloss": "for; unto",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that very one",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhavāro",
-        "gloss": "protector; guardian",
+        "gloss": "guardian",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12216,7 +12240,7 @@ window.SONG_LINES = {
     "source": "जानत जहानु हनुमान को निवाज्यो जन मन अनुमानी बलि बोल न बिसारिये",
     "sourceLanguage": "bra",
     "roman": "jānata jahānu hanumāna ko nivājyo jana mana anumāni bali bola na bisāriye",
-    "english": "{1:The whole world }{0:knows }{5:this servant }{3,4:is favored }{2:by Hanuman; }{7:reflecting }{6:in your mind, }{8:I implore you, }{10:do not }{11:forget }{9:your word.}",
+    "english": "{1:All the world }{0:knows }{5:I am a man }{4:raised up }{2,3:by Hanumān; }{7:think of it }{6:in your heart, }{8:bless you, }{10:and do not }{11:forget }{9:your word.}",
     "words": [
       {
         "roman": "jānata",
@@ -12226,67 +12250,67 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahānu",
-        "gloss": "the entire world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "by the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of; by",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivājyo",
-        "gloss": "favored; blessed",
+        "gloss": "favoured, raised up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jana",
-        "gloss": "this servant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "in your mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anumāni",
-        "gloss": "considering; reflecting",
+        "gloss": "considering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bali",
-        "gloss": "I surrender; I implore",
+        "gloss": "I give myself for you, bless you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bola",
-        "gloss": "pledge; promised word",
+        "gloss": "word, promise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "do not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisāriye",
-        "gloss": "forget",
+        "gloss": "please forget",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12371,7 +12395,7 @@ window.SONG_LINES = {
     "source": "सेवा जोग तुलसी कबहुं कहा चूक परी साहिब सुभाव कपिसाहिबी संभारिये",
     "sourceLanguage": "bra",
     "roman": "sevā joga tulasī kabahuṁ kahā cūka parī sāhiba subhāva kapisāhibī sambhāriye",
-    "english": "{3:When }{2:was Tulsīdās }{1,4:ever worthy }{0:to serve you? }{5:What fault }{6:have I committed? }{7:Master, }{10:remember }{8:your generous nature }{9:and your dignity as lord of the monkeys.}",
+    "english": "{3:When was }{2:Tulsī }{1,4:ever fit }{0:to serve you? }{5:What wrong }{6:have I done? }{7:Master, }{10:remember }{8:your nature }{9:and your rank as lord of monkeys.}",
     "words": [
       {
         "roman": "sevā",
@@ -12381,61 +12405,61 @@ window.SONG_LINES = {
       },
       {
         "roman": "joga",
-        "gloss": "worthy of; capable of",
+        "gloss": "fit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabahuṁ",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā",
-        "gloss": "where; how; what",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cūka",
-        "gloss": "lapse; mistake",
+        "gloss": "mistake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parī",
-        "gloss": "fell; occurred",
+        "gloss": "happened",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhiba",
-        "gloss": "O master",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subhāva",
-        "gloss": "generous nature",
+        "gloss": "nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapisāhibī",
-        "gloss": "monkey-sovereignty; lordly generosity",
+        "gloss": "lordship over monkeys",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhāriye",
-        "gloss": "please remember; uphold",
+        "gloss": "remember",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12514,29 +12538,29 @@ window.SONG_LINES = {
     "source": "अपराधी जानी कीजै सासति सहस भांति मोदक मरै जो ताहि माहुर न मारिये",
     "sourceLanguage": "bra",
     "roman": "aparādhī jānī kījai sāsati sahasa bhānti modaka marai jo tāhi māhura na māriye",
-    "english": "{1:Knowing me }{0:as an offender, }{2:inflict }{3:punishment }{4:in a thousand }{5:ways; }{8:yet one who }{7:would die }{6:from a sweetmeat, }{11:do not }{12:kill }{9:him }{10:with deadly poison.}",
+    "english": "{1:Take me for }{0:a wrongdoer }{2,3:and punish me }{4:a thousand }{5:ways; }{8:but }{9:a man }{7:who would die }{6:of a sweet, }{11:do not }{12:kill }{10:with poison.}",
     "words": [
       {
         "roman": "aparādhī",
-        "gloss": "an offender; guilty one",
+        "gloss": "wrongdoer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānī",
-        "gloss": "knowing; recognizing as",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "inflict; execute",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāsati",
-        "gloss": "punishment; chastisement",
+        "gloss": "punishment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12548,25 +12572,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhānti",
-        "gloss": "ways; manners",
+        "gloss": "ways",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "modaka",
-        "gloss": "by a sweetmeat",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marai",
-        "gloss": "dies; would perish",
+        "gloss": "dies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever; one who",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12578,7 +12602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māhura",
-        "gloss": "with deadly poison",
+        "gloss": "deadly poison",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12590,7 +12614,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māriye",
-        "gloss": "kill; strike dead",
+        "gloss": "please kill",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12681,17 +12705,17 @@ window.SONG_LINES = {
     "source": "साहसी समीर के दुलारे रघुबीर जू के बांह पीर महाबीर बेगी ही निवारिये",
     "sourceLanguage": "bra",
     "roman": "sāhasī samīra ke dulāre raghubīra jū ke bāṁha pīra mahābīra begī hī nivāriye",
-    "english": "{0:O valiant }{3:darling }{1,2:of the Wind, }{5,6:beloved of revered }{4:Raghuvīra, }{9:O Mahāvīra, }{10,11:swiftly }{12:dispel }{8:the pain }{7:in my arm!}",
+    "english": "{0:Daring }{3:darling }{1,2:of the Wind, }{5:dear }{4,6:to Raghuvīra, }{9:great hero, }{10,11:quickly }{12:drive out }{8:the pain }{7:in my arm.}",
     "words": [
       {
         "roman": "sāhasī",
-        "gloss": "valiant; daring",
+        "gloss": "daring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samīra",
-        "gloss": "of the wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12703,19 +12727,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dulāre",
-        "gloss": "beloved son",
+        "gloss": "darling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghubīra",
-        "gloss": "of the hero of Raghu’s lineage; Rāma",
+        "gloss": "hero of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jū",
-        "gloss": "revered",
+        "gloss": "honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12733,31 +12757,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīra",
-        "gloss": "pain; acute agony",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābīra",
-        "gloss": "O Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "begī",
-        "gloss": "swiftly; quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; at once",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāriye",
-        "gloss": "please dispel; banish",
+        "gloss": "please turn back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12848,35 +12872,35 @@ window.SONG_LINES = {
     "source": "बालक बिलोकि बलि बारे ते आपनो कियो दीनबंधु दया कीन्हीं निरुपाधि न्यारिये",
     "sourceLanguage": "bra",
     "roman": "bālaka biloki bali bāre te āpano kiyo dīnabandhu dayā kīnhīṁ nirupādhi nyāriye",
-    "english": "{2:I offer myself to you! }{1:Beholding me }{0:as a child, }{5,6:you made me your own }{3,4:from tender childhood, }{7:O friend of the destitute, }{9:and showed }{11:matchless, }{10:unconditional }{8:grace.}",
+    "english": "{2:Bless you, }{1:you saw me, }{0:a child, }{3,4:and from my earliest days }{6:made me }{5:your own; }{7:friend of the poor, }{9:you showed }{8:a kindness }{10:that asked nothing, }{11:like no other.}",
     "words": [
       {
         "roman": "bālaka",
-        "gloss": "a child; young boy",
+        "gloss": "child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biloki",
-        "gloss": "beholding; looking upon",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bali",
-        "gloss": "I surrender; I offer myself",
+        "gloss": "I give myself for you, bless you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāre",
-        "gloss": "childhood; tender age",
+        "gloss": "childhood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "from; since",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12888,37 +12912,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiyo",
-        "gloss": "made; adopted",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnabandhu",
-        "gloss": "O friend of the destitute",
+        "gloss": "friend of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "compassion; grace",
+        "gloss": "kindness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnhīṁ",
-        "gloss": "showered; showed",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirupādhi",
-        "gloss": "unconditional; without guile or motive",
+        "gloss": "without motive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nyāriye",
-        "gloss": "singular; matchless",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13003,7 +13027,7 @@ window.SONG_LINES = {
     "source": "रावरो भरोसो तुलसी के रावरोई बल आस रावरीये दास रावरो विचारिये",
     "sourceLanguage": "bra",
     "roman": "rāvaro bharoso tulasī ke rāvaroī bala āsa rāvarīye dāsa rāvaro vicāriye",
-    "english": "{2,3:Tulsi's }{0,1:reliance is on you, }{4:yours alone is the }{5:strength, }{6:and hope }{7:is in you alone; }{10:consider him }{9:your own }{8:servant.}",
+    "english": "{0:In you }{2,3:is Tulsī’s }{1:trust, }{4:yours alone }{5:is his strength, }{6:his hope }{7:is in you alone; }{10:consider }{8:this servant }{9:yours.}",
     "words": [
       {
         "roman": "rāvaro",
@@ -13013,43 +13037,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharoso",
-        "gloss": "reliance; trust",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "to Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of; to",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvaroī",
-        "gloss": "yours alone is the",
+        "gloss": "yours alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "strength; support",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsa",
-        "gloss": "hope; expectation",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvarīye",
-        "gloss": "in you alone",
+        "gloss": "yours alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13067,7 +13091,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vicāriye",
-        "gloss": "please consider; remember",
+        "gloss": "please consider",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13146,23 +13170,23 @@ window.SONG_LINES = {
     "source": "बड़ो बिकराल कलि काको न बिहाल कियो माथे पगु बली को निहारी सो निहारिये",
     "sourceLanguage": "bra",
     "roman": "baḍo bikarāla kali kāko na bihāla kiyo māthe pagu balī ko nihārī so nihāriye",
-    "english": "{0:Vastly }{1:terrible }{2:is Kali—}{3:whom }{4:has it not }{5,6:undone? }{11:Seeing }{8:the foot }{9,10:of the mighty oppressor }{7:upon my head, }{13:please look upon }{12:and restrain him.}",
+    "english": "{0:Hugely }{1:terrible }{2:is the Kali age; }{3:whom }{4:has it not }{5,6:undone? }{9,10:The tyrant’s }{8:foot }{7:is on my head: }{11:see it, }{13:and see }{12:to that.}",
     "words": [
       {
         "roman": "baḍo",
-        "gloss": "immensely; terribly",
+        "gloss": "hugely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bikarāla",
-        "gloss": "dreadful; fierce",
+        "gloss": "terrible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "the age of strife",
+        "gloss": "the present age of strife",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13180,31 +13204,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bihāla",
-        "gloss": "distressed; undone; miserable",
+        "gloss": "undone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyo",
-        "gloss": "has made",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māthe",
-        "gloss": "upon the head",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pagu",
-        "gloss": "foot; tread",
+        "gloss": "foot",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balī",
-        "gloss": "of the mighty oppressor (Kali)",
+        "gloss": "mighty one, the Kali age",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13216,19 +13240,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nihārī",
-        "gloss": "seeing; observing",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that; him",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāriye",
-        "gloss": "please look upon; check; attend to",
+        "gloss": "please look at",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13325,71 +13349,71 @@ window.SONG_LINES = {
     "source": "केसरी किसोर रनरोर बरजोर बीर बाहुपीर राहु मातु ज्यों पछारी मारिये",
     "sourceLanguage": "bra",
     "roman": "kesarī kisora ranarora barajora bīra bāhupīra rāhu mātu jyoṁ pachārī māriye",
-    "english": "{1:O son }{0:of Kesarī, }{2:thundering in battle, }{3:mighty }{4:warrior, }{9:dash down }{10:and slay }{5:this arm-pain }{8:just like }{6:Rāhu's }{7:mother!}",
+    "english": "{0,1:Son of Kesarī, }{2:roarer in battle, }{3:mighty }{4:hero, }{9:throw down }{5:this arm-pain }{10:and kill it }{8:like }{6:Rāhu’s }{7:mother.}",
     "words": [
       {
         "roman": "kesarī",
-        "gloss": "of Hanumān’s father; Kesarī",
+        "gloss": "monkey chief, Hanumān’s father; Kesarī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisora",
-        "gloss": "O son; youth",
+        "gloss": "young son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ranarora",
-        "gloss": "uproar of battle; thundering in war",
+        "gloss": "roaring in battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barajora",
-        "gloss": "mighty; irresistible",
+        "gloss": "mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "warrior",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhupīra",
-        "gloss": "arm-pain",
+        "gloss": "pain in the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāhu",
-        "gloss": "eclipse-causing asura who seizes sun and moon",
+        "gloss": "demon of the eclipse; Rāhu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātu",
-        "gloss": "mother (Simhika)",
+        "gloss": "mother; Siṃhikā, whom Hanumān killed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyoṁ",
-        "gloss": "just like",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachārī",
-        "gloss": "dashing down; striking to the ground",
+        "gloss": "throwing down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māriye",
-        "gloss": "please slay; destroy",
+        "gloss": "please kill",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13468,47 +13492,47 @@ window.SONG_LINES = {
     "source": "उथपे थपन थिर थपे उथपनहार केसरीकुमार बल आपनो संभारिये",
     "sourceLanguage": "bra",
     "roman": "uthape thapana thira thape uthapanahāra kesarīkumāra bala āpano sambhāriye",
-    "english": "{1:Establisher }{0:of the fallen, }{4:overthrower }{2:of those firmly }{3:established, }{5:O son of Kesarī, }{8:summon }{7:your own }{6:strength!}",
+    "english": "{1:You raise }{0:the fallen, }{4:you uproot }{2:the firmly }{3:planted; }{5:son of Kesarī, }{8:remember }{7:your own }{6:strength.}",
     "words": [
       {
         "roman": "uthape",
-        "gloss": "the overthrown; uprooted ones",
+        "gloss": "the uprooted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thapana",
-        "gloss": "establisher of",
+        "gloss": "one who sets up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thira",
-        "gloss": "the firmly; stably",
+        "gloss": "firm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thape",
-        "gloss": "established ones",
+        "gloss": "set up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uthapanahāra",
-        "gloss": "uprooter; overthrower",
+        "gloss": "one who uproots",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kesarīkumāra",
-        "gloss": "O son of Kesarī; Hanumān",
+        "gloss": "Kesarī’s son; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "might; strength",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13520,7 +13544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhāriye",
-        "gloss": "please remember; marshal",
+        "gloss": "remember, gather",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13587,11 +13611,11 @@ window.SONG_LINES = {
     "source": "राम के गुलामनि को कामतरु रामदूत मोसे दीन दुबरे को तकिया तिहारिये",
     "sourceLanguage": "bra",
     "roman": "rāma ke gulāmani ko kāmataru rāmadūta mose dīna dubare ko takiyā tihāriye",
-    "english": "{1,2:To the servants }{0:of Rāma }{3,4:you are a wish-fulfilling tree, }{5:O messenger of Rāma; }{7:for a poor, }{8:weak one }{6,9:like me, }{10:the only support }{11:is yours alone.}",
+    "english": "{3,4:The wishing-tree }{2:for the slaves }{0,1:of Rāma, }{5:Rāma’s messenger; }{6,9:for one like me, }{7:poor }{8:and weak, }{10:the pillow I lean on }{11:is you.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13603,7 +13627,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gulāmani",
-        "gloss": "slaves; servants",
+        "gloss": "slaves",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13615,31 +13639,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmataru",
-        "gloss": "wish-fulfilling tree",
+        "gloss": "tree that grants every wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmadūta",
-        "gloss": "O messenger of delightful Rāma; Hanumān",
+        "gloss": "Rāma’s messenger; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mose",
-        "gloss": "for one like me",
+        "gloss": "like me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīna",
-        "gloss": "poor; destitute",
+        "gloss": "poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dubare",
-        "gloss": "weak; emaciated",
+        "gloss": "weak, thin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13651,13 +13675,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "takiyā",
-        "gloss": "support; prop; pillow of rest",
+        "gloss": "pillow, support",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihāriye",
-        "gloss": "is yours alone",
+        "gloss": "yours alone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13742,7 +13766,7 @@ window.SONG_LINES = {
     "source": "साहिब समत्थ तोसों तुलसी के माथे पर सोऊ अपराध बिनु बीर बांधी मारिये",
     "sourceLanguage": "bra",
     "roman": "sāhiba samattha tosoṁ tulasī ke māthe para soū aparādha binu bīra bāndhī māriye",
-    "english": "{1:With an all-powerful }{0:master }{2:like you }{6:over }{3,4:Tulsi's }{5:head, }{7:is that very servant, }{9:without }{8:any fault, }{11:bound }{12:and beaten, }{10:O hero?}",
+    "english": "{1:A mighty }{0:master }{2:like you }{6:is over }{3,4:Tulsī’s }{5:head; }{7:and is even he, }{9:without }{8:any wrong, }{10:hero, }{11:to be bound }{12:and beaten?}",
     "words": [
       {
         "roman": "sāhiba",
@@ -13752,7 +13776,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samattha",
-        "gloss": "all-powerful",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13764,7 +13788,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13782,19 +13806,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "upon; over",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soū",
-        "gloss": "that very one [Tulsi]",
+        "gloss": "even he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aparādha",
-        "gloss": "crime; fault",
+        "gloss": "wrongdoing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13806,19 +13830,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīra",
-        "gloss": "O hero",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāndhī",
-        "gloss": "having bound",
+        "gloss": "binding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māriye",
-        "gloss": "is being beaten; struck",
+        "gloss": "is beaten",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13909,17 +13933,17 @@ window.SONG_LINES = {
     "source": "पोखरी बिसाल बाहु बली बारिचर पीर मकरी ज्युं पकरी कै बदन बिदारिये",
     "sourceLanguage": "bra",
     "roman": "pokharī bisāla bāhu balī bāricara pīra makarī jyuṁ pakarī kai badana bidāriye",
-    "english": "{1:In the broad }{0:pond }{2:of the arm, }{5:this pain }{4:is a water-monster; }{3:O mighty one, }{8,9:seize it }{11:and tear open }{10:its jaws }{7:just like }{6:the crocodile!}",
+    "english": "{2:My arm }{1:is a wide }{0:pool, }{5:the pain }{3:a strong }{4:beast in its waters; }{7:as with }{6:the crocodile, }{8,9:catch it }{11:and tear open }{10:its jaws.}",
     "words": [
       {
         "roman": "pokharī",
-        "gloss": "in the pool; pond",
+        "gloss": "pool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisāla",
-        "gloss": "broad; expansive",
+        "gloss": "wide",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13931,13 +13955,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "balī",
-        "gloss": "O mighty one",
+        "gloss": "strong",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāricara",
-        "gloss": "aquatic creature; water-monster",
+        "gloss": "water creature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13949,7 +13973,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "makarī",
-        "gloss": "female crocodile; alligator",
+        "gloss": "she-crocodile whom Hanumān killed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13961,7 +13985,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pakarī",
-        "gloss": "catching; seizing",
+        "gloss": "catching",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13973,13 +13997,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "badana",
-        "gloss": "jaws; mouth",
+        "gloss": "mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidāriye",
-        "gloss": "please tear apart; rend",
+        "gloss": "please tear apart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14064,11 +14088,11 @@ window.SONG_LINES = {
     "source": "राम को सनेह राम साहस लखन सिय राम की भगति सोच संकट निवारिये",
     "sourceLanguage": "bra",
     "roman": "rāma ko saneha rāma sāhasa lakhana siya rāma kī bhagati soca saṅkaṭa nivāriye",
-    "english": "{2:By love }{0,1:for Rāma, }{3:by Rāma's }{4:strength, }{8,9:and by devotion }{5:to Lakṣmaṇa, }{6:Sītā, }{7:and Rāma, }{12:dispel }{10:this sorrow }{11:and distress!}",
+    "english": "{2:By love }{0,1:for Rāma, }{3:by Rāma’s }{4:daring, }{9:by devotion }{8:to }{5:Lakṣmaṇa, }{6:Sītā }{7:and Rāma, }{12:drive off }{10:my grief }{11:and danger.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14080,25 +14104,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "saneha",
-        "gloss": "love; affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhasa",
-        "gloss": "valiant strength; encouragement",
+        "gloss": "daring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14110,7 +14134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14128,19 +14152,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "soca",
-        "gloss": "sorrow",
+        "gloss": "grief, worry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkaṭa",
-        "gloss": "distress",
+        "gloss": "danger, trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāriye",
-        "gloss": "please dispel; eliminate",
+        "gloss": "please turn back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14231,11 +14255,11 @@ window.SONG_LINES = {
     "source": "मुद मरकट रोग बारिनिधि हेरि हारि जीव जामवंत को भरोसो तेरो भारिये",
     "sourceLanguage": "bra",
     "roman": "muda marakaṭa roga bārinidhi heri hāri jīva jāmavanta ko bharoso tero bhāriye",
-    "english": "{4:Beholding }{3:the ocean }{2:of disease, }{1:the monkeys }{0:of joy }{5:have lost heart; }{6:my soul, }{7,8:like Jāmbavān, }{11:has immense }{9:reliance }{10:on you.}",
+    "english": "{4:Looking on }{3:the ocean }{2:of sickness, }{0:joy’s }{1:monkeys }{5:have lost heart; }{6:my soul }{7,8:is Jāmbavān, }{11:and heavy }{9:is its trust }{10:in you.}",
     "words": [
       {
         "roman": "muda",
-        "gloss": "joy; cheerfulness",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14247,7 +14271,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "roga",
-        "gloss": "of disease",
+        "gloss": "sickness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14259,25 +14283,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "heri",
-        "gloss": "seeing; looking upon",
+        "gloss": "looking at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāri",
-        "gloss": "having lost heart; defeated",
+        "gloss": "losing heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīva",
-        "gloss": "individual living being; embodied self",
+        "gloss": "living self",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
       {
         "roman": "jāmavanta",
-        "gloss": "bear-king and ally of Rāma; Jāmbavān",
+        "gloss": "wise old king of bears, Rāma’s ally; Jāmbavān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14289,7 +14313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharoso",
-        "gloss": "trust; reliance",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14301,7 +14325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāriye",
-        "gloss": "immense; profound",
+        "gloss": "heavy, great",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14386,7 +14410,7 @@ window.SONG_LINES = {
     "source": "कूदिये कृपाल तुलसी सुप्रेम पब्बत तें सूथल सुबेल भालू बैठि के विचारिये",
     "sourceLanguage": "bra",
     "roman": "kūdiye kṛpāla tulasī suprema pabbata teṁ sūthala subela bhālū baiṭhi ke vicāriye",
-    "english": "{0:Leap forth, }{1:O merciful one, }{4,5:from the mountain }{2:of Tulsi's }{3:pure love, }{10:and }{9:sitting }{6:upon the fair ground }{7:of Mount Subela }{8:with the bear, }{11:deliberate!}",
+    "english": "{0:Leap, }{1:kind one, }{5:from }{4:the mountain }{2:of Tulsī’s }{3:true love; }{6:on good ground, }{7:on Subela }{8:with the bear, }{9,10:sit down }{11:and take counsel.}",
     "words": [
       {
         "roman": "kūdiye",
@@ -14396,25 +14420,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpāla",
-        "gloss": "O merciful one",
+        "gloss": "kind one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suprema",
-        "gloss": "pure love; devotion",
+        "gloss": "true love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pabbata",
-        "gloss": "mountain (Mahendra)",
+        "gloss": "mountain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14426,37 +14450,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūthala",
-        "gloss": "fair place; auspicious ground",
+        "gloss": "good ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subela",
-        "gloss": "Mount Subela",
+        "gloss": "mountain in Laṅkā where Rāma camped; Subela",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhālū",
-        "gloss": "the bear (Jambavan)",
+        "gloss": "the bear Jāmbavān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhi",
-        "gloss": "having sat; sitting",
+        "gloss": "sitting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "and",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicāriye",
-        "gloss": "please deliberate; counsel",
+        "gloss": "please consider",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14541,23 +14565,23 @@ window.SONG_LINES = {
     "source": "महाबीर बांकुरे बराकी बाहु पीर क्यों न लंकिनी ज्युं लात घात ही मरोरि मारिये",
     "sourceLanguage": "bra",
     "roman": "mahābīra bāṅkure barākī bāhu pīra kyoṁ na laṅkinī jyuṁ lāta ghāta hī marori māriye",
-    "english": "{1:O gallant }{0:Mahāvīra, }{5:why }{6:do you not }{12:crush }{13:and slay }{2:this wretched }{3:arm-}{4:pain }{11:with a mere }{10:strike }{9:of your foot, }{8:just like }{7:Laṅkinī?}",
+    "english": "{0:Great hero, }{1:dashing one, }{5:why }{6:not take }{2:this wretched }{4:pain }{3:in my arm }{8:and, like }{7:Laṅkinī, }{12:twist }{13:and kill it }{11:with a single }{9:kick’s }{10:blow?}",
     "words": [
       {
         "roman": "mahābīra",
-        "gloss": "O Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṅkure",
-        "gloss": "dashing; gallant champion",
+        "gloss": "dashing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barākī",
-        "gloss": "wretched; puny; miserable",
+        "gloss": "wretched",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14587,43 +14611,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "laṅkinī",
-        "gloss": "guardian demoness of Lanka",
+        "gloss": "demoness who guarded Laṅkā; Laṅkinī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyuṁ",
-        "gloss": "just like",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāta",
-        "gloss": "of a kick; foot",
+        "gloss": "kick",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāta",
-        "gloss": "blow; strike",
+        "gloss": "blow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "with a mere; only",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marori",
-        "gloss": "twisting; crushing",
+        "gloss": "twisting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māriye",
-        "gloss": "destroy; strike down",
+        "gloss": "please kill",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14720,35 +14744,35 @@ window.SONG_LINES = {
     "source": "लोक परलोकहुं तिलोक न बिलोकियत तोसे समरत्थ चष चारिहू निहारिये",
     "sourceLanguage": "bra",
     "roman": "loka paralokahuṁ tiloka na bilokiyata tose samarattha caṣa cārihū nihāriye",
-    "english": "{0:In this world, }{1:in the next world as well, }{2:in all three worlds, }{3:none }{4:is seen }{6:as capable }{5:as you, }{9:even when searching }{8:with all four }{7:eyes.}",
+    "english": "{0:In this world, }{1:in the next, }{2:in all three worlds, }{3:no one }{4:is seen }{6:so able }{5:as you, }{8:though all four }{7:eyes }{9:should look.}",
     "words": [
       {
         "roman": "loka",
-        "gloss": "in this world",
+        "gloss": "this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paralokahuṁ",
-        "gloss": "in the other world as well",
+        "gloss": "the next world too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tiloka",
-        "gloss": "in all three worlds",
+        "gloss": "the three worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bilokiyata",
-        "gloss": "is seen; is found",
+        "gloss": "is seen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14760,7 +14784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samarattha",
-        "gloss": "capable; all-powerful",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14772,13 +14796,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cārihū",
-        "gloss": "with all four",
+        "gloss": "all four, the outer and the inner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāriye",
-        "gloss": "even when searching; looking",
+        "gloss": "please look",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14851,53 +14875,53 @@ window.SONG_LINES = {
     "source": "कर्म काल लोकपाल अग जग जीवजाल नाथ हाथ सब निज महिमा बिचारिये",
     "sourceLanguage": "bra",
     "roman": "karma kāla lokapāla aga jaga jīvajāla nātha hātha saba nija mahimā bicāriye",
-    "english": "{0:Deeds and their consequences, }{1:time, }{2:the world-guardians, }{5:and the entire web of living beings, }{3:unmoving }{4:and moving, }{8:are all }{7:in your hand, }{6:O Lord; }{11:reflect upon }{9:your own }{10:majesty!}",
+    "english": "{0:Karma, }{1:Time, }{2:the guardians of the world, }{3:the unmoving, }{4:the moving, }{5:the whole net of living things, }{8:all are }{7:in your hand, }{6:lord: }{11:think }{9:of your own }{10:greatness.}",
     "words": [
       {
         "roman": "karma",
-        "gloss": "deeds and their consequences",
+        "gloss": "past deeds and what comes of them",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "kāla",
-        "gloss": "time; death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lokapāla",
-        "gloss": "guardian deities of the quarters",
+        "gloss": "guardians of the world’s quarters",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aga",
-        "gloss": "unmoving; stationary creation",
+        "gloss": "what does not move",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "moving; animate creation",
+        "gloss": "what moves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīvajāla",
-        "gloss": "web of living beings",
+        "gloss": "net of living things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "O Lord",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "in the hand of",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14915,13 +14939,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahimā",
-        "gloss": "majesty; greatness",
+        "gloss": "greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bicāriye",
-        "gloss": "please consider; reflect upon",
+        "gloss": "please consider",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15006,11 +15030,11 @@ window.SONG_LINES = {
     "source": "खास दास रावरो निवास तेरो तासु उर तुलसी सो देव दुखी देखियत भारिये",
     "sourceLanguage": "bra",
     "roman": "khāsa dāsa rāvaro nivāsa tero tāsu ura tulasī so deva dukhī dekhiyata bhāriye",
-    "english": "{7:Tulsi }{0,2:is your own dedicated }{1:servant, }{4:and your }{3:dwelling }{5:is in his }{6:heart; }{8:yet such a one, }{9:O Lord, }{11:is seen }{12:in severe }{10:distress.}",
+    "english": "{0:He is your own }{1,2:servant, }{4:your }{3:dwelling }{5:is in his }{6:heart; }{7:yet Tulsī, }{8:such a one, }{9:O God, }{11:is seen }{12:in heavy }{10:pain.}",
     "words": [
       {
         "roman": "khāsa",
-        "gloss": "dedicated; intimate; personal",
+        "gloss": "special, one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15028,7 +15052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsa",
-        "gloss": "dwelling; residence",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15040,7 +15064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāsu",
-        "gloss": "in his; that one's",
+        "gloss": "his",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15052,25 +15076,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "such as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "O Lord",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhī",
-        "gloss": "grieved; in deep suffering",
+        "gloss": "in pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15082,7 +15106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāriye",
-        "gloss": "immensely; severely",
+        "gloss": "heavy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15173,71 +15197,71 @@ window.SONG_LINES = {
     "source": "बात तरुमूल बाहुसूल कपिकच्छु बेली उपजी सकेलि कपि केलि ही उखारिये",
     "sourceLanguage": "bra",
     "roman": "bāta tarumūla bāhusūla kapikacchu belī upajī sakeli kapi keli hī ukhāriye",
-    "english": "{1:At the root of the tree }{0:of wind-humor, }{2:this arm-pain }{5:has sprouted }{3:like a cowhage }{4:creeper; }{6:gathering it up, }{7:O monkey, }{10:uproot it }{9:in mere }{8:play!}",
+    "english": "{1:From the root of the tree }{0:of wind }{2:this arm-pain }{5:has sprung, }{3:an itching-}{4:vine; }{6:gather it up, }{7:monkey, }{8,9:and just in play }{10:pull it out.}",
     "words": [
       {
         "roman": "bāta",
-        "gloss": "rheumatic wind-humor (vāta)",
+        "gloss": "the body’s wind, cause of aches",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tarumūla",
-        "gloss": "at the base of the tree",
+        "gloss": "root of the tree",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhusūla",
-        "gloss": "the acute pain of the arm",
+        "gloss": "stabbing pain in the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapikacchu",
-        "gloss": "cowhage (stinging nettle vine)",
+        "gloss": "cowhage, a bean whose hairs sting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "belī",
-        "gloss": "creeper; climbing vine",
+        "gloss": "vine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upajī",
-        "gloss": "has sprung up; grown",
+        "gloss": "has grown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakeli",
-        "gloss": "gathering up; taking hold of firmly",
+        "gloss": "gathering up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapi",
-        "gloss": "O monkey hero; Hanumān",
+        "gloss": "monkey; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "keli",
-        "gloss": "in play; sportively",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "merely; effortlessly",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ukhāriye",
-        "gloss": "please uproot; tear out",
+        "gloss": "please pull out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15316,29 +15340,29 @@ window.SONG_LINES = {
     "source": "करम कराल कंस भूमिपाल के भरोसे बकी बकभगिनी काहू ते कहा डरैगी",
     "sourceLanguage": "bra",
     "roman": "karama karāla kansa bhūmipāla ke bharose bakī bakabhaginī kāhū te kahā ḍaraigī",
-    "english": "{4,5:Relying on }{1:dreadful }{0:deeds and their consequences—}{3:King }{2:Kaṃsa—}{10:why would }{6:Bakī, }{7:the sister of Baka, }{11:fear }{8,9:anyone?}",
+    "english": "{5:Trusting in }{2:Kaṃsa }{3,4:the king, }{1:cruel }{0:karma, }{10:why }{11:should }{6:Bakī, }{7:Baka’s sister, }{11:be afraid }{8,9:of anyone?}",
     "words": [
       {
         "roman": "karama",
-        "gloss": "deeds and their consequences, pictured here as King Kaṃsa",
+        "gloss": "past deeds and what comes of them",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "karāla",
-        "gloss": "terrible; dread",
+        "gloss": "cruel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kansa",
-        "gloss": "king of Mathurā, Kṛṣṇa’s enemy; Kaṃsa",
+        "gloss": "king of Mathurā who sent demons to kill Kṛṣṇa; Kaṃsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūmipāla",
-        "gloss": "earth-protector; king",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15350,19 +15374,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharose",
-        "gloss": "relying on; trusting in",
+        "gloss": "trusting in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bakī",
-        "gloss": "sister of Baka; demoness slain by child Kṛṣṇa; Pūtanā",
+        "gloss": "Baka’s sister; Pūtanā, here the pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bakabhaginī",
-        "gloss": "sister of Bakasura",
+        "gloss": "sister of the crane demon Baka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15380,7 +15404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahā",
-        "gloss": "why; how",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15468,26 +15492,26 @@ window.SONG_LINES = {
     ]
   },
   "line-121": {
-    "source": "बड़ी बिकराल बालघातिनी न जाति कही बाहुबल बालक छबीले छले छरैगी।",
+    "source": "बड़ी बिकराल बालघातिनी न जाति कही बाहुबल बालक छबीले छोटे छरैगी।",
     "sourceLanguage": "bra",
-    "roman": "baṛī bikarāla bālaghātinī na jāti kahī bāhubala bālaka chabīle chale charaigī.",
-    "english": "{0:Exceedingly }{1:frightful, }{2:an infant-slayer }{3,4,5:beyond description, }{6:through physical strength }{9,10:she will deceitfully prey upon }{8:the charming }{7:child.}",
+    "roman": "baṛī bikarāla bālaghātinī na jāti kahī bāhubala bālaka chabīle choṭe charaigī.",
+    "english": "{0:Hugely }{1:hideous, }{2:killer of babies, }{5:worse than words }{3,4:can say, }{10:she means to trick }{6:my arm’s strength, }{8:that lovely }{9:little }{7:child.}",
     "words": [
       {
         "roman": "baṛī",
-        "gloss": "greatly; exceedingly",
+        "gloss": "hugely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bikarāla",
-        "gloss": "frightful; hideous",
+        "gloss": "hideous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālaghātinī",
-        "gloss": "infant-slayer",
+        "gloss": "killer of children",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15499,43 +15523,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāti",
-        "gloss": "is able; goes",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahī",
-        "gloss": "described; told",
+        "gloss": "told",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhubala",
-        "gloss": "arm-strength; physical power",
+        "gloss": "strength of the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālaka",
-        "gloss": "the child (Krishna)",
+        "gloss": "child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chabīle",
-        "gloss": "charming; beautiful",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "chale",
-        "gloss": "by deceit; through guile",
+        "roman": "choṭe",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "charaigī.",
-        "gloss": "will deceive; will prey upon",
+        "gloss": "will deceive",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15597,7 +15621,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "छले",
+        "text": "छोटे",
         "wordIndices": [
           9
         ]
@@ -15614,35 +15638,35 @@ window.SONG_LINES = {
     "source": "आई है बनाई वेष आप ही बिचारि देखु पाप जाय सब को गुनी के पाले परैगी।",
     "sourceLanguage": "bra",
     "roman": "āī hai banāī veṣa āpa hī bicāri dekhu pāpa jāya saba ko gunī ke pāle paraigī.",
-    "english": "{0,1:She has come }{2,3:assuming a disguise; }{6,7:reflect and see }{4,5:for yourself—}{10,11:everyone’s }{8:sin }{9:will go; }{14,15:she will fall into the clutches }{12,13:of one who has the skill.}",
+    "english": "{0,1:She has come }{2:dressed in }{3:her disguise; }{6:think }{4,5:for yourself }{7:and see: }{10,11:everyone’s }{8:sin }{9:will be gone }{14,15:when she falls into the hands }{12,13:of one who knows how.}",
     "words": [
       {
         "roman": "āī",
-        "gloss": "having come",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; has",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāī",
-        "gloss": "having assumed; having fashioned",
+        "gloss": "making up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "veṣa",
-        "gloss": "guise; beautiful appearance",
+        "gloss": "disguise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpa",
-        "gloss": "oneself; yourself",
+        "gloss": "yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15654,31 +15678,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bicāri",
-        "gloss": "pondering; reflecting",
+        "gloss": "considering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhu",
-        "gloss": "see; look!",
+        "gloss": "see",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sin; affliction",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāya",
-        "gloss": "will go; will depart",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "of all; everyone’s",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15690,7 +15714,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gunī",
-        "gloss": "adept; one skilled in overcoming such an affliction",
+        "gloss": "skilled one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15702,7 +15726,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāle",
-        "gloss": "into the grip; into the care/encounter",
+        "gloss": "into the hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15817,35 +15841,35 @@ window.SONG_LINES = {
     "source": "पूतना पिसाचिनी ज्यों कपिकान्ह तुलसी की बाँहपीर महाबीर तेरे मारे मरैगी॥",
     "sourceLanguage": "bra",
     "roman": "pūtanā pisācinī jyoṁ kapikānha tulasī kī bām̐hapīra mahābīra tere māre maraigī.",
-    "english": "{2:Just as }{1:the fiend }{0:Putana perished, }{3:O monkey-Krishna, }{7:O Mahavira, }{4,5:Tulsidas's }{6:arm-pain }{10:will die, }{8,9:struck by you.}",
+    "english": "{2:Like }{1:the ghoul }{0:Pūtanā, }{3:O monkey Kṛṣṇa, }{4,5:Tulsī’s }{6:arm-pain, }{7:great hero, }{10:will die }{8:at your }{9:blow.}",
     "words": [
       {
         "roman": "pūtanā",
-        "gloss": "demoness slain by the infant Kṛṣṇa",
+        "gloss": "demoness who tried to poison the child Kṛṣṇa; Pūtanā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pisācinī",
-        "gloss": "demoness; fiend",
+        "gloss": "she-ghoul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyoṁ",
-        "gloss": "just like; as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapikānha",
-        "gloss": "monkey Kṛṣṇa, the dark-hued one; Hanumān",
+        "gloss": "monkey who is a Kṛṣṇa; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15857,31 +15881,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bām̐hapīra",
-        "gloss": "arm-pain",
+        "gloss": "pain in the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābīra",
-        "gloss": "Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "by your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māre",
-        "gloss": "striking; killing",
+        "gloss": "by striking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maraigī.",
-        "gloss": "will die; will perish",
+        "gloss": "will die",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15960,11 +15984,11 @@ window.SONG_LINES = {
     "source": "भाल की कि काल की कि रोष की त्रिदोष की है बेदन बिषम पाप ताप छल छाँह की।",
     "sourceLanguage": "bra",
     "roman": "bhāla kī ki kāla kī ki roṣa kī tridoṣa kī hai bedana biṣama pāpa tāpa chala chām̐ha kī.",
-    "english": "{10:Is this }{12:dread }{11:agony }{0,1:born of fate, }{2:or }{4:of }{3:death, }{5:or }{6,7:of wrath, }{8,9:or of the three humors, }{13:of sin, }{14:burning torment, }{16,17:or the shadow }{15:of sorcery?}",
+    "english": "{12:This cruel }{11:pain, }{10:is it }{0,1:from the writing on my brow, }{2:or }{3,4:from Time, }{5:or }{6,7:from anger, }{8,9:from the three humours, }{13:from sin, }{14:from torment, }{16,17:from the shadow }{15:of a trick?}",
     "words": [
       {
         "roman": "bhāla",
-        "gloss": "of the forehead (destiny)",
+        "gloss": "forehead, where fate is written",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15976,13 +16000,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ki",
-        "gloss": "or; whether",
+        "gloss": "or",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāla",
-        "gloss": "of time / death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16000,7 +16024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "roṣa",
-        "gloss": "of anger / malice",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16012,7 +16036,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tridoṣa",
-        "gloss": "of the three bodily humors",
+        "gloss": "wind, bile and phlegm all disturbed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16030,13 +16054,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bedana",
-        "gloss": "agony; severe pain",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṣama",
-        "gloss": "terrible; dread",
+        "gloss": "cruel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16048,19 +16072,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāpa",
-        "gloss": "burning affliction",
+        "gloss": "torment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chala",
-        "gloss": "deceit; sorcery",
+        "gloss": "trick, deceit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chām̐ha",
-        "gloss": "shadow; malign influence",
+        "gloss": "shadow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16187,17 +16211,17 @@ window.SONG_LINES = {
     "source": "करमन कूट की कि जंत्र मंत्र बूट की पराहि जाहि पापिनी मलीन मन माँह की।",
     "sourceLanguage": "bra",
     "roman": "karamana kūṭa kī ki jantra mantra būṭa kī parāhi jāhi pāpinī malīna mana mām̐ha kī.",
-    "english": "{0:Born of sorcery }{1,2:and secret rites, }{3:or }{4:of amulets, }{5:spells, }{6,7:and occult roots—}{8:flee, }{9:begone, }{10:O sinful one }{13,14:dwelling within }{11:a foul }{12:mind!}",
+    "english": "{0:From sorcery }{1,2:and secret craft, }{3:or }{4:charms, }{5:spells }{6,7:and roots? }{8:Run, }{9:get out, }{10:wicked creature, }{11:foul }{13,14:inside }{12:your heart!}",
     "words": [
       {
         "roman": "karamana",
-        "gloss": "sorcery; kārmaṇa, occult operations employing spells and herbs",
+        "gloss": "sorcery",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kūṭa",
-        "gloss": "secret rite; concealed occult operation",
+        "gloss": "secret craft",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16209,25 +16233,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ki",
-        "gloss": "or; whether",
+        "gloss": "or",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jantra",
-        "gloss": "amulet; mystical diagram",
+        "gloss": "charm, amulet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mantra",
-        "gloss": "incantation; spell",
+        "gloss": "spell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "būṭa",
-        "gloss": "sorcerous herb; occult root",
+        "gloss": "magic root",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16239,43 +16263,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāhi",
-        "gloss": "flee away!",
+        "gloss": "run away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāhi",
-        "gloss": "depart!; go!",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpinī",
-        "gloss": "O sinful one; the arm-pain personified",
+        "gloss": "sinful female; the pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malīna",
-        "gloss": "foul; impure",
+        "gloss": "foul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mām̐ha",
-        "gloss": "within",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī.",
-        "gloss": "of; linking the personified pain to its dwelling within the foul mind",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16378,35 +16402,35 @@ window.SONG_LINES = {
     "source": "पैहहि सजाय नत कहत बजाय तोहि बाबरी न होइ बानि जानि कपिनाह की।",
     "sourceLanguage": "bra",
     "roman": "paihahi sajāya nata kahata bajāya tohi bābarī na hoi bāni jāni kapināha kī.",
-    "english": "{2:Otherwise }{0:you will suffer }{1:punishment; }{3:I proclaim }{4:loudly }{5:to you: }{7,8:do not be }{6:foolish, }{10:knowing }{9:the nature }{11,12:of the monkey-lord!}",
+    "english": "{2:Or else }{0:you will get }{1:your punishment, }{3:I tell }{5:you }{4:with beat of drum; }{7,8:don’t be }{6:a madwoman, }{10:when you know }{9:the temper }{11,12:of the monkey lord.}",
     "words": [
       {
         "roman": "paihahi",
-        "gloss": "you will receive / suffer",
+        "gloss": "you will get",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajāya",
-        "gloss": "punishment; retribution",
+        "gloss": "punishment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nata",
-        "gloss": "otherwise; or else",
+        "gloss": "or else",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahata",
-        "gloss": "I tell / say",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajāya",
-        "gloss": "by sounding the drum / openly and loudly",
+        "gloss": "beating the drum",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16418,7 +16442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābarī",
-        "gloss": "O crazed / foolish woman!",
+        "gloss": "madwoman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16436,19 +16460,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāni",
-        "gloss": "nature; fierce disposition",
+        "gloss": "nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāni",
-        "gloss": "having recognized / known",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapināha",
-        "gloss": "of the Lord of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16545,17 +16569,17 @@ window.SONG_LINES = {
     "source": "आन हनुमान की दुहाई बलवान की सपथ महाबीर की जो रहै पीर बाँह की॥",
     "sourceLanguage": "bra",
     "roman": "āna hanumāna kī duhāī balavāna kī sapatha mahābīra kī jo rahai pīra bām̐ha kī.",
-    "english": "{0,2:By the authority }{1:of Hanuman, }{3,5:by the solemn appeal }{4:to the Mighty One, }{6,8:by the oath }{7:of Mahavira, }{9:if }{11:the pain }{12,13:of the arm }{10:persists!}",
+    "english": "{0,2:The command }{1:of Hanumān, }{3,5:the justice }{4:of the Mighty One, }{6,8:the oath }{7:of the great hero }{9:be on you if you }{10:stay, }{11:pain }{12,13:in this arm!}",
     "words": [
       {
         "roman": "āna",
-        "gloss": "command; solemn oath of authority",
+        "gloss": "command",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "of the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16567,13 +16591,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "duhāī",
-        "gloss": "cry of justice / solemn appeal",
+        "gloss": "appeal for justice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balavāna",
-        "gloss": "of the mighty one",
+        "gloss": "mighty one; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16585,13 +16609,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sapatha",
-        "gloss": "sacred oath",
+        "gloss": "oath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābīra",
-        "gloss": "of the Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16603,25 +16627,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "if; who",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahai",
-        "gloss": "remains; persists",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīra",
-        "gloss": "pain; affliction",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bām̐ha",
-        "gloss": "of the arm",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16724,71 +16748,71 @@ window.SONG_LINES = {
     "source": "सिंहिका सँहारी बल सुरसा सुधारी छल लंकिनी पछारी मारि बाटिका उजारी है।",
     "sourceLanguage": "bra",
     "roman": "siṁhikā sam̐hārī bala surasā sudhārī chala laṅkinī pachārī māri bāṭikā ujārī hai.",
-    "english": "{1:He destroyed }{0:Simhika }{2:by might, }{4:outwitted }{3:Surasa }{5:by stratagem, }{8:struck }{7:down }{6:Lankini, }{10,11:and has laid waste }{9:to the garden grove.}",
+    "english": "{1:You killed }{0:Siṃhikā }{2:by strength, }{4:tamed }{3:Surasā }{5:by a trick, }{8:struck }{6:Laṅkinī }{7:down, }{10,11:laid waste }{9:the garden;}",
     "words": [
       {
         "roman": "siṁhikā",
-        "gloss": "the demoness Simhika",
+        "gloss": "demoness who seized shadows; Siṃhikā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sam̐hārī",
-        "gloss": "destroyed; killed",
+        "gloss": "killed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "by sheer might",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "surasā",
-        "gloss": "the serpent-mother Surasa",
+        "gloss": "mother of serpents who tested Hanumān; Surasā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhārī",
-        "gloss": "reformed; outwitted; corrected",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chala",
-        "gloss": "by clever stratagem",
+        "gloss": "trick",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṅkinī",
-        "gloss": "guardian of Laṅkā; Laṅkinī",
+        "gloss": "demoness who guarded Laṅkā; Laṅkinī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachārī",
-        "gloss": "knocked down; hurled to the ground",
+        "gloss": "threw down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māri",
-        "gloss": "having struck / beating",
+        "gloss": "striking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṭikā",
-        "gloss": "the Ashoka garden",
+        "gloss": "garden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujārī",
-        "gloss": "desolated; laid waste",
+        "gloss": "laid waste",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16879,65 +16903,65 @@ window.SONG_LINES = {
     "source": "लंक परजारी मकरी बिदारी बार-बार जातुधान धारी धूरिधानी करि डारी है।",
     "sourceLanguage": "bra",
     "roman": "laṅka parajārī makarī bidārī bāra-bāra jātudhāna dhārī dhūridhānī kari ḍārī hai.",
-    "english": "{1:He burned }{0:Lanka, }{3:tore apart }{2:the crocodile-demoness, }{4:and repeatedly }{8,9,10:pulverized }{5:the demon }{6:hordes }{7:into dust.}",
+    "english": "{1:you burned }{0:Laṅkā, }{3:tore open }{2:the crocodile, }{4:and again and again }{8,9,10:ground }{5:the demon }{6:hordes }{7:to dust;}",
     "words": [
       {
         "roman": "laṅka",
-        "gloss": "island kingdom of Rāvaṇa",
+        "gloss": "Rāvaṇa’s island city; Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parajārī",
-        "gloss": "burned to ashes; incinerated",
+        "gloss": "burned down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "makarī",
-        "gloss": "the crocodile demoness",
+        "gloss": "she-crocodile whom Hanumān killed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidārī",
-        "gloss": "ripped open; tore apart",
+        "gloss": "tore open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāra-bāra",
-        "gloss": "again and again; repeatedly",
+        "gloss": "again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātudhāna",
-        "gloss": "demons / rakshasas",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārī",
-        "gloss": "armies; hordes",
+        "gloss": "hordes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhūridhānī",
-        "gloss": "pulverized into dust / utterly ruined",
+        "gloss": "dust and ruin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kari",
-        "gloss": "having made",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍārī",
-        "gloss": "cast; thrown down",
+        "gloss": "threw",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17022,41 +17046,41 @@ window.SONG_LINES = {
     "source": "तोरि जमकातरे मंदोदरी कढोरि आनी रावन की रानी मेघनाद महतारी है।",
     "sourceLanguage": "bra",
     "roman": "tori jamakātare maṁdodarī kaḍhori ānī rāvana kī rānī meghanāda mahatārī hai.",
-    "english": "{0:Breaking }{1:the death-daggers, }{3,4:he dragged forth }{2:Mandodari, }{10:who is }{5,6:Ravana's }{7:queen }{8:and Meghanada's }{9:mother.}",
+    "english": "{0:breaking }{1:Death’s own blades, }{3,4:you dragged out }{2:Mandodarī, }{5,6:Rāvaṇa’s }{7:queen, }{8:Meghanāda’s }{9:mother }{10:though she was.}",
     "words": [
       {
         "roman": "tori",
-        "gloss": "having broken; smashing",
+        "gloss": "breaking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jamakātare",
-        "gloss": "death-daggers; deadly weapons",
+        "gloss": "swords of Yama, god of death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṁdodarī",
-        "gloss": "Rāvaṇa’s wife; Mandodarī",
+        "gloss": "Rāvaṇa’s chief queen; Mandodarī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḍhori",
-        "gloss": "having dragged out; pulling forth",
+        "gloss": "dragging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānī",
-        "gloss": "brought forth",
+        "gloss": "brought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17074,7 +17098,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meghanāda",
-        "gloss": "of the raincloud-roar; Rāvaṇa’s son, Meghanāda",
+        "gloss": "thunder-voiced; Rāvaṇa’s son; Meghanāda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17086,7 +17110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai.",
-        "gloss": "is / was",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -17165,17 +17189,17 @@ window.SONG_LINES = {
     "source": "भीर बाँहपीर की निपट राखी महाबीर कौन की सकोच तुलसी की सोच भारी है॥",
     "sourceLanguage": "bra",
     "roman": "bhīra bām̐hapīra kī nipaṭa rākhī mahābīra kauna kī sakoca tulasī kī soca bhārī hai.",
-    "english": "{5:O Mahāvīra, }{3:you have let }{0:this torment }{1,2:in my arm }{4:persist unabated—}{6,7,8:out of deference to whom? }{12:Heavy }{13:is }{9,10:Tulsīdās’s }{11:grief!}",
+    "english": "{0:But the grip }{1,2:of this arm-pain, }{5:great hero, }{3:you have left }{4:quite alone: }{8:out of regard }{6,7:for whom? }{9,10:Tulsī’s }{11:grief }{13:is }{12:heavy.}",
     "words": [
       {
         "roman": "bhīra",
-        "gloss": "affliction; press of distress",
+        "gloss": "press, affliction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bām̐hapīra",
-        "gloss": "of arm-pain",
+        "gloss": "pain in the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17187,25 +17211,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "nipaṭa",
-        "gloss": "completely; stubbornly",
+        "gloss": "utterly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākhī",
-        "gloss": "kept; allowed to stay",
+        "gloss": "let stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābīra",
-        "gloss": "O Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kauna",
-        "gloss": "whose",
+        "gloss": "whom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17217,13 +17241,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakoca",
-        "gloss": "hesitation; deference; regard",
+        "gloss": "regard, shyness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17235,13 +17259,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "soca",
-        "gloss": "anxiety; grief",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhārī",
-        "gloss": "heavy; profound",
+        "gloss": "heavy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17341,10 +17365,10 @@ window.SONG_LINES = {
     ]
   },
   "line-132": {
-    "source": "तेरो बालि केलि बीर सुनि सहमद धीर भूलत सरीर सुधि सक्र रबि राहु की।",
+    "source": "तेरो बालि केलि बीर सुनि सहमत धीर भूलत सरीर सुधि सक्र रबि राहु की",
     "sourceLanguage": "bra",
-    "roman": "tero bāli keli bīra suni sahamada dhīra bhūlata sarīra sudhi sakra rabi rāhu kī.",
-    "english": "{4:Hearing }{0:of your }{1:childhood }{2:play, }{3:O Hero, }{6:the steadfast }{5:tremble with fear, }{10:and Indra, }{11:the Sun, }{12:and Rahu }{7,9,13:lose consciousness }{8:of their bodies.}",
+    "roman": "tero bāli keli bīra suni sahamata dhīra bhūlata sarīra sudhi sakra rabi rāhu kī",
+    "english": "{4:Hearing }{0:of your }{1:childhood }{2:games, }{3:hero, }{6:the steadfast }{5:shudder; }{10:Indra, }{11:the Sun }{12:and Rāhu }{7,9,13:forget }{8:their own bodies.}",
     "words": [
       {
         "roman": "tero",
@@ -17360,13 +17384,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "keli",
-        "gloss": "play; sport",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "O heroic one!",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17377,55 +17401,55 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "sahamada",
-        "gloss": "tremble in terror",
+        "roman": "sahamata",
+        "gloss": "shudder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhīra",
-        "gloss": "the resolute / steadfast ones",
+        "gloss": "the steadfast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūlata",
-        "gloss": "forgets; loses",
+        "gloss": "forget",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarīra",
-        "gloss": "of the body",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhi",
-        "gloss": "awareness; consciousness",
+        "gloss": "awareness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakra",
-        "gloss": "mighty one; King of the gods; Indra",
+        "gloss": "king of the gods; Indra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rabi",
-        "gloss": "the Sun (Ravi)",
+        "gloss": "the Sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāhu",
-        "gloss": "eclipse-causing asura who seizes sun and moon",
+        "gloss": "demon of the eclipse; Rāhu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kī.",
+        "roman": "kī",
         "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
@@ -17464,7 +17488,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सहमद",
+        "text": "सहमत",
         "wordIndices": [
           5
         ]
@@ -17512,7 +17536,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "की।",
+        "text": "की",
         "wordIndices": [
           13
         ]
@@ -17523,7 +17547,7 @@ window.SONG_LINES = {
     "source": "तेरी बाँह बसत बिसोक लोकपाल सब तेरो नाम लेत रहै आरति न काहू की।",
     "sourceLanguage": "bra",
     "roman": "terī bām̐ha basata bisoka lokapāla saba tero nāma leta rahai ārati na kāhū kī.",
-    "english": "{0,1:Under the shelter of your arm, }{5:all }{4:the world-guardians }{2:dwell }{3:free from sorrow; }{8:uttering }{6:your }{7:name, }{12,13:no one's }{10:affliction }{9,11:remains.}",
+    "english": "{0:In your }{1:arm’s shelter }{5:all }{4:the guardians of the world }{2:live }{3:free of grief; }{8:on taking }{6:your }{7:name, }{12,13:no one’s }{10:pain }{11:is }{9:left.}",
     "words": [
       {
         "roman": "terī",
@@ -17533,25 +17557,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bām̐ha",
-        "gloss": "shelter of the arm",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basata",
-        "gloss": "dwell; reside",
+        "gloss": "live",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisoka",
-        "gloss": "free from sorrow",
+        "gloss": "free of grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lokapāla",
-        "gloss": "guardians of the world",
+        "gloss": "guardians of the world’s quarters",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17575,19 +17599,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "leta",
-        "gloss": "taking; chanting",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahai",
-        "gloss": "remains",
+        "gloss": "stays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārati",
-        "gloss": "affliction; suffering",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17702,7 +17726,7 @@ window.SONG_LINES = {
     "source": "साम दान भेद बिधि बेदहू लबेद सिद्धि हाथ कपिनाथ ही के चोटी चोर साहु की।",
     "sourceLanguage": "bra",
     "roman": "sāma dāna bheda bidhi bedahū labeda siddhi hātha kapinātha hī ke coṭī cora sāhu kī.",
-    "english": "{3:The methods }{0:of conciliation, }{1:gifts, }{2:and division, }{4:and Veda }{5:and folk tradition too, }{6:prove it: }{7,10:in the hand }{8,9:of the monkey-lord alone }{11:is the topknot }{12:of thief }{13,14:and honest merchant alike.}",
+    "english": "{0:Peace-making, }{1:gifts, }{2:sowing strife, }{3:every policy, }{4:the Vedas }{5:and common lore }{6:all prove it: }{7,10:in the hand }{8,9:of the monkey lord alone }{11:is the topknot }{12:of thief }{13,14:and honest man.}",
     "words": [
       {
         "roman": "sāma",
@@ -17712,55 +17736,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāna",
-        "gloss": "gift; charity",
+        "gloss": "gifts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bheda",
-        "gloss": "division; stratagem",
+        "gloss": "sowing division",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidhi",
-        "gloss": "methods of policy / injunctions",
+        "gloss": "methods of policy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bedahū",
-        "gloss": "even the Vedas; the Vedas too",
+        "gloss": "the Vedas too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "labeda",
-        "gloss": "folk tradition; popular usage (paired with Veda)",
+        "gloss": "popular lore, what is not Veda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "proof; what is established",
+        "gloss": "proof",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "in the hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapinātha",
-        "gloss": "of the Lord of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone; indeed",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17772,19 +17796,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "coṭī",
-        "gloss": "the topknot / lock of hair",
+        "gloss": "topknot",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cora",
-        "gloss": "of the thief",
+        "gloss": "thief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhu",
-        "gloss": "the honest merchant; upright man",
+        "gloss": "honest merchant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17893,35 +17917,35 @@ window.SONG_LINES = {
     "source": "आलस अनख परिहास कै सिखावनि है एते दिन रही पीर तुलसी के बाहु की॥",
     "sourceLanguage": "bra",
     "roman": "ālasa anakha parihāsa kai sikhāvani hai ete dina rahī pīra tulasī ke bāhu kī.",
-    "english": "{0:Is it apathy, }{1:displeasure, }{2:a jest, }{3:or }{4,5:an instructive lesson, }{6:that for so many }{7:days }{9:the pain }{10,11:of Tulsidas's }{12,13:arm }{8:has remained?}",
+    "english": "{0:Is it laziness, }{1:annoyance, }{2:a joke, }{3:or }{4,5:a lesson, }{6:that so many }{7:days }{9:the pain }{8:has stayed }{12,13:in the arm }{10,11:of Tulsī?}",
     "words": [
       {
         "roman": "ālasa",
-        "gloss": "sloth; apathy",
+        "gloss": "laziness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anakha",
-        "gloss": "irritation; displeasure",
+        "gloss": "annoyance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parihāsa",
-        "gloss": "mockery; jest",
+        "gloss": "joke",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kai",
-        "gloss": "or; whether",
+        "gloss": "or",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sikhāvani",
-        "gloss": "lesson; admonitory teaching",
+        "gloss": "lesson",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17945,19 +17969,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "has remained",
+        "gloss": "has stayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīra",
-        "gloss": "the pain",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17969,7 +17993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāhu",
-        "gloss": "the arm",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18072,11 +18096,11 @@ window.SONG_LINES = {
     "source": "टूकनि को घर-घर डोलत कँगाल बोलि बाल ज्यों कृपाल नतपाल पालि पोसो है।",
     "sourceLanguage": "bra",
     "roman": "ṭūkani ko ghara-ghara ḍolata kaṁgāla boli bāla jyoṁ kṛpāla natapāla pāli poso hai.",
-    "english": "{8:The merciful }{9:protector of those who bow }{5:called }{4:this pauper, }{3:wandering }{2:from door to door }{0,1:for scraps, }{10,12:and nurtured }{11:and raised him }{6,7:like a child.}",
+    "english": "{4:A pauper, }{3:wandering }{2:from house to house }{0,1:for scraps, }{5:I was called }{8:by the kind }{9:keeper of those who bow, }{10,12:who fed }{11:and raised me }{6,7:like a child.}",
     "words": [
       {
         "roman": "ṭūkani",
-        "gloss": "crumbs; morsels of bread",
+        "gloss": "scraps",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18088,7 +18112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghara-ghara",
-        "gloss": "from door to door / house to house",
+        "gloss": "from house to house",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18100,13 +18124,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṁgāla",
-        "gloss": "destitute beggar / pauper",
+        "gloss": "pauper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "boli",
-        "gloss": "having called",
+        "gloss": "calling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18118,31 +18142,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jyoṁ",
-        "gloss": "just like; as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpāla",
-        "gloss": "merciful lord",
+        "gloss": "kind one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "natapāla",
-        "gloss": "protector of the surrendered",
+        "gloss": "keeper of those who bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāli",
-        "gloss": "having nourished",
+        "gloss": "having fed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "poso",
-        "gloss": "fostered; reared",
+        "gloss": "raised",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18239,11 +18263,11 @@ window.SONG_LINES = {
     "source": "कीन्ही है सँभार सार अंजनीकुमार बीर आपनो बिसारिहै न मेरोहू भरोसो है।",
     "sourceLanguage": "bra",
     "roman": "kīnhī hai sam̐bhāra sāra aṁjanīkumāra bīra āpano bisārihai na merohū bharoso hai.",
-    "english": "{0,1:You have provided }{3:true }{2:care, }{5:O heroic }{4:son of Anjani; }{8:you will not }{7:forget }{6:your own servant—}{9:this too }{10,11:is my firm trust.}",
+    "english": "{5:Heroic }{4:son of Añjanī, }{0,1:you have taken }{3:good }{2:care of me; }{8:you will not }{7:forget }{6:your own: }{11:that is }{9:my }{10:trust too.}",
     "words": [
       {
         "roman": "kīnhī",
-        "gloss": "took; provided",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18255,31 +18279,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sam̐bhāra",
-        "gloss": "tender care; mindful maintenance",
+        "gloss": "care",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāra",
-        "gloss": "substantial; true",
+        "gloss": "true, good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṁjanīkumāra",
-        "gloss": "son of Añjanā; Hanumān",
+        "gloss": "Añjanī’s son; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "O heroic one!",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpano",
-        "gloss": "one's own servant / dependent",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18297,13 +18321,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "merohū",
-        "gloss": "my too; mine as well",
+        "gloss": "mine too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharoso",
-        "gloss": "firm faith; reliance",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18394,7 +18418,7 @@ window.SONG_LINES = {
     "source": "इतनो परेखो सब भाँति समरथ आजु कपिराज साँची कहौ को तिलोक तोसो है।",
     "sourceLanguage": "bra",
     "roman": "itano parekho saba bhām̐ti samaratha āju kapirāja sām̐cī kahau ko tiloka toso hai.",
-    "english": "{0:There is only this }{1:reproach: }{4:you are all-capable }{2,3:in every way }{5:today, }{6:O King of Monkeys; }{8:I speak }{7:the truth—}{9:who }{10:in the three worlds }{12:is }{11:like you?}",
+    "english": "{0:I have just this }{1:reproach: }{5:today }{2,3:in every way }{4:you are able, }{6:king of monkeys; }{7:truly }{8:I say, }{9:who }{10:in the three worlds }{12:is }{11:like you?}",
     "words": [
       {
         "roman": "itano",
@@ -18404,7 +18428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parekho",
-        "gloss": "grievance; complaint; doubt",
+        "gloss": "reproach",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18416,37 +18440,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhām̐ti",
-        "gloss": "in ways; respects",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samaratha",
-        "gloss": "all-capable; omnipotent",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āju",
-        "gloss": "today; now",
+        "gloss": "today",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapirāja",
-        "gloss": "O King of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sām̐cī",
-        "gloss": "truly; the truth",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahau",
-        "gloss": "I say / speak",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18458,7 +18482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tiloka",
-        "gloss": "in the three worlds",
+        "gloss": "the three worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18561,47 +18585,47 @@ window.SONG_LINES = {
     "source": "सासति सहत दास कीजे पेखि परिहास चीरी को मरन खेल बालकनि को सो है॥",
     "sourceLanguage": "bra",
     "roman": "sāsati sahata dāsa kīje pekhi parihāsa cīrī ko marana khela bālakanī ko so hai.",
-    "english": "{2:Your servant }{1:endures }{0:torment }{4:while you watch }{3,5:and make sport; }{12,13:it is like }{9:a game }{10,11:to little boys }{6,7:that costs a sparrow }{8:its life.}",
+    "english": "{2:Your servant }{1:bears }{0:torment, }{4:and you look on }{3:and make }{5:a joke of it: }{8:death }{6,7:for the sparrow }{12,13:is like }{9:a game }{10,11:to the boys.}",
     "words": [
       {
         "roman": "sāsati",
-        "gloss": "torment; agony",
+        "gloss": "torment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahata",
-        "gloss": "suffers; endures",
+        "gloss": "bears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsa",
-        "gloss": "your servant",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīje",
-        "gloss": "you make; you take",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pekhi",
-        "gloss": "watching; looking upon",
+        "gloss": "looking on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parihāsa",
-        "gloss": "jest; amusement",
+        "gloss": "joke",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cīrī",
-        "gloss": "of a sparrow / tiny bird",
+        "gloss": "sparrow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18613,19 +18637,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "marana",
-        "gloss": "death; dying",
+        "gloss": "death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khela",
-        "gloss": "sport; game",
+        "gloss": "game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālakanī",
-        "gloss": "of little boys / children",
+        "gloss": "boys",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18637,7 +18661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "like; such as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18740,41 +18764,41 @@ window.SONG_LINES = {
     "source": "आपने ही पाप तें त्रिताप तें कि सापतें बढ़ी है बाहबेदन कही न सही जाती है।",
     "sourceLanguage": "bra",
     "roman": "āpane hī pāpa teṁ tritāpa teṁ ki sāpa-teṁ baṛhī hai bāhabedana kahī na sahī jātī hai.",
-    "english": "{3:Whether from }{0:one's own }{2:sin }{1:alone, }{6:from }{4:the threefold }{5:suffering, }{7:or }{9:from }{8:a curse, }{12:the arm-}{13:agony }{11:has }{10:increased; }{17,18:it can }{15:neither }{14:be told }{16:nor borne.}",
+    "english": "{3:From }{0:my own }{2:sin }{1:alone, }{6:from }{4:the three }{5:torments, }{7:or }{9:from }{8:a curse, }{12:this arm’s }{13:pain }{10,11:has grown; }{15:it cannot }{14:be told, }{17,18:cannot }{16:be borne.}",
     "words": [
       {
         "roman": "āpane",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; alone",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sin; transgression",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "teṁ",
-        "gloss": "from; through",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tri",
-        "gloss": "three; threefold (tri)",
+        "gloss": "three",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpa",
-        "gloss": "suffering; burning pain",
+        "gloss": "torments",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18792,19 +18816,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāpa-",
-        "gloss": "curse (śāpa)",
+        "gloss": "curse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "teṁ",
-        "gloss": "from; through",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛhī",
-        "gloss": "has increased; swelled",
+        "gloss": "grown",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18816,37 +18840,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāha",
-        "gloss": "arm (bāhu)",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bedana",
-        "gloss": "pain; agony (vedanā)",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahī",
-        "gloss": "described; expressed",
+        "gloss": "told",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "neither / not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahī",
-        "gloss": "endured; borne",
+        "gloss": "borne",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātī",
-        "gloss": "is able to be",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18979,71 +19003,71 @@ window.SONG_LINES = {
     "source": "औषध अनेक जंत्र मंत्र टोटकादि किये बादि भये देवता मनाये अधिकाती है।",
     "sourceLanguage": "bra",
     "roman": "auṣadha aneka jantra mantra ṭoṭakādi kiye bādi bhaye devatā manāye adhikātī hai.",
-    "english": "{1:Many }{0:medicines, }{2:amulets, }{3:spells, }{4:and occult charms and the like }{5:were applied, }{6,7:yet proved in vain; }{8:though deities }{9:were propitiated, }{10,11:it only intensifies.}",
+    "english": "{1:Many }{0:medicines, }{2:amulets, }{3:spells }{4:and charms }{5:I have tried; }{6,7:all came to nothing. }{8:The gods }{9:are coaxed, }{10,11:and it only grows.}",
     "words": [
       {
         "roman": "auṣadha",
-        "gloss": "medicines; remedies",
+        "gloss": "medicines",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aneka",
-        "gloss": "many; numerous",
+        "gloss": "many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jantra",
-        "gloss": "amulets; talismanic diagrams",
+        "gloss": "amulets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mantra",
-        "gloss": "incantations; spells",
+        "gloss": "spells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭoṭakādi",
-        "gloss": "occult charms and the like",
+        "gloss": "charms and such things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiye",
-        "gloss": "employed; applied",
+        "gloss": "done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bādi",
-        "gloss": "futile; in vain",
+        "gloss": "useless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaye",
-        "gloss": "became; proved",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devatā",
-        "gloss": "gods; local deities",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manāye",
-        "gloss": "propitiated; placated",
+        "gloss": "on being coaxed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhikātī",
-        "gloss": "grows worse; intensifies",
+        "gloss": "grows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19134,41 +19158,41 @@ window.SONG_LINES = {
     "source": "करतार भरतार हरतार कर्म काल को है जगजाल जो न मानत इताती है।",
     "sourceLanguage": "bra",
     "roman": "karatāra bharatāra haratāra karma kāla ko hai jagajāla jo na mānata itātī hai.",
-    "english": "{0:Creator, }{1:sustainer, }{2:destroyer, }{3:deeds and their consequences, }{4:time—}{5,6:who is there }{7:in all the world }{8:that }{9:does not }{10,12:obey }{11:your command?}",
+    "english": "{0:The Maker, }{1:the Keeper, }{2:the Destroyer, }{3:karma, }{4:Time: }{5:who }{6:is there }{7:in this net of a world }{8:who }{9:does not }{10,12:obey }{11:your order?}",
     "words": [
       {
         "roman": "karatāra",
-        "gloss": "Creator; Brahmā",
+        "gloss": "maker; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharatāra",
-        "gloss": "Sustainer; Viṣṇu",
+        "gloss": "keeper; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haratāra",
-        "gloss": "Destroyer; Śiva",
+        "gloss": "destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "deeds and their consequences",
+        "gloss": "past deeds and what comes of them",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "kāla",
-        "gloss": "time",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "who?; interrogative, not genitive here",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19180,13 +19204,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagajāla",
-        "gloss": "the entire world and its affairs",
+        "gloss": "net of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "who; that",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19198,19 +19222,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānata",
-        "gloss": "obeys; heeds",
+        "gloss": "honours",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "itātī",
-        "gloss": "command; obedience",
+        "gloss": "obedience, order",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai.",
-        "gloss": "does; auxiliary",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19301,11 +19325,11 @@ window.SONG_LINES = {
     "source": "चेरो तेरो तुलसी तू मेरो कह्यो रामदूत ढील तेरी बीर मोहि पीर तें पिराती है॥",
     "sourceLanguage": "bra",
     "roman": "cero tero tulasī tū mero kahyo rāmadūta ḍhīla terī bīra mohi pīra teṁ pirātī hai.",
-    "english": "{2:Tulsidas }{1:is your }{0:servant, }{3:and you }{4,5:are acknowledged as my guardian, }{6:O messenger of Rama! }{9:O hero, }{8:your }{7:delay }{13,14:pains }{10:me }{12:more than }{11:the pain itself.}",
+    "english": "{2:Tulsī }{1:is your }{0:slave; }{3:“You }{4:are mine,” }{5:you said, }{6:messenger of Rāma; }{8:your }{7:delay, }{9:hero, }{13,14:hurts }{10:me }{12:more than }{11:the pain.}",
     "words": [
       {
         "roman": "cero",
-        "gloss": "servant; slave",
+        "gloss": "slave, servant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19317,7 +19341,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19329,25 +19353,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mero",
-        "gloss": "my guardian",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahyo",
-        "gloss": "called; acknowledged as",
+        "gloss": "said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmadūta",
-        "gloss": "O messenger of delightful Rāma; Hanumān",
+        "gloss": "Rāma’s messenger; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhīla",
-        "gloss": "delay; laxity",
+        "gloss": "delay, slackness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19359,19 +19383,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīra",
-        "gloss": "O hero!",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohi",
-        "gloss": "to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīra",
-        "gloss": "the pain itself",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19383,7 +19407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pirātī",
-        "gloss": "pains; torments",
+        "gloss": "hurts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19492,17 +19516,17 @@ window.SONG_LINES = {
     "source": "दूत रामराय को सपूत पूत बाय को समत्थ हाथ पाय को सहाय असहाय को।",
     "sourceLanguage": "bra",
     "roman": "dūta rāmarāya ko sapūta pūta bāya ko samattha hātha pāya ko sahāya asahāya ko.",
-    "english": "{0:Envoy }{1,2:of King Rama, }{3:noble }{4:son }{5,6:of the Wind, }{7:mighty }{8:in hand }{9,10:and foot, }{11:refuge }{12,13:of the helpless!}",
+    "english": "{0:Messenger }{1,2:of King Rāma, }{3:worthy }{4:son }{5,6:of the Wind, }{7:strong }{8:of hand }{9,10:and foot, }{11:help }{12,13:of the helpless,}",
     "words": [
       {
         "roman": "dūta",
-        "gloss": "envoy; emissary",
+        "gloss": "messenger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāya",
-        "gloss": "of the delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19514,7 +19538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sapūta",
-        "gloss": "worthy; noble offspring",
+        "gloss": "worthy son",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19526,7 +19550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāya",
-        "gloss": "of the wind; Vāyu",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19538,19 +19562,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "samattha",
-        "gloss": "all-powerful; mighty",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "of hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāya",
-        "gloss": "and foot (complete physical prowess)",
+        "gloss": "foot",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19562,13 +19586,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahāya",
-        "gloss": "helper; refuge",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asahāya",
-        "gloss": "of the helpless",
+        "gloss": "the helpless",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19671,65 +19695,65 @@ window.SONG_LINES = {
     "source": "बाँकी बिरदावली बिदित बेद गाइयत रावन सो भट भयो मुठिका के घाय को।",
     "sourceLanguage": "bra",
     "roman": "bām̐kī biradāvalī bidita beda gāiyata rāvana so bhaṭa bhayo muṭhikā ke ghāya ko.",
-    "english": "{0:Your splendid }{1:renown }{2:is celebrated }{4:and sung }{3:in the Vedas; }{7:even a champion }{6:such as }{5:Ravana }{8:became victim }{11,12:to the blow }{9,10:of your fist.}",
+    "english": "{0:your gallant }{1:titles }{2:are famous, }{4:sung }{3:in the Vedas; }{7:a champion }{6:like }{5:Rāvaṇa }{8:went down }{11,12:at one blow }{9,10:of your fist.}",
     "words": [
       {
         "roman": "bām̐kī",
-        "gloss": "splendid; valiant",
+        "gloss": "gallant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biradāvalī",
-        "gloss": "record of renown / heroic praises",
+        "gloss": "roll of titles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidita",
-        "gloss": "renowned; celebrated",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beda",
-        "gloss": "in the Vedas",
+        "gloss": "the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāiyata",
-        "gloss": "is sung; is chanted",
+        "gloss": "are sung",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "such as; like",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṭa",
-        "gloss": "champion; warrior",
+        "gloss": "champion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "became (victim of)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muṭhikā",
-        "gloss": "of the fist",
+        "gloss": "fist",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19741,13 +19765,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghāya",
-        "gloss": "wound; blow",
+        "gloss": "blow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko.",
-        "gloss": "of / to",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19838,29 +19862,29 @@ window.SONG_LINES = {
     "source": "एते बड़ो साहिब समत्थ को निवाजो आज सीदत सुसेवक बचन मन काय को।",
     "sourceLanguage": "bra",
     "roman": "ete baṛo sāhiba samattha ko nivājo āja sīdata susevaka bacana mana kāya ko.",
-    "english": "{5:Though graced }{4:by }{0:so }{1:great }{3:and all-powerful }{2:a master, }{6:today }{8:his devoted servant }{9:in word, }{10:mind, }{11,12:and body }{7:languishes.}",
+    "english": "{5:Raised up }{4:by }{0:so }{1:great }{3:and mighty }{2:a master, }{6:today }{8:a good servant }{7:is sinking }{9:in word }{10:and mind }{11,12:and body.}",
     "words": [
       {
         "roman": "ete",
-        "gloss": "so very",
+        "gloss": "so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛo",
-        "gloss": "great; exalted",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhiba",
-        "gloss": "master; lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samattha",
-        "gloss": "all-powerful",
+        "gloss": "able, mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19872,37 +19896,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivājo",
-        "gloss": "favored; graced",
+        "gloss": "favoured, raised up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āja",
-        "gloss": "today; now",
+        "gloss": "today",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīdata",
-        "gloss": "suffers; languishes; wastes away",
+        "gloss": "sinks, suffers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "susevaka",
-        "gloss": "devoted servant",
+        "gloss": "good servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacana",
-        "gloss": "in speech",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / thought",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20005,17 +20029,17 @@ window.SONG_LINES = {
     "source": "थोरी बाँह पीर की बड़ी गलानि तुलसी को कौन पाप कोप लोप प्रगट प्रभाय को॥",
     "sourceLanguage": "bra",
     "roman": "thorī bām̐ha pīra kī baṛī galāni tulasī ko kauna pāpa kopa lopa pragaṭa prabhāya ko.",
-    "english": "{1:The arm }{2,3:pain }{0:is slight, }{4:yet great }{5:is the mortification }{7:to }{6:Tulsidas; }{8:what }{9:sin }{10:or wrath }{11:could cause the eclipse }{12:of your manifest }{13,14:glory?}",
+    "english": "{2,3:The pain }{1:in the arm }{0:is small; }{4:great }{5:is the shame }{6,7:for Tulsī: }{8:what }{9:sin, }{10:what anger }{11:has hidden }{12:your plain }{13,14:power?}",
     "words": [
       {
         "roman": "thorī",
-        "gloss": "slight; minor",
+        "gloss": "small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bām̐ha",
-        "gloss": "of the arm",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20033,19 +20057,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛī",
-        "gloss": "great; deep",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galāni",
-        "gloss": "dejection; mortification; distress",
+        "gloss": "shame, dejection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "to Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20057,7 +20081,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kauna",
-        "gloss": "what; which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20069,25 +20093,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kopa",
-        "gloss": "wrath",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lopa",
-        "gloss": "eclipse; obscuration",
+        "gloss": "disappearance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pragaṭa",
-        "gloss": "manifest; renowned",
+        "gloss": "visible, plain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhāya",
-        "gloss": "glory; majesty",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20196,7 +20220,7 @@ window.SONG_LINES = {
     "source": "देवी देव दनुज मनुज मुनि सिद्ध नाग छोटे बड़े जीव जेते चेतन अचेत हैं।",
     "sourceLanguage": "bra",
     "roman": "devī deva danuja manuja muni siddha nāga choṭe baṛe jīva jete cetana aceta haiṁ.",
-    "english": "{0:Goddesses, }{1:gods, }{2:demons, }{3:humans, }{4:sages, }{5:perfected beings, }{6:serpent-beings—}{10:all }{9:the beings }{7:small }{8:and great, }{11:conscious }{12:and unconscious that }{13:are—}",
+    "english": "{0:Goddesses, }{1:gods, }{2:demons, }{3:human beings, }{4:sages, }{5:siddhas, }{6:nāgas, }{10:all }{9:the creatures }{13:there are, }{7:small }{8:and great, }{11:aware }{12:or unaware,}",
     "words": [
       {
         "roman": "devī",
@@ -20212,13 +20236,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "danuja",
-        "gloss": "demons; Danavas",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manuja",
-        "gloss": "humans; mortals",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20230,49 +20254,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddha",
-        "gloss": "perfected beings",
+        "gloss": "perfected yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāga",
-        "gloss": "serpent-beings",
+        "gloss": "serpent beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṭe",
-        "gloss": "small; low",
+        "gloss": "small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛe",
-        "gloss": "great; high",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīva",
-        "gloss": "beings",
+        "gloss": "living beings",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
       {
         "roman": "jete",
-        "gloss": "as many as; all that",
+        "gloss": "as many as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cetana",
-        "gloss": "conscious; animate",
+        "gloss": "conscious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aceta",
-        "gloss": "unconscious; inanimate",
+        "gloss": "unconscious",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20375,41 +20399,41 @@ window.SONG_LINES = {
     "source": "पूतना पिसाची जातुधानी जातुधान बाम रामदूत की रजाइ माथे मानि लेत हैं।",
     "sourceLanguage": "bra",
     "roman": "pūtanā pisācī jātudhānī jātudhāna bāma rāmadūta kī rajāi māthe māni leta haiṁ.",
-    "english": "{0:Putana, }{1:female ghouls, }{2:female demons, }{4:and adverse }{3:demons }{9,10,11:accept }{7:the command }{5,6:of Rama's messenger }{8:upon their heads.}",
+    "english": "{0:Pūtanā, }{1:she-ghouls, }{2:she-demons, }{4:hostile }{3:demons }{9,10,11:accept }{7:the order }{5,6:of Rāma’s messenger }{8:upon their heads.}",
     "words": [
       {
         "roman": "pūtanā",
-        "gloss": "demoness slain by the infant Kṛṣṇa",
+        "gloss": "demoness who tried to poison the child Kṛṣṇa; Pūtanā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pisācī",
-        "gloss": "female ghouls / Pisachis",
+        "gloss": "she-ghouls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātudhānī",
-        "gloss": "female demons / Rakshasis",
+        "gloss": "she-demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātudhāna",
-        "gloss": "demons / Rakshasas",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāma",
-        "gloss": "recalcitrant; adverse ones",
+        "gloss": "hostile",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmadūta",
-        "gloss": "of the messenger of delightful Rāma; Hanumān",
+        "gloss": "Rāma’s messenger; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20421,19 +20445,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rajāi",
-        "gloss": "royal command; decree",
+        "gloss": "royal order",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māthe",
-        "gloss": "upon their heads",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māni",
-        "gloss": "accepting; honoring",
+        "gloss": "accepting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20445,7 +20469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haiṁ.",
-        "gloss": "do",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -20530,59 +20554,59 @@ window.SONG_LINES = {
     "source": "घोर जंत्र मंत्र कूट कपट कुरोग जोग हनुमान आन सुनि छाड़त निकेत हैं।",
     "sourceLanguage": "bra",
     "roman": "ghora jantra mantra kūṭa kapaṭa kuroga joga hanumāna āna suni chāṛata niketa haiṁ.",
-    "english": "{0:Dread }{1:amulets, }{2:spells, }{3:machinations, }{4:deceits, }{5:malignant diseases, }{6:and evil conjunctions }{10,12:abandon }{11:their dwelling }{9:upon hearing }{7:Hanuman's }{8:solemn oath.}",
+    "english": "{0:Dreadful }{1:amulets, }{2:spells, }{3:tricks, }{4:frauds, }{5:foul sickness }{6:and evil stars }{10,12:leave }{11:the house }{9:on hearing }{7:Hanumān’s }{8:command.}",
     "words": [
       {
         "roman": "ghora",
-        "gloss": "dread; terrible",
+        "gloss": "dreadful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jantra",
-        "gloss": "talismans; amulets",
+        "gloss": "amulets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mantra",
-        "gloss": "sorcerous incantations",
+        "gloss": "spells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kūṭa",
-        "gloss": "forged tricks; machinations",
+        "gloss": "secret tricks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapaṭa",
-        "gloss": "deceits",
+        "gloss": "fraud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuroga",
-        "gloss": "malignant diseases",
+        "gloss": "foul sickness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joga",
-        "gloss": "evil conjunctions / sorceries",
+        "gloss": "conjunctions of stars",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "of the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āna",
-        "gloss": "solemn oath of authority",
+        "gloss": "command, oath",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20594,13 +20618,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāṛata",
-        "gloss": "abandon; flee",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niketa",
-        "gloss": "their dwelling / the afflicted body",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20697,47 +20721,47 @@ window.SONG_LINES = {
     "source": "क्रोध कीजे कर्म को प्रबोध कीजे तुलसी को सोध कीजे तिनको जो दोष दुख देत हैं॥",
     "sourceLanguage": "bra",
     "roman": "krodha kīje karma ko prabodha kīje tulasī ko sodha kīje tinako jo doṣa dukha deta haiṁ.",
-    "english": "{1:Direct }{0:wrath }{3:upon }{2:deeds and their consequences, }{5:impart }{4:awakening }{7:to }{6:Tulasī, }{8,9:and punish }{10:those }{11:who }{14,15:inflict }{12:malice }{13:and suffering!}",
+    "english": "{1:Turn }{0:your anger }{3:on }{2:karma, }{5:give }{4:understanding }{7:to }{6:Tulsī, }{8,9:and purge }{10:those }{11:who }{14,15:bring }{12:this harm }{13:and pain.}",
     "words": [
       {
         "roman": "krodha",
-        "gloss": "wrath; anger",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīje",
-        "gloss": "direct; unleash!",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "deeds and their consequences",
+        "gloss": "past deeds and what comes of them",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "upon",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabodha",
-        "gloss": "awakening; reassuring wisdom",
+        "gloss": "understanding, comfort",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīje",
-        "gloss": "give; impart!",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulasī, the poet Tulasīdāsa",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20749,13 +20773,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sodha",
-        "gloss": "purging; chastisement; correction",
+        "gloss": "cleansing, purging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīje",
-        "gloss": "perform; execute!",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20773,25 +20797,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "doṣa",
-        "gloss": "harm; malice; fault",
+        "gloss": "harm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukha",
-        "gloss": "pain; grief",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deta",
-        "gloss": "inflict; give",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ.",
-        "gloss": "do",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -20900,23 +20924,23 @@ window.SONG_LINES = {
     "source": "तेरे बल बानर जिताये रन रावन सो तेरे घाले जातुधान भये घर घर के।",
     "sourceLanguage": "bra",
     "roman": "tere bala bānara jitāye rana rāvana so tere ghāle jātudhāna bhaye ghara ghara ke.",
-    "english": "{0:By your }{1:might }{2:the monkeys }{3:were made victorious }{4:in battle }{5,6:against Ravana; }{7:by your }{8:striking down, }{9:the demons }{10:were reduced }{11:to wandering from house }{12,13:to house.}",
+    "english": "{0:By your }{1:strength }{2:the monkeys }{3:were made to win }{4:the war }{5,6:with Rāvaṇa; }{8:struck }{7:by you, }{9:the demons }{10:were scattered }{11,13:from house }{12:to house.}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "by your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "might; strength",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānara",
-        "gloss": "the monkeys",
+        "gloss": "monkeys",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20928,37 +20952,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "rana",
-        "gloss": "in battle",
+        "gloss": "battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "against; with",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "by your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāle",
-        "gloss": "assault; striking down",
+        "gloss": "by striking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātudhāna",
-        "gloss": "the demons / rakshasas",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20976,13 +21000,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghara",
-        "gloss": "to house",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke.",
-        "gloss": "of (homeless wanderers / ruined)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -21079,29 +21103,29 @@ window.SONG_LINES = {
     "source": "तेरे बल रामराज किये सब सुरकाज सकल समाज साज साजे रघुबर के।",
     "sourceLanguage": "bra",
     "roman": "tere bala rāmarāja kiye saba surakāja sakala samāja sāja sāje raghubara ke.",
-    "english": "{0:By your }{1:might, }{2:King Rama }{3:accomplished }{4:all }{5:the tasks of the gods, }{6:and the entire }{7:assembly }{8:and regalia }{10,11:of Raghubara }{9:were arrayed.}",
+    "english": "{0:By your }{1:strength }{2:King Rāma }{3:did }{4:all }{5:the gods’ work, }{6:and the whole }{7:court }{8:and splendour }{10,11:of Raghubara }{9:was set in place.}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "by your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bala",
-        "gloss": "might; power",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāja",
-        "gloss": "delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiye",
-        "gloss": "accomplished; fulfilled",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21113,37 +21137,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "surakāja",
-        "gloss": "tasks of the gods",
+        "gloss": "work of the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāja",
-        "gloss": "courtly assembly / retinue",
+        "gloss": "court",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāja",
-        "gloss": "royal regalia; furnishings",
+        "gloss": "splendid array",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāje",
-        "gloss": "arrayed; set in order",
+        "gloss": "were arranged",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghubara",
-        "gloss": "of the foremost of Raghu’s lineage; Rāma",
+        "gloss": "best of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21234,7 +21258,7 @@ window.SONG_LINES = {
     "source": "तेरो गुनगान सुनि गीरबान पुलकत सजल बिलोचन बिरंचि हरिहर के।",
     "sourceLanguage": "bra",
     "roman": "tero gunagāna suni gīrabāna pulakata sajala bilocana birañci harihara ke.",
-    "english": "{2:Hearing }{0:the singing of your }{1:virtues, }{3:the gods }{4:thrill with ecstasy, }{5:and tearful }{6:are the eyes }{7:of Brahma, }{8,9:Vishnu, and Shiva.}",
+    "english": "{2:Hearing }{0:your }{1:virtues sung, }{3:the gods }{4:thrill, }{5:and tears fill }{6:the eyes }{7:of Brahmā, }{8,9:Hari and Hara.}",
     "words": [
       {
         "roman": "tero",
@@ -21244,7 +21268,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gunagāna",
-        "gloss": "singing of virtues / praises",
+        "gloss": "singing of virtues",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21256,19 +21280,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gīrabāna",
-        "gloss": "the gods; celestials",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pulakata",
-        "gloss": "thrill with ecstasy; bristle with joy",
+        "gloss": "thrill",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajala",
-        "gloss": "filled with tears",
+        "gloss": "wet with tears",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21280,13 +21304,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "birañci",
-        "gloss": "of the Creator; Brahmā",
+        "gloss": "creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harihara",
-        "gloss": "remover of evil and destroyer; Viṣṇu and Śiva",
+        "gloss": "Viṣṇu and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21365,11 +21389,11 @@ window.SONG_LINES = {
     "source": "तुलसी के माथे पर हाथ फेरो कीसनाथ देखिए न दास दुखी तोसे कनिगर के॥",
     "sourceLanguage": "bra",
     "roman": "tulasī ke māthe par hāth phero kīsanāth dekhie na dās dukhī tose kanigar ke.",
-    "english": "{5:Stroke your }{4:hand }{2,3:over the forehead }{1:of }{0:Tulsidas, }{6:O lord of monkeys! }{9:A servant }{12,13:of an appreciative master }{11:like you }{7,8:should not be seen }{10:in suffering.}",
+    "english": "{5:Pass }{4:your hand }{3:over }{0,1:Tulsī’s }{2:head, }{6:lord of monkeys; }{9:the servant }{11:of one like you, }{12,13:so mindful of his own, }{7,8:should not be seen }{10:in pain.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21381,13 +21405,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "māthe",
-        "gloss": "forehead; head",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21399,19 +21423,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "phero",
-        "gloss": "pass; stroke gently!",
+        "gloss": "pass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīsanāth",
-        "gloss": "O Lord of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhie",
-        "gloss": "look upon; let be seen",
+        "gloss": "should be seen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21429,7 +21453,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukhī",
-        "gloss": "miserable; suffering",
+        "gloss": "in pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21441,7 +21465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kanigar",
-        "gloss": "generous patron; appreciative master",
+        "gloss": "one who keeps his honour",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21541,14 +21565,14 @@ window.SONG_LINES = {
     ]
   },
   "line-156": {
-    "source": "पानो तेरो टूक को परेहू चूक मूकिये न कूर कौड़ी टूको हौं अपनी ओर हेरिये।",
+    "source": "पालो तेरो टूक को परेहू चूक मूकिये न कूर कौड़ी दू को हौं अपनी ओर हेरिये",
     "sourceLanguage": "bra",
-    "roman": "pāno tero ṭūk ko parehū cūk mūkiye na kūr kauṛī ṭūko hauṁ apnī or heriye.",
-    "english": "{0:I was nurtured }{1:on your }{2,3:crumbs; }{4,5:even if a mistake occurs, }{6,7:do not abandon me; }{11:I am }{8:vile }{10:and a broken piece }{9:of a cowrie, }{14:yet look }{12:to your own }{13:noble nature.}",
+    "roman": "pālo tero ṭūka ko parehū cūka mūkiye na kūra kauṛī dū ko hauṁ apanī ora heriye",
+    "english": "{0:I was raised }{1:on your }{2,3:crumbs; }{4,5:even if I slip, }{6,7:do not let me go; }{8:a wretch }{9,10,11:worth two cowries }{12:I am, }{15:look }{13:to your own }{14:side.}",
     "words": [
       {
-        "roman": "pāno",
-        "gloss": "nurtured; raised",
+        "roman": "pālo",
+        "gloss": "raised, fed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21559,32 +21583,32 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "ṭūk",
-        "gloss": "crumbs; bread morsel",
+        "roman": "ṭūka",
+        "gloss": "scrap, crumb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "on / of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parehū",
-        "gloss": "even if there occurs",
+        "gloss": "even when it happens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "cūk",
-        "gloss": "slip; mistake",
+        "roman": "cūka",
+        "gloss": "mistake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūkiye",
-        "gloss": "forsake; abandon!",
+        "gloss": "please let go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21595,44 +21619,50 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "kūr",
-        "gloss": "vile; wretched",
+        "roman": "kūra",
+        "gloss": "wretch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kauṛī",
-        "gloss": "cowrie; worth a penny",
+        "gloss": "cowrie shell, smallest coin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ṭūko",
-        "gloss": "worthless fragment; piece",
+        "roman": "dū",
+        "gloss": "two",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ko",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ",
-        "gloss": "I am",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "apnī",
+        "roman": "apanī",
         "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "or",
-        "gloss": "side; noble nature",
+        "roman": "ora",
+        "gloss": "side",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "heriye.",
-        "gloss": "look; behold!",
+        "roman": "heriye",
+        "gloss": "please look",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -21640,7 +21670,7 @@ window.SONG_LINES = {
     "grammarNote": "'pāno' = pālnā (nurtured/nourished). 'parehū' is concessive subjunctive ('even if it happens').",
     "sourceWords": [
       {
-        "text": "पानो",
+        "text": "पालो",
         "wordIndices": [
           0
         ]
@@ -21700,33 +21730,39 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "टूको",
+        "text": "दू",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "हौं",
+        "text": "को",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "अपनी",
+        "text": "हौं",
         "wordIndices": [
           12
         ]
       },
       {
-        "text": "ओर",
+        "text": "अपनी",
         "wordIndices": [
           13
         ]
       },
       {
-        "text": "हेरिये।",
+        "text": "ओर",
         "wordIndices": [
           14
+        ]
+      },
+      {
+        "text": "हेरिये",
+        "wordIndices": [
+          15
         ]
       }
     ]
@@ -21735,71 +21771,71 @@ window.SONG_LINES = {
     "source": "भोरानाथ भोर ही सरोष होत थोरे दोष पोषि तोषि थापी आपनो न अवडेरिये।",
     "sourceLanguage": "bra",
     "roman": "bhorānāth bhore hī saroṣ hot thore doṣ poṣi toṣi thāpī āpano na avḍeriye.",
-    "english": "{0:O simple-hearted master, }{1,2:who readily }{4:becomes }{3:indignant }{5:over a slight }{6:fault, }{7:having nourished, }{8:gladdened, }{9:and established }{10:your own servant, }{11,12:do not cast him down!}",
+    "english": "{0:Simple-hearted lord, }{4:you turn }{3:angry }{1,2:so easily }{5:over a small }{6:fault; }{7:having fed, }{8:pleased }{9:and settled }{10:your own, }{11,12:do not turn him out.}",
     "words": [
       {
         "roman": "bhorānāth",
-        "gloss": "simple-hearted master",
+        "gloss": "simple-hearted lord, a name of Śiva; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhore",
-        "gloss": "in simple innocence; easily",
+        "gloss": "in simplicity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saroṣ",
-        "gloss": "wrathful; indignant",
+        "gloss": "angry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hot",
-        "gloss": "becomes",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thore",
-        "gloss": "slight; small",
+        "gloss": "small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣ",
-        "gloss": "fault; flaw",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "poṣi",
-        "gloss": "having nourished",
+        "gloss": "having fed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "toṣi",
-        "gloss": "having gratified; gladdened",
+        "gloss": "having pleased",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thāpī",
-        "gloss": "having established",
+        "gloss": "having settled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpano",
-        "gloss": "one's own dependent",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21811,7 +21847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avḍeriye.",
-        "gloss": "cast down; discard; ruin!",
+        "gloss": "please turn out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -21902,7 +21938,7 @@ window.SONG_LINES = {
     "source": "अम्बु तू हौं अम्बुचर अम्ब तू हौं डिम्भ सो न बूझिये बिलम्ब अवलम्ब मेरे तेरिये।",
     "sourceLanguage": "bra",
     "roman": "ambu tū hauṁ ambucar amba tū hauṁ ḍimbh so na būjhiye bilamb avalamb mere teriye.",
-    "english": "{1:You are }{0:water, }{2:I am }{3:a creature of the water; }{5:you are }{4:the mother, }{6:I am }{7:the infant—}{8:so }{10:make }{9:no }{11:delay, }{13:for my }{12:reliance }{14:is on you alone.}",
+    "english": "{1:You are }{0:the water, }{2:I am }{3:the fish; }{5:you are }{4:the mother, }{6:I am }{7:the baby; }{8:so }{9,10:do not think of }{11:delay: }{13:my }{12:support }{14:is only you.}",
     "words": [
       {
         "roman": "ambu",
@@ -21912,19 +21948,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you are",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ",
-        "gloss": "I am",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambucar",
-        "gloss": "an aquatic creature / fish",
+        "gloss": "water creature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21936,25 +21972,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you are",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ",
-        "gloss": "I am",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍimbh",
-        "gloss": "infant; young child",
+        "gloss": "baby",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "therefore; as such",
+        "gloss": "so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21966,7 +22002,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "būjhiye",
-        "gloss": "consider; make",
+        "gloss": "please think of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21978,7 +22014,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avalamb",
-        "gloss": "sole support; reliance",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22093,7 +22129,7 @@ window.SONG_LINES = {
     "source": "बालक बिकल जानि पाहि प्रेम पहिचानी तुलसी की बाँह पर लामी लूम फेरिये॥",
     "sourceLanguage": "bra",
     "roman": "bālak bikal jāni pāhi prem pahicānī tulasī kī bām̐h par lāmī lūm pheriye.",
-    "english": "{2:Knowing }{0:the child }{1:is distressed, }{3:protect him, }{5:acknowledging }{4:devotional love; }{12:pass }{10:your long }{11:tail }{8,9:over the arm }{7:of }{6:Tulsidas!}",
+    "english": "{2:Know }{0:your child }{1:is suffering, }{3:save him, }{5:recognise }{4:his love; }{9:over }{6,7:Tulsī’s }{8:arm }{12:sweep }{10:your long }{11:tail.}",
     "words": [
       {
         "roman": "bālak",
@@ -22103,37 +22139,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "bikal",
-        "gloss": "distressed; agitated in pain",
+        "gloss": "in distress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāni",
-        "gloss": "knowing; realizing",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāhi",
-        "gloss": "protect!; save!",
+        "gloss": "save",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prem",
-        "gloss": "love; devotional affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahicānī",
-        "gloss": "recognizing; acknowledging",
+        "gloss": "recognising",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22151,7 +22187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon; over",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22169,7 +22205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pheriye.",
-        "gloss": "sweep; pass gently over!",
+        "gloss": "please pass",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -22260,47 +22296,47 @@ window.SONG_LINES = {
     "source": "घेरि लियो रोगनि कुजोगनि कुलोगनि ज्यों बासर जलद घन घटा धुकि धाई है।",
     "sourceLanguage": "bra",
     "roman": "gheri liyo rogani kujogani kulogani jyoṁ bāsar jalad ghan ghaṭā dhuki dhāī hai.",
-    "english": "{2:Diseases, }{3:evil planetary alignments, }{4:and wicked people }{0,1:have surrounded me, }{5:just as }{6:in broad daylight }{8:a dense }{9:mass }{7:of storm clouds }{10:rushes forward }{11,12:and charges down.}",
+    "english": "{2:Sickness, }{3:ill stars }{4:and ill people }{0,1:have surrounded me, }{5:as }{6:in daytime }{8:a dense }{9:bank }{7:of cloud }{10:rolls up }{11,12:and charges.}",
     "words": [
       {
         "roman": "gheri",
-        "gloss": "having surrounded",
+        "gloss": "surrounding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "liyo",
-        "gloss": "taken",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rogani",
-        "gloss": "by diseases",
+        "gloss": "sicknesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kujogani",
-        "gloss": "by evil planetary alignments",
+        "gloss": "evil conjunctions of stars",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kulogani",
-        "gloss": "by wicked people",
+        "gloss": "bad people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jyoṁ",
-        "gloss": "just as",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāsar",
-        "gloss": "in daytime",
+        "gloss": "daytime",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22324,13 +22360,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhuki",
-        "gloss": "rushing forward",
+        "gloss": "rolling forward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāī",
-        "gloss": "charged down",
+        "gloss": "charged",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22427,11 +22463,11 @@ window.SONG_LINES = {
     "source": "बरसत बारि पीर जारिये जवासी जस रोष बिनु दोष धूम मूल मलिनाई है।",
     "sourceLanguage": "bra",
     "roman": "barsat bāri pīr jāriye jawāsī jas roṣ binu doṣ dhūm mūl malināī hai.",
-    "english": "{0:Raining down }{1:the water }{2:of pain, }{3:they scorch me }{5:like }{4:the jawāsā plant, }{6:angry }{7,8:though I am blameless; }{11,12:such is their dark, }{9,10:smoke-born }{11:nature.}",
+    "english": "{0:They rain }{2:pain }{1:for water }{3:and burn me }{5:like }{4:a javāsā bush, }{6:angry }{7:over no }{8:fault: }{9:smoke }{10:is their root, }{11:and black }{12:is their nature.}",
     "words": [
       {
         "roman": "barsat",
-        "gloss": "raining down",
+        "gloss": "raining",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22449,19 +22485,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāriye",
-        "gloss": "scorch; burn",
+        "gloss": "burn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jawāsī",
-        "gloss": "the jawāsā plant, said in this poetic image to wither under rain",
+        "gloss": "thorn bush said to wither in the rains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jas",
-        "gloss": "just as",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22485,19 +22521,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhūm",
-        "gloss": "smoke, pictured as the origin of the rainclouds",
+        "gloss": "smoke, from which clouds are born",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūl",
-        "gloss": "root; source; origin",
+        "gloss": "root",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malināī",
-        "gloss": "dark nature; impurity",
+        "gloss": "blackness, foulness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22594,47 +22630,47 @@ window.SONG_LINES = {
     "source": "करुनानिधान हनुमान महाबलवान हेरि हँसी हाँकी फूँकि फौजें तैं उड़ाई है।",
     "sourceLanguage": "bra",
     "roman": "karunānidhān hanumān mahābalwān heri ham̐sī hām̐kī phūm̐ki phaujeṁ taiṁ uṛāī hai.",
-    "english": "{1:O Hanuman, }{0:treasure of compassion, }{2:of mighty strength! }{3:Looking upon them, }{4:laughing, }{5:roaring a challenge, }{6:and blowing a breath, }{8:you }{9,10:blew away }{7:the armies.}",
+    "english": "{0:Treasury of compassion, }{1:Hanumān, }{2:great in strength, }{3:you looked, }{4:laughed, }{5:shouted, }{6:blew one breath, }{7:and their armies }{8:you }{9,10:sent flying.}",
     "words": [
       {
         "roman": "karunānidhān",
-        "gloss": "treasure of compassion",
+        "gloss": "treasury of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumān",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābalwān",
-        "gloss": "of mighty strength",
+        "gloss": "great in strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "heri",
-        "gloss": "having looked",
+        "gloss": "looking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham̐sī",
-        "gloss": "having laughed",
+        "gloss": "laughing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hām̐kī",
-        "gloss": "having roared",
+        "gloss": "shouting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūm̐ki",
-        "gloss": "having blown",
+        "gloss": "blowing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22652,13 +22688,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṛāī",
-        "gloss": "blew away",
+        "gloss": "sent flying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai.",
-        "gloss": "have",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -22737,7 +22773,7 @@ window.SONG_LINES = {
     "source": "खाये हुतो तुलसी को रोग राढ़ राकसनि केसरीकिसोर राखे बीर बरियाई है॥",
     "sourceLanguage": "bra",
     "roman": "khāye huto tulasī ko rog rāṛh rākasani kesarīkisor rākhe bīr bariyāī hai.",
-    "english": "{6:The demonesses }{4:of disease }{5:and malice }{0,1:had devoured }{2,3:Tulsidas, }{9:but the heroic }{7:son of Kesari }{8,11:rescued him }{10:by supreme might.}",
+    "english": "{4:Sickness }{5:and spite, }{6:those she-demons, }{0,1:had eaten up }{2,3:Tulsī; }{7:Kesarī’s }{9:heroic son }{8,11:has saved him }{10:by force.}",
     "words": [
       {
         "roman": "khāye",
@@ -22753,43 +22789,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "(objective marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rog",
-        "gloss": "disease",
+        "gloss": "sickness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāṛh",
-        "gloss": "malice",
+        "gloss": "cruel, vile",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākasani",
-        "gloss": "by demonesses",
+        "gloss": "by she-demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kesarīkisor",
-        "gloss": "son of Kesarī; Hanumān",
+        "gloss": "Kesarī’s son; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākhe",
-        "gloss": "protected",
+        "gloss": "saved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22801,7 +22837,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bariyāī",
-        "gloss": "by supreme might",
+        "gloss": "by force",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22892,11 +22928,11 @@ window.SONG_LINES = {
     "source": "रामगुलाम तुहीं हनुमान गोसाँई सुसाँई सदा अनुकूलो।",
     "sourceLanguage": "bra",
     "roman": "rām-gulām tuhīṁ hanumān gosām̐ī susām̐ī sadā anukūlo.",
-    "english": "{0:For the servant of Rama, }{1:you alone, }{2:O Hanuman, }{3:are the master }{4:and gracious lord }{5:who is ever }{6:favorable.}",
+    "english": "{0:For Rāma’s slave, }{1:you alone, }{2:Hanumān, }{3:are master }{4:and good lord, }{5:always }{6:kind.}",
     "words": [
       {
         "roman": "rām-gulām",
-        "gloss": "for the servant of delightful Rāma",
+        "gloss": "Rāma’s slave",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22908,7 +22944,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumān",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22920,7 +22956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "susām̐ī",
-        "gloss": "gracious lord",
+        "gloss": "good lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22932,7 +22968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anukūlo.",
-        "gloss": "favorably inclined",
+        "gloss": "favourable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -22987,17 +23023,17 @@ window.SONG_LINES = {
     "source": "पाल्यो हौं बाल ज्यों आखर दू पितु मातु सो मंगल मोद समूलो।",
     "sourceLanguage": "bra",
     "roman": "pālyo hauṁ bāl jyoṁ ākhar dū pitu mātu so maṅgal mod samūlo.",
-    "english": "{4,5:The two syllables, }{11:the very root }{9:of blessing }{10:and joy, }{0,1:nurtured me }{2,3:like a child, }{6,7,8:as father and mother would.}",
+    "english": "{5:Two }{4:syllables }{0,1:reared me }{2,3:like a child, }{8:as }{6:father }{7:and mother would, }{11:the root }{9:of blessing }{10:and joy.}",
     "words": [
       {
         "roman": "pālyo",
-        "gloss": "nurtured",
+        "gloss": "reared",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ",
-        "gloss": "I was",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23015,7 +23051,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākhar",
-        "gloss": "syllables",
+        "gloss": "syllables, the name Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23045,7 +23081,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅgal",
-        "gloss": "auspiciousness",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23057,7 +23093,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samūlo.",
-        "gloss": "with the very root",
+        "gloss": "down to the root",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -23142,11 +23178,11 @@ window.SONG_LINES = {
     "source": "बाँह की बेदन बाँहपगार पुकारत आरत आनँद भूलो।",
     "sourceLanguage": "bra",
     "roman": "bām̐h kī bedan bām̐hpagār pukārat ārat ānanad bhūlo.",
-    "english": "{2:From the pain }{0,1:in his arm, }{3:O sheltering pillar of strength, }{5:the afflicted one }{6,7:bereft of all joy }{4:cries out.}",
+    "english": "{2:In the pain }{0,1:of his arm, }{3:O sheltering arm, }{5:the sufferer }{4:cries out, }{6:all joy }{7:forgotten.}",
     "words": [
       {
         "roman": "bām̐h",
-        "gloss": "of the arm",
+        "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23164,7 +23200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bām̐hpagār",
-        "gloss": "O sheltering pillar of strength",
+        "gloss": "one whose arm is a sheltering wall",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23176,7 +23212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārat",
-        "gloss": "afflicted one",
+        "gloss": "sufferer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23188,7 +23224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūlo.",
-        "gloss": "bereft of",
+        "gloss": "forgotten",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -23249,17 +23285,17 @@ window.SONG_LINES = {
     "source": "श्रीरघुबीर निवारिये पीर रहौं दरबार परो लटिलूलो॥",
     "sourceLanguage": "bra",
     "roman": "śrī-raghubīr niwāriye pīr rahauṁ darabār paro laṭilūlo.",
-    "english": "{0:O Sri Rama, hero of the Raghus, }{1:please remove }{2:this pain; }{3:let me remain }{5:lying, }{6:limp and crippled, }{4:at your court threshold.}",
+    "english": "{0:Holy Raghuvīra, }{1:drive out }{2:the pain; }{3:let me stay }{5:lying }{4:in your court, }{6:limp and lame.}",
     "words": [
       {
         "roman": "śrī-raghubīr",
-        "gloss": "O revered hero of Raghu’s lineage; Rāma",
+        "gloss": "holy hero of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niwāriye",
-        "gloss": "please remove",
+        "gloss": "please turn back",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23271,25 +23307,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahauṁ",
-        "gloss": "may I remain",
+        "gloss": "may I stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darabār",
-        "gloss": "at the royal court",
+        "gloss": "royal court",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paro",
-        "gloss": "lying fallen",
+        "gloss": "lying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṭilūlo.",
-        "gloss": "limp and crippled",
+        "gloss": "limp and lame",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -23344,11 +23380,11 @@ window.SONG_LINES = {
     "source": "काल की करालता करम कठिनाई कीधौं पाप के प्रभाव की सुभायँ बायँ बावरे।",
     "sourceLanguage": "bra",
     "roman": "kāl kī karālatā karam kaṭhināī kīdhauṁ pāp ke prabhāv kī subhāyaṁ bāyaṁ bāware.",
-    "english": "{2:Is it from the terror }{1:of }{0:Time, }{4:the severity }{3:of deeds and their consequences, }{5:or }{8:the power }{7:of }{6:sin, }{9:or }{11:has the bodily wind }{12:gone mad }{10:by its own nature?}",
+    "english": "{2:Is it the cruelty }{0,1:of Time, }{4:the hardness }{3:of karma, }{5:or }{8:the power }{6,7:of sin, }{9:or }{11:is it the body’s wind, }{10:by nature }{12:mad?}",
     "words": [
       {
         "roman": "kāl",
-        "gloss": "of Time",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23360,19 +23396,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "karālatā",
-        "gloss": "dreadfulness",
+        "gloss": "cruelty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karam",
-        "gloss": "deeds and their consequences",
+        "gloss": "past deeds and what comes of them",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭhināī",
-        "gloss": "severity",
+        "gloss": "hardness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23384,7 +23420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāp",
-        "gloss": "of sin",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23408,13 +23444,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "subhāyaṁ",
-        "gloss": "inherently",
+        "gloss": "by nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāyaṁ",
-        "gloss": "bodily wind humor",
+        "gloss": "the body’s wind, cause of aches",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23508,20 +23544,20 @@ window.SONG_LINES = {
     ]
   },
   "line-169": {
-    "source": "बेदन कुभाँति सो सही न जाति रातिदिन सोई बाँह गही जो कही समीरडावरे।",
+    "source": "बेदन कुभाँति सो सही न जाति रातिदिन सोई बाँह गही जो गही समीर डाबरे",
     "sourceLanguage": "bra",
-    "roman": "bedan kubhām̐ti so sahī na jāti rātidina soī bām̐h gahī jo kahī samīrḍāware.",
-    "english": "{0:The pain }{1,2:is so terrible }{3,4,5:that it cannot be endured }{6:night and day; }{9:it has seized }{7:that very }{8:arm }{11:said }{10,12:to be sheltered by the son of the Wind.}",
+    "roman": "bedana kubhā̃ti so sahī na jāti rātidina soī bā̃ha gahī jo gahī samīra ḍābare",
+    "english": "{0:The pain, }{1,2:foul as it is, }{4,5:cannot }{3:be borne }{6:night or day; }{9:it has seized }{7:the very }{8:arm }{10:that }{12,13:the Wind’s boy }{11:once held.}",
     "words": [
       {
-        "roman": "bedan",
+        "roman": "bedana",
         "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kubhām̐ti",
-        "gloss": "horribly",
+        "roman": "kubhā̃ti",
+        "gloss": "in a foul way",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23533,7 +23569,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahī",
-        "gloss": "endured",
+        "gloss": "borne",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23545,7 +23581,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāti",
-        "gloss": "is",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23562,14 +23598,14 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "bām̐h",
+        "roman": "bā̃ha",
         "gloss": "arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gahī",
-        "gloss": "seized",
+        "gloss": "has seized",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23580,14 +23616,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "kahī",
-        "gloss": "called",
+        "roman": "gahī",
+        "gloss": "held",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "samīrḍāware.",
-        "gloss": "sheltered by the Wind-god's son",
+        "roman": "samīra",
+        "gloss": "wind",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ḍābare",
+        "gloss": "boy; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -23661,15 +23703,21 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कही",
+        "text": "गही",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "समीरडावरे।",
+        "text": "समीर",
         "wordIndices": [
           12
+        ]
+      },
+      {
+        "text": "डाबरे",
+        "wordIndices": [
+          13
         ]
       }
     ]
@@ -23678,7 +23726,7 @@ window.SONG_LINES = {
     "source": "लायो तरु तुलसी तिहारो सो निहारी बारी सींचिये मलिन भो तयो है तिहुँ तावरे।",
     "sourceLanguage": "bra",
     "roman": "lāyo taru tulasī tihāro so nihārī bārī sīñciye malin bho tayo hai tihuṁ tāware.",
-    "english": "{5:Beholding }{4:that }{2:Tulsi }{1:plant }{0:planted }{3:in your }{6:garden, }{7:please water it; }{8,9:it has become withered, }{10,11:scorched }{12,13:by the three heats.}",
+    "english": "{5:Look at }{4:that }{1:tree }{0:you planted, }{3:your }{2:tulsī; }{7:give it }{6:water; }{9:it has turned }{8:dull, }{10,11:scorched }{12:in all three }{13:fires.}",
     "words": [
       {
         "roman": "lāyo",
@@ -23694,13 +23742,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasī",
-        "gloss": "tulsi plant / Tulsidas",
+        "gloss": "holy basil plant; also the poet, Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihāro",
-        "gloss": "yours",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23712,13 +23760,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nihārī",
-        "gloss": "having looked upon",
+        "gloss": "looking at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bārī",
-        "gloss": "garden",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23730,7 +23778,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "malin",
-        "gloss": "withered",
+        "gloss": "withered, dull",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23754,13 +23802,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tihuṁ",
-        "gloss": "by the three",
+        "gloss": "all three",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāware.",
-        "gloss": "heats",
+        "gloss": "heats, torments",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -23857,53 +23905,53 @@ window.SONG_LINES = {
     "source": "भूतनी की आपनी पराई की कृपानिधान जानियत सबही की रीति राम रावरे॥",
     "sourceLanguage": "bra",
     "roman": "bhūtanī kī āpanī parāī kī kṛpānidhān jāniyat sabahī kī rīti rām rāware.",
-    "english": "{0,1:Whether of an evil spirit, }{2:of one's own people, }{3,4:or of strangers, }{10:O Rama, }{5:treasure of mercy, }{9:the ways }{8:of }{7:everyone }{6:are known }{11:to you.}",
+    "english": "{0,1:From spirits, }{2:from myself }{3,4:or from others? }{5:Treasury of mercy, }{9:the ways }{7,8:of everyone }{6:are known, }{10:Rāma, }{11:to you.}",
     "words": [
       {
         "roman": "bhūtanī",
-        "gloss": "of a goblin",
+        "gloss": "spirits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "whether",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpanī",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāī",
-        "gloss": "another's",
+        "gloss": "another’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "or",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpānidhān",
-        "gloss": "O treasure of mercy",
+        "gloss": "treasury of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāniyat",
-        "gloss": "is known",
+        "gloss": "are known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabahī",
-        "gloss": "of everyone",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23921,13 +23969,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāware.",
-        "gloss": "by you",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -24012,41 +24060,41 @@ window.SONG_LINES = {
     "source": "पाँयपीर पेटपीर बाँहपीर मुँहपीर जरजर सकल सरीर पीरमई है।",
     "sourceLanguage": "bra",
     "roman": "pām̐ypīr peṭpīr bām̐hpīr mum̐hpīr jarjar sakal sarīr pīramaī hai.",
-    "english": "{0:Pain in the feet, }{1:pain in the stomach, }{2:pain in the arms, }{3:pain in the mouth—}{5:the entire }{6:body }{4:is shattered }{7,8:and filled with pain.}",
+    "english": "{0:Foot-pain, }{1:belly-pain, }{2:arm-pain, }{3:mouth-pain: }{4:worn to pieces, }{5:my whole }{6:body }{8:is }{7:made of pain.}",
     "words": [
       {
         "roman": "pām̐ypīr",
-        "gloss": "foot-pain",
+        "gloss": "pain in the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "peṭpīr",
-        "gloss": "belly-pain",
+        "gloss": "pain in the belly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bām̐hpīr",
-        "gloss": "arm-pain",
+        "gloss": "pain in the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mum̐hpīr",
-        "gloss": "mouth-pain",
+        "gloss": "pain in the mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jarjar",
-        "gloss": "shattered",
+        "gloss": "worn to pieces",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakal",
-        "gloss": "the whole",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24128,49 +24176,49 @@ window.SONG_LINES = {
     ]
   },
   "line-173": {
-    "source": "देव भूत पितर करम खल काल ग्रह मोहि पर दवरि दमान कसी दई है।",
+    "source": "देव भूत पितर करम खल काल ग्रह मोहि पर दवरि दमानक सी दई है",
     "sourceLanguage": "bra",
-    "roman": "dev bhūt pitar karam khal kāl grah mohi par dawari damān kasī daī hai.",
-    "english": "{0:Gods, }{1:spirits, }{2:ancestors, }{3:deeds and their consequences, }{4:villains, }{5:Time, }{6:and planets }{9:have charged }{8:upon }{7:me }{11,12,13:and aimed }{10:their cannons }{11:straight at me.}",
+    "roman": "deva bhūta pitara karama khala kāla graha mohi para davari damānaka sī daī hai",
+    "english": "{0:Gods, }{1:spirits, }{2:ancestors, }{3:karma, }{4:villains, }{5:Time, }{6:the planets }{9:have charged }{8:at }{7:me }{11:as if }{10:in one onslaught }{12,13:let loose.}",
     "words": [
       {
-        "roman": "dev",
+        "roman": "deva",
         "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bhūt",
+        "roman": "bhūta",
         "gloss": "spirits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "pitar",
+        "roman": "pitara",
         "gloss": "ancestors",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "karam",
-        "gloss": "deeds and their consequences",
-        "concept_key": "karma",
+        "roman": "karama",
+        "gloss": "past deeds and what comes of them",
+        "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "khal",
+        "roman": "khala",
         "gloss": "villains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kāl",
-        "gloss": "Time",
+        "roman": "kāla",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "grah",
+        "roman": "graha",
         "gloss": "planets",
         "concept_key": "",
         "preserve_in_english": false
@@ -24182,26 +24230,26 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "par",
-        "gloss": "upon",
+        "roman": "para",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "dawari",
-        "gloss": "having charged",
+        "roman": "davari",
+        "gloss": "charging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "damān",
-        "gloss": "cannons",
+        "roman": "damānaka",
+        "gloss": "violent onslaught",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kasī",
-        "gloss": "aimed tight",
+        "roman": "sī",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24212,7 +24260,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "hai.",
+        "roman": "hai",
         "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
@@ -24281,13 +24329,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "दमान",
+        "text": "दमानक",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "कसी",
+        "text": "सी",
         "wordIndices": [
           11
         ]
@@ -24299,7 +24347,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "है।",
+        "text": "है",
         "wordIndices": [
           13
         ]
@@ -24307,10 +24355,10 @@ window.SONG_LINES = {
     ]
   },
   "line-174": {
-    "source": "हौं तो बिनु मोल के बिकानो बलि बालही तें ओट रामनाम की ललाट लिखि लई है।",
+    "source": "हौं तो बिनु मोल के बिकानो बलि बारेही तें ओट रामनाम की ललाट लिखि लई है।",
     "sourceLanguage": "bra",
-    "roman": "hauṁ to binu mol ke bikāno bali bālahī teṁ oṭ rāmanām kī lalāṭ likhi laī hai.",
-    "english": "{0,1:I }{5,6:surrendered myself }{2,3,4:without price }{7,8:from childhood onward, }{13,14,15:inscribing }{9:the shelter }{10,11:of Rama's name }{12:upon my forehead.}",
+    "roman": "hauṁ to binu mol ke bikāno bali bārehī teṁ oṭ rāmanām kī lalāṭ likhi laī hai.",
+    "english": "{0,1:But I }{5:was sold to you }{2:without }{3,4:a price, }{6:bless you, }{7,8:from childhood; }{9:the shelter }{10,11:of Rāma’s name }{13,14,15:is what I have written }{12:on my forehead.}",
     "words": [
       {
         "roman": "hauṁ",
@@ -24350,19 +24398,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bali",
-        "gloss": "I offer myself",
+        "gloss": "I give myself for you, bless you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bālahī",
-        "gloss": "childhood",
+        "roman": "bārehī",
+        "gloss": "childhood itself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "teṁ",
-        "gloss": "since",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24374,7 +24422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmanām",
-        "gloss": "of the name of delightful Rāma",
+        "gloss": "Rāma’s name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24386,13 +24434,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lalāṭ",
-        "gloss": "on the forehead",
+        "gloss": "forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "likhi",
-        "gloss": "having written",
+        "gloss": "writing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24404,7 +24452,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai.",
-        "gloss": "has",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -24454,7 +24502,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "बालही",
+        "text": "बारेही",
         "wordIndices": [
           7
         ]
@@ -24510,14 +24558,14 @@ window.SONG_LINES = {
     ]
   },
   "line-175": {
-    "source": "कुँभज के किंकर बिकल बूढ़े गोखुरनि हाय रामराय ऐसी हाल कहूँ भई है॥",
+    "source": "कुँभज के किंकर बिकल बूड़े गोखुरनि हाय रामराय ऐसी हाल कहूँ भई है॥",
     "sourceLanguage": "bra",
-    "roman": "kumbhaj ke kiṅkar bikal būṛhe gokhurani hāy rāmarāy aisī hāl kahūm̐ bhaī hai.",
-    "english": "{2:A servant }{0,1:of the pot-born sage }{4:is drowning }{3:in distress }{5:in a cow-hoofprint; }{6:alas, }{7:O King Rama, }{8,9:has such a plight }{11,12:ever happened }{10:anywhere?}",
+    "roman": "kumbhaj ke kiṅkar bikal būṛe gokhurani hāy rāmarāy aisī hāl kahūm̐ bhaī hai.",
+    "english": "{2:The servant }{0,1:of jar-born Agastya, who drank the sea, }{4:is drowning, }{3:helpless, }{5:in cows’ hoofprints; }{6:ah, }{7:King Rāma, }{10:where }{12:has }{8:such a }{9:thing }{11:ever been?}",
     "words": [
       {
         "roman": "kumbhaj",
-        "gloss": "of the pot-born sage; Agastya",
+        "gloss": "jar-born; sage who drank up the ocean; Agastya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24535,55 +24583,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "bikal",
-        "gloss": "distressed",
+        "gloss": "helpless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "būṛhe",
-        "gloss": "drowning",
+        "roman": "būṛe",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gokhurani",
-        "gloss": "in cow-hoofprints",
+        "gloss": "in cows’ hoofprints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāy",
-        "gloss": "alas",
+        "gloss": "ah, alas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāy",
-        "gloss": "O delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisī",
-        "gloss": "such a",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāl",
-        "gloss": "plight",
+        "gloss": "state",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahūm̐",
-        "gloss": "anywhere",
+        "gloss": "where, anywhere",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "happened",
+        "gloss": "been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24621,7 +24669,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "बूढ़े",
+        "text": "बूड़े",
         "wordIndices": [
           4
         ]
@@ -24680,17 +24728,17 @@ window.SONG_LINES = {
     "source": "बाहुक सुबाहु नीच लीचर मरीच मिली मुँहपीर केतुजा कुरोग जातुधान है।",
     "sourceLanguage": "bra",
     "roman": "bāhuka subāhu nīc līcar marīc milī mum̐hpīr ketujā kurog jātudhān hai.",
-    "english": "{0:Arm-pain }{2:is vile }{1:Subāhu, }{3:clinging debility }{4:is Mārīca; }{6:mouth-pain }{5:has joined }{7:as Tataka, }{8:and foul diseases }{10:are }{9:the demons.}",
+    "english": "{0:Arm-pain }{2:is vile }{1:Subāhu, }{3:this limpness }{4:Mārīca; }{6:mouth-pain, }{7:as Tāṛakā, }{5:has joined them, }{8:and foul sickness }{10:is }{9:the demon host.}",
     "words": [
       {
         "roman": "bāhuka",
-        "gloss": "arm-pain",
+        "gloss": "pain in the arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subāhu",
-        "gloss": "the demon slain by Rama",
+        "gloss": "demon with strong arms killed by Rāma; Subāhu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24702,37 +24750,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "līcar",
-        "gloss": "clinging; sluggish debility",
+        "gloss": "limp weakness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marīc",
-        "gloss": "the deceptive demon",
+        "gloss": "shape-changing demon; Subāhu’s brother; Mārīca",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milī",
-        "gloss": "has joined; met with",
+        "gloss": "joined",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mum̐hpīr",
-        "gloss": "mouth-pain",
+        "gloss": "pain in the mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ketujā",
-        "gloss": "Suketu’s daughter: Tataka, the demoness slain by Rama, mother of Subāhu and Mārīca",
+        "gloss": "Suketu’s daughter; mother of Mārīca; Tāṛakā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kurog",
-        "gloss": "foul disease; evil diseases",
+        "gloss": "foul sickness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24823,17 +24871,17 @@ window.SONG_LINES = {
     "source": "रामनाम जप जाग कियो चहौं सानुराग काल कैसे दूत भूत कहा मेरे मान है।",
     "sourceLanguage": "bra",
     "roman": "rāmanām jap jāg kiyo cahauṁ sānurāg kāl kaise dūt bhūt kahā mere mān hai.",
-    "english": "{3,4:I desire to perform }{2:the sacrifice }{1:of chanting }{0:Rama's name }{5:with devotion; }{10,12,13:what standing }{9:do the spirits }{8:and messengers }{6,7:of death }{11:have before me?}",
+    "english": "{2:The sacrifice }{1:of repeating }{0:Rāma’s name }{4:I want }{3:to offer }{5:with love; }{7:such }{8:messengers }{6:of Death, }{9:such spirits: }{10:what }{12:power }{13:have they }{11:over me?}",
     "words": [
       {
         "roman": "rāmanām",
-        "gloss": "of the name of delightful Rāma",
+        "gloss": "Rāma’s name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jap",
-        "gloss": "chanting",
+        "gloss": "repeating a name in prayer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24845,25 +24893,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiyo",
-        "gloss": "to perform",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cahauṁ",
-        "gloss": "I wish",
+        "gloss": "I want",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sānurāg",
-        "gloss": "with loving devotion",
+        "gloss": "with love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāl",
-        "gloss": "of Time",
+        "gloss": "Death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24893,13 +24941,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mere",
-        "gloss": "in my",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mān",
-        "gloss": "regard",
+        "gloss": "power, control",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25002,7 +25050,7 @@ window.SONG_LINES = {
     "source": "सुमिरे सहाय राम लखन आखर दोऊ जिनके समूह साके जागत जहान है।",
     "sourceLanguage": "bra",
     "roman": "sumire sahāy rām lakhan ākhar doū jinke samūh sāke jāgat jahān hai.",
-    "english": "{0:I have invoked }{1:as helpers }{5:both }{4:syllables, }{2:Rama }{3:and Lakshmana, }{6:whose }{7:host }{8:of heroic deeds }{9,11:shines }{10:throughout the world.}",
+    "english": "{0:I have called to mind }{1:as my helpers }{2:Rāma }{3:and Lakṣmaṇa, }{5:both }{4:those words, }{6:whose }{7:host }{8:of great deeds }{9,11:is awake }{10:through all the world.}",
     "words": [
       {
         "roman": "sumire",
@@ -25012,25 +25060,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahāy",
-        "gloss": "as helpers",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhan",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākhar",
-        "gloss": "syllables: rā and ma of the name Rāma",
+        "gloss": "syllables, words",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25048,7 +25096,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samūh",
-        "gloss": "multitude of",
+        "gloss": "host",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25060,19 +25108,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgat",
-        "gloss": "resplendent",
+        "gloss": "awake, shining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jahān",
-        "gloss": "in the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai.",
-        "gloss": "are",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -25157,29 +25205,29 @@ window.SONG_LINES = {
     "source": "तुलसी सँभारि ताड़का सँहारी भारी भट बेधे बरगद से बनाई बानवान है॥",
     "sourceLanguage": "bra",
     "roman": "tulasī sambhāri tāṛkā sam̐hārī bhārī bhaṭ bedhe bargad se banāī bānawān hai.",
-    "english": "{1:Protecting }{0:Tulsidas, }{3:slaying }{2:Tataka, }{6:and piercing }{4:mighty }{5:warriors }{9:to make them stand }{7,8:like banyans—}{10:such has the master archer }{11:done.}",
+    "english": "{1:Guarding }{0:Tulsī, }{3:killing }{2:Tāṛakā, }{10:the archer }{11:has }{6:pierced }{4:the mighty }{5:warriors }{9:and left them }{8:like }{7:banyans.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhāri",
-        "gloss": "having protected",
+        "gloss": "guarding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṛkā",
-        "gloss": "Tataka [the demoness slain by Rama]",
+        "gloss": "ogress killed by the boy Rāma; Tāṛakā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sam̐hārī",
-        "gloss": "destroyed",
+        "gloss": "killing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25215,13 +25263,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "banāī",
-        "gloss": "rendering",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānawān",
-        "gloss": "the archer [Rama]",
+        "gloss": "archer; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25309,37 +25357,37 @@ window.SONG_LINES = {
     ]
   },
   "line-180": {
-    "source": "बालपने सुधि मन राम सनमुख भयो रामनाम लेत माँगी खात टूकटाक हौं।",
+    "source": "बालपने सूधे मन राम सनमुख भयो राम नाम लेत माँगि खात टूकटाक हौं",
     "sourceLanguage": "bra",
-    "roman": "bālpane sudhi man rām sanmukh bhayo rāmanām let mām̐gī khāt ṭūkṭāk hauṁ.",
-    "english": "{0:In childhood, }{1,2:my conscious mind }{5:turned }{4:toward }{3:Rama; }{8:uttering }{6:Rama’s }{7:name, }{12:I }{9:begged for }{11:scraps }{10:to eat.}",
+    "roman": "bālapane sūdhe mana rāma sanamukha bhayo rāma nāma leta mām̐gi khāta ṭūkaṭāka hauṁ",
+    "english": "{0:In childhood, }{1:with a simple }{2:heart, }{4,5:I turned to }{3:Rāma; }{8:taking }{6:Rāma’s }{7:name, }{12:I }{9:begged }{10:and ate }{11:my scraps.}",
     "words": [
       {
-        "roman": "bālpane",
+        "roman": "bālapane",
         "gloss": "in childhood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sudhi",
-        "gloss": "awareness",
+        "roman": "sūdhe",
+        "gloss": "simple, straight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "man",
-        "gloss": "mind",
+        "roman": "mana",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "rām",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "roman": "rāma",
+        "gloss": "delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sanmukh",
+        "roman": "sanamukha",
         "gloss": "facing",
         "concept_key": "",
         "preserve_in_english": false
@@ -25352,43 +25400,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "of the delightful one; Rāma",
+        "gloss": "delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nām",
+        "roman": "nāma",
         "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "let",
-        "gloss": "chanting",
+        "roman": "leta",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "mām̐gī",
-        "gloss": "having begged",
+        "roman": "mām̐gi",
+        "gloss": "begging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "khāt",
+        "roman": "khāta",
         "gloss": "eating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ṭūkṭāk",
-        "gloss": "bread scraps",
+        "roman": "ṭūkaṭāka",
+        "gloss": "scraps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "hauṁ.",
-        "gloss": "I was",
+        "roman": "hauṁ",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -25402,7 +25450,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सुधि",
+        "text": "सूधे",
         "wordIndices": [
           1
         ]
@@ -25450,7 +25498,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "माँगी",
+        "text": "माँगि",
         "wordIndices": [
           9
         ]
@@ -25468,7 +25516,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "हौं।",
+        "text": "हौं",
         "wordIndices": [
           12
         ]
@@ -25479,17 +25527,17 @@ window.SONG_LINES = {
     "source": "पर्यो लोकरीति में पुनीत प्रीति रामराय मोहबस बैठो तोरि तरिकितराक हौं।",
     "sourceLanguage": "bra",
     "roman": "paryo lokarīti meṁ punīt prīti rāmarāy mohabas baiṭho tori tarikitarāk hauṁ.",
-    "english": "{0,1,2:I fell into worldly ways, }{6:and under the sway of delusion, }{7,8,10:I snapped }{3,4,5:pure love for King Rama }{9:with a sharp crack.}",
+    "english": "{0:I fell }{2:into }{1:the world’s ways, }{6:and in my delusion }{10:I }{7:went and }{8:broke }{9:with a snap }{3:the pure }{4:love I had }{5:for King Rāma.}",
     "words": [
       {
         "roman": "paryo",
-        "gloss": "fallen",
+        "gloss": "fell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lokarīti",
-        "gloss": "in worldly customs",
+        "gloss": "ways of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25513,31 +25561,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmarāy",
-        "gloss": "delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohabas",
-        "gloss": "under delusion",
+        "gloss": "in the power of delusion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭho",
-        "gloss": "ended up doing",
+        "gloss": "ended up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tori",
-        "gloss": "having broken",
+        "gloss": "breaking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tarikitarāk",
-        "gloss": "with a sharp snap",
+        "gloss": "with a snap",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25622,17 +25670,17 @@ window.SONG_LINES = {
     "source": "खोटे खोटे आचरन आचरत अपनायो अंजनीकुमार सोध्यो रामपानिपाक हौं।",
     "sourceLanguage": "bra",
     "roman": "khoṭe khoṭe ācaran ācarat apanāyo añjanīkumār sodhyo rāmapānipāk hauṁ.",
-    "english": "{3:While I was practicing }{0,1:vile, vile }{2:conduct, }{6:the son }{5:of Añjanī }{4:claimed }{11:me as his own, }{7:and purified }{11:me }{10:through the touch }{8,9:of Rāma's hand.}",
+    "english": "{3:Living }{0:a false, }{1:false }{2:life, }{11:I }{4:was made his own }{5:by Añjanī’s }{6:son, }{7:and cleansed, }{8:at Rāma’s }{9:hand, }{10:pure.}",
     "words": [
       {
         "roman": "khoṭe",
-        "gloss": "vile",
+        "gloss": "false, base",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khoṭe",
-        "gloss": "vile",
+        "gloss": "false, base",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25644,55 +25692,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "ācarat",
-        "gloss": "practicing",
+        "gloss": "practising",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanāyo",
-        "gloss": "embraced as his own",
+        "gloss": "made one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "añjanī",
-        "gloss": "of Hanumān’s mother; Añjanā",
+        "gloss": "Hanumān’s mother; Añjanī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumār",
-        "gloss": "son; prince (kumāra)",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sodhyo",
-        "gloss": "purified",
+        "gloss": "cleansed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "of the delightful one; Rāma",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāni",
-        "gloss": "hand (pāṇi)",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāk",
-        "gloss": "touch; contact (pāka, here by the touch)",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ.",
-        "gloss": "I was",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -25777,17 +25825,17 @@ window.SONG_LINES = {
     "source": "तुलसी गोसाँई भयो भोंड़े दिन भूली गयो ताको फल पावत निदान परिपाक हौं॥",
     "sourceLanguage": "bra",
     "roman": "tulasī gosām̐ī bhayo bhoṁṛe din bhūlī gayo tāko phal pāwat nidān paripāk hauṁ.",
-    "english": "{0:Tulasī }{2:became }{1:a revered master }{5,6:and forgot }{3,4:his wretched days; }{7:of that, }{10:in the end, }{12:I }{9:am receiving }{11:the fully ripened }{8:fruit.}",
+    "english": "{0:Tulsī }{2:became }{1:a great master }{5,6:and forgot }{3:the ugly }{4:days; }{7:of that }{10:at last }{12:I }{9:am getting }{8:the fruit, }{11:fully ripe.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "Tulasī, the poet Tulasīdāsa",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gosām̐ī",
-        "gloss": "a revered master",
+        "gloss": "saintly master",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25799,7 +25847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhoṁṛe",
-        "gloss": "wretched",
+        "gloss": "ugly, wretched",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25811,7 +25859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūlī",
-        "gloss": "having forgotten",
+        "gloss": "forgetting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25835,25 +25883,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāwat",
-        "gloss": "receiving",
+        "gloss": "getting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nidān",
-        "gloss": "ultimately",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paripāk",
-        "gloss": "ripe consequence",
+        "gloss": "full ripening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hauṁ.",
-        "gloss": "I am",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -25944,7 +25992,7 @@ window.SONG_LINES = {
     "source": "असन बसनहीन बिषम बिषादलीन देखि दीन दूबरो करै न हाय हाय को।",
     "sourceLanguage": "bra",
     "roman": "asan basanahīn biṣam biṣādalīn dekhi dīn dūbaro karai na hāy hāy ko.",
-    "english": "{4,5,6:Seeing me wretched and emaciated, }{0,1:without food or clothing, }{2,3:plunged in terrible grief, }{7,8,11:who would not cry, }{9,10:“Alas, alas!”?}",
+    "english": "{0:Without food, }{1:without clothes, }{2:in bitter }{3:grief, }{5:poor }{6:and thin: }{4:seeing him, }{11:who would }{8:not }{7:cry }{9:“Alas, }{10:alas!”?}",
     "words": [
       {
         "roman": "asan",
@@ -25954,19 +26002,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "basanahīn",
-        "gloss": "destitute of clothing",
+        "gloss": "without clothes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṣam",
-        "gloss": "terrible",
+        "gloss": "bitter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṣādalīn",
-        "gloss": "submerged in grief",
+        "gloss": "sunk in grief",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25978,19 +26026,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīn",
-        "gloss": "wretched",
+        "gloss": "poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūbaro",
-        "gloss": "emaciated",
+        "gloss": "thin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karai",
-        "gloss": "would do",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26099,35 +26147,35 @@ window.SONG_LINES = {
     "source": "तुलसी अनाथ सो सनाथ रघुनाथ कियो दियो फल सीलसिंधु आपने सुभाय को",
     "sourceLanguage": "bra",
     "roman": "tulasī anātha so sanātha raghunātha kiyo diyo phala sīlasindhu āpane subhāya ko",
-    "english": "{4:Raghunātha }{3,5:gave his protection to }{0,1,2:the orphan Tulsīdās; }{8:that ocean of gracious virtue }{6,7:bestowed the fruit }{9,10,11:of his own generous nature.}",
+    "english": "{0:To Tulsī, }{2:such }{1:an orphan, }{4:Raghunātha }{5:gave }{3:a protector; }{8:that sea of kindness }{6:gave }{7:the fruit }{9,10,11:of his own good nature.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anātha",
-        "gloss": "orphan",
+        "gloss": "without a protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "such an",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sanātha",
-        "gloss": "possessing a Lord",
+        "gloss": "having a protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26145,25 +26193,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "phala",
-        "gloss": "reward",
+        "gloss": "fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīlasindhu",
-        "gloss": "ocean of gracious virtue; Rāma",
+        "gloss": "sea of kindness; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpane",
-        "gloss": "of his own",
+        "gloss": "his own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subhāya",
-        "gloss": "natural disposition",
+        "gloss": "nature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26251,14 +26299,14 @@ window.SONG_LINES = {
     ]
   },
   "line-186": {
-    "source": "नीच यहि बीच पति पाइ भरुहाई को बिहाई प्रभुभजन बचन मन काय को",
+    "source": "नीच यहि बीच पति पाइ भरुहाइगो बिहाइ प्रभुभजन बचन मन काय को",
     "sourceLanguage": "bra",
-    "roman": "nīca yahi bīca pati pāi bharuhāī ko bihāi prabhubhajana bacana mana kāya ko",
-    "english": "{1,2:In the interim, }{0:this vile wretch, }{4:having gained }{3:the prestige }{5,6:of flattery, }{7:abandoned }{9,13:the worship }{8:of the Lord }{10:in word, }{11:mind, }{12:and body.}",
+    "roman": "nīca yahi bīca pati pāi bharuhāigo bihāi prabhubhajana bacana mana kāya ko",
+    "english": "{1,2:Meanwhile }{0:this low man, }{4:given }{3:honour, }{5:grew puffed up }{6:and let go }{7,8:the singing of the Lord }{9:in word }{10:and mind }{11,12:and body.}",
     "words": [
       {
         "roman": "nīca",
-        "gloss": "vile person",
+        "gloss": "low man",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26270,55 +26318,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīca",
-        "gloss": "in the interim",
+        "gloss": "meanwhile",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pati",
-        "gloss": "honor",
+        "gloss": "honour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāi",
-        "gloss": "having gained",
+        "gloss": "getting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bharuhāī",
-        "gloss": "of hollow vanity",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ko",
-        "gloss": "of",
+        "roman": "bharuhāigo",
+        "gloss": "grew puffed up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bihāi",
-        "gloss": "having abandoned",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master (prabhu-, of the Lord)",
+        "gloss": "Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajana",
-        "gloss": "worship; devotion",
+        "gloss": "worship, singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacana",
-        "gloss": "in speech",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26374,57 +26416,51 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "भरुहाई",
+        "text": "भरुहाइगो",
         "wordIndices": [
           5
         ]
       },
       {
-        "text": "को",
+        "text": "बिहाइ",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "बिहाई",
+        "text": "प्रभु",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "प्रभु",
+        "text": "भजन",
         "wordIndices": [
           8
         ]
       },
       {
-        "text": "भजन",
+        "text": "बचन",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "बचन",
+        "text": "मन",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "मन",
+        "text": "काय",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "काय",
-        "wordIndices": [
-          12
-        ]
-      },
-      {
         "text": "को",
         "wordIndices": [
-          13
+          12
         ]
       }
     ]
@@ -26433,7 +26469,7 @@ window.SONG_LINES = {
     "source": "तातें तनु पेषियत घोर बरतोर मिस फूटी फूटी निकसत लोन रामराय को",
     "sourceLanguage": "bra",
     "roman": "tāteṃ tanu peṣiyata ghora baratora misa phūṭī phūṭī nikasata lona rāmarāya ko",
-    "english": "{0:Therefore, }{1,2:in the body it is seen: }{3,4,5:under the guise of terrible boils, }{9,10,11:the salt of King Rama }{6,7,8:bursts and comes out again and again.}",
+    "english": "{0:And so }{2:it shows }{1:in his body: }{5:in the guise of }{3:terrible }{4:boils, }{6:bursting }{7:and bursting, }{8:out comes }{9:the salt }{10,11:of King Rāma.}",
     "words": [
       {
         "roman": "tāteṃ",
@@ -26443,7 +26479,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tanu",
-        "gloss": "in the body",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26467,7 +26503,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "misa",
-        "gloss": "under the guise",
+        "gloss": "guise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26485,19 +26521,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nikasata",
-        "gloss": "oozes out",
+        "gloss": "comes out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lona",
-        "gloss": "salt",
+        "gloss": "salt, the keep one owes a master for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāya",
-        "gloss": "of the delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26588,23 +26624,23 @@ window.SONG_LINES = {
     "source": "जियों जग जानकीजीवन को कहाइ जन मरिबे को बारानसी बारि सुरसरी को",
     "sourceLanguage": "bra",
     "roman": "jiyoṃ jaga jānakījīvana ko kahāi jana maribe ko bārānasī bāri surasarī ko",
-    "english": "{0,1:While I live in this world, }{4,5:I am called the servant }{2,3:of Rāma, Jānakī’s very life; }{6,7:when I die, }{8:there is Vārāṇasī }{9,10,11:and the water of Gaṅgā, the river of the gods.}",
+    "english": "{0:Let me live }{1:in the world }{4:called }{5:the servant }{3:of }{2:Jānakī’s life; }{6,7:to die, }{8:there is Vārāṇasī }{9:and the water }{10,11:of the river of the gods.}",
     "words": [
       {
         "roman": "jiyoṃ",
-        "gloss": "if I live",
+        "gloss": "may I live",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "in the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānakījīvana",
-        "gloss": "of Janaka’s daughter’s life-breath; Sītā’s beloved, Rāma",
+        "gloss": "Jānakī’s very life; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26628,7 +26664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maribe",
-        "gloss": "for dying",
+        "gloss": "dying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26640,7 +26676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bārānasī",
-        "gloss": "Varanasi",
+        "gloss": "Śiva’s holy city; Kāśī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26652,7 +26688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "surasarī",
-        "gloss": "of the river of gods [Ganga]",
+        "gloss": "river of the gods; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26740,14 +26776,14 @@ window.SONG_LINES = {
     ]
   },
   "line-189": {
-    "source": "तुलसी के दुहू हाथ मोदक हैं ऐसे ठाउँ जाके जिए मुए सोच करिहै न लरी को",
+    "source": "तुलसी के दुहू हाथ मोदक हैं ऐसे ठाउँ जाके जिए मुए सोच करिहै न लरिको",
     "sourceLanguage": "bra",
-    "roman": "tulasī ke duhū hātha modaka haiṃ aise ṭhāuṃ jāke jie mue soca karihai na larī ko",
-    "english": "{2:In both }{3:hands }{0,1:of Tulsi }{5:are }{4:sweetmeats }{6,7:in such a state, }{8:where }{9:in living }{10:or dying }{12,13:one will not have }{14:even a strand }{15:of }{11:sorrow.}",
+    "roman": "tulasī ke duhū hātha modaka haiṁ aise ṭhāũ jāke jie mue soca karihai na lariko",
+    "english": "{0,1:Tulsī }{5:has }{4:sweets }{2:in both }{3:hands, }{6:in such }{7:a place; }{9:living }{10:or dead, }{13:not even }{14:a child }{12:will }{11:grieve }{8:for him.}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "of Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26771,25 +26807,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "modaka",
-        "gloss": "sweetmeats",
+        "gloss": "sweets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "haiṃ",
+        "roman": "haiṁ",
         "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aise",
-        "gloss": "in such a",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ṭhāuṃ",
-        "gloss": "state",
+        "roman": "ṭhāũ",
+        "gloss": "place",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26801,25 +26837,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jie",
-        "gloss": "in living",
+        "gloss": "on living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mue",
-        "gloss": "in dying",
+        "gloss": "on dying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soca",
-        "gloss": "sorrow",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karihai",
-        "gloss": "will have",
+        "gloss": "will make",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26830,14 +26866,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "larī",
-        "gloss": "even a strand",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ko",
-        "gloss": "of",
+        "roman": "lariko",
+        "gloss": "even a child",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -26929,15 +26959,9 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "लरी",
+        "text": "लरिको",
         "wordIndices": [
           14
-        ]
-      },
-      {
-        "text": "को",
-        "wordIndices": [
-          15
         ]
       }
     ]
@@ -26946,7 +26970,7 @@ window.SONG_LINES = {
     "source": "मोको झूठो साँचो लोग राम को कहत सब मेरे मन मान है न हर को न हरी को",
     "sourceLanguage": "bra",
     "roman": "moko jhūṭho sāñco loga rāma ko kahata saba mere mana māna hai na hara ko na harī ko",
-    "english": "{7:All }{3:people }{6:call }{0:me }{4,5:Rama's own, }{1,2:falsely or truly; }{8,9:in my mind }{10,11:there is allegiance }{12:neither }{14:to }{13:Hara }{15:nor }{17:to }{16:Hari.}",
+    "english": "{7:All }{3:the people, }{1:falsely }{2:or truly, }{6:call }{0:me }{4,5:Rāma’s; }{8:in my }{9:heart }{10,11:I give this honour }{12:neither }{13,14:to Hara }{15:nor }{16,17:to Hari.}",
     "words": [
       {
         "roman": "moko",
@@ -26956,13 +26980,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhūṭho",
-        "gloss": "falsely",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāñco",
-        "gloss": "truly",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26974,7 +26998,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -26998,19 +27022,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mere",
-        "gloss": "in my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māna",
-        "gloss": "allegiance",
+        "gloss": "honour, pride",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27022,13 +27046,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "neither",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "to the remover, destroyer; Śiva",
+        "gloss": "he who takes away, destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27046,7 +27070,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harī",
-        "gloss": "to the remover of evil and suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27173,11 +27197,11 @@ window.SONG_LINES = {
     "source": "भारी पीर दुसह सरीर तें बिहाल होत सोउ रघुबीर बिनु सकै दूरि करी को",
     "sourceLanguage": "bra",
     "roman": "bhārī pīra dusaha sarīra teṃ bihāla hota sou raghubīra binu sakai dūri karī ko",
-    "english": "{0:Severe, }{2:unbearable }{1:pain }{5,6:overwhelms }{3,4:the body; }{14:who }{11:can }{13:drive }{7:even that }{12:away }{10:but }{9:Rāma, the hero }{8:of Raghu’s line?}",
+    "english": "{0:Under a heavy, }{2:unbearable }{1:pain }{3,4:the body }{5,6:is undone; }{14:who }{11:can }{12,13:take }{7:even that }{12:away }{10:but }{8,9:Raghuvīra?}",
     "words": [
       {
         "roman": "bhārī",
-        "gloss": "severe",
+        "gloss": "heavy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27207,31 +27231,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bihāla",
-        "gloss": "overwhelmed",
+        "gloss": "undone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hota",
-        "gloss": "is becoming",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sou",
-        "gloss": "even that",
+        "gloss": "that too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghu",
-        "gloss": "Raghu (raghu-, of Raghu’s line)",
+        "gloss": "Raghu, Rāma’s forefather",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "hero (vīra)",
+        "gloss": "hero; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27249,13 +27273,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūri",
-        "gloss": "away",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "make",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27364,7 +27388,7 @@ window.SONG_LINES = {
     "source": "सीतापती साहेब सहाय हनुमान नित हित उपदेस को महेस मानो गुर कै",
     "sourceLanguage": "bra",
     "roman": "sītāpatī sāheba sahāya hanumāna nita hita upadesa ko mahesa māno gura kai",
-    "english": "{0,1:Sītā’s husband is my Master, }{2,3,4:Hanumān is my constant helper, }{5,6,7:and for wholesome instruction, }{8,9:I regard Maheśa }{10,11:as my spiritual teacher.}",
+    "english": "{0:Sītā’s husband }{1:is my master, }{3:Hanumān }{4:always }{2:my helper, }{5,7:and for good }{6:counsel }{9:I look to }{8:Maheśa }{11:as }{10:my guru.}",
     "words": [
       {
         "roman": "sītāpatī",
@@ -27374,7 +27398,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāheba",
-        "gloss": "Master",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27386,7 +27410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27398,13 +27422,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hita",
-        "gloss": "beneficial",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upadesa",
-        "gloss": "instruction",
+        "gloss": "counsel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27416,19 +27440,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahesa",
-        "gloss": "Great Lord; Śiva",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māno",
-        "gloss": "I regard or acknowledge (the first-person contextual reading here)",
+        "gloss": "I hold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gura",
-        "gloss": "spiritual preceptor",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27519,17 +27543,17 @@ window.SONG_LINES = {
     "source": "मानस बचन काय सरन तिहारे पाँइ तुम्हरे भरोसे सुर मैं न जाने सुर कै",
     "sourceLanguage": "bra",
     "roman": "mānasa bacana kāya sarana tihāre pā~i tumhare bharose sura maiṃ na jāne sura kai",
-    "english": "{0,1,2:In mind, speech, and body, }{3,4,5:taking refuge at Your feet, }{6,7:relying on You, }{9,10,11:I have not regarded }{8,12,13:gods as gods.}",
+    "english": "{0:In mind, }{1:word }{2:and body }{3:I shelter }{4:at your }{5:feet; }{7:trusting }{6:in you, }{9:I have }{10:not }{11:known }{8:the gods }{12,13:as gods.}",
     "words": [
       {
         "roman": "mānasa",
-        "gloss": "mind",
+        "gloss": "of the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacana",
-        "gloss": "speech",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27541,13 +27565,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarana",
-        "gloss": "refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihāre",
-        "gloss": "at your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27565,13 +27589,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharose",
-        "gloss": "on the reliance",
+        "gloss": "on trust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "other gods",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27589,7 +27613,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāne",
-        "gloss": "regarded",
+        "gloss": "knew",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27698,23 +27722,23 @@ window.SONG_LINES = {
     "source": "ब्याधि भूतजनित उपाधि काहू खल की समाधि कीजै तुलसी को जानि जन फुर कै",
     "sourceLanguage": "bra",
     "roman": "byādhi bhūtajanita upādhi kāhū khala kī samādhi kījai tulasī ko jāni jana phura kai",
-    "english": "{0:Whether disease }{2:caused by }{1:spirits }{3:or harassment }{6:of }{4:some }{5:villain, }{7,8:bring it to an end, }{11:knowing }{9,10:Tulasī }{14:as }{13:a true }{12:servant.}",
+    "english": "{0:Is it sickness }{2:sent by }{1:spirits, }{3:or the harassment }{4,5,6:of some villain? }{7,8:Put an end to it, }{11:knowing }{9,10:Tulsī }{14:for }{13:your true }{12:servant.}",
     "words": [
       {
         "roman": "byādhi",
-        "gloss": "disease",
+        "gloss": "sickness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūta",
-        "gloss": "spirit; ghost (bhūta-)",
+        "gloss": "spirits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janita",
-        "gloss": "caused by; born of",
+        "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27726,7 +27750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāhū",
-        "gloss": "of some",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27744,25 +27768,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "samādhi",
-        "gloss": "settlement; resolution; bringing to an end",
+        "gloss": "settling, ending",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
       {
         "roman": "kījai",
-        "gloss": "please make an end",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "(objective marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27889,41 +27913,41 @@ window.SONG_LINES = {
     "source": "कपिनाथ रघुनाथ भोलानाथ भूतनाथ रोगसिंधु क्यों न डारियत गायखुर कै",
     "sourceLanguage": "bra",
     "roman": "kapinātha raghunātha bholānātha bhūtanātha rogasindhu kyoṃ na ḍāriyata gāyakhura kai",
-    "english": "{0:O Lord of Monkeys, }{1:Lord of Raghus, }{2:Innocent Lord, }{3:Lord of Spirits! }{6:Why }{8:do You }{7:not }{8:reduce }{5:the ocean }{4:of disease }{11:to }{9:a cow's }{10:hoofprint?}",
+    "english": "{0:Lord of monkeys, }{1:Lord of the Raghus, }{2:simple-hearted Lord, }{3:Lord of spirits, }{6:why }{7:not }{8,11:turn }{5:this ocean }{4:of sickness into }{9:a cow’s }{10:hoofprint?}",
     "words": [
       {
         "roman": "kapinātha",
-        "gloss": "Lord of Monkeys; Hanumān",
+        "gloss": "lord of monkeys; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of Raghu’s lineage; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bholānātha",
-        "gloss": "guileless Lord; Śiva",
+        "gloss": "simple-hearted lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūtanātha",
-        "gloss": "Lord of Spirits; Śiva",
+        "gloss": "lord of spirits; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roga",
-        "gloss": "disease (roga-, of disease)",
+        "gloss": "sickness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sindhu",
-        "gloss": "ocean; sea",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27941,25 +27965,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍāriyata",
-        "gloss": "is reduced",
+        "gloss": "is thrown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāya",
-        "gloss": "cow (gāya, of the cow)",
+        "gloss": "cow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khura",
-        "gloss": "hoof; hoofprint",
+        "gloss": "hoofprint",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kai",
-        "gloss": "making",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -28044,17 +28068,17 @@ window.SONG_LINES = {
     "source": "कहो हनुमान सो सुजान रामराय सो कृपानिधान संकर सो सावधान सुनिए",
     "sourceLanguage": "bra",
     "roman": "kaho hanumāna so sujāna rāmarāya so kṛpānidhāna saṅkara so sāvadhāna sunie",
-    "english": "{0,1,2:I speak to Hanumān, }{3,4,5:to all-wise King Rama, }{6,7,8:and to Shankara, treasure of mercy: }{9,10:please listen attentively!}",
+    "english": "{0:I speak }{1,2:to Hanumān, }{5:to }{3:all-wise }{4:King Rāma, }{8:to }{6:the treasury of mercy, }{7:Śaṅkara: }{9:with care, }{10:please listen.}",
     "words": [
       {
         "roman": "kaho",
-        "gloss": "I speak",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "to the one with prominent jaws; Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28066,13 +28090,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sujāna",
-        "gloss": "all-wise",
+        "gloss": "wise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāya",
-        "gloss": "delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28084,7 +28108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpānidhāna",
-        "gloss": "treasure of mercy",
+        "gloss": "treasury of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28187,23 +28211,23 @@ window.SONG_LINES = {
     "source": "हरष बिषाद राग रोष गुन दोषमई बिरची बिरंचि सब देखियत दुनिए",
     "sourceLanguage": "bra",
     "roman": "haraṣa biṣāda rāga roṣa guna doṣamaī biracī birañci saba dekhiyata dunie",
-    "english": "{0,1:Composed of joy, sorrow, }{2:attachment, }{3:anger, }{4:virtues, }{5:and faults, }{8,9,10:all the world is seen }{6,7:fashioned by the Creator Brahmā.}",
+    "english": "{0:Out of gladness }{1:and grief, }{2:love }{3:and anger, }{4:virtue }{5:and fault, }{7:the Maker }{6:has made }{8:the whole }{10:world }{9:we see.}",
     "words": [
       {
         "roman": "haraṣa",
-        "gloss": "joy",
+        "gloss": "gladness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṣāda",
-        "gloss": "sorrow",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāga",
-        "gloss": "attachment; affection",
+        "gloss": "love, attachment",
         "concept_key": "raga",
         "preserve_in_english": false
       },
@@ -28215,25 +28239,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "guna",
-        "gloss": "virtues; good qualities",
+        "gloss": "virtue",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "doṣamaī",
-        "gloss": "full of flaws",
+        "gloss": "made of faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biracī",
-        "gloss": "fashioned",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birañci",
-        "gloss": "the Creator Brahmā",
+        "gloss": "maker; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28251,7 +28275,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dunie",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -28330,17 +28354,17 @@ window.SONG_LINES = {
     "source": "माया जीव काल के करम के सुभाय के करैया राम बेद कहै साँचै मन गुनिए",
     "sourceLanguage": "bra",
     "roman": "māyā jīva kāla ke karama ke subhāya ke karaiyā rāma beda kahai sāñcai mana gunie",
-    "english": "{8,9:Rāma is the maker of }{0:the power of worldly appearance, }{1:embodied beings, }{2,3:Time, }{4,5:deeds and their consequences, }{6,7:and innate nature; }{10,11:the Vedas declare this, }{12,13,14:contemplate it as truth in the mind.}",
+    "english": "{0:Of illusion, }{1:of living beings, }{2,3:of Time, }{4,5:of karma, }{6,7:of nature }{9:Rāma }{8:is the maker: }{10:the Vedas }{11:say so; }{13:in your heart }{14:hold }{12:it true.}",
     "words": [
       {
         "roman": "māyā",
-        "gloss": "the power of worldly appearance",
+        "gloss": "power that makes the world appear",
         "concept_key": "maya",
         "preserve_in_english": false
       },
       {
         "roman": "jīva",
-        "gloss": "embodied beings",
+        "gloss": "living beings",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
@@ -28358,7 +28382,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karama",
-        "gloss": "deeds and their consequences",
+        "gloss": "past deeds and what comes of them",
         "concept_key": "karma",
         "preserve_in_english": false
       },
@@ -28382,13 +28406,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karaiyā",
-        "gloss": "maker; the one who brings about",
+        "gloss": "maker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord, Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28400,25 +28424,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahai",
-        "gloss": "declare",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāñcai",
-        "gloss": "in truth",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "in mind",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gunie",
-        "gloss": "contemplate",
+        "gloss": "please consider",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -28521,7 +28545,7 @@ window.SONG_LINES = {
     "source": "तुम्ह तें कहा न होय हाहा सो बुझैये मोहि हौं हूँ रहों मौन ही बयो सो जानि लूनिए",
     "sourceLanguage": "bra",
     "roman": "tumha teṃ kahā na hoya hāhā so bujhaiye mohi hauṃ hūṃ rahoṃ mauna hī bayo so jāni lūnie",
-    "english": "{2:What }{3,4:is not possible }{1:by }{0:You? }{5:Alas, }{7:please explain }{6:that }{8:to me, }{9,10:and I too }{11:shall remain }{12:silent }{13:indeed, }{16:knowing }{15:that }{14:what is sown }{17:must be reaped.}",
+    "english": "{2:What }{3,4:cannot be done }{0,1:by you? }{5:Ah, }{7:make }{8:me }{7:understand }{6:that; }{9,10:then I too }{11:will stay }{12,13:silent, }{16:knowing }{15:it is what }{14:one sowed }{17:that one reaps.}",
     "words": [
       {
         "roman": "tumha",
@@ -28549,13 +28573,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoya",
-        "gloss": "is possible",
+        "gloss": "be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāhā",
-        "gloss": "alas",
+        "gloss": "ah, alas",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28567,13 +28591,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bujhaiye",
-        "gloss": "please explain",
+        "gloss": "please make understand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohi",
-        "gloss": "to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28585,13 +28609,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hūṃ",
-        "gloss": "also",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahoṃ",
-        "gloss": "will remain",
+        "gloss": "will stay",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28615,7 +28639,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "that which",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28627,7 +28651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lūnie",
-        "gloss": "one must reap",
+        "gloss": "one reaps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -28748,17 +28772,17 @@ window.SONG_LINES = {
     "source": "जय हनुमान",
     "sourceLanguage": "bra",
     "roman": "jaya hanumāna",
-    "english": "{0,1:Victory to Hanuman, }",
+    "english": "{0:Victory to }{1:Hanumān!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -28783,53 +28807,53 @@ window.SONG_LINES = {
     "source": "मारुति नंदन जय हनुमान कष्ट भंजन जय हनुमान",
     "sourceLanguage": "bra",
     "roman": "māruti nandana jaya hanumāna kaṣṭa bhañjana jaya hanumāna",
-    "english": "{0,1:Son of the Wind, }{2,3:victory to Hanuman, }{4,5:breaker of distress, }{6,7:victory to Hanuman!}",
+    "english": "{0:The Wind’s }{1:joy, }{2:victory to }{3:Hanumān! }{4:Suffering’s }{5:breaker, }{6:victory to }{7:Hanumān!}",
     "words": [
       {
         "roman": "māruti",
-        "gloss": "Marut (the wind-god)",
+        "gloss": "wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandana",
-        "gloss": "son; delight",
+        "gloss": "son, joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṣṭa",
-        "gloss": "distress; suffering; affliction",
+        "gloss": "suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhañjana",
-        "gloss": "breaker; dispeller; destroyer",
+        "gloss": "breaker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Son of the Wind, Rāma’s servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }

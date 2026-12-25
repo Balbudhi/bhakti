@@ -61,23 +61,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Baḷada bekare lāgilā ghaṇṭi",
-    "english": "{0:On the ox's }{1:neck }{3:a bell }{2:was fastened}",
+    "english": "{3:A bell }{2:was hung }{0:on the ox’s }{1:neck.}",
     "words": [
       {
         "roman": "Baḷada",
-        "gloss": "ox; bullock",
+        "gloss": "ox",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bekare",
-        "gloss": "on [the] neck",
+        "gloss": "on the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāgilā",
-        "gloss": "was attached; was tied",
+        "gloss": "was fastened",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -120,23 +120,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghāguṛira sutā cipilā taṇṭi",
-    "english": "{1:The cord }{0:of the small bells }{2:squeezed }{3:the throat}",
+    "english": "{1:The string }{0:of little bells }{2:squeezed }{3:his throat.}",
     "words": [
       {
         "roman": "Ghāguṛira",
-        "gloss": "of [the] small bells; of [the] bell-cluster",
+        "gloss": "of little jingling bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sutā",
-        "gloss": "thread; string; cord",
+        "gloss": "string",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cipilā",
-        "gloss": "pressed; squeezed; choked",
+        "gloss": "squeezed; choked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -179,17 +179,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rahilā dauṛi mālika hāte",
-    "english": "{1:The rope }{0:remained }{2:in the master's }{3:hand}",
+    "english": "{1:The rope }{0:stayed }{2:in the master’s }{3:hand.}",
     "words": [
       {
         "roman": "Rahilā",
-        "gloss": "remained; stayed",
+        "gloss": "stayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dauṛi",
-        "gloss": "rope; tether",
+        "gloss": "rope",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,7 +201,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāte",
-        "gloss": "in [the] hand",
+        "gloss": "in the hand",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -238,7 +238,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Beka dauṛire paṛilā gaṇṭhi",
-    "english": "{3:A knot }{2:was tied }{1:in the rope }{0:around its neck}",
+    "english": "{3:A knot }{2:was tied }{1:in the rope }{0:at his neck.}",
     "words": [
       {
         "roman": "Beka",
@@ -248,13 +248,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dauṛire",
-        "gloss": "on [the] rope",
+        "gloss": "in the rope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛilā",
-        "gloss": "fell; was cast; was formed",
+        "gloss": "fell; was tied",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -297,17 +297,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jeu~āṛe galā ghaṇṭi bājilā",
-    "english": "{0:Whichever way }{1:it went, }{2:the bell }{3:rang}",
+    "english": "{0:Wherever }{1:he went, }{2:the bell }{3:rang.}",
     "words": [
       {
         "roman": "Jeu~āṛe",
-        "gloss": "whichever direction; wherever",
+        "gloss": "whichever way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galā",
-        "gloss": "[it] went",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -319,7 +319,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājilā",
-        "gloss": "rang; chimed",
+        "gloss": "rang",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -362,35 +362,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jā' khete paśilā dharā paṛilā",
-    "english": "{0:No matter whose }{1:field }{2:it entered, }{3,4:it was caught}",
+    "english": "{0:Whoever’s }{1:field }{2:he entered, }{3,4:he was caught.}",
     "words": [
       {
         "roman": "Jā'",
-        "gloss": "whosoever's; whose",
+        "gloss": "whoever’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khete",
-        "gloss": "in [the] field",
+        "gloss": "into the field",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paśilā",
-        "gloss": "[it] entered; strayed into",
+        "gloss": "entered; strayed in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharā",
-        "gloss": "caught; seized",
+        "gloss": "caught",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛilā",
-        "gloss": "fell; became",
+        "gloss": "fell; got caught",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -427,17 +427,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nele dhari loka kāñjiāhāṇḍi",
-    "english": "{2:People }{1:seized it }{0:and took it }{3:to the cattle pound}",
+    "english": "{2:People }{1:seized him }{0:and took him }{3:to the cattle pound.}",
     "words": [
       {
         "roman": "Nele",
-        "gloss": "took [away]",
+        "gloss": "took away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhari",
-        "gloss": "holding; seizing",
+        "gloss": "having seized",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāñjiāhāṇḍi",
-        "gloss": "to [the] cattle pound",
+        "gloss": "pound for stray cattle",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -486,29 +486,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bājilā pāñcaṇa phulilā gaṇṭhi",
-    "english": "{1:The driving-stick }{0:struck, }{3:the joints }{2:swelled}",
+    "english": "{1:The goad }{0:struck, }{3:and his joints }{2:swelled.}",
     "words": [
       {
         "roman": "Bājilā",
-        "gloss": "struck; landed [as a blow]",
+        "gloss": "struck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāñcaṇa",
-        "gloss": "driving-stick; goad",
+        "gloss": "goad; stick for driving cattle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phulilā",
-        "gloss": "swelled; swelled up",
+        "gloss": "swelled up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇṭhi",
-        "gloss": "joint; body joint",
+        "gloss": "joints",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -545,23 +545,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Baḷada bekare bājilā ghaṇṭi",
-    "english": "{0:On the ox's }{1:neck }{3:the bell }{2:rang}",
+    "english": "{3:The bell }{2:rang }{0:on the ox’s }{1:neck.}",
     "words": [
       {
         "roman": "Baḷada",
-        "gloss": "ox; bullock",
+        "gloss": "ox",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bekare",
-        "gloss": "on [the] neck",
+        "gloss": "on the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bājilā",
-        "gloss": "rang; chimed; sounded",
+        "gloss": "rang",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -604,11 +604,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nīrabare sabu duḥkha sahilā",
-    "english": "{0:In silence }{3:it endured }{1:all }{2:suffering}",
+    "english": "{0:In silence }{3:he bore }{1:every }{2:sorrow.}",
     "words": [
       {
         "roman": "Nīrabare",
-        "gloss": "in silence; silently",
+        "gloss": "in silence",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -620,13 +620,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; suffering; pain",
+        "gloss": "sorrow; pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahilā",
-        "gloss": "[it] endured; bore",
+        "gloss": "bore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāhāku kichi na kahipārilā",
-    "english": "{2,3:It could not say }{1:anything }{0:to anyone}",
+    "english": "{2,3:He could tell }{1:nothing }{0:to anyone.}",
     "words": [
       {
         "roman": "Kāhāku",
@@ -685,7 +685,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahipārilā",
-        "gloss": "could say; was able to speak",
+        "gloss": "was able to tell",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -728,35 +728,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śuṇilā khāli se ghaṇṭira swara",
-    "english": "{0:It heard }{1:only }{4:the sound }{2:of that }{3:bell}",
+    "english": "{0:He heard }{1:only }{4:the ringing }{2:of that }{3:bell,}",
     "words": [
       {
         "roman": "Śuṇilā",
-        "gloss": "[it] heard; listened to",
+        "gloss": "heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāli",
-        "gloss": "only; merely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "that; it",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṇṭira",
-        "gloss": "of [the] bell",
+        "gloss": "of the bell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "swara",
-        "gloss": "sound; ring; voice",
+        "gloss": "sound; ringing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -793,29 +793,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhulijāi dhwani nija ātmāra",
-    "english": "{0:Having forgotten }{1:the voice }{2:of its own }{3:soul}",
+    "english": "{0:and forgot }{1:the sound }{2:of his own }{3:soul.}",
     "words": [
       {
         "roman": "Bhulijāi",
-        "gloss": "having forgotten; forgetting",
+        "gloss": "having forgotten",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhwani",
-        "gloss": "sound; resonance; voice",
+        "gloss": "sound; voice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nija",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmāra",
-        "gloss": "of [the] soul; of the inner self",
+        "gloss": "of the soul",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1006,10 +1006,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 69.6,
-    "end": 77.0
+    "end": 77
   },
   {
-    "start": 77.0,
+    "start": 77,
     "end": 90.4
   },
   {

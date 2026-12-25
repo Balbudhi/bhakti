@@ -205,6 +205,11 @@ SIGNALS = tuple(Signal(tag, "name", "Named form; establish its role in this pass
 )
 
 
+# Most lyric text holds none of these terms; one combined search rules it out.
+_ANY_SIGNAL = re.compile(" (?:" + "|".join(sorted({re.escape(needle) for signal in SIGNALS for term in signal.terms
+                                                  for needle in folded_forms(term)})) + ") ")
+
+
 def screen_reader(slug: str, reader: dict[str, Any], *, context: int = 1) -> list[dict]:
     """Missing-tag candidates with evidence; no inferred classifications or writes."""
     if context < 0:
@@ -213,8 +218,9 @@ def screen_reader(slug: str, reader: dict[str, Any], *, context: int = 1) -> lis
     lines = performed_lines(reader)
     results = []
     for index, (_, line) in enumerate(lines):
-        fields = list(lyric_fields(line))
-        for signal in SIGNALS:
+        fields = [(field, text) for field, text in lyric_fields(line)
+                  if any(_ANY_SIGNAL.search(f" {form} ") for form in folded_forms(text))]
+        for signal in SIGNALS if fields else ():
             if signal.tag in tags:
                 continue
             matches = []

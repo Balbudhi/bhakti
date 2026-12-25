@@ -224,7 +224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sā̃sō̃ kī mālā pe simrū̃ maĩ pī kā nām",
-    "english": "{2,3:Upon the rosary }{1:of }{0:breaths, }{5:I }{4:remember }{8:the name }{6,7:of the Beloved}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say }{8:the name }{6,7:of my love}",
     "words": [
       {
         "roman": "Sā̃sō̃",
@@ -240,19 +240,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,7 +356,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Apnē man kī maĩ jānū̃ aur pī kē man kī rām",
-    "english": "{3:I }{4:know }{2:the state of }{0:my own }{1:heart, }{5:and }{10:Rāma }{9:knows that of }{6,7:the Beloved's }{8:heart}",
+    "english": "{0,1,2:What is in my own heart }{3:I }{4:know; }{5:and }{6,7,8,9:what is in my love’s heart, }{10:Rāma knows}",
     "words": [
       {
         "roman": "Apnē",
@@ -366,13 +366,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of [the inner state / thoughts]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,19 +408,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of [the inner state / thoughts]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; knower of the Beloved’s heart; Rāma",
+        "gloss": "delightful one; the one who knows every heart; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -512,7 +512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sā̃sō̃ kī mālā pe simrū̃ maĩ, simrū̃ maĩ, simrū̃ maĩ pī kā nām",
-    "english": "{2,3:Upon the rosary }{1:of }{0:breaths, }{5:I }{4:remember, }{7:I }{6:remember, }{9:I }{8:remember }{12:the name }{10,11:of the Beloved}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say, }{7:I }{6:say, }{9:I }{8:say }{12:the name }{10,11:of my love}",
     "words": [
       {
         "roman": "Sā̃sō̃",
@@ -528,43 +528,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maĩ,",
-        "gloss": "I,",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maĩ,",
-        "gloss": "I,",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -588,7 +588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pī kā nām",
-    "english": "{2:The name }{0,1:of the Beloved}",
+    "english": "{2:The name }{0,1:of my love}",
     "words": [
       {
         "roman": "Pī",
@@ -636,7 +636,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -716,7 +716,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pī kā nām, pī kā nām, pī kā nām, nām, nām",
-    "english": "{2:The name }{0,1:of the Beloved, }{5:the name }{3,4:of the Beloved, }{8:the name }{6,7:of the Beloved, }{9:the name, }{10:the name}",
+    "english": "{2:The name }{0,1:of my love, }{5:the name }{3,4:of my love, }{8:the name }{6,7:of my love, }{9:the name, }{10:the name}",
     "words": [
       {
         "roman": "Pī",
@@ -732,7 +732,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -750,7 +750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -768,19 +768,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -824,11 +824,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Simrū̃ maĩ pī kā nām",
-    "english": "{1:I }{0:remember }{4:the name }{2,3:of the Beloved}",
+    "english": "{1:I }{0:say }{4:the name }{2,3:of my love}",
     "words": [
       {
         "roman": "Simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -852,7 +852,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -926,11 +926,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Simrū̃ maĩ pī kā nām, pī kā nām, nām, nām",
-    "english": "{1:I }{0:remember }{4:the name }{2,3:of the Beloved, }{7:the name }{5,6:of the Beloved, }{8:the name, }{9:the name}",
+    "english": "{1:I }{0:say }{4:the name }{2,3:of my love, }{7:the name }{5,6:of my love, }{8:the name, }{9:the name}",
     "words": [
       {
         "roman": "Simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -954,7 +954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -972,19 +972,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1058,11 +1058,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sā̃sō̃, sā̃sō̃ kī mālā pe simrū̃ maĩ pī kā nām",
-    "english": "{0:Breaths, }{3,4:upon the rosary }{2:of }{1:breaths, }{6:I }{5:remember }{9:the name }{7,8:of the Beloved}",
+    "english": "{0:Breaths, }{3,4:on the rosary }{1,2:of my breaths }{6:I }{5:say }{9:the name }{7,8:of my love}",
     "words": [
       {
         "roman": "Sā̃sō̃,",
-        "gloss": "breaths,",
+        "gloss": "breaths",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1080,19 +1080,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrū̃",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1172,11 +1172,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yahī mērī bandagī hai yahī mērī pūjā",
-    "english": "{0:This alone }{3:is }{1:my }{2:devotion, }{4:this alone }{5:my }{6:worship}",
+    "english": "{0:This }{3:is }{1:my }{2:prayer, }{4:this }{5:is my }{6:worship}",
     "words": [
       {
         "roman": "Yahī",
-        "gloss": "this very [remembrance]; this alone",
+        "gloss": "this alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1188,7 +1188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandagī",
-        "gloss": "servitude; worship; devotion",
+        "gloss": "bowing in service, prayer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1200,7 +1200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yahī",
-        "gloss": "this very [remembrance]; this alone",
+        "gloss": "this alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1212,7 +1212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjā",
-        "gloss": "ritual worship; adoration",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1298,11 +1298,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ik kā sājan mandir mē̃, ik kā prītam masjid mē̃ aur maĩ",
-    "english": "{0,1:One's }{2:beloved is }{3,4:in the temple, }{5,6:another's }{7:beloved is }{8,9:in the mosque, }{10:and }{11:I—}",
+    "english": "{0,1:One }{4:has }{2:her love }{3:in the temple, }{5,6:one }{9:has }{7:her love }{8:in the mosque, }{10:and }{11:I…}",
     "words": [
       {
         "roman": "Ik",
-        "gloss": "one person's; one's",
+        "gloss": "one woman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1314,7 +1314,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sājan",
-        "gloss": "beloved; lover",
+        "gloss": "beloved, husband",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,13 +1326,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃,",
-        "gloss": "in; inside,",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ik",
-        "gloss": "another's; one's",
+        "gloss": "another",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1356,7 +1356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "in; inside",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1436,11 +1436,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Papīhē ō papīhē, tū yeh kyū̃ ā̃sū bahātā hai",
-    "english": "{0:O papiha bird, }{1:O }{2:papiha bird, }{5:why }{3,8:do you }{7:shed }{4:these }{6:tears?}",
+    "english": "{0:Papīhā, }{1:O }{2:papīhā bird, }{5:why }{3,8:are you }{7:shedding }{4:these }{6:tears?}",
     "words": [
       {
         "roman": "Papīhē",
-        "gloss": "O papiha bird; O pied cuckoo",
+        "gloss": "hawk-cuckoo whose call sounds like ‘pī, pī’, ‘my love, my love’",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "papīhē,",
-        "gloss": "O papiha bird; O pied cuckoo,",
+        "gloss": "hawk-cuckoo whose call sounds like ‘pī, pī’, ‘my love, my love’",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1464,7 +1464,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yeh",
-        "gloss": "these; this",
+        "gloss": "these",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1482,7 +1482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahātā",
-        "gloss": "shedding; causing to flow",
+        "gloss": "shedding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1574,7 +1574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Zubā̃ pe tērī pī pī kis liyē rah rah kē ātā hai",
-    "english": "{5,6:Why }{3,4:does “pī, pī”—the bird’s call, “Beloved”—}{7,8,9:keep }{10,11:coming }{0,1,2:to your tongue?}",
+    "english": "{5,6:Why }{3,4:must “pī, pī”, “my love, my love,” }{7,8,9:over and over }{10,11:come }{1:to }{2:your }{0:tongue?}",
     "words": [
       {
         "roman": "Zubā̃",
@@ -1584,7 +1584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1596,13 +1596,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī",
-        "gloss": "Beloved; also the papiha bird's call 'pī'",
+        "gloss": "beloved; also the bird’s own call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved; also the papiha bird's call 'pī'",
+        "gloss": "beloved; also the bird’s own call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1620,25 +1620,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rah",
-        "gloss": "remaining; pausing",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rah",
-        "gloss": "remaining; pausing",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having done; by",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātā",
-        "gloss": "comes",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1712,11 +1712,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sadā-ē-dard-ō-ġam kyū̃ dardmandō̃ kō sunātā hai",
-    "english": "{1:Why }{4,5:do you call out }{0:the cry of pain and sorrow }{2,3:to those who suffer?}",
+    "english": "{1:Why }{4,5:do you sing }{0:this cry of pain and grief }{3:to }{2:those already in pain?}",
     "words": [
       {
         "roman": "Sadā-ē-dard-ō-ġam",
-        "gloss": "cry/voice of pain and sorrow",
+        "gloss": "cry of pain and grief",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1728,7 +1728,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dardmandō̃",
-        "gloss": "to the suffering ones; to those in pain",
+        "gloss": "those in pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1740,13 +1740,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sunātā",
-        "gloss": "causing to hear; reciting; calling out",
+        "gloss": "making heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "are; does",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1826,23 +1826,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jo xud hī jal rahā ho aur kyoṅ usko jalātā hai",
-    "english": "{7:Why }{9,10:burn }{6:still more }{0,8:someone }{1,2:who is already }{3,4,5:burning?}",
+    "english": "{0:One who }{3,4,5:is burning }{1,2:already, }{7:why }{9,10:do you set }{8:her }{9:alight }{6:once more?}",
     "words": [
       {
         "roman": "Jo",
-        "gloss": "one who; whoever",
+        "gloss": "one who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "xud",
-        "gloss": "oneself; already",
+        "gloss": "self",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; already",
+        "gloss": "already",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1854,19 +1854,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahā",
-        "gloss": "remaining",
+        "gloss": "keeps on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may be; is",
+        "gloss": "may be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aur",
-        "gloss": "further; more",
+        "gloss": "further",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1878,19 +1878,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "usko",
-        "gloss": "him/her; that one",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalātā",
-        "gloss": "burning; causing to burn",
+        "gloss": "setting on fire",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "are; do",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1928,11 +1928,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāṭūṅ torī coṅc papīharā",
-    "english": "{0:I shall cut off }{1:your }{2:beak, }{3:O papiha bird}",
+    "english": "{0:I’ll cut off }{1:your }{2:beak, }{3:papīhā,}",
     "words": [
       {
         "roman": "Kāṭūṅ",
-        "gloss": "I shall cut; let me cut",
+        "gloss": "let me cut",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1950,7 +1950,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "papīharā",
-        "gloss": "O papiha bird; O pied cuckoo",
+        "gloss": "dear hawk-cuckoo",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1982,17 +1982,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ḍārūṅ ope lūn",
-    "english": "{0:I shall cast }{2:salt }{1:upon it.}",
+    "english": "{0:and rub }{2:salt }{1:on the place!}",
     "words": [
       {
         "roman": "Ḍārūṅ",
-        "gloss": "I shall cast; I throw",
+        "gloss": "let me throw",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ope",
-        "gloss": "thereon; upon that",
+        "gloss": "on it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2048,7 +2048,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṅ pī kī aur pī morā",
-    "english": "{0:I }{1,2:belong to the beloved, }{3:and }{4:the beloved }{5:is mine.}",
+    "english": "{0:I }{2:belong to }{1:my love, }{3:and }{4:my love }{5:is mine;}",
     "words": [
       {
         "roman": "Maiṅ",
@@ -2064,7 +2064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; belonging to",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2126,7 +2126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū pī kahe hai kaun",
-    "english": "{4:Who }{0,3:are you }{2:to say }{1:“pī”—“Beloved”?}",
+    "english": "{4:who }{3:are }{0:you }{2:to call }{1:“pī”, “my love”?}",
     "words": [
       {
         "roman": "Tū",
@@ -2136,25 +2136,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī",
-        "gloss": "Beloved; also the papiha bird's call 'pī'",
+        "gloss": "beloved; also the bird’s own call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahe",
-        "gloss": "calling; saying",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "do; is",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaun",
-        "gloss": "who; which one",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2222,7 +2222,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāṅsoṅ kī mālā pe simrūṅ maiṅ pī kā nām",
-    "english": "{2,3:Upon the rosary }{1:of }{0:breaths, }{5:I }{4:remember }{8:the name }{6,7:of the Beloved}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say }{8:the name }{6,7:of my love}",
     "words": [
       {
         "roman": "Sāṅsoṅ",
@@ -2238,19 +2238,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on; upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūṅ",
-        "gloss": "I remember; I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2274,7 +2274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2318,7 +2318,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab qismat ke hāth hai",
-    "english": "{0:Now }{2,3:in the hands }{1:of destiny }{4:is}",
+    "english": "{0:Now }{2,3:in the hands }{1:of fate }{4:lies}",
     "words": [
       {
         "roman": "Ab",
@@ -2328,7 +2328,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "qismat",
-        "gloss": "destiny; fate",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2340,7 +2340,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāth",
-        "gloss": "hands; control",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2384,7 +2384,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is bandhan kī lāj",
-    "english": "{2,3:the honor }{0:of this }{1:bond.}",
+    "english": "{2,3:the honour }{0:of this }{1:bond;}",
     "words": [
       {
         "roman": "Is",
@@ -2394,7 +2394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhan",
-        "gloss": "bond; tie",
+        "gloss": "bond, tie",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2406,7 +2406,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāj",
-        "gloss": "honor; modesty; sanctity",
+        "gloss": "honour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2468,41 +2468,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṅne to man likh diyā sāṅvariyā ke nām",
-    "english": "{1:As for me, }{0,3,4:I have signed over }{2:my heart }{6,7:to }{5:the dark Beloved.}",
+    "english": "{0:for my part, }{1:I have }{3,4:signed }{2:my heart over }{6,7:in the name }{5:of the dark one.}",
     "words": [
       {
         "roman": "Maiṅne",
-        "gloss": "I [ergative]",
+        "gloss": "by me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; as for me",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "heart; mind",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "likh",
-        "gloss": "written",
+        "gloss": "writing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave; deeded",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāṅvariyā",
-        "gloss": "dark-complexioned one; Divine Beloved; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2514,7 +2514,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2564,7 +2564,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṅ pī kī mūrat ko pūjūṅ",
-    "english": "{0:I }{5:worship }{3,4:the sacred image }{1,2:of the beloved,}",
+    "english": "{0:I }{5:worship }{4:the }{3:image }{1,2:of my love,}",
     "words": [
       {
         "roman": "Maiṅ",
@@ -2586,19 +2586,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrat",
-        "gloss": "sacred image; sculpted form; idol",
+        "gloss": "image, idol",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[objective marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjūṅ",
-        "gloss": "I worship; I adore",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2654,7 +2654,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṅ pī kī sūrat ko pūjūṅ hardam",
-    "english": "{0:I }{5:worship }{3,4:the countenance }{1,2:of the beloved }{6:with every breath.}",
+    "english": "{0:I }{5:worship }{4:the }{3:face }{1,2:of my love }{6:with every breath.}",
     "words": [
       {
         "roman": "Maiṅ",
@@ -2676,25 +2676,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūrat",
-        "gloss": "countenance; face; living form",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[objective marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjūṅ",
-        "gloss": "I worship; I adore",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hardam",
-        "gloss": "at every breath; constantly",
+        "gloss": "with every breath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2750,7 +2750,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pī ke nām kā hūṅ maiṅ pujārī",
-    "english": "{5:I }{4:am }{6:a worshipper }{0,1:of the beloved’s }{2,3:name,}",
+    "english": "{5:I }{4:am }{6:a worshipper }{2,3:of the name }{0,1:of my love,}",
     "words": [
       {
         "roman": "Pī",
@@ -2766,7 +2766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2790,7 +2790,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pujārī",
-        "gloss": "worshipper; devotee (here); also priest in a temple context",
+        "gloss": "worshipper, temple priest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2846,11 +2846,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nām pī kā har sāṅs meṅ gāūṅ",
-    "english": "{6:I sing }{0:the name }{1,2:of the beloved }{5:in }{3:every }{4:breath.}",
+    "english": "{0:the name }{1,2:of my love }{5:in }{3:every }{4:breath }{6:I sing.}",
     "words": [
       {
         "roman": "Nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2886,7 +2886,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāūṅ",
-        "gloss": "I sing; I chant",
+        "gloss": "I sing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2936,17 +2936,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham aur nahīṅ kachu kām ke",
-    "english": "{0:I am }{2:good for no }{1:other }{3,4,5:work,}",
+    "english": "{0:I am }{4,5:good for }{2,3:nothing }{1:else—}",
     "words": [
       {
         "roman": "Ham",
-        "gloss": "we; I",
+        "gloss": "we, I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aur",
-        "gloss": "other; else",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2958,13 +2958,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kachu",
-        "gloss": "any; whatever",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "use; work; purpose",
+        "gloss": "work, use",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3014,11 +3014,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Matwāre pī ke nām ke",
-    "english": "{0:intoxicated }{3,4:by the name }{1,2:of the beloved.}",
+    "english": "{0:drunk on }{3,4:the name }{1,2:of my love.}",
     "words": [
       {
         "roman": "Matwāre",
-        "gloss": "intoxicated ones; enraptured",
+        "gloss": "drunk, wild",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3036,7 +3036,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3080,29 +3080,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sajanī pātī tab likhūṅ",
-    "english": "{0:O companion, }{3:I would write }{1:a letter }{2:only}",
+    "english": "{0:My friend, }{3:I would write }{1:a letter}{2:, but only}",
     "words": [
       {
         "roman": "Sajanī",
-        "gloss": "O companion; O dear friend",
+        "gloss": "woman friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātī",
-        "gloss": "letter; message",
+        "gloss": "letter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tab",
-        "gloss": "then; only then",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "likhūṅ",
-        "gloss": "I would write",
+        "gloss": "would write",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3140,11 +3140,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jo prītam ho pardes",
-    "english": "{0:if }{1:the beloved }{2:were }{3:in a foreign land.}",
+    "english": "{0:if }{1:my love }{2:were }{3:in some far country.}",
     "words": [
       {
         "roman": "Jo",
-        "gloss": "if; in case",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3156,13 +3156,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "were; is",
+        "gloss": "were",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pardes",
-        "gloss": "abroad; in a foreign land",
+        "gloss": "in a foreign land",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3236,7 +3236,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tan meṅ, man meṅ, piyā base, maiṅ dūṅ kise sandes",
-    "english": "{0,1:In the body, }{2,3:in the heart, }{4:the beloved }{5:dwells; }{8:to whom }{6,7:should I send }{9:a message?}",
+    "english": "{1:In }{0:my body, }{3:in }{2:my heart }{4:my love }{5:lives; }{8:to whom }{6:should I }{7:send }{9:word?}",
     "words": [
       {
         "roman": "Tan",
@@ -3246,19 +3246,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṅ,",
-        "gloss": "in,",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṅ,",
-        "gloss": "in,",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3270,7 +3270,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base,",
-        "gloss": "dwells; resides,",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3282,7 +3282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūṅ",
-        "gloss": "should I give; do I send",
+        "gloss": "should give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3338,11 +3338,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har-har meṅ hai Har base",
-    "english": "{1:In }{0:each and every being }{3:Har }{2,4:dwells,}",
+    "english": "{1:In }{0:each and every one }{2:it is }{3:Har }{4:who lives,}",
     "words": [
       {
         "roman": "Har-har",
-        "gloss": "every single one; each being",
+        "gloss": "each and every one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3360,13 +3360,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Har",
-        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "he who takes away sorrow; the One who lives in all; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "base",
-        "gloss": "dwelling; residing",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3410,23 +3410,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har-har ko Har kī ās",
-    "english": "{0,1:each and every one }{4:has hope }{2,3:in Har,}",
+    "english": "{0:each and every one }{1:has }{4:hope }{3:in }{2:Har;}",
     "words": [
       {
         "roman": "Har-har",
-        "gloss": "every single one; each person",
+        "gloss": "each and every one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Har",
-        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "he who takes away sorrow; the One who lives in all; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3438,7 +3438,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ās",
-        "gloss": "hope; yearning; reliance",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3482,35 +3482,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har ko har-har ḍhūṅḍh phirī",
-    "english": "{3:Searching }{1:for }{0:Har }{2:everywhere }{4:I wandered,}",
+    "english": "{0,1:for Har }{3:I searched }{2:in one and all, }{4:roaming,}",
     "words": [
       {
         "roman": "Har",
-        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "he who takes away sorrow; the One who lives in all; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[objective marker]; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "har-har",
-        "gloss": "everywhere; every place; every seeker",
+        "gloss": "each and every one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhūṅḍh",
-        "gloss": "seeking; searching",
+        "gloss": "searching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phirī",
-        "gloss": "wandered; roamed",
+        "gloss": "wandered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3554,17 +3554,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur Har hai more pās",
-    "english": "{0:and }{1:Har }{2:is }{4:near }{3:me.}",
+    "english": "{0:and }{1:Har }{2:is }{4:here beside }{3:me.}",
     "words": [
       {
         "roman": "Aur",
-        "gloss": "and; yet",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Har",
-        "gloss": "remover of evil and suffering; indwelling Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "he who takes away sorrow; the One who lives in all; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3576,13 +3576,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "more",
-        "gloss": "my; me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pās",
-        "gloss": "near; beside; with",
+        "gloss": "beside",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3626,7 +3626,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅsoṅ kī mālā pe simrūṅ",
-    "english": "{3:Upon }{2:the rosary }{1:of }{0:breaths, }{4:I }{4:recite}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{4:I say}",
     "words": [
       {
         "roman": "sāṅsoṅ",
@@ -3642,19 +3642,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary / garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūṅ",
-        "gloss": "I remember / I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3710,35 +3710,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dīn dharam sab choṛ ke maiṅ to",
-    "english": "{3,4:Having abandoned }{2:all }{0:religion }and {1:religious observance}, {5:I }{6:indeed}",
+    "english": "{0:Creed, }{1:duty, }{2:all of it }{3,4:thrown aside, }{5,6:I}",
     "words": [
       {
         "roman": "Dīn",
-        "gloss": "institutional faith; religion",
+        "gloss": "creed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharam",
-        "gloss": "religious observance; religious duty",
+        "gloss": "religious duty",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
       {
         "roman": "sab",
-        "gloss": "all; everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛ",
-        "gloss": "leaving; abandoning",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive particle)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3750,7 +3750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; emphatically",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3800,23 +3800,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pī kī dhun meṅ sudh-budh khoī",
-    "english": "{5:lost }{4:my senses, }{2,3:absorbed in }{0,1:the Beloved}",
+    "english": "{5:have lost }{4:my wits }{3:in }{1,2:longing for }{0:my love}",
     "words": [
       {
         "roman": "Pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (fem. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhun",
-        "gloss": "absorption; engrossment; here, an all-consuming fixation on the Beloved; elsewhere, a musical tune",
+        "gloss": "longing that fills the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3828,13 +3828,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudh-budh",
-        "gloss": "conscious awareness and intellect",
+        "gloss": "sense and wits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khoī",
-        "gloss": "lost (perf. fem. sg.)",
+        "gloss": "lost",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3884,7 +3884,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jit jāūṅ, gun pī ke gāūṅ",
-    "english": "{0:Wherever }{1:I go, }{5:I sing }{2:the virtues }{3,4:of the Beloved}",
+    "english": "{0:Wherever }{1:I go, }{5:I sing }{3,4:my love’s }{2:praises,}",
     "words": [
       {
         "roman": "Jit",
@@ -3900,19 +3900,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gun",
-        "gloss": "virtues; praiseworthy qualities",
+        "gloss": "good qualities",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masc. pl. oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3962,17 +3962,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur nahīṅ koī dūjā kām",
-    "english": "{0:and }{1:there is no }{2,3:other }{4:task}",
+    "english": "{0:and }{2:there is }{1:no }{3:other }{4:work for me}",
     "words": [
       {
         "roman": "Aur",
-        "gloss": "other; else",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahīṅ",
-        "gloss": "not; there is no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3984,13 +3984,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūjā",
-        "gloss": "second; other",
+        "gloss": "second, other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "work; task; purpose",
+        "gloss": "work, use",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4070,7 +4070,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jit jāūñ gun pī ke gāūñ aur nahīñ koī dūjā kām",
-    "english": "{0:Wherever }{1:I go, }{5:I sing }{2:the virtues }{3,4:of the Beloved, }{6:and }{7:there is no }{8,9:other }{10:task}",
+    "english": "{0:Wherever }{1:I go, }{5:I sing }{3,4:my love’s }{2:praises, }{6:and }{8:there is }{7:no }{9:other }{10:work for me}",
     "words": [
       {
         "roman": "jit",
@@ -4086,19 +4086,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gun",
-        "gloss": "virtues; praiseworthy qualities",
+        "gloss": "good qualities",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masc. pl. oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4110,13 +4110,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur",
-        "gloss": "and; other",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahīñ",
-        "gloss": "not; there is no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4128,13 +4128,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūjā",
-        "gloss": "second; other",
+        "gloss": "second, other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "work; task; purpose",
+        "gloss": "work, use",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4214,7 +4214,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apne man kī maiñ jānūñ aur pī ke man kī rām",
-    "english": "{2:What is in }{0:my own }{1:heart }{3:I }{4:know, }{5:and }{9:what is in }{6,7:the Beloved's }{8:heart, }{10:Rāma knows}",
+    "english": "{0,1,2:What is in my own heart }{3:I }{4:know; }{5:and }{6,7,8,9:what is in my love’s heart, }{10:Rāma knows}",
     "words": [
       {
         "roman": "apne",
@@ -4224,13 +4224,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "heart; inner thoughts and feelings",
+        "gloss": "heart, mind",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of / what is in (fem. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4242,7 +4242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānūñ",
-        "gloss": "I know",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4254,31 +4254,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masc. oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "heart; inner thoughts and feelings",
+        "gloss": "heart, mind",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of / what is in (fem. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; knower of the Beloved’s heart; Rāma",
+        "gloss": "delightful one; the one who knows every heart; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4328,23 +4328,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prem ke raṅg meñ aisī ḍūbī",
-    "english": "{4:So }{5:immersed }{2,3:in the color }{1:of }{0:love}",
+    "english": "{4:So deep }{5:I drowned }{3:in }{2:the colour }{0,1:of love}",
     "words": [
       {
         "roman": "prem",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masc. oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṅg",
-        "gloss": "color; dye",
+        "gloss": "colour, dye",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4356,13 +4356,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "aisī",
-        "gloss": "so; thus; in such a manner (fem.)",
+        "gloss": "so deeply",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍūbī",
-        "gloss": "immersed; drowned; steeped (fem. sg.)",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4442,23 +4442,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prem ke raṅg meñ aisī ḍūbī ban gayā ek hī rūp",
-    "english": "{4:So }{5:immersed }{2,3:in the color }{1:of }{0:love, }{6,7:we became }{8,9:one }{10:form}",
+    "english": "{4:So deep }{5:I drowned }{3:in }{2:the colour }{0,1:of love, }{8:one }{9:single }{10:form }{6,7:was all that remained}",
     "words": [
       {
         "roman": "prem",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masc. oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṅg",
-        "gloss": "color; dye",
+        "gloss": "colour, dye",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4470,25 +4470,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "aisī",
-        "gloss": "so; thus; in such a manner (fem.)",
+        "gloss": "so deeply",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍūbī",
-        "gloss": "immersed; drowned; steeped (fem. sg.)",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "becoming; formed",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "went / became (compound verb auxiliary)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4500,13 +4500,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; alone; very (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form; manifestation",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4574,47 +4574,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prem kī mālā japte japte āp banī maiñ shyām",
-    "english": "{3,4:Chanting and chanting }{2:the rosary }{1:of }{0:love, }{7:I }{5:myself }{6:became }{8:Śyāma}",
+    "english": "{3:Telling, }{4:telling }{2:the beads }{0,1:of love, }{7:I }{5:myself }{6:became }{8:Śyāma}",
     "words": [
       {
         "roman": "prem",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (fem. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland of names",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japte",
-        "gloss": "chanting; repeating",
+        "gloss": "repeating a name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japte",
-        "gloss": "chanting; repeating (reduplicated: while continually chanting)",
+        "gloss": "repeating a name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āp",
-        "gloss": "myself; of one's own accord",
+        "gloss": "myself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banī",
-        "gloss": "became (fem. sg.)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4626,7 +4626,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "shyām",
-        "gloss": "dark-hued one; Divine Beloved; Kṛṣṇa",
+        "gloss": "dark one; the beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4700,53 +4700,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hē prem kī mālā japte japte āp banī maiñ shyām",
-    "english": "{0:O, }{4,5:Chanting and chanting }{3:the rosary }{2:of }{1:love, }{8:I }{6:myself }{7:became }{9:Śyāma}",
+    "english": "{0:Oh, }{4:telling, }{5:telling }{3:the beads }{1,2:of love, }{8:I }{6:myself }{7:became }{9:Śyāma}",
     "words": [
       {
         "roman": "hē",
-        "gloss": "O; emphatic sung interjection",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prem",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (fem. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland of names",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japte",
-        "gloss": "chanting; repeating",
+        "gloss": "repeating a name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japte",
-        "gloss": "chanting; repeating (reduplicated: while continually chanting)",
+        "gloss": "repeating a name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āp",
-        "gloss": "myself; of one's own accord",
+        "gloss": "myself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banī",
-        "gloss": "became (fem. sg.)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4758,7 +4758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "shyām",
-        "gloss": "dark-hued one; Divine Beloved; Kṛṣṇa",
+        "gloss": "dark one; the beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4796,11 +4796,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prēma kē raṅga mēṁ",
-    "english": "{3:In} {2:the color} {1:of }{0:love.}",
+    "english": "{3:In }{2:the colour }{0,1:of love}",
     "words": [
       {
         "roman": "prēma",
-        "gloss": "love / divine love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4812,7 +4812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "color / dye / hue",
+        "gloss": "colour, dye",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4868,35 +4868,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisī ḍūbī prem ke raṅg meñ",
-    "english": "{0:So }{1:immersed }{4,5:in the color }{3:of }{2:love}",
+    "english": "{0:So deep }{1:I drowned }{5:in }{4:the colour }{2,3:of love}",
     "words": [
       {
         "roman": "aisī",
-        "gloss": "so; thus; in such a manner (fem.)",
+        "gloss": "so deeply",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍūbī",
-        "gloss": "immersed; drowned; steeped (fem. sg.)",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prem",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masc. oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṅg",
-        "gloss": "color; dye",
+        "gloss": "colour, dye",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4928,11 +4928,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o piyā",
-    "english": "{0:O }{1:Beloved}",
+    "english": "{0:O }{1:my love}",
     "words": [
       {
         "roman": "o",
-        "gloss": "O; vocative address",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5060,23 +5060,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "piyā, in nainan meñ jo palak ḍhāñp tohe lūñ, nā maiñ dekhūñ ġhair ko, nā tohe dekhan dūñ",
-    "english": "{0:Beloved, }{4:if }{6:I close }{5:my eyelids }{8:and enclose }{7:you }{3:in }{1:these }{2:eyes, }{9:neither }{10:will I }{11:look upon }{12,13:another, }{14:nor }{17:will I let }{15:you }{16:look.}",
+    "english": "{0:My love, }{4:if }{3:in }{1:these }{2:eyes }{8:I took }{7:you }{6:and shut }{5:the lids, }{9:I would not }{10,11:look at }{12,13:anyone else, }{14:nor }{17:let }{15:you }{16:look}",
     "words": [
       {
         "roman": "piyā,",
-        "gloss": "O Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "in",
-        "gloss": "these (oblique pl.)",
+        "gloss": "these",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nainan",
-        "gloss": "eyes (Braj oblique pl.)",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5088,37 +5088,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "when; if",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "palak",
-        "gloss": "eyelid; eyelids",
+        "gloss": "eyelids",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhāñp",
-        "gloss": "covering; shutting",
+        "gloss": "covering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tohe",
-        "gloss": "you (Braj accusative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lūñ,",
-        "gloss": "I take; I enclose (1st sg. subjunctive)",
+        "gloss": "should take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "neither; not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5130,43 +5130,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekhūñ",
-        "gloss": "I look upon; I see",
+        "gloss": "should see",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ġhair",
-        "gloss": "stranger; other",
+        "gloss": "stranger, other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko,",
-        "gloss": "to; at (accusative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "nor; not",
+        "gloss": "nor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tohe",
-        "gloss": "you (Braj dative/accusative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhan",
-        "gloss": "to look; looking (infinitival oblique)",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūñ",
-        "gloss": "I permit; I allow",
+        "gloss": "should let",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5240,17 +5240,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prītam ham tum ek haiñ, jo kahan sunan meñ do",
-    "english": "{0:Beloved, }{2:you }{1:and I }{4:are }{3:one, }{5:though }{8:in }{6:speech }{7:and hearing }{9:we are two}",
+    "english": "{0:My love, }{2:you }{1:and I }{4:are }{3:one, }{5:who }{8:in }{6:speech }{7:and hearsay }{9:are two}",
     "words": [
       {
         "roman": "prītam",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "we; I",
+        "gloss": "I, we",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5274,19 +5274,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "who; which; although",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahan",
-        "gloss": "speaking; saying (infinitival/verbal noun)",
+        "gloss": "speaking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunan",
-        "gloss": "hearing; listening (infinitival/verbal noun)",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5340,7 +5340,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ham",
-        "gloss": "we; I",
+        "gloss": "I, we",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5438,35 +5438,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man ko man se toliye to do man kabhū na ho",
-    "english": "{4:Weigh }{0,1:mind }{3:against }{2:mind: }{5:then }{8,9:they never }{10:make }{6:two }{7:maunds.}",
+    "english": "{4:Weigh }{0,1:heart }{3:against }{2:heart, }{5:and }{6:two }{7:hearts }{8,9:never }{10:come of it}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind; punning on a maund, a unit of weight",
+        "gloss": "heart; also a ‘maund’, a heavy weight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to / (accusative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; punning on a maund, a unit of weight",
+        "gloss": "heart; also a ‘maund’, a heavy weight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with; against (instrumental postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "toliye",
-        "gloss": "if one weighs; weigh (polite imperative / conditional)",
+        "gloss": "weigh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5484,13 +5484,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "maund, a unit of weight; punning on mind",
+        "gloss": "heart; also a ‘maund’, a heavy weight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabhū",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5502,7 +5502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "becomes; exists (subjunctive/optative)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5558,47 +5558,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prītam tumre saṅg hai apnā rāj suhāg",
-    "english": "{0:Beloved, }{2:with }{1:you }{3:is }{4:my }{5:kingdom }{6:and bridal fortune}",
+    "english": "{0:My love, }{2:with }{1:you }{3:are }{4:my }{5:reign }{6:and my wedded joy}",
     "words": [
       {
         "roman": "prītam",
-        "gloss": "O Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumre",
-        "gloss": "your; with you (Braj oblique/genitive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅg",
-        "gloss": "with; company",
+        "gloss": "with, company",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; resides",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnā",
-        "gloss": "my own; one's",
+        "gloss": "my own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāj",
-        "gloss": "kingdom; sovereign realm",
+        "gloss": "reign",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suhāg",
-        "gloss": "marital auspiciousness; blessed bridal state",
+        "gloss": "the blessed state of a wife",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5672,7 +5672,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum nāhīñ to kachhu nāhīñ, tum mile to jāge bhāg",
-    "english": "{1:Without }{0:you, }{2:there is }{3,4:nothing; }{5:when you }{6:come to me, }{7:then }{9:good fortune }{8:awakens.}",
+    "english": "{0,1:Without you }{2:there is }{3,4:nothing; }{5:when I found you, }{6,7:then }{9:my fortune }{8:woke}",
     "words": [
       {
         "roman": "tum",
@@ -5682,7 +5682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāhīñ",
-        "gloss": "are not; absent",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5694,13 +5694,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kachhu",
-        "gloss": "anything; nothing",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhīñ,",
-        "gloss": "is not; nothing",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5712,7 +5712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mile",
-        "gloss": "are met; obtained",
+        "gloss": "were met, found",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5724,13 +5724,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāge",
-        "gloss": "awoke; awakens (perf. masc. pl./honorific)",
+        "gloss": "woke",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāg",
-        "gloss": "good fortune; destiny",
+        "gloss": "fortune",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5798,29 +5798,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phokaṭ pūjā pāṭh taje aur lagā prem kā rog",
-    "english": "{0:Futile }{1:ritual worship }{2:and recitation }{3:were abandoned, }{4:and }{8:the affliction }{7:of }{6:love }{5:took hold}",
+    "english": "{0:Empty }{1:rites }{2:and recitations }{3:I gave up, }{4:and }{5:caught }{8:the sickness }{6,7:of love}",
     "words": [
       {
         "roman": "phokaṭ",
-        "gloss": "worthless; hollow; futile",
+        "gloss": "worthless, hollow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjā",
-        "gloss": "ritual worship; devotional offering",
+        "gloss": "worship with rites",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāṭh",
-        "gloss": "scriptural recitation; reading",
+        "gloss": "reciting of scripture",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taje",
-        "gloss": "abandoned; renounced (perf. masc. pl.)",
+        "gloss": "gave up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5832,25 +5832,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "struck; caught; contracted (perf. masc. sg.)",
+        "gloss": "caught",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prem",
-        "gloss": "divine love; ecstatic love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masc. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rog",
-        "gloss": "affliction; disease; lovesickness",
+        "gloss": "sickness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5918,41 +5918,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prītam kā bas dhyān rahe yahī hai apnā jog",
-    "english": "{2:Only }{3:remembrance }{0,1:of the Beloved }{4:remains; }{5:this alone }{6:is }{7:my }{8:spiritual discipline}",
+    "english": "{2:Only }{4:let }{3:my mind stay }{0,1:on my love: }{5:this }{6:is }{7:all my }{8:yoga}",
     "words": [
       {
         "roman": "prītam",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masc. genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bas",
-        "gloss": "only; merely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyān",
-        "gloss": "meditative absorption; remembrance",
+        "gloss": "steady thought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahe",
-        "gloss": "remains; abides (subjunctive/habitual)",
+        "gloss": "should stay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yahī",
-        "gloss": "this alone (emphatic pronoun)",
+        "gloss": "this alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5964,13 +5964,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "apnā",
-        "gloss": "one's own; my",
+        "gloss": "my own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jog",
-        "gloss": "spiritual discipline",
+        "gloss": "yoga, joining",
         "concept_key": "yoga",
         "preserve_in_english": false
       }
@@ -6038,7 +6038,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāth chhuṛāvat jāt ho jo nirbal jān ke mohe",
-    "english": "{3:You }{1:wrench }{0:your hand }{2:free and go, }{4,6,7:knowing }{8:me to be }{5:weak}",
+    "english": "{1:You pull }{0:your hand }{1:free }{2,3:and go, }{4,6,7:knowing }{8:me }{5:to be weak}",
     "words": [
       {
         "roman": "hāth",
@@ -6048,49 +6048,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "chhuṛāvat",
-        "gloss": "wrenching free; snatching away (Braj imperfect participle)",
+        "gloss": "pulling free",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāt",
-        "gloss": "going; departing",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "you are (2nd person pres. auxiliary)",
+        "gloss": "you are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "if; since",
+        "gloss": "because",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirbal",
-        "gloss": "powerless; weak; helpless",
+        "gloss": "weak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jān",
-        "gloss": "knowing; considering",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive particle)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohe",
-        "gloss": "me (Braj accusative)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6158,7 +6158,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛdaya mēṁ sē jā'ō tō taba maiṁ jānūm̐ tōhē",
-    "english": "{3,4:If you can leave} {1,2:from within} {0:my heart,} {5:then} {6,7:I will know} {8:what you are capable of.}",
+    "english": "{3:Go }{1,2:out of }{0:my heart, }{4,5:and then }{6:I }{7:will know }{8:your strength}",
     "words": [
       {
         "roman": "hṛdaya",
@@ -6180,19 +6180,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jā'ō",
-        "gloss": "go / depart",
+        "gloss": "should you go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tō",
-        "gloss": "then / if",
+        "gloss": "if so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taba",
-        "gloss": "then / at that time",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6204,7 +6204,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānūm̐",
-        "gloss": "know / acknowledge",
+        "gloss": "would know",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6236,17 +6236,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisī dūbī",
-    "english": "{0:So} {1:submerged,}",
+    "english": "{0:So deep }{1:I drowned}",
     "words": [
       {
         "roman": "aisī",
-        "gloss": "so / in such a manner",
+        "gloss": "so deeply",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūbī",
-        "gloss": "drowned / submerged",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6290,35 +6290,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dūbī dūbī dūbī aisī dūbī",
-    "english": "{0:Submerged,} {1:submerged,} {2:submerged,} {3:so} {4:submerged,}",
+    "english": "{0:Drowned, }{1:drowned, }{2:drowned, }{3:so deep }{4:I drowned}",
     "words": [
       {
         "roman": "dūbī",
-        "gloss": "drowned / submerged",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūbī",
-        "gloss": "drowned / submerged",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūbī",
-        "gloss": "drowned / submerged",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisī",
-        "gloss": "so / in such a manner",
+        "gloss": "so deeply",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūbī",
-        "gloss": "drowned / submerged",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6386,17 +6386,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haradam dekhūṃ morā piyaharvā sadā rahat more ghar māhīṃ",
-    "english": "{0:At every moment }{1:I see }{2:my }{3:beloved; }{4,5:he always dwells }{8:within }{6:my }{7:home.}",
+    "english": "{0:With every breath }{1:I see }{2:my }{3:darling; }{4:always }{5:he lives }{8:in }{6:my }{7:house}",
     "words": [
       {
         "roman": "haradam",
-        "gloss": "at every moment",
+        "gloss": "with every breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhūṃ",
-        "gloss": "I see; I behold",
+        "gloss": "I see",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6408,7 +6408,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piyaharvā",
-        "gloss": "beloved",
+        "gloss": "darling, sweetheart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6420,7 +6420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahat",
-        "gloss": "dwells; abides",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6432,13 +6432,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghar",
-        "gloss": "home",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māhīṃ",
-        "gloss": "within",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6506,29 +6506,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "andar bāhar āp vohī hai maiṃ nāhīṃ maiṃ nāhīṃ",
-    "english": "{0:Within }{1:and without }{4:is }{3:that very One }{2:himself—}{6:not }{5:I, }{8:not }{7:I.}",
+    "english": "{0:Inside, }{1:outside, }{3:he alone }{2:himself }{4:is there: }{5:I }{6:am not, }{7:I }{8:am not}",
     "words": [
       {
         "roman": "andar",
-        "gloss": "within; inside",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhar",
-        "gloss": "without; outside",
+        "gloss": "outside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āp",
-        "gloss": "himself (emphatic/reflexive here)",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vohī",
-        "gloss": "that very One",
+        "gloss": "that very one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6546,7 +6546,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāhīṃ",
-        "gloss": "not; am not (with preceding I)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6558,7 +6558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāhīṃ",
-        "gloss": "not; am not (with preceding I)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6638,17 +6638,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hō jōganiyā kā bhēsa banā kē pī kō ḍhūm̐ḍhana jā'ūm̐ rī",
-    "english": "{0:O,} {4,5:assuming} {3:the guise} {1,2:of a woman ascetic,} {9:I shall go} {8:to search for} {6,7:the Beloved,} {10:O companion!}",
+    "english": "{0:Oh, }{3:in the robes }{1,2:of a yoginī }{4,5:I’ll dress }{9:and go }{8:to look for }{6,7:my love, }{10:my friend!}",
     "words": [
       {
         "roman": "hō",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōganiyā",
-        "gloss": "female ascetic / renunciant",
+        "gloss": "wandering woman ascetic",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6660,13 +6660,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhēsa",
-        "gloss": "guise / attire",
+        "gloss": "dress, guise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banā",
-        "gloss": "assuming / making",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6678,31 +6678,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to / for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhūm̐ḍhana",
-        "gloss": "to search / seek",
+        "gloss": "searching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jā'ūm̐",
-        "gloss": "I shall go / I go",
+        "gloss": "I’ll go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "O companion",
+        "gloss": "my friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6770,59 +6770,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nagarī nagarī dvārē dvārē pī pī śabda sunā'ūm̐ rī",
-    "english": "{0,1:From town to town,} {2,3:door to door,} {7:I shall sound} {6:the call of} {4,5:'Beloved, Beloved!',} {8:O companion!}",
+    "english": "{0:From town }{1:to town, }{2:from door }{3:to door, }{4:“My love, }{5:my love!” }{6:is the cry }{7:I’ll raise, }{8:my friend!}",
     "words": [
       {
         "roman": "nagarī",
-        "gloss": "town / city",
+        "gloss": "town",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nagarī",
-        "gloss": "town / city",
+        "gloss": "town",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārē",
-        "gloss": "door / doorstep",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārē",
-        "gloss": "door / doorstep",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śabda",
-        "gloss": "word / chant / call",
+        "gloss": "word, call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunā'ūm̐",
-        "gloss": "I make heard / sound forth",
+        "gloss": "I’ll make heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "O companion",
+        "gloss": "my friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6896,17 +6896,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "daraśa bhikhārī jaga mēṁ hō kē darśana bhikkhiyā pā'ūm̐ rī",
-    "english": "{4,5:Having become} {0,1:a beggar for His sight} {2,3:in the world,} {8:I shall receive} {6,7:the alms of His sight,} {9:O companion!}",
+    "english": "{1:A beggar }{0:for one look, }{4,5:I’ll go }{3:through }{2:the world, }{8:and get }{6:that look }{7:for alms, }{9:my friend!}",
     "words": [
       {
         "roman": "daraśa",
-        "gloss": "vision / sight",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhikhārī",
-        "gloss": "beggar / mendicant",
+        "gloss": "beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6924,37 +6924,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "hō",
-        "gloss": "becoming",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having been",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "sacred sight / vision",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhikkhiyā",
-        "gloss": "alms / begged gift",
+        "gloss": "alms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pā'ūm̐",
-        "gloss": "I obtain / receive",
+        "gloss": "I’ll receive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "O companion",
+        "gloss": "my friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7028,7 +7028,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tana mana una para vārūm̐ pī kī jōganiyā kahalā'ūm̐ rī",
-    "english": "{4:I shall surrender} {0:body} {1:and mind} {3:unto }{2:Him,} {8:and be called} {5,6:the Beloved's} {7:woman ascetic,} {9:O companion!}",
+    "english": "{0:Body }{1:and heart }{4:I’ll give away }{3:for }{2:him }{8:and be called }{5,6:my love’s own }{7:yoginī, }{9:my friend!}",
     "words": [
       {
         "roman": "tana",
@@ -7038,31 +7038,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "una",
-        "gloss": "Him (the Beloved)",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "upon / unto",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vārūm̐",
-        "gloss": "I surrender / sacrifice",
+        "gloss": "I’ll wave as an offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7074,19 +7074,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jōganiyā",
-        "gloss": "female ascetic / dedicated yogini",
+        "gloss": "wandering woman ascetic",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahalā'ūm̐",
-        "gloss": "I am called / known as",
+        "gloss": "I’ll be called",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "O companion",
+        "gloss": "my friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7130,35 +7130,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bana gayā ēka hī rūpa",
-    "english": "{0,1:We became }{2,3:one }{4:form,}",
+    "english": "{2:One }{3:single }{4:form }{0,1:was all that remained}",
     "words": [
       {
         "roman": "bana",
-        "gloss": "formed / made",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "became / transitioned into",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēka",
-        "gloss": "one / single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / very",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "form / appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7208,11 +7208,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prītama kā kucha dōṣa nahīṁ hai",
-    "english": "{5:There is} {2,3,4:no fault at all} {0,1:in the Beloved,}",
+    "english": "{0,1:My love }{5:is }{4:not }{2:in any way }{3:at fault}",
     "words": [
       {
         "roman": "prītama",
-        "gloss": "Beloved / Dearest",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7224,13 +7224,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kucha",
-        "gloss": "any / at all",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dōṣa",
-        "gloss": "fault / blemish / blame",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7292,11 +7292,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣa nahīṁ hai dōṣa nahīṁ hai",
-    "english": "{0,1,2:There is no fault,} {3,4,5:there is no fault,}",
+    "english": "{1,2:Not }{0:at fault, }{4,5:not }{3:at fault}",
     "words": [
       {
         "roman": "ṣa",
-        "gloss": "fault / blame",
+        "gloss": "fault, only its last syllable sung",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7314,7 +7314,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dōṣa",
-        "gloss": "fault / blame",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7364,17 +7364,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vō tō hai nirdōṣa",
-    "english": "{0:He} {1:indeed} {2:is} {3:blameless,}",
+    "english": "{0:he }{1:indeed }{2:is }{3:blameless}",
     "words": [
       {
         "roman": "vō",
-        "gloss": "He / that One",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tō",
-        "gloss": "indeed / surely",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7386,7 +7386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirdōṣa",
-        "gloss": "faultless / pure / blameless",
+        "gloss": "blameless",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7454,11 +7454,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apanē āpa sē bātēṁ karakē hō ga'ī maiṁ badanāma",
-    "english": "{3,4:By talking} {0,1,2:to myself,} {7:I} {5,6:have become} {8:notorious.}",
+    "english": "{3,4:Talking }{2:to }{0,1:myself, }{7:I }{5,6:have earned }{8:a bad name}",
     "words": [
       {
         "roman": "apanē",
-        "gloss": "one's own / my own",
+        "gloss": "my own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7476,25 +7476,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bātēṁ",
-        "gloss": "words / conversations",
+        "gloss": "words",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karakē",
-        "gloss": "having done / by doing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "become",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga'ī",
-        "gloss": "went / became",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7506,7 +7506,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "badanāma",
-        "gloss": "ill-famed / scandalous / notorious",
+        "gloss": "of bad name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7556,7 +7556,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prēma piyālā jaba sē piyā hai",
-    "english": "{2,3:Ever since} {4,5:I drank} {0,1:the cup of love,}",
+    "english": "{2,3:Ever since }{4,5:I drank }{1:the cup }{0:of love}",
     "words": [
       {
         "roman": "prēma",
@@ -7566,7 +7566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piyālā",
-        "gloss": "cup / goblet",
+        "gloss": "cup",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7590,7 +7590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7646,11 +7646,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aye jab se piyā hai prem pyālā",
-    "english": "{0:Ah,} {1,2:ever since} {3,4:I drank} {5,6:the cup of love,}",
+    "english": "{0:Ah, }{1,2:ever since }{3,4:I drank }{6:the cup }{5:of love}",
     "words": [
       {
         "roman": "Aye",
-        "gloss": "O / ah",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7674,7 +7674,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7686,7 +7686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyālā",
-        "gloss": "cup / goblet",
+        "gloss": "cup",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7736,7 +7736,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prem pyālā jab se piyā hai",
-    "english": "{2,3:Ever since} {4,5:I drank} {0,1:the cup of love,}",
+    "english": "{2,3:Ever since }{4,5:I drank }{1:the cup }{0:of love}",
     "words": [
       {
         "roman": "Prem",
@@ -7746,7 +7746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyālā",
-        "gloss": "cup / goblet",
+        "gloss": "cup",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7770,7 +7770,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "has",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7796,7 +7796,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prem pyālā",
-    "english": "{0,1:Cup of love}",
+    "english": "{1:The cup }{0:of love}",
     "words": [
       {
         "roman": "Prem",
@@ -7838,11 +7838,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aye prem pyālā",
-    "english": "{0:O }{1,2:cup of love}",
+    "english": "{0:Ah, }{2:the cup }{1:of love}",
     "words": [
       {
         "roman": "Aye",
-        "gloss": "O; hey",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7952,7 +7952,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jab se piyā hai, piyā hai, piyā hai, prem pyālā jab se piyā hai",
-    "english": "{0,1:Ever since }{2,3:I have drunk, }{4,5:have drunk, }{6,7:have drunk, }{8,9:the cup of love, }{10,11:ever since }{12,13:I have drunk}",
+    "english": "{0,1:Ever since }{2,3:I drank, }{4,5:I drank, }{6,7:I drank, }{9:the cup }{8:of love, }{10,11:ever since }{12,13:I drank}",
     "words": [
       {
         "roman": "Jab",
@@ -7962,43 +7962,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from; since",
+        "gloss": "since",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyā",
-        "gloss": "drunk",
+        "gloss": "drank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "has; is,",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyā",
-        "gloss": "drunk",
+        "gloss": "drank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "has; is,",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyā",
-        "gloss": "drunk",
+        "gloss": "drank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "has; is,",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8022,19 +8022,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from; since",
+        "gloss": "since",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyā",
-        "gloss": "drunk",
+        "gloss": "drank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has; is",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8078,11 +8078,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jī kā hai yeh hāl",
-    "english": "{3:This }{2:is }{4:the state }{0,1:of the heart}",
+    "english": "{3:this }{2:is how }{0,1:my heart }{4:is:}",
     "words": [
       {
         "roman": "Jī",
-        "gloss": "heart; inner self; life",
+        "gloss": "heart, life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8106,7 +8106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāl",
-        "gloss": "state; condition",
+        "gloss": "condition",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8168,35 +8168,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Angāroñ pe neend ā jāye, kāñṭoñ pe ārām",
-    "english": "{0,1:Upon burning embers }{2,3,4:sleep comes, }{6:upon }{5:thorns, }{7:rest}",
+    "english": "{1:on }{0:burning coals }{2:sleep }{3,4:comes, }{6:on }{5:thorns, }{7:rest}",
     "words": [
       {
         "roman": "Angāroñ",
-        "gloss": "burning embers; live coals",
+        "gloss": "burning coals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "neend",
-        "gloss": "sleep; slumber",
+        "gloss": "sleep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāye,",
-        "gloss": "goes; comes over (subjunctive/habitual),",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8208,13 +8208,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārām",
-        "gloss": "rest; comfort; ease",
+        "gloss": "rest, ease",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8294,11 +8294,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Simrūñ maiñ pī kā nām, pī kā nām, pī kā nām",
-    "english": "{1:I }{0:chant }{2,3,4:the Beloved's name, }{5,6,7:the Beloved's name, }{8,9,10:the Beloved's name}",
+    "english": "{1:I }{0:say }{4:the name }{2,3:of my love, }{7:the name }{5,6:of my love, }{10:the name }{8,9:of my love}",
     "words": [
       {
         "roman": "Simrūñ",
-        "gloss": "I remember; I chant",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8310,7 +8310,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8322,13 +8322,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8340,13 +8340,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām,",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8358,7 +8358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8474,7 +8474,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāñsoñ kī mālā pe simrūñ maiñ, simrūñ maiñ, simrūñ maiñ pī kā, pī kā, pī kā nām",
-    "english": "{3:Upon }{2:the rosary }{1:of }{0:breaths }{5:I }{4:chant, }{7:I }{6:chant, }{9:I }{8:chant }{10,11:the Beloved's, }{12,13:the Beloved's, }{14,15:the Beloved's }{16:name}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say, }{7:I }{6:say, }{9:I }{8:say }{10,11:my love’s, }{12,13:my love’s, }{14,15:my love’s }{16:name}",
     "words": [
       {
         "roman": "Sāñsoñ",
@@ -8490,43 +8490,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūñ",
-        "gloss": "I remember; I chant",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiñ,",
-        "gloss": "I,",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūñ",
-        "gloss": "I remember; I chant",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiñ,",
-        "gloss": "I,",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūñ",
-        "gloss": "I remember; I chant",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8538,31 +8538,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā,",
-        "gloss": "of,",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā,",
-        "gloss": "of,",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8574,7 +8574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8618,7 +8618,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jīvan kā siṅgār hai prītam",
-    "english": "{4:The Beloved }{3:is }{2:the adornment }{1:of }{0:life}",
+    "english": "{4:My love }{3:is }{2:the jewel }{0,1:of my life}",
     "words": [
       {
         "roman": "Jīvan",
@@ -8634,7 +8634,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṅgār",
-        "gloss": "adornment; ornamentation; beautification",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8646,7 +8646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītam",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8684,7 +8684,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvan kā siṅgār hai",
-    "english": "{3:[He] is }{2:the adornment }{1:of }{0:life}",
+    "english": "{3:is }{2:the jewel }{0,1:of my life}",
     "words": [
       {
         "roman": "jīvan",
@@ -8700,7 +8700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṅgār",
-        "gloss": "adornment; ornamentation",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8768,11 +8768,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mōre hai prītam, jīvan kā siṅgār hai prītam",
-    "english": "{0:Mine }{1:is }{2:the Beloved, }{7:the Beloved }{6:is }{5:the adornment }{4:of }{3:life}",
+    "english": "{0:Mine }{1:is }{2:my love, }{7:my love }{6:is }{5:the jewel }{3,4:of my life}",
     "words": [
       {
         "roman": "Mōre",
-        "gloss": "my; mine (dialectal/Braj)",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8784,7 +8784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8802,7 +8802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṅgār",
-        "gloss": "adornment; ornamentation",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8814,7 +8814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītam",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8840,7 +8840,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvan kā",
-    "english": "{1:of }{0:life}",
+    "english": "{0,1:of my life}",
     "words": [
       {
         "roman": "jīvan",
@@ -8930,11 +8930,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ō hai prītam, prītam, prītam, mere jīvan kā siṅgār hai prītam",
-    "english": "{0:Oh, }{1:it is }{2:the Beloved, }{3:the Beloved, }{4:the Beloved—}{10:the Beloved }{9:is }{8:the adornment }{7:of }{5:my }{6:life}",
+    "english": "{0:Oh, }{1:he is }{2:my love, }{3:my love, }{4:my love; }{10:my love }{9:is }{8:the jewel }{7:of }{5:my }{6:life}",
     "words": [
       {
         "roman": "Ō",
-        "gloss": "Oh (exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8946,19 +8946,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8982,7 +8982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṅgār",
-        "gloss": "adornment; ornamentation",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8994,7 +8994,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītam",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9026,11 +9026,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o jīvan kā",
-    "english": "{0:oh, }{2:of }{1:life}",
+    "english": "{0:oh, }{1,2:of my life}",
     "words": [
       {
         "roman": "o",
-        "gloss": "oh (exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9116,35 +9116,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prītam, prītam, prītam, morā prītam, jīvan kā siṅgār hai prītam",
-    "english": "{0:Beloved, }{1:Beloved, }{2:Beloved, }{3:my }{4:Beloved, }{9:the Beloved }{8:is }{7:the adornment }{6:of }{5:life}",
+    "english": "{0:My love, }{1:my love, }{2:my love, }{3:my own }{4:love, }{9:my love }{8:is }{7:the jewel }{5,6:of my life}",
     "words": [
       {
         "roman": "Prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "morā",
-        "gloss": "my (dialectal/Braj)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prītam,",
-        "gloss": "Beloved,",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9162,7 +9162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṅgār",
-        "gloss": "adornment; ornamentation",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9174,7 +9174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prītam",
-        "gloss": "Beloved",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9224,11 +9224,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāṅ jīvan kā singār hai prītam",
-    "english": "{0:Yes, }{5:the beloved }{4:is }{3:the adornment }{2:of }{1:life}",
+    "english": "{0:Yes, }{5:my love }{4:is }{3:the jewel }{1,2:of my life}",
     "words": [
       {
         "roman": "hāṅ",
-        "gloss": "yes / indeed",
+        "gloss": "yes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9246,7 +9246,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "singār",
-        "gloss": "adornment / ornamentation",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9326,7 +9326,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvan kā singār hai prītam māṅg kā hai sindūr",
-    "english": "{4:The beloved }{3:is }{2:the adornment }{1:of }{0:life, }{7:is }{8:the vermilion }{5,6:of the hair-parting}",
+    "english": "{4:My love }{3:is }{2:the jewel }{0,1:of my life; }{7:he is }{8:the vermilion }{5,6:in the parting of my hair}",
     "words": [
       {
         "roman": "jīvan",
@@ -9342,7 +9342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "singār",
-        "gloss": "adornment / ornamentation",
+        "gloss": "adornment, finery",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9360,7 +9360,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṅg",
-        "gloss": "hair-parting",
+        "gloss": "parting of the hair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9378,7 +9378,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sindūr",
-        "gloss": "vermilion",
+        "gloss": "red powder a wife wears",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9452,7 +9452,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prītam kī nazroṅ se gir kar jīnā hai kis kām",
-    "english": "{4,5:Having fallen }{3:from }{0,1:the beloved’s }{2:favor, }{8:what }{9:use }{7:is }{6:living?}",
+    "english": "{4,5:Fallen }{3:from }{0,1:my love’s }{2:eyes, }{8,9:what use }{7:is }{6:living?}",
     "words": [
       {
         "roman": "prītam",
@@ -9468,7 +9468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nazroṅ",
-        "gloss": "eyes; here, the beloved’s regard or favor",
+        "gloss": "eyes, regard",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9480,19 +9480,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gir",
-        "gloss": "fall",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "having (conjunctive marker)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīnā",
-        "gloss": "living / to live",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9510,7 +9510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kām",
-        "gloss": "use / purpose / work",
+        "gloss": "use",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9578,11 +9578,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "simrūṅ maiṅ pī kā pī kā pī kā nām",
-    "english": "{1:I }{0:recite }{2,3:the beloved's, }{4,5:the beloved's, }{6,7:the beloved's }{8:name}",
+    "english": "{1:I }{0:say }{2,3:my love’s, }{4,5:my love’s, }{6,7:my love’s }{8:name}",
     "words": [
       {
         "roman": "simrūṅ",
-        "gloss": "I remember / I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9630,7 +9630,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9734,7 +9734,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅsoṅ kī mālā pe simrūṅ maiṅ pī kā nām pī kā nām pī kā nām",
-    "english": "{3:Upon }{2:the rosary }{1:of }{0:breaths, }{5:I }{4:recite }{6,7,8:the beloved's name, }{9,10,11:the beloved's name, }{12,13,14:the beloved's name}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say }{8:the name }{6,7:of my love, }{11:the name }{9,10:of my love, }{14:the name }{12,13:of my love}",
     "words": [
       {
         "roman": "sāṅsoṅ",
@@ -9750,19 +9750,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary / garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūṅ",
-        "gloss": "I remember / I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9786,7 +9786,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9804,7 +9804,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9822,7 +9822,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9872,7 +9872,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅsoṅ kī mālā pe simrūṅ maiṅ",
-    "english": "{3:Upon }{2:the rosary }{1:of }{0:breaths, }{5:I }{4:recite}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say}",
     "words": [
       {
         "roman": "sāṅsoṅ",
@@ -9888,19 +9888,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary / garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūṅ",
-        "gloss": "I remember / I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9938,7 +9938,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pī kā nām",
-    "english": "{0,1,2:the beloved's name}",
+    "english": "{2:The name }{0,1:of my love}",
     "words": [
       {
         "roman": "pī",
@@ -9954,7 +9954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9992,7 +9992,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅsoṅ kī mālā pe",
-    "english": "{3:Upon }{2:the rosary }{1:of }{0:breaths}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths}",
     "words": [
       {
         "roman": "sāṅsoṅ",
@@ -10008,13 +10008,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary / garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10076,7 +10076,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅsoṅ kī mālā pe simrūṅ maiṅ pī kā...",
-    "english": "{3:Upon }{2:the rosary }{1:of }{0:breaths, }{5:I }{4:recite }{6,7:the beloved's...}",
+    "english": "{2,3:On the rosary }{0,1:of my breaths }{5:I }{4:say }{6,7:my love’s…}",
     "words": [
       {
         "roman": "sāṅsoṅ",
@@ -10092,19 +10092,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary / garland",
+        "gloss": "string of prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "simrūṅ",
-        "gloss": "I remember / I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10122,7 +10122,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā...",
-        "gloss": "of... (trailing genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10166,11 +10166,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "simrūṅ maiṅ pī kā nām",
-    "english": "{1:I }{0:recite }{2,3:the beloved's }{4:name}",
+    "english": "{1:I }{0:say }{4:the name }{2,3:of my love}",
     "words": [
       {
         "roman": "simrūṅ",
-        "gloss": "I remember / I recite",
+        "gloss": "I remember, I say over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10194,7 +10194,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "the name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       }

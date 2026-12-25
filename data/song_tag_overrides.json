@@ -733,7 +733,7 @@
         "Kṛṣṇa",
         "Viṣṇu"
       ],
-      "performedSourcesSha256": "9a261128c733087e272b089f57a14df2689db57962b5aba8f2e6b582208c7b96"
+      "performedSourcesSha256": "ae7a0c78c447debf1743cc824a12a68453029b21b1a690f14141c5c52f32c7cf"
     },
     "doi-kar-teka-hei-matha": {
       "addTags": [
@@ -3138,7 +3138,7 @@
         "Kṛṣṇa",
         "Viṣṇu"
       ],
-      "performedSourcesSha256": "cc1d7ffcb9d5ef872185c7843e0c22a0ce6744d8823fa0016e0327223d0a0df0"
+      "performedSourcesSha256": "620f37d43310d1a53c176b4e932261d0982c08932e63c395232cb27fe107e63f"
     },
     "main-kismat-ka-mara": {
       "addTags": [],
@@ -4467,7 +4467,7 @@
         "Nārada",
         "Tumburu"
       ],
-      "performedSourcesSha256": "51343d119d47cf279dbc1f8afb2f09c9589620746e99863d8e6a05d2f42b2933"
+      "performedSourcesSha256": "45021c52979c696b5d5bad2e022b08df156d5de079c86cfb347e6ef561589c53"
     },
     "shejarti": {
       "addTags": [],
@@ -5052,7 +5052,7 @@
           "operation": "remove",
           "tag": "Guru",
           "lineId": "refrain-2",
-          "source": "ଗୋଳାଗି ଲାଗେ ମୁଁ ଚରଣେ ତୁମରି ସାଇ ମୋତେ ରକ୍ଷା କର",
+          "source": "ଓଳଗି ଲାଗେ ମୁଁ ଚରଣେ ତୁମରି ସାଇ ମୋତେ ରକ୍ଷା କର",
           "reason": "The whole song’s devotional addressee is specifically named Śirḍī Sāī. Guru is only the old named-teacher umbrella and must be removed under the revised user policy; preserve the specific Sāī tag."
         },
         {
@@ -5066,7 +5066,7 @@
       "removeTags": [
         "Guru"
       ],
-      "performedSourcesSha256": "ee64a10e1efcb86cffcd4fa2afbde45fa03effc4da138ed0c6e55bf8b0867339"
+      "performedSourcesSha256": "4b4e37ca9919bbfda7b964abac846e8d35dd088b152ec40ef5a13e04fd2f7df1"
     },
     "thoda-dhyan-laga": {
       "addTags": [],
@@ -7293,7 +7293,7 @@
           "operation": "remove",
           "tag": "Surasā",
           "lineId": "line-035",
-          "source": "आसिष देह गई सो हरषि चलेउ हनुमान",
+          "source": "आसिष देइ गई सो हरषि चलेउ हनुमान",
           "reason": "Testing and blessing Hanumān serve the plot; the scene does not independently invoke or develop devotion to Surasā."
         },
         {
@@ -7307,7 +7307,7 @@
           "operation": "remove",
           "tag": "Mandodarī",
           "lineId": "line-417",
-          "source": "दूतन्हि सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी ॥",
+          "source": "दूतिन्ह सन सुनि पुरजन बानी। मंदोदरी अधिक अकुलानी॥",
           "reason": "Protecting Sītā and counselling Rāvaṇa are narrative roles, not an independent devotional invocation or substantial devotional portrayal."
         },
         {
@@ -7860,7 +7860,7 @@
         "Lakṣmaṇa",
         "Vibhīṣaṇa"
       ],
-      "performedSourcesSha256": "dae93b6e7128e8eb1abe667ade7cc4d84b73cdfe7dc1460bc228066bb5310c81"
+      "performedSourcesSha256": "5f73a01bde44dca8f7530c6b46d5c6834a1226fec8f83649bedb1d3f1a21b15d"
     },
     "vrkshavalli-amha": {
       "addTags": [],
@@ -15240,7 +15240,7 @@
           "operation": "remove",
           "tag": "Sūrya",
           "lineId": "line-132",
-          "source": "तेरो बालि केलि बीर सुनि सहमद धीर भूलत सरीर सुधि सक्र रबि राहु की।",
+          "source": "तेरो बालि केलि बीर सुनि सहमत धीर भूलत सरीर सुधि सक्र रबि राहु की",
           "reason": "Teaching Hanumān and observing his feats are narrative functions; the whole performed text supplies no independent prayer or developed devotional portrayal of Sūrya."
         },
         {
@@ -15743,7 +15743,7 @@
         "Lakṣmaṇa",
         "Śiva"
       ],
-      "performedSourcesSha256": "b028420f307675d81247618b290f4ea478fc454e7a60c725763ae432862fa10e"
+      "performedSourcesSha256": "2d52593316c71d243645c7ec0339def4134381d04420b4b1bf0612dd64408f52"
     },
     "geet-jaisa-main-hun-nirashrit": {
       "addTags": [],
@@ -19926,7 +19926,7 @@
         {
           "operation": "remove",
           "tag": "Śiva",
-          "source": "जग वंदन शिवसुत तू दे राज सब वरदाई",
+          "source": "जग वंदन शिवसुत ढुंढिराज सब वरदाई",
           "reason": "Śivasuta and Śaṅkarasuvana identify Gaṇeśa’s father only. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere.",
           "lineId": "jaga-vandana-shivasuta"
         },
@@ -19972,7 +19972,7 @@
         "Śakti",
         "Oṃ"
       ],
-      "performedSourcesSha256": "35def023b7c627d36b6890ef053b68401964a56edfc66d6479350004ee36abaf"
+      "performedSourcesSha256": "78adebf890927c934e375ecea5b6b4ef9974cfdb6f70ffa3f7b7a15a39224d80"
     },
     "endaro-mahanubhavulu": {
       "addTags": [],
@@ -20944,7 +20944,7 @@
         "Samudra",
         "Hanumān"
       ],
-      "performedSourcesSha256": "1961b30d1011530d74a10e537f6105ba3a52c0eb8f38ee91b4d033a556c9f658"
+      "performedSourcesSha256": "0ce1ed0e2b2f0777d43c6948d3e0b2f522cf91d9ea053e1aa4f86b73df803f08"
     },
     "jai-jai-jai-giriraj-kishori": {
       "addTags": [
@@ -23498,7 +23498,7 @@
           "operation": "remove",
           "tag": "Sītā",
           "lineId": "verse-1-c",
-          "source": "कह्यो लखन हत्या हरिन कपट सीय हठि पठ्यो बरियाईँ",
+          "source": "कह्यो लखन हत्यो हरिन कोपि सीय हठि पठ्यो बरियाईँ",
           "reason": "The supporting dialogue, forced departure and abduction are narrative action within a Rāma episode. They do not create independently invoked devotional subjects."
         },
         {
@@ -23533,7 +23533,7 @@
           "operation": "remove",
           "tag": "Lakṣmaṇa",
           "lineId": "verse-1-c",
-          "source": "कह्यो लखन हत्या हरिन कपट सीय हठि पठ्यो बरियाईँ",
+          "source": "कह्यो लखन हत्यो हरिन कोपि सीय हठि पठ्यो बरियाईँ",
           "reason": "The supporting dialogue, forced departure and abduction are narrative action within a Rāma episode. They do not create independently invoked devotional subjects."
         },
         {
@@ -23568,7 +23568,7 @@
           "operation": "remove",
           "tag": "Śakti",
           "lineId": "verse-1-c",
-          "source": "कह्यो लखन हत्या हरिन कपट सीय हठि पठ्यो बरियाईँ",
+          "source": "कह्यो लखन हत्यो हरिन कोपि सीय हठि पठ्यो बरियाईँ",
           "reason": "The supporting dialogue, forced departure and abduction are narrative action within a Rāma episode. They do not create independently invoked devotional subjects."
         },
         {
@@ -23592,7 +23592,7 @@
         "Lakṣmaṇa",
         "Śakti"
       ],
-      "performedSourcesSha256": "b5e47d614c4beb61fda4c6b26adf9ab44862e01d810a283b753d54c7298d05f7"
+      "performedSourcesSha256": "40f204014a57036b0aa6185cb8cca29eb8b49c53ae1246f2b7c689503f7bcc50"
     },
     "rann-jeeti-rama-rao-aye": {
       "addTags": [],
@@ -23615,7 +23615,7 @@
           "operation": "remove",
           "tag": "Sītā",
           "lineId": "sahita-rama-guna",
-          "source": "सहिता राम गुन गाए",
+          "source": "सहित राम गुन गाए",
           "reason": "Sītā appears solely in the accompanying party at Rāma’s return; the song praises Rāma’s victory and rule."
         },
         {
@@ -23636,7 +23636,7 @@
           "operation": "remove",
           "tag": "Śakti",
           "lineId": "sahita-rama-guna",
-          "source": "सहिता राम गुन गाए",
+          "source": "सहित राम गुन गाए",
           "reason": "Sītā appears solely in the accompanying party at Rāma’s return; the song praises Rāma’s victory and rule."
         }
       ],
@@ -23644,7 +23644,7 @@
         "Sītā",
         "Śakti"
       ],
-      "performedSourcesSha256": "37378f8a5d16b82365cce22558d553c720f29e40c44222bb4bfd51c70bd80697"
+      "performedSourcesSha256": "698ec0cbc893bdc0976236cd0208ee911a0b325c7c2710ec59e72f2ef1640849"
     },
     "shri-ramachandra-kripalu-bhajman": {
       "addTags": [],
@@ -25466,14 +25466,14 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "refrain-1",
-          "source": "शिव शिव होइ प्रसन्न करुनाया",
+          "source": "शिव शिव होइ प्रसन्न करु दाया",
           "reason": "Shiva receives the prayer and Rama devotion is its explicitly requested boon. Hari in the concluding feet-devotion petition continues that Rama target; it does not establish a separate Vishnu focus."
         },
         {
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "verse1-3",
-          "source": "बिनु तब कृपा राम पद पंकज",
+          "source": "बिनु तव कृपा राम पद पंकज",
           "reason": "Shiva receives the prayer and Rama devotion is its explicitly requested boon. Hari in the concluding feet-devotion petition continues that Rama target; it does not establish a separate Vishnu focus."
         },
         {
@@ -25503,7 +25503,7 @@
         "Śakti",
         "Viṣṇu"
       ],
-      "performedSourcesSha256": "cb4b13c51e3e6de85285c0d9b848c84fbab5a40f2d0aaf4094fb71300ef09911"
+      "performedSourcesSha256": "5016586fed1fb4e335b60ddcb6b415c1198d67a151f9293bd346a165e78d8135"
     },
     "siddha-kunjika-stotram": {
       "addTags": [
@@ -30389,7 +30389,7 @@
           "reason": "Durgā is explicitly named in the dedicatory plea and the rest continues to the same Mother. Bhavānī occurs once as an alternate Mother-address; no independent Pārvatī identity or scene is developed. Retain Durgā and Śakti."
         }
       ],
-      "performedSourcesSha256": "a6177d3166a82a1b41ada6ad68b31ce86b11cddd061f25509e388f1f672692ee",
+      "performedSourcesSha256": "80c222b223f986eb43175a04b31aba14efd1c1f6eac1f211002c55c5f13040a5",
       "removeTags": [
         "Pārvatī"
       ]

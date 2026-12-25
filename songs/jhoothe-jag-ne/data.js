@@ -34,7 +34,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "invocation": {
     "roman": "He mā",
-    "english": "{0:O}{1: Mother...}",
+    "english": "{0:O }{1:Mother…}",
     "words": [
       {
         "roman": "He",
@@ -64,7 +64,7 @@ window.SONG_LINES = {
   },
   "refrain": {
     "roman": "Jhūṭhe jag ne leā menū luṭṭ mā, māye merī bānh phaṛ lai",
-    "english": "{0:The false}{1,2: world}{3: has }{5:robbed}{4: me,}{6: O Mother}{7: — O Mother,}{11: take }{10:hold}{8: of my}{9: arm.}",
+    "english": "{0:This false }{1,2:world }{3:has }{5:robbed }{4:me, }{6:Mother; }{7:O Mother, }{10,11:take hold }{8:of my }{9:arm.}",
     "words": [
       {
         "roman": "Jhūṭhe",
@@ -76,7 +76,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "by (ergative marker)"
+        "gloss": "by"
       },
       {
         "roman": "leā",
@@ -194,7 +194,7 @@ window.SONG_LINES = {
   },
   "refrain_b": {
     "roman": "Geā andaroṅ hī andaroṅ ṭuṭṭ mā, māye merī bānh phaṛ lai",
-    "english": "{0:I have been}{4: broken}{1,2,3: from the inside,}{5: O Mother}{6: — O Mother,}{10: take }{9:hold}{7: of my}{8: arm.}",
+    "english": "{0:I have }{4:broken }{1,2,3:deep inside, }{5:Mother; }{6:O Mother, }{9,10:take hold }{7:of my }{8:arm.}",
     "words": [
       {
         "roman": "Geā",
@@ -206,7 +206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only, very (emphatic)"
+        "gloss": "only, very"
       },
       {
         "roman": "andaroṅ",
@@ -314,7 +314,7 @@ window.SONG_LINES = {
   },
   "v1a": {
     "roman": "Dukh nit navīyāṅ kheḍāṅ pae ne kheḍde",
-    "english": "{0:Sorrows}{4,5,6: are playing}{1: ever}{2: new}{3: games.}",
+    "english": "{0:Sorrows }{4,5,6:play }{2:new }{3:games }{1:every day;}",
     "words": [
       {
         "roman": "Dukh",
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pae",
-        "gloss": "lying, continuing to (auxiliary)"
+        "gloss": "keep on"
       },
       {
         "roman": "ne",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
   },
   "v1b": {
     "roman": "Ikk passe nahī, chāre passe gherde",
-    "english": "{5:They surround me}{2: not}{0: on one}{1: side,}{3: but on all four}{4: sides.}",
+    "english": "{2:not }{0:on one }{1:side alone, }{3,4:but on all four }{5:they close in.}",
     "words": [
       {
         "roman": "Ikk",
@@ -464,7 +464,7 @@ window.SONG_LINES = {
   },
   "v1c": {
     "roman": "Hanjū akhiyāṅ de rahe nahī ruk mā, māye merī bānh phaṛ lai",
-    "english": "{0:Tears }{1,2:from my eyes }{4:will not }{3,5:stop, }{6:O Mother}{7: — O Mother,}{11: take }{10:hold}{8: of my}{9: arm.}",
+    "english": "{0:The tears }{1,2:in my eyes }{4:will not }{3,5:stop, }{6:Mother; }{7:O Mother, }{10,11:take hold }{8:of my }{9:arm.}",
     "words": [
       {
         "roman": "Hanjū",
@@ -480,7 +480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "are remaining (auxiliary)"
+        "gloss": "are staying"
       },
       {
         "roman": "nahī",
@@ -594,7 +594,7 @@ window.SONG_LINES = {
   },
   "v2a": {
     "roman": "Baccheyāṅ toṅ pīṛā huṇ jāndiyāṅ nā jhall mā",
-    "english": "{0,1:The children }{4:can }{5:no }{3:longer }{6:bear }{2:the pain, }{7:O Mother.}",
+    "english": "{0,1:Your children }{4:can }{5:no }{3:longer }{6:bear }{2:the pain, }{7:Mother;}",
     "words": [
       {
         "roman": "Baccheyāṅ",
@@ -602,7 +602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toṅ",
-        "gloss": "from, by"
+        "gloss": "by"
       },
       {
         "roman": "pīṛā",
@@ -614,7 +614,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndiyāṅ",
-        "gloss": "goes (auxiliary for passive)"
+        "gloss": "can be"
       },
       {
         "roman": "nā",
@@ -684,7 +684,7 @@ window.SONG_LINES = {
   },
   "v2b": {
     "roman": "Aukhā huṇ lagdā har ik pal mā",
-    "english": "{3:Every }{4:single }{5:moment }{2:feels }{0:difficult }{1:now, }{6:O Mother.}",
+    "english": "{3:every }{4:single }{5:moment }{2:feels }{0:hard }{1:now, }{6:Mother.}",
     "words": [
       {
         "roman": "Aukhā",
@@ -764,7 +764,7 @@ window.SONG_LINES = {
   },
   "v2c": {
     "roman": "Aiveṅ jāye nā jind kite rul mā, māye merī bānh phaṛ lai",
-    "english": "{2,4:Lest }{3:this life }{1,5:be ruined }{0:for nothing, }{6:O Mother} — {7:O Mother, }{10,11:take hold of }{8:my }{9:arm.}",
+    "english": "{2,4:Do not let }{3:this life }{1,5:be trampled away }{0:for nothing, }{6:Mother; }{7:O Mother, }{10,11:take hold }{8:of my }{9:arm.}",
     "words": [
       {
         "roman": "Aiveṅ",
@@ -772,11 +772,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye",
-        "gloss": "goes"
+        "gloss": "go; end up"
       },
       {
         "roman": "nā",
-        "gloss": "lest, not"
+        "gloss": "not"
       },
       {
         "roman": "jind",
@@ -784,11 +784,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kite",
-        "gloss": "lest; in case (with nā, expressing apprehension)"
+        "gloss": "lest"
       },
       {
         "roman": "rul",
-        "gloss": "ruined, destroyed"
+        "gloss": "trampled; wasted"
       },
       {
         "roman": "mā",
@@ -894,7 +894,7 @@ window.SONG_LINES = {
   },
   "v3a": {
     "roman": "Waqt diyāṅ ṭhokarāṅ den parshāniyāṅ",
-    "english": "{0,1:Time's }{2:blows }{3:bring }{4:troubles.}",
+    "english": "{0,1:Time’s }{2:blows }{3:bring }{4:their troubles}",
     "words": [
       {
         "roman": "Waqt",
@@ -914,7 +914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parshāniyāṅ",
-        "gloss": "troubles, worries"
+        "gloss": "troubles; worries"
       }
     ],
     "source": "ਵਕਤ ਦੀਆਂ ਠੋਕਰਾਂ ਦੇਣ ਪਰਸ਼ਾਨੀਆਂ",
@@ -954,7 +954,7 @@ window.SONG_LINES = {
   },
   "v3b": {
     "roman": "Manḍeyāṅ nasībāṅ utte karn manmāniyāṅ",
-    "english": "{3,4:They have their way }{2:with }{0:unfortunate }{1:fates.}",
+    "english": "{3,4:and have their way }{2:with }{0:unlucky }{1:fates.}",
     "words": [
       {
         "roman": "Manḍeyāṅ",
@@ -974,7 +974,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manmāniyāṅ",
-        "gloss": "arbitrary will, whims"
+        "gloss": "whims; doing just as one pleases"
       }
     ],
     "source": "ਮੰਡੇਆਂ ਨਸੀਬਾਂ ਉੱਤੇ ਕਰਨ ਮਨਮਾਨੀਆਂ",
@@ -1014,7 +1014,7 @@ window.SONG_LINES = {
   },
   "v3c": {
     "roman": "Sukh patā nahīyo kithe gae luk mā, māye merī bānh phaṛ lai",
-    "english": "{1,2:I do not know }{3:where }{0:happiness }{4,5:has gone and hidden, }{6:O Mother} — {7:O Mother, }{10,11:take hold of }{8:my }{9:arm.}",
+    "english": "{1,2:I do not know }{3:where }{0:happiness }{4,5:has gone to hide, }{6:Mother; }{7:O Mother, }{10,11:take hold }{8:of my }{9:arm.}",
     "words": [
       {
         "roman": "Sukh",
@@ -1144,7 +1144,7 @@ window.SONG_LINES = {
   },
   "v4a": {
     "roman": "Andaroṅ hī andaroṅ dil merā ṭuṭṭeyā",
-    "english": "{4:My }{3:heart }{5:is broken }{0,1,2:from the inside.}",
+    "english": "{0,1,2:Deep inside, }{4:my }{3:heart }{5:is broken;}",
     "words": [
       {
         "roman": "Andaroṅ",
@@ -1152,7 +1152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only, very (emphatic)"
+        "gloss": "only, very"
       },
       {
         "roman": "andaroṅ",
@@ -1214,7 +1214,7 @@ window.SONG_LINES = {
   },
   "v4b": {
     "roman": "Injh peā lagge jiveṅ sāh huṇ mukkeyā",
-    "english": "{0,1,2:It feels }{3:as though }{4:my breath }{5,6:has now run out.}",
+    "english": "{0,1,2:it feels }{3:as though }{4:my breath }{5:is now }{6:spent.}",
     "words": [
       {
         "roman": "Injh",
@@ -1222,7 +1222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "peā",
-        "gloss": "lying (auxiliary)"
+        "gloss": "goes on"
       },
       {
         "roman": "lagge",
@@ -1294,7 +1294,7 @@ window.SONG_LINES = {
   },
   "v4c": {
     "roman": "Miṭā de jhanḍewālī janmāṅ dī bhukh mā, māye merī bānh phaṛ lai",
-    "english": "{0,1:Satisfy, }{2:O Jhandewali, }{5:the hunger }{4:of }{3:lifetimes, }{6:O Mother — }{7:O Mother, }{10,11:take hold of }{8:my }{9:arm.}",
+    "english": "{2:Jhaṇḍevālī, }{0,1:wipe away }{5:the hunger }{4:of }{3:lifetimes, }{6:Mother; }{7:O Mother, }{10,11:take hold }{8:of my }{9:arm.}",
     "words": [
       {
         "roman": "Miṭā",
@@ -1302,11 +1302,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give, do (auxiliary)"
+        "gloss": "give, do"
       },
       {
         "roman": "jhanḍewālī",
-        "gloss": "she of the flag; Goddess of Jhandewalan"
+        "gloss": "she of the flag; Goddess of the Jhaṇḍevālān shrine"
       },
       {
         "roman": "janmāṅ",
@@ -1424,7 +1424,7 @@ window.SONG_LINES = {
   },
   "closing": {
     "roman": "Māye merī bānh phaṛ lai",
-    "english": "{0:O Mother, }{3,4:take hold of }{1:my }{2:arm.}",
+    "english": "{0:O Mother, }{3,4:take hold }{1:of my }{2:arm.}",
     "words": [
       {
         "roman": "Māye",

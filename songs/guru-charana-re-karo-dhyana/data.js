@@ -65,7 +65,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru caraṇare kara dhyāna",
-    "english": "{2,3:Meditate}{1: at the feet}{0: of the Guru}",
+    "english": "{2,3:Meditate }{1:at the feet }{0:of the Guru,}",
     "words": [
       {
         "roman": "Guru",
@@ -81,13 +81,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "do; focus; perform",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation; contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -124,17 +124,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukhare kaṭiba to jībana",
-    "english": "{2:Your}{3: life}{1: will pass}{0: in joy}",
+    "english": "{2:and your }{3:life }{1:will pass }{0:in joy.}",
     "words": [
       {
         "roman": "Sukhare",
-        "gloss": "in joy; in happiness; peacefully",
+        "gloss": "in joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭiba",
-        "gloss": "will pass; will be spent",
+        "gloss": "will pass",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -195,17 +195,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sansāra asāra guru hĩ ta sāra",
-    "english": "{0:Worldly existence}{1: is without substance;}{4: truly,}{2: the Guru}{3: alone}{5: is the essence.}",
+    "english": "{0:This world }{1:is without substance; }{2:the Guru }{3:alone, }{4:truly, }{5:is substance.}",
     "words": [
       {
         "roman": "Sansāra",
-        "gloss": "worldly existence; the cycle of birth and death",
+        "gloss": "this world of birth and death",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "asāra",
-        "gloss": "without substance; hollow; fleeting",
+        "gloss": "without substance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,19 +217,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hĩ",
-        "gloss": "alone; only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "indeed; truly",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāra",
-        "gloss": "the essence; true core substance",
+        "gloss": "substance, essence",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janama maraṇa kheḷa je māyāra",
-    "english": "{0:Birth}{1: and death}{3: are indeed}{2: the play}{4: of the power of worldly appearance.}",
+    "english": "{0:Birth }{1:and death }{3:are only }{2:the play }{4:of illusion.}",
     "words": [
       {
         "roman": "Janama",
@@ -288,19 +288,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kheḷa",
-        "gloss": "play; sport; cosmic game",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "indeed; which is",
+        "gloss": "which are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyāra",
-        "gloss": "of the power of worldly appearance",
+        "gloss": "of illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       }
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru nāme dṛḍha kara mana",
-    "english": "{3:Make}{4: the mind}{2: firm}{1: in the name}{0: of the Guru.}",
+    "english": "{3:Make }{4:your mind }{2:firm }{1:in the name }{0:of the Guru.}",
     "words": [
       {
         "roman": "Guru",
@@ -359,19 +359,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dṛḍha",
-        "gloss": "firm; resolute; steadfast",
+        "gloss": "firm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; render",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -414,7 +414,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jībana nāba ta bahuta durbaḷa",
-    "english": "{1:The boat}{0: of life}{2: is indeed}{3: exceedingly}{4: frail.}",
+    "english": "{1:The boat }{0:of this life }{2:is truly }{3:very }{4:frail;}",
     "words": [
       {
         "roman": "Jībana",
@@ -430,19 +430,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ta",
-        "gloss": "indeed; however",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahuta",
-        "gloss": "very; exceedingly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durbaḷa",
-        "gloss": "frail; weak; fragile",
+        "gloss": "frail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -485,35 +485,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahākāḷa sindhu hebā pāĩ pāra",
-    "english": "{2,3,4:For crossing over}{1: the ocean}{0: of Great Time,}",
+    "english": "{2,3,4:for crossing }{1:the ocean }{0:of mighty Death}",
     "words": [
       {
         "roman": "Mahākāḷa",
-        "gloss": "Great Time; Death; cosmic mortality",
+        "gloss": "great Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sindhu",
-        "gloss": "ocean; sea",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hebā",
-        "gloss": "to be; to become",
+        "gloss": "to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāĩ",
-        "gloss": "in order to; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāra",
-        "gloss": "crossing over; across",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -550,7 +550,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru anukūḷa pachhuā pabana",
-    "english": "{0:the Guru}{1: is the favorable}{2,3: wind at your back.}",
+    "english": "{0:the Guru }{1:is the good }{3:wind }{2:at your back.}",
     "words": [
       {
         "roman": "Guru",
@@ -560,13 +560,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "anukūḷa",
-        "gloss": "favorable; propitious",
+        "gloss": "favourable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachhuā",
-        "gloss": "following; from behind; stern-ward",
+        "gloss": "from behind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -615,7 +615,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru na miḷanti sabu janamare",
-    "english": "{1:You do not}{2: find}{0: a Guru}{3: in every}{4: birth;}",
+    "english": "{1:You do not }{2:meet }{0:a Guru }{3:in every }{4:birth;}",
     "words": [
       {
         "roman": "Guru",
@@ -631,13 +631,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "miḷanti",
-        "gloss": "are met; are attained; are found",
+        "gloss": "is met",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabu",
-        "gloss": "all; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -680,29 +680,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Miḷanti Śrīguru prabhuṅka kṛpāre",
-    "english": "{0:you find}{1: the revered Guru}{2: through the Lord’s}{3: grace.}",
+    "english": "{1:the holy Guru }{0:is met }{2:by the Lord’s }{3:grace.}",
     "words": [
       {
         "roman": "Miḷanti",
-        "gloss": "are met; are attained; are found",
+        "gloss": "is met",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śrīguru",
-        "gloss": "revered spiritual teacher",
+        "gloss": "holy Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhuṅka",
-        "gloss": "of the Lord; of the Master",
+        "gloss": "of the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpāre",
-        "gloss": "by grace; through mercy",
+        "gloss": "by grace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -745,35 +745,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chhāṛa nāhĩ tāṅka pabitra caraṇa",
-    "english": "{1:Do not}{0: abandon}{2: His}{3: sacred}{4: feet.}",
+    "english": "{1:Do not }{0:let go of }{2:his }{3:sacred }{4:feet.}",
     "words": [
       {
         "roman": "Chhāṛa",
-        "gloss": "leave; abandon; release",
+        "gloss": "leave, let go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhĩ",
-        "gloss": "do not; not",
+        "gloss": "do not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṅka",
-        "gloss": "His",
+        "gloss": "his",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pabitra",
-        "gloss": "sacred; holy; pure",
+        "gloss": "sacred",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇa",
-        "gloss": "feet; sacred feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       }

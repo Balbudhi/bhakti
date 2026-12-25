@@ -921,7 +921,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrutyāgamapraṇavavācyanijasvarūpa",
-    "english": "{4:whose own }{5:true nature }{3:is what is named }{0:by Veda, }{1:Āgama }{2:and Om,}",
+    "english": "{4:whose own }{5:true nature }{3:is what is named }{0:by Veda, }{1:Āgama }{2:and Oṃ,}",
     "words": [
       {
         "roman": "śruty",

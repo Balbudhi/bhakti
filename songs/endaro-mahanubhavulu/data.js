@@ -37,15 +37,15 @@ window.SONG_LINES = {
   "l001": {
     "source": "ఎందరో మహానుభావులు",
     "roman": "endarō mahānubhāvulu",
-    "english": "{0:So many} {1:great souls}!",
+    "english": "{0:How many }{1:great souls!}",
     "words": [
       {
         "roman": "endarō",
-        "gloss": "how many; so many people"
+        "gloss": "how many"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -67,11 +67,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "ఎందరో",
     "roman": "endarō",
-    "english": "{0:So many}!",
+    "english": "{0:How many!}",
     "words": [
       {
         "roman": "endarō",
-        "gloss": "how many; so many people"
+        "gloss": "how many"
       }
     ],
     "sourceWords": [
@@ -87,15 +87,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "అందరికీ వందనములు",
     "roman": "andarikī vandanamulu",
-    "english": "{1:Salutations} {0:to them all}.",
+    "english": "{0:To every one of them, }{1:I bow.}",
     "words": [
       {
         "roman": "andarikī",
-        "gloss": "to every one of them"
+        "gloss": "to them all"
       },
       {
         "roman": "vandanamulu",
-        "gloss": "salutations; reverent greetings"
+        "gloss": "salutations; I bow"
       }
     ],
     "sourceWords": [
@@ -117,15 +117,15 @@ window.SONG_LINES = {
   "l004": {
     "source": "చందురు వర్ణుని",
     "roman": "canduru varṇuni",
-    "english": "{1:Of the one whose radiance is} {0:like the moon}—",
+    "english": "{1:Of the one }{0:bright as the moon,}",
     "words": [
       {
         "roman": "canduru",
-        "gloss": "the moon; moonlike"
+        "gloss": "moon"
       },
       {
         "roman": "varṇuni",
-        "gloss": "of the one whose radiance or appearance"
+        "gloss": "of the one with that color"
       }
     ],
     "sourceWords": [
@@ -147,7 +147,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "అందచందమును హృదయారవిందమున జూచి",
     "roman": "andacandamunu hṛdayāravindamuna jūci",
-    "english": "{4:beholding} {0:his beauty }{1:and grace} {3:in the lotus }{2:of the heart},",
+    "english": "{4:seeing }{0:the beauty }{1:and grace }{3:in the lotus }{2:of the heart,}",
     "words": [
       {
         "roman": "anda",
@@ -155,19 +155,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "candamunu",
-        "gloss": "grace: object"
+        "gloss": "grace"
       },
       {
         "roman": "hṛday",
-        "gloss": "heart; hṛdaya, joined a + a"
+        "gloss": "heart"
       },
       {
         "roman": "āravindamuna",
-        "gloss": "in the lotus; aravinda, locative"
+        "gloss": "in the lotus"
       },
       {
         "roman": "jūci",
-        "gloss": "having beheld; seeing"
+        "gloss": "seeing"
       }
     ],
     "sourceWords": [
@@ -207,23 +207,23 @@ window.SONG_LINES = {
   "l006": {
     "source": "బ్రహ్మానందమనుభవించు వారెందరో మహానుభావులు",
     "roman": "brahmānandamanubhaviñcu vārendarō mahānubhāvulu",
-    "english": "{4:so many }{3:are those who} {2:experience }{1:the bliss }{0:of ultimate reality}—{5:great souls}!",
+    "english": "{2:tasting }{1:the joy }{0:of the Absolute: }{4:how many }{3:they are, }{5:great souls!}",
     "words": [
       {
         "roman": "brahm",
-        "gloss": "ultimate reality; brahma, joined a + ā"
+        "gloss": "the ultimate reality; Brahman"
       },
       {
         "roman": "ānandam",
-        "gloss": "bliss"
+        "gloss": "joy; bliss"
       },
       {
         "roman": "anubhaviñcu",
-        "gloss": "experiencing, who experience"
+        "gloss": "who experience"
       },
       {
         "roman": "vār",
-        "gloss": "those who; vāru"
+        "gloss": "they"
       },
       {
         "roman": "endarō",
@@ -231,7 +231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -277,15 +277,15 @@ window.SONG_LINES = {
   "l007": {
     "source": "చందురు వర్ణుని అందచందమును హృదయారవిందమున జూచి",
     "roman": "canduru varṇuni andacandamunu hṛdayāravindamuna jūci",
-    "english": "{6:Beholding} {2:the beauty }{3:and grace} {1:of the one radiant} {0:as the moon}, {5:in the lotus }{4:of the heart},",
+    "english": "{6:Seeing }{2:the beauty }{3:and grace }{1:of the one }{0:bright as the moon }{5:in the lotus }{4:of the heart,}",
     "words": [
       {
         "roman": "canduru",
-        "gloss": "the moon; moonlike"
+        "gloss": "moon"
       },
       {
         "roman": "varṇuni",
-        "gloss": "of the one whose radiance or appearance"
+        "gloss": "of the one with that color"
       },
       {
         "roman": "anda",
@@ -293,19 +293,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "candamunu",
-        "gloss": "grace: object"
+        "gloss": "grace"
       },
       {
         "roman": "hṛday",
-        "gloss": "heart; hṛdaya, joined a + a"
+        "gloss": "heart"
       },
       {
         "roman": "āravindamuna",
-        "gloss": "in the lotus; aravinda, locative"
+        "gloss": "in the lotus"
       },
       {
         "roman": "jūci",
-        "gloss": "having beheld; seeing"
+        "gloss": "seeing"
       }
     ],
     "sourceWords": [
@@ -357,27 +357,27 @@ window.SONG_LINES = {
   "l008": {
     "source": "సామగానలోల మనసిజ లావణ్య ధన్యమూర్ధన్యులెందరో మహానుభావులు",
     "roman": "sāmagānalōla manasija lāvaṇya dhanyamūrdhanyulendarō mahānubhāvulu",
-    "english": "{2:O lover }{0:of Sāma }{1:chanting}, {4:beautiful as} {3:Kāmadeva}—{7:so many }{6:foremost }{5:blessed ones}, {8:great souls}!",
+    "english": "{2:O lover }{0:of the Sāma }{1:chant, }{4:lovely as }{3:Kāmadeva! }{7:How many, }{6:first among }{5:the blessed, }{8:great souls!}",
     "words": [
       {
         "roman": "sāma",
-        "gloss": "the Sāma Veda"
+        "gloss": "the Sāma Veda, the sung Veda"
       },
       {
         "roman": "gāna",
-        "gloss": "chanting, song"
+        "gloss": "song; chant"
       },
       {
         "roman": "lōla",
-        "gloss": "O lover of"
+        "gloss": "one who delights in"
       },
       {
         "roman": "manasija",
-        "gloss": "the mind-born god of love; Kāmadeva"
+        "gloss": "born in the mind; Kāmadeva, god of love"
       },
       {
         "roman": "lāvaṇya",
-        "gloss": "beauty; lovely appearance"
+        "gloss": "loveliness"
       },
       {
         "roman": "dhanya",
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrdhanyul",
-        "gloss": "foremost ones; mūrdhanyulu"
+        "gloss": "foremost ones"
       },
       {
         "roman": "endarō",
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -457,11 +457,11 @@ window.SONG_LINES = {
   "l009": {
     "source": "మానసవనచర వరసంచారము నిలిపి మూర్తి బాగుగ పొడగనేవారెందరో మహానుభావులు",
     "roman": "mānasavanacara varasañcāramu nilipi mūrti bāguga poḍaganēvārendarō mahānubhāvulu",
-    "english": "{4:Stilling} {3:the wandering} {1:forest }{2:animal }{0:of the mind}, {8:so many }{7:behold} {5:the divine form} {6:clearly}—{9:great souls}!",
+    "english": "{4:They halt }{3:the prowling }{2:of that creature }{1:of the forest, }{0:the mind, }{6:and clearly }{7:see }{5:the divine form: }{8:how many they are, }{9:great souls!}",
     "words": [
       {
         "roman": "mānasa",
-        "gloss": "of the mind"
+        "gloss": "mind"
       },
       {
         "roman": "vana",
@@ -469,19 +469,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "cara",
-        "gloss": "roamer; roaming animal"
+        "gloss": "roaming creature"
       },
       {
         "roman": "varasañcāramu",
-        "gloss": "its vigorous wandering"
+        "gloss": "wandering about"
       },
       {
         "roman": "nilipi",
-        "gloss": "having stopped; stilled"
+        "gloss": "having stopped"
       },
       {
         "roman": "mūrti",
-        "gloss": "the divine form"
+        "gloss": "embodied form of the Lord"
       },
       {
         "roman": "bāguga",
@@ -489,15 +489,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "poḍaganē",
-        "gloss": "beholding, who behold"
+        "gloss": "who catch sight of"
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are those; vāru + endarō"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -567,11 +567,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "సరగున పాదములకు స్వాంతమను సరోజమును సమర్పణము సేయువారెందరో మహానుభావులు",
     "roman": "saraguna pādamulaku svāntamanu sarōjamunu samarpaṇamu sēyuvārendarō mahānubhāvulu",
-    "english": "{5:So many} {0:eagerly} {5:make} {4:an offering} {1:at your feet} {3:of the lotus} {2:that is their heart}—{6:great souls}!",
+    "english": "{5:How many }{0:gladly }{5:lay }{3:the lotus }{2:of their own heart }{4:as an offering }{1:at your feet, }{6:great souls!}",
     "words": [
       {
         "roman": "saraguna",
-        "gloss": "readily; eagerly"
+        "gloss": "quickly; eagerly"
       },
       {
         "roman": "pādamulaku",
@@ -579,23 +579,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāntamanu",
-        "gloss": "called their own heart"
+        "gloss": "called one’s own heart"
       },
       {
         "roman": "sarōjamunu",
-        "gloss": "the lotus"
+        "gloss": "lotus"
       },
       {
         "roman": "samarpaṇamu",
-        "gloss": "an offering; dedication"
+        "gloss": "offering"
       },
       {
         "roman": "sēyuvārendarō",
-        "gloss": "how many are those who make"
+        "gloss": "how many they are who make"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -647,7 +647,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "పతితపావనుడనే పరాత్పరుని గురించి పరమార్థమగు నిజమార్గముతోను పాడుచును",
     "roman": "patitapāvanuḍanē parātparuni guriñci paramārthamagu nijamārgamutōnu pāḍucunu",
-    "english": "{11:Singing} {5:of} {4:the one beyond }{3:the highest}, {2:called }{1:the purifier }{0:of the fallen}, {10:in }{9:the true }{10:way} {8:that expresses }{6:the highest }{7:truth},",
+    "english": "{11:Singing }{5:of }{4:the One beyond }{3:the highest, }{2:called }{1:the purifier }{0:of the fallen, }{10:by the }{9:true }{10:path }{8:that is }{6:the highest }{7:truth,}",
     "words": [
       {
         "roman": "patita",
@@ -655,7 +655,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvanuḍ",
-        "gloss": "purifier; pāvanuḍu"
+        "gloss": "purifier"
       },
       {
         "roman": "anē",
@@ -663,27 +663,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāt",
-        "gloss": "than the highest: ablative"
+        "gloss": "than the highest"
       },
       {
         "roman": "paruni",
-        "gloss": "the one beyond, the supreme one"
+        "gloss": "the one beyond"
       },
       {
         "roman": "guriñci",
-        "gloss": "concerning; about"
+        "gloss": "about"
       },
       {
         "roman": "param",
-        "gloss": "highest; parama, joined a + a"
+        "gloss": "highest"
       },
       {
         "roman": "ārtham",
-        "gloss": "truth, meaning; artham"
+        "gloss": "truth; meaning"
       },
       {
         "roman": "agu",
-        "gloss": "being, expressing"
+        "gloss": "that is"
       },
       {
         "roman": "nija",
@@ -691,7 +691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārgamutōnu",
-        "gloss": "with the path or way"
+        "gloss": "by the path"
       },
       {
         "roman": "pāḍucunu",
@@ -777,11 +777,11 @@ window.SONG_LINES = {
   "l012": {
     "source": "సల్లాపముతో స్వరలయాది రాగములను దెలియువారెందరో మహానుభావులు",
     "roman": "sallāpamutō svaralayādi rāgamulanu deliyuvārendarō mahānubhāvulu",
-    "english": "{0:in affectionate discourse}, {6:so many }{5:understand} {1:notes, }{2:rhythm }{3:and the rest}, {4:and the melodic modes}—{7:great souls}!",
+    "english": "{0:and in loving converse }{5:knowing }{4:the rāgas, }{1:the notes, }{2:the rhythm }{3:and the rest: }{6:how many they are, }{7:great souls!}",
     "words": [
       {
         "roman": "sallāpamutō",
-        "gloss": "with affectionate conversation or discourse"
+        "gloss": "with loving talk"
       },
       {
         "roman": "svara",
@@ -789,11 +789,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "lay",
-        "gloss": "rhythm; laya, joined a + ā"
+        "gloss": "rhythm"
       },
       {
         "roman": "ādi",
-        "gloss": "and the rest, the other musical elements"
+        "gloss": "and the rest"
       },
       {
         "roman": "rāgamulanu",
@@ -801,15 +801,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "deliyu",
-        "gloss": "understanding, who understand"
+        "gloss": "who know"
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are those; vāru + endarō"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -867,11 +867,11 @@ window.SONG_LINES = {
   "l013": {
     "source": "హరి గుణమణిమయ సరములు గళమున శోభిల్లు భక్తకోటులిలలో",
     "roman": "hari guṇamaṇimaya saramulu gaḷamuna śōbhillu bhaktakōṭulilalō",
-    "english": "{8:Hosts }{7:of devotees }{9:in this world}, {6:resplendent} with {4:necklaces} {5:around their necks}, {3:made from }{2:the jewels of} {0:Hari’s} {1:virtues},",
+    "english": "{8:Hosts }{7:of devotees }{9:in this world, }{5:on whose throats }{6:shine }{4:necklaces }{3:made }{2:of the jewels }{0:of Hari’s }{1:virtues,}",
     "words": [
       {
         "roman": "hari",
-        "gloss": "remover of evil and sin; Sustaining Lord; Viṣṇu"
+        "gloss": "remover of evil and suffering; Viṣṇu"
       },
       {
         "roman": "guṇa",
@@ -887,15 +887,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "saramulu",
-        "gloss": "necklaces; garlands"
+        "gloss": "necklaces"
       },
       {
         "roman": "gaḷamuna",
-        "gloss": "upon the throat; around the neck"
+        "gloss": "at the throat"
       },
       {
         "roman": "śōbhillu",
-        "gloss": "shining; resplendent"
+        "gloss": "shining"
       },
       {
         "roman": "bhakta",
@@ -903,11 +903,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōṭul",
-        "gloss": "hosts, crores; kōṭulu"
+        "gloss": "tens of millions; hosts"
       },
       {
         "roman": "ilalō",
-        "gloss": "here in the world: locative"
+        "gloss": "in this world"
       }
     ],
     "sourceWords": [
@@ -977,11 +977,11 @@ window.SONG_LINES = {
   "l014": {
     "source": "తెలివితో చెలిమితో కరుణగల్గి జగమెల్లను సుధాదృష్టిచే బ్రోచువారెందరో మహానుభావులు",
     "roman": "telivitō celimitō karuṇagalgi jagamellanu sudhādṛṣṭicē brōcuvārendarō mahānubhāvulu",
-    "english": "{0:with understanding}, {1:friendship} {2:and compassion}—{8:so many }{7:protect} {4:the whole }{3:world} {6:with a }{5:nectar-like }{6:gaze}, {9:great souls}!",
+    "english": "{0:with wisdom, }{1:with friendship, }{2:with compassion }{7:guarding }{4:the whole }{3:world }{6:by a gaze }{5:of nectar: }{8:how many they are, }{9:great souls!}",
     "words": [
       {
         "roman": "telivitō",
-        "gloss": "with understanding"
+        "gloss": "with wisdom"
       },
       {
         "roman": "celimitō",
@@ -989,35 +989,35 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇagalgi",
-        "gloss": "possessing compassion"
+        "gloss": "having compassion"
       },
       {
         "roman": "jagam",
-        "gloss": "the world"
+        "gloss": "world"
       },
       {
         "roman": "ellanu",
-        "gloss": "entire, all: object"
+        "gloss": "whole"
       },
       {
         "roman": "sudhā",
-        "gloss": "nectar; nectar-like"
+        "gloss": "nectar"
       },
       {
         "roman": "dṛṣṭicē",
-        "gloss": "with a gaze: instrumental"
+        "gloss": "by a gaze"
       },
       {
         "roman": "brōcu",
-        "gloss": "protecting, who protect"
+        "gloss": "who protect"
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are those; vāru + endarō"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -1087,19 +1087,19 @@ window.SONG_LINES = {
   "l015": {
     "source": "హొయలుమీర నడలుగల్గు సరసుని సదా కనుల జూచుచును",
     "roman": "hoyalumīra naḍalugalgu sarasuni sadā kanula jūcucunu",
-    "english": "{3:Always} {5:beholding} {4:with their eyes} {2:the charming Lord}, {1:whose gait} {0:overflows with grace},",
+    "english": "{3:Always }{5:following }{4:with their eyes }{2:that charming Lord }{1:whose walk }{0:overflows with grace,}",
     "words": [
       {
         "roman": "hoyalumīra",
-        "gloss": "exceedingly gracefully; overflowing with grace"
+        "gloss": "overflowing with grace"
       },
       {
         "roman": "naḍalugalgu",
-        "gloss": "possessing such a gait"
+        "gloss": "having such a walk"
       },
       {
         "roman": "sarasuni",
-        "gloss": "the charming Lord"
+        "gloss": "of the charming one; Rāma"
       },
       {
         "roman": "sadā",
@@ -1107,11 +1107,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kanula",
-        "gloss": "with their eyes"
+        "gloss": "with the eyes"
       },
       {
         "roman": "jūcucunu",
-        "gloss": "seeing; beholding"
+        "gloss": "watching"
       }
     ],
     "sourceWords": [
@@ -1157,27 +1157,27 @@ window.SONG_LINES = {
   "l016": {
     "source": "పులకశరీరులై ఆనంద పయోధి నిమగ్నులై ముదంబునను యశముగలవారెందరో మహానుభావులు",
     "roman": "pulakaśarīrulai ānanda payōdhi nimagnulai mudambunanu yaśamugalavārendarō mahānubhāvulu",
-    "english": "{1:their bodies }{0:thrilled}, {4:immersed in} {3:an ocean} {2:of bliss}, {5:in gladness}—{8:so many }{7:are }{6:renowned}, {9:great souls}!",
+    "english": "{1:their bodies }{0:thrilling, }{4:drowned }{3:in an ocean }{2:of bliss }{5:and gladness: }{8:how many there are }{7:who have }{6:such fame, }{9:great souls!}",
     "words": [
       {
         "roman": "pulaka",
-        "gloss": "thrilled, with hairs standing on end"
+        "gloss": "thrill, with hair on end"
       },
       {
         "roman": "śarīrulai",
-        "gloss": "with bodies; being … -bodied"
+        "gloss": "having bodies"
       },
       {
         "roman": "ānanda",
-        "gloss": "joy; bliss"
+        "gloss": "bliss"
       },
       {
         "roman": "payōdhi",
-        "gloss": "the ocean"
+        "gloss": "ocean"
       },
       {
         "roman": "nimagnulai",
-        "gloss": "immersed"
+        "gloss": "sunk"
       },
       {
         "roman": "mudambunanu",
@@ -1185,19 +1185,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yaśamu",
-        "gloss": "renown"
+        "gloss": "fame"
       },
       {
         "roman": "gala",
-        "gloss": "having, possessing"
+        "gloss": "having"
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are those; vāru + endarō"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "నీ మేను నామ వైభవమ్ములను నీ పరాక్రమ ధైర్యముల శాంత మానసము నీవులను",
     "roman": "nī mēnu nāma vaibhavammulanu nī parākrama dhairyamula śānta mānasamu nīvulanu",
-    "english": "{3:The glories of} {0:your} {1:form and} {2:name}, {4:your} {5:valour}, {6:courage}, {7:peaceful} {8:mind}, {9:and generosity},",
+    "english": "{3:The splendor }{0:of your }{1:form }{2:and name, }{4:your }{5:valor }{6:and courage, }{7:your peaceful }{8:mind, }{9:your giving,}",
     "words": [
       {
         "roman": "nī",
@@ -1283,7 +1283,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaibhavammulanu",
-        "gloss": "glories; magnificence"
+        "gloss": "splendors"
       },
       {
         "roman": "nī",
@@ -1291,11 +1291,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "parākrama",
-        "gloss": "valour; prowess"
+        "gloss": "valor"
       },
       {
         "roman": "dhairyamula",
-        "gloss": "courage; fortitude"
+        "gloss": "courage"
       },
       {
         "roman": "śānta",
@@ -1377,35 +1377,35 @@ window.SONG_LINES = {
   "l018": {
     "source": "వచన సత్యమును రఘువర నీయెడ సద్భక్తియు జనించకను దుర్మతములను",
     "roman": "vacana satyamunu raghuvara nīyeḍa sadbhaktiyu janiñcakanu durmatamulanu",
-    "english": "{0,1:your truthfulness in speech}; {2:O best of Raghu’s line}, {6:the misguided views} {5:in which} {4:true devotion} {3:to you} {5:does not arise}—",
+    "english": "{1:the truth }{0:of your word, }{2:O best of the Raghus, }{6:and the crooked creeds }{5:that give birth to no }{4:true devotion }{3:to you,}",
     "words": [
       {
         "roman": "vacana",
-        "gloss": "of speech; of words"
+        "gloss": "of speech"
       },
       {
         "roman": "satyamunu",
-        "gloss": "truthfulness"
+        "gloss": "truth"
       },
       {
         "roman": "raghuvara",
-        "gloss": "best of Raghu’s descendants; Rāma"
+        "gloss": "best of the Raghus; Rāma"
       },
       {
         "roman": "nīyeḍa",
-        "gloss": "towards you"
+        "gloss": "toward you"
       },
       {
         "roman": "sadbhaktiyu",
-        "gloss": "true devotion also"
+        "gloss": "true devotion"
       },
       {
         "roman": "janiñcakanu",
-        "gloss": "without arising; contextually describing views in which devotion does not arise"
+        "gloss": "not letting arise"
       },
       {
         "roman": "durmatamulanu",
-        "gloss": "misguided doctrines or views"
+        "gloss": "bad creeds"
       }
     ],
     "sourceWords": [
@@ -1457,15 +1457,15 @@ window.SONG_LINES = {
   "l019": {
     "source": "కల్ల జేసినట్టి నీమది నెఱింగి సంతతంబునను గుణభజనానంద కీర్తనము సేయువారెందరో మహానుభావులు",
     "roman": "kalla jēsinaṭṭi nīmadi neṟiṅgi santatambunanu guṇabhajanānanda kīrtanamu sēyuvārendarō mahānubhāvulu",
-    "english": "{4:knowing} {2:your }{3:purpose} {1:in showing them} {0:false}, {11:so many} {5:unceasingly} {10:sing} {9:songs} {8:with the joy }{7:of praising }{6:your virtues}—{12:great souls}!",
+    "english": "{1:which are made }{0:false }{2:by your }{3:own will: }{4:knowing all these, }{10:they sing }{5:without end }{9:songs of praise }{8:in the joy }{7:of worshipping }{6:your virtues: }{11:how many they are, }{12:great souls!}",
     "words": [
       {
         "roman": "kalla",
-        "gloss": "false; untrue"
+        "gloss": "false"
       },
       {
         "roman": "jēsinaṭṭi",
-        "gloss": "having made; having shown to be"
+        "gloss": "that made"
       },
       {
         "roman": "nī",
@@ -1473,7 +1473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "madi",
-        "gloss": "mind, purpose"
+        "gloss": "mind; will"
       },
       {
         "roman": "neṟiṅgi",
@@ -1481,7 +1481,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "santatambunanu",
-        "gloss": "constantly; without interruption"
+        "gloss": "always"
       },
       {
         "roman": "guṇa",
@@ -1489,7 +1489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajan",
-        "gloss": "praising; bhajana, joined a + ā"
+        "gloss": "worship; singing the Lord’s praise"
       },
       {
         "roman": "ānanda",
@@ -1501,15 +1501,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sēyu",
-        "gloss": "doing, who sing [praise]"
+        "gloss": "who make"
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are those; vāru + endarō"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -1597,11 +1597,11 @@ window.SONG_LINES = {
   "l020": {
     "source": "పరమభాగవత మౌనివర శశి విభాకర సనక సనందన దిగీశ సుర కింపురుష కనకకశిపు సుత",
     "roman": "paramabhāgavata maunivara śaśi vibhākara sanaka sanandana digīśa sura kimpuruṣa kanakakaśipu suta",
-    "english": "{0:The foremost }{1:devotees}, {3:great }{2:sages}, {4:the moon}, {5:the sun}, {6:Sanaka}, {7:Sanandana}, {9:guardians }{8:of the directions}, {10:gods}, {11:humanlike celestials}, {12:Kanakakaśipu’s} {13:son},",
+    "english": "{0:The highest }{1:devotees, }{3:the best }{2:of sages, }{4:the Moon, }{5:the Sun, }{6:Sanaka, }{7:Sanandana, }{9:the lords }{8:of the directions, }{10:gods, }{11:Kimpuruṣas, }{12:Kanakakaśipu’s }{13:son,}",
     "words": [
       {
         "roman": "parama",
-        "gloss": "supreme, foremost"
+        "gloss": "highest"
       },
       {
         "roman": "bhāgavata",
@@ -1613,31 +1613,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "vara",
-        "gloss": "foremost, best"
+        "gloss": "best"
       },
       {
         "roman": "śaśi",
-        "gloss": "the moon deity"
+        "gloss": "the Moon god"
       },
       {
         "roman": "vibhākara",
-        "gloss": "the sun deity"
+        "gloss": "the Sun god"
       },
       {
         "roman": "sanaka",
-        "gloss": "one of the primordial sage brothers"
+        "gloss": "“the ancient”; a mind-born son of Brahmā"
       },
       {
         "roman": "sanandana",
-        "gloss": "one of the primordial sage brothers"
+        "gloss": "“the joyful”; a mind-born son of Brahmā"
       },
       {
         "roman": "dig",
-        "gloss": "the directions; diś"
+        "gloss": "directions"
       },
       {
         "roman": "īśa",
-        "gloss": "lords, guardians"
+        "gloss": "lords; guardians"
       },
       {
         "roman": "sura",
@@ -1645,15 +1645,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kimpuruṣa",
-        "gloss": "celestial beings with mixed human and animal forms"
+        "gloss": "heavenly singers, half human and half horse"
       },
       {
         "roman": "kanakakaśipu",
-        "gloss": "the demon king also called Hiraṇyakaśipu"
+        "gloss": "“clothed in gold”; the demon king Hiraṇyakaśipu"
       },
       {
         "roman": "suta",
-        "gloss": "his son, the devotee Prahlāda"
+        "gloss": "son; Prahlāda, the child devotee"
       }
     ],
     "sourceWords": [
@@ -1747,23 +1747,23 @@ window.SONG_LINES = {
   "l021": {
     "source": "నారద తుంబురు పవనసూను అర్ధచంద్రధర శుక సరోజభవ భూసురవరులు",
     "roman": "nārada tumburu pavanasūnu ardhacandradhara śuka sarōjabhava bhūsuravarulu",
-    "english": "{0:Nārada}, {1:Tumburu}, {2:the wind god’s }{3:son}, {4:the half-}{5:moon }{6:bearer}, {7:Śuka}, {8:the lotus-}{9:born creator}, {11:and foremost }{10:Brahmins},",
+    "english": "{0:Nārada, }{1:Tumburu, }{2:the Wind’s }{3:son, }{6:the wearer }{4:of the half-}{5:moon, }{7:Śuka, }{8:the Lotus-}{9:born, }{11:the best }{10:of Brahmins,}",
     "words": [
       {
         "roman": "nārada",
-        "gloss": "the divine sage devoted to singing the Lord’s praise"
+        "gloss": "heavenly sage who wanders singing the Lord’s name"
       },
       {
         "roman": "tumburu",
-        "gloss": "the celestial musician among the gandharvas"
+        "gloss": "heavenly musician; companion of Nārada"
       },
       {
         "roman": "pavana",
-        "gloss": "the wind god"
+        "gloss": "the wind"
       },
       {
         "roman": "sūnu",
-        "gloss": "son; with pavana, Hanumān"
+        "gloss": "son; Hanumān"
       },
       {
         "roman": "ardha",
@@ -1775,27 +1775,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhara",
-        "gloss": "bearer; the whole compound describes Śiva"
+        "gloss": "wearer; Śiva"
       },
       {
         "roman": "śuka",
-        "gloss": "parrot; sage who narrates the Bhāgavata; Śuka"
+        "gloss": "parrot; Śuka, the sage who told the Bhāgavata"
       },
       {
         "roman": "sarōja",
-        "gloss": "lotus; lake-born"
+        "gloss": "lotus"
       },
       {
         "roman": "bhava",
-        "gloss": "born from; with sarōja, Brahmā"
+        "gloss": "born; Brahmā, the creator"
       },
       {
         "roman": "bhūsura",
-        "gloss": "Brahmins; literally gods on earth"
+        "gloss": "gods on earth; Brahmins"
       },
       {
         "roman": "varulu",
-        "gloss": "foremost ones"
+        "gloss": "the best"
       }
     ],
     "sourceWords": [
@@ -1877,11 +1877,11 @@ window.SONG_LINES = {
   "l022": {
     "source": "పరమపావనులు ఘనులు శాశ్వతులు కమలభవ సుఖము సదానుభవులు గాక యెందరో మహానుభావులు",
     "roman": "paramapāvanulu ghanulu śāśvatulu kamalabhava sukhamu sadānubhavulu gāka yendarō mahānubhāvulu",
-    "english": "{0:the supremely }{1:pure}, {2:eminent}, {3:eternal ones}, {7:ever }{8:enjoying} {6:the bliss of} {4:the lotus-}{5:born Brahmā}—{9:besides these}, {10:how many more} {11:great souls}!",
+    "english": "{0:the utterly }{1:pure, }{2:the great, }{3:the undying, }{7:forever }{8:tasting }{4:the lotus-}{5:born }{6:Brahmā’s bliss: }{9:and besides these, }{10:how many more }{11:great souls!}",
     "words": [
       {
         "roman": "parama",
-        "gloss": "supremely"
+        "gloss": "utterly"
       },
       {
         "roman": "pāvanulu",
@@ -1889,11 +1889,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghanulu",
-        "gloss": "eminent ones"
+        "gloss": "great ones"
       },
       {
         "roman": "śāśvatulu",
-        "gloss": "enduring or eternal ones"
+        "gloss": "undying ones"
       },
       {
         "roman": "kamala",
@@ -1901,31 +1901,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "born; with kamala, Brahmā"
+        "gloss": "born; with lotus, Brahmā"
       },
       {
         "roman": "sukhamu",
-        "gloss": "happiness; bliss"
+        "gloss": "happiness"
       },
       {
         "roman": "sad",
-        "gloss": "always; sadā, joined ā + a"
+        "gloss": "always"
       },
       {
         "roman": "ānubhavulu",
-        "gloss": "those who experience; anubhavulu"
+        "gloss": "who experience"
       },
       {
         "roman": "gāka",
-        "gloss": "besides; beyond those"
+        "gloss": "besides"
       },
       {
         "roman": "yendarō",
-        "gloss": "how many more"
+        "gloss": "how many"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -2007,19 +2007,19 @@ window.SONG_LINES = {
   "l023": {
     "source": "భాగవత రామాయణ గీతా",
     "roman": "bhāgavata rāmāyaṇa gītā",
-    "english": "{0:The Bhāgavata}, {1:the Rāmāyaṇa}, {2:the Gītā}—",
+    "english": "{0:The Bhāgavata, }{1:the Rāmāyaṇa, }{2:the Gītā,}",
     "words": [
       {
         "roman": "bhāgavata",
-        "gloss": "the narrative scripture on the Lord and his devotees"
+        "gloss": "the book of the Lord and his devotees"
       },
       {
         "roman": "rāmāyaṇa",
-        "gloss": "the epic of Rāma"
+        "gloss": "the way of Rāma; Rāma’s story"
       },
       {
         "roman": "gītā",
-        "gloss": "the Bhagavad Gītā, Kṛṣṇa’s teaching to Arjuna"
+        "gloss": "the song; Kṛṣṇa’s teaching to Arjuna"
       }
     ],
     "sourceWords": [
@@ -2047,31 +2047,31 @@ window.SONG_LINES = {
   "l024": {
     "source": "భాగవత రామాయణ గీతాది శ్రుతిశాస్త్ర పురాణపు మర్మములన్",
     "roman": "bhāgavata rāmāyaṇa gītādi śrutiśāstra purāṇapu marmamulan",
-    "english": "{5:The inner meanings of} {0:the Bhāgavata}, {1:the Rāmāyaṇa}, {2:the Gītā and other texts}, {3:revealed scriptures and teachings}, {4:and the Purāṇas},",
+    "english": "{5:the inmost secrets }{0:of the Bhāgavata, }{1:the Rāmāyaṇa, }{2:the Gītā and its like, }{3:the Vedas, the sciences }{4:and the Purāṇas,}",
     "words": [
       {
         "roman": "bhāgavata",
-        "gloss": "the narrative scripture on the Lord and his devotees"
+        "gloss": "the book of the Lord and his devotees"
       },
       {
         "roman": "rāmāyaṇa",
-        "gloss": "the epic of Rāma"
+        "gloss": "the way of Rāma; Rāma’s story"
       },
       {
         "roman": "gītādi",
-        "gloss": "the Bhagavad Gītā and the other such texts"
+        "gloss": "the Gītā and others"
       },
       {
         "roman": "śrutiśāstra",
-        "gloss": "revealed scriptures and systematic teachings"
+        "gloss": "Vedas and books of teaching"
       },
       {
         "roman": "purāṇapu",
-        "gloss": "of the Purāṇas"
+        "gloss": "of the Purāṇas, the old stories"
       },
       {
         "roman": "marmamulan",
-        "gloss": "inner meanings; profound import"
+        "gloss": "inner secrets"
       }
     ],
     "sourceWords": [
@@ -2117,27 +2117,27 @@ window.SONG_LINES = {
   "l025": {
     "source": "శివాది షణ్మతముల గూఢములన్ ముప్పదిముక్కోటి సురాంతరంగముల",
     "roman": "śivādi ṣaṇmatamula gūḍhamulan muppadimukkōṭi surāntaraṅgamula",
-    "english": "{4:the mysteries} {3:of the }{2:six }{3:systems}, {1:beginning }{0:with worship of Śiva}, {9:the hearts }{8:of the gods}, {5:thirty-}{6:three }{7:crores in number},",
+    "english": "{4:the mysteries }{3:of the }{2:six }{3:paths of worship, }{0:Śiva’s }{1:and the rest, }{9:the inmost hearts }{5:of the thirty-}{6:three }{7:crore }{8:gods,}",
     "words": [
       {
         "roman": "śiv",
-        "gloss": "worship of the auspicious one; Śiva; joined a + ā"
+        "gloss": "of Śiva"
       },
       {
         "roman": "ādi",
-        "gloss": "beginning with; and the other systems"
+        "gloss": "and the rest"
       },
       {
         "roman": "ṣaṇ",
-        "gloss": "six; ṣaṭ, ṭ changed to ṇ before m"
+        "gloss": "six"
       },
       {
         "roman": "matamula",
-        "gloss": "of the devotional systems"
+        "gloss": "of the paths of worship"
       },
       {
         "roman": "gūḍhamulan",
-        "gloss": "mysteries; hidden teachings"
+        "gloss": "mysteries"
       },
       {
         "roman": "muppadi",
@@ -2145,19 +2145,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mu",
-        "gloss": "three; mū"
+        "gloss": "three"
       },
       {
         "roman": "kkōṭi",
-        "gloss": "crore, ten million; kōṭi"
+        "gloss": "crore; ten million"
       },
       {
         "roman": "sur",
-        "gloss": "gods; sura, joined a + a"
+        "gloss": "gods"
       },
       {
         "roman": "āntaraṅgamula",
-        "gloss": "of the inner hearts; antaraṅga"
+        "gloss": "of the inmost hearts"
       }
     ],
     "sourceWords": [
@@ -2227,7 +2227,7 @@ window.SONG_LINES = {
   "l026": {
     "source": "భావముల నెరిగి భావరాగ లయాది సౌఖ్యముచే చిరాయువుల్ గలిగి",
     "roman": "bhāvamula nerigi bhāvarāga layādi saukhyamucē cirāyuvul galigi",
-    "english": "{1:understanding} {0:their thoughts}, {6:gaining} {5:long life} {4:through the delight of} {2:feeling and melody}, {3:rhythm and the rest},",
+    "english": "{1:knowing }{0:all their thoughts, }{4:and through the delight }{2:of feeling and rāga, }{3:rhythm and the rest }{6:winning }{5:long life,}",
     "words": [
       {
         "roman": "bhāvamula",
@@ -2235,19 +2235,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nerigi",
-        "gloss": "knowing; understanding"
+        "gloss": "having known"
       },
       {
         "roman": "bhāvarāga",
-        "gloss": "expressive feeling and melodic mode"
+        "gloss": "feeling and melodic mode"
       },
       {
         "roman": "layādi",
-        "gloss": "rhythm and the other musical elements"
+        "gloss": "rhythm and the rest"
       },
       {
         "roman": "saukhyamucē",
-        "gloss": "through the delight in"
+        "gloss": "through the delight"
       },
       {
         "roman": "cirāyuvul",
@@ -2255,7 +2255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galigi",
-        "gloss": "possessing; having gained"
+        "gloss": "having gained"
       }
     ],
     "sourceWords": [
@@ -2307,35 +2307,35 @@ window.SONG_LINES = {
   "l027": {
     "source": "నిరవధి సుఖాత్ములై త్యాగరాజాప్తులైన వారెందరో మహానుభావులు",
     "roman": "niravadhi sukhātmulai tyāgarājāptulaina vārendarō mahānubhāvulu",
-    "english": "{5:So many} {6:great souls}, {2:inwardly} {1:blissful} {0:without limit}, {4:dear} {3:to Tyāgarāja}!",
+    "english": "{1:happy }{2:in themselves }{0:without limit, }{4:dear friends }{3:of Tyāgarāja: }{5:how many they are, }{6:great souls!}",
     "words": [
       {
         "roman": "niravadhi",
-        "gloss": "without limit; unbounded"
+        "gloss": "without limit"
       },
       {
         "roman": "sukh",
-        "gloss": "bliss; sukha, joined a + ā"
+        "gloss": "happiness"
       },
       {
         "roman": "ātmulai",
-        "gloss": "being … in themselves; ātma, self"
+        "gloss": "being in themselves"
       },
       {
         "roman": "tyāgarāj",
-        "gloss": "king of renunciation; poet Tyāgarāja"
+        "gloss": "king of renunciation; Tyāgarāja, the poet"
       },
       {
         "roman": "āptulaina",
-        "gloss": "who are dear companions"
+        "gloss": "who are dear friends"
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are such people"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -2387,27 +2387,27 @@ window.SONG_LINES = {
   "l028": {
     "source": "ప్రేమ ముప్పిరిగొను వేళ నామము దలచేవారు",
     "roman": "prēma muppirigonu vēḷa nāmamu dalacēvāru",
-    "english": "{4:Those who remember} {3:the divine name} {2:when} {0:love} {1:surges},",
+    "english": "{2:When }{0:love }{1:swells threefold, }{4:they call to mind }{3:the name,}",
     "words": [
       {
         "roman": "prēma",
-        "gloss": "love; devotion"
+        "gloss": "love"
       },
       {
         "roman": "muppirigonu",
-        "gloss": "surges or becomes threefold"
+        "gloss": "swells; becomes threefold"
       },
       {
         "roman": "vēḷa",
-        "gloss": "at the time when"
+        "gloss": "at the time"
       },
       {
         "roman": "nāmamu",
-        "gloss": "the divine name"
+        "gloss": "the Lord’s name"
       },
       {
         "roman": "dalacēvāru",
-        "gloss": "those who bring to mind; remember"
+        "gloss": "those who call to mind"
       }
     ],
     "sourceWords": [
@@ -2447,19 +2447,19 @@ window.SONG_LINES = {
   "l029": {
     "source": "రామభక్తుడైన త్యాగరాజనుతుని నిజదాసులైనవారెందరో మహానుభావులు",
     "roman": "rāmabhaktuḍaina tyāgarājanutuni nijadāsulainavārendarō mahānubhāvulu",
-    "english": "{6:so many }{4:true }{5:servants of} {3:the Lord praised }{2:by Tyāgarāja}, {0:Rāma’s }{1:devotee}—{7:great souls}!",
+    "english": "{4:true }{5:servants }{3:of the Lord praised by }{2:Tyāgarāja, }{0:Rāma’s }{1:devotee: }{6:how many they are, }{7:great souls!}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful Lord; Rāma"
+        "gloss": "giver of delight; Rāma"
       },
       {
         "roman": "bhaktuḍaina",
-        "gloss": "who is a devotee; describes the poet"
+        "gloss": "who is a devotee"
       },
       {
         "roman": "tyāgarāja",
-        "gloss": "king of renunciation; poet Tyāgarāja"
+        "gloss": "king of renunciation; Tyāgarāja, the poet"
       },
       {
         "roman": "nutuni",
@@ -2475,11 +2475,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vārendarō",
-        "gloss": "how many are those; vāru + endarō"
+        "gloss": "how many they are"
       },
       {
         "roman": "mahānubhāvulu",
-        "gloss": "great and noble souls"
+        "gloss": "great souls"
       }
     ],
     "sourceWords": [
@@ -2982,10 +2982,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 325.84,
-    "end": 352.0
+    "end": 352
   },
   {
-    "start": 352.0,
+    "start": 352,
     "end": 356.94
   },
   {

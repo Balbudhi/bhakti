@@ -58,7 +58,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mādēvā mādēvā",
-    "english": "{0:Mahadeva... }{1:Mahadeva...}",
+    "english": "{0:Mahādeva... }{1:Mahādeva...}",
     "words": [
       {
         "roman": "mādēvā",
@@ -88,7 +88,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mādēvā",
-    "english": "{0:Mahadeva...}",
+    "english": "{0:Mahādeva...}",
     "words": [
       {
         "roman": "mādēvā",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sōjugāda sūju mallige mādēva nimma maṇḍe myāle duṇḍu mallige",
-    "english": "{3:Mahadeva, }{0,1,2:I offer various types of }{7,8:Jasmine flowers }{6:by placing them upon }{4:your }{5:head}",
+    "english": "{3:Mahādeva, }{0,1,2:I offer various types of }{7,8:Jasmine flowers }{6:by placing them upon }{4:your }{5:head}",
     "words": [
       {
         "roman": "sōjugāda",
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mādēva nimma maṇḍe myāle duṇḍu mallige",
-    "english": "{0:Mahadeva, }{4:round }{5:jasmine }{3:upon }{1:your }{2:head}",
+    "english": "{0:Mahādeva, }{4:round }{5:jasmine }{3:upon }{1:your }{2:head}",
     "words": [
       {
         "roman": "mādēva",
@@ -412,7 +412,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candakki māle bilpatre mādēva niṅge",
-    "english": "{0:And a beautiful }{1:garland }{2:of Vilva leaves, }{3,4:O Mahadeva}",
+    "english": "{0:And a beautiful }{1:garland }{2:of Vilva leaves, }{3,4:O Mahādeva}",
     "words": [
       {
         "roman": "candakki",
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mādappana pūjege bandu mādēva nimma",
-    "english": "{3:O Mahadeva, }{2:I came to }{0,4:your }{1:worship}",
+    "english": "{3:O Mahādeva, }{2:I came to }{0,4:your }{1:worship}",
     "words": [
       {
         "roman": "mādappana",
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kittāḷe haṇṇa tandivni mādēva niṅge",
-    "english": "{2:And have brought }{0,1:oranges }{4:for you, }{3:O Mahadeva}",
+    "english": "{2:And have brought }{0,1:oranges }{4:for you, }{3:O Mahādeva}",
     "words": [
       {
         "roman": "kittāḷe",
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kittāḷe haṇṇa tandivni mādappa",
-    "english": "{2:And have brought }{0,1:oranges }{3:for you, O Mahadeva}",
+    "english": "{2:And have brought }{0,1:oranges }{3:for you, O Mahādeva}",
     "words": [
       {
         "roman": "kittāḷe",
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mādēva nīvē",
-    "english": "{0:Mahadeva, }{1:you alone...}",
+    "english": "{0:Mahādeva, }{1:you alone...}",
     "words": [
       {
         "roman": "mādēva",
@@ -1246,7 +1246,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heccāḷagāra mādayya mādayya nīnē",
-    "english": "{1,2:O Mahadeva, }{3:you }{0:are the greatest}",
+    "english": "{1,2:O Mahādeva, }{3:you }{0:are the greatest}",
     "words": [
       {
         "roman": "heccāḷagāra",
@@ -1300,7 +1300,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heccāḷagāra mādayya ēḷumaleya",
-    "english": "{1:O Mahadeva }{2:of seven hills, }{0:you are the greatest}",
+    "english": "{1:O Mahādeva }{2:of seven hills, }{0:you are the greatest}",
     "words": [
       {
         "roman": "heccāḷagāra",
@@ -1360,7 +1360,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heccēvu kaudaḷḷi kaṇivēli mādēva nimma",
-    "english": "{3:O Mahadeva, }{0:we have flocked }{1:to the Koudalli }{2:valley }{4:for your festival}",
+    "english": "{3:O Mahādeva, }{0:we have flocked }{1:to the Koudalli }{2:valley }{4:for your festival}",
     "words": [
       {
         "roman": "heccēvu",
@@ -1414,7 +1414,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mādēva nimma",
-    "english": "{0:Mahadeva, }{1:your...}",
+    "english": "{0:Mahādeva, }{1:your...}",
     "words": [
       {
         "roman": "mādēva",
@@ -1746,10 +1746,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 503.3,
-    "end": 514.0
+    "end": 514
   },
   {
-    "start": 514.0,
+    "start": 514,
     "end": 524.32
   },
   {

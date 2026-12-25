@@ -46,31 +46,31 @@ window.SONG_LINES = {
   "l01": {
     "source": "हो मैंने तेरे ही भरोसे हनुमान",
     "roman": "Ho maiṃne tere hī bharose Hanumān",
-    "english": "{0:Oh, }{1:I, }{4:trusting in }{2:you }{3:alone, }{5:Hanumān,}",
+    "english": "{0:Oh, }{4:trusting in }{2:you }{3:alone, }{5:Hanumān, }{1:I}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "oh; sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "maiṃne",
-        "gloss": "I; agent of the completed action in the next line"
+        "gloss": "I"
       },
       {
         "roman": "tere",
-        "gloss": "your; in you with bharose"
+        "gloss": "in you"
       },
       {
         "roman": "hī",
-        "gloss": "alone; only"
+        "gloss": "alone"
       },
       {
         "roman": "bharose",
-        "gloss": "reliance; trust"
+        "gloss": "trust"
       },
       {
         "roman": "Hanumān",
-        "gloss": "O prominent-jawed one; Rāma’s devotee; Hanumān"
+        "gloss": "having prominent jaws; the one the boat is trusted to; Hanumān"
       }
     ],
     "sourceWords": [
@@ -116,7 +116,7 @@ window.SONG_LINES = {
   "l02": {
     "source": "सागर में नैया डार दई",
     "roman": "Sāgar meṃ naiyā ḍār daī",
-    "english": "{3,4:have put }{2:the boat }{1:into }{0:the ocean.}",
+    "english": "{3,4:have set }{2:my boat }{1:on }{0:the ocean.}",
     "words": [
       {
         "roman": "Sāgar",
@@ -124,7 +124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṃ",
-        "gloss": "into; in"
+        "gloss": "in"
       },
       {
         "roman": "naiyā",
@@ -132,11 +132,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍār",
-        "gloss": "put; cast"
+        "gloss": "put"
       },
       {
         "roman": "daī",
-        "gloss": "completed the action of putting"
+        "gloss": "gave, did for good"
       }
     ],
     "sourceWords": [
@@ -176,11 +176,11 @@ window.SONG_LINES = {
   "l03": {
     "source": "अरे काहे की वा नाव बनाई काहे की पतवार",
     "roman": "Are kāhe kī vā nāv banāī Kāhe kī patvār",
-    "english": "{0:Ah, }{1,2:what is }{3:that }{4:boat }{5:made }{1,2:of?} {6,7:What is }{8:the oar }{6,7:made of?}",
+    "english": "{0:Say, }{1,2:what is }{3:that }{4:boat }{5:made of? }{6,7:What is }{8:the oar?}",
     "words": [
       {
         "roman": "Are",
-        "gloss": "ah; exclamation"
+        "gloss": "ah"
       },
       {
         "roman": "kāhe",
@@ -188,11 +188,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "vā",
-        "gloss": "that; dialectal feminine demonstrative"
+        "gloss": "that"
       },
       {
         "roman": "nāv",
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banāī",
-        "gloss": "made; fashioned"
+        "gloss": "made"
       },
       {
         "roman": "Kāhe",
@@ -208,11 +208,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "patvār",
-        "gloss": "oar; implement for propelling or steering a boat"
+        "gloss": "oar"
       }
     ],
     "sourceWords": [
@@ -276,11 +276,11 @@ window.SONG_LINES = {
   "l04": {
     "source": "हां काहे की वा नाव बनाई काहे की पतवार",
     "roman": "Hāṃ kāhe kī vā nāv banāī Kāhe kī patvār",
-    "english": "{0:Yes, }{1,2:what is }{3:that }{4:boat }{5:made }{1,2:of?} {6,7:What is }{8:the oar }{6,7:made of?}",
+    "english": "{0:Yes, }{1,2:what is }{3:that }{4:boat }{5:made of? }{6,7:What is }{8:the oar?}",
     "words": [
       {
         "roman": "Hāṃ",
-        "gloss": "yes; sung affirmation"
+        "gloss": "yes"
       },
       {
         "roman": "kāhe",
@@ -288,11 +288,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "vā",
-        "gloss": "that; dialectal feminine demonstrative"
+        "gloss": "that"
       },
       {
         "roman": "nāv",
@@ -300,7 +300,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banāī",
-        "gloss": "made; fashioned"
+        "gloss": "made"
       },
       {
         "roman": "Kāhe",
@@ -308,11 +308,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "patvār",
-        "gloss": "oar; implement for propelling or steering a boat"
+        "gloss": "oar"
       }
     ],
     "sourceWords": [
@@ -376,11 +376,11 @@ window.SONG_LINES = {
   "l05": {
     "source": "रामा काहे की लगा दई जंजीर",
     "roman": "Rāmā kāhe kī lagā daī jaṃjīr",
-    "english": "{0:O Rāma, }{1,2:what is }the {3,4:fastened }{5:chain }{1,2:made of?}",
+    "english": "{0:O Rāma, }{1,2:what is }{5:the chain }{3,4:it is fastened with?}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma"
+        "gloss": "delightful one; the Lord called on in the song; Rāma"
       },
       {
         "roman": "kāhe",
@@ -388,15 +388,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "lagā",
-        "gloss": "fasten; attach"
+        "gloss": "fasten"
       },
       {
         "roman": "daī",
-        "gloss": "completed the fastening"
+        "gloss": "gave, did for good"
       },
       {
         "roman": "jaṃjīr",
@@ -446,23 +446,23 @@ window.SONG_LINES = {
   "l06": {
     "source": "अरे राम नाम की नाव बनाई भगती की पतवार",
     "roman": "Are Rām nām kī nāv banāī Bhagtī kī patvār",
-    "english": "{0:Ah, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name.} {8:The oar }{7:is of }{6:devotion.}",
+    "english": "{0:Why, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{7:and of }{6:devotion }{8:the oar;}",
     "words": [
       {
         "roman": "Are",
-        "gloss": "ah; exclamation"
+        "gloss": "ah"
       },
       {
         "roman": "Rām",
-        "gloss": "delightful one; Sītā’s husband; Rāma"
+        "gloss": "delightful one; the Lord whose name carries the boat; Rāma"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the holy Name"
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "nāv",
@@ -470,15 +470,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "banāī",
-        "gloss": "made; fashioned"
+        "gloss": "made"
       },
       {
         "roman": "Bhagtī",
-        "gloss": "devotion; regional form of bhakti"
+        "gloss": "devotion"
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "patvār",
@@ -546,23 +546,23 @@ window.SONG_LINES = {
   "l07": {
     "source": "हां राम नाम की नाव बनाई भगती की पतवार",
     "roman": "Hāṃ Rām nām kī nāv banāī Bhagtī kī patvār",
-    "english": "{0:Yes, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name.} {8:The oar }{7:is of }{6:devotion.}",
+    "english": "{0:yes, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{7:and of }{6:devotion }{8:the oar;}",
     "words": [
       {
         "roman": "Hāṃ",
-        "gloss": "yes; sung affirmation"
+        "gloss": "yes"
       },
       {
         "roman": "Rām",
-        "gloss": "delightful one; Sītā’s husband; Rāma"
+        "gloss": "delightful one; the Lord whose name carries the boat; Rāma"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the holy Name"
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "nāv",
@@ -570,15 +570,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "banāī",
-        "gloss": "made; fashioned"
+        "gloss": "made"
       },
       {
         "roman": "Bhagtī",
-        "gloss": "devotion; regional form of bhakti"
+        "gloss": "devotion"
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "patvār",
@@ -646,27 +646,27 @@ window.SONG_LINES = {
   "l08": {
     "source": "रामा ज्ञान की लगा दई जंजीर",
     "roman": "Rāmā jñān kī lagā daī jaṃjīr",
-    "english": "{0:O Rāma, }{5:a chain }{2:of }{1:knowledge }{3,4:has been fastened.}",
+    "english": "{0:O Rāma, }{2:of }{1:wisdom }{5:is the chain }{3,4:it is fastened with.}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma"
+        "gloss": "delightful one; the Lord called on in the song; Rāma"
       },
       {
         "roman": "jñān",
-        "gloss": "knowledge; spiritual understanding here"
+        "gloss": "wisdom"
       },
       {
         "roman": "kī",
-        "gloss": "of; material"
+        "gloss": "of"
       },
       {
         "roman": "lagā",
-        "gloss": "fasten; attach"
+        "gloss": "fasten"
       },
       {
         "roman": "daī",
-        "gloss": "completed the fastening"
+        "gloss": "gave, did for good"
       },
       {
         "roman": "jaṃjīr",
@@ -716,23 +716,23 @@ window.SONG_LINES = {
   "l09": {
     "source": "अरे कौन सखी वा में बैठनहारी कौना पार लगाये",
     "roman": "Are kaun sakhī vā meṃ baiṭhanhārī Kaunā pār lagāye",
-    "english": "{0:Ah, }{1:which }{2:companion }{5:is seated }{4:in }{3:it?} {6:Who }{8:brings it }{7:across?}",
+    "english": "{0:Say, }{1:which }{2:friend }{5:is sitting }{3,4:in it? }{6:Who }{8:takes it }{7:across?}",
     "words": [
       {
         "roman": "Are",
-        "gloss": "ah; exclamation"
+        "gloss": "ah"
       },
       {
         "roman": "kaun",
-        "gloss": "which; who"
+        "gloss": "which"
       },
       {
         "roman": "sakhī",
-        "gloss": "female companion"
+        "gloss": "woman friend"
       },
       {
         "roman": "vā",
-        "gloss": "that; it"
+        "gloss": "that"
       },
       {
         "roman": "meṃ",
@@ -740,19 +740,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhanhārī",
-        "gloss": "one who sits; feminine agent form"
+        "gloss": "woman who sits"
       },
       {
         "roman": "Kaunā",
-        "gloss": "who; dialectal form"
+        "gloss": "who"
       },
       {
         "roman": "pār",
-        "gloss": "across; to the farther shore"
+        "gloss": "across"
       },
       {
         "roman": "lagāye",
-        "gloss": "brings; conveys, with pār"
+        "gloss": "brings"
       }
     ],
     "sourceWords": [
@@ -816,23 +816,23 @@ window.SONG_LINES = {
   "l10": {
     "source": "हां कौन सखी वा में बैठनहारी कौना पार लगाये",
     "roman": "Hāṃ kaun sakhī vā meṃ baiṭhanhārī Kaunā pār lagāye",
-    "english": "{0:Yes, }{1:which }{2:companion }{5:is seated }{4:in }{3:it?} {6:Who }{8:brings it }{7:across?}",
+    "english": "{0:Yes, }{1:which }{2:friend }{5:is sitting }{3,4:in it? }{6:Who }{8:takes it }{7:across?}",
     "words": [
       {
         "roman": "Hāṃ",
-        "gloss": "yes; sung affirmation"
+        "gloss": "yes"
       },
       {
         "roman": "kaun",
-        "gloss": "which; who"
+        "gloss": "which"
       },
       {
         "roman": "sakhī",
-        "gloss": "female companion"
+        "gloss": "woman friend"
       },
       {
         "roman": "vā",
-        "gloss": "that; it"
+        "gloss": "that"
       },
       {
         "roman": "meṃ",
@@ -840,19 +840,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhanhārī",
-        "gloss": "one who sits; feminine agent form"
+        "gloss": "woman who sits"
       },
       {
         "roman": "Kaunā",
-        "gloss": "who; dialectal form"
+        "gloss": "who"
       },
       {
         "roman": "pār",
-        "gloss": "across; to the farther shore"
+        "gloss": "across"
       },
       {
         "roman": "lagāye",
-        "gloss": "brings; conveys, with pār"
+        "gloss": "brings"
       }
     ],
     "sourceWords": [
@@ -920,11 +920,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma"
+        "gloss": "delightful one; the Lord called on in the song; Rāma"
       },
       {
         "roman": "ko",
-        "gloss": "who; regional interrogative, not the object marker here"
+        "gloss": "who"
       },
       {
         "roman": "hai",
@@ -932,7 +932,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khevanhār",
-        "gloss": "boatman; one who rows or steers"
+        "gloss": "boatman"
       }
     ],
     "sourceWords": [
@@ -966,11 +966,11 @@ window.SONG_LINES = {
   "l12": {
     "source": "अरे सीता सखी वा में बैठनहारी रामा पार लगाये",
     "roman": "Are Sītā sakhī vā meṃ baiṭhanhārī Rāmā pār lagāye",
-    "english": "{0:Ah, }{1:Sītā, }{2:the companion, }{5:is seated }{4:in }{3:it.} {6:Rāma }{8:brings it }{7:across.}",
+    "english": "{0:Why, }{1:Sītā }{2:is the friend }{5:who sits }{3,4:in it, }{6:and Rāma }{8:takes it }{7:across;}",
     "words": [
       {
         "roman": "Are",
-        "gloss": "ah; exclamation"
+        "gloss": "ah"
       },
       {
         "roman": "Sītā",
@@ -978,11 +978,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakhī",
-        "gloss": "female companion"
+        "gloss": "woman friend"
       },
       {
         "roman": "vā",
-        "gloss": "that; it"
+        "gloss": "that"
       },
       {
         "roman": "meṃ",
@@ -990,7 +990,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhanhārī",
-        "gloss": "one who sits; feminine agent form"
+        "gloss": "woman who sits"
       },
       {
         "roman": "Rāmā",
@@ -998,11 +998,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pār",
-        "gloss": "across; to the farther shore"
+        "gloss": "across"
       },
       {
         "roman": "lagāye",
-        "gloss": "brings; conveys, with pār"
+        "gloss": "brings"
       }
     ],
     "sourceWords": [
@@ -1066,11 +1066,11 @@ window.SONG_LINES = {
   "l13": {
     "source": "हां सीता सखी वा में बैठनहारी रामा पार लगाये",
     "roman": "Hāṃ Sītā sakhī vā meṃ baiṭhanhārī Rāmā pār lagāye",
-    "english": "{0:Yes, }{1:Sītā, }{2:the companion, }{5:is seated }{4:in }{3:it.} {6:Rāma }{8:brings it }{7:across.}",
+    "english": "{0:yes, }{1:Sītā }{2:is the friend }{5:who sits }{3,4:in it, }{6:and Rāma }{8:takes it }{7:across;}",
     "words": [
       {
         "roman": "Hāṃ",
-        "gloss": "yes; sung affirmation"
+        "gloss": "yes"
       },
       {
         "roman": "Sītā",
@@ -1078,11 +1078,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakhī",
-        "gloss": "female companion"
+        "gloss": "woman friend"
       },
       {
         "roman": "vā",
-        "gloss": "that; it"
+        "gloss": "that"
       },
       {
         "roman": "meṃ",
@@ -1090,7 +1090,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhanhārī",
-        "gloss": "one who sits; feminine agent form"
+        "gloss": "woman who sits"
       },
       {
         "roman": "Rāmā",
@@ -1098,11 +1098,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pār",
-        "gloss": "across; to the farther shore"
+        "gloss": "across"
       },
       {
         "roman": "lagāye",
-        "gloss": "brings; conveys, with pār"
+        "gloss": "brings"
       }
     ],
     "sourceWords": [
@@ -1166,19 +1166,19 @@ window.SONG_LINES = {
   "l14": {
     "source": "रामा हनुमत खेवनहारे",
     "roman": "Rāmā Hanumat khevanhāre",
-    "english": "{0:O Rāma, }{1:Hanumat }is {2:the boatman.}",
+    "english": "{0:O Rāma, }{1:Hanumat }{2:is the boatman.}",
     "words": [
       {
         "roman": "Rāmā",
-        "gloss": "O delightful one; Rāma"
+        "gloss": "delightful one; the Lord called on in the song; Rāma"
       },
       {
         "roman": "Hanumat",
-        "gloss": "prominent-jawed one; Rāma’s devotee and boatman; Hanumān"
+        "gloss": "having prominent jaws; the one the boat is trusted to; Hanumān"
       },
       {
         "roman": "khevanhāre",
-        "gloss": "boatman; one who rows or steers, dialectal/honorific ending"
+        "gloss": "boatman"
       }
     ],
     "sourceWords": [
@@ -1351,10 +1351,10 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 5.8,
-    "end": 11.0
+    "end": 11
   },
   {
-    "start": 11.0,
+    "start": 11,
     "end": 17.3
   },
   {
@@ -1387,10 +1387,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 57.8,
-    "end": 65.0
+    "end": 65
   },
   {
-    "start": 65.0,
+    "start": 65,
     "end": 70.7
   },
   {
@@ -1403,14 +1403,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 81.2,
-    "end": 88.0
+    "end": 88
   },
   {
-    "start": 88.0,
-    "end": 93.0
+    "start": 88,
+    "end": 93
   },
   {
-    "start": 93.0,
+    "start": 93,
     "end": 100.2
   },
   {
@@ -1443,10 +1443,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 141.2,
-    "end": 147.0
+    "end": 147
   },
   {
-    "start": 147.0,
+    "start": 147,
     "end": 151.9
   },
   {

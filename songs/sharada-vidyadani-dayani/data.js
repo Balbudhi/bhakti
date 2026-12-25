@@ -43,11 +43,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā",
-    "english": "{0:Sharada}",
+    "english": "{0:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -78,23 +78,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā vidyādānī dayānī",
-    "english": "{0:Sharada, }{1:bestower of knowledge, }{2:compassionate one}",
+    "english": "{0:Śāradā, }{1:giver of knowledge, }{2:kind one}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyādānī",
-        "gloss": "bestower of knowledge",
+        "gloss": "giver of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānī",
-        "gloss": "compassionate one",
+        "gloss": "kind, compassionate one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -131,29 +131,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā vidyādānī dayānī śāradā",
-    "english": "{0:Sharada, }{1:bestower of knowledge, }{2:compassionate one, }{3:Sharada}",
+    "english": "{0:Śāradā, }{1:giver of knowledge, }{2:kind one, }{3:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyādānī",
-        "gloss": "bestower of knowledge",
+        "gloss": "giver of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānī",
-        "gloss": "compassionate one",
+        "gloss": "kind, compassionate one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -214,53 +214,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā śāradā śāradā śāradā śāradā vidyādānī dayānī śāradā",
-    "english": "{0:Sharada, }{1:Sharada, }{2:Sharada, }{3:Sharada, }{4:Sharada, }{5:bestower of knowledge, }{6:compassionate one, }{7:Sharada}",
+    "english": "{0:Śāradā, }{1:Śāradā, }{2:Śāradā, }{3:Śāradā, }{4:Śāradā, }{5:giver of knowledge, }{6:kind one, }{7:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyādānī",
-        "gloss": "bestower of knowledge",
+        "gloss": "giver of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānī",
-        "gloss": "compassionate one",
+        "gloss": "kind, compassionate one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -285,17 +285,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā śāradā",
-    "english": "{0:Sharada, }{1:Sharada, }",
+    "english": "{0:Śāradā, }{1:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -326,7 +326,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagata jananī dukhaharaṇī",
-    "english": "{1:Mother }{0:of the world, }{2:dispeller of sorrow}",
+    "english": "{1:Mother }{0:of the world, }{2:who takes away sorrow,}",
     "words": [
       {
         "roman": "jagata",
@@ -342,7 +342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukhaharaṇī",
-        "gloss": "dispeller of sorrow",
+        "gloss": "she who takes away sorrow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -373,11 +373,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jvālāmukhī māta sarasvatī",
-    "english": "{0:Flame-mouthed one, }{1:Mother }{2:Saraswati}",
+    "english": "{0:goddess with a mouth of flame, }{1:Mother }{2:Sarasvatī}",
     "words": [
       {
         "roman": "jvālāmukhī",
-        "gloss": "flame-mouthed one",
+        "gloss": "she whose mouth is flame",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -444,47 +444,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā śāradā śāradā śāradā śāradā śāradā śāradā",
-    "english": "{0:Sharada, }{1:Sharada, }{2:Sharada, }{3:Sharada, }{4:Sharada, }{5:Sharada, }{6:Sharada}",
+    "english": "{0:Śāradā, }{1:Śāradā, }{2:Śāradā, }{3:Śāradā, }{4:Śāradā, }{5:Śāradā, }{6:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -539,47 +539,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā vidyādānī dayānī śāradā śāradā śāradā śāradā",
-    "english": "{0:Sharada, }{1:bestower of knowledge, }{2:compassionate one, }{3:Sharada, }{4:Sharada, }{5:Sharada, }{6:Sharada}",
+    "english": "{0:Śāradā, }{1:giver of knowledge, }{2:kind one, }{3:Śāradā, }{4:Śāradā, }{5:Śāradā, }{6:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyādānī",
-        "gloss": "bestower of knowledge",
+        "gloss": "giver of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānī",
-        "gloss": "compassionate one",
+        "gloss": "kind, compassionate one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -634,17 +634,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīje kṛpā dṛṣṭi sevaka para apane apane",
-    "english": "{0:Bestow }{1:a gracious }{2:glance }{4:upon }{5,6:your very own }{3:servant}",
+    "english": "{0:Cast }{1:a kind }{2:glance }{4:on }{3:this servant, }{5:your own, }{6:your very own}",
     "words": [
       {
         "roman": "kīje",
-        "gloss": "please bestow",
+        "gloss": "please make, cast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "gracious",
+        "gloss": "kindness, grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -662,7 +662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -723,17 +723,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīje kṛpā dṛṣṭi sevaka para apane",
-    "english": "{0:Bestow }{1:a gracious }{2:glance }{4:upon }{5:your own }{3:servant}",
+    "english": "{0:Cast }{1:a kind }{2:glance }{4:on }{5:your own }{3:servant}",
     "words": [
       {
         "roman": "kīje",
-        "gloss": "please bestow",
+        "gloss": "please make, cast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "gracious",
+        "gloss": "kindness, grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -751,7 +751,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -788,7 +788,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nārāyaṇī seta kamalāsanī",
-    "english": "{0:Narayani, }{2:seated on a }{1:white }{2:lotus}",
+    "english": "{0:Nārāyaṇī, }{2:seated on a lotus }{1:of white}",
     "words": [
       {
         "roman": "nārāyaṇī",
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "seta seta akhinī seta",
-    "english": "{0:White, }{1:white }{2:eyes, }{3:white}",
+    "english": "{0:White, }{1:white, }{2:your eyes }{3:white}",
     "words": [
       {
         "roman": "seta",
@@ -880,7 +880,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akhinī",
-        "gloss": "eyes",
+        "gloss": "with eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -917,11 +917,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aśvinī hara pārvatī",
-    "english": "{0:Ashvini, }{1:Hara, }{2:Parvati}",
+    "english": "{0:Ashvini, }{1:Hara, }{2:Pārvatī}",
     "words": [
       {
         "roman": "aśvinī",
-        "gloss": "Aśvinī, a goddess’s name",
+        "gloss": "Goddess of the Aśvins’ star; Aśvinī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1036,95 +1036,95 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāradā śāradā śāradā śāradā śāradā śāradā śāradā vidyādānī dayānī śāradā śāradā śāradā śāradā śāradā śāradā",
-    "english": "{0:Sharada, }{1:Sharada, }{2:Sharada, }{3:Sharada, }{4:Sharada, }{5:Sharada, }{6:Sharada, }{7:bestower of knowledge, }{8:compassionate one, }{9:Sharada, }{10:Sharada, }{11:Sharada, }{12:Sharada, }{13:Sharada, }{14:Sharada}",
+    "english": "{0:Śāradā, }{1:Śāradā, }{2:Śāradā, }{3:Śāradā, }{4:Śāradā, }{5:Śāradā, }{6:Śāradā, }{7:giver of knowledge, }{8:kind one, }{9:Śāradā, }{10:Śāradā, }{11:Śāradā, }{12:Śāradā, }{13:Śāradā, }{14:Śāradā}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyādānī",
-        "gloss": "bestower of knowledge",
+        "gloss": "giver of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānī",
-        "gloss": "compassionate one",
+        "gloss": "kind, compassionate one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāradā",
-        "gloss": "goddess of speech, learning, and inspired expression",
+        "gloss": "Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }

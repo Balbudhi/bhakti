@@ -61,11 +61,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kanyā",
-    "english": "{0:A daughter}…",
+    "english": "{0:A daughter}",
     "words": [
       {
         "roman": "kanyā",
-        "gloss": "a daughter; a young bride"
+        "gloss": "daughter; young bride"
       }
     ],
     "nameTable": false,
@@ -89,11 +89,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāsuryāsī jāye",
-    "english": "{1:goes} {0:to her in-laws’ home}.",
+    "english": "{1:leaves }{0:for her husband’s home.}",
     "words": [
       {
         "roman": "sāsuryāsī",
-        "gloss": "to her marital home, with her in-laws"
+        "gloss": "to her husband’s family home"
       },
       {
         "roman": "jāye",
@@ -127,15 +127,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kanyā sāsuryāsī jāye",
-    "english": "{0:A daughter} {2:goes} {1:to her in-laws’ home}.",
+    "english": "{0:A daughter }{2:leaves }{1:for her husband’s home.}",
     "words": [
       {
         "roman": "kanyā",
-        "gloss": "a daughter; a young bride"
+        "gloss": "daughter; young bride"
       },
       {
         "roman": "sāsuryāsī",
-        "gloss": "to her marital home, with her in-laws"
+        "gloss": "to her husband’s family home"
       },
       {
         "roman": "jāye",
@@ -169,7 +169,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māge paratonī pāhe",
-    "english": "{1:Turning} {0:back}, {2:she looks}.",
+    "english": "{1:Turning round, }{2:she looks }{0:back.}",
     "words": [
       {
         "roman": "māge",
@@ -217,11 +217,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taise jhāle mājhyā jīvā",
-    "english": "{2:My} {3:heart} {1:has become} {0:like that}.",
+    "english": "{0:So }{1:it is }{2:with my }{3:heart:}",
     "words": [
       {
         "roman": "taise",
-        "gloss": "such; like that"
+        "gloss": "like that"
       },
       {
         "roman": "jhāle",
@@ -233,7 +233,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvā",
-        "gloss": "heart; inner self"
+        "gloss": "heart, living self"
       }
     ],
     "nameTable": false,
@@ -263,7 +263,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "keṃvhā bheṭasī keśavā",
-    "english": "{0:When} {1:will you meet me}, {2:O Keśava}?",
+    "english": "{0:when }{1:will you meet me, }{2:Keśava?}",
     "words": [
       {
         "roman": "keṃvhā",
@@ -275,7 +275,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keśavā",
-        "gloss": "O fine-haired one; Viṣṇu/Kṛṣṇa"
+        "gloss": "he of the beautiful hair; Kṛṣṇa, whom the poet longs for; Keśava"
       }
     ],
     "nameTable": false,
@@ -317,11 +317,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cukalīyā māye bāḷ huruhuru pāhe",
-    "english": "{0:Separated from its} {1:mother}, {2:a child} {4:looks around} {3:anxiously}.",
+    "english": "{0:Lost from }{1:its mother, }{2:a child }{4:looks about }{3:with aching eyes.}",
     "words": [
       {
         "roman": "cukalīyā",
-        "gloss": "on losing; when separated from"
+        "gloss": "lost, separated from"
       },
       {
         "roman": "māye",
@@ -333,7 +333,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "huruhuru",
-        "gloss": "anxiously; with restless longing"
+        "gloss": "longingly, pining"
       },
       {
         "roman": "pāhe",
@@ -361,11 +361,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cukalīyā māye",
-    "english": "{0:Separated from its} {1:mother}…",
+    "english": "{0:Lost from }{1:its mother,}",
     "words": [
       {
         "roman": "cukalīyā",
-        "gloss": "on losing; when separated from"
+        "gloss": "lost, separated from"
       },
       {
         "roman": "māye",
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvanāvegaḷī māsoḷī",
-    "english": "{1:A fish} {0:out of water}—",
+    "english": "{1:A fish }{0:out of water:}",
     "words": [
       {
         "roman": "jīvanāvegaḷī",
@@ -431,7 +431,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taisā tukā taḷamaḷī",
-    "english": "{0:like that}, {1:Tukā} {2:writhes}.",
+    "english": "{0:so }{1:Tukā }{2:writhes.}",
     "words": [
       {
         "roman": "taisā",
@@ -443,7 +443,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taḷamaḷī",
-        "gloss": "writhes; tosses in distress"
+        "gloss": "writhes, tosses in pain"
       }
     ],
     "nameTable": false,
@@ -553,10 +553,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 37.4,
-    "end": 54.0
+    "end": 54
   },
   {
-    "start": 54.0,
+    "start": 54,
     "end": 71.4
   },
   {
@@ -589,10 +589,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 148.4,
-    "end": 159.0
+    "end": 159
   },
   {
-    "start": 159.0,
+    "start": 159,
     "end": 164.8
   },
   {

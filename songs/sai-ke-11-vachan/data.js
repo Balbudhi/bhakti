@@ -113,7 +113,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī mē̃ jō pair rakhēgā ṭalēgī usakī vipadā sārī",
-    "english": "{2:Whoever}{3,4: sets foot}{0,1: in Shirdi}, {8:all}{6: their}{7: calamity}{5: will be averted.}",
+    "english": "{2:Whoever }{3,4:sets foot }{0,1:in Śirḍī, }{8:all }{6:their }{7:trouble }{5:will pass.}",
     "words": [
       {
         "roman": "śirḍī",
@@ -123,49 +123,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "mē̃",
-        "gloss": "in; into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pair",
-        "gloss": "foot; step",
+        "gloss": "foot",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhēgā",
-        "gloss": "will place; will set",
+        "gloss": "will set",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭalēgī",
-        "gloss": "will be averted; will pass away",
+        "gloss": "will pass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usakī",
-        "gloss": "his; of that person",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vipadā",
-        "gloss": "adversity; calamity; distress",
+        "gloss": "trouble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -244,7 +244,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mērī samādhi kī caṛhē jō sīṛhī duḥkh har lū̃gā usakē sabhī",
-    "english": "{4:Whoever}{3: climbs}{5: the steps}{2: of }{0:my}{1: tomb}, {7,8:I will take away}{10: all}{9: their}{6: sorrows.}",
+    "english": "{4:Whoever }{3:climbs }{5:the steps }{2:of }{0:my }{1:tomb, }{7,8:I will take away }{9:their }{10:every }{6:sorrow.}",
     "words": [
       {
         "roman": "mērī",
@@ -266,49 +266,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṛhē",
-        "gloss": "climbs; ascends",
+        "gloss": "climbs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīṛhī",
-        "gloss": "step; flight of stairs",
+        "gloss": "steps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkh",
-        "gloss": "sorrow; suffering; grief",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "har",
-        "gloss": "taking away; removing (compound verb root)",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lū̃gā",
-        "gloss": "I will take (away)",
+        "gloss": "I will take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usakē",
-        "gloss": "his; of that person",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhī",
-        "gloss": "all; every one",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -405,17 +405,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yadi gayā maĩ yah dēh taj kē tō bhī dauṛū̃gā bhakt kē hit mē̃",
-    "english": "{0:Even if}{2: I}{1: depart}{5,6: leaving}{3: this}{4: body behind}, {8:even }{7:then}{9: I will run}{12,13: to help}{10,11: my devotee.}",
+    "english": "{0:Though }{2:I }{1:go, }{5,6:leaving }{3:this }{4:body, }{7,8:even then }{9:I will run }{12,13:to help }{10,11:my devotee.}",
     "words": [
       {
         "roman": "yadi",
-        "gloss": "if; even if",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "went; departed",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -433,19 +433,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēh",
-        "gloss": "body; physical form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taj",
-        "gloss": "abandoning; relinquishing (root form)",
+        "gloss": "leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "even; still",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -481,13 +481,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hit",
-        "gloss": "welfare; benefit; protection",
+        "gloss": "good, help",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mē̃",
-        "gloss": "in; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mērī samādhi pūrēgī manōtī dharē dṛṛh buddhi mērē prati",
-    "english": "{0:My}{1: tomb}{2: will fulfill}{3: the votive prayer}{4:, if one keeps}{5,6: one’s mind steadfast}{7,8: toward me.}",
+    "english": "{0:My }{1:tomb }{2:will answer }{3:the prayer }{4:of one who keeps }{6:a mind }{5:held firm }{7,8:on me.}",
     "words": [
       {
         "roman": "mērī",
@@ -570,43 +570,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrēgī",
-        "gloss": "will fulfill; will grant",
+        "gloss": "will fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manōtī",
-        "gloss": "votive prayer; heartfelt wish; vow",
+        "gloss": "prayer made with a vow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharē",
-        "gloss": "holds; maintains",
+        "gloss": "holds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dṛṛh",
-        "gloss": "firm; unwavering; resolute",
+        "gloss": "firm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "buddhi",
-        "gloss": "mind; understanding, here kept steadfast toward the speaker",
+        "gloss": "mind",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
       {
         "roman": "mērē",
-        "gloss": "my; me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prati",
-        "gloss": "towards; regarding",
+        "gloss": "toward",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -685,11 +685,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nitya maĩ jīvit hū̃ yah satya jānē nitya āzamāē anubhav pāē",
-    "english": "{6:Know}{4: this}{5: truth:}{1: I}{3: am}{0: eternally}{2: alive;}{7: continually}{8: test it}{10: and attain}{9: direct realization.}",
+    "english": "{6:Know }{4:this }{5:for truth: }{1:I }{3:am }{0:forever }{2:alive. }{7:Every day }{8:test it, }{10:and find it }{9:for yourself.}",
     "words": [
       {
         "roman": "nitya",
-        "gloss": "eternally; perpetually",
+        "gloss": "forever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -701,7 +701,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvit",
-        "gloss": "living; alive",
+        "gloss": "alive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -725,31 +725,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānē",
-        "gloss": "should know; let one know",
+        "gloss": "let one know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nitya",
-        "gloss": "daily; continually",
+        "gloss": "each day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āzamāē",
-        "gloss": "should test; let one verify",
+        "gloss": "let one test",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anubhav",
-        "gloss": "direct experience; realization",
+        "gloss": "one’s own experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāē",
-        "gloss": "should attain; let one receive",
+        "gloss": "let one gain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -834,17 +834,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇ mērī āyā aur vyarth gayā dikhāō dikhāō jō aisā hai kōī",
-    "english": "{6:Show me,}{7: show me}{8,10,11: anyone}{9: like this—}{2:who came}{1: to my}{0: refuge}{3: and}{5: went away}{4: empty-handed.}",
+    "english": "{6:Show me, }{7:show me }{11:anyone }{8,9,10:who }{2:came }{1:to my }{0:shelter }{3:and }{5:went away }{4:empty-handed.}",
     "words": [
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; shelter; protection",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērī",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -862,37 +862,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "vyarth",
-        "gloss": "in vain; futile; empty-handed",
+        "gloss": "in vain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "went; returned",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāō",
-        "gloss": "show; point out",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāō",
-        "gloss": "show; point out (repeated for emphasis)",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; if",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisā",
-        "gloss": "such; of such kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -904,7 +904,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōī",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -990,7 +990,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mujh kō bhajē jō jis bhāvanā sē vaisā hī pahuñcū̃ maĩ pās usakē",
-    "english": "{3:Whoever}{2: worships}{0,1: me}{6: with }{4:whatever}{5: feeling}{7,8:—in that very way}{10: I}{9: come}{11,12: to them.}",
+    "english": "{6:In }{4:whatever }{5:spirit }{3:someone }{2:worships }{0,1:me, }{7,8:in that same way }{10:I }{9:come }{11,12:to them.}",
     "words": [
       {
         "roman": "mujh",
@@ -1000,55 +1000,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "to; upon (accusative/dative postposition)",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajē",
-        "gloss": "worships; adores; remembers",
+        "gloss": "worships",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jis",
-        "gloss": "which; whatever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāvanā",
-        "gloss": "devotional feeling; inner attitude; sentiment",
+        "gloss": "feeling, spirit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "with; by means of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaisā",
-        "gloss": "in that exact way; such",
+        "gloss": "in that same way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; exactly (emphatic particle)",
+        "gloss": "exactly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahuñcū̃",
-        "gloss": "I reach; I come",
+        "gloss": "I come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1060,13 +1060,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pās",
-        "gloss": "near; to the side of",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usakē",
-        "gloss": "his; of that person",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1145,23 +1145,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadā uṭhāū̃gā bhār maĩ tumhārā nahī̃ hai mithyā mērā vacan yah",
-    "english": "{3:I}{0: will always}{1: bear}{4: your}{2: burden;}{10: this}{9: promise}{8: of mine}{6: is }{5:not}{7: false.}",
+    "english": "{3:I }{0:will always }{1:carry }{4:your }{2:burden; }{10:this }{9:word }{8:of mine }{6:is }{5:not }{7:false.}",
     "words": [
       {
         "roman": "sadā",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhāū̃gā",
-        "gloss": "I will lift; I will carry; I will bear",
+        "gloss": "will carry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhār",
-        "gloss": "burden; weight; responsibility",
+        "gloss": "burden",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tumhārā",
-        "gloss": "your; of you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1191,7 +1191,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mithyā",
-        "gloss": "false; untrue; hollow",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1203,7 +1203,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vacan",
-        "gloss": "word; solemn promise; utterance",
+        "gloss": "word, promise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1300,17 +1300,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yahā̃ milatī hai madad sabhī kō mā̃gē jō jō vahī milatā hai usakō",
-    "english": "{0:Here}{4,5: everyone}{1,2: receives}{3: help;}{7,8: whatever}{6: they ask for}{9: is precisely what}{12: they}{10,11: receive.}",
+    "english": "{0:Here }{4,5:everyone }{1,2:finds }{3:help; }{7,8:whatever }{6:they ask for, }{9:that very thing }{12:they }{10,11:receive.}",
     "words": [
       {
         "roman": "yahā̃",
-        "gloss": "here (in this sanctuary)",
+        "gloss": "here",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milatī",
-        "gloss": "is found; is received",
+        "gloss": "is found",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1322,25 +1322,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "madad",
-        "gloss": "help; succor; assistance",
+        "gloss": "help",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhī",
-        "gloss": "all; everyone",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to (dative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mā̃gē",
-        "gloss": "asks for; seeks",
+        "gloss": "asks for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1352,7 +1352,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jō",
-        "gloss": "whatever (reduplicated for distributive totality)",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1364,7 +1364,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "milatā",
-        "gloss": "is obtained; is received",
+        "gloss": "is received",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1376,7 +1376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "usakō",
-        "gloss": "to him; to that person",
+        "gloss": "to them",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1473,17 +1473,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mērā jō huā hai kāyā vācā man sē usakā ṛṇī maĩ sadā sarvadā hī",
-    "english": "{1:Whoever}{3: has }{2:become}{0: mine}{7: in }{4:body,}{5: speech}{6: and mind,}{8: to them}{10: I}{9: am indebted}{11: always}{12: and forever}{13: indeed.}",
+    "english": "{1:Whoever }{3:has }{2:become }{0:mine }{7:in }{4:body, }{5:speech }{6:and mind, }{10:I }{9:am in }{8:their }{9:debt, }{11:always, }{12,13:for all time.}",
     "words": [
       {
         "roman": "mērā",
-        "gloss": "mine; my own",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1495,43 +1495,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; has",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāyā",
-        "gloss": "body; bodily action",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vācā",
-        "gloss": "speech; word",
+        "gloss": "speech",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; thought",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "with; through; by",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usakā",
-        "gloss": "his; of that person",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṛṇī",
-        "gloss": "indebted; debtor",
+        "gloss": "in debt",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1549,13 +1549,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvadā",
-        "gloss": "at all times; eternally",
+        "gloss": "at all times",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; truly (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1640,7 +1640,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ bōlē vahī hō gayā hai dhanya āyā jō ananya śaraṇ mērī",
-    "english": "{0:Sai}{1: declares:}{2: that very person}{3,4,5: has become}{6: blessed}{8: who}{7: came}{10: for refuge}{11: to me}{9: alone.}",
+    "english": "{0:Sāī }{1:says: }{6:blessed }{3,4,5:is }{2:the one }{8:who }{7:came }{11:to me }{10:for shelter }{9:and to no other.}",
     "words": [
       {
         "roman": "sāī̃",
@@ -1650,25 +1650,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bōlē",
-        "gloss": "speaks; declares",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahī",
-        "gloss": "that very person; he alone",
+        "gloss": "that very one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hō",
-        "gloss": "become (compound verb root)",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "has (perfective marker)",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1680,7 +1680,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhanya",
-        "gloss": "blessed; fortunate; fulfilled",
+        "gloss": "blessed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1692,25 +1692,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananya",
-        "gloss": "to no other; exclusively; single-mindedly",
+        "gloss": "to no other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērī",
-        "gloss": "my; to me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }

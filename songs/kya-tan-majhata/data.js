@@ -107,29 +107,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kyā tan māñjhtā re ek din māṭī meñ mil jānā",
-    "english": "{0:Why }{2:polish }{1:the body, }{3:O friend? }{4:One }{5:day }{8,9:it will turn }{7:to }{6:dust.}",
+    "english": "{0:Why }{2:scour }{1:the body, }{3:friend? }{4:One }{5:day }{8,9:it will mingle }{7:with }{6:the dust.}",
     "words": [
       {
         "roman": "Kyā",
-        "gloss": "why / for what purpose",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tan",
-        "gloss": "body / physical frame",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māñjhtā",
-        "gloss": "polish; scrub clean, with attention to the body’s outward appearance",
+        "gloss": "scours, polishes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative address)",
+        "gloss": "friend, hey",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -147,25 +147,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṭī",
-        "gloss": "earth / dust / soil",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meñ",
-        "gloss": "in / into",
+        "gloss": "into, with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mil",
-        "gloss": "mingle; become one with the earth",
+        "gloss": "mix",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "to go / merge completely",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -220,17 +220,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pavan chale uṛ jānā re pagle o",
-    "english": "{1:When }{0:the vital breath }{1:departs, }{2,3:it will fly away, }{4:O }{5:foolish one, }{6:O.}",
+    "english": "{0:The breath }{1:moves off, }{2,3:and away it flies, }{4,5:poor fool, }{6:oh.}",
     "words": [
       {
         "roman": "Pavan",
-        "gloss": "vital breath / wind",
+        "gloss": "breath, wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chale",
-        "gloss": "when departing / moves",
+        "gloss": "moves off",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -242,25 +242,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānā",
-        "gloss": "to go / fly away",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "hey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pagle",
-        "gloss": "mad one / foolish one",
+        "gloss": "mad one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "O (vocalic extension)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -345,17 +345,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pavan chale uṛ jānā re pagle samay chūk pachtānā, samay chūk pachtānā",
-    "english": "{1:When }{0:the vital breath }{1:departs, }{2,3:it will fly away, }{4:O }{5:foolish one; }{7:having missed }{6:the moment, }{8:you will regret it, }{10:having missed }{9:the moment, }{11:you will regret it.}",
+    "english": "{0:The breath }{1:moves off, }{2,3:and away it flies, }{4,5:poor fool. }{7:Miss }{6:your time }{8:and you will be sorry, }{10:miss }{9:your time }{11:and you will be sorry.}",
     "words": [
       {
         "roman": "Pavan",
-        "gloss": "vital breath / wind",
+        "gloss": "breath, wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chale",
-        "gloss": "when departing / moves",
+        "gloss": "moves off",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -367,55 +367,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānā",
-        "gloss": "to go / fly away",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "hey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pagle",
-        "gloss": "mad one / foolish one",
+        "gloss": "mad one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samay",
-        "gloss": "time / opportune moment",
+        "gloss": "the right time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūk",
-        "gloss": "having missed / slipping by",
+        "gloss": "missing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachtānā,",
-        "gloss": "to repent / you will regret,",
+        "gloss": "to be sorry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samay",
-        "gloss": "time / opportune moment",
+        "gloss": "the right time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūk",
-        "gloss": "having missed / slipping by",
+        "gloss": "missing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachtānā",
-        "gloss": "to repent / you will regret",
+        "gloss": "to be sorry",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chār janā mil gaṛhī banāī chaṛhā kāṭh kī ḍolī",
-    "english": "{0:Four }{1:people }{2:joined together }{4:and made }{3:a bier; }{5:you mounted }{8:the palanquin }{7:of }{6:wood.}",
+    "english": "{0:Four }{1:men }{2:together }{4:knocked up }{3:a bier; }{5:you climbed into }{8:a palanquin }{7:of }{6:wood.}",
     "words": [
       {
         "roman": "Chār",
@@ -492,37 +492,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "janā",
-        "gloss": "people / pallbearers",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mil",
-        "gloss": "joining together / assembling",
+        "gloss": "joining together",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṛhī",
-        "gloss": "bier / funeral frame",
+        "gloss": "bier",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāī",
-        "gloss": "made / constructed",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chaṛhā",
-        "gloss": "mounted / got onto (the funeral litter)",
+        "gloss": "mounted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭh",
-        "gloss": "wood / timber",
+        "gloss": "wood",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍolī",
-        "gloss": "palanquin / funeral litter",
+        "gloss": "palanquin; here the bier",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -589,7 +589,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chāroñ taraf se āg lagā dī o",
-    "english": "{2:From }{0:all four }{1:sides }{4,5:they lit }{3:a fire, }{6:O.}",
+    "english": "{2:On }{0:all four }{1:sides }{4,5:they set }{3:the fire, }{6:oh.}",
     "words": [
       {
         "roman": "Chāroñ",
@@ -599,7 +599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taraf",
-        "gloss": "sides / directions",
+        "gloss": "sides",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -617,19 +617,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "set / applied",
+        "gloss": "setting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dī",
-        "gloss": "gave / set ablaze",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "O (vocalic extension)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chāroñ taraf se āg lagā dī phūñk diye re jas holī, phūñk diye re jas holī",
-    "english": "{2:From }{0:all four }{1:sides }{4,5:they lit }{3:a fire }{6,7:and burned it to ash, }{8:O, }{9:just like }{10:a Holi bonfire, }{11,12:burned it to ash, }{13:O, }{14:just like }{15:a Holi bonfire.}",
+    "english": "{2:On }{0:all four }{1:sides }{4,5:they set }{3:the fire }{6,7:and burned you up, }{8:oh, }{9:like }{10:the Holī bonfire, }{11,12:burned you up, }{13:oh, }{14:like }{15:the Holī bonfire.}",
     "words": [
       {
         "roman": "Chāroñ",
@@ -748,7 +748,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taraf",
-        "gloss": "sides / directions",
+        "gloss": "sides",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -766,37 +766,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "set / applied",
+        "gloss": "setting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dī",
-        "gloss": "gave / set ablaze",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūñk",
-        "gloss": "incinerate / burn to ash",
+        "gloss": "burning up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diye",
-        "gloss": "gave / burned up completely",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jas",
-        "gloss": "just like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -808,25 +808,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "phūñk",
-        "gloss": "incinerate / burn to ash",
+        "gloss": "burning up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diye",
-        "gloss": "gave / burned up completely",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jas",
-        "gloss": "just like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -905,7 +905,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāṛ jale jaise ban kī lakaṛiyāñ kes jale jaise ghāsā",
-    "english": "{0:Bones }{1:burn }{2:like }{5:firewood }{4:from the }{3:forest; }{6:hair }{7:burns }{8:like }{9:grass.}",
+    "english": "{0:Bones }{1:burn }{2:like }{3,4:forest }{5:wood, }{6:hair }{7:burns }{8:like }{9:grass.}",
     "words": [
       {
         "roman": "Hāṛ",
@@ -921,13 +921,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaise",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "forest / woods",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -939,7 +939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakaṛiyāñ",
-        "gloss": "sticks / firewood",
+        "gloss": "sticks",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -957,13 +957,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaise",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāsā",
-        "gloss": "grass (poetic form of ghās)",
+        "gloss": "grass",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1012,23 +1012,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kañchan jaise kāyā jal gaī o",
-    "english": "{2:The body, }{1:like }{0:pure gold, }{3,4:has burned away, }{5:O.}",
+    "english": "{0:Golden, }{1:like gold itself, }{2:the body }{3,4:has burned away, }{5:oh.}",
     "words": [
       {
         "roman": "Kañchan",
-        "gloss": "pure gold",
+        "gloss": "gold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaise",
-        "gloss": "like / resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāyā",
-        "gloss": "body / physical frame",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1040,13 +1040,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went / burned away completely",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "O (vocalic extension)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1137,23 +1137,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kañchan jaise kāyā jal gaī koī na āye pāsā, koī na āye pāsā",
-    "english": "{2:The body, }{1:like }{0:pure gold, }{3,4:has burned away; }{6:no }{5:one }{7:comes }{8:near, }{10:no }{9:one }{11:comes }{12:near.}",
+    "english": "{0:Golden, }{1:like gold itself, }{2:the body }{3,4:has burned away; }{5,6:no one }{7:comes }{8:near, }{9,10:no one }{11:comes }{12:near.}",
     "words": [
       {
         "roman": "Kañchan",
-        "gloss": "pure gold",
+        "gloss": "gold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaise",
-        "gloss": "like / resembling",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāyā",
-        "gloss": "body / physical frame",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1165,55 +1165,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went / burned away completely",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "comes / draws near",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāsā,",
-        "gloss": "near / close by,",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "comes / draws near",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāsā",
-        "gloss": "near / close by",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1280,7 +1280,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tīn dinā terī tiriyā roye terā dinā terā bhāī",
-    "english": "{0:For three }{1:days }{2:your }{3:wife }{4:weeps; }{5:for thirteen }{6:days }{7:your }{8:brother.}",
+    "english": "{0:Three }{1:days }{2:your }{3:wife }{4:weeps, }{5:thirteen }{6:days }{7:your }{8:brother.}",
     "words": [
       {
         "roman": "Tīn",
@@ -1296,25 +1296,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tiriyā",
-        "gloss": "wife / woman",
+        "gloss": "wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roye",
-        "gloss": "weeps / mourns",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "thirteen (terah / terā dinā mourning period)",
+        "gloss": "thirteen, the days of mourning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,7 +1326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your (masculine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1375,17 +1375,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam-janam terī mātā roye o",
-    "english": "{0:Lifetime after lifetime }{1:your }{2:mother }{3:weeps, }{4:O.}",
+    "english": "{0:Her whole life long }{1:your }{2:mother }{3:weeps, }{4:oh.}",
     "words": [
       {
         "roman": "Janam-janam",
-        "gloss": "throughout life / lifetime after lifetime",
+        "gloss": "all life through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1397,13 +1397,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "roye",
-        "gloss": "weeps / grieves",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "O (vocalic extension)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1488,17 +1488,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam-janam terī mātā roye koī na āye āsā, koī na āye ā...",
-    "english": "{0:Lifetime after lifetime }{1:your }{2:mother }{3:weeps; }{5:no }{4:one }{6:comes }{7:to your aid, }{9:no }{8:one }{10:comes }{11:ah...}",
+    "english": "{0:Her whole life long }{1:your }{2:mother }{3:weeps, }{4,5:and no }{7:hope }{6:comes, }{8,9:no… }{10:comes }{11:ā…}",
     "words": [
       {
         "roman": "Janam-janam",
-        "gloss": "throughout life / lifetime after lifetime",
+        "gloss": "all life through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1510,55 +1510,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "roye",
-        "gloss": "weeps / grieves",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "comes / proves to be",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsā,",
-        "gloss": "to aid / of help / of avail,",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āye",
-        "gloss": "comes / proves to be",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "sustained open vowel; no completed lexical word",
+        "gloss": "the sung vowel of āsā, “hope”",
         "concept_key": "",
         "preserve_in_english": false
       }

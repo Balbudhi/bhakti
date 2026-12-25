@@ -35,7 +35,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "tanu": {
     "roman": "Tanu karagadavaralli majjanavanolleyayyā nīnu",
-    "english": "{5:You }{4:will not accept }{3:ritual bathing }{2:from those whose }{0:body }{1:has not melted.}",
+    "english": "{2:From those whose}{0: bodies}{1: have not melted}{5: You}{4: will take no}{3: sacred bath}{4:, Lord.}",
     "words": [
       {
         "roman": "Tanu",
@@ -51,11 +51,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "majjana",
-        "gloss": "ritual bathing, ablution"
+        "gloss": "the bath given to the liṅga"
       },
       {
         "roman": "vanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -95,7 +95,7 @@ window.SONG_LINES = {
   },
   "mana": {
     "roman": "Mana karagadavaralli puṣpavanolleyayyā nīnu",
-    "english": "{5:You }{4:will not accept }{3:flowers }{2:from those whose }{0:mind }{1:has not melted.}",
+    "english": "{2:From those whose}{0: minds}{1: have not melted}{5: You}{4: will take no}{3: flowers}{4:, Lord.}",
     "words": [
       {
         "roman": "Mana",
@@ -115,7 +115,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -155,11 +155,11 @@ window.SONG_LINES = {
   },
   "haduli": {
     "roman": "Haḍuligaralladavaralli gandhākṣateyanolleyayyā nīnu",
-    "english": "{4:You }{3:will not accept }{2:sandal paste and consecrated rice }{1:from those who are not }{0:tender-hearted.}",
+    "english": "{1:From those who are not}{0: at peace within}{4: You}{3: will take no}{2: sandal paste, no unbroken rice}{3:, Lord.}",
     "words": [
       {
         "roman": "Haḍuligar",
-        "gloss": "the tender, gentle-hearted people"
+        "gloss": "people at peace, content and free of wanting"
       },
       {
         "roman": "alladavaralli",
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -205,7 +205,7 @@ window.SONG_LINES = {
   },
   "arivu": {
     "roman": "Arivu kaṇtereyadavaralli āratiyanolleyayyā nīnu",
-    "english": "{5:You }{4:will not accept }{3:offerings of light }{2:from those whose }{1:eye }{0:of understanding }{1:has not opened.}",
+    "english": "{2:From those whose}{1: eye}{0: of understanding}{1: has not opened}{5: You}{4: will take no}{3: waving of lamps}{4:, Lord.}",
     "words": [
       {
         "roman": "Arivu",
@@ -225,7 +225,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -265,7 +265,7 @@ window.SONG_LINES = {
   },
   "bhava": {
     "roman": "Bhāvaśuddhavilladavaralli dhūpavanolleyayyā nīnu",
-    "english": "{5:You }{4:will not accept }{3:incense }{2:from those without }{1:purity }of {0:feeling.}",
+    "english": "{2:From those without}{1: pure}{0: feeling}{5: You}{4: will take no}{3: incense}{4:, Lord.}",
     "words": [
       {
         "roman": "Bhāva",
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -320,11 +320,11 @@ window.SONG_LINES = {
   },
   "parinami": {
     "roman": "Pariṇāmigalalladavaralli naivēdyavanolleyayyā nīnu",
-    "english": "{4:You }{3:will not accept }{2:food offerings }{1:from those who are not }{0:inwardly transformed.}",
+    "english": "{1:From those who have not}{0: ripened within}{4: You}{3: will take no}{2: offering of food}{3:, Lord.}",
     "words": [
       {
         "roman": "Pariṇāmigal",
-        "gloss": "those who have undergone transformation, the matured"
+        "gloss": "the ripened; those who have reached inner bliss"
       },
       {
         "roman": "alladavaralli",
@@ -336,7 +336,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -370,7 +370,7 @@ window.SONG_LINES = {
   },
   "trikarana": {
     "roman": "Trikaraṇaśuddhavilladavaralli tāmbūlavanolleyayyā nīnu",
-    "english": "{5:You }{4:will not accept }{3:betel-leaf offerings }{2:from those without }{1:purity }in {0:the three faculties.}",
+    "english": "{2:From those not}{1: pure}{0: in thought, word and deed}{5: You}{4: will take no}{3: betel leaf}{4:, Lord.}",
     "words": [
       {
         "roman": "Trikaraṇa",
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vanolleyayyā",
-        "gloss": "will not accept it, will not desire it"
+        "gloss": "you will not have it, Lord"
       },
       {
         "roman": "nīnu",
@@ -425,7 +425,7 @@ window.SONG_LINES = {
   },
   "hrudaya": {
     "roman": "Hṛdayakamala araḷadavaralli iralolleyayyā nīnu",
-    "english": "{3:In those whose }{0,1:heart-lotus }{2:has not blossomed, }{5:You }{4:will not remain.}",
+    "english": "{3:In those whose}{0: heart-}{1:lotus}{2: has not opened}{5: You}{4: will not stay, Lord.}",
     "words": [
       {
         "roman": "Hṛdaya",
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iralolleyayyā",
-        "gloss": "will not stay, will not abide"
+        "gloss": "you will not stay, Lord"
       },
       {
         "roman": "nīnu",
@@ -485,7 +485,7 @@ window.SONG_LINES = {
   },
   "ennalli": {
     "roman": "Ennalli ēnu uṇṭendu",
-    "english": "{1:What }{2:is there }{0:in me…}",
+    "english": "{1:What}{2: is there}{0: in me}",
     "words": [
       {
         "roman": "Ennalli",
@@ -497,7 +497,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṇṭendu",
-        "gloss": "there is, saying that"
+        "gloss": "is there"
       }
     ],
     "source": "ಎನ್ನಲ್ಲಿ ಏನು ಉಂಟೆಂದು",
@@ -525,19 +525,19 @@ window.SONG_LINES = {
   },
   "karasthala": {
     "roman": "Karasthalavanimbugoṇḍe",
-    "english": "{1,2:Having come and dwelt }{0:in my cupped hands…}",
+    "english": "{2:that You have made}{0: the palm of my hand}{1: Your home?}",
     "words": [
       {
         "roman": "Karasthala",
-        "gloss": "cupped hands, palm of the hand"
+        "gloss": "the palm of the hand, where the worshipper holds the liṅga"
       },
       {
         "roman": "vanimbu",
-        "gloss": "having come to dwell in"
+        "gloss": "a place to stay"
       },
       {
         "roman": "goṇḍe",
-        "gloss": "having come, having taken up"
+        "gloss": "you have taken"
       }
     ],
     "source": "ಕರಸ್ಥಲವನಿಂಬುಗೊಂಡೆ",
@@ -555,7 +555,7 @@ window.SONG_LINES = {
   },
   "chennamalli": {
     "roman": "Hēḷā Chennamallikārjunayyā",
-    "english": "{0:Tell me, }{1:O Chennamallikārjuna.}",
+    "english": "{0:Tell me,}{1: Chennamallikārjuna!}",
     "words": [
       {
         "roman": "Hēḷā",

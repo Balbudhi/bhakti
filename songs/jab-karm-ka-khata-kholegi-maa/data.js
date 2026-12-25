@@ -78,7 +78,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; for [Punjabi genitive]",
+        "gloss": "of; for",
         "sourceTokenIndex": 2
       }
     ],
@@ -125,7 +125,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bol",
-        "gloss": "call out; proclaim [imperative]",
+        "gloss": "words; what you say",
         "sourceTokenIndex": 0
       },
       {
@@ -140,7 +140,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 3
       },
       {
@@ -207,12 +207,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address to the Goddess]",
+        "gloss": "Mother",
         "sourceTokenIndex": 3
       },
       {
         "roman": "dā",
-        "gloss": "of; for [Punjabi genitive]",
+        "gloss": "of; for",
         "sourceTokenIndex": 4
       }
     ],
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jab karmõ kā khātā kholegī mā̃, kyā tū bol sunāegā",
-    "english": "{0:When }{5:Mother }{4:opens }{3:the ledger }{2:of }{1:your deeds, }{6:what }{8:words }{7,9:will you speak?}",
+    "english": "{0:When }{5:Mother }{4:opens }{3:the ledger }{2:of }{1:your deeds, }{6:what }{7,9:will you find }{8:to say?}",
     "words": [
       {
         "roman": "jab",
@@ -294,22 +294,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "karmõ",
-        "gloss": "deeds; actions [oblique plural]",
+        "gloss": "deeds; actions",
         "sourceTokenIndex": 1
       },
       {
         "roman": "kā",
-        "gloss": "of [masculine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 2
       },
       {
         "roman": "khātā",
-        "gloss": "account; ledger",
+        "gloss": "ledger; account",
         "sourceTokenIndex": 3
       },
       {
         "roman": "kholegī",
-        "gloss": "will open [feminine subject: Mother]",
+        "gloss": "will open",
         "sourceTokenIndex": 4
       },
       {
@@ -324,12 +324,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 7
       },
       {
         "roman": "bol",
-        "gloss": "words; what you say [with sunāegā: will utter]",
+        "gloss": "words; what you say",
         "sourceTokenIndex": 8
       },
       {
@@ -401,16 +401,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāpõ kī gaṭhaṛī lekar mā̃ ke, kaise sammukh jāegā",
-    "english": "{3:Carrying }{2:a bundle }{1:of }{0:sins, }{6:how }{8:will you go }{7:before }{4,5:Mother?}",
+    "english": "{3:Carrying }{2:a bundle }{1:of }{0:sins, }{6:how }{8:will you go }{7:and face }{4,5:Mother?}",
     "words": [
       {
         "roman": "pāpõ",
-        "gloss": "sins; wrongful deeds [oblique plural]",
+        "gloss": "sins; wrongful deeds",
         "sourceTokenIndex": 0
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -430,7 +430,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke,",
-        "gloss": "of [oblique genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 5
       },
       {
@@ -440,7 +440,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sammukh",
-        "gloss": "before; face to face with",
+        "gloss": "before; face to face",
         "sourceTokenIndex": 7
       },
       {
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kyā tū lekar āyā thā aur kyā tū lekar jāegā",
-    "english": "{0:What }{4:did }{1:you }{2:bring }{3:when you came, }{5:and }{6:what }{9:will }{7:you }{8:take }{9:when you go?}",
+    "english": "{0:What }{4:did }{1:you }{2:bring }{3:when you came, }{5:and }{6:what }{7:will you }{8:take }{9:when you go?}",
     "words": [
       {
         "roman": "kyā",
@@ -527,7 +527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 1
       },
       {
@@ -542,7 +542,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thā",
-        "gloss": "had; was [past auxiliary]",
+        "gloss": "had; was",
         "sourceTokenIndex": 4
       },
       {
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 1
       },
       {
@@ -646,11 +646,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho kyā tū lekar āyā thā aur kyā tū lekar jāegā",
-    "english": "{0:O, }{1:what }{5:did }{2:you }{3:bring }{4:when you came, }{6:and }{7:what }{10:will }{8:you }{9:take }{10:when you go?}",
+    "english": "{0:Oh, }{1:what }{5:did }{2:you }{3:bring }{4:when you came, }{6:and }{7:what }{8:will you }{9:take }{10:when you go?}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
@@ -660,7 +660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 2
       },
       {
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "thā",
-        "gloss": "had; was [past auxiliary]",
+        "gloss": "had; was",
         "sourceTokenIndex": 5
       },
       {
@@ -690,7 +690,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 2
       },
       {
@@ -767,16 +767,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jisakā tujhe abhimān hai vo yahī̃ dharā rah jāegā",
-    "english": "{0,4:Whatever }{1:you }{3:are }{2:proud of }{8:will }{7:remain }{6:lying }{5:right here.}",
+    "english": "{0,4:All }{1:you }{3:are so }{2:proud of }{8:will }{7:be left }{6:lying }{5:right here.}",
     "words": [
       {
         "roman": "jisakā",
-        "gloss": "of which; that which [relative possessive]",
+        "gloss": "of which; that which",
         "sourceTokenIndex": 0
       },
       {
         "roman": "tujhe",
-        "gloss": "to you; you [experiencer]",
+        "gloss": "to you; you",
         "sourceTokenIndex": 1
       },
       {
@@ -791,7 +791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "that [thing]",
+        "gloss": "that",
         "sourceTokenIndex": 4
       },
       {
@@ -806,7 +806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rah",
-        "gloss": "remain [in rah jāegā: will remain behind]",
+        "gloss": "remain",
         "sourceTokenIndex": 7
       },
       {
@@ -890,11 +890,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tūne kyā kyā karm kiye haĩ bande, kaise mā̃ ko batāegā",
-    "english": "{1,2:All the }{3:deeds }{0:you }{5:have }{4:done, }{6:O mortal—}{7:how }{10:will you tell }{8,9:Mother?}",
+    "english": "{1,2:All those }{3:deeds }{0:you }{5:have }{4:done, }{6:O mortal: }{7:how }{10:will you tell }{8,9:Mother?}",
     "words": [
       {
         "roman": "tūne",
-        "gloss": "you [agent of a completed action]",
+        "gloss": "you",
         "sourceTokenIndex": 0
       },
       {
@@ -919,12 +919,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "have; are [plural auxiliary]",
+        "gloss": "have; are",
         "sourceTokenIndex": 5
       },
       {
         "roman": "bande,",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal",
         "sourceTokenIndex": 6
       },
       {
@@ -939,7 +939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to [marks Mother as recipient]",
+        "gloss": "to",
         "sourceTokenIndex": 9
       },
       {
@@ -1029,11 +1029,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tūne kyā kyā karm kiye haĩ bande, kyā tū mā̃ ko batāegā",
-    "english": "{1,2:All the }{3:deeds }{0:you }{5:have }{4:done, }{6:O mortal—}{7:what }{11:will }{8:you }{11:tell }{9,10:Mother?}",
+    "english": "{1,2:All those }{3:deeds }{0:you }{5:have }{4:done, }{6:O mortal: }{7:what }{8,11:will you tell }{9,10:Mother?}",
     "words": [
       {
         "roman": "tūne",
-        "gloss": "you [agent of a completed action]",
+        "gloss": "you",
         "sourceTokenIndex": 0
       },
       {
@@ -1058,12 +1058,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "have; are [plural auxiliary]",
+        "gloss": "have; are",
         "sourceTokenIndex": 5
       },
       {
         "roman": "bande,",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal",
         "sourceTokenIndex": 6
       },
       {
@@ -1073,7 +1073,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 8
       },
       {
@@ -1083,7 +1083,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to [marks Mother as recipient]",
+        "gloss": "to",
         "sourceTokenIndex": 10
       },
       {
@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "if [conditional here]",
+        "gloss": "if",
         "sourceTokenIndex": 1
       },
       {
@@ -1180,7 +1180,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 3
       },
       {
@@ -1190,7 +1190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "then [conditional consequence]",
+        "gloss": "then",
         "sourceTokenIndex": 5
       },
       {
@@ -1271,7 +1271,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaisā boyā tūne bande vaisā hī phal pāegā",
-    "english": "{0:As }{2:you }{1:have sown, }{3:O mortal, }{5:just }{4:such }{6:fruit }{7:will you receive.}",
+    "english": "{0:As }{2:you }{1:have sown, }{3:O mortal, }{4,5:so }{7:will you reap }{6:the fruit.}",
     "words": [
       {
         "roman": "jaisā",
@@ -1285,12 +1285,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "tūne",
-        "gloss": "you [agent of a completed action]",
+        "gloss": "you",
         "sourceTokenIndex": 2
       },
       {
         "roman": "bande",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal; human being",
         "sourceTokenIndex": 3
       },
       {
@@ -1300,7 +1300,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "just; exactly [emphasis]",
+        "gloss": "just; exactly",
         "sourceTokenIndex": 5
       },
       {
@@ -1383,26 +1383,26 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī bhalā kisī kā kiyā nahī̃ phir kaise mukti pāegā",
-    "english": "{4:You have done }{0,5:no }{1:good }{3:for }{2:anyone; }{7:how, }{6:then, }{9:will you attain }{8:liberation?}",
+    "english": "{4:You have done }{0,5:no }{1:good }{3:to }{2:anyone; }{6:then }{7:how }{9:will you find }{8:liberation?}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "any [under negation: no]",
+        "gloss": "any",
         "sourceTokenIndex": 0
       },
       {
         "roman": "bhalā",
-        "gloss": "good; benefit",
+        "gloss": "good",
         "sourceTokenIndex": 1
       },
       {
         "roman": "kisī",
-        "gloss": "anyone [oblique]",
+        "gloss": "anyone",
         "sourceTokenIndex": 2
       },
       {
         "roman": "kā",
-        "gloss": "for; of [kisī kā bhalā: good done for anyone]",
+        "gloss": "of",
         "sourceTokenIndex": 3
       },
       {
@@ -1417,7 +1417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phir",
-        "gloss": "then; in that case",
+        "gloss": "then",
         "sourceTokenIndex": 6
       },
       {
@@ -1427,12 +1427,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukti",
-        "gloss": "liberation; release from worldly bondage",
+        "gloss": "liberation",
         "sourceTokenIndex": 8
       },
       {
         "roman": "pāegā",
-        "gloss": "will obtain; will receive",
+        "gloss": "will you find",
         "sourceTokenIndex": 9
       }
     ],
@@ -1511,7 +1511,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāṛī baṅgalā dhan aur daulat kuch pal ke tere sāthī haĩ",
-    "english": "{8:Your }{0:car, }{1:bungalow, }{2:wealth }{3:and }{4:riches }{10:are }{8:your }{9:companions }{7:for }{5:only a few }{6:moments.}",
+    "english": "{0:Car }{3:and }{1:bungalow, }{2:wealth }{4:and riches }{10:are }{8:your }{9:companions }{7:for }{5:only a few }{6:moments.}",
     "words": [
       {
         "roman": "gāṛī",
@@ -1550,12 +1550,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of [oblique genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 7
       },
       {
         "roman": "tere",
-        "gloss": "your [oblique/plural]",
+        "gloss": "your",
         "sourceTokenIndex": 8
       },
       {
@@ -1565,7 +1565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "have; are [plural auxiliary]",
+        "gloss": "have; are",
         "sourceTokenIndex": 10
       }
     ],
@@ -1644,36 +1644,36 @@ window.SONG_LINES = {
       }
     ],
     "roman": "acche karam tū kar le bande, yahī to sacce sāthī haĩ",
-    "english": "{2,3,4:Do }{0:good }{1:deeds, }{5:O mortal; }{6:these }{7:indeed }{10:are your }{8:true }{9:companions.}",
+    "english": "{2,3,4:Do }{0:good }{1:deeds, }{5:O mortal; }{6,7:these }{10:are your }{8:true }{9:companions.}",
     "words": [
       {
         "roman": "acche",
-        "gloss": "good [plural]",
+        "gloss": "good",
         "sourceTokenIndex": 0
       },
       {
         "roman": "karam",
-        "gloss": "deeds; actions [vernacular form of karm]",
+        "gloss": "deeds; actions",
         "sourceTokenIndex": 1
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 2
       },
       {
         "roman": "kar",
-        "gloss": "do [imperative]",
+        "gloss": "do",
         "sourceTokenIndex": 3
       },
       {
         "roman": "le",
-        "gloss": "do for yourself; bring the action about [light verb with kar/jagā]",
+        "gloss": "do for yourself",
         "sourceTokenIndex": 4
       },
       {
         "roman": "bande,",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal",
         "sourceTokenIndex": 5
       },
       {
@@ -1683,7 +1683,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; precisely [emphasis]",
+        "gloss": "indeed; precisely",
         "sourceTokenIndex": 7
       },
       {
@@ -1698,7 +1698,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "have; are [plural auxiliary]",
+        "gloss": "have; are",
         "sourceTokenIndex": 10
       }
     ],
@@ -1783,41 +1783,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho acche karam tū kar le bande, yahī to sacce sāthī haĩ",
-    "english": "{0:O, }{3,4,5:do }{1:good }{2:deeds, }{6:O mortal; }{7:these }{8:indeed }{11:are your }{9:true }{10:companions.}",
+    "english": "{0:Oh, }{3,4,5:do }{1:good }{2:deeds, }{6:O mortal; }{7,8:these }{11:are your }{9:true }{10:companions.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "acche",
-        "gloss": "good [plural]",
+        "gloss": "good",
         "sourceTokenIndex": 1
       },
       {
         "roman": "karam",
-        "gloss": "deeds; actions [vernacular form of karm]",
+        "gloss": "deeds; actions",
         "sourceTokenIndex": 2
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 3
       },
       {
         "roman": "kar",
-        "gloss": "do [imperative]",
+        "gloss": "do",
         "sourceTokenIndex": 4
       },
       {
         "roman": "le",
-        "gloss": "do for yourself; bring the action about [light verb with kar/jagā]",
+        "gloss": "do for yourself",
         "sourceTokenIndex": 5
       },
       {
         "roman": "bande,",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal",
         "sourceTokenIndex": 6
       },
       {
@@ -1827,7 +1827,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; precisely [emphasis]",
+        "gloss": "indeed; precisely",
         "sourceTokenIndex": 8
       },
       {
@@ -1842,7 +1842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "have; are [plural auxiliary]",
+        "gloss": "have; are",
         "sourceTokenIndex": 11
       }
     ],
@@ -1915,31 +1915,31 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā puṇya hī sāth mẽ jāegā, svarg kī rāh dikhāegā",
-    "english": "{0:Your }{1:merit }{2:alone }{5:will go }{4:with }{3:you }{9:and show }{8:the road }{7:to }{6:heaven.}",
+    "english": "{2:Only }{0,1:the good you have done }{5:will go }{3,4:with you }{9:and show you }{8:the road }{7:to }{6:heaven.}",
     "words": [
       {
         "roman": "terā",
-        "gloss": "your [masculine singular]",
+        "gloss": "your",
         "sourceTokenIndex": 0
       },
       {
         "roman": "puṇya",
-        "gloss": "merit earned through good deeds",
+        "gloss": "merit earned by good deeds",
         "sourceTokenIndex": 1
       },
       {
         "roman": "hī",
-        "gloss": "only; precisely [emphasis]",
+        "gloss": "only; precisely",
         "sourceTokenIndex": 2
       },
       {
         "roman": "sāth",
-        "gloss": "along; together [sāth mẽ: along with you]",
+        "gloss": "along; together",
         "sourceTokenIndex": 3
       },
       {
         "roman": "mẽ",
-        "gloss": "in; within [with sāth: along with]",
+        "gloss": "in; within",
         "sourceTokenIndex": 4
       },
       {
@@ -1954,7 +1954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 7
       },
       {
@@ -2043,36 +2043,36 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho terā puṇya hī sāth mẽ jāegā, svarg kī rāh dikhāegā",
-    "english": "{0:O, }{1:your }{2:merit }{3:alone }{6:will go }{5:with }{4:you }{10:and show }{9:the road }{8:to }{7:heaven.}",
+    "english": "{0:Oh, }{3:only }{1,2:the good you have done }{6:will go }{4,5:with you }{10:and show you }{9:the road }{8:to }{7:heaven.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "terā",
-        "gloss": "your [masculine singular]",
+        "gloss": "your",
         "sourceTokenIndex": 1
       },
       {
         "roman": "puṇya",
-        "gloss": "merit earned through good deeds",
+        "gloss": "merit earned by good deeds",
         "sourceTokenIndex": 2
       },
       {
         "roman": "hī",
-        "gloss": "only; precisely [emphasis]",
+        "gloss": "only; precisely",
         "sourceTokenIndex": 3
       },
       {
         "roman": "sāth",
-        "gloss": "along; together [sāth mẽ: along with you]",
+        "gloss": "along; together",
         "sourceTokenIndex": 4
       },
       {
         "roman": "mẽ",
-        "gloss": "in; within [with sāth: along with]",
+        "gloss": "in; within",
         "sourceTokenIndex": 5
       },
       {
@@ -2087,7 +2087,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 8
       },
       {
@@ -2185,7 +2185,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -2200,12 +2200,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ājā",
-        "gloss": "come [imperative ā jā]",
+        "gloss": "come",
         "sourceTokenIndex": 4
       },
       {
         "roman": "bande,",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal",
         "sourceTokenIndex": 5
       },
       {
@@ -2220,7 +2220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of [masculine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 8
       },
       {
@@ -2297,16 +2297,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "matlab kī ye duniyā sārī, jhūṭhā ye saṃsār hai",
-    "english": "{2:This }{4:whole }{3:world }{0,1:serves its own interests; }{6:this }{7:world }{8:is }{5:false.}",
+    "english": "{2:This }{4:whole }{3:world }{0,1:lives for its own ends; }{6:this }{7:world }{8:is }{5:false.}",
     "words": [
       {
         "roman": "matlab",
-        "gloss": "self-interest; selfish purpose [in matlab kī duniyā]",
+        "gloss": "self-interest; selfish purpose",
         "sourceTokenIndex": 0
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -2336,7 +2336,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world; worldly life [here human society, not the rebirth cycle]",
+        "gloss": "world; worldly life",
         "sourceTokenIndex": 7
       },
       {
@@ -2414,21 +2414,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho matlab kī ye duniyā sārī, jhūṭhā ye saṃsār hai",
-    "english": "{0:O, }{3:this }{5:whole }{4:world }{1,2:serves its own interests; }{7:this }{8:world }{9:is }{6:false.}",
+    "english": "{0:Oh, }{3:this }{5:whole }{4:world }{1,2:lives for its own ends; }{7:this }{8:world }{9:is }{6:false.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "matlab",
-        "gloss": "self-interest; selfish purpose [in matlab kī duniyā]",
+        "gloss": "self-interest; selfish purpose",
         "sourceTokenIndex": 1
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 2
       },
       {
@@ -2458,7 +2458,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world; worldly life [here human society, not the rebirth cycle]",
+        "gloss": "world; worldly life",
         "sourceTokenIndex": 8
       },
       {
@@ -2554,7 +2554,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ kī jyot ko man mẽ jagā le bande, jīvan vyarth nā jāegā",
-    "english": "{6,7:Awaken }{0,1:Mother’s }{2,3:flame }{5:within }{4:your mind, }{8:O mortal; }{9:your life }{11,12:will not go }{10:to waste.}",
+    "english": "{6,7:Kindle }{0,1:Mother’s }{2,3:flame }{5:in }{4:your heart, }{8:O mortal, }{9:and your life }{11,12:will not go }{10:to waste.}",
     "words": [
       {
         "roman": "mā̃",
@@ -2563,17 +2563,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
         "roman": "jyot",
-        "gloss": "flame; light [Mother’s sacred flame]",
+        "gloss": "flame; light of the lamp",
         "sourceTokenIndex": 2
       },
       {
         "roman": "ko",
-        "gloss": "[marks flame as the object of awaken]",
+        "gloss": "to",
         "sourceTokenIndex": 3
       },
       {
@@ -2593,12 +2593,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "le",
-        "gloss": "do for yourself; bring the action about [light verb with kar/jagā]",
+        "gloss": "do for yourself",
         "sourceTokenIndex": 7
       },
       {
         "roman": "bande,",
-        "gloss": "O mortal; human being [vocative of bandā]",
+        "gloss": "O mortal",
         "sourceTokenIndex": 8
       },
       {
@@ -2661,11 +2661,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho kyā tū bol sunāegā",
-    "english": "{0:O, }{1:what }{3:words }{2,4:will you speak?}",
+    "english": "{0:Oh, }{1:what }{2,4:will you find }{3:to say?}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
@@ -2675,12 +2675,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 2
       },
       {
         "roman": "bol",
-        "gloss": "words; what you say [with sunāegā: will utter]",
+        "gloss": "words; what you say",
         "sourceTokenIndex": 3
       },
       {
@@ -2722,7 +2722,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kyā tū bol sunāegā",
-    "english": "{0:What }{2:words }{1,3:will you speak?}",
+    "english": "{0:What }{1,3:will you find }{2:to say?}",
     "words": [
       {
         "roman": "kyā",
@@ -2731,12 +2731,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you [singular intimate address]",
+        "gloss": "you",
         "sourceTokenIndex": 1
       },
       {
         "roman": "bol",
-        "gloss": "words; what you say [with sunāegā: will utter]",
+        "gloss": "words; what you say",
         "sourceTokenIndex": 2
       },
       {
@@ -2804,22 +2804,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "jyotā̃",
-        "gloss": "flames; sacred lights [Punjabi plural]",
+        "gloss": "flames; sacred lights",
         "sourceTokenIndex": 2
       },
       {
         "roman": "vālī",
-        "gloss": "she who has; associated with [forms the Mother’s epithet]",
+        "gloss": "she who has; associated with",
         "sourceTokenIndex": 3
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address to the Goddess]",
+        "gloss": "Mother",
         "sourceTokenIndex": 4
       },
       {
         "roman": "dā",
-        "gloss": "of; for [Punjabi genitive]",
+        "gloss": "of; for",
         "sourceTokenIndex": 5
       }
     ],
@@ -3045,18 +3045,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 139.8,
-    "end": 160.0
+    "end": 160
   },
   {
-    "start": 160.0,
+    "start": 160,
     "end": 169.5
   },
   {
     "start": 169.5,
-    "end": 180.0
+    "end": 180
   },
   {
-    "start": 180.0,
+    "start": 180,
     "end": 200.5
   },
   {

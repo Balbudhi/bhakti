@@ -50,11 +50,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām...",
-    "english": "{0:Rama...}",
+    "english": "{0:Rāma…}",
     "words": [
       {
         "roman": "Rām...",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "source of delight; the Lord Ravidās calls; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -79,17 +79,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām... ā...",
-    "english": "{0:Rama...} {1:ah...}",
+    "english": "{0:Rāma… }{1:ā…}",
     "words": [
       {
         "roman": "Rām...",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "source of delight; the Lord Ravidās calls; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "vocalized melodic syllable (alap)",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -108,11 +108,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām...",
-    "english": "{0:Rama...}",
+    "english": "{0:Rāma…}",
     "words": [
       {
         "roman": "Rām...",
-        "gloss": "delightful; Divine Lord; Rāma",
+        "gloss": "source of delight; the Lord Ravidās calls; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -161,17 +161,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum candan ham pānī,",
-    "english": "{0,1:O Lord,}{2,3: you are sandalwood,}{4,5: I am water,}",
+    "english": "{0,1:Lord, }{2:you are }{3:the sandalwood, }{4:I am }{5:the water,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -189,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,17 +244,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī... tum candan ham pānī",
-    "english": "{0,1:O Lord...}{2,3: you are sandalwood,}{4,5: I am water}",
+    "english": "{0,1:Lord, }{2:you are }{3:the sandalwood, }{4:I am }{5:the water,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī...",
-        "gloss": "honorific particle (sustained)",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -315,7 +315,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jākī aṅg-aṅg bās samānī,",
-    "english": "{0:Whose}{2: fragrance}{3: has permeated}{1: every limb,}",
+    "english": "{0:and its }{2:fragrance }{3:has soaked into }{1:every limb of me.}",
     "words": [
       {
         "roman": "Jākī",
@@ -325,19 +325,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṅg-aṅg",
-        "gloss": "in every limb; through every part of the body",
+        "gloss": "in every limb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bās",
-        "gloss": "fragrance; scent",
+        "gloss": "fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samānī,",
-        "gloss": "has permeated; has infused",
+        "gloss": "has soaked in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -380,11 +380,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho jākī aṅg-aṅg bās samānī",
-    "english": "{0:O, }{1:whose}{3: fragrance}{4: has permeated}{2: every limb}",
+    "english": "{0:Oh, }{1:its }{3:fragrance }{4:has soaked into }{2:every limb of me.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O!",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,19 +396,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṅg-aṅg",
-        "gloss": "in every limb; through every part of the body",
+        "gloss": "in every limb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bās",
-        "gloss": "fragrance; scent",
+        "gloss": "fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samānī",
-        "gloss": "has permeated; has infused",
+        "gloss": "has soaked in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jākī aṅg-aṅg bās samānī",
-    "english": "{0:Whose}{2: fragrance}{3: has permeated}{1: every limb}",
+    "english": "{0:and its }{2:fragrance }{3:has soaked into }{1:every limb of me.}",
     "words": [
       {
         "roman": "Jākī",
@@ -455,19 +455,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṅg-aṅg",
-        "gloss": "in every limb; through every part of the body",
+        "gloss": "in every limb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bās",
-        "gloss": "fragrance; scent",
+        "gloss": "fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samānī",
-        "gloss": "has permeated; has infused",
+        "gloss": "has soaked in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -522,17 +522,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum ghan ban ham morā,",
-    "english": "{0,1:O Lord,}{2,3,4: you are the forest raincloud,}{5,6: I am the peacock,}",
+    "english": "{0,1:Lord, }{2:you are }{3:the cloud }{4:over the forest, }{5:I am }{6:the peacock,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,19 +544,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghan",
-        "gloss": "rain-cloud; dense cloud",
+        "gloss": "rain cloud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "forest; woodland",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -617,17 +617,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī... tum ghan ban ham morā",
-    "english": "{0,1:O Lord...}{2,3,4: you are the forest raincloud,}{5,6: I am the peacock}",
+    "english": "{0,1:Lord, }{2:you are }{3:the cloud }{4:over the forest, }{5:I am }{6:the peacock,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī...",
-        "gloss": "honorific particle (sustained)",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,19 +639,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghan",
-        "gloss": "rain-cloud; dense cloud",
+        "gloss": "rain cloud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "forest; woodland",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -694,29 +694,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaise citvat cand cakorā,",
-    "english": "{0:Just as}{3: the chakor bird}{1: gazes upon}{2: the moon,}",
+    "english": "{0:gazing as }{3:the cakora bird }{1:gazes }{2:at the moon.}",
     "words": [
       {
         "roman": "Jaise",
-        "gloss": "just as; like",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citvat",
-        "gloss": "gazes upon; watches unblinkingly",
+        "gloss": "gazes at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cand",
-        "gloss": "the moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cakorā,",
-        "gloss": "chakor bird (Greek partridge fabled to gaze at the moon)",
+        "gloss": "partridge said to live on moonlight; cakora",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -753,29 +753,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaise citvat cand cakorā",
-    "english": "{0:Just as}{3: the chakor bird}{1: gazes upon}{2: the moon}",
+    "english": "{0:gazing as }{3:the cakora bird }{1:gazes }{2:at the moon.}",
     "words": [
       {
         "roman": "Jaise",
-        "gloss": "just as; like",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citvat",
-        "gloss": "gazes upon; watches unblinkingly",
+        "gloss": "gazes at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cand",
-        "gloss": "the moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cakorā",
-        "gloss": "chakor bird (Greek partridge fabled to gaze at the moon)",
+        "gloss": "partridge said to live on moonlight; cakora",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -824,17 +824,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum dīpak ham bātī,",
-    "english": "{0,1:O Lord,}{2,3: you are the lamp,}{4,5: I am the wick,}",
+    "english": "{0,1:Lord, }{2:you are }{3:the lamp, }{4:I am }{5:the wick,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -846,13 +846,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīpak",
-        "gloss": "lamp; oil lamp",
+        "gloss": "lamp",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -907,17 +907,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī... tum dīpak ham bātī",
-    "english": "{0,1:O Lord...}{2,3: you are the lamp,}{4,5: I am the wick}",
+    "english": "{0,1:Lord, }{2:you are }{3:the lamp, }{4:I am }{5:the wick,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī...",
-        "gloss": "honorific particle (sustained)",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -929,13 +929,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīpak",
-        "gloss": "lamp; oil lamp",
+        "gloss": "lamp",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -984,7 +984,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jākī jot barai din rātī,",
-    "english": "{0:Whose}{1: light}{2: burns}{3,4: day and night,}",
+    "english": "{0:and its }{1:light }{2:burns }{3:day }{4:and night.}",
     "words": [
       {
         "roman": "Jākī",
@@ -994,13 +994,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jot",
-        "gloss": "radiant flame; light",
+        "gloss": "light, flame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barai",
-        "gloss": "burns; shines",
+        "gloss": "burns",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1061,11 +1061,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho jākī jot barai din rātī",
-    "english": "{0:O, }{1:whose}{2: light}{3: burns}{4,5: day and night}",
+    "english": "{0:Oh, }{1:its }{2:light }{3:burns }{4:day }{5:and night.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O!",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1077,13 +1077,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jot",
-        "gloss": "radiant flame; light",
+        "gloss": "light, flame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barai",
-        "gloss": "burns; shines",
+        "gloss": "burns",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1138,7 +1138,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jākī jot barai din rātī",
-    "english": "{0:Whose}{1: light}{2: burns}{3,4: day and night}",
+    "english": "{0:and its }{1:light }{2:burns }{3:day }{4:and night.}",
     "words": [
       {
         "roman": "Jākī",
@@ -1148,13 +1148,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jot",
-        "gloss": "radiant flame; light",
+        "gloss": "light, flame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barai",
-        "gloss": "burns; shines",
+        "gloss": "burns",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1215,17 +1215,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum motī ham dhāgā,",
-    "english": "{0,1:O Lord,}{2,3: you are the pearl,}{4,5: I am the thread,}",
+    "english": "{0,1:Lord, }{2:you are }{3:the pearl, }{4:I am }{5:the thread,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1243,7 +1243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1298,17 +1298,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī... tum motī ham dhāgā",
-    "english": "{0,1:O Lord...}{2,3: you are the pearl,}{4,5: I am the thread}",
+    "english": "{0,1:Lord, }{2:you are }{3:the pearl, }{4:I am }{5:the thread,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī...",
-        "gloss": "honorific particle (sustained)",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,7 +1326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1369,11 +1369,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaise sone milat suhāgā,",
-    "english": "{0:Just as}{3: borax}{2: blends with}{1: gold,}",
+    "english": "{0:as when }{3:borax }{2:melts into }{1:gold.}",
     "words": [
       {
         "roman": "Jaise",
-        "gloss": "just as; like",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1385,13 +1385,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "milat",
-        "gloss": "mixes with; blends with; fuses",
+        "gloss": "mixes with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suhāgā,",
-        "gloss": "borax (flux for purifying and fusing gold)",
+        "gloss": "borax, which makes gold melt and shine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1434,17 +1434,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho jaise sone milat suhāgā",
-    "english": "{0:O, }{1:just as}{4: borax}{3: blends with}{2: gold}",
+    "english": "{0:Oh, }{1:as when }{4:borax }{3:melts into }{2:gold.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O!",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaise",
-        "gloss": "just as; like",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1456,13 +1456,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "milat",
-        "gloss": "mixes with; blends with; fuses",
+        "gloss": "mixes with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suhāgā",
-        "gloss": "borax (flux for purifying and fusing gold)",
+        "gloss": "borax, which makes gold melt and shine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1511,17 +1511,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum svāmī ham dāsā,",
-    "english": "{0,1:O Lord,}{2,3: you are the Master,}{4,5: I am the servant,}",
+    "english": "{0,1:Lord, }{2:you are }{3:the Master, }{4:I am }{5:the servant:}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1533,19 +1533,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "Master; Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsā,",
-        "gloss": "servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1594,17 +1594,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī... tum svāmī ham dāsā",
-    "english": "{0,1:O Lord...}{2,3: you are the Master,}{4,5: I am the servant}",
+    "english": "{0,1:Lord, }{2:you are }{3:the Master, }{4:I am }{5:the servant:}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī...",
-        "gloss": "honorific particle (sustained)",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1616,19 +1616,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "Master; Lord",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsā",
-        "gloss": "servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1665,29 +1665,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisī bhagati karai raidāsā,",
-    "english": "{0:Such}{1: is the devotion}{3: Ravidāsa}{2: offers,}",
+    "english": "{0:such }{1:is the devotion }{3:Raidāsa }{2:gives.}",
     "words": [
       {
         "roman": "Aisī",
-        "gloss": "such; of this kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion; loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karai",
-        "gloss": "renders; performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raidāsā,",
-        "gloss": "Ravidas (Sant Ravidas)",
+        "gloss": "the poet Ravidās, signing his song",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1730,35 +1730,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho aisī bhagati karai raidāsā",
-    "english": "{0:Oh, }{1:such}{2: is the devotion}{4: Ravidāsa}{3: offers}",
+    "english": "{0:Oh, }{1:such }{2:is the devotion }{4:Raidāsa }{3:gives.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O!",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisī",
-        "gloss": "such; of this kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion; loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karai",
-        "gloss": "renders; performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raidāsā",
-        "gloss": "Ravidas (Sant Ravidas)",
+        "gloss": "the poet Ravidās, signing his song",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1795,29 +1795,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisī bhagati karai raidāsā",
-    "english": "{0:Such}{1: is the devotion}{3: Ravidāsa}{2: offers}",
+    "english": "{0:such }{1:is the devotion }{3:Raidāsa }{2:gives.}",
     "words": [
       {
         "roman": "Aisī",
-        "gloss": "such; of this kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion; loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karai",
-        "gloss": "renders; performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raidāsā",
-        "gloss": "Ravidas (Sant Ravidas)",
+        "gloss": "the poet Ravidās, signing his song",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1866,17 +1866,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum candan ham pānī",
-    "english": "{0,1:O Lord,}{2,3: you are sandalwood,}{4,5: I am water}",
+    "english": "{0,1:Lord, }{2:you are }{3:the sandalwood, }{4:I am }{5:the water,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1894,7 +1894,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1949,17 +1949,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabhu jī tum candan ham pānī",
-    "english": "{0,1:O Lord,}{2,3: you are sandalwood,}{4,5: I am water}",
+    "english": "{0,1:Lord, }{2:you are }{3:the sandalwood, }{4:I am }{5:the water,}",
     "words": [
       {
         "roman": "Prabhu",
-        "gloss": "O Lord; Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "sir, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1977,7 +1977,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "I / we",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },

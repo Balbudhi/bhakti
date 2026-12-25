@@ -98,19 +98,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājabīdiyoḷaginda kastūri raṅga tejanēri meredu banda",
-    "english": "{3:Musk-adorned} {4:Raṅga} {8:came} {7:in splendour} {2:from }{0:the royal }{1:street}, {6:mounted }{5:on a horse}.",
+    "english": "{2:Down the}{0: king’s}{1: street}{3: musk-adorned}{4: Raṅga}{8: came}{6: riding}{5: a horse}{7: in all his splendour.}",
     "words": [
       {
         "roman": "rāja",
-        "gloss": "royal; of the king"
+        "gloss": "the king’s"
       },
       {
         "roman": "bīdiy",
-        "gloss": "street; bīdi with glide y"
+        "gloss": "street"
       },
       {
         "roman": "oḷaginda",
-        "gloss": "from within"
+        "gloss": "from along"
       },
       {
         "roman": "kastūri",
@@ -122,7 +122,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tejan",
-        "gloss": "horse; teji, with sung vowel contraction"
+        "gloss": "horse"
       },
       {
         "roman": "ēri",
@@ -130,7 +130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meredu",
-        "gloss": "shining; displaying his splendour"
+        "gloss": "shining in splendour"
       },
       {
         "roman": "banda",
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kastūri raṅga tejanēri meredu banda",
-    "english": "{0:Musk-adorned} {1:Raṅga} {4:came} {3:in splendour}, {2:mounted on a horse}.",
+    "english": "{0:Musk-adorned}{1: Raṅga}{4: came}{2: riding a horse}{3: in all his splendour.}",
     "words": [
       {
         "roman": "kastūri",
@@ -192,7 +192,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meredu",
-        "gloss": "shining; displaying his splendour"
+        "gloss": "shining in splendour"
       },
       {
         "roman": "banda",
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suttamuttalu sāvirāru sālu dīvige",
-    "english": "{0:All around}, {1:thousands} {2:of rows of} {3:lamps};",
+    "english": "{0:All around him,}{1: thousands}{3: of lamps}{2: in rows;}",
     "words": [
       {
         "roman": "suttamuttalu",
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hattu dikkali beḷaguttidda hagalu battiyu",
-    "english": "{3:the daytime} {4:torch} {2:shone} {1:in} {0:all ten} {1:directions}.",
+    "english": "{4:torches}{2: blazing}{3: like day}{1: in}{0: all ten}{1: directions.}",
     "words": [
       {
         "roman": "hattu",
@@ -302,15 +302,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "beḷaguttidda",
-        "gloss": "was shining"
+        "gloss": "was blazing"
       },
       {
         "roman": "hagalu",
-        "gloss": "daytime"
+        "gloss": "day; bright as day"
       },
       {
         "roman": "battiyu",
-        "gloss": "the torch; ceremonial light"
+        "gloss": "torches"
       }
     ],
     "nameTable": false,
@@ -346,15 +346,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vistāradi bhūsuraru suttugaṭṭi nintiralu",
-    "english": "{3:As} {1:brahmins} {3:stood} {2:in a ring} {0:across a broad space}…",
+    "english": "{0:Spread wide}{2: in a ring,}{1: the brahmins}{3: stood,}",
     "words": [
       {
         "roman": "vistāradi",
-        "gloss": "over a broad space"
+        "gloss": "over a wide space"
       },
       {
         "roman": "bhūsuraru",
-        "gloss": "brahmins, literally gods on earth"
+        "gloss": "brahmins, “gods on earth”"
       },
       {
         "roman": "suttugaṭṭi",
@@ -410,11 +410,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "matte nammoḍeya tēja mellane naḍesuta jāṇa",
-    "english": "{0:Then}, {1:our Lord}, {5:the skilful one}, {4:guided} {2:the horse} {3:slowly},",
+    "english": "{0:and then}{1: our Lord,}{5: the skilful one,}{4: walked}{2: his horse}{3: gently on.}",
     "words": [
       {
         "roman": "matte",
-        "gloss": "then; again"
+        "gloss": "then"
       },
       {
         "roman": "nammoḍeya",
@@ -426,11 +426,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mellane",
-        "gloss": "slowly; gently"
+        "gloss": "gently"
       },
       {
         "roman": "naḍesuta",
-        "gloss": "guiding; causing to walk"
+        "gloss": "walking it"
       },
       {
         "roman": "jāṇa",
@@ -476,7 +476,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāḷa śaṅkha bhēri tambūri modalāda",
-    "english": "{0:Cymbals}, {1:conch}, {2:drum}, {3:tambūrī} {4:and the other instruments}—",
+    "english": "{0:Cymbals,}{1: conch,}{2: great drum,}{3: tambūrī}{4: and the rest,}",
     "words": [
       {
         "roman": "tāḷa",
@@ -488,7 +488,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhēri",
-        "gloss": "large drum"
+        "gloss": "great drum"
       },
       {
         "roman": "tambūri",
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "modalāda",
-        "gloss": "and the others beginning with these"
+        "gloss": "and the rest"
       }
     ],
     "nameTable": false,
@@ -538,7 +538,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mēlu pañcakagaḷella hogaḷi hogaḷalu",
-    "english": "{0:the fine} {1:fivefold ensembles }{2:all} {3:praising }{4:again and again}—",
+    "english": "{2:all}{0: the fine}{1: bands of five}{3: praised him}{4: and praised him,}",
     "words": [
       {
         "roman": "mēlu",
@@ -546,7 +546,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pañcakagaḷ",
-        "gloss": "fivefold instrumental ensembles; pañcakagaḷu, plural"
+        "gloss": "bands of five instruments"
       },
       {
         "roman": "ella",
@@ -606,15 +606,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāḷigōpurada munde dhāḷiyāḍuvante sutta",
-    "english": "{5:around} {2:in front} {1:of the }{0:airy }{1:gateway tower}, {4:as if }{3:charging},",
+    "english": "{2:while before}{0: the high, windy}{1: gateway tower}{5: and around it,}{4: as if}{3: charging,}",
     "words": [
       {
         "roman": "gāḷi",
-        "gloss": "airy; air, wind"
+        "gloss": "windy; the tower rises high into the air"
       },
       {
         "roman": "gōpurada",
-        "gloss": "of the temple gateway tower; genitive"
+        "gloss": "of the temple gateway tower"
       },
       {
         "roman": "munde",
@@ -622,11 +622,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāḷiyāḍuv",
-        "gloss": "charging; dhāḷi āḍu, make a charge"
+        "gloss": "charging"
       },
       {
         "roman": "ante",
-        "gloss": "as if; like"
+        "gloss": "as if"
       },
       {
         "roman": "sutta",
@@ -672,23 +672,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhūḷiyannebbisi vayyāḷiyanikkuta jāṇa",
-    "english": "{4:the skilful one} {1:raised }{0:the dust}, {3:displaying }{2:his horsemanship}.",
+    "english": "{4:the skilful one}{1: kicked up}{0: the dust}{3: and showed}{2: his horsemanship.}",
     "words": [
       {
         "roman": "dhūḷiyann",
-        "gloss": "dust; dhūḷiyannu, object"
+        "gloss": "dust"
       },
       {
         "roman": "ebbisi",
-        "gloss": "raising; having stirred up"
+        "gloss": "stirring up"
       },
       {
         "roman": "vayyāḷiyan",
-        "gloss": "horse-ride, equestrian display; object"
+        "gloss": "horsemanship"
       },
       {
         "roman": "ikkuta",
-        "gloss": "performing, displaying"
+        "gloss": "displaying"
       },
       {
         "roman": "jāṇa",
@@ -734,7 +734,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rambhe modalāda suraramaṇiyaru",
-    "english": "{0:Rambhā} {1:and the other} {2:celestial }{3:women},",
+    "english": "{0:Rambhā}{1: and all the other}{2: heavenly}{3: women,}",
     "words": [
       {
         "roman": "rambhe",
@@ -746,11 +746,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sura",
-        "gloss": "celestial; of the gods"
+        "gloss": "of heaven"
       },
       {
         "roman": "ramaṇiyaru",
-        "gloss": "women; plural"
+        "gloss": "women"
       }
     ],
     "nameTable": false,
@@ -792,15 +792,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kumbhadāratiya piḍidu kūḍi pāḍalu",
-    "english": "{2:holding} {0:the pot-}{1:light offering}, {4:sang} {3:together},",
+    "english": "{2:holding}{0: the pot of}{1: āratī light,}{4: sang}{3: together;}",
     "words": [
       {
         "roman": "kumbhad",
-        "gloss": "of the auspicious pot; kumbhada, genitive"
+        "gloss": "of the auspicious pot"
       },
       {
         "roman": "āratiya",
-        "gloss": "light offering (ārati); object"
+        "gloss": "the offering of light"
       },
       {
         "roman": "piḍidu",
@@ -848,7 +848,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śambhumukha nirjararella svāmi parākennuta",
-    "english": "{1:all the gods}, {0:with Śiva at their head}, {3:acclaimed}, “{2:Lord}, {3:hail!”}",
+    "english": "{0:with Śiva at their head,}{1: all the deathless gods}{3: cried,}{2: “Lord,}{3: hail!”}",
     "words": [
       {
         "roman": "śambhumukha",
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parākennuta",
-        "gloss": "uttering a respectful acclaim to a superior"
+        "gloss": "calling out the salute given to a king"
       }
     ],
     "nameTable": false,
@@ -906,7 +906,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambujabhavādigaḷa āḷida śrī raṅganātha",
-    "english": "{3:Śrī} {4:Raṅganātha}, {2:ruler of} {0:Brahmā }{1:and the other gods}.",
+    "english": "{3:Śrī}{4: Raṅganātha,}{2: who ruled over}{0: Brahmā}{1: and all the rest—}",
     "words": [
       {
         "roman": "ambujabhav",
@@ -914,7 +914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādigaḷa",
-        "gloss": "and the others; those beginning with him"
+        "gloss": "and the rest"
       },
       {
         "roman": "āḷida",
@@ -968,11 +968,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēda śāstra purāṇagaḷu vandisi pogaḷalu",
-    "english": "{0:The Vedas}, {1:sacred treatises}, {2:and ancient narratives} {3:bowed} {4:and praised him},",
+    "english": "{0:the Vedas,}{1: the treatises}{2: and the ancient tales}{3: bowed}{4: and sang his praise;}",
     "words": [
       {
         "roman": "vēda",
-        "gloss": "the Vedas, sacred revealed texts"
+        "gloss": "the Vedas"
       },
       {
         "roman": "śāstra",
@@ -980,7 +980,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purāṇagaḷu",
-        "gloss": "the ancient sacred narratives"
+        "gloss": "the ancient tales"
       },
       {
         "roman": "vandisi",
@@ -1024,7 +1024,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōdadinda gāyakaru mauri pāḍalu",
-    "english": "{3:As} {1:the singers} {0:joyfully} {3:sang} {2:Mauri},",
+    "english": "{1:the singers,}{0: in their joy,}{3: sang}{2: the rāga Mauri;}",
     "words": [
       {
         "roman": "mōdadinda",
@@ -1036,7 +1036,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mauri",
-        "gloss": "a named musical mode, or rāga"
+        "gloss": "the name of a rāga"
       },
       {
         "roman": "pāḍalu",
@@ -1082,7 +1082,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hādi bīdiyalli ninta bhūsurā janarigella",
-    "english": "{4:to all the} {3:brahmins} {2:standing} {0:on the roads} {1:and in the streets},",
+    "english": "{4:and to all}{3: the brahmins}{2: standing}{0: in the roads}{1: and the streets,}",
     "words": [
       {
         "roman": "hādi",
@@ -1098,7 +1098,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūsurā",
-        "gloss": "brahmins, literally gods on earth"
+        "gloss": "brahmins, “gods on earth”"
       },
       {
         "roman": "janarigella",
@@ -1156,31 +1156,31 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādaradi iṣṭārthavittu amṛtanavanikkuta jāṇa",
-    "english": "{6:The skilful one}, {0:with affection}, {2:granted }{1:their wishes} {5:and dispensed }{3:nectar-like }{4:food}.",
+    "english": "{6:the skilful one,}{0: with such care,}{2: gave}{1: whatever they wished}{5: and served}{4: food}{3: like nectar.}",
     "words": [
       {
         "roman": "ādaradi",
-        "gloss": "with affection and regard"
+        "gloss": "with loving care"
       },
       {
         "roman": "iṣṭārthav",
-        "gloss": "desired aims, wishes; iṣṭa + artha, object"
+        "gloss": "what they wished for"
       },
       {
         "roman": "ittu",
-        "gloss": "granting; having given"
+        "gloss": "giving"
       },
       {
         "roman": "amṛta",
-        "gloss": "nectar; nectar-like"
+        "gloss": "like nectar"
       },
       {
         "roman": "navan",
-        "gloss": "food; annavan, object, in its sung form"
+        "gloss": "food"
       },
       {
         "roman": "ikkuta",
-        "gloss": "dispensing, serving"
+        "gloss": "serving"
       },
       {
         "roman": "jāṇa",
@@ -1220,7 +1220,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṇṇa muttu kettisida sakalātigaḷ",
-    "english": "{3:Embroidered woollen cloths} {2:worked with} {0:small} {1:pearls},",
+    "english": "{3:In embroidered cloths}{2: worked}{0: with tiny}{1: pearls,}",
     "words": [
       {
         "roman": "saṇṇa",
@@ -1232,7 +1232,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kettisida",
-        "gloss": "set or worked into"
+        "gloss": "worked in"
       },
       {
         "roman": "sakalātigaḷ",
@@ -1278,15 +1278,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "honna hosa jānujaṅgha hoḷeva sobagina",
-    "english": "With {1:lovely}, {0:golden} {2:knees and shanks}, {3:radiant} {4:in beauty}—",
+    "english": "{1:his lovely}{0: golden}{2: knees and shanks}{3: gleaming}{4: with beauty,}",
     "words": [
       {
         "roman": "honna",
-        "gloss": "golden; of gold"
+        "gloss": "golden"
       },
       {
         "roman": "hosa",
-        "gloss": "lovely; beautiful to the eye, here describing the knees and shanks (hosa also means new or fresh)"
+        "gloss": "fresh and lovely"
       },
       {
         "roman": "jānujaṅgha",
@@ -1298,7 +1298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sobagina",
-        "gloss": "of beauty; endowed with beauty"
+        "gloss": "with beauty"
       }
     ],
     "nameTable": false,
@@ -1334,15 +1334,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "unnanta parāyaṇa uttama rājāśvavēri",
-    "english": "{0:the exalted} {1:final refuge}, {3:mounted on} {2:an excellent} {3:royal horse},",
+    "english": "{0:the exalted one,}{1: last refuge of all,}{3: mounted on}{2: the finest of}{3: royal horses,}",
     "words": [
       {
         "roman": "unnanta",
-        "gloss": "exalted; lofty"
+        "gloss": "exalted"
       },
       {
         "roman": "parāyaṇa",
-        "gloss": "the final refuge or ultimate resort"
+        "gloss": "the last refuge"
       },
       {
         "roman": "uttama",
@@ -1398,7 +1398,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "enna hayavadana raṅga ellarige iṣṭārtha koḍuta",
-    "english": "{0:my} {1:Hayavadana} {2:Raṅga} {5:granted} {4:their wishes} {3:to everyone}.",
+    "english": "{0:my}{1: Hayavadana}{2: Raṅga,}{5: gave}{3: everyone}{4: what they wished.}",
     "words": [
       {
         "roman": "enna",
@@ -1418,7 +1418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iṣṭārtha",
-        "gloss": "desired aims; wishes"
+        "gloss": "what they wished for"
       },
       {
         "roman": "koḍuta",

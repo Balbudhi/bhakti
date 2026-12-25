@@ -36,7 +36,7 @@ window.SONG_LINES = {
     "source": "ଭକ୍ତର ଗୁରୁଙ୍କ ପ୍ରତି ସମର୍ପଣ ଭାବ ଏବଂ ଗୁରୁଙ୍କର ଶରଣ ପ୍ରଦାନ ଗୁରୁଭକ୍ତି ପରମ୍ପରାର ଏକ ଶ୍ରେଷ୍ଠ ପରିଣତି। ଜାଗତିକ ଦୁନିଆରେ ଯେତେ ପ୍ରଭାବଶାଳୀ ହେଲେ ମଧ୍ୟ ଗୁରୁପ୍ରତି ଭାବସିକ୍ତ ଭକ୍ତଟିଏ ଏକ ଅବୋଧ ଏବଂ ଅସହାୟ ବାଳକ ପରି ଗୁରୁଙ୍କର ଶରଣ ଏବଂ ନିବିଡ଼ ସାନ୍ନିଧ୍ୟ ପାଇଁ ଅନ୍ତର୍ମନରେ ଅହରହ ପ୍ରାର୍ଥନା କରୁଥାଏ। ସେ ସର୍ବଦା ଚାହେଁ ଯେ ଜୀବନର ସୁଖ, ଦୁଃଖ ଏବଂ ପାପପୁଣ୍ୟର ପ୍ରତ୍ୟେକ କ୍ଷଣରେ ଗୁରୁ ତାର ହାତକୁ ଧରି ତାର ଚଲାପଥକୁ ସହଜ ଓ ପାବନ କରିଦିଅନ୍ତୁ। ଶ୍ରୀଗୁରୁଭାଗବତର ଦ୍ଵିତୀୟ ଖଣ୍ଡରେ ଏହି ଭାବଟିକୁ ସ୍ପଷ୍ଟ କରି କୁହାଯାଇଛି: ଗୁରୁଙ୍କୁ ମଣି ଭଗବାନ ଭକତ କଲେ ସମର୍ପଣ, ଜୀବନ ଦେଲେ ଗୁରୁ ହାତେ ଭକତ ଚାଲେ ଶୁଦ୍ଧ ପଥେ।",
     "sourceLanguage": "",
     "roman": "Bhaktara guruṅka prati samarpaṇa bhāba ebaṁ guruṅkara śaraṇa pradāna gurubhakti paramparāra eka śreṣṭha pariṇati. Jāgatika duniyāre jete prabhābaśāḷī hele madhya guruprati bhābasikta bhaktaṭie eka abodha ebaṁ asahāya bāḷaka pari guruṅkara śaraṇa ebaṁ nibiḍa sānnidhya pāiṁ antarmanare aharaha prārthanā karuthāe. Se sarbadā cāheṁ je jībanara sukha, duḥkha ebaṁ pāpapuṇyara pratyeka kṣaṇare guru tāra hātaku dhari tāra calāpathaku sahaja o pābana karidiantu. Śrīgurubhāgabatara dbitīya khaṇḍare ehi bhābaṭiku spaṣṭa kari kuhājāichi: Guruṅku maṇi bhagabāna bhakata kale samarpaṇa, jībana dele guru hāte bhakata cāle śuddha pathe.",
-    "english": "{0:The devotee's }{4:sentiment }{3:of surrender }{2:towards }{1:the Guru }{5:and }{6:the Guru's }{8:granting }{7:of refuge }{12:is a }{13:supreme }{14:culmination }{11:of the tradition }{9:of Guru-}{10:devotion. }{17:However }{18:influential }{19,20:one may be }{16:in the }{15:worldly }{16:sphere, }{25:a devotee }{24:drenched }{23:in feeling }{22:toward }{21:the Guru }{40:ceaselessly }{41,42:prays }{39:in the }{38:inner }{39:heart }{37:for }{32:the Guru's }{33:refuge }{34:and }{35:intimate }{36:closeness, }{31:like }{26:an }{27:innocent }{28:and }{29:helpless }{30:child. }{43:He }{44:always }{45:wishes }{46:that }{54:in }{53:every }{54:moment }{47:of life's }{48:happiness, }{49:sorrow, }{50:and }{51:sin }{52:and virtue, }{55:the Guru, }{58:holding }{56:his }{57:hand, }{64:may make }{59:his }{60:path }{61:easy }{62:and }{63:pure. }{67:In the }{66:second }{67:canto }{65:of Sri Guru Bhagavata, }{71:making }{68:this }{69:sentiment }{70:clear, }{72:it has been said: }{74:Deeming }{73:the Guru }{75:as the Supreme Lord, }{76:the devotee }{77:made }{78:surrender; }{80:placing }{79:life }{82:in }{81:the Guru's }{82:hands, }{83:the devotee }{84:walks }{86:upon the }{85:pure }{86:path.}",
+    "english": "{0:The devotee’s }{4:spirit }{3:of surrender }{2:toward }{1:the Guru, }{5:and }{6:the Guru’s }{8:gift }{7:of refuge, }{12:are a }{13:supreme }{14:culmination }{11:of the tradition }{10:of devotion }{9:to the Guru. }{17:However }{18:powerful }{19,20:he may be }{15:in the affairs }{16:of this world, }{25:a devotee }{24:steeped }{23:in feeling }{22:for }{21:the Guru }{40:never stops }{41,42:praying }{38:deep in }{39:his heart, }{31:like }{26:an }{27:innocent }{28:and }{29:helpless }{30:child, }{37:for }{32:the Guru’s }{33:refuge }{34:and }{35:his close, intimate }{36:presence. }{43:His }{44:constant }{45:wish is }{46:that }{54:in }{53:every }{54:moment }{47:of life, }{48:of joy }{50:and }{49:sorrow, }{51:sin }{52:and virtue, }{55:the Guru }{58:will hold }{56:his }{57:hand }{64:and make }{59:his }{60:path }{61:easy }{62:and }{63:pure. }{67:In the }{66:second }{67:volume }{65:of the Śrī Guru Bhāgavata }{72:it is said, }{71:making }{68:this }{69:feeling }{70:clear: }{74:“Knowing }{73:the Guru }{75:as the Blessed Lord, }{76:the devotee }{77,78:surrendered; }{80:he gave }{79:his life }{82:into }{81:the Guru’s }{82:hands. }{83:The devotee }{84:walks }{86:the }{85:pure }{86:path.”}",
     "words": [
       {
         "roman": "Bhaktara",
@@ -46,7 +46,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṅka",
-        "gloss": "Guru's [honorific]",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -64,7 +64,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāba",
-        "gloss": "sentiment",
+        "gloss": "feeling; spirit",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -76,7 +76,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṅkara",
-        "gloss": "Guru's [honorific]",
+        "gloss": "the Guru’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -94,7 +94,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "the spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -124,13 +124,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pariṇati.",
-        "gloss": "culmination.",
+        "gloss": "culmination",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jāgatika",
-        "gloss": "Worldly",
+        "gloss": "worldly; of worldly affairs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,13 +148,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhābaśāḷī",
-        "gloss": "influential",
+        "gloss": "powerful; influential",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hele",
-        "gloss": "even if being",
+        "gloss": "even if one is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -166,7 +166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "the spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -178,13 +178,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāba",
-        "gloss": "feeling, emotion",
+        "gloss": "feeling; devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sikta",
-        "gloss": "drenched",
+        "gloss": "soaked; steeped",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abodha",
-        "gloss": "innocent",
+        "gloss": "innocent; unknowing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṅkara",
-        "gloss": "Guru's [honorific]",
+        "gloss": "the Guru’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,13 +250,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nibiḍa",
-        "gloss": "intimate",
+        "gloss": "close; intimate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sānnidhya",
-        "gloss": "closeness",
+        "gloss": "nearness; presence",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -268,13 +268,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antar",
-        "gloss": "inner",
+        "gloss": "inner; deep within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manare",
-        "gloss": "in the heart, mind: locative",
+        "gloss": "in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -292,7 +292,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuthāe.",
-        "gloss": "continually does.",
+        "gloss": "keeps doing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -352,7 +352,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puṇyara",
-        "gloss": "of virtue: genitive for the pair",
+        "gloss": "of virtue",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -370,7 +370,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -400,7 +400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "calāpathaku",
-        "gloss": "walking-path",
+        "gloss": "path walked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -424,13 +424,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karidiantu.",
-        "gloss": "may make [honorific].",
+        "gloss": "may make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śrīgurubhāgabatara",
-        "gloss": "of Sri Guru Bhagavata",
+        "gloss": "of the Śrī Guru Bhāgavata, a book on the Guru by Shri Chandra Bhanu Satpathy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -442,7 +442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khaṇḍare",
-        "gloss": "in canto",
+        "gloss": "in the volume",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -454,7 +454,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhābaṭiku",
-        "gloss": "sentiment [definite]",
+        "gloss": "feeling; attitude",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -472,25 +472,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuhājāichi:",
-        "gloss": "it has been said:",
+        "gloss": "it has been said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Guruṅku",
-        "gloss": "the Guru [honorific-objective]",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṇi",
-        "gloss": "deeming",
+        "gloss": "regarding as; holding to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagabāna",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "Blessed Lord, full of fortune and glory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -520,19 +520,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dele",
-        "gloss": "having surrendered",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāte",
-        "gloss": "in hand",
+        "gloss": "into the hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pathe.",
-        "gloss": "on path.",
+        "gloss": "on the path",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1091,7 +1091,7 @@ window.SONG_LINES = {
     "source": "ହେ ସଦଗୁରୁ ହେ ସଦଗୁରୁ ତୁମେ ମୋର ହାତକୁ ଧର, ତୁମେ ମୋର ହାତକୁ ଧର, ହାତକୁ ଧର, ହେ ସଦଗୁରୁ ତୁମେ ମୋର ହାତକୁ ଧର",
     "sourceLanguage": "",
     "roman": "He sadaguru he sadaguru tume mora hātaku dhara, tume mora hātaku dhara, hātaku dhara, he sadaguru tume mora hātaku dhara",
-    "english": "{0:O }{1:True Guru, }{2:O }{3:True Guru, }{4,7:hold }{5:my }{6:hand, }{8,11:hold }{9:my }{10:hand, }{13:hold }{12:my hand, }{14:O }{15:True Guru, }{16,19:hold }{17:my }{18:hand}",
+    "english": "{0:O }{1:True Guru, }{2:O }{3:True Guru, }{4,7:hold }{5:my }{6:hand, }{8,11:hold }{9:my }{10:hand, }{13:hold }{12:my hand, }{14:O }{15:True Guru, }{16,19:hold }{17:my }{18:hand.}",
     "words": [
       {
         "roman": "He",
@@ -1342,7 +1342,7 @@ window.SONG_LINES = {
     "source": "ତୁମେ ମୋର ହାତକୁ ଧର",
     "sourceLanguage": "",
     "roman": "Tume mora hātaku dhara",
-    "english": "{0,3:Hold }{1:my }{2:hand}",
+    "english": "{0,3:Hold }{1:my }{2:hand.}",
     "words": [
       {
         "roman": "Tume",
@@ -1401,7 +1401,7 @@ window.SONG_LINES = {
     "source": "ହେ ସଦଗୁରୁ ତୁମେ ମୋର ହାତକୁ ଧର",
     "sourceLanguage": "",
     "roman": "He sadaguru tume mora hātaku dhara",
-    "english": "{0:O }{1:True Guru, }{2,5:hold }{3:my }{4:hand}",
+    "english": "{0:O }{1:True Guru, }{2,5:hold }{3:my }{4:hand.}",
     "words": [
       {
         "roman": "He",
@@ -1484,7 +1484,7 @@ window.SONG_LINES = {
     "source": "ହେ ସଦଗୁରୁ ତୁମେ ମୋର ହାତକୁ ଧର",
     "sourceLanguage": "",
     "roman": "He sadaguru tume mora hātaku dhara",
-    "english": "{0:O }{1:True Guru, }{2,5:hold }{3:my }{4:hand}",
+    "english": "{0:O }{1:True Guru, }{2,5:hold }{3:my }{4:hand.}",
     "words": [
       {
         "roman": "He",
@@ -1567,23 +1567,23 @@ window.SONG_LINES = {
     "source": "ଜଗତ କଷଣ ଆଉ ସହି ପାରୁନାହିଁ ଗୁରୁ",
     "sourceLanguage": "",
     "roman": "Jagata kaṣaṇa āu sahi pārunāhiṁ guru",
-    "english": "{3,4:I cannot bear }{0:the world's }{1:torment }{2:anymore, }{5:O Guru}",
+    "english": "{3,4:I can bear }{0:the world’s }{1:torment }{2:no longer, }{5:O Guru.}",
     "words": [
       {
         "roman": "Jagata",
-        "gloss": "world's",
+        "gloss": "of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṣaṇa",
-        "gloss": "torment",
+        "gloss": "torment; suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āu",
-        "gloss": "anymore",
+        "gloss": "any more",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1595,7 +1595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārunāhiṁ",
-        "gloss": "I cannot",
+        "gloss": "I am not able",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1650,11 +1650,11 @@ window.SONG_LINES = {
     "source": "ତୁମେ ଆସି କର ଉପଚାର",
     "sourceLanguage": "",
     "roman": "Tume āsi kara upacāra",
-    "english": "{0,1:Come }{2:and bring }{3:healing}",
+    "english": "{0,1:Come }{2:and give me }{3:the cure.}",
     "words": [
       {
         "roman": "Tume",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1666,13 +1666,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "perform",
+        "gloss": "do; give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upacāra",
-        "gloss": "remedy",
+        "gloss": "treatment; cure",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1709,11 +1709,11 @@ window.SONG_LINES = {
     "source": "ଜାଣେନା ମୁଁ ପୂଜା ଆରତି ଧ୍ୟାନ ତେତିଶି କୋଟି ଦେବଙ୍କର",
     "sourceLanguage": "",
     "roman": "Jāṇenā muṁ pūjā ārati dhyāna tetiśi koṭi debaṅkara",
-    "english": "{0,1:I do not know how }{2:to worship, }{3:offer lamps, }{4:or meditate upon }{5,6:the 330 million }{7:deities}",
+    "english": "{0,1:I do not know }{2:the worship, }{3:the lamp offerings, }{4:the meditations }{5,6:of three hundred and thirty million }{7:gods;}",
     "words": [
       {
         "roman": "Jāṇenā",
-        "gloss": "I know not",
+        "gloss": "do not know",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1731,7 +1731,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārati",
-        "gloss": "lamp-offering",
+        "gloss": "circling of lamps before a deity",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1749,13 +1749,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "koṭi",
-        "gloss": "crore",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "debaṅkara",
-        "gloss": "of the deities",
+        "gloss": "of the gods",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1816,11 +1816,11 @@ window.SONG_LINES = {
     "source": "ତୁମେ ହିଁ ତ ମୋର ସବୁକିଛି ଗୁରୁ",
     "sourceLanguage": "",
     "roman": "Tume hiṁ ta mora sabukichi guru",
-    "english": "{0:You }{1:alone }{2:are indeed }{3:my }{4:everything, }{5:O Guru}",
+    "english": "{0:you }{1:alone, }{2:truly, }{3:are my }{4:everything, }{5:O Guru.}",
     "words": [
       {
         "roman": "Tume",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1832,7 +1832,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ta",
-        "gloss": "indeed",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1899,11 +1899,11 @@ window.SONG_LINES = {
     "source": "ତୁମେ ମୋର ଜୀବନ ଆଧାର",
     "sourceLanguage": "",
     "roman": "Tume mora jībana ādhāra",
-    "english": "{0:You are }{1:my }{2:life's }{3:foundation}",
+    "english": "{0:You are }{3:the ground }{1:of my }{2:life.}",
     "words": [
       {
         "roman": "Tume",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1915,13 +1915,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jībana",
-        "gloss": "life's",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhāra",
-        "gloss": "foundation",
+        "gloss": "support; ground",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1958,7 +1958,7 @@ window.SONG_LINES = {
     "source": "ଚାଲି ଚାଲି ଜୀବନେ କଣ୍ଟା ଝଣ୍ଟା ବାଟେ ଥକି ସାରିଲାଣି ଜୀବ ମୋର",
     "sourceLanguage": "",
     "roman": "Cāli cāli jībane kaṇṭā jhaṇṭā bāṭe thaki sārilāṇi jība mora",
-    "english": "{0,1:Walking and walking }{5:the path }{3:of thorns }{4:and brambles }{2:through life, }{8,9:my soul }{6,7:is utterly exhausted}",
+    "english": "{0:Walking, }{1:walking }{2:through life }{5:on a road }{3:of thorns }{4:and brambles, }{9:my }{8:soul }{6:is weary, }{7:quite worn out.}",
     "words": [
       {
         "roman": "Cāli",
@@ -1974,7 +1974,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jībane",
-        "gloss": "in life",
+        "gloss": "through life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1986,19 +1986,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhaṇṭā",
-        "gloss": "brambles",
+        "gloss": "brambles; scrub",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṭe",
-        "gloss": "on the path",
+        "gloss": "on the road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thaki",
-        "gloss": "tiring",
+        "gloss": "growing tired",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2010,7 +2010,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jība",
-        "gloss": "life-force",
+        "gloss": "soul; life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2089,17 +2089,17 @@ window.SONG_LINES = {
     "source": "କୃପା କରି ଗୁରୁ ଏବେ ବିଜେ କର",
     "sourceLanguage": "",
     "roman": "Kṛpā kari guru ebe bije kara",
-    "english": "{0,1:In Your grace, }{2:O Guru, }{4,5:come }{3:now}",
+    "english": "{0,1:In your mercy, }{2:O Guru, }{4,5:come }{3:now!}",
     "words": [
       {
         "roman": "Kṛpā",
-        "gloss": "grace",
+        "gloss": "mercy; grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kari",
-        "gloss": "doing",
+        "gloss": "doing; showing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2117,7 +2117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bije",
-        "gloss": "gracious arrival",
+        "gloss": "a lord’s gracious coming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2172,11 +2172,11 @@ window.SONG_LINES = {
     "source": "ଆଶ୍ରିତକୁ କର ହେ ଉଦ୍ଧାର",
     "sourceLanguage": "",
     "roman": "Āśritaku kara he uddhāra",
-    "english": "{1,3:Deliver }{0:the surrendered one, }{2:O Master}",
+    "english": "{2:Oh, }{1,3:save }{0:the one who has come to you for shelter!}",
     "words": [
       {
         "roman": "Āśritaku",
-        "gloss": "the surrendered one",
+        "gloss": "one who has taken shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2188,13 +2188,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "he",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uddhāra",
-        "gloss": "deliverance",
+        "gloss": "rescue",
         "concept_key": "",
         "preserve_in_english": false
       }

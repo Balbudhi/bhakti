@@ -118,7 +118,7 @@ window.SONG_LINES = {
   "l04": {
     "source": "जब ज़िद पे आ गईं पार्वती",
     "roman": "jab zid pe ā gaīṃ pārvatī",
-    "english": "{0:When} {5:Pārvatī} {3,4:became }{1,2:adamant}—",
+    "english": "{0:When }{5:Pārvatī }{1,2,3,4:dug in her heels,}",
     "words": [
       {
         "roman": "jab",
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "zid",
-        "gloss": "insistence"
+        "gloss": "stubbornness"
       },
       {
         "roman": "pe",
@@ -134,15 +134,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "came"
+        "gloss": "come"
       },
       {
         "roman": "gaīṃ",
-        "gloss": "came to be, honorific feminine completion"
+        "gloss": "went"
       },
       {
         "roman": "pārvatī",
-        "gloss": "daughter of the mountain; Śiva’s consort"
+        "gloss": "daughter of the mountain; Śiva’s bride-to-be; Pārvatī"
       }
     ],
     "sourceWords": [
@@ -188,7 +188,7 @@ window.SONG_LINES = {
   "l05": {
     "source": "पार्वती, पार्वती",
     "roman": "pārvatī pārvatī",
-    "english": "{0:Pārvatī}, {1:Pārvatī}.",
+    "english": "{0:Pārvatī, }{1:Pārvatī,}",
     "words": [
       {
         "roman": "pārvatī",
@@ -218,7 +218,7 @@ window.SONG_LINES = {
   "l06": {
     "source": "समझाने पहुँचे सप्तऋषि",
     "roman": "samjhāne pahuṃce saptarṣi",
-    "english": "{2:The seven sages} {1:arrived} {0:to persuade her}.",
+    "english": "{2:the seven sages }{1:came }{0:to talk her round,}",
     "words": [
       {
         "roman": "samjhāne",
@@ -258,7 +258,7 @@ window.SONG_LINES = {
   "l07": {
     "source": "सप्तऋषि, सप्तऋषि",
     "roman": "saptarṣi saptarṣi",
-    "english": "{0:The seven sages}, {1:the seven sages}.",
+    "english": "{0:the seven sages, }{1:the seven sages:}",
     "words": [
       {
         "roman": "saptarṣi",
@@ -288,7 +288,7 @@ window.SONG_LINES = {
   "l08": {
     "source": "काए ज़िद कर रहीं",
     "roman": "kāe zid kar rahīṃ",
-    "english": "{0:Why} {1,2,3:are you insisting}?",
+    "english": "{0:“Why }{1,2,3:are you being so stubborn?}",
     "words": [
       {
         "roman": "kāe",
@@ -296,7 +296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "zid",
-        "gloss": "insistence"
+        "gloss": "stubbornness"
       },
       {
         "roman": "kar",
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       }
     ],
     "sourceWords": [
@@ -338,7 +338,7 @@ window.SONG_LINES = {
   "l09": {
     "source": "काए खों मर रहीं",
     "roman": "kāe khoṃ mar rahīṃ",
-    "english": "{0,1:Why} {2,3:are you dying}?",
+    "english": "{0,1:Why }{2,3:are you wearing yourself to death?}",
     "words": [
       {
         "roman": "kāe",
@@ -346,7 +346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khoṃ",
-        "gloss": "for, forming why with kāe"
+        "gloss": "for"
       },
       {
         "roman": "mar",
@@ -354,7 +354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       }
     ],
     "sourceWords": [
@@ -388,7 +388,7 @@ window.SONG_LINES = {
   "l10": {
     "source": "काए ज़िद कर रहीं काए खों मर रहीं ऐसे वर के लाने",
     "roman": "kāe zid kar rahīṃ kāe khoṃ mar rahīṃ aise var ke lāne",
-    "english": "{0:Why} {1,2,3:are you insisting}? {4,5:Why} {6,7:are you dying}? {10,11:For} {8:such a} {9:bridegroom}?",
+    "english": "{0:Why }{1,2,3:are you being so stubborn? }{4,5:Why }{6,7:are you wearing yourself to death? }{10,11:For }{9:a groom }{8:like that?}",
     "words": [
       {
         "roman": "kāe",
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "zid",
-        "gloss": "insistence"
+        "gloss": "stubbornness"
       },
       {
         "roman": "kar",
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       },
       {
         "roman": "kāe",
@@ -412,7 +412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khoṃ",
-        "gloss": "for, forming why with kāe"
+        "gloss": "for"
       },
       {
         "roman": "mar",
@@ -420,7 +420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       },
       {
         "roman": "aise",
@@ -432,11 +432,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "for, with lāne"
+        "gloss": "of"
       },
       {
         "roman": "lāne",
-        "gloss": "for the sake of"
+        "gloss": "for the sake"
       }
     ],
     "sourceWords": [
@@ -518,11 +518,11 @@ window.SONG_LINES = {
   "l11": {
     "source": "जाके सीस पे गंगा और गले में डारे फिर रहे साँप",
     "roman": "jāke sīs pe gaṅgā aur gale meṃ ḍāre phir rahe sāṃp",
-    "english": "{2:On }{0:whose }{1:head} is {3:Gaṅgā}, {4:and} {5,6:around his neck}— {8,9:he goes about} {7:wearing} {10:snakes}.",
+    "english": "{2:On }{0:his }{1:head }{3:there’s Gaṅgā, }{4:and }{5,6:round his neck }{8,9:he goes about }{7:wearing }{10:snakes.}",
     "words": [
       {
         "roman": "jāke",
-        "gloss": "on whose, in jāke sīs pe"
+        "gloss": "whose"
       },
       {
         "roman": "sīs",
@@ -546,11 +546,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṃ",
-        "gloss": "in; around the neck here"
+        "gloss": "in, on"
       },
       {
         "roman": "ḍāre",
-        "gloss": "having placed or draped"
+        "gloss": "having draped"
       },
       {
         "roman": "phir",
@@ -558,7 +558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "continuing, honorific"
+        "gloss": "are, said with respect"
       },
       {
         "roman": "sāṃp",
@@ -638,19 +638,19 @@ window.SONG_LINES = {
   "l12": {
     "source": "इतने सीधे-सादे हैं, सब कहते भोलेनाथ, भोलेनाथ!",
     "roman": "itne sīdhe-sāde haiṃ sab kahte bholenāth bholenāth",
-    "english": "{2:He is} {0:so very} {1:straightforward and guileless}, {3:everyone} {4:calls him} {5:Bholenāth}, {6:Bholenāth}!",
+    "english": "{2:He’s }{0:so }{1:simple and plain, }{3:everyone }{4:calls him }{5:Bholenāth, }{6:Bholenāth!}",
     "words": [
       {
         "roman": "itne",
-        "gloss": "so very"
+        "gloss": "so"
       },
       {
         "roman": "sīdhe-sāde",
-        "gloss": "straightforward and guileless"
+        "gloss": "simple and plain"
       },
       {
         "roman": "haiṃ",
-        "gloss": "is, honorific"
+        "gloss": "is"
       },
       {
         "roman": "sab",
@@ -662,11 +662,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "guileless Lord; Śiva"
+        "gloss": "lord of the guileless; the groom in question; Śiva"
       },
       {
         "roman": "bholenāth",
-        "gloss": "guileless Lord; Śiva"
+        "gloss": "lord of the guileless; the groom in question; Śiva"
       }
     ],
     "sourceWords": [
@@ -718,7 +718,7 @@ window.SONG_LINES = {
   "l13": {
     "source": "ना खपरा ना छपरा ना फूँस की धरें मड़ैया",
     "roman": "nā khaprā nā chaprā nā phūṃs kī dhareṃ maṛaiyā",
-    "english": "{0:Neither} {1:roof tiles} {2:nor} {3:a thatched roof}, {4:not even} {8:a little hut} {5,6:of straw thatch} {7:does he have}.",
+    "english": "{0:No }{1:tiles, }{2:no }{3:thatch, }{4:not even }{8:a hut }{5,6:of straw }{7:to his name.}",
     "words": [
       {
         "roman": "nā",
@@ -742,7 +742,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phūṃs",
-        "gloss": "straw thatch"
+        "gloss": "straw"
       },
       {
         "roman": "kī",
@@ -750,7 +750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhareṃ",
-        "gloss": "has or keeps, honorific"
+        "gloss": "keeps"
       },
       {
         "roman": "maṛaiyā",
@@ -818,7 +818,7 @@ window.SONG_LINES = {
   "l14": {
     "source": "का खावे खों धरो वहाँ बस रोवत रहत लड़ैया",
     "roman": "kā khāve khoṃ dharo vahāṃ bas rovat rahat laṛaiyā",
-    "english": "{0:What} {3:is available} {4:there} {1,2:to eat}? {5:Only} {8:jackals} {7:keep }{6:howling}.",
+    "english": "{0:What }{3:is there }{4:over there }{1,2:to eat? }{5:Only }{8:jackals }{7:keep }{6:howling.}",
     "words": [
       {
         "roman": "kā",
@@ -834,7 +834,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharo",
-        "gloss": "is kept or available"
+        "gloss": "is kept"
       },
       {
         "roman": "vahāṃ",
@@ -918,23 +918,23 @@ window.SONG_LINES = {
   "l15": {
     "source": "भेस धरें अवधूत फिरें अब तुमसे का कहें बिन्नू",
     "roman": "bhes dhareṃ avadhūt phireṃ ab tumse kā kaheṃ binnū",
-    "english": "{3:He wanders}, {0,1,2:wearing a renunciant’s guise}. {4:Now}, {8:dear girl}, {6:what} {7:can we say} {5:to you}?",
+    "english": "{1:In }{2:an avadhūt’s }{0:garb }{3:he wanders. }{4:Now, }{8:dear girl, }{6:what }{7:are we to say }{5:to you?}",
     "words": [
       {
         "roman": "bhes",
-        "gloss": "guise or clothing"
+        "gloss": "garb"
       },
       {
         "roman": "dhareṃ",
-        "gloss": "wearing, honorific"
+        "gloss": "wearing"
       },
       {
         "roman": "avadhūt",
-        "gloss": "a renunciant beyond worldly ties"
+        "gloss": "one who has shaken off the world"
       },
       {
         "roman": "phireṃ",
-        "gloss": "wanders, honorific"
+        "gloss": "wanders"
       },
       {
         "roman": "ab",
@@ -954,7 +954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "binnū",
-        "gloss": "dear girl, affectionate Bundeli address"
+        "gloss": "dear girl, a fond Bundelī word"
       }
     ],
     "sourceWords": [
@@ -1018,31 +1018,31 @@ window.SONG_LINES = {
   "l16": {
     "source": "डोरा डाँगर ले घूमें वे बिनके कछूई नइयाँ",
     "roman": "ḍorā ḍāṃgar le ghūmeṃ ve binke kachūī naiyāṃ",
-    "english": "{4:He} {3:roams} {2:with} {0,1:cattle}. {5:He} {6,7:has nothing at all}.",
+    "english": "{2:With }{0,1:his cattle }{3:he roams; }{4,5:he hasn’t }{6:a thing }{7:to call his own,}",
     "words": [
       {
         "roman": "ḍorā",
-        "gloss": "cattle, in the dialectal pair ḍorā ḍāṃgar"
+        "gloss": "cattle"
       },
       {
         "roman": "ḍāṃgar",
-        "gloss": "livestock, paired with ḍorā"
+        "gloss": "livestock"
       },
       {
         "roman": "le",
-        "gloss": "taking along; with"
+        "gloss": "taking along"
       },
       {
         "roman": "ghūmeṃ",
-        "gloss": "roams, honorific"
+        "gloss": "roams"
       },
       {
         "roman": "ve",
-        "gloss": "he, honorific"
+        "gloss": "he"
       },
       {
         "roman": "binke",
-        "gloss": "with him; in his possession"
+        "gloss": "with him"
       },
       {
         "roman": "kachūī",
@@ -1050,7 +1050,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naiyāṃ",
-        "gloss": "there is not; he does not have"
+        "gloss": "there is not"
       }
     ],
     "sourceWords": [
@@ -1108,15 +1108,15 @@ window.SONG_LINES = {
   "l17": {
     "source": "के बिनके कछूई नइयाँ",
     "roman": "ke binke kachūī naiyāṃ",
-    "english": "{0:That} {1:he} {2,3:has nothing at all}.",
+    "english": "{0,1:he hasn’t }{2:a thing }{3:to call his own.}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "that, introducing the repeated statement"
+        "gloss": "that"
       },
       {
         "roman": "binke",
-        "gloss": "with him; in his possession"
+        "gloss": "with him"
       },
       {
         "roman": "kachūī",
@@ -1124,7 +1124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naiyāṃ",
-        "gloss": "there is not; he does not have"
+        "gloss": "there is not"
       }
     ],
     "sourceWords": [
@@ -1158,7 +1158,7 @@ window.SONG_LINES = {
   "l18": {
     "source": "काए तप कर रहीं",
     "roman": "kāe tap kar rahīṃ",
-    "english": "{0:Why} {2,3:are you performing} {1:austerities}?",
+    "english": "{0:Why }{2,3:are you doing }{1:this penance?}",
     "words": [
       {
         "roman": "kāe",
@@ -1166,7 +1166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tap",
-        "gloss": "austerities"
+        "gloss": "austerity"
       },
       {
         "roman": "kar",
@@ -1174,7 +1174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       }
     ],
     "sourceWords": [
@@ -1208,7 +1208,7 @@ window.SONG_LINES = {
   "l19": {
     "source": "हाँ, ऐसे वर के लाने",
     "roman": "hāṃ aise var ke lāne",
-    "english": "{0:Yes}, {3,4:for} {1:such a} {2:bridegroom}?",
+    "english": "{0:Yes, }{3,4:for }{2:a groom }{1:like that?}",
     "words": [
       {
         "roman": "hāṃ",
@@ -1224,11 +1224,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "for, with lāne"
+        "gloss": "of"
       },
       {
         "roman": "lāne",
-        "gloss": "for the sake of"
+        "gloss": "for the sake"
       }
     ],
     "sourceWords": [
@@ -1268,15 +1268,15 @@ window.SONG_LINES = {
   "l20": {
     "source": "जटा लटा ना कबहूँ सँवारें दीसत महा भयंकर।",
     "roman": "jaṭā laṭā nā kabahūṃ saṃvāreṃ dīsat mahā bhayaṅkar",
-    "english": "{0:Matted locks}, {1:tresses}—he {2,3:never} {4:combs them}. {5:He looks} {6:extremely} {7:terrifying}.",
+    "english": "{0:Matted hair, }{1:tangled locks }{2,3:he never }{4:combs; }{5:he looks }{6:a perfect }{7:terror.}",
     "words": [
       {
         "roman": "jaṭā",
-        "gloss": "matted locks"
+        "gloss": "matted hair"
       },
       {
         "roman": "laṭā",
-        "gloss": "tresses; locks of hair"
+        "gloss": "locks"
       },
       {
         "roman": "nā",
@@ -1288,7 +1288,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃvāreṃ",
-        "gloss": "combs or dresses, honorific"
+        "gloss": "combs"
       },
       {
         "roman": "dīsat",
@@ -1296,7 +1296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahā",
-        "gloss": "extremely"
+        "gloss": "greatly"
       },
       {
         "roman": "bhayaṅkar",
@@ -1358,7 +1358,7 @@ window.SONG_LINES = {
   "l21": {
     "source": "मूँड़ पे आधो चंदा और बैला पे घूमें शंकर",
     "roman": "mūṃṛ pe ādho candā aur bailā pe ghūmeṃ śaṅkar",
-    "english": "{0,1:On his head}, {2:a half} {3:moon}, {4:and}— {8:Śaṅkara} {7:roams} {5,6:on a bull}.",
+    "english": "{0,1:On his head }{2:half }{3:a moon, }{4:and }{5,6:on a bull }{8:Śaṅkara }{7:roams.}",
     "words": [
       {
         "roman": "mūṃṛ",
@@ -1390,11 +1390,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghūmeṃ",
-        "gloss": "roams, honorific"
+        "gloss": "roams"
       },
       {
         "roman": "śaṅkar",
-        "gloss": "giver of well-being; Śiva"
+        "gloss": "giver of well-being; the groom in question; Śiva"
       }
     ],
     "sourceWords": [
@@ -1458,15 +1458,15 @@ window.SONG_LINES = {
   "l22": {
     "source": "राम नाम के रसिया हैं वे और उन्हें का चाहने",
     "roman": "rām nām ke rasiyā haiṃ ve aur unheṃ kā cāhne",
-    "english": "{5:He} {4:is} {3:one who delights in} {0,1,2:Rāma’s name}. {8:What} {6:else} does {7:he} {9:need}?",
+    "english": "{0:Rāma’s }{1:name }{2,3,4:is }{5:his }{3:whole delight; }{8:what }{6:else }{7:does he }{9:need?}",
     "words": [
       {
         "roman": "rām",
-        "gloss": "delightful; king of Ayodhyā, Sītā’s husband; Rāma"
+        "gloss": "delightful one; the Lord whose name Śiva loves; Rāma"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the holy Name"
       },
       {
         "roman": "ke",
@@ -1474,23 +1474,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasiyā",
-        "gloss": "one who delights in"
+        "gloss": "one who relishes"
       },
       {
         "roman": "haiṃ",
-        "gloss": "is, honorific"
+        "gloss": "is"
       },
       {
         "roman": "ve",
-        "gloss": "he, honorific"
+        "gloss": "he"
       },
       {
         "roman": "aur",
-        "gloss": "else; further"
+        "gloss": "else"
       },
       {
         "roman": "unheṃ",
-        "gloss": "to him; he as experiencer"
+        "gloss": "to him"
       },
       {
         "roman": "kā",
@@ -1498,7 +1498,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāhne",
-        "gloss": "needs; wants"
+        "gloss": "needs"
       }
     ],
     "sourceWords": [
@@ -1568,7 +1568,7 @@ window.SONG_LINES = {
   "l23": {
     "source": "कामदेव के मर्दनहारी घर-गृहस्थी का जानें",
     "roman": "kāmdev ke mardanhārī ghar-gṛhasthī kā jāneṃ",
-    "english": "{2:The destroyer} {0,1:of Kāmadeva}— {4:What} {5:does he know} of {3:household life}?",
+    "english": "{2:The slayer }{0,1:of Kāmadeva: }{4:what }{5:does he know }{3:of keeping house?}",
     "words": [
       {
         "roman": "kāmdev",
@@ -1580,11 +1580,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mardanhārī",
-        "gloss": "crusher or destroyer"
+        "gloss": "crusher"
       },
       {
         "roman": "ghar-gṛhasthī",
-        "gloss": "household life"
+        "gloss": "home and family life"
       },
       {
         "roman": "kā",
@@ -1592,7 +1592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāneṃ",
-        "gloss": "does he know, honorific"
+        "gloss": "knows"
       }
     ],
     "sourceWords": [
@@ -1638,15 +1638,15 @@ window.SONG_LINES = {
   "l24": {
     "source": "वे घर-गृहस्थी का जानें",
     "roman": "ve ghar-gṛhasthī kā jāneṃ",
-    "english": "{2:What} does {0:he} {3:know} of {1:household life}?",
+    "english": "{2:What }{0:does he }{3:know }{1:of keeping house?}",
     "words": [
       {
         "roman": "ve",
-        "gloss": "he, honorific"
+        "gloss": "he"
       },
       {
         "roman": "ghar-gṛhasthī",
-        "gloss": "household life"
+        "gloss": "home and family life"
       },
       {
         "roman": "kā",
@@ -1654,7 +1654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāneṃ",
-        "gloss": "knows, honorific"
+        "gloss": "knows"
       }
     ],
     "sourceWords": [
@@ -1688,11 +1688,11 @@ window.SONG_LINES = {
   "l25": {
     "source": "अरे काए ज़िद कर रहीं काए तप कर रहीं ऐसे वर के लाने",
     "roman": "are kāe zid kar rahīṃ kāe tap kar rahīṃ aise var ke lāne",
-    "english": "{0:Oh}, {1:why} {2,3,4:are you insisting}? {5:Why} {7,8:are you performing} {6:austerities}? {11,12:For} {9:such a} {10:bridegroom}?",
+    "english": "{0:Oh, }{1:why }{2,3,4:are you being so stubborn? }{5:Why }{7,8:are you doing }{6:this penance? }{11,12:For }{10:a groom }{9:like that?}",
     "words": [
       {
         "roman": "are",
-        "gloss": "oh, emphatic address"
+        "gloss": "oh"
       },
       {
         "roman": "kāe",
@@ -1700,7 +1700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "zid",
-        "gloss": "insistence"
+        "gloss": "stubbornness"
       },
       {
         "roman": "kar",
@@ -1708,7 +1708,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       },
       {
         "roman": "kāe",
@@ -1716,7 +1716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tap",
-        "gloss": "austerities"
+        "gloss": "austerity"
       },
       {
         "roman": "kar",
@@ -1724,7 +1724,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahīṃ",
-        "gloss": "continuing, honorific feminine"
+        "gloss": "are, said with respect"
       },
       {
         "roman": "aise",
@@ -1736,11 +1736,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "for, with lāne"
+        "gloss": "of"
       },
       {
         "roman": "lāne",
-        "gloss": "for the sake of"
+        "gloss": "for the sake"
       }
     ],
     "sourceWords": [
@@ -1828,11 +1828,11 @@ window.SONG_LINES = {
   "l26": {
     "source": "बिन्नू, ऐसे वर के लाने",
     "roman": "binnū aise var ke lāne",
-    "english": "{0:Dear girl}, {3,4:for} {1:such a} {2:bridegroom}?",
+    "english": "{0:Dear girl, }{3,4:for }{2:a groom }{1:like that?”}",
     "words": [
       {
         "roman": "binnū",
-        "gloss": "dear girl, affectionate Bundeli address"
+        "gloss": "dear girl, a fond Bundelī word"
       },
       {
         "roman": "aise",
@@ -1844,11 +1844,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "for, with lāne"
+        "gloss": "of"
       },
       {
         "roman": "lāne",
-        "gloss": "for the sake of"
+        "gloss": "for the sake"
       }
     ],
     "sourceWords": [
@@ -2240,10 +2240,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 19.3,
-    "end": 21.0
+    "end": 21
   },
   {
-    "start": 21.0,
+    "start": 21,
     "end": 24.9
   },
   {
@@ -2260,10 +2260,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 33.3,
-    "end": 36.0
+    "end": 36
   },
   {
-    "start": 36.0,
+    "start": 36,
     "end": 46.7
   },
   {
@@ -2272,10 +2272,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 58.2,
-    "end": 66.0
+    "end": 66
   },
   {
-    "start": 66.0,
+    "start": 66,
     "end": 73.3
   },
   {
@@ -2300,10 +2300,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 113.9,
-    "end": 120.0
+    "end": 120
   },
   {
-    "start": 120.0,
+    "start": 120,
     "end": 125.01
   },
   {
@@ -2376,10 +2376,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 214.4,
-    "end": 220.0
+    "end": 220
   },
   {
-    "start": 220.0,
+    "start": 220,
     "end": 222.9
   },
   {
@@ -2388,14 +2388,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 225.5,
-    "end": 228.0
+    "end": 228
   },
   {
-    "start": 228.0,
-    "end": 234.0
+    "start": 228,
+    "end": 234
   },
   {
-    "start": 234.0,
+    "start": 234,
     "end": 236.7
   },
   {
@@ -2404,10 +2404,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 248.3,
-    "end": 256.0
+    "end": 256
   },
   {
-    "start": 256.0,
+    "start": 256,
     "end": 262.3
   },
   {
@@ -2416,10 +2416,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 268.2,
-    "end": 276.0
+    "end": 276
   },
   {
-    "start": 276.0,
+    "start": 276,
     "end": 284.843
   }
 ];

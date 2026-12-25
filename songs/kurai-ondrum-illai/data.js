@@ -75,11 +75,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuṟai oṉṟum illai maṟaimūrtti kaṇṇā",
-    "english": "{2:There is no}{0: grievance}{1: at all,}{4: O Kṛṣṇa,}{3: embodiment of the Vedas.}",
+    "english": "{2:I have no }{0:complaint, }{1:none at all, }{3:O living form of the Vedas, }{4:Kaṇṇā.}",
     "words": [
       {
         "roman": "kuṟai",
-        "gloss": "deficiency; grievance; lack",
+        "gloss": "complaint; lack",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -91,19 +91,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "illai",
-        "gloss": "is not; there is no",
+        "gloss": "there is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṟaimūrtti",
-        "gloss": "embodiment of the Vedas; Kṛṣṇa",
+        "gloss": "the Vedas in living form; maṟai is both Veda and what is hidden; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -141,11 +141,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuṟai oṉṟum illai kaṇṇā",
-    "english": "{2:There is no}{0: grievance}{1: at all,}{3: O Kṛṣṇa.}",
+    "english": "{2:I have no }{0:complaint, }{1:none at all, }{3:Kaṇṇā.}",
     "words": [
       {
         "roman": "kuṟai",
-        "gloss": "deficiency; grievance; lack",
+        "gloss": "complaint; lack",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -157,13 +157,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "illai",
-        "gloss": "is not; there is no",
+        "gloss": "there is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuṟai oṉṟum illai kōvindā",
-    "english": "{2:There is no}{0: grievance}{1: at all,}{3: O Govinda.}",
+    "english": "{2:I have no }{0:complaint, }{1:none at all, }{3:Govinda.}",
     "words": [
       {
         "roman": "kuṟai",
-        "gloss": "deficiency; grievance; lack",
+        "gloss": "complaint; lack",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,13 +217,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "illai",
-        "gloss": "is not; there is no",
+        "gloss": "there is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of cows; cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṇṇukkut teriyāmal niṟkiṉṟāy kaṇṇā",
-    "english": "{2:You stand}{1: invisible}{0: to the eye,}{3: O Kṛṣṇa.}",
+    "english": "{2:You stand }{1:hidden }{0:from the eye, }{3:Kaṇṇā.}",
     "words": [
       {
         "roman": "kaṇṇukkut",
@@ -271,19 +271,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "teriyāmal",
-        "gloss": "without being visible; unseen",
+        "gloss": "without being seen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṟkiṉṟāy",
-        "gloss": "you stand",
+        "gloss": "You stand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -321,7 +321,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṇṇukkut teriyāmal niṉṟālum enakku",
-    "english": "{2:Even though You stand}{1: invisible}{0: to the eye,}{3: for me,}",
+    "english": "{2:Though You stand }{1:hidden }{0:from the eye, }{3:for my part}",
     "words": [
       {
         "roman": "kaṇṇukkut",
@@ -331,19 +331,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "teriyāmal",
-        "gloss": "without being visible; unseen",
+        "gloss": "without being seen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṉṟālum",
-        "gloss": "even though [you] stand",
+        "gloss": "even though You stand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "enakku",
-        "gloss": "to me; for me",
+        "gloss": "for me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -381,29 +381,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēṇḍiyadait tandiḍa vēṅkaṭēcan eṉṟirukka",
-    "english": "{2:while Veṅkaṭeśa}{3: is there}{1: to bestow}{0: whatever is needed,}",
+    "english": "{3:While there is }{2:Veṅkaṭeśa }{1:to give }{0:whatever I want,}",
     "words": [
       {
         "roman": "vēṇḍiyadait",
-        "gloss": "that which is desired / needed",
+        "gloss": "what is wanted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tandiḍa",
-        "gloss": "to give; to bestow",
+        "gloss": "to give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vēṅkaṭēcan",
-        "gloss": "Lord of Veṅkaṭa Hill; Viṣṇu",
+        "gloss": "Lord of the Veṅkaṭa hill; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eṉṟirukka",
-        "gloss": "while [He] is present as; since He is there",
+        "gloss": "while there is one called",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -441,11 +441,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēṇḍiyadu vēṟillai maṟaimūrtti kaṇṇā",
-    "english": "{1:there is nothing else}{0: needed,}{3: O Kṛṣṇa,}{2: embodiment of the Vedas.}",
+    "english": "{1:there is nothing else }{0:to want, }{2:O living form of the Vedas, }{3:Kaṇṇā.}",
     "words": [
       {
         "roman": "vēṇḍiyadu",
-        "gloss": "that which is desired; needed thing",
+        "gloss": "what is wanted",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,13 +457,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṟaimūrtti",
-        "gloss": "embodiment of the Vedas; Kṛṣṇa",
+        "gloss": "the Vedas in living form; maṟai is both Veda and what is hidden; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -501,29 +501,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṇivaṇṇā malaiyappā kōvindā kōvindā",
-    "english": "{0:O jewel-hued one,}{1: O Lord of the Hill,}{2: Govinda,}{3: Govinda!}",
+    "english": "{0:Jewel-dark one, }{1:Father of the Hill, }{2:Govinda, }{3:Govinda!}",
     "words": [
       {
         "roman": "maṇivaṇṇā",
-        "gloss": "O jewel-hued one; Kṛṣṇa",
+        "gloss": "jewel-colored one, dark as sapphire; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
+        "gloss": "father of the hill; Veṅkaṭeśa of Tirumala, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of cows; cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of cows; cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -567,35 +567,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tiraiyiṉ piṉ niṟkiṉṟāy kaṇṇā kaṇṇā",
-    "english": "{2:You stand}{1: behind}{0: the veil,}{3: O Kṛṣṇa,}{4: Kṛṣṇa.}",
+    "english": "{2:You stand }{1:behind }{0:the curtain, }{3:Kaṇṇā, }{4:Kaṇṇā.}",
     "words": [
       {
         "roman": "tiraiyiṉ",
-        "gloss": "of the curtain / veil",
+        "gloss": "of the curtain, as in a temple shrine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piṉ",
-        "gloss": "behind; in the rear of",
+        "gloss": "behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṟkiṉṟāy",
-        "gloss": "you stand",
+        "gloss": "You stand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -633,29 +633,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tiraiyiṉ piṉ niṟkiṉṟāy kaṇṇā",
-    "english": "{2:You stand}{1: behind}{0: the veil,}{3: O Kṛṣṇa.}",
+    "english": "{2:You stand }{1:behind }{0:the curtain, }{3:Kaṇṇā;}",
     "words": [
       {
         "roman": "tiraiyiṉ",
-        "gloss": "of the curtain / veil",
+        "gloss": "of the curtain, as in a temple shrine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piṉ",
-        "gloss": "behind; in the rear of",
+        "gloss": "behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṟkiṉṟāy",
-        "gloss": "you stand",
+        "gloss": "You stand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -699,11 +699,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṉṉai maṟaiyōdum ñāṉiyar maṭṭumē kāṇbār",
-    "english": "{3:Only}{2: sages}{1: who chant the Vedas}{4: will behold}{0: You.}",
+    "english": "{3:only }{2:the wise }{1:who chant the Vedas }{4:ever see }{0:You.}",
     "words": [
       {
         "roman": "uṉṉai",
-        "gloss": "you",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -715,19 +715,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ñāṉiyar",
-        "gloss": "wise sages; knowers",
+        "gloss": "the wise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṭṭumē",
-        "gloss": "only; alone",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṇbār",
-        "gloss": "they will see / perceive",
+        "gloss": "will see",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -771,17 +771,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eṉṟālum kuṟai oṉṟum eṉakkillai kaṇṇā",
-    "english": "{0:Even so,}{3: I have no}{1: grievance}{2: at all,}{4: O Kṛṣṇa.}",
+    "english": "{0:Even so, }{3:I have no }{1:complaint, }{2:none at all, }{4:Kaṇṇā.}",
     "words": [
       {
         "roman": "eṉṟālum",
-        "gloss": "even if that is so; nonetheless",
+        "gloss": "even so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṟai",
-        "gloss": "deficiency; grievance; lack",
+        "gloss": "complaint; lack",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -793,13 +793,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉakkillai",
-        "gloss": "there is none for me",
+        "gloss": "I have none",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -843,7 +843,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuṉṟiṉ mēl kallāgi niṟkiṉṟa varadā",
-    "english": "{4:O Varada, granter of boons,}{3: who stands}{2: having become stone}{1: atop}{0: the hill,}",
+    "english": "{4:O Giver of boons, }{3:who stand }{2:turned to stone }{1:on top of }{0:the hill!}",
     "words": [
       {
         "roman": "kuṉṟiṉ",
@@ -853,25 +853,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mēl",
-        "gloss": "upon; on top of",
+        "gloss": "on top",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kallāgi",
-        "gloss": "becoming stone; having become stone",
+        "gloss": "having become stone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṟkiṉṟa",
-        "gloss": "who stands",
+        "gloss": "who stand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varadā",
-        "gloss": "O giver of boons; Veṅkaṭeśa, Viṣṇu",
+        "gloss": "giver of boons; Veṅkaṭeśa, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -916,23 +916,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kalināḷukkiraṅgi kallilē iṟaṅgi",
-    "english": "{2:Taking pity}{1: on the}{0: Kali}{1: age,}{4: descending}{3: into the very stone,}",
+    "english": "{2:Moved to pity }{1:for the days }{0:of Kali, }{4:You came down }{3:into the very stone}",
     "words": [
       {
         "roman": "kali",
-        "gloss": "of Kali, the age of discord",
+        "gloss": "Kali, the age of strife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāḷukk",
-        "gloss": "on the age, “day” (nāḷukku, dative)",
+        "gloss": "for the days",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iraṅgi",
-        "gloss": "taking compassion, having pitied",
+        "gloss": "feeling pity; melting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -944,7 +944,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iṟaṅgi",
-        "gloss": "having descended; stepping down",
+        "gloss": "having come down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -982,11 +982,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nilaiyāgak kōyilil niṟkiṉṟāy kēśavā",
-    "english": "{2:You stand}{0: permanently}{1: in the temple,}{3: O Keśava.}",
+    "english": "{2:and stand }{1:in the temple }{0:for good, }{3:Keśava.}",
     "words": [
       {
         "roman": "nilaiyāgak",
-        "gloss": "permanently; steadily",
+        "gloss": "for good; without moving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -998,13 +998,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṟkiṉṟāy",
-        "gloss": "you stand",
+        "gloss": "You stand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kēśavā",
-        "gloss": "O fine-haired one; Kṛṣṇa",
+        "gloss": "fine-haired one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1036,23 +1036,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yādum maṟukkāda malaiyappā",
-    "english": "{2:O Lord of the Hill}{1: who does not refuse}{0: anything,}",
+    "english": "{2:Father of the Hill, }{1:who never refuse }{0:anything!}",
     "words": [
       {
         "roman": "yādum",
-        "gloss": "anything whatsoever",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṟukkāda",
-        "gloss": "who does not refuse; denying not",
+        "gloss": "who do not refuse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
+        "gloss": "father of the hill; Veṅkaṭeśa of Tirumala, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1096,35 +1096,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yādum maṟukkāda malaiyappā uṉ mārpil",
-    "english": "{2:O Lord of the Hill}{1: who does not refuse}{0: anything,}{4: upon}{3: Your}{4: chest,}",
+    "english": "{2:Father of the Hill, }{1:who never refuse }{0:anything, }{4:upon }{3:Your }{4:breast}",
     "words": [
       {
         "roman": "yādum",
-        "gloss": "anything whatsoever",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṟukkāda",
-        "gloss": "who does not refuse",
+        "gloss": "who do not refuse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
+        "gloss": "father of the hill; Veṅkaṭeśa of Tirumala, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṉ",
-        "gloss": "your",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mārpil",
-        "gloss": "on the chest; upon the bosom",
+        "gloss": "on the breast, where Lakṣmī rests",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1168,7 +1168,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ēdum tara niṟkum karuṇaik kaḍalaṉṉai",
-    "english": "{4:the Mother, an ocean}{3: of compassion,}{2: who stands ready}{1: to give}{0: everything,}",
+    "english": "{4:the Mother, sea }{3:of mercy, }{2:stands ready }{1:to give }{0:all things}",
     "words": [
       {
         "roman": "ēdum",
@@ -1178,25 +1178,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tara",
-        "gloss": "to give; to bestow",
+        "gloss": "to give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṟkum",
-        "gloss": "who stands ready; abiding",
+        "gloss": "who stands ready",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇaik",
-        "gloss": "of compassion; of grace",
+        "gloss": "of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḍalaṉṉai",
-        "gloss": "the Mother, an ocean [of compassion]",
+        "gloss": "the Mother, a sea; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1240,35 +1240,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eṉṟum irundiḍa ēdu kuṟai enakku",
-    "english": "{1:abides}{0: forever;}{2: what}{3: grievance}{4: is there for me?}",
+    "english": "{1:and is there }{0:forever: }{2:what }{3:complaint }{4:could I have?}",
     "words": [
       {
         "roman": "eṉṟum",
-        "gloss": "forever; eternally",
+        "gloss": "forever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "irundiḍa",
-        "gloss": "while [She] abides; while [She] remains",
+        "gloss": "while she is there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēdu",
-        "gloss": "what; which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṟai",
-        "gloss": "deficiency; grievance; lack",
+        "gloss": "complaint; lack",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "enakku",
-        "gloss": "to me; for me",
+        "gloss": "for me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1312,35 +1312,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṉṟum kuṟai illai maṟaimūrtti kaṇṇā",
-    "english": "{2:Not}{0: a single}{1: grievance}{2: is there,}{4: O Kṛṣṇa,}{3: embodiment of the Vedas.}",
+    "english": "{0:Not one }{1:complaint }{2:have I, }{3:O living form of the Vedas, }{4:Kaṇṇā.}",
     "words": [
       {
         "roman": "oṉṟum",
-        "gloss": "even one; single; at all",
+        "gloss": "even one; at all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṟai",
-        "gloss": "deficiency; grievance; lack",
+        "gloss": "complaint; lack",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "illai",
-        "gloss": "is not; there is no",
+        "gloss": "there is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṟaimūrtti",
-        "gloss": "embodiment of the Vedas; Kṛṣṇa",
+        "gloss": "the Vedas in living form; maṟai is both Veda and what is hidden; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṇā",
-        "gloss": "O dark-hued one; Kṛṣṇa",
+        "gloss": "dear dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1366,17 +1366,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṇivaṇṇā malaiyappā",
-    "english": "{0:O jewel-hued one,}{1: O Lord of the Hill!}",
+    "english": "{0:Jewel-dark one, }{1:Father of the Hill!}",
     "words": [
       {
         "roman": "maṇivaṇṇā",
-        "gloss": "O jewel-hued one; Kṛṣṇa",
+        "gloss": "jewel-colored one, dark as sapphire; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "malaiyappā",
-        "gloss": "O Lord of the Hill; Veṅkaṭeśa, Viṣṇu",
+        "gloss": "father of the hill; Veṅkaṭeśa of Tirumala, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1402,17 +1402,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōvindā kōvindā",
-    "english": "{0:Govinda,}{1: Govinda!}",
+    "english": "{0:Govinda, }{1:Govinda!}",
     "words": [
       {
         "roman": "kōvindā",
-        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of cows; cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōvindā",
-        "gloss": "O finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of cows; cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

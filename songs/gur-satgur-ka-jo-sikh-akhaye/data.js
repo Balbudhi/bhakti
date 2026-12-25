@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gur satigur kā jo sikhu akhāe",
-    "english": "{3:One who }{5:is called }{4:a disciple }{2:of }{0:the Gurū, }{1:the true Gurū,}",
+    "english": "{3:Whoever }{5:is called }{4:a disciple }{2:of }{0:the Guru, }{1:the true Guru,}",
     "words": [
       {
         "roman": "gur",
@@ -103,7 +103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "satigur",
-        "gloss": "the true Gurū",
+        "gloss": "true guru; the enlightener",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -177,17 +177,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "su bhalake uṭhi hari nāmu dhiāvai",
-    "english": "{0:that person }{2:rises }{1:each morning }{5:and meditates on }{3:Hari’s }{4:Name.}",
+    "english": "{2:rises }{1:with each new day }{0,5:and meditates on }{3:Hari’s }{4:Name.}",
     "words": [
       {
         "roman": "su",
-        "gloss": "that person",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhalake",
-        "gloss": "each morning",
+        "gloss": "early each morning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -249,17 +249,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udamu kare bhalake parabhātī",
-    "english": "{1:They make }{0:the effort }{2:each morning }{3:at daybreak:}",
+    "english": "{1:They stir }{0:themselves }{2:each morning }{3:at daybreak,}",
     "words": [
       {
         "roman": "udamu",
-        "gloss": "effort; exertion",
+        "gloss": "effort",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "makes; puts forth",
+        "gloss": "make; put forth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -315,7 +315,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "isnānu kare amrit sari nāvai",
-    "english": "{1:they take }{0:a bath }{4:and bathe }{3:in the pool }{2:of nectar.}",
+    "english": "{1:they take }{0:their bath, }{4:they wash }{3:in the pool }{2:of nectar.}",
     "words": [
       {
         "roman": "isnānu",
@@ -393,11 +393,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "upadesi gurū hari hari japu jāpai",
-    "english": "{0:Following the instruction }{1:of the Guru, }{4,5:they chant }{2:“Hari, }{3:Hari”;}",
+    "english": "{0:By the teaching }{1:of the Guru }{4,5:they chant }{2:“Hari, }{3:Hari,”}",
     "words": [
       {
         "roman": "upadesi",
-        "gloss": "through the teaching; by the instruction",
+        "gloss": "by the teaching",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -477,7 +477,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabhi kilavikh pāp dokh lahi jāvai",
-    "english": "{0:all }{1:sins, }{2:misdeeds }{3:and faults }{4,5:fall away.}",
+    "english": "{0:and all }{1:their sins, }{2:misdeeds }{3:and faults }{4,5:fall away.}",
     "words": [
       {
         "roman": "sabhi",
@@ -627,7 +627,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bahadiā uṭhadiā hari nāmu dhiāvai",
-    "english": "{0:sitting }{1:and rising, }{4:they meditate on }{2:Hari’s }{3:Name.}",
+    "english": "{0:sitting down }{1:and rising up, }{4:they meditate on }{2:Hari’s }{3:Name.}",
     "words": [
       {
         "roman": "bahadiā",
@@ -711,7 +711,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo sāsi girāsi dhiāe merā hari hari",
-    "english": "{0:One who, }{1:with each breath }{2:and morsel, }{3:meditates on }{4:my }{5:Hari, }{6:Hari,}",
+    "english": "{0:Whoever }{1:with every breath }{2:and every morsel }{3:remembers }{4:my }{5:Hari, }{6:Hari,}",
     "words": [
       {
         "roman": "jo",
@@ -733,7 +733,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhiāe",
-        "gloss": "meditates upon; remembers",
+        "gloss": "remembers; meditates on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -795,7 +795,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so gurasikhu gurū mani bhāvai",
-    "english": "{0:that }{1:disciple of the Guru }{4:is pleasing }{2:to the Guru's }{3:heart.}",
+    "english": "{0:that }{1:disciple }{4:is dear }{2:to the Guru’s }{3:heart.}",
     "words": [
       {
         "roman": "so",
@@ -873,11 +873,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jis no daiālu hovai merā suāmī",
-    "english": "{1:To }{0:whomever }{4:my }{5:Master }{3:is }{2:merciful,}",
+    "english": "{4:When my }{5:Master }{3:is }{2:merciful }{1:to }{0:someone,}",
     "words": [
       {
         "roman": "jis",
-        "gloss": "whom; which one",
+        "gloss": "to whomever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -951,7 +951,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tisu gurasikh gurū upadesu suṇāvai",
-    "english": "{2:the Guru }{4:imparts }{3:instruction }{0:to that }{1:disciple.}",
+    "english": "{2:the Guru }{4:speaks }{3:his teaching }{0:to that }{1:disciple.}",
     "words": [
       {
         "roman": "tisu",
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janu nānaku dhūṛi maṅgai tisu gurasikh kī",
-    "english": "{0:Servant }{1:Nānak }{3:begs for }{2:the dust }{6:of }{4:that }{5:disciple of the Guru,}",
+    "english": "{0:Servant }{1:Nānak }{3:begs }{2:the dust from the feet }{6:of }{4:that }{5:disciple}",
     "words": [
       {
         "roman": "janu",
@@ -1045,7 +1045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nānaku",
-        "gloss": "Nānak, the poetic signature shared by the Sikh Gurūs",
+        "gloss": "the poet’s signature; Gurū Rām Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1125,7 +1125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo āpi japai avaraha nāmu japāvai",
-    "english": "{0:who }{1:themselves }{2:chant }{4:the Name }{5:and lead }{3:others }{5:to chant it.}",
+    "english": "{0:who }{1:themselves }{2:chant }{4:the Name }{5:and bring }{3:others }{5:to chant it.}",
     "words": [
       {
         "roman": "jo",

@@ -638,7 +638,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bālārkaprabhāya namaḥ",
-    "english": "{0:Om, }{4:homage }{3:to him whose radiance }{1:is the young }{2:sun’s.}",
+    "english": "{0:Oṃ, }{4:homage }{3:to him whose radiance }{1:is the young }{2:sun’s.}",
     "words": [
       {
         "roman": "oṃ",
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ rājasvarūpiṇe namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to him whose form }{1:is kingly.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to him whose form }{1:is kingly.}",
     "words": [
       {
         "roman": "oṃ",
@@ -764,7 +764,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ trinayanāya namaḥ",
-    "english": "{0:Om, }{3:homage }{1:to the three-}{2:eyed one.}",
+    "english": "{0:Oṃ, }{3:homage }{1:to the three-}{2:eyed one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -824,7 +824,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ pustakadhāriṇe namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to the holder }{1:of the book.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to the holder }{1:of the book.}",
     "words": [
       {
         "roman": "oṃ",
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ japamaṇihastāya namaḥ",
-    "english": "{0:Om, }{4:homage }{3:to him in whose hand }{1:are the prayer-}{2:beads.}",
+    "english": "{0:Oṃ, }{4:homage }{3:to him in whose hand }{1:are the prayer-}{2:beads.}",
     "words": [
       {
         "roman": "oṃ",
@@ -956,7 +956,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ ugratejase namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to him whose fire }{1:is fierce.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to him whose fire }{1:is fierce.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1022,7 +1022,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ vīṇādaṇḍadharāya namaḥ",
-    "english": "{0:Om, }{4:homage }{3:to the bearer }{1:of the vīṇā’s }{2:long neck.}",
+    "english": "{0:Oṃ, }{4:homage }{3:to the bearer }{1:of the vīṇā’s }{2:long neck.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1088,7 +1088,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jaṭāmakuṭāya namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to him whose crown }{1:is matted locks.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to him whose crown }{1:is matted locks.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1148,7 +1148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ pītavastrāya namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to him whose robe }{1:is yellow.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to him whose robe }{1:is yellow.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1208,7 +1208,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ varapradāya namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to the giver }{1:of boons.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to the giver }{1:of boons.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1268,7 +1268,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhayanivārakāya namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to him who wards off }{1:fear.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to him who wards off }{1:fear.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1328,7 +1328,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ abhayadāya namaḥ",
-    "english": "{0:Om, }{3:homage }{2:to the giver }{1:of fearlessness.}",
+    "english": "{0:Oṃ, }{3:homage }{2:to the giver }{1:of fearlessness.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1388,7 +1388,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mahāśaivāya namaḥ",
-    "english": "{0:Om, }{3:homage }{1:to the great }{2:devotee of Śiva.}",
+    "english": "{0:Oṃ, }{3:homage }{1:to the great }{2:devotee of Śiva.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1454,7 +1454,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvajanarakṣakāya namaḥ",
-    "english": "{0:Om, }{4:homage }{3:to the protector }{1:of all }{2:people.}",
+    "english": "{0:Oṃ, }{4:homage }{3:to the protector }{1:of all }{2:people.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1514,7 +1514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ tapasvine namaḥ",
-    "english": "{0:Om, }{2:homage }{1:to the ascetic.}",
+    "english": "{0:Oṃ, }{2:homage }{1:to the ascetic.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1574,7 +1574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mahāmunīśvarāya namaḥ",
-    "english": "{0:Om, }{4:homage }{1:to the great }{3:Lord }{2:of sages.}",
+    "english": "{0:Oṃ, }{4:homage }{1:to the great }{3:Lord }{2:of sages.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1822,18 +1822,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 62.02,
-    "end": 68.0
+    "end": 68
   },
   {
-    "start": 68.0,
+    "start": 68,
     "end": 74.04
   },
   {
     "start": 74.04,
-    "end": 84.0
+    "end": 84
   },
   {
-    "start": 84.0,
+    "start": 84,
     "end": 92.04
   },
   {

@@ -247,7 +247,7 @@ window.SONG_LINES = {
   "l04": {
     "source": "अब ना देर लगाओ देर",
     "roman": "ab nā der lagāo der",
-    "english": "{0:Now} {1:do not} {2,3:delay}—{4:delay}.",
+    "english": "{0:Now }{3:make }{1:no }{2:delay, }{4:no delay;}",
     "words": [
       {
         "roman": "ab",
@@ -263,7 +263,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāo",
-        "gloss": "cause, imperative"
+        "gloss": "make"
       },
       {
         "roman": "der",
@@ -307,11 +307,11 @@ window.SONG_LINES = {
   "l05": {
     "source": "बस कृपा करो महादेव",
     "roman": "bas kṛpā karo mahādev",
-    "english": "{0:Just} {2:bestow} {1:grace}, {3:Mahādev}.",
+    "english": "{0:only }{1,2:be gracious, }{3:Mahādev.}",
     "words": [
       {
         "roman": "bas",
-        "gloss": "just"
+        "gloss": "only"
       },
       {
         "roman": "kṛpā",
@@ -319,11 +319,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "bestow, imperative"
+        "gloss": "do, show"
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva"
+        "gloss": "great god; the one called on; Śiva"
       }
     ],
     "sourceWords": [
@@ -357,7 +357,7 @@ window.SONG_LINES = {
   "l06": {
     "source": "ये दुनिया एक छलावा",
     "roman": "ye duniyā ek chalāvā",
-    "english": "{0:This} {1:world} is {2:a} {3:deceptive appearance}.",
+    "english": "{0:This }{1:world }{2:is a }{3:trick of the eye;}",
     "words": [
       {
         "roman": "ye",
@@ -373,7 +373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chalāvā",
-        "gloss": "deceptive appearance"
+        "gloss": "deceptive show"
       }
     ],
     "sourceWords": [
@@ -407,7 +407,7 @@ window.SONG_LINES = {
   "l07": {
     "source": "तू सांचा ठौर है बाबा",
     "roman": "tū sā̃cā ṭhaur hai bābā",
-    "english": "{0:You} {3:are} the {1:true} {2:refuge}, {4:Bābā}.",
+    "english": "{0:you }{3:are }{1:the true }{2:shelter, }{4:Bābā.}",
     "words": [
       {
         "roman": "tū",
@@ -419,7 +419,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhaur",
-        "gloss": "refuge"
+        "gloss": "place to stay, shelter"
       },
       {
         "roman": "hai",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "Father; affectionate address to Śiva"
+        "gloss": "father, said to Śiva with love"
       }
     ],
     "sourceWords": [
@@ -467,15 +467,15 @@ window.SONG_LINES = {
   "l08": {
     "source": "हो आवा",
     "roman": "ho āvā",
-    "english": "{0:O}, {1:come}.",
+    "english": "{0:Oh, }{1:come,}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O, calling interjection"
+        "gloss": "oh"
       },
       {
         "roman": "āvā",
-        "gloss": "come, dialectal imperative"
+        "gloss": "come"
       }
     ],
     "sourceWords": [
@@ -497,15 +497,15 @@ window.SONG_LINES = {
   "l09": {
     "source": "हो बाबा",
     "roman": "ho bābā",
-    "english": "{0:O} {1:Bābā}.",
+    "english": "{0:O }{1:Bābā,}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O, calling interjection"
+        "gloss": "O"
       },
       {
         "roman": "bābā",
-        "gloss": "Father; affectionate address to Śiva"
+        "gloss": "father, said to Śiva with love"
       }
     ],
     "sourceWords": [
@@ -527,31 +527,31 @@ window.SONG_LINES = {
   "l10": {
     "source": "के आवागमन मिटा दो भोले शंकरा",
     "roman": "ke āvāgaman miṭā do bhole śaṅkarā",
-    "english": "{0:So} {2,3:end} {1:this coming and going through birth and death}, {4:Bhole} {5:Śaṅkar}.",
+    "english": "{2,3:put an end to }{0,1:this coming and going, }{4:guileless }{5:Śaṅkara.}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "introductory particle, that or so"
+        "gloss": "that"
       },
       {
         "roman": "āvāgaman",
-        "gloss": "repeated coming and going through birth and death"
+        "gloss": "coming and going, birth after birth"
       },
       {
         "roman": "miṭā",
-        "gloss": "erase"
+        "gloss": "wipe out"
       },
       {
         "roman": "do",
-        "gloss": "complete the requested action"
+        "gloss": "do it for us"
       },
       {
         "roman": "bhole",
-        "gloss": "guileless one; Śiva"
+        "gloss": "guileless; the one easily pleased; Śiva"
       },
       {
         "roman": "śaṅkarā",
-        "gloss": "beneficent one; Śiva"
+        "gloss": "giver of well-being; the one called on; Śiva"
       }
     ],
     "sourceWords": [
@@ -597,19 +597,19 @@ window.SONG_LINES = {
   "l11": {
     "source": "भूल भुलैया माया तुम्हरी",
     "roman": "bhūl bhulaiyā māyā tumhrī",
-    "english": "{3:Your} {2:world of beguiling appearances} is a {0,1:maze}.",
+    "english": "{3:Your }{2:māyā }{0,1:is a maze;}",
     "words": [
       {
         "roman": "bhūl",
-        "gloss": "being lost, in bhūl-bhulaiyā"
+        "gloss": "losing the way; with the next word, a maze"
       },
       {
         "roman": "bhulaiyā",
-        "gloss": "maze, with bhūl"
+        "gloss": "maze"
       },
       {
         "roman": "māyā",
-        "gloss": "world of beguiling appearances"
+        "gloss": "the power by which the world appears"
       },
       {
         "roman": "tumhrī",
@@ -647,7 +647,7 @@ window.SONG_LINES = {
   "l12": {
     "source": "कठिन डगरिया बाबाजी",
     "roman": "kaṭhin ḍagariyā bābājī",
-    "english": "The {1:path} is {0:difficult}, {2:Bābājī}.",
+    "english": "{1:the road }{0:is hard, }{2:Bābājī.}",
     "words": [
       {
         "roman": "kaṭhin",
@@ -655,11 +655,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍagariyā",
-        "gloss": "path"
+        "gloss": "road"
       },
       {
         "roman": "bābājī",
-        "gloss": "revered Father; Śiva"
+        "gloss": "dear father, said to Śiva"
       }
     ],
     "sourceWords": [
@@ -687,11 +687,11 @@ window.SONG_LINES = {
   "l13": {
     "source": "लेनदार हम सेठ हो तुम",
     "roman": "lendār ham seṭh ho tum",
-    "english": "{1:We} are {0:creditors}; {4:you} {3:are} the {2:wealthy merchant}.",
+    "english": "{1:We are }{0:the ones with a claim, }{4:you }{3:are }{2:the rich merchant;}",
     "words": [
       {
         "roman": "lendār",
-        "gloss": "creditors, those to whom money is owed"
+        "gloss": "those to whom something is owed"
       },
       {
         "roman": "ham",
@@ -699,7 +699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "seṭh",
-        "gloss": "wealthy merchant"
+        "gloss": "rich merchant"
       },
       {
         "roman": "ho",
@@ -747,7 +747,7 @@ window.SONG_LINES = {
   "l14": {
     "source": "ये तुम्हरी बजरिया बाबाजी",
     "roman": "ye tumhrī bajariyā bābājī",
-    "english": "{0:This} is {1:your} {2:market}, {3:Bābājī}.",
+    "english": "{0:this }{1:is your }{2:market, }{3:Bābājī.}",
     "words": [
       {
         "roman": "ye",
@@ -763,7 +763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābājī",
-        "gloss": "revered Father; Śiva"
+        "gloss": "dear father, said to Śiva"
       }
     ],
     "sourceWords": [
@@ -797,7 +797,7 @@ window.SONG_LINES = {
   "l15": {
     "source": "सेवक हम हैं स्वामी हो तुम",
     "roman": "sevak ham haĩ svāmī ho tum",
-    "english": "{1:We} {2:are} {0:servants}; {5:you} {4:are} the {3:master}.",
+    "english": "{1:We }{2:are }{0:servants, }{5:you }{4:are }{3:the master;}",
     "words": [
       {
         "roman": "sevak",
@@ -867,11 +867,11 @@ window.SONG_LINES = {
   "l16": {
     "source": "गाढ़ो नाता बाबाजी",
     "roman": "gāṛho nātā bābājī",
-    "english": "The {1:bond} is {0:deep}, {2:Bābājī}.",
+    "english": "{1:the bond }{0:is deep, }{2:Bābājī.}",
     "words": [
       {
         "roman": "gāṛho",
-        "gloss": "deep or strong"
+        "gloss": "deep"
       },
       {
         "roman": "nātā",
@@ -879,7 +879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābājī",
-        "gloss": "revered Father; Śiva"
+        "gloss": "dear father, said to Śiva"
       }
     ],
     "sourceWords": [
@@ -907,23 +907,23 @@ window.SONG_LINES = {
   "l17": {
     "source": "हमने टेर लगाई टेर",
     "roman": "hamne ṭer lagāī ṭer",
-    "english": "{0:We} have {2:raised} a {1:call}, a {3:call}.",
+    "english": "{0:We }{2:have called }{1:and called, }{3:called;}",
     "words": [
       {
         "roman": "hamne",
-        "gloss": "we, agent"
+        "gloss": "we"
       },
       {
         "roman": "ṭer",
-        "gloss": "calling out"
+        "gloss": "a call"
       },
       {
         "roman": "lagāī",
-        "gloss": "made"
+        "gloss": "raised"
       },
       {
         "roman": "ṭer",
-        "gloss": "call"
+        "gloss": "a call"
       }
     ],
     "sourceWords": [
@@ -957,7 +957,7 @@ window.SONG_LINES = {
   "l18": {
     "source": "अब कृपा करो महादेव",
     "roman": "ab kṛpā karo mahādev",
-    "english": "{0:Now} {2:bestow} {1:grace}, {3:Mahādev}.",
+    "english": "{0:now }{1,2:be gracious, }{3:Mahādev.}",
     "words": [
       {
         "roman": "ab",
@@ -969,11 +969,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "bestow, imperative"
+        "gloss": "do, show"
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva"
+        "gloss": "great god; the one called on; Śiva"
       }
     ],
     "sourceWords": [
@@ -1007,15 +1007,15 @@ window.SONG_LINES = {
   "l19": {
     "source": "तो आवा",
     "roman": "to āvā",
-    "english": "{0:Then} {1:come}.",
+    "english": "{0:So }{1:come.}",
     "words": [
       {
         "roman": "to",
-        "gloss": "then or so, linking particle"
+        "gloss": "so"
       },
       {
         "roman": "āvā",
-        "gloss": "come, dialectal imperative"
+        "gloss": "come"
       }
     ],
     "sourceWords": [
@@ -1206,7 +1206,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.0,
+    "start": 0,
     "end": 6.56
   },
   {
@@ -1255,10 +1255,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 61.6,
-    "end": 66.0
+    "end": 66
   },
   {
-    "start": 66.0,
+    "start": 66,
     "end": 78.4
   },
   {
@@ -1267,10 +1267,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 104.7,
-    "end": 109.0
+    "end": 109
   },
   {
-    "start": 109.0,
+    "start": 109,
     "end": 121.25
   },
   {

@@ -174,7 +174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ vaiṣṇo devī ke bhajan sunne ke lie hamārā cainal MH One śraddhā sabskrāib karẽ aur bel āikan dabākar pāẽ sabhī noṭīphikeśan.",
-    "english": "{5,6,7:To hear}{4: the devotional songs}{3: of }{0:Mother}{1: Vaishno}{2: Devi,}{13,14: subscribe}{8: to our}{9: channel}{10,11,12: MH One Shraddha}{15: and,}{18: pressing}{16: the bell}{17: icon,}{19: receive}{20: all}{21: notifications.}",
+    "english": "{5,6,7:To hear }{3,4:the bhajans of }{0:Mother }{1:Vaiṣṇo }{2:Devī, }{13,14:subscribe }{8:to our }{9:channel, }{10,11,12:MH One Shraddha, }{15:and }{18:press }{16:the bell }{17:icon }{19:to receive }{20:all }{21:notifications.}",
     "words": [
       {
         "roman": "mā̃",
@@ -184,13 +184,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaiṣṇo",
-        "gloss": "mountain goddess worshipped at Katra",
+        "gloss": "the Vaiṣṇava one; the Mother of the cave shrine near Kaṭrā; Vaiṣṇo Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devī",
-        "gloss": "Goddess",
+        "gloss": "goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajan",
-        "gloss": "devotional hymns",
+        "gloss": "songs of worship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lie",
-        "gloss": "the sake of",
+        "gloss": "sake",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śraddhā",
-        "gloss": "faith; trusting devotional commitment",
+        "gloss": "faith",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -383,11 +383,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaykārā merī śerā̃vālī maiyā jī kā, bol sacce darabār kī jay!",
-    "english": "{0:A victory proclamation}{5: of }{1:my}{4: revered}{2: lion-riding}{3: Mother—}{6:call out,}{10: victory}{7,9: to the true}{8: court!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion! }{6:Call out: }{10:victory }{7,9:to the true }{8:court!}",
     "words": [
       {
         "roman": "jaykārā",
-        "gloss": "proclamation of victory",
+        "gloss": "cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -399,31 +399,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerā̃vālī",
-        "gloss": "lion-riding",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā,",
-        "gloss": "of,",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "call out / say",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay!",
-        "gloss": "victory!",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -580,7 +580,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā̃khõ mẽ ho ā̃sū aur hõṭhõ pe mā̃ kā nām\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{2:When there are}{3: tears}{0,1: in the eyes}{4: and}{7,8: Mother's}{9: name}{5,6: is on the lips,}{10: why}{13: will my}{14: Mother}{11: not}{12: be pleased,}{15: why}{18: will my}{19: Mother}{16: not}{17: relent?}",
+    "english": "{2:When there are}{3: tears}{0,1: in the eyes}{4: and}{7,8: Mother’s}{9: name}{5,6: is on the lips,}{10: why}{13: will my}{14: Mother}{11: not}{12: be pleased,}{15: why}{18: will my}{19: Mother}{16: not}{17: relent?}",
     "words": [
       {
         "roman": "ā̃khõ",
@@ -944,29 +944,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karo bharosā ban jāẽge tere bigaṛe kām\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{0:Have}{1: faith,}{4: your}{5: ruined}{6: affairs}{2,3: will be set right;}{7: why}{10: will my}{11: Mother}{8: not}{9: be pleased,}{12: why}{15: will my}{16: Mother}{13: not}{14: relent?}",
+    "english": "{0,1:Have faith: }{4:your }{6:work }{5:gone wrong }{2,3:will come right; }{7:why }{10:will my }{11:Mother }{8:not }{9:be pleased, }{12:why }{15:will my }{16:Mother }{13:not }{14:relent?}",
     "words": [
       {
         "roman": "karo",
-        "gloss": "do / place",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharosā",
-        "gloss": "trust / faith",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "become / be mended",
+        "gloss": "be mended",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāẽge",
-        "gloss": "will go / will be",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -978,13 +978,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigaṛe",
-        "gloss": "ruined / spoiled",
+        "gloss": "gone wrong",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "affairs / tasks",
+        "gloss": "work, affairs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1183,11 +1183,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tālī kī āvāj dhīmī hai, sabhī bhakt hāth ūpar uṭhākar apanī hājirī dẽge aur ū̃cā bolẽge mil kar, jay mātā dī!",
-    "english": "{2:The sound}{1: of }{0:clapping}{4: is}{3: faint;}{5: all}{6: devotees}{9: will raise}{7: hands}{8: up}{12: and mark}{10: their}{11: presence,}{13: and}{15: will call out}{14: loudly}{16,17: together,}{18: Victory}{19,20: to the Mother!}",
+    "english": "{1,2:The sound of }{0:the clapping }{4:is }{3:faint! }{5:All }{6:the devotees }{9:will raise }{7:their hands }{8:high }{12:and give }{10:their }{11:attendance, }{13:and }{14:loudly, }{16,17:together, }{15:call out: }{18:Victory }{19,20:to the Mother!}",
     "words": [
       {
         "roman": "tālī",
-        "gloss": "clapping / applause",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1205,7 +1205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhīmī",
-        "gloss": "faint / soft",
+        "gloss": "faint",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1235,7 +1235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ūpar",
-        "gloss": "up / above",
+        "gloss": "up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1253,13 +1253,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hājirī",
-        "gloss": "attendance / presence",
+        "gloss": "attendance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dẽge",
-        "gloss": "will give / register",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1277,7 +1277,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bolẽge",
-        "gloss": "will say / call out",
+        "gloss": "will call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1295,7 +1295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory (to)",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1374,11 +1374,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apne pāpõ par pachatāe jab bhī tū ro degā",
-    "english": "{4,5:Whenever}{6: you}{7,8: burst into tears}{3: in repentance}{2: for}{0: your own}{1: sins,}",
+    "english": "{4,5:Whenever, }{3:sorry }{2:for }{0:your own }{1:sins, }{6:you }{7,8:break down and weep,}",
     "words": [
       {
         "roman": "apne",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1390,13 +1390,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon / over",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachatāe",
-        "gloss": "repenting / having repented",
+        "gloss": "repenting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1426,7 +1426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "degā",
-        "gloss": "will burst out",
+        "gloss": "will give way to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1493,11 +1493,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apne pāpõ par pachatāe jab bhī tū ro degā",
-    "english": "{4,5:Whenever}{6: you}{7,8: burst into tears}{3: in repentance}{2: for}{0: your own}{1: sins,}",
+    "english": "{4,5:Whenever, }{3:sorry }{2:for }{0:your own }{1:sins, }{6:you }{7,8:break down and weep,}",
     "words": [
       {
         "roman": "apne",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1509,13 +1509,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon / over",
+        "gloss": "over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachatāe",
-        "gloss": "repenting / having repented",
+        "gloss": "repenting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1545,7 +1545,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "degā",
-        "gloss": "will burst out",
+        "gloss": "will give way to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1612,7 +1612,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā ik-ik ā̃sū kyõ nā pāpõ ko dho degā",
-    "english": "{3:Why}{8: will}{1: every single}{2: tear}{0: of yours}{4: not}{7: wash away}{5,6: the sins?}",
+    "english": "{3:why }{4,7,8:would }{1:each single }{2:tear }{0:of yours }{4:not }{7,8:wash }{5,6:the sins }{7,8:clean?}",
     "words": [
       {
         "roman": "terā",
@@ -1622,7 +1622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ik-ik",
-        "gloss": "each and every",
+        "gloss": "each single",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1652,7 +1652,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1664,7 +1664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "degā",
-        "gloss": "will wash clean",
+        "gloss": "will do for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1731,7 +1731,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā ik-ik ā̃sū kyõ nā pāpõ ko dho degā",
-    "english": "{3:Why}{8: will}{1: every single}{2: tear}{0: of yours}{4: not}{7: wash away}{5,6: the sins?}",
+    "english": "{3:why }{4,7,8:would }{1:each single }{2:tear }{0:of yours }{4:not }{7,8:wash }{5,6:the sins }{7,8:clean?}",
     "words": [
       {
         "roman": "terā",
@@ -1741,7 +1741,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ik-ik",
-        "gloss": "each and every",
+        "gloss": "each single",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1771,7 +1771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1783,7 +1783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "degā",
-        "gloss": "will wash clean",
+        "gloss": "will do for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1910,7 +1910,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phir ambe mā̃ kā darśan hogā, āhõ kā inām\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{0:Then}{5: you will}{4: behold}{2: Mother}{1: Ambā}{3: herself,}{7,8: the reward}{6: for your sighs;}{9: why}{12: will my}{13: Mother}{10: not}{11: be pleased,}{14: why}{17: will my}{18: Mother}{15: not}{16: relent?}",
+    "english": "{0:Then }{5:you will }{3,4:see }{2:Mother }{1:Ambā: }{7,8:the reward }{6:of your sighs; }{9:why }{12:will my }{13:Mother }{10:not }{11:be pleased, }{14:why }{17:will my }{18:Mother }{15:not }{16:relent?}",
     "words": [
       {
         "roman": "phir",
@@ -1920,7 +1920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambe",
-        "gloss": "O Mother; Ambā",
+        "gloss": "mother; the Goddess who comes to the weeping; Ambā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1938,13 +1938,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśan",
-        "gloss": "sacred vision",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā,",
-        "gloss": "will be / happen,",
+        "gloss": "will be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1956,7 +1956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "the",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1992,7 +1992,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃,",
-        "gloss": "Mother,",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2010,7 +2010,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2089,7 +2089,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā̃sū haĩ vo darpaṇ jisamẽ rūp maiyā kā basatā",
-    "english": "{0:Tears}{1: are}{2: that}{3: mirror}{4: in which}{5: the form}{6,7: of the Mother}{8: abides.}",
+    "english": "{0:Tears }{1:are }{2:the }{3:mirror }{4:in which }{6,7:the Mother’s }{5:form }{8:lives.}",
     "words": [
       {
         "roman": "ā̃sū",
@@ -2123,7 +2123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūp",
-        "gloss": "form / appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2141,7 +2141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basatā",
-        "gloss": "resides / abides",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2208,7 +2208,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā̃sū haĩ vo darpaṇ jisamẽ rūp maiyā kā basatā",
-    "english": "{0:Tears}{1: are}{2: that}{3: mirror}{4: in which}{5: the form}{6,7: of the Mother}{8: abides.}",
+    "english": "{0:Tears }{1:are }{2:the }{3:mirror }{4:in which }{6,7:the Mother’s }{5:form }{8:lives.}",
     "words": [
       {
         "roman": "ā̃sū",
@@ -2242,7 +2242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūp",
-        "gloss": "form / appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2260,7 +2260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basatā",
-        "gloss": "resides / abides",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2327,11 +2327,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aise rone se mā̃ mil jāe to jāno sastā",
-    "english": "If{2: through}{0: such}{1: weeping}{4,5: you find}{3: Mother,}{6: then}{7: count it}{8: a small price.}",
+    "english": "{1,2:If weeping }{0:so }{4,5:brings you }{3:the Mother, }{6:then }{7:call it }{8:cheap.}",
     "words": [
       {
         "roman": "aise",
-        "gloss": "such / in this way",
+        "gloss": "so, like this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2343,7 +2343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "by / through",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2355,13 +2355,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mil",
-        "gloss": "met / found",
+        "gloss": "be found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "should be / becomes",
+        "gloss": "should",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2373,13 +2373,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāno",
-        "gloss": "know / deem",
+        "gloss": "know, count it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sastā",
-        "gloss": "cheap / a small price",
+        "gloss": "cheap",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2446,11 +2446,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aise rone se mā̃ mil jāe to jāno sastā",
-    "english": "If{2: through}{0: such}{1: weeping}{4,5: you find}{3: Mother,}{6: then}{7: count it}{8: a small price.}",
+    "english": "{1,2:If weeping }{0:so }{4,5:brings you }{3:the Mother, }{6:then }{7:call it }{8:cheap.}",
     "words": [
       {
         "roman": "aise",
-        "gloss": "such / in this way",
+        "gloss": "so, like this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2462,7 +2462,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "by / through",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2474,13 +2474,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mil",
-        "gloss": "met / found",
+        "gloss": "be found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "should be / becomes",
+        "gloss": "should",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2492,13 +2492,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāno",
-        "gloss": "know / deem",
+        "gloss": "know, count it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sastā",
-        "gloss": "cheap / a small price",
+        "gloss": "cheap",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2619,7 +2619,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kitane durlabh mā̃ ke darśan, kitane saste dām\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{0:How}{1: rare is}{4: the sacred vision}{2,3: of Mother,}{5: at how}{6: small}{7: a price;}{8: why}{11: will my}{12: Mother}{9: not}{10: be pleased,}{13: why}{16: will my}{17: Mother}{14: not}{15: relent?}",
+    "english": "{0:How }{1:rare }{4:the sight }{2,3:of the Mother, }{5:how }{6:small }{7:the price; }{8:why }{11:will my }{12:Mother }{9:not }{10:be pleased, }{13:why }{16:will my }{17:Mother }{14:not }{15:relent?}",
     "words": [
       {
         "roman": "kitane",
@@ -2629,7 +2629,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durlabh",
-        "gloss": "rare / hard to attain",
+        "gloss": "hard to win",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2647,7 +2647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśan,",
-        "gloss": "sacred vision,",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2659,7 +2659,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saste",
-        "gloss": "cheap / low",
+        "gloss": "cheap",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2713,7 +2713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2798,7 +2798,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rone pe jag hãsatā hai par ro denā āsān nahī̃",
-    "english": "{2:The world}{3,4: laughs}{1: at}{0: weeping,}{5: but}{7: to }{6:weep}{9: is not}{8: easy.}",
+    "english": "{2:The world }{3,4:laughs }{1:at }{0:weeping, }{5:yet }{6,7:to weep }{9:is not }{8:easy.}",
     "words": [
       {
         "roman": "rone",
@@ -2808,13 +2808,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "at / upon",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2844,7 +2844,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "denā",
-        "gloss": "to burst out / weeping",
+        "gloss": "to give way to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2929,7 +2929,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rone se jag hãsatā hai par ro denā āsān nahī̃",
-    "english": "{2:The world}{3,4: laughs}{1: at}{0: weeping,}{5: but}{7: to }{6:weep}{9: is not}{8: easy.}",
+    "english": "{2:The world }{3,4:laughs }{1:at }{0:weeping, }{5:yet }{6,7:to weep }{9:is not }{8:easy.}",
     "words": [
       {
         "roman": "rone",
@@ -2939,13 +2939,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "at / on account of",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2975,7 +2975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "denā",
-        "gloss": "to burst out / weeping",
+        "gloss": "to give way to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3048,11 +3048,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnabandhu mā̃ karuṇā sindhu kar degī pahacān sahī",
-    "english": "{1:Mother,}{0: friend of the humble}{3: and ocean}{2: of compassion,}{4,5,6: will recognize}{7: what is true.}",
+    "english": "{1:The Mother, }{0:friend of the lowly, }{3:ocean }{2:of mercy, }{4,5:will know }{7:the true }{6:when she sees it.}",
     "words": [
       {
         "roman": "dīnabandhu",
-        "gloss": "friend of the humble",
+        "gloss": "friend of the lowly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3064,7 +3064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3076,25 +3076,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "degī",
-        "gloss": "will make",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahacān",
-        "gloss": "recognition / discernment",
+        "gloss": "recognition",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahī",
-        "gloss": "true / accurate",
+        "gloss": "what is true",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3155,11 +3155,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnabandhu mā̃ karuṇā sindhu kar degī pahacān sahī",
-    "english": "{1:Mother,}{0: friend of the humble}{3: and ocean}{2: of compassion,}{4,5,6: will recognize}{7: what is true.}",
+    "english": "{1:The Mother, }{0:friend of the lowly, }{3:ocean }{2:of mercy, }{4,5:will know }{7:the true }{6:when she sees it.}",
     "words": [
       {
         "roman": "dīnabandhu",
-        "gloss": "friend of the humble",
+        "gloss": "friend of the lowly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3171,7 +3171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3183,25 +3183,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "degī",
-        "gloss": "will make",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahacān",
-        "gloss": "recognition / discernment",
+        "gloss": "recognition",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahī",
-        "gloss": "true / accurate",
+        "gloss": "what is true",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3274,7 +3274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rone pe jag hãsatā hai par ro denā āsān nahī̃",
-    "english": "{2:The world}{3,4: laughs}{1: at}{0: weeping,}{5: but}{7: to }{6:weep}{9: is not}{8: easy.}",
+    "english": "{2:The world }{3,4:laughs }{1:at }{0:weeping, }{5:yet }{6,7:to weep }{9:is not }{8:easy.}",
     "words": [
       {
         "roman": "rone",
@@ -3284,13 +3284,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "at / upon",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3320,7 +3320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "denā",
-        "gloss": "to burst out / weeping",
+        "gloss": "to give way to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3447,7 +3447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakt vatsalā śaraṇāgat ko bhaj le subah-śām\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{4,5:Worship}{1: the One affectionate to}{0: devotees}{2,3: and refuge to the surrendered}{6: morning and evening;}{7: why}{10: will my}{11: Mother}{8: not}{9: be pleased,}{12: why}{15: will my}{16: Mother}{13: not}{14: relent?}",
+    "english": "{6:Morning and evening }{4,5:sing to her }{1:who dotes on }{0:her devotees, }{2,3:who shelters all who come; }{7:why }{10:will my }{11:Mother }{8:not }{9:be pleased, }{12:why }{15:will my }{16:Mother }{13:not }{14:relent?}",
     "words": [
       {
         "roman": "bhakt",
@@ -3457,31 +3457,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "vatsalā",
-        "gloss": "loving towards",
+        "gloss": "tenderly loving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇāgat",
-        "gloss": "refuge-seeker",
+        "gloss": "one who has come for shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaj",
-        "gloss": "revere / chant",
+        "gloss": "sing in worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3535,7 +3535,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3620,7 +3620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vo ā̃sū bhī kyā ā̃sū jo jag ke lie bahāe",
-    "english": "{3:Can}{0: those}{1: tears}{2: even}{3: be called}{4: tears,}{5: if they}{9: are shed}{7,8: for}{6: the world?}",
+    "english": "{3:Are }{0:those }{1:tears }{2:even }{4:tears, }{5:that }{9:were shed }{7,8:for }{6:the world?}",
     "words": [
       {
         "roman": "vo",
@@ -3642,7 +3642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā",
-        "gloss": "what kind of / hardly",
+        "gloss": "are they",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3660,7 +3660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jag",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3672,7 +3672,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lie",
-        "gloss": "for the sake of",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3751,7 +3751,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vo ā̃sū bhī kyā ā̃sū jo jag ke lie bahāe",
-    "english": "{3:Can}{0: those}{1: tears}{2: even}{3: be called}{4: tears,}{5: if they}{9: are shed}{7,8: for}{6: the world?}",
+    "english": "{3:Are }{0:those }{1:tears }{2:even }{4:tears, }{5:that }{9:were shed }{7,8:for }{6:the world?}",
     "words": [
       {
         "roman": "vo",
@@ -3773,7 +3773,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā",
-        "gloss": "what kind of / hardly",
+        "gloss": "are they",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3791,7 +3791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jag",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3803,7 +3803,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lie",
-        "gloss": "for the sake of",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3882,11 +3882,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ kī yād mẽ bahẽ jo ā̃sū vo ā̃sū kahalāe",
-    "english": "{6:The tears}{5: that}{4: flow}{3: in }{2:remembrance}{0,1: of Mother,}{7: those}{9: are called}{8: tears.}",
+    "english": "{6:The tears }{5:that }{4:flow }{2,3:at the thought }{0,1:of the Mother, }{7:those }{9:are called }{8:tears.}",
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother's",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3916,7 +3916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "which",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4013,11 +4013,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ kī yād mẽ bahẽ jo ā̃sū vo ā̃sū kahalāe",
-    "english": "{6:The tears}{5: that}{4: flow}{3: in }{2:remembrance}{0,1: of Mother,}{7: those}{9: are called}{8: tears.}",
+    "english": "{6:The tears }{5:that }{4:flow }{2,3:at the thought }{0,1:of the Mother, }{7:those }{9:are called }{8:tears.}",
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother's",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4047,7 +4047,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "which",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4198,7 +4198,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aise hī ik ā̃sū par vo dauṛī āẽgī mā̃\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{4:At}{1: just}{2: one}{0: such}{3: tear,}{5: she,}{8: the Mother,}{7: will come}{6: running;}{9: why}{12: will my}{13: Mother}{10: not}{11: be pleased,}{14: why}{17: will my}{18: Mother}{15: not}{16: relent?}",
+    "english": "{4:For }{1:just }{2:one }{3:tear }{0:like that }{5:she }{7:will come }{6:running, }{8:the Mother; }{9:why }{12:will my }{13:Mother }{10:not }{11:be pleased, }{14:why }{17:will my }{18:Mother }{15:not }{16:relent?}",
     "words": [
       {
         "roman": "aise",
@@ -4208,7 +4208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "very / just",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4226,7 +4226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "at / upon",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4298,7 +4298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4425,29 +4425,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karo bharosā ban jāẽge sāre bigaṛe kām\nkyõ nahī̃ rījhegī merī mā̃, kyõ nahī̃ mānegī merī mā̃",
-    "english": "{0:Have}{1: faith,}{4: all}{5: ruined}{6: affairs}{2,3: will be set right;}{7: why}{10: will my}{11: Mother}{8: not}{9: be pleased,}{12: why}{15: will my}{16: Mother}{13: not}{14: relent?}",
+    "english": "{0,1:Have faith: }{4:all }{6:the work }{5:gone wrong }{2,3:will come right; }{7:why }{10:will my }{11:Mother }{8:not }{9:be pleased, }{12:why }{15:will my }{16:Mother }{13:not }{14:relent?}",
     "words": [
       {
         "roman": "karo",
-        "gloss": "do / place",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharosā",
-        "gloss": "trust / faith",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "become / be mended",
+        "gloss": "be mended",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāẽge",
-        "gloss": "will go / will be",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4459,13 +4459,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigaṛe",
-        "gloss": "ruined / spoiled",
+        "gloss": "gone wrong",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "affairs / tasks",
+        "gloss": "work, affairs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4513,7 +4513,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4735,11 +4735,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaykārā merī śerā̃vālī maiyā jī dā, bol sacce darabār kī jay!",
-    "english": "{0:A victory proclamation}{5: of }{1:my}{4: revered}{2: lion-riding}{3: Mother—}{6:call out,}{10: victory}{7,9: to the true}{8: court!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion! }{6:Call out: }{10:victory }{7,9:to the true }{8:court!}",
     "words": [
       {
         "roman": "jaykārā",
-        "gloss": "proclamation of victory",
+        "gloss": "cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4751,31 +4751,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerā̃vālī",
-        "gloss": "lion-riding",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dā,",
-        "gloss": "of,",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "call out / say",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4799,7 +4799,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay!",
-        "gloss": "victory!",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

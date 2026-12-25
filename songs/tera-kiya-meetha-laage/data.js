@@ -81,7 +81,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Terā kīā mīṭhā lāgai ॥",
-    "english": "{0,1:What You do }{3:is }{2:sweet }{3:to me.}",
+    "english": "{0,1:Whatever You do }{3:is }{2:sweet }{3:to me.}",
     "words": [
       {
         "roman": "Terā",
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hari kā nāmu ridai nit dhiāī ॥",
-    "english": "{5:I meditate }{4:continually }{2:upon the Name }{1:of }{0:Hari }{3:in my heart.}",
+    "english": "{4:Always }{3:in my heart }{5:I dwell upon }{0:Hari’s }{1,2:Name,}",
     "words": [
       {
         "roman": "Hari",
@@ -333,7 +333,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saṅgī sāthī sagal tarāī ॥",
-    "english": "{3:I ferry }{2:all }{0:companions }{1:and friends }{3:across.}",
+    "english": "{3:and carry }{2:all }{0:my companions }{1:and friends }{3:across.}",
     "words": [
       {
         "roman": "Saṅgī",
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru merai saṅgi sadā hai nāle ॥",
-    "english": "{0:The Guru }{4:is }{3:always }{2:with }{1:me, }{5:by my side.}",
+    "english": "{0:The Guru }{4:is }{3:always }{2:with }{1:me, }{5:at my side.}",
     "words": [
       {
         "roman": "Guru",
@@ -483,7 +483,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Simari simari tisu sadā samhāle ॥",
-    "english": "{0:Remembering, }{1:remembering, }{3:I always }{4:cherish }{2:Him.}",
+    "english": "{0:Remembering, }{1:remembering, }{3:I always }{4:hold }{2:Him }{4:close.}",
     "words": [
       {
         "roman": "Simari",

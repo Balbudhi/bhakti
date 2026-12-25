@@ -129,41 +129,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prema sahita saba mila ke bolo",
-    "english": "{1:With }{0:love}, {2:all} {3,4:join together} {5:and chant!}",
+    "english": "{1:With }{0:love, }{2:all }{3,4:together, }{5:sing!}",
     "words": [
       {
         "roman": "prema",
-        "gloss": "love / devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahita",
-        "gloss": "with / accompanied by",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "meeting / uniting",
+        "gloss": "meeting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bolo",
-        "gloss": "speak / chant (imperative)",
+        "gloss": "speak, sing out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -200,17 +200,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati rāghava rājā rāma",
-    "english": "{0:Guardian of the Raghus}, {1:Scion of Raghu}, {2:King} {3:Rama}",
+    "english": "{0:Lord of the Raghus, }{1:Raghu’s son, }{2:King }{3:Rāma}",
     "words": [
       {
         "roman": "raghupati",
-        "gloss": "guardian of the Raghu dynasty",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāghava",
-        "gloss": "descendant of Raghu",
+        "gloss": "descendant of Raghu; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -222,7 +222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -259,17 +259,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati rāghava rājā rāma",
-    "english": "{0:Guardian of the Raghus}, {1:Scion of Raghu}, {2:King} {3:Rama}",
+    "english": "{0:Lord of the Raghus, }{1:Raghu’s son, }{2:King }{3:Rāma}",
     "words": [
       {
         "roman": "raghupati",
-        "gloss": "guardian of the Raghu dynasty",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāghava",
-        "gloss": "descendant of Raghu",
+        "gloss": "descendant of Raghu; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -281,7 +281,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -318,29 +318,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kausalesa dasaratha ke jāye",
-    "english": "{3:Sons born} {2:of} {1:Dasharatha}, {0:Lord of Koshala},",
+    "english": "{3:We are sons }{2:of }{1:Daśaratha, }{0:king of Kosala;}",
     "words": [
       {
         "roman": "kausalesa",
-        "gloss": "Lord of Kosala; Daśaratha",
+        "gloss": "king of Kosala",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dasaratha",
-        "gloss": "king of Ayodhya",
+        "gloss": "king whose chariot went in ten directions; Rāma’s father; Daśaratha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāye",
-        "gloss": "born / begotten sons",
+        "gloss": "born, sons",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -389,7 +389,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hama pitu bacana māni bana āye",
-    "english": "{3:Obeying} {1:our father's} {2:word}, {0:we} {5:came} {4:to the forest,}",
+    "english": "{3:keeping }{1:our father’s }{2:word, }{0:we }{5:came }{4:to the forest.}",
     "words": [
       {
         "roman": "hama",
@@ -399,19 +399,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitu",
-        "gloss": "father's",
+        "gloss": "father’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacana",
-        "gloss": "word / command",
+        "gloss": "word, command",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māni",
-        "gloss": "honoring / obeying",
+        "gloss": "obeying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āye",
-        "gloss": "came / have arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -466,29 +466,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāma rāma lachimana dou bhāī",
-    "english": "{3:The two} {4:brothers}, {0:named} {1:Rama} {2:and Lakshmana,}",
+    "english": "{0:Our names are }{1:Rāma }{2:and Lakṣmaṇa, }{3:two }{4:brothers;}",
     "words": [
       {
         "roman": "nāma",
-        "gloss": "names / named",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lachimana",
-        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dou",
-        "gloss": "both",
+        "gloss": "both, two",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -531,29 +531,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅga nāri sukumārī suhāī",
-    "english": "{0:With us}, {2:a delicate}, {3:graceful} {1:lady;}",
+    "english": "{0:with us was }{1:my wife, }{2:tender }{3:and lovely.}",
     "words": [
       {
         "roman": "saṅga",
-        "gloss": "in company / alongside",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāri",
-        "gloss": "woman / lady",
+        "gloss": "woman, wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukumārī",
-        "gloss": "tender / delicate",
+        "gloss": "delicate, tender",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suhāī",
-        "gloss": "graceful / charming",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -590,29 +590,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ihāṁ harī nisicara baidehī",
-    "english": "{0:here}, {2:a night-roaming demon} {1:abducted} {3:Vaidehi;}",
+    "english": "{0:Here }{2:a night-stalking demon }{1:stole away }{3:Vaidehī;}",
     "words": [
       {
         "roman": "ihāṁ",
-        "gloss": "here / in this place",
+        "gloss": "here",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harī",
-        "gloss": "abducted / carried off",
+        "gloss": "stole away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nisicara",
-        "gloss": "demon / night-roamer (Ravana)",
+        "gloss": "night-stalker; demon; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baidehī",
-        "gloss": "Vaidehi (Sita, princess of Videha)",
+        "gloss": "princess of Videha; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -655,17 +655,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bipra phirahiṁ hama khojata tehī",
-    "english": "{0:O Brahmin}, {2:we} {1:wander} {3:searching for} {4:her.}",
+    "english": "{2:we }{1:wander, }{0:good Brahmin, }{3:searching for }{4:her.}",
     "words": [
       {
         "roman": "bipra",
-        "gloss": "O Brahmin (vocative addressing Hanuman)",
+        "gloss": "Brahmin; Hanumān in disguise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phirahiṁ",
-        "gloss": "wander / roam",
+        "gloss": "wander",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -677,7 +677,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khojata",
-        "gloss": "searching for",
+        "gloss": "searching",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -720,17 +720,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hanumāna ke hṛdaya birāje",
-    "english": "{3:Enthroned} {2:in the heart} {1:of} {0:Hanuman,}",
+    "english": "{3:He sits }{2:in the heart }{1:of }{0:Hanumān:}",
     "words": [
       {
         "roman": "hanumāna",
-        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -742,7 +742,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "birāje",
-        "gloss": "is seated / shines / presides",
+        "gloss": "sits in splendour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -797,47 +797,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya siyā rāma jaya jaya siyā rāma",
-    "english": "{0:Victory to} {1:Sita} {2:and Rama}, {3:victory}, {4:victory to} {5:Sita} {6:and Rama!}",
+    "english": "{0:Victory to }{1:Sītā }{2:and Rāma, }{3:victory, }{4:victory to }{5:Sītā }{6:and Rāma!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory / hail / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siyā",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siyā",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -892,47 +892,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya siyā rāma jaya jaya siyā rāma",
-    "english": "{0:Victory to} {1:Sita} {2:and Rama}, {3:victory}, {4:victory to} {5:Sita} {6:and Rama!}",
+    "english": "{0:Victory to }{1:Sītā }{2:and Rāma, }{3:victory, }{4:victory to }{5:Sītā }{6:and Rāma!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory / hail / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siyā",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siyā",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -981,41 +981,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnana dukha harana deva santana hitakārī",
-    "english": "{2:Dispeller} {1:of the sorrow} {0:of the destitute}, {3:divine Lord}, {5:benefactor} {4:of the saints,}",
+    "english": "{3:God }{2:who takes away }{1:the sorrow }{0:of the poor, }{5:friend }{4:to the saints,}",
     "words": [
       {
         "roman": "dīnana",
-        "gloss": "of the humble / destitute",
+        "gloss": "of the poor and wretched",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukha",
-        "gloss": "sorrow / affliction",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harana",
-        "gloss": "dispeller / remover",
+        "gloss": "one who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "divine Lord / God",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santana",
-        "gloss": "of the saints / righteous ones",
+        "gloss": "to the saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hitakārī",
-        "gloss": "benefactor / well-wisher",
+        "gloss": "one who does good, friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1058,17 +1058,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūradāsa dvāre ṭhāḍho āndharo bhikhārī",
-    "english": "{0:Surdas} {2:stands} {1:at the door}, {3:a blind} {4:beggar.}",
+    "english": "{0:Sūrdās }{2:is standing }{1:at your door, }{3:a blind }{4:beggar.}",
     "words": [
       {
         "roman": "sūradāsa",
-        "gloss": "Surdas (the poet-saint)",
+        "gloss": "servant of the sun; blind poet of Kṛṣṇa; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvāre",
-        "gloss": "at the door / doorstep",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1123,29 +1123,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūradāsa ke nayana samāye",
-    "english": "{3:Settled} {2:within the eyes} {1:of} {0:Surdas,}",
+    "english": "{3:They fill }{2:the eyes }{1:of }{0:Sūrdās:}",
     "words": [
       {
         "roman": "sūradāsa",
-        "gloss": "Surdas",
+        "gloss": "servant of the sun; blind poet of Kṛṣṇa; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nayana",
-        "gloss": "eyes / sight",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāye",
-        "gloss": "entered / settled / filled",
+        "gloss": "have entered and filled",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muralī manohara rādhe śyāma",
-    "english": "{1:Enchanting} {0:with the flute}, {2:Radha} {3:and Shyama}",
+    "english": "{1:Heart-stealer }{0:with the flute, }{2:Rādhā }{3:and Śyāma}",
     "words": [
       {
         "roman": "muralī",
@@ -1192,19 +1192,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "manohara",
-        "gloss": "enchanting / captivating the heart",
+        "gloss": "stealing the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "dark-complexioned one; Kṛṣṇa",
+        "gloss": "dark one; Rādhā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1241,7 +1241,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muralī manohara rādhe śyāma",
-    "english": "{1:Enchanting} {0:with the flute}, {2:Radha} {3:and Shyama}",
+    "english": "{1:Heart-stealer }{0:with the flute, }{2:Rādhā }{3:and Śyāma}",
     "words": [
       {
         "roman": "muralī",
@@ -1251,19 +1251,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "manohara",
-        "gloss": "enchanting / captivating the heart",
+        "gloss": "stealing the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rādhe",
-        "gloss": "O prosperity and success; Kṛṣṇa’s beloved; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "dark-complexioned one; Kṛṣṇa",
+        "gloss": "dark one; Rādhā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1318,17 +1318,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarayū ke nīra tīra biharata raghubansa bīra",
-    "english": "{4:Strolling} {2,3:along the water's edge} {1:of the} {0:Sarayu}, {6:the hero} {5:of the Raghu lineage,}",
+    "english": "{4:Roaming }{3:the bank }{1:of the }{0:Sarayū’s }{2:waters, }{6:the hero }{5:of Raghu’s line—}",
     "words": [
       {
         "roman": "sarayū",
-        "gloss": "holy river of Ayodhya",
+        "gloss": "Ayodhyā’s holy river; Sarayū",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1340,25 +1340,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tīra",
-        "gloss": "bank / shore",
+        "gloss": "bank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biharata",
-        "gloss": "sporting / strolling / wandering",
+        "gloss": "roaming for pleasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghubansa",
-        "gloss": "Raghu dynasty (raghuvaṃśa)",
+        "gloss": "Raghu’s line",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "hero / champion",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1407,23 +1407,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tulasīdāsa harakhi nirakhi caranana raja pāī",
-    "english": "{0:Tulasidas}, {1:rejoicing} {2:upon beholding Him}, {5:received} {4:the dust} {3:of the feet.}",
+    "english": "{0:Tulsīdās }{2:gazed, }{1:rejoiced, }{5:and received }{4:the dust }{3:of his feet.}",
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of Rāma; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harakhi",
-        "gloss": "rejoicing / delighted",
+        "gloss": "rejoicing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirakhi",
-        "gloss": "gazing / beholding",
+        "gloss": "gazing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1441,7 +1441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāī",
-        "gloss": "obtained / received",
+        "gloss": "received",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1478,29 +1478,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tulasīdāsa ne darśana pāye",
-    "english": "{0,1:Tulasidas} {3:attained} {2:the sacred vision,}",
+    "english": "{0,1:Tulsīdās }{3:was given }{2:the sight of him:}",
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of Rāma; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "ergative marker",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "divine sight / holy vision",
+        "gloss": "sight of the divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāye",
-        "gloss": "attained / received",
+        "gloss": "received",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1549,41 +1549,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī rāma jaya rāma sītā rāma",
-    "english": "{0:Shri} {1:Rama}, {2:victory to} {3:Rama}, {4:Sita}{5: -Rama!}",
+    "english": "{0:Holy }{1:Rāma, }{2:victory to }{3:Rāma, }{4:Sītā’s }{5:Rāma!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "venerable / auspicious Shri",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / praise",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1632,41 +1632,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī rāma jaya rāma sītā rāma",
-    "english": "{0:Shri} {1:Rama}, {2:victory to} {3:Rama}, {4:Sita}{5: -Rama!}",
+    "english": "{0:Holy }{1:Rāma, }{2:victory to }{3:Rāma, }{4:Sītā’s }{5:Rāma!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "venerable / auspicious Shri",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / praise",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sītā",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1727,7 +1727,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aba to bela phaila gaī sundara phala hoī",
-    "english": "{0:Now} {1:indeed} {2:the vine} {4:has }{3:spread}, {5:and beautiful} {6:fruit} {7:appears;}",
+    "english": "{0,1:Now }{2:the vine }{3,4:has spread, }{5:and lovely }{6:fruit }{7:is on it.}",
     "words": [
       {
         "roman": "aba",
@@ -1737,31 +1737,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed / emphatic particle",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bela",
-        "gloss": "vine / creeper (of love)",
+        "gloss": "vine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phaila",
-        "gloss": "spread / expanded",
+        "gloss": "spread",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "has (completive auxiliary)",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful / auspicious",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1773,7 +1773,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoī",
-        "gloss": "is bearing / appears",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1810,29 +1810,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere to giradhara gopāla",
-    "english": "{2:Giridhara }{3:Gopāla }{1:alone }{0:is mine,}",
+    "english": "{0:Mine }{1:is only }{2:the Mountain-Holder, }{3:Gopāla,}",
     "words": [
       {
         "roman": "mere",
-        "gloss": "mine / for me",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "only / indeed",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giradhara",
-        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
+        "gloss": "he who holds up the mountain; Mīrā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāla",
-        "gloss": "protector of cows; Kṛṣṇa",
+        "gloss": "protector of cows; Mīrā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1863,23 +1863,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dūsaro na koī",
-    "english": "{1,2:none} {0:other.}",
+    "english": "{1:no }{0:other, }{2:no one.}",
     "words": [
       {
         "roman": "dūsaro",
-        "gloss": "other / second person",
+        "gloss": "second, other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "no / not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / anyone else",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1922,35 +1922,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mīrā kā ika tārā bole",
-    "english": "{0,1:Mira's} {2:one-stringed} {3:lute} {4:speaks:}",
+    "english": "{0,1:Mīrā’s }{2:one-}{3:stringed lute }{4:sings:}",
     "words": [
       {
         "roman": "mīrā",
-        "gloss": "poet-saint devoted to Kṛṣṇa",
+        "gloss": "poet in love with Kṛṣṇa; Mīrābāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ika",
-        "gloss": "one / single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tārā",
-        "gloss": "string (drone lute)",
+        "gloss": "string",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bole",
-        "gloss": "speaks / sings / resonates",
+        "gloss": "speaks, sings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1987,29 +1987,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "giradhara nāgara naṭavara śyāma",
-    "english": "{0:Girdhar}, {1:clever beloved}, {2:supreme dancer} {3:Shyam!}",
+    "english": "{0:Mountain-Holder, }{1:clever charmer, }{2:best of dancers, }{3:Śyāma!}",
     "words": [
       {
         "roman": "giradhara",
-        "gloss": "lifter of Govardhan mountain",
+        "gloss": "he who holds up the mountain; Mīrā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāgara",
-        "gloss": "clever / gracious beloved",
+        "gloss": "clever, courtly lover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naṭavara",
-        "gloss": "supreme dancer / cosmic actor",
+        "gloss": "best of dancers; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "dark-complexioned one; Kṛṣṇa",
+        "gloss": "dark one; Rādhā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2046,29 +2046,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "giradhara nāgara naṭavara śyāma",
-    "english": "{0:Girdhar}, {1:clever beloved}, {2:supreme dancer} {3:Shyam!}",
+    "english": "{0:Mountain-Holder, }{1:clever charmer, }{2:best of dancers, }{3:Śyāma!}",
     "words": [
       {
         "roman": "giradhara",
-        "gloss": "lifter of Govardhan mountain",
+        "gloss": "he who holds up the mountain; Mīrā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāgara",
-        "gloss": "clever / gracious beloved",
+        "gloss": "clever, courtly lover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naṭavara",
-        "gloss": "supreme dancer / cosmic actor",
+        "gloss": "best of dancers; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "dark-complexioned one; Kṛṣṇa",
+        "gloss": "dark one; Rādhā’s beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }

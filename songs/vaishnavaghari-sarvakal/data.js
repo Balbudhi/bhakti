@@ -79,7 +79,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaiṣṇavā gharīṃ sarvakāḷ",
-    "english": "{1:In the homes} {0:of Viṣṇu’s devotees}, {2:at all times},",
+    "english": "{1:In the homes}{0: of Viṣṇu’s devotees,}{2: at every hour,}",
     "words": [
       {
         "roman": "vaiṣṇavā",
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadā jhaṇajhaṇatī ṭāḷ",
-    "english": "{2:the cymbals} {1:ring} {0:continually}.",
+    "english": "{2:the cymbals}{0: are always}{1: ringing.}",
     "words": [
       {
         "roman": "sadā",
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhaṇajhaṇatī",
-        "gloss": "ring; jingle resoundingly"
+        "gloss": "ring out"
       },
       {
         "roman": "ṭāḷ",
@@ -163,7 +163,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṇyā bhākarīceṃ khāṇeṃ",
-    "english": "{2:Their food} is {0:broken grain} and {1:flatbread};",
+    "english": "{0:Broken grain}{1: and flatbread}{2: are their food;}",
     "words": [
       {
         "roman": "kaṇyā",
@@ -205,15 +205,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāṇṭhīṃ rāmanām nāṇeṃ",
-    "english": "{0:in their bundle}, {1:Rāma’s name} is {2:the coin}.",
+    "english": "{0:knotted in their cloth,}{1: Rāma’s name}{2: is their money.}",
     "words": [
       {
         "roman": "gāṇṭhīṃ",
-        "gloss": "in the tied bundle; in their keeping"
+        "gloss": "tied in the knot of their cloth"
       },
       {
         "roman": "rāmanām",
-        "gloss": "name of the delightful one; Rāma"
+        "gloss": "the name of Rāma"
       },
       {
         "roman": "nāṇeṃ",
@@ -241,7 +241,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baisāvayāsī kāṃbaḷā",
-    "english": "{1:A blanket} {0:to sit on},",
+    "english": "{1:A blanket}{0: to sit on,}",
     "words": [
       {
         "roman": "baisāvayāsī",
@@ -267,7 +267,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāṃbaḷā",
-    "english": "{0:A blanket},",
+    "english": "{0:a blanket,}",
     "words": [
       {
         "roman": "kāṃbaḷā",
@@ -289,7 +289,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āṃbaḷā",
-    "english": "{0:A blanket},",
+    "english": "{0:a blanket,}",
     "words": [
       {
         "roman": "āṃbaḷā",
@@ -323,7 +323,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvārīṃ tuḷaśī raṅgamāḷā",
-    "english": "{0:at the doorway}, {1:holy basil} and {2:colored designs};",
+    "english": "{0:at the door}{1: holy basil}{2: and coloured patterns,}",
     "words": [
       {
         "roman": "dvārīṃ",
@@ -353,7 +353,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raṅgamāḷā",
-    "english": "{0:colored designs},",
+    "english": "{0:coloured patterns.}",
     "words": [
       {
         "roman": "raṅgamāḷā",
@@ -387,7 +387,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gharīṃ dubhe kāmadhenū",
-    "english": "{2:Kāmadhenu} {1:gives milk} {0:at home};",
+    "english": "{2:Kāmadhenu}{1: gives her milk}{0: at home;}",
     "words": [
       {
         "roman": "gharīṃ",
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tupāvarī tuḷaśīpānū",
-    "english": "{1:A holy-basil leaf} {0:on the clarified butter}.",
+    "english": "{1:a leaf of holy basil}{0: lies on the ghee.}",
     "words": [
       {
         "roman": "tupāvarī",
@@ -461,7 +461,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pharāḷāsī pīṭh lāhyā",
-    "english": "{0:For refreshment}, {1:flour} and {2:puffed grain};",
+    "english": "{0:For a bite between meals,}{1: flour}{2: and puffed grain;}",
     "words": [
       {
         "roman": "pharāḷāsī",
@@ -509,15 +509,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaḍī ghaḍī paḍatī pāyāṃ",
-    "english": "{0,1:time and again}, {2:they fall} {3:at the feet}.",
+    "english": "{0:time}{1: and again}{2: they fall}{3: at the feet.}",
     "words": [
       {
         "roman": "ghaḍī",
-        "gloss": "time; moment, repeated idiom"
+        "gloss": "time"
       },
       {
         "roman": "ghaḍī",
-        "gloss": "time again; the repetition marks frequency"
+        "gloss": "again"
       },
       {
         "roman": "paḍatī",
@@ -549,7 +549,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paḍatī pāyāṃ",
-    "english": "{0:They fall} {1:at the feet}.",
+    "english": "{0:They fall}{1: at the feet.}",
     "words": [
       {
         "roman": "paḍatī",
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe neṇatī kāy",
-    "english": "{0:Nāmā} {1:says}: {2:they do not know} {3:anything}—",
+    "english": "{0:Nāmā}{1: says:}{2: they do not know}{3: a thing,}",
     "words": [
       {
         "roman": "nāmā",
@@ -605,11 +605,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "neṇatī",
-        "gloss": "they do not know; negative verb"
+        "gloss": "they do not know"
       },
       {
         "roman": "kāy",
-        "gloss": "anything, here under the preceding negative verb"
+        "gloss": "anything"
       }
     ],
     "nameTable": false,
@@ -627,7 +627,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā",
-    "english": "{0:Nāmā}…",
+    "english": "{0:Nāmā…}",
     "words": [
       {
         "roman": "nāmā",
@@ -655,7 +655,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe",
-    "english": "{0:Nāmā} {1:says}…",
+    "english": "{0:Nāmā}{1: says…}",
     "words": [
       {
         "roman": "nāmā",
@@ -693,7 +693,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mhaṇe neṇatī kāy",
-    "english": "{0:He says}: {1:they do not know} {2:anything}—",
+    "english": "{0:He says:}{1: they do not know}{2: a thing,}",
     "words": [
       {
         "roman": "mhaṇe",
@@ -701,11 +701,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "neṇatī",
-        "gloss": "they do not know; negative verb"
+        "gloss": "they do not know"
       },
       {
         "roman": "kāy",
-        "gloss": "anything, here under the preceding negative verb"
+        "gloss": "anything"
       }
     ],
     "nameTable": false,
@@ -741,7 +741,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe neṇatī kāṃhīṃ",
-    "english": "{0:Nāmā} {1:says}: {2:they do not know} {3:anything}—",
+    "english": "{0:Nāmā}{1: says:}{2: they do not know}{3: a thing,}",
     "words": [
       {
         "roman": "nāmā",
@@ -753,7 +753,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "neṇatī",
-        "gloss": "they do not know; negative verb"
+        "gloss": "they do not know"
       },
       {
         "roman": "kāṃhīṃ",
@@ -787,15 +787,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citta akhaṇḍ viṭṭhalapāyīṃ",
-    "english": "{0:the mind} is {1:continually} {2:at Viṭṭhal’s feet}.",
+    "english": "{0:their minds}{1: never leaving}{2: Viṭṭhal’s feet.}",
     "words": [
       {
         "roman": "citta",
-        "gloss": "mind; consciousness"
+        "gloss": "mind"
       },
       {
         "roman": "akhaṇḍ",
-        "gloss": "unbrokenly; continually"
+        "gloss": "without a break"
       },
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -817,11 +817,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal",
-    "english": "{0:Viṭṭhal}!",
+    "english": "{0:Viṭṭhal!}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -839,7 +839,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harī",
-    "english": "{0:Hari}!",
+    "english": "{0:Hari!}",
     "words": [
       {
         "roman": "harī",
@@ -861,7 +861,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhalapāyīṃ",
-    "english": "{0:at Viṭṭhal’s feet}.",
+    "english": "{0:At Viṭṭhal’s feet.}",
     "words": [
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -907,23 +907,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citta akhaṇḍ viṭṭhal viṭṭhal viṭṭhalapāyīṃ",
-    "english": "{0:The mind}, {1:continually}… {2:Viṭṭhal}! {3:Viṭṭhal}! {4:at Viṭṭhal’s feet}.",
+    "english": "{0:Their minds,}{1: never leaving…}{2: Viṭṭhal!}{3: Viṭṭhal!}{4: At Viṭṭhal’s feet.}",
     "words": [
       {
         "roman": "citta",
-        "gloss": "mind; consciousness"
+        "gloss": "mind"
       },
       {
         "roman": "akhaṇḍ",
-        "gloss": "unbrokenly; continually"
+        "gloss": "without a break"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -951,11 +951,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal viṭṭhalapāyīṃ",
-    "english": "{0:Viṭṭhal}! {1:at Viṭṭhal’s feet}.",
+    "english": "{0:Viṭṭhal!}{1: At Viṭṭhal’s feet.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -995,19 +995,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal viṭṭhal viṭṭhal viṭṭhalapāyīṃ",
-    "english": "{0:Viṭṭhal}! {1:Viṭṭhal}! {2:Viṭṭhal}! {3:at Viṭṭhal’s feet}.",
+    "english": "{0:Viṭṭhal!}{1: Viṭṭhal!}{2: Viṭṭhal!}{3: At Viṭṭhal’s feet.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur whose feet absorb the mind; Viṭṭhal"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "viṭṭhalapāyīṃ",
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaiṣṇavā",
-    "english": "{0:Of Viṣṇu’s devotees}…",
+    "english": "{0:Of Viṣṇu’s devotees…}",
     "words": [
       {
         "roman": "vaiṣṇavā",
@@ -1051,7 +1051,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadā",
-    "english": "{0:Always}…",
+    "english": "{0:Always…}",
     "words": [
       {
         "roman": "sadā",
@@ -1079,11 +1079,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jhaṇajhaṇatī ṭāḷ",
-    "english": "{1:The cymbals} {0:ring}.",
+    "english": "{1:The cymbals}{0: ring.}",
     "words": [
       {
         "roman": "jhaṇajhaṇatī",
-        "gloss": "ring; jingle resoundingly"
+        "gloss": "ring out"
       },
       {
         "roman": "ṭāḷ",
@@ -1399,10 +1399,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 56.2,
-    "end": 61.0
+    "end": 61
   },
   {
-    "start": 61.0,
+    "start": 61,
     "end": 79.2
   },
   {
@@ -1499,10 +1499,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 428.1,
-    "end": 434.0
+    "end": 434
   },
   {
-    "start": 434.0,
+    "start": 434,
     "end": 439.3
   },
   {
@@ -1523,10 +1523,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 482.4,
-    "end": 486.0
+    "end": 486
   },
   {
-    "start": 486.0,
+    "start": 486,
     "end": 492.7
   },
   {
@@ -1599,10 +1599,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 650.9,
-    "end": 672.0
+    "end": 672
   },
   {
-    "start": 672.0,
+    "start": 672,
     "end": 693.6
   },
   {

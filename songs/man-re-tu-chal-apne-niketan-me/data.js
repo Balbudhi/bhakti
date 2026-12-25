@@ -88,7 +88,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man re tū cal apne niketan meṁ",
-    "english": "{1:O }{0:mind, }{2,3:go }{6:to }{4:your own }{5:abode,}",
+    "english": "{0:Mind, }{1:oh }{0:mind, }{2,3:go }{6:to }{4:your own }{5:home.}",
     "words": [
       {
         "roman": "man",
@@ -98,7 +98,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -110,7 +110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cal",
-        "gloss": "go / return",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -122,13 +122,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "niketan",
-        "gloss": "abode / home",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -171,11 +171,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṁsār videś videśī ke veś",
-    "english": "{0:The world }{1:is a foreign land; }{4:wearing }{2,3:the guise of a foreigner,}",
+    "english": "{0:The world }{1:is a foreign land; }{4:dressed }{2,3:as a foreigner,}",
     "words": [
       {
         "roman": "saṁsār",
-        "gloss": "world / worldly existence",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -187,7 +187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "videśī",
-        "gloss": "foreigner / stranger",
+        "gloss": "foreigner",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -199,7 +199,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "veś",
-        "gloss": "guise / garb",
+        "gloss": "dress",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -236,11 +236,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghūme kyoṁ akāraṇ meṁ",
-    "english": "{1:why }{0:do you wander }{2,3:without cause?}",
+    "english": "{1:why }{0:do you wander }{2,3:for no reason?}",
     "words": [
       {
         "roman": "ghūme",
-        "gloss": "wander / roam",
+        "gloss": "wander",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akāraṇ",
-        "gloss": "without cause / pointlessly",
+        "gloss": "without cause",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -354,7 +354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hai ajīb ye māyā",
-    "english": "{2:This }{3:power of worldly appearance }{0:is }{1:strange,}",
+    "english": "{2:this }{3:māyā }{0:is }{1:a strange thing;}",
     "words": [
       {
         "roman": "hai",
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajīb",
-        "gloss": "strange / wondrous",
+        "gloss": "strange",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -376,7 +376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "power of worldly appearance",
+        "gloss": "the power by which the world appears",
         "concept_key": "maya",
         "preserve_in_english": false
       }
@@ -413,23 +413,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī nahīṁ apnā yahāṁ",
-    "english": "{0,1:No one }{3:here }{2:is your own,}",
+    "english": "{0,1:no one }{3:here }{2:is your own,}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahīṁ",
-        "gloss": "not / no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnā",
-        "gloss": "one's own / true kin",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -466,7 +466,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haiṁ sabhī parāye",
-    "english": "{1:all }{0:are }{2:strangers.}",
+    "english": "{0:they are }{1:all }{2:strangers.}",
     "words": [
       {
         "roman": "haiṁ",
@@ -476,13 +476,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabhī",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāye",
-        "gloss": "strangers / belonging to others",
+        "gloss": "strangers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -531,35 +531,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kām krodh mad lobh moh sab",
-    "english": "{0:Desire, }{1:anger, }{2:pride, }{3:greed, }{4:and delusion—}{5:all.}",
+    "english": "{0:Lust, }{1:anger, }{2:pride, }{3:greed, }{4:delusion, }{5:all}",
     "words": [
       {
         "roman": "kām",
-        "gloss": "desire / lust",
+        "gloss": "lust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krodh",
-        "gloss": "anger / wrath",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mad",
-        "gloss": "arrogance / pride",
+        "gloss": "pride",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lobh",
-        "gloss": "greed / avarice",
+        "gloss": "greed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "moh",
-        "gloss": "infatuation / delusion",
+        "gloss": "delusion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -608,17 +608,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāh meṁ haiṁ ye luṭere",
-    "english": "{3:These }{2:are }{4:robbers }{0,1:on the road.}",
+    "english": "{3:of them }{2:are }{4:robbers }{0,1:on the road.}",
     "words": [
       {
         "roman": "rāh",
-        "gloss": "path / road",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -636,7 +636,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "luṭere",
-        "gloss": "robbers / highwaymen",
+        "gloss": "robbers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -679,7 +679,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "inse tū bac ke rāhī",
-    "english": "{4:O traveler, }{1:keep }{2,3:yourself safe }{0:from these;}",
+    "english": "{1,2,3:Keep clear }{0:of them, }{4:traveller;}",
     "words": [
       {
         "roman": "inse",
@@ -695,7 +695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bac",
-        "gloss": "escape / guard oneself",
+        "gloss": "escaping",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -707,7 +707,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāhī",
-        "gloss": "wayfarer / traveler",
+        "gloss": "traveller",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -750,7 +750,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā ab lauṭ niketan meṁ",
-    "english": "{0:Come }{1:now; }{2:return }{3,4:to the abode.}",
+    "english": "{0:come }{1:now, }{2:turn back }{3,4:home.}",
     "words": [
       {
         "roman": "ā",
@@ -766,19 +766,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭ",
-        "gloss": "return / turn back",
+        "gloss": "turn back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niketan",
-        "gloss": "abode / home",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -827,7 +827,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man re tū cal apne nike...",
-    "english": "{1:O }{0:mind, }{2,3:go }to {4:your own }{5:ab...}",
+    "english": "{0:Mind, }{1:oh }{0:mind, }{2,3:go to }{4:your own }{5:ho…}",
     "words": [
       {
         "roman": "man",
@@ -837,7 +837,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -849,7 +849,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cal",
-        "gloss": "go / return",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -861,7 +861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nike...",
-        "gloss": "abode... (incomplete)",
+        "gloss": "home, broken off as the singing fades",
         "concept_key": "",
         "preserve_in_english": false
       }

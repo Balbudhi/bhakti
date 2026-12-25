@@ -115,59 +115,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bēgi harō hanumāna mahāprabhu jō kachu saṅkaṭa hōē hamārō",
-    "english": "{0:Swiftly }{1:dispel, }{2:O Hanumān, }{3:supreme Lord, }{4,5:whatever }{6:distress }{7:is }{8:mine.}",
+    "english": "{0:Quickly }{1:take away, }{2:Hanumān, }{3:great Lord, }{4,5:whatever }{6:trouble }{7:is }{8:ours.}",
     "words": [
       {
         "roman": "Bēgi",
-        "gloss": "quickly; swiftly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harō",
-        "gloss": "remove; dispel; take away",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "supreme lord; great master",
+        "gloss": "great lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whatever; whichever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "any; some",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkaṭa",
-        "gloss": "distress; crisis; trouble",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōē",
-        "gloss": "be; exists; may be",
+        "gloss": "may be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamārō",
-        "gloss": "our; my",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -252,47 +252,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kauna sā saṅkaṭa mōra garība kō jō tuma sē nahīṁ jāta haṭārō",
-    "english": "{0,1:What }{2:distress }{5:can befall }{4:poor }{3:me }{6:that }{7,8:you }{9,10:cannot }{11:ward off?}",
+    "english": "{0,1:What }{2:trouble }{5:could there be for }{3:poor }{4:me }{6:that }{7,8:you }{9,10:could not }{11:turn back?}",
     "words": [
       {
         "roman": "Kauna",
-        "gloss": "what; which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "kind of; sort of",
+        "gloss": "sort of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkaṭa",
-        "gloss": "distress; crisis; affliction",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mōra",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garība",
-        "gloss": "poor one; humble devotee",
+        "gloss": "poor man",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to; of; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "which; that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sē",
-        "gloss": "by; from",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -316,13 +316,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāta",
-        "gloss": "goes; is able [passive auxiliary]",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṭārō",
-        "gloss": "removed; repelled; warded off",
+        "gloss": "turned back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,53 +383,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya hanumāna gusāīṁ kṛpā karō mahārāja",
-    "english": "{0:Victory, }{1:victory, }{2:victory, }{3:O }{4:Lord Hanumān! }{6:Show }{5:mercy, }{7:O great king!}",
+    "english": "{0:Victory, }{1:victory, }{2:victory, }{4:Lord }{3:Hanumān! }{6:Have }{5:mercy, }{7:great king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gusāīṁ",
-        "gloss": "master; spiritual lord; Goswami",
+        "gloss": "lord, master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "mercy, kindness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karō",
-        "gloss": "do; bestow; grant",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāja",
-        "gloss": "great king; sovereign lord",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tana mēṁ tumarē śakti virājē mana bhakti sē bhīnā",
-    "english": "{1:In }{2:your }{0:body }{3:power }{4:resides; }{5:the mind }{8:is steeped }{6,7:in devotion.}",
+    "english": "{1:In }{2:your }{0:body }{4:lives }{3:power, }{5:your heart }{8:is soaked }{7:in }{6:love.}",
     "words": [
       {
         "roman": "Tana",
@@ -518,37 +518,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakti",
-        "gloss": "power; divine energy; strength",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virājē",
-        "gloss": "resides; shines; is seated",
+        "gloss": "sits in splendour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving service",
+        "gloss": "devotion, love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "with; by",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhīnā",
-        "gloss": "steeped; drenched; soaked",
+        "gloss": "soaked",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -621,17 +621,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jō jana tumarī śaraṇa mēṁ āē duḥkha darada hara līnā",
-    "english": "{0,1:Whoever }{5:comes }{4:into }{2:your }{3:refuge, }{6:their sorrow }{7:and pain }{8,9:you take away.}",
+    "english": "{0,1:Whoever }{5:comes }{4:to }{2:your }{3:shelter, }{6:their sorrow }{7:and pain }{8,9:you take away.}",
     "words": [
       {
         "roman": "Jō",
-        "gloss": "whichever; who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jana",
-        "gloss": "person; devotee; mortal",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -643,43 +643,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇa",
-        "gloss": "shelter; refuge",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in; into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āē",
-        "gloss": "comes; came",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darada",
-        "gloss": "pain; affliction",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "taking away; dispelling",
+        "gloss": "taking away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līnā",
-        "gloss": "took; removed completely",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -722,35 +722,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hanumata duḥkha darada hara līnā",
-    "english": "{0:Hanuman }{3,4:has taken away }{1:sorrow }{2:and pain.}",
+    "english": "{0:Hanumān }{3,4:has taken away }{1:sorrow }{2:and pain.}",
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darada",
-        "gloss": "pain; affliction",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "taking away; dispelling",
+        "gloss": "taking away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līnā",
-        "gloss": "took; removed completely",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -817,35 +817,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahāvīra prabhu hama dukhiyana kē tuma hō garība nivāja",
-    "english": "{0:O Mahavira, }{1:Lord, }{4:for }{2:us }{3:suffering ones }{5:you }{6:are }{7,8:the cherisher of the poor.}",
+    "english": "{0:Great hero, }{1:Lord, }{4:for }{2:us }{3:who suffer }{5:you }{6:are }{8:the friend }{7:of the poor.}",
     "words": [
       {
         "roman": "Mahāvīra",
-        "gloss": "Great Hero; Hanumān",
+        "gloss": "great hero; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hama",
-        "gloss": "we; us",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhiyana",
-        "gloss": "suffering ones; afflicted ones",
+        "gloss": "the suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of; for",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -863,13 +863,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "garība",
-        "gloss": "poor; destitute; humble",
+        "gloss": "the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāja",
-        "gloss": "cherisher; benefactor; comforter",
+        "gloss": "one who cherishes and helps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -918,11 +918,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hanumata tuma hō garība nivāja hanumata",
-    "english": "{0:O Hanuman, }{1:you }{2:are }{3,4:the cherisher of the poor, }{5:O Hanuman!}",
+    "english": "{0:Hanumān, }{1:you }{2:are }{4:the friend }{3:of the poor, }{5:Hanumān!}",
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,19 +940,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "garība",
-        "gloss": "poor; destitute; humble",
+        "gloss": "the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāja",
-        "gloss": "cherisher; benefactor; comforter",
+        "gloss": "one who cherishes and helps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumata",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1013,23 +1013,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma lakhana vaidēhī tuma para sadā rahē haraṣāē",
-    "english": "{0:Rama, }{1:Lakshmana, }{2:and Vaidehi }{5:always }{6:remain }{7:delighted }{4:with }{3:you.}",
+    "english": "{0:Rāma, }{1:Lakṣmaṇa }{2:and Vaidehī }{6:have }{5:always }{6:been }{7:delighted }{4:with }{3:you.}",
     "words": [
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaidēhī",
-        "gloss": "daughter of Videha; Sītā",
+        "gloss": "princess of Videha; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1041,25 +1041,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "upon; with; toward",
+        "gloss": "over, with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahē",
-        "gloss": "remained; stay; remain",
+        "gloss": "remained",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṣāē",
-        "gloss": "gladdened; delighted; pleased",
+        "gloss": "delighted",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1162,29 +1162,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hṛdaya cīra kē rāma siyā kā hṛdaya cīra kē rāma siyā kā darśana diyā karāya",
-    "english": "{1,2:Tearing open }{0:your chest }{3,4,5:to reveal Rāma and Sītā, }{7,8:tearing open }{6:your chest }{9,10,11:to reveal Rāma and Sītā, }{13,14:you granted }{12:the sight of them.}",
+    "english": "{1,2:Tearing open }{0:your breast, }{3:Rāma }{4,5:and Sītā, }{7,8:tearing open }{6:your breast, }{9:Rāma }{10,11:and Sītā, }{13,14:you gave us }{12:the sight of them.}",
     "words": [
       {
         "roman": "Hṛdaya",
-        "gloss": "heart; chest",
+        "gloss": "heart, breast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cīra",
-        "gloss": "rending; tearing open",
+        "gloss": "tearing open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having done [conjunctive marker]",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1202,25 +1202,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hṛdaya",
-        "gloss": "heart; chest",
+        "gloss": "heart, breast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cīra",
-        "gloss": "rending; tearing open",
+        "gloss": "tearing open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having done [conjunctive marker]",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Hanumān’s lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1238,19 +1238,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśana",
-        "gloss": "sacred vision; sight; beholding",
+        "gloss": "sight of the divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [completive auxiliary]",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāya",
-        "gloss": "caused to do; granted; arranged",
+        "gloss": "brought about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1287,29 +1287,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hanumata darśana diyā karāya",
-    "english": "{0:Hanuman }{2,3:granted }{1:the sacred vision.}",
+    "english": "{0:Hanumān }{2,3:gave }{1:the sight of them.}",
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "sacred vision; sight; beholding",
+        "gloss": "sight of the divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [completive auxiliary]",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāya",
-        "gloss": "caused to do; granted; arranged",
+        "gloss": "brought about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1376,7 +1376,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dōu kara jōṛa araja hanumaṁtā kahiyō prabhu sē āja",
-    "english": "{0:With both }{1:hands }{2:joined, }{3:I plead: }{4:Hanumān, }{5:convey }{6,7:my prayer to the Lord }{8:today.}",
+    "english": "{0:Both }{1:hands }{2:joined, }{3:I plead: }{4:Hanumān, }{5:speak }{7:to }{6:the Lord }{8:today.}",
     "words": [
       {
         "roman": "Dōu",
@@ -1386,43 +1386,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "hands; palms",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōṛa",
-        "gloss": "joining; folding",
+        "gloss": "joining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "araja",
-        "gloss": "petition; plea; humble request",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumaṁtā",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahiyō",
-        "gloss": "please speak; please convey",
+        "gloss": "please say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord and Master; Rāma",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "to; with",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1477,29 +1477,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hanumata kahiyō prabhu sē āja hanumata",
-    "english": "{0:O Hanuman, }{1:speak }{2,3:to the Lord }{4:today, }{5:O Hanuman!}",
+    "english": "{0:Hanumān, }{1:speak }{3:to }{2:the Lord }{4:today, }{5:Hanumān!}",
     "words": [
       {
         "roman": "Hanumata",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahiyō",
-        "gloss": "please speak; please convey",
+        "gloss": "please say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord and Master; Rāma",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "to; with",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1511,7 +1511,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanumata",
-        "gloss": "prominent-jawed one; Rāma’s monkey devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1554,35 +1554,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya hanumāna gusāīṁ",
-    "english": "{0:Victory, }{1:victory, }{2:victory, }{3:O Hanuman, }{4:Lord Master!}",
+    "english": "{0:Victory, }{1:victory, }{2:victory, }{4:Lord }{3:Hanumān!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gusāīṁ",
-        "gloss": "master; spiritual lord; Goswami",
+        "gloss": "lord, master",
         "concept_key": "",
         "preserve_in_english": false
       }

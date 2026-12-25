@@ -107,7 +107,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tero cākar kare pukār bhavānī beg padhāro nā",
-    "english": "{0:Your }{1:servant }{2,3:calls out, }{4:Bhavani, }{7:please }{6:arrive }{5:swiftly.}",
+    "english": "{0:Your }{1:servant }{2,3:is calling, }{4:Bhavānī: }{7:won’t you }{6:come, }{5:and quickly?}",
     "words": [
       {
         "roman": "Tero",
@@ -123,37 +123,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "makes / offers",
+        "gloss": "makes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukār",
-        "gloss": "cry / call / supplication",
+        "gloss": "call, cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
+        "gloss": "wife of Bhava, who is Śiva; the Mother; Bhavānī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beg",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padhāro",
-        "gloss": "arrive / grace with presence",
+        "gloss": "come, honour us by coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -190,29 +190,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavānī beg padhāro nā",
-    "english": "{0:Bhavani, }{3:please }{2:arrive }{1:swiftly.}",
+    "english": "{0:Bhavānī, }{3:won’t you }{2:come, }{1:and quickly?}",
     "words": [
       {
         "roman": "Bhavānī",
-        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
+        "gloss": "wife of Bhava, who is Śiva; the Mother; Bhavānī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beg",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padhāro",
-        "gloss": "arrive / grace with presence",
+        "gloss": "come, honour us by coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -273,23 +273,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aisī bhūl bhaī kyā karanī saṅkaṭ ṭāro nā",
-    "english": "{3:What }{4:have I done, }{0:what }{1:terrible mistake }{2:have I made? }{7:Please }{6:ward off }{5:the calamity.}",
+    "english": "{0:How }{1:did I go }{2:so wrong? }{3:What }{4:have I done? }{7:Won’t you }{6:turn away }{5:this trouble?}",
     "words": [
       {
         "roman": "Aisī",
-        "gloss": "such / of this kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūl",
-        "gloss": "mistake / lapse / error",
+        "gloss": "mistake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "happened / occurred",
+        "gloss": "happened",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -301,25 +301,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "karanī",
-        "gloss": "deed / action",
+        "gloss": "deed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkaṭ",
-        "gloss": "distress / calamity / crisis",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭāro",
-        "gloss": "avert / dispel / ward off",
+        "gloss": "turn away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -368,23 +368,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bigaṛ gaī kachu rahī na bākī",
-    "english": "{0,1:Everything has gone to ruin; }{2,4:nothing }{3,5:is left.}",
+    "english": "{0,1:Everything has gone to ruin, }{4,2:nothing }{3,5:is left;}",
     "words": [
       {
         "roman": "Bigaṛ",
-        "gloss": "ruined / spoiled (stem)",
+        "gloss": "spoiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "went / became (auxiliary)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "anything / any",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,13 +396,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "not / no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bākī",
-        "gloss": "left / remaining",
+        "gloss": "left over",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -433,23 +433,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Beg sudhāro nā",
-    "english": "{2:Please }{1:mend it }{0:swiftly.}",
+    "english": "{2:won’t you }{1:mend it, }{0:and quickly?}",
     "words": [
       {
         "roman": "Beg",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhāro",
-        "gloss": "set right / mend / restore",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -510,23 +510,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aiso supano hamane na jāno duḥkh nivāro nā",
-    "english": "{2:I }{3:never }{4:imagined }{0,1:such a dream; }{7:please }{6:dispel }{5:this sorrow.}",
+    "english": "{0,1:Such a dream }{2:I }{3:never }{4:imagined; }{7:won’t you }{6:take away }{5:this sorrow?}",
     "words": [
       {
         "roman": "Aiso",
-        "gloss": "such / like this",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "supano",
-        "gloss": "dream / nightmare",
+        "gloss": "dream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamane",
-        "gloss": "we / I",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -538,25 +538,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāno",
-        "gloss": "knew / anticipated / imagined",
+        "gloss": "knew, imagined",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkh",
-        "gloss": "sorrow / suffering / pain",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "remove / dispel / alleviate",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -581,17 +581,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aiso supano",
-    "english": "{0,1:Such a dream...}",
+    "english": "{0,1:Such a dream…}",
     "words": [
       {
         "roman": "Aiso",
-        "gloss": "such / like this",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "supano",
-        "gloss": "dream / nightmare",
+        "gloss": "dream",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -634,23 +634,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Niṣṭhur bhaī nadar kyoṃ jagadambā",
-    "english": "{3:Why }{2:has Your gaze }{1:turned }{0:harsh, }{4:O Mother of the Universe?}",
+    "english": "{3:Why }{2:have your eyes }{1:grown }{0:so cold, }{4:Mother of the universe?}",
     "words": [
       {
         "roman": "Niṣṭhur",
-        "gloss": "harsh / cold / unfeeling",
+        "gloss": "cruel, without feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "became / turned",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nadar",
-        "gloss": "gaze / sight / regard",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -662,7 +662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambā",
-        "gloss": "Mother of the Universe",
+        "gloss": "Mother of the universe; Śakti",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -693,23 +693,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā̃ṅkh ughāro nā",
-    "english": "{2:Please }{1:open }{0:Your eyes.}",
+    "english": "{2:Won’t you }{1:open }{0:your eyes?}",
     "words": [
       {
         "roman": "Ā̃ṅkh",
-        "gloss": "eye / eyes",
+        "gloss": "eye",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ughāro",
-        "gloss": "open / uncover",
+        "gloss": "open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -776,35 +776,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāran kaun bhayo jag jananī so duḥkh jāro nā",
-    "english": "{1:What }{0:has caused }{2:this, }{3,4:O Mother of the World? }{8:Please }{7:burn away }{5:that }{6:sorrow.}",
+    "english": "{1:What }{0:is the reason }{2:this has happened, }{3:world-}{4:mother? }{8:Won’t you }{7:burn away }{5:this }{6:sorrow?}",
     "words": [
       {
         "roman": "Kāran",
-        "gloss": "cause / reason",
+        "gloss": "reason",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaun",
-        "gloss": "what / which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "happened / was / arose",
+        "gloss": "happened",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "world / universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jananī",
-        "gloss": "mother / progenitor",
+        "gloss": "mother who gives birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -816,19 +816,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkh",
-        "gloss": "sorrow / suffering / pain",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāro",
-        "gloss": "burn / consume / destroy",
+        "gloss": "burn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -871,35 +871,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāran kaun bhayo jag jananī",
-    "english": "{1:What }{0:has caused }{2:this, }{3,4:O Mother of the World?}",
+    "english": "{1:What }{0:is the reason }{2:this has happened, }{3:world-}{4:mother?}",
     "words": [
       {
         "roman": "Kāran",
-        "gloss": "cause / reason",
+        "gloss": "reason",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaun",
-        "gloss": "what / which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "happened / was / arose",
+        "gloss": "happened",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "world / universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jananī",
-        "gloss": "mother / progenitor",
+        "gloss": "mother who gives birth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -942,23 +942,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bintī sun agyān hṛday kī",
-    "english": "{1:Hear }{0:the plea }{2,4:of this ignorant }{3:heart,}",
+    "english": "{1:Hear }{0:the plea }{4:of }{2:an unknowing }{3:heart;}",
     "words": [
       {
         "roman": "Bintī",
-        "gloss": "supplication / plea / prayer",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hear / listen to",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agyān",
-        "gloss": "ignorant / unknowing",
+        "gloss": "unknowing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1001,23 +1001,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sab niravāro nā",
-    "english": "{2:please }{1:resolve }{0:it all.}",
+    "english": "{2:won’t you }{1:settle }{0:it all?}",
     "words": [
       {
         "roman": "Sab",
-        "gloss": "all / everything",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niravāro",
-        "gloss": "resolve / settle / eliminate",
+        "gloss": "settle, clear away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1072,11 +1072,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavasāgar meṃ bahu ḍūbat hāth pasāro nā",
-    "english": "{3:I am sinking }{2:deep }{0,1:in the ocean of worldly existence; }{6:please }{5:extend }{4:Your hand.}",
+    "english": "{3:I am sinking }{2:deep }{0,1:in the ocean of this world; }{6:won’t you }{5:reach out }{4:your hand?}",
     "words": [
       {
         "roman": "Bhavasāgar",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1088,31 +1088,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahu",
-        "gloss": "deeply / greatly",
+        "gloss": "very much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍūbat",
-        "gloss": "sinking / drowning",
+        "gloss": "sinking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāth",
-        "gloss": "hand / arm",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pasāro",
-        "gloss": "stretch out / extend",
+        "gloss": "stretch out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1155,35 +1155,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakal dān dehi choṛi ambikā",
-    "english": "{2:grant }{0:every }{1:gift; }{3:apart from }{4:Ambika,}",
+    "english": "{2:Grant }{0:every }{1:gift; }{3:but for }{4:Ambikā}",
     "words": [
       {
         "roman": "Sakal",
-        "gloss": "all / entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dān",
-        "gloss": "gifts / charity / boons",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dehi",
-        "gloss": "grant; give",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛi",
-        "gloss": "leaving aside; apart from",
+        "gloss": "leaving aside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambikā",
-        "gloss": "Divine Mother",
+        "gloss": "“little mother”; the Mother; Ambikā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1226,35 +1226,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakal dān dehi choṛi ambikā",
-    "english": "{2:grant }{0:every }{1:gift; }{3:apart from }{4:Ambika,}",
+    "english": "{2:Grant }{0:every }{1:gift; }{3:but for }{4:Ambikā}",
     "words": [
       {
         "roman": "Sakal",
-        "gloss": "all / entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dān",
-        "gloss": "gifts / charity / boons",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dehi",
-        "gloss": "grant; give",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛi",
-        "gloss": "leaving aside; apart from",
+        "gloss": "leaving aside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambikā",
-        "gloss": "Divine Mother",
+        "gloss": "“little mother”; the Mother; Ambikā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1285,23 +1285,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur sahāro nā",
-    "english": "{2:there is no }{0:other }{1:support.}",
+    "english": "{2:there is no }{0:other }{1:to lean on.}",
     "words": [
       {
         "roman": "Aur",
-        "gloss": "other / another",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāro",
-        "gloss": "support / refuge / reliance",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "no / none (is not)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1362,7 +1362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tero cākar kahe ardās kṛpālī beg padhāro nā",
-    "english": "{0:Your }{1:servant }{2,3:offers this prayer, }{4:O Compassionate One: }{7:please }{6:arrive }{5:swiftly.}",
+    "english": "{0:Your }{1:servant }{2,3:makes this prayer, }{4:merciful one: }{7:won’t you }{6:come, }{5:and quickly?}",
     "words": [
       {
         "roman": "Tero",
@@ -1378,37 +1378,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahe",
-        "gloss": "speaks / utters / offers",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ardās",
-        "gloss": "prayer / petition / humble supplication",
+        "gloss": "humble prayer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpālī",
-        "gloss": "Compassionate Mother / Gracious One",
+        "gloss": "merciful one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beg",
-        "gloss": "swiftly / quickly",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padhāro",
-        "gloss": "arrive / grace with presence",
+        "gloss": "come, honour us by coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "please / won't you (entreating particle)",
+        "gloss": "won’t you",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -170,11 +170,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukh mẽ kare na koy",
-    "english": "{1:in }{0:joy, }{3,4:no one }{2:does.}",
+    "english": "{1:in }{0:joy }{3,4:no one }{2:does;}",
     "words": [
       {
         "roman": "sukh",
-        "gloss": "happiness; comfort; joy",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -186,19 +186,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "does; performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koy",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -241,17 +241,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo sukh mẽ sumiran kare",
-    "english": "{0:If one }{3,4:remembers God }{2:in }{1:joy,}",
+    "english": "{0:if one }{3,4:remembered God }{2:in }{1:joy,}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "whoever; if one",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness; comfort; joy",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -263,13 +263,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance of God; devotional recollection",
+        "gloss": "remembering God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does; performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "to dukh kāhe ko hoy",
-    "english": "{0:then }{2,3:why }{1:would sorrow }{4:arise?}",
+    "english": "{2,3:why }{0:then }{4:would }{1:sorrow }{4:come?}",
     "words": [
       {
         "roman": "to",
@@ -322,25 +322,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukh",
-        "gloss": "sorrow; suffering; distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhe",
-        "gloss": "why; for what",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "for; to",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoy",
-        "gloss": "would occur; would be",
+        "gloss": "would be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,23 +383,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sumiran kar le mere manā",
-    "english": "{0,1,2:Remember Hari, }{3:O my }{4:heart,}",
+    "english": "{0,1,2:Remember the Lord, }{3:my }{4:heart;}",
     "words": [
       {
         "roman": "sumiran",
-        "gloss": "remembrance of the divine; here Hari, named in the next line",
+        "gloss": "remembering God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; [benefactive auxiliary for oneself]",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manā",
-        "gloss": "O heart; the inner mind addressed by the singer",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -460,7 +460,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terī bītī umar hari nām binā",
-    "english": "{0:Your }{2:life }{1:has passed }{5:without }{3,4:the name of Hari.}",
+    "english": "{0:your }{2:life }{1:has gone by }{5:without }{3:Hari’s }{4:name.}",
     "words": [
       {
         "roman": "terī",
@@ -470,25 +470,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bītī",
-        "gloss": "passed; spent; elapsed",
+        "gloss": "gone by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "umar",
-        "gloss": "life; lifetime; lifespan",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "of the remover of evil and sin; Divine Lord; Viṣṇu/Kṛṣṇa",
+        "gloss": "the one who takes away sorrow; the Lord to be remembered; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "name; here, the divine name of Hari",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -561,7 +561,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kūp nīr bin dhenu kṣīr bin dharatī megh binā",
-    "english": "{0:A well }{2:without }{1:water, }{3:a cow }{5:without }{4:milk, }{6:the earth }{8:without }{7:rain clouds,}",
+    "english": "{0:A well }{2:without }{1:water, }{3:a cow }{5:without }{4:milk, }{6:the earth }{8:without }{7:clouds;}",
     "words": [
       {
         "roman": "kūp",
@@ -583,7 +583,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhenu",
-        "gloss": "milch cow; cow",
+        "gloss": "milch cow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -601,13 +601,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharatī",
-        "gloss": "earth; ground",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "megh",
-        "gloss": "rain cloud; cloud",
+        "gloss": "rain clouds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -656,17 +656,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaise taruvar phal bin hīnā",
-    "english": "{0:just as }{1:a tree }{4:is barren }{3:without }{2:fruit,}",
+    "english": "{0:as }{1:a tree }{4:is poor }{3:without }{2:fruit,}",
     "words": [
       {
         "roman": "jaise",
-        "gloss": "just as; like",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taruvar",
-        "gloss": "noble tree; fruitful tree",
+        "gloss": "tree",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -684,7 +684,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hīnā",
-        "gloss": "devoid; destitute; deficient",
+        "gloss": "lacking, poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -727,29 +727,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taise prāṇī hari nām binā",
-    "english": "{0:so is }{1:a living being }{4:without }{2,3:the name of Hari.}",
+    "english": "{0:so }{1:is a living soul }{4:without }{2:Hari’s }{3:name.}",
     "words": [
       {
         "roman": "taise",
-        "gloss": "so; in that same way",
+        "gloss": "so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇī",
-        "gloss": "a living being; a mortal creature",
+        "gloss": "living being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "of the remover of evil and sin; Divine Lord; Viṣṇu/Kṛṣṇa",
+        "gloss": "the one who takes away sorrow; the Lord to be remembered; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "name; here, the divine name of Hari",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -822,7 +822,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "deh nain bin rain cand bin mandir dīp binā",
-    "english": "{0:A body }{2:without }{1:eyes, }{3:a night }{5:without }{4:the moon, }{6:a temple }{8:without }{7:a lamp,}",
+    "english": "{0:A body }{2:without }{1:eyes, }{3:a night }{5:without }{4:the moon, }{6:a temple }{8:without }{7:a lamp;}",
     "words": [
       {
         "roman": "deh",
@@ -862,13 +862,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandir",
-        "gloss": "temple; house",
+        "gloss": "temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīp",
-        "gloss": "lamp; light",
+        "gloss": "lamp",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -911,29 +911,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaise paṇḍit ved vihīnā",
-    "english": "{0:just as }{1:a scholar }{3:is bereft }{2:of the Vedas,}",
+    "english": "{0:as }{1:a pandit }{3:is empty }{2:without the Vedas,}",
     "words": [
       {
         "roman": "jaise",
-        "gloss": "just as; like",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṇḍit",
-        "gloss": "a scholar; learned pandit",
+        "gloss": "scholar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ved",
-        "gloss": "the Vedas; sacred texts",
+        "gloss": "the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vihīnā",
-        "gloss": "bereft; devoid; lacking",
+        "gloss": "lacking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1006,47 +1006,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kām krodh mad lobh nivāro chā̃ḍi de ab sant janā",
-    "english": "{4:Drive out }{0:lust, }{1:anger, }{2:pride, }{3:and greed; }{5,6:cast them off }{7:now, }{8,9:O saints.}",
+    "english": "{0:Lust, }{1:anger, }{2:pride }{3:and greed: }{4:drive them out, }{7:now }{5,6:let them go, }{8:good }{9:people.}",
     "words": [
       {
         "roman": "kām",
-        "gloss": "lust; sensual desire",
+        "gloss": "lust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krodh",
-        "gloss": "anger; wrath",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mad",
-        "gloss": "pride; arrogance; intoxication",
+        "gloss": "pride",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lobh",
-        "gloss": "greed; covetousness",
+        "gloss": "greed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "drive out; dispel",
+        "gloss": "drive out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chā̃ḍi",
-        "gloss": "cast off; abandon",
+        "gloss": "let go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; [completive auxiliary]",
+        "gloss": "do for good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1058,13 +1058,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sant",
-        "gloss": "saint; holy; noble",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janā",
-        "gloss": "people; person; devotee",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1107,35 +1107,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahai nānak śāh sun bhagavantā",
-    "english": "{0:Says }{1:Nānak }{2:Śāh, }{3:listen, }{4:O Lord:}",
+    "english": "{0:Says }{1:Nānak }{2:Śāh: }{3:listen, }{4:Blessed Lord,}",
     "words": [
       {
         "roman": "kahai",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānak",
-        "gloss": "Guru Nānak",
+        "gloss": "the first Sikh Guru; Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śāh",
-        "gloss": "king; sovereign master; spiritual king",
+        "gloss": "king, a title of honour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "listen; hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavantā",
-        "gloss": "O Lord; O Blessed One",
+        "gloss": "O Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1178,7 +1178,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī nahī̃ jag mẽ apnā",
-    "english": "{0,1:no one }{2,3:in the world }{4:is one's own.}",
+    "english": "{0,1:no one }{2,3:in the world }{4:is one’s own.}",
     "words": [
       {
         "roman": "koī",
@@ -1237,23 +1237,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sumiran kar le",
-    "english": "{0,1,2:Remember Hari.}",
+    "english": "{0,1,2:Remember the Lord.}",
     "words": [
       {
         "roman": "sumiran",
-        "gloss": "remembrance of the divine; here Hari, named in the refrain",
+        "gloss": "remembering God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; [benefactive auxiliary for oneself]",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       }

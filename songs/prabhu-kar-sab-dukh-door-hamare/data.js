@@ -46,11 +46,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "[Dhrupad ālāp]",
-    "english": "{0:[Dhrupad} {1:ālāp]}",
+    "english": "{0:[Dhrupad }{1:ālāp]}",
     "words": [
       {
         "roman": "[Dhrupad",
-        "gloss": "North Indian classical vocal genre",
+        "gloss": "an old and austere form of Indian song",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -105,17 +105,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu kara saba dukha dūra hamāre",
-    "english": "{0:O Lord,} {1,4:dispel} {2:all} {5:our} {3:sorrows,}",
+    "english": "{0:Lord, }{1,4:drive away }{2:all }{5:our }{3:sorrows;}",
     "words": [
       {
         "roman": "prabhu",
-        "gloss": "O Lord; master",
+        "gloss": "O Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; render; do",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -127,13 +127,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukha",
-        "gloss": "sorrows; sufferings; distresses",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "far; distant; removed",
+        "gloss": "far away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -182,7 +182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇa paṛe hama dāsa tumhāre",
-    "english": "{2:We,} {4:your} {3:servants,} {1:have sought} {0:refuge.}",
+    "english": "{2:we, }{4:Your }{3:servants, }{1:have come }{0:to You for refuge.}",
     "words": [
       {
         "roman": "śaraṇa",
@@ -192,7 +192,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṛe",
-        "gloss": "fallen; having taken [refuge]",
+        "gloss": "fallen; thrown down for refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -247,7 +247,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakala jagata tumane upajāyā",
-    "english": "{2:You} {3:brought forth} {0:the entire} {1:universe,}",
+    "english": "{2:You }{3:brought into being }{0:the whole }{1:world,}",
     "words": [
       {
         "roman": "sakala",
@@ -263,7 +263,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tumane",
-        "gloss": "You [ergative]",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,7 +306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma hī ho pratipālanahāre",
-    "english": "{0:You} {1:alone} {2:are} {3:the sustainer.}",
+    "english": "{0:You }{1:alone }{2:are }{3:its keeper.}",
     "words": [
       {
         "roman": "tuma",
@@ -316,7 +316,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; only [emphatic]",
+        "gloss": "alone; only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -328,7 +328,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pratipālanahāre",
-        "gloss": "the sustainer; the nourisher; one who maintains",
+        "gloss": "the one who keeps and nurtures",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -359,7 +359,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakala vyāpaka antarajāmi",
-    "english": "{0,1:O all-pervading} {2:inner ruler,}",
+    "english": "{0,1:You are in everything, }{2:the ruler within;}",
     "words": [
       {
         "roman": "sakala",
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antarajāmi",
-        "gloss": "indwelling ruler; inner witness; knower of inner hearts",
+        "gloss": "ruler within; knower of hearts",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -418,7 +418,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhyāvata sura nara munigaṇa sāre",
-    "english": "{4:all} {1:gods,} {2:humans,} {3:and hosts of sages} {0:meditate upon You.}",
+    "english": "{4:all }{1:the gods, }{2:humankind }{3:and the sages }{0:meditate on You.}",
     "words": [
       {
         "roman": "dhyāvata",
@@ -483,7 +483,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāma tumhāro saba sukhadāyaka",
-    "english": "{1:Your} {0:Name} {3:is the giver of} {2:all} {3:happiness,}",
+    "english": "{1:Your }{0:Name }{3:gives }{2:every }{3:happiness,}",
     "words": [
       {
         "roman": "nāma",
@@ -548,35 +548,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakala doṣa bhaya pāpa nivāre",
-    "english": "{4:it dispels} {0:all} {1:faults,} {2:fear,} {3:and sin.}",
+    "english": "{4:and drives away }{0:every }{1:fault, }{2:fear }{3:and sin.}",
     "words": [
       {
         "roman": "sakala",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣa",
-        "gloss": "faults; defects; blemishes",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaya",
-        "gloss": "fear; terror; dread",
+        "gloss": "fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sins; misdeeds; demerits",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāre",
-        "gloss": "dispels; wards off; removes",
+        "gloss": "drives away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -607,11 +607,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saccidānanda rūpa tumhāro",
-    "english": "{2:Your} {1:form is} {0:existence-consciousness-bliss,}",
+    "english": "{2:Your }{1:very being is }{0:existence, consciousness and bliss;}",
     "words": [
       {
         "roman": "saccidānanda",
-        "gloss": "existence-consciousness-bliss; being-awareness-joy",
+        "gloss": "existence, consciousness and bliss",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -660,7 +660,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmānanda sadā mana dhāre",
-    "english": "{0:Brahmananda} {1:ever} {3:holds Your form in his} {2:heart.}",
+    "english": "{0:Brahmānanda }{1:holds it always }{2,3:in his heart.}",
     "words": [
       {
         "roman": "brahmānanda",
