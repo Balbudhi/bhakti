@@ -23,6 +23,7 @@ window.SONG_META = {
     "Visvamitra",
     "Surya"
   ],
+  "titleScript": "गायत्री मन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7239231e066a92c628042d4282f4189bcd2aa736487b764cee5131ba919888d4.m4a",

@@ -25,6 +25,7 @@ window.SONG_META = {
     "Durga",
     "Sakti"
   ],
+  "titleScript": "दुर्गा सूक्तम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/75b5c37ce982eb93cafdf781a8d25ed14436ce9a84af08fdc8cb2a68e7477053.m4a",

@@ -22,6 +22,7 @@ window.SONG_META = {
     "Vyasa",
     "Visnu"
   ],
+  "titleScript": "विष्णु सहस्रनाम फलश्रुति",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1fe358a9f8a76354833dba9c1d45c9c92c866161d0ba977e1015c5e62e2f0b44.m4a",

@@ -29,6 +29,7 @@ window.SONG_META = {
     "Visnu",
     "Venkatesa"
   ],
+  "titleScript": "श्री वेङ्कटेश करावलम्ब स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ffa0d0d2ca49d5b4be83efd8f2ba810ad88f41cdc9bf89eb3ebdb834168d3d8b.m4a",

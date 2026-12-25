@@ -24,6 +24,7 @@ window.SONG_META = {
     "Svami Brahmananda",
     "Visnu"
   ],
+  "titleScript": "श्री हरिशरणाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/41f7ebfdb7387e2605d31ae2284b15722de1a88b28d58daa77427caf3663b561.m4a",

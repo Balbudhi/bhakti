@@ -23,6 +23,7 @@ window.SONG_META = {
     "Vyasa",
     "Siva"
   ],
+  "titleScript": "विश्वनाथाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9a1bb1ed9bfbd20cdfebc7eee8f9b5ef05565d35782ad4705484419be1e3370d.m4a",

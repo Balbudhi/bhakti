@@ -28,30 +28,45 @@ assert.equal(ordinaryTitle(meta('Śirḍī Vṛkṣa'), 'shrdi-vrksha'), 'Shirdi
 assert.equal(ordinaryTitle(meta('Achyuta Sāṃba'), 'zzz'), 'Achyuta Samba');
 
 const reader = (title, lines, sequence, more) => ({SONG_META: meta(title, [], more), SONG_LINES: lines, SONG_SEQUENCE: sequence.map(ref => ({ref}))});
-const lines = {a: {source: 'पहले, वैष्णव जन तो।', roman: 'pahle, Vaiṣṇav jan to'}, b: {source: 'एक दो', roman: 'Vaiṣṇav jan to'}, c: {source: 'राम नाम', roman: 'Rām nām'}};
+const lines = {a: {source: 'पहले, वैष्णव जन तो।', roman: 'pahle, Vaiṣṇav jan to'}, b: {source: 'एक दो', roman: 'Vaiṣṇav jan to hai'}, c: {source: 'राम नाम', roman: 'Rām nām'}};
 assert.equal(nativeTitle(reader('Vaiṣṇav Jan To', lines, ['a'])), 'वैष्णव जन तो');
 assert.equal(nativeTitle(reader('Vaiṣṇav Jan To', lines, ['b'])), '', 'unaligned words are not guessed');
 assert.equal(nativeTitle(reader('Rām Nām', lines, ['a'])), '', 'an unperformed line is not used');
+// The same words romanised another way, or sung in separate lines, still match.
+const varied = {a: {source: 'साईं की पालकी', roman: 'sāīm̐ kī pālakī'}, b: {source: 'मेरे राम', roman: 'mērē rāma'}, c: {source: 'राम चलीसा', roman: 'rāma calīsā'}};
+assert.equal(nativeTitle(reader('Sāī̃ Kī Pālkī', varied, ['a'])), 'साईं की पालकी');
+assert.equal(nativeTitle(reader('Mere Rām · Pālakī', varied, ['a', 'b'])), 'मेरे राम पालकी');
+assert.equal(nativeTitle(reader('Jaya Mātā', {a: {source: 'नमो जयमाता', roman: 'namo jayamātā'}}, ['a'])), 'जयमाता', 'a title written as one word');
+assert.equal(nativeTitle(reader('Jaya Mātā', {a: {source: 'जयमाता ॥', roman: 'jaya mātā'}}, ['a'])), 'जयमाता', 'a whole line that is the title');
+assert.equal(nativeTitle(reader('Rām Cālīsā', varied, ['c'])), '', 'calīsā, forty, is not the title Cālīsā');
+assert.equal(nativeTitle(reader('Rām Nām', lines, ['a'], {titleScript: 'राम'})), 'राम', "the author's script is final");
 
 const full = reader('Rām Nām', lines, ['c'], {writer: 'Ādi Śaṅkarācārya · Narsiṃh', singer: 'Lucky <B>'});
 assert.deepEqual(searchHead(full, 'ram-naam', false), {
-  title: 'Ram Naam – Lyrics, Meaning & Translation',
-  description: 'Ram Naam (राम नाम): Hindi lyrics with English translation, transliteration and the meaning of every word. Poet: Adi Shankaracharya · Narsinh. Sung by Lucky <B>.',
+  native: 'राम नाम',
+  title: 'Ram Naam – राम नाम – Lyrics & Translation',
+  description: 'Ram Naam (Rām Nām): Hindi lyrics with English translation, transliteration and the meaning of every word. Poet: Adi Shankaracharya · Narsinh. Sung by Lucky <B>.',
 });
-assert.equal(searchHead(full, 'ram-naam', true).title, 'Ram Naam (Lucky <B>) – Lyrics, Meaning & Translation', 'repeated titles name the singer');
-assert.match(searchHead(reader('Rām Nām', lines, ['a']), 'x', false).description, /^Ram Nam \(Rām Nām\): /, 'IAST stands in for an unmatched script');
-assert.equal(searchHead(reader('Rām Nām', lines, ['c'], {languages: ['English']}), 'x', false).title, 'Ram Nam – Lyrics & Meaning');
+assert.equal(searchHead(full, 'ram-naam', true).title, 'Ram Naam – राम नाम – Lucky <B> – Lyrics & Translation', 'repeated titles name the singer');
+assert.equal(searchHead(reader('Rām Nām', lines, ['a']), 'x', false).title, 'Ram Nam – Lyrics & Translation', 'an unknown script is left out');
+assert.equal(searchHead(reader('Rām Nām', lines, ['c'], {languages: ['English']}), 'x', false).title, 'Ram Nam – राम नाम – Lyrics');
 // The author's own spelling is final.
 assert.equal(ordinaryTitle(meta('Kṛṣṇa', ['Krishna'], {searchTitle: 'Krushna'}), 'krishna'), 'Krushna');
 
 // Whole library: ordinary letters only, and no two pages share a title.
 const seen = new Map();
 const {readLibrary} = require('./search_titles.js');
+const scripts = require('../data/title-scripts.json');
+for (const [slug, title] of Object.entries(scripts)) {
+  assert.ok(fs.existsSync(path.join(root, 'songs', slug)), `title-scripts.json names a missing song: ${slug}`);
+  assert.doesNotMatch(title, /\p{Script=Latin}/u, slug);
+}
 const heads = readLibrary(root);
 assert.equal(heads.size, fs.readdirSync(path.join(root, 'songs')).filter(s => fs.existsSync(path.join(root, 'songs', s, 'data.js'))).length);
 for (const [slug, head] of heads) {
   assert.match(head.ordinary, /^[\x20-\x7e]+$/, `${slug}: ${head.ordinary}`);
+  if (!head.native) console.log(`${slug}: no title in its own script; add titleScript`);
   assert.ok(!seen.has(head.title), `${slug} and ${seen.get(head.title)} share a title: ${head.title}`);
   seen.set(head.title, slug);
 }
-console.log(`Search titles: ordinary spelling, aligned native script, ${heads.size} distinct page titles`);
+console.log(`Search titles: ordinary spelling, original script, ${heads.size} distinct page titles`);

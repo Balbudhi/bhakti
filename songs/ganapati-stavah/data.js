@@ -23,6 +23,7 @@ window.SONG_META = {
     "Garga Rsi",
     "Ganesa"
   ],
+  "titleScript": "गणपति स्तवः",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/27a78e1b1f8089c9cadf1cea7c4d967fed04e6677ce4be3c89c4362eb8519898.m4a",

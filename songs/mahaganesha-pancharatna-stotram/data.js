@@ -28,6 +28,7 @@ window.SONG_META = {
     "Adi Sankaracarya & Saccidananda Sivabhinava Nrsimha Bharati",
     "Ganesa"
   ],
+  "titleScript": "श्री महागणेश पञ्चरत्न स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b8d24b38cf983a27dd1af8828248ca2bdee3d41fc4d1815481ece81999a79123.m4a",

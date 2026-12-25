@@ -26,6 +26,7 @@ window.SONG_META = {
     "Subrahmanya Astakam",
     "Adi Sankaracarya"
   ],
+  "titleScript": "सुब्रह्मण्य अष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/779194ad33668fa696687bfefbddf157d88d6524fa25a448ec1027a6a00f89eb.m4a",

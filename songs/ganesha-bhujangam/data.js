@@ -23,6 +23,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Ganesa"
   ],
+  "titleScript": "गणेश भुजङ्गम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3426a0fe25a2675396222692a1d698d72ba9bb931e749e59f5734d33e5c08dea.m4a",

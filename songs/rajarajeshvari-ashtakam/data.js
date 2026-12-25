@@ -26,6 +26,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Sakti"
   ],
+  "titleScript": "राजराजेश्वरी अष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8aa834f94c31d6bf220ffdc3e384c795486ca10b3790e6f0e06265851e00e2ef.m4a",

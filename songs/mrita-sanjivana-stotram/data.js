@@ -25,6 +25,7 @@ window.SONG_META = {
     "Vasistha",
     "Siva"
   ],
+  "titleScript": "मृतसञ्जीवन स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/39f57849cea0dfd3d4368d1a777368d7b98fbc64e227dbc301946f705d2f22e3.m4a",

@@ -23,6 +23,7 @@ window.SONG_META = {
     "Vasistha",
     "Siva"
   ],
+  "titleScript": "महामृत्युञ्जय मन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/39014aff68ab43c29cad978f3b7968a9bb616a1fea1ba25a4fb6730371e52441.m4a",

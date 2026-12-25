@@ -24,6 +24,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Krsna"
   ],
+  "titleScript": "कृष्णाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d7066c3d4f17e78d251faa7105ef3583bdf8dc66470c8ed2d2c464e3949ffc0a.m4a",

@@ -25,6 +25,7 @@ window.SONG_META = {
     "Vyasa",
     "Siva"
   ],
+  "titleScript": "श्री शिव सहस्रनाम स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3a4e6a85708dc03145a6d031e7cfc0fc6d246453859797955a3d56a653bdb181.m4a",

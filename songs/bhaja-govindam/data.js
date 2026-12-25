@@ -26,6 +26,7 @@ window.SONG_META = {
     "Krsna",
     "Visnu"
   ],
+  "titleScript": "भज गोविन्दम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/75875d73db54300f50b671b7e34f872a8b406236abd7f6c0da1feed0e8aadea6.m4a",

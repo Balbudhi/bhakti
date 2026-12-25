@@ -27,6 +27,7 @@ window.SONG_META = {
     "Kali",
     "Sakti"
   ],
+  "titleScript": "काली सहस्रनाम स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1aa79114e1c1e9b74bcadfa43eb532618ad8e4cba33037aa0d0ccbf021c77863.m4a",

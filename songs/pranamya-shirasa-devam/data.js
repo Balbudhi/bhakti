@@ -27,6 +27,7 @@ window.SONG_META = {
     "Vyasa",
     "Ganesa"
   ],
+  "titleScript": "प्रणम्य शिरसा देवम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b05ddb8e9c3b33770d35f81aeb06fd07416e514eedd23a6dd19086bbafd961aa.m4a",

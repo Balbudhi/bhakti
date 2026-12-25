@@ -25,6 +25,7 @@ window.SONG_META = {
     "Laksmi",
     "Sakti"
   ],
+  "titleScript": "आर्यादुर्गाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3875162c9d8969ab9bd59d895b7ffe9c910eecced4a2c2851db07cc764a49db9.m4a",

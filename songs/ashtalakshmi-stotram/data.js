@@ -26,6 +26,7 @@ window.SONG_META = {
     "Laksmi",
     "Sakti"
   ],
+  "titleScript": "अष्टलक्ष्मी स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d2b861fcd7310e2cd34c7e528bfdf47349eb97644c4e488457d46c6269907faa.m4a",

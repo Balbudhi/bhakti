@@ -23,6 +23,7 @@ window.SONG_META = {
     "Sri Rudra Laghunyasa",
     "Siva"
   ],
+  "titleScript": "श्री रुद्र लघुन्यास",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/90a7163d75784ef9dd7fd32e12e531707c517212cb7e9e2d7b3a87cfbbaf79b4.m4a",

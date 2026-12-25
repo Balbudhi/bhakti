@@ -23,6 +23,7 @@ window.SONG_META = {
     "Sakti",
     "Parvati"
   ],
+  "titleScript": "भवानी भुजङ्गम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9668ac5e5af5d2642709614f887bd733a80a89ee9e94fc72ee34aa13b3b3eede.m4a",

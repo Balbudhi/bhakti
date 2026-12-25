@@ -25,6 +25,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva"
   ],
+  "titleScript": "कालभैरवाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4ea86ead1ccac6a6732854abaf18d73b4ff0ef8cef0e63d2a34e9727cbf0ba19.m4a",

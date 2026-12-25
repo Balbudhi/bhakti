@@ -215,7 +215,7 @@ def _inputs(song_dir, model):
     paths = {'evidence/' + name: path for name, path in handoff_paths.items()}
     paths.update({'policy/' + name: ROOT / name for name in POLICIES})
     paths.update({'draft/song.txt': Path(selected['song_txt']), 'draft/align.json': Path(selected['align_json']), 'draft/receipt.json': Path(selected['receipt'])})
-    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'bhakti_translation_catalog.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py', 'bhakti_handoff_annotations.py'):
+    for name in ('bhakti_song_editor.py', 'song.py', 'audit_bhakti_contract.py', 'source_word_map.py', 'editorial_baselines.py', 'bhakti_translation_policy.py', 'bhakti_translation_catalog.py', 'search_song_subjects.py', 'tag_taxonomy.py', 'naming.py', 'bhakti_handoff_annotations.py', 'search_titles.js'):
         paths['engine/' + name] = CODE_ROOT / 'scripts' / name
     media = [p for p in sorted(song_dir.glob('audio.*')) if p.suffix in {'.m4a', '.mp3', '.wav', '.webm', '.opus', '.ogg', '.flac', '.aac', '.aif', '.aiff'}]
     if not media:
@@ -347,7 +347,10 @@ def _validate(candidate, inputs, expected, attempt_dir, timeout_seconds):
     scripts.mkdir(parents=True)
     for path in (CODE_ROOT / 'scripts').glob('*.py'):
         shutil.copy2(path, scripts / path.name)
+    # song.py build prints the song's search title and requires its original script.
+    shutil.copy2(CODE_ROOT / 'scripts/search_titles.js', scripts / 'search_titles.js')
     (sandbox / 'data').mkdir()
+    shutil.copy2(CODE_ROOT / 'data/title-scripts.json', sandbox / 'data/title-scripts.json')
     for name in ('editorial_baselines.json', 'song_tag_overrides.json', 'preserved_terms.json'):
         shutil.copy2(ROOT / 'data' / name, sandbox / 'data' / name)
     _write(sandbox / 'data/media.json', {'songs': {}})

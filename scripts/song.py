@@ -45,7 +45,7 @@ WORK = MAIN / ".transcription" / "songs"
 MUSIC = Path.home() / "Music" / "Music" / "Media.localized"
 AUDIO = (".m4a", ".mp3", ".webm", ".opus", ".flac", ".wav", ".aac", ".ogg", ".aif", ".aiff")
 FIELDS = ("title", "subtitle", "writer", "singer", "composer", "musicDirector", "ensemble", "languages",
-          "subjects", "aliases", "searchTitle", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
+          "subjects", "aliases", "searchTitle", "titleScript", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
 SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
 READER = ('global.window={};eval(require("fs").readFileSync(process.argv[1],"utf8"));'
           'process.stdout.write(JSON.stringify([window.SONG_META,window.SONG_TIMINGS]))')
@@ -342,6 +342,10 @@ def compile_song(slug):
         if not re.fullmatch(r"[A-Za-z0-9' ,-]+", meta["searchTitle"]):
             fail("searchTitle: write it the way people type it, in plain English letters")
         full["searchTitle"] = meta["searchTitle"]
+    if meta.get("titleScript"):
+        if re.search(r"[A-Za-z]", meta["titleScript"]) or not re.search(r"[^\W\d_]", meta["titleScript"]):
+            fail("titleScript: write the title in the song's own script")
+        full["titleScript"] = meta["titleScript"]
     if "singerGroup" in meta:
         if meta["singerGroup"] not in ("true", "false"):
             fail("singerGroup must be true or false")
@@ -568,8 +572,13 @@ def build(slug):
     (folder / "index.html").write_text(pipeline.page_html(pipeline.load_song_meta(folder), slug))
     print("\n".join(re.sub(r"\{[\d,]+:([^}]*)\}", r"\1", lines[r["ref"]]["english"]) for r in sequence))
     print("\nRead the English above aloud. Built", folder)
-    head = subprocess.run(["node", "scripts/search_titles.js", slug], cwd=ROOT, capture_output=True, text=True, check=True)
+    head = subprocess.run(["node", str(Path(__file__).with_name("search_titles.js")), slug], cwd=ROOT, capture_output=True, text=True)
+    if head.returncode not in (0, 3):
+        fail(head.stderr)
     print("\nIn search results (if people spell it differently, set searchTitle: in song.txt):\n" + head.stdout)
+    if head.returncode == 3:
+        fail("the title is not sung word for word, so its original script is unknown. "
+             "Add titleScript: to song.txt with the title in the song's own script, then build again")
     for need in unrecorded_reviews(slug):
         print("Before release, record:", need)
 

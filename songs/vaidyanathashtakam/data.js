@@ -23,6 +23,7 @@ window.SONG_META = {
     "Adi Sankaracarya",
     "Siva"
   ],
+  "titleScript": "वैद्यनाथाष्टकम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a142e6bba1d0aafe2f07c8b1aa5d24453bb1a3420336c785327f0524d3721695.m4a",

@@ -22,6 +22,7 @@ window.SONG_META = {
     "Aghamarsana Suktam",
     "Nirguna"
   ],
+  "titleScript": "अघमर्षण सूक्तम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1b11864fe93da4ccfd849821a06b97ce392460007ede5f6462e42a6c90f3f107.m4a",

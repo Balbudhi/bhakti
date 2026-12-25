@@ -25,6 +25,7 @@ window.SONG_META = {
     "Sarasvati",
     "Sakti"
   ],
+  "titleScript": "मेधा सूक्तम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/71adfe1c2979295c5979104791b9e83a7fb517ea0199a7c813684815a8371f95.m4a",

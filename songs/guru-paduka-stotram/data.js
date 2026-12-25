@@ -24,6 +24,7 @@ window.SONG_META = {
     "Sri Guru Paduka Stotram",
     "Saccidananda Sivabhinava Nrsimha Bharati"
   ],
+  "titleScript": "श्री गुरु पादुका स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dcfffefb8e2471414d918998f3b1f29ce7bcd11de607ced5c7114105a0882f49.m4a",

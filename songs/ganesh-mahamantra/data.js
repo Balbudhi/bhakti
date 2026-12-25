@@ -26,6 +26,7 @@ window.SONG_META = {
     "Ganesa Mahamantra",
     "Ganesa"
   ],
+  "titleScript": "गणेश महामन्त्र",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4f646d1c2e6906e6700ff172d026354eeeb0f1b81dd3e704c4085763bb8a35c1.m4a",

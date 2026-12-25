@@ -24,6 +24,7 @@ window.SONG_META = {
     "Ravana",
     "Siva"
   ],
+  "titleScript": "शिव ताण्डव स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0244239c9b2d7ba1cbf48927194c38786dcce3e8ac2e40188b1b811dc1177c29.m4a",

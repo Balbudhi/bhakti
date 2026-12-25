@@ -22,6 +22,7 @@ window.SONG_META = {
     "Vasistha",
     "Siva"
   ],
+  "titleScript": "दारिद्र्य दहन शिव स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2c526cd11a35cf907c99c8721f830b91ad9c40125e590f4da80d9ba241bf36b1.m4a",

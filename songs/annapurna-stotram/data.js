@@ -24,6 +24,7 @@ window.SONG_META = {
     "Annapurna",
     "Sakti"
   ],
+  "titleScript": "अन्नपूर्णा स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a3f089ece3414a9f68936b7cff202dee5398e9c69cfdf74a89ce49f48fe31ef5.m4a",

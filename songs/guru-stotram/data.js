@@ -21,6 +21,7 @@ window.SONG_META = {
     "Dhyana Mulam Guror Murtih",
     "Tasmai Shri Gurave Namah"
   ],
+  "titleScript": "गुरु स्तोत्रम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dbf4911f7bcc61e140b1ca7e04b755bce80ea7332febd6203350de382de4af8b.m4a",

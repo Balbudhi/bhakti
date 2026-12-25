@@ -21,6 +21,7 @@ window.SONG_META = {
     "Peace Prayer",
     "Mangalacaranam"
   ],
+  "titleScript": "मङ्गलाचरणम्",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74907a5fbdf6ea66660a60b39d6a9ec31fee8a4422f6dbb41eb06e95661efa5f.m4a",
